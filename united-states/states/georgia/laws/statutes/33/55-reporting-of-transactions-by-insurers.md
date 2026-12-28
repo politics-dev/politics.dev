@@ -1,0 +1,127 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 55. Reporting of Transactions by Insurers"
+sections: 3
+words: 1163
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 55. Reporting of Transactions by Insurers
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 55. Reporting of Transactions by Insurers**
+
+3 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-55-1. Insurers to report acquisitions and dispositions of assets and material changes to ceded reinsurance agreements to Commissioner.](#33-55-1)
+- [O.C.G.A. § 33-55-2. “Material” acquisition or disposition defined; scope of reporting requirement; information to be included in report.](#33-55-2)
+- [O.C.G.A. § 33-55-3. “Material” nonrenewal, cancellation, or revision of ceded reinsurance agreement defined; scope of reporting requirement; information to be included in report.](#33-55-3)
+
+<!-- section us-ga/statutes/33/33-55-1 -->
+<a name="33-55-1"></a>
+
+## O.C.G.A. § 33-55-1. Insurers to report acquisitions and dispositions of assets and material changes to ceded reinsurance agreements to Commissioner.
+
+<sub>[us-ga/statutes/33/33-55-1](#33-55-1)</sub>
+
+(a) Every insurer domiciled in this state shall file a report with the Commissioner disclosing material acquisitions and dispositions of assets or material nonrenewals, cancellations, or revisions of ceded reinsurance agreements unless such acquisitions and dispositions of assets or material nonrenewals, cancellations, or revisions of ceded reinsurance agreements have been submitted to the Commissioner for review, approval, or information purposes pursuant to other provisions of this title, regulations, or other requirements.
+
+(b)
+
+(1) The report required in subsection (a) of this Code section is due within 15 days after the end of the calendar month in which any of the covered transactions occur.
+
+(2) One complete copy of the report, including any exhibits or other attachments filed as part thereof, shall be filed with:
+
+(A) The Commissioner; and
+
+(B) The National Association of Insurance Commissioners.
+
+(c) All reports obtained by or disclosed to the Commissioner pursuant to this Code section shall be given confidential treatment, shall not be subject to subpoena, and shall not be made public by the Commissioner, the National Association of Insurance Commissioners, or any other person, except to insurance departments of other states, without the prior written consent of the insurer to which it pertains unless the Commissioner, after giving the insurer who would be affected thereby notice and an opportunity to be heard, determines that the interest of policyholders, shareholders, or the public will be served by the publication thereof, in which event the Commissioner may publish all or any part thereof in such manner as he or she may deem appropriate.
+
+*History:* Code 1981, § 33-55-1 , enacted by Ga. L. 1995, p. 1348, § 8; Ga. L. 2019, p. 533, § 1-18/HB 99.
+
+<!-- section us-ga/statutes/33/33-55-2 -->
+<a name="33-55-2"></a>
+
+## O.C.G.A. § 33-55-2. “Material” acquisition or disposition defined; scope of reporting requirement; information to be included in report.
+
+<sub>[us-ga/statutes/33/33-55-2](#33-55-2)</sub>
+
+(a) No acquisitions or dispositions of assets need be reported pursuant to Code Section 33-55-1 if the acquisitions or dispositions are not material. For purposes of this chapter, a material acquisition or disposition or the aggregate of any series of related acquisitions or related dispositions during any 30 day period is one that is nonrecurring and not in the ordinary course of business and involves more than 5 percent of the reporting insurer’s total admitted assets as reported in its most recent statutory statement filed with the insurance department of the insurer’s state of domicile.
+
+(b)
+
+(1) Asset acquisitions subject to this chapter include every purchase, lease, exchange, merger, consolidation, succession, or other acquisition other than the construction or development of real property by or for the reporting insurer or the acquisition of materials for such purpose.
+
+(2) Asset dispositions subject to this chapter include every sale, lease, exchange, merger, consolidation, mortgage, hypothecation, assignment for the benefit of creditors or otherwise, abandonment, destruction, or other disposition.
+
+(c)
+
+(1) The following information is required to be disclosed in any report of a material acquisition or disposition of assets:
+
+(A) Date of the transaction;
+
+(B) Manner of acquisition or disposition;
+
+(C) Description of the assets involved;
+
+(D) Nature and amount of the consideration given or received;
+
+(E) Purpose of or reason for the transaction;
+
+(F) Manner by which the amount of consideration was determined;
+
+(G) Gain or loss recognized or realized as a result of the transaction; and
+
+(H) Name or names of the person or persons from whom the assets were acquired or to whom they were disposed.
+
+(2) Insurers are required to report material acquisitions and dispositions on a nonconsolidated basis unless the insurer is part of a consolidated group of insurers which utilizes a pooling arrangement or 100 percent reinsurance agreement that affects the solvency and integrity of the insurer’s reserves and such insurer ceded substantially all of its direct and assumed business to the pool. An insurer is deemed to have ceded substantially all of its direct and assumed business to a pool if the insurer has less than $1 million total direct premiums plus assumed written premiums during a calendar year that are not subject to a pooling arrangement and the net income of the business not subject to the pooling arrangement represents less than 5 percent of the insurer’s capital and surplus.
+
+*History:* Code 1981, § 33-55-2 , enacted by Ga. L. 1995, p. 1348, § 8.
+
+<!-- section us-ga/statutes/33/33-55-3 -->
+<a name="33-55-3"></a>
+
+## O.C.G.A. § 33-55-3. “Material” nonrenewal, cancellation, or revision of ceded reinsurance agreement defined; scope of reporting requirement; information to be included in report.
+
+<sub>[us-ga/statutes/33/33-55-3](#33-55-3)</sub>
+
+(a) Nonrenewals, cancellations, or revisions of ceded reinsurance agreements shall not be required to be reported pursuant to Code Section 33-55-1 if the nonrenewals, cancellations, or revisions are not material. For purposes of this chapter, a material nonrenewal, cancellation, or revision is one that affects:
+
+(1) With respect to property and casualty business, including accident and health business written by a property and casualty insurer:
+
+(A) More than 50 percent of the insurer’s total ceded written premium; or
+
+(B) More than 50 percent of the insurer’s total ceded indemnity and loss adjustment reserves;
+
+(2) With respect to life, annuity, and accident and sickness business, more than 50 percent of the total reserve credit taken for business ceded on an annualized basis, as indicated in the insurer’s most recent annual statement; or
+
+(3) With respect to either property and casualty or life, annuity, and accident and sickness business, either of the following events shall constitute a material revision which must be reported:
+
+(A) An authorized reinsurer representing more than 10 percent of a total cession is replaced by one or more unauthorized reinsurers; or
+
+(B) Previously established collateral requirements have been reduced or waived as respects one or more unauthorized reinsurers representing collectively more than 10 percent of a total cession.
+
+(b) Notwithstanding the provisions of subsection (a) of this Code section, no filing shall be required if:
+
+(1) With respect to property and casualty business, including accident and sickness business written by a property and casualty insurer, the insurer’s total written premium represents, on an annualized basis, less than 10 percent of its total written premium for direct and assumed business; or
+
+(2) With respect to life, annuity, and accident and sickness business, the total reserve credit taken for business ceded represents, on an annualized basis, less than 10 percent of the statutory reserve requirement prior to any cession.
+
+(c)
+
+(1) The following information is required to be disclosed in any report of a material nonrenewal, cancellation, or revision of ceded reinsurance agreements:
+
+(A) The effective date of the nonrenewal, cancellation, or revision;
+
+(B) The description of the transaction with an identification of the initiator thereof;
+
+(C) The purpose of or reason for the transaction; and
+
+(D) The identity of the replacement reinsurers, if applicable.
+
+(2) Insurers are required to report all material nonrenewals, cancellations, or revisions of ceded reinsurance agreements on a nonconsolidated basis unless the insurer is part of a consolidated group of insurers which utilizes a pooling arrangement or 100 percent reinsurance agreement that affects the solvency and integrity of the insurer’s reserves and the insurer ceded substantially all of its direct and assumed business to the pool. An insurer is deemed to have ceded substantially all of its direct and assumed business to a pool if the insurer has less than $1 million total direct premiums plus assumed written premiums during a calendar year that are not subject to a pooling arrangement and the net income of the business not subject to the pooling arrangement represents less than 5 percent of the insurer’s capital and surplus.
+
+*History:* Code 1981, § 33-55-3 , enacted by Ga. L. 1995, p. 1348, § 8.

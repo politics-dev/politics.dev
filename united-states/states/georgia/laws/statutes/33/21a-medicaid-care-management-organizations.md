@@ -1,0 +1,367 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 21A. Medicaid Care Management Organizations"
+sections: 14
+words: 5072
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 21A. Medicaid Care Management Organizations
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 21A. Medicaid Care Management Organizations**
+
+14 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-21A-1. Short title.](#33-21A-1)
+- [O.C.G.A. § 33-21A-2. Definitions.](#33-21A-2)
+- [O.C.G.A. § 33-21A-3. Certificate of authority required; setting of rates; authority of commissioners.](#33-21A-3)
+- [O.C.G.A. § 33-21A-4. Reimbursement for emergency health care services.](#33-21A-4)
+- [O.C.G.A. § 33-21A-5. Requirements relating to critical access hospitals.](#33-21A-5)
+- [O.C.G.A. § 33-21A-6. Coverage for newborn infants until discharged from inpatient care.](#33-21A-6)
+- [O.C.G.A. § 33-21A-7. Bundling of provider complaints and appeals.](#33-21A-7)
+- [O.C.G.A. § 33-21A-8. Participation by dentists.](#33-21A-8)
+- [O.C.G.A. § 33-21A-9. Submission and payment of claims.](#33-21A-9)
+- [O.C.G.A. § 33-21A-10. New and renewal agreements with care management organizations and health care providers.](#33-21A-10)
+- [O.C.G.A. § 33-21A-11. Hospital statistical and reimbursement reports from care management organizations; penalty.](#33-21A-11)
+- [O.C.G.A. § 33-21A-12. Federal law, rule and regulations control.](#33-21A-12)
+- [O.C.G.A. § 33-21A-13. Coverage for mental health and substance abuse disorders; role of commissioner of community health; parity violations.](#33-21A-13)
+- [O.C.G.A. § 33-21A-14. Minimum medical loss ratio standard; remittance directions; required website information.](#33-21A-14)
+
+<!-- section us-ga/statutes/33/33-21A-1 -->
+<a name="33-21A-1"></a>
+
+## O.C.G.A. § 33-21A-1. Short title.
+
+<sub>[us-ga/statutes/33/33-21A-1](#33-21A-1)</sub>
+
+This chapter shall be known and may be cited as the “Medicaid Care Management Organizations Act.”
+
+*History:* Code 1981, § 33-21A-1 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-2 -->
+<a name="33-21A-2"></a>
+
+## O.C.G.A. § 33-21A-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-21A-2](#33-21A-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Care management organization” means an entity that is organized for the purpose of providing or arranging health care, which has been granted a certificate of authority by the Commissioner of Insurance as a health maintenance organization pursuant to Chapter 21 of this title, and which has entered into a contract with the Department of Community Health to provide or arrange health care services on a prepaid, capitated basis to members.
+
+(2) “Coordination of care” means early identification of members who have or may have special needs; assessment of a member’s risk factors; development of a plan of care; referrals and assistance to ensure timely access to providers; actively linking the member to providers, medical services, and residential, social, and other support services where needed; monitoring; continuity of care; and follow-up and documentation, all as further described pursuant to the terms of the contracts between the Department of Community Health and the care management organizations.
+
+(3) “Critical access hospital” means a hospital that meets the requirements of the federal Centers for Medicare and Medicaid Services to be designated as a critical access hospital and that is recognized by the Department of Community Health as a critical access hospital for purposes of Medicaid.
+
+(4) “Emergency health care services” means physical or mental health care services that are provided for a condition of recent onset and sufficient severity, including, but not limited to, severe pain, regardless of the initial, interim, final, or other diagnoses that are given, that would lead a prudent layperson, possessing an average knowledge of medicine and health, to believe that his or her condition, sickness, or injury is of such a nature that failure to obtain immediate medical care could result in:
+
+(A) Placing the patient’s health in serious jeopardy;
+
+(B) Serious impairment to bodily functions; or
+
+(C) Serious dysfunction of any bodily organ or part.
+
+(5) “Health care provider” or “provider” means any person, partnership, professional association, corporation, facility, or institution certified, licensed, or registered by the State of Georgia that has contracted with a care management organization to provide health care services to members.
+
+(6) “Health care services” has the same meaning as in paragraph (5) of Code Section 33-21-1.
+
+(7) “Health maintenance organization” means an entity which has been issued a certificate of authority by the Commissioner of Insurance pursuant to Chapter 21 of this title to establish and operate a health maintenance organization.
+
+(8) “Hospital Statistical and Reimbursement Report” or “HS&R report” means a report created by a care management organization, using the same format that is used by the Department of Community Health in completing HS&R reports, that includes data related to an individual hospital, including aggregate statistics and reimbursement data for all Medicaid recipients who are covered by the care management organization and who received health care services at such hospital during a specific fiscal year, including data regarding services that were provided out of network. HS&R reports are utilized by the Department of Community Health for purposes of the Indigent Care Trust Fund’s disproportionate share hospital survey and are also utilized by hospitals to claim payments under medicare’s disproportionate share hospital program.
+
+(9) “Medicaid” means the joint federal and state program of medical assistance established by Title XIX of the federal Social Security Act, which is administered in this state by the Department of Community Health pursuant to Article 7 of Chapter 4 of Title 49.
+
+(10) “Member” means a Medicaid or PeachCare for Kids recipient who is currently enrolled in a care management organization plan.
+
+(11) “PeachCare for Kids” means the State of Georgia’s State Children’s Health Insurance Program established pursuant to Title XXI of the federal Social Security Act, which is administered in this state by the Department of Community Health pursuant to Article 13 of Chapter 5 of Title 49.
+
+(12) “Post-stabilization services” means covered services related to an emergency medical condition that are provided after a member is stabilized in order to maintain the stabilized condition or to improve or resolve the member’s condition.
+
+(13) “Responsible health organization” means the entity that a health care provider reasonably identifies to be responsible for providing or arranging health care services for a patient who is a Medicaid or PeachCare for Kids recipient after the provider has properly conducted an eligibility verification in accordance with the procedures of the Department of Community Health.
+
+*History:* Code 1981, § 33-21A-2 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234; Ga. L. 2022, p. 598, § 6/HB 1324.
+
+<!-- section us-ga/statutes/33/33-21A-3 -->
+<a name="33-21A-3"></a>
+
+## O.C.G.A. § 33-21A-3. Certificate of authority required; setting of rates; authority of commissioners.
+
+<sub>[us-ga/statutes/33/33-21A-3](#33-21A-3)</sub>
+
+(a) A care management organization shall be required to obtain a certificate of authority as a health maintenance organization pursuant to Chapter 21 of this title prior to providing or arranging health care for members pursuant to a contract with the Department of Community Health. On and after the date of issuance of its certificate of authority as a health maintenance organization, a care management organization shall comply with all provisions relating to health maintenance organizations and all provisions relating to managed health care plans, with the exception of Code Section 33-20A-9.1.
+
+(b) The Commissioner of Insurance shall not have the authority to approve, disapprove, or set rates paid by the Department of Community Health to a care management organization or paid by a care management organization to a health care provider.
+
+(c) The Commissioner of Insurance shall not have the authority to approve, disapprove, or modify any plan offered by a care management organization or any contract between a care management organization and the Department of Community Health.
+
+(d) Nothing in this chapter shall be interpreted as altering the authority of the commissioner of community health.
+
+*History:* Code 1981, § 33-21A-3 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-4 -->
+<a name="33-21A-4"></a>
+
+## O.C.G.A. § 33-21A-4. Reimbursement for emergency health care services.
+
+<sub>[us-ga/statutes/33/33-21A-4](#33-21A-4)</sub>
+
+(a) In particular, but without limitation, a care management organization shall not:
+
+(1) Deny or inappropriately reduce payment to a provider of emergency health care services for any evaluation, diagnostic testing, or treatment provided to a recipient of medical assistance for an emergency condition; or
+
+(2) Make payment for emergency health care services contingent on the recipient or provider of emergency health care services providing any notification, either before or after receiving emergency health care services.
+
+(b) In processing claims for emergency health care services, a care management organization shall consider, at the time that a claim is submitted, at least the following criteria:
+
+(1) The age of the patient;
+
+(2) The time and day of the week the patient presented for services;
+
+(3) The severity and nature of the presenting symptoms;
+
+(4) The patient’s initial and final diagnosis; and
+
+(5) Any other criteria prescribed by the Department of Community Health, including criteria specific to patients under 18 years of age.
+
+A care management organization shall configure or program its automated claims processing system to consider at least the conditions and criteria described in this subsection for claims presented for emergency health care services. The Department of Community Health may develop and publish in print or electronically a list of additional standards to be used by care management organizations to maximize the identification and accurate payment of claims for emergency health care services.
+
+(c) If a provider that has not entered into a contract with a care management organization provides emergency health care services or post-stabilization services to that care management organization’s member, the care management organization shall reimburse the noncontracted provider for such emergency health care services and post-stabilization services at a rate equal to the rate paid by the Department of Community Health for Medicaid claims that it reimburses directly.
+
+*History:* Code 1981, § 33-21A-4 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234; Ga. L. 2010, p. 838, § 10/SB 388.
+
+<!-- section us-ga/statutes/33/33-21A-5 -->
+<a name="33-21A-5"></a>
+
+## O.C.G.A. § 33-21A-5. Requirements relating to critical access hospitals.
+
+<sub>[us-ga/statutes/33/33-21A-5](#33-21A-5)</sub>
+
+(a) A critical access hospital must provide notice to a care management organization and the Department of Community Health of any alleged breaches in its contract by such care management organization.
+
+(b) If a critical access hospital satisfies the requirement of subsection (a) of this Code section, and if the Department of Community Health concludes, after notice and hearing, that a care management organization has substantively and repeatedly breached a term of its contract with a critical access hospital, the department is authorized to require the care management organization to pay damages to the critical access hospital in an amount not to exceed three times the amount owed. Notwithstanding the foregoing, nothing in this Code section shall be interpreted to limit the authority of the Department of Community Health to establish additional penalties or fines against a care management organization for failure to comply with the contract between a care management organization and the Department of Community Health.
+
+*History:* Code 1981, § 33-21A-5 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-6 -->
+<a name="33-21A-6"></a>
+
+## O.C.G.A. § 33-21A-6. Coverage for newborn infants until discharged from inpatient care.
+
+<sub>[us-ga/statutes/33/33-21A-6](#33-21A-6)</sub>
+
+(a) Each care management organization shall pay for health care services provided to a newborn infant who is born to a mother who is a member currently enrolled with that care management organization until such time as the newborn is finally discharged from all inpatient care to a home environment subject to approval by the federal Centers for Medicare and Medicaid Services. For a newborn infant whose mother is enrolled in a Medicaid program under which she receives Medicaid benefits directly from the Department of Community Health, the Department of Community Health shall pay for health care services provided to the newborn until such time as the newborn is finally discharged from all inpatient care to a home environment.
+
+(b) In the event a newborn is disenrolled from a care management organization and re-enrolled into the Medicaid fee-for-service program conducted directly by the Department of Community Health, the care management organization shall ensure the coordination of care for that child until the child has been appropriately discharged from the hospital and placed in an appropriate care setting.
+
+*History:* Code 1981, § 33-21A-6 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-7 -->
+<a name="33-21A-7"></a>
+
+## O.C.G.A. § 33-21A-7. Bundling of provider complaints and appeals.
+
+<sub>[us-ga/statutes/33/33-21A-7](#33-21A-7)</sub>
+
+(a) In reviewing provider complaints or appeals related to denial of claims, a care management organization shall allow providers to consolidate complaints or appeals of multiple claims that involve the same or similar payment or coverage issues, regardless of the number of individual patients or payment claims included in the bundled complaint or appeal.
+
+(b) Each care management organization shall allow a provider that has exhausted the care management organization’s internal appeals process related to a denied or underpaid claim or group of claims bundled for appeal the option either to pursue the administrative review process described in subsection (e) of Code Section 49-4-153 or to select binding arbitration by a private arbitrator who is certified by a nationally recognized association that provides training and certification in alternative dispute resolution. If the care management organization and the provider are unable to agree on an association, the rules of the American Arbitration Association shall apply. The arbitrator shall have experience and expertise in the health care field and shall be selected according to the rules of his or her certifying association. Arbitration conducted pursuant to this Code section shall be binding on the parties. The arbitrator shall conduct a hearing and issue a final ruling within 90 days of being selected, unless the care management organization and the provider mutually agree to extend this deadline. All costs of arbitration, not including attorney’s fees, shall be shared equally by the parties.
+
+(c) For all claims that are initially denied or underpaid by a care management organization but eventually determined or agreed to have been owed by the care management organization to a provider of health care services, the care management organization shall pay, in addition to the amount determined to be owed, interest of 20 percent per annum, calculated from 15 days after the date the claim was submitted. A care management organization shall pay all interest required to be paid under this provision or Code Section 33-24-59.5 automatically and simultaneously whenever payment is made for the claim giving rise to the interest payment. All interest payments shall be accurately identified on the associated remittance advice submitted by the care management organization to the provider. A care management organization shall not be responsible for the penalty described in this subsection if the health care provider submits a claim containing a material omission or inaccuracy in any of the data elements required for a complete standard health care claim form as prescribed under 45 C.F.R. Part 162 for electronic claims, a CMS Form 1500 for nonelectronic claims, or any claim prescribed by the Department of Community Health.
+
+(d) Each care management organization shall maintain a website that allows providers to submit, process, edit, rebill, and adjudicate claims electronically. To the extent a provider has the capability, each care management organization shall submit payments to providers electronically and submit remittance advices to providers electronically within one business day of when payment is made. To the extent that any of these functions involve covered transactions under 45 C.F.R. Section 162.900, et seq., then those transactions also shall be conducted in accordance with applicable federal requirements.
+
+(e) Each care management organization shall post on its website a searchable list of all providers with which the care management organization has contracted. At a minimum, this list shall be searchable by provider name, specialty, and location. At a minimum, the list shall be updated once each month.
+
+(f) The Department of Community Health shall require each care management organization to utilize the same timeframes and deadlines for submission, processing, payment, denial, adjudication, and appeal of Medicaid claims as the timeframes and deadlines that the Department of Community Health uses on claims it pays directly.
+
+(g) No care management organization shall, as a condition of contracting with a provider, require that provider to participate or accept other plans or products offered by the care management organization unrelated to providing care to members. Any care management organization which violates this prohibition shall be subject to a penalty of $1,000.00 per violation. Such penalty shall be collected by the Department of Community Health. A care management organization shall not reduce the funding available for members as a result of payment of such penalties.
+
+(h) No health care provider shall, as a condition of contracting with a care management organization, require that a care management organization contract with or not contract with another health care provider. Any health care provider which violates this subsection shall be subject to a penalty of $1,000.00 per violation. Such penalty shall be collected by the Department of Community Health. A health care provider shall not terminate an agreement with a care management organization as a result of payment of such penalties.
+
+*History:* Code 1981, § 33-21A-7 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-8 -->
+<a name="33-21A-8"></a>
+
+## O.C.G.A. § 33-21A-8. Participation by dentists.
+
+<sub>[us-ga/statutes/33/33-21A-8](#33-21A-8)</sub>
+
+(a) Except as provided in subsection (b) of this Code section, no care management organization or agent of such care management organization shall deny any dentist from participating in the Medicaid and PeachCare for Kids dental program administered by such care management organization if:
+
+(1) Such dentist has obtained a license to practice in this state and is an enrolled provider who has met all of the requirements of the Department of Community Health for participation in the Medicaid and PeachCare for Kids program; and
+
+(2)
+
+(A) The licensed dentist will provide dental services to members pursuant to a state or federally funded educational loan forgiveness program that requires such services; provided, however, each care management organization shall be required to offer dentists wishing to participate through such loan forgiveness programs the same contract terms offered to other dentists in the service region who participate in the care management organization’s Medicaid and PeachCare for Kids dental programs;
+
+(B) The geographic area in which the dentist intends to practice has been designated as having a dental professional shortage as determined by the Department of Community Health, which may be based on the designation of the Health Resources and Services Administration of the United States Department of Health and Human Services; or
+
+(C) Such care management organization fails to establish to the satisfaction of the Department of Community Health that a sufficient number of general dentists and specialists have contracted with the care management organization to provide covered dental services to members in the geographic region.
+
+(b) A care management organization may decline to contract with a dentist who meets the requirements of subsection (a) of this Code section if such dentist has had his or her license to practice dentistry sanctioned in any manner or fails to meet the credentialing criteria established by the care management organization. Any dentist denied on this basis shall be entitled to a hearing before an administrative law judge as set forth in subsection (e) of Code Section 49-4-153.
+
+(c) The Department of Community Health shall also provide a means for dentists to request an annual hearing to determine whether a condition described in subparagraph (B) or (C) of paragraph (2) of subsection (a) of this Code section exists. The department may compel the attendance of care management organizations or agents of care management organizations to attend such hearings. The department may request additional information as a result of the hearing, and it shall consider matters raised in the hearing when deciding whether a condition described in subparagraph (A) or (B) of paragraph (2) of subsection (a) of this Code section exists.
+
+*History:* Code 1981, § 33-21A-8 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-9 -->
+<a name="33-21A-9"></a>
+
+## O.C.G.A. § 33-21A-9. Submission and payment of claims.
+
+<sub>[us-ga/statutes/33/33-21A-9](#33-21A-9)</sub>
+
+(a) If a provider submits a claim to a responsible health organization for services rendered within 72 hours after the provider verifies the eligibility of the patient with that responsible health organization, the responsible health organization shall reimburse the provider in an amount equal to the amount to which the provider would have been entitled if the patient had been enrolled as shown in the eligibility verification process. After resolving the provider’s claim, if the responsible health organization made payment for a patient for whom it was not responsible, then the responsible health organization may pursue a cause of action against any person who was responsible for payment of the services at the time they were provided but may not recover any payment made to the provider.
+
+(b) If a provider verifies the eligibility of a patient as set forth in subsection (a) of this Code section, and if a provider determines that a person other than the responsible health organization to which it has submitted a claim is responsible for Medicaid or PeachCare for Kids coverage of the patient at the time the service was rendered, the provider may submit the claim to the person that is responsible for Medicaid or PeachCare for Kids coverage and that person shall reimburse all medically necessary services, without application of any penalty for failure to file claims in a timely manner, for failure to obtain prior authorization, or for the provider not being a participating provider in the person’s network, and the amount of reimbursement shall be that person’s applicable rate for the service if the provider is under contract with that person or the rate paid by the Department of Community Health for the same type of claim that it pays directly if the provider is not under contract with that person.
+
+*History:* Code 1981, § 33-21A-9 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-10 -->
+<a name="33-21A-10"></a>
+
+## O.C.G.A. § 33-21A-10. New and renewal agreements with care management organizations and health care providers.
+
+<sub>[us-ga/statutes/33/33-21A-10](#33-21A-10)</sub>
+
+(a) On and after May 13, 2008, the Department of Community Health shall include provisions in all new or renewal agreements with a care management organization, which require the care management organization to comply with all provisions of this chapter.
+
+(b) On and after May 13, 2008, a care management organization shall not include any provisions in new or renewal agreements with providers entered into pursuant to the contract between the Department of Community Health and the care management organization, which are inconsistent with the provisions of this chapter.
+
+*History:* Code 1981, § 33-21A-10 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-11 -->
+<a name="33-21A-11"></a>
+
+## O.C.G.A. § 33-21A-11. Hospital statistical and reimbursement reports from care management organizations; penalty.
+
+<sub>[us-ga/statutes/33/33-21A-11](#33-21A-11)</sub>
+
+Upon request by a hospital provider related to a specific fiscal year, a care management organization shall, within 30 days of the request, provide that hospital with an HS&R report for the requested fiscal year. Any care management organization which violates this Code section by not providing the requested report within 30 days shall be subject to a penalty of $1,000.00 per day, starting on the thirty-first day after the request and continuing until the report is provided. It is the intent of the General Assembly that such penalty be collected by the Department of Community Health and deposited into the Indigent Care Trust Fund created pursuant to Code Section 31-8-152. A care management organization shall not reduce the funding available for health care services for members as a result of payment of such penalties.
+
+*History:* Code 1981, § 33-21A-11 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-12 -->
+<a name="33-21A-12"></a>
+
+## O.C.G.A. § 33-21A-12. Federal law, rule and regulations control.
+
+<sub>[us-ga/statutes/33/33-21A-12](#33-21A-12)</sub>
+
+To the extent any provision in this chapter is inconsistent with applicable federal law, rule, or regulation, the applicable federal law, rule, or regulation shall govern.
+
+*History:* Code 1981, § 33-21A-12 , enacted by Ga. L. 2008, p. 704, § 1/HB 1234.
+
+<!-- section us-ga/statutes/33/33-21A-13 -->
+<a name="33-21A-13"></a>
+
+## O.C.G.A. § 33-21A-13. Coverage for mental health and substance abuse disorders; role of commissioner of community health; parity violations.
+
+<sub>[us-ga/statutes/33/33-21A-13](#33-21A-13)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Addictive disease” has the same meaning as in Code Section 37-1-1.
+
+(2) “Generally accepted standards of mental health or substance use disorder care” means evidence based independent standards of care and clinical practice that are generally recognized by health care providers practicing in relevant clinical specialties such as psychiatry, psychology, clinical sociology, addiction medicine and counseling, and behavioral health treatment. Valid, evidence based sources reflecting generally accepted standards of mental health or substance use disorder care may include peer reviewed scientific studies and medical literature, consensus guidelines and recommendations of nonprofit health care provider professional associations and specialty societies, and nationally recognized clinical practice guidelines, including, but not limited to, patient placement criteria and clinical practice guidelines; guidelines or recommendations of federal government agencies; and drug labeling approved by the United States Food and Drug Administration.
+
+(3) “Medically necessary” means, with respect to the treatment of a mental health or substance use disorder, a service or product addressing the specific needs of that patient for the purpose of screening, preventing, diagnosing, managing or treating an illness, injury, condition, or its symptoms, including minimizing the progression of an illness, injury, condition, or its symptoms, in a manner that is:
+
+(A) In accordance with the generally accepted standards of mental health or substance use disorder care;
+
+(B) Clinically appropriate in terms of type, frequency, extent, site, and duration; and
+
+(C) Not primarily for the economic benefit of the insurer, purchaser, or for the convenience of the patient, treating physician, or other health care provider.
+
+(4) “Mental health or substance use disorder” means a mental illness or addictive disease.
+
+(5) “Mental illness” has the same meaning as in Code Section 37-1-1.
+
+(6) “Nonquantitative treatment limitation” or “NQTL” means limitations that are not expressed numerically, but otherwise limit the scope or duration of benefits for treatment. NQTLs include, but are not limited to, the following:
+
+(A) Medical management standards limiting or excluding benefits based on whether the treatment is medically necessary or whether the treatment is experimental or investigative;
+
+(B) Formulary design for prescription drugs;
+
+(C) Standards for provider admission to participate in a network, including average time to obtain, verify, and assess the qualifications of a health practitioner for purposes of credentialing;
+
+(D) Criteria utilized for determining usual, customary, and reasonable charges for out-of-network services, including the threshold percentile utilized and any industry software or other billing, charges, and claims tools utilized;
+
+(E) Restrictions based on geographic location, facility type, provider specialty, and other criteria that limit the scope or duration of benefits for in-network and out-of-network services;
+
+(F) Standards for providing access to out-of-network providers;
+
+(G) Provider reimbursement rates, including rates of reimbursement for mental health or substance use services in primary care; provided, however, that any proprietary information collected shall not be subject to disclosure; and
+
+(H) Such other limitation identified by the commissioner.
+
+(7) “State health care entity” means any entity that provides or arranges health care for a state health plan on a prepaid, capitated, or fee for service basis to enrollees or recipients of Medicaid or PeachCare for Kids, including any insurer, care management organization, administrative services organization, utilization management organization, or other entity.
+
+(8) “State health plan” means any health care benefits provided pursuant to Subpart 2 of Part 6 of Article 17 of Chapter 2 of Title 20, Subpart 3 of Part 6 of Article 17 of Chapter 2 of Title 20, Article 1 of Chapter 18 of Title 45, Article 7 of Chapter 4 of Title 49, or Article 13 of Chapter 5 of Title 49.
+
+(b) Every state health care entity shall provide coverage for the treatment of mental health or substance use disorders in accordance with the Mental Health Parity and Addiction Equity Act of 2008, 42 U.S.C. Section 300gg-26, and its implementing and related regulations, which shall be at least as extensive and provide at least the same degree of coverage as that provided by the entity for the treatment of other types of physical illnesses. Such coverage shall also cover the spouse and the dependents of the insured if such insured’s spouse and dependents are covered under such benefit plan, policy, or contract. Such coverage shall not contain any exclusions, reductions, or other limitations as to coverages, deductibles, or coinsurance provisions which apply to the treatment of mental health or substance use disorders unless such provisions apply generally to other similar benefits provided or paid for under the state health plan. Every such entity shall:
+
+(1) Provide such coverage for children, adolescents, and adults;
+
+(2) Apply the definitions of “generally accepted standards of mental health or substance use disorder care,” “medically necessary,” and “mental health or substance use disorder” contained in subsection (a) of this Code section in making any medical necessity, prior authorization, or utilization review determinations under such coverage;
+
+(3) Ensure that any subcontractor or affiliate responsible for management of mental health and substance use disorder care on behalf of the state health care entity complies with the requirements of this Code section;
+
+(4) Process hospital claims for emergency health care services for mental health or substance use disorders in accordance with this Code section regardless of whether a member is treated in an emergency department; and
+
+(5) No later than January 1, 2023, and annually thereafter, submit a report to the commissioner of community health that contains the comparative analysis and other information required of insurers under the Mental Health Parity and Addiction Equity Act of 2008, 42 U.S.C. Section 300gg-26(a)(8)(A) and which delineates the comparative analysis and written processes and strategies used to apply benefits for children, adolescents, and adults. No later than January 1, 2024, and annually thereafter, the commissioner of community health shall publish on the Department of Community Health’s website in a prominent location the reports submitted to the commissioner of community health pursuant to this paragraph.
+
+(c) The commissioner of community health shall annually:
+
+(1) Perform parity compliance reviews of all state health care entities to ensure compliance with mental health parity requirements, including, but not limited to, compliance with the Mental Health Parity and Addiction Equity Act of 2008, 42 U.S.C. Section 300gg-26. Such parity compliance reviews shall include a focus on the use of nonquantitative treatment limitations; and
+
+(2) Publish on the Department of Community Health’s website in a prominent location a status report of the parity compliance reviews performed pursuant to this subsection, including the results of the reviews and any corrective actions taken.
+
+(d) No state health care entity shall implement any prohibition on same-day reimbursement for a patient who sees a mental health provider and a primary care provider in the same day.
+
+(e) The commissioner of community health shall establish a process for accepting, evaluating, and responding to complaints from consumers and health care providers regarding suspected mental health parity violations. Such process shall be posted on the Department of Community Health’s website in a prominent location and shall include information on the rights of consumers under Article 2 of Chapter 20A of Title 33, the “Patient’s Right to Independent Review Act,” and rights of care management organizations under Code Section 49-4-153. To the extent practicable, the commissioner of community health shall undertake reasonable efforts to make culturally and linguistically sensitive materials available for consumers accessing the complaint process established pursuant to this subsection.
+
+(f) No later than July 1, 2023, the Department of Community Health shall create a repository for tracking, analyzing, and reporting information resulting from complaints received from consumers and health care providers regarding suspected mental health parity violations. Such repository shall include complaints, department reviews, mitigation efforts, and outcomes, among other criteria established by the department.
+
+(g) Beginning January 15, 2024, and no later than January 15 annually thereafter, the commissioner of community health shall submit a report to the administrator of the Georgia Data Analytic Center and the General Assembly with information regarding the previous year’s complaints and all elements contained in the repository.
+
+(h) Nothing contained in this Code section shall abrogate the protections afforded by federal conscience and antidiscrimination laws as further delineated in 45 C.F.R. Part 88 in effect as of June 30, 2022, all of which shall apply to patients, health care providers, and purchasers or recipients of state health plans.
+
+*History:* Code 1981, § 33-21A-13 , enacted by Ga. L. 2022, p. 26, § 1-4/HB 1013.
+
+<!-- section us-ga/statutes/33/33-21A-14 -->
+<a name="33-21A-14"></a>
+
+## O.C.G.A. § 33-21A-14. Minimum medical loss ratio standard; remittance directions; required website information.
+
+<sub>[us-ga/statutes/33/33-21A-14](#33-21A-14)</sub>
+
+(a) The intent of this Code section is to implement the state option in subdivision (j) of 42 C.F.R. Section 438.8.
+
+(b) As used in this Code section, the term “medical loss ratio reporting year” or “MLR reporting year” shall have the same meaning as that term is defined in 42 C.F.R. Section 438.8.
+
+(c) Beginning July 1, 2023, care management organizations shall comply with a minimum 85 percent medical loss ratio or such higher minimum percentage as may be set out in a contract between the department and a care management organization consistent with 42 C.F.R. Section 438.8. The ratio shall be calculated and reported for each MLR reporting year by each care management organization consistent with 42 C.F.R. Section 438.8.
+
+(d)
+
+(1) Effective for contract rating periods beginning on and after July 1, 2023, each care management organization shall provide a remittance for an MLR reporting year if the ratio for that MLR reporting year does not meet the minimum MLR standard of 85 percent. The department shall determine the remittance amount on a plan-specific basis for each rating region of the plan and shall calculate the federal and nonfederal share amounts associated with each remittance.
+
+(2) After the department returns the requisite federal share amounts associated with any remittance funds collected in any applicable fiscal year to the federal Centers for Medicare and Medicaid Services, the remaining amounts remitted by care management organizations pursuant to this section shall be transferred to the general fund.
+
+(e) Except as otherwise required under this Code section, the requirements under this Code section shall not apply to a health care service plan under a subcontract with a care management organization to provide covered health care services to Medicaid and PeachCare for Kids members.
+
+(f) The department shall post on its website the following information:
+
+(1) The aggregate MLR of all care management organizations;
+
+(2) The MLR of each care management organization; and
+
+(3) Any required remittances owed by each care management organization.
+
+(g) The department shall seek any federal approvals it deems necessary to implement this Code section.
+
+*History:* Code 1981, § 33-21A-14 , enacted by Ga. L. 2022, p. 26, § 1-4/HB 1013.

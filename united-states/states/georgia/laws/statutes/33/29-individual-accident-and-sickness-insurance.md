@@ -1,0 +1,617 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 29. Individual Accident and Sickness Insurance"
+sections: 27
+words: 10246
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 29. Individual Accident and Sickness Insurance
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 29. Individual Accident and Sickness Insurance**
+
+27 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-29-1. “Accident and sickness policy” defined; applicability of chapter.](#33-29-1)
+- [O.C.G.A. § 33-29-2. Requirements as to policies generally.](#33-29-2)
+- [O.C.G.A. § 33-29-3. Required policy provisions.](#33-29-3)
+- [O.C.G.A. § 33-29-3.1. Coverage for human heart transplants; optional endorsement; requirements; guidelines.](#33-29-3.1)
+- [O.C.G.A. § 33-29-3.2. Coverage for mammograms, Pap smears, and prostate-specific antigen tests; notice of coverage.](#33-29-3.2)
+- [O.C.G.A. § 33-29-3.3. Coverage for bone marrow transplants for the treatment of breast cancer and Hodgkin’s disease; optional endorsement; requirements; guidelines; applicability.](#33-29-3.3)
+- [O.C.G.A. § 33-29-3.4. Insurance coverage for child wellness services.](#33-29-3.4)
+- [O.C.G.A. § 33-29-4. Optional policy provisions.](#33-29-4)
+- [O.C.G.A. § 33-29-5. Order of printing of provisions.](#33-29-5)
+- [O.C.G.A. § 33-29-6. Provision in policies for medical or surgical services.](#33-29-6)
+- [O.C.G.A. § 33-29-7. Provision in policies for refusal of renewal generally.](#33-29-7)
+- [O.C.G.A. § 33-29-8. Provision in policies renewable or cancelable at option of insurer for refund of premiums.](#33-29-8)
+- [O.C.G.A. § 33-29-9. Requirements as to references in policies to noncancelable nature or guaranteed renewability nature; exception for certain matters concerning renewability of individual accident and sickness policies; rules and regulations.](#33-29-9)
+- [O.C.G.A. § 33-29-10. Operation of provision establishing age for termination of coverage generally; effect of misstatement of age of insured.](#33-29-10)
+- [O.C.G.A. § 33-29-11. Right of person to whom policy or contract issued to return policy or contract and receive premium refund; effect of return; proof of return.](#33-29-11)
+- [O.C.G.A. § 33-29-12. Policies issued for delivery or delivered within state by foreign or alien insurers; policies of domestic insurers issued for delivery in other states or countries.](#33-29-12)
+- [O.C.G.A. § 33-29-13. Furnishing of written outline of coverage to applicants for insurance; approval of outline.](#33-29-13)
+- [O.C.G.A. § 33-29-14. Application for, and ownership of, policies by persons other than insured.](#33-29-14)
+- [O.C.G.A. § 33-29-15. Exemption of policy proceeds from liability for debts of insured and beneficiary.](#33-29-15)
+- [O.C.G.A. § 33-29-16. Compliance with chapter by attachment of rider or endorsement to policy.](#33-29-16)
+- [O.C.G.A. § 33-29-17. Validity and construction of policies delivered or issued for delivery in violation of chapter; effect of conflict between provisions subject to chapter and other provisions.](#33-29-17)
+- [O.C.G.A. § 33-29-18. Franchise insurance.](#33-29-18)
+- [O.C.G.A. § 33-29-19. Rate modification on individual accident and sickness policies providing for optional loss ratio guarantee.](#33-29-19)
+- [O.C.G.A. § 33-29-20. Insurance coverage for treatment of temporomandibular joint dysfunction or surgery for deformities of maxilla or mandible.](#33-29-20)
+- [O.C.G.A. § 33-29-21. Renewal or continuation at option of insured.](#33-29-21)
+- [O.C.G.A. § 33-29-21.1. Availability of accident and sickness policy upon termination of dependent coverage based on age of dependent.](#33-29-21.1)
+- [O.C.G.A. § 33-29-22. Notice of premium increase.](#33-29-22)
+
+<!-- section us-ga/statutes/33/33-29-1 -->
+<a name="33-29-1"></a>
+
+## O.C.G.A. § 33-29-1. “Accident and sickness policy” defined; applicability of chapter.
+
+<sub>[us-ga/statutes/33/33-29-1](#33-29-1)</sub>
+
+(a) As used in this chapter, the term “accident and sickness policy” means any policy insuring against loss resulting from sickness or from bodily injury or death by accident, or both, or any contract to furnish ambulance service in the future.
+
+(b) Nothing in this chapter shall apply to or affect:
+
+(1) Any policy of workers’ compensation insurance or any policy of workers’ insurance or any policy of liability insurance with or without supplementary expense coverage on the policy;
+
+(2) Any policy or contract of reinsurance;
+
+(3) Any policy, the renewal of which is subject to continuation of employment with a specified employer, or any blanket or group policy of insurance, or any policy issued pursuant to the exercise of conversion privileges provided for in group insurance policies; or
+
+(4) Life insurance, endowment or annuity contracts, or contracts supplemental thereto which contain only such provisions relating to accident and sickness insurance which provide additional benefits in case of death or dismemberment or loss of sight by accident, or which operate to safeguard such contracts against lapse or give a special surrender value or special benefit or an annuity in the event that the insured or annuitant becomes totally and permanently disabled as defined by the contract or supplemental contract.
+
+*History:* Code 1933, § 56-3001, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 386, § 85/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-2 -->
+<a name="33-29-2"></a>
+
+## O.C.G.A. § 33-29-2. Requirements as to policies generally.
+
+<sub>[us-ga/statutes/33/33-29-2](#33-29-2)</sub>
+
+(a) No policy of accident and sickness insurance shall be delivered or issued for delivery in this state unless it meets the following requirements:
+
+(1) The entire money and other considerations for the policy are expressed in such policy;
+
+(2) The time at which the insurance takes effect and terminates is expressed in such policy;
+
+(3) It purports to insure only one person, provided that a policy may insure, originally or by subsequent amendment upon the application of an adult member of a family who shall be deemed the policyholder, any two or more eligible members of that family, including husband, wife, dependent children, or any children, under a specified age which shall not exceed 19 years, and any other person dependent upon the policyholder; provided, further, that, if a policy purports to insure a dependent child of the policyholder, the child shall continue to be insured up to and including age 25 so long as the policy continues in effect, the child remains a dependent of the policyholder, and the child, in each calendar year since reaching the age specified in the policy for termination of benefits as a dependent of the policyholder, has been enrolled for five calendar months or more as a full-time student in a postsecondary institution of higher learning or, if not so enrolled, would have been eligible to be so enrolled and was prevented from being so enrolled due to illness or injury;
+
+(4) The style, arrangement, and overall appearance of the policy gives no undue prominence to any portion of the text and every printed portion of the text of the policy and of any endorsements or attached papers is plainly printed in lightfaced type of a style in general use, the size of which shall be uniform and not less than ten-point with a lower case unspaced alphabet length not less than 120 point. The text shall include all printed matter except the name and address of the insurer, name or title of the policy, the brief description, if any, and captions and subcaptions. When a policy is renewable only at the option of the insurer, such fact shall be made known in prominent lettering on the face of the policy;
+
+(5) The exceptions and reductions of indemnity are set forth in the policy and, except those which are set forth in Code Sections 33-29-3 and 33-29-4, are printed, at the insurer’s option, either with the benefit provisions to which they apply or under an appropriate caption such as “exceptions,” or “exceptions and reductions,” provided that, if an exception or reduction specifically applies only to a particular benefit of the policy, a statement of such exception or reduction shall be included with the benefit provision to which it applies;
+
+(6) Each form, including riders and endorsements, shall be identified by a form number in the lower left-hand corner of the first page thereof;
+
+(7) It contains no provision purporting to make any portion of the charter, rules, constitution, or bylaws of the insurer a part of the policy unless such portion is set forth in full in the policy, except in the case of the incorporation of, or reference to, a statement of rates or classification of risks or short-rate table filed with the Commissioner;
+
+(8) It contains no provision purporting to exclude or reduce coverage provided an otherwise insurable person solely for the reason that the person is eligible for or receiving medical assistance, as defined in Code Section 49-4-141. Any such provision appearing in an individual accident and sickness insurance policy shall be null and void; and
+
+(9) It contains no provision relating to insurance with other insurers, provided that group conversion policies and major medical policies may contain provisions relating to other insurance benefits payable under group or blanket accident and sickness insurance policies.
+
+(b) Individual major medical policies, including franchise and conversion policies, shall make available to each applicant for such coverage optional cash deductible amounts up to at least $5,000.00. No such policy shall contain any provision in which the length of the cash deductible accumulation period is not reasonable in relation to the amount of the cash deductibles. An insurer may offer higher optional deductibles to existing policyholders as a means of reducing the cost of such policies or to offset premium increases.
+
+*History:* Code 1933, § 56-3002, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1978, p. 1149, §§ 1, 5; Ga. L. 1978, p. 1522, § 1; Ga. L. 1981, p. 1009, § 2; Ga. L. 1983, p. 3, § 24; Ga. L. 1985, p. 149, § 33; Ga. L. 1988, p. 1760, § 2; Ga. L. 1990, p. 1402, § 3; Ga. L. 2005, p. 481, § 6/HB 291; Ga. L. 2017, p. 164, § 37/HB 127; Ga. L. 2019, p. 386, § 86/SB 133; Ga. L. 2020, p. 493, § 33/SB 429.
+
+<!-- section us-ga/statutes/33/33-29-3 -->
+<a name="33-29-3"></a>
+
+## O.C.G.A. § 33-29-3. Required policy provisions.
+
+<sub>[us-ga/statutes/33/33-29-3](#33-29-3)</sub>
+
+(a) Each accident and sickness policy delivered or issued for delivery in this state shall contain the provisions specified in subsection (b) of this Code section in the words in which the same appear in subsection (b) of this Code section, except that the insurer may, at its option, substitute for one or more of such provisions corresponding provisions of different wording approved by the Commissioner which are in each instance not less favorable in any respect to the insured or the beneficiary. The provisions shall be preceded individually by the captions appearing in this Code section, or, at the option of the insurer, by such appropriate individual or group captions or subcaptions as the Commissioner may approve. If any such provision is in whole or in part inapplicable to or inconsistent with the coverage provided by a particular form of policy, the insurer, with the approval of the Commissioner, shall omit from such policy any inapplicable provision or part of a provision and shall modify any inconsistent provision or part of a provision in such manner as to make the provision as contained in the policy consistent with the coverage provided by the policy.
+
+(b)
+
+(1) Entire contract; changes. This policy, including the endorsements and the attached papers, if any, constitutes the entire contract of insurance. No change in this policy shall be valid until approved by an executive officer of the insurer and unless such approval is endorsed hereon or attached hereto. No agent has authority to change this policy or to waive any of its provisions.
+
+(2) Time limit on certain defenses.
+
+(A) After two years from the date of issue of this policy and in the absence of fraud, no misstatements made by the applicant in the application for such policy shall be used to void the policy or to deny a claim for loss incurred or disability, as defined in the policy, commencing after the expiration of such two-year period. In order for the insurer to void the policy or to deny a claim for loss incurred or disability based upon an applicant’s fraudulent misstatement in an application, a copy of such application must be furnished to the policyholder or his or her beneficiary, and such fraudulent misstatement must have been in writing, must be material to the risk assumed by the insurer, and, in the case of a claim, must also relate to the specific type of loss or disability for which the claim is made.
+
+(i) The policy provision in subparagraph (A) of this paragraph shall not be so construed as to affect any legal requirements for avoidance of a policy or denial of a claim during such initial two-year period, nor to limit the application of paragraphs (1) through (3) of subsection (b) of Code Section 33-29-4 in the event of misstatement with respect to age or occupation or other insurance. For purposes of this paragraph, fraud means the willful misrepresentation of a material fact.
+
+(ii) A policy which the insurer has the right to continue in force subject to its terms by the timely payment of premium until at least age 60 or, in the case of a policy issued after age 54, for at least five years from its date of issue may contain in lieu of the provisions of subparagraph (A) of this paragraph the following provision, from which the clause in brackets may be omitted at the insurer’s option, under the caption “incontestable”: In the absence of fraud and after this policy has been in force for a period of two years during the lifetime of the insured, excluding any period during which the insured is disabled, it shall become incontestable as to the statements contained in the application.
+
+(B) In the absence of fraud, no claim for loss incurred or disability, as defined in the policy, commencing after two years from the date of issue of this policy shall be reduced or denied on the ground that a disease or physical condition not excluded from coverage by name or specific description effective on the date of loss had existed prior to the effective date of coverage of this policy.
+
+(3) Grace period. A grace period of _______________ days will be granted for the payment of each premium falling due after the first premium, during which grace period the policy shall continue in force. The insurer shall insert in the blank space a number not less than “seven” for weekly premium policies, “ten” for monthly premium policies and “30” for all other policies. A policy in which the insurer reserves the right to refuse renewal shall have at the beginning of the above provision the following language: “unless not less than 30 days prior to the premium due date the insurer has delivered to the insured or has mailed to his last address as shown by the records of the insurer written notice of its intention not to renew this policy beyond the period for which the premium has been accepted....”
+
+(4) Reinstatement.
+
+(A) If any renewal premium is not paid within the time granted the insured for payment, a subsequent acceptance of any premium by the insurer or by any agent duly authorized by the insurer to accept the premium, without requiring in connection therewith an application for reinstatement, shall reinstate the policy; provided, however, that, if the insurer or such agent requires an application for reinstatement and issues a conditional receipt for the premium tendered, the policy will be reinstated upon approval of such application by the insurer or, lacking such approval, upon the forty-fifth day following the date of such conditional receipt unless the insurer has previously notified the insured in writing of its disapproval of such application. The reinstated policy shall cover only loss resulting from any accidental injury as may be sustained after the date of reinstatement and loss due to such sickness as may begin more than ten days after that date. In all other respects the insured and insurer shall have the same rights thereunder as they had under the policy immediately before the due date of the defaulted premium, subject to any provisions endorsed hereon or attached hereto in connection with the reinstatement. Any premium accepted in connection with a reinstatement shall be applied to a period for which premium has not been previously paid, but not to any period more than 60 days prior to the date of reinstatement.
+
+(B) The last sentence of subparagraph (A) of this paragraph may be omitted from any policy which the insured has the right to continue in force subject to its terms by the timely payment of premiums, until at least age 60, or, in the case of a policy issued after age 54, for at least five years from its date of issue.
+
+(5) Notice of claim.
+
+(A) Written notice of claim must be given to the insurer within 20 days after the occurrence or commencement of any loss covered by the policy or as soon thereafter as is reasonably possible. Notice given by or on behalf of the insured or the beneficiary to the insurer at _______________ (insert the location of such office as the insurer may designate for the purpose), or to any authorized agent of the insurer, with information sufficient to identify the insured, shall be deemed notice to the insurer.
+
+(B) In a policy providing a loss-of-time benefit which may be payable for at least two years, an insurer may at its option insert the following provision between the first and second sentences of subparagraph (A) of this paragraph:
+
+“Subject to the qualifications set forth below, if the insured suffers loss of time on account of disability for which indemnity may be payable for at least two years, he shall at least once in every six months after having given notice of claim give to the insurer notice of continuance of said disability, except in the event of legal incapacity. The period of six months following any filing of proof by the insured or any payment by the insurer on account of such claim or any denial of liability in whole or in part by the insurer shall be excluded in applying this provision. Delay in the giving of such notice shall not impair the insured’s right to any indemnity which would otherwise have accrued during the period of six months preceding the date on which such notice is actually given.”
+
+(6) Claim forms. The insurer, upon receipt of a notice of claim, will furnish to the claimant such forms as are usually furnished by it for filing proofs of loss. If the forms are not furnished within ten working days after the giving of the notice, the claimant shall be deemed to have complied with the requirements of this policy as to proof of loss upon submitting, within the time fixed in the policy for filing proofs of loss, written proof covering the occurrence, the character, and the extent of the loss for which claim is made.
+
+(7) Proofs of loss. Written proof of loss must be furnished to the insurer at its office, in case of a claim for loss for which this policy provides any periodic payment contingent upon continuing loss, within 90 days after the termination of the period for which the insurer is liable and, in case of claim for any other loss, within 90 days after the date of such loss. Failure to furnish proof within the time required shall not invalidate nor reduce any claim if it was not reasonably possible to give proof within such time, provided such proof is furnished as soon as reasonably possible and in no event, except in the absence of legal capacity, later than one year from the time proof is otherwise required.
+
+(8) Time of payment of claims. The policy shall include a provision incorporating and restating the substance of the provisions of subsections (b) and (c) of Code Section 33-24-59.5, relating to time limits for payment of claims for benefits under health benefit policies and sanctions for failure to pay timely. If a policy provides benefits for loss of time, such policy shall also provide that, subject to proof of such loss, all accrued benefits payable under the policy for loss of time will be paid not later than at the expiration of each period of 30 days during the continuance of the period for which the insurer is liable and any balance remaining unpaid at the termination of such period will be paid immediately upon receipt of such proof.
+
+(9) Payment of claims.
+
+(A) Indemnity for loss of life will be payable in accordance with the beneficiary designation and the provisions respecting such payment which may be prescribed herein and effective at the time of payment. If no such designation or provision is then effective, such indemnity shall be payable to the estate of the insured. Any other accrued indemnities unpaid at the insured’s death may, at the option of the insurer, be paid either to such beneficiary or to such estate. All other indemnities will be payable to the insured.
+
+(B) The following provisions, or either of them, may be included with the provisions of subparagraph (A) of this paragraph at the option of the insurer:
+
+(i) If any indemnity of this policy shall be payable to the estate of the insured or to an insured or beneficiary who is a minor or otherwise not competent to give a valid release, the insurer may pay such indemnity, up to an amount not exceeding $ _______________ (insert an amount which shall not exceed $1,000.00), to any relative by blood or connection by marriage of the insured or beneficiary who is deemed by the insurer to be equitably entitled thereto. Any payment made by the insurer in good faith pursuant to this provision shall fully discharge the insurer to the extent of such payment;
+
+(ii) Subject to any written direction of the insured in the application or otherwise, all or a portion of any indemnities provided by this policy on account of hospital, nursing, or medical services may, at the insurer’s option and unless the insured requests otherwise in writing not later than the time of filing proofs of such loss, be paid directly to the hospital or person rendering such services; but it is not required that the service be rendered by a particular hospital or person.
+
+(10) Physical examinations and autopsy. The insurer at its own expense shall have the right and opportunity to examine the person of the insured when and as often as it may reasonably require during the pendency of a claim hereunder and to make an autopsy in case of death where it is not forbidden by law.
+
+(11) Legal action. No action at law or in equity shall be brought to recover on this policy prior to the expiration of 60 days after written proof of loss has been furnished in accordance with the requirements of this policy. No action shall be brought after the expiration of three years after the time written proof of loss is required to be furnished.
+
+(12) Change of beneficiary. Unless the insured makes an irrevocable designation of beneficiary, the right to change of beneficiary is reserved to the insured and the consent of the beneficiary or beneficiaries shall not be requisite to surrender or assignment of this policy or to any change of beneficiary or beneficiaries, or to any other changes in this policy.
+
+(c) The first clause of paragraph (12) of subsection (b) of this Code section, relating to the irrevocable designation of beneficiary, may be omitted at the insurer’s option.
+
+(d) The provisions of this Code section shall also apply to individual accident and sickness insurance policies issued by a fraternal benefit society, a health care corporation, a health maintenance organization, or any other similar entity.
+
+*History:* Code 1933, § 56-3004, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1982, p. 1678, §§ 2, 5; Ga. L. 1983, p. 3, § 24; Ga. L. 1984, p. 22, § 33; Ga. L. 1990, p. 8, § 33; Ga. L. 1995, p. 745, § 2.8; Ga. L. 1998, p. 1064, § 7; Ga. L. 1999, p. 289, § 3; Ga. L. 2017, p. 164, § 38/HB 127.
+
+<!-- section us-ga/statutes/33/33-29-3.1 -->
+<a name="33-29-3.1"></a>
+
+## O.C.G.A. § 33-29-3.1. Coverage for human heart transplants; optional endorsement; requirements; guidelines.
+
+<sub>[us-ga/statutes/33/33-29-3.1](#33-29-3.1)</sub>
+
+(a) Every insurer authorized to issue individual accident and sickness insurance plans, policies, or contracts shall be required to make available, either as a part of or as an optional endorsement to all such policies providing major medical insurance coverage which are issued, delivered, issued for delivery, or renewed coverage for human heart transplants, including any charges for acquisition, transportation, or donation of a human heart when a human heart transplant is performed. Such coverage shall be at least as extensive and provide at least the same degree of coverage as that provided by the respective plan, policy, or contract for the treatment of other types of physical illnesses. Such an optional endorsement shall also provide that the coverage required to be made available pursuant to this Code section shall also cover the spouse and the dependents of the insured if the insured’s spouse and dependents are covered under such benefit plan, policy, or contract.
+
+(b) The optional endorsement required to be made available under subsection (a) of this Code section shall not contain any exclusions, reductions, or other limitations as to coverages, deductibles, or coinsurance provisions which apply to human heart transplants unless such provisions apply generally to other similar benefits provided or paid for under the accident and sickness insurance benefit plan, policy, or contract; provided, however, the optional endorsement may contain a waiting period for the coverage or a delayed eligibility date of not more than 12 months from the effective date of the endorsement.
+
+(c) Nothing in this Code section shall be construed to prohibit an insurer, nonprofit corporation, health care plan, health maintenance organization, or other person issuing any similar individual accident and sickness insurance benefit plan, policy, or contract from issuing or continuing to issue an individual accident and sickness insurance benefit plan, policy, or contract which provides benefits greater than the minimum benefits required to be made available under this Code section or from issuing any such plans, policies, or contracts which provide benefits which are generally more favorable to the insured than those required to be made available under this Code section.
+
+(d) Nothing in this Code section shall be construed to prohibit the inclusion of coverage for human heart transplants that differs from the coverage provided in the same insurance plan, policy, or contract for physical illnesses if the policyholder does not purchase the optional coverage made available pursuant to this Code section.
+
+*History:* Code 1981, § 33-29-3.1 , enacted by Ga. L. 1988, p. 960, § 1; Ga. L. 2019, p. 386, § 87/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-3.2 -->
+<a name="33-29-3.2"></a>
+
+## O.C.G.A. § 33-29-3.2. Coverage for mammograms, Pap smears, and prostate-specific antigen tests; notice of coverage.
+
+<sub>[us-ga/statutes/33/33-29-3.2](#33-29-3.2)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Female at risk” means a woman:
+
+(A) Who has a personal history of breast cancer;
+
+(B) Who has a personal history of biopsy proven benign breast disease;
+
+(C) Whose grandmother, mother, sister, or daughter has had breast cancer; or
+
+(D) Who has not given birth prior to age 30.
+
+(2)
+
+(A) “Mammogram” means any low-dose radiologic screening procedure for the early detection of breast cancer provided to a woman and which utilizes equipment approved by the Department of Community Health dedicated specifically for mammography and includes a physician’s interpretation of the results of the procedure or interpretation by a radiologist experienced in mammograms in accordance with guidelines established by the American College of Radiology.
+
+(B) Reimbursement for a mammogram authorized under this Code section shall be made only if the facility in which the mammogram was performed meets accreditation standards established by the American College of Radiology or equivalent standards established by this state.
+
+(C) Policies subject to this Code section shall contain coverage for mammograms made with at least the following frequency:
+
+(i) Once as a base-line mammogram for any female who is at least 35 but less than 40 years of age;
+
+(ii) Once every two years for any female who is at least 40 but less than 50 years of age;
+
+(iii) Once every year for any female who is at least 50 years of age; and
+
+(iv) When ordered by a physician for a female at risk.
+
+(3) “Pap smear” or “Papanicolaou smear” means an examination, in accordance with standards established by the American College of Pathologists, of the tissues of the cervix of the uterus for the purpose of detecting cancer when performed upon the order of a physician, which examination may be made once a year or more often if ordered by a physician.
+
+(4) “Policy” means any benefit plan, contract, or policy except a disability income policy, specified disease policy, or hospital indemnity policy.
+
+(5) “Prostate-specific antigen test” means a measurement, in accordance with standards established by the American College of Pathologists, of a substance produced by the epithelium to determine if there is any benign or malignant prostate tissue.
+
+(b)
+
+(1) Every insurer authorized to issue an individual accident and sickness insurance policy in this state which includes coverage for any female shall include as part of or as a required endorsement to each such policy which is issued, delivered, issued for delivery, or renewed coverage for mammograms and Pap smears for the covered females which at least meets the minimum requirements of this Code section.
+
+(2) Every insurer authorized to issue an individual accident and sickness insurance policy in this state which includes coverage for any male shall include as a part of or as a required endorsement to each such policy which is issued, delivered, issued for delivery, or renewed coverage for annual prostate-specific antigen tests for the covered males who are 45 years of age or older, or for covered males who are 40 years of age or older, if ordered by a physician.
+
+(c) The coverage required under subsection (b) of this Code section may be subject to such exclusions, reductions, or other limitations as to coverages, deductibles, or coinsurance provisions as may be approved by the Commissioner.
+
+(d) Nothing in this Code section shall be construed to prohibit the issuance of individual accident and sickness insurance policies which provide benefits greater than those required by subsection (b) of this Code section or more favorable to the insured than those required by subsection (b) of this Code section.
+
+(e) The provisions of this Code section shall apply to individual accident and sickness insurance policies issued by a fraternal benefit society, a health care plan, a health maintenance organization, or any similar entity.
+
+(f) Nothing contained in this Code section shall be deemed to prohibit the payment of different levels of benefits or from having differences in coinsurance percentages applicable to benefit levels for services provided by preferred and nonpreferred providers as otherwise authorized under the provisions of Article 2 of Chapter 30 of this title, relating to preferred provider arrangements.
+
+(g) Every insurer subject to paragraph (1) of subsection (b) of this Code section shall provide notification to each female insured upon such female attaining the age of 40 of her coverage for mammograms and continuing annually thereafter, for as long as mammogram screening is recommended for such female insured based on her individual health status, as determined by her physician.
+
+*History:* Code 1981, § 33-29-3.2 , enacted by Ga. L. 1990, p. 1057, § 1; Ga. L. 1992, p. 1975, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228; Ga. L. 2017, p. 164, § 39/HB 127; Ga. L. 2019, p. 386, § 88/SB 133; Ga. L. 2022, p. 584, § 1/HB 937.
+
+<!-- section us-ga/statutes/33/33-29-3.3 -->
+<a name="33-29-3.3"></a>
+
+## O.C.G.A. § 33-29-3.3. Coverage for bone marrow transplants for the treatment of breast cancer and Hodgkin’s disease; optional endorsement; requirements; guidelines; applicability.
+
+<sub>[us-ga/statutes/33/33-29-3.3](#33-29-3.3)</sub>
+
+(a) Every insurer authorized to issue individual accident and sickness insurance plans, policies, or contracts shall be required to make available, either as a part of or as an optional endorsement to all such policies providing major medical insurance coverage which are issued, delivered, issued for delivery, or renewed coverage for bone marrow transplants for the treatment of breast cancer and Hodgkin’s disease. Such coverage shall be at least as extensive and provide at least the same degree of coverage as that provided by the respective plan, policy, or contract for the treatment of other types of physical illnesses. Such an optional endorsement shall also provide that the coverage required to be made available pursuant to this Code section shall also cover the spouse and the dependents of the insured if the insured’s spouse and dependents are covered under such benefit plan, policy, or contract.
+
+(b) The optional endorsement required to be made available under subsection (a) of this Code section shall not contain any exclusions, reductions, or other limitations as to coverages, deductibles, or coinsurance provisions which apply to bone marrow transplants for the treatment of breast cancer and Hodgkin’s disease unless such provisions apply generally to other similar benefits provided or paid for under the accident and sickness insurance benefit plan, policy, or contract.
+
+(c) Nothing in this Code section shall be construed to prohibit an insurer, nonprofit corporation, health care plan, health maintenance organization, or other person issuing any similar individual accident and sickness insurance benefit plan, policy, or contract from issuing or continuing to issue an individual accident and sickness insurance benefit plan, policy, or contract which provides benefits greater than the minimum benefits required to be made available under this Code section or from issuing any such plans, policies, or contracts which provide benefits which are generally more favorable to the insured than those required to be made available under this Code section.
+
+(d) Nothing in this Code section shall be construed to prohibit the inclusion of coverage for bone marrow transplants for the treatment of breast cancer and Hodgkin’s disease that differs from the coverage provided in the same insurance plan, policy, or contract for physical illnesses if the policyholder does not purchase the optional coverage made available pursuant to this Code section.
+
+(e) The provisions of this Code section shall apply to individual accident and sickness insurance policies issued by a fraternal benefit society, a health care plan, a health maintenance organization, or any similar entity.
+
+*History:* Code 1981, § 33-29-3.3 , enacted by Ga. L. 1995, p. 459, § 1; Ga. L. 2017, p. 164, § 40/HB 127; Ga. L. 2019, p. 386, § 89/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-3.4 -->
+<a name="33-29-3.4"></a>
+
+## O.C.G.A. § 33-29-3.4. Insurance coverage for child wellness services.
+
+<sub>[us-ga/statutes/33/33-29-3.4](#33-29-3.4)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Child wellness services” means the periodic review of a child’s physical and emotional status conducted by a physician or conducted pursuant to a physician’s supervision, but shall not include periodic dental examinations or other dental services. The review shall include a medical history, complete physical examination, developmental assessment, appropriate immunizations, anticipatory guidance for the parent or parents, and laboratory testing in keeping with prevailing medical standards.
+
+(2) “Policy” means any health care plan, subscriber contract, or accident and sickness plan, contract, or policy by whatever name called other than a disability income policy, a long-term care insurance policy, a medicare supplement policy, a health insurance policy written as a part of workers’ compensation equivalent coverage, a specified disease policy, a credit insurance policy, a hospital indemnity policy, a limited accident policy, or other type of limited accident and sickness policy.
+
+(b) Every insurer authorized to issue an individual accident and sickness policy in this state shall include, either as a part of or as a required endorsement to each basic medical or hospital expense, major medical, or comprehensive medical expense policy issued, delivered, issued for delivery, or renewed in this state basic coverage for child wellness services for an insured child from birth through the age of five years. Any such policy may provide that the child wellness services which are rendered during a periodic review shall only be covered to the extent that such services are provided by or under the supervision of a single physician during the course of one visit. The Commissioner shall define by regulation the basic coverage for child wellness services and may consider the current recommendations for preventive pediatric health care by the American Academy for Pediatrics and any other relevant data or information in the promulgation of such regulation.
+
+(c) The coverage required under subsection (b) of this Code section may be subject to exclusions, reductions, or other limitations as to coverages or coinsurance provisions as may be approved by the Commissioner, but shall not be subject to deductibles.
+
+(d) Nothing in this Code section shall be construed to prohibit the issuance of individual accident and sickness policies which provide benefits greater than those required by subsection (b) of this Code section or more favorable to the insured than those required by subsection (b) of this Code section.
+
+(e) The provisions of this Code section shall apply to individual basic medical or hospital expense, major medical, or comprehensive medical expense insurance policies issued by a fraternal benefit society, a health care corporation, a health maintenance organization, or any similar entity.
+
+(f) Nothing contained in this Code section shall be deemed to prohibit the payment of different levels of benefits or having differences in coinsurance percentages applicable to benefit levels for services provided by preferred and nonpreferred providers as otherwise authorized under the provisions of Article 2 of Chapter 30 of this title, relating to preferred provider arrangements.
+
+*History:* Code 1981, § 33-29-3.4 , enacted by Ga. L. 1995, p. 1011, § 6; Ga. L. 1995, p. 1348, § 3; Ga. L. 1996, p. 6, § 33; Ga. L. 2017, p. 164, § 41/HB 127; Ga. L. 2019, p. 386, § 90/SB 133; Ga. L. 2020, p. 493, § 33/SB 429.
+
+<!-- section us-ga/statutes/33/33-29-4 -->
+<a name="33-29-4"></a>
+
+## O.C.G.A. § 33-29-4. Optional policy provisions.
+
+<sub>[us-ga/statutes/33/33-29-4](#33-29-4)</sub>
+
+(a) No accident and sickness policy delivered or issued for delivery in this state shall contain provisions respecting the matters set forth in this Code section unless such provisions are in the words in which the same appear in subsection (b) of this Code section, except that the insurer may, at its option, use in lieu of any such provision a corresponding provision of different wording approved by the Commissioner which is not less favorable in any respect to the insured or the beneficiary. Any such provision contained in the policy shall be preceded individually by the appropriate caption appearing in this Code section or, at the option of the insurer, by such appropriate individual or group captions or subcaptions as the Commissioner may approve. If any such provision is in whole or in part inapplicable to or inconsistent with the coverage provided by a particular form of policy, the insurer, with the approval of the Commissioner, shall omit from the policy any inapplicable provision or part of a provision and shall modify any inconsistent provision or part of a provision in such a manner as to make the provision as contained in the policy consistent with the coverage provided by the policy.
+
+(b)
+
+(1) Change of occupation. If the insured is injured or contracts sickness after having changed his or her occupation to one classified by the insurer as more hazardous than that stated in this policy or while doing for compensation anything pertaining to an occupation so classified, the insurer shall pay only such portion of the indemnities provided in this policy as the premium paid would have purchased at the rates and within the limits fixed by the insurer for such more hazardous occupation. If the insured changes his or her occupation to one classified by the insurer as less hazardous than that stated in this policy, the insurer, upon receipt of proof of such change of occupation, shall reduce the premium rate accordingly and shall return the excess pro rata unearned premium from the date of change of occupation or from the policy anniversary date immediately preceding receipt of such proof, whichever is the more recent. In applying this provision, the classification of occupational risk and the premium rates shall be such as have been last filed by the insurer, prior to the occurrence of the loss for which the insurer is liable or prior to date of proof of change in occupation, with the state official having supervision of insurance in the state where the insured resided at the time this policy was issued. If, however, such filing was not required, then the classification of occupational risk and the premium rates shall be those last made effective by the insurer in the state prior to the occurrence of the loss or prior to the date of proof of change in occupation.
+
+(2) Misstatement of age. If the age of the insured has been misstated, all amounts payable under this policy shall be such as the premium paid would have purchased at the correct age.
+
+(3) Other insurance with this insurer.
+
+(A) If an accident or sickness or accident and sickness policy or policies previously issued by the insurer to the insured is in force concurrently herewith, making the aggregate indemnity for _______________ (insert type of coverage or coverages) in excess of $ _______________ (insert maximum limit of indemnity or indemnities), the excess insurance shall be void and all premiums paid for the excess shall be returned to the insured or to his or her estate;
+
+or, in lieu thereof:
+
+(B) Insurance effective at any one time on the insured under a like policy or policies with this insurer is limited to the one such policy elected by the insured, his or her beneficiary, or his or her estate, as the case may be, and the insurer will return all premiums paid for all other policies.
+
+(4) Relation of earnings to insurance.
+
+(A) If the total monthly amount of loss of time benefits promised for the same loss under all valid loss of time coverage upon the insured, whether payable on a weekly or monthly basis, shall exceed the monthly earnings of the insured at the time disability commenced or his or her average monthly earnings for the period of two years immediately preceding a disability for which claim is made, whichever is the greater, the insurer will be liable only for such proportionate amount of such benefits under this policy as the amount of the monthly earnings or the average monthly earnings of the insured bears to the total amount of monthly benefits for the same loss under all such coverage upon the insured at the time such disability commences and for the return of that part of the premiums paid during such two years which exceeds the pro rata amount of the premiums for the benefits actually paid hereunder; but this shall not operate to reduce the total monthly amount of benefits payable under all the coverage upon the insured below the sum of $200.00 or the sum of the monthly benefits specified in the coverages, whichever is the lesser, nor shall it operate to reduce benefits other than those payable for loss of time.
+
+(B) The policy provision of subparagraph (A) of this paragraph may be inserted only in a policy which the insured has the right to continue in force subject to its terms by the timely payment of premiums until at least age 60 or, in the case of a policy issued after age 54, for at least five years from its date of issue. The insurer may, at its option, include in this provision a definition of “valid loss of time coverage,” approved as to form by the Commissioner, which definition shall be limited in subject matter to coverage provided by governmental agencies or by organizations subject to regulation by insurance law or by insurance authorities of this or any other state of the United States or any province of Canada, or to any other coverage the inclusion of which may be approved by the Commissioner or any combination of such coverages. In the absence of that definition the term shall not include any coverage provided for the insured pursuant to any compulsory benefit statute, including any workers’ compensation or employer’s liability statute, or benefits provided by union welfare plans or by employer or employee benefit organizations.
+
+(5) Unpaid premium. Upon the payment of a claim under this policy, any premiums then due and unpaid or covered by any note or written order may be deducted therefrom.
+
+(6) Return of premium on cancellation. If the insured cancels this policy, the earned premium shall be computed by the use of the short-rate table last filed with the state official having supervision of insurance in the state where the insured resided when the policy was issued. Cancellation shall be without prejudice to any claim originating prior to the effective date of cancellation.
+
+(7) Conformity with state statutes. Any provision of this policy which, on its effective date, is in conflict with the statutes of the state, District of Columbia, or territory in which the insured resides on such date is amended to conform to the minimum requirements of such statutes.
+
+(8) Illegal occupation. The insurer shall not be liable for any loss to which a contributing cause was the insured’s commission of or attempt to commit a felony or to which a contributing cause was the insured’s being engaged in an illegal occupation.
+
+(9) Intoxicants and narcotics. The insurer shall not be liable for any loss sustained or contracted in consequence of the insured being intoxicated or under the influence of any narcotic unless administered on the advice of a physician.
+
+(10) Cancellation of travel accident policies. With respect only to travel accident insurance policies, the following optional provisions may be inserted in the policy:
+
+“The insurer reserves the right to cancel this policy under the provisions set forth in Code Section 33-24-44.”
+
+*History:* Code 1933, § 56-3005, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1981, p. 1009, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1983, p. 3, § 24; Ga. L. 1985, p. 149, § 33; Ga. L. 1988, p. 1760, § 3; Ga. L. 2019, p. 386, § 91/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-5 -->
+<a name="33-29-5"></a>
+
+## O.C.G.A. § 33-29-5. Order of printing of provisions.
+
+<sub>[us-ga/statutes/33/33-29-5](#33-29-5)</sub>
+
+The provisions which are the subject of Code Sections 33-29-3 and 33-29-4, or any corresponding provisions which are used in lieu thereof in accordance with such Code sections, shall be printed in consecutive order of the provisions in such Code sections or, at the option of the insurer, any such provisions may appear as a unit in any part of the policy, with other provisions to which they may be logically related, provided the resulting policy shall not be in whole or in part unintelligible, uncertain, ambiguous, abstruse, or likely to mislead a person to whom the policy is offered, delivered, or issued.
+
+*History:* Code 1933, § 56-3011, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-6 -->
+<a name="33-29-6"></a>
+
+## O.C.G.A. § 33-29-6. Provision in policies for medical or surgical services.
+
+<sub>[us-ga/statutes/33/33-29-6](#33-29-6)</sub>
+
+(a) The benefits on account of medical or surgical services provided by an individual policy of accident and sickness insurance may be limited by its terms to services performed by specifically defined professions, provided that in the absence of such definitions the term “physician” or “surgeon,” as used in such policy, shall not be deemed limited solely to medical practitioners licensed under Chapter 34 of Title 43.
+
+(b) When an individual policy of accident and sickness insurance, except policies providing special coverage for limited diseases, accident protection only, or dental policies, provides for hospital care, there may be included within the scope of coverage hospital care rendered on account of mental illnesses and hospital care rendered by any psychiatric hospital duly licensed by this state. If such coverage is not included in the policy, a statement that the policy does not cover mental illnesses shall be printed in the policy in boldface type or stamped on the face of the policy and printed or stamped on any identification card issued pursuant to any such policy.
+
+(c) Any other laws to the contrary notwithstanding, whenever the term “physician” or “surgeon” is used in any policy of health or accident and sickness insurance issued in this state or in any contract for health care, services, or benefits existing under, and by virtue of, any laws of this state, said term shall include, within its meaning, medical practitioners licensed under and in accordance with Chapter 11 of Title 43, relating to dentists, in respect to any care, services, procedures, or benefits covered by said policy of insurance or health care contract which the said persons are licensed to perform, any provisions in any such policy of insurance or health care contract to the contrary notwithstanding. This subsection shall be applicable to all policies in this state, regardless of date of issue.
+
+*History:* Code 1933, § 56-3016, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1970, p. 526, § 1; Ga. L. 1974, p. 436, § 1; Ga. L. 1980, p. 1251, § 1; Ga. L. 1981, p. 991, § 2; Ga. L. 1996, p. 6, § 33; Ga. L. 2019, p. 386, § 92/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-7 -->
+<a name="33-29-7"></a>
+
+## O.C.G.A. § 33-29-7. Provision in policies for refusal of renewal generally.
+
+<sub>[us-ga/statutes/33/33-29-7](#33-29-7)</sub>
+
+(a) Subject to Code Section 33-29-21, each policy, covered by this chapter, except accident insurance only policies, in which the insurer reserves the right to refuse renewal on an individual basis, shall provide, in substance, in a provision of the policy entitled “renewability,” that, subject to the right to terminate the policy upon nonpayment of premiums when due, the right to refuse renewal shall not be exercised before the renewal date occurring on, or after and nearest, each anniversary or, in the case of lapse and reinstatement, at the renewal date occurring on, or after and nearest, each anniversary of the last reinstatement, and that any refusal or renewal shall be without prejudice to any claim originating while the policy is in force.
+
+(b) The insurer shall not amend or endorse the policy prior to the anniversary date in a manner tending to restrict or lower the benefits, add exclusions, or increase the premium.
+
+*History:* Code 1933, § 56-3006, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2005, p. 481, § 7/HB 291.
+
+<!-- section us-ga/statutes/33/33-29-8 -->
+<a name="33-29-8"></a>
+
+## O.C.G.A. § 33-29-8. Provision in policies renewable or cancelable at option of insurer for refund of premiums.
+
+<sub>[us-ga/statutes/33/33-29-8](#33-29-8)</sub>
+
+(a) Except as provided in subsection (b) of this Code section, every insurer delivering or issuing for delivery in this state policies of accident and sickness insurance which are renewable at the option of the insurer or cancelable at the option of the insurer shall provide in said policies a provision as follows:
+
+“If the company cancels or refuses to renew this policy except for nonpayment of premiums prior to age _______________ (insert age which shall not be less than 60), it will refund 75 percent of the premiums paid in excess of the benefits received. The requirements of this provision shall not apply to cancellation or refusal to accept renewal premiums because of change in occupation of the insured to an occupation generally classified by the insurer as to all applicants as uninsurable.”
+
+(b) This Code section shall not apply to and the provision prescribed in subsection (a) of this Code section need not be included in any major medical policy which provides that the insurer may cancel or refuse to renew the policy as of an anniversary date when also canceling or refusing to renew all policies with the same provisions and premium rate basis in the jurisdiction in which the insured resides, and then only if either or both of the following conditions are applicable:
+
+(1) The insured is or could be covered by benefits, substantially similar in both kind and amount to those of the policy, in accordance with any federal or state governmental health insurance program; or
+
+(2) The insurer is prevented by any law or any regulation or ruling of a governmental agency from applying to the policy a table of premium rates which the insurer certifies, based on its experience, is reasonable in relation to the benefits provided.
+
+(c) For the purpose of this chapter, a major medical policy is any policy which provides benefits of at least 75 percent of necessary, reasonable, and customary charges for medical care, including hospitalization in semiprivate accommodations, with maximum lifetime benefit of at least $100,000.00, subject only to such exceptions, restrictions, limitations, and deductible as the Commissioner may deem reasonable.
+
+*History:* Code 1933, § 56-3009, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1973, p. 499, § 7; Ga. L. 1975, p. 415, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 2005, p. 481, § 8/HB 291.
+
+<!-- section us-ga/statutes/33/33-29-9 -->
+<a name="33-29-9"></a>
+
+## O.C.G.A. § 33-29-9. Requirements as to references in policies to noncancelable nature or guaranteed renewability nature; exception for certain matters concerning renewability of individual accident and sickness policies; rules and regulations.
+
+<sub>[us-ga/statutes/33/33-29-9](#33-29-9)</sub>
+
+(a) No policy of accident or sickness insurance shall refer to its noncancelable nature without at the same time disclosing all options the insurer may have in regard to renewability; and the guaranteed renewable nature of any such policy shall not be referred to unless the reference at the same time discloses the qualifications on the guarantee of renewability, including any age limits, any right to change premium rates by class, any aggregate provisions, and any other limitations on the right to renewal in a manner which shall not minimize or render obscure the qualifying conditions.
+
+(b) An insurer operating in the major medical or comprehensive, guaranteed renewable business in this state shall permit an insured to change his or her major medical or comprehensive coverage, upon election at any renewal, to a comparable product offered by that insurer or a product offered by that insurer with more limited product benefits; to a product with higher deductibles; or to modify his or her existing coverage to elect any optional higher deductibles under that policy. If such product, benefit, or deductible change is elected by the insured during the 60 day required period after notice of renewal premium increase but before renewal date, such insured shall not be subject to any new preexisting conditions exclusion that did not apply to his or her original coverage.
+
+(c) The Commissioner shall adopt such rules and regulations as he or she deems necessary for the administration of this Code section.
+
+*History:* Code 1933, § 56-3010, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2006, p. 183, § 1/HB 1456; Ga. L. 2019, p. 386, § 93/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-10 -->
+<a name="33-29-10"></a>
+
+## O.C.G.A. § 33-29-10. Operation of provision establishing age for termination of coverage generally; effect of misstatement of age of insured.
+
+<sub>[us-ga/statutes/33/33-29-10](#33-29-10)</sub>
+
+(a) If any accident and sickness policy delivered or issued for delivery in this state contains a provision establishing, as an age limit or otherwise, a date after which the coverage provided by the policy will not be effective and, if the date falls within a period for which premium is accepted by the insurer or if the insurer accepts a premium after such date, the coverage provided by the policy will continue in force until the end of the period for which premium has been accepted.
+
+(b) In the event the age of the insured has been misstated and if, according to the correct age of the insured, the coverage provided by the policy would not have become effective or would have ceased prior to the acceptance of the premium or premiums, then the liability of the insurer shall be limited to the refund, upon request, of all premiums paid for the period not covered by the policy.
+
+*History:* Code 1933, § 56-3003, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-11 -->
+<a name="33-29-11"></a>
+
+## O.C.G.A. § 33-29-11. Right of person to whom policy or contract issued to return policy or contract and receive premium refund; effect of return; proof of return.
+
+<sub>[us-ga/statutes/33/33-29-11](#33-29-11)</sub>
+
+(a) Every individual accident and sickness policy or contract, except single premium nonrenewable policies or contracts, issued for delivery in this state by an insurer shall have printed on or attached to the policy or contract a notice stating in substance that the person to whom the policy or contract is issued shall be permitted to return the policy or contract within ten days of its delivery to said purchaser and to have the premium paid refunded if, after examination of the policy or contract, the purchaser is not satisfied with it for any reason.
+
+(b) If the insured or purchaser, pursuant to such notice, returns the policy or contract to the insurer at its home or branch office, or to the agent through whom it was purchased, it shall be void from the beginning and the parties shall be in the same position as if no policy or contract had been issued. Without limiting any other method of returning a policy or contract under this Code section, it shall be prima-facie evidence of the fact and date of return of a policy or contract if the policy or contract is dispatched by certified mail or statutory overnight delivery to the insurer or agent, as provided in this Code section, and a return receipt provided by the United States Postal Service or commercial delivery company is obtained.
+
+*History:* Code 1933, § 56-3007, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2000, p. 1589, § 10; Ga. L. 2019, p. 386, § 94/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-12 -->
+<a name="33-29-12"></a>
+
+## O.C.G.A. § 33-29-12. Policies issued for delivery or delivered within state by foreign or alien insurers; policies of domestic insurers issued for delivery in other states or countries.
+
+<sub>[us-ga/statutes/33/33-29-12](#33-29-12)</sub>
+
+(a) Any policy of a foreign or alien insurer, when delivered or issued for delivery to any person in this state, may contain any provision which is not less favorable to the insured or the beneficiary than those provisions contained in this chapter and which is prescribed or required by the law of the state under which the insurer is organized.
+
+(b) Any policy of a domestic insurer may, when issued for delivery in any other state or country, contain any provision permitted or required by the laws of the other state or country.
+
+*History:* Code 1933, § 56-3013, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-13 -->
+<a name="33-29-13"></a>
+
+## O.C.G.A. § 33-29-13. Furnishing of written outline of coverage to applicants for insurance; approval of outline.
+
+<sub>[us-ga/statutes/33/33-29-13](#33-29-13)</sub>
+
+Every insurer shall furnish to any applicant for accident and sickness insurance in this state a written outline showing the major coverage of the policy applied for, the major exclusions of the policy applied for, the renewal provisions of the policy applied for, and a reference to the policy with respect to further provisions. The written outline shall be given to the applicant at the time of signing the application for the policy and the forms of the outlines shall be subject to the same requirements for filing and approval as are set forth for the filing and approval of policy forms as required in Code Sections 33-24-9 and 33-24-10.
+
+*History:* Code 1933, § 56-3008, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-14 -->
+<a name="33-29-14"></a>
+
+## O.C.G.A. § 33-29-14. Application for, and ownership of, policies by persons other than insured.
+
+<sub>[us-ga/statutes/33/33-29-14](#33-29-14)</sub>
+
+This chapter shall not be construed as preventing a person other than the insured with a proper insurable interest from making application for and owning a policy covering the insured or from being entitled under such policy to any indemnities, benefits, and rights provided in the policy.
+
+*History:* Code 1933, § 56-3012, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-15 -->
+<a name="33-29-15"></a>
+
+## O.C.G.A. § 33-29-15. Exemption of policy proceeds from liability for debts of insured and beneficiary.
+
+<sub>[us-ga/statutes/33/33-29-15](#33-29-15)</sub>
+
+(a) The proceeds or avails of all accident and sickness policies and of provisions providing benefits on account of the insured’s disability which are supplemental to life insurance or annuity contracts, except credit accident and sickness policies and credit life policies, shall be exempt from all liability for any debt of the insured and from any debt of the beneficiary existing at the time the proceeds are made available for his or her use.
+
+(b) The exemption of income benefits payable as the result of disability shall not exceed an average of $250.00 of such benefits per month of the period of disability.
+
+*History:* Code 1933, § 56-3015, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 386, § 95/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-16 -->
+<a name="33-29-16"></a>
+
+## O.C.G.A. § 33-29-16. Compliance with chapter by attachment of rider or endorsement to policy.
+
+<sub>[us-ga/statutes/33/33-29-16](#33-29-16)</sub>
+
+The requirements of this chapter may be complied with by the insurer by attaching to the policy such rider or endorsement as may be necessary for the purpose.
+
+*History:* Code 1933, § 56-3017, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-17 -->
+<a name="33-29-17"></a>
+
+## O.C.G.A. § 33-29-17. Validity and construction of policies delivered or issued for delivery in violation of chapter; effect of conflict between provisions subject to chapter and other provisions.
+
+<sub>[us-ga/statutes/33/33-29-17](#33-29-17)</sub>
+
+(a) No policy provision which is not subject to this chapter shall make a policy, or any portion thereof, less favorable in any respect to the insured or the beneficiary than the provisions thereof which are subject to this chapter.
+
+(b) A policy delivered or issued for delivery to any person in this state in violation of this chapter shall be held valid but shall be construed as provided in this chapter. When any provision in a policy subject to this chapter is in conflict with any provision of this chapter, the rights, duties, and obligations of the insurer, the insured, and the beneficiary shall be governed by this chapter.
+
+*History:* Code 1933, § 56-3014, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-29-18 -->
+<a name="33-29-18"></a>
+
+## O.C.G.A. § 33-29-18. Franchise insurance.
+
+<sub>[us-ga/statutes/33/33-29-18](#33-29-18)</sub>
+
+(a) As used in this Code section, the term “employees” means the officers, managers, and employees and retired employees of the employer and the individual proprietor or partners if the employer is an individual proprietor or partnership.
+
+(b) Accident and sickness insurance on a franchise plan is that form of accident and sickness insurance issued to:
+
+(1) Two or more employees of any corporation, copartnership, or individual employer or any governmental corporation, agency, or department thereof; or
+
+(2) Ten or more members, employees, or employees of members of any trade or professional association or of a labor union or of any other association having had an active existence for at least two years, where the association or union has a constitution or bylaws and is formed in good faith for purposes other than that of obtaining insurance; where the persons, with or without their dependents, are issued the same form of an individual policy varying only as to amounts and kinds of coverage applied for by the persons under an arrangement whereby the premiums on the policies may be paid to the insurer periodically by the employer, with or without payroll deductions, or by the association or union for its members, or by some designated person acting on behalf of such employee or association or union.
+
+*History:* Code 1933, § 56-3018, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1987, p. 1486, § 6.
+
+<!-- section us-ga/statutes/33/33-29-19 -->
+<a name="33-29-19"></a>
+
+## O.C.G.A. § 33-29-19. Rate modification on individual accident and sickness policies providing for optional loss ratio guarantee.
+
+<sub>[us-ga/statutes/33/33-29-19](#33-29-19)</sub>
+
+(a) This Code section shall apply only to the filing of rate modifications for individual accident and sickness policies which provide for an optional loss ratio guarantee.
+
+(b) As used in this Code section, the term:
+
+(1) “Expected loss ratio” in an experience period means the ratio of: (A) the sum of expected claims in the experience period for each year of issue, based on the corresponding loss ratio standards as recited in accordance with paragraph (1) of subsection (d) of this Code section, to (B) the earned premium in the experience period.
+
+(2) “Loss ratio” means the ratio of incurred claims to earned premium.
+
+(c) Rate modification on individual accident and sickness policies which provide for an optional loss ratio guarantee must be filed with the Commissioner prior to implementation.
+
+(d) At the time of filing new premium rates on any previously approved form for individual accident and sickness insurance policies which provide for an optional loss ratio guarantee, the benefits provided by the policies shall be deemed reasonable as to the premium charged so long as the insurer complies with the terms of a loss ratio guarantee filed with the Commissioner. The loss ratio guarantee shall be in writing and shall include at least the following:
+
+(1) A recitation of the loss ratio standards included in the original actuarial memorandum filed with the policy form at the time of the initial approval of the policy form. Such loss ratio standards must be given for each of the first ten years after issue;
+
+(2) A guarantee that the actual loss ratios in this state for each experience period will meet or exceed the expected loss ratio in the experience period. If the annual earned premium volume in this state under a policy form is less than $1 million, the loss ratio guarantee shall be based on the actual loss ratio for the aggregate of states having less than $1 million of earned premium for the policy form. If such aggregate annual earned premium is less than $1 million, the experience period shall be extended until the end of the calendar year in which $1 million of earned premium is attained;
+
+(3) A guarantee that the actual loss ratio results for each calendar year the rates are in effect shall be independently audited during the second quarter of the following year at the expense of the insurer. The audited results shall be reported to the Commissioner no later than the date for filing the applicable accident and sickness policy experience exhibit. The Commissioner may disapprove the audit for reasonable cause;
+
+(4) A guarantee that affected policyholders in this state shall be issued a refund proportional to premiums paid in an amount such that when added to incurred claims will bring the actual loss ratio up to the expected loss ratio in the experience period. If aggregate loss ratios are used, the total amount refunded in this state shall equal the dollar amount necessary to achieve the loss ratio standards multiplied by the total premium earned in this state on the policy form and divided by the total premiums earned in all aggregated states on the policy form. The refund shall be made to all policyholders insured under the applicable policy form as of the last day of the applicable experience period and whose individual refund would equal $10.00 or more. The refund shall include interest at the maximum interest rate permitted by law in the valuation of whole life insurance issued on the last date of the applicable experience period calculated from the last day of the applicable experience period until the date of payment, which shall be during the third quarter of the following year; and
+
+(5) A guarantee that refunds of less than $10.00 shall be aggregated by the insurer and paid to the Department of Insurance.
+
+*History:* Code 1981, § 33-29-19 , enacted by Ga. L. 1992, p. 1648, § 1; Ga. L. 1993, p. 91, § 33; Ga. L. 2019, p. 337, § 1-93/SB 132.
+
+<!-- section us-ga/statutes/33/33-29-20 -->
+<a name="33-29-20"></a>
+
+## O.C.G.A. § 33-29-20. Insurance coverage for treatment of temporomandibular joint dysfunction or surgery for deformities of maxilla or mandible.
+
+<sub>[us-ga/statutes/33/33-29-20](#33-29-20)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Functional deformity” means a deformity of the bone or joint structure of the maxilla or mandible such that the normal character and essential function of such bone structure is impeded.
+
+(2) “Policy” means any major medical benefit plan, contract, or policy except a credit insurance policy, disability income policy, specified disease policy, hospital indemnity policy, limited accident policy, or other similarly limited accident and sickness policy.
+
+(3) “Temporomandibular joint” means the connection of the mandible and the temporal bone through the articular disc surrounded by the joint capsule and associated ligaments and tendons.
+
+(4) “Temporomandibular joint dysfunction” means congenital or developed anomalies of the temporomandibular joint.
+
+(b) No policy may be issued or issued for delivery in this state which:
+
+(1) Excludes medically necessary surgical or nonsurgical treatment for the correction of temporomandibular joint dysfunction by physicians or dentists professionally qualified by training and experience; or
+
+(2) Excludes medically necessary surgery for the correction of functional deformities of the maxilla and mandible.
+
+(c) The provisions of this Code section shall not cover cosmetic or elective orthodontic or periodontic care or general dental care.
+
+(d)
+
+(1) The coverage under paragraph (1) of subsection (b) of this Code section may contain such types of exclusions, reductions, or other limitations as to coverages, deductibles, or coinsurance provisions which apply to other benefits under the accident and sickness insurance benefit plan, policy, or contract.
+
+(2) Basic coverage for the nonsurgical treatment of temporomandibular joint dysfunction under paragraph (1) of subsection (b) of this Code section may be limited to history and examination; radiographs, which must be diagnostic for temporomandibular joint dysfunction; splint therapy with necessary adjustments, provided that removable appliances designed for orthodontic purposes would not be reimbursable under a major medical plan; and diagnostic or therapeutic masticatory muscle and temporomandibular joint injections.
+
+(e) Except as provided in paragraph (1) of subsection (c) of Code Section 33-30-23, for policies limited only to dental coverage, nothing contained in this Code section shall be deemed to prohibit the payment of different levels of benefits or from having differences in coinsurance percentages applicable to benefit levels for services provided by preferred and nonpreferred providers as otherwise authorized under the provisions of Article 2 of Chapter 30 of this title, relating to preferred provider arrangements.
+
+*History:* Code 1981, § 33-29-20 , enacted by Ga. L. 1994, p. 474, § 1; Ga. L. 2019, p. 386, § 96/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-21 -->
+<a name="33-29-21"></a>
+
+## O.C.G.A. § 33-29-21. Renewal or continuation at option of insured.
+
+<sub>[us-ga/statutes/33/33-29-21](#33-29-21)</sub>
+
+Pursuant to the provisions of the federal Health Insurance Portability and Accountability Act of 1996, P.L. 104-191, and subject to applicable rules and regulations as issued by the Centers for Medicare and Medicaid Services, all insurers which issue, issue for delivery, deliver, or renew existing individual policies, certificates, or contracts of accident and sickness insurance in this state shall, subject only to timely payment of premiums, renew or continue such coverage at the option of the insured. Such other exemptions and exclusions as are permitted by the federal Health Insurance Portability and Accountability Act of 1996, P.L. 104-191, Section 2742 shall also apply to individual accident and sickness insurance and insurers in this state.
+
+*History:* Code 1981, § 33-29-21 , enacted by Ga. L. 1997, p. 1462, § 4; Ga. L. 2002, p. 415, § 33; Ga. L. 2019, p. 386, § 97/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-21.1 -->
+<a name="33-29-21.1"></a>
+
+## O.C.G.A. § 33-29-21.1. Availability of accident and sickness policy upon termination of dependent coverage based on age of dependent.
+
+<sub>[us-ga/statutes/33/33-29-21.1](#33-29-21.1)</sub>
+
+Every policy which contains a provision for termination of coverage of a dependent upon the reaching of a certain age shall contain a provision to the effect that, upon the date of the dependent reaching the age at which coverage would terminate under the provisions of the policy, the dependent shall be entitled to have issued to him or her, without evidence of insurability, upon application made to the company within 45 days following the date the dependent reaches the age at which coverage would terminate and upon the payment of the appropriate premium, an individual or family policy of accident and sickness insurance then being issued by the insurer which provides coverage most nearly similar to the coverage contained in the policy which was terminated by reason of such dependent reaching a certain age or any similar individual or family policy then being issued by the insurer which contains lesser coverage. Any and all probationary or waiting periods set forth in such an individual or family policy shall be considered as being met to the extent coverage was in force under the prior policy.
+
+*History:* Code 1981, § 33-29-21.1 , enacted by Ga. L. 2006, p. 183, § 2/HB 1456; Ga. L. 2019, p. 386, § 98/SB 133.
+
+<!-- section us-ga/statutes/33/33-29-22 -->
+<a name="33-29-22"></a>
+
+## O.C.G.A. § 33-29-22. Notice of premium increase.
+
+<sub>[us-ga/statutes/33/33-29-22](#33-29-22)</sub>
+
+Notice of any premium increase shall be mailed or delivered to each holder of an individual accident and sickness insurance policy not less than 60 days prior to the effective date of such increase.
+
+*History:* Code 1981, § 33-29-22 , enacted by Ga. L. 1999, p. 289, § 4; Ga. L. 2013, p. 1100, § 1/SB 236; Ga. L. 2014, p. 866, § 33/SB 340; Ga. L. 2016, p. 864, § 33/HB 737.

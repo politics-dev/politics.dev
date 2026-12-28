@@ -1,0 +1,159 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 28. Annuity and Pure Endowment Contracts"
+sections: 7
+words: 2985
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 28. Annuity and Pure Endowment Contracts
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 28. Annuity and Pure Endowment Contracts**
+
+7 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-28-1. Definitions.](#33-28-1)
+- [O.C.G.A. § 33-28-2. Standard provisions for annuity contracts.](#33-28-2)
+- [O.C.G.A. § 33-28-3. Standard nonforfeiture provisions for individual deferred annuities.](#33-28-3)
+- [O.C.G.A. § 33-28-4. Scope of incontestable clause.](#33-28-4)
+- [O.C.G.A. § 33-28-5. Contesting of contract after reinstatement.](#33-28-5)
+- [O.C.G.A. § 33-28-6. Right of person to whom contract issued to return contract and receive premium refund; effect of return; proof of return.](#33-28-6)
+- [O.C.G.A. § 33-28-7. Proceeds of annuity, reversionary annuity, or pure endowment contracts not liable to attachment, garnishment, or legal process in favor of creditors of beneficiary.](#33-28-7)
+
+<!-- section us-ga/statutes/33/33-28-1 -->
+<a name="33-28-1"></a>
+
+## O.C.G.A. § 33-28-1. Definitions.
+
+<sub>[us-ga/statutes/33/33-28-1](#33-28-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Annuity” means a contract by which one party in return for a stipulated payment or payments promises to pay periodic installments for a stated certain period of time or for the life or lives of the person or persons specified in the contract. The term does not cover the proceeds of life insurance no matter how payable.
+
+(2) “Pure endowment” means a contract under which one party in return for stipulated payment is obligated to pay a fixed sum if and only if the person designated in the contract survives a certain period specified in the contract.
+
+(3) “Reversionary annuity” means an annuity contract under which the person otherwise entitled to the proceeds is not to receive any payments unless that person survives another person or persons specified in the contract.
+
+*History:* Code 1933, § 56-2601, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-28-2 -->
+<a name="33-28-2"></a>
+
+## O.C.G.A. § 33-28-2. Standard provisions for annuity contracts.
+
+<sub>[us-ga/statutes/33/33-28-2](#33-28-2)</sub>
+
+(a) No annuity, reversionary annuity, or pure endowment contract, other than group annuities and except as stated in this Code section, shall be delivered or issued for delivery in this state unless it contains in substance each of the provisions specified in subsection (b) of this Code section or contains provisions which in the opinion of the Commissioner are more favorable to contract holders. Any of the provisions not applicable to single premium annuities or single premium pure endowment contracts shall not, to that extent, be incorporated in the policy. This Code section shall not apply to contracts for deferred annuities included in or upon the lives of beneficiaries under life insurance policies.
+
+(b)
+
+(1) Grace period. A provision that there shall be a grace period of not less than 30 days within which any stipulated payment to the insurer falling due after the first may be made during which grace period the contract shall continue in force but, if a claim arises under the contract during the period of grace, the amount of the payments may be deducted from any amount payable under the contract in settlement except that, in the case of reversionary annuities, the insurer may at its option provide for an equitable reduction of the amount of the annuity payments in settlement of an overdue or deferred payment in lieu of providing for deduction of such payments from an amount payable upon settlement under the contract.
+
+(2) Incontestability. A provision that the contract shall be incontestable after it has been in force for a period of two years from its date of issue during the life of the person or of each of the persons upon whose life or lives the contract is made except for nonpayment of stipulated payments to the insurer. Provisions relating to benefits in the event of total and permanent disability and provisions which grant additional insurance specifically against death by accident or accidental means may also be excepted.
+
+(3) Entire contract. A provision that if any reference is made to the application for the contract or to the constitution, bylaws, or the rules of the insurer as forming part of or as affecting the contract between the parties there shall be included in or attached to the contract, when issued, a correct copy of the application signed by the applicant and of the constitution, bylaws, and rules referred to.
+
+(4) Misstatement of age or sex. A provision that if the age or sex of the person or persons upon whose life or lives the contract is made, or of any of them, has been misstated, the amount payable or benefits accruing under the contract shall be such as the stipulated payment or payments to the insurer would have purchased according to the correct age or sex; and that if the insurer shall make or has made any overpayment or overpayments on account of any such misstatement, the amount of the overpayment or overpayments with interest at the rate to be specified in the contract, but not exceeding 6 percent per annum, may be charged against the current or next succeeding payment or payments to be made by the insurer under the contract.
+
+(5) Dividends. If the contract is participating, there shall be a provision that beginning not later than the end of the third contract year the insurer shall annually ascertain and apportion any divisible surplus accruing on the contract.
+
+(6) Reinstatement. A provision that the contract may be reinstated at any time within one year from the default in making stipulated payments to the insurer, unless the cash surrender value has been paid, but all overdue stipulated payments and any indebtedness to the insurer on the contract shall be paid or reinstated with interest thereon at a rate to be specified in the contract but not exceeding 6 percent per annum compounded annually and, in cases where applicable, the insurer may also include a requirement of evidence of insurability satisfactory to the insurer. This paragraph shall not apply to reversionary annuities.
+
+(7) Reversionary annuities; reinstatement. In reversionary annuity contracts there shall be a provision that the contract may be reinstated at any time within three years from the date of default in making stipulated payments to the insurer, upon production of evidence of insurability satisfactory to the insurer and upon condition that all overdue payments and any indebtedness to the insurer on account of the contract be paid or, within the limits permitted by the then cash values of the contract, reinstated with interest as to both payments and indebtedness at a rate to be specified in the contract but not exceeding 6 percent per annum compounded annually.
+
+(8) Payment of certain claims. For any cash refund annuity, refund annuity, or any other annuity which provides for a lump sum settlement upon the death of the annuitant, a provision that interest shall be payable on the amount of such lump sum settlement in the same manner, at the same rate, and subject to the same conditions as provided by Code Section 33-25-10 for payment of interest on proceeds or payments under an individual policy of life insurance.
+
+*History:* Code 1933, § 56-2602, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1999, p. 536, § 1.
+
+<!-- section us-ga/statutes/33/33-28-3 -->
+<a name="33-28-3"></a>
+
+## O.C.G.A. § 33-28-3. Standard nonforfeiture provisions for individual deferred annuities.
+
+<sub>[us-ga/statutes/33/33-28-3](#33-28-3)</sub>
+
+(a) This Code section shall be known and may be cited as the “Standard Nonforfeiture Law for Individual Deferred Annuities.”
+
+(b) This Code section shall not apply to any reinsurance, group annuity purchased under a retirement plan or plan of deferred compensation established or maintained by an employer, including a partnership or sole proprietorship, or by an employee organization, or by both, other than a plan providing individual retirement accounts or individual retirement annuities under Section 408 of the Internal Revenue Code, premium deposit fund, variable annuity, immediate annuity, any deferred annuity contract after annuity payments have commenced, or reversionary annuity, nor to any contract which shall be delivered outside this state through an agent or other representative of the company issuing the contract.
+
+(c) No contract of annuity, except as stated in subsection (b) of this Code section, shall be delivered or issued for delivery in this state unless it contains in substance the following provisions or corresponding provisions which in the opinion of the Commissioner are at least as favorable to the contract holder upon cessation of payment of considerations under the contract:
+
+(1) That upon cessation of payment of considerations under a contract, the company shall grant a paid-up annuity benefit on a plan stipulated in such contract of such value as is specified in subsections (e) through (h) and (j) of this Code section;
+
+(2) If a contract provides for a lump sum settlement at maturity or at any other time, that upon surrender of such contract at or prior to the commencement of any annuity payments, the company shall pay in lieu of any paid-up annuity benefit a cash surrender benefit of such amount as is specified in subsections (e) through (h) and (j) of this Code section and that interest shall be payable on such amount in the same manner, at the same rate, and subject to the same conditions as provided by Code Section 33-25-10 for payment of interest on proceeds or payments under an individual policy of life insurance. Subject to the provisions of this paragraph, the company shall reserve the right to defer the payment of the cash surrender benefit for a period of six months after demand for the benefit with surrender of the contract. The provisions of this paragraph requiring the payment of interest shall not apply to variable contracts which provide for annuity benefits which may vary according to the investment experience of any separate account or accounts maintained by the company as to such contract;
+
+(3) A statement of the mortality table, if any, and interest rates used in calculating any minimum paid-up annuity, cash surrender, or death benefits that are guaranteed under the contract together with sufficient information to determine the amounts of the benefits;
+
+(4) A statement that any paid-up annuity, cash surrender, or death benefits that may be available under the contract are not less than the minimum benefits required by any statute of the state in which such contract is delivered and an explanation of the manner in which the benefits are altered by the existence of any additional amounts credited by the company to such contract, any indebtedness to the company on such contract, or any prior withdrawals from or partial surrenders of such contract; and
+
+(5) Notwithstanding the requirements of this subsection, any deferred annuity contract may provide that if no considerations have been received under a contract for a period of two full years and the portion of the paid-up annuity benefit at maturity on the plan stipulated in such contract arising from considerations paid prior to such period would be less than $20.00 monthly, the company may at its option terminate such contract by payment in cash of the then present value of the portion of the paid-up annuity benefit, calculated on the basis of the mortality table, if any, and interest rate specified in the contract for determining the paid-up annuity benefit, and by the payment shall be relieved of any further obligation under such contract.
+
+(d) The minimum values as specified in subsections (e) through (h) and (j) of this Code section of any paid-up annuity, cash surrender, or death benefits available under an annuity contract shall be based upon minimum nonforfeiture amounts as defined by the Commissioner by rule and regulation based upon interest rates set by the Commissioner to reflect current and prevailing economic and financial conditions; provided, however, that such interest rates shall not be less than 0.15 percent per annum nor more than 3 percent per annum.
+
+(e) Any paid-up annuity benefit available under a contract shall be such that its present value on the date annuity payments are to commence is at least equal to the minimum nonforfeiture amount on that date. The present value shall be computed using the mortality table, if any, and the interest rate specified in the contract for determining the minimum paid-up annuity benefits guaranteed in the contract.
+
+(f) For contracts which provide cash surrender benefits, such cash surrender benefits available prior to maturity shall not be less than the present value as of the date of surrender of that portion of the maturity value of the paid-up annuity benefit which would be provided under the contract at maturity arising from considerations paid prior to the time of cash surrender reduced by the amount appropriate to reflect any prior withdrawals from or partial surrenders of such contract, such present value being calculated on the basis of an interest rate not more than 1 percent higher than the interest rate specified in such contract for accumulating the net considerations to determine such maturity value, decreased by the amount of any indebtedness to the company on such contract, including interest due and accrued, and increased by any existing additional amounts credited by the company to such contract. In no event shall any cash surrender benefit be less than the minimum nonforfeiture amount at that time. The death benefit under such contracts shall be at least equal to the cash surrender benefit.
+
+(g) For contracts which do not provide cash surrender benefits, the present value of any paid-up annuity benefit available as a nonforfeiture option at any time prior to maturity shall not be less than the present value of that portion of the maturity value of the paid-up annuity benefit provided under the contract arising from considerations paid prior to the time the contract is surrendered in exchange for, or changed to, a deferred paid-up annuity, such present value being calculated for the period prior to the maturity date on the basis of the interest rate specified in such contract for accumulating the net considerations to determine the maturity value and increased by any existing additional amounts credited by the company to such contract. For contracts which do not provide any death benefits prior to the commencement of any annuity payments, the present values shall be calculated on the basis of the interest rate and the mortality table specified in the contract for determining the maturity value of the paid-up annuity benefit. However, in no event shall the present value of a paid-up annuity benefit be less than the minimum nonforfeiture amount at that time.
+
+(h) For the purpose of determining the benefits calculated under subsections (f) and (g) of this Code section, in the case of annuity contracts under which an election may be made to have annuity payments commence at optional maturity dates, the maturity date shall be deemed to be the latest date for which election shall be permitted by the contract but shall not be deemed to be later than the anniversary of the contract next following the annuitant’s seventieth birthday or the tenth anniversary of the contract, whichever is later.
+
+(i) Any contract which does not provide cash surrender benefits or does not provide death benefits at least equal to the minimum nonforfeiture amount prior to the commencement of any annuity payments shall include a statement in a prominent place in the contract that such benefits are not provided.
+
+(j) Any paid-up annuity, cash surrender, or death benefits available at any time, other than on the contract anniversary under any contract with fixed, scheduled considerations, shall be calculated with allowance for the lapse of time and the payment of any scheduled considerations beyond the beginning of the contract year in which cessation of payment of considerations under the contract occurs.
+
+(k) For any contract which provides, within the same contract by rider or supplemental contract provision, both annuity benefits and life insurance benefits that are in excess of the greater of cash surrender benefits or a return of the gross considerations with interest, the minimum nonforfeiture benefits shall be equal to the sum of the minimum nonforfeiture benefits for the annuity portion and the minimum nonforfeiture benefits, if any, for the life insurance portion computed as if each portion were a separate contract. Notwithstanding subsections (e) through (h) and (j) of this Code section, additional benefits payable in the event of total and permanent disability as reversionary annuity or deferred reversionary annuity benefits or as other policy benefits additional to life insurance, endowment, and annuity benefits, and considerations for all such additional benefits shall be disregarded in ascertaining the minimum nonforfeiture amounts, paid-up annuity, cash surrender, and death benefits that may be required by this Code section. The inclusion of such additional benefits shall not be required in any paid-up benefits, unless such additional benefits separately would require minimum nonforfeiture amounts, paid-up annuity, cash surrender, and death benefits.
+
+*History:* Code 1933, § 56-2602.1, enacted by Ga. L. 1979, p. 1407, § 3; Ga. L. 1982, p. 3, § 33; Ga. L. 1990, p. 8, § 33; Ga. L. 1999, p. 536, § 2; Ga. L. 2000, p. 1486, § 1; Ga. L. 2003, p. 577, § 1; Ga. L. 2004, p. 578, § 1; Ga. L. 2019, p. 386, § 84/SB 133; Ga. L. 2020, p. 493, § 33/SB 429; Ga. L. 2022, p. 284, § 1/HB 1021.
+
+<!-- section us-ga/statutes/33/33-28-4 -->
+<a name="33-28-4"></a>
+
+## O.C.G.A. § 33-28-4. Scope of incontestable clause.
+
+<sub>[us-ga/statutes/33/33-28-4](#33-28-4)</sub>
+
+A clause in any annuity contract providing that the contract shall be incontestable after a specified period shall preclude only a contest of the validity of the contract and shall not preclude the assertion at any time of defenses based upon provisions in the contract which exclude or restrict coverage, whether or not the restrictions or exclusions are excepted in the clause.
+
+*History:* Code 1933, § 56-2604, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-28-5 -->
+<a name="33-28-5"></a>
+
+## O.C.G.A. § 33-28-5. Contesting of contract after reinstatement.
+
+<sub>[us-ga/statutes/33/33-28-5](#33-28-5)</sub>
+
+A reinstated annuity contract may be contested on account of fraud or misrepresentation of facts material to the reinstatement only for the same period following reinstatement and with the same conditions and exceptions as the contract provides with respect to contestability after original issuance.
+
+*History:* Code 1933, § 56-2510, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-28-6 -->
+<a name="33-28-6"></a>
+
+## O.C.G.A. § 33-28-6. Right of person to whom contract issued to return contract and receive premium refund; effect of return; proof of return.
+
+<sub>[us-ga/statutes/33/33-28-6](#33-28-6)</sub>
+
+(a) Every annuity, reversionary annuity, or pure endowment contract issued for delivery in this state, except group annuities, shall have printed on or attached to the contract a notice stating in substance that the person to whom the annuity or contract is issued shall be permitted to return the annuity or contract within ten days after receipt thereof and to have the premium paid refunded if, after examination of the annuity or contract, the purchaser is not satisfied with it for any reason.
+
+(b) If the purchaser, pursuant to such notice, returns the annuity or contract to the insurer at its home or branch office or to the agent through whom it was purchased, it shall be void from the beginning and the parties shall be in the same position as if no annuity or contract had been issued.
+
+(c) Without limiting any other method of returning an annuity or contract under this Code section, it shall be prima-facie evidence of the fact and date of return of an annuity or contract if the annuity or contract is dispatched by certified mail or statutory overnight delivery to the insurer or agent, as provided in this Code section, and a return receipt provided by the United States Postal Service or the commercial delivery company is obtained.
+
+*History:* Code 1933, § 56-2605, enacted by Ga. L. 1979, p. 786, § 4; Ga. L. 1982, p. 3, § 33; Ga. L. 2000, p. 1589, § 9.
+
+<!-- section us-ga/statutes/33/33-28-7 -->
+<a name="33-28-7"></a>
+
+## O.C.G.A. § 33-28-7. Proceeds of annuity, reversionary annuity, or pure endowment contracts not liable to attachment, garnishment, or legal process in favor of creditors of beneficiary.
+
+<sub>[us-ga/statutes/33/33-28-7](#33-28-7)</sub>
+
+The proceeds of annuity, reversionary annuity, or pure endowment contracts issued to citizens or residents of this state, upon whatever form, shall not in any case be liable to attachment, garnishment, or legal process in favor of any creditor of the person who is the beneficiary of such annuity contract unless the annuity contract was assigned to or was effected for the benefit of such creditor or unless the purchase, sale, or transfer of the policy is made with the intent to defraud creditors.
+
+*History:* Code 1933, § 56-2603, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2006, p. 885, § 2/HB 1304.

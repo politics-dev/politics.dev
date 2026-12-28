@@ -1,0 +1,475 @@
+---
+code: us-ga/statutes/31
+place: us-ga
+title: "Title 31. Health"
+chapter: "Chapter 13. Radiation Control"
+sections: 28
+words: 5972
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 13. Radiation Control
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 31. Health](README.md) › **Chapter 13. Radiation Control**
+
+28 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 31-13-1. Short title.](#31-13-1)
+- [O.C.G.A. § 31-13-2. Declaration of policy.](#31-13-2)
+- [O.C.G.A. § 31-13-3. Definitions.](#31-13-3)
+- [O.C.G.A. § 31-13-4. Administration of state-wide radiation control program for radiation generating equipment.](#31-13-4)
+- [O.C.G.A. § 31-13-4.1. Administration of state-wide radiation control program for radioactive materials.](#31-13-4.1)
+- [O.C.G.A. § 31-13-5. Powers and duties of Department of Community Health and Department of Natural Resources; enforcement of chapter through inspection; training programs.](#31-13-5)
+- [O.C.G.A. § 31-13-6. Bonding licensees.](#31-13-6)
+- [O.C.G.A. § 31-13-7. Permits for disposal of radioactive waste; bonding of permittees.](#31-13-7)
+- [O.C.G.A. § 31-13-8. Licensing users of by-product, source, and special nuclear materials as sources of ionizing radiation.](#31-13-8)
+- [O.C.G.A. § 31-13-8.1. General or specific licensing for use, manufacture, transport, transactions in, and possession of radioactive material.](#31-13-8.1)
+- [O.C.G.A. § 31-13-8.2. Licensing of diagnostic and therapeutic medical uses of radioactive materials.](#31-13-8.2)
+- [O.C.G.A. § 31-13-9. Records of use of radiation sources and exposure of employees to radiation.](#31-13-9)
+- [O.C.G.A. § 31-13-10. Suspension, revocation, and amendment of license or registration; emergency orders; review.](#31-13-10)
+- [O.C.G.A. § 31-13-11. Impounding and condemnation of radiation generating equipment and radioactive materials.](#31-13-11)
+- [O.C.G.A. § 31-13-12. License required.](#31-13-12)
+- [O.C.G.A. § 31-13-13. Penalties.](#31-13-13)
+- [O.C.G.A. § 31-13-14. Inspections and investigations.](#31-13-14)
+- [O.C.G.A. § 31-13-15. Investigation of apparent violations; initiation of legal proceedings.](#31-13-15)
+- [O.C.G.A. § 31-13-16. Authorization to remedy violation by conference, conciliation, or persuasion; order to undertake corrective action.](#31-13-16)
+- [O.C.G.A. § 31-13-17. Declaration of existence of emergency.](#31-13-17)
+- [O.C.G.A. § 31-13-18. Hearing on order or notice of action.](#31-13-18)
+- [O.C.G.A. § 31-13-19. Judicial review.](#31-13-19)
+- [O.C.G.A. § 31-13-20. Filing certified copy of unappealed final order or affirmed order.](#31-13-20)
+- [O.C.G.A. § 31-13-21. Temporary or permanent injunction; restraining order.](#31-13-21)
+- [O.C.G.A. § 31-13-22. Representation of director in actions.](#31-13-22)
+- [O.C.G.A. § 31-13-23. Transfer of powers and duties between Department of Natural Resources and Department of Community Health.](#31-13-23)
+- [O.C.G.A. § 31-13-24. Effect on proceedings commenced before April 4, 1990; continuation of federal aid to agency receiving transfer of functions.](#31-13-24)
+- [O.C.G.A. § 31-13-25. Rules, regulations, agreements, and contracts formerly under Department of Human Resources (now known as the Department of Community Health for these purposes).](#31-13-25)
+
+<!-- section us-ga/statutes/31/31-13-1 -->
+<a name="31-13-1"></a>
+
+## O.C.G.A. § 31-13-1. Short title.
+
+<sub>[us-ga/statutes/31/31-13-1](#31-13-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Radiation Control Act.”
+
+*History:* Code 1933, § 88-1301, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-2 -->
+<a name="31-13-2"></a>
+
+## O.C.G.A. § 31-13-2. Declaration of policy.
+
+<sub>[us-ga/statutes/31/31-13-2](#31-13-2)</sub>
+
+It is the policy of this state, in furtherance of its responsibility to protect the environment and the public health and safety of its citizens and, to the extent authorized under Article VI, Section 2 of the Constitution of the United States:
+
+(1) To institute and maintain programs to allow development and utilization of sources of radiation for purposes that are consistent with the protection of the environment and the health and safety of the public; and
+
+(2) To prevent any associated harmful effects of radiation upon the environment or the health and safety of the public through the institution and maintenance of regulatory programs for radiation sources, providing for:
+
+(A) Compatibility with the standards and regulatory programs of the federal government for by-product, source, and special nuclear materials;
+
+(B) An effective system of regulations within the state consistent with this chapter and with any environmental laws, rules, regulations, standards, or limitations; and
+
+(C) A system consonant insofar as possible with those of other states.
+
+*History:* Code 1933, § 88-1302, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1973, p. 920, § 1; Ga. L. 1976, p. 1567, § 1; Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-3 -->
+<a name="31-13-3"></a>
+
+## O.C.G.A. § 31-13-3. Definitions.
+
+<sub>[us-ga/statutes/31/31-13-3](#31-13-3)</sub>
+
+As used in this chapter, the term:
+
+(1) “Accelerator produced radioactive material” means any material made radioactive by a particle accelerator.
+
+(1.1) “By-product material” means any radioactive material, except special nuclear material, yielded in or made radioactive by exposure to the radiation incident to the process of producing or utilizing special nuclear material.
+
+(1.2) “Department” means the Department of Community Health.
+
+(2) “Director” means the director of the Environmental Protection Division of the Department of Natural Resources.
+
+(3) “General license” means a license effective pursuant to applicable rules and regulations promulgated by the Department of Community Health or the Department of Natural Resources, without the filing of an application, to transfer, acquire, own, possess, or use quantities of by-product, source, or special nuclear materials, or other radioactive material occurring naturally or produced artificially or devices, radiation generating equipment, or equipment utilizing such materials.
+
+(4) “Ionizing radiation” means gamma rays and X-rays, alpha and beta particles, high-speed electrons, protons, neutrons, and other nuclear particles; but not sound or radio waves or visible, infrared, or ultraviolet light.
+
+(4.1) “Naturally occurring radioactive material” means radioactive material occurring naturally in the environment.
+
+(4.2) “Nonionizing radiation” means:
+
+(A) Any electromagnetic radiation other than ionizing electromagnetic radiation; or
+
+(B) Any sonic, ultrasonic, or infrasonic wave.
+
+(5) “Permissible radiation exposure” means the maximum amount of radiation to which an individual may be exposed, as established in applicable standards adopted by the Department of Community Health or the Department of Natural Resources.
+
+(6) “Person” means any individual, corporation, partnership, association, trust, estate, public or private institution, agency or political subdivision of this state, or any other state or political subdivision or agency thereof.
+
+(7) “Radiation” means gamma rays and X-rays, alpha and beta particles, high-speed electrons, protons, neutrons, and other nuclear particles, and electromagnetic radiation consisting of associated and interacting electric and magnetic waves with frequencies between 1x109 hertz and 1x1024 hertz and wavelengths between 3x10-1 meters and 3x10-16 meters.
+
+(8) “Radiation generating equipment” means any manufactured product or device, or component part of such a product or device, or any machine or system which during operation can generate or emit radiation, except those which emit radiation only from radioactive material.
+
+(9) “Radioactive material” means any solid, liquid, or gas for any use that emits ionizing radiation spontaneously. It includes accelerator produced, by-product, naturally occurring, source, and special nuclear material.
+
+(9.1) “Registration” means registration with either the Department of Community Health or the Department of Natural Resources in accordance with applicable rules and regulations adopted pursuant to this chapter.
+
+(10) “Source material” means (A) uranium, thorium, and any other material which the Department of Natural Resources declares to be source material after the Nuclear Regulatory Commission, or any successor thereto, has determined the material to be such; or (B) ores containing one or more of the foregoing materials, in such concentration as the Department of Natural Resources declares to be source material after the Nuclear Regulatory Commission, or any successor thereto, has determined the material in such concentration to be source material.
+
+(11) “Special nuclear material” means (A) plutonium, uranium 233, uranium enriched in the isotope 233 or in the isotope 235, and any other material which the Department of Natural Resources declares to be special nuclear material after the Nuclear Regulatory Commission, or any successor thereto, has determined the material to be such, but does not include source material; or (B) any material artificially enriched by any of the foregoing, but does not include source material.
+
+(12) “Specific license” means a license, issued after application, to use, manufacture, produce, transfer, receive, acquire, own, or possess quantities of by-product, source, or special nuclear materials, or other radioactive material occurring naturally or produced artificially, or devices or equipment utilizing such materials.
+
+*History:* Code 1933, § 88-1303, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1973, p. 920, §§ 2, 3; Ga. L. 1976, p. 1567, § 2; Ga. L. 1988, p. 1670, § 1; Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228; Ga. L. 2011, p. 705, § 4-15/HB 214.
+
+<!-- section us-ga/statutes/31/31-13-4 -->
+<a name="31-13-4"></a>
+
+## O.C.G.A. § 31-13-4. Administration of state-wide radiation control program for radiation generating equipment.
+
+<sub>[us-ga/statutes/31/31-13-4](#31-13-4)</sub>
+
+The Department of Community Health is designated the state agency to administer a state-wide radiation control program for radiation generating equipment consistent with this chapter and any environmental laws, rules, regulations, standards, or limitations administered by the Department of Natural Resources. It is declared to be the intent of the General Assembly that no provision of this chapter shall be construed so as to repeal, supersede, or preempt any of the functions, powers, authority, duties, or responsibilities assigned to the Environmental Protection Division of the Department of Natural Resources under this chapter or any other laws or statutes of this state.
+
+*History:* Code 1933, § 88-1304, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1976, p. 1567, § 3; Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-4.1 -->
+<a name="31-13-4.1"></a>
+
+## O.C.G.A. § 31-13-4.1. Administration of state-wide radiation control program for radioactive materials.
+
+<sub>[us-ga/statutes/31/31-13-4.1](#31-13-4.1)</sub>
+
+The Department of Natural Resources is designated the state agency to administer a state-wide radiation control program for radioactive materials consistent with this chapter.
+
+*History:* Code 1981, § 31-13-4.1 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-5 -->
+<a name="31-13-5"></a>
+
+## O.C.G.A. § 31-13-5. Powers and duties of Department of Community Health and Department of Natural Resources; enforcement of chapter through inspection; training programs.
+
+<sub>[us-ga/statutes/31/31-13-5](#31-13-5)</sub>
+
+(a) For the protection of the public health and safety, the Department of Community Health, with regard to radiation generating equipment, and the Department of Natural Resources, with regard to radioactive materials, are empowered to:
+
+(1) Develop comprehensive policies and programs for the evaluation, determination, and amelioration of hazards associated with the use of radiation. Such policies and programs shall be developed with due regard for compatibility with federal programs;
+
+(2) Advise, consult, and cooperate with other public agencies and with affected groups and industries;
+
+(3) Encourage, participate in, or conduct studies, investigations, public hearings, training, research, and demonstrations relating to the control of sources of radiation, the effect upon public health and safety of exposure to radiation, and related problems;
+
+(4) Adopt, promulgate, amend, and repeal such rules, regulations, and standards which may provide for licensing or registration relating to the distribution, assembly, manufacture, production, transportation, use, handling, storage, disposal, sale, lease, or other disposition of radioactive material and radiation generating equipment as may be necessary to carry out this chapter, provided that prior to adoption of any regulation or standard, or amendment or repeal thereof, the Department of Community Health or the Department of Natural Resources, as is appropriate, shall afford interested parties an opportunity, at a public hearing conducted as provided in Article 1 of Chapter 5 of this title, to submit data or views orally or in writing. The recommendations of nationally recognized bodies in the field of radiation protection shall be taken into consideration when formulating standards relative to the permissible dosage of radiation;
+
+(5) Issue, modify, or revoke orders, in connection with proceedings under this chapter, prohibiting or abating the discharge of radiation and radioactive material or waste into the ground, air, or waters of the state, except that the Department of Natural Resources shall not prohibit discharges expressly permitted by the federal Nuclear Regulatory Commission or any successor agency;
+
+(6) Require the submission of plans, specifications, and reports for new construction and material alterations on (A) the design and protective shielding of installations for radioactive material and radiation generating equipment; and (B) systems for the disposal of radioactive waste materials and for the determination of any radiation hazard; and render opinions, approve, or disapprove such plans and specifications;
+
+(7) Require all sources of radiation to be shielded, transported, handled, used, stored, or disposed of in such a manner to provide compliance with this chapter and rules, regulations, and standards adopted pursuant to this chapter;
+
+(8) Collect and disseminate information relating to the control of sources of radiation, including but not limited to (A) maintenance of a file of all license applications, issuances, denials, amendments, transfers, renewals, modifications, suspensions, and revocations; and (B) maintenance of a file of registrants possessing sources of radiation requiring registration under this chapter, regulations promulgated pursuant to this chapter, and any administrative or judicial action pertaining thereto;
+
+(9) Exempt certain sources of radiation or kinds of uses or users from the licensing or registration requirements set forth in this chapter when the Department of Community Health or the Department of Natural Resources, as is applicable, determines that the exemption of such sources of radiation or kinds of uses or users will not constitute a significant risk to the health and safety of the public;
+
+(10) Adopt and promulgate rules and regulations pursuant to this chapter which may provide for recognition of other state and federal licenses as the Department of Community Health or the Department of Natural Resources shall deem desirable, subject to such registration requirements as may be prescribed by the applicable department; and
+
+(11) Exercise all incidental powers necessary to administer this chapter.
+
+(b) The Department of Community Health and the Department of Natural Resources are authorized to enter upon any public or private property at all reasonable times for the purpose of determining compliance with applicable provisions of this chapter and rules, regulations, and standards adopted pursuant to this chapter.
+
+(c) The Department of Community Health and the Department of Natural Resources are authorized to enter into appropriate agreements with the federal government, other states, or interstate agencies, whereby this state will perform, on a cooperative basis with the federal government, other states, or interstate agencies, inspections and other functions related to the control of radiation.
+
+(d) The Department of Community Health and the Department of Natural Resources are authorized to institute appropriate training programs for the purpose of qualifying personnel to administer applicable provisions of this chapter and may make such personnel available for participation in any programs of the federal government, other states, or interstate agencies in furtherance of the purposes of this chapter.
+
+*History:* Code 1933, §§ 88-1306, 88-1308, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1965, p. 365, § 1; Ga. L. 1973, p. 920, § 4; Ga. L. 1976, p. 1567, § 5; Ga. L. 1988, p. 1670, § 2; Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-6 -->
+<a name="31-13-6"></a>
+
+## O.C.G.A. § 31-13-6. Bonding licensees.
+
+<sub>[us-ga/statutes/31/31-13-6](#31-13-6)</sub>
+
+(a) The Department of Natural Resources may require the posting of a bond not to exceed $5 million by an existing general or specific licensee by amendment to an existing license or by a person making an application for a new general or specific license, in order to assure the availability of funds to the state in the event of abandonment, insolvency, or other inability of a licensee to meet the requirements of the Department of Natural Resources for the safe collection and disposition of sources of ionizing radiation from radioactive material in the event of an accident, discontinuance of operation, or any circumstance which results in a potential radiation hazard at a site occupied by the licensee or formerly under its possession, ownership, or control. The Department of Natural Resources is authorized to establish, by rule or regulation, the bonding requirements by classes of licensees and by range of monetary amounts not to exceed $5 million. In establishing such requirements, the Department of Natural Resources shall give due consideration to the probable extent of contamination, the amount of possible property damage, the costs of removal and disposal of radioactive material used by the licensee, and the costs of reclamation of the property in the event of abandonment, insolvency, or other inability of the licensee to perform such services to the satisfaction of the Department of Natural Resources; provided, however, that a bond not less than $5 million shall be required for any licensee offering commercial radiation sterilization services, excluding hospitals, blood banks, and physicians’ offices.
+
+(b) The Department of Natural Resources shall have authority upon finding that conditions under this Code section have not been met or when it determines that an imminent hazard to the public health and welfare exists to require forfeiture of the bond and use the money therefrom to take any action deemed necessary to protect the public health and welfare.
+
+(c) A licensee who abandons a site or facility without taking the required actions to meet the requirements of the Department of Natural Resources shall be guilty of a misdemeanor.
+
+(d) Any bonding or financial protection requirements established by the Department of Natural Resources pursuant to this Code section shall not apply to the state or any agency of the state.
+
+*History:* Ga. L. 1979, p. 1059, § 1; Ga. L. 1990, p. 711, § 1; Ga. L. 1991, p. 1411, § 1.
+
+<!-- section us-ga/statutes/31/31-13-7 -->
+<a name="31-13-7"></a>
+
+## O.C.G.A. § 31-13-7. Permits for disposal of radioactive waste; bonding of permittees.
+
+<sub>[us-ga/statutes/31/31-13-7](#31-13-7)</sub>
+
+(a) No person shall construct or operate a site or other facility for the concentration, storage, or burial of radioactive waste without first securing a permit for such construction or operation from the director of the Environmental Protection Division of the Department of Natural Resources. The director, under the conditions he prescribes, may require the submission of such plans, specifications, and other information as he deems relevant in connection with the issuance of such permit. The director may issue a permit for the construction or operation of such a site or other facility upon a determination that the construction or operation would be consistent with the purposes and stated policy of this chapter. Any permit which may be issued by the director shall specify the conditions under which the site or facility shall be operated. The director, in specifying such conditions, shall have the power and authority to require a permittee to establish and maintain records; to make reports; to install, maintain, and use monitoring equipment or methods including, but not limited to, biological monitoring methods or emission and ambient monitoring devices; to sample any emission or discharge in accordance with such methods, at such locations, at such intervals, and in such manner as the director shall prescribe; and to provide such other information as he may reasonably require. Any permit issued shall be subject to periodic review; and the director may revoke or modify any permit if the holder fails to comply with any conditions thereof. The director is authorized to adopt, modify, repeal, and promulgate, after due notice and public hearing held in accordance with and established pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” rules and regulations not inconsistent with this Code section, for purposes of administering this Code section.
+
+(b) The director may require the posting of a bond by the proposed permittee or operator, payable to the state, as a condition of any permit, in order to assure the availability of funds to the state in the event of abandonment, insolvency, or other inability of a permittee to meet the requirements of the Environmental Protection Division of the Department of Natural Resources for the safe collection and disposition of sources of ionizing radiation in the event of an accident, discontinuance of operation, or any circumstance which results in a potential radiation hazard at a site or facility for the concentration, storage, or burial of radioactive waste, which site is occupied by the permittee or was formerly under its possession, ownership, or control. The Environmental Protection Division of the Department of Natural Resources is authorized to establish, by rule or regulation, the bonding requirements of permittees by range of monetary amounts. In establishing such requirements, the director of the Environmental Protection Division shall give due consideration to the probable extent of contamination, the amount of possible property damage, the costs of removal and disposal of sources of radiation used by the permittee, and the costs of reclamation of the property in the event of abandonment, insolvency, or other inability of the permittee to perform such services to the satisfaction of the director. The director shall have authority upon finding that conditions under this Code section have not been met or when he determines that an imminent hazard to the public health and welfare exists to require forfeiture of bond and use the money therefrom to take any action deemed necessary to protect the public health and welfare. A permittee who abandons a site or facility without taking the required actions to meet the requirements of the director of the Environmental Protection Division of the Department of Natural Resources shall be guilty of a misdemeanor. Any bonding or financial protection requirements established by the director pursuant to this Code section shall not apply to the state, or any agency of the state, or to the storage of spent fuel possessed under 10 CFR Part 50 or Part 70, which fuel was generated at an electric generating utilization facility and which is stored at such utilization facility in facilities licensed under 10 CFR Part 50 or at another such in-state utilization facility in facilities licensed under 10 CFR Part 50.
+
+*History:* Code 1933, § 88-1306.1, enacted by Ga. L. 1968, p. 1152, § 1; Ga. L. 1976, p. 1567, § 6; Ga. L. 1979, p. 1059, § 2; Ga. L. 1985, p. 149, § 31; Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-8 -->
+<a name="31-13-8"></a>
+
+## O.C.G.A. § 31-13-8. Licensing users of by-product, source, and special nuclear materials as sources of ionizing radiation.
+
+<sub>[us-ga/statutes/31/31-13-8](#31-13-8)</sub>
+
+(a) The Governor, on behalf of this state, is authorized to enter into agreements with the federal government providing for discontinuance of certain responsibilities of the federal government with respect to sources of ionizing radiation and the assumption of such responsibilities by this state.
+
+(b) Upon the signing of the contract as provided in subsection (a) of this Code section, the Department of Natural Resources shall provide by rule or regulation for general or specific licensing of persons to use, manufacture, produce, transport, transfer, receive, acquire, own, or possess by-product, source, or special nuclear materials or devices, installations, or equipment utilizing such materials. Such rule or regulation shall provide for amendment, suspension, or revocation of licenses. Each application for a specific license shall be in writing on forms prescribed and furnished by the Department of Natural Resources and shall state such information and be accompanied by such documents, including, but not limited to, plans, specifications, and reports for new construction or material alterations, as the Department of Natural Resources may determine to be reasonable and necessary to decide the qualifications of the applicant to protect the public health and safety. The Department of Natural Resources may require any applications or statements to be made under oath or affirmation. Each license shall be in such form and contain such terms and conditions as the Department of Natural Resources may deem necessary. No license issued under the authority of this chapter and no right to possess or utilize sources of ionizing radiation granted by any license shall be assigned or in any manner disposed of; and the terms and conditions of all licenses shall be subject to amendment, revision, or modification by rules, regulations, or orders issued in accordance with this chapter.
+
+*History:* Code 1933, § 88-1307, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1976, p. 1567, § 7; Ga. L. 1988, p. 1670, § 3; Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-8.1 -->
+<a name="31-13-8.1"></a>
+
+## O.C.G.A. § 31-13-8.1. General or specific licensing for use, manufacture, transport, transactions in, and possession of radioactive material.
+
+<sub>[us-ga/statutes/31/31-13-8.1](#31-13-8.1)</sub>
+
+The Department of Natural Resources shall establish, manage, and administer a program for the general or specific licensing of persons to use, manufacture, produce, transport, transfer, receive, acquire, own, or possess radioactive material including by-product, source, or special nuclear materials or devices, installations, or equipment utilizing such materials, including the promulgation of such rules and regulations as the Board of Natural Resources may deem necessary to implement and enforce the program. Such rules or regulations shall provide for amendment, suspension, or revocation of licenses. Each application for a specific license shall be in writing on forms prescribed and furnished by the Department of Natural Resources and shall state such information and be accompanied by such documents, including, but not limited to, plans, specifications, and reports for new construction or material alterations, as the Department of Natural Resources may determine to be reasonable and necessary to decide the qualifications of the applicant to protect the public health and safety. The Department of Natural Resources may require any applications or statements to be made under oath or affirmation. Each license shall be in such form and contain such terms and conditions as the Department of Natural Resources may deem necessary. No license issued under the authority of this chapter and no right to possess or utilize sources of ionizing radiation granted by any license shall be assigned or in any manner disposed of; and the terms and conditions of all licenses shall be subject to amendment, revision, or modification by rules, regulations, or orders issued in accordance with this chapter.
+
+*History:* Code 1981, § 31-13-8.1 , enacted by Ga. L. 1988, p. 1670, § 4; Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-8.2 -->
+<a name="31-13-8.2"></a>
+
+## O.C.G.A. § 31-13-8.2. Licensing of diagnostic and therapeutic medical uses of radioactive materials.
+
+<sub>[us-ga/statutes/31/31-13-8.2](#31-13-8.2)</sub>
+
+The Department of Community Health is authorized to provide by rule or regulation for the registration and periodic renewal of registration of persons to sell, distribute, assemble, use, manufacture, produce, transport, transfer, receive, acquire, own, or possess radiation generating equipment. Such rule or regulation shall provide for suspension or revocation of registration. Each application for registration shall be in writing on forms prescribed and furnished by the Department of Community Health and shall state such information and be accompanied by such documents, including, but not limited to, plans, specifications, and reports for new construction or material alterations, as the Department of Community Health may determine to be reasonable and necessary to decide the qualifications of the applicant to protect the public health and safety. The Department of Community Health may require any applications or statements to be made under oath or affirmation. No registration issued under the authority of this chapter and no right to possess or utilize radiation generating equipment granted by any registration shall be assigned or in any manner disposed of without prior notification to the Department of Community Health.
+
+*History:* Code 1981, § 31-13-8.3, enacted by Ga. L. 1988, p. 1670, § 4; Code 1981, § 31-13-8.2 , as redesignated by Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-9 -->
+<a name="31-13-9"></a>
+
+## O.C.G.A. § 31-13-9. Records of use of radiation sources and exposure of employees to radiation.
+
+<sub>[us-ga/statutes/31/31-13-9](#31-13-9)</sub>
+
+(a) The Department of Community Health and the Department of Natural Resources are authorized to require, in accordance with applicable provisions of this chapter, each person who possesses or uses a source of radiation (1) to maintain appropriate records relating to its receipt, storage, use, transfer, or disposal and to maintain such other records as the Department of Community Health or the Department of Natural Resources, as is applicable, may require, subject to such exemptions as may be provided by rules and regulations; and (2) to maintain appropriate records showing the radiation exposure of all individuals for whom personnel monitoring may be required by the Department of Community Health or the Department of Natural Resources, as is applicable, subject to such exemptions as may be provided by rules and regulations. Copies of all records required to be kept by this subsection shall be submitted to the Department of Community Health or the Department of Natural Resources, as is appropriate, or the duly authorized agents of such department upon request.
+
+(b) The Department of Community Health and the Department of Natural Resources are authorized to require, in accordance with applicable provisions of this chapter, any person possessing or using a source of radiation to furnish, at the request of any employee for whom personnel monitoring is required, a copy of such employee’s personal exposure record annually, upon termination of employment, and at any time such employee has received excessive exposure.
+
+*History:* Code 1933, § 88-1309, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-10 -->
+<a name="31-13-10"></a>
+
+## O.C.G.A. § 31-13-10. Suspension, revocation, and amendment of license or registration; emergency orders; review.
+
+<sub>[us-ga/statutes/31/31-13-10](#31-13-10)</sub>
+
+(a) The Department of Natural Resources may refuse to grant a license as provided in Code Section 31-13-8 or 31-13-8.1 and the Department of Community Health may refuse to register radiation generating equipment as provided in Code Section 31-13-8.2 to any applicant who does not possess the applicable requirements or qualifications which the Department of Natural Resources or the Department of Community Health, as applicable, may prescribe in rules and regulations. The Department of Natural Resources or the Department of Community Health may suspend, revoke, or amend any license or registration, respectively, in the event the person to whom such license or registration was granted violates any of the rules and regulations of the Department of Natural Resources or the Department of Community Health, whichever is applicable, or ceases or fails to have the reasonable facilities prescribed by the Department of Natural Resources or the Department of Community Health, provided that, before any order is entered denying an application for a license or registration or suspending, revoking, or amending a license or registration previously granted, the applicant or person to whom such license or registration was granted shall be given notice and granted a hearing as provided in Article 1 of Chapter 5 of this title.
+
+(b) Whenever the Department of Natural Resources or the Department of Community Health finds that an emergency exists involving any licensee or registrant requiring immediate action to protect the public health and safety, the Department of Natural Resources or the Department of Community Health, as is appropriate, may, without notice or hearing, issue an order reciting the existence of such emergency and requiring that such action be taken as is necessary to meet the emergency. Notwithstanding any provisions of this chapter, such order shall be effective immediately. Any person to whom such order is directed shall comply therewith immediately but on application to the Department of Natural Resources or the Department of Community Health, as is appropriate, shall be afforded a hearing within ten days. On the basis of such hearing, the emergency order shall be continued, modified, or revoked within 30 days after such hearing, as the Department of Natural Resources or the Department of Community Health, as is appropriate, may deem appropriate under the evidence.
+
+(c) Any applicant or person to whom a license or registration was granted who is aggrieved by any order of the Department of Natural Resources or the Department of Community Health or the duly authorized agent of such department denying any such application or suspending, revoking, or amending such license or registration may file a hearing request with the appropriate agency to contest such action pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.”
+
+*History:* Code 1933, § 88-1310, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1988, p. 1670, § 5; Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-11 -->
+<a name="31-13-11"></a>
+
+## O.C.G.A. § 31-13-11. Impounding and condemnation of radiation generating equipment and radioactive materials.
+
+<sub>[us-ga/statutes/31/31-13-11](#31-13-11)</sub>
+
+(a) In the event of an emergency, the Department of Community Health shall have the authority to impound or order the impounding of radiation generating equipment in the possession of any person who is not equipped to observe or fails to observe the provisions of this chapter or any rules or regulations issued pursuant to this chapter.
+
+(b) The Department of Community Health may release such radiation generating equipment to the owner thereof upon terms and conditions in accordance with this chapter and rules and regulations adopted pursuant to this chapter or may bring an action in the appropriate superior court for an order condemning such radiation generating equipment and providing for its destruction or other disposition so as to protect the public health and safety.
+
+(c) In the event of an emergency, the Department of Natural Resources shall have the authority to impound or order the impounding of radioactive materials in the possession of any person who is not equipped to observe or fails to observe the provisions of this chapter or any rules and regulations issued pursuant to this chapter.
+
+(d) The Department of Natural Resources may release such radioactive materials to the owner thereof upon terms and conditions in accordance with this chapter and rules and regulations adopted pursuant to this chapter or may bring an action in the appropriate superior court for an order condemning such radioactive materials and providing for their destruction or other disposition so as to protect the public health and safety.
+
+*History:* Code 1933, § 88-1311, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1973, p. 920, § 5; Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-12 -->
+<a name="31-13-12"></a>
+
+## O.C.G.A. § 31-13-12. License required.
+
+<sub>[us-ga/statutes/31/31-13-12](#31-13-12)</sub>
+
+It shall be unlawful for any person to use, manufacture, assemble, distribute, produce, transport, receive, acquire, own, or possess any source of radiation required to be licensed or registered under this chapter unless licensed by or registered with the Department of Natural Resources or the Department of Community Health, respectively, in accordance with this chapter and rules and regulations adopted and promulgated pursuant to this chapter.
+
+*History:* Code 1933, § 88-1312, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1973, p. 920, § 6; Code 1981, § 31-13-14 ; Ga. L. 1988, p. 1670, § 6; Code 1981, § 31-13-12 , as redesignated by Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-13 -->
+<a name="31-13-13"></a>
+
+## O.C.G.A. § 31-13-13. Penalties.
+
+<sub>[us-ga/statutes/31/31-13-13](#31-13-13)</sub>
+
+(a) Any person who violates the provisions of Code Section 31-13-7 or any rule or regulation promulgated pursuant to such Code section, or who violates the provisions of Code Section 31-13-12, or who hinders, obstructs, or otherwise interferes with any representative of the Department of Community Health or the Department of Natural Resources in the discharge of his official duties in making inspections as provided in Code Section 31-13-5 or in impounding materials as provided in Code Section 31-13-11 shall be guilty of a misdemeanor.
+
+(b)
+
+(1) Any person who:
+
+(A) Violates any licensing or registration provision of this chapter or any rule, regulation, or order issued under this chapter or any term, condition, or limitation of any license or registration certificate under this chapter; or
+
+(B) Commits any violation for which a license or registration certificate may be revoked under rules or regulations issued pursuant to this chapter
+
+may be subject to a civil penalty, to be imposed by the Department of Natural Resources or the Department of Community Health, as is applicable, not to exceed $10,000.00. If any violation is a continuing one, each day of such violation shall constitute a separate violation for the purpose of computing the applicable civil penalty.
+
+(2) Whenever the Department of Community Health proposes to subject a person to the imposition of a civil penalty under this subsection, it shall notify such person in writing:
+
+(A) Setting forth the date, facts, and nature of each act or omission with which the person is charged;
+
+(B) Specifically identifying the particular provision or provisions of the Code section, rule, regulation, order, license, or registration certificate involved in the violation; and
+
+(C) Advising of each penalty which the Department of Community Health proposes to impose and its amount.
+
+Such written notice shall be sent by registered or certified mail or statutory overnight delivery by the Department of Community Health to the last known address of such person. The person so notified shall be granted an opportunity to show in writing, within such reasonable period as the Department of Community Health shall by rule or regulation prescribe, why such penalty should not be imposed. The notice shall also advise such person that, upon failure to pay the civil penalty, if any, subsequently determined by the Department of Community Health, the penalty may be collected by civil action. Any person upon whom a civil penalty is imposed may contest such action in an administrative hearing pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.”
+
+(3) On the request of the Department of Community Health, the Attorney General is authorized to institute a civil action to collect a penalty imposed pursuant to this subsection. The Attorney General shall have the exclusive power to compromise, mitigate, or remit such civil penalties as are referred to him for collection.
+
+(4) All moneys collected from civil penalties shall be paid to the state for deposit in the general fund.
+
+*History:* Code 1933, § 88-1313, enacted by Ga. L. 1964, p. 499, § 1; Ga. L. 1976, p. 1567, § 8; Code 1981, § 31-13-15 ; Ga. L. 1984, p. 1428, § 1; Code 1981, § 31-13-13 , as redesignated by Ga. L. 1990, p. 711, § 1; Ga. L. 2000, p. 1589, § 3; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-14 -->
+<a name="31-13-14"></a>
+
+## O.C.G.A. § 31-13-14. Inspections and investigations.
+
+<sub>[us-ga/statutes/31/31-13-14](#31-13-14)</sub>
+
+The director or his duly authorized representatives shall have the power to enter at reasonable times upon any private or public property for the purpose of inspection and investigation of conditions relating to the handling of radioactive materials in the state.
+
+*History:* Code 1981, § 31-13-14 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-15 -->
+<a name="31-13-15"></a>
+
+## O.C.G.A. § 31-13-15. Investigation of apparent violations; initiation of legal proceedings.
+
+<sub>[us-ga/statutes/31/31-13-15](#31-13-15)</sub>
+
+The director shall have the authority to investigate any apparent violation of this chapter and to take any action authorized under this chapter as he deems necessary and may institute proceedings of mandamus or other proper legal proceedings to enforce this chapter.
+
+*History:* Code 1981, § 31-13-15 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-16 -->
+<a name="31-13-16"></a>
+
+## O.C.G.A. § 31-13-16. Authorization to remedy violation by conference, conciliation, or persuasion; order to undertake corrective action.
+
+<sub>[us-ga/statutes/31/31-13-16](#31-13-16)</sub>
+
+Whenever the director has reason to believe that a violation of any provision of this chapter or any rule or regulation adopted pursuant to this chapter has occurred, he shall attempt to obtain a remedy with the violator or violators by conference, conciliation, or persuasion. In the case of failure of such conference, conciliation, or persuasion to effect a remedy to such violation, the director may issue an order directed to such violator or violators. The order shall specify the provisions of this chapter or rule or regulation alleged to have been violated and shall order that necessary corrective action be taken within a reasonable time to be prescribed in such order. Any order issued by the director under this chapter shall be signed by the director. Any such order shall become final unless the person or persons named therein request in writing a hearing before the director no later than 30 days after such order is served on such person or persons.
+
+*History:* Code 1981, § 31-13-16 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-17 -->
+<a name="31-13-17"></a>
+
+## O.C.G.A. § 31-13-17. Declaration of existence of emergency.
+
+<sub>[us-ga/statutes/31/31-13-17](#31-13-17)</sub>
+
+Whenever the director finds that an emergency exists requiring immediate action to protect the public health, safety, or well-being, the director, with the concurrence of the Governor, may issue an order declaring the existence of such an emergency and requiring that such action be taken to meet the emergency as the director specifies. Such order shall be effective immediately. Any person to whom such order is directed shall comply therewith immediately, but on application to the director shall be afforded a hearing within 48 hours. On the basis of such hearing, the director may continue such order in effect, revoke it, or modify it.
+
+*History:* Code 1981, § 31-13-17 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-18 -->
+<a name="31-13-18"></a>
+
+## O.C.G.A. § 31-13-18. Hearing on order or notice of action.
+
+<sub>[us-ga/statutes/31/31-13-18](#31-13-18)</sub>
+
+Whenever a person is aggrieved or adversely affected by any action or by any order or orders of the director, such person may request and obtain a hearing by filing a petition with the director within 30 days after service of the order or notice of action. Such hearing and any other hearing under this chapter shall be conducted pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.”
+
+*History:* Code 1981, § 31-13-18 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-19 -->
+<a name="31-13-19"></a>
+
+## O.C.G.A. § 31-13-19. Judicial review.
+
+<sub>[us-ga/statutes/31/31-13-19](#31-13-19)</sub>
+
+Any person who has exhausted all administrative remedies available before the director and who is aggrieved by a final order or action in a contested case is entitled to judicial review under this chapter. In this connection, all proceedings for judicial review shall be conducted in accordance with subsections (b) through (h) of Code Section 50-13-19, and any party to the proceeding may secure a review of the final judgment of the superior court by appeal in the manner and form provided by law for appeals from the superior courts to the appellate courts of this state.
+
+*History:* Code 1981, § 31-13-19 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-20 -->
+<a name="31-13-20"></a>
+
+## O.C.G.A. § 31-13-20. Filing certified copy of unappealed final order or affirmed order.
+
+<sub>[us-ga/statutes/31/31-13-20](#31-13-20)</sub>
+
+The director may file in the superior court of the county wherein the person under order resides or, if such person is a corporation, in the county wherein the corporation maintains its principal place of business or, in any case, in the county wherein the violation occurred or in which jurisdiction is appropriate a certified copy of an unappealed final order of the director or of a final order of the director affirmed upon appeal whereupon such court shall render judgment in accordance therewith and notify the parties. Such judgment shall have the same effect and all proceedings in relation thereto shall thereafter be the same as though such judgment had been rendered in an action duly heard and determined by such court.
+
+*History:* Code 1981, § 31-13-20 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-21 -->
+<a name="31-13-21"></a>
+
+## O.C.G.A. § 31-13-21. Temporary or permanent injunction; restraining order.
+
+<sub>[us-ga/statutes/31/31-13-21](#31-13-21)</sub>
+
+Whenever, in the judgment of the director, any person has engaged in or is about to engage in any act or practice which constitutes or will constitute any violation of this chapter, the director may apply to the superior court of the county where such person resides or, if such person is a nonresident of the state, to the superior court of the county where such person is engaged in or is about to engage in such act or practice for an order restraining and enjoining such act or practice. Upon a showing by the director that such person has engaged in or is about to engage in any such act or practice, a temporary or permanent injunction, restraining order, or other order shall be granted without the necessity of showing lack of an adequate remedy at law.
+
+*History:* Code 1981, § 31-13-21 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-22 -->
+<a name="31-13-22"></a>
+
+## O.C.G.A. § 31-13-22. Representation of director in actions.
+
+<sub>[us-ga/statutes/31/31-13-22](#31-13-22)</sub>
+
+It shall be the duty of the Attorney General or his representative to represent the director in all actions in connection with this chapter.
+
+*History:* Code 1981, § 31-13-22 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-23 -->
+<a name="31-13-23"></a>
+
+## O.C.G.A. § 31-13-23. Transfer of powers and duties between Department of Natural Resources and Department of Community Health.
+
+<sub>[us-ga/statutes/31/31-13-23](#31-13-23)</sub>
+
+The Governor shall have the authority to transfer powers and duties enumerated in this chapter between the Department of Natural Resources and the Department of Community Health as he deems appropriate by executive order.
+
+*History:* Code 1981, § 31-13-23 , enacted by Ga. L. 1990, p. 711, § 1; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/31/31-13-24 -->
+<a name="31-13-24"></a>
+
+## O.C.G.A. § 31-13-24. Effect on proceedings commenced before April 4, 1990; continuation of federal aid to agency receiving transfer of functions.
+
+<sub>[us-ga/statutes/31/31-13-24](#31-13-24)</sub>
+
+This chapter shall not affect the validity of any judicial or administrative proceeding pending or which was commenced before April 4, 1990, and any successor department shall be substituted as the proper party at interest. Furthermore, upon the transfer of any function under this chapter, the agency assuming the transfer and performing the function in the future shall be construed as a continuation of the original agency for the purpose of federal aid and may continue to receive any such funds to carry out or perform such functions.
+
+*History:* Code 1981, § 31-13-24 , enacted by Ga. L. 1990, p. 711, § 1.
+
+<!-- section us-ga/statutes/31/31-13-25 -->
+<a name="31-13-25"></a>
+
+## O.C.G.A. § 31-13-25. Rules, regulations, agreements, and contracts formerly under Department of Human Resources (now known as the Department of Community Health for these purposes).
+
+<sub>[us-ga/statutes/31/31-13-25](#31-13-25)</sub>
+
+All rules and regulations, agreements, contracts, or other instruments which involve radioactive materials heretofore under the jurisdiction of the Department of Human Resources (now known as the Department of Community Health for these purposes) will, by operation of law, be assumed by the Department of Natural Resources on April 4, 1990.
+
+*History:* Code 1981, § 31-13-25 , enacted by Ga. L. 1990, p. 711, § 1; Ga. L. 1991, p. 94, § 31; Ga. L. 2009, p. 453, § 1-38/HB 228.

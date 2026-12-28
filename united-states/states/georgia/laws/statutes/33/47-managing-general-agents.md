@@ -1,0 +1,237 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 47. Managing General Agents"
+sections: 8
+words: 1990
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 47. Managing General Agents
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 47. Managing General Agents**
+
+8 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-47-1. Short title.](#33-47-1)
+- [O.C.G.A. § 33-47-2. Definitions.](#33-47-2)
+- [O.C.G.A. § 33-47-3. License required; surety bond; errors and omissions policy.](#33-47-3)
+- [O.C.G.A. § 33-47-4. Written contract with insurer required; contents.](#33-47-4)
+- [O.C.G.A. § 33-47-4.1. Fully earned policy fees.](#33-47-4.1)
+- [O.C.G.A. § 33-47-5. Insurer’s oversight responsibilities; notice to Commissioner of relationship with managing general agent; conflict of interest.](#33-47-5)
+- [O.C.G.A. § 33-47-6. Principal and agent relationship created.](#33-47-6)
+- [O.C.G.A. § 33-47-7. Violation of chapter; penalties.](#33-47-7)
+
+<!-- section us-ga/statutes/33/33-47-1 -->
+<a name="33-47-1"></a>
+
+## O.C.G.A. § 33-47-1. Short title.
+
+<sub>[us-ga/statutes/33/33-47-1](#33-47-1)</sub>
+
+This chapter shall be known and may be cited as the “Managing General Agents Act.”
+
+*History:* Code 1981, § 33-47-1 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-47-2 -->
+<a name="33-47-2"></a>
+
+## O.C.G.A. § 33-47-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-47-2](#33-47-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Actuary” means a person who is a member in good standing of the American Academy of Actuaries.
+
+(2) “Insurer” means an insurer as defined in Code Section 33-1-2.
+
+(3)
+
+(A) “Managing general agent” means any person, firm, association, or corporation who negotiates and binds ceding reinsurance contracts on behalf of an insurer or manages all or part of the insurance business of an insurer, including the management of a separate division, department, or underwriting office and acts as an agent for such insurer whether known as a managing general agent, general agent, manager, or other similar term, who, with or without the authority, either separately or together with affiliates, produces, directly or indirectly, and underwrites an amount of gross direct written premium equal to or more than 5 percent of the policyholder surplus as reported in the last annual statement of the insurer in any one quarter or year together with one or more of the following:
+
+(i) Adjusts or pays claims in excess of an amount determined by the Commissioner; or
+
+(ii) Negotiates reinsurance on behalf of the insurer.
+
+(B) Notwithstanding the provisions of subparagraph (A) of this paragraph, the following persons shall not be considered as managing general agents for the purposes of this chapter:
+
+(i) An employee of the insurer;
+
+(ii) A United States manager of the United States branch of an alien insurer; or
+
+(iii) An underwriting manager which provides underwriting services only, pursuant to contract, manages any of the insurance underwriting operations of the insurer, is under common control with the insurer, subject to Chapter 13 of this title, and whose compensation is not based on the volume of premiums written.
+
+(4) “Producer” means an agent or subagent as defined in Chapter 23 of this title.
+
+(5) “Underwrite” means the authority to accept or reject risk on behalf of the insurer.
+
+*History:* Code 1981, § 33-47-2 , enacted by Ga. L. 1991, p. 1424, § 8; Ga. L. 1992, p. 2877, § 10.
+
+<!-- section us-ga/statutes/33/33-47-3 -->
+<a name="33-47-3"></a>
+
+## O.C.G.A. § 33-47-3. License required; surety bond; errors and omissions policy.
+
+<sub>[us-ga/statutes/33/33-47-3](#33-47-3)</sub>
+
+(a) No person, firm, association, or corporation shall act in the capacity of a managing general agent with respect to risks located in this state for an insurer licensed in this state unless such person is a licensed producer in this state.
+
+(b) No person, firm, association, or corporation shall act in the capacity of a managing general agent representing an insurer domiciled in this state with respect to risks located outside this state unless such person is licensed as a producer in this state pursuant to the provisions of this chapter.
+
+(c) The Commissioner may require the managing general agent to maintain a surety bond in an amount acceptable to him for the protection of the insurer. The Commissioner may require the managing general agent to maintain an errors and omissions policy.
+
+*History:* Code 1981, § 33-47-3 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-47-4 -->
+<a name="33-47-4"></a>
+
+## O.C.G.A. § 33-47-4. Written contract with insurer required; contents.
+
+<sub>[us-ga/statutes/33/33-47-4](#33-47-4)</sub>
+
+No person, firm, association, or corporation acting in the capacity of a managing general agent shall place business with an insurer unless there is in force a written contract between the parties which sets forth the responsibilities of each party and where both parties share responsibility for a particular function, specifies the division of such responsibilities, and which contains the following minimum provisions:
+
+(1) The insurer may terminate the contract for cause upon written notice to the managing general agent. The insurer may suspend the underwriting authority of the managing general agent during the pendency of any dispute regarding the cause for termination;
+
+(2) The managing general agent will render accounts to the insurer detailing all transactions and remit all funds due under the contract to the insurer on not less than a monthly basis;
+
+(3) All funds collected for the account of an insurer will be held by the managing general agent in a fiduciary capacity in a bank which is a member of the Federal Reserve System. This account shall be used for all payments on behalf of the insurer. The managing general agent may retain no more than three months’ estimated claims payments and allocated loss adjustment expenses;
+
+(4) Separate records of business written by the managing general agent will be maintained. The insurer shall have access to and right to copy all accounts and records related to its business in a form usable by the insurer and the Commissioner shall have access to all books, bank accounts, and records of the managing general agent in a form usable to the Commissioner. Such records shall be retained according to rules and regulations promulgated by the Commissioner;
+
+(5) The contract may not be assigned in whole or part by the managing general agent;
+
+(6) Appropriate underwriting guidelines including:
+
+(A) The maximum annual premium volume;
+
+(B) The basis of the rates to be charged;
+
+(C) The types of risks which may be written;
+
+(D) Maximum limits of liability;
+
+(E) Applicable exclusions;
+
+(F) Territorial limitations;
+
+(G) Policy cancellation provisions; and
+
+(H) The maximum policy period.
+
+The insurer shall have the right to cancel or nonrenew any policy of insurance subject to the provisions of Chapter 24 of this title which relate to cancellation and nonrenewal of policies;
+
+(7) If the contract permits the managing general agent to settle claims on behalf of the insurer:
+
+(A) All claims must be reported to the company in a timely manner;
+
+(B) A copy of the claim file will be sent to the insurer at its request or as soon as it becomes known that the claim:
+
+(i) Has the potential to exceed an amount determined by the Commissioner or exceeds the limit set by the company, whichever is less;
+
+(ii) Involves a coverage dispute;
+
+(iii) May exceed the managing general agent’s claims settlement authority;
+
+(iv) Is open for more than six months; or
+
+(v) Is closed by payment of an amount set by the Commissioner or an amount set by the company, whichever is less;
+
+(C) All claim files will be the joint property of the insurer and the managing general agent. However, upon an order of liquidation of the insurer such files shall become the sole property of the insurer or its estate; the managing general agent shall have reasonable access to and the right to copy the files on a timely basis; and
+
+(D) Any settlement authority granted to the managing general agent may be terminated for cause upon the insurer’s written notice to the managing general agent or upon the termination of the contract. The insurer may suspend the settlement authority during the pendency of any dispute regarding the cause for termination;
+
+(8) Where electronic claims files are in existence, the contract must address the timely transmission of the data;
+
+(9) If the contract provides for a sharing of interim profits by the managing general agent, and the managing general agent has the authority to determine the amount of the interim profits by establishing loss reserves or controlling claim payments, or in any other manner, interim profits will not be paid to the managing general agent until one year after they are earned for property insurance business and five years after they are earned on casualty business and not until the profits have been verified pursuant to Code Section 33-47-5; and
+
+(10) The managing general agent shall not:
+
+(A) Bind reinsurance or retrocessions on behalf of the insurer, except that the managing general agent may bind facultative reinsurance contracts pursuant to obligatory facultative agreements if the contract with the insurer contains reinsurance underwriting guidelines including, for both reinsurance assumed and ceded, a list of reinsurers with which such automatic agreements are in effect, the coverages and amounts or percentages that may be reinsured, and commission schedules;
+
+(B) Commit the insurer to participate in insurance or reinsurance syndicates;
+
+(C) Appoint any producer without assuring that the producer is lawfully licensed to transact the type of insurance for which he is appointed;
+
+(D) Without prior approval of the insurer, pay or commit the insurer to pay a claim over a specified amount, net of reinsurance, which shall not exceed 1 percent of the insurer’s policyholder’s surplus as of December 31 of the last completed calendar year;
+
+(E) Collect any payment from a reinsurer or commit the insurer to any claim settlement with a reinsurer, without prior approval of the insurer. If prior approval is given, a report must be promptly forwarded to the insurer;
+
+(F) Permit its subproducer to serve on the insurer’s board of directors;
+
+(G) Jointly employ an individual who is employed with the insurer; or
+
+(H) Appoint a substitute managing general agent.
+
+*History:* Code 1981, § 33-47-4 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-47-4.1 -->
+<a name="33-47-4.1"></a>
+
+## O.C.G.A. § 33-47-4.1. Fully earned policy fees.
+
+<sub>[us-ga/statutes/33/33-47-4.1](#33-47-4.1)</sub>
+
+No licensed managing general agent may charge a fully earned policy fee in connection with the issuance of an insurance policy unless such fee shall be a component of the insurer’s rate filing. No fully earned policy fee may exceed $25.00.
+
+*History:* Code 1981, § 33-47-4.1 , enacted by Ga. L. 2009, p. 616, § 3/SB 144.
+
+<!-- section us-ga/statutes/33/33-47-5 -->
+<a name="33-47-5"></a>
+
+## O.C.G.A. § 33-47-5. Insurer’s oversight responsibilities; notice to Commissioner of relationship with managing general agent; conflict of interest.
+
+<sub>[us-ga/statutes/33/33-47-5](#33-47-5)</sub>
+
+(a) The insurer shall have on file an independent financial examination, in a form acceptable to the Commissioner, of each managing general agent with which it has done business.
+
+(b) If a managing general agent establishes loss reserves, the insurer shall annually obtain the opinion of an actuary attesting to the adequacy of loss reserves established for losses incurred and outstanding on business produced by the managing general agent. This is in addition to any other required loss reserve certification.
+
+(c) The insurer shall periodically and at least semiannually conduct an on-site review of the underwriting and claims processing operations of the managing general agent.
+
+(d) Binding authority for all reinsurance contracts or participation in insurance or reinsurance syndicates shall rest with an officer of the insurer, who shall not be affiliated with the managing general agent.
+
+(e) Within 30 days of entering into or termination of a contract with a managing general agent, the insurer shall provide written notification of such appointment or termination to the Commissioner. Notices of appointment of a managing general agent shall include a statement of duties which the applicant is expected to perform on behalf of the insurer, the lines of insurance for which the applicant is to be authorized to act, and any other information the Commissioner may request.
+
+(f) An insurer shall review its books and records each quarter to determine if any producer has become, by operation of paragraph (3) of Code Section 33-47-2, a managing general agent. If the insurer determines that a producer has become a managing general agent, the insurer shall promptly notify the producer and the Commissioner of such determination and the insurer and producer must fully comply with the provisions of this chapter within 30 days of such determination.
+
+(g) An insurer shall not appoint to its board of directors an officer, director, employee, subproducer, or controlling shareholder of its managing general agents. This subsection shall not apply to relationships governed by Chapter 13 of this title or, if applicable, Chapter 48 of this title.
+
+*History:* Code 1981, § 33-47-5 , enacted by Ga. L. 1991, p. 1424, § 8; Ga. L. 1995, p. 10, § 33.
+
+<!-- section us-ga/statutes/33/33-47-6 -->
+<a name="33-47-6"></a>
+
+## O.C.G.A. § 33-47-6. Principal and agent relationship created.
+
+<sub>[us-ga/statutes/33/33-47-6](#33-47-6)</sub>
+
+The acts of the managing general agent are considered to be the acts of the insurer on whose behalf it is acting. A managing general agent may be examined as if it were the insurer.
+
+*History:* Code 1981, § 33-47-6 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-47-7 -->
+<a name="33-47-7"></a>
+
+## O.C.G.A. § 33-47-7. Violation of chapter; penalties.
+
+<sub>[us-ga/statutes/33/33-47-7](#33-47-7)</sub>
+
+(a) If the Commissioner finds, after a hearing conducted in accordance with Chapter 2 of this title, that any person has violated any provision of this chapter, the Commissioner may order:
+
+(1) For each separate violation, a penalty in an amount not to exceed $10,000.00;
+
+(2) Revocation or suspension of the producer’s license; and
+
+(3) The managing general agent to reimburse the insurer or the rehabilitator or liquidator of the insurer for any losses incurred by the insurer caused by a violation of this chapter committed by the managing general agent.
+
+(b) The decision, determination, or order of the Commissioner pursuant to subsection (a) of this Code section shall be subject to judicial review as provided in Chapter 2 of this title.
+
+(c) Nothing contained in this Code section shall affect the right of the Commissioner to impose any other penalties provided for in this title.
+
+(d) Nothing contained in this chapter is intended to or shall in any manner limit or restrict the rights of policyholders, claimants, and auditors.
+
+*History:* Code 1981, § 33-47-7 , enacted by Ga. L. 1991, p. 1424, § 8.

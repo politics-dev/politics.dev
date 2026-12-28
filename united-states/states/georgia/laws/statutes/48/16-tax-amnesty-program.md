@@ -1,0 +1,203 @@
+---
+code: us-ga/statutes/48
+place: us-ga
+title: "Title 48. Revenue and Taxation"
+chapter: "Chapter 16. Tax Amnesty Program"
+sections: 12
+words: 2248
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 16. Tax Amnesty Program
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 48. Revenue and Taxation](README.md) › **Chapter 16. Tax Amnesty Program**
+
+12 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 48-16-1. Legislative findings, declarations, and intent.](#48-16-1)
+- [O.C.G.A. § 48-16-2. Short title.](#48-16-2)
+- [O.C.G.A. § 48-16-3. Definitions.](#48-16-3)
+- [O.C.G.A. § 48-16-4. Tax amnesty program; waiver of penalties; duration and applicability of program; forms.](#48-16-4)
+- [O.C.G.A. § 48-16-5. Applicability; effect of audit, assessment, bill, notice, demand for payment, or proceeding; installment agreements; deficiency assessment after amnesty period ends.](#48-16-5)
+- [O.C.G.A. § 48-16-6. To whom amnesty granted; effect of notice of criminal investigation or pending criminal litigation; interest or penalty paid prior to request for amnesty; refund or credit of taxes or interest paid under program.](#48-16-6)
+- [O.C.G.A. § 48-16-7. Interest on installment agreements; interest on refunded or credited overpayments.](#48-16-7)
+- [O.C.G.A. § 48-16-8. Regulations, forms and instructions, and other actions necessary to implement chapter; publicity of program.](#48-16-8)
+- [O.C.G.A. § 48-16-9. Accounting and reporting of funds collected under amnesty program; disposition of funds.](#48-16-9)
+- [O.C.G.A. § 48-16-10. Imposition of cost of collection fee after amnesty period expires.](#48-16-10)
+- [O.C.G.A. § 48-16-11. Contracts with debt collection agencies or attorneys to collect delinquent taxes, penalties, and interest.](#48-16-11)
+- [O.C.G.A. § 48-16-12. Willful failure to make return; false returns; willful failure to pay taxes; failure to obey a subpoena or order.](#48-16-12)
+
+<!-- section us-ga/statutes/48/48-16-1 -->
+<a name="48-16-1"></a>
+
+## O.C.G.A. § 48-16-1. Legislative findings, declarations, and intent.
+
+<sub>[us-ga/statutes/48/48-16-1](#48-16-1)</sub>
+
+The General Assembly finds and declares that a public purpose is served by the waiver of tax penalties and criminal prosecution in return for the immediate reporting and payment of previously underreported, unreported, or unpaid tax liabilities. The General Assembly further finds and declares that the benefits gained through this program include, among other things, increased collection of certain currently owed taxes, permanently bringing into the tax system taxpayers who have been evading payment of taxes and providing an opportunity for taxpayers to satisfy tax obligations before stepped-up tax enforcement programs take effect. It is the intention of the General Assembly in enacting this chapter that the tax amnesty program provided under this chapter be a one-time occurrence which shall not be repeated in the future because taxpayers’ expectations of any future amnesty programs could have a counterproductive effect on compliance under this chapter.
+
+*History:* Code 1981, § 48-16-1 , enacted by Ga. L. 1992, p. 1249, § 1; Ga. L. 1993, p. 91, § 48.
+
+<!-- section us-ga/statutes/48/48-16-2 -->
+<a name="48-16-2"></a>
+
+## O.C.G.A. § 48-16-2. Short title.
+
+<sub>[us-ga/statutes/48/48-16-2](#48-16-2)</sub>
+
+This chapter shall be known and may be cited as the “Tax Amnesty Program Act.”
+
+*History:* Code 1981, § 48-16-2 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-3 -->
+<a name="48-16-3"></a>
+
+## O.C.G.A. § 48-16-3. Definitions.
+
+<sub>[us-ga/statutes/48/48-16-3](#48-16-3)</sub>
+
+As used in this chapter, the term:
+
+(1) “Accounts receivable” means an amount of state tax, penalty, or interest which has been recorded as due and entered in the account records or any ledger maintained in the department, or which a taxpayer should reasonably expect to become due as a direct or indirect result of any pending or completed audit or investigation, which a taxpayer knows is being conducted by any federal, state, or local taxing authority.
+
+(2) “Final, due, and owing” means an assessment which has become final and is owed to the state due to either the expiration of the taxpayer’s appeal rights or, in the case of an assessment which has been appealed, either pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” or pursuant to Code Section 48-2-59, the rendition of the final order by the commissioner or by any court of this state. Assessments that have been appealed shall be final, due, and owing 15 days after the last unappealed or unappealable order sustaining the assessment or any part thereof has become final. Assessments that have not been appealed shall be final, due, and owing 30 days after service of notice of assessment pursuant to Code Section 48-2-45.
+
+(3) “Taxpayer” means any individual, partnership, joint venture, association, corporation, receiver, trustee, guardian, executor, administrator, fiduciary, or any other entity of any kind subject to any tax set forth in this title or any person required to collect any such tax under this title.
+
+*History:* Code 1981, § 48-16-3 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-4 -->
+<a name="48-16-4"></a>
+
+## O.C.G.A. § 48-16-4. Tax amnesty program; waiver of penalties; duration and applicability of program; forms.
+
+<sub>[us-ga/statutes/48/48-16-4](#48-16-4)</sub>
+
+(a) The commissioner shall develop and administer a one-time tax amnesty program as provided in this chapter. The commissioner shall, upon the voluntary return and remission of taxes and interest owed by any taxpayer, waive all penalties that are assessed or subject to being assessed for outstanding liabilities for taxable periods ending or transactions occurring on or before December 31, 1990. The commissioner shall provide by regulation as necessary for the administration of this amnesty program and shall further provide for necessary forms for the filing of amnesty applications and returns.
+
+(b) Notwithstanding the provisions of any other law to the contrary, the tax amnesty program shall begin by October 31, 1992, and shall be completed no later than December 31, 1992, and shall apply to all taxpayers owing taxes, penalties, or interest administered by the commissioner under the provisions of this title, except that the tax amnesty shall not apply to any property tax levied or administered by the commissioner pursuant to Chapters 5 and 6 of this title. The program shall apply to tax liabilities for taxable periods ending or transactions occurring on or before December 31, 1990. Amnesty tax return forms shall be in a form prescribed by the commissioner.
+
+*History:* Code 1981, § 48-16-4 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-5 -->
+<a name="48-16-5"></a>
+
+## O.C.G.A. § 48-16-5. Applicability; effect of audit, assessment, bill, notice, demand for payment, or proceeding; installment agreements; deficiency assessment after amnesty period ends.
+
+<sub>[us-ga/statutes/48/48-16-5](#48-16-5)</sub>
+
+(a) The provisions of this chapter shall apply to any eligible taxpayer who files an application for amnesty within the time prescribed by the commissioner and does the following:
+
+(1) Files such returns as may be required by the commissioner for all years or tax reporting periods as stated on the application for which returns have not previously been filed and files such returns as may be required by the commissioner for all years or tax reporting periods for which returns were filed but the tax liability was underreported;
+
+(2) Pays in full the taxes due for the periods and taxes applied for at the time the application or amnesty tax returns are filed within the amnesty period and pays with the taxes the amount of interest due and pays the amount of any additional tax and interest owed as may be determined by the commissioner within 30 days of notification by the commissioner; and
+
+(3) The commissioner may, in his discretion, impose by regulation, the further condition that, in addition to the requirements set forth in paragraphs (1) and (2) of this subsection, the requirement that any eligible taxpayer also pay in full within the amnesty period all taxes previously assessed by the commissioner that are final, due, and owing at the time the application or amnesty tax returns are filed and pays with the taxes the amount of interest due and pays within 30 days of notification by the commissioner the amount of any additional interest owed.
+
+(b) An eligible taxpayer may participate in the amnesty program whether or not the taxpayer is under audit, notwithstanding the fact that the amount due is included in a proposed assessment or an assessment, bill, notice, or demand for payment issued by the commissioner, and without regard to whether the amount due is subject to a pending administrative or judicial proceeding. An eligible taxpayer may participate in the amnesty program to the extent of the uncontested portion of any assessed liability. However, participation in the program shall be conditioned upon the taxpayer’s agreement that the right to protest or initiate an administrative or judicial proceeding or to claim any refund of moneys paid under the program is barred with respect to the amounts paid with the application or amnesty return.
+
+(c) The commissioner may enter into an installment payment agreement in cases of severe hardship in lieu of the complete payment required under subsection (a) of this Code section. In such cases, 25 percent of the amount due shall be paid with the application or amnesty return with the balance to be paid in monthly installments not less than 25 percent of the original amount nor to exceed three months following the expiration of the amnesty period. Failure of the taxpayer to make timely payments shall void the terms of the amnesty program. All such agreements and payments shall include interest due and accruing during the installment agreement.
+
+(d) If, following the termination of the tax amnesty period, the commissioner issues a deficiency assessment based upon information independent of that shown on a return filed pursuant to subsection (a) of this Code section, the commissioner shall have the authority to impose penalties and criminal action may be brought where authorized by law only with respect to the difference between the amount shown on the amnesty tax return and the correct amount of tax due. The imposition of penalties or criminal action shall not invalidate any waiver granted under Code Section 48-16-6.
+
+*History:* Code 1981, § 48-16-5 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-6 -->
+<a name="48-16-6"></a>
+
+## O.C.G.A. § 48-16-6. To whom amnesty granted; effect of notice of criminal investigation or pending criminal litigation; interest or penalty paid prior to request for amnesty; refund or credit of taxes or interest paid under program.
+
+<sub>[us-ga/statutes/48/48-16-6](#48-16-6)</sub>
+
+(a) Amnesty shall be granted for any taxpayer who meets the requirements of Code Section 48-16-5 in accordance with the following:
+
+(1) For taxes which are owed as a result of the nonreporting or underreporting of tax liabilities or the nonpayment of any accounts receivable owed by an eligible taxpayer, the state shall waive criminal prosecution and all civil penalties which may be assessed under any provision of this title for the taxable years or periods for which tax amnesty is requested; and
+
+(2) With the exception of instances in which the taxpayer and commissioner enter into an installment payment agreement authorized under subsection (c) of Code Section 48-16-5, the failure to pay all taxes and interest as shown on the taxpayer’s amnesty tax return shall invalidate any amnesty granted pursuant to this chapter.
+
+(b) This chapter shall not apply to any taxpayer who is on notice, written or otherwise, of a criminal investigation being conducted by an agency of the state or any political subdivision thereof or the United States, nor shall this chapter apply to any taxpayer who is the subject of any criminal litigation which is pending on the date of the taxpayer’s application in any court of this state or the United States for nonpayment, delinquency, evasion, or fraud in relation to any federal taxes or to any of the taxes to which this amnesty program is applicable.
+
+(c) No refund or credit shall be granted for any interest or penalty paid prior to the time the taxpayer requests amnesty pursuant to Code Section 48-16-5.
+
+(d) Unless the commissioner in his own discretion redetermines the amount of taxes and interest due, no refund or credit shall be granted for any taxes or interest paid under the amnesty program.
+
+*History:* Code 1981, § 48-16-6 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-7 -->
+<a name="48-16-7"></a>
+
+## O.C.G.A. § 48-16-7. Interest on installment agreements; interest on refunded or credited overpayments.
+
+<sub>[us-ga/statutes/48/48-16-7](#48-16-7)</sub>
+
+(a) All installment agreements authorized under subsection (c) of Code Section 48-16-5 shall bear interest on the outstanding amount of tax due during the installment period at the rate prescribed under Code Section 48-2-40.
+
+(b) Notwithstanding the provisions of this title, if any overpayment of tax under this chapter is refunded or credited within 180 days after the return is filed, no interest shall be allowed.
+
+*History:* Code 1981, § 48-16-7 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-8 -->
+<a name="48-16-8"></a>
+
+## O.C.G.A. § 48-16-8. Regulations, forms and instructions, and other actions necessary to implement chapter; publicity of program.
+
+<sub>[us-ga/statutes/48/48-16-8](#48-16-8)</sub>
+
+The commissioner shall promulgate administrative regulations as necessary, issue forms and instructions, and take all actions necessary to implement the provisions of this chapter. The commissioner shall publicize the tax amnesty program in order to maximize the public awareness of and participation in the program. The commissioner may, for the purpose of publicizing the tax amnesty program, contract with any advertising agency within or outside this state.
+
+*History:* Code 1981, § 48-16-8 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-9 -->
+<a name="48-16-9"></a>
+
+## O.C.G.A. § 48-16-9. Accounting and reporting of funds collected under amnesty program; disposition of funds.
+
+<sub>[us-ga/statutes/48/48-16-9](#48-16-9)</sub>
+
+For purposes of accounting for the revenues received pursuant to this chapter, the commissioner shall maintain an accounting and reporting of funds collected under the amnesty program. All funds collected shall be remitted to the general fund of the state treasury.
+
+*History:* Code 1981, § 48-16-9 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-10 -->
+<a name="48-16-10"></a>
+
+## O.C.G.A. § 48-16-10. Imposition of cost of collection fee after amnesty period expires.
+
+<sub>[us-ga/statutes/48/48-16-10](#48-16-10)</sub>
+
+(a) In addition to all other penalties provided under this chapter or any other law, the commissioner may by regulation impose after the expiration of the tax amnesty period a cost of collection fee of 20 percent of any deficiency assessed for any taxable period ending or transactions occurring after December 31, 1990. This fee shall be in addition to all other applicable penalties, fees, or costs. The commissioner shall have the right to waive any collection fee when it is demonstrated that any deficiency of the taxpayer was not due to negligence, intentional disregard of administrative rules and regulations, or fraud.
+
+(b) In addition to all other penalties provided under this chapter or any other law, the commissioner may pursuant to regulation impose after the expiration of the tax amnesty period a cost of collection fee of 50 percent of any deficiency assessed after the amnesty period for taxable periods ending or transactions occurring on or before December 31, 1990, regardless of when due. This fee shall be in addition to all other applicable penalties, fees, or costs. The commissioner shall have the right to waive any collection fee when it is demonstrated that any deficiency of the taxpayer was not due to negligence, intentional disregard of administrative rules and regulations, or fraud.
+
+(c) The provisions of subsections (a) and (b) of this Code section shall not apply to any account which has been protested pursuant to Code Section 48-2-46 as of the expiration of the amnesty period and which does not become final, due, and owing, or to any account on which the taxpayer is remitting timely payments under a payment agreement negotiated with the commissioner prior to or during the amnesty period.
+
+(d) The fee levied under subsections (a) and (b) of this Code section shall not apply to taxes paid pursuant to the terms of the amnesty program.
+
+*History:* Code 1981, § 48-16-10 , enacted by Ga. L. 1992, p. 1249, § 1; Ga. L. 1996, p. 682, § 1; Ga. L. 2013, p. 636, § 3/HB 359.
+
+<!-- section us-ga/statutes/48/48-16-11 -->
+<a name="48-16-11"></a>
+
+## O.C.G.A. § 48-16-11. Contracts with debt collection agencies or attorneys to collect delinquent taxes, penalties, and interest.
+
+<sub>[us-ga/statutes/48/48-16-11](#48-16-11)</sub>
+
+The commissioner may, for the purpose of collecting any delinquent taxes due from a taxpayer, contract with any debt collection agency or attorney doing business within or outside this state for the collection of such delinquent taxes, including penalties and interest thereon.
+
+*History:* Code 1981, § 48-16-11 , enacted by Ga. L. 1992, p. 1249, § 1.
+
+<!-- section us-ga/statutes/48/48-16-12 -->
+<a name="48-16-12"></a>
+
+## O.C.G.A. § 48-16-12. Willful failure to make return; false returns; willful failure to pay taxes; failure to obey a subpoena or order.
+
+<sub>[us-ga/statutes/48/48-16-12](#48-16-12)</sub>
+
+(a) As used in this Code section, the term “return” means and includes any return, declaration, or form prescribed by the commissioner with respect to the taxes covered by the amnesty program.
+
+(b) In addition to all other penalties provided under this chapter and any other law, any person who willfully fails to make a return or willfully makes a false return or conspires to do so, or who willfully fails to pay taxes owing, withheld, or collected, with intent to evade payment of the tax owed or the amount withheld or collected, or any part thereof, or who conspires to do so shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one nor more than three years or by a fine of not more than $5,000.00, or both.
+
+(c) Any person who fails to obey a subpoena or order of the commissioner issued pursuant to Code Section 48-2-8 for purposes of enforcing this chapter shall be guilty of a misdemeanor and, upon conviction thereof, shall for the first offense be fined not less than $25.00 and not more than $100.00 or imprisoned in the county jail for not more than three months, or both. For any subsequent offense such person shall, upon conviction thereof, be punished by imprisonment for not more than one year or by a fine of not more than $1,000.00, or both.
+
+*History:* Code 1981, § 48-16-12 , enacted by Ga. L. 1992, p. 1249, § 1; Ga. L. 1993, p. 91, § 48.

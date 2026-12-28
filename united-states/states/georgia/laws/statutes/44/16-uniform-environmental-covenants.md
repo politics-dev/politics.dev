@@ -1,0 +1,349 @@
+---
+code: us-ga/statutes/44
+place: us-ga
+title: "Title 44. Property"
+chapter: "Chapter 16. Uniform Environmental Covenants"
+sections: 14
+words: 2394
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 16. Uniform Environmental Covenants
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 44. Property](README.md) › **Chapter 16. Uniform Environmental Covenants**
+
+14 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 44-16-1. Short title.](#44-16-1)
+- [O.C.G.A. § 44-16-2. Definitions.](#44-16-2)
+- [O.C.G.A. § 44-16-3. Holders of environmental covenants; rights of agency; rules.](#44-16-3)
+- [O.C.G.A. § 44-16-4. Requirements for environmental covenant.](#44-16-4)
+- [O.C.G.A. § 44-16-5. Enforcement of environmental convenant.](#44-16-5)
+- [O.C.G.A. § 44-16-6. Environmental covenant restrictions.](#44-16-6)
+- [O.C.G.A. § 44-16-7. Validation of environmental covenant.](#44-16-7)
+- [O.C.G.A. § 44-16-8. Recording of amendments or termination of environmental convenant.](#44-16-8)
+- [O.C.G.A. § 44-16-9. Limitation of environmental covenant.](#44-16-9)
+- [O.C.G.A. § 44-16-10. Amendment or termination; interest in environmental covenant not affected by amendment; role of court.](#44-16-10)
+- [O.C.G.A. § 44-16-11. Liability for violation and enforcement of environmental covenant.](#44-16-11)
+- [O.C.G.A. § 44-16-12. Maintenance of registry.](#44-16-12)
+- [O.C.G.A. § 44-16-13. Rules and regulations; fees.](#44-16-13)
+- [O.C.G.A. § 44-16-14. Electronic signatures and delivery.](#44-16-14)
+
+<!-- section us-ga/statutes/44/44-16-1 -->
+<a name="44-16-1"></a>
+
+## O.C.G.A. § 44-16-1. Short title.
+
+<sub>[us-ga/statutes/44/44-16-1](#44-16-1)</sub>
+
+This chapter may be known as and may be cited as the “Uniform Environmental Covenants Act.”
+
+*History:* Code 1981, § 44-16-1 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-2 -->
+<a name="44-16-2"></a>
+
+## O.C.G.A. § 44-16-2. Definitions.
+
+<sub>[us-ga/statutes/44/44-16-2](#44-16-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Activity and use limitations” means restrictions or obligations created under this chapter with respect to real property.
+
+(2) “Agency” means the Environmental Protection Division of the Department of Natural Resources or any federal agency that determines or approves the environmental response project pursuant to which the environmental covenant is created.
+
+(3) “Common interest community” means a condominium, cooperative, or other real property with respect to which a person, by virtue of the person’s ownership of a parcel of real property, is obligated to pay property taxes or insurance premiums, or for maintenance, or improvement of other real property described in a recorded covenant that creates the common interest community.
+
+(4) “Environmental covenant” means a servitude arising under an environmental response project that imposes activity and use limitations.
+
+(5) “Environmental response project” means a plan or work performed for environmental remediation of real property and conducted:
+
+(A) Under a federal or state program governing environmental remediation of real property;
+
+(B) Incident to closure of a solid or hazardous waste management unit, if the closure is conducted with approval of an agency; or
+
+(C) Under a state voluntary clean-up program.
+
+(6) “Holder” means the grantee of an environmental covenant as specified in subsection (a) of Code Section 44-16-3.
+
+(7) “Person” means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, public corporation, government, political subdivision, agency, or instrumentality, or any other legal or commercial entity.
+
+(8) “Record” means information that is inscribed on a tangible medium or that is stored in an electronic or other medium and is retrievable in perceivable form.
+
+*History:* Code 1981, § 44-16-2 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-3 -->
+<a name="44-16-3"></a>
+
+## O.C.G.A. § 44-16-3. Holders of environmental covenants; rights of agency; rules.
+
+<sub>[us-ga/statutes/44/44-16-3](#44-16-3)</sub>
+
+(a) Any person, including a person that owns an interest in the real property, the agency, or a municipality, county, consolidated government, or other unit of local government, may be a holder. An environmental covenant may identify more than one holder. The interest of a holder shall be an interest in real property.
+
+(b) A right of an agency under this chapter or under an environmental covenant, other than a right as a holder, shall not be considered an interest in real property.
+
+(c) An agency shall be bound by any obligation it assumes in an environmental covenant, but an agency shall not assume obligations merely by signing an environmental covenant. Any other person that signs an environmental covenant shall be bound by the obligations the person assumes in the covenant, but signing the covenant shall not change obligations, rights, or protections granted or imposed under law.
+
+(d) The following rules apply to interests in real property in existence at the time an environmental covenant is created or amended:
+
+(1) An interest that has priority under other law shall not be affected by an environmental covenant unless the person that owns the interest subordinates that interest to the covenant;
+
+(2) The provisions of this chapter shall not require a person that owns a prior interest to subordinate that interest to an environmental covenant or to agree to be bound by the covenant;
+
+(3) A subordination agreement may be contained in an environmental covenant covering real property or in a separate record. If the environmental covenant covers commonly owned property in a common interest community, the record may be signed by any person authorized by the governing board of the owners’ association; and
+
+(4) An agreement by a person to subordinate a prior interest to an environmental covenant affects the priority of that person’s interest but shall not by itself impose any affirmative obligation on the person with respect to the environmental covenant.
+
+*History:* Code 1981, § 44-16-3 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-4 -->
+<a name="44-16-4"></a>
+
+## O.C.G.A. § 44-16-4. Requirements for environmental covenant.
+
+<sub>[us-ga/statutes/44/44-16-4](#44-16-4)</sub>
+
+(a) An environmental covenant shall:
+
+(1) State that the instrument is an environmental covenant executed pursuant to this chapter;
+
+(2) Contain a legally sufficient description of the real property subject to the covenant and the name of the owner of the fee simple of the real property subject to such covenant at the time such covenant is executed;
+
+(3) Describe the activity and use limitations on the real property;
+
+(4) Identify every holder;
+
+(5) Be signed by the agency, every holder, and, unless waived by the agency, every owner of the fee simple of the real property subject to such covenant; and
+
+(6) Identify the name and location of any administrative record for the environmental response project reflected in the environmental covenant.
+
+(b) In addition to the information required by subsection (a) of this Code section, an environmental covenant may contain other information, restrictions, and requirements agreed to by the persons who signed it, including any:
+
+(1) Requirements for notice following transfer of a specified interest in, or concerning proposed changes in use of, applications for building permits for, or proposals for any site work affecting the contamination on, the property subject to the covenant;
+
+(2) Requirements for periodic reporting describing compliance with the covenant;
+
+(3) Rights of access to the property granted in connection with implementation or enforcement of the covenant;
+
+(4) A brief narrative description of the contamination and remedy, including the contaminants of concern, the pathways of exposure, limits on exposure, and the location and extent of the contamination;
+
+(5) Limitation on amendment or termination of the covenant in addition to those contained in Code Sections 44-16-9 and 44-16-10; and
+
+(6) Rights of the holder in addition to the right to enforce the covenant pursuant to Code Section 44-16-11.
+
+(c) In addition to other conditions for its approval of an environmental covenant, the agency may require those persons specified by the agency who have interests in the real property to sign the covenant.
+
+(d) The agency shall not sign the environmental covenant without confirming that the people or entities listed in paragraphs (1) through (6) of subsection (a) of Code Section 44-16-7 have been served with a copy of the proposed final text of the environmental covenant at least 30 days prior to the agency signing such covenant.
+
+*History:* Code 1981, § 44-16-4 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-5 -->
+<a name="44-16-5"></a>
+
+## O.C.G.A. § 44-16-5. Enforcement of environmental convenant.
+
+<sub>[us-ga/statutes/44/44-16-5](#44-16-5)</sub>
+
+(a) An environmental covenant that complies with this chapter runs with the land.
+
+(b) An environmental covenant that is otherwise effective shall be valid and enforceable even if:
+
+(1) It is not appurtenant to an interest in real property;
+
+(2) It can be or has been assigned to a person other than the original holder;
+
+(3) It is not of a character that has been recognized traditionally at common law;
+
+(4) It imposes a negative burden;
+
+(5) It imposes an affirmative obligation on a person having an interest in the real property or on the holder;
+
+(6) The benefit or burden does not touch or concern real property;
+
+(7) There is no privity of estate or contract;
+
+(8) The holder dies, ceases to exist, resigns, or is replaced; or
+
+(9) The owner of an interest subject to the environmental covenant and the holder are the same person.
+
+(c) An instrument that creates restrictions or obligations with respect to real property that would qualify as activity and use limitations except for the fact that the instrument was recorded before July 1, 2008, shall not be invalid or unenforceable because of any of the limitations on enforcement of interests described in subsection (b) of this Code section or because it was identified as an easement, servitude, deed restriction, or other interest. This chapter shall not apply in any other respect to such an instrument.
+
+(d) This chapter shall not invalidate or render unenforceable any interest, whether designated as an environmental covenant or other interest, that is otherwise enforceable under the law of this state.
+
+*History:* Code 1981, § 44-16-5 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132; Ga. L. 2019, p. 1056, § 44/SB 52.
+
+<!-- section us-ga/statutes/44/44-16-6 -->
+<a name="44-16-6"></a>
+
+## O.C.G.A. § 44-16-6. Environmental covenant restrictions.
+
+<sub>[us-ga/statutes/44/44-16-6](#44-16-6)</sub>
+
+This chapter shall not authorize a use of real property that is otherwise prohibited by zoning, by ordinance, by local law, by general law, or by a recorded instrument that has priority over the environmental covenant. An environmental covenant may prohibit or restrict uses of real property which are otherwise authorized by zoning, by ordinance, by local law, or by general law.
+
+*History:* Code 1981, § 44-16-6 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-7 -->
+<a name="44-16-7"></a>
+
+## O.C.G.A. § 44-16-7. Validation of environmental covenant.
+
+<sub>[us-ga/statutes/44/44-16-7](#44-16-7)</sub>
+
+(a) A copy of an environmental covenant shall be provided in the manner required by the agency and shall establish proof of service to:
+
+(1) Each person that signed the covenant;
+
+(2) Each person holding a recorded interest in the real property subject to the covenant;
+
+(3) Each person in possession of the real property subject to the covenant;
+
+(4) Each municipality, county, consolidated government, or other unit of local government in which real property subject to the covenant is located;
+
+(5) Each owner in fee simple whose property abuts the property subject to the environmental covenant; and
+
+(6) Any other person the agency requires.
+
+(b) The validity of an environmental covenant shall not be affected by failure to provide a copy of the covenant as required under this Code section.
+
+*History:* Code 1981, § 44-16-7 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-8 -->
+<a name="44-16-8"></a>
+
+## O.C.G.A. § 44-16-8. Recording of amendments or termination of environmental convenant.
+
+<sub>[us-ga/statutes/44/44-16-8](#44-16-8)</sub>
+
+(a) An environmental covenant and any amendment or termination of the covenant shall be recorded in every county in which any portion of the real property subject to the covenant is located. For purposes of indexing, a holder shall be treated as a grantee.
+
+(b) Except as otherwise provided in subsection (c) of Code Section 44-16-9, an environmental covenant shall be subject to the laws of this state governing recording and priority of interests in real property.
+
+*History:* Code 1981, § 44-16-8 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-9 -->
+<a name="44-16-9"></a>
+
+## O.C.G.A. § 44-16-9. Limitation of environmental covenant.
+
+<sub>[us-ga/statutes/44/44-16-9](#44-16-9)</sub>
+
+(a) An environmental covenant shall be perpetual, which shall be stated in such covenant, unless it is:
+
+(1) By its terms limited to a specific duration or terminated by the occurrence of a specific event;
+
+(2) Terminated by consent pursuant to Code Section 44-16-10;
+
+(3) Terminated pursuant to subsection (b) of this Code section;
+
+(4) Terminated by foreclosure of an interest that has priority over the environmental covenant; or
+
+(5) Terminated or modified in an eminent domain proceeding, but only if:
+
+(A) The agency that signed the covenant is a party to the proceeding;
+
+(B) All persons identified in subsections (a) and (b) of Code Section 44-16-10 are given notice of the pendency of the proceeding; and
+
+(C) The court determines, after hearing, that the termination or modification will not adversely affect human health or the environment.
+
+(b) If the agency that signed an environmental covenant has determined that the intended benefits of the covenant can no longer be realized, a court, under the doctrine of changed circumstances, in an action in which all persons identified in subsections (a) and (b) of Code Section 44-16-10 have been given notice, may terminate the covenant or reduce its burden on the real property subject to the covenant. The agency’s determination or its failure to make a determination upon request of the current owner of the fee simple of the real property or by any affected member of the public shall be subject to review pursuant to Article 1 of Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.”
+
+(c) Except as otherwise provided in subsections (a) and (b) of this Code section, an environmental covenant may not be extinguished, limited, or impaired through issuance of a tax deed, foreclosure of a tax lien, or application of the doctrine of adverse possession, prescription, abandonment, waiver, lack of enforcement, or acquiescence, or a similar doctrine.
+
+(d) An environmental covenant may not be extinguished, limited, or impaired by application of Code Sections 44-5-60 and 44-5-168.
+
+*History:* Code 1981, § 44-16-9 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132; Ga. L. 2019, p. 1056, § 44/SB 52.
+
+<!-- section us-ga/statutes/44/44-16-10 -->
+<a name="44-16-10"></a>
+
+## O.C.G.A. § 44-16-10. Amendment or termination; interest in environmental covenant not affected by amendment; role of court.
+
+<sub>[us-ga/statutes/44/44-16-10](#44-16-10)</sub>
+
+(a) An environmental covenant may be amended or terminated by consent only if the amendment or termination is signed by:
+
+(1) The agency;
+
+(2) The current owner of the fee simple of the real property subject to the covenant;
+
+(3) Each person that originally signed the covenant, unless the person waived in a signed record the right to consent or a court finds that the person no longer exists or cannot be located or identified with the exercise of reasonable diligence; and
+
+(4) Except as otherwise provided in paragraph (2) of subsection (d) of this Code section, the holder.
+
+(b) If an interest in real property is subject to an environmental covenant, the interest shall not be affected by an amendment of the covenant unless the current owner of the interest consents to the amendment or has waived in a signed record the right to consent to amendments.
+
+(c) Except for an assignment undertaken pursuant to a governmental reorganization, assignment of an environmental covenant to a new holder shall be an amendment.
+
+(d) Except as otherwise provided in an environmental covenant:
+
+(1) A holder may not assign its interest without consent of the other parties; and
+
+(2) A holder may be removed and replaced by agreement of the other parties specified in subsection (a) of this Code section.
+
+(e) A court of competent jurisdiction may fill a vacancy in the position of holder.
+
+*History:* Code 1981, § 44-16-10 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-11 -->
+<a name="44-16-11"></a>
+
+## O.C.G.A. § 44-16-11. Liability for violation and enforcement of environmental covenant.
+
+<sub>[us-ga/statutes/44/44-16-11](#44-16-11)</sub>
+
+(a) A civil action for injunctive or other equitable relief for violation of an environmental covenant may be maintained by:
+
+(1) A party to the covenant;
+
+(2) The agency;
+
+(3) Any person to whom the covenant expressly grants power to enforce;
+
+(4) Any owner in fee simple whose property abuts the property subject to the environmental covenant, if harm occurs or is reasonably likely to occur;
+
+(5) A person whose interest in the real property or whose collateral or liability may be affected by the alleged violation of the covenant; or
+
+(6) A municipality, county, consolidated government, or other unit of local government in which the real property subject to the covenant is located.
+
+(b) This chapter shall not limit the regulatory authority of the agency under law other than with respect to an environmental response project.
+
+(c) A person shall not be responsible for or subject to liability for environmental remediation solely because such person has the right to enforce an environmental covenant.
+
+*History:* Code 1981, § 44-16-11 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-12 -->
+<a name="44-16-12"></a>
+
+## O.C.G.A. § 44-16-12. Maintenance of registry.
+
+<sub>[us-ga/statutes/44/44-16-12](#44-16-12)</sub>
+
+The agency may establish and maintain a registry that contains all environmental covenants and any amendment or termination of such covenants. The registry may also contain any other information concerning environmental covenants and the real property subject to them which the agency considers appropriate. The registry, if established, shall be a public record for purposes of Article 4 of Chapter 18 of Title 50.
+
+*History:* Code 1981, § 44-16-12 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-13 -->
+<a name="44-16-13"></a>
+
+## O.C.G.A. § 44-16-13. Rules and regulations; fees.
+
+<sub>[us-ga/statutes/44/44-16-13](#44-16-13)</sub>
+
+The agency may establish rules and regulations for implementing this chapter and may provide for fees for utilizing this chapter.
+
+*History:* Code 1981, § 44-16-13 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.
+
+<!-- section us-ga/statutes/44/44-16-14 -->
+<a name="44-16-14"></a>
+
+## O.C.G.A. § 44-16-14. Electronic signatures and delivery.
+
+<sub>[us-ga/statutes/44/44-16-14](#44-16-14)</sub>
+
+This chapter modifies, limits, or supersedes the federal Electronic Signatures in Global and National Commerce Act (15 U.S.C. Section 7001 et seq.) but shall not modify, limit, or supersede Section 101 of such Act (15 U.S.C. Section 7001(a)) or authorize electronic delivery of any of the notices described in Section 103 of such Act (15 U.S.C. Section 7003(b)).
+
+*History:* Code 1981, § 44-16-14 , enacted by Ga. L. 2008, p. 1168, § 1/HB 1132.

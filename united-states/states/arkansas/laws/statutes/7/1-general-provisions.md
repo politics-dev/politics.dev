@@ -1,0 +1,759 @@
+---
+code: us-ar/statutes/7
+place: us-ar
+title: "Title 7. Elections"
+chapter: "Chapter 1. General Provisions"
+sections: 14
+words: 6882
+as_of: "Release 78, November 2020"
+source: "https://www.arkleg.state.ar.us/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Arkansas](../../../README.md) › [Arkansas Code of 1987](../README.md) › [Title 7. Elections](README.md) › **Chapter 1. General Provisions**
+
+14 sections, word for word from the Arkansas Code Revision Commission, by way of Public.Resource.Org and UniCourt. Release 78, November 2020.
+
+- [Ark. Code § 7-1-101. Definitions.](#7-1-101)
+- [Ark. Code § 7-1-102. Work time to be scheduled for voting — Penalty.](#7-1-102)
+- [Ark. Code § 7-1-103. Miscellaneous misdemeanor offenses — Penalties — Definitions.](#7-1-103)
+- [Ark. Code § 7-1-104. Miscellaneous felonies — Penalties.](#7-1-104)
+- [Ark. Code § 7-1-105. Majority of qualified electors.](#7-1-105)
+- [Ark. Code § 7-1-106. Election laws expert.](#7-1-106)
+- [Ark. Code § 7-1-107. \[Repealed.\]](#7-1-107)
+- [Ark. Code § 7-1-108. Election law deadlines.](#7-1-108)
+- [Ark. Code § 7-1-109. Enforcement of election laws.](#7-1-109)
+- [Ark. Code § 7-1-110. Voting information on internet website.](#7-1-110)
+- [Ark. Code § 7-1-111. Use of public funds to support or oppose ballot measure — Definitions.](#7-1-111)
+- [Ark. Code § 7-1-112. Destruction of a ballot or ballot materials — Prohibited — Definitions.](#7-1-112)
+- [Ark. Code § 7-1-113. Vote centers.](#7-1-113)
+- [Ark. Code § 7-1-114. Display of campaign literature on vehicle of candidate or public official while on State Capitol grounds.](#7-1-114)
+
+<!-- section us-ar/statutes/7/7-1-101 -->
+<a name="7-1-101"></a>
+
+## Ark. Code § 7-1-101. Definitions.
+
+<sub>[us-ar/statutes/7/7-1-101](#7-1-101)</sub>
+
+As used in this title, unless the context or chapter otherwise requires:
+
+(1) “Administrator” means the administrative head of a long-term care or residential care facility licensed by the state who is authorized in writing by a patient of the long-term care or residential care facility to deliver the application for an absentee ballot and to obtain or deliver the absentee ballot to the county clerk;
+
+(2) “Affidavit of eligibility” means an affidavit signed by a candidate for elective office stating that the candidate is eligible to serve in the office he or she seeks;
+
+(3) “Audit log” means an electronically stored record of events and ballot images from which election officials may produce a permanent paper record with a manual audit capacity for a voting system using voting machines;
+
+(4) “Authorized agent” means a person who is identified and authorized to deliver the application, obtain a ballot, and deliver the ballot on the day of the election to the county clerk for an applicant who is medically unable to cast a ballot at a polling site due to an unforeseen medical necessity as set forth in an affidavit from the administrator of a hospital or long-term care or residential care facility;
+
+(5) “Canvassing” means examining and counting the returns of votes cast at a public election to determine authenticity;
+
+(6) “Certificate of choice” means a certificate, signed by an executive officer of a political group that submits a petition to place its candidates for President and Vice-President on the ballot, designating the names of its candidates to appear on the ballot;
+
+(7) “Constitutional officers of this state” means the offices of the Governor, Lieutenant Governor, Secretary of State, Attorney General, Auditor of State, Treasurer of State, and Commissioner of State Lands;
+
+(8) “Counting location” means a location selected by the county board of election commissioners with respect to all elections for the automatic processing or counting, or both, of votes;
+
+(9) “Designated bearer” means any person who is identified and authorized by the applicant to obtain from the county clerk or to deliver to the county clerk the applicant's ballot;
+
+(10)
+
+(A) “Election media” means any device used in an election definition or to record votes cast with a direct record electronic machine or voting machine.
+
+(B) “Election media” includes without limitation:
+
+(i) Memory stick devices;
+
+(ii) Digital flashcards;
+
+(iii) Personalized electronic ballots (PEBs);
+
+(iv) Personal computer cards; and
+
+(v) Zip disks;
+
+(11) “Election official” or “election officer” means a person who is a member of the county board of election commissioners, a person who performs election coordinator duties, a person who is a poll worker designated by a county board of election commissioners to be an election clerk, election judge, or election sheriff, or a deputy county clerk or a person assigned by a county clerk to conduct early voting;
+
+(12) “Electronic poll book” means hardware or software or a combination of hardware and software that allows election officials to view voter registration records and voting information during an election at an early voting location or at a polling site on election day;
+
+(13) “Electronic vote tabulating device” means a device used to electronically scan a marked paper ballot for the purpose of tabulation;
+
+(14) “Fail-safe voting” means the mechanism established under the National Voter Registration Act of 1993, 52 U.S.C. § 20501 et seq., that allows a voter who has moved within the same county to vote at his or her new precinct without having updated his or her voter registration records;
+
+(15) “First-time voter” means any registered voter who has not previously voted in a federal election in the state;
+
+(16) “General or special election” means the regular biennial or annual election for election of United States, state, district, county, township, and municipal officials and the special elections to fill vacancies therein and special elections to approve any measure. The term as used in this act shall not apply to school elections for officials of school districts;
+
+(17) “Infamous crimes” for the purposes of Arkansas Constitution, Article 5, § 9, includes:
+
+(A) A felony offense;
+
+(B) A misdemeanor theft of property offense;
+
+(C) Abuse of office, § 5-52-107;
+
+(D) Tampering, § 5-53-110; or
+
+(E) A misdemeanor offense in which the finder of fact was required to find, or the defendant to admit, an act of deceit, fraud, or false statement;
+
+(18) “Majority party” means that political party in the State of Arkansas whose candidates were elected to a majority of the constitutional offices of this state in the last preceding general election;
+
+(19) “Marking device” means any approved device operated by a voter to record the voter's choices through marking or creating a paper ballot with ink or other substance that will enable the votes to be tabulated by means of an electronic vote tabulating device;
+
+(20) “Member of the merchant marine” means:
+
+(A) An individual employed as an officer or crew member of:
+
+(i) A vessel documented under the laws of the United States;
+
+(ii) A vessel owned by the United States; or
+
+(iii) A vessel of foreign-flag registry under charter or control of the United States;
+
+(B) An individual enrolled with the United States for employment or training for employment or maintained by the United States for emergency relief service as an officer or crew member of any such vessel; or
+
+(C) As defined in the federal Uniformed and Overseas Citizens Absentee Voting Act, 52 U.S.C. § 20301 et seq., if different from the definition stated in this subdivision (20);
+
+(21) “Minority party” means that political party whose candidates were elected to less than a majority of the constitutional offices of this state in the last preceding general election or the political party that polled the second greatest number of votes for the office of Governor in the last preceding general election if all of the elected constitutional officers of this state are from a single political party;
+
+(22)
+
+(A) “Nonpartisan candidate” means a candidate for the office of Justice of the Supreme Court, Judge of the Court of Appeals, circuit judge, district judge, or prosecuting attorney.
+
+(B) “Nonpartisan candidate” does not include a candidate for nonpartisan municipal office;
+
+(23)
+
+(A) “Nonpartisan election” means a general, special, or runoff election for the office of Justice of the Supreme Court, Judge of the Court of Appeals, circuit judge, district judge, or prosecuting attorney.
+
+(B) “Nonpartisan election” does not include a general, special, or runoff election for a nonpartisan municipal office;
+
+(24)
+
+(A) “Nonpartisan office” means the office of Justice of the Supreme Court, Judge of the Court of Appeals, circuit judge, district judge, or prosecuting attorney.
+
+(B) “Nonpartisan office” does not include a nonpartisan municipal office;
+
+(25) “Party certificate” means a written statement or receipt signed by the secretary or chair of the county committee or of the state committee, as the case may be, of the political party evidencing the name and title proposed to be used by the candidate on the ballot, the position the candidate seeks, payment of the fees, and filing of the party pledge, if any, required by the political party;
+
+(26) “Party filing period” means the period of time established by law for the candidate for a political party's nomination to file his or her party certificate with the Secretary of State or county clerk, as the case may be;
+
+(27)
+
+(A) “Political party” means any group of voters that at the last preceding general election polled for its candidate for Governor in the state or nominees for presidential electors at least three percent (3%) of the entire vote cast for the office.
+
+(B) A group of electors shall not assume a name or designation that is so similar in the opinion of the Secretary of State to that of an existing political party as to confuse or mislead the voters at an election.
+
+(C) When any political party fails to obtain three percent (3%) of the total votes cast at an election for the office of Governor or nominees for presidential electors, it shall cease to be a political party;
+
+(28) “Polling site” means a location selected by the county board of election commissioners where votes are cast;
+
+(29) “Precinct” means a geographical area, the boundaries of which are determined by a county board of election commissioners in order to facilitate voting by the registered voters from that geographical area;
+
+(30) “Primary election” means any election held by a political party in the manner provided by law for the purpose of selecting nominees of the political party for certification as candidates for election at any general or special election in this state;
+
+(31)
+
+(A) “Printed campaign materials” means:
+
+(i) Literature mailed to an elector that is intended to or calculated to influence the vote of an elector in an election in this state, including without limitation signs, banners, flyers, and pamphlets; and
+
+(ii) Yard signs and push cards intended to or calculated to influence the vote of an elector in an election in this state.
+
+(B) “Printed campaign materials” does not mean political paraphernalia, including without limitation stickers, buttons, pens, T-shirts, nail files, or other similar trinkets;
+
+(32) “Provisional ballot” means a ballot:
+
+(A) Cast by special procedures to record a vote when there is some question concerning a voter's eligibility; and
+
+(B) Counted contingent upon the verification of the voter's eligibility;
+
+(33) “Qualified elector” means a person who holds the qualifications of an elector and who is registered pursuant to Arkansas Constitution, Amendment 51;
+
+(34) “Sample ballot” means a ballot for distribution to the public or the press marked with the word “SAMPLE” so as to prevent the production of counterfeit ballots;
+
+(35) “Uniformed services” means the United States Army, United States Navy, United States Air Force, United States Marine Corps, United States Coast Guard, the United States Commissioned Corps of the Public Health Service, and the National Oceanic and Atmospheric Administration Commissioned Officer Corps, or as defined in the federal Uniformed and Overseas Citizens Absentee Voting Act, 52 U.S.C. § 20301 et seq., if different from the definition stated in this subdivision (35);
+
+(36) “Vacancy in election” means the vacancy in an elective office created by death, resignation, or other good and legal cause arising prior to election to the office at a general or special election but arising subsequent to the certification of the ballot;
+
+(37) “Vacancy in nomination” means the circumstances in which:
+
+(A) The person who received the majority of votes at the preferential primary election or general primary election cannot accept the nomination due to death or notifies the party that he or she will not accept the nomination due to serious illness, moving out of the area from which the person was elected as the party's nominee, or filing for another office preceding the final date for certification of nominations; or
+
+(B) There is a tie vote for the same office at a general primary election;
+
+(38)
+
+(A) “Vacancy in office” means the vacancy in an elective office created by death, resignation, or other good and legal cause arising subsequent to election to the office at a general or special election or arising subsequent to taking office and before the expiration of the term of office in those circumstances wherein the vacancy must be filled by a special election rather than by appointment.
+
+(B) “Vacancy in office” does not apply to the election of a person at a general election to fill an unexpired portion of a term of office;
+
+(39)
+
+(A) “Verification of voter registration” means:
+
+(i) Presenting a document or identification card when appearing to vote in person that:
+
+(a) Shows the name of the person to whom the document or identification card was issued;
+
+(b) Shows a photograph of the person to whom the document or identification card was issued;
+
+(c) Is issued by the United States, the State of Arkansas, or an accredited postsecondary educational institution in the State of Arkansas; and
+
+(d) If displaying an expiration date, is not expired or expired no more than four (4) years before the date of the election in which the voter seeks to vote; or
+
+(ii) Submitting with an absentee ballot verification of voter registration in the form of a copy of a document or identification card that complies with the requirements of subdivision (39)(A)(i) of this section.
+
+(B) A document or identification card may be presented in a digital format on an electronic device if the document or identification card:
+
+(i) Complies with the requirements of subdivision (39)(A) of this section; and
+
+(ii) The digital format has been approved or issued by the United States, the State of Arkansas, or an accredited postsecondary educational institution in the State of Arkansas.
+
+(C) Documents and identification cards that comply with the requirements of subdivision (39)(A) of this section include without limitation:
+
+(i) A driver's license;
+
+(ii) A photo identification card;
+
+(iii) A concealed handgun carry license;
+
+(iv) A United States passport;
+
+(v) An employee badge or identification document issued by an accredited postsecondary educational institution in the State of Arkansas;
+
+(vi) A United States Armed Forces identification document;
+
+(vii) A public assistance identification card if the card shows a photograph of the person to whom the document or identification card was issued; and
+
+(viii) A voter verification card under § 7-5-324;
+
+(40) “Vote center” means an election day location designated by the county clerk or county board of election commissioners at which a qualified elector from any precinct in the county holding the election may vote;
+
+(41) “Voter-verified paper audit trail” means a contemporaneous paper record of a ballot printed for the voter to confirm his or her votes before the voter casts his or her ballot that:
+
+(A) Allows the voter to verify the voter-verified paper audit trail before the casting of the voter's ballot;
+
+(B) Is not retained by the voter;
+
+(C) Does not contain individual voter information;
+
+(D) Is produced on paper that is sturdy, clean, and resistant to degradation; and
+
+(E) Is readable in a manner that makes the voter's ballot choices obvious to the voter without the use of computer or electronic code;
+
+(42) “Voting machine” means either:
+
+(A) A direct-recording electronic voting machine that:
+
+(i) Records votes by means of a ballot display provided with mechanical or electro-optical components that may be actuated by the voter;
+
+(ii) Processes the data by means of a computer program;
+
+(iii) Records voting data and ballot images in internal and external memory components; and
+
+(iv) Produces a tabulation of the voting data stored in a removable memory component and on a printed copy; or
+
+(B) One (1) or more electronic devices that operate independently or as a combination of a ballot marking device and an electronic vote tabulating device; and
+
+(43) “Voting system” means:
+
+(A) The total combination of mechanical, electromechanical, or electronic equipment, including the software, firmware, and documentation required to program, control, and support the equipment that is used to:
+
+(i) Define ballots;
+
+(ii) Cast and count votes;
+
+(iii) Report or display election results; and
+
+(iv) Maintain and produce any audit trail information; and
+
+(B) The practices and documentation used to:
+
+(i) Identify system components and versions of components;
+
+(ii) Test the system during its development and maintenance;
+
+(iii) Maintain records of system errors and defects;
+
+(iv) Determine specific system changes to be made to a system after the initial qualification of the system; and
+
+(v) Make available any materials to the voter, including without limitation notices, instructions, forms, or paper ballots.
+
+*History:* Acts 1969, No. 465, Art. 1, § 1; 1971, No. 261, § 1; 1977, No. 888, § 3; A.S.A. 1947, § 3-101; Acts 1987, No. 123, § 12; 1991, No. 241, § 1; 1995, No. 946, § 1; 1995, No. 963, § 1; 1997, No. 445, § 1; 1997, No. 1082, § 1; 1999, No. 1342, § 1; 2003, No. 994, § 1; 2003, No. 1731, § 1; 2005, No. 2233, § 2; 2007, No. 224, § 1; 2007, No. 1020, § 1; 2009, No. 250, § 1; 2009, No. 659, § 5; 2009, No. 959, § 2; 2009, No. 1480, § 14; 2011, No. 203, § 1; 2013, No. 595, § 1; 2013, No. 724, § 3; 2013, No. 1110, § 1; 2013, No. 1126, § 1; 2013, No. 1211, § 1; 2013, No. 1297, § 1; 2013, No. 1389, § 1; 2015, No. 1042, § 1; 2015, No. 1218, §§ 1-3; 2017, No. 633, § 4; 2017, No. 787, § 1; 2019, No. 684, § 2.
+
+<!-- section us-ar/statutes/7/7-1-102 -->
+<a name="7-1-102"></a>
+
+## Ark. Code § 7-1-102. Work time to be scheduled for voting — Penalty.
+
+<sub>[us-ar/statutes/7/7-1-102](#7-1-102)</sub>
+
+Each employer in the state shall schedule the work hours of employees on election days so that each employee will have an opportunity to exercise the right of franchise. Any employer who fails or refuses to comply with the provisions of this section shall upon conviction be subject to a fine of not less than twenty-five dollars ($25.00) nor more than two hundred fifty dollars ($250).
+
+*History:* Acts 1989, No. 545, § 1.
+
+<!-- section us-ar/statutes/7/7-1-103 -->
+<a name="7-1-103"></a>
+
+## Ark. Code § 7-1-103. Miscellaneous misdemeanor offenses — Penalties — Definitions.
+
+<sub>[us-ar/statutes/7/7-1-103](#7-1-103)</sub>
+
+(a) The violation of any of the following shall be deemed misdemeanors punishable as provided in this section:
+
+(1) It shall be unlawful for any person to appoint or offer to appoint anyone to any office or position of trust or for any person to influence, attempt to influence, or offer to influence the appointment, nomination, or election of any person to office in consideration of the support or assistance of the person for any candidate in any election in this state;
+
+(2)
+
+(A)
+
+(i) It shall be unlawful for any public servant, as defined in § 21-8-402, to devote any time or labor during usual office hours toward the campaign of any other candidate for office or for the nomination to any office.
+
+(ii) Devoting any time or labor during usual office hours toward the campaign of any other candidate for office or for the nomination to any office includes without limitation the gathering of signatures for a nominating petition.
+
+(B) It shall be unlawful for any public servant, as defined in § 21-8-402, to circulate an initiative or referendum petition or to solicit signatures on an initiative or referendum petition in any public office of the state, county, or municipal governments of Arkansas or during the usual office hours or while on duty for any state agency or any county or municipal government in Arkansas.
+
+(C) It shall be unlawful for any public servant, as defined in § 21-8-402, to coerce, by threats or otherwise, any public employee into devoting time or labor toward the campaign of any candidate for office or for the nomination to any office;
+
+(3)
+
+(A) It shall be unlawful for any public servant, as defined in § 21-8-402, to use any office or room furnished at public expense to distribute any letters, circulars, or other campaign materials unless such office or room is regularly used by members of the public for such purposes without regard to political affiliation. It shall further be unlawful for any public servant to use for campaign purposes any item of personal property provided with public funds.
+
+(B) As used in subdivision (a)(3)(A) of this section, “campaign materials” and “campaign purposes” refer to:
+
+(i) The campaign of a candidate for public office; and
+
+(ii) Efforts to support or oppose a ballot measure, except as provided in § 7-1-111;
+
+(4) It shall be unlawful for any person to assess any public employee, as defined in § 21-8-402, for any political purpose whatever or to coerce, by threats or otherwise, any public employee into making a subscription or contribution for any political purpose;
+
+(5) It shall be unlawful for any person employed in any capacity in any department of the State of Arkansas to have membership in any political party or organization that advocates the overthrow of our constitutional form of government;
+
+(6) It shall be unlawful for any campaign banners, campaign signs, or other campaign literature to be placed on any cars, trucks, tractors, or other vehicles belonging to the State of Arkansas or any municipality, county, or school district in the state;
+
+(7)
+
+(A)
+
+(i) All articles, statements, or communications appearing in any newspaper printed or circulated in this state intended or calculated to influence the vote of any elector in any election and for the publication of which a consideration is paid or to be paid shall clearly contain the words “Paid Political Advertisement”, “Paid Political Ad”, or “Paid for by” the candidate, committee, or person who paid for the message.
+
+(ii) Both the persons placing and the persons publishing the articles, statements, or communications shall be responsible for including the required disclaimer.
+
+(B)
+
+(i) All articles, statements, or communications appearing in any radio, television, or any other electronic medium intended or calculated to influence the vote of any elector in any election and for the publication of which a consideration is paid or to be paid shall clearly contain the words:
+
+(a) “Paid political advertisement” or “paid political ad”; or
+
+(b) “Paid for by”, “sponsored by”, or “furnished by” the true sponsor of the advertisement.
+
+(ii) Both the persons placing and the persons publishing the articles, statements, or communications shall be responsible for including the required disclaimer;
+
+(8)
+
+(A) An election official acting in his or her official capacity shall not do any electioneering:
+
+(i) On election day or any day on which early voting is allowed;
+
+(ii) In a building in which voting is taking place; or
+
+(iii) Within one hundred feet (100') of the primary exterior entrance used by voters to a building in which voting is taking place.
+
+(B) On early voting days and election day, a person shall not do any electioneering during voting hours:
+
+(i) In a building in which voting is taking place;
+
+(ii) Within one hundred feet (100') of the primary exterior entrance used by voters to a building in which voting is taking place; or
+
+(iii) With persons standing in line to vote.
+
+(C)
+
+(i) As used in this subdivision (a)(8), “electioneering” means the display of or audible dissemination of information that advocates for or against any candidate, issue, or measure on a ballot.
+
+(ii) “Electioneering” includes without limitation the following:
+
+(a) Handing out, distributing, or offering to hand out or distribute campaign literature or literature regarding a candidate, issue, or measure on the ballot;
+
+(b) Soliciting signatures on a petition;
+
+(c) Soliciting contributions for a charitable or other purpose;
+
+(d) Displaying a candidate's name, likeness, or logo;
+
+(e) Displaying a ballot measure's number, title, subject, or logo;
+
+(f) Displaying or dissemination of buttons, hats, pencils, pens, shirts, signs, or stickers containing electioneering information; and
+
+(g) Disseminating audible electioneering information.
+
+(iii) “Electioneering” does not include:
+
+(a) The presentation of a candidate's identification by the candidate under Arkansas Constitution, Amendment 51, § 13; or
+
+(b) The display of a ballot measure in the polling place as required under § 7-5-202;
+
+(9) No election official shall perform any of the duties of the position before taking and subscribing to the oath provided for in § 7-4-110;
+
+(10) No person applying for a ballot shall swear falsely to any oath administered by the election officials with reference to his or her qualifications to vote;
+
+(11) No person shall willfully cause or attempt to cause his or her own name to be registered in any other election precinct than that in which he or she is or will be before the next ensuing election qualified as an elector;
+
+(12) During any election, no person shall remove, tear down, or destroy any booths or supplies or other conveniences placed in any booth or polling site for the purpose of enabling the voter to prepare his or her ballot;
+
+(13) No person shall take or carry any ballot obtained from any election official outside of the polling room or have in his or her possession outside of the polling room before the closing of the polls any ballot provided by any county election commissioner;
+
+(14) No person shall furnish a ballot to any elector who cannot read informing him or her that it contains a name or names different from those that are written or printed thereon or shall change or mark the ballot of any elector who cannot read so as to prevent the elector from voting for any candidate, act, section, or constitutional amendment as the elector intended;
+
+(15) No election official or other person shall unfold a ballot or without the express consent of the voter ascertain or attempt to ascertain any vote on a ballot before it is placed in the ballot box;
+
+(16) No person shall print or cause to be printed any ballot for any election held under this act with the names of the candidates appearing thereon in any other or different order or manner than provided by this act;
+
+(17) No election official shall permit the vote of any person to be cast in any election precinct in this state in any election legally held in this state when the person does not appear in person at the election precinct and actually cast the vote. This subdivision (a)(17) shall not apply to persons entitled to cast absentee ballots;
+
+(18)
+
+(A) No person shall vote or offer to vote more than one (1) time in any election held in this state, either in person or by absentee ballot, or shall vote in more than one (1) election precinct in any election held in this state.
+
+(B) No person shall cast a ballot or vote in the preferential primary of one (1) political party and then cast a ballot or vote in the general primary of another political party in this state;
+
+(19) No person shall:
+
+(A) Vote, knowing himself or herself not to be entitled to vote;
+
+(B) Vote more than once at any election or knowingly cast more than one (1) ballot or attempt to do so;
+
+(C) Provide assistance to a voter in marking and casting the voter's ballot except as provided in § 7-5-310;
+
+(D) Alter or attempt to alter any ballot after it has been cast;
+
+(E) Add or attempt to add any ballot to those legally polled at any election either by fraudulently introducing it into the ballot box before or after the ballots have been counted or at any other time or in any other manner with the intent or effect of affecting the count or recount of the ballots;
+
+(F) Withdraw or attempt to withdraw any ballot lawfully polled with the intent or effect of affecting the count or recount of the ballots; or
+
+(G) In any manner interfere with the officials lawfully conducting the election or the canvass or with the voters lawfully exercising their right to vote at the election;
+
+(20) No person shall make any bet or wager upon the result of any election in this state;
+
+(21) No election official, poll watcher, or any other person in or out of this state in any primary, general, or special election in this state shall divulge to any person the results of any votes cast for any candidate or on any issue in the election until after the closing of the polls on the day of the election. The provisions of this subdivision (a)(21) shall not apply to any township or precinct in this state in which all of the registered voters therein have voted prior to the closing of the polls in those instances in which there are fifteen (15) or fewer registered voters in the precinct or township; and
+
+(22) Any person, election official, county clerk, or deputy clerk who violates any provisions of the absentee voting laws, § 7-5-401 et seq., shall be punished as provided in this section.
+
+(b)
+
+(1) Except as otherwise provided, the violation of any provision of this section shall be a Class A misdemeanor.
+
+(2)
+
+(A) Any person convicted under the provisions of this section shall thereafter be ineligible to hold any office or employment in any of the departments in this state.
+
+(B)
+
+(i) If any person is convicted under the provisions of this section while employed by any of the departments of this state, he or she shall be removed from employment immediately.
+
+(ii) If any person is convicted under the provisions of this section while holding public office, the conviction shall be deemed a misfeasance and malfeasance in office and shall subject the person to impeachment.
+
+(c) Any violation of this act not covered by this section and § 7-1-104 shall be considered a Class A misdemeanor and shall be punishable as such.
+
+*History:* Acts 1969, No. 465, Art. 11, § 4; 1970 (1st Ex. Sess.), No. 3, § 1; 1971, No. 261, § 24; 1981, No. 327, § 1; A.S.A. 1947, § 3-1104; Acts 1987, No. 395, § 1; 1989, No. 505, § 2; 1991, No. 241, § 2; 1991, No. 786, § 4; 1995, No. 497, § 1; 1995, No. 1085, § 1; 1997, No. 445, § 2; 1997, No. 1121, § 1; 1999, No. 553, § 1; 1999, No. 1525, § 1; 2001, No. 795, § 1; 2001, No. 926, § 1; 2001, No. 1839, § 1; 2005, No. 1284, § 1; 2007, No. 221, § 1; 2009, No. 310, § 1; 2009, No. 473, § 1; 2009, No. 658, § 1; 2011, No. 721, § 1; 2013, No. 312, § 1; 2019, No. 533, § 1.
+
+<!-- section us-ar/statutes/7/7-1-104 -->
+<a name="7-1-104"></a>
+
+## Ark. Code § 7-1-104. Miscellaneous felonies — Penalties.
+
+<sub>[us-ar/statutes/7/7-1-104](#7-1-104)</sub>
+
+(a) The following offenses shall be deemed felonies punishable as provided in this section:
+
+(1) No person shall falsely make or fraudulently destroy any certificate of nominations or any part thereof, file any certificate of nominations knowing the certificate or any part thereof to be false, suppress any nomination or any part thereof which has been filed, or forge or falsely write the name or initials of any election official on any ballot;
+
+(2) No public official or other person shall in any manner willfully or corruptly permit any person not entitled to register for the purpose of voting to register, nor shall a public official or other person forge or attempt to forge a registration;
+
+(3) No person shall vote in any election in the state unless the person is a qualified elector of this state and has registered to vote in the manner provided by law;
+
+(4) It shall be unlawful for any person to offer, accept, receive, or pay any person any money, goods, wares, or merchandise or solicit any money, goods, wares, or merchandise for the purpose of influencing his or her vote during the progress of any election in this state;
+
+(5) It shall be unlawful for any person to make any threat or attempt to intimidate any elector or the family, business, or profession of the elector;
+
+(6) It shall be unlawful for any person to interfere with or to prevent any qualified elector from voting at any election or to attempt to interfere with or to prevent any qualified elector from voting at any election, provided that this subdivision (a)(6) shall not prohibit good faith challenges of ballots or voters according to law by candidates, authorized representatives of candidates, political parties, or ballot issues;
+
+(7) It shall be unlawful for any person to attend any polling site on election day and hand out or give away any campaign cards, placards, or other articles for the purpose of influencing the electors to vote for any candidate, except in the manner now provided by law;
+
+(8)
+
+(A) It shall be unlawful for a person with the intent to defraud a voter or an election official to possess an absentee ballot issued to another.
+
+(B) The possession by a person of more than ten (10) absentee ballots creates a rebuttable presumption of intent to defraud.
+
+(C) The presumption under subdivision (a)(8)(B) of this section does not apply to:
+
+(i) An employee of the United States Postal Service performing the normal course of the employee's authorized duties;
+
+(ii) A common or contract carrier performing the normal course of the carrier's authorized duties;
+
+(iii) The administrative head of a long-term care or residential care facility licensed by the state authorized by a voter under Arkansas law; or
+
+(iv) An election official acting in his or her official capacity;
+
+(9) No person shall tamper with a voting machine or fraudulently affect or attempt to affect its results;
+
+(10) No person may cast a ballot in more than one (1) party primary election on the same day in this state or for candidates for more than one (1) political party;
+
+(11) No person shall vote in any election more than one (1) vote;
+
+(12) No person shall vote or attempt to vote other than his or her legal ballot;
+
+(13) No election official shall knowingly permit any person to vote other than his or her legal ballot in any election;
+
+(14) No election official or other person shall fraudulently permit any person to vote illegally, refuse the vote of any qualified elector, or cast up or make a false return of any election;
+
+(15) No election official or other person shall willfully make a false count of any election ballots or falsely or fraudulently certify the returns of any election;
+
+(16) No person shall fraudulently change, alter, or obliterate the poll books or books of any election or break any seals upon any ballot box, voting machine, or stub box, except as authorized by law;
+
+(17) No person shall contrive, alter, forge, counterfeit, detain, mutilate, steal, secrete, or destroy any election returns or election materials for the purpose of hindering or preventing or falsely reporting a tabulation or check of the returns; and
+
+(18) Any person who violates the provisions of § 7-5-702 or who shall disclose how any voter may have voted unless compelled to do so in a judicial proceeding shall be deemed guilty of a Class D felony and punished as provided in this section.
+
+(b)
+
+(1) Any person convicted of a felony as defined in this section shall be guilty of a Class D felony.
+
+(2)
+
+(A) Any person convicted of a felony as defined in this section shall be barred from holding public office or employment in any of the departments of the state from the date of his or her conviction.
+
+(B)
+
+(i) If the person is employed by any of the departments of this state at the time of his or her conviction, he or she shall be removed from employment immediately.
+
+(ii) If any person is convicted under the provisions of this section while holding public office, the conviction shall be deemed a misfeasance and malfeasance in office and shall subject the person to impeachment.
+
+*History:* Acts 1969, No. 465, Art. 11, § 5; A.S.A. 1947, § 3-1105; Acts 1995, No. 497, § 1; 1995, No. 1085, § 1; 1997, No. 445, § 3; 1999, No. 655, § 1; 2001, No. 1553, § 17; 2003, No. 1458, § 1; 2005, No. 1677, § 1; 2009, No. 658, § 2.
+
+<!-- section us-ar/statutes/7/7-1-105 -->
+<a name="7-1-105"></a>
+
+## Ark. Code § 7-1-105. Majority of qualified electors.
+
+<sub>[us-ar/statutes/7/7-1-105](#7-1-105)</sub>
+
+Whenever any law of this state shall require that a proposition or question shall be adopted by a majority of the qualified electors of this state, of a city, or of a county based on the total number of electors of the state, city, or county, appearing on the certified list of all qualified electors thereof, the majority required for the adoption of the proposition or question hereafter shall be deemed to be the majority of the qualified electors of the state, city, or county voting on the proposition or question at the election.
+
+*History:* Acts 1969, No. 465, Art. 13, § 3; A.S.A. 1947, § 3-1303; Acts 1997, No. 445, § 4.
+
+<!-- section us-ar/statutes/7/7-1-106 -->
+<a name="7-1-106"></a>
+
+## Ark. Code § 7-1-106. Election laws expert.
+
+<sub>[us-ar/statutes/7/7-1-106](#7-1-106)</sub>
+
+The Secretary of State shall designate at least one (1) member of his or her staff to become knowledgeable of the election laws as they pertain to elections in the State of Arkansas for the purpose of answering procedural questions concerning elections and to aid the candidates and their agents in filing for election.
+
+*History:* Acts 1977, No. 312, § 8; A.S.A. 1947, § 3-1314.
+
+<!-- section us-ar/statutes/7/7-1-107 -->
+<a name="7-1-107"></a>
+
+## Ark. Code § 7-1-107. [Repealed.]
+
+<sub>[us-ar/statutes/7/7-1-107](#7-1-107)</sub>
+
+[No text in source]
+
+<!-- section us-ar/statutes/7/7-1-108 -->
+<a name="7-1-108"></a>
+
+## Ark. Code § 7-1-108. Election law deadlines.
+
+<sub>[us-ar/statutes/7/7-1-108](#7-1-108)</sub>
+
+If an election law deadline occurs on a Saturday, Sunday, or legal holiday, the deadline shall be the next day which is not a Saturday, Sunday, or legal holiday.
+
+*History:* Acts 1999, No. 653, § 1.
+
+<!-- section us-ar/statutes/7/7-1-109 -->
+<a name="7-1-109"></a>
+
+## Ark. Code § 7-1-109. Enforcement of election laws.
+
+<sub>[us-ar/statutes/7/7-1-109](#7-1-109)</sub>
+
+Following a written complaint concerning any election law violation or irregularity to the county board of election commissioners, the written complaint shall be sent by the county board of election commissioners to the appropriate county clerk and appropriate prosecuting attorney for evaluation.
+
+*History:* Acts 2003, No. 270, § 1.
+
+<!-- section us-ar/statutes/7/7-1-110 -->
+<a name="7-1-110"></a>
+
+## Ark. Code § 7-1-110. Voting information on internet website.
+
+<sub>[us-ar/statutes/7/7-1-110](#7-1-110)</sub>
+
+The Secretary of State shall provide on his or her internet website a mechanism to allow a person to enter his or her home address and retrieve information concerning the person's polling location, precinct, state representative, and state senator.
+
+*History:* Acts 2003, No. 1167, § 1.
+
+<!-- section us-ar/statutes/7/7-1-111 -->
+<a name="7-1-111"></a>
+
+## Ark. Code § 7-1-111. Use of public funds to support or oppose ballot measure — Definitions.
+
+<sub>[us-ar/statutes/7/7-1-111](#7-1-111)</sub>
+
+(a) As used in this section:
+
+(1) “Governmental body” means the same as defined in § 21-8-402;
+
+(2) “Public funds” means funds, moneys, receivables, grants, investments, instruments, real or personal property, or other assets, liabilities, equities, revenues, receipts, or disbursements belonging to, held by, or passed through a governmental body; and
+
+(3)
+
+(A) Except as provided in subdivision (a)(3)(B) of this section, “public servant” means an individual who is:
+
+(i) Employed by a governmental body;
+
+(ii) Appointed to serve a governmental body; or
+
+(iii) Appointed to a governmental body.
+
+(B) “Public servant” does not include:
+
+(i) An elected official; or
+
+(ii) A person appointed to an elective office.
+
+(b) It is unlawful for a public servant or a governmental body to expend or permit the expenditure of public funds to support or oppose a ballot measure.
+
+(c) This section does not:
+
+(1) Limit the freedom of speech of a public servant or government body, including without limitation verbal expressions of views supporting or opposing a ballot measure;
+
+(2) Prohibit a governmental body from expressing an opinion on a ballot measure through the passage of a resolution or proclamation;
+
+(3) Prohibit the incidental use of state resources by a public servant, including without limitation travel costs, when speaking at an event in which a ballot measure is discussed if the subject matter of the speaking engagement is within the scope of the official duties and responsibilities of the public servant; or
+
+(4) Prohibit the dissemination of public information at a speaking engagement and the incidental use of state resources in the analysis and preparation of that public information if the subject matter of the public information is within the scope of the official duties and responsibilities of the public servant.
+
+(d)
+
+(1) Except as provided under subdivision (d)(2) of this section, a violation of this section is a Class A misdemeanor.
+
+(2)
+
+(A) A public servant who is found guilty or pleads guilty or nolo contendere to a violation under this section is ineligible to hold any office, employment, or appointment in a governmental body.
+
+(B) If a public servant is found guilty or pleads guilty or nolo contendere to a violation under this section while employed by a governmental body, he or she shall be removed from employment immediately.
+
+*History:* Acts 2013, No. 312, § 2.
+
+<!-- section us-ar/statutes/7/7-1-112 -->
+<a name="7-1-112"></a>
+
+## Ark. Code § 7-1-112. Destruction of a ballot or ballot materials — Prohibited — Definitions.
+
+<sub>[us-ar/statutes/7/7-1-112](#7-1-112)</sub>
+
+(a) A person shall not knowingly destroy a ballot or ballot-related material required to be preserved by law until after:
+
+(1) Two (2) years after the certification of the results of the election; and
+
+(2) The county board of election commissioners has entered an order, created a record to be maintained, and filed the order for destruction of the ballot or ballot-related material.
+
+(b)
+
+(1) As used in this section, “ballot or ballot-related material” means a ballot or other form that is:
+
+(A) Provided to a person representing himself or herself as the voter or his or her agent by a county clerk, member of a county board of election commissioners, or poll worker; and
+
+(B) Returned by the person representing himself or herself as a voter or his or her agent for the purpose of voting in an election.
+
+(2) “Ballot or ballot-related material” includes without limitation:
+
+(A) A ballot that has been completed, cast, abandoned, or spoiled;
+
+(B) A ballot stub or certificate from a ballot that has been completed, cast, abandoned, or spoiled;
+
+(C) A voter statement that has been submitted to the county clerk;
+
+(D) An envelope that contains a ballot;
+
+(E) An affidavit provided to the county clerk;
+
+(F) An absentee ballot list maintained under § 7-5-416;
+
+(G) An absentee ballot application; and
+
+(H) A list of applications for an absentee ballot under § 7-5-408.
+
+(c) A person who is convicted under this section is guilty of an unclassified felony and shall:
+
+(1) Be sentenced to a term of no less than one (1) year and no more than six (6) years; and
+
+(2) Pay a fine of up to ten thousand dollars ($10,000).
+
+*History:* Acts 2013, No. 1261, § 1.
+
+<!-- section us-ar/statutes/7/7-1-113 -->
+<a name="7-1-113"></a>
+
+## Ark. Code § 7-1-113. Vote centers.
+
+<sub>[us-ar/statutes/7/7-1-113](#7-1-113)</sub>
+
+(a)
+
+(1) The county board of election commissioners may establish one (1) or more vote centers in the county on election day under § 7-5-101.
+
+(2) A vote center shall be available to any qualified elector registered to vote in the county who applies to the county board of election commissioners while the polls are open on election day.
+
+(b) If a vote center is used in an election, the vote center shall have a secure electronic connection to provide voting information to and receive voting information from a computerized registration book maintained by the county clerk.
+
+(c) Before a person is permitted to cast a vote at a vote center, the election official shall:
+
+(1) Request that the voter identify himself or herself by stating his or her name, date of birth, and address in order to verify his or her registration and provide identification as required by law;
+
+(2) Request that the voter provide identification as required by law;
+
+(3) If the voter's name or address is not the same as that in the county voter registration record files, request that the voter complete an updated voter registration application form; and
+
+(4)
+
+(A) Request that the voter sign a voting roster or voting request form that identifies his or her name, address, date of birth, and the date on the roster or form.
+
+(B) The voting roster or voting request form shall contain the written or printed precinct number or ballot style of the voter.
+
+(d) If the voter is not listed in the electronic county voter registration files, the election official is unable to verify the voter's registration, and the voter contends that he or she is eligible to vote, the voter shall be directed to his or her polling site for the voter's precinct to cast a ballot.
+
+(e) The county board of election commissioners shall furnish a vote center location that adequately allows the voter to personally and secretly execute his or her vote.
+
+(f) The Secretary of State shall promulgate rules for the vote centers that:
+
+(1) Designate the electronic equipment to be used to verify the registration record of a voter;
+
+(2) Establish standards for the maintenance and use of the equipment used at a vote center;
+
+(3) Establish standards for the testing and backup of the equipment used at a vote center;
+
+(4) Establish standards for a secure electronic connection between a vote center and a county's computerized registration book; and
+
+(5) Establish procedures for the conduct of the vote center in the event that the electronic system fails.
+
+*History:* Acts 2013, No. 1389, § 2; 2015, No. 1042, § 2.
+
+<!-- section us-ar/statutes/7/7-1-114 -->
+<a name="7-1-114"></a>
+
+## Ark. Code § 7-1-114. Display of campaign literature on vehicle of candidate or public official while on State Capitol grounds.
+
+<sub>[us-ar/statutes/7/7-1-114](#7-1-114)</sub>
+
+(a) It is unlawful for a candidate or a public official, as defined in § 21-8-402, to display one (1) or more campaign banners, campaign signs, or other campaign literature larger than twelve inches by twelve inches (12" x 12") on a car, truck, tractor, or other vehicle belonging to the candidate or public official while on the State Capitol grounds.
+
+(b) The Arkansas Ethics Commission shall promulgate rules concerning the enforcement of this section, including without limitation providing for the imposition of a fine for violations of this section that shall not exceed one hundred fifty dollars ($150).
+
+*History:* Acts 2015, No. 1280, § 2.

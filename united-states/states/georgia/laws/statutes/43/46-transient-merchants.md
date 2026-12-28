@@ -1,0 +1,139 @@
+---
+code: us-ga/statutes/43
+place: us-ga
+title: "Title 43. Professions And Businesses"
+chapter: "Chapter 46. Transient Merchants"
+sections: 7
+words: 975
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 46. Transient Merchants
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 43. Professions And Businesses](README.md) › **Chapter 46. Transient Merchants**
+
+7 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 43-46-1. Short title.](#43-46-1)
+- [O.C.G.A. § 43-46-2. “Transient merchant” defined.](#43-46-2)
+- [O.C.G.A. § 43-46-3. Prerequisites to engaging in business as a transient merchant.](#43-46-3)
+- [O.C.G.A. § 43-46-4. Filing application for license with county authorities; contents; fee; transfer of license; scope of license.](#43-46-4)
+- [O.C.G.A. § 43-46-5. Registered agents for receipt of process, notice, or demands; procedure if no registered agent designated.](#43-46-5)
+- [O.C.G.A. § 43-46-6. Exceptions to licensing requirements.](#43-46-6)
+- [O.C.G.A. § 43-46-7. Penalty; violation of chapter as constituting an unfair or deceptive act.](#43-46-7)
+
+<!-- section us-ga/statutes/43/43-46-1 -->
+<a name="43-46-1"></a>
+
+## O.C.G.A. § 43-46-1. Short title.
+
+<sub>[us-ga/statutes/43/43-46-1](#43-46-1)</sub>
+
+This chapter may be cited as the “Transient Merchant Act of Georgia.”
+
+*History:* Ga. L. 1980, p. 581, § 1.
+
+<!-- section us-ga/statutes/43/43-46-2 -->
+<a name="43-46-2"></a>
+
+## O.C.G.A. § 43-46-2. “Transient merchant” defined.
+
+<sub>[us-ga/statutes/43/43-46-2](#43-46-2)</sub>
+
+As used in this chapter, the term “transient merchant” means any person, firm, or corporation, as principal or agent, or both, which is not a regular retail or wholesale merchant with a permanent place of business in this state, but rather one who displays samples, model goods, wares, or merchandise in any lot, building, room, or structure of any kind, whether fixed or mobile, for the purpose of securing orders for the retail sale of such items or items of like kind or quality for immediate or future delivery. The term “transient merchant” shall not include any person, firm, or corporation which:
+
+(1) Sells agriculture or forestry products;
+
+(2) Makes house-to-house or personal calls for the purpose of displaying samples or taking orders for shipment directly from a manufacturer;
+
+(3) Conducts business at any industry or association trade show; or
+
+(4) Sells items at a rummage, garage, antique, or similar sale when such person, firm, or corporation is a resident of this state or has a permanent place of business within this state and such sale is not part of the regular business activity of such person, firm, or corporation or when the net proceeds of such sale are to be used for charitable purposes.
+
+*History:* Ga. L. 1980, p. 581, § 2.
+
+<!-- section us-ga/statutes/43/43-46-3 -->
+<a name="43-46-3"></a>
+
+## O.C.G.A. § 43-46-3. Prerequisites to engaging in business as a transient merchant.
+
+<sub>[us-ga/statutes/43/43-46-3](#43-46-3)</sub>
+
+(a) It shall be unlawful for any transient merchant which is a corporation to engage in business in any county of this state unless such transient merchant shall comply with all applicable provisions of Title 14, relating to corporations, and obtain a license.
+
+(b) It shall be unlawful for any transient merchant which is not a corporation to engage in business in any county of this state unless said transient merchant shall have and continuously maintain a registered agent or agents as provided in Code Section 43-46-5 and shall obtain a license.
+
+*History:* Ga. L. 1980, p. 581, § 3; Ga. L. 1994, p. 97, § 43.
+
+<!-- section us-ga/statutes/43/43-46-4 -->
+<a name="43-46-4"></a>
+
+## O.C.G.A. § 43-46-4. Filing application for license with county authorities; contents; fee; transfer of license; scope of license.
+
+<sub>[us-ga/statutes/43/43-46-4](#43-46-4)</sub>
+
+(a) Any transient merchant shall file an application for a license in each county in which the merchant wishes to transact business. The application shall be filed with the tax collector, the tax commissioner, or the county officer who issues business licenses. Such application shall include, but shall not be limited to, the following:
+
+(1) The name and permanent address of the transient merchant;
+
+(2) The name and permanent address of the transient merchant’s registered agent or office;
+
+(3) The type of business to be conducted; and
+
+(4) The date and state of incorporation, when said transient merchant is a corporation.
+
+(b) At the time the application is filed, the applicant shall pay a license fee in an amount to be fixed by the governing authority of the county, which shall be paid into the general county treasury. After the applicant has complied with all the provisions of this chapter, a transient business license shall be issued. Such license is not transferable, is valid only within the territorial limits of the issuing county, is valid only for the business stated on the application, and shall expire one year from the date issued.
+
+*History:* Ga. L. 1980, p. 581, § 4; Ga. L. 1993, p. 787, § 1.
+
+<!-- section us-ga/statutes/43/43-46-5 -->
+<a name="43-46-5"></a>
+
+## O.C.G.A. § 43-46-5. Registered agents for receipt of process, notice, or demands; procedure if no registered agent designated.
+
+<sub>[us-ga/statutes/43/43-46-5](#43-46-5)</sub>
+
+(a) Any transient merchant required to have a registered agent under Code Section 43-46-3 shall file the name and permanent address of such registered agent with the clerk of the superior court of the county.
+
+(b) Such registered agent shall be a resident of the county. Such agent may be served with any process, notice, or demand required or permitted by law to be served upon the transient merchant, in the same manner provided by law for the service of a summons and complaint.
+
+(c) Such registered agent shall agree in writing to act as such agent and a copy of the agreement shall be filed with the license application.
+
+(d) The clerk of the superior court shall maintain an alphabetical record of all transient merchants and the names and addresses of their registered agents.
+
+(e) Whenever a transient merchant doing business or having done business in any county within this state shall fail to have or maintain a registered agent in the county, or whenever any such registered agent cannot with due diligence be found at his permanent address, the clerk of the superior court of said county shall be an agent of such transient merchant upon whom any such process, notice, or demand may be served. Service on the clerk of the superior court of any such process, notice, or demand shall be made by delivering to and leaving with him, or any person designated by the clerk of the superior court to receive such service, duplicate copies of such process, notice, or demand. In the event such process, notice, or demand is served on the clerk of the superior court, he shall immediately cause one of such copies to be forwarded by registered or certified mail or statutory overnight delivery to the permanent address of said transient merchant. Any such service shall be answerable in not less than 30 days.
+
+(f) Nothing contained in this Code section shall limit or affect the right to serve any process, notice, or demand in any other manner permitted by law.
+
+*History:* Ga. L. 1980, p. 581, § 5; Ga. L. 2000, p. 1589, § 3.
+
+<!-- section us-ga/statutes/43/43-46-6 -->
+<a name="43-46-6"></a>
+
+## O.C.G.A. § 43-46-6. Exceptions to licensing requirements.
+
+<sub>[us-ga/statutes/43/43-46-6](#43-46-6)</sub>
+
+(a) The licensing provisions of this chapter shall not apply to any transient merchant engaged in business solely within a county which does not require the issuance of business licenses.
+
+(b) The licensing provisions of this chapter shall not apply to any transient merchant engaged in business solely within the corporate limits of a municipality when:
+
+(1) Such municipality requires a transient business license; and
+
+(2) Said transient merchant has such license.
+
+*History:* Ga. L. 1980, p. 581, § 6.
+
+<!-- section us-ga/statutes/43/43-46-7 -->
+<a name="43-46-7"></a>
+
+## O.C.G.A. § 43-46-7. Penalty; violation of chapter as constituting an unfair or deceptive act.
+
+<sub>[us-ga/statutes/43/43-46-7](#43-46-7)</sub>
+
+(a) Any person, firm, or corporation who violates this chapter shall be guilty of a misdemeanor.
+
+(b) In addition to the criminal penalty provided in subsection (a) of this Code section, any violation of this chapter shall constitute an unfair or deceptive act under Part 2 of Article 15 of Chapter 1 of Title 10, the “Fair Business Practices Act of 1975.”
+
+*History:* Ga. L. 1980, p. 581, § 7.

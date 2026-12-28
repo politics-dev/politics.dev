@@ -1,0 +1,69 @@
+---
+code: us-ga/statutes/50
+place: us-ga
+title: "Title 50. State Government"
+chapter: "Chapter 15. Public Lawsuits"
+sections: 4
+words: 800
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 15. Public Lawsuits
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 50. State Government](README.md) › **Chapter 15. Public Lawsuits**
+
+4 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 50-15-1. Definitions.](#50-15-1)
+- [O.C.G.A. § 50-15-2. Petition by political subdivision for posting of bond by opposing party or intervenor; hearing; dismissal upon failure to file bond; appeal.](#50-15-2)
+- [O.C.G.A. § 50-15-3. Expeditious hearing and determination of lawsuits and appeals.](#50-15-3)
+- [O.C.G.A. § 50-15-4. Commencement of subsequent actions.](#50-15-4)
+
+<!-- section us-ga/statutes/50/50-15-1 -->
+<a name="50-15-1"></a>
+
+## O.C.G.A. § 50-15-1. Definitions.
+
+<sub>[us-ga/statutes/50/50-15-1](#50-15-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Political subdivision” means the state or any local subdivision of the state or public instrumentality or public corporate body created by or under authority of state law, including, but not limited to, municipalities, counties, school districts, special taxing districts, conservation districts, authorities, and any other state or local public instrumentality or corporation which has the right to bring and defend actions or to issue its bonds or other obligations as evidence of indebtedness under any provision of law and also means any corporate or other entity which leases a public improvement to such political subdivision; and the term also means the governing body of such political subdivision and its members and officers in their official capacity.
+
+(2) “Public lawsuit” means any action whereby the validity, reasonability, soundness, location, wisdom, feasibility, extent, or character of construction, improvement, financing, or leasing of any public improvement, project, or facility by any political subdivision, as owner or as lessee, is questioned directly or indirectly, including, but not limited to, actions for declaratory judgments or injunctions or interventions to declare invalid or to enjoin or to prevent such construction, improvement, financing, or leasing as lessor or as lessee and means any action to prevent or declare invalid or enjoin the creation, organization, or formation of any such political subdivision. This definition as used in this chapter shall not be construed to broaden any right of action as is validly limited by applicable law.
+
+*History:* Ga. L. 1969, p. 815, § 1.
+
+<!-- section us-ga/statutes/50/50-15-2 -->
+<a name="50-15-2"></a>
+
+## O.C.G.A. § 50-15-2. Petition by political subdivision for posting of bond by opposing party or intervenor; hearing; dismissal upon failure to file bond; appeal.
+
+<sub>[us-ga/statutes/50/50-15-2](#50-15-2)</sub>
+
+At any time prior to the final determination of a public lawsuit in the trial court or on appeal, any political subdivision which is a party to the action may petition for an order of the court that the opposing party or parties or intervenors be dismissed unless such opposing party or parties or intervenors post a bond with surety to be approved by the court payable to the moving party for the payment of all damages and costs which may accrue by reason of such opposition or intervention in the event the moving party prevails. The moving party shall obtain from a judge of the court an order requiring the opposing party or parties or intervenors to appear at such time and place within 20 days from the filing of the petition as the judge may direct and to show cause, if any exists, why the prayers of the petition should not be granted. The petition and order shall be served in the manner provided by law for the service of orders and pleadings subsequent to the original complaint. If, at the hearing of the petition on the order to show cause, the court determines that it is in the public interest to do so, the court shall set the amount of bond to be filed by the opposing party or parties or intervenors in an amount found by the court to cover all damage and costs which may accrue to the political subdivision by reason of the opposition or intervention in the event the political subdivision prevails. In the event the bond is not filed by the opposing party or parties or intervenors with surety approved by the court within ten days after the order is entered, the opposing party or parties or intervenors shall be dismissed by operation of law. Either the opposing party or parties or intervenors or the political subdivision may appeal the order under the procedure provided by law in cases of injunction. The appellate court may stay the lower court order pending its own decision, may set a bond to be filed by the opposing party or parties or intervenors in connection therewith, may modify the order of the lower court, or may enter its order as a final order in the case. In the event no bond is filed as provided in this Code section, the opposing party or parties or intervenors shall be dismissed by operation of law; and, upon final determination of the case, no court shall have further jurisdiction of any action involving any issue which was or could have been raised therein.
+
+*History:* Ga. L. 1969, p. 815, § 2.
+
+<!-- section us-ga/statutes/50/50-15-3 -->
+<a name="50-15-3"></a>
+
+## O.C.G.A. § 50-15-3. Expeditious hearing and determination of lawsuits and appeals.
+
+<sub>[us-ga/statutes/50/50-15-3](#50-15-3)</sub>
+
+The trial of a public lawsuit, the hearing of any appeal therefrom, and the determination of such lawsuit and appeal shall be advanced by the trial court and by the appellate court respectively, without request of any party, as expeditiously as is reasonably possible.
+
+*History:* Ga. L. 1969, p. 815, § 3.
+
+<!-- section us-ga/statutes/50/50-15-4 -->
+<a name="50-15-4"></a>
+
+## O.C.G.A. § 50-15-4. Commencement of subsequent actions.
+
+<sub>[us-ga/statutes/50/50-15-4](#50-15-4)</sub>
+
+After a public lawsuit is commenced, no other action relating to the same subject matter shall be commenced, and no trial court shall have jurisdiction of any such subsequent action. This provision, however, shall not diminish any right of intervention of any person or the right of any person to become a named party in a public lawsuit; and nothing herein contained shall be construed as adversely affecting the constitutional rights of any citizen or taxpayer.
+
+*History:* Ga. L. 1969, p. 815, § 4.

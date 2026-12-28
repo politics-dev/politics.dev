@@ -1,0 +1,365 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 49. Reinsurance Intermediaries"
+sections: 11
+words: 3339
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 49. Reinsurance Intermediaries
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 49. Reinsurance Intermediaries**
+
+11 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-49-1. Short title.](#33-49-1)
+- [O.C.G.A. § 33-49-2. Definitions.](#33-49-2)
+- [O.C.G.A. § 33-49-3. Brokers and managers required to be licensed producers; surety bond; errors and omissions policy; reinsurance intermediary license; exemption.](#33-49-3)
+- [O.C.G.A. § 33-49-4. Written authorization of relationship required; contents.](#33-49-4)
+- [O.C.G.A. § 33-49-5. Retention of records.](#33-49-5)
+- [O.C.G.A. § 33-49-6. Prohibition against employing unlicensed broker or individual employed by broker; annual statement of broker’s financial condition required.](#33-49-6)
+- [O.C.G.A. § 33-49-7. Written contract required between manager and reinsurer; contents.](#33-49-7)
+- [O.C.G.A. § 33-49-8. Restrictions on manager’s operations.](#33-49-8)
+- [O.C.G.A. § 33-49-9. Restrictions on reinsurer’s operations.](#33-49-9)
+- [O.C.G.A. § 33-49-10. Examination of reinsurance intermediaries and managers by Commissioner.](#33-49-10)
+- [O.C.G.A. § 33-49-11. Violations; penalties.](#33-49-11)
+
+<!-- section us-ga/statutes/33/33-49-1 -->
+<a name="33-49-1"></a>
+
+## O.C.G.A. § 33-49-1. Short title.
+
+<sub>[us-ga/statutes/33/33-49-1](#33-49-1)</sub>
+
+This chapter shall be known and may be cited as the “Reinsurance Intermediary Act.”
+
+*History:* Code 1981, § 33-49-1 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-2 -->
+<a name="33-49-2"></a>
+
+## O.C.G.A. § 33-49-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-49-2](#33-49-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Actuary” means a person who is a member in good standing of the American Academy of Actuaries.
+
+(2) “Controlling person” means any person, firm, association, or corporation who directly or indirectly has the power to direct or cause to be directed the management, control, or activities of the reinsurance intermediary.
+
+(3) “Insurer” means any person, firm, association, or corporation duly licensed in this state pursuant to the applicable provisions of the insurance law as an insurer.
+
+(4) “Licensed producer” means an agent, broker, or reinsurance intermediary licensed pursuant to the applicable provision of this title.
+
+(5) “Qualified United States financial institution” means an institution that:
+
+(A) Is organized or, in the case of a United States office of a foreign banking organization, licensed under the laws of the United States or any state thereof;
+
+(B) Is regulated, supervised, and examined by United States federal or state authorities having regulatory authority over banks and trust companies; and
+
+(C) Has been determined by either the Commissioner or the Securities Valuation Office of the National Association of Insurance Commissioners to meet such standards of financial condition and standing as are considered necessary and appropriate to regulate the quality of financial institutions whose letters of credit will be acceptable to the Commissioner.
+
+(6) “Reinsurance intermediary” means a reinsurance intermediary broker or a reinsurance intermediary manager as these terms are defined in paragraphs (7) and (8) of this Code section.
+
+(7) “Reinsurance intermediary broker” or “broker” means any person, other than an officer or employee of the ceding insurer, firm, association, or corporation who solicits, negotiates, or places reinsurance cessions or retrocessions on behalf of a ceding insurer without the authority or power to bind reinsurance on behalf of such insurer.
+
+(8) “Reinsurance intermediary manager” or “manager” means any person, firm, association, or corporation who has authority to bind or manages all or part of the assumed reinsurance business of a reinsurer, including the management of a separate division, department, or underwriting office, and acts as an agent for such reinsurer whether known as a reinsurance intermediary manager, manager, or other similar term. Notwithstanding the above, for the purposes of this chapter the following persons shall not be considered as reinsurance intermediary managers with respect to such reinsurer:
+
+(A) An employee of the reinsurer;
+
+(B) A United States manager of the United States branch of an alien reinsurer;
+
+(C) An underwriting manager which, pursuant to contract, manages all the reinsurance operations of the reinsurer, is under common control with the reinsurer, subject to Chapter 13 of this title, and whose compensation is not based on the volume of premiums written; or
+
+(D) The manager of a group, association, pool, or organization of insurers which engages in joint underwriting or joint reinsurance and who is subject to examination by the commissioner of insurance of the state in which the manager’s principal business office is located.
+
+(9) “Reinsurer” means any person, firm, association, or corporation duly licensed in this state pursuant to the applicable provisions of this title as an insurer with the authority to assume reinsurance.
+
+(10) “To be in violation” means that the reinsurance intermediary, insurer, or reinsurer for whom the reinsurance intermediary was acting failed to substantially comply with the provisions of this chapter.
+
+*History:* Code 1981, § 33-49-2 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-3 -->
+<a name="33-49-3"></a>
+
+## O.C.G.A. § 33-49-3. Brokers and managers required to be licensed producers; surety bond; errors and omissions policy; reinsurance intermediary license; exemption.
+
+<sub>[us-ga/statutes/33/33-49-3](#33-49-3)</sub>
+
+(a) No person, firm, association, or corporation shall act as a broker in this state if the broker maintains an office either directly or as a member or employee of a firm or association or as an officer, director, or employee of a corporation:
+
+(1) In this state, unless such broker is a licensed producer in this state; or
+
+(2) In another state, unless such broker is a licensed producer in this state or another state having a law substantially similar to this chapter or unless such broker is licensed in this state as a nonresident reinsurance intermediary.
+
+(b) No person, firm, association, or corporation shall act as a manager:
+
+(1) For a reinsurer domiciled in this state, unless such manager is a licensed producer in this state;
+
+(2) In this state, if the manager maintains an office either directly or as a member or employee of a firm or association or as an officer, director, or employee of a corporation in this state, unless such manager is a licensed producer in this state;
+
+(3) In another state for a nondomestic insurer, unless such manager is a licensed producer in this state or another state having a law substantially similar to this chapter or such person is licensed in this state as a nonresident reinsurance intermediary.
+
+(c) The Commissioner may require a manager subject to subsection (b) of this Code section to:
+
+(1) File a bond in an amount from an insurer acceptable to the Commissioner for the protection of the reinsurer; and
+
+(2) Maintain an errors and omissions policy in an amount acceptable to the Commissioner.
+
+(d)
+
+(1) The Commissioner may issue a reinsurance intermediary license to any person, firm, association, or corporation who has complied with the requirements of this chapter. Any such license issued to a firm or association will authorize all the members of such firm or association and any designated employees to act as reinsurance intermediaries under the license, and all such authorized persons shall be named in the application and any supplements thereto. Any such license issued to a corporation shall authorize all of the officers, and any designated employees and directors thereof, to act as reinsurance intermediaries on behalf of such corporation, and all such authorized persons shall be named in the application and any supplements thereto.
+
+(2) If the applicant for a reinsurance intermediary license is a nonresident, such applicant, as a condition precedent to receiving or holding a license, shall designate the Commissioner as agent for service of process in the manner, and with the same legal effect, provided for by this chapter for designation of service of process upon unauthorized insurers; and also shall furnish the Commissioner with the name and address of a resident of this state upon whom notices or orders of the Commissioner or process affecting such nonresident reinsurance intermediary may be served. Such licensee shall promptly notify the Commissioner in writing of every change in its designated agent for service of process, and such change shall not become effective until acknowledged by the Commissioner.
+
+(e) The Commissioner may refuse to issue a reinsurance intermediary license if in his judgment the applicant; any person named on the application; any member, principal, officer, or director of the applicant; or any controlling person of such applicant is not trustworthy to act as a reinsurance intermediary or that any of the foregoing has given cause for revocation or suspension of such license or has failed to comply with any prerequisite for the issuance of such license. Upon written request therefor, the Commissioner will furnish a summary of the basis for refusal to issue a license, which document shall be privileged and not subject to Article 4 of Chapter 18 of Title 50, relating to the inspection of public records.
+
+(f) Licensed attorneys at law of this state when acting in their professional capacity as such shall be exempt from this Code section.
+
+*History:* Code 1981, § 33-49-3 , enacted by Ga. L. 1991, p. 1424, § 8; Ga. L. 1996, p. 6, § 33.
+
+<!-- section us-ga/statutes/33/33-49-4 -->
+<a name="33-49-4"></a>
+
+## O.C.G.A. § 33-49-4. Written authorization of relationship required; contents.
+
+<sub>[us-ga/statutes/33/33-49-4](#33-49-4)</sub>
+
+Transactions between a broker and the insurer it represents in such capacity shall only be entered into pursuant to a written authorization specifying the responsibilities of each party. The authorization shall, at a minimum, provide that:
+
+(1) The insurer may terminate the broker’s authority at any time;
+
+(2) The broker will render accounts to the insurer accurately detailing all material transactions, including information necessary to support all commissions, charges, and other fees received by or owing to the broker, and remit all funds due to the insurer within 30 days of receipt;
+
+(3) All funds collected for the insurer’s account will be held by the broker in a fiduciary capacity in a bank which is a qualified United States financial institution;
+
+(4) The broker will comply with Code Section 33-49-5;
+
+(5) The broker will comply with the written standards established by the insurer for the cession or retrocession of all risks; and
+
+(6) The broker will disclose to the insurer any relationship with any reinsurer to which business will be ceded or retroceded.
+
+*History:* Code 1981, § 33-49-4 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-5 -->
+<a name="33-49-5"></a>
+
+## O.C.G.A. § 33-49-5. Retention of records.
+
+<sub>[us-ga/statutes/33/33-49-5](#33-49-5)</sub>
+
+(a) For at least ten years after expiration of each contract of reinsurance transacted by the broker, the broker will keep a complete record for each transaction showing:
+
+(1) The type of contract, limits, underwriting restrictions, classes or risks, and territory;
+
+(2) The period of coverage, including effective and expiration dates, cancellation provisions, and notice required of cancellation;
+
+(3) Reporting and settlement requirements of balances;
+
+(4) The rate used to compute the reinsurance premium;
+
+(5) The names and addresses of assuming reinsurers;
+
+(6) Rates of all reinsurance commissions, including the commissions on any retrocessions handled by the broker;
+
+(7) Related correspondence and memoranda;
+
+(8) Proof of placement;
+
+(9) Details regarding retrocessions handled by the broker including the identity of retrocessionaires and the percentage of each contract assumed or ceded;
+
+(10) Financial records, including, but not limited to, premium and loss accounts; and
+
+(11) When the broker procures a reinsurance contract on behalf of a licensed ceding insurer:
+
+(A) Directly from any assuming reinsurer, written evidence that the assuming reinsurer has agreed to assume the risk; or
+
+(B) If placed through a representative of the assuming reinsurer, other than an employee, written evidence that such reinsurer has delegated binding authority to the representative.
+
+(b) The insurer will have access and the right to copy and audit all accounts and records maintained by the broker related to its business in a form usable by the insurer.
+
+*History:* Code 1981, § 33-49-5 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-6 -->
+<a name="33-49-6"></a>
+
+## O.C.G.A. § 33-49-6. Prohibition against employing unlicensed broker or individual employed by broker; annual statement of broker’s financial condition required.
+
+<sub>[us-ga/statutes/33/33-49-6](#33-49-6)</sub>
+
+(a) An insurer shall not engage the services of any person, firm, association, or corporation to act as a broker on its behalf unless such person is licensed as required by subsection (a) of Code Section 33-49-3.
+
+(b) An insurer may not employ an individual who is employed by a broker with which it transacts business unless such broker is under common control with the insurer and subject to Chapter 13 of this title.
+
+(c) The insurer shall annually obtain a copy of statements of the financial condition of each broker with which it transacts business.
+
+*History:* Code 1981, § 33-49-6 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-7 -->
+<a name="33-49-7"></a>
+
+## O.C.G.A. § 33-49-7. Written contract required between manager and reinsurer; contents.
+
+<sub>[us-ga/statutes/33/33-49-7](#33-49-7)</sub>
+
+Transactions between a manager and the reinsurer it represents in such capacity shall only be entered into pursuant to a written contract, specifying the responsibilities of each party, which shall be approved by the reinsurer’s board of directors. At least 30 days before such reinsurer assumes or cedes business through such producer, a true copy of the approved contract shall be filed with the Commissioner for approval. The contract shall, at a minimum, provide that:
+
+(1) The reinsurer may terminate the contract for cause upon written notice to the manager. The reinsurer may immediately suspend the authority of the manager to assume or cede business during the pendency of any dispute regarding the cause for termination;
+
+(2) The manager will render accounts to the reinsurer accurately detailing all material transactions, including information necessary to support all commissions, charges, and other fees received by or owing to the manager, and remit all funds due under the contract to the reinsurer on not less than a monthly basis;
+
+(3) All funds collected for the reinsurer’s account will be held by the manager in a fiduciary capacity in a bank which is a qualified United States financial institution as defined in paragraph (5) of Code Section 33-49-2. The manager may retain no more than three months’ estimated claims payments and allocated loss adjustment expenses. The manager shall maintain a separate bank account for each reinsurer that it represents;
+
+(4) For at least ten years after expiration of each contract of reinsurance transacted by the manager, the manager will keep a complete record for each transaction showing:
+
+(A) The type of contract, limits, underwriting restrictions, classes or risks, and territory;
+
+(B) The period of coverage, including effective and expiration dates, cancellation provisions and notice required of cancellation, and disposition of outstanding reserves on covered risks;
+
+(C) Reporting and settlement requirements of balances;
+
+(D) The rate used to compute the reinsurance premium;
+
+(E) The names and addresses of reinsurers;
+
+(F) Rates of all reinsurance commissions, including the commissions on any retrocessions handled by the manager;
+
+(G) Related correspondence and memoranda;
+
+(H) Proof of placement;
+
+(I) Details regarding retrocessions handled by the manager, as permitted by subsection (d) of Code Section 33-49-9, including the identity of retrocessionaires and the percentage of each contract assumed or ceded;
+
+(J) Financial records, including, but not limited to, premium and loss accounts; and
+
+(K) When the manager places a reinsurance contract on behalf of a ceding insurer:
+
+(i) Directly from any assuming reinsurer, written evidence that the assuming reinsurer has agreed to assume the risk; or
+
+(ii) If placed through a representative of the assuming reinsurer, other than an employee, written evidence that such reinsurer has delegated binding authority to the representative;
+
+(5) The reinsurer will have access and the right to copy all accounts and records maintained by the manager related to its business in a form usable by the reinsurer;
+
+(6) The contract cannot be assigned in whole or in part by the manager;
+
+(7) The manager will comply with the written underwriting and rating standards established by the insurer for the acceptance, rejection, or cession of all risks;
+
+(8) The rates, terms, and purposes of commissions, charges, and other fees which the manager may levy against the reinsurer are set forth;
+
+(9) If the contract permits the manager to settle claims on behalf of the reinsurer:
+
+(A) All claims will be reported to the reinsurer in a timely manner;
+
+(B) A copy of the claim file will be sent to the reinsurer at its request or as soon as it becomes known that the claim:
+
+(i) Has the potential to exceed the lesser of an amount determined by the Commissioner or the limit set by the reinsurer;
+
+(ii) Involves a coverage dispute;
+
+(iii) May exceed the manager’s claims settlement authority;
+
+(iv) Is open for more than six months; or
+
+(v) Is closed by payment of the lesser of an amount set by the Commissioner or an amount set by the reinsurer;
+
+(C) All claim files will be the joint property of the reinsurer and manager. However, upon an order of liquidation of the reinsurer such files shall become the sole property of the reinsurer or its estate; the manager shall have reasonable access to and the right to copy the files on a timely basis; and
+
+(D) Any settlement authority granted to the manager may be terminated for cause upon the reinsurer’s written notice to the manager or upon the termination of the contract. The reinsurer may suspend the settlement authority during the pendency of the dispute regarding the cause of termination;
+
+(10) If the contract provides for a sharing of interim profits by the manager, that such interim profits will not be paid until one year after the end of each underwriting period for property business and five years after the end of each underwriting period for casualty business or a later period set by the Commissioner for specified lines of insurance and not until the adequacy of reserves on remaining claims has been verified pursuant to subsection (c) of Code Section 33-49-9;
+
+(11) The manager will annually provide the reinsurer with a statement of its financial condition prepared by an independent certified accountant;
+
+(12) The reinsurer shall periodically and at least semi-annually conduct an on-site review of the underwriting and claims processing operations of the manager;
+
+(13) The manager will disclose to the reinsurer any relationship it has with any insurer prior to ceding or assuming any business with such insurer pursuant to this contract; and
+
+(14) Within the scope of its actual or apparent authority the acts of the manager shall be deemed to be the acts of the reinsurer on whose behalf it is acting.
+
+*History:* Code 1981, § 33-49-7 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-8 -->
+<a name="33-49-8"></a>
+
+## O.C.G.A. § 33-49-8. Restrictions on manager’s operations.
+
+<sub>[us-ga/statutes/33/33-49-8](#33-49-8)</sub>
+
+The manager shall not:
+
+(1) Cede retrocessions on behalf of the reinsurer, except that the manager may cede facultative retrocessions pursuant to obligatory facultative agreements if the contract with the reinsurer contains reinsurance underwriting guidelines for such retrocessions. Such guidelines shall include a list of reinsurers with which such automatic agreements are in effect, and for each such reinsurer, the coverages and amounts or percentages that may be reinsured, and commission schedules;
+
+(2) Commit the reinsurer to participate in reinsurance syndicates;
+
+(3) Appoint any producer without assuring that the producer is lawfully licensed to transact the type of reinsurance for which he is appointed;
+
+(4) Without prior approval of the reinsurer, pay or commit the reinsurer to pay a claim, net of retrocessions, that exceeds the lesser of an amount specified by the reinsurer or 1 percent of the reinsurer’s policyholder’s surplus as of December 31 of the last complete calendar year;
+
+(5) Collect any payment from a retrocessionaire or commit the reinsurer to any claim settlement with a retrocessionaire, without prior approval of the reinsurer. If prior approval is given, a report must be promptly forwarded to the reinsurer;
+
+(6) Jointly employ an individual who is employed by the reinsurer unless such manager is under common control with the reinsurer subject to Chapter 13 of this title; or
+
+(7) Appoint a submanager.
+
+*History:* Code 1981, § 33-49-8 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-9 -->
+<a name="33-49-9"></a>
+
+## O.C.G.A. § 33-49-9. Restrictions on reinsurer’s operations.
+
+<sub>[us-ga/statutes/33/33-49-9](#33-49-9)</sub>
+
+(a) A reinsurer shall not engage the services of any person, firm, association, or corporation to act as a manager on its behalf unless such person is licensed as required by subsection (b) of Code Section 33-49-3.
+
+(b) The reinsurer shall annually obtain a copy of statements of the financial condition of each manager which such reinsurer has engaged prepared by an independent certified accountant in a form acceptable to the Commissioner.
+
+(c) If a manager establishes loss reserves, the reinsurer shall annually obtain the opinion of an actuary attesting to the adequacy of loss reserves established for losses incurred and outstanding on business produced by the manager. This opinion shall be in addition to any other required loss reserve certification.
+
+(d) Binding authority for all retrocessional contracts or participation in reinsurance syndicates shall rest with an officer of the reinsurer who shall not be affiliated with the manager.
+
+(e) Within 30 days of termination of a contract with a manager, the reinsurer shall provide written notification of such termination to the Commissioner.
+
+(f) A reinsurer shall not appoint to its board of directors any officer, director, employee, controlling shareholder, or subproducer of its manager. This subsection shall not apply to relationships governed by Chapter 13 or Chapter 48 of this title.
+
+*History:* Code 1981, § 33-49-9 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-10 -->
+<a name="33-49-10"></a>
+
+## O.C.G.A. § 33-49-10. Examination of reinsurance intermediaries and managers by Commissioner.
+
+<sub>[us-ga/statutes/33/33-49-10](#33-49-10)</sub>
+
+(a) A reinsurance intermediary shall be subject to examination by the Commissioner. The Commissioner shall have access to all books, bank accounts, and records of the reinsurance intermediary in a form usable to the Commissioner.
+
+(b) A manager may be examined as if it were the reinsurer.
+
+*History:* Code 1981, § 33-49-10 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-49-11 -->
+<a name="33-49-11"></a>
+
+## O.C.G.A. § 33-49-11. Violations; penalties.
+
+<sub>[us-ga/statutes/33/33-49-11](#33-49-11)</sub>
+
+(a) A reinsurance intermediary, insurer, or reinsurer found by the Commissioner, after a hearing conducted in accordance with Chapter 2 of this title, to be in violation of any provision of this chapter, shall:
+
+(1) For each separate violation, pay a penalty in an amount not exceeding $10,000.00;
+
+(2) Be subject to revocation or suspension of its license; and
+
+(3) If a violation was committed by the reinsurance intermediary, such reinsurance intermediary shall make restitution to the insurer, reinsurer, rehabilitator, or liquidator of the insurer or reinsurer for the net losses incurred by the insurer or reinsurer attributable to such violation.
+
+(b) The decision, determination, or order of the Commissioner pursuant to subsection (a) of this Code section shall be subject to judicial review pursuant to Chapter 2 of this title.
+
+(c) Nothing contained in this Code section shall affect the right of the Commissioner to impose any other penalties provided in this title.
+
+(d) Nothing contained in this chapter is intended to or shall in any manner limit or restrict the rights of policyholders, claimants, creditors, or other third parties or confer any rights to such persons.
+
+*History:* Code 1981, § 33-49-11 , enacted by Ga. L. 1991, p. 1424, § 8.

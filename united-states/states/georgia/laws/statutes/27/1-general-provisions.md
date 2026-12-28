@@ -1,0 +1,967 @@
+---
+code: us-ga/statutes/27
+place: us-ga
+title: "Title 27. Game And Fish"
+chapter: "Chapter 1. General Provisions"
+sections: 40
+words: 11862
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 27. Game And Fish](README.md) › **Chapter 1. General Provisions**
+
+40 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 27-1-1. Short title.](#27-1-1)
+- [O.C.G.A. § 27-1-2. Definitions.](#27-1-2)
+- [O.C.G.A. § 27-1-3. Legislative declarations; ownership and custody of wildlife; preservation of hunting and fishing opportunities; promotion and right to hunt, trap, or fish; local regulation; general offenses.](#27-1-3)
+- [O.C.G.A. § 27-1-4. Powers and duties of board generally.](#27-1-4)
+- [O.C.G.A. § 27-1-5. Applicability of “Georgia Administrative Procedure Act” to rules and regulations promulgated by board; affirmation of decision by operation of law; appellate review.](#27-1-5)
+- [O.C.G.A. § 27-1-6. Powers and duties of department generally.](#27-1-6)
+- [O.C.G.A. § 27-1-7. Technical assistance for control or elimination of wild or abandoned dogs.](#27-1-7)
+- [O.C.G.A. § 27-1-8. Construction of fish ladders; requiring construction by private persons; assessment of cost upon refusal; issuance of execution.](#27-1-8)
+- [O.C.G.A. § 27-1-9. Consent to federal rules and regulations pursuant to federal law authorizing purchase of land by United States government for river navigability purposes.](#27-1-9)
+- [O.C.G.A. § 27-1-10. Assent to federal law respecting wildlife conservation and restoration projects, fish restoration projects, wildlife conservation education, and wildlife associated recreation projects.](#27-1-10)
+- [O.C.G.A. § 27-1-11. Consent to acquisition of land by United States government for conservation purposes; notice of intended use.](#27-1-11)
+- [O.C.G.A. § 27-1-12. Federal-state cooperation in protection and management of wildlife in national forest; powers of board.](#27-1-12)
+- [O.C.G.A. § 27-1-13. Disposition of funds received by department; appropriations; grants and donations for natural resources conservation camps.](#27-1-13)
+- [O.C.G.A. § 27-1-14. Disposition of fines and bond forfeitures.](#27-1-14)
+- [O.C.G.A. § 27-1-15. \[Reserved\] Wildlife technicians.](#27-1-15)
+- [O.C.G.A. § 27-1-16. Establishment of unit of game wardens; qualifications, appointment, and supervisory personnel; retention of badge and weapon upon disability retirement.](#27-1-16)
+- [O.C.G.A. § 27-1-17. Deputy game wardens.](#27-1-17)
+- [O.C.G.A. § 27-1-18. Powers of game wardens generally.](#27-1-18)
+- [O.C.G.A. § 27-1-19. Power of game wardens and deputy game wardens to arrest persons; procedure upon failure of person arrested to appear to answer charges.](#27-1-19)
+- [O.C.G.A. § 27-1-20. Additional powers of game wardens; functions of other agencies assigned to department.](#27-1-20)
+- [O.C.G.A. § 27-1-21. Seizure and disposal of wildlife illegally taken or possessed; civil action by possessor; disposal of wildlife unable to be stored; disposition of unmarketable items.](#27-1-21)
+- [O.C.G.A. § 27-1-22. Taking, possessing, and releasing of wildlife generally.](#27-1-22)
+- [O.C.G.A. § 27-1-23. Inspection of business premises and records of commercial license holders.](#27-1-23)
+- [O.C.G.A. § 27-1-24. Inspection of vessels and boats.](#27-1-24)
+- [O.C.G.A. § 27-1-25. Interference with arrest or performance of game warden’s duties.](#27-1-25)
+- [O.C.G.A. § 27-1-25.1. Failure or refusal to bring motor vehicle or boat to a stop when ordered to do so.](#27-1-25.1)
+- [O.C.G.A. § 27-1-26. \[Reserved\] Impersonation of conservation officer.](#27-1-26)
+- [O.C.G.A. § 27-1-27. Damaging or destroying department property.](#27-1-27)
+- [O.C.G.A. § 27-1-28. Taking of nongame species.](#27-1-28)
+- [O.C.G.A. § 27-1-29. Sale or purchase of game.](#27-1-29)
+- [O.C.G.A. § 27-1-30. Disturbing or destroying wildlife habitats.](#27-1-30)
+- [O.C.G.A. § 27-1-31. Unlawful possession or use of wildlife; unlawful concealment.](#27-1-31)
+- [O.C.G.A. § 27-1-32. Hiring of another to take wildlife contrary to law.](#27-1-32)
+- [O.C.G.A. § 27-1-33. Noncompliance with laws while on fishing area, fish hatchery, natural area, or wildlife management area; acts constituting criminal trespass.](#27-1-33)
+- [O.C.G.A. § 27-1-34. Defenses not available in prosecutions for violations.](#27-1-34)
+- [O.C.G.A. § 27-1-35. Jurisdiction of probate courts; summons.](#27-1-35)
+- [O.C.G.A. § 27-1-36. Civil enforcement by department; disposition of penalties.](#27-1-36)
+- [O.C.G.A. § 27-1-37. Administrative orders; emergency administrative orders; administrative review.](#27-1-37)
+- [O.C.G.A. § 27-1-38. Penalty for violations of title.](#27-1-38)
+- [O.C.G.A. § 27-1-39. Rules and regulations used to establish criminal violations.](#27-1-39)
+
+<!-- section us-ga/statutes/27/27-1-1 -->
+<a name="27-1-1"></a>
+
+## O.C.G.A. § 27-1-1. Short title.
+
+<sub>[us-ga/statutes/27/27-1-1](#27-1-1)</sub>
+
+This title shall be known and may be cited as the “Game and Fish Code.”
+
+*History:* Code 1933, § 45-101, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-2 -->
+<a name="27-1-2"></a>
+
+## O.C.G.A. § 27-1-2. Definitions.
+
+<sub>[us-ga/statutes/27/27-1-2](#27-1-2)</sub>
+
+As used in this title, the term:
+
+(1) “Adult supervision” means under the command and control of a person 18 years of age or older, with the minor being within sight or hearing distance of such person.
+
+(1.1) “Alligator” means Alligator mississippiensis, commonly known as the American alligator.
+
+(2) “Alligator farming” means the possession, propagation, and any other act involved in the production of live alligators.
+
+(3) “Alligator product” means any product or article made, either wholly or in part, from any part of the hide of an alligator or alligator meat or any other part of an alligator carcass.
+
+(4) “Artificial lure” means any lure which is made completely of natural or colored plastic, wood, cork, rubber, metal, feathers, hair, tinsel, styrofoam, sponge, or string, or any combinations of such materials, in imitation of or as a substitute for natural bait. Such term does not include any item which is sprayed with or containing scented or chemical attractions.
+
+(5) “Bag limit” or “creel limit” means the quantity of wildlife which may be taken, caught, or killed during a specified period.
+
+(5.1) “Bait shrimp cast net” means a cast net constructed of a minimum of three-eighths inch bar mesh.
+
+(6) “Big game” means turkey, deer, and bear.
+
+(7) “Board” means the Board of Natural Resources.
+
+(8) “Bushel” means the present United States standard bushel, as determined by the United States Department of Agriculture, which standard bushel measures 2150.4 cubic inches.
+
+(9) “Business premises” means any place of business operation including, but not limited to, offices, sheds, warehouses, vessels, boats, houses, ponds, and other such locations where commercial activity takes place and specifically includes the equipment used in conducting such activity.
+
+(10) “Carrier” means a person engaged in the business of transporting goods and specifically includes a common carrier, a contract carrier, a private carrier, and a transportation company.
+
+(10.1) “Cast net” means a cone shaped net thrown and retrieved by hand without mechanical assistance and designed to spread out and capture fish and shrimp as the weighted circumference sinks to the bottom and comes together when pulled by a line.
+
+(11) “Catch-out pond” means a fresh-water pond or lake where the owner or operator charges persons a fee for the right to fish therein.
+
+(12) “Clam rake” means a hand-held rake, or a tool consisting of a long handle with a bar that is set transversely with projecting prongs and with a wire basket or enclosure modification, which rake or tool is suitable for scratching and removing mollusks of the class Pelecypoda from estuarine and marine substrates.
+
+(13) “Commercial” means of or relating to buying, selling, or exchanging or offering for purchase, sale, or exchange.
+
+(14) “Commercial crab trap” means an oblong cage or other cubical structure which is constructed of wooden slats, hardware cloth, chicken wire, or other similar material, which has one or more tunnel-shaped entrances which allow ingress but limit egress, which is to be used as a trap, which is designed to be left unattended for long periods of time, and which is used for catching decapod crustaceans, mainly of the species Callinectes sapidus.
+
+(15) “Commercial fish hatchery” means a facility consisting of two or more ponds or a raceway system which is capable of growing fish from eggs, fry, or fingerlings to a commercially salable size and which produces fish from such eggs, fry, or fingerlings for sale more than once annually.
+
+(16) “Commercial fishing” means fishing for the purpose of sale, the sale or offering for sale of fish by the person taking such fish, or fishing with commercial fishing gear.
+
+(17) “Commercial quantities” means an amount equal to one bushel or more.
+
+(18) “Commercial shooting preserve” means any shooting preserve open to the general public for a fee.
+
+(19) “Commercial trapper” means a person who traps on any land other than that belonging to himself or to his immediate family.
+
+(20) “Commissioner” means the commissioner of natural resources.
+
+(21) “Crab” means any crab of the species Callinectes sapidus.
+
+(22) “Department” means the Department of Natural Resources.
+
+(23) “Domestic species” means those taxa of animals which have traditionally lived in a state of dependence on and under the dominion and control of man and have been kept as tame pets, raised as livestock, or used for commercial breeding purposes, including, but not limited to, dogs, cats, horses, cattle, ratites, and chickens. Animals which live in a captive or tame state and which lack a genetic distinction from members of the same taxon living in the wild are presumptively wild animals, except that lawfully obtained farmed fish which are held in confinement in private ponds shall be known as and considered to be “domestic fish,” but only if they are fish species which are either indigenous to Georgia or are fish species which have been recognized prior to 1992 as having an established population in Georgia waters other than private ponds; provided, however, that Morone americana, white perch, shall not be a domestic fish.
+
+(24) “Educational” means of or relating to an attempt to learn or convey information about the characteristics and behavior of wild animals or wildlife, where such an attempt is made:
+
+(A) In a public or private college, university, secondary school, or primary school, which college, university, or school is accredited by either the Georgia Accrediting Commission, Inc., or the Southern Association of Colleges and Schools;
+
+(B) By an independent study conducted in affiliation with any of the institutions mentioned in subparagraph (A) of this paragraph;
+
+(C) By any chartered association or society organized for the purpose of conveying knowledge about such species to its members;
+
+(D) By a research facility; or
+
+(E) By a governmental agency.
+
+(25) “Established bait dealership” means a facility which is used in whole or in part to sell shrimp for bait and which has been inspected by employees of the department and which has been issued a bait dealer license.
+
+(26) “Falconer” means a person licensed according to the laws and rules and regulations pertaining to falconry.
+
+(27) “Falconry” means the sport of taking quarry by means of a trained raptor.
+
+(27.1) “Farmed deer” means fallow deer (Dama dama), axis deer (Axis axis), sika deer (Cervus nippon), red deer and elk (Cervus elaphus), and reindeer and caribou (Rangifer tarandus), and hybrids between these farmed deer species raised for the commercial sale of meat and other parts or for the sale of live animals.
+
+(28) “Feral hog” means any hog which has lived any part of its life in a wild, free-ranging state and is currently in such state or has been taken.
+
+(29) “Fishing” means catching, capturing, taking, or killing fish, mussels, and all seafood and includes all lesser acts such as attempting to catch, capture, or kill by any device or method and every act of direct assistance to any person in catching or attempting to catch fish, mussels, or seafood.
+
+(29.1) “Food shrimp cast net” means:
+
+(29.2) “Fresh-water turtle” means any turtle or its eggs within the families Chelydridae, Emydidae (excluding Malaclemys terrapin and Terrapene carolina), Kinosternidae, and Trionychidae.
+
+(A) Until March 1, 2009, a cast net constructed of a minimum of one-half inch bar mesh; and
+
+(B) On and after March 1, 2009, a cast net constructed of a minimum of five-eighths inch bar mesh.
+
+(30) “Full-time employee” means a person who works at least 30 hours per week for one employer. Expressly excluded from this term is an independent contractor or casual vendor who does not receive regular periodic compensation from one employer.
+
+(31) “Fur-bearing animals” means the following animals: mink, otter, raccoon, fox, opossum, muskrat, skunk, bobcat, and weasel.
+
+(32) “Fur dealer” means a person who purchases or sells raw undressed hides, furs, pelts, or skins of fur-bearing animals and alligator hides or alligator products, excluding alligator meat; provided, however, those persons engaged in wholesale or retail furrier operations, that is, those who engage in the manufacture or production of finished fur or alligator products, shall not be fur dealers for purposes of this title.
+
+(33) “Fur dealer’s agent” means any person who represents the owner of or a dealer in furs, alligator hides, or alligator products for the purpose of selling such furs, alligator hides, or alligator products.
+
+(34) “Game animals” means the following animals: bear, bobcat, deer, fox, opossum, rabbit, raccoon, sea turtles and their eggs, squirrel, cougar (Felis concolor), and all members of the families Alligatoridae and Crocodylidae.
+
+(35) “Game birds” means the following birds: turkey, quail, grouse, and all migratory game birds.
+
+(36) “Game fish” means the following fish, except domestic fish as provided in paragraph (23) of this Code section:
+
+(A) Bass:
+
+(i) Members of the genus micropterus, or the black bass, and their hybrids;
+
+(ii) Striped-white bass hybrids;
+
+(iii) White bass; and
+
+(iv) Striped bass;
+
+(B) Trout:
+
+(i) Rainbow trout;
+
+(ii) Brown trout;
+
+(iii) Brook trout; and
+
+(iv) Any hybrids of the species named in divisions (i), (ii), and (iii) of this subparagraph;
+
+(C) Crappie:
+
+(i) White crappie; and
+
+(ii) Black crappie;
+
+(D) Shad:
+
+(i) American shad; and
+
+(ii) Hickory shad;
+
+(E) Sunfish or bream:
+
+(i) Flier;
+
+(ii) Spotted sunfish (stumpknockers);
+
+(iii) Rockbass (goggleye);
+
+(iv) Shadow bass;
+
+(v) Redbreast sunfish;
+
+(vi) Redear sunfish;
+
+(vii) Bluegill (bream); and
+
+(viii) Warmouth;
+
+(F) Perch:
+
+(i) Walleye; and
+
+(ii) Sauger;
+
+(G) Pickerel:
+
+(i) Chain pickerel;
+
+(ii) Grass pickerel; and
+
+(iii) Redfin pickerel;
+
+(H) Catfish:
+
+(i) Channel catfish; and
+
+(ii) Flathead catfish; and
+
+(I) Red drum.
+
+(37) “Game species” means all game animals, game birds, and game fish.
+
+(38) “Held as pets” means the possession of any wild animal for purposes other than scientific, educational, or public exhibition purposes or other than for sale to the general public or other than for resale to a retail dealer, an exhibition, or a research facility.
+
+(39) “Hunting” means pursuing, shooting, killing, taking, or capturing wildlife or feral hogs. This term also includes acts such as placing, setting, drawing, or using any device used to take wildlife or feral hogs, whether any such act results in taking or not, and includes every act of assistance to any person in taking or attempting to take such wildlife or feral hogs.
+
+(40)
+
+(A) “Immediate family,” except insofar as that term relates to trapping, trappers, and fur dealers, means all persons living in one household under one head of household and bearing a blood or dependent relationship to such head of household.
+
+(B) “Immediate family,” insofar as that term relates to trapping, trappers, and fur dealers, means son, daughter, father, mother, brother, sister, granddaughter, grandson, or spouse.
+
+(40.1) “License” means any document, decal, stamp, permit, or temporary license identification number which authorizes the holder to participate in any activity regulated by the department and which is issued by the department; provided, however, that a temporary license number shall be a valid license for ten days from the date of issuance.
+
+(41) “Licensed bait dealer” means the owner of an established bait dealership within this state who has been properly licensed and bonded pursuant to the applicable laws and regulations.
+
+(42) “May” means is authorized, but not required, and denotes discretion and permission rather than command. When “may” is used in authorizing a certain action to be taken, it shall also include the authorization to change that action.
+
+(43) “Migratory game birds” means all the following birds: brant, coots, cranes, doves, ducks, gallinules, geese, rails, snipe, swans, and woodcock. Birds which are mutations of such birds and birds which are the result of hybridization between such birds or between such birds and other birds are included as migratory game birds.
+
+(44) “Mountain trout” means brook trout, brown trout, rainbow trout, and any hybrids of these species.
+
+(45) “Night” means between the hours of 30 minutes after sunset and 30 minutes before sunrise.
+
+(46) “Nongame fish” means any fish not included within the definition of the term “game fish” in this Code section and is synonymous with the term “rough fish.”
+
+(47) “Peeler” means a crab which has a soft shell fully developed under the hard shell and which has a pink or red line on the outer edge of the swimming paddles.
+
+(48) “Pen raised game bird” means any bobwhite quail, chukar or red-legged partridge, coturnix or Japanese quail, ring-necked pheasant, mallard duck, or black duck which is raised in captivity and is more than two generations removed from the wild.
+
+(49) “Perishable” means likely to deteriorate quickly in quality or value unless given special treatment such as dressing, freezing, or cold storage.
+
+(50) “Person” means any individual, partnership, firm, corporation, association, or other entity.
+
+(51) “Pole and line” means any hand line or any type of pole with a line attached and specifically includes a casting rod, a spinning rod, a fly rod, and all similar hand-held equipment for use with bait or artificial lure; provided, however, such pole and line may only be used to entice fish to strike or bite such bait or lure.
+
+(52) “Private oyster or clam beds” means oyster or clam beds in which the right to plant, cultivate, and harvest oysters and clams is not vested in the state pursuant to Code Sections 44-8-6, 44-8-7, and 44-8-8.
+
+(53) “Private pond” means a body of water wholly on or within the lands of one title from which fish cannot go upstream or downstream or to the lands of another.
+
+(54) “Private shooting preserve” means any shooting preserve owned or leased by an individual, partnership, firm, corporation, association, or other entity and used only by the owners, members, and guests.
+
+(55) “Public exhibition” means any commercial or noncommercial display of wild animals or wildlife to the general public, including displays held in nontraveling facilities in fixed locations or displays held in transient facilities which travel to different parts of the state.
+
+(56) “Public road” means any road open to and intended for use by the public and maintained at public expense.
+
+(57) “Purchase” means to acquire, obtain, or receive or to attempt to acquire, obtain, or receive by exchange of valuable consideration. This term specifically includes barter and exchange.
+
+(58) “Raptor” means a live migratory bird of the order Falconiformes or the order Strigiformes, other than the bald eagle (Haliaeetus leucocephalus) or the golden eagle (Aquila chrysaetos).
+
+(59) “Rats and mice” means any gnawing mammal of the class Mammalia, the subclass Theria, the order Rodentia, and either the family Muridae or the family Cricetidae and the genera Peromyscus, Sigmodon, Oryzomys, or Reithrodontomys.
+
+(60) “Resident” means any citizen of the United States who has been domiciled within the State of Georgia for a period of at least three months. For purposes of issuing or procuring the noncommercial hunting and fishing licenses required by this title, the term “resident” shall include full-time military personnel on active duty and the dependents of such military personnel; provided, however, that requirements for residency as defined in subparagraph (c)(4)(A) of Code Section 27-2-3.1 shall apply to such military personnel and their dependents for all lifetime license types listed in Code Section 27-2-3.1 that are only available to residents. Requirements for residency as defined in subparagraph (c)(4)(A) of Code Section 27-2-3.1 shall also apply to such military personnel and their dependents for all honorary or discounted license types listed in Code Section 27-2-4 and to the landowner exemption in subsection (b) of Code Section 27-2-1, provided that the domicile requirement shall be a period of at least three months.
+
+(61) “Retail fish dealer” means any person engaged in the purchasing, raising, propagating, breeding, or other acquiring or possessing of live fish or fish eggs to be sold or furnished to others for use thereby, other than for resale or for aquaria.
+
+(61.1) “Salt water fishing guide” means a person engaged in the occupation of taking fee-paying anglers fishing in the salt waters of this state.
+
+(61.2) “Salt water fishing pier” means a permanent structure built and maintained for the purpose of providing fishing access in the salt waters of this state and associated with a hotel or motel.
+
+(62) “Scientific” means of or relating to a systematic attempt, made at a public or private college, university, secondary school, or primary school, which college, university, or school is accredited by either the Georgia Accrediting Commission, Inc., or the Southern Association of Colleges and Schools; or made in the course of an independent study conducted in affiliation with any of the aforementioned institutions; or made by any chartered association or society organized for the purpose of conveying knowledge to its members; or made by a research facility or a governmental agency, for the purpose of discovering new knowledge through the possession of wild animals or wildlife for the testing of a theory or hypothesis, such theory or hypothesis to be tested according to the accepted procedures of observation, comparison, objective data collection, and analysis.
+
+(63) “Seafood” means marine and estuarine fauna or flora used as food or of a kind suitable for food and specifically includes, but is not limited to, shrimp taken for bait and horseshoe crabs taken for bait.
+
+(63.1) “Seafood dealer” means any person other than the consumer who purchases, ships, consigns, transfers, barters, accepts, maintains, or packs any marine fishery products received from commercial seafood harvesters or marine aquaculturists for the first time.
+
+(64) “Sell” means to dispose of, transfer, or convey or to attempt to dispose of, transfer, or convey by exchange of money or other valuable consideration. This term specifically includes barter and exchange.
+
+(65) “Shedding facility” means a soft-shell crab facility containing a tank or other enclosure in which peelers are or may be kept alive until they shed their shells and become soft-shell crabs and containing such other equipment as may be prescribed by the department.
+
+(65.1) “Shellfish” means common bivalve mollusks which includes all edible species of oysters, clams, mussels, or other bivalves.
+
+(65.2) “Shellfish management area” means a wildlife management area where shellfish are managed by the state or lessees for the propagation of shellfish.
+
+(66) “Shooting preserve” means any area utilized for the purpose of shooting or taking, or shooting and taking, game birds or pen raised game birds.
+
+(67) “Small game” means all game animals and game birds other than big game.
+
+(68) “Soft-shell crab” means a crab which has just emerged from its old shell and has a new soft, pliable shell.
+
+(69) “Soft-shell crab dealer” means any person operating a shedding facility approved by the department.
+
+(70) “State owned oyster or clam beds” means oyster or clam beds in which the right to plant, cultivate, and harvest oysters and clams is vested in the state pursuant to Code Sections 44-8-6, 44-8-7, and 44-8-8.
+
+(71) “Taking” means killing, capturing, destroying, catching, or seizing.
+
+(71.1) “Ten-foot net” means a trawl with a cork line not to exceed ten feet from tie-to-tie between the first and last mesh across the mouth of the net, a lead line not to exceed 13 feet from tie-to-tie between the first and last mesh across the mouth of the net, and leg lines of equal length. No webbing shall extend toward the door beyond the original brail lines which run vertically between the first tie at each end of the cork line and the first tie at each end of the lead line.
+
+(72) “Trapping” means taking, killing, or capturing wildlife with traps. This term also includes all lesser acts such as placing, setting, or staking such traps, whether such acts result in taking or not, and attempting to take and assisting any person in taking or attempting to take wildlife with traps.
+
+(72.1) “Twenty-foot net” means a trawl with a cork line not to exceed 20 feet from tie-to-tie between the first and last mesh across the mouth of the net, a lead line not to exceed 25 feet from tie-to-tie between the first and last mesh across the mouth of the net, and leg lines of equal length. No webbing shall extend toward the doors beyond the original brail lines which run vertically between the first tie at each end of the cork line and the first tie at each end of the lead line.
+
+(73) “Waters of this state” means any waters within the territorial limits of this state and the marginal sea adjacent to this state and the high seas when navigated as a part of a journey or ride to or from the shore of this state except ponds or lakes not open to the public, whether such ponds or lakes are within the lands of one title or not.
+
+(74) “Wholesale fish dealer” means any person engaged in purchasing, raising, propagating, breeding, or acquiring or possessing live fish or fish eggs to be sold or furnished to others for the purpose of resale, including any person engaged in transporting live fish or fish eggs into this state; provided, however, that any person who holds or sells only “domestic fish” and is registered pursuant to Code Section 27-4-255 or any person who holds or sells fish solely for use in aquaria shall not be considered a wholesale fish dealer.
+
+(75) “Wild animal” means any animal which is not wildlife and is not normally a domestic species in this state. This term specifically includes any hybrid or cross between any combination of a wild animal, wildlife, and a domestic animal. Offspring from all subsequent generations of such crosses or hybrids are wild animals.
+
+(76) “Wild animal business” means the importation, transportation, or possession of any wild animal for the purpose of sale or transfer.
+
+(77) “Wildlife” means any vertebrate or invertebrate animal life indigenous to this state or any species introduced or specified by the board and includes fish, except domestic fish produced by aquaculturists registered under Code Section 27-4-255, mammals, birds, fish, amphibians, reptiles, crustaceans, and mollusks or any part thereof.
+
+*History:* Ga. L. 1911, p. 142, § 11; Ga. L. 1912, p. 113, § 4; Ga. L. 1925, p. 304, § 7; Code 1933, §§ 45-301, 45-328; Ga. L. 1937, p. 675, § 7; Ga. L. 1937-38, Ex. Sess., p. 332, § 4; Ga. L. 1955, p. 483, § 2; Ga. L. 1960, p. 974, § 1; Ga. L. 1961, p. 515, § 1; Ga. L. 1968, p. 497, § 2; Ga. L. 1969, p. 812, § 1; Ga. L. 1971, p. 236, § 1; Ga. L. 1973, p. 274, § 2; Ga. L. 1973, p. 897, § 1; Ga. L. 1976, p. 771, § 1; Code 1933, § 45-102, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1977, p. 1270, § 1; Ga. L. 1978, p. 816, §§ 1-6; Ga. L. 1979, p. 420, §§ 1, 2; Ga. L. 1979, p. 678, §§ 1-12; Ga. L. 1979, p. 800, § 1; Ga. L. 1979, p. 893, §§ 1-3; Ga. L. 1979, p. 1094, §§ 1, 2; Ga. L. 1981, p. 798, § 1; Ga. L. 1985, p. 913, § 1; Ga. L. 1985, p. 1047, §§ 1, 2; Ga. L. 1986, p. 1460, § 3; Ga. L. 1988, p. 848, §§ 1, 2; Ga. L. 1989, p. 1207, § 1; Ga. L. 1989, p. 1579, §§ 1, 2; Ga. L. 1991, p. 693, § 1; Ga. L. 1992, p. 6, § 27; Ga. L. 1992, p. 1507, § 2; Ga. L. 1992, p. 1636, § 1; Ga. L. 1992, p. 2863, § 1; Ga. L. 1993, p. 779, § 1; Ga. L. 1994, p. 600, § 1; Ga. L. 1994, p. 1742, § 1; Ga. L. 1995, p. 244, § 30; Ga. L. 1995, p. 543, § 1; Ga. L. 1995, p. 946, § 1; Ga. L. 1996, p. 980, § 1; Ga. L. 1997, p. 1395, § 3; Ga. L. 1998, p. 783, § 1; Ga. L. 1998, p. 1133, §§ 1, 2, 3; Ga. L. 1999, p. 81, § 27; Ga. L. 2001, p. 323, § 1; Ga. L. 2001, p. 1013, § 1; Ga. L. 2003, p. 140, § 27; Ga. L. 2003, p. 654, § 1; Ga. L. 2004, p. 948, § 2-2; Ga. L. 2007, p. 91, § 1/HB 81; Ga. L. 2007, p. 93, §§ 1, 2/HB 100; Ga. L. 2010, p. 952, § 1/SB 474; Ga. L. 2013, p. 611, § 1/HB 36; Ga. L. 2013, p. 771, § 3/HB 155; Ga. L. 2014, p. 85, § 1/HB 740; Ga. L. 2016, p. 432, § 2/HB 840; Ga. L. 2017, p. 27, § 1/HB 208; Ga. L. 2021, p. 105, § 2-1/HB 362.
+
+<!-- section us-ga/statutes/27/27-1-3 -->
+<a name="27-1-3"></a>
+
+## O.C.G.A. § 27-1-3. Legislative declarations; ownership and custody of wildlife; preservation of hunting and fishing opportunities; promotion and right to hunt, trap, or fish; local regulation; general offenses.
+
+<sub>[us-ga/statutes/27/27-1-3](#27-1-3)</sub>
+
+(a) The General Assembly recognizes that hunting and fishing and the taking of wildlife are a valued part of the cultural heritage of the State of Georgia. The General Assembly further recognizes that such activities play an essential role in the state’s economy and in funding the state’s management programs for game and nongame species alike, and that such activities have also come to play an important and sometimes critical role in the biological management of certain natural communities within this state. In recognition of this cultural heritage and the tradition of stewardship it embodies, and of the important role that hunting and fishing and the taking of wildlife play in the state’s economy and in the preservation and management of the state’s natural communities, the General Assembly declares that Georgia citizens have the right to take fish and wildlife, subject to the laws and regulations adopted by the board for the public good and general welfare, which laws and regulations should be vigorously enforced. The General Assembly further declares that the state’s wildlife resources should be managed in accordance with sound principles of wildlife management, using all appropriate tools, including hunting, fishing, and the taking of wildlife.
+
+(b) The ownership of, jurisdiction over, and control of all wildlife, as defined in this title, are declared to be in the State of Georgia, in its sovereign capacity, to be controlled, regulated, and disposed of in accordance with this title. Wildlife is held in trust by the state for the benefit of its citizens and shall not be reduced to private ownership except as specifically provided for in this title. All wildlife of the State of Georgia is declared to be within the custody of the department for purposes of management and regulation in accordance with this title. However, the State of Georgia, the department, and the board shall be immune from suit and shall not be liable for any damage to life, person, or property caused directly or indirectly by any wildlife.
+
+(c)
+
+(1) To the greatest practical extent, department land management decisions and actions shall not result in any net loss of land acreage available for hunting opportunities on department managed state owned lands that exists on July 1, 2022.
+
+(2) The department has the authority and the responsibility to work with cooperating sportsmen, conservation groups, and others to encourage participation in hunting and fishing at a level to ensure continuation of such activities in perpetuity and no net loss of hunting and fishing opportunity on state owned lands. Further, the department is authorized to promote and encourage hunting, fishing, and other wildlife associated recreation on state managed wildlife areas, public fishing areas, federally owned or managed forests, and other suitable public and private lands of this state.
+
+(d) To hunt, trap, or fish, as defined in this title, or to possess or transport wildlife is declared to be a right to be exercised only in accordance with the laws governing such right. Every person exercising this right does so subject to the authority of the state to regulate hunting, trapping, and fishing for the public good and general welfare; and it shall be unlawful for any person exercising the right of hunting, trapping, fishing, possessing, or transporting wildlife to refuse to permit authorized employees of the department to inspect and count such wildlife to ascertain whether the requirements of the wildlife laws and regulations are being faithfully complied with. Any person who hunts, traps, fishes, possesses, or transports wildlife in violation of the wildlife laws and regulations violates the conditions under which this right is extended; and any wildlife then on his person or within his immediate possession is deemed to be wildlife possessed in violation of the law and is subject to seizure by the department pursuant to Code Section 27-1-21. Nothing in this subsection shall be construed to reduce, infringe upon, or diminish the rights of private property owners as otherwise provided by general law.
+
+(e) It shall be unlawful to hunt, trap, or fish except during an open season for the taking of wildlife, as such open seasons may be established by law or by rules and regulations promulgated by the board or as otherwise provided by law.
+
+(f) It shall be unlawful to hunt, trap, or fish except in compliance with the bag, creel, size, and possession limits and except in accordance with such legal methods and weapons and except at such times and places as may be established by law or by rules and regulations promulgated by the board.
+
+(g) It shall be unlawful to hunt, trap, or fish for any game species after having obtained the daily or season bag or creel limit for that species.
+
+(h) Except as otherwise provided by general law, the power and duty to promulgate rules and regulations relating to hunting, trapping, and fishing rests solely with the board. No political subdivision of the state may regulate hunting, trapping, or fishing by local ordinance; provided, however, that a local government shall not be prohibited from exercising its management rights over real property owned or leased by it for purposes of prohibiting hunting, fishing, or trapping upon the property or for purposes of setting times when access to the property for purposes of hunting, fishing, or trapping in accordance with this title may be permitted. Nothing contained in this Code section shall prohibit municipalities or counties, by ordinance, resolution, or other enactment, from reasonably limiting or prohibiting the discharge of firearms within the boundaries of the political subdivision for purposes of public safety.
+
+(i) A person who takes any wildlife in violation of this title commits the offense of theft by taking. A person who hunts, traps, or fishes in violation of this title commits the offense of criminal attempt. Any person who violates any provision of this Code section shall be guilty of a misdemeanor.
+
+(j) If any court finds that any criminal violation of the provisions of this title is so egregious as to display a willful and reckless disregard for the wildlife of this state, the court may, in its discretion, suspend the violator’s right to hunt, fish, trap, possess, or transport wildlife in this state for a period not to exceed five years. Any person who hunts, fishes, traps, possesses, or transports wildlife in this state in violation of such suspension of rights shall be guilty of a misdemeanor of a high and aggravated nature and upon conviction thereof shall be punished by a fine of not less than $1,500.00 nor more than $5,000.00 or imprisonment for a period not exceeding 12 months or both.
+
+*History:* Ga. L. 1968, p. 497, § 1; Code 1933, § 45-201, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, §§ 13, 14; Ga. L. 1992, p. 2391, § 1; Ga. L. 2001, p. 302, § 1; Ga. L. 2005, p. 655, § 1/SB 206; Ga. L. 2022, p. 738, § 1/HB 1349.
+
+<!-- section us-ga/statutes/27/27-1-4 -->
+<a name="27-1-4"></a>
+
+## O.C.G.A. § 27-1-4. Powers and duties of board generally.
+
+<sub>[us-ga/statutes/27/27-1-4](#27-1-4)</sub>
+
+The board shall have the following powers and duties relative to this title:
+
+(1) Establishment of the general policies to be followed by the department under this title;
+
+(2) Promulgation of all rules and regulations necessary for the administration of this title including, but not limited to, rules and regulations to regulate the times, places, numbers, species, sizes, manner, methods, ways, means, and devices of killing, taking, capturing, transporting, storing, selling, using, and consuming wildlife and to carry out this title, and rules and regulations requiring daily, season, or annual use permits for the privilege of hunting and fishing in designated streams, lakes, or game management areas; and
+
+(3) Promulgation of rules and regulations to protect wildlife, the public, and the natural resources of this state in the event of fire, flood, disease, pollution, or other emergency situation without complying with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.” Such rules and regulations shall have the force and effect of law upon promulgation by the board.
+
+*History:* Ga. L. 1911, p. 137, § 1; Ga. L. 1924, p. 101, §§ 1, 3, 4; Ga. L. 1931, p. 7, § 25; Ga. L. 1937, p. 264, §§ 1, 4, 9; Ga. L. 1943, p. 128, §§ 1, 2, 14; Ga. L. 1955, p. 483, § 3; Ga. L. 1972, p. 1015, § 1527; Ga. L. 1973, p. 344, § 1; Code 1933, § 45-103, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, § 7; Ga. L. 1979, p. 420, § 3; Ga. L. 1987, p. 179, § 1.
+
+<!-- section us-ga/statutes/27/27-1-5 -->
+<a name="27-1-5"></a>
+
+## O.C.G.A. § 27-1-5. Applicability of “Georgia Administrative Procedure Act” to rules and regulations promulgated by board; affirmation of decision by operation of law; appellate review.
+
+<sub>[us-ga/statutes/27/27-1-5](#27-1-5)</sub>
+
+(a) Except as otherwise specifically provided, all rules and regulations promulgated by the board under this title shall be promulgated pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.” For the purposes of this title, rule making under subsection (b) of Code Section 50-13-4 in response to an imminent peril to the public health, safety, or welfare shall include rule making to protect wildlife, the public, and the natural resources of this state in the event of fire, flood, disease, pollution, or other emergency situations.
+
+(b) Notwithstanding any other law to the contrary, when a petition for judicial review of a final decision of the board in any matter arising under this title is filed pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” if the superior court in which the petition for review is filed does not hear the case within 90 days from the date the petition for review is filed with the court, the final decision of the board shall be considered affirmed by operation of law unless a hearing originally scheduled to be heard within the 90 days has been continued to a date certain by order of the court. In the event a hearing is held later than 90 days after the date the petition for review is filed with the court because a hearing originally scheduled to be heard within the 90 days has been continued to a date certain by order of the court, the final decision of the board shall be considered affirmed by operation of law if no order of the court disposing of the issues presented for review has been entered within 30 days after the date of the continued hearing. If a case is heard within 90 days from the date the petition for review is filed, the final decision of the board shall be considered affirmed by operation of law if no order of the court dispositive of the issues presented for review has been entered within 30 days of the date of the hearing.
+
+(c) A decision of the board affirmed by operation of law under subsection (b) of this Code section shall be subject to appellate review in the same manner as a decision of the superior court. The date of entry of judgment for purposes of appeal pursuant to Code Section 5-6-35 of a decision affirmed by operation of law without action of the superior court shall be the last date on which the superior court could have taken action under subsection (b) of this Code section. Upon the setting aside of any such decision of the board, the court may recommit the controversy to the board for further hearing or proceedings in conformity with the judgment and opinion of the court; or such court may enter the proper judgment upon the findings, as the nature of the case may demand. Such decree of the court shall have the same effect and all proceedings in relation thereto shall, subject to the other provisions of this chapter, thereafter be the same as though rendered in an action heard and determined by the court.
+
+(d) Notwithstanding any other law to the contrary, any reference to an administrative law judge or hearing officer in this title shall be to an administrative law judge appointed by the chief state administrative law judge. The decision of the administrative law judge shall constitute the final administrative decision in any matter and any party to the matter, including the commissioner, shall have the right of judicial review in accordance with Chapter 13 of Title 50. Any request for administrative review by an administrative law judge appointed by the chief state administrative law judge shall be filed with the commissioner.
+
+(e) Notwithstanding any other law to the contrary, any reference to a final decision of the Board of Natural Resources in this title shall be to a final administrative decision by an administrative law judge appointed by the chief state administrative law judge.
+
+*History:* Code 1933, § 45-104, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1979, p. 800, § 6; Ga. L. 1982, p. 3, § 27; Ga. L. 1990, p. 223, § 1; Ga. L. 1995, p. 543, § 2.
+
+<!-- section us-ga/statutes/27/27-1-6 -->
+<a name="27-1-6"></a>
+
+## O.C.G.A. § 27-1-6. Powers and duties of department generally.
+
+<sub>[us-ga/statutes/27/27-1-6](#27-1-6)</sub>
+
+The department shall have the following powers and duties:
+
+(1) Subject to all applicable state laws, to acquire by purchase, condemnation, lease, agreement, gift, or devise lands or waters suitable for the purposes enumerated in this paragraph and to develop, operate, and maintain the same for the following purposes:
+
+(A) For fish hatcheries, nursery ponds, game farms, sanctuaries, reservations, and refuges;
+
+(B) For wildlife restoration, propagation, protection, preservation, research, or management; and
+
+(C) For public hunting, fishing, or trapping areas, where the public may hunt, fish, or trap in accordance with the provisions of law and the rules and regulations of the board;
+
+(2) To capture, propagate, transport, purchase, sell, band, or release any species of wildlife for propagation, research, or stocking purposes; to safeguard and enhance the habitat on which the wildlife depends; and to exercise control measures of nuisance or destructive species;
+
+(3) To enter into cooperative agreements with educational institutions and state, federal, and other agencies to promote wildlife management, conservation, and research;
+
+(4) To purchase all uniforms, equipment, and supplies necessary for the administration of this title;
+
+(5) To carry out the operational, field, and administrative functions contained in this title;
+
+(6) To publish in print or electronically and distribute magazines, pamphlets, books, or literature of any nature as may be necessary to inform and educate the public concerning the wildlife resources of the state and the functions, duties, activities, laws, rules, and regulations of the department pursuant to this title and pursuant to any other title;
+
+(7) To keep a public record which correctly discloses all moneys received and expended by the department and all such information as may be necessary or proper in the conduct of the affairs and business of the department. The books and accounts of the department shall be audited in the same way as other books and accounts of the other departments of the state are audited;
+
+(8) To pay to each game warden the expenses incurred by such warden in the performance of his duties;
+
+(9) To contract with private landowners for the purposes of managing and operating public hunting and fishing areas on the property of such private landowners; and
+
+(10) To develop an official waterfowl stamp for the State of Georgia and to issue such stamp to any interested person and to contract with any person granting such person the right to reproduce and market the official waterfowl stamp in stamp, print, poster, or such other form as the department shall determine and to contract with any person for the purpose of promoting, supporting, or otherwise assisting any waterfowl program of the department, including, but not limited to, public education; research; acquisition of wetlands; and management, development, and protection of waterfowl programs; provided, however, that not more than 15 percent of the funds retained by the department, if any, shall be used for law enforcement activities. The department is authorized to establish a special fund to be known as the “Waterfowl Stamp Fund.” This fund shall consist of all moneys paid to the department as royalties, all moneys derived from the sale of any official waterfowl stamp, and all moneys contributed to the fund for the purposes provided in this paragraph and all interest thereon. All balances in the fund shall be deposited in an interest-bearing account identifying the fund and shall be carried forward each year so that no part thereof may be deposited in the general treasury. The department shall administer the fund and may expend moneys held in the fund in furtherance of the purposes provided in this paragraph. Moneys paid into this fund shall be deemed supplemental to and shall in no way supplant funding that would otherwise be appropriate for these purposes. As used in this paragraph, the term “waterfowl” means any species of ducks, swans, or geese.
+
+*History:* Ga. L. 1911, p. 137, §§ 1, 4; Ga. L. 1924, p. 101, §§ 1, 3, 4, 7, 26; Ga. L. 1925, p. 302, § 22; Ga. L. 1925, p. 339, § 31; Ga. L. 1931, p. 7, § 25; Code 1933, §§ 45-106, 45-109; Ga. L. 1937, p. 264, §§ 1, 4, 9; Ga. L. 1943, p. 128, §§ 1, 2, 12, 14; Ga. L. 1945, p. 404, §§ 4, 8; Ga. L. 1952, p. 206, § 1; Ga. L. 1955, p. 483, § 3; Ga. L. 1960, p. 228, § 1; Ga. L. 1966, p. 149, § 1; Ga. L. 1968, p. 497, § 5; Ga. L. 1972, p. 1015, § 1527; Ga. L. 1973, p. 344, § 1; Code 1933, § 45-105, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1985, p. 691, § 1; Ga. L. 1987, p. 357, § 1; Ga. L. 1989, p. 506, § 1; Ga. L. 2010, p. 838, § 10/SB 388; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-7 -->
+<a name="27-1-7"></a>
+
+## O.C.G.A. § 27-1-7. Technical assistance for control or elimination of wild or abandoned dogs.
+
+<sub>[us-ga/statutes/27/27-1-7](#27-1-7)</sub>
+
+Upon the request of the governing authority of a city, county, or combination thereof, the department is authorized to provide technical assistance to the city, county, or combination thereof relative to the control or elimination of wild or abandoned dogs running at large, provided that, with the exception of the technical assistance provided in accordance with this Code section, all costs relative to the control or elimination shall be borne by the city, county, or combination thereof.
+
+*History:* Code 1933, § 45-105.1, enacted by Ga. L. 1979, p. 849, § 1.
+
+<!-- section us-ga/statutes/27/27-1-8 -->
+<a name="27-1-8"></a>
+
+## O.C.G.A. § 27-1-8. Construction of fish ladders; requiring construction by private persons; assessment of cost upon refusal; issuance of execution.
+
+<sub>[us-ga/statutes/27/27-1-8](#27-1-8)</sub>
+
+(a) The department is authorized to provide for the free passage of fish in the fresh-water streams of Georgia for the purpose of spawning and propagating and to erect or cause to be erected fish ladders or other passageways whereby fish may pass over any dam or other obstruction placed in the fresh-water streams of Georgia by any person.
+
+(b) It shall be the duty of the department to give written notice to any person owning, leasing, or constructing any dam or other obstruction which restricts the free passage of fish in the fresh-water streams of this state, which notice shall require the person to provide a suitable fish ladder or passageway over the dam or obstruction. The person shall, within 60 days after the receipt of the notice, provide at his own expense a fish ladder or other suitable passageway for the purpose of allowing fish in such fresh water to pass freely over the dam or obstruction.
+
+(c) Should any person owning, leasing, or constructing any dam or other obstruction in the fresh-water streams of this state fail and refuse to provide a fish ladder or other passageway after receiving the notice, as required in subsection (b) of this Code section, the department is authorized to build or erect a fish ladder or other passageway over the dam or obstruction; and the cost of the same shall be assessed by the department against the person owning, leasing, or constructing the dam or obstruction.
+
+(d) The department is authorized to issue an execution in the nature of a fi. fa. against any person against whom an assessment has been made pursuant to subsection (c) of this Code section. The assessment shall be collected by any sheriff or other authorized officer of the state by means of levy and sale in the same manner as the collection of any other fi. fas.
+
+*History:* Ga. L. 1935, p. 380, §§ 1, 2; Ga. L. 1955, p. 483, § 19; Code 1933, § 45-106, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-9 -->
+<a name="27-1-9"></a>
+
+## O.C.G.A. § 27-1-9. Consent to federal rules and regulations pursuant to federal law authorizing purchase of land by United States government for river navigability purposes.
+
+<sub>[us-ga/statutes/27/27-1-9](#27-1-9)</sub>
+
+The consent of the General Assembly is given to the making by the Congress of the United States or under its authority of all such rules and regulations as the federal government shall determine to be needed in respect to game animals, game and nongame birds, and fish on such lands in the northern part of Georgia as shall have been or may hereafter be purchased by the United States under the terms of the act of Congress of March 1, 1911, entitled “An Act to Enable any state to Cooperate with any other state or states, or with the United States, for the Protection of the Watersheds of Navigable Streams, and to Appoint a Commission for the Acquisition of Lands for the Purpose of Conserving the Navigability of Navigable Rivers” (36 United States Statutes at Large, page 961), and acts of Congress supplementary thereto and amendatory thereof, and in or on the waters thereof.
+
+*History:* Ga. L. 1922, p. 106, § 1; Code 1933, § 45-336; Ga. L. 1955, p. 483, § 24; Code 1933, § 45-110, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-10 -->
+<a name="27-1-10"></a>
+
+## O.C.G.A. § 27-1-10. Assent to federal law respecting wildlife conservation and restoration projects, fish restoration projects, wildlife conservation education, and wildlife associated recreation projects.
+
+<sub>[us-ga/statutes/27/27-1-10](#27-1-10)</sub>
+
+The State of Georgia assents to the provisions of P.L. 75-415 and P.L. 81-681. The department is authorized, empowered, and directed to perform such acts as may be necessary to establish and conduct cooperative wildlife restoration projects as defined in P.L. 75-415, cooperative fish restoration projects as defined in P.L. 81-681, and wildlife conservation and restoration programs, wildlife conservation education, and wildlife associated recreation projects as defined in P.L. 106-553, as well as the regulations promulgated under those federal acts. No funds accruing to the state from license fees paid by hunters or fishermen or interest thereon shall be diverted for any purpose other than the administration of the department and for the study, protection, preservation, restoration, or propagation of fish and wildlife in this state.
+
+*History:* Ga. L. 1943, p. 128, § 11; Ga. L. 1951, p. 673, § 1; Ga. L. 1955, p. 483, §§ 25, 26; Code 1933, §§ 45-111, 45-112, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 2001, p. 1013, § 2.
+
+<!-- section us-ga/statutes/27/27-1-11 -->
+<a name="27-1-11"></a>
+
+## O.C.G.A. § 27-1-11. Consent to acquisition of land by United States government for conservation purposes; notice of intended use.
+
+<sub>[us-ga/statutes/27/27-1-11](#27-1-11)</sub>
+
+(a) The consent of the State of Georgia is given to the acquisition by the United States government by purchase, gift, devise, lease, condemnation, or otherwise of such areas of land or water or of land and water in the State of Georgia as the United States government may deem necessary for the conservation, protection, propagation, and development of all species of fish and wildlife and for other conservation purposes. However, the State of Georgia reserves full and complete jurisdiction and authority over all such areas not incompatible with the administration, maintenance, protection, and control thereof by the United States government under the first terms of any act of Congress authorizing such acquisitions.
+
+(b) The consent given by subsection (a) of this Code section is conditioned on the requirement that, prior to the acquisition, notice shall be given by the federal government to the department of plans stating the specific use to be made of and the specific location and description of the lands desired by the federal government for any such conservation use and, further, that the plan for acquisition of the lands shall be approved by the department.
+
+*History:* Ga. L. 1961, p. 123, § 1; Code 1933, § 45-113, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-12 -->
+<a name="27-1-12"></a>
+
+## O.C.G.A. § 27-1-12. Federal-state cooperation in protection and management of wildlife in national forest; powers of board.
+
+<sub>[us-ga/statutes/27/27-1-12](#27-1-12)</sub>
+
+(a) The department shall have the authority to enter into cooperative agreements with the United States government or with the proper authorities thereof for the protection and management of the wildlife resources of the national forest lands within the State of Georgia and for the restocking of the same with desirable species of wildlife.
+
+(b) After entering into an agreement under subsection (a) of this Code section, the board shall have the authority to close all hunting and fishing in the national forest lands within this state for such period of time as the board may deem necessary. The board shall have authority from time to time to prescribe the season for hunting or fishing in such lands, to prescribe the number of animals, fish, and birds that may be taken from such lands and the size thereof, and to prescribe the conditions under which the same may be taken.
+
+*History:* Ga. L. 1935, p. 375, §§ 1, 2; Ga. L. 1955, p. 483, § 27; Code 1933, § 45-109, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-13 -->
+<a name="27-1-13"></a>
+
+## O.C.G.A. § 27-1-13. Disposition of funds received by department; appropriations; grants and donations for natural resources conservation camps.
+
+<sub>[us-ga/statutes/27/27-1-13](#27-1-13)</sub>
+
+(a) All funds resulting from the operation of the department and from the administration of the laws and regulations pertaining to wildlife, excluding fines, but including all license fees and other income (except that income provided for in subsection (b) of this Code section), shall be paid into the general funds of the state treasury; and each year at least such amount shall be appropriated to the department. The board shall be authorized to establish, by rule or regulation, a procedure to refund fees collected in error or overpayment or to which the department or state is otherwise not entitled.
+
+(b) The department is authorized to accept grants and donations (either monetary or of real or personal property) for the purpose of creating and maintaining natural resources conservation camps in the state. Any donation or grant so received and any income therefrom or any income derived from the operation of any of the camps shall be held and maintained by the department for the exclusive use and the benefit of each of said camps. The board is authorized and directed to promulgate reasonable rules and regulations respecting the operation of said camps.
+
+(c) Notwithstanding any other law to the contrary, the department is authorized to retain all miscellaneous funds generated by the operation of its wildlife management areas and refuges, its public fishing areas, and its wildlife, hunter, and boating education programs for use in the operation and maintenance of those areas, refuges, and programs. Any such funds not expended for this purpose in the fiscal year in which they are generated shall be deposited in the state treasury. Nothing in this Code section shall be construed so as to allow the department to retain any funds required by the Constitution of Georgia to be paid into the state treasury. The department shall comply with all provisions of Code Section 45-5-7, Parts 1 and 2 of Article 4 of Chapter 12 of Title 45, the “Budget Act,” except Code Section 45-12-92, prior to expending any such miscellaneous funds.
+
+*History:* Ga. L. 1931, p. 173, § 8; Code 1933, § 45-220; Ga. L. 1943, p. 128, § 10; Ga. L. 1955, p. 483, § 8; Code 1933, § 45-114, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1980, p. 95, § 1; Ga. L. 1980, p. 323, § 3; Ga. L. 1984, p. 22, § 27; Ga. L. 1995, p. 10, § 27; Ga. L. 2001, p. 1013, § 3; Ga. L. 2011, p. 558, § 4/SB 121.
+
+<!-- section us-ga/statutes/27/27-1-14 -->
+<a name="27-1-14"></a>
+
+## O.C.G.A. § 27-1-14. Disposition of fines and bond forfeitures.
+
+<sub>[us-ga/statutes/27/27-1-14](#27-1-14)</sub>
+
+The proceeds from all fines and bond forfeitures arising from criminal prosecution for violation of the wildlife laws, rules, and regulations shall, except as otherwise specifically provided in this title, be applied initially to payment of the fees of the officers of the trial court and court costs as prescribed by law. Any money remaining after such disposition shall be remitted promptly by the clerk of the court in which the case is disposed of to the county treasurer of the county in which the fine is assessed, who shall deposit the funds in the general funds of the county.
+
+*History:* Ga. L. 1931, p. 173, § 4; Code 1933, § 45-127; Ga. L. 1935, p. 386, § 11; Ga. L. 1955, p. 483, § 17; Code 1933, § 45-115, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1982, p. 1729, § 1; Ga. L. 1983, p. 3, § 20; Ga. L. 2015, p. 693, § 3-32/HB 233.
+
+<!-- section us-ga/statutes/27/27-1-15 -->
+<a name="27-1-15"></a>
+
+## O.C.G.A. § 27-1-15. [Reserved] Wildlife technicians.
+
+<sub>[us-ga/statutes/27/27-1-15](#27-1-15)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 2013, p. 141, § 27/HB 79, reserved the designation of this Code section, effective April 24, 2013; repealed by Ga. L. 1981, p. 798, § 3, effective July 1, 1981.
+
+<!-- section us-ga/statutes/27/27-1-16 -->
+<a name="27-1-16"></a>
+
+## O.C.G.A. § 27-1-16. Establishment of unit of game wardens; qualifications, appointment, and supervisory personnel; retention of badge and weapon upon disability retirement.
+
+<sub>[us-ga/statutes/27/27-1-16](#27-1-16)</sub>
+
+(a) Within the department is established a unit of peace officers to be known as game wardens. All such game wardens shall be at least 21 years of age. Such unit of peace officers shall include, but not be limited to, the commissioner and other supervisory personnel; provided, however, that the commissioner and the director of the division to which peace officer functions are assigned shall be excluded from the classified service as defined by Code Section 45-20-2 unless otherwise provided by law. The commissioner shall have the power to appoint such a number of game wardens of the state at large, as may be necessary to carry out the duties assigned to them, who shall be charged with the law enforcement responsibilities pertaining to the department.
+
+(b) After a game warden has accumulated 25 years of service with the department as a peace officer and upon leaving such department under honorable conditions, such game warden shall be entitled as part of such officer’s compensation to retain his or her weapon and badge pursuant to regulations promulgated by the commissioner.
+
+(c) As used in this subsection, the term “disability” means a disability that prevents an individual from working as a law enforcement officer. When a game warden leaves the department as a result of a disability arising in the line of duty, such game warden shall be entitled as part of such officer’s compensation to retain his or her weapon and badge in accordance with regulations promulgated by the commissioner.
+
+*History:* Ga. L. 1931, p. 173, §§ 1-3; Code 1933, § 45-124; Ga. L. 1943, p. 128, § 19; Ga. L. 1945, p. 404, § 3; Ga. L. 1955, p. 483, § 13; Ga. L. 1968, p. 497, § 5; Ga. L. 1973, p. 1483, § 1; Ga. L. 1974, p. 1453, § 1; Code 1933, § 45-116, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, § 8; Ga. L. 1981, p. 798, § 2; Ga. L. 1993, p. 392, § 1; Ga. L. 2004, p. 1058, § 2; Ga. L. 2005, p. 60, § 27/HB 95; Ga. L. 2009, p. 745, § 2/SB 97; Ga. L. 2012, p. 446, § 2-32/HB 642; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-17 -->
+<a name="27-1-17"></a>
+
+## O.C.G.A. § 27-1-17. Deputy game wardens.
+
+<sub>[us-ga/statutes/27/27-1-17](#27-1-17)</sub>
+
+(a) The board shall have the power to appoint deputy game wardens. No deputy game wardens may be appointed without actual duties relating to the protection of natural resources.
+
+(b) Deputy game wardens shall have all or part of the powers and duties of game wardens, as assigned by the board. Deputy game wardens who are not employees of the department shall receive no compensation for their services. The board is authorized to appoint such number of deputy game wardens as may be necessary to carry out the duties assigned to them.
+
+(c) Each deputy game warden who is not an employee of the department shall personally secure a bond of not less than $5,000.00 from a bonding or surety company licensed to transact business in the State of Georgia conditioned upon the faithful performance of his duties, payable to the department.
+
+(d) The board shall have the power to adopt rules and regulations concerning qualifications, appointments, badge, oath of office, and other matters pertaining to deputy game wardens.
+
+*History:* Ga. L. 1966, p. 151, §§ 1, 2; Ga. L. 1973, p. 1483, § 2; Code 1933, § 45-117, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, §§ 9, 10; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-18 -->
+<a name="27-1-18"></a>
+
+## O.C.G.A. § 27-1-18. Powers of game wardens generally.
+
+<sub>[us-ga/statutes/27/27-1-18](#27-1-18)</sub>
+
+(a) Game wardens shall have the power and authority:
+
+(1) To enforce all state laws on all property owned or controlled by the department;
+
+(2) To enforce all state laws pertaining to functions assigned to the department;
+
+(3) To enforce any state law when the violation of that law is committed in conjunction with a violation of a state law pertaining to functions assigned to the department;
+
+(4) To enforce any state law when ordered to do so by the Governor or to protect any life or property when the circumstances demand action; and
+
+(5) At the expense of the department, to assist the Department of Public Safety and the Georgia Bureau of Investigation in carrying out their duties and responsibilities when requested to do so by the Department of Public Safety or the Georgia Bureau of Investigation.
+
+(b) The commissioner may, and in the case of a request by the Governor shall, authorize and direct the department’s game wardens to cooperate with and render assistance to any law enforcement agency of this state or any municipality, county, or other political subdivision thereof in any criminal case, in the prevention or detection of violations of any law, or in the apprehension or arrest of persons who violate the criminal laws of this state, any other state, or the United States, upon a request by the governing authority or chief law enforcement officer of any municipality, the sheriff of any county, a judge of the superior court of any county, or the Governor.
+
+*History:* Ga. L. 1973, p. 1483, § 3; Code 1933, § 45-118, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, § 11; Ga. L. 1982, p. 3, § 27; Ga. L. 1990, p. 376, § 1; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-19 -->
+<a name="27-1-19"></a>
+
+## O.C.G.A. § 27-1-19. Power of game wardens and deputy game wardens to arrest persons; procedure upon failure of person arrested to appear to answer charges.
+
+<sub>[us-ga/statutes/27/27-1-19](#27-1-19)</sub>
+
+(a) Notwithstanding any other provision of law to the contrary, game wardens and deputy game wardens, when authorized to do so by the board, may arrest persons accused of violating any law or regulation which such officers are empowered to enforce by the issuance of a citation, provided that the offense is committed in the presence of the officer or information concerning the offense constituting a basis for arrest was received by the arresting officer from a law enforcement officer observing the offense being committed. The arresting officer may issue to the person a citation which shall enumerate the specific charges against the person and the date upon which the person is to appear and answer the charges. Whenever an arrest is made by the arresting officer on the basis of information received from another law enforcement officer observing the offense being committed, the citation shall list the name of each officer, and each must be present when the charges against the offender are heard.
+
+(b) If the person charged shall fail to appear as specified in the citation, the judge having jurisdiction of the offense may issue a warrant ordering the apprehension of the person and commanding that he be brought before the court to answer the charge contained within the citation and the charge of his failure to appear as required. The person shall then be allowed to make a reasonable bond to appear on a given date before the court.
+
+*History:* Ga. L. 1976, p. 522, § 2; Code 1933, § 45-119, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-20 -->
+<a name="27-1-20"></a>
+
+## O.C.G.A. § 27-1-20. Additional powers of game wardens; functions of other agencies assigned to department.
+
+<sub>[us-ga/statutes/27/27-1-20](#27-1-20)</sub>
+
+(a) In addition to the powers enumerated in Code Sections 27-1-18 and 27-1-19, game wardens shall have all the powers previously vested in any other law enforcement officers within the department including, but not limited to, the following:
+
+(1) To enforce all laws, rules, and regulations pertaining to wildlife and to boating safety and as otherwise provided;
+
+(2) To execute all warrants and search warrants for the violation of the laws, rules, and regulations pertaining to wildlife or to boating safety;
+
+(3) To serve subpoenas issued for the examination, investigation, and trial of all offenses against the laws, rules, and regulations pertaining to wildlife or to boating safety;
+
+(4) To arrest without warrant any person found violating any of the laws, rules, and regulations pertaining to wildlife or to hunting, fishing, or boating;
+
+(5) To seize and take possession of all wildlife or parts thereof taken, caught, killed, captured, possessed, or controlled or which have been shipped or are about to be shipped at any time and in any manner or for any purpose contrary to the laws, rules, and regulations pertaining to wildlife;
+
+(6) To go upon property outside of buildings, posted or otherwise, in the performance of their duties;
+
+(7) To carry firearms while performing duties pertaining to wildlife;
+
+(8) To seize as evidence, without warrant, any device other than a boat, vehicle, or aircraft when they have cause to believe that its possession or use is in violation of any of the provisions of the laws or regulations dealing with wildlife. For the purposes of this Code section, “device” includes any light, hunting apparatus, or fishing or netting gear or tackle;
+
+(9) To enter and inspect any commercial cold storage warehouse, ice house, locker plant, butcher shop, or other plant or building for the purpose of determining whether wildlife is being kept or stored therein in violation of the wildlife laws or regulations; and
+
+(10) To exercise the full authority of peace officers while in the performance of their duties.
+
+(b) Unless inconsistent with this title, whenever any statute pertaining to an agency whose functions are assigned to the department refers to law enforcement personnel of that agency, that reference applies to game wardens.
+
+*History:* Ga. L. 1911, p. 137, § 4; Ga. L. 1912, p. 113, § 1; Ga. L. 1931, p. 173, §§ 1-3; Code 1933, §§ 45-108, 45-126; Ga. L. 1955, p. 483, § 18; Ga. L. 1968, p. 497, § 6; Ga. L. 1970, p. 466, § 1; Ga. L. 1973, p. 1483, § 4; Code 1933, § 45-120, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-21 -->
+<a name="27-1-21"></a>
+
+## O.C.G.A. § 27-1-21. Seizure and disposal of wildlife illegally taken or possessed; civil action by possessor; disposal of wildlife unable to be stored; disposition of unmarketable items.
+
+<sub>[us-ga/statutes/27/27-1-21](#27-1-21)</sub>
+
+(a) Game wardens, sheriffs, and other peace officers of this state or any political subdivision thereof shall seize any wildlife taken or possessed in violation of the wildlife laws and regulations of this state. Such wildlife shall be sold or disposed of in such manner as the commissioner may direct, in conformance with any rules and regulations promulgated by the board, at any time after the expiration of 30 days following the seizure, unless the owner thereof or the person in possession at the time of the seizure files a civil action against the State of Georgia, Department of Natural Resources, within 30 days following the seizure, in the state or superior court having jurisdiction in the county where the seizure was made. The person filing the action shall have the burden of proof, and the action shall be tried as other civil cases in such court. Items for which such an action has been filed shall be held pending the resolution of the action, provided that reasonable charges for storage shall be paid by the person filing the action in the event that such person does not prevail in the action.
+
+(b) If the wildlife seized is perishable or if by its nature, size, or quantity it cannot be humanely, conveniently, or economically stored, held, or contained, or if the wildlife seized poses a threat to public safety or public health, the commissioner may at any time order that it be disposed of and the proceeds, if any, held in escrow for 30 days following such seizure. If the owner thereof or the person in possession at the time of seizure files an action pursuant to this Code section, the action will be for the return of the proceeds, if any, and the proceeds will be held in escrow until final disposition of the action. If no such action is filed, the proceeds shall be paid into the state treasury.
+
+(c) Items for which there is no conveniently ascertainable commercial market may be donated to a charitable institution or otherwise disposed of as the commissioner may direct.
+
+*History:* Ga. L. 1970, p. 466, § 2; Ga. L. 1975, p. 1288, § 1; Code 1933, § 45-208, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1992, p. 2863, § 2; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-22 -->
+<a name="27-1-22"></a>
+
+## O.C.G.A. § 27-1-22. Taking, possessing, and releasing of wildlife generally.
+
+<sub>[us-ga/statutes/27/27-1-22](#27-1-22)</sub>
+
+For purposes of wildlife management and in accordance with sound principles of wildlife research and management, authorized personnel of the department and persons authorized by contract with the department are authorized to take, transport, possess, purchase, sell, band, and release wildlife at such times, by such methods, and in such quantities as are otherwise made unlawful by this title.
+
+*History:* Code 1933, § 45-214, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1979, p. 678, § 16.
+
+<!-- section us-ga/statutes/27/27-1-23 -->
+<a name="27-1-23"></a>
+
+## O.C.G.A. § 27-1-23. Inspection of business premises and records of commercial license holders.
+
+<sub>[us-ga/statutes/27/27-1-23](#27-1-23)</sub>
+
+Any commercial license holder shall be deemed, by application for such license, to have agreed to make his business premises and records available for inspection by authorized agents of the department during normal business hours and at any other time when the licensed commercial activity is being conducted on such premises.
+
+*History:* Code 1933, § 45-211, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-24 -->
+<a name="27-1-24"></a>
+
+## O.C.G.A. § 27-1-24. Inspection of vessels and boats.
+
+<sub>[us-ga/statutes/27/27-1-24](#27-1-24)</sub>
+
+The provisions of this title or any rule or regulation adopted pursuant to this title pertaining to the operation of vessels or boats upon the waters of this state shall be enforceable by, in addition to game wardens, agents of the Georgia Bureau of Investigation and other persons having responsibility to preserve the peace and enforce the laws of this state. Such persons shall have the authority to order any vessel or boat within the boundaries of this state to stop and lay to and shall have the authority to board, inspect, and examine the vessel or boat, its equipment, the wildlife on board, if any, and such documents, licenses, or other records which the vessel or boat is required to possess under this title and Code Sections 52-7-1 through 52-7-25 for the purpose of determining compliance with the provisions of such laws.
+
+*History:* Code 1933, § 45-123, enacted by Ga. L. 1979, p. 1283, § 1; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-25 -->
+<a name="27-1-25"></a>
+
+## O.C.G.A. § 27-1-25. Interference with arrest or performance of game warden’s duties.
+
+<sub>[us-ga/statutes/27/27-1-25](#27-1-25)</sub>
+
+It shall be unlawful for any person to resist or interfere by force, menace, threat, or in any other manner with any arrest for violation of any wildlife law. It shall also be unlawful for any person to refuse to go with a game warden or deputy game warden after such an arrest has been made or to interfere with such warden in the performance of his duty.
+
+*History:* Ga. L. 1968, p. 497, § 20; Code 1933, § 45-209, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 2019, p. 808, § 7/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-25.1 -->
+<a name="27-1-25.1"></a>
+
+## O.C.G.A. § 27-1-25.1. Failure or refusal to bring motor vehicle or boat to a stop when ordered to do so.
+
+<sub>[us-ga/statutes/27/27-1-25.1](#27-1-25.1)</sub>
+
+It shall be unlawful for any person operating any motor vehicle or power boat to fail or refuse to bring such vehicle or boat to a stop, or otherwise to flee or attempt to elude a pursuing peace officer who is in uniform, who prominently displays his badge of office, and who is authorized to enforce this title, when given a visible or audible signal to bring such vehicle or boat to a stop. An officer may give such visible or audible signal by use of his hand or voice or by use of an emergency light or siren.
+
+*History:* Code 1981, § 27-1-25.1 , enacted by Ga. L. 1982, p. 1729, § 2.
+
+<!-- section us-ga/statutes/27/27-1-26 -->
+<a name="27-1-26"></a>
+
+## O.C.G.A. § 27-1-26. [Reserved] Impersonation of conservation officer.
+
+<sub>[us-ga/statutes/27/27-1-26](#27-1-26)</sub>
+
+[No text in source]
+
+*History:* Repealed by Ga. L. 1986, p. 1059, § 2, effective April 7, 1986.
+
+<!-- section us-ga/statutes/27/27-1-27 -->
+<a name="27-1-27"></a>
+
+## O.C.G.A. § 27-1-27. Damaging or destroying department property.
+
+<sub>[us-ga/statutes/27/27-1-27](#27-1-27)</sub>
+
+It shall be unlawful for any person to take, damage, or destroy any wildlife, equipment, gate, building, or other property belonging to or under the custody and control of the department or any of its employees or agents.
+
+*History:* Ga. L. 1968, p. 497, § 20; Code 1933, § 45-212, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-28 -->
+<a name="27-1-28"></a>
+
+## O.C.G.A. § 27-1-28. Taking of nongame species.
+
+<sub>[us-ga/statutes/27/27-1-28](#27-1-28)</sub>
+
+(a) Except as otherwise provided by law, rule, or regulation, it shall be unlawful to hunt, trap, fish, take, possess, or transport any nongame species of wildlife, except that the following species may be taken by any method except those specifically prohibited by law or regulation:
+
+(1) Rats;
+
+(2) Mice;
+
+(3) Coyotes;
+
+(4) Armadillos;
+
+(5) Groundhogs;
+
+(6) Beaver;
+
+(7) Fresh-water turtles;
+
+(8) Poisonous snakes;
+
+(9) Frogs;
+
+(10) Spring lizards;
+
+(11) Fiddler crabs;
+
+(12) Fresh-water crayfish;
+
+(13) Fresh-water mussels; and
+
+(14) Nutria.
+
+(b) The nongame species enumerated in subsection (a) of this Code section may be taken by any method except those specifically prohibited by law or regulation.
+
+(c) Nothing in this Code section shall be construed to authorize the taking of any species which is protected under the federal Endangered Species Act of 1973, P.L. 93-205, as amended, or under any state law which has as its purpose the protection of endangered or threatened species.
+
+*History:* Code 1933, § 45-202, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, § 15; Ga. L. 1981, p. 798, § 4; Ga. L. 1982, p. 1729, § 3; Ga. L. 1984, p. 537, § 1.
+
+<!-- section us-ga/statutes/27/27-1-29 -->
+<a name="27-1-29"></a>
+
+## O.C.G.A. § 27-1-29. Sale or purchase of game.
+
+<sub>[us-ga/statutes/27/27-1-29](#27-1-29)</sub>
+
+Except as otherwise specifically provided, it shall be unlawful for any person in this state to sell or to purchase any game species or parts thereof, provided that authorized personnel of the department and of any federal agency may buy or sell such game species or parts thereof for the sole purpose of obtaining evidence of violations of the wildlife laws and regulations.
+
+*History:* Ga. L. 1911, p. 137, § 12; Ga. L. 1916, p. 114, § 2; Code 1933, § 45-302; Ga. L. 1955, p. 483, § 53; Ga. L. 1968, p. 497, § 16; Code 1933, § 45-205, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1979, p. 678, § 15.
+
+<!-- section us-ga/statutes/27/27-1-30 -->
+<a name="27-1-30"></a>
+
+## O.C.G.A. § 27-1-30. Disturbing or destroying wildlife habitats.
+
+<sub>[us-ga/statutes/27/27-1-30](#27-1-30)</sub>
+
+Except as otherwise provided by law or regulation, it shall be unlawful to disturb, mutilate, or destroy the dens, holes, or homes of any wildlife; to blind wildlife with lights; or to use explosives, chemicals, electrical or mechanical devices, or smokers of any kind in order to drive such wildlife out of such habitats.
+
+*History:* Ga. L. 1911, p. 137, § 17; Code 1933, § 45-322; Ga. L. 1949, p. 1005, § 1; Ga. L. 1952, p. 362, § 1; Ga. L. 1955, p. 483, § 62; Code 1933, § 45-207, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1982, p. 1629, § 1; Ga. L. 1983, p. 3, § 20; Ga. L. 2014, p. 381, § 1/SB 322.
+
+<!-- section us-ga/statutes/27/27-1-31 -->
+<a name="27-1-31"></a>
+
+## O.C.G.A. § 27-1-31. Unlawful possession or use of wildlife; unlawful concealment.
+
+<sub>[us-ga/statutes/27/27-1-31](#27-1-31)</sub>
+
+(a) It shall be unlawful for any person to make use of or possess any wildlife or parts thereof which he knows or reasonably should have known have been taken or possessed contrary to any of the wildlife laws, rules, and regulations.
+
+(b) It shall also be unlawful for any person to conceal the taking or possessing of wildlife by himself or any other person, whether by accident or otherwise, if the person concealing the taking or possessing knows or reasonably should have known that the wildlife has been taken or possessed illegally.
+
+*History:* Ga. L. 1972, p. 925, § 1; Code 1933, § 45-203, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-32 -->
+<a name="27-1-32"></a>
+
+## O.C.G.A. § 27-1-32. Hiring of another to take wildlife contrary to law.
+
+<sub>[us-ga/statutes/27/27-1-32](#27-1-32)</sub>
+
+It shall be unlawful for any person to hire another to take or possess wildlife in violation of the wildlife laws, rules, and regulations.
+
+*History:* Ga. L. 1955, p. 483, § 54; Code 1933, § 45-206, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-33 -->
+<a name="27-1-33"></a>
+
+## O.C.G.A. § 27-1-33. Noncompliance with laws while on fishing area, fish hatchery, natural area, or wildlife management area; acts constituting criminal trespass.
+
+<sub>[us-ga/statutes/27/27-1-33](#27-1-33)</sub>
+
+(a) It shall be unlawful to enter upon or to hunt, trap, or fish on any public fishing area, fish hatchery, or natural area, or wildlife management area owned or operated by the department except in compliance with all applicable laws and all rules and regulations promulgated by the board, including, but not limited to, any law, rule, or regulation relating to seasons or bag limits or requiring a special permit.
+
+(b) Any person who enters upon or who hunts, traps, or fishes on any public hunting or fishing area, fish hatchery, or natural area or any game management area owned or operated by the department in violation of this Code section commits the offense of criminal trespass.
+
+*History:* Code 1933, § 45-213, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1978, p. 816, § 16; Ga. L. 1982, p. 1729, § 4; Ga. L. 1987, p. 179, § 2; Ga. L. 1989, p. 1552, § 1; Ga. L. 1996, p. 980, § 2; Ga. L. 2001, p. 1013, § 4; Ga. L. 2015, p. 1352, § 4/HB 475; Ga. L. 2019, p. 808, § 1/SB 72.
+
+<!-- section us-ga/statutes/27/27-1-34 -->
+<a name="27-1-34"></a>
+
+## O.C.G.A. § 27-1-34. Defenses not available in prosecutions for violations.
+
+<sub>[us-ga/statutes/27/27-1-34](#27-1-34)</sub>
+
+In any prosecution for the violation of any of the provisions of the wildlife laws, it shall not be a defense that the person taking, possessing, selling, transporting, or storing wildlife was mistaken as to the species, sex, age, size, or any other fact regarding such wildlife or that the person lacked criminal intent, it being one of the purposes of the wildlife laws to penalize recklessness resulting in the violation of the wildlife laws.
+
+*History:* Ga. L. 1955, p. 483, § 52; Code 1933, § 45-204, enacted by Ga. L. 1977, p. 396, § 1.
+
+<!-- section us-ga/statutes/27/27-1-35 -->
+<a name="27-1-35"></a>
+
+## O.C.G.A. § 27-1-35. Jurisdiction of probate courts; summons.
+
+<sub>[us-ga/statutes/27/27-1-35](#27-1-35)</sub>
+
+(a) The jurisdiction of the probate courts of the several counties of this state is enlarged and extended so that probate courts, acting by and through the judge or presiding officer, shall have the right and power to receive pleas of guilty and impose sentence upon defendants violating the provisions of this title.
+
+(b) When a person is arrested for any violation of the wildlife laws, the arresting officer may, at his discretion, choose to issue to the offender a summons to appear before a court of jurisdiction. Every such summons shall show:
+
+(1) That it is issued by authority of the department;
+
+(2) The name of the person summoned or, if the person to be summoned refuses to give his name or the officer serving the summons believes the name given is false or if the officer is for other cause unable to ascertain the correct name of the person to be summoned, a fictitious name plainly identified as such;
+
+(3) The offense with which the person being summoned is charged and the date and location of the alleged offense;
+
+(4) The location of the court and the day and hour at which he is summoned to appear;
+
+(5) That failure to so appear is a violation of Georgia laws and subject to prosecution;
+
+(6) The date the summons is served; and
+
+(7) The name and official designation of the officer serving it.
+
+(c) Every person so summoned shall appear at the place and on the date ordered except in cases where a bond has been posted in lieu of the summons or where the court has granted a continuance.
+
+(d) The officer serving a summons pursuant to this Code section shall, on or before the return date of the summons, deliver a copy thereof to the court before which it is returnable, or to the clerk of such court, and shall file any information and such affidavits as may be required with respect to the alleged offense.
+
+(e) Personal delivery of a summons to the persons charged shall constitute due and proper service of the summons; provided, however, that if the violation is for a vehicle parking violation involving an unattended vehicle, service may be made by placing the summons on the driver’s side of the windshield of the vehicle.
+
+*History:* Ga. L. 1968, p. 497, § 20; Code 1933, § 45-215, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1996, p. 980, § 3.
+
+<!-- section us-ga/statutes/27/27-1-36 -->
+<a name="27-1-36"></a>
+
+## O.C.G.A. § 27-1-36. Civil enforcement by department; disposition of penalties.
+
+<sub>[us-ga/statutes/27/27-1-36](#27-1-36)</sub>
+
+(a) As an alternative to criminal enforcement pursuant to Code Section 27-1-38, the department, in order to enforce this title or any rules and regulations promulgated pursuant thereto, may employ any one or any combination of the following methods:
+
+(1) Any person who violates any provisions of this title or any regulations or orders promulgated and administered thereunder shall be liable civilly for a penalty in an amount of up to $1,000.00 for each and every violation thereof, the penalty to be recoverable by a civil action brought in the name of the commissioner by the district attorney of the county in which the alleged violator resides. The commissioner on his motion may or upon complaint of any interested party charging a violation shall refer the matter directly to the district attorney of the county in which the alleged violator resides. The proceeds from all civil penalties arising from enforcement of the wildlife laws, regulations, and orders pursuant to this Code section shall be used in the manner prescribed in Code Section 27-1-14;
+
+(2) Whenever the commissioner determines that any person has violated any provision of this title or any regulations or orders promulgated under this title, the commissioner may issue an administrative order imposing a civil penalty not to exceed $1,000.00 for the violation. Any person who is aggrieved or adversely affected by any such order shall, upon petition within 30 days after the issuance of such order, have a right to a hearing before an administrative law judge appointed by the Board of Natural Resources. The hearing before the administrative law judge shall be conducted in accordance with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” and the rules and regulations adopted by the board pursuant thereto. The decision of the administrative law judge shall constitute the final decision of the board and any party to the hearing, including the commissioner, shall have the right of judicial review thereof in accordance with Chapter 13 of Title 50; or
+
+(3) All civil penalties recovered by the department as provided in this Code section shall be paid into the state treasury. The commissioner may file in the superior court in the county in which the person under order resides or, if the person is a corporation, in the county in which the corporation maintains its principal place of business, or in the county in which the violation occurred, a certified copy of a final order of the commissioner or the administrative law judge unappealed from or of a final order of the administrative law judge affirmed upon appeal, whereupon the court shall render judgment in accordance therewith and notify the parties. The judgment shall have the same effect, and all proceedings in relation thereto shall thereafter be the same, as though the judgment had been rendered in an action duly heard and determined by the court.
+
+(b) The civil penalty prescribed in this Code section shall be concurrent with, alternative to, and cumulative of any and all other civil, criminal, or alternative rights, remedies, forfeitures, or penalties provided, allowed, or available to the commissioner with respect to any violation of this title and any regulations or orders promulgated pursuant thereto; provided, however, that in no instance shall the department be authorized to proceed against any person under both Code Section 27-1-38 and this Code section for any single violation of the wildlife laws, rules, and regulations.
+
+*History:* Code 1933, § 45-217, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 1984, p. 404, § 7; Ga. L. 1985, p. 149, § 27; Ga. L. 1993, p. 91, § 27.
+
+<!-- section us-ga/statutes/27/27-1-37 -->
+<a name="27-1-37"></a>
+
+## O.C.G.A. § 27-1-37. Administrative orders; emergency administrative orders; administrative review.
+
+<sub>[us-ga/statutes/27/27-1-37](#27-1-37)</sub>
+
+(a) Whenever the department has reason to believe that a violation of any provision of this title, any rule or regulation adopted pursuant thereto, or a condition of any permit issued thereunder has occurred or is occurring, the department may, in its discretion, issue an administrative order requiring the violator to take whatever corrective action the department deems necessary in order to obtain compliance within a period of time set forth in such order. Such order may also authorize the seizure of any wildlife or wild animal which the department determines is being or has been taken, imported, sold, transferred, or possessed in violation of this title, any regulation promulgated pursuant thereto, or a condition of any permit or license issued thereunder. Any such order issued by the department shall become final unless the person named therein files with the department a written request for a hearing within 30 days after the order is served personally or by certified mail or statutory overnight delivery on such person.
+
+(b) In addition to taking the actions authorized in subsection (a) of this Code section, the department may issue an emergency administrative order for the purpose of authorizing any appropriate enforcement action including, but not limited to, the seizure of wildlife or wild animals; provided, however, that such emergency order must be supported by and have attached thereto an affidavit stating that the affiant has personal knowledge that immediate irreparable injury is likely to occur to wildlife or other natural resources, to wild animals, or to human beings. Any such emergency order issued by the department shall be effective immediately upon the issuance of the order. The person named in the order shall, upon written request within 30 days of the issuance of the order, be entitled to a hearing, the hearing to be held within ten days of receipt of the request.
+
+(c) Nothing in this Code section shall be construed to require the issuance of an administrative order or emergency administrative order to seize contraband or wildlife in accordance with this title.
+
+(d) The hearing reviewing an administrative order or an emergency administrative order shall be conducted by an administrative law judge appointed by the Board of Natural Resources. The hearing before the administrative law judge shall be conducted in accordance with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” and the rules and regulations adopted by the board pursuant thereto. The decision of the administrative law judge shall constitute the final decision of the board and any party to the hearing, including the department, shall have the right of judicial review thereof in accordance with Chapter 13 of Title 50.
+
+*History:* Code 1933, § 45-122, enacted by Ga. L. 1979, p. 678, § 14; Ga. L. 1984, p. 404, § 8; Ga. L. 1985, p. 149, § 27; Ga. L. 2000, p. 1589, § 3.
+
+<!-- section us-ga/statutes/27/27-1-38 -->
+<a name="27-1-38"></a>
+
+## O.C.G.A. § 27-1-38. Penalty for violations of title.
+
+<sub>[us-ga/statutes/27/27-1-38](#27-1-38)</sub>
+
+Unless otherwise specifically provided, any person who violates any of the provisions of this title shall be guilty of a misdemeanor; provided, however, that unless otherwise specifically provided, any person who violates any of the provisions of this title or any rule or regulation promulgated pursuant thereto relating to the possession or use of fishing gear on trawlers shall be a misdemeanor of a high and aggravated nature and shall be fined $1,000.00 for the first offense, $3,000.00 for the second offense, and $5,000.00 for the third and each subsequent offense.
+
+*History:* Code 1933, § 45-216, enacted by Ga. L. 1977, p. 396, § 1; Ga. L. 2002, p. 1232, § 1.
+
+<!-- section us-ga/statutes/27/27-1-39 -->
+<a name="27-1-39"></a>
+
+## O.C.G.A. § 27-1-39. Rules and regulations used to establish criminal violations.
+
+<sub>[us-ga/statutes/27/27-1-39](#27-1-39)</sub>
+
+Notwithstanding any other law to the contrary, for purposes of establishing criminal violations of the rules and regulations promulgated by the Board of Natural Resources as provided in this title, the term “rules and regulations” means those rules and regulations of the Board of Natural Resources in force and effect on January 1, 2022.
+
+*History:* Code 1981, § 27-1-39 , enacted by Ga. L. 1998, p. 1550, § 1; Ga. L. 2001, p. 1013, § 5; Ga. L. 2002, p. 1232, § 2; Ga. L. 2003, p. 654, § 2; Ga. L. 2006, p. 226, § 1/HB 338; Ga. L. 2008, p. 702, § 1/HB 239; Ga. L. 2010, p. 952, § 2/SB 474; Ga. L. 2012, p. 739, § 1/HB 869; Ga. L. 2013, p. 92, § 2/SB 136; Ga. L. 2014, p. 344, § 1/HB 783; Ga. L. 2015, p. 1056, § 2/SB 112; Ga. L. 2016, p. 432, § 3/HB 840; Ga. L. 2019, p. 808, § 2/SB 72; Ga. L. 2020, p. 827, § 2-1/HB 998; Ga. L. 2021, p. 105, § 2-2/HB 362; Ga. L. 2021, p. 922, § 27/HB 497; Ga. L. 2022, p. 308, § 2/HB 1233.

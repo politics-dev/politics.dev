@@ -1,0 +1,171 @@
+---
+code: us-ga/statutes/28
+place: us-ga
+title: "Title 28. General Assembly"
+chapter: "Chapter 9. Code Revision Commission"
+sections: 5
+words: 2032
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 9. Code Revision Commission
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 28. General Assembly](README.md) › **Chapter 9. Code Revision Commission**
+
+5 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 28-9-1. Definitions.](#28-9-1)
+- [O.C.G.A. § 28-9-2. Creation of the Code Revision Commission; membership, term of office, and vacancies; expenses and allowances; ratification of previous actions and contracts.](#28-9-2)
+- [O.C.G.A. § 28-9-3. Powers and duties of commission generally.](#28-9-3)
+- [O.C.G.A. § 28-9-4. Commission staff.](#28-9-4)
+- [O.C.G.A. § 28-9-5. Publication of the Official Code of Georgia Annotated; authority to make corrections and editorial changes; effect of changes; treatment of multiple amendments; preparation and introduction of legislation reenacting and correcting Code; effect.](#28-9-5)
+
+<!-- section us-ga/statutes/28/28-9-1 -->
+<a name="28-9-1"></a>
+
+## O.C.G.A. § 28-9-1. Definitions.
+
+<sub>[us-ga/statutes/28/28-9-1](#28-9-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Code” means the Official Code of Georgia Annotated, any unannotated version thereof, or any codification of the laws of the State of Georgia which is a successor to or replacement of such Code, and such term shall include all statutory provisions, annotations, research references, notes, indexes, tables, constitutions, cross-references, pocket parts, and other material related to or included in such Code.
+
+(2) “Commission” means the Code Revision Commission originally created pursuant to H.R. No. 217-838 adopted by the General Assembly at the 1977 regular session, as amended, and as re-created by Code Section 28-9-2.
+
+*History:* Code 1981, § 28-9-1 , enacted by Ga. L. 1985, p. 197, § 1.
+
+<!-- section us-ga/statutes/28/28-9-2 -->
+<a name="28-9-2"></a>
+
+## O.C.G.A. § 28-9-2. Creation of the Code Revision Commission; membership, term of office, and vacancies; expenses and allowances; ratification of previous actions and contracts.
+
+<sub>[us-ga/statutes/28/28-9-2](#28-9-2)</sub>
+
+(a) There is created the Code Revision Commission, to be composed of 15 members as follows:
+
+(1) The Speaker of the House of Representatives;
+
+(2) Four members of the House of Representatives to be appointed by the Speaker of the House of Representatives for terms of office coinciding with their terms as members of the House of Representatives;
+
+(3) The President of the Senate;
+
+(4) Four members of the Senate to be appointed by the President of the Senate for terms of office coinciding with their terms as members of the Senate; and
+
+(5) Five members of the State Bar of Georgia to be appointed by the president of the State Bar of Georgia for terms of office of one year each and until their successors are appointed, with such terms beginning on the second Monday of January of each year, provided that one such member shall be a judge or senior judge of the superior courts and one such member shall be a district attorney. Notwithstanding any other provision of law, the president of the State Bar of Georgia is authorized to appoint an official or employee of any branch of the state government, a county, municipality, board of education, or other political subdivision if such person is a member of the State Bar of Georgia; and any person so appointed is authorized to serve as a member of the Code Revision Commission.
+
+(b) Any vacancy occurring in the membership of the commission, whether by the death, resignation, or failure of a member to hold office or membership in the State Bar of Georgia, shall be filled by appointment in the same manner as the appointment of the member whose seat is vacant. A person appointed to fill a vacancy shall be appointed for the remainder of the unexpired term.
+
+(c) While engaged in the duties of the commission, all members shall receive the expenses and allowances authorized by law for legislative members of interim legislative committees. The judge or senior judge of the superior courts, the district attorney, and any member of the State Bar of Georgia who is also an official or employee of the executive or judicial branch of state government shall receive such expenses and allowances from state funds from which they are otherwise compensated. Any other funds necessary to carry out the provisions of this chapter and any contract executed pursuant to this chapter or any prior resolution of the General Assembly shall come from the funds provided for the legislative branch of state government.
+
+(d) The members of the Code Revision Commission created pursuant to H.R. No. 217-838 adopted by the General Assembly at the 1977 regular session and as amended by H.R. No. 447-1274 adopted by the General Assembly at the 1978 regular session who are serving as members of the commission on April 1, 1985, shall continue in office as members until the second Monday in January, 1987, in the case of legislative members or until the second Monday in January, 1986, in the case of members appointed by the president of the State Bar of Georgia, at which time their terms shall expire and their successors shall be appointed as provided in subsection (a) of this Code section. All actions taken by such commission and all contracts entered into by such commission are ratified and confirmed. The commission created by this Code section shall be deemed to be a continuation of the commission created pursuant to such resolutions.
+
+*History:* Code 1981, § 28-9-2 , enacted by Ga. L. 1985, p. 197, § 1.
+
+<!-- section us-ga/statutes/28/28-9-3 -->
+<a name="28-9-3"></a>
+
+## O.C.G.A. § 28-9-3. Powers and duties of commission generally.
+
+<sub>[us-ga/statutes/28/28-9-3](#28-9-3)</sub>
+
+The commission is authorized:
+
+(1) To select and contract with a publisher to conduct a revision, codification, or recodification of the Code and laws of Georgia, provided that any such contract requiring the expenditure of state funds shall be contingent upon the General Assembly appropriating the necessary funds therefor;
+
+(2) To formulate with the publisher all the details associated with the codification or recodification of the Code and laws of Georgia;
+
+(3) To take such action as is necessary to effectuate Code revision;
+
+(4) To carry out the functions required of it in any contract entered into between the commission and the publisher;
+
+(5) To negotiate and establish the price at which the Code or any volume, replacement volume, pocket part, index, or related material may be sold to governmental or private purchasers, or both;
+
+(6) To determine when volumes of the Code may be revised and republished;
+
+(7) To adopt and implement a system for arranging, numbering, and designating material within the Code;
+
+(8) To adopt rules of style and grammar for use in the Code;
+
+(9) To prepare, or provide for the preparation of, and to include in the Code such annotations, historical notes, research references, notes on law review articles, cross-references, summaries of the opinions of the Attorney General of Georgia, editor’s notes, Code Revision Commission notes, comments, commentaries, rules and regulations, indexes, tables, and other material as the commission determines to be useful to users of the Code; provided, however, that such supplementary matter included in the Code shall bear no additional weight or effect and shall not be construed to have the imprimatur of the General Assembly by virtue of its inclusion in the Code;
+
+(10) To provide for the publication of annotated or unannotated versions of the Code, or both;
+
+(11) To provide for the publication of volumes containing the Constitution of the United States, the Constitution of the State of Georgia, and an index of local and special laws, general laws of local application, and home rule ordinances;
+
+(12) To review, approve, or disapprove the work of the publisher in preparing, supplementing, indexing, or revising state content included in the Code or any volume, pocket part, or portion thereof; provided, however, that the commission shall have no oversight of the work of the publisher in preparing, supplementing, indexing, or revising supplementary content included by the publisher in accordance with the contract between the publisher and the commission;
+
+(13) To grant exclusive or nonexclusive publication and sales rights to the Code or portions thereof to the publisher;
+
+(14) To grant rights to governmental agencies and others to reprint and distribute portions or excerpts of the Code;
+
+(15) To negotiate and grant licenses or rights, on behalf of the state, to use such material upon such terms and conditions as the commission shall determine to be in the best interest of the state;
+
+(16) To seek the advice and assistance of members and committees of the State Bar of Georgia, the law schools of the state, the Attorney General or members of his staff, state and local public officials and employees, and others with expertise or interest in the laws of Georgia;
+
+(17) To provide for the preparation and introduction of one or more bills to revise, modernize, and correct errors or omissions in the Code or the laws of Georgia or to repeal portions of the Code or laws which have become obsolete, have been declared to be unconstitutional, or have been preempted or superseded by subsequent state or federal laws;
+
+(18) To provide for procedures for the implementation or execution of its powers and duties; and
+
+(19) To take such other action or exercise such additional powers as may be necessary or convenient to carry out the purposes of this chapter, the duties and powers of the commission, or any contract entered into under this chapter.
+
+*History:* Code 1981, § 28-9-3 , enacted by Ga. L. 1985, p. 197, § 1; Ga. L. 2021, p. 916, § 4/SB 238.
+
+<!-- section us-ga/statutes/28/28-9-4 -->
+<a name="28-9-4"></a>
+
+## O.C.G.A. § 28-9-4. Commission staff.
+
+<sub>[us-ga/statutes/28/28-9-4](#28-9-4)</sub>
+
+The Office of Legislative Counsel shall serve as staff for the commission.
+
+*History:* Code 1981, § 28-9-4 , enacted by Ga. L. 1985, p. 197, § 1.
+
+<!-- section us-ga/statutes/28/28-9-5 -->
+<a name="28-9-5"></a>
+
+## O.C.G.A. § 28-9-5. Publication of the Official Code of Georgia Annotated; authority to make corrections and editorial changes; effect of changes; treatment of multiple amendments; preparation and introduction of legislation reenacting and correcting Code; effect.
+
+<sub>[us-ga/statutes/28/28-9-5](#28-9-5)</sub>
+
+(a) The Code Revision Commission shall provide for the publication of the Official Code of Georgia Annotated and any pocket parts, supplements, revised volumes, or recodifications thereof. In compiling, editing, arranging, and preparing the Acts and resolutions of the General Assembly for such publication and without altering the sense, meaning, or effect of such Acts and resolutions, the commission is authorized to take any of the following actions with respect to statutory text, arrangement, and numbering:
+
+(1) Correct the spelling of words;
+
+(2) Change capitalization for the purpose of uniformity;
+
+(3) Correct manifest typographical and grammatical errors;
+
+(4) Substitute the proper Code section number, chapter number, or other number or designation for the terms “this Act,” “the preceding Code section,” and similar words or phrases;
+
+(5) Renumber, redesignate, and rearrange chapters, articles, parts, subparts, Code sections, or any combination or portion thereof;
+
+(6) Change cross-reference numbers to agree with renumbered chapters, Code sections, or portions of the Code;
+
+(7) Substitute the proper calendar date for “the effective date of this chapter” and other phrases of similar import;
+
+(8) Strike out figures if they are merely a repetition of written words or vice versa, or substitute figures for written words or vice versa for the purpose of uniformity;
+
+(9) Correct manifest errors in references to laws;
+
+(10) Correct inaccurate references to the titles of officers, the names of departments or other agencies of the state, local governments, or the federal government, and the short titles of other laws and make such other name changes as are necessary to be consistent with the laws currently in effect;
+
+(11) Rearrange definitions in alphabetical order;
+
+(12) Insert or delete hyphens in words so as to follow correct grammatical usage;
+
+(13) Change numerals or symbols to words or vice versa for purposes of uniformity and style;
+
+(14) Change nouns from the singular to the plural or vice versa for purposes of style and grammar; and
+
+(15) Change punctuation for purposes of uniformity and consistency of style.
+
+Any change or correction made by the Code Revision Commission pursuant to its authority under this subsection shall not become the law of the State of Georgia if such change or correction results in an alteration of the meaning, sense, or effect of the Acts and resolutions of the General Assembly, even though such change or correction may have been included in a pocket part, supplement, or revised volume of the Official Code of Georgia Annotated which has been reenacted by a bill authorized by subsection (c) of this Code section.
+
+(b) For purposes of publishing volumes, replacement volumes, and supplements to the Official Code of Georgia Annotated pursuant to this chapter: legislation enacted at the same session of the General Assembly and amending the same statutory provision shall be considered in pari materia, and full effect shall be given to each if that is possible; Acts enacted during the same session shall be treated as conflicting with each other only to the extent that they cannot be given effect simultaneously; in the event of such a conflict, the latest enactment, as determined by the order in which bills became Acts with or without the approval of the Governor, shall control to the extent of the conflict unless the latest enactment contains a provision expressly ceding control in such an event; and language carried forward unchanged in one amendatory Act shall not be read as conflicting with changed language contained in another Act passed during the same session.
+
+(c) The Code Revision Commission shall prepare and have introduced at each regular session of the General Assembly one or more bills to reenact and make corrections in the Official Code of Georgia Annotated, portions thereof, and the laws as contained in the Code and any pocket part, supplements, and revised volumes thereof. Except as otherwise provided by general law, such reenactment of the Official Code of Georgia Annotated shall have the effect of adopting and giving force and effect of law to all the statutory text and numbering as contained in such volumes, pocket parts, and supplements, including but not limited to provisions as published therein in accordance with subsections (a) and (b) of this Code section.
+
+*History:* Code 1981, § 28-9-5 , enacted by Ga. L. 1985, p. 202, § 1; Ga. L. 1986, p. 10, § 28; Ga. L. 2014, p. 866, § 28/SB 340; Ga. L. 2015, p. 5, § 28/HB 90; Ga. L. 2021, p. 916, § 5/SB 238.

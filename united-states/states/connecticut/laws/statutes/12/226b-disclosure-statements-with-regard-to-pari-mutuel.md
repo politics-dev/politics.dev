@@ -1,0 +1,89 @@
+---
+code: us-ct/statutes/12
+place: us-ct
+title: "Title 12. Taxation"
+chapter: "Chapter 226b. Disclosure Statements with Regard to Pari-Mutuel Betting"
+sections: 5
+words: 1353
+as_of: "From the December 2026 release of docketx"
+source: "https://www.cga.ct.gov/current/pub/titles.htm"
+---
+
+# Chapter 226b. Disclosure Statements with Regard to Pari-Mutuel Betting
+
+[United States](../../../../../README.md) › [Connecticut](../../../README.md) › [General Statutes of Connecticut](../README.md) › [Title 12. Taxation](README.md) › **Chapter 226b. Disclosure Statements with Regard to Pari-Mutuel Betting**
+
+5 sections, word for word from the Connecticut General Assembly, by way of docketx us-statutes-full. From the December 2026 release of docketx.
+
+- [Conn. Gen. Stat. § 12-583. Definitions.](#12-583)
+- [Conn. Gen. Stat. § 12-584. Disclosure of financial information. Filing requirements. Penalties for failure to comply. Appeal.](#12-584)
+- [Conn. Gen. Stat. § 12-585. Billing for department expenses. Penalties for failure to comply.](#12-585)
+- [Conn. Gen. Stat. § 12-586. False or fraudulent information. Class A misdemeanor.](#12-586)
+- [Conn. Gen. Stat. § 12-586a to 12-586e. Reserved for future use.](#12-586a-to-12-586e)
+
+<!-- section us-ct/statutes/12/12-583 -->
+<a name="12-583"></a>
+
+## Conn. Gen. Stat. § 12-583. Definitions.
+
+<sub>[us-ct/statutes/12/12-583](#12-583) · [official page](https://www.cga.ct.gov/current/pub/chap_226b.htm#sec_12-583)</sub>
+
+is repealed.
+
+*History:* (P.A. 77-543, S. 1, 7; P.A. 79-404, S. 33, 45; 79-631, S. 30, 111; P.A. 80-133, S. 9, 10.)
+
+<!-- section us-ct/statutes/12/12-584 -->
+<a name="12-584"></a>
+
+## Conn. Gen. Stat. § 12-584. Disclosure of financial information. Filing requirements. Penalties for failure to comply. Appeal.
+
+<sub>[us-ct/statutes/12/12-584](#12-584) · [official page](https://www.cga.ct.gov/current/pub/chap_226b.htm#sec_12-584)</sub>
+
+(a) Each licensee of the department, other than an occupational licensee, shall file, on or before April fifteenth of each year, with the department: (1) Certified financial statements for the prior calendar year or fiscal year, prepared in accordance with generally accepted accounting principles; (2) the names and addresses of every shareholder, person or business organization having a financial, property, leasehold, ownership or beneficial interest in such licensee; (3) (A) the names and addresses of every person or business organization which provides contractual services, equipment or property related to any of the activities authorized under chapter 226 and (B) the nature of such services rendered and equipment or property provided; and (4) copies of all state and federal tax returns filed by such licensee for the next preceding calendar year or taxable year, except that if any state or federal tax return has not been filed with the state or federal government on or before said date, such licensee may file such return with the department at the same time he or it files such return with the state or federal government.
+
+(b) The commissioner may require any person, business organization or shareholder disclosed under the provisions of subdivision (2) of subsection (a) of this section to file on or before April fifteenth of each year, with the department: (1) A statement of financial position to be submitted under oath on forms provided by the department; (2) a statement of interest in any other gambling activity, within or without the state of Connecticut; and (3) copies of state and federal tax returns filed by such person, business organization or shareholder for the next preceding calendar year or taxable year, except that if any state or federal tax return has not been filed with the state or federal government on or before said date, such person, business organization or shareholder may file such return with the department at the same time he or it files such return with the state or federal government. The commissioner shall not require such filing more than once a year, except that the commissioner may require additional filings or additional information to ensure the integrity of legalized gambling. All information gathered by the department under this chapter and section 12-562 may be transmitted by the department to any agency or department of the state and shall be made available for public dissemination or inspection, except that any state or federal tax returns gathered by the department pursuant to this section shall only be open to inspection by the department, its staff and such other state agencies or departments which require return information to perform their official duties.
+
+(c) Failure by any licensee to comply with the requirements of this section shall constitute grounds for the commissioner: (1) To suspend or revoke such license; (2) to impose a fine of not more than two thousand five hundred dollars or, if the licensee is licensed to conduct a meeting or operate an off-track betting system under subsection (a) of section 12-575, to impose a fine of not more than seventy-five thousand dollars; (3) to rescind the applicable contract; or (4) to impose any combination of such penalties.
+
+(d) Failure by any person, business organization or shareholder identified in subsection (b) of this section to comply with the requirements of this section shall constitute grounds for the commissioner: (1) To suspend or revoke such license; (2) to impose a fine of not more than two thousand five hundred dollars on such licensee or, if the licensee is licensed to conduct a meeting or operate an off-track betting system under subsection (a) of section 12-575, a fine of not more than seventy-five thousand dollars on such licensee; or (3) to impose any combination of such penalties. In the case of a shareholder who fails to comply with the requirements of this section, the department shall notify the shareholder and the licensee which issued the shares of such failure. Upon receipt of such notice the shareholder shall immediately offer such shares to the licensee for purchase. The licensee shall purchase the shares not later than sixty days after they are so offered. Each licensee shall adopt appropriate amendments or additions to any existing corporate bylaws to permit compliance with this section.
+
+(e) Any licensee aggrieved by an action of the commissioner under this section shall have a right of appeal pursuant to section 4-183.
+
+History: P.A. 79-38 changed filing deadline from March fifteenth to April fifteenth and substituted returns filed “for the last preceding calendar year” for returns filed “during said calendar year”; P.A. 79-404 substituted “division”, “executive director” and “board” for “commission on special revenue” and “commission” as necessary, allowed executive director to request additional filings with approval of four rather than six members and replaced previous provisions re disclosure of information to public with new provisions which avoid redundant reference to Subdiv. (4) previously found in section; P.A. 80-133 made provisions applicable to licensees other than occupational licensees, clarified statement of provisions and allowed for late filing of return, included in information to be filed statements of financial position and interest in other gambling facilities, removed provisions re failure to comply in Subsec. (b) and added Subsecs. (c), (d) and (e) containing detailed provisions re failure to comply and appeal to board; pursuant to P.A. 11-51, “executive director” and “division” were changed editorially by the Revisors to “commissioner” and “department”, respectively, effective July 1, 2011; P.A. 13-299 deleted provisions re Gaming Policy Board, amended Subsecs. (c) and (d) to substitute “commissioner” for references to licensing authority and add provisions re licenses to conduct meeting or operate off-track betting system, and made technical changes, effective July 1, 2013.
+
+*History:* (P.A. 77-543, S. 2, 7; P.A. 79-38; 79-404, S. 34, 45; P.A. 80-133, S. 7, 10; P.A. 11-51, S. 182; P.A. 13-299, S. 80.)
+
+<!-- section us-ct/statutes/12/12-585 -->
+<a name="12-585"></a>
+
+## Conn. Gen. Stat. § 12-585. Billing for department expenses. Penalties for failure to comply.
+
+<sub>[us-ct/statutes/12/12-585](#12-585) · [official page](https://www.cga.ct.gov/current/pub/chap_226b.htm#sec_12-585)</sub>
+
+(a) All reasonable expenses incurred by or on behalf of the department for any investigation of a person or business organization in connection with an initial application or contract, the application for transfer of ownership in whole or in part of an existing licensed facility, the assignment of an existing contract, or the addition of or change in any member of a board of directors, officer, shareholder or bondholder of any such person or business organization, shall be paid to the department by the person or business organization under investigation. All funds received by the department under the provisions of this subsection shall be paid into the General Fund.
+
+(b) Each such person or business organization shall be billed for such expenses on a quarterly basis or at the conclusion of the investigation, as determined by the commissioner. Failure on the part of the person or business organization to remit payment within fifteen days after receipt of an invoice from the department shall constitute grounds to refuse to grant approval of the request of the person or business organization for which such investigation was undertaken, or in the case of a licensee, failure to remit payment within fifteen days shall, in addition, constitute grounds for the commissioner: (1) To suspend or revoke such license; (2) to impose a fine of not more than two thousand five hundred dollars or, if the licensee is licensed to conduct a meeting or operate an off-track betting system under subsection (a) of section 12-575, a fine of not more than seventy-five thousand dollars; (3) to rescind the applicable contract; or (4) to impose any combination of such penalties.
+
+History: P.A. 79-404 substituted “division” for “commission”; P.A. 80-133 extended applicability to persons, allowed billing at conclusion of investigation and added provisions for specific penalties if licensee fails to remit payment within fifteen-day period allotted for payment; pursuant to P.A. 11-51, “executive director” and “division” were changed editorially by the Revisors to “commissioner” and “department”, respectively, effective July 1, 2011; P.A. 13-299 amended Subsec. (b) to substitute “commissioner” for “licensing authority”, to delete reference to Gaming Policy Board imposing fines, to add provision re licenses to conduct meeting or operate off-track betting system, and to make technical changes, effective July 1, 2013.
+
+*History:* (P.A. 77-543, S. 4, 7; P.A. 79-404, S. 35, 45; P.A. 80-133, S. 8, 10; P.A. 11-51, S. 182; P.A. 13-299, S. 81.)
+
+<!-- section us-ct/statutes/12/12-586 -->
+<a name="12-586"></a>
+
+## Conn. Gen. Stat. § 12-586. False or fraudulent information. Class A misdemeanor.
+
+<sub>[us-ct/statutes/12/12-586](#12-586) · [official page](https://www.cga.ct.gov/current/pub/chap_226b.htm#sec_12-586)</sub>
+
+Any person who furnishes false or fraudulent financial information under this chapter or section 12-562 shall be guilty of a class A misdemeanor.
+
+*History:* (P.A. 77-543, S. 5, 7.)
+
+<!-- section us-ct/statutes/12/12-586a-to-12-586e -->
+<a name="12-586a-to-12-586e"></a>
+
+## Conn. Gen. Stat. § 12-586a to 12-586e
+
+<sub>[us-ct/statutes/12/12-586a-to-12-586e](#12-586a-to-12-586e) · [official page](https://www.cga.ct.gov/current/pub/chap_226b.htm#secs_12-586a_to_12-586e)</sub>
+
+Reserved for future use.

@@ -1,0 +1,81 @@
+# D.C. Code Title 47, Chapter 46. Special Tax Incentives
+
+[Title 47. Taxation, Licensing, Permits, Assessments, and Fees. [Enacted title]](../README.md). Code id: `us-dc/code`. 77 sections, 34,101 words.
+
+- [D.C. Code § 47-4601. Lincoln Square Theater sales and use tax exemption](47-4601.md) · 98 words
+- [D.C. Code § 47-4602. Tax credit to CareFirst for wages to qualified employees; sales tax exemption for construction](47-4602.md) · 948 words
+- [D.C. Code § 47-4603. Jenkins Row development project — Tax exemptions](47-4603.md) · 393 words
+- [D.C. Code § 47-4604. Lot 878, square 456 personal property tax and sales tax exemption](47-4604.md) · 155 words
+- [D.C. Code § 47-4605. Carver 2000 Low-Income and Senior Housing Project — Tax exemptions](47-4605.md) · 338 words
+- [D.C. Code § 47-4606. Brentwood Retail Center, 1060 Brentwood Road, N.E.; lot 57, square 3848](47-4606.md) · 251 words
+- [D.C. Code § 47-4607. Parkside Terrace development project — Tax exemptions](47-4607.md) · 525 words
+- [D.C. Code § 47-4608. DC-USA development project — Tax exemptions](47-4608.md) · 481 words
+- [D.C. Code § 47-4609. New Convention Center Hotel project-deed and recordation tax exemption](47-4609.md) · 169 words
+- [D.C. Code § 47-4610. Georgia Commons; Lots 848 and 849, Square 2906](47-4610.md) · 775 words
+- [D.C. Code § 47-4611. Payments in lieu of taxes, Capper/Carrollsburg PILOT Area](47-4611.md) · 743 words
+- [D.C. Code § 47-4612. Constitution Square development project tax abatements](47-4612.md) · 472 words
+- [D.C. Code § 47-4613. Payments in lieu of taxes, Rhode Island Metro Plaza PILOT Area; sales tax exemption](47-4613.md) · 1,337 words
+- [D.C. Code § 47-4614. East of the river hospital tax exemptions](47-4614.md) · 246 words
+- [D.C. Code § 47-4615. Abatement of real property taxes for National Public Radio, Inc](47-4615.md) · 188 words
+- [D.C. Code § 47-4616. Payments in lieu of taxes, Southwest Waterfront PILOT/TIF Area](47-4616.md) · 888 words
+- [D.C. Code § 47-4618. Eckington One Residential Project tax exemptions](47-4618.md) · 474 words
+- [D.C. Code § 47-4619. Abatement of real property taxes for the temporary Walker Jones/Northwest One Unity Health Center](47-4619.md) · 71 words
+- [D.C. Code § 47-4620. St. Martin’s Apartments project tax exemptions](47-4620.md) · 448 words
+- [D.C. Code § 47-4621. Gateway Market Center and Residences, 1240 — 1248 4th Street, N.E., Lots 5, 800, 802, and 809, and Parcels 129/9 and 129/32, Square 3587 real property tax abatement and sales tax exemption](47-4621.md) · 576 words
+- [D.C. Code § 47-4622. Sales and use tax credit for the National Law Enforcement Museum](47-4622.md) · 519 words
+- [D.C. Code § 47-4623. View 14 Project tax exemption](47-4623.md) · 409 words
+- [D.C. Code § 47-4624. The Urban Institute tax rebate](47-4624.md) · 278 words
+- [D.C. Code § 47-4625. Kelsey Gardens redevelopment project](47-4625.md) · 225 words
+- [D.C. Code § 47-4626. Randall School development project tax exemption](47-4626.md) · 160 words
+- [D.C. Code § 47-4626.01. Randall School Contemporary Art Museum and Housing Development abatement](47-4626.01.md) · 758 words
+- [D.C. Code § 47-4627. 14W and the YMCA Anthony Bowen Project; Lot 164 (formerly Lots 18, 19, 20, 120, 121, 160, 161, 828, and 835), Square 234](47-4627.md) · 338 words
+- [D.C. Code § 47-4628. The Heights on Georgia Avenue; Lots 98, 903, 904, 908, and 911, Square 2892](47-4628.md) · 687 words
+- [D.C. Code § 47-4629. Park Place at Petworth, Highland Park, and Highland Park Phase II Project tax exemptions](47-4629.md) · 831 words
+- [D.C. Code § 47-4630. Tax abatements for high technology commercial real estate database and service providers](47-4630.md) · 909 words
+- [D.C. Code § 47-4632. Campbell Heights project; Lot 0207, Square 0204](47-4632.md) · 253 words
+- [D.C. Code § 47-4633. Jubilee Housing residential rental project; Lot 863 in Square 2560, and Lot 873, Square 2563](47-4633.md) · 109 words
+- [D.C. Code § 47-4634. Third & H Streets, N.E. development project—tax exemptions](47-4634.md) · 486 words
+- [D.C. Code § 47-4635. UNCF — 10-year real property tax abatement](47-4635.md) · 230 words
+- [D.C. Code § 47-4636. First Congregational United Church of Christ property tax abatement](47-4636.md) · 255 words
+- [D.C. Code § 47-4637. The Pew Charitable Trusts — 30-year limited real property tax abatement](47-4637.md) · 60 words
+- [D.C. Code § 47-4638. 2323 Pennsylvania Avenue, S.E., redevelopment project](47-4638.md) · 71 words
+- [D.C. Code § 47-4639. King Towers residential housing rental project; Lot 49, Square 281](47-4639.md) · 224 words
+- [D.C. Code § 47-4640. Payments in lieu of taxes, Center Leg Freeway (Interstate 395) PILOT Area](47-4640.md) · 1,682 words
+- [D.C. Code § 47-4641. Allen Chapel A.M.E. Senior Residential Rental Project; Lots 0024, 0025, 0026, 0038, 0214, 0215, 0218, 0923, 0924, and 0925, Square 5730](47-4641.md) · 471 words
+- [D.C. Code § 47-4642. St. Paul Senior Living at Wayne Place; Lot 0045, Square 6118](47-4642.md) · 144 words
+- [D.C. Code § 47-4643. 800 Kenilworth Avenue Northeast redevelopment project](47-4643.md) · 29 words
+- [D.C. Code § 47-4646. NCBA Housing Development Corporation of the District of Columbia and Samuel J. Simmons NCBA Estates No. 1 Limited Partnership; Lot 78, Square 2855](47-4646.md) · 152 words
+- [D.C. Code § 47-4648. Abatement of real property taxes for 2 M Street, N.E](47-4648.md) · 140 words
+- [D.C. Code § 47-4649. Abatement of real property taxes for 4427 Hayes Street, N.E](47-4649.md) · 48 words
+- [D.C. Code § 47-4650. International House of Pancakes Restaurant #3221 Tax Exemption Clarification](47-4650.md) · 101 words
+- [D.C. Code § 47-4650.01. Father & Sons, LLC; Lot 819, Square 5912](47-4650.01.md) · 300 words
+- [D.C. Code § 47-4651. Central Union Mission; Lots 825, 826, 830, and 831, Square 2895](47-4651.md) · 140 words
+- [D.C. Code § 47-4652. Abatement of real property taxes for Adams Morgan Hotel](47-4652.md) · 385 words
+- [D.C. Code § 47-4653. Universal Holiness Church property tax relief](47-4653.md) · 128 words
+- [D.C. Code § 47-4654. Beulah Baptist Church, Dix Street Corridor Senior Housing LP, et al. equitable tax relief](47-4654.md) · 251 words
+- [D.C. Code § 47-4655. The Washington Ballet, Lot 19, Square 1911](47-4655.md) · 216 words
+- [D.C. Code § 47-4657. The Elizabeth Ministry, Inc. Affordable Housing Initiative; Lots 140 and 141, Square 5252](47-4657.md) · 189 words
+- [D.C. Code § 47-4658. Lot 72, Square 5041 and Lot 811, Square 5056](47-4658.md) · 297 words
+- [D.C. Code § 47-4659. The Israel Senior Residences, Lot 60, Square 3848](47-4659.md) · 533 words
+- [D.C. Code § 47-4660. GALA Hispanic Theatre; Lot 79, Square 2837](47-4660.md) · 382 words
+- [D.C. Code § 47-4661. Tibetan community property; Lot 30, Square 139](47-4661.md) · 89 words
+- [D.C. Code § 47-4663. Soccer Stadium tax abatements](47-4663.md) · 397 words
+- [D.C. Code § 47-4664. Whitman-Walker Clinic, Inc.; Lot 129, Square 241](47-4664.md) · 237 words
+- [D.C. Code § 47-4665. Creative and Open Space Modernization tax rebate](47-4665.md) · 1,913 words
+- [D.C. Code § 47-4665.06. EAB Global, Inc. real property tax abatement](47-4665.06.md) · 1,152 words
+- [D.C. Code § 47-4666. International Spy Museum; Lot 7006, Square 387](47-4666.md) · 355 words
+- [D.C. Code § 47-4667. East End grocery and retail incentive tax exemption](47-4667.md) · 843 words
+- [D.C. Code § 47-4668. BID corporation – tax exemptions](47-4668.md) · 122 words
+- [D.C. Code § 47-4669. Columbian Quarter Local Jobs and Tax Reduction Incentive](47-4669.md) · 249 words
+- [D.C. Code § 47-4670. Chemonics International real property tax abatement](47-4670.md) · 1,069 words
+- [D.C. Code § 47-4671. Mypheduh Films DBA Sankofa Video and Books, Lot 884, Square 2885](47-4671.md) · 230 words
+- [D.C. Code § 47-4672. MLK Gateway real property tax abatement](47-4672.md) · 736 words
+- [D.C. Code § 47-4673. New Howard University hospital and redevelopment real property tax abatement](47-4673.md) · 1,621 words
+- [D.C. Code § 47-4674. D.C. Central Kitchen, Inc., Lot 0010, Square 0613](47-4674.md) · 259 words
+- [D.C. Code § 47-4675. DC Habitat 900 55th Street N.E. and 2327 through 2341 Skyland Terrace S.E](47-4675.md) · 255 words
+- [D.C. Code § 47-4676. Lots 835 and 840 in Square 5539](47-4676.md) · 555 words
+- [D.C. Code § 47-4677. 206 Elm Street, N.W.; Lot 805, Square 3087](47-4677.md) · 45 words
+- [D.C. Code § 47-4681. Tax Abatement for 1735 K Street, NW; Lot 849, Square 163](47-4681.md) · 483 words
+- [D.C. Code § 47-4682. 1333 M Street, SE development project tax abatement](47-4682.md) · 839 words
+- [D.C. Code § 47-4683. Tax Exemption for Reservoir District; Lots 809, 810, 814, 815, Square 3128](47-4683.md) · 525 words
+- [D.C. Code § 47-4684. Tax Exemption for Parkside; Lots 866 and 868, Square 5056](47-4684.md) · 161 words

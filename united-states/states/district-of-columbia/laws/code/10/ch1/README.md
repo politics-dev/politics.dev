@@ -1,0 +1,75 @@
+# D.C. Code Title 10, Chapter 1. General Provisions
+
+[Title 10. Parks, Public Buildings, Grounds, and Space](../README.md). Code id: `us-dc/code`. 71 sections, 7,293 words.
+
+- [D.C. Code § 10-101. Authority to acquire fee title to land subject to limited rights reserved to grantor and to acquire limited permanent rights in land adjoining park property](10-101.md) · 276 words
+- [D.C. Code § 10-102. Establishing and making clear title of United States to lands or waters of Potomac River, Anacostia River, Eastern Branch, and Rock Creek](10-102.md) · 242 words
+- [D.C. Code § 10-103. Lease of lands acquired for park, parkway, or playground; term; renewal](10-103.md) · 80 words
+- [D.C. Code § 10-104. Control of park system; composition thereof](10-104.md) · 400 words
+- [D.C. Code § 10-105. Power to make and enforce vehicle and traffic regulations](10-105.md) · 75 words
+- [D.C. Code § 10-106. Jurisdiction and control of street parking](10-106.md) · 31 words
+- [D.C. Code § 10-107. Small parks at intersections of streets outside original city limits](10-107.md) · 72 words
+- [D.C. Code § 10-108. Meridian Hill Park](10-108.md) · 26 words
+- [D.C. Code § 10-109. Montrose Park](10-109.md) · 25 words
+- [D.C. Code § 10-110. Portion of Water Street authorized to be part of park system](10-110.md) · 138 words
+- [D.C. Code § 10-111. Transfer of jurisdiction over property between United States and District of Columbia — Authorization](10-111.md) · 117 words
+- [D.C. Code § 10-112. Transfer of jurisdiction over property between United States and District of Columbia — Existing laws unaffected](10-112.md) · 43 words
+- [D.C. Code § 10-113. Whitehaven Parkway — Adjustment of boundaries at Huidekoper Place](10-113.md) · 98 words
+- [D.C. Code § 10-114. Whitehaven Parkway — Exchange of federal property](10-114.md) · 83 words
+- [D.C. Code § 10-115. Whitehaven Parkway — Exchange authorized with property owners](10-115.md) · 335 words
+- [D.C. Code § 10-116. Whitehaven Parkway — Plats to be prepared](10-116.md) · 141 words
+- [D.C. Code § 10-117. Beach Parkway — Exchange of property to extend authorized](10-117.md) · 304 words
+- [D.C. Code § 10-118. Beach Parkway — Dedication and conveyances of exchanged land](10-118.md) · 57 words
+- [D.C. Code § 10-119. Beach Parkway — Power of Secretary of Interior to sell not curtailed](10-119.md) · 74 words
+- [D.C. Code § 10-120. Squares 612 and 613 made part of park system](10-120.md) · 32 words
+- [D.C. Code § 10-121. Fort Davis and Fort Dupont Parks](10-121.md) · 38 words
+- [D.C. Code § 10-122. Jurisdiction over reservation 185](10-122.md) · 73 words
+- [D.C. Code § 10-123. Use of spaces or reservations for widening roadways](10-123.md) · 80 words
+- [D.C. Code § 10-124. Use of public grounds for playgrounds](10-124.md) · 44 words
+- [D.C. Code § 10-125. Licenses for temporary structures on reservations used as playgrounds](10-125.md) · 34 words
+- [D.C. Code § 10-126. Part of Washington Aqueduct may be transferred for playground purposes](10-126.md) · 103 words
+- [D.C. Code § 10-127. Authority to make rules and regulations for playgrounds and recreation centers](10-127.md) · 29 words
+- [D.C. Code § 10-128. When authorization by Congress needed for building](10-128.md) · 36 words
+- [D.C. Code § 10-129. Letters of transfer and acceptance deemed authority for change in maps and for record](10-129.md) · 78 words
+- [D.C. Code § 10-130. Transfer of jurisdiction — Reservation 32](10-130.md) · 68 words
+- [D.C. Code § 10-131. Transfer of jurisdiction — Reservation 290](10-131.md) · 92 words
+- [D.C. Code § 10-132. Transfer of jurisdiction — Reservation 8](10-132.md) · 115 words
+- [D.C. Code § 10-133. Public convenience stations — Establishment; location; control](10-133.md) · 145 words
+- [D.C. Code § 10-134. Public convenience stations — Authority to make rules, regulations, and charges](10-134.md) · 58 words
+- [D.C. Code § 10-135. Part of reservation 13 transferred for use as indigent burial ground](10-135.md) · 68 words
+- [D.C. Code § 10-136. Site of former Georgetown Reservoir](10-136.md) · 31 words
+- [D.C. Code § 10-137. Authority to make rules and regulations for care of public grounds — Generally](10-137.md) · 68 words
+- [D.C. Code § 10-137.01. Authority of the Director of the Department of Parks and Recreation to regulate District parks](10-137.01.md) · 507 words
+- [D.C. Code § 10-137.02. Name change](10-137.02.md) · 25 words
+- [D.C. Code § 10-138. Authority to make rules and regulations for care of public grounds — Extension of sidewalks and carriageways](10-138.md) · 94 words
+- [D.C. Code § 10-139. Public spaces resulting from filling of canals part of park system; exceptions](10-139.md) · 92 words
+- [D.C. Code § 10-140. Rock Creek Park — Establishment](10-140.md) · 71 words
+- [D.C. Code § 10-141. Rock Creek Park — Area](10-141.md) · 38 words
+- [D.C. Code § 10-142. Rock Creek Park — Control; duties of Director; regulations](10-142.md) · 130 words
+- [D.C. Code § 10-143. Rock Creek Park — Leasing authorized; disposition of proceeds](10-143.md) · 68 words
+- [D.C. Code § 10-144. Rock Creek Park — Acceptance of dedicated property authorized](10-144.md) · 55 words
+- [D.C. Code § 10-145. Rock Creek Park — Protection of Rock Creek and its tributaries](10-145.md) · 122 words
+- [D.C. Code § 10-146. Piney Branch Parkway](10-146.md) · 21 words
+- [D.C. Code § 10-147. Potomac Park — Establishment](10-147.md) · 47 words
+- [D.C. Code § 10-148. Potomac Park — Control](10-148.md) · 38 words
+- [D.C. Code § 10-149. Potomac Park — Restriction on construction of lagoon, etc., or speedway](10-149.md) · 39 words
+- [D.C. Code § 10-150. Potomac Park — Temporary occupancy by Department of Agriculture](10-150.md) · 144 words
+- [D.C. Code § 10-151. Potomac Park — Licenses for boathouses on banks of tidal reservoir](10-151.md) · 55 words
+- [D.C. Code § 10-152. Parkway connecting Potomac Park with Zoological and Rock Creek Parks — Acquisition of land authorized; reimbursement of costs](10-152.md) · 244 words
+- [D.C. Code § 10-153. Parkway connecting Potomac Park with Zoological and Rock Creek Parks — Taking lines authorized to be extended](10-153.md) · 196 words
+- [D.C. Code § 10-154. Connecting parkway to be part of park system](10-154.md) · 53 words
+- [D.C. Code § 10-155. Anacostia Park](10-155.md) · 43 words
+- [D.C. Code § 10-156. Glover Parkway and Children’s Playground — Acceptance of land authorized](10-156.md) · 94 words
+- [D.C. Code § 10-157. Glover Parkway and Children’s Playground — Part of park system](10-157.md) · 24 words
+- [D.C. Code § 10-158. Theodore Roosevelt Island — Maintenance, administration and development](10-158.md) · 74 words
+- [D.C. Code § 10-159. Theodore Roosevelt Island — Means of access; appropriations](10-159.md) · 83 words
+- [D.C. Code § 10-160. Theodore Roosevelt Island — Structures authorized; appropriations](10-160.md) · 73 words
+- [D.C. Code § 10-161. Theodore Roosevelt Island — Designation](10-161.md) · 28 words
+- [D.C. Code § 10-162. Public bathing beach authorized](10-162.md) · 90 words
+- [D.C. Code § 10-163. Bathing pools and beaches — Construction authorized; appropriations](10-163.md) · 148 words
+- [D.C. Code § 10-164. Bathing pools and beaches — Possession, control, and maintenance; fees](10-164.md) · 128 words
+- [D.C. Code § 10-165. Bathing pools and beaches — Operation; disposition of moneys received](10-165.md) · 81 words
+- [D.C. Code § 10-166. Transfers and jurisdiction](10-166.md) · 267 words
+- [D.C. Code § 10-166.01. Park Policy and Programs Division](10-166.01.md) · 270 words
+- [D.C. Code § 10-167. Crispus Attucks Park indemnification](10-167.md) · 2 words
+- [D.C. Code § 10-168. Moratorium on crumb rubber artificial turf](10-168.md) · 40 words

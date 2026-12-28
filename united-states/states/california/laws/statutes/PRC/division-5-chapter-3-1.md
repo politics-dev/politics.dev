@@ -1,0 +1,33 @@
+---
+code: us-ca/statutes/PRC
+place: us-ca
+title: "Public Resources Code"
+chapter: "Division 5, Chapter 3.1"
+sections: 1
+words: 286
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 5, Chapter 3.1
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Public Resources Code](README.md) › **Division 5, Chapter 3.1**
+
+1 section, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Public Resources Code § 5600. (a) The owner of the disposal site known as the Puente Hills Landfill, located in an unincorporated portion …](#5600)
+
+<!-- section us-ca/statutes/PRC/5600 -->
+<a name="5600"></a>
+
+## Cal. Public Resources Code § 5600
+
+<sub>[us-ca/statutes/PRC/5600](#5600) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=5600.)</sub>
+
+(a) The owner of the disposal site known as the Puente Hills Landfill, located in an unincorporated portion of the County of Los Angeles, shall dedicate as open-space property within the disposal site, pursuant to the terms of condition 14 (a) of Los Angeles County Conditional Use Permit 92–250 (4). This dedication shall include the buffer zone, and “Canyon 6,” “Canyon 7,” and “Canyon 8” as specified in the conditional use permit.
+
+(b) The owner of the disposal site referred to in subdivision (a) shall enter into an agreement with the Los Angeles County Department of Parks and Recreation for use of the disposal area as a public park when solid waste disposal activities are complete, as referenced in and modified by condition 14 (b) of Los Angeles County Conditional Use Permit 92–250 (4). This agreement shall include the funding for the preparation of a park master plan, and for the full development, operation, and maintenance of the park, in an amount appropriate to the level of development shown on the master plan.
+
+(c) The consultation specified in Part VIII of the monitoring program of Los Angeles Conditional Use Permit 92–250 (4), relating to the Puente Hills Landfill Citizens Advisory Committee, shall include the subject of landscaping of the mitigation berm specified in condition 10 (b), and shall also include any other planning matters that would affect the physical development or future use of the landfill site. The committee shall include members of the Hacienda Heights Improvement Association.
+
+(d) The Joint Powers Authority established pursuant to condition 15 of Los Angeles County Conditional Use Permit 92–250 (4) shall give due consideration to purchasing parcels near the landfill property, specifically those parcels near the Hacienda Heights area.

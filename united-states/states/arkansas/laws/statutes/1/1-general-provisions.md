@@ -1,0 +1,139 @@
+---
+code: us-ar/statutes/1
+place: us-ar
+title: "Title 1. General Provisions"
+chapter: "Chapter 1. General Provisions"
+sections: 3
+words: 1251
+as_of: "Release 78, November 2020"
+source: "https://www.arkleg.state.ar.us/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Arkansas](../../../README.md) › [Arkansas Code of 1987](../README.md) › [Title 1. General Provisions](README.md) › **Chapter 1. General Provisions**
+
+3 sections, word for word from the Arkansas Code Revision Commission, by way of Public.Resource.Org and UniCourt. Release 78, November 2020.
+
+- [Ark. Code § 1-1-101. Extension of western boundary line.](#1-1-101)
+- [Ark. Code § 1-1-102. Signature by mark.](#1-1-102)
+- [Ark. Code § 1-1-103. Application of foreign law, legal code, or system — Definitions.](#1-1-103)
+
+<!-- section us-ar/statutes/1/1-1-101 -->
+<a name="1-1-101"></a>
+
+## Ark. Code § 1-1-101. Extension of western boundary line.
+
+<sub>[us-ar/statutes/1/1-1-101](#1-1-101)</sub>
+
+The western boundary line of the State of Arkansas is extended as follows, so as to include all that strip of land in the Indian Territory lying and being situated between the Arkansas state line adjacent to the city of Fort Smith, and the Arkansas River and Poteau River, described as follows, namely: Beginning at a point on the south bank of the Arkansas River one hundred (100) paces west of Old Fort Smith, where the western boundary line of the State of Arkansas crosses the Arkansas River, and running southwesterly along the south bank of the Arkansas River to the mouth of the Poteau; thence at right angles with the Poteau River to the center of the current of that river; thence southerly up the middle of the current of the Poteau River, except where the Arkansas state line intersects the Poteau River, to a point in the middle of the current of the Poteau River opposite the mouth of Mill Creek, and where it is intersected by the middle of the current of Mill Creek; thence up the middle of Mill Creek to the Arkansas state line; thence northerly along the Arkansas state line to the point of beginning.
+
+*History:* Acts 1905, No. 41, § 1, p. 124; C. & M. Dig., § 9180; Pope's Dig., § 11865; A.S.A. 1947, § 5-101.
+
+<!-- section us-ar/statutes/1/1-1-102 -->
+<a name="1-1-102"></a>
+
+## Ark. Code § 1-1-102. Signature by mark.
+
+<sub>[us-ar/statutes/1/1-1-102](#1-1-102)</sub>
+
+In addition to the provisions of §§ 4-3-401, 7-5-305, 7-7-308, 27-14-705, and 28-25-103, a signature by mark on a document is legal for the purposes of executing the document if the signature is:
+
+(1) Made by a person who at the time of signature lacks the ability to:
+
+(A) Write; or
+
+(B) Sign his or her name; and
+
+(2) Witnessed by at least one (1) disinterested person.
+
+*History:* Acts 2009, No. 412, § 1.
+
+<!-- section us-ar/statutes/1/1-1-103 -->
+<a name="1-1-103"></a>
+
+## Ark. Code § 1-1-103. Application of foreign law, legal code, or system — Definitions.
+
+<sub>[us-ar/statutes/1/1-1-103](#1-1-103)</sub>
+
+(a) As used in this section:
+
+(1) “Court” means any court, tribunal board, administrative agency, or other adjudicative or enforcement authority of this state;
+
+(2)
+
+(A) “Foreign law, legal code, or system” means any law, legal code, or system of a jurisdiction outside of any state or territory of the United States, including without limitation international organizations and tribunals, applied by that jurisdiction's courts, administrative bodies, or other formal or informal tribunals.
+
+(B) “Foreign law, legal code, or system” does not mean any laws of the Native American tribes in this state; and
+
+(3) “Religious organization” means a church, seminary, synagogue, temple, mosque, religious order, religious corporation, association, or society with an identity that is distinctive in terms of common religious creed, beliefs, doctrines, practices, or rituals of any faith or denomination, including any organization qualifying as a church or religious organization under 26 U.S.C. § 501(c)(3) or 26 U.S.C. § 501(d).
+
+(b) A court ruling or decision violates the public policy of this state and is void and unenforceable if the court bases its ruling or decision in the matter at issue in whole or in part on any foreign law, legal code, or system that does not grant the parties affected by the ruling or decision one (1) or more of the following fundamental rights, liberties, and privileges granted under the Arkansas Constitution or the United States Constitution:
+
+(1) The right to due process;
+
+(2) The right to equal protection;
+
+(3) Freedom of religion;
+
+(4) Freedom of speech;
+
+(5) Freedom of the press;
+
+(6) The right to keep and bear arms;
+
+(7) The right to privacy; or
+
+(8) The right to marry, as “marriage” is defined by the Arkansas Constitution, to the extent that the definition of marriage does not conflict with federal law or a holding by the United States Supreme Court.
+
+(c) A contract or contractual provision, if severable, that provides for the choice of a foreign law, legal code, or system to govern some or all of the disputes between the parties adjudicated by a court of law or by an arbitration panel arising from the contract mutually agreed upon violates the public policy of Arkansas and is void and unenforceable if the foreign law, legal code, or system chosen includes or incorporates any substantive or procedural law, as applied to the dispute at issue, that does not grant the parties one (1) or more of the following fundamental rights, liberties, and privileges granted under the Arkansas Constitution or the United States Constitution:
+
+(1) The right to due process;
+
+(2) The right to equal protection;
+
+(3) Freedom of religion;
+
+(4) Freedom of speech;
+
+(5) Freedom of the press;
+
+(6) The right to keep and bear arms;
+
+(7) The right to privacy; or
+
+(8) The right to marry, as “marriage” is defined by the Arkansas Constitution, to the extent that the definition of marriage does not conflict with federal law or a holding by the United States Supreme Court.
+
+(d)
+
+(1) A contract or contractual provision, if severable, that provides for a jurisdiction for purposes of granting the courts or arbitration panels personal jurisdiction over the parties to adjudicate any disputes between parties arising from the contract mutually agreed upon violates the public policy of Arkansas and is void and unenforceable if the jurisdiction chosen includes any foreign law, legal code, or system, as applied to the dispute at issue, that does not grant the parties one (1) or more of the following fundamental rights, liberties, and privileges granted under the Arkansas Constitution or the United States Constitution:
+
+(A) The right to due process;
+
+(B) The right to equal protection;
+
+(C) Freedom of religion;
+
+(D) Freedom of speech;
+
+(E) Freedom of the press;
+
+(F) The right to keep and bear arms;
+
+(G) The right to privacy; or
+
+(H) The right to marry, as “marriage” is defined by the Arkansas Constitution, to the extent that the definition of marriage does not conflict with federal law or a holding by the United States Supreme Court.
+
+(2) If a resident of Arkansas who is subject to personal jurisdiction in Arkansas seeks to maintain litigation, arbitration, agency, or similarly binding proceedings in this state and if the courts of this state find that granting a claim of forum non conveniens or a related claim violates or would likely violate the fundamental rights, liberties, and privileges granted under the Arkansas Constitution or the United States Constitution of the nonclaimant in the foreign forum with respect to the matter in dispute, then it is the public policy of Arkansas that the claim be denied.
+
+(e) Without prejudice to any legal right, this section does not apply to a corporation, partnership, limited liability company, business association, or other legal entity that contracts to subject itself to a foreign law, legal code, or system.
+
+(f)
+
+(1) A court or arbitrator shall not interpret this section to limit the right of any person to the free exercise of religion as guaranteed by Arkansas Constitution, Article 2, §§ 24-26, and the First Amendment of the United States Constitution.
+
+(2) A court shall not interpret this section to require or authorize a court to adjudicate or prohibit any religious organization from adjudicating ecclesiastical matters, including without limitation the election, appointment, calling, discipline, dismissal, removal, or excommunication of a member, officer, official, priest, nun, monk, pastor, rabbi, imam, or member of the clergy of the religious organization, or the determination or interpretation of the doctrine of the religious organization if adjudication by a court would violate Arkansas Constitution, Article 2, §§ 24-26 or the First Amendment of the United States Constitution.
+
+(g) This section shall not be interpreted by any court to conflict with any federal treaty or other international agreement to which the United States is a party to the extent that the federal treaty or international agreement preempts or is superior to state law on the matter at issue.
+
+*History:* Acts 2017, No. 980, § 2.

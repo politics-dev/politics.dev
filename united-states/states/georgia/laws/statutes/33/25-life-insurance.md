@@ -1,0 +1,603 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 25. Life Insurance"
+sections: 16
+words: 12156
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 25. Life Insurance
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 25. Life Insurance**
+
+16 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-25-1. “Contract of life insurance” defined.](#33-25-1)
+- [O.C.G.A. § 33-25-2. Inclusion of application for insurance or constitution, bylaws, or other rules of insurer in policies; receipt in evidence.](#33-25-2)
+- [O.C.G.A. § 33-25-3. Required policy provisions generally.](#33-25-3)
+- [O.C.G.A. § 33-25-3.1. Policy loan interest rates on life insurance policies; definitions; construction and applicability.](#33-25-3.1)
+- [O.C.G.A. § 33-25-4. Required nonforfeiture provisions.](#33-25-4)
+- [O.C.G.A. § 33-25-5. Inclusion of provisions excluding or restricting liability for death.](#33-25-5)
+- [O.C.G.A. § 33-25-6. When issuance of participating and nonparticipating policies permissible.](#33-25-6)
+- [O.C.G.A. § 33-25-7. Effect of incontestable clause.](#33-25-7)
+- [O.C.G.A. § 33-25-8. Right of person to whom policy or contract issued to return policy or contract and receive premium refund; effect of return; proof of return.](#33-25-8)
+- [O.C.G.A. § 33-25-9. Issuance or delivery of life insurance policies as part of or in combination with other contracts, agreements, or plans.](#33-25-9)
+- [O.C.G.A. § 33-25-10. Payment of interest on proceeds or payments under policies.](#33-25-10)
+- [O.C.G.A. § 33-25-11. Cash surrender value and proceeds of life insurance policies and annuity contracts not liable to attachment, garnishment, or legal process in favor of creditors; proceeds becoming part of insured’s estate.](#33-25-11)
+- [O.C.G.A. § 33-25-12. Contesting of policy after reinstatement.](#33-25-12)
+- [O.C.G.A. § 33-25-13. Receipt of benefits from insurance policy of deceased by person found guilty of committing murder or voluntary manslaughter.](#33-25-13)
+- [O.C.G.A. § 33-25-14. Unclaimed life insurance benefits; purpose; definitions; insurer conduct.](#33-25-14)
+- [O.C.G.A. § 33-25-15. Insurer prohibited from penalizing agent for apprising policy owner of alternatives to lapse or surrender of individual life insurance policy.](#33-25-15)
+
+<!-- section us-ga/statutes/33/33-25-1 -->
+<a name="33-25-1"></a>
+
+## O.C.G.A. § 33-25-1. “Contract of life insurance” defined.
+
+<sub>[us-ga/statutes/33/33-25-1](#33-25-1)</sub>
+
+A “contract of life insurance” is one whereby the insurer, for a consideration, assumes an obligation to be performed upon the death of the insured or upon the death of another in the continuance of whose life the insured has an insurable interest, whether such obligation is one to pay a sum of money, to perform services, or to furnish goods, wares, or merchandise, or other things of value, and whether the cost or value of the undertaking on the part of the insurer is more or less than the consideration flowing to him.
+
+*History:* Orig. Code 1863, § 2768; Code 1868, § 2776; Code 1873, § 2818; Code 1882, § 2818; Civil Code 1895, § 2114; Civil Code 1910, § 2496; Code 1933, § 56-901; Code 1933, § 56-2501, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-25-2 -->
+<a name="33-25-2"></a>
+
+## O.C.G.A. § 33-25-2. Inclusion of application for insurance or constitution, bylaws, or other rules of insurer in policies; receipt in evidence.
+
+<sub>[us-ga/statutes/33/33-25-2](#33-25-2)</sub>
+
+(a) Except for group life insurance policies, all life insurance policies which contain any reference to the application for insurance or to the constitution, bylaws, or other rules of the insurer as forming part of or as affecting the contract between the parties shall include or have attached to the policy a correct copy of the application signed by the applicant and of the constitution, bylaws, and rules to which reference is made.
+
+(b) Unless included in or attached to the policy, no application, constitution, bylaws, or rules shall be considered a part of the contract or as an independent contract, nor shall they be received in evidence either as part of or as affecting the contract or as an independent contract in any controversy between the parties to or interested in the policy. This Code section shall not apply to applications for reinstatement.
+
+*History:* Ga. L. 1906, p. 107, § 1; Civil Code 1910, § 2471; Code 1933, § 56-904; Code 1933, § 56-2502, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1981, p. 936, § 2.
+
+<!-- section us-ga/statutes/33/33-25-3 -->
+<a name="33-25-3"></a>
+
+## O.C.G.A. § 33-25-3. Required policy provisions generally.
+
+<sub>[us-ga/statutes/33/33-25-3](#33-25-3)</sub>
+
+(a) Except as provided in subsection (b) of this Code section, no policy of life insurance shall be delivered or issued for delivery in this state unless it contains in substance the following provisions:
+
+(1) Grace period. A provision that the insured is entitled to a grace period of not less than 30 days within which the payment of any premium after the first may be made, during which period of grace the policy shall continue in force; but if a claim arises under the policy during the grace period, the amount of any premium due or overdue may be deducted from any amount payable under the policy in settlement;
+
+(2) Incontestability. A provision that the policy exclusive of provisions relating to disability benefits or to additional benefits in the event of death by accident or accidental means shall be incontestable, except for nonpayment of premiums, after it has been in force during the lifetime of the insured for a period of two years from its date of issue;
+
+(3) Misstatement of age. A provision that, if the age of the person insured or of any other person whose age is considered in determining the premium or benefit has been misstated, any amount payable or any benefit accruing under the policy shall be such as the premium would have purchased at the correct age or ages;
+
+(4) Dividends. A provision in participating policies that, beginning not later than the end of the third policy year, the insurer shall annually ascertain and apportion the divisible surplus, if any, that will accrue on the policy anniversary or other dividend date specified in the policy. Except as provided in this paragraph, any dividend becoming payable shall at the option of the party entitled to elect such option be either payable in cash or applied to any one of such other dividend options as may be provided by the policy. If any other dividend options are provided, the policy shall further state which option shall be automatically effective if the party shall not have elected some other option. If a policy specifies a period within which the other option may be elected, the period shall be not less than 30 days following the date on which the dividend is due and payable. The annually apportioned dividend shall be deemed to be payable in cash within the meaning set forth in this paragraph, even though the policy provides that payment of the dividend is to be deferred for a specified period, provided the period does not exceed six years from the date of apportionment and that interest will be added to the dividend at a specified rate. If a participating policy provides that the benefit under any paid-up nonforfeiture provision is to be participating, it may provide that any divisible surplus becoming payable or apportioned while the insurance is in force under the nonforfeiture provision shall be applied in the manner set forth in the policy;
+
+(5) Policy loan. A provision that after three full years’ premiums have been paid, and after the policy has a cash surrender value, and while no premium is in default beyond the grace period for payment, the insurer will loan on the execution of a proper note or loan agreement by the owner of the policy, and on proper assignment of the policy and on the sole security of the policy, at a specified rate of interest, a sum equal to or, at the option of the owner of the policy, less than the cash value of the policy at the end of the current policy year including any dividend additions to the policy. The company may deduct from the loan value or from the proceeds of the loan any existing indebtedness on or secured by the policy not already deducted in determining the cash value, including interest due or accrued, and any unpaid balance of the premium for the current policy year, and may collect interest in advance of the loan through the end of the current policy year. The policy shall reserve to the insurer the right to defer the granting of a loan, other than for the payment of any premium to the insurer, for six months after application for such deferment. The policy may also provide that if interest on any indebtedness is not paid when due, it shall then be added to the existing indebtedness and shall bear interest at the same rate, and that if and when the total indebtedness on the policy, including interest due or accrued, equals or exceeds the amount of the loan value of the policy, then the policy shall terminate and become void, but not until at least 30 days’ notice shall have been mailed by the insurer to the last known address of the insured or policy owner and to that of any assignee of record at the home office of the insurer. The policy, at the insurer’s option, may provide for an automatic premium loan, subject to an election of the party entitled to elect. No condition other than as provided in this paragraph shall be exacted as a prerequisite to any loan. This provision shall not apply to term insurance or to term insurance benefits provided by rider or supplemental policy provisions;
+
+(6) Tables of installments. In case the policy provides that the proceeds may be payable in installments which are determinable at issue of the policy, there shall be a table showing the amounts of the guaranteed installments;
+
+(7) Tables of options and values. In the case of policies which cause on a basis guaranteed in the policy unscheduled changes in benefits or premiums, or which provide an option for changes in benefits or premiums other than a change to a new policy, a statement of the mortality table, interest rate, and method used in calculating cash surrender values and the paid-up nonforfeiture benefits available under the policy. In the case of all other policies, a statement of the mortality table and interest rate used in calculating the cash surrender values and the paid-up nonforfeiture benefits available under the policy, together with a table showing the cash surrender value, if any, and paid-up nonforfeiture benefits, if any, available under the policy on each policy anniversary, either during the first 20 policy years or during the term of the policy, whichever is shorter, such values and benefits to be calculated upon the assumption that there are no dividends or paid-up additions credited to the policy and that there is no indebtedness to the insurer on the policy;
+
+(8) Reinstatement. A provision that unless the policy has been surrendered for its cash surrender value or its cash surrender value has been exhausted, or unless the paid-up term insurance, if any, has expired, the policy will be reinstated at any time within three years from the date of premium default upon written application for reinstatement, the production of evidence of insurability satisfactory to the insurer, the payment of all premiums in arrears, and the payment or reinstatement of any other indebtedness to the insurer upon the policy all with interest not exceeding 6 percent per annum compounded annually;
+
+(9) Title. On each such policy there shall be placed a title which shall briefly and accurately describe the nature and form of the policy;
+
+(10) Payment of premiums. A provision relative to the payment of premiums;
+
+(11) Payment of claims. A provision that, when a policy shall become a claim by the death of the insured, settlement shall be made upon receipt of due proof of death and, at the insurer’s option, surrender of the policy and proof of the interest of the claimant. If an insurer shall specify a particular period prior to the expiration of which settlement shall be made, the period shall not exceed two months from the receipt of such proofs;
+
+(12) Entire contract. A provision that, if any reference is made to the application for insurance or to the constitution, bylaws, or rules of the insurer as forming part of or as affecting the policy between the parties, there shall be included in or attached to the policy, when issued, a correct copy of the application signed by the applicant and of the constitution, bylaws, and rules to which reference is made.
+
+(b) Any of the provisions enumerated in subsection (a) of this Code section or portions thereof not applicable to single premium or term policies shall to that extent not be incorporated in single premium or term policies. This Code section shall not apply to credit or group insurance, or to any provision of a life insurance policy, or contract supplemental to a life insurance policy, relating to disability benefits or to additional benefits in event of death by accident or accidental means.
+
+*History:* Code 1933, § 56-2503, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 650, § 2; Ga. L. 1983, p. 3, § 24.
+
+<!-- section us-ga/statutes/33/33-25-3.1 -->
+<a name="33-25-3.1"></a>
+
+## O.C.G.A. § 33-25-3.1. Policy loan interest rates on life insurance policies; definitions; construction and applicability.
+
+<sub>[us-ga/statutes/33/33-25-3.1](#33-25-3.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Policy” means a contract of life insurance, a life benefit certificate issued by a fraternal benefit society, or an annuity contract.
+
+(2) “Policyholder” means the owner of the policy or the person designated on the records of the company as the person responsible to pay the premiums.
+
+(3) “Policy loan” means a cash loan or a premium loan made by an insurer on a policy in accordance with the provisions of this title.
+
+(4) “Policy loan interest rate” means the interest rate charged on a policy loan made in accordance with the provisions of this title including the interest rate charged on reinstatement of a policy loan for the period during and after any lapse of the policy.
+
+(5) “Published monthly average” means:
+
+(A) Moody’s Corporate Bond Yield Average — Monthly Average Corporates as published by Moody’s Investors Service, Inc., or by any successor thereto; or
+
+(B) In the event that Moody’s Corporate Bond Yield Average — Monthly Average Corporates, or any successor thereto, is no longer published, “published monthly average” means any substantially similar average which the Commissioner shall, by rule or regulation, designate to be used in its place.
+
+(b) No policy of life insurance which provides for policy loans shall be issued, delivered, or issued for delivery in this state on or after July 1, 1983, unless it contains one of the following provisions relating to policy loan interest rates:
+
+(1) A provision permitting a specified rate of interest on policy loans, not to exceed 8 percent per annum, in accordance with the provisions of paragraph (5) of subsection (a) of Code Section 33-25-3 and the rules and regulations promulgated by the Commissioner pursuant thereto; or
+
+(2) A provision permitting an adjustable maximum policy loan interest rate established from time to time by the insurer in accordance with subsection (c) of this Code section.
+
+(c) If the policy provides for an adjustable maximum policy loan interest rate as allowed under paragraph (2) of subsection (b) of this Code section, the insurer shall also be required to comply with the following requirements:
+
+(1) The policy loan interest rate charged shall not exceed the higher of the following:
+
+(A) The published monthly average for the calendar month ending two months before the date on which the rate is determined; or
+
+(B) The rate used to calculate the cash surrender values under the policy during the applicable period plus 1 percent per annum.
+
+(2) The policy shall contain a provision setting forth the frequency at which the policy loan interest rate is to be determined for that policy;
+
+(3) The maximum policy loan interest rate for each policy must be determined at regular intervals at least once every 12 months, but not more frequently than once in any three-month period;
+
+(4) At the intervals specified in the policy:
+
+(A) The policy loan interest rate being charged may be increased whenever such increase as determined by this Code section would increase the policy loan interest rate by 1/2 percent or more per annum; and
+
+(B) The policy loan interest rate being charged must be reduced whenever such reduction as determined in this Code section would reduce the policy loan interest rate by 1/2 percent or more per annum;
+
+(5) The insurer shall:
+
+(A) Notify the policyholders, at the time a cash loan is made, of the initial policy loan interest rate applicable to the loan;
+
+(B) Notify the policyholder who makes a premium loan of the initial policy loan interest rate as soon as it is reasonably practical to do so after the making of the initial loan. Notice need not be given to the policyholder when a further premium loan is made unless there is an increase in the policy loan interest rate, in which case notice shall be given in accordance with subparagraph (C) of this paragraph;
+
+(C) Send policyholders with policy loans reasonable advance notice of any increase in the policy loan interest rate; and
+
+(D) Include in the notice required to be sent under subparagraph (C) of this paragraph a statement concerning the applicable policy loan interest rate and the frequency at which such rate is determined; and
+
+(6) A statement concerning the applicable policy loan interest rate and the frequency at which such rate is determined shall be included in the policy.
+
+(d) Notwithstanding any provisions of this title which might be construed to the contrary, no policy shall terminate in a policy year as the sole result of a change in the interest rate during that policy year and the life insurer shall maintain coverage during that policy year until the time at which it would otherwise have terminated if there had been no change during that policy year.
+
+(e) Notwithstanding any provisions of the laws of this state which might be construed to the contrary, the maximum rate of interest which may be charged on a policy loan shall be governed exclusively by the provisions of this Code section unless such other laws are specifically made applicable to policy loans.
+
+(f) No insurer shall be permitted to issue policies with adjustable maximum policy loan interest rates as allowed under paragraph (2) of subsection (b) of this Code section unless such insurer also makes available policies, which may or may not be on the same type of policy form, with specified rates of interest on policy loans in accordance with the provisions of paragraph (1) of subsection (b) of this Code section.
+
+(g) The provisions of this Code section shall not apply to any policy issued before July 1, 1983, unless the policyholder agrees in writing to the applicability of such provisions in accordance with such requirements as may be established by the Commissioner.
+
+*History:* Code 1981, § 33-25-3.1 , enacted by Ga. L. 1983, p. 616, § 1.
+
+<!-- section us-ga/statutes/33/33-25-4 -->
+<a name="33-25-4"></a>
+
+## O.C.G.A. § 33-25-4. Required nonforfeiture provisions.
+
+<sub>[us-ga/statutes/33/33-25-4](#33-25-4)</sub>
+
+(a)
+
+(1) Except as provided in subsection (f) of this Code section, no policy of life insurance issued on or after January 1, 1966, shall be delivered or issued for delivery in this state unless it shall contain the following provisions, or corresponding provisions which in the opinion of the Commissioner are at least as favorable to the defaulting or surrendering policyholder as are in the minimum requirements hereinafter specified and are essentially in compliance with subsection (h) of this Code section:
+
+(A) A provision that, in the event of default in any premium payment, the insurer will grant, upon proper request not later than 60 days after the due date of the premium in default, a paid-up nonforfeiture benefit on a plan stipulated in the policy, effective as of such due date, of such amount as specified in subsection (c) of this Code section. In lieu of such stipulated paid-up nonforfeiture benefit, the insurer may substitute, upon proper request not later than 60 days after the due date of the premium in default, an actuarially equivalent alternative paid-up nonforfeiture benefit which provides a greater amount or longer period of death benefits or, if applicable, a greater amount or earlier payment of endowment benefits;
+
+(B) A provision that, upon surrender of the policy, within 60 days after the due date of any premium payment in default, after premiums have been paid for at least three full years, the insurer will pay, in lieu of any paid-up nonforfeiture benefit, a cash surrender value of such amount as specified in subsection (b) of this Code section;
+
+(C) A provision that a specified paid-up nonforfeiture benefit shall become effective as specified in the policy unless the person entitled to make such election elects another available option not later than 60 days after the due date of the premium in default;
+
+(D) A provision that, if the policy shall have become paid up by completion of all premium payments, or if it is continued under any paid-up nonforfeiture benefit which became effective on or after the third policy anniversary, the insurer will pay, upon surrender of the policy within 30 days after any policy anniversary, a cash surrender value of such amount as specified in subsection (b) of this Code section;
+
+(E) An explanation of the manner in which the cash surrender values and the paid-up nonforfeiture benefits are altered by the existence of any paid-up additions, credited to the policy, or any indebtedness to the insurer on the policy; if a detailed statement of the method of computation of the values and benefits shown in the policy is not stated in the policy, a statement that the method of computation has been filed with the supervisory insurance official of the state in which the policy is delivered; and a statement of the method to be used in calculating the cash surrender value and paid-up nonforfeiture benefit available under the policy on any policy anniversary beyond the last anniversary for which the values and benefits are consecutively shown in the policy.
+
+(2) Any of the provisions or portions thereof set forth in subparagraphs (a)(1)(A) through (a)(1)(E) of this Code section not applicable by reason of the plan of insurance may, to the extent inapplicable, be omitted from the policy.
+
+(3) The insurer shall reserve the right to defer the payment of any cash surrender value for a period of six months after demand therefor with surrender of the policy.
+
+(b)
+
+(1) Any cash surrender value available under the policy in the event of default in a premium payment due on any policy anniversary, whether or not required by subsection (a) of this Code section, shall be an amount not less than the excess, if any, of the present value on the anniversary of the future guaranteed benefits which would have been provided for by the policy, including any existing paid-up additions, if there had been no default, over the sum of the then present value of the adjusted premiums as defined in subsections (d) and (e) of this Code section, corresponding to premiums which would have fallen due on and after the anniversary and the amount of any indebtedness to the insurer on account of or secured by the policy.
+
+(2) Provided, however, that for any policy issued on or after the operative date of subsection (e) of this Code section as defined in subsection (e) of this Code section which provides supplemental life insurance or annuity benefits at the option of the insured and for an identifiable additional premium by rider or supplemental policy provision, the cash surrender value referred to in paragraph (1) of this subsection shall be an amount not less than the sum of the cash surrender value as defined in paragraph (1) of this subsection for an otherwise similar policy issued at the same age without such rider or supplemental policy provision and the cash surrender value as defined in paragraph (1) of this subsection for a policy which provides only the benefits otherwise provided by such rider or supplemental policy provision.
+
+(3) Provided, further, that for any family policy issued on or after the operative date of subsection (e) of this Code section as defined in subsection (e) of this Code section which defines a primary insured and provides term insurance on the life of the spouse of the primary insured expiring before the spouse’s age 71, the cash surrender value referred to in paragraph (1) of this subsection shall be an amount not less than the sum of the cash surrender value as defined in paragraph (1) of this subsection for an otherwise similar policy issued at the same age without such term insurance on the life of the spouse and the cash surrender value as defined in paragraph (1) of this subsection for a policy which provides only the benefits otherwise provided by such term insurance on the life of the spouse.
+
+(4) Any cash surrender value available within 30 days after any policy anniversary under any policy paid up by completion of all premium payments or any policy continued under any paid-up nonforfeiture benefit, whether or not required by subsection (a) of this Code section, shall be an amount not less than the present value on the anniversary of the future guaranteed benefits provided for by the policy, including any existing paid-up additions, decreased by any indebtedness to the insurer on account of or secured by the policy.
+
+(c) Any paid-up nonforfeiture benefit available under the policy in the event of default in a premium payment due on any policy anniversary shall be such that its present value as of the anniversary shall be at least equal to the cash surrender value then provided for by the policy or, if none is provided for, that cash surrender value which would have been required by this Code section in the absence of the condition that premiums shall have been paid for at least a specified period.
+
+(d)
+
+(1) This subsection shall not apply to policies issued on or after the operative date of subsection (e) of this Code section as defined in subsection (e) of this Code section, except that, with respect to such policies for which the gross premium during the first policy year includes any additional amounts for which no comparable additional benefit is provided during that year, this subsection shall continue to apply until the effective date of subsection (h) of this Code section. Except as provided in paragraph (3) of this subsection, the adjusted premiums for any policy shall be calculated on an annual basis and shall be such uniform percentage or percentages of the respective premiums specified in the policy for each policy year, excluding extra premiums on a substandard policy and excluding any additional amounts payable during the first policy year for which there are no comparable additional insurance benefits provided during that year, that the present value at the date of issue of the policy of all such adjusted premiums shall be equal to the sum of (A) the then present value of the future guaranteed benefits provided for by the policy; (B) 2 percent of the amount of the insurance if the insurance be uniform in amount, or of the equivalent uniform amount, as defined in paragraph (3) of this subsection, if the amount of insurance varies with the duration of the policy; (C) 40 percent of the adjusted premium for the first policy year; (D) 25 percent of either the adjusted premium for the first policy year or the adjusted premium for a whole life policy of the same uniform or equivalent uniform amount with uniform premiums for the whole of life issued at the same age for the same amount of insurance, whichever is less, reduced by (E) any additional amounts payable during the first policy year for which there are no comparable additional insurance benefits provided during that year.
+
+(2) The adjusted premiums shall be a single uniform percentage of the respective premiums specified in the policy for each policy year, unless the adjusted premiums result in cash surrender values which are smaller than endowment amounts provided by the policy prior to maturity as of the date or dates such endowment amounts are provided, in which event the adjusted premiums shall be determined as uniform percentages of the respective premiums specified in the policy such that no cash surrender value is smaller than any endowment amount provided by the policy prior to maturity as of the date or dates such endowment amount is provided. For the purposes of this paragraph, the Commissioner may treat any cash surrender value actually provided by the policy as equivalent to an endowment amount; provided, however, that in applying the percentages specified in items (C) and (D) of paragraph (1) of this subsection no adjusted premium shall be deemed to exceed 4 percent of the amount of insurance or uniform amount equivalent thereto. The date of issue of a policy for the purpose of this Code section shall be the date as of which the rated age of the insured is determined.
+
+(3) In the case of a policy providing an amount of insurance varying with the duration of the policy, the equivalent uniform amount of insurance, for the purpose of this subsection, shall be deemed to be the uniform amount of insurance provided by an otherwise similar policy containing the same endowment benefit or benefits, if any, issued at the same age and for the same term, the amount of which does not vary with duration, and the benefits under which have the same present value at the date of issue as the benefits under the policy; provided, however, that, in the case of a policy providing a varying amount of insurance issued on the life of a child under age ten, the equivalent uniform amount may be computed as though the amount of insurance provided by the policy prior to the attainment of age ten was the amount provided by the policy at age ten. In the case of a policy which provides pure endowment benefits which are payable without reducing the amount of insurance provided by the policy and which may be applied to provide additional amounts of paid-up life insurance, the equivalent uniform amount of insurance shall be determined on the amounts of insurance which would be effective if all the pure endowment benefits were applied to provide such additional amounts of paid-up life insurance.
+
+(4) The adjusted premiums for any policy providing term insurance benefits by rider or supplemental policy provision shall be equal to (A) the adjusted premiums for an otherwise similar policy issued at the same age without such term insurance benefits, increased, during the period for which premiums for such term insurance benefits are payable, by (B) the adjusted premiums for such term insurance, items (A) and (B) of this paragraph being calculated separately and as specified in paragraphs (1) through (3) of this subsection, except that, for the purpose of items (B), (C), and (D) of paragraph (1) of this subsection, the amount of insurance or equivalent uniform amount of insurance used in the calculation of the adjusted premiums referred to in item (B) of this paragraph shall be equal to the excess of the corresponding amount determined for the entire policy over the amount used in the calculation of the adjusted premiums in item (A) of this paragraph.
+
+(5) All adjusted premiums and present values referred to in this Code section shall, for all policies of ordinary insurance, be calculated on the basis of the Commissioners 1958 Standard Ordinary Mortality Table, provided that, for any category of ordinary insurance issued on female risks, adjusted premiums and present values may be calculated according to an age not more than six years younger than the actual age of the insured. Such calculations for all policies of industrial insurance shall be made on the basis of the 1941 Standard Industrial Mortality Table; provided, however, that any insurer may file with the Commissioner a written notice of its election that such adjusted premiums and present values shall be calculated on the basis of the Commissioners 1961 Standard Industrial Mortality Table, after a specified date before January 1, 1968, and, whether or not any election has been made, such calculations for all policies of industrial insurance, issued on or after January 1, 1968, shall be made on the basis of the Commissioners 1961 Standard Industrial Mortality Table. All calculations shall be made on the basis of the rate of interest specified in the policy for calculating cash surrender values and paid-up nonforfeiture benefits. Such rate of interest shall not exceed 3 1/2 percent per annum, except that a rate of interest not exceeding 4 percent per annum may be used for policies issued on or after July 1, 1973; and prior to July 1, 1979, a rate of interest not exceeding 5 1/2 percent per annum may be used for policies issued on or after July 1, 1979; and for any single premium whole life or endowment insurance policy, a rate of interest not exceeding 6 1/2 percent per annum may be used. In calculating the present value of any paid-up term insurance with accompanying pure endowment, if any, offered as a nonforfeiture benefit, the rates of mortality assumed in the case of ordinary policies may not be more than those shown in the Commissioners 1958 Extended Term Insurance Table and in the case of industrial policies may not be more than 130 percent of the rates of mortality according to the 1941 Standard Industrial Mortality Table. After January 1, 1968, when the Commissioners 1961 Standard Industrial Mortality Table becomes applicable, such rates of mortality assumed may be not more than those shown in the Commissioners 1961 Industrial Extended Term Insurance Table. For insurance issued on a substandard basis, the calculation of any adjusted premiums and present values may be based on such other table of mortality as may be specified by the insurer and approved by the Commissioner.
+
+(e)
+
+(1) As used in this subsection, the term “operative date of the valuation manual” has the same meaning as in paragraph (2) of subsection (o) of Code Section 33-10-13.
+
+(1.1) This subsection shall apply to any life insurance policy issued on or after January 1, 1989, or such earlier date as may have been elected by the insurer with respect to such policy in accordance with the provisions of paragraph (11) of this subsection. Except as provided in paragraph (3) of this subsection, the adjusted premiums for any policy shall be calculated on an annual basis and shall be such uniform percentage of the respective premiums specified in the policy for each policy year, excluding amounts payable as extra premiums to cover impairments or special hazards and also excluding any uniform annual contract charge or policy fee specified in the policy in a statement of the method to be used in calculating the cash surrender values and paid-up nonforfeiture benefits, that the present value, at the date of issue of the policy, of all adjusted premiums shall be equal to the sum of (A) the then present value of the future guaranteed benefits provided for by the policy; (B) one percent of either the amount of insurance, if the insurance is uniform in amount, or the average amount of insurance at the beginning of each of the first ten policy years; and (C) 125 percent of the nonforfeiture net level premium as defined in this subsection; provided, however, that in applying the percentage specified in item (C) of this paragraph no nonforfeiture net level premium shall be deemed to exceed 4 percent of either the amount of insurance, if the insurance is uniform in amount, or the average amount of insurance at the beginning of each of the first ten policy years. The date of issue of a policy for the purpose of this subsection shall be the date as of which the rated age of the insured is determined.
+
+(2) The nonforfeiture net level premium shall be equal to the present value, at the date of issue of the policy, of the guaranteed benefits provided for by the policy divided by the present value, at the date of issue of the policy, of an annuity of one per annum payable on the date of issue of the policy and on each anniversary of such policy on which a premium falls due.
+
+(3) In the case of policies which cause on a basis guaranteed in the policy unscheduled changes in benefits or premiums or which provide an option for changes in benefits or premiums other than a change to a new policy, the adjusted premiums and present values shall initially be calculated on the assumption that future benefits and premiums do not change from those stipulated at the date of issue of the policy. At the time of any such change in the benefits or premiums the future adjusted premiums, nonforfeiture net level premiums and present values shall be recalculated on the assumption that the future benefits and premiums do not change from those stipulated by the policy immediately after the change.
+
+(4) Except as otherwise provided in paragraph (7) of this subsection, the recalculated future adjusted premiums for any such policy shall be such uniform percentage of the respective future premiums specified in the policy for each policy year, excluding amounts payable as extra premiums to cover impairments and special hazards and also excluding any uniform annual contract charge or policy fee specified in the policy in a statement of the method to be used in calculating the cash surrender values and paid-up nonforfeiture benefits, that the present value, at the time of change to the newly defined benefits or premiums, of all such future adjusted premiums shall be equal to the excess of (A) the sum of (i) the then present value of the then future guaranteed benefits provided for by the policy and (ii) the additional expense allowance, if any, over (B) the then cash surrender value, if any, or present value of any paid-up nonforfeiture benefit under the policy.
+
+(5) The additional expense allowance, at the time of the change to the newly defined benefits or premiums, shall be the sum of (A) 1 percent of the excess, if positive, of the average amount of insurance at the beginning of each of the first ten policy years subsequent to the change over the average amount of insurance prior to the change at the beginning of each of the first ten policy years subsequent to the time of the most recent previous change, or, if there has been no previous change, the date of issue of the policy; and (B) 125 percent of the increase, if positive, in the nonforfeiture net level premium.
+
+(6) The recalculated nonforfeiture net level premium shall be equal to the result obtained by dividing (A) by (B) where:
+
+(A) Equals the sum of:
+
+(i) The nonforfeiture net level premium applicable prior to the change times the present value of an annuity of one per annum payable on each anniversary of the policy on or subsequent to the date of the change on which a premium would have fallen due had the change not occurred; and
+
+(ii) The present value of the increase in future guaranteed benefits provided for by the policy; and
+
+(B) Equals the present value of an annuity of one per annum payable on each anniversary of the policy on or subsequent to the date of change on which a premium falls due.
+
+(7) Notwithstanding any other provisions of this subsection to the contrary, in the case of a policy issued on a substandard basis which provides reduced graded amounts of insurance so that, in each policy year, such policy has the same tabular mortality cost as an otherwise similar policy issued on the standard basis which provides higher uniform amounts of insurance, adjusted premiums and present values for such substandard policy may be calculated as if it were issued to provide such higher uniform amounts of insurance on the standard basis.
+
+(8) All adjusted premiums and present values referred to in this Code section shall for all policies of ordinary insurance be calculated on the basis of (A) the Commissioners 1980 Standard Ordinary Mortality Table or (B) at the election of the insurer for any one or more specified plans of life insurance, the Commissioners 1980 Standard Ordinary Mortality Table with Ten-Year Select Mortality Factors; shall for all policies of industrial insurance be calculated on the basis of the Commissioners 1961 Standard Industrial Mortality Table; and shall for all policies issued in a particular calendar year be calculated on the basis of a rate of interest not exceeding the nonforfeiture interest rate as defined in this subsection for policies issued in that calendar year; provided, however, that:
+
+(A) At the option of the insurer, calculations for all policies issued in a particular calendar year may be made on the basis of a rate of interest not exceeding the nonforfeiture interest rate, as defined in this subsection, for policies issued in the immediately preceding calendar year;
+
+(B) Under any paid-up nonforfeiture benefit, including any paid-up dividend additions, any cash surrender value available, whether or not required by subsection (a) of this Code section, shall be calculated on the basis of the mortality table and rate of interest used in determining the amount of such paid-up nonforfeiture benefit and paid-up dividend additions, if any;
+
+(C) An insurer may calculate the amount of any guaranteed paid-up nonforfeiture benefit including any paid-up additions under the policy on the basis of an interest rate no lower than that specified in the policy for calculating cash surrender values;
+
+(D) In calculating the present value of any paid-up term insurance with accompanying pure endowment, if any, offered as a nonforfeiture benefit, the rates of mortality assumed may be not more than those shown in the Commissioners 1980 Extended Term Insurance Table for policies of ordinary insurance and not more than the Commissioners 1961 Industrial Extended Term Insurance Table for policies of industrial insurance;
+
+(E) For insurance issued on a substandard basis, the calculation of any such adjusted premiums and present values may be based on appropriate modifications of the aforementioned tables;
+
+(F) For policies issued prior to the operative date of the valuation manual, any Commissioners standard ordinary mortality tables adopted after 1980 by the National Association of Insurance Commissioners that are approved by regulation promulgated by the Commissioner for use in determining the minimum nonforfeiture standard may be substituted for the Commissioners 1980 Standard Ordinary Mortality Table with or without Ten-Year Select Mortality Factors or for the Commissioners 1980 Extended Term Insurance Table. For policies issued on or after the operative date of the valuation manual, the valuation manual shall provide the Commissioners standard mortality table for use in determining the minimum nonforfeiture standard that may be substituted for the Commissioners 1980 Standard Ordinary Mortality Table with or without Ten-Year Select Mortality Factors or for the Commissioners 1980 Extended Term Insurance Table. If the Commissioner approves by regulation any Commissioners standard ordinary mortality table adopted by the National Association of Insurance Commissioners for use in determining the minimum nonforfeiture standard for policies issued on or after the operative date of the valuation manual, then that minimum nonforfeiture standard supersedes the minimum nonforfeiture standard provided by the valuation manual; and
+
+(G) For policies issued prior to the operative date of the valuation manual, any Commissioners standard industrial mortality tables adopted after 1980 by the National Association of Insurance Commissioners that are approved by regulation promulgated by the Commissioner for use in determining the minimum nonforfeiture standard may be substituted for the Commissioners 1961 Standard Industrial Mortality Table or the Commissioners 1961 Industrial Extended Term Insurance Table. For policies issued on or after the operative date of the valuation manual, the valuation manual shall provide the Commissioners standard mortality table for use in determining the minimum nonforfeiture standard that may be substituted for the Commissioners 1961 Standard Industrial Mortality Table or the Commissioners 1961 Industrial Extended Term Insurance Table. If the Commissioner approves by regulation any Commissioners standard industrial mortality table adopted by the National Association of Insurance Commissioners for use in determining the minimum nonforfeiture standard for policies issued on or after the operative date of the valuation manual, then that minimum nonforfeiture standard supersedes the minimum nonforfeiture standard provided by the valuation manual.
+
+(9) The nonforfeiture interest rate is defined as follows:
+
+(A) For policies issued prior to the operative date of the valuation manual, the nonforfeiture interest rate per annum for any policy issued in a particular calendar year shall be equal to 125 percent of the calendar year statutory valuation interest rate for such policy as defined in Code Section 33-10-13, the Standard Valuation Law, rounded to the nearer one quarter of 1 percent; provided, however, that the nonforfeiture interest rate shall not be less than 4 percent.
+
+(B) For policies issued on and after the operative date of the valuation manual, the nonforfeiture interest rate per annum for any policy issued in a particular calendar year shall be provided by the valuation manual.
+
+(10) Notwithstanding any other provision in this title to the contrary, any refiling of nonforfeiture values or their methods of computation for any previously approved policy form which involves only a change in the interest rate or mortality table used to compute nonforfeiture values shall not require refiling of any other provisions of that policy form.
+
+(11) After November 1, 1982, any insurer may file with the Commissioner a written notice of its election to comply with the provisions of this subsection with respect to specified policy forms after a specified date before January 1, 1989, which shall be the operative date of this subsection for such specified policy forms. If an insurer makes no such election, the operative date of this subsection for such insurer shall be January 1, 1989.
+
+(f) In the case of any plan of life insurance which provides for future premium determination, the amounts of which are to be determined by the insurer based on then estimates of future experience, or in the case of any plan of life insurance which is of such a nature that minimum values cannot be determined by the methods described in subsections (a), (b), (c), (d), or (e) of this Code section, then:
+
+(1) The Commissioner must be satisfied that the benefits provided under the plan are substantially as favorable to policyholders and insureds as the minimum benefits otherwise required by subsections (a) through (e) of this Code section;
+
+(2) The Commissioner must be satisfied that the benefits and the pattern of premiums of that plan are not such as to mislead prospective policyholders or insureds;
+
+(3) The cash surrender values and paid-up nonforfeiture benefits provided by such plan must not be less than the minimum values and benefits required for the plan computed by a method consistent with the principles of this Code section, as determined by regulations promulgated by the Commissioner.
+
+(g) Any cash surrender value and any paid-up nonforfeiture benefit available under the policy in the event of default in a premium payment due at any time other than on the policy anniversary shall be calculated with allowance for the lapse of time and the payment of fractional premiums beyond the last preceding policy anniversary, except that, in the case of industrial insurance, proportionate increases in value may be calculated on the basis of quarter-year payment. All values referred to in subsections (b) through (e) of this Code section may be calculated upon the assumption that any death benefit is payable at the end of the policy year of death. The net value of any paid-up additions, other than paid-up term additions, shall be not less than the amounts used to provide such additions. Notwithstanding subsection (b) of this Code section, additional benefits payable (1) in the event of death or dismemberment by accident or accidental means; (2) in the event of total and permanent disability; (3) as reversionary annuity or deferred reversionary annuity benefits; (4) as term insurance benefits provided by a rider or supplemental policy provision to which, if issued as a separate policy, this Code section would not apply; (5) as term insurance on the life of a child, or on the lives of children provided in a policy on the life of a parent of the child, if the term insurance expires before the child attains age 26, is uniform in amount after the child attains age one and has not become paid up by reason of the death of a parent of the child; or (6) as other policy benefits additional to life insurance and endowment benefits, and premiums for all such additional benefits shall be disregarded in ascertaining cash surrender values and nonforfeiture benefits required by this Code section, and no such additional benefits shall be required to be included in any paid-up nonforfeiture benefits.
+
+(h)
+
+(1) This subsection, in addition to all other applicable subsections of this Code section, shall apply to all policies issued on or after January 1, 1986, except that, with respect to such policies for which the gross premium during the first policy year includes any additional amounts for which no comparable additional benefit is provided during that year, this subsection shall apply to any such policies issued after a specified operative date before January 1, 1986, as defined in subsection (e) of this Code section. Any cash surrender value available under the policy in the event of default in a premium payment due on any policy anniversary shall be in an amount which does not differ by more than two tenths of 1 percent of either the amount of insurance, if the insurance is uniform in amount, or the average amount of insurance at the beginning of each of the first ten policy years, from the sum of (A) the greater of zero and the basic cash value hereinafter specified and (B) the present value of any existing paid-up additions less the amount of any indebtedness to the insurer under the policy.
+
+(2) The basic cash value shall be equal to the present value on such anniversary of the future guaranteed benefits which would have been provided for by the policy, excluding any existing paid-up additions and before deduction of any indebtedness to the insurer, if there had been no default, less the then present value of the nonforfeiture factors, as hereinafter defined, corresponding to premiums which would have fallen due on and after such anniversary; provided, however, that the effects on the basic cash value of supplemental life insurance or annuity benefits or of family coverage, as described in subsection (b) or (d) of this Code section, whichever is applicable, shall be the same as are the effects specified in subsection (b) or (d) of this Code section, whichever is applicable, on the cash surrender values defined in that subsection.
+
+(3) The nonforfeiture factor for each policy year shall be an amount equal to a percentage of the adjusted premium for the policy year, as defined in subsection (d) or (e) of this Code section, whichever is applicable. Except as is required by paragraph (4) of this subsection, such percentage:
+
+(A) Must be the same percentage for each policy year between the second policy anniversary and the later of (i) the fifth policy anniversary and (ii) the first policy anniversary at which there is available under the policy a cash surrender value in an amount, before including any paid-up additions and before deducting any indebtedness, of at least two tenths of 1 percent of either the amount of insurance, if the insurance is uniform in amount, or the average amount of insurance at the beginning of each of the first ten policy years; and
+
+(B) Must be such that no percentage after the later of the two policy anniversaries specified in subparagraph (A) of this paragraph may apply to fewer than five consecutive policy years.
+
+(4) Provided, that no basic cash value may be less than the value which would be obtained if the adjusted premiums for the policy, as defined in subsection (d) or (e) of this Code section, whichever is applicable, were substituted for the nonforfeiture factors in the calculation of the basic cash value.
+
+(5) All adjusted premiums and present values referred to in this subsection shall for a particular policy be calculated on the same mortality and interest bases as are used in demonstrating the policy’s compliance with the other subsections of this Code section. The cash surrender values referred to in this subsection shall include any endowment benefits provided for by the policy.
+
+(6) Any cash surrender value available other than in the event of default in a premium payment due on a policy anniversary and the amount of any paid-up nonforfeiture benefit available under the policy in the event of default in a premium payment shall be determined in manners consistent with the manners specified for determining the analogous minimum amounts in subsections (a), (b), (c), (e), and (g) of this Code section. The amounts of any cash surrender values and of any paid-up nonforfeiture benefits granted in connection with additional benefits such as those listed as items (1) through (6) in subsection (g) of this Code section shall conform with the principles of this subsection.
+
+(i) This Code section shall not apply to any of the following:
+
+(1) Reinsurance;
+
+(2) Group insurance;
+
+(3) Pure endowment;
+
+(4) Annuity or reversionary annuity contract;
+
+(5) Term policy of uniform amount, which provides no guaranteed nonforfeiture or endowment benefits, or renewal thereof, of 20 years or less expiring before age 71, for which uniform premiums are payable during the entire term of the policy;
+
+(6) Term policy of decreasing amount, which provides no guaranteed nonforfeiture or endowment benefits, on which each adjusted premium, calculated as specified in subsections (d) and (e) of this Code section, is less than the adjusted premium so calculated on a term policy of uniform amount, or renewal thereof, which provides no guaranteed nonforfeiture or endowment benefits, issued at the same age and for the same initial amount of insurance and for a term of 20 years or less expiring before age 71, for which uniform premiums are payable during the entire term of the policy; or
+
+(7) Policy, which provides no guaranteed nonforfeiture or endowment benefits, for which no cash surrender value, if any, or present value of any paid-up nonforfeiture benefit, at the beginning of any policy year, calculated as specified in subsections (b), (c), (d), and (e) of this Code section, exceeds 2 1/2 percent of the amount of insurance at the beginning of the same policy year.
+
+For purposes of determining the applicability of this Code section, the age at expiry for a joint term life insurance policy shall be the age at expiry of the oldest life.
+
+*History:* Code 1933, § 56-2504, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1962, p. 487, §§ 2, 3; Ga. L. 1973, p. 617, § 2; Ga. L. 1979, p. 1407, § 2; Ga. L. 1981, p. 936, §§ 3, 4; Ga. L. 1982, p. 3, § 33; Ga. L. 1982, p. 650, § 3; Ga. L. 1984, p. 22, § 33; Ga. L. 1985, p. 149, § 33; Ga. L. 1986, p. 10, § 33; Ga. L. 2015, p. 846, § 2/HB 185; Ga. L. 2017, p. 774, § 33/HB 323; Ga. L. 2018, p. 1112, § 33/SB 365.
+
+<!-- section us-ga/statutes/33/33-25-5 -->
+<a name="33-25-5"></a>
+
+## O.C.G.A. § 33-25-5. Inclusion of provisions excluding or restricting liability for death.
+
+<sub>[us-ga/statutes/33/33-25-5](#33-25-5)</sub>
+
+(a) No policy of life insurance, except as stated in subsection (c) of this Code section, shall be delivered or issued for delivery in this state if it contains a provision which excludes or restricts liability for death caused in a certain specified manner or occurring while the insured has a specified status, except that the policy may contain provisions excluding or restricting coverage as specified therein in event of death under any one or more of the following circumstances:
+
+(1) Death as a result, directly or indirectly, of war, declared or undeclared, or of any act or hazard of such war;
+
+(2) Death as the result of aviation or any air travel or flight;
+
+(3) Death as a result of a specified hazardous occupation or occupations;
+
+(4) Death while the insured is a resident outside the continental United States and Canada; or
+
+(5) Death within two years from the date of issue of the policy as a result of suicide, while sane or insane.
+
+(b) A policy which contains any exclusion or restriction pursuant to subsection (a) of this Code section shall also provide that in the event of death under circumstances to which any such exclusion or restriction is applicable, the insurer will pay an amount not less than a reserve determined according to the Commissioner’s reserve valuation method upon the basis of the mortality table and interest rate specified in the policy for the calculation of nonforfeiture benefits or, if the policy provides no such benefits, computed according to a mortality table and interest rate determined by the insurer and specified in the policy with adjustment for indebtedness or dividend credit.
+
+(c) This Code section shall not apply to group life insurance, reinsurance, annuities, or to any provision of a life insurance policy, or contract supplemental thereto, relating to disability benefits, or to additional benefits in the event of death by accident or accidental means.
+
+(d) Nothing contained in this Code section shall prohibit any provision which in the opinion of the Commissioner is more favorable to the policyholder than a provision permitted by this Code section.
+
+*History:* Code 1933, § 56-2507, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1984, p. 22, § 33.
+
+<!-- section us-ga/statutes/33/33-25-6 -->
+<a name="33-25-6"></a>
+
+## O.C.G.A. § 33-25-6. When issuance of participating and nonparticipating policies permissible.
+
+<sub>[us-ga/statutes/33/33-25-6](#33-25-6)</sub>
+
+A life insurer may issue both participating and nonparticipating policies only if the right or absence of right to participate is reasonably related to the premium charged.
+
+*History:* Code 1933, § 56-1521, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-25-7 -->
+<a name="33-25-7"></a>
+
+## O.C.G.A. § 33-25-7. Effect of incontestable clause.
+
+<sub>[us-ga/statutes/33/33-25-7](#33-25-7)</sub>
+
+A clause in any policy of life insurance which provides that the policy shall be incontestable after a specified period shall preclude only a contest of the validity of the policy and shall not preclude the assertion at any time of defenses based upon provisions in the policy which exclude or restrict coverage, whether or not the restrictions or exclusions are excepted in the clause.
+
+*History:* Code 1933, § 56-2509, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-25-8 -->
+<a name="33-25-8"></a>
+
+## O.C.G.A. § 33-25-8. Right of person to whom policy or contract issued to return policy or contract and receive premium refund; effect of return; proof of return.
+
+<sub>[us-ga/statutes/33/33-25-8](#33-25-8)</sub>
+
+(a) Every individual life insurance policy or contract issued for delivery in this state, except those issued in connection with a credit transaction, shall have printed on or attached to the contract a notice stating in substance that the person to whom the policy or contract is issued shall be permitted to return the policy or contract within ten days after receipt thereof and to have the premium paid refunded if, after examination of the policy or contract, the purchaser is not satisfied with it for any reason.
+
+(b) If the purchaser, pursuant to such notice, returns the policy or contract to the insurer at its home or branch office or to the agent through whom it was purchased, it shall be void from the beginning and the parties shall be in the same position as if no policy or contract had been issued.
+
+(c) Without limiting any other method of returning a policy or contract under this Code section, it shall be prima-facie evidence of the fact and date of return of a policy or contract if the policy or contract is dispatched by certified mail or statutory overnight delivery to the insurer or agent, as provided in this Code section, and a return receipt provided by the United States Postal Service or the commercial delivery company is obtained.
+
+(d) A person shall be deemed to have received a policy or contract for purposes of subsection (a) of this Code section if there has elapsed a period of six months from the effective date of the policy or contract or if there has elapsed a period of time from the effective date of the policy or contract during which there have been sent to the person two premium notices or other such statements of policy or contract activity, whichever period is longer.
+
+*History:* Code 1933, § 56-2511, enacted by Ga. L. 1979, p. 786, § 3; Ga. L. 1993, p. 483, § 7; Ga. L. 2000, p. 1589, § 8; Ga. L. 2019, p. 386, § 80/SB 133.
+
+<!-- section us-ga/statutes/33/33-25-9 -->
+<a name="33-25-9"></a>
+
+## O.C.G.A. § 33-25-9. Issuance or delivery of life insurance policies as part of or in combination with other contracts, agreements, or plans.
+
+<sub>[us-ga/statutes/33/33-25-9](#33-25-9)</sub>
+
+Except as expressly provided in this Code section, no life insurance policy shall be issued or delivered in this state, as a part of or in combination with any insurance, endowment, or annuity contract, any agreement or plan additional to the rights, dividends, and benefits arising out of any such insurance, endowment, or annuity contract:
+
+(1) Which provides for the accumulation of profits over a period of years and for payment of all or any part of the accumulated profits only to members or policyholders of a designated group or class who continue as members or policyholders until the end of a specified period of years;
+
+(2) Which provides that on the death of anyone other than a beneficiary or a person insured thereunder the owner or beneficiary of the policy shall receive the payment or granting of anything of value;
+
+(3) Which provides that the whole or any part of the premiums or consideration for the policy, dividends, coupons, reserves, special reserves, lapses, or the excess interest therefrom, or any funds or money in excess of the normal reserve required to meet the contractual guarantees of the policy are to be placed or invested in special funds or segregated accounts and the funds or earnings therefrom divided among those taking the policy, their beneficiaries, or assignees; or
+
+(4) Which provides for the sale, solicitation, or delivery of any stock or shares of stock in any company or which provides for a benefit certificate, securities, or any special advisory board contract or other contracts or resolutions of similar nature or which provides for policy dividends bearing a stated relationship to dividends on the stock of any company as an inducement to or in connection with the sale or acceptance of such policy.
+
+*History:* Code 1933, § 56-2508, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-25-10 -->
+<a name="33-25-10"></a>
+
+## O.C.G.A. § 33-25-10. Payment of interest on proceeds or payments under policies.
+
+<sub>[us-ga/statutes/33/33-25-10](#33-25-10)</sub>
+
+(a) Each insurer admitted to transact life insurance in this state shall pay interest on proceeds or payments under any individual policy of life insurance, payable to a beneficiary residing in this state or to a beneficiary under a policy issued in this state or to a beneficiary under a policy insuring a person resident in this state at the time of death.
+
+(b) Interest payable pursuant to subsection (a) of this Code section shall be computed from the insured’s death until the date of payment and shall be at the following rate of interest:
+
+(1) In the event an action to recover the proceeds due under such policy is commenced and results in a judgment against the insurer, interest shall be computed at the legal rate of interest; or
+
+(2) In the event no such action has been commenced, interest shall be computed daily at the greater of the rate of 6 percent per annum or the highest interest rate currently paid by the insurer on proceeds left under an interest settlement option; provided, however, that when a claim for the policy proceeds is filed with the insurer, interest shall be computed daily from 30 days after the date the claim is filed until the date of payment at the rate of 12 percent.
+
+(c) This Code section shall not:
+
+(1) Apply to proceeds under any such policy paid within 30 days after the date of death of the insured;
+
+(2) Require the payment of interest in an amount of less than $5.00;
+
+(3) Apply to policies of credit life insurance;
+
+(4) Require the payment of interest for any period during which an insurer is required to pay interest under any state or federal law pertaining to interpleader; or
+
+(5) Apply to any individual policy issued within 12 months of the death of the insured.
+
+(d) For the purposes of this Code section, payment shall be deemed to have been received by a resident when manually delivered by an agent or representative of the insuring company or when deposited by the insuring company in the United States mail, postage prepaid, and directed to the resident at his last known address as evidenced by the business records of the insuring company.
+
+(e)
+
+(1) For the purposes of this Code section, a claim shall be deemed to have been filed with an insurer on the date that the insurer receives a substantially completed application or other written notice for the policy proceeds and reasonable proof of death of the insured.
+
+(2) In cases of group life insurance, a claim shall be deemed to have been filed on the date that the insurer receives the information provided in paragraph (1) of this subsection and receives from the group policyholder written evidence of eligibility for coverage.
+
+*History:* Code 1933, § 56-2503.1, enacted by Ga. L. 1978, p. 2297, § 1; Ga. L. 1991, p. 1055, § 1; Ga. L. 1992, p. 1293, § 1; Ga. L. 1993, p. 91, § 33.
+
+<!-- section us-ga/statutes/33/33-25-11 -->
+<a name="33-25-11"></a>
+
+## O.C.G.A. § 33-25-11. Cash surrender value and proceeds of life insurance policies and annuity contracts not liable to attachment, garnishment, or legal process in favor of creditors; proceeds becoming part of insured’s estate.
+
+<sub>[us-ga/statutes/33/33-25-11](#33-25-11)</sub>
+
+(a) Whenever any person residing in the state shall die leaving insurance on his or her life, such insurance shall inure exclusively to the benefit of the person for whose use and benefit such insurance is designated in the policy, and the proceeds thereof shall be exempt from the claims of creditors of the insured unless the insurance policy or a valid assignment thereof provides otherwise. Whenever the insurance, by designation or otherwise, is payable to the insured or to the insured’s estate or to his or her executors, administrators, or assigns, the insurance proceeds shall become a part of the insured’s estate for all purposes and shall be administered by the personal representative of the estate of the insured in accordance with the probate laws of the state in like manner as other assets of the insured’s estate.
+
+(b) Payments as directed in this Code section shall, in every such case, discharge the insurer from any further liability under the policy, and the insurer shall in no event be responsible for, or be required to see to, the application of such payments.
+
+(c) The cash surrender values of life insurance policies issued upon the lives of citizens or residents of this state, upon whatever form, shall not in any case be liable to attachment, garnishment, or legal process in favor of any creditor of the person whose life is so insured unless the insurance policy was assigned to or was effected for the benefit of such creditor or unless the purchase, sale, or transfer of the policy is made with the intent to defraud creditors.
+
+*History:* Ga. L. 1933, p. 181, § 1; Code 1933, § 56-905; Code 1933, § 56-2505, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 2006, p. 885, § 1/HB 1304.
+
+<!-- section us-ga/statutes/33/33-25-12 -->
+<a name="33-25-12"></a>
+
+## O.C.G.A. § 33-25-12. Contesting of policy after reinstatement.
+
+<sub>[us-ga/statutes/33/33-25-12](#33-25-12)</sub>
+
+A reinstated policy of life insurance may be contested on account of fraud or misrepresentation of facts material to the reinstatement only for the same period following reinstatement and with the same conditions and exceptions as the policy provides with respect to contestability after original issuance.
+
+*History:* Code 1933, § 56-2510, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-25-13 -->
+<a name="33-25-13"></a>
+
+## O.C.G.A. § 33-25-13. Receipt of benefits from insurance policy of deceased by person found guilty of committing murder or voluntary manslaughter.
+
+<sub>[us-ga/statutes/33/33-25-13](#33-25-13)</sub>
+
+No person who commits murder or voluntary manslaughter or who conspires with another to commit murder shall receive any benefits from any insurance policy on the life of the deceased, even though the person so killing or conspiring be named beneficiary in the insurance policy. A plea of guilty or a judicial finding of guilt not reversed or otherwise set aside as to any of such crimes shall be prima-facie evidence of guilt in determining rights under this Code section. All right, interest, estate, and proceeds in such an insurance policy shall go to the other heirs of the deceased who may be entitled thereto by the laws of descent and distribution of this state, unless secondary beneficiaries be named in the policy, in which event such secondary beneficiaries shall take.
+
+*History:* Code 1933, § 56-2506, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-25-14 -->
+<a name="33-25-14"></a>
+
+## O.C.G.A. § 33-25-14. Unclaimed life insurance benefits; purpose; definitions; insurer conduct.
+
+<sub>[us-ga/statutes/33/33-25-14](#33-25-14)</sub>
+
+(a) This Code section shall be known and may be cited as the “Unclaimed Life Insurance Benefits Act.”
+
+(b) This Code section shall require recognition of the escheat or unclaimed property statutes of this state and require the complete and proper disclosure, transparency, and accountability relating to any method of payment for life insurance death benefits regulated by the Department of Insurance; provided, however, that neither the Commissioner nor the State Treasurer shall promulgate regulations or issue bulletins that impose, or interpret this Code section to impose, additional duties and obligations on insurers, beyond those set forth in this Code section, or otherwise attempt to expand the requirements of this Code section.
+
+(c) As used in this Code section, the term:
+
+(1) “Account owner” means the owner of a retained asset account who is a resident of this state.
+
+(2) “Annuity” means an annuity contract issued in this state. The term “annuity” shall not include any annuity contract used to fund an employment-based retirement plan or program where the insurer takes direction from the plan sponsor and plan administrator.
+
+(3) “Death Master File” means the Social Security Administration’s Death Master File or any other data base or service that is at least as comprehensive as the Social Security Administration’s Death Master File for determining that a person has reportedly died.
+
+(4) “Death Master File match” means a search of the Death Master File that results in a match of a person’s name and social security number or the name and date of birth.
+
+(5) “Insurer” means a life insurance company authorized to transact the class of insurance designated in Code Section 33-3-5 as Class (1).
+
+(6) “Knowledge of death” means, for purposes of this chapter and Article 5 of Chapter 12 of Title 44:
+
+(A) A receipt of an original or valid copy of a certified death certificate; or
+
+(B) A Death Master File match validated by a secondary source by the insurer.
+
+(7) “Person” means the policy owner, insured, annuity owner, annuitant, or account owner, as applicable under the policy, annuity, or retained asset account subject to this Code section.
+
+(8) “Policy” means any policy or certificate of life insurance issued in this state. The term “policy” shall not include:
+
+(A) Any policy or certificate of life insurance that provides a death benefit under an employee benefit plan subject to the Employee Retirement Income Security Act of 1974, 29 U.S.C. Section 1002, as periodically amended, or under any federal employee benefit program;
+
+(B) Any policy or certificate of life insurance that is used to fund a preneed funeral contract or prearrangement;
+
+(C) Any policy or certificate of credit life or accidental death insurance; or
+
+(D) Any policy issued to a group master policyholder for which the insurer does not provide record keeping services.
+
+(9) “Record keeping services” means those circumstances under which the insurer has agreed with a group policyholder to be responsible for obtaining, maintaining, and administering in its own systems information about each individual insured under an insured’s group insurance contract, or a line of coverage thereunder, at least the following information:
+
+(A) Social security number or name and date of birth;
+
+(B) Beneficiary designation information;
+
+(C) Coverage eligibility;
+
+(D) Benefit amount; and
+
+(E) Premium payment status.
+
+(d)
+
+(1)
+
+(A) An insurer shall perform a comparison of its in-force policies, annuities, and retained asset accounts issued in this state against a Death Master File, on at least a semiannual basis, to identify potential Death Master File matches.
+
+(B) An insurer may comply with the requirements of this subsection by using the full Death Master File once and thereafter using the Death Master File update files for future comparisons.
+
+(C) Nothing in this subsection shall limit the insurer from requesting a valid death certificate as part of any claims validation process.
+
+(2)
+
+(A) If an insurer learns of the possible death of a person, through a Death Master File match or otherwise, then the insurer shall within 90 days:
+
+(i) Complete a good faith effort, which shall be documented by the insurer, to confirm the death of the person against other available records and information;
+
+(ii) Review its records to determine whether the deceased person had purchased any other products with the insurer;
+
+(iii) Determine whether benefits may be due in accordance with any applicable policy, annuity, or retained asset account; and
+
+(iv) If the beneficiary or other authorized representative has not communicated with the insurer within the 90 day period, take reasonable steps, which shall be documented by the insurer, to locate and contact the beneficiary or beneficiaries or other authorized representative on any such policy, annuity, or retained asset account, including but not limited to sending the beneficiary information regarding the insurer’s claims process, including the need to provide an official death certificate if applicable under the policy, annuity, or retained asset account.
+
+(B) In the event the insurer is unable to confirm the death of a person following a Death Master File match, an insurer may consider such policy, annuity, or retained asset account to be in-force in accordance with its terms.
+
+(3) To the extent permitted by law, an insurer may disclose minimum necessary personal information about a person or beneficiary to a person who the insurer reasonably believes may be able to assist the insurer in locating the beneficiary or a person otherwise entitled to payment of the claims proceeds.
+
+(4) An insurer or its service provider shall not charge any beneficiary or other authorized representative for any fees or costs associated with a Death Master File search or verification of a Death Master File match conducted pursuant to this subsection.
+
+(5) The benefits from a life insurance policy, annuity, or retained asset account, plus any applicable accrued interest, shall be payable pursuant to the terms of the contract or, if applicable, in accordance with probate law. In the event the proper recipients cannot be found, the benefits shall escheat to the state as unclaimed property pursuant to Code Section 44-12-198. Interest payable under Code Section 33-25-10 shall not be payable as unclaimed property under Code Section 44-12-198.
+
+(6) The Commissioner may adopt such rules and regulations as may be reasonably necessary to implement the provisions of this subsection.
+
+(7) The Commissioner may, in his or her reasonable discretion, make an order:
+
+(A) Limiting an insurer’s Death Master File comparisons required under paragraph (1) of this subsection to the insurer’s electronic searchable files or approving a plan and timeline for conversion of the insurer’s files to electronic searchable files;
+
+(B) Exempting an insurer from the Death Master File comparisons required under paragraph (1) of this subsection or permitting an insurer to perform such comparisons less frequently than semiannually upon a demonstration of financial hardship by the insurer; or
+
+(C) Phasing in compliance with this subsection according to a plan and timeline approved by the Commissioner.
+
+(8) Failure to meet any requirement of this subsection with such frequency as to constitute a general business practice is a violation of Chapter 6 of this title. Nothing herein shall be construed to create or imply a private cause of action for a violation of this subsection.
+
+(e) In the event that an insurer:
+
+(1) Has identified a person as deceased through a Death Master File match through a search described in paragraph (1) of subsection (d) of this Code section or other information source;
+
+(2) Has validated such information through a secondary information source; and
+
+(3) Is unable to locate a beneficiary located in this state under the policy, annuity, or retained asset account after conducting reasonable search efforts during the period of up to one year after the insurer’s validation of the Death Master File match, or if no beneficiary, if the person, as applicable for unclaimed reporting purposes, has a last known address in this state,
+
+then the insurer is authorized to report and remit the proceeds of such policy, annuity, or retained asset account due to this state on an early reporting basis, without further notice or consent by the state, after attempting to contact such beneficiary pursuant to Code Section 44-12-198. Once reported and proceeds remitted, the insurer shall be relieved and indemnified from any and all additional liability to any person relating to the proceeds reported and remitted, including but not limited to any liability under Code Section 44-12-214 for all proceeds reported and remitted to the state pursuant to this subsection. This indemnification from liability shall be in addition to any other protections provided by law.
+
+*History:* Code 1981, § 33-25-14 , enacted by Ga. L. 2014, p. 233, § 1/HB 920; Ga. L. 2019, p. 337, § 1-93/SB 132.
+
+<!-- section us-ga/statutes/33/33-25-15 -->
+<a name="33-25-15"></a>
+
+## O.C.G.A. § 33-25-15. Insurer prohibited from penalizing agent for apprising policy owner of alternatives to lapse or surrender of individual life insurance policy.
+
+<sub>[us-ga/statutes/33/33-25-15](#33-25-15)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Agent” means a person that is the agent of record of a policy or that has a business relationship with the policy owner or insured.
+
+(2) “Insurer” means the insurance company that issued or currently insures the policy.
+
+(3) “Person” means an individual or a legal entity.
+
+(4) “Policy” means an individual life insurance policy owned by an individual who is a resident of this state, regardless of whether such individual life insurance policy has been issued, delivered, or renewed in this state.
+
+(b) No insurer or any other person shall terminate, fine, or otherwise penalize an agent for:
+
+(1) Apprising a policy owner or his or her designee of options under the policy terms to the lapse or surrender of the policy; or
+
+(2) Assisting a policy owner with securing any benefits under the policy terms.
+
+*History:* Code 1981, § 33-25-15 , enacted by Ga. L. 2016, p. 211, § 1/HB 193.

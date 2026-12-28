@@ -1,0 +1,289 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 30A. Health Plan Purchasing Cooperatives"
+sections: 11
+words: 3217
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 30A. Health Plan Purchasing Cooperatives
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 30A. Health Plan Purchasing Cooperatives**
+
+11 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-30A-1. Definitions.](#33-30A-1)
+- [O.C.G.A. § 33-30A-2. Certificates of authority authorized and required.](#33-30A-2)
+- [O.C.G.A. § 33-30A-3. Areas of service.](#33-30A-3)
+- [O.C.G.A. § 33-30A-4. Membership; cooperative’s powers, duties and responsibilities; fees; annual reports.](#33-30A-4)
+- [O.C.G.A. § 33-30A-5. Responsibilities of department.](#33-30A-5)
+- [O.C.G.A. § 33-30A-6. Notification to members; marketing materials.](#33-30A-6)
+- [O.C.G.A. § 33-30A-7. Nonprofit corporation status; certificate of existence.](#33-30A-7)
+- [O.C.G.A. § 33-30A-8. Surety bond required; guaranty of uninterrupted coverage.](#33-30A-8)
+- [O.C.G.A. § 33-30A-9. Regulations.](#33-30A-9)
+- [O.C.G.A. § 33-30A-10. Fees.](#33-30A-10)
+- [O.C.G.A. § 33-30A-11. Application of Chapter 6.](#33-30A-11)
+
+<!-- section us-ga/statutes/33/33-30A-1 -->
+<a name="33-30A-1"></a>
+
+## O.C.G.A. § 33-30A-1. Definitions.
+
+<sub>[us-ga/statutes/33/33-30A-1](#33-30A-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Agent” shall be defined as provided in Code Section 33-23-1.
+
+(2) “Carrier” means any entity that provides health insurance to employers in this state. For the purposes of this chapter, carrier includes an insurance company, hospital or medical service corporation, health care plan as defined in Code Section 33-20-3, fraternal benefit society, health maintenance organization, or any other licensed entity providing a plan of health insurance or health benefits subject to state insurance regulation.
+
+(3) “Health benefit plan” means any hospital or medical insurance policy or certificate, health care plan contract or certificate, qualified higher deductible health plan, or health maintenance organization subscriber contract. Health benefit plan does not include policies issued in accordance with Chapter 31 of this title; disability income policies; policies issued in accordance with Code Section 34-9-14 or 34-9-122.1; limited accident and sickness insurance policies such as credit, dental, vision, medicare supplement, long-term care, hospital indemnity, or specified disease insurance; coverage issued as a supplement to liability insurance; workers’ compensation or similar insurance; or automobile medical payment insurance.
+
+(4) “Health plan purchasing cooperative,” “purchasing cooperative,” or “cooperative” means a nonprofit corporation authorized by the Commissioner pursuant to this chapter and operated for the benefit of members located within a particular geographic area of the state by providing members with purchasing services and detailed information on comparative prices, usage, medical outcomes, quality, and enrollee satisfaction through selected health benefit plans. For purposes of Chapter 30 of this title, a health plan purchasing cooperative shall be considered as a true group and not as an association.
+
+(5) “Medical outcome” means a change in an individual’s health status after the provision of health services.
+
+(6) “Premium” means all moneys paid by an employer and eligible employees as a condition of receiving coverage from a carrier, including any fees or other contributions associated with the health benefit plan. Premiums shall not include fees for membership in the cooperative.
+
+(7) “Small employer” means any person, firm, corporation, partnership, association, political subdivision, or sole proprietor that is actively engaged in a business that, at the time of application, on at least 50 percent of its working days during the preceding calendar quarter, employed no fewer than two and no more than 50 eligible employees, in which a bona fide employer-employee relationship exists. In determining the number of eligible employees, companies that are affiliated companies or companies that are eligible to file a combined tax return for purposes of state taxation shall be considered one employer. Subsequent to the issuance of a health benefit plan to a small employer and for the purpose of determining eligibility, the size of a small employer shall be determined annually. Except as otherwise provided, provisions of this chapter that apply to a small employer shall continue to apply at least until the plan anniversary following the date the small employer no longer meets the requirements of this paragraph. Nothing in this chapter shall be construed to prohibit a carrier from including self-employed individuals in its definition of small employer.
+
+*History:* Code 1981, § 33-30A-1 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-2 -->
+<a name="33-30A-2"></a>
+
+## O.C.G.A. § 33-30A-2. Certificates of authority authorized and required.
+
+<sub>[us-ga/statutes/33/33-30A-2](#33-30A-2)</sub>
+
+(a) On and after July 1, 1997, the Commissioner is authorized to issue certificates of authority to nonprofit corporations to operate as health plan purchasing cooperatives to provide services to members located within particular geographic areas of the state in accordance with the provisions of this chapter.
+
+(b) A health plan purchasing cooperative authorized by the Commissioner pursuant to subsection (a) of this Code section may also offer other related employee benefits and services to its members, including continuation coverage administration and purchasing services for limited accident and sickness insurance coverages such as dental, vision, and long-term care; provided, however, that a purchasing cooperative offering such related benefits or services must provide separate and explicitly identified rate or fee schedules for such benefits and services to distinguish them from health benefit plan premiums and membership fees.
+
+(c)
+
+(1) Any health benefit plan, limited accident and sickness policy, or other insurance offered through a cooperative must be provided by a carrier.
+
+(2) A cooperative may not directly provide insurance or bear any risk associated with any health benefit plan or other insurance offered through the cooperative.
+
+(d) No entity shall hold itself out as a health plan purchasing cooperative without a certificate of authority granted by the Commissioner. Any entity not authorized as a health plan purchasing cooperative by the Commissioner shall not use as part of its advertising or marketing any self-descriptive term which is confusingly similar to a health plan purchasing cooperative. Any entity not authorized as a health plan purchasing cooperative by the Commissioner and providing services substantially similar to those of a purchasing cooperative shall clearly indicate in its advertising and marketing materials that such entity is not a health plan purchasing cooperative. Failure to comply with this subsection shall be an unfair and deceptive act or practice in the business of insurance within the meaning of paragraph (1) of subsection (b) of Code Section 33-6-4.
+
+(e) Nothing in this chapter shall be deemed to permit a health plan purchasing cooperative to act as an insurer as defined in Code Section 33-1-2 or as an agent as defined in Code Section 33-23-1.
+
+*History:* Code 1981, § 33-30A-2 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-3 -->
+<a name="33-30A-3"></a>
+
+## O.C.G.A. § 33-30A-3. Areas of service.
+
+<sub>[us-ga/statutes/33/33-30A-3](#33-30A-3)</sub>
+
+(a) Each health plan purchasing cooperative shall serve a particular geographic area of the state that consists of either one entire county or more than one contiguous entire county. The Commissioner shall not authorize any purchasing cooperative to serve a geographic area which divides any county or contains noncontiguous counties.
+
+(b) Any purchasing cooperative which serves any portion of a metropolitan statistical area shall not serve less than all of that metropolitan statistical area. The Commissioner shall not authorize any purchasing cooperative to serve a geographic area which divides any metropolitan statistical area.
+
+(c) The authority granted by the Commissioner to a purchasing cooperative to serve a particular geographic area shall be nonexclusive, and there shall be no limit upon the number of purchasing cooperatives which may be authorized to serve any particular geographic area.
+
+(d) The Commissioner shall authorize service for any geographic service area as proposed by the applicant nonprofit corporation if such proposed service area meets the requirements of this Code section.
+
+(e) Except as provided elsewhere in this Code section, nothing in this chapter shall restrict the geographic area served by a purchasing cooperative having less than 100,000 enrolled member subscribers. For purposes of this subsection, the purchasing cooperative shall report to the Commissioner, in a manner prescribed by the Commissioner, the number of member subscribers enrolled in the purchasing cooperative on an annual basis. For purchasing cooperatives having greater than 100,000 enrolled member subscribers, the purchasing cooperative shall demonstrate annually, to the satisfaction of the Commissioner, that permission to continue to enroll additional member subscribers will not have an adverse effect on the availability of private health benefit plan coverage offered outside the purchasing cooperative’s geographic service area. Failure to provide satisfactory evidence shall result in the suspension of the purchasing cooperative’s authority to enroll additional member subscribers in all or part of the purchasing cooperative’s geographic service area, until such time as the Commissioner shall conclude that the requirements of this subsection have been satisfied.
+
+(f) Officers, directors, or employees of a health plan purchasing cooperative shall not serve as officers, directors, or employees of another health plan purchasing cooperative.
+
+(g) A geographic area may include one or more contiguous counties in an adjoining state.
+
+*History:* Code 1981, § 33-30A-3 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-4 -->
+<a name="33-30A-4"></a>
+
+## O.C.G.A. § 33-30A-4. Membership; cooperative’s powers, duties and responsibilities; fees; annual reports.
+
+<sub>[us-ga/statutes/33/33-30A-4](#33-30A-4)</sub>
+
+(a)
+
+(1) Membership in a health plan purchasing cooperative shall be voluntary.
+
+(2) A purchasing cooperative shall accept for membership in the cooperative any eligible small employer which agrees to pay the membership fee and a premium for coverage through the purchasing cooperative and which abides by the bylaws and rules of the purchasing cooperative.
+
+(3) A purchasing cooperative may, at its option, accept for membership in the cooperative any otherwise eligible employer which does not qualify as a small employer because it employed more than 50 eligible employees during 50 percent or more of its working days during the previous calendar quarter.
+
+(4) A purchasing cooperative may, at its option, accept for membership in the cooperative any otherwise eligible employer which does not qualify as a small employer because it is an individual or sole proprietor. If a purchasing cooperative chooses to accept such employers, the purchasing cooperative may not discriminate in the acceptance process based upon health status.
+
+(5) A purchasing cooperative and its contracted carriers shall comply with the small group health insurance rating requirements provided for in Code Section 33-30-12.
+
+(b) Each purchasing cooperative shall have the following powers, duties, and responsibilities:
+
+(1) Establishing and clearly defining the conditions of membership and participation in the purchasing cooperative. Each cooperative shall establish conditions for small employers which must include, but need not be limited to, assurance that the group is a valid small employer and is not formed for the purpose of securing health benefit coverage and assurance that the individuals in the small employer group are employees and have not been added for the purpose of securing health benefit coverage. A purchasing cooperative shall not establish or enforce membership conditions or participation requirements, bylaws, rules, or policies, financial or otherwise, which have the effect of excluding or including membership on the basis of health status of otherwise eligible individuals or other risk characteristics, including, but not limited to, industry type, occupation, experience, age, gender, family composition, education, avocation, or income; nor shall a purchasing cooperative require any small employer, employee, self-employed individual, or dependent to subscribe to limited accident and sickness insurance policies, products, or services not related to health care;
+
+(2) Providing to cooperative members clear, standardized information on each health benefit plan or other coverage offered by carriers through the cooperative to cooperative members, including information on price, enrollee costs, quality, patient satisfaction, enrollment, and enrollee responsibilities and obligations and providing health benefit plan and other insurance comparison sheets in accordance with department rule;
+
+(3) Annually offering to all members of the cooperative all health benefit plans and other insurance offered by carriers which meet the requirements of this chapter and which submit a responsive proposal as to information necessary for health benefit plans and other insurance comparison sheets and providing assistance to cooperative members in selecting and obtaining coverage with carriers that meet those requirements. A purchasing cooperative shall, whenever feasible, contract with multiple, unaffiliated carriers to offer health benefit plans and other insurance to its members. A purchasing cooperative may selectively contract with carriers based on the quality and cost effectiveness of services and other factors deemed to be relevant by the purchasing cooperative;
+
+(4) Requesting proposals for health benefit plans and other insurance from carriers;
+
+(5) Establishing administrative procedures and accounting procedures consistent with generally accepted accounting principles for the operation of the cooperative and members’ services, preparing an annual cooperative budget, and preparing annual program and fiscal reports on cooperative operations as required by this chapter;
+
+(6) Developing and implementing a marketing plan to publicize the cooperative to potential members;
+
+(7) Developing grievance procedures to be used in resolving disputes between members and the cooperative and disputes between carriers and the cooperative. Any member of, or carrier that serves, a cooperative shall not be prohibited from filing grievances directly with the department;
+
+(8) Ensuring that carriers have grievance procedures to be used in resolving disputes with members of the cooperative. A member may appeal to the cooperative any grievance that is not resolved by the carrier;
+
+(9) Maintaining all records, reports, and other information required by this chapter or by department rule or other applicable laws;
+
+(10) Contracting with qualified, independent third parties for any services necessary to carry out the powers and duties required by this chapter;
+
+(11) Assisting agents or employees in enrolling eligible members, employees, and dependents in selected health benefit plans and other insurance and services, establishing procedures for collecting premiums, collecting premiums, appropriately distributing collected premiums to participating carriers, and paying third-party contractors. The cooperative shall pay participating carriers their contracting premium amounts on a prepaid monthly basis or as otherwise mutually agreed upon; and
+
+(12) Working with participating carriers to establish standard criteria for selecting participating licensed agents.
+
+(c) Each cooperative may set and collect reasonable fees for membership in the cooperative which may finance reasonable and necessary costs incurred in administering the cooperative. Any such fee must be clearly identified and not inconsistent with the provisions of paragraph (1) of subsection (b) of this Code section.
+
+(d)
+
+(1) Each cooperative shall provide semiannual financial statements and annual reports regarding cooperative programs and operations to the Commissioner.
+
+(2) Each cooperative shall provide for annual independent audits by a certified public accountant and make reports of such audits available to the Commissioner and the public.
+
+(3) Each purchasing cooperative shall file annually with the Commissioner, at such time and in such form and manner as specified by the Commissioner, evidence of adequate security and prudence in account, premium collection, and the handling and transfer of moneys and evidence of compliance with the provisions of this chapter, including a description of the specific services provided by the purchasing cooperative.
+
+(e) Each purchasing cooperative shall maintain a trust account or accounts for the deposit of any premium moneys collected.
+
+(f) Each purchasing cooperative shall disclose to the Commissioner any oral or written agreements made prior to its authorization as a purchasing cooperative.
+
+(g) Any act of selling health benefit plans or other insurance shall be in accordance with Chapter 23 of this title.
+
+*History:* Code 1981, § 33-30A-4 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-5 -->
+<a name="33-30A-5"></a>
+
+## O.C.G.A. § 33-30A-5. Responsibilities of department.
+
+<sub>[us-ga/statutes/33/33-30A-5](#33-30A-5)</sub>
+
+The department shall assist health plan purchasing cooperatives. To this end, the department is responsible for:
+
+(1) Initially and thereafter annually certifying that each cooperative complies with the provisions of this chapter and regulations adopted pursuant to Code Section 33-30A-9. The department may decertify any cooperative if the cooperative fails to comply with the provisions of this chapter and the regulations adopted by the Commissioner;
+
+(2) Conducting an annual review of the performance of each cooperative to ensure that the cooperative is in compliance with the provisions of this chapter and applicable regulations;
+
+(3) Establishing criteria for plans to be offered through cooperatives to cooperative members. Such plans may include without limitation fee-for-service plans, preferred provider organizations, health maintenance organizations, provider sponsored health care corporation plans, and medical savings accounts;
+
+(4) Receiving and reviewing appeals by members of a cooperative and carriers whose grievances were not resolved by the cooperative; and
+
+(5) Providing annually to the House Committee on Insurance and the Senate Insurance and Labor Committee a detailed status report on the effect and administration of this chapter.
+
+*History:* Code 1981, § 33-30A-5 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-6 -->
+<a name="33-30A-6"></a>
+
+## O.C.G.A. § 33-30A-6. Notification to members; marketing materials.
+
+<sub>[us-ga/statutes/33/33-30A-6](#33-30A-6)</sub>
+
+(a) Each cooperative shall use appropriate, efficient, and standardized means to notify members of the availability of health benefit plan coverage offered through the cooperative.
+
+(b)
+
+(1) Each cooperative shall make available to its members marketing materials prepared by or for the cooperative that accurately summarize the health benefit plans and other insurance and services that are offered through it to members, including descriptions and standardized comparisons of each plan or service and information on price, benefits, and measures of performance such as medical outcomes and consumer satisfaction. A purchasing cooperative shall disseminate such descriptive and comparative information to all members of the cooperative.
+
+(2) Such marketing materials and measures of performance shall be filed with and approved by the Commissioner prior to the use or dissemination of such materials or measures of performance.
+
+(c)
+
+(1) Each cooperative shall offer annually to each member all health benefit plans and other insurance and services available through the cooperative and provide each member with the appropriate materials relating thereto.
+
+(2) Each purchasing cooperative shall adopt its own policy regarding whether member employers shall be permitted to limit the selection of carriers, health benefit plans, or other insurance for their employees from among those health benefit plans and other insurance policies offered through the purchasing cooperative. Any limitation imposed by an employer must be made without discrimination as to the health status of an individual or class.
+
+*History:* Code 1981, § 33-30A-6 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-7 -->
+<a name="33-30A-7"></a>
+
+## O.C.G.A. § 33-30A-7. Nonprofit corporation status; certificate of existence.
+
+<sub>[us-ga/statutes/33/33-30A-7](#33-30A-7)</sub>
+
+(a)
+
+(1) Each purchasing cooperative shall be a nonprofit corporation, and the provisions of Chapter 3 of Title 14 shall apply to each purchasing cooperative; provided, however, that the provisions of this chapter shall control to the extent of any conflict with the provisions of Chapter 3 of Title 14.
+
+(2) Prior to authorization by the Commissioner to operate as a health plan purchasing cooperative, a nonprofit corporation must provide the Commissioner with a certificate of existence issued pursuant to Code Section 14-3-128.
+
+(b) A purchasing cooperative may not amend its articles of incorporation to operate as a for profit corporation.
+
+(c) Nothing in this Code section shall limit a cooperative from contracting with a for profit corporation to provide services specified in paragraph (10) of subsection (b) of Code Section 33-30A-4.
+
+(d)
+
+(1) No person having had a financial interest in a purchasing cooperative’s financing, marketing, or delivery of services, other than as a representative of a member employer or a consumer of services, during the immediately preceding 12 month period shall serve as a member of the board of directors of the purchasing cooperative.
+
+(2) No person serving as a member of the board of directors of a purchasing cooperative shall have a financial interest in the purchasing cooperative’s financing, marketing, or delivery of services, other than as a representative of a member employer or as a consumer of services, during his or her term as a board member.
+
+(e) A purchasing cooperative may establish, as it deems necessary and appropriate, an advisory group to assist its board of directors in deliberations. Such advisory group may include health care providers, carriers, insurance agents, consumers, or other persons.
+
+*History:* Code 1981, § 33-30A-7 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-8 -->
+<a name="33-30A-8"></a>
+
+## O.C.G.A. § 33-30A-8. Surety bond required; guaranty of uninterrupted coverage.
+
+<sub>[us-ga/statutes/33/33-30A-8](#33-30A-8)</sub>
+
+(a) Prior to authorization by the Commissioner to operate as a health plan purchasing cooperative, a nonprofit corporation shall, directly or through a contractor which provides administrative services to the corporation, file with the Commissioner a corporate surety bond in an amount deemed adequate by the Commissioner to provide for administration of the proposed purchasing cooperative for a six-month period, in favor of the state and for the use and benefit of the state and of members and creditors of the cooperative. Such bond shall be for protection against insolvency; or against malfeasance, including fraud or theft of funds. The bond shall be conditioned as follows:
+
+(1) For prompt payment of premiums due;
+
+(2) For payment of all indebtedness of the corporation; and
+
+(3) For payment of costs incurred by the state in the administration of the corporation.
+
+(b) Any such bond filed or deposit made or remaining portion thereof held under this Code section shall be released and discharged upon settlement and termination of all liabilities against it.
+
+(c) Any health benefit plan offered through a purchasing cooperative must guarantee uninterrupted coverage for a six-month period in the event of the purchasing cooperative’s insolvency, subject to timely payment of premiums due.
+
+(d) Examinations, rehabilitation, receivership, orders, and administrative supervision of health plan purchasing cooperatives shall be in accordance with this title.
+
+*History:* Code 1981, § 33-30A-8 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-9 -->
+<a name="33-30A-9"></a>
+
+## O.C.G.A. § 33-30A-9. Regulations.
+
+<sub>[us-ga/statutes/33/33-30A-9](#33-30A-9)</sub>
+
+The Commissioner shall issue regulations in accordance with Code Section 33-2-9 for the administration of this chapter.
+
+*History:* Code 1981, § 33-30A-9 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-10 -->
+<a name="33-30A-10"></a>
+
+## O.C.G.A. § 33-30A-10. Fees.
+
+<sub>[us-ga/statutes/33/33-30A-10](#33-30A-10)</sub>
+
+Fees collected by the Commissioner under this chapter shall be as authorized under Chapter 8 of this title.
+
+*History:* Code 1981, § 33-30A-10 , enacted by Ga. L. 1997, p. 1072, § 1.
+
+<!-- section us-ga/statutes/33/33-30A-11 -->
+<a name="33-30A-11"></a>
+
+## O.C.G.A. § 33-30A-11. Application of Chapter 6.
+
+<sub>[us-ga/statutes/33/33-30A-11](#33-30A-11)</sub>
+
+Health plan purchasing cooperatives shall be subject to the provisions of Chapter 6 of this title.
+
+*History:* Code 1981, § 33-30A-11 , enacted by Ga. L. 1997, p. 1072, § 1.

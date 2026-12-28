@@ -1,0 +1,197 @@
+---
+code: us-ga/statutes/30
+place: us-ga
+title: "Title 30. Handicapped Persons"
+chapter: "Chapter 10. Community Trusts"
+sections: 9
+words: 3018
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 10. Community Trusts
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 30. Handicapped Persons](README.md) › **Chapter 10. Community Trusts**
+
+9 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 30-10-1. Legislative findings.](#30-10-1)
+- [O.C.G.A. § 30-10-2. Definitions.](#30-10-2)
+- [O.C.G.A. § 30-10-3. Donors; benefits; assets.](#30-10-3)
+- [O.C.G.A. § 30-10-4. Community trusts; creation.](#30-10-4)
+- [O.C.G.A. § 30-10-5. Community trusts; board of trustees.](#30-10-5)
+- [O.C.G.A. § 30-10-6. Qualification of trust; documents; life beneficiaries; trustees and cotrustees; income; transfers; distributions and expenditures.](#30-10-6)
+- [O.C.G.A. § 30-10-7. Life beneficiaries.](#30-10-7)
+- [O.C.G.A. § 30-10-8. Liability of trustees.](#30-10-8)
+- [O.C.G.A. § 30-10-9. Distribution of funds upon dissolution; perpetuities; restraints on alienation; construction of chapter.](#30-10-9)
+
+<!-- section us-ga/statutes/30/30-10-1 -->
+<a name="30-10-1"></a>
+
+## O.C.G.A. § 30-10-1. Legislative findings.
+
+<sub>[us-ga/statutes/30/30-10-1](#30-10-1)</sub>
+
+The General Assembly finds and declares the following:
+
+(1) It is an essential function of state government to provide basic support for persons with one or more mental or physical impairments that substantially limit one or more major life activities, whether the impairments are congenital or occur by reason of accident, injury, age, or disease;
+
+(2) The cost of providing basic support for persons with mental or physical impairments is difficult for many citizens to afford, and they are forced to rely upon the government to provide that support;
+
+(3) The families and friends of persons with mental or physical impairments desire to supplement, but not replace, the basic support provided by state government and other governmental programs;
+
+(4) Medical, social, and other supplemental services are often provided by family members and friends of persons with mental or physical impairments for the lifetime of the impaired persons; and
+
+(5) It is necessary and desirable for the public health, safety, and welfare of the citizens of this state to encourage, enhance, and foster the ability of family members and friends of those individuals with mental or physical impairments to supplement, but not to replace, the basic support provided by state government and other governmental programs and to provide for medical, social, or other supplemental services for those persons with impairments.
+
+*History:* Code 1981, § 30-10-1 , enacted by Ga. L. 1996, p. 804, § 2.
+
+<!-- section us-ga/statutes/30/30-10-2 -->
+<a name="30-10-2"></a>
+
+## O.C.G.A. § 30-10-2. Definitions.
+
+<sub>[us-ga/statutes/30/30-10-2](#30-10-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Board of trustees” means a board of trustees of a community trust established pursuant to this chapter.
+
+(2) “Community trust” means a trust administered in accordance with this chapter by a nonprofit organization that qualifies as a tax-exempt organization under Section 501(c)(3) of the United States Internal Revenue Code for the benefit of persons with impairments.
+
+(3) “Cotrustee” means any person named by the donor to work with the board of trustees in providing benefits to a life beneficiary; provided, however, that neither the donor nor the donor’s spouse shall be the cotrustee if the donor or the donor’s spouse is the life beneficiary.
+
+(4) “Donor” means any person who contributes assets to a community trust to establish an account for a life beneficiary.
+
+(5) “Impairment” means a mental or physical disability that substantially limits one or more major life activities, whether the impairment is congenital or acquired by accident, injury, age, or disease, and where the impairment is verified by medical findings.
+
+(6) “Life beneficiary” means a beneficiary designated by a donor to a community trust.
+
+(7) “Successor trust” means the trust established upon distribution by the board of trustees as follows:
+
+(A) Subsequent to the death or ineligibility of the life beneficiary because the donor has failed to designate a person or persons to whom assets are to be distributed upon the occurrence of such an event or because a distribution to the designated person or persons is impossible; or
+
+(B) Subsequent to the death of a life beneficiary if the donor designates himself or herself or the donor’s spouse as life beneficiary pursuant to paragraph (4) of subsection (b) of Code Section 30-10-6.
+
+A successor trust shall meet all requirements for a community trust provided in this chapter and shall be administered as set forth in this chapter.
+
+(8) “Successor trustee” means the trustee as designated by the donor who shall administer the successor trust.
+
+(9) “Trustee” means a member of a community trust board of trustees.
+
+*History:* Code 1981, § 30-10-2 , enacted by Ga. L. 1996, p. 804, § 2; Ga. L. 1997, p. 576, § 1; Ga. L. 2001, p. 4, § 30.
+
+<!-- section us-ga/statutes/30/30-10-3 -->
+<a name="30-10-3"></a>
+
+## O.C.G.A. § 30-10-3. Donors; benefits; assets.
+
+<sub>[us-ga/statutes/30/30-10-3](#30-10-3)</sub>
+
+(a) Donors may supplement the care, support, habilitation, rehabilitation, and treatment of persons with impairments pursuant to this chapter. Neither the contribution to a community trust for the benefit of a life beneficiary nor the use of community trust income or principal to provide benefits shall in any way reduce, impair, or diminish the benefits for which a person is otherwise eligible by law.
+
+(b) The assets held by the board of trustees of any community trust and its income and operations shall be exempt from all state and local taxation.
+
+*History:* Code 1981, § 30-10-3 , enacted by Ga. L. 1996, p. 804, § 2.
+
+<!-- section us-ga/statutes/30/30-10-4 -->
+<a name="30-10-4"></a>
+
+## O.C.G.A. § 30-10-4. Community trusts; creation.
+
+<sub>[us-ga/statutes/30/30-10-4](#30-10-4)</sub>
+
+Nonprofit organizations which qualify as tax-exempt organizations under Section 501(c)(3) of the United States Internal Revenue Code and which have expertise regarding the care, support, habilitation, rehabilitation, and treatment of persons with impairments are eligible to create community trusts in accordance with the provisions of this chapter. Two or more organizations which qualify as tax-exempt organizations under Section 501(c)(3) of the United States Internal Revenue Code and which have expertise regarding the care, support, habilitation, rehabilitation, and treatment of impaired persons are eligible to create joint community trusts in accordance with the provisions of this chapter.
+
+*History:* Code 1981, § 30-10-4 , enacted by Ga. L. 1996, p. 804, § 2.
+
+<!-- section us-ga/statutes/30/30-10-5 -->
+<a name="30-10-5"></a>
+
+## O.C.G.A. § 30-10-5. Community trusts; board of trustees.
+
+<sub>[us-ga/statutes/30/30-10-5](#30-10-5)</sub>
+
+Each community trust shall have a board of trustees appointed by the governing body of the nonprofit organization forming the trust, which shall include persons with expertise in business and investments and persons with expertise regarding the care, support, habilitation, rehabilitation, and treatment of persons with impairments. The members of the board of trustees shall serve without compensation but shall be reimbursed by the community trust for their actual expenses relating to the trust. The board of trustees shall administer the community trust and establish policies and rules and regulations necessary to exercise its powers in accordance with this chapter.
+
+*History:* Code 1981, § 30-10-5 , enacted by Ga. L. 1996, p. 804, § 2.
+
+<!-- section us-ga/statutes/30/30-10-6 -->
+<a name="30-10-6"></a>
+
+## O.C.G.A. § 30-10-6. Qualification of trust; documents; life beneficiaries; trustees and cotrustees; income; transfers; distributions and expenditures.
+
+<sub>[us-ga/statutes/30/30-10-6](#30-10-6)</sub>
+
+(a) The board of trustees shall take all steps necessary to satisfy all federal and state laws to ensure that the community trust is qualified to supplement the provision of government funding for persons with one or more impairments and, where necessary, is qualified as a tax-exempt entity under the United States Internal Revenue Code.
+
+(b) The documents establishing a community trust shall include and be limited by the following:
+
+(1) To be eligible to participate in a community trust, a life beneficiary must suffer from one or more impairments as defined in this chapter;
+
+(2) A community trust may accept contributions from any source, so long as basic eligibility requirements are satisfied, to be held, administered, managed, invested, and distributed in order to facilitate the coordination and integration of private financing for individuals who have one or more impairments, while maintaining the eligibility of those individuals for government funding. All contributions and the earnings of a community trust shall be administered as one trust for purposes of investment and management of funds. Notwithstanding the administration as one trust for investment and management, one or more separate accounts shall be established for each designated life beneficiary. The net income earned after deducting administrative expenses shall be credited to the accounts of the life beneficiaries, in proportion to the amount of the contribution made for each life beneficiary to the total contributions made for all life beneficiaries;
+
+(3) Every donor shall designate a specific person as the life beneficiary of the contribution made by the donor. In addition, each donor shall name a cotrustee and a successor or successors to the cotrustee to act with the trustees of the community trust on behalf of the designated life beneficiary. A life beneficiary or the spouse of a life beneficiary shall not be eligible to be a cotrustee or a successor cotrustee;
+
+(4) If a donor designates himself or herself or his or her spouse as the life beneficiary, then the account of the life beneficiary shall, regardless of any other provision of this chapter, meet the following additional conditions:
+
+(A) The contribution or contributions of the life beneficiary or his or her spouse to the community trust shall be irrevocable;
+
+(B) The funds remaining in the life beneficiary’s account upon the death of the life beneficiary shall, to the extent such funds result from contributions made by the life beneficiary or his or her spouse, be subject to the state reimbursement requirements of federal laws governing community trusts, including paragraph (4) of subsection (d) of 42 U.S.C. Section 1396p as applied by this state. Any funds remaining after satisfaction of such requirements shall be distributed as the donor has designated in writing, and if there is no such designation or should distribution to those designated by the donor be impossible, then to a successor trust; and
+
+(C) Neither the donor nor the donor’s spouse shall serve as cotrustee;
+
+(5) During his or her lifetime, any donor who has not designated himself or herself or his or her spouse as the life beneficiary may revoke any contribution made to a community trust. Notwithstanding the first sentence of this paragraph, any donor may, at any time, voluntarily waive the right to revoke. Upon revocation, an amount equal to the current fair market value of the balance of the life beneficiary’s account in the community trust as determined on the date of revocation shall be returned to the donor;
+
+(6) The cotrustee and the trustees annually, or more frequently, shall agree on the amount of income or principal, or both, to be used to provide noncash benefits and the nature and type of benefits to be provided to the life beneficiary. Such permissible benefits shall include, but not be limited to: more sophisticated dental, medical, and diagnostic work or treatment than is otherwise available from public assistance; private rehabilitative training; supplementary educational aid; entertainment; periodic vacations and outings; expenditures to foster the interests, talents, and hobbies of the life beneficiary; and expenditures to purchase personal property and services which will make life more comfortable and enjoyable for the life beneficiary but which will not defeat the life beneficiary’s eligibility for public assistance. Expenditures may include payment of the funeral and burial costs of the life beneficiary. The trustees and cotrustee may exercise discretion to make payments from time to time for a person to accompany the life beneficiary on vacations and outings and for the transportation of the life beneficiary or of friends and relatives of the life beneficiary to visit the life beneficiary. Expenditures shall not be made for the primary support or maintenance of the life beneficiary, including basic food, shelter, and clothing if, as a result, the life beneficiary would no longer be eligible to receive public benefits or assistance for which the life beneficiary would otherwise be eligible. Any net income which is not used shall be added annually to the principal;
+
+(7) Any cotrustee may, for good and sufficient reason upon written notice to the trustees and a determination by the board of trustees that the reason for the transfer is good and sufficient or upon the issuance of a notice of termination by the board of trustees, transfer all of the current fair market value of the balance of the life beneficiary’s account in the trust as determined on the date of transfer to another trustee to be held for the sole benefit of the life beneficiary during his or her life; provided, however, that if such a transfer involves funds contributed by the life beneficiary or his or her spouse, any trustee to whom funds are so transferred shall acknowledge in writing the right of the state to reimbursement as provided in 42 U.S.C. Section 1396p(d)(4). In no event shall a cotrustee be entitled to transfer only a portion of the current fair market value of the life beneficiary’s account in the trust;
+
+(8) If a life beneficiary for whose benefit a contribution has been made to the trust ceases to be eligible to participate in the trust, and neither the donor nor the cotrustee revokes or withdraws the contribution, then the board of trustees may, by written notice to the donor or cotrustee, terminate the trust as to such life beneficiary. Upon termination, the board of trustees shall distribute the fair market value of such life beneficiary’s account in the trust to the person or persons the donor has designated; provided, however, that if the donor has failed to designate a person or persons for distribution in this event or if a distribution to the designated person or persons is impossible, the board of trustees shall distribute the fair market value of such life beneficiary’s account in the trust to the trustee of the successor trust to be held, administered, and distributed by the successor trustee in accordance with the successor trust described in paragraph (10) of this subsection;
+
+(9) Upon the death of the life beneficiary, then an amount equal to the current fair market value of the balance of the life beneficiary’s account in the trust, as determined on the date of death, less payment of funeral and burial costs of the life beneficiary and satisfaction of any lien as provided in paragraph (4) of this subsection, shall be distributed to the person or persons the donor has designated; provided, however, that if the donor has failed to designate a person or persons for distribution in this event or if a distribution to the designated person or persons is impossible, the board of trustees shall distribute the fair market value of such life beneficiary’s account to a successor trust. To the extent this provision must be modified for the life beneficiary to remain eligible for government benefits, such modifications shall be made; and
+
+(10) The trustee of the successor trust shall hold, administer, and distribute the principal and income of the successor trust, in the discretion of the trustee, for the maintenance, support, health, education, and general well-being of indigent persons suffering from one or more impairments, recognizing that it is the purpose of the successor trust to supplement, not replace, any government benefits for the beneficiary’s or beneficiaries’ basic support for which the beneficiary or beneficiaries may be eligible and to improve the quality of the beneficiary’s or beneficiaries’ life by providing him, her, or them with those amenities which cannot otherwise be provided by public assistance or other available sources. Permissible expenditures include, but are not limited to: more sophisticated dental, medical, and diagnostic work or treatment than is otherwise available from public assistance; private rehabilitative training; supplementary educational aid; entertainment; periodic vacations and outings; expenditures to foster the interests, talents, and hobbies of the beneficiary or beneficiaries; and expenditures to purchase personal property and services which will make life more comfortable and enjoyable for the beneficiary or beneficiaries but which will not defeat his, her, or their eligibility for public assistance. Expenditures may include payment of the funeral and burial costs of the beneficiary or beneficiaries. The trustee of the successor trust, in his or her discretion, may make payments from time to time for a person to accompany a beneficiary on vacations and outings and for the transportation of a beneficiary or of friends or relatives of a beneficiary to visit a beneficiary. Any undistributed income of the successor trust shall be added to the principal from time to time. Expenditures shall not be made for the primary support or maintenance of a beneficiary, including basic food, shelter, and clothing, if, as a result, a beneficiary would no longer be eligible to receive public benefits or assistance for which such beneficiary would otherwise be eligible.
+
+(c) The nonprofit organization administering the community trust may receive a distribution of trust assets as payment for services rendered to the life beneficiary or if the assets distributed are used solely for the benefit of the life beneficiary. The nonprofit organization administering a successor trust may receive a distribution of trust assets as payment for services rendered to a beneficiary or if the assets are used solely for the benefit of a beneficiary.
+
+*History:* Code 1981, § 30-10-6 , enacted by Ga. L. 1996, p. 804, § 2; Ga. L. 1997, p. 576, § 2; Ga. L. 2000, p. 1274, §§ 1, 2, 3, 4.
+
+<!-- section us-ga/statutes/30/30-10-7 -->
+<a name="30-10-7"></a>
+
+## O.C.G.A. § 30-10-7. Life beneficiaries.
+
+<sub>[us-ga/statutes/30/30-10-7](#30-10-7)</sub>
+
+(a) No life beneficiary shall have any vested or property rights or interests in a community trust. No life beneficiary shall have the power to anticipate, assign, convey, alienate, or otherwise encumber any interest in the income or principal of a community trust. The income or principal or any interest of any life beneficiary under a community trust shall not be liable for any debt incurred by the life beneficiary. The principal or income of a community trust shall not be subject to seizure by any creditor of any life beneficiary under any writ or proceeding in law or in equity.
+
+(b) Except for the right of a donor, other than a donor or a donor’s spouse who is a life beneficiary, to revoke any contribution made to a community trust, pursuant to paragraph (5) of subsection (b) of Code Section 30-10-6, and the right of any cotrustee other than the donor to withdraw all of the contribution made to the account of a life beneficiary, pursuant to paragraph (7) of subsection (b) of Code Section 30-10-6, neither the donor nor any cotrustee has the right to sell, assign, convey, alienate, or otherwise encumber, for consideration or otherwise, any interest in the income or the principal of a community trust. The income or the principal or any interest of any life beneficiary in the trust shall not be liable for any debt incurred by the donor or any cotrustee. The principal or income of a community trust shall not be subject to seizure by any creditor of any donor or any cotrustee under any writ or proceeding in law or in equity.
+
+*History:* Code 1981, § 30-10-7 , enacted by Ga. L. 1996, p. 804, § 2; Ga. L. 1997, p. 576, § 3.
+
+<!-- section us-ga/statutes/30/30-10-8 -->
+<a name="30-10-8"></a>
+
+## O.C.G.A. § 30-10-8. Liability of trustees.
+
+<sub>[us-ga/statutes/30/30-10-8](#30-10-8)</sub>
+
+No trustee, cotrustee, successor cotrustee, or successor trustee serving pursuant to the provisions of this chapter shall at any time be liable for any mistake of law or fact, or of both law and fact, or errors of judgment, or for any loss sustained by a community trust, or by any life beneficiary, or by any other person, except through actual fraud or willful misconduct on the part of such trustee, cotrustee, successor cotrustee, or successor trustee.
+
+*History:* Code 1981, § 30-10-8 , enacted by Ga. L. 1996, p. 804, § 2; Ga. L. 1997, p. 576, § 4.
+
+<!-- section us-ga/statutes/30/30-10-9 -->
+<a name="30-10-9"></a>
+
+## O.C.G.A. § 30-10-9. Distribution of funds upon dissolution; perpetuities; restraints on alienation; construction of chapter.
+
+<sub>[us-ga/statutes/30/30-10-9](#30-10-9)</sub>
+
+(a) Upon the dissolution of any organization administering a community trust, the remaining balance of each trust account shall be distributed to other community trusts. The Attorney General may bring an action in the superior courts for the dissolution of a nonprofit organization or a community trust for the purpose of terminating the trust or merging it with another community trust.
+
+(b) Community trusts shall not be subject to or held to be in violation of any principle of law against perpetuities or restraints on alienation, including Article 9 of Chapter 6 of Title 44, the “Uniform Statutory Rule Against Perpetuities.”
+
+(c) Nothing contained in this chapter shall be construed so as to impair or limit the creation of other forms of trusts or charitable trusts, whether or not similar to community trusts permitted by this chapter.
+
+*History:* Code 1981, § 30-10-9 , enacted by Ga. L. 1996, p. 804, § 2.

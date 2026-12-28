@@ -1,0 +1,617 @@
+---
+code: us-ga/statutes/50
+place: us-ga
+title: "Title 50. State Government"
+chapter: "Chapter 26. Housing and Finance Authority"
+sections: 22
+words: 11268
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 26. Housing and Finance Authority
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 50. State Government](README.md) › **Chapter 26. Housing and Finance Authority**
+
+22 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 50-26-1. Short title.](#50-26-1)
+- [O.C.G.A. § 50-26-2. Legislative findings and declaration of necessity.](#50-26-2)
+- [O.C.G.A. § 50-26-3. Substitution of Georgia Housing and Finance Authority for Georgia Residential Finance Authority.](#50-26-3)
+- [O.C.G.A. § 50-26-4. Definitions.](#50-26-4)
+- [O.C.G.A. § 50-26-5. Creation of authority; composition; election and terms of officers; expense allowance; delegation of power; executive director; use of funds; legal services provided by Attorney General.](#50-26-5)
+- [O.C.G.A. § 50-26-6. Limitation on liability.](#50-26-6)
+- [O.C.G.A. § 50-26-7. Powers of authority vested in board of directors; quorum; action taken by majority.](#50-26-7)
+- [O.C.G.A. § 50-26-8. Powers of authority.](#50-26-8)
+- [O.C.G.A. § 50-26-9. Power to issue bonds and incur indebtedness; exemption from taxation.](#50-26-9)
+- [O.C.G.A. § 50-26-10. Obligations not subject to “Georgia Uniform Securities Act of 2008”; payment of operating costs; authority’s revenue; bond anticipation notes; terms of bond; replacement of bond; validation; interest rates.](#50-26-10)
+- [O.C.G.A. § 50-26-11. Bonds as securities.](#50-26-11)
+- [O.C.G.A. § 50-26-12. Payment of bond proceeds; pledges of proceeds for payment of bond.](#50-26-12)
+- [O.C.G.A. § 50-26-13. Power to secure issuance of bonds by trust agreement or indenture; contents of trust agreement or indenture.](#50-26-13)
+- [O.C.G.A. § 50-26-14. Moneys received deemed trust funds; pledge of assets, funds, and properties for payment of bonds.](#50-26-14)
+- [O.C.G.A. § 50-26-15. Annual and periodic audits and reports required.](#50-26-15)
+- [O.C.G.A. § 50-26-16. Termination of authority.](#50-26-16)
+- [O.C.G.A. § 50-26-17. Powers as to real property; reverse equity mortgages; sale of qualified mortgage bonds; administration of alternate funds; authority to issue.](#50-26-17)
+- [O.C.G.A. § 50-26-18. Facilitating economic development for enterprises.](#50-26-18)
+- [O.C.G.A. § 50-26-19. Financing acquisition, construction, and equipping of health care facilities.](#50-26-19)
+- [O.C.G.A. § 50-26-20. Competitive bidding on contracts not required.](#50-26-20)
+- [O.C.G.A. § 50-26-21. Transfer of assets and obligations of Hospital Financing Authority to authority.](#50-26-21)
+- [O.C.G.A. § 50-26-22. Transfer of personnel to Department of Community Affairs.](#50-26-22)
+
+<!-- section us-ga/statutes/50/50-26-1 -->
+<a name="50-26-1"></a>
+
+## O.C.G.A. § 50-26-1. Short title.
+
+<sub>[us-ga/statutes/50/50-26-1](#50-26-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Housing and Finance Authority Act.”
+
+*History:* Code 1981, § 50-26-1 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-2 -->
+<a name="50-26-2"></a>
+
+## O.C.G.A. § 50-26-2. Legislative findings and declaration of necessity.
+
+<sub>[us-ga/statutes/50/50-26-2](#50-26-2)</sub>
+
+(a) The General Assembly finds that:
+
+(1) There exists an inadequate supply of, and a pressing need for, financing and financial assistance to ensure the provision or preservation of safe, decent, energy efficient, and affordable housing and an adequate system of housing finance for housing and housing related concerns within this state;
+
+(2) There exists an inadequate supply of, and a pressing need for, financing and financial assistance to enterprises which desire to locate or improve or expand in the state, particularly those enterprises which desire to locate in the more rural areas of the state; and
+
+(3) There exists an inadequate supply of, and a pressing need for, financing and financial assistance for health equipment and facilities and for health care services at lower than prevailing costs and a need to make this financing available to the largest number of hospitals feasible, including, but not limited to, those hospitals which serve disproportionately high numbers of indigent patients.
+
+(b) It is declared to be the public policy of this state to promote the health, welfare, safety, morals, and economic security of its citizens through the retention of existing employment and alleviation of unemployment in all phases of enterprise; housing and health care; the elimination of the shortage of and the preservation of safe, decent, energy efficient, and affordable housing; and the elimination of the shortage of and the preservation of capital for housing finance.
+
+(c) The General Assembly finds that the public policies of the state as set forth in this Code section cannot be fully attained without the use of public financing and financial assistance, either direct or indirect; that such public financing can best be provided by the creation of a state housing and finance authority with comprehensive and extensive powers therein, which powers shall include, but not be limited to, the power to issue bonds or revenue bonds to provide financing for enterprises, for housing, for housing finance, and for health facilities; and that all of the foregoing are public purposes and uses for which public moneys may be borrowed, expended, advanced, loaned, and granted.
+
+(d) It is the intent of the General Assembly to create an instrumentality that can facilitate economic development, housing and housing finance, and financing for health facilities and health care services throughout the state through its ability to access global capital markets and thereby provide credit to worthy businesses engaged in enterprises and located in or desiring to locate in this state or to provide housing or housing finance or financing for health facilities and health care services in this state on terms competitive with those available to businesses engaged in enterprises or available to those involved in housing or housing finance or the financing of health facilities that are able to access directly such capital markets.
+
+(e) It is further the intent of the General Assembly that the authority created by this chapter work directly with and assist financial institutions and local development authorities in this state in creating, offering, delivering, and servicing such additional financing alternatives to businesses engaged in enterprises and to businesses and individuals involved in housing or housing finance or the financing of health facilities and health care services.
+
+*History:* Code 1981, § 50-26-2 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1993, p. 738, § 1.
+
+<!-- section us-ga/statutes/50/50-26-3 -->
+<a name="50-26-3"></a>
+
+## O.C.G.A. § 50-26-3. Substitution of Georgia Housing and Finance Authority for Georgia Residential Finance Authority.
+
+<sub>[us-ga/statutes/50/50-26-3](#50-26-3)</sub>
+
+The authority shall receive all assets of, and the authority shall be responsible for any contracts, leases, agreements, or other obligations of, the Georgia Residential Finance Authority. The authority is substituted as a party to any such contract, agreement, lease, or other obligation and is responsible for performance thereon as if it had been the original party and is entitled to all benefits and rights of enforcement by any other parties to such contracts, agreements, leases, or other obligations.
+
+*History:* Code 1981, § 50-26-3 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-4 -->
+<a name="50-26-4"></a>
+
+## O.C.G.A. § 50-26-4. Definitions.
+
+<sub>[us-ga/statutes/50/50-26-4](#50-26-4)</sub>
+
+As used in this chapter, the term:
+
+(1) “Authority” means the Georgia Housing and Finance Authority or any subsidiary corporation created by the board of directors of the Georgia Housing and Finance Authority pursuant to this chapter.
+
+(2) “Bonds” or “revenue bonds” means any bonds, revenue bonds, notes, interim certificates, bond or revenue anticipation notes, or other evidences of indebtedness of the authority issued under this chapter, including, without limitation, obligations issued to refund any of the foregoing, notwithstanding that such bonds may be secured by a mortgage or the full faith and credit of a participating provider, health care facility, business, enterprise, or any local government.
+
+(3) “Business” means any lawful activity engaged in for profit or not for profit, whether organized as a corporation; a partnership, either general or limited; a sole proprietorship; or otherwise.
+
+(4) “Cost of project,” “cost of any project,” or “cost of an enterprise” means, as the context may require, all, including but without limiting the generality of the foregoing, of the following:
+
+(A) All costs of acquisition, by purchase or otherwise, and all costs of installation, modification, repair, reconditioning, renovation, remodeling, extension, rehabilitation, or preservation incurred in connection with any project or part of any project;
+
+(B) All costs of real property, fixtures, equipment, or personal property used in or in connection with or necessary or convenient for any project or any facility or facilities related thereto, including, but not limited to, cost of land, interests in land, options to purchase, estates for years, easements, rights, improvements, water rights, and connections for utility services; the cost of fees, franchises, permits, approvals, licenses, and certificates or the cost of securing any of the foregoing; the cost of preparation of any application therefor; and the cost of all fixtures, machinery, equipment, furniture, and other property used in connection with or necessary or convenient for any project or facility;
+
+(C) All financing charges, including, but not limited to, premiums and prepayment penalties; interest accrued or to accrue prior to and up to three years after the acquisition, installation, financing, or commencement of a project and any other cost related to a project up to three years after such acquisition, installation, financing, refinancing, or commencement; any loan or loan guarantee fees; and any fees paid to or which accrue to the authority regardless of the timing of such fees, prior to, during the operation of, or after the acquisition, installation, financing, refinancing, or commencement of a project;
+
+(D) The cost of architectural, engineering, legal, financing, surveying, planning, environmental reports and inspections, accounting services, and any and all other necessary technical personnel or other expenses necessary or incident to planning, providing, or determining the need for or the feasibility or practicability of a project or financial assistance to or financing of a project;
+
+(E) All fees for legal, accounting, bond, underwriting, trustee, paying agent, option provider, credit enhancement, and fiscal agent services for bondholders under any bond resolution, trust agreement, indenture, or similar instrument or agreement and all expenses incurred by any of the above;
+
+(F) The cost of plans and specifications for any project;
+
+(G) The cost of title insurance and title examinations with respect to any project;
+
+(H) Administrative costs, expenses, and fees rendered or incurred with respect to any project;
+
+(I) The cost of the establishment of any reserves, including, but not limited to, any sinking fund and debt service reserves;
+
+(J) All costs of servicing any loans made or acquired;
+
+(K) The cost of the authority incurred in connection with providing a project, including reasonable sums to reimburse the authority for time spent by its agents or employees in providing and financing a project; and
+
+(L) The cost paid or incurred for the administration of any program for the purchase or lease of or the making of loans for a project by the authority and any program for the sale or lease of or making of loans for a project to any participating provider, business, enterprise, local government, or any other person.
+
+(5) “Enterprise” means a business engaged in manufacturing, producing, processing, assembling, repairing, extracting, warehousing, handling, or distributing any agricultural, manufactured, mining, or industrial product or any combination of the foregoing; a business engaged in furnishing or facilitating communications, computer services, research, or transportation; a business engaged in construction; and corporate and management offices and services provided in connection with any of the foregoing, in isolation or in any combination that involves, in each case, either the creation of new or additional employment, the retention of existing employment or payroll, or the increase of average payroll for employees of such enterprise; provided, however, that a shopping center, retail store or shop, or other similar undertaking which is solely or predominantly of a commercial retail nature shall not be an enterprise for the purposes of this chapter.
+
+(6) “Facilities” means any real property, personal property, or mixed property of any and every kind.
+
+(6.1) “Health care services” means any medical, health care, or health care related services provided by a health care provider licensed as a hospital by the Department of Community Health under Article 1 of Chapter 7 of Title 31, including, without limitation, health care services for indigent patients whether or not such services are supported directly or indirectly, and in whole or in part, through any payment or reimbursement program of any federal, state, or local governmental entity, agency, instrumentality, or authority.
+
+(6.2) “Health facility” means any nonprofit health care facility which is licensed as a hospital by the Department of Community Health under Article 1 of Chapter 7 of Title 31, owned or operated by a participating provider, and utilized, directly or indirectly, in health care, medical research, or the training or teaching of health care personnel.
+
+(7) “Housing” means a specific work or undertaking, whether acquisition, new construction, or rehabilitation, which is: (A) designed or financed for the primary purpose of providing safe, decent, energy efficient, appropriate, and affordable dwelling accommodations for persons and families of low or moderate income; or (B) designed or financed for special needs populations, including, but without limiting the generality of the foregoing, students, the aged, the infirm, the mentally disabled, the mentally ill, and the physically disabled; such undertakings may include any buildings, land, equipment, facilities, or other real or personal properties which are necessary, convenient, or desirable appurtenances, such as, but not limited to, site preparation, landscaping, and other nonhousing facilities such as recreational, administrative, health care, commercial, community, and staff facilities as the authority deems incidental, necessary, convenient, or desirable appurtenances; retirement homes, centers, and related facilities; nursing homes and related facilities; residential care facilities for the elderly or disabled; and long-term or life-care facilities for the elderly or disabled; or (C) without regard to income, for those geographic areas in which, in the opinion of the authority, the development, preservation, or improvement of housing is necessary for the purposes of: (i) economic development or expansion; or (ii) retaining in or attracting to such area qualified human resources essential to industrial, business, commercial, and residential operations and development. Such undertakings may be either single-family dwellings or multifamily dwellings, energy improvements thereto, or other improvements thereto and may include cooperatives, condominiums, transitional housing, homeless shelters, single-room occupancy housing, and any other building which provides residential opportunities.
+
+(8) “Housing finance” means the purchase or acquisition of mortgages or participations therein; the making of loans or grants for housing; the administration of federal housing programs; the underwriting, servicing, and administration of mortgages or participations therein; and the allocation and administration of tax credits pertaining to housing.
+
+(9) “Local government” or “local governing authority” means any municipal corporation or county or any state or local authority, board, or political subdivision created by the General Assembly or pursuant to the Constitution and laws of this state.
+
+(10) “Operating capital” means the cost of general operation and administration of a business for a temporary period, not to exceed one year.
+
+(11) “Participating provider” means a nonprofit person, corporation, municipal corporation, public corporation, or political subdivision or other nonprofit entity, public or private, which:
+
+(A) Is a hospital authority or is affiliated with a hospital authority organized and existing under the provisions of Article 4 of Chapter 7 of Title 31; or
+
+(B) Owns or operates, directly or indirectly, or is affiliated with, at least one nonprofit health facility which is licensed as a hospital by the Department of Community Health under Article 1 of Chapter 7 of Title 31
+
+and which contracts under this chapter with the authority for the financing, refinancing, lease, or other acquisition of a project.
+
+(12) “Project” includes:
+
+(A) Housing and facilities used in connection therewith;
+
+(B) Housing finance;
+
+(C) The acquisition, construction, or equipping of a health facility;
+
+(D) Any one or more buildings or structures to be used in the production, manufacturing, processing, assembling, storing, or handling of any agricultural, manufactured, mining, or industrial product or any combination of the foregoing, in every case with all necessary or useful furnishings, machinery, equipment, parking facilities, landscaping, and facilities for outdoor storage, all as determined by the authority, which determination shall be final and not subject to review; and there may be included as part of any such project all improvements necessary to the full utilization thereof, including site preparation, roads and streets, sidewalks, water supply, outdoor lighting, belt line railroad sidings and lead tracks, bridges, causeways, terminals for railroad, automotive, and air transportation, transportation facilities incidental to the project, and the dredging and improving of harbors and waterways, none of which foregoing descriptive words shall be construed to constitute a limitation, provided that none of the improvements described in this sentence shall be the primary purpose of any project;
+
+(E) The acquisition, construction, leasing, or equipping of new industrial facilities or the improvement, modification, acquisition, expansion, modernization, leasing, equipping, or remodeling of existing industrial facilities;
+
+(F) The acquisition, construction, improvement, or modification of any property, real or personal, used as air or water pollution control facilities which the authority has determined is necessary for the operation of the industry or industries which the same is to serve and which is necessary for the public welfare, provided that, for the purposes of this subparagraph, the term “air pollution control facility” means any property used, in whole or in substantial part, to abate or control atmospheric pollution or contamination by removing, altering, disposing of, or storing atmospheric pollutants or contaminants, if such facility is in furtherance of applicable federal, state, or local standards for abatement or control of atmospheric pollutants or contaminants; and provided, further, that, for the purpose of this subparagraph, the term “water pollution control facility” means any property used, in whole or in substantial part, to abate or control water pollution or contamination by removing, altering, disposing, or storing pollutants, contaminants, wastes, or heat, including the necessary intercepting sewers, outfall sewers, pumping, power, and other equipment, holding ponds, lagoons, and appurtenances thereto, if such facility is in the furtherance of applicable federal, state, or local standards for the abatement or control of water pollution or contamination;
+
+(G) The acquisition, construction, improvement, or modification of any property, real or personal, used as or in connection with a sewage disposal facility or a solid waste disposal facility which the authority has determined is necessary for the operation of the industries which the same is to serve and which is necessary for the public welfare, provided that, for the purposes of this subparagraph, the term “sewage disposal facility” means any property used for the collection, storage, treatment, utilization, processing, or final disposal of sewage; for the purposes of this subparagraph, the term “solid waste disposal facility” means any property used for the collection, storage, treatment, utilization, processing, or final disposal of solid waste; for the purposes of this subparagraph, the term “solid waste” means garbage, refuse, or other discarded solid materials, including solid waste materials resulting from industrial and agricultural operations and from community activities but does not include solids or dissolved materials in domestic sewage or other significant pollutants in water resources, such as salt, dissolved or suspended solids in industrial waste-water effluents, and dissolved materials in irrigation return flows; and for the purposes of this subparagraph, the word “garbage” includes putrescible wastes, including animal and vegetable matters, animal offal and carcasses, and recognizable industrial by-products but excludes sewage and human wastes; and the word “refuse” includes all nonputrescible wastes;
+
+(H) The acquisition, construction, leasing, or financing of:
+
+(i) An office building facility and related real and personal property for use by the authority or by any business or charitable corporation, association, or similar entity which will further the development of trade, commerce, industry, or employment opportunities in this state and which shall be adjacent to or used in conjunction with any other existing or proposed project defined in this paragraph, which existing or proposed project is used or intended to be used by the authority or by such business or charitable corporation, association, or similar entity;
+
+(ii) A separate office building facility and related real and personal property for use by the authority or by any business or charitable corporation, association, or similar entity which will further the development of trade, commerce, industry, or employment opportunities in this state; or
+
+(iii) Any real or personal property to be used by a charitable corporation, association, or similar entity which will further the development of trade, commerce, industry, or employment opportunities in this state;
+
+(I) The acquisition, construction, equipping, improvement, modification, or expansion of any property, real or personal, for use by an enterprise;
+
+(J) The acquisition, construction, installation, modification, renovation, or rehabilitation of land, interest in land, buildings, structures, facilities, or other improvements and the acquisition, installation, modification, renovation, rehabilitation, or furnishing of fixtures, machinery, equipment, furniture, or other property of any nature whatsoever used on, in, or in connection with any such land, interest in land, building, structure, facility, or other improvement, all for the essential public purpose of the development of trade, commerce, industry, and employment opportunities. A project may be for any industrial, commercial, business, office, parking, public, or other use, provided that a majority of the members of the authority determines, by a duly adopted resolution, that the project and such uses thereof would further the public purpose of this chapter;
+
+(K) The acquisition, construction, improvement, modification, or expansion of a planned community development; and
+
+(L) The financing for the provision of health care services.
+
+(13) “State” means the State of Georgia.
+
+*History:* Code 1981, § 50-26-4 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1993, p. 738, §§ 2-8; Ga. L. 2009, p. 453, § 1-4/HB 228.
+
+<!-- section us-ga/statutes/50/50-26-5 -->
+<a name="50-26-5"></a>
+
+## O.C.G.A. § 50-26-5. Creation of authority; composition; election and terms of officers; expense allowance; delegation of power; executive director; use of funds; legal services provided by Attorney General.
+
+<sub>[us-ga/statutes/50/50-26-5](#50-26-5)</sub>
+
+(a) There is created a body corporate and politic to be known as the Georgia Housing and Finance Authority which shall be deemed to be an instrumentality of the state, and not a state agency, and a public corporation performing an essential governmental function.
+
+(b) The authority is assigned to the Department of Community Affairs for administrative purposes only.
+
+(c) The authority shall consist of the same persons who comprise the Board of Community Affairs. The members are subject to the code of ethics covering members of boards, commissions, and authorities as contained in Code Sections 45-10-3 through 45-10-5 and are subject to removal for violation of the code of ethics as provided in those Code sections. Any vacancy created by any such removal for cause shall be filled by the Governor. Each member shall serve under the same terms and conditions as provided for in Code Section 50-8-4.
+
+(d) The terms of all members of the authority serving immediately prior to July 1, 1996, shall expire effective July 1, 1996.
+
+(e) At each July meeting, the authority shall elect from its membership a chair, a vice chair, a secretary, and such other officers as it may determine from time to time. Officers shall serve for a term of one year beginning with their election and qualification and ending with the election and qualification of their respective successors. No person shall hold the same office for more than one consecutive term, and no member of the authority shall hold more than any one office of the authority.
+
+(f) The members of the authority shall receive the same expense allowance per day as that received by members of the General Assembly, plus actual transportation expenses incurred while traveling by public carrier or the allowance authorized for state officials and employees for the use of a personal automobile, for each day a member is in attendance at a meeting of the authority or a committee meeting of the authority. Notwithstanding the foregoing, no member shall receive an expense allowance or transportation reimbursement if said member is entitled to receive an expense allowance, transportation reimbursement, or per diem allowance for performance of duties as a member of the Board of Community Affairs for work performed on that day.
+
+(g) Except for the authorization of the issuance of bonds, the authority may delegate to the executive director such powers and duties as it may deem proper.
+
+(h) The commissioner of community affairs shall be the executive director of the authority. The executive director shall appoint such directors, deputies, and assistants as may be necessary to manage the operations of the authority and may organize the authority into such divisions, sections, or offices as may be deemed necessary or convenient.
+
+(i) No part of the funds of the authority shall inure to the benefit of or be distributed to its members or officers or other private persons, except that the authority shall be authorized and empowered to pay reasonable compensation for services rendered and to reimburse expenses incurred. In addition, the authority shall be authorized and empowered to make loans and grants, allocate credits, provide financial assistance, and otherwise exercise its other powers in furtherance of its corporate purposes. No such loans or grants or financial assistance shall be made to, no credits shall be allocated to, and no property shall be purchased or leased from or sold, leased, or otherwise disposed of to any member or officer of the authority in his or her individual capacity or by virtue of partnership or ownership of a for profit corporation. This subsection does not preclude loans or grants to, or financial assistance or allocation of credit to, or purchase or lease from or sale, lease, or disposal of property to any subsidiary corporation of the authority.
+
+(j) The Attorney General shall provide legal services for the authority, and, in connection therewith, Code Sections 45-15-13 through 45-15-16 shall be fully applicable.
+
+*History:* Code 1981, § 50-26-5 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1996, p. 872, § 9.
+
+<!-- section us-ga/statutes/50/50-26-6 -->
+<a name="50-26-6"></a>
+
+## O.C.G.A. § 50-26-6. Limitation on liability.
+
+<sub>[us-ga/statutes/50/50-26-6](#50-26-6)</sub>
+
+Neither the members of the authority nor any officer or employee of the authority acting in behalf thereof, while acting within the scope of his or her authority, is subject to any liability resulting from:
+
+(1) The construction, ownership, maintenance, or operation of any project financed with the assistance of the authority; or
+
+(2) Carrying out any of the powers given in this chapter.
+
+*History:* Code 1981, § 50-26-6 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-7 -->
+<a name="50-26-7"></a>
+
+## O.C.G.A. § 50-26-7. Powers of authority vested in board of directors; quorum; action taken by majority.
+
+<sub>[us-ga/statutes/50/50-26-7](#50-26-7)</sub>
+
+(a) The powers of the authority shall be vested in the members of the board of directors in office from time to time; and a majority of members in office shall constitute a quorum for the transaction of any business and for the exercise of any power or function of the authority.
+
+(b) Action may be taken and motions and resolutions adopted by the board at any meeting thereof by the affirmative vote of a majority of present and voting board members.
+
+(c) No vacancy in the membership of the board shall impair the right of the members to exercise all the powers and perform all duties of the board.
+
+*History:* Code 1981, § 50-26-7 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-8 -->
+<a name="50-26-8"></a>
+
+## O.C.G.A. § 50-26-8. Powers of authority.
+
+<sub>[us-ga/statutes/50/50-26-8](#50-26-8)</sub>
+
+(a) The authority shall have any and all powers necessary or convenient to its usefulness in carrying out and effectuating the purposes and provisions of this chapter which are not in conflict with the Constitution of this state, including, but without limiting the generality of the foregoing, the following powers:
+
+(1) To sue and be sued in contract and in tort and to complain and defend in all courts;
+
+(2) To adopt and alter a corporate seal;
+
+(3) To adopt, amend, and repeal bylaws, rules and regulations, and policies and procedures for the regulation of its affairs and the conduct of its business, the election and duties of officers and employees of the authority, and such other matters as the authority may determine;
+
+(4) To appoint and select officers, agents, and employees, including professional and administrative staff and personnel, financial advisers, consultants, fiscal agents, trustees, and accountants and to fix their compensation and pay their expenses, including the power to contract with the Department of Community Affairs for professional, technical, clerical, and administrative support as may be required;
+
+(5) To procure or to provide insurance against any loss in connection with its programs, property, and other assets;
+
+(6) To borrow money and to issue notes and bonds and other obligations to accomplish its public purposes and to provide for the rights of the lenders or holders thereof;
+
+(7) To pledge, mortgage, convey, assign, hypothecate, or otherwise encumber any property of the authority, including, but not limited to, real property, fixtures, personal property, intangible property, revenues, income, charges, fees, or other funds and to execute any lease, trust indenture, trust agreement, resolution, agreement for the sale of the authority’s bonds, loan agreement, mortgage, deed to secure debt, trust deed, security agreement, assignment, or other agreement or instrument as may be necessary or desirable, in the judgment of the authority, to secure any such bonds, which instruments or agreements may provide for foreclosure or forced sale of any property of the authority upon default in any obligation of the authority, either in payment of principal, premium, if any, or interest or in the performance of any term or condition contained in any such agreement or instrument; the state, on behalf of itself and each political subdivision, public body corporate and politic, or taxing district therein, waives any right it or such political subdivision, public body corporate and politic, or taxing district may have to prevent the forced sale or foreclosure of any property of the authority upon such default and agrees that any agreement or instrument encumbering such property may be foreclosed in accordance with law and the terms thereof;
+
+(8) To purchase notes or participations in notes evidencing loans which are secured by mortgages or security interests and to enter into contracts in that regard;
+
+(9) To extend credit, to make loans, to participate in the making of loans, to enter into commitments for the purchase of mortgages or participations, to acquire and contract to acquire mortgages or participations, to provide credit enhancement, and to provide or procure insurance;
+
+(10) To collect fees and charges in connection with its bonds, loans, commitments, insurance, credit enhancement, and servicing, including, but not limited to, reimbursement of costs of financing;
+
+(11) To sell loans, mortgages, security interests, and other obligations of the authority at public or private sale; to negotiate modifications or alterations in loans, mortgages, security interests, and other obligations of the authority; to foreclose on any mortgage or security interest in default or commence any action to protect or enforce any right conferred upon it by any law, mortgage, security agreement, deed of trust, deed to secure debt, contract, or other agreement; to bid for and purchase property which was the subject of such loan, mortgage, security interest, or other obligation of the authority at any foreclosure or at any other sale; to acquire or take possession of such property; and to exercise any and all rights as provided by law or contract for the benefit or protection of the authority or mortgage holders or holders of the authority’s notes, bonds, or other obligations;
+
+(12) To service mortgages and to make and execute contracts for the servicing of mortgages made or acquired by the authority and to pay reasonable compensation for such servicing;
+
+(13) To procure or to make and execute contracts, agreements, and other instruments, including interest rate swap or currency swap agreements, letters of credit, or other credit facilities or agreements, and to take such other actions and do such other things as the authority may deem appropriate to secure the payment of any loan, lease, or purchase payment owed to the authority or any bonds or other obligations issued by the authority, including the power to pay the cost of obtaining any such contracts, agreements, and other instruments;
+
+(14) To receive and use the proceeds of any tax levied by the state or a local government or taxing district of the state enacted for the purposes of providing credit enhancement or for any other purpose for which the authority may use its own funds pursuant to this chapter;
+
+(15) To receive and administer gifts, grants, and devises of money and property of any kind and to administer trusts;
+
+(16) To acquire real and personal property in its own name to promote any of the public purposes of the authority or for the administration and operation of the authority;
+
+(17) To provide and administer grant moneys for any of the public purposes of the authority and to comply with all conditions attached thereto;
+
+(18) To contract for any period, not exceeding 50 years, with the state, any institution, department, agency, or authority of the state, or any local government within the state for the use by the authority of any facilities or services of any such entity or for the use by any such entity of any facilities or services of the authority, provided that such contracts shall deal with such activities and transactions as the authority and any such entity with which the authority contracts are authorized by law to undertake;
+
+(19) To invest any accumulation of its funds, including, but without limiting the generality of the foregoing, funds received from the issuance of bonds and any sinking funds or reserves in any manner as it determines is in its best interests and to purchase its own bonds and notes;
+
+(20) To hold title to any project financed by it, but it shall not be required to do so;
+
+(21) To establish eligibility standards for financing and financial assistance and technical assistance authorized for projects under this chapter;
+
+(22) To sell or otherwise dispose of unneeded or obsolete equipment or property of every nature and every kind;
+
+(23) To lease as lessor any facility or any project for such rentals and upon such terms and conditions as the authority considers advisable and not in conflict with this chapter;
+
+(24) To sell by installment or otherwise to sell by option or contract for sale and to convey all or any part of any item of any project or facility for such price and upon such terms and conditions as the authority considers advisable and which are not in conflict with this chapter;
+
+(25) To manage property, intangible, real, and personal, owned by the authority or under its control by lease or by other means;
+
+(26) To do any and all things necessary, desirable, convenient, or incidental for the accomplishment of the objectives of this chapter and to exercise any power usually possessed by private corporations performing similar functions which is not in conflict with the public purposes of the authority or the Constitution and laws of this state, including:
+
+(A) The power to retain accounting and other financial services;
+
+(B) The power to purchase all kinds of insurance, including, without limitation, insurance against tort liability and against risks of damage to property;
+
+(C) The power to indemnify and hold harmless any parties contracting with the authority or its agents from damage to persons or property; and
+
+(D) The power to act as self-insurer with respect to any loss or liability and to create insurance reserves;
+
+(27) To incorporate one or more nonprofit corporations as subsidiary corporations of the authority for the purpose of carrying out any of the powers of the authority and to accomplish any of the purposes of the authority. Any such subsidiary corporation shall be a nonprofit corporation, a public body, a political subdivision of the state, and an instrumentality of the state and shall exercise essential governmental functions. Any subsidiary corporations created pursuant to this power shall be created pursuant to Chapter 3 of Title 14, the “Georgia Nonprofit Corporation Code,” and the Secretary of State shall be authorized to accept such filings. The members of the board of directors of the authority shall constitute the members of and shall serve as directors of any subsidiary corporation and such shall not constitute a conflict of interest. Upon dissolution of any subsidiary corporation of the authority, any assets shall revert to the authority or to any successor to the authority or, failing such succession, to the State of Georgia. The authority shall not be liable for the debts or obligations or bonds of any subsidiary corporation or for the actions or omissions to act of any subsidiary corporation unless the authority expressly so consents;
+
+(28) To lease any authority owned facilities or property or any state owned facilities or property which the authority is managing under contract with the state; and no such lease agreement shall be deemed to be a contract subject to any law requiring that contracts shall be let only after receipt of competitive bids;
+
+(29) To provide advisory, technical, consultative, training, management, educational, and project assistance services to the state and any institution, department, agency, or authority of the state, to any local government, or to any nonprofit or for profit business, corporation, partnership, association, sole proprietorship, or other entity or enterprise and to enter into contracts with the foregoing to provide such services; and the state, any institution, department, agency, or authority of the state, and any local government are authorized to enter into contracts with the authority for such services, to perform all duties required by the contract, and to pay for such services as may be provided them;
+
+(30) To impose restrictive covenants which shall be deemed to be running with the land to any person, corporation, partnership, or other form of business entity which receives financial assistance from the authority, which form of financial assistance shall include tax credits, bond financing, grants, guarantees of the authority, guarantees of the state, insurance of the authority, and all other forms of financial assistance, regardless of whether the authority enjoys privity of estate or whether the covenant touches and concerns the property burdened; and such restrictive covenants shall be valid for a period of up to the later of 40 years or the termination or satisfaction of such financial assistance, notwithstanding any other provision of law;
+
+(31) To enter into partnership agreements, to sell and purchase partnership interests, and to serve as general or limited partner of a partnership created to further the public purposes of the authority;
+
+(32) To allocate and issue low-income housing credits under Section 42 of the Internal Revenue Code of 1986, as amended, and to take all other actions and impose all other conditions which are required by federal law or which in the opinion of the authority are necessary or convenient to ensure the complete, effective, efficient, and lawful allocation of and utilization of the low-income housing credit program. Such conditions may include barring applicants from participation in the tax credit program due to abuses of the tax credit program and imposing more stringent conditions for receipt of the credit than are required by Section 42 of the Internal Revenue Code. The authority may establish rounds for the competitive allocation of low-income credits and such applications shall not be available for public inspection until the time period for submission of applications for that competitive round has expired;
+
+(33) To allocate and issue any federal or state tax credits for which the authority is designated as the state allocating agency;
+
+(34) To make and execute contracts and all other instruments necessary or convenient for the performance of its duties and the exercise of its powers and functions under this chapter;
+
+(35) To cooperate with and exchange services, personnel, and information with any federal, state, or local governmental agency;
+
+(36) To finance or facilitate in any manner the provision of health care services in the state, directly or indirectly and through one or more intermediaries, including, without limitation, the state; any institution, department, agency, fund, or authority of the state or created under state law; any political subdivision of the state; or any other public or private business, enterprise, agency, corporation, or authority, or any other entity; provided, however, that the authority shall not be authorized to directly provide health care services to patients; and
+
+(37) The authority shall have the power to contract with the Department of Community Affairs for any purpose necessary or incidental to carrying out or performing the duties, responsibilities, or functions of the authority in exercising the power and management of the authority; provided, however, such contracts shall not delegate the authorization of the issuance of any bonds or other indebtedness of the authority. No part of the funds or assets of the authority shall be distributed to the Department of Community Affairs or any other department, authority, or agency of the state unless otherwise provided by law, except that the authority shall be authorized and empowered to pay reasonable compensation for services rendered and to reimburse expenses incurred and except as may be deemed necessary or desirable by the authority to fulfill the purposes of the authority as set forth in this chapter. Nothing in this paragraph shall be construed as precluding the provision by the Department of Community Affairs or any other department, authority, or agency of the state and the authority of joint or complementary services or programs within the scope of their respective powers.
+
+(b) The powers enumerated in each paragraph of subsection (a) of this Code section are cumulative of and in addition to those powers enumerated in the other paragraphs of subsection (a) of this Code section and elsewhere in this chapter and no such power limits or restricts any other power of the authority.
+
+(c) This chapter, being for the welfare of this state and being for the welfare of its citizens, shall be liberally construed to effect the purposes specified in this chapter.
+
+(d) No portion of the state ceiling, as defined in Code Section 36-82-182, shall be set aside or reserved, and no separate pool or share shall be created within the state ceiling, for the purpose of reserving for or allocating to the authority a portion of the state ceiling for use by the authority in the financing of, or the provision of financial assistance for, any enterprise. The distribution to the authority by the Department of Community Affairs of any portion of the state ceiling for the purpose of permitting the financing of any enterprise shall be accomplished based upon the merits of each enterprise and shall be accomplished upon the same terms and conditions, without preference or priority of any kind, as shall be applicable to the distribution of any portion of the state ceiling for the benefit of any enterprise proposed to be financed by a local authority.
+
+(e) No personal financial information submitted to the authority in connection with any of its programs shall be subject to public disclosure.
+
+*History:* Code 1981, § 50-26-8 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1993, p. 738, §§ 9-13; Ga. L. 1996, p. 872, §§ 10, 11.
+
+<!-- section us-ga/statutes/50/50-26-9 -->
+<a name="50-26-9"></a>
+
+## O.C.G.A. § 50-26-9. Power to issue bonds and incur indebtedness; exemption from taxation.
+
+<sub>[us-ga/statutes/50/50-26-9](#50-26-9)</sub>
+
+(a) The authority may issue bonds for the purpose of facilitating economic development; for the improvement of public health, safety, and welfare; and for other public purposes through the provision of financing and financial assistance for projects, including, without limitation, health care services, either directly or indirectly through a financial institution; a lender; the state; any institution, department, agency, fund, or authority of the state or created under any state law; any political subdivision of the state; or any other public agency, public or private business, enterprise, agency, corporation, authority, or any other entity.
+
+(b) The authority shall have the power to borrow money and to issue bonds, regardless of whether the interest payable by the authority incident to such loans or bonds or income derived by the holders of the evidence of such indebtedness or bonds is, for purposes of federal taxation, includable in the taxable income of the recipients of such payments or is otherwise not exempt from the imposition of such taxation on the recipient.
+
+(c) No bonds, notes, or other obligations of, and no indebtedness incurred by, the authority shall constitute an indebtedness or obligation or a pledge of the faith and credit of the State of Georgia or its agencies; nor shall any act of the authority in any manner constitute or result in the creation of an indebtedness of the state or its agencies or a cause of action against the state or its agencies; provided, however, that the state, to the extent permitted by its Constitution, may guarantee payment of such bonds, notes, or other obligations as guaranteed revenue debt.
+
+(d) It is found, determined, and declared that the creation of the authority and the carrying out of its corporate purpose are in all respects for the benefit of the people of this state and are a public purpose and the authority will be performing an essential government function in the exercise of the powers conferred upon it by this chapter. The state covenants with the holders of the bonds that the authority shall not be required to pay any taxes or assessments upon any of the property acquired or leased by the authority or under the jurisdiction, control, possession, or supervision of the authority or upon the activities of the authority in the financing of the activities financed by the authority or upon any principal, interest, premium, fees, charges, or other income received by the authority and that the bonds of the authority, their transfer, and the income therefrom shall at all times be exempt from taxation within the state. The exemption from taxation is declared to specifically extend to any subsidiary corporation created by the board of directors of the authority but shall not extend to tenants or lessees of the authority unless otherwise exempt from taxation. The exemption from taxation shall include exemptions from sales and use taxes on property purchased by the authority or for use by the authority.
+
+(e) The state does pledge to and agree with the holders of any bonds issued by the authority pursuant to this chapter that the state will not alter or limit the rights vested in the authority to fulfill the terms of any agreement made with or for the benefit of the holders of bonds or in any way impair the rights and remedies of bondholders until the bonds, together with the interest thereon, with interest on any unpaid installments of interest, and all costs and expenses in connection with any action or proceeding by or on behalf of such holders are fully met and discharged or funds for the payment of such are fully provided. The authority is authorized to include this pledge and agreement of the state in any agreement with bondholders.
+
+*History:* Code 1981, § 50-26-9 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1993, p. 738, § 14; Ga. L. 1996, p. 872, § 12.
+
+<!-- section us-ga/statutes/50/50-26-10 -->
+<a name="50-26-10"></a>
+
+## O.C.G.A. § 50-26-10. Obligations not subject to “Georgia Uniform Securities Act of 2008”; payment of operating costs; authority’s revenue; bond anticipation notes; terms of bond; replacement of bond; validation; interest rates.
+
+<sub>[us-ga/statutes/50/50-26-10](#50-26-10)</sub>
+
+(a) The offer, sale, or issuance of bonds, notes, or other obligations by the authority shall not be subject to regulation under Chapter 5 of Title 10, the “Georgia Uniform Securities Act of 2008.” No notice, proceeding, or publication except those required in this chapter is necessary to the performance of any act authorized in this chapter; nor is any such act subject to referendum.
+
+(b) The authority shall fix such rates, fees, and charges for loans and for use of its services and facilities as is sufficient in the aggregate (when added to any other grants or funds available to the authority) to provide funds for the payment of the interest on and principal of all bonds payable from said revenues and to meet all other encumbrances upon such revenues as provided by any agreement executed by the authority in connection with the exercise of its powers under this chapter and for the payment of all operating costs and expenses which shall be incurred by the authority, including provisions for appropriate reserves, except for funds appropriated to the State of Georgia Guaranteed Revenue Debt Common Reserve Fund with respect to any bonds issued by the authority as guaranteed revenue debt; provided, however, that such costs and expenses shall include any reimbursement to the State of Georgia Guaranteed Revenue Debt Common Reserve Fund because of any payments made from such fund for any guaranteed revenue debt issued by the authority.
+
+(c) The use and disposition of the authority’s revenue is subject to the provisions of the resolutions authorizing the issuance of any bonds payable therefrom or of the trust agreement or indenture, if any, securing the same. The authority may designate any of its bonds as general obligations or may limit the source of repayment pursuant to the resolution authorizing the issuance of the bonds.
+
+(d) The making of any loan commitment or loan, and the issuance, in anticipation of the collection of the revenues from such loan or loans, of bonds to provide funds therefor, may be authorized under this chapter by resolution of the authority. Unless otherwise provided therein, such resolution shall take effect immediately and need not be published or posted. The authority, in determining the amount of such bonds, may include all costs and estimated costs of the issuance of the bonds; all fiscal, legal, and trustee expenses; and all costs of the project. Such bonds may also be issued to pay off, refund, or refinance any outstanding bonds or other obligations of any nature, whether or not such bonds or other obligations are then subject to redemption; and the authority may provide for such arrangements as it may determine for the payment and security of the bonds being issued or for the payment and security of the bonds or other obligations to be paid off, refunded, or refinanced.
+
+(e) Bonds may be issued under this chapter in one or more series; may bear such date or dates; may mature at such time or times, not exceeding 40 years from their respective dates; may bear interest at such rate or rates, payable at such time or times; may be payable in such medium of payment at such place or places; may be in such denomination or denominations; may be in such form, either coupon or registered or book entry; may be issued in such specific amounts; may carry such registration, conversion, and exchangeability privileges; may be declared or become due before the maturity date thereof; may provide such call or redemption privileges; may have such rank or priority; may be the subject of a put or agreement to repurchase by the authority or others; may be resold by the authority, once acquired, without the acquisition being considered the extinguishment of the bonds; may be issued for a project or for more than one project, whether or not such project is identified at the time of bond issuance; and may contain such other terms, covenants, assignments, and conditions as the bond resolution authorizing the issuance of such bonds or any indenture or trust agreement may provide. The authority may sell such bonds in such manner, at such price or prices, and on such terms and conditions as the authority determines.
+
+(f) The bonds must be signed by the chair or vice chair of the authority; the corporate seal of the authority must be impressed, imprinted, or otherwise reproduced on the bonds; and the bonds must be attested by the signature of the secretary or assistant secretary of the authority. The signatures of the officers of the authority and the seal of the authority on any bond issued by the authority may be facsimile if the instrument is authenticated or countersigned by a trustee other than the authority itself or an officer or employee of the authority. All bonds issued under authority of this chapter bearing signatures or facsimiles of signatures of officers of the authority in office on the date of the signing thereof are valid and binding, notwithstanding that before the delivery thereof and payment therefor such officers whose signatures appear thereon have ceased to be officers of the authority. Pending the preparation of the definitive bonds, interim certificates, in such form and with such provisions as the authority may determine, may be issued to the purchasers of bonds to be issued under this chapter.
+
+(g) The provisions of this chapter and of any bond resolution, indenture, or trust agreement entered into pursuant to this chapter are a contract with every holder of the bonds; and the duties of the authority under this chapter and under any such bond resolution, indenture, or trust agreement are enforceable by any bondholder by mandamus or other appropriate action or proceeding at law or in equity.
+
+(h) The authority may provide for the replacement of any bond which becomes mutilated, lost, or destroyed in the manner provided by the resolution, indenture, or trust agreement.
+
+(i)
+
+(1) The authority shall not have outstanding at any one time bonds and notes for its single-family residential housing program in an aggregate amount exceeding $3 billion, excluding bonds and notes issued to refund outstanding bonds and notes.
+
+(2) The authority shall not have outstanding at any one time bonds and notes for financing of enterprises, other than enterprises contained in a health facility and other than housing, exceeding $140 million and shall not issue any such bonds or notes after June 30, 1995; provided, however, that such limitations shall not apply with respect to bonds and notes issued to refund outstanding bonds and notes.
+
+(3) The authority shall not have outstanding at any one time bonds and notes for the financing of health care services exceeding $30 million; provided, however, that such limitations shall not apply with respect to bonds and notes issued to refinance outstanding bonds and notes.
+
+(4) Any limitations with respect to interest rates or any maximum interest rate or rates found in Article 3 of Chapter 82 of Title 36, the “Revenue Bond Law,” the usury laws of this state, or any other laws of this state do not apply to bonds of the authority.
+
+(j) All bonds issued by the authority under this chapter shall be issued and shall be validated by the Superior Court of Fulton County, Georgia, under and in accordance with the procedures set forth in Code Sections 36-82-73 through 36-82-83, which comprise a portion of the “Revenue Bond Law,” as now or hereafter in effect, except as provided in this chapter. Notes and other obligations of the authority may be, but are not required to be, so validated.
+
+(k) All bonds must bear a certificate of validation signed by the clerk of the Superior Court of Fulton County, Georgia. Such signature may be made on the certificate of validation of such bonds by facsimile or by manual execution, stating the date on which such bonds were validated; and such entry is original evidence of the fact of judgment and shall be received as original evidence in any court in this state.
+
+(l) The authority shall reimburse the district attorney for his or her actual costs, if any, associated with the bond validation proceedings. The fees payable to the clerk of the Superior Court of Fulton County for validation and confirmation shall be as follows for each bond, regardless of the denomination of such bond: $1.00 for each bond for the first 100 bonds; 25¢ for each of the next 400 bonds; and 10¢ for each bond over 500.
+
+(m) In lieu of specifying the rate or rates of interest which bonds to be issued by the authority are to bear, the notice to the district attorney or the Attorney General; the notice to the public of the time, place, and date of the validation hearing; and the petition and complaint for validation may state that the bonds when issued will bear interest at a rate not exceeding a maximum per annum rate of interest (which may be fixed or may fluctuate or otherwise change from time to time) specified in such notices and the petition and complaint or may state that, if the bonds are to bear different rates of interest for different maturity dates, none of such rates will exceed the maximum rate (which may be fixed or may fluctuate or otherwise change from time to time) so specified; provided, however, that nothing in this Code section shall be construed as prohibiting or restricting the right of the authority to sell such bonds at a discount, even if in doing so the effective interest cost resulting therefrom would exceed the maximum per annum interest rate specified in such notices and in the petition and complaint.
+
+(n) Prior to issuance, all bonds shall be subject to the approval of the Georgia State Financing and Investment Commission.
+
+(o) Any other law to the contrary notwithstanding, this chapter shall govern all civil claims, proceedings, and actions respecting debt of the authority evidenced by bonds.
+
+*History:* Code 1981, § 50-26-10 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1993, p. 738, §§ 15, 16; Ga. L. 2008, p. 381, § 10/SB 358; Ga. L. 2016, p. 379, § 1/HB 773.
+
+<!-- section us-ga/statutes/50/50-26-11 -->
+<a name="50-26-11"></a>
+
+## O.C.G.A. § 50-26-11. Bonds as securities.
+
+<sub>[us-ga/statutes/50/50-26-11](#50-26-11)</sub>
+
+The bonds authorized by this chapter are securities in which:
+
+(1) All public officers and bodies of this state;
+
+(2) All local governments of this state;
+
+(3) All insurance companies and associations and other persons carrying on an insurance business;
+
+(4) All banks, bankers, trust companies, saving banks, and savings associations, including savings and loan associations, building and loan associations, investment companies, and other persons carrying on a banking business;
+
+(5) All administrators, guardians, executors, trustees, and other fiduciaries; and
+
+(6) All other persons whomsoever who are authorized to invest in bonds or other obligations of this state
+
+may properly and legally invest funds, including capital in their control or belonging to them. Such bonds are also securities which may be deposited with and shall be received by all public officers and bodies of this state and local governments for any purpose for which deposit of the bonds or other obligations of this state is authorized.
+
+*History:* Code 1981, § 50-26-11 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-12 -->
+<a name="50-26-12"></a>
+
+## O.C.G.A. § 50-26-12. Payment of bond proceeds; pledges of proceeds for payment of bond.
+
+<sub>[us-ga/statutes/50/50-26-12](#50-26-12)</sub>
+
+(a) All or any part of the gross or net revenues and earnings derived from any particular loan or loans and any and all revenues and earnings received by the authority, regardless of whether such revenues and earnings were produced by a particular loan or loans for which bonds have been issued, may be pledged by the authority to the payment of the principal of and interest on bonds of the authority as may be provided in any resolution authorizing the issuance of such bonds or in any indenture or trust agreement pertaining to such bonds.
+
+(b) Such funds so pledged, from whatever source received, may include funds received from one or more of all sources and may be set aside at regular intervals into sinking funds for which provision may be made in any such resolution or indenture or trust agreement, which sinking funds may be pledged to and charged with the payment of:
+
+(1) The interest on such bonds as such interest becomes due;
+
+(2) The principal of the bonds as the same mature;
+
+(3) The necessary charges of any trustee, paying agent, or registrar for such bonds;
+
+(4) Any premium on bonds retired on call or purchase; and
+
+(5) Reimbursement of a credit enhancement provider who has paid principal of or premium or interest on any bond.
+
+(c) The use and disposition of any sinking fund may be subject to regulations for which provision may be made in the resolution authorizing the issuance of the bonds or in the trust instrument or indenture securing the payment of the same.
+
+*History:* Code 1981, § 50-26-12 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-13 -->
+<a name="50-26-13"></a>
+
+## O.C.G.A. § 50-26-13. Power to secure issuance of bonds by trust agreement or indenture; contents of trust agreement or indenture.
+
+<sub>[us-ga/statutes/50/50-26-13](#50-26-13)</sub>
+
+(a) Any issue of bonds may be secured by a trust agreement or indenture made by the authority with a corporate trustee, which may be any trust company or bank having the power of a trust company inside or outside this state. Such trust agreement or indenture may pledge or assign all revenue, receipts, and earnings to be received by the authority from any source and any proceeds which may derive from the disposition of any real or personal property of the authority or proceeds of insurance carried thereon.
+
+(b) The resolution providing for the issuance of bonds and such trust agreement or indenture may contain provisions for protecting and enforcing the rights and remedies of the bondholders, including the right of appointment of a receiver on default in the payment of any principal or interest obligation and the right of any receiver or trustee to enforce collection of any rates, fees, and charges pertaining to any loan, any overdue principal and interest on any loan, any overdue principal of and interest on all bonds in the issue, all costs of collection, and all other costs reasonably necessary to accomplish the collection of such sums in the event of any default of the authority.
+
+(c) Such resolution, trust agreement, or indenture may include covenants setting forth the duties to the authority regarding the custody, safeguarding, and application of all funds of the authority, including any proceeds derived from the disposition of any real or personal property of the authority or proceeds of insurance carried thereon. In addition, such resolution, trust agreement, or indenture may include covenants providing for the operation, maintenance, repair, and insurance of any facility or capital improvements constructed or acquired with loan proceeds.
+
+(d) All expenses incurred in carrying out any trust agreement or indenture under this Code section may be treated as a part of the cost of financing and administering the loans that will be funded or acquired with the proceeds of the bonds governed by such trust agreement or indenture.
+
+*History:* Code 1981, § 50-26-13 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-14 -->
+<a name="50-26-14"></a>
+
+## O.C.G.A. § 50-26-14. Moneys received deemed trust funds; pledge of assets, funds, and properties for payment of bonds.
+
+<sub>[us-ga/statutes/50/50-26-14](#50-26-14)</sub>
+
+(a) All moneys received pursuant to the authority of this chapter, whether as proceeds from the sale of bonds or other obligations, as grants or other contributions, or as revenues and earnings, shall be deemed to be trust funds to be held and applied solely as provided in this chapter. The authority shall, in the resolution providing for the issuance of bonds or in the trust indenture, provide for the payment of the proceeds of the sale of the bonds and the earnings and revenues to be received to any officer who, or any agency, bank, or trust company which, shall act as trustee of such funds and shall hold and apply the same to the purposes expressed in this chapter, subject to such regulations as this chapter and such resolution or trust indenture may provide.
+
+(b) The authority may pledge for the payment of its bonds such assets, funds, and properties as the resolution providing for the issuance of its bonds may provide. Any such pledge made by the authority is valid and binding from the time when the pledge is made; the moneys or properties so pledged and thereafter received by the authority are immediately subject to the lien of such pledge without any physical delivery thereof or further act; and the lien of any such pledge is valid and binding as against all parties having claims of any kind against the authority, irrespective of whether such parties have notice thereof. No resolution or any other instrument by which a pledge is created need be recorded.
+
+*History:* Code 1981, § 50-26-14 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-15 -->
+<a name="50-26-15"></a>
+
+## O.C.G.A. § 50-26-15. Annual and periodic audits and reports required.
+
+<sub>[us-ga/statutes/50/50-26-15](#50-26-15)</sub>
+
+(a) The state auditor shall make an annual audit of the books, accounts, and records of the authority with respect to its receipts, disbursements, contracts, mortgages, leases, assignments, loans, and all other matters relating to its financial operations. The state auditor shall place the audit report on file in his or her office, make the report available for inspection by the general public, and shall submit a copy of the report to the General Assembly. The state auditor shall not be required to distribute copies of the audit to the members of the General Assembly but shall notify the members of the availability of the audit in the manner which he or she deems to be most effective and efficient.
+
+(b) In addition to the annual audit report, the authority shall render to the state auditor every six months a report setting forth in detail a complete analysis of the activities, indebtedness, receipts, and financial affairs of the authority.
+
+*History:* Code 1981, § 50-26-15 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 2005, p. 1036, § 49/SB 49.
+
+<!-- section us-ga/statutes/50/50-26-16 -->
+<a name="50-26-16"></a>
+
+## O.C.G.A. § 50-26-16. Termination of authority.
+
+<sub>[us-ga/statutes/50/50-26-16](#50-26-16)</sub>
+
+The authority and its corporate existence shall continue until terminated by law; provided, however, that no such law shall take effect so long as the authority shall have bonds or other obligations outstanding, unless adequate provision has been made for the payment thereof. On termination of the existence of the authority, all its rights and properties shall pass to and be vested in the State of Georgia.
+
+*History:* Code 1981, § 50-26-16 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-17 -->
+<a name="50-26-17"></a>
+
+## O.C.G.A. § 50-26-17. Powers as to real property; reverse equity mortgages; sale of qualified mortgage bonds; administration of alternate funds; authority to issue.
+
+<sub>[us-ga/statutes/50/50-26-17](#50-26-17)</sub>
+
+(a) The authority may directly acquire, manage, develop, and dispose of real property and improvements thereon as it deems necessary or desirable to provide adequate housing within the state.
+
+(b) The authority may issue bonds for reverse equity mortgages to enable the elderly to maintain a decent and appropriate residence while providing necessary cash for living expenses.
+
+(c) With respect to the sale of new qualified mortgage bonds, at the time of original issuance of such bonds, at least one-third of the total proceeds available for mortgage loans shall be set aside to finance housing units in the metropolitan statistical areas of this state and at least one-third of the total proceeds available for mortgage loans shall be set aside to finance housing units outside of the metropolitan statistical areas of this state. The time period for the geographic set aside shall be four months from the date of issuance of the bonds. For the purpose of this geographic distribution requirement, no county with a population of less than 50,000 shall be considered as being within a metropolitan statistical area of this state. No geographic distribution requirement shall apply to multifamily housing units financed by the authority. No geographic distribution requirement shall apply to refunding bonds or recycled proceeds or to qualified mortgage bonds issued to spur economic and housing development in a discrete geographic area.
+
+(d) The authority may receive and administer any and all federal funds, state funds, or funds, grants, or gifts from other sources which are intended to promote the availability or affordability of housing and housing finance within the state.
+
+(e) The authority is the sole and exclusive issuer of mortgage credit certificates in and for the state, notwithstanding any contrary provision of law; provided, however, that any urban residential finance authority is permitted to issue mortgage credit certificates but only if the urban residential finance authority adopts purchase price and income limits consistent with those adopted by the Georgia Housing and Finance Authority for the mortgage credit certificate program.
+
+(f) Code Section 44-14-5 shall not be applicable to mortgage loans purchased, made, or otherwise financed by the authority.
+
+*History:* Code 1981, § 50-26-17 , enacted by Ga. L. 1991, p. 1653, § 1-2.
+
+<!-- section us-ga/statutes/50/50-26-18 -->
+<a name="50-26-18"></a>
+
+## O.C.G.A. § 50-26-18. Facilitating economic development for enterprises.
+
+<sub>[us-ga/statutes/50/50-26-18](#50-26-18)</sub>
+
+Without limiting the generality of the findings and intent of the General Assembly or any provision of this chapter, the authority shall facilitate economic development for enterprises throughout the state by means that shall include, without limitation, the issuance of bonds, with or without such credit enhancement as the authority may deem appropriate; the collection of and accumulation of fees and other revenues; the establishment of debt service reserves and sinking funds; and the use of the proceeds from such bonds, funds, and reserves to make loans to enterprises, either directly to such enterprises or indirectly through a financial institution, a political subdivision, or otherwise; to acquire loans made by others to such enterprises; to establish revolving or other funds from which short-term or long-term loans can be made to such businesses; to guarantee the payment of loans or other obligations of such enterprises; and to do all things deemed by the authority to be necessary, convenient, and desirable for and incident to the efficient and proper development and operation of such types of undertakings.
+
+*History:* Code 1981, § 50-26-18 , enacted by Ga. L. 1991, p. 1653, § 1-2; Ga. L. 1993, p. 738, § 17.
+
+<!-- section us-ga/statutes/50/50-26-19 -->
+<a name="50-26-19"></a>
+
+## O.C.G.A. § 50-26-19. Financing acquisition, construction, and equipping of health care facilities.
+
+<sub>[us-ga/statutes/50/50-26-19](#50-26-19)</sub>
+
+(a) The authority may initiate a program of financing the acquisition, construction, and equipping of health care facilities in the state. In furtherance of this objective, the authority may also:
+
+(1) Establish eligibility standards for participating providers, provided that such standards shall encourage maximum feasible participation for participating providers serving disproportionately high numbers of indigent patients;
+
+(2) Contract with any entity securing the payment of bonds to authorize the entity to approve the participating providers that can finance or refinance a project with proceeds from the bond issue secured by that entity;
+
+(3) Lease to a participating provider specific projects upon terms and conditions that the authority considers proper, charge and collect rents therefor, terminate any such lease upon the failure of the lessee to comply with any of its obligations under the lease or otherwise as the lease provides, and include in any such lease provisions that the lessee has the option to renew the term of the lease for such periods and at such rents as may be determined by the authority or to purchase any or all of the projects to which the lease applies;
+
+(4) Loan to a participating provider under any installment purchase contract or loan agreement money to finance, reimburse, or refinance the cost of specific projects and take back a secured or unsecured promissory note evidencing such a loan and security interest in the project financed or refinanced with such loan upon such terms and conditions as the authority considers proper;
+
+(5) Sell or otherwise dispose of any unneeded or obsolete projects under terms and conditions as determined by the authority;
+
+(6) Maintain, repair, replace, and otherwise improve or cause to be maintained, repaired, replaced, and otherwise improved a project owned by the authority;
+
+(7) Obtain or aid in obtaining property insurance on all projects owned or financed by the authority or accept payment if a project is damaged or destroyed; and
+
+(8) Enter into any agreement, contract, or other instrument with respect to any insurance, guarantee, letter of credit, or other form of credit enhancement, accepting payment in such manner and form as provided therein if a participating provider defaults and assign any such insurance, guarantee, letter of credit, or other form of credit enhancement as security for bonds issued by the authority.
+
+(b) Before exercising any of the powers conferred by subsection (a) of this Code section, the authority may:
+
+(1) Require that the lease, installment purchase contract, or loan agreement involved be insured by a loan insurer, guaranteed by a loan guarantor, or secured by a letter of credit or other form of credit enhancement; and
+
+(2) Require any other type of security from the participating providers that it considers reasonable and necessary.
+
+(c) The authority may not finance a project for any participating provider unless the Department of Community Health, or any successor thereof, has issued a certificate of need or comparable certification of approval to the participating provider for the project to be financed by the authority if the acquisition of such project by the participating provider would require a certificate of need or comparable certification of approval under Chapter 6 of Title 31.
+
+*History:* Code 1981, § 50-26-19 , enacted by Ga. L. 1993, p. 738, § 18; Ga. L. 1999, p. 296, § 22.
+
+<!-- section us-ga/statutes/50/50-26-20 -->
+<a name="50-26-20"></a>
+
+## O.C.G.A. § 50-26-20. Competitive bidding on contracts not required.
+
+<sub>[us-ga/statutes/50/50-26-20](#50-26-20)</sub>
+
+A project financed under this chapter is not subject to any statutory requirement of competitive bidding or other restriction imposed on the procedure for award of contracts or the lease, sale, or other disposition of property with regard to any action taken under authority of this chapter.
+
+*History:* Code 1981, § 50-26-20 , enacted by Ga. L. 1993, p. 738, § 18.
+
+<!-- section us-ga/statutes/50/50-26-21 -->
+<a name="50-26-21"></a>
+
+## O.C.G.A. § 50-26-21. Transfer of assets and obligations of Hospital Financing Authority to authority.
+
+<sub>[us-ga/statutes/50/50-26-21](#50-26-21)</sub>
+
+The authority shall receive all assets of and the authority shall be responsible for any contracts, leases, agreements, or other obligations of the Hospital Financing Authority created by Article 10 of Chapter 7 of Title 31. The authority is substituted as a party to any such contract, agreement, lease, or other obligation and is responsible for performance thereon as if it had been the original party and is entitled to all benefits and rights of enforcement by any other parties to such contracts, agreements, leases, or other obligations.
+
+*History:* Code 1981, § 50-26-21 , enacted by Ga. L. 1993, p. 738, § 18.
+
+<!-- section us-ga/statutes/50/50-26-22 -->
+<a name="50-26-22"></a>
+
+## O.C.G.A. § 50-26-22. Transfer of personnel to Department of Community Affairs.
+
+<sub>[us-ga/statutes/50/50-26-22](#50-26-22)</sub>
+
+Effective July 1, 1996, without diminishing the powers of the authority pursuant to Code Section 50-26-8, all personnel positions authorized by the authority in fiscal year 1996 shall be transferred to the Department of Community Affairs. All employees of the authority on June 30, 1996, whose positions are transferred by the authority to the Department of Community Affairs shall become employees of the Department of Community Affairs and shall become employees in the unclassified service as defined by Code Section 45-20-2.
+
+*History:* Code 1981, § 50-26-22 , enacted by Ga. L. 1996, p. 872, § 13; Ga. L. 1997, p. 143, § 50; Ga. L. 2009, p. 745, § 1/SB 97; Ga. L. 2012, p. 446, § 2-110/HB 642.

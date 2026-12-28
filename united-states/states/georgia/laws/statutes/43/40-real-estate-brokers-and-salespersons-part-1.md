@@ -1,0 +1,1145 @@
+---
+code: us-ga/statutes/43
+place: us-ga
+title: "Title 43. Professions And Businesses"
+chapter: "Chapter 40. Real Estate Brokers and Salespersons (part 1 of 2)"
+sections: 34
+words: 20051
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 40. Real Estate Brokers and Salespersons (part 1 of 2)
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 43. Professions And Businesses](README.md) › **Chapter 40. Real Estate Brokers and Salespersons (part 1 of 2)**
+
+34 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 43-40-1. Definitions.](#43-40-1)
+- [O.C.G.A. § 43-40-2. Creation of commission; members; meetings; recusal for conflict of interest; removal; compensation; annual report; budget unit.](#43-40-2)
+- [O.C.G.A. § 43-40-3. Determination of fees by commission.](#43-40-3)
+- [O.C.G.A. § 43-40-3.1. Rules and regulations.](#43-40-3.1)
+- [O.C.G.A. § 43-40-4. Office of commissioner; qualifications; restrictions; staff; oath; duties and powers; reimbursement.](#43-40-4)
+- [O.C.G.A. § 43-40-5. Status of license of commissioner and commission employees.](#43-40-5)
+- [O.C.G.A. § 43-40-6. Seal; records.](#43-40-6)
+- [O.C.G.A. § 43-40-7. Application for licenses; confidentiality.](#43-40-7)
+- [O.C.G.A. § 43-40-8. Qualifications of licensees; course of study for licensed salespersons; lapse; reinstatement; renewal; continuing education; standards for courses.](#43-40-8)
+- [O.C.G.A. § 43-40-9. Nonresident licensees; service of process; reciprocity; contracts with licensed Georgia brokers.](#43-40-9)
+- [O.C.G.A. § 43-40-10. Requirements for firm to be granted broker’s license.](#43-40-10)
+- [O.C.G.A. § 43-40-11. Form of license.](#43-40-11)
+- [O.C.G.A. § 43-40-12. Fees; inactive status; licensure of broker as salesperson; penalty fees; extension of renewal period.](#43-40-12)
+- [O.C.G.A. § 43-40-13. Disposition of fees collected under chapter.](#43-40-13)
+- [O.C.G.A. § 43-40-14. Power of commission to issue, revoke, or suspend licenses and censure licensees; power to enter contracts; retention of funds.](#43-40-14)
+- [O.C.G.A. § 43-40-15. Grant of licenses; grounds for suspension or revocation of license; other sanctions; surrender or lapse; conviction.](#43-40-15)
+- [O.C.G.A. § 43-40-16. Refusal to issue licenses; hearings; judicial review.](#43-40-16)
+- [O.C.G.A. § 43-40-17. \[Reserved\] Revocation or suspension of license issued to partnership, limited liability company, or corporation.](#43-40-17)
+- [O.C.G.A. § 43-40-18. Management of firm and licensed affiliates; compliance with local ordinances.](#43-40-18)
+- [O.C.G.A. § 43-40-19. Change of place of business; transfer of salesperson, associate broker, or community association manager.](#43-40-19)
+- [O.C.G.A. § 43-40-20. Trust or escrow checking account for real estate business; when entitled to commission.](#43-40-20)
+- [O.C.G.A. § 43-40-21. Violations involving real estate accounts; report to Attorney General; injunctions; appointment of receiver.](#43-40-21)
+- [O.C.G.A. § 43-40-22. Real estate education, research, and recovery fund; revocation of license upon court order for payment from fund; subrogation.](#43-40-22)
+- [O.C.G.A. § 43-40-22.1. Fidelity bond or insurance requirements for broker providing community management services.](#43-40-22.1)
+- [O.C.G.A. § 43-40-23. Applicability of county or municipal license, occupational, or professional taxes.](#43-40-23)
+- [O.C.G.A. § 43-40-24. Requisites for maintenance of action under chapter.](#43-40-24)
+- [O.C.G.A. § 43-40-25. Violations by licensees, schools, and instructors; sanctions; unfair trade practices.](#43-40-25)
+- [O.C.G.A. § 43-40-25.1. Completion of certain forms not practice of law; contents of certain forms.](#43-40-25.1)
+- [O.C.G.A. § 43-40-25.2. Alternative disciplinary procedures; citations.](#43-40-25.2)
+- [O.C.G.A. § 43-40-26. Hearings before commission; judicial review.](#43-40-26)
+- [O.C.G.A. § 43-40-27. Investigation of complaints; subpoenas; confidentiality; publication of licensee name upon revocation or suspension; closed meetings.](#43-40-27)
+- [O.C.G.A. § 43-40-27.1. Conviction data.](#43-40-27.1)
+- [O.C.G.A. § 43-40-28. Injunctive actions.](#43-40-28)
+- [O.C.G.A. § 43-40-29. Exceptions to operation of chapter.](#43-40-29)
+
+<!-- section us-ga/statutes/43/43-40-1 -->
+<a name="43-40-1"></a>
+
+## O.C.G.A. § 43-40-1. Definitions.
+
+<sub>[us-ga/statutes/43/43-40-1](#43-40-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Associate broker” means a person who acts on behalf of a real estate broker in performing any act authorized by this chapter to be performed by the broker.
+
+(2) “Broker” means any person who, for another, and who, for a fee, commission, or any other valuable consideration or with the intent or expectation of receiving the same from another:
+
+(A) Negotiates or attempts to negotiate, or assists in procuring prospects for the listing, sale, purchase, exchange, renting, lease, or option for any real estate or of the improvements thereon;
+
+(B) Holds himself or herself out as a referral agent for the purpose of securing prospects for the listing, sale, purchase, exchange, renting, lease, or option for any real estate;
+
+(C) Collects rents, assessments, or other trust funds or attempts to collect rents, assessments, or other trust funds;
+
+(D) Is employed by or on behalf of the owner or owners of lots, time-share intervals, or other parcels of real estate at a salary, fee, commission, or any other valuable consideration to sell such real estate or any part thereof in lots or parcels or intervals or other disposition thereof;
+
+(E) Engages in the business of charging an advance fee or contracting for collecting of a fee, other than an advertising fee, in connection with any contract whereby he or she undertakes primarily to promote the sale of real estate either through its listing in a publication issued primarily for such purpose, or for referral of information concerning such real estate to brokers, or both;
+
+(F) Auctions or offers or attempts or agrees to auction real estate;
+
+(G) Buys or offers to buy, sells or offers to sell, or otherwise deals in options to buy real estate;
+
+(H) Performs property management services or community association management services;
+
+(I) Provides or attempts to provide to any party to a real estate transaction consulting services designed to assist the party in the negotiations or procurement of prospects for the listing, sale, purchase, exchange, renting, lease, or option for any real estate or the improvements thereon; or
+
+(J) Advertises or holds himself or herself out as engaged in any of the foregoing.
+
+(2.1) “Brokerage agreement” means an express written contract wherein the client promises to pay the real estate broker a valuable consideration or agrees that the real estate broker may receive a valuable consideration from another in consideration of the broker’s producing a seller, buyer, tenant, or landlord ready, able, and willing to sell, buy, or rent the property or in consideration of the broker’s performing property management services or performing community association management services.
+
+(3) “Commission” means the Georgia Real Estate Commission.
+
+(4) “Commissioner” means the real estate commissioner.
+
+(4.1) “Community association” means an owner organization of a residential or mixed use common interest realty association in which membership is mandatory as an incident of ownership within the development, such as condominiums, cooperatives, homeowner associations, timeshares, lot division with restrictions in management, and other forms of common interest or planned developments wherein there is a common management.
+
+(4.2) “Community association management services” means the provision, for a valuable consideration, to others of management or administrative services on, in, or to the operation of the affairs of a community association, including, but not limited to, collecting, controlling, or disbursing the funds; obtaining insurance, arranging for and coordinating maintenance to the association property; and otherwise overseeing the day-to-day operations of the association.
+
+(4.3) “Community association manager” means a person who acts on behalf of a real estate broker in providing only community association management services.
+
+(4.4) “Firm” means any business entity, including, but not limited to, a corporation, partnership, limited liability company, or sole proprietorship.
+
+(5) “Licensee” means any person who is licensed as a community association manager, salesperson, associate broker, or broker.
+
+(5.1) “Ministerial acts” means those acts related to real estate brokerage activities which a licensee or a licensee’s employee performs and which do not require discretion or the exercise of the licensee’s own judgment.
+
+(6) “Person” means individuals and firms.
+
+(7) “Property management services” means the provision, for a valuable consideration, to another of marketing, including referring prospective tenants; leasing; physical, administrative, or financial maintenance; and overall management of real property; or supervision of the foregoing activities for another pursuant to a property management agreement.
+
+(8) “Purchaser” means a person who acquired or attempts to acquire or succeeds to an interest in land.
+
+(9) “Real estate” means condominiums and leaseholds, as well as any other interest or estate in land, whether corporeal, incorporeal, freehold or nonfreehold and whether the real estate is situated in this state or elsewhere; and shall also include a mobile home when such mobile home is affixed to land. “Mobile home,” as used in this paragraph, means any factory-built structure or structures equipped with the necessary service connections and made so as to be readily movable as a unit or units and designed to be used as a dwelling unit or units.
+
+(10) “Salesperson” means any person, other than an associate broker, who acts on behalf of a real estate broker in performing any act authorized by this chapter to be performed by the broker.
+
+(11) “State” means any state, district, territory, possession, or province of the United States or Canada and any sovereign nation or any political subdivision of such sovereign nation.
+
+*History:* Ga. L. 1925, p. 325, § 2; Ga. L. 1927, p. 307, §§ 21, 22; Ga. L. 1929, p. 316, § 29; Code 1933, § 84-1402; Ga. L. 1965, p. 629, § 2; Code 1933, § 84-1401, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1974, p. 379, § 1; Ga. L. 1980, p. 1398, § 1; Ga. L. 1985, p. 360, § 1; Ga. L. 1990, p. 650, § 1; Ga. L. 1993, p. 123, § 49; Ga. L. 1995, p. 1216, § 3; Ga. L. 1996, p. 194, § 3; Ga. L. 2000, p. 1527, § 11; Ga. L. 2003, p. 370, § 7.
+
+<!-- section us-ga/statutes/43/43-40-2 -->
+<a name="43-40-2"></a>
+
+## O.C.G.A. § 43-40-2. Creation of commission; members; meetings; recusal for conflict of interest; removal; compensation; annual report; budget unit.
+
+<sub>[us-ga/statutes/43/43-40-2](#43-40-2)</sub>
+
+(a) There is created the Georgia Real Estate Commission, which shall be composed of six members, each of whom shall be appointed by the Governor and confirmed by the Senate for a term of five years. Any such appointments made when the Senate is not in session shall be effective until acted upon by the Senate. Five of the members shall be licensees who shall have been residents of this state and actively engaged in the real estate business for five years. The sixth member of the commission shall have no connection with the real estate industry whatsoever but shall have a recognized interest in consumer affairs and in consumer protection concerns.
+
+(b) Members of the commission shall serve until their successors are appointed and qualified. Vacancies on the commission shall be filled by appointment of a successor for the unexpired term of office by the Governor. Four members shall constitute a quorum for the transaction of any business of the commission. The commission shall organize by selecting from its members a chairperson and may do all things necessary and convenient to carry this chapter into effect. The commission shall meet at least once a month, or as often as is necessary, and remain in session as long as the chairperson thereof shall deem it necessary to give full consideration to the business before the commission. Members of the commission or others may be designated by the chairperson of the commission, in a spirit of cooperation and coordination, to confer with similar commissions of other states, attend interstate meetings, and generally do such acts and things as may seem advisable to the commission in the advancement of the profession and the standards of the real estate business.
+
+(c) A member of the commission shall recuse himself or herself from voting on matters in which the member has a conflict of interest. Whenever an investigation authorized by this chapter results in the commission’s initiating a contested case under Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” against a member, such member shall be recused from voting on such matter and may not discuss such matter with other commission members or be present when the commission discusses or votes on such matter.
+
+(d) The Governor, after giving notice and an opportunity for a hearing, may remove from office any member of the commission for any of the following:
+
+(1) Inability to perform or neglecting to perform the duties required of members;
+
+(2) Incompetence;
+
+(3) Dishonest conduct; or
+
+(4) Having a disciplinary sanction, other than a citation or a letter of findings authorized by this chapter, imposed by any professional licensing agency on such member’s right to practice a trade or profession.
+
+(e) The commission is authorized to pass rules and regulations, not inconsistent with this chapter, relating to the professional conduct of licensees and the administration of this chapter.
+
+(f) Each member of the commission shall receive as compensation for each day actually spent on his or her official duties at scheduled meetings and time actually required in traveling to and from its meetings, not to exceed one day’s traveling time, the sum of $25.00 and his or her actual and necessary expenses incurred in the performance of his or her official duties.
+
+(g) The commission, through its chairperson, shall file a written report with the Governor and a copy thereof with both houses of the General Assembly on or before the second Tuesday in January of each year. The Governor may request a preliminary report prior to such an annual report. The report shall include a summary of all actions taken by the commission, a financial report of income and disbursements, staff personnel, and number of persons licensed by the commission. The report shall further delineate steps taken in education and research to disseminate information so that all licensees can be better informed in order to protect the public. The commission shall also outline a program of education and research for each ensuing year, for which a line appropriation shall be requested.
+
+(h) The commission shall be a budget unit as defined in Part 1 of Article 4 of Chapter 12 of Title 45, the “Budget Act”; provided, however, that the commission shall be assigned for administrative purposes only to the office of the Secretary of State.
+
+*History:* Ga. L. 1925, p. 325, §§ 3, 17; Ga. L. 1929, p. 316, § 31; Code 1933, § 84-1404; Ga. L. 1941, p. 342, § 1; Ga. L. 1949, p. 943, § 1; Ga. L. 1968, p. 277, § 1; Ga. L. 1972, p. 1083, § 1; Code 1933, § 84-1405, enacted by Ga. L. 1973, p. 100, § 1; Code 1933, § 84-1426, enacted by Ga. L. 1977, p. 880, § 5; Ga. L. 1978, p. 953, § 1; Ga. L. 1981, p. 1311, § 1; Ga. L. 1985, p. 360, § 2; Ga. L. 2000, p. 1706, § 17; Ga. L. 2006, p. 792, § 4/SB 547; Ga. L. 2012, p. 1099, § 7/SB 365.
+
+<!-- section us-ga/statutes/43/43-40-3 -->
+<a name="43-40-3"></a>
+
+## O.C.G.A. § 43-40-3. Determination of fees by commission.
+
+<sub>[us-ga/statutes/43/43-40-3](#43-40-3)</sub>
+
+The commission is authorized to establish the amount of any fee which it is authorized by this chapter to charge and collect. Each fee so established shall be reasonable and shall be determined in such a manner that the total amount of fees charged and collected by the commission shall approximate the total of the direct and indirect costs to the state of the operations of the commission.
+
+*History:* Ga. L. 1978, p. 1517, § 1.
+
+<!-- section us-ga/statutes/43/43-40-3.1 -->
+<a name="43-40-3.1"></a>
+
+## O.C.G.A. § 43-40-3.1. Rules and regulations.
+
+<sub>[us-ga/statutes/43/43-40-3.1](#43-40-3.1)</sub>
+
+Notwithstanding any provision of law to the contrary, with respect to any form or application required to be completed by an applicant or a licensee, or with respect to any document required to be issued by the commission, the commission is authorized to promulgate rules and regulations setting forth:
+
+(1) Any procedure that will reduce the use of paper forms, applications, or documents;
+
+(2) Any procedure that will reduce the necessity for the commission to maintain paper documents;
+
+(3) The procedure for submitting or issuing any such form, application, or document by facsimile or electronic means; and
+
+(4) The procedure for satisfying any signature requirement on any such form by electronic signature, voice signature, or other means so long as appropriate security measures are implemented that assure security and verification of any required signature.
+
+As used in this Code section, the term “electronic signature” shall have the same meaning as provided in Code Section 10-12-2.
+
+*History:* Code 1981, § 43-40-3.1 , enacted by Ga. L. 1999, p. 715, § 4; Ga. L. 2009, p. 698, § 6/HB 126.
+
+<!-- section us-ga/statutes/43/43-40-4 -->
+<a name="43-40-4"></a>
+
+## O.C.G.A. § 43-40-4. Office of commissioner; qualifications; restrictions; staff; oath; duties and powers; reimbursement.
+
+<sub>[us-ga/statutes/43/43-40-4](#43-40-4)</sub>
+
+(a) There is established within the commission the office of real estate commissioner.
+
+(b) The commissioner shall be a full-time employee of the commission and shall serve as the chief executive officer of the commission. The commission shall in its discretion appoint the commissioner and fix his or her annual salary. Any person, in order to qualify for appointment to the office of commissioner, shall be a person of good moral character and shall possess such qualifications as the commission may require. The commissioner shall hold no interest in any real estate business or related business while serving as commissioner. The commissioner, with the approval of the commission, may employ and fix the compensation of a secretary, investigators, and other staff to assist the commissioner in his or her duties. Such employees shall not be placed in the classified service as defined by Code Section 45-20-2, provided that nothing in this chapter shall be construed to affect any employee in the classified service as of July 1, 1981.
+
+(c) The commissioner shall take an oath to discharge faithfully the duties of his or her office.
+
+(d) The commissioner shall be charged with the duties and powers as delegated by the commission.
+
+(e) The commissioner shall be allowed reimbursement for travel and other expenses necessarily incurred in the performance of his or her duties, the same as other state officers and employees, and shall receive payment of the same in the manner provided for members of the commission.
+
+*History:* Code 1933, § 84-1405, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1979, p. 1203, § 1; Ga. L. 1981, p. 1311, § 2; Ga. L. 1994, p. 97, § 43; Ga. L. 2009, p. 745, § 1/SB 97; Ga. L. 2012, p. 446, § 2-65/HB 642.
+
+<!-- section us-ga/statutes/43/43-40-5 -->
+<a name="43-40-5"></a>
+
+## O.C.G.A. § 43-40-5. Status of license of commissioner and commission employees.
+
+<sub>[us-ga/statutes/43/43-40-5](#43-40-5)</sub>
+
+The real estate license of the real estate commissioner and all other employees of the commission who are licensed by the commission shall be on inactive status during the time of their employment with the commission. The commissioner or such employees will not be required to pay a fee to keep their licenses on an inactive status. Such license shall be taken off the inactive status and returned to the commissioner or employee when his employment is terminated.
+
+*History:* Ga. L. 1978, p. 231, § 5.
+
+<!-- section us-ga/statutes/43/43-40-6 -->
+<a name="43-40-6"></a>
+
+## O.C.G.A. § 43-40-6. Seal; records.
+
+<sub>[us-ga/statutes/43/43-40-6](#43-40-6)</sub>
+
+(a) The commission shall adopt a seal, which may be either an engraved or ink stamp seal, with the words “State Real Estate Commission, State of Georgia,” and such other device as the commission may desire included thereon, by which it shall authenticate the acts of the commission.
+
+(b) The commission shall maintain records so that it may certify the license history of licensees for a period of up to five years preceding the date of certification. The commission may certify the license history of a licensee based on electronic data that it maintains. When that electronic data is derived from a paper record, upon converting the information on the paper record to electronic form and after verification of the electronic record, the commission may:
+
+(1) Destroy the paper record; or
+
+(2) Retain the paper record for a period of time determined by the commission.
+
+*History:* Ga. L. 1925, p. 325, § 5; Code 1933, § 84-1406, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1989, p. 1619, § 1; Ga. L. 1994, p. 1168, § 1; Ga. L. 1999, p. 715, § 5; Ga. L. 2011, p. 99, § 75/HB 24.
+
+<!-- section us-ga/statutes/43/43-40-7 -->
+<a name="43-40-7"></a>
+
+## O.C.G.A. § 43-40-7. Application for licenses; confidentiality.
+
+<sub>[us-ga/statutes/43/43-40-7](#43-40-7)</sub>
+
+(a) Any person desiring to act as a real estate licensee must file an application for a license with the commission. All original and subsequent applications filed with the commission shall be in such form and detail as the commission shall prescribe, setting forth the following:
+
+(1) The name and address of the applicant or the name under which he or she intends to conduct business and, if the applicant is a partnership or limited liability company, the name and residence address of each member thereof and the name under which the partnership or limited liability company business is to be conducted and, if the applicant is a corporation, the name and address of each of its principal officers;
+
+(2) The place or places, including the city with the street and street number, if any, where the business is to be conducted; and
+
+(3) Such other information as the commission shall require.
+
+(b) Notwithstanding any provision of Article 4 of Chapter 18 of Title 50 to the contrary, all applications, including supporting documents and other personal information submitted by applicants and licensees as part of an application filed with the commission, shall be confidential. The commission shall deem as public records the following information and shall make such information reasonably available for inspection by the general public: a licensee’s name, license number and status, business name, business address, business telephone number, type of license held, and term of license; the fact that a licensee has or has not received a disciplinary sanction; and such other information pertaining to the license of a licensee or approval of a school, course, or instructor as the commission may determine by rule.
+
+*History:* Ga. L. 1925, p. 325, § 7; Code 1933, § 84-1410; Code 1933, § 84-1409, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1993, p. 123, § 50; Ga. L. 2000, p. 1527, § 12.
+
+<!-- section us-ga/statutes/43/43-40-8 -->
+<a name="43-40-8"></a>
+
+## O.C.G.A. § 43-40-8. Qualifications of licensees; course of study for licensed salespersons; lapse; reinstatement; renewal; continuing education; standards for courses.
+
+<sub>[us-ga/statutes/43/43-40-8](#43-40-8)</sub>
+
+(a) In order to qualify to become an applicant for a community association manager’s license, an individual shall:
+
+(1) Have attained the age of 18 years;
+
+(2) Be a resident of the State of Georgia, unless that person has fully complied with the provisions of Code Section 43-40-9;
+
+(3) Be a high school graduate or the holder of a certificate of equivalency;
+
+(3.1) Have complied fully with the requirements of subsection (b) of Code Section 43-40-15 regarding any criminal convictions;
+
+(4) Furnish evidence of completion of at least 25 instructional hours in a community association manager’s course of study approved by the commission; and
+
+(5) Stand and pass a real estate examination administered by or approved by the commission covering generally the matters confronting real estate brokers who provide community association management services and community association managers after completing the requirements of paragraph (4) of this subsection.
+
+Failure to meet any of these requirements shall be grounds for denial of license without a hearing.
+
+(b) In order to qualify to become an applicant for a salesperson’s license, an individual shall:
+
+(1) Have attained the age of 18 years;
+
+(2) Be a resident of the State of Georgia, unless that person has fully complied with the provisions of Code Section 43-40-9;
+
+(3) Be a high school graduate or the holder of a certificate of equivalency;
+
+(3.1) Have complied fully with the requirements of subsection (b) of Code Section 43-40-15 regarding any criminal convictions;
+
+(4) Furnish evidence of completion of at least 75 instructional hours in a salesperson’s course of study approved by the commission; and
+
+(5) Stand and pass a real estate examination administered by or approved by the commission covering generally the matters confronting real estate brokers and salespersons after completing the requirements of paragraph (4) of this subsection.
+
+Failure to meet any of these requirements shall be grounds for denial of license without a hearing.
+
+(c) In order to qualify to become an applicant for a broker or associate broker’s license, an individual shall:
+
+(1) Have attained the age of 21 years;
+
+(2) Be a resident of the State of Georgia, unless that person has fully complied with the provisions of Code Section 43-40-9;
+
+(3) Be a high school graduate or the holder of a certificate of equivalency;
+
+(3.1) Have complied fully with the requirements of subsection (b) of Code Section 43-40-15 regarding any criminal convictions;
+
+(4) Have maintained a salesperson’s license in active status for at least three of the five years immediately preceding the filing of an application to become a broker or have maintained a broker’s license in active status for at least five years to become a broker;
+
+(5) Furnish evidence of completion of 60 instructional hours in a broker’s course of study approved by the commission, provided that if licensed as a community association manager, the applicant shall furnish evidence of completion of an additional 75 instructional hours in courses or a course of study approved by the commission; and
+
+(6) Stand and pass a real estate examination administered by or approved by the commission covering generally the matters confronting real estate brokers after completing the requirements of paragraph (5) of this subsection and after maintaining a license in active status for at least three of the five years immediately preceding such examination.
+
+Failure to meet any of these requirements shall be grounds for denial of license without a hearing.
+
+(d) Upon being issued an original salesperson’s license, each salesperson shall be required to furnish the commission, within one year of the issuance of a license, evidence of satisfactory completion of a course of study of at least 25 instructional hours approved by the commission. As a condition of satisfactory completion of this course, the licensee shall stand and pass an examination that the commission approves and that covers the subject matter contained in the course. The license of any salesperson who fails to complete satisfactorily in a timely manner the course provided for in this subsection shall lapse, and the salesperson’s wall certificate of licensure and pocket card shall immediately be surrendered to the commission. Any salesperson whose license lapses for failure to complete satisfactorily an approved 25 instructional hour course may reinstate the license in the following manner:
+
+(1) Any salesperson who has enrolled in any approved 25 instructional hour course within one year of the issuance of an original license, has paid all required fees for the course, and has not completed all in-class sessions, required exercises, or examinations for any reason may reinstate the license by completing the course within six months of the lapsing of the license; or
+
+(2) Any salesperson who fails to reinstate a lapsed license as provided in paragraph (1) of this subsection shall complete 25 instructional hours in a course of study approved by the commission and pay such penalty fees as the commission may require through its rules and regulations before making application to reinstate such license.
+
+(e) Except those individuals actively licensed on January 1, 1980, each applicant for renewal of an active license shall furnish to the commission before renewing a license evidence of satisfactorily completing a continuing education course or courses approved by the commission. The length of the course or courses taken by licensees to meet this requirement of continuing education shall total at least six instructional hours for each year of the renewal period established by the commission. The commission shall not require the passing of an examination to meet this requirement. Continuing education courses shall be provided by all educational or duly authorized instructional organizations teaching real estate licensing courses. No licensee whose license has been placed on inactive status shall be allowed to reactivate unless the provisions of this subsection and subsection (g) of Code Section 43-40-12 are met. Individuals serving on active duty in the armed forces of the United States or in the General Assembly may choose not to meet the continuing education requirements of this subsection while on active duty or during their terms of office. Members of the armed forces or the General Assembly who choose to exercise this temporary exemption option and whose term of active duty or of office exceeds two years shall be required to complete the 25 instructional hour course referenced in subsection (d) of this Code section within six months of the conclusion of their active duty or term of office.
+
+(f) Instructors in all of the approved courses shall be approved by the commission and, where the commission deems necessary, receive any special instruction the commission may require.
+
+(g) Failure to complete any of the educational requirements as provided in this Code section shall be grounds for denial of a license or denial of renewal of a license without further hearing. No fees or portion of fees paid shall be refunded if a licensee fails to meet the continuing education provisions of subsections (d) and (e) of this Code section or any other provisions of this chapter.
+
+(h) The commission may prepare and distribute to licensees under this chapter educational material deemed of assistance in the conduct of their business. The commission may prepare and distribute to the public educational material deemed of assistance to consumers engaging in business in real estate transactions with persons licensed under this chapter.
+
+(i) The commission, through its rules and regulations, shall establish standards for the approval of schools and instructors to offer the education courses required by this chapter. Each approved school shall comply with Code Sections 43-40-15 through 43-40-31. Each approved school shall designate an individual approved by the commission to act as its director and such designated individual shall be responsible for assuring that the approved school complies with the requirements of this chapter and rules and regulations promulgated under this chapter. An approved school shall authorize its director to bind the school to any settlement of a contested case before the commission as defined in Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.” The commission, through its rules and regulations, shall establish standards for the offering of the prelicense education courses required by this chapter by methods of instruction, which it deems to be educationally sound, other than in-class instruction. The commission, through its rules and regulations, may establish standards for the offering of continuing education courses required by this chapter by methods of instruction, which it deems to be educationally sound, other than in-class instruction.
+
+*History:* Ga. L. 1925, p. 325, § 6; Code 1933, § 84-1409; Ga. L. 1949, p. 943, § 3; Ga. L. 1950, p. 278, § 2; Ga. L. 1965, p. 629, § 5; Ga. L. 1968, p. 277, § 2; Code 1933, § 84-1411, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1974, p. 375, § 1; Ga. L. 1979, p. 1203, § 2; Ga. L. 1981, p. 1311, § 4; Ga. L. 1982, p. 1001, §§ 3, 10; Ga. L. 1984, p. 844, §§ 1, 2; Ga. L. 1985, p. 360, § 3; Ga. L. 1986, p. 364, §§ 1, 2; Ga. L. 1987, p. 252, § 1; Ga. L. 1990, p. 650, § 2; Ga. L. 1991, p. 642, § 1; Ga. L. 1996, p. 6, § 43; Ga. L. 1996, p. 194, § 4; Ga. L. 1997, p. 410, § 1; Ga. L. 2006, p. 792, §§ 5, 6/SB 547; Ga. L. 2007, p. 483, § 5/SB 114; Ga. L. 2008, p. 324, § 43/SB 455; Ga. L. 2012, p. 1099, § 8/SB 365; Ga. L. 2021, p. 674, § 1/HB 480.
+
+<!-- section us-ga/statutes/43/43-40-9 -->
+<a name="43-40-9"></a>
+
+## O.C.G.A. § 43-40-9. Nonresident licensees; service of process; reciprocity; contracts with licensed Georgia brokers.
+
+<sub>[us-ga/statutes/43/43-40-9](#43-40-9)</sub>
+
+(a) A nonresident holding a license on July 1, 1991, shall not be required to meet the requirements of this Code section in order to continue to hold a license unless such nonresident allows that license to lapse or applies for a different type of license.
+
+(b) The commission may grant a license to a nonresident of this state who is not licensed in such nonresident’s state of residence if that applicant meets the age, education, and examination requirements prescribed in Code Section 43-40-8.
+
+(c) In order to be licensed in this state, nonresidents who are licensed in another state must meet any requirements established by the commission, which may include:
+
+(1) Show satisfactory proof of current licensure in the applicant’s state of residence;
+
+(2) Pay any required fees;
+
+(3) Sign a statement which states that the applicant has read this chapter and its rules and regulations and agrees to abide by its provisions in all brokerage activity in this state;
+
+(4) Affiliate with a resident or nonresident broker if the applicant is an individual community association manager, salesperson, or associate broker. If a nonresident licensee terminates the affiliation with a broker licensed by the commission, the license of such nonresident shall automatically be terminated unless such nonresident places the license on inactive status or affiliates with another broker licensed by the commission within 30 days. No license shall be issued to any member, officer, independent contractor, employee, or partner of a nonresident firm until said firm qualifies for a broker’s license. A nonresident corporation or limited liability company must obtain from the proper agency and maintain a certificate of authority to transact business in this state;
+
+(5) Provide any documentation required by the commission of the applicant’s licensure in any other state and copies of the records of any disciplinary actions taken against the applicant’s license in that or other states. The imposition of a disciplinary action by any other lawful licensing authority may be grounds for denial of license to a nonresident or for suspension or revocation of a license issued to a nonresident;
+
+(6) File with the commission a designation in writing that appoints the real estate commissioner to act as the licensee’s agent, upon whom all judicial and other process or legal notices directed to such licensee may be served. Service upon the real estate commissioner shall be equivalent to personal service upon the licensee. Copies of such appointment, certified by the real estate commissioner, shall be deemed sufficient evidence thereof and shall be admitted in evidence with the same force and effect as the original thereof might be admitted. In such written designation, the licensee shall agree that any lawful process against the licensee which is served upon the real estate commissioner shall be of the same legal force and validity as if served upon the licensee, and that authority shall continue in force so long as any liability remains outstanding in this state. Upon the receipt of any such process or notice, the real estate commissioner shall immediately mail a copy of the same by certified mail or statutory overnight delivery to the last known business address of the licensee; and
+
+(7) Agree in writing to cooperate with any investigation initiated by the commission by promptly supplying any documents any authorized investigator of the commission may request and by personally appearing at the commission’s offices or other location in this state as the commission’s investigator may request. If the commission sends a notice to produce documents or to appear for an interview with an authorized investigator of the commission by certified mail or statutory overnight delivery to the last known business address of a nonresident licensee and the nonresident licensee fails to comply with that request, the commission may impose on the nonresident licensee any disciplinary sanction permitted under this chapter.
+
+(d) The commission in its discretion may enter into written agreements with similar licensing authorities of other states as may be necessitated by those states’ laws to assure for Georgia licensees nonresident licensure opportunities comparable to those afforded to nonresidents by this Code section. Whenever the commission determines that another state does not offer nonresident licensure to Georgia licensees with requirements substantially comparable to those afforded to licensees of that state by this Code section, the commission shall require licensees of such state who apply for nonresident licensure to meet education, experience, and examination requirements substantially comparable to those required by that state with respect to Georgia licensees who seek nonresident licensure, not to exceed such requirements as prescribed in Code Section 43-40-8.
+
+(e)
+
+(1) Notwithstanding any other provision of this Code section, a licensed broker of another state may enter into a written agreement with a Georgia broker to conduct the real estate brokerage business in Georgia without first obtaining a Georgia license. The Georgia broker shall be responsible for all real estate brokerage acts performed by the out-of-state broker under such written agreement and for determining that the out-of-state broker has and maintains an active license in the out-of-state broker’s state of residence. For purposes of this subsection, a “licensed broker of another state” means the licensed broker and other brokers or salespersons licensed under such broker. The Georgia broker shall maintain for at least three years after its expiration date a copy of any written agreement into which such Georgia broker enters with a licensed broker of another state. Each written agreement shall provide:
+
+(A) For procedures to be followed in the event of the out-of-state broker’s performing any of the acts of a broker on real property located in Georgia;
+
+(B) How the brokers will divide any earned commissions;
+
+(C) That any listing or property management agreement for Georgia real property in which the out-of-state broker will participate shall be in the name of the Georgia broker;
+
+(D) That the out-of-state broker shall conduct negotiations with any client of a Georgia broker only with the express permission of the Georgia broker;
+
+(E) That any advertisement by any means of Georgia real property shall identify the listing Georgia broker;
+
+(F) That any contracts, agreements, or offers on Georgia real property shall clearly identify the Georgia broker and the out-of-state broker with the statement that the out-of-state broker is not licensed by the Georgia Real Estate Commission; that said contract, agreement, or offer shall be construed under Georgia law; and that the superior courts of this state shall have jurisdiction over any actions which may be brought against either broker as a result of such contract, agreement, or offer;
+
+(G) That any trust funds obtained in any transaction involving any real property in Georgia by an out-of-state broker shall be held in the trust account of the Georgia broker unless agreed otherwise in writing by the party or parties having any interest in said trust funds; and
+
+(H) Such other matters as the commission may require by rule and regulation.
+
+(2) Notwithstanding any other provision of this Code section, the commission in its discretion may enter into written agreements with similar licensing authorities of other states to permit persons licensed in those states to conduct real estate brokerage business in Georgia without obtaining a license in Georgia, provided that such other states afford the same opportunities to Georgia licensees.
+
+(3) Notwithstanding any other provision of this chapter, when a licensed broker of another state is acting only as a referral agent which involves only the mere referral of one person to another and such referring broker is not involved in the actual negotiations, execution of documents, collection of rent, management of property, or any other real estate brokerage activity, a licensed broker in Georgia may divide or share a real estate commission with such licensed broker in another state.
+
+(f) Whenever an out-of-state broker operating under a written agreement permitted by subsection (e) of this Code section violates any provision of this chapter, for such violation by the out-of-state broker the commission shall be limited to suspending or revoking the Georgia broker’s right to enter into such written agreements with out-of-state brokers unless the Georgia broker participated in or ratified the violation of the out-of-state broker or failed to include in such written agreement all provisions required by subsection (e) of this Code section and the commission’s rules and regulations.
+
+(g) Reserved.
+
+*History:* Ga. L. 1925, p. 325, § 15; Code 1933, § 84-1422; Ga. L. 1965, p. 629, § 10; Code 1933, § 84-1415, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1980, p. 1398, § 6; Ga. L. 1985, p. 360, §§ 4, 5; Ga. L. 1987, p. 252, § 2; Ga. L. 1989, p. 1619, §§ 2, 3; Ga. L. 1990, p. 650, § 3; Ga. L. 1991, p. 642, § 2; Ga. L. 1993, p. 123, § 51; Ga. L. 1996, p. 194, §§ 5, 6; Ga. L. 1997, p. 410, §§ 1.1, 2; Ga. L. 1998, p. 196, § 3; Ga. L. 2000, p. 1527, § 13; Ga. L. 2000, p. 1589, § 3; Ga. L. 2002, p. 415, § 43; Ga. L. 2003, p. 370, § 8.
+
+<!-- section us-ga/statutes/43/43-40-10 -->
+<a name="43-40-10"></a>
+
+## O.C.G.A. § 43-40-10. Requirements for firm to be granted broker’s license.
+
+<sub>[us-ga/statutes/43/43-40-10](#43-40-10)</sub>
+
+No broker’s license shall be granted to a firm unless:
+
+(1) Said firm designates an individual licensed as a broker as its qualifying broker who shall be responsible for assuring that the firm and its affiliated licensees comply with the provisions of this chapter and its attendant rules and regulations; and
+
+(2) Said firm authorizes its qualifying broker to bind the firm to any settlement of a contested case before the commission as defined in Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” in which said firm may be a named respondent.
+
+Violations of this chapter or its rules and regulations by a firm licensed as a broker shall subject the license of the qualifying broker to sanction as authorized by this chapter. No broker’s license shall be granted to a firm unless every person who acts as a licensee for such firm shall hold a real estate license.
+
+*History:* Code 1933, § 84-1414, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1974, p. 382, § 1; Ga. L. 1980, p. 1398, § 5; Ga. L. 1982, p. 1001, §§ 6, 11; Ga. L. 1984, p. 22, § 43; Ga. L. 1985, p. 360, § 6; Ga. L. 1987, p. 252, § 3; Ga. L. 1988, p. 13, § 43; Ga. L. 1993, p. 123, § 52; Ga. L. 1995, p. 1216, § 4; Ga. L. 1996, p. 6, § 43; Ga. L. 2000, p. 1527, § 14; Ga. L. 2003, p. 370, § 9; Ga. L. 2004, p. 631, § 43; Ga. L. 2006, p. 792, § 7/SB 547.
+
+<!-- section us-ga/statutes/43/43-40-11 -->
+<a name="43-40-11"></a>
+
+## O.C.G.A. § 43-40-11. Form of license.
+
+<sub>[us-ga/statutes/43/43-40-11](#43-40-11)</sub>
+
+The commission shall prescribe the form of the license. Each license shall have placed thereon the seal of the commission. The license of each affiliated licensee shall be delivered or mailed to the real estate broker for whom the licensee is acting and shall be kept in the custody and control of such broker. The commission shall prepare and deliver a pocket card certifying that the person whose name appears thereon is a licensee.
+
+*History:* Ga. L. 1925, p. 325, § 8; Code 1933, § 84-1412; Ga. L. 1965, p. 629, § 6; Code 1933, § 84-1417, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1974, p. 379, § 3; Ga. L. 1977, p. 880, § 3; Ga. L. 1984, p. 844, § 3; Ga. L. 1985, p. 360, § 7; Ga. L. 2003, p. 370, § 10.
+
+<!-- section us-ga/statutes/43/43-40-12 -->
+<a name="43-40-12"></a>
+
+## O.C.G.A. § 43-40-12. Fees; inactive status; licensure of broker as salesperson; penalty fees; extension of renewal period.
+
+<sub>[us-ga/statutes/43/43-40-12](#43-40-12)</sub>
+
+(a) To pay the expense of the maintenance and operation of the office of the commission and the enforcement of this chapter, the commission shall establish reasonable fees in accordance with Code Sections 43-40-13 and 43-40-3 and in accordance with its rule-making authority. No fee or portion of a fee required under this chapter which is paid to the commission shall be refunded. Each licensee shall be responsible for filing his or her own fees.
+
+(b) When the commission administers an examination, at the time an application for examination is submitted, the commission shall collect from the applicant a fee for the examination and an investigation fee if necessary. If an applicant fails to pass an examination, upon filing a new application and paying an additional fee, the applicant may take another examination as soon as scheduling permits.
+
+(c) Prior to the issuance of an original license, each applicant who has passed the examination required by Code Section 43-40-8, each firm which is an applicant for a broker’s license, and each corporation, limited liability company, or partnership which is an applicant for an associate broker license or a salesperson license shall pay an activation fee in advance.
+
+(d) All licenses shall be renewed periodically as determined by the commission in its rules and regulations, and the commission shall charge a fee for any such license renewed. When renewing a license, a broker must complete a form prescribed by the commission regarding the status of such broker’s trust account or accounts and any trust account or accounts that the broker allows affiliated licensees to maintain. The time for renewal of a license and the number of years for which it may be renewed shall be in the discretion of the commission. All fees shall be deposited into the state treasury for the expenses of the commission. This Code section shall not obviate any other fees or conditions required to maintain such license in accordance with this chapter. A license not renewed in accordance with this subsection shall be viewed as lapsed.
+
+(e) Applications and fees must be filed personally in the commission’s offices during regular business hours or may be mailed to the commission’s offices in a letter postmarked by the United States Postal Service. The commission, through its rules and regulations, may establish standards for the filing of applications and fees by electronic means or by courier services.
+
+(f) Any licensee whose license lapses for failure to pay a renewal fee may reinstate that license within two years of the date of its lapsing by paying the total amount of all renewal fees and late charges which would have been due during the period when the license was lapsed plus a reinstatement fee. If any licensee who has passed an examination administered by or approved by the commission allows a license to lapse for a period longer than two years and less than five years due solely to a failure to pay a renewal fee, the licensee may reinstate that license by paying the total amount of all renewal fees and late charges which would have been due during the period when the license was lapsed plus a reinstatement fee and by successfully completing any educational course or courses which the commission may require. Any licensee whose license has lapsed for longer than five years for failure to pay a renewal fee and who seeks to reinstate that license shall meet the education and examination requirements for that license as set forth in Code Section 43-40-8. Any nonresident licensee whose license lapses for failure to pay a renewal fee may reactivate that license by paying the fee required of an original applicant if such nonresident licensee has maintained an active license in his or her state of residence during the period that his or her license lapsed and has met its continuing education requirements. Any licensee whose license has lapsed for longer than one year and who is not subject to the continuing education requirements of subsection (e) of Code Section 43-40-8 and who reinstates such license under the terms of this subsection shall thereafter be subject to the continuing education requirements of subsection (e) of Code Section 43-40-8.
+
+(g) Any real estate broker who does not wish to be actively engaged in the brokerage business or any licensee who is temporarily not actively engaged on behalf of a broker may continue a license by making a written request within 30 days of ceasing work that the license be placed on inactive status. Any licensee whose license has been placed on an inactive status shall not engage in the real estate brokerage business except in connection with property owned by the licensee. To reinstate a license held on inactive status, a licensee other than a broker shall secure the signature of the broker for whom the licensee wishes to act; and a broker shall make application to the commission prior to resuming brokerage activity. Any individual licensee who seeks to activate a license which has been on inactive status shall first meet the continuing education requirement of subsection (e) of Code Section 43-40-8 which would have been required had such person been on active status unless such person maintained an active license in another state that has continuing education requirements while such licensee’s license was on inactive status in Georgia.
+
+(h) Any licensee who places a license on inactive status shall be required to pay the license renewal fee provided for in subsection (d) of this Code section. Whenever any licensee on inactive status fails to pay the required renewal fees, the licensee’s license shall be lapsed. If a licensee on inactive status changes address, the licensee shall notify the commission of the new address, in writing, within 30 days.
+
+(i) Any check which is presented to the commission as payment for any fee which the commission is permitted to charge under this chapter and which is returned unpaid may be cause for denial of license or for imposing any sanction permitted under Code Section 43-40-25.
+
+(j) Any licensed broker or associate broker who wishes to be licensed as a salesperson may do so by surrendering that broker’s license and applying for a license as a salesperson. No examination shall be required of a licensed broker or associate broker who surrenders that license and applies for a salesperson’s license. In the event that such person later wishes to be relicensed as a broker, no additional broker’s examination shall be required. When a licensee changes status as contemplated in this subsection, the licensee shall be required to pay the same fee as an original applicant.
+
+(k) Should a license be suspended or revoked, as provided for by this chapter, said suspension or revocation shall prevent the licensee from making either application as set out in subsection (j) of this Code section.
+
+(l) Any school approved to offer required education courses under this chapter and instructors approved to teach those courses shall pay the same original application fee and renewal fee established by the commission for broker applicants and licensees. If such approvals lapse, the school or instructor may reinstate the approval by paying the total amount of all renewal fees and late charges which would have been due during the period the approval was lapsed plus a reactivation fee and by successfully completing any educational course or courses which the commission may require.
+
+(m) A reasonable fee, not to exceed the renewal fee charged broker licensees, may be imposed by the commission on a licensee who:
+
+(1) Fails to notify the commission in writing within 30 days of a change of address, of the opening or closing of a designated trust account, of transferring to a new company, or of leaving a firm to go on inactive status;
+
+(2) Fails to affiliate with a new company or to apply to go on inactive status within 30 days of the commission’s receipt of notice that the broker holding the licensee’s license no longer wishes to do so and has mailed a letter to the licensee’s last known address indicating that the broker is returning the license to the commission;
+
+(3) Fails to respond within 30 days to a written inquiry from the commission requesting further information on any application the licensee has filed with the commission; and
+
+(4) Submits to the commission a check that is returned unpaid.
+
+(n) Whenever a licensee who resides in a county designated as a disaster area by state or federal authorities suffers uninsured major damage or loss to such licensee’s residence or place of business, the commission may extend such licensee’s renewal period for up to two years without further payment of any fee by the licensee upon satisfactory proof of the licensee’s uninsured major damage or loss. The commission is further authorized to make appropriate adjustments in deadline dates mandated by this chapter for applications filed by applicants and licensees located in counties designated as disaster areas by state or federal authorities.
+
+*History:* Ga. L. 1925, p. 325, § 10; Ga. L. 1927, p. 307, §§ 23, 24; Code 1933, § 84-1415; Ga. L. 1965, p. 629, §§ 7, 8; Code 1933, § 84-1412; Ga. L. 1965, p. 629, § 7; Ga. L. 1973, p. 100, § 1; Ga. L. 1974, p. 379, §§ 2, 3; Ga. L. 1977, p. 880, §§ 1, 2; Ga. L. 1978, p. 231, § 3; Ga. L. 1980, p. 1398, § 3; Ga. L. 1982, p. 3, § 43; Ga. L. 1982, p. 1001, §§ 4, 12; Ga. L. 1983, p. 1411, § 1; Ga. L. 1984, p. 22, § 43; Ga. L. 1984, p. 844, § 4; Ga. L. 1985, p. 360, § 8; Ga. L. 1986, p. 364, § 3; Ga. L. 1987, p. 3, § 43; Ga. L. 1987, p. 252, § 4; Ga. L. 1989, p. 1619, § 4; Ga. L. 1991, p. 642, § 3; Ga. L. 1993, p. 123, § 53; Ga. L. 1995, p. 1216, § 5; Ga. L. 1996, p. 194, § 7; Ga. L. 1998, p. 196, § 4; Ga. L. 2000, p. 1527, § 15; Ga. L. 2007, p. 483, § 6/SB 114.
+
+<!-- section us-ga/statutes/43/43-40-13 -->
+<a name="43-40-13"></a>
+
+## O.C.G.A. § 43-40-13. Disposition of fees collected under chapter.
+
+<sub>[us-ga/statutes/43/43-40-13](#43-40-13)</sub>
+
+All fees collected pursuant to this chapter shall be deposited by the commission into the state treasury. Out of the funds thus arising shall be paid the expenses contemplated in this chapter for the administration and enforcement of this chapter. All expenditures authorized by the commission shall be paid from the funds received pursuant to this chapter. The expenses of the commission and the commissioner must always be kept within the income collected and deposited in accordance with this chapter; and the expense thereof shall not be supported or paid from any other state fund.
+
+*History:* Code 1933, § 84-1413, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1980, p. 1398, § 4; Ga. L. 1982, p. 1001, §§ 5, 13.
+
+<!-- section us-ga/statutes/43/43-40-14 -->
+<a name="43-40-14"></a>
+
+## O.C.G.A. § 43-40-14. Power of commission to issue, revoke, or suspend licenses and censure licensees; power to enter contracts; retention of funds.
+
+<sub>[us-ga/statutes/43/43-40-14](#43-40-14)</sub>
+
+The commission shall have the full power to regulate the issuance of licenses, to revoke or suspend licenses issued under this chapter, and to censure licensees. The commission is authorized to enter into such contracts as are necessary to carry out its duties under this chapter; provided, however, the commission may enter into contracts to assist it in the conduct of investigations and examinations of brokers’ trust accounts authorized by this chapter only whenever it needs special legal or accounting expertise or other extraordinary circumstances exist. Whenever the commission contracts to perform such investigation or examination of trust account functions, any such contractor working on an investigation or examination of a trust account authorized by this chapter shall be under the supervision of the commission or an employee of the commission. Any contractor used by the commission shall be knowledgeable in the work area for which such contractor is retained. A contractor shall not be empowered to determine the disposition of any investigation or examination of a trust account nor to make any discretionary decision that the commission is authorized by law to make. Notwithstanding any other provision of law, the commission is authorized to retain all funds received as collection fees for use in defraying the cost of collection of fees required under this chapter. Any such funds not expended for this purpose in the fiscal year in which they are generated shall be deposited in the state treasury; provided, however, that nothing in this Code section shall be construed so as to allow the commission to retain any funds required by the Constitution to be paid into the state treasury; provided, further, that the commission shall comply with all provisions of Part 1 of Article 4 of Chapter 12 of Title 45, the “Budget Act,” except Code Section 45-12-92, prior to expending any such funds.
+
+*History:* Code 1933, § 84-1408, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1997, p. 410, § 3.
+
+<!-- section us-ga/statutes/43/43-40-15 -->
+<a name="43-40-15"></a>
+
+## O.C.G.A. § 43-40-15. Grant of licenses; grounds for suspension or revocation of license; other sanctions; surrender or lapse; conviction.
+
+<sub>[us-ga/statutes/43/43-40-15](#43-40-15)</sub>
+
+(a) Licenses shall be granted only to persons who bear a good reputation for honesty, trustworthiness, integrity, and competence to transact the business of a licensee in such manner as to safeguard the interest of the public and only after satisfactory proof of such qualifications has been presented to the commission. The commission may deny a license to a corporation, limited liability company, or partnership if a stockholder, member, or partner or any combination thereof which owns more than a 20 percent interest therein does not bear a good reputation for honesty, trustworthiness, and integrity; has been convicted of any of the crimes enumerated in subsection (b) of this Code section; or has been disciplined by any legally constituted regulatory agency for violating a law regulating the sale of real estate.
+
+(b)
+
+(1) As used in this Code section, the term:
+
+(A) “Conviction” means a finding or verdict of guilty or a plea of guilty to a charge of a felony or any crime involving moral turpitude, regardless of whether an appeal of the conviction has been brought; a sentencing to first offender treatment without an adjudication of guilt pursuant to a charge of a felony or any crime involving moral turpitude; or a plea of nolo contendere to a charge of a felony or any crime involving moral turpitude.
+
+(B) “Felony” means any offense committed:
+
+(i) Within this state and deemed a felony under the laws of this state or under the laws of the United States; or
+
+(ii) In another state and deemed a felony under the laws of that state or the laws of the United States.
+
+(A) Such person has satisfied all terms and conditions of any conviction such person may have had before making application for licensure or approval, provided that if such individual has multiple convictions, at least five years shall have passed since the individual satisfied all terms and conditions of any sentence imposed for the last conviction before making application for licensure or approval; and provided, further, that if such individual has been convicted of a single felony or of a single crime of moral turpitude, at least two years shall have passed since the individual satisfied all terms and conditions of any sentence imposed for the last conviction before making application for licensure or approval;
+
+(B) No criminal charges for forgery, embezzlement, obtaining money under false pretenses, theft, extortion, conspiracy to defraud, a felony, a sexual offense, a probation violation, or a crime involving moral turpitude are pending against the person; and
+
+(C) Such person presents to the commission satisfactory proof that the person now bears a good reputation for honesty, trustworthiness, integrity, and competence to transact the business of a licensee in such a manner as to safeguard the interest of the public.
+
+(1.1) No person who has a conviction shall be eligible to become an applicant for a license or an approval authorized by this chapter unless such person has successfully completed all terms and conditions of any sentence imposed for such conviction, provided that if such individual has multiple convictions, at least five years shall have passed since the individual satisfied all terms and conditions of any sentence imposed for the last conviction before making application for licensure or approval; and provided, further, that if such individual has a single conviction, at least two years shall have passed since the individual satisfied all terms and conditions of any sentence imposed for the last conviction before making application for licensure or approval.
+
+(1.2) A person who has a conviction in a court of competent jurisdiction of this state or any other state shall be eligible to become an applicant for a licensure or an approval authorized by this chapter only if:
+
+(2) Where an applicant for any license or approval authorized by this chapter has been convicted of forgery, embezzlement, obtaining money under false pretenses, theft, extortion, conspiracy to defraud, or other like offense or offenses or has been convicted of a felony, a sexual offense, a probation violation, or a crime involving moral turpitude and has been convicted thereof in a court of competent jurisdiction of this state or any other state such conviction in itself may be sufficient ground for refusal of a license or approval authorized by this chapter. An applicant for licensure as an associate broker or a broker who has been convicted of any offense enumerated in this paragraph may be licensed by the commission as an associate broker or a broker only if:
+
+(A) At least ten years have passed since the applicant was convicted, sentenced, or released from any incarceration, whichever is later;
+
+(B) No criminal charges are pending against the applicant; and
+
+(C) The applicant presents to the commission satisfactory proof that the applicant now bears a good reputation for honesty, trustworthiness, integrity, and competence to transact the business of a licensee in such a manner as to safeguard the interest of the public.
+
+(c) Where an applicant or licensee has been found guilty of a violation of the federal fair housing law or Article 4 of Chapter 3 of Title 8 by an administrative law judge or a court of competent jurisdiction and after any appeal of such conviction is concluded, such conviction may in itself be a sufficient ground for refusal of a license or the imposition of any sanction permitted by this chapter.
+
+(d) Where an applicant or licensee has made a false statement of material fact on his or her application or caused to be submitted or been a party to preparing or submitting any falsified application to the commission, such action may, in itself, be a sufficient ground for the refusal, suspension, or revocation of the license.
+
+(e) Grounds for suspension or revocation of a license, as provided for by this chapter, shall also be grounds for refusal to grant a license.
+
+(f) The conduct provided for in subsections (a), (b), (c), (d), and (h) of this Code section which relates to the denial of a real estate license to an applicant shall also be grounds for imposition of any sanction permitted by this chapter when the conduct is that of a licensee.
+
+(g) Whenever the commission initiates an investigation as permitted by Code Section 43-40-27 to determine whether a licensee has violated any provision of this chapter or its rules and regulations and such licensee has:
+
+(1) Surrendered or voluntarily surrenders the license to the commission;
+
+(2) Allowed or allows the license to lapse due to failure to meet educational requirements provided by law; or
+
+(3) Allowed or allows the license to lapse due to failure to pay any required fees,
+
+the commission may issue an order revoking such licensee’s license. The order shall be effective ten days after the order is served on the licensee unless the licensee makes a written request for a hearing before the commission, in which event, the commission shall file a notice of hearing in accordance with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.” Service shall be accomplished as provided for in Code Section 43-40-26.
+
+(h) Whenever any occupational licensing body of this state or any other state has disciplined the license of an applicant for any license authorized by this chapter or whenever such an applicant has allowed a license to lapse or has surrendered a license to any occupational licensing body of this state or any other state after that body has initiated an investigation or a disciplinary process regarding such applicant’s license, such discipline, lapsing, or surrender in itself may be a sufficient ground for refusal of a license. Whenever any occupational licensing body of this state or any other state has revoked the license of an applicant for any license authorized by this chapter or whenever such an applicant has allowed a license to lapse or has surrendered a license to any occupational licensing body of this state or any other state after that body has initiated an investigation or a disciplinary process regarding such applicant’s license, the commission may issue an associate broker’s or a broker’s license only if:
+
+(1) At least ten years have passed since the date that the applicant’s occupational license was revoked or surrendered;
+
+(2) No criminal charges are pending against the applicant at the time of application; and
+
+(3) The applicant presents to the commission satisfactory proof that the applicant now bears a good reputation for honesty, trustworthiness, integrity, and competence to transact the business of a licensee in such a manner as to safeguard the interest of the public.
+
+(i) Whenever any licensee is convicted of any offense enumerated in subsection (b) of this Code section, such licensee shall notify the commission of that conviction within ten days from the date of the conviction. Such licensee’s license may be revoked by the commission 60 days after the licensee’s conviction unless the licensee has made a written request to the commission for a hearing during that 60 day period. Following any such hearing, the commission in its discretion may impose upon such licensee any disciplinary action or sanction permitted by this chapter or impose no disciplinary action or sanction. If a licensee fails to make a written request for a hearing during the 60 day period after the conviction, then the commission, upon discovery of the conviction, shall have the option of revoking the licensee’s license without the licensee being entitled to a hearing or the commission in its discretion may impose upon such licensee any other disciplinary action or sanction permitted by this chapter or impose no disciplinary action or sanction.
+
+(j) Whenever the commission revokes or suspends the license of a community association manager, a salesperson, an associate broker, or a broker, then any school or instructor approval which such licensee holds shall also be revoked or suspended. Whenever a licensee surrenders a real estate license as provided for in subsection (g) of this Code section, any school or instructor approval which such licensee holds shall also be subject to the provisions of subsection (g) of this Code section.
+
+(k) Where an applicant or licensee has been found not in compliance with an order for child support as provided in Code Section 19-6-28.1 or 19-11-9.3, such action shall be sufficient grounds for refusal of a license or suspension of a license. In such actions, the hearing and appeal procedures provided for in those Code sections shall be the only such procedures required under this chapter.
+
+(l) Where an applicant or licensee has been found to be a borrower in default who is not in satisfactory repayment status under the Georgia Higher Education Loan Program as determined by the Georgia Higher Education Assistance Corporation or who has been certified by any entity of the federal government for nonpayment or default or breach of a repayment or service obligation under any federal educational loan, loan repayment, or service conditional scholarship program, such finding shall not be grounds for refusal of a license or suspension of a license.
+
+(m) Where the commission has previously sanctioned any applicant for a license under Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” such sanction may in itself be a sufficient ground for refusing the license.
+
+*History:* Ga. L. 1925, p. 325, § 1; Ga. L. 1931, p. 231, § 1; Code 1933, § 84-1409; Ga. L. 1943, p. 572, § 1; Ga. L. 1949, p. 943, § 3; Ga. L. 1950, p. 278, § 2; Ga. L. 1965, p. 629, § 5; Ga. L. 1968, p. 277, § 2; Code 1933, § 84-1410, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1978, p. 231, § 2; Ga. L. 1981, p. 1311, § 3; Ga. L. 1983, p. 1411, § 2; Ga. L. 1984, p. 844, § 5; Ga. L. 1986, p. 364, §§ 4, 5, 6; Ga. L. 1989, p. 1619, § 5; Ga. L. 1990, p. 8, § 43; Ga. L. 1990, p. 650, § 4; Ga. L. 1991, p. 94, § 43; Ga. L. 1991, p. 642, §§ 4, 5; Ga. L. 1993, p. 123, § 54; Ga. L. 1994, p. 1168, § 2; Ga. L. 1995, p. 1216, § 6; Ga. L. 1996, p. 6, § 43; Ga. L. 1996, p. 194, § 8; Ga. L. 1996, p. 453, § 15; Ga. L. 1998, p. 1094, § 12; Ga. L. 2000, p. 1527, § 16; Ga. L. 2003, p. 370, § 11; Ga. L. 2007, p. 483, § 7/SB 114; Ga. L. 2008, p. 324, § 43/SB 455; Ga. L. 2012, p. 1099, § 9/SB 365; Ga. L. 2017, p. 125, § 2/HB 39; Ga. L. 2019, p. 462, § 1-18/SB 214.
+
+<!-- section us-ga/statutes/43/43-40-16 -->
+<a name="43-40-16"></a>
+
+## O.C.G.A. § 43-40-16. Refusal to issue licenses; hearings; judicial review.
+
+<sub>[us-ga/statutes/43/43-40-16](#43-40-16)</sub>
+
+(a) If the commission, after an application in proper form has been filed with it, accompanied by the proper fee, shall refuse to issue a license to such applicant, the commission shall provide an opportunity for a hearing for such applicant in accordance with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.” Unless otherwise agreed by the commission, all such hearings shall be held in the county of the domicile of the commission.
+
+(b) Any person who has exhausted all administrative remedies available within this chapter and who is aggrieved by a final decision in a contested case is entitled to judicial review in accordance with Chapter 13 of Title 50. Notwithstanding any provision of subsection (b) of Code Section 50-13-19 to the contrary, initial judicial review of a final decision of the commission shall be available solely in the superior court of the county of domicile of the commission.
+
+*History:* Ga. L. 1925, p. 325, §§ 13, 14; Ga. L. 1929, p. 316, §§ 33, 34; Code 1933, §§ 84-1419, 84-1420, 84-1421; Ga. L. 1949, p. 943, §§ 4, 5; Code 1933, § 84-1416, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 2000, p. 1527, § 17; Ga. L. 2003, p. 370, § 12.
+
+<!-- section us-ga/statutes/43/43-40-17 -->
+<a name="43-40-17"></a>
+
+## O.C.G.A. § 43-40-17. [Reserved] Revocation or suspension of license issued to partnership, limited liability company, or corporation.
+
+<sub>[us-ga/statutes/43/43-40-17](#43-40-17)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 1973, p. 100, § 1; Ga. L. 1995, p. 1216, § 7; repealed by Ga. L. 2003, p. 370, § 13, effective May 30, 2003.
+
+<!-- section us-ga/statutes/43/43-40-18 -->
+<a name="43-40-18"></a>
+
+## O.C.G.A. § 43-40-18. Management of firm and licensed affiliates; compliance with local ordinances.
+
+<sub>[us-ga/statutes/43/43-40-18](#43-40-18)</sub>
+
+(a) Licensees who operate from more than one place of business shall comply with all local business ordinances affecting their business operations; provided, however, that no provision of this subsection shall be construed as altering the provisions of Code Section 48-13-17.
+
+(b) A real estate broker or qualifying broker shall be held responsible for any licensee whose license is affiliated with such broker’s firm should such licensee violate any of the provisions of this chapter and its attendant rules and regulations unless the broker is able to demonstrate that such broker:
+
+(1) Had reasonable procedures in place for supervising the affiliate’s actions;
+
+(2) Did not participate in the violation; and
+
+(3) Did not ratify the violation.
+
+No provision of this subsection shall be construed as altering the provisions of Code Section 43-40-30.1.
+
+(c) The real estate brokerage activities of each firm shall be under the direct management and supervision of a broker or qualifying broker. The broker or qualifying broker shall be responsible for establishing, implementing, and continuing procedures for:
+
+(1) Reviewing all advertising to ensure compliance with this chapter and its rules and regulations;
+
+(2) Providing programs for study and review of this chapter and its rules and regulations for all licensed associates;
+
+(3) Reviewing for compliance with this chapter and its rules and regulations all listing contracts, leases, sales contracts, and management agreements to buy, sell, lease, or exchange real property and any offer to buy, sell, lease, or exchange real property accepted within the time limit of said offer secured or negotiated by the firm’s associates. This review shall take place within 30 days of the date of the offer or contract;
+
+(4) Systematic review of the firm’s trust accounting practices in order to assure their compliance with this chapter and its rules and regulations;
+
+(5) Ensuring that the firm utilizes only licensed personnel to perform those acts of a licensee which require licensure and that when it pays compensation to an individual licensee, other than another firm, the license of such individual licensee was assigned to the firm by the commission at the time such individual licensee earned the compensation paid;
+
+(6) Ensuring that proper disbursements are made from trust accounts;
+
+(7) Providing continuing and reasonable safekeeping for all records related to real estate transactions which this chapter and its rules and regulations require a broker to maintain;
+
+(8) Providing all licensed personnel with written policies and procedures under which they are expected to operate;
+
+(9) Seeing that the firm and all licensed affiliates enter into a written agreement specifying the terms under which the licensee will be compensated for work during the time of their affiliation and specifying how the licensee will be compensated for work begun but not completed prior to the termination of their affiliation. Other than to determine that such agreements are entered into by licensees and their firm, the commission shall not regulate the content of such agreements or enforce their provisions; and
+
+(10) Assuring that an individual with appropriate management authority is reasonably available to assist licensees and the public in real estate transactions handled by the firm.
+
+(d) While a broker or qualifying broker may elect to delegate any of the management duties cited in subsection (c) of this Code section, such broker or qualifying broker is responsible for the acts of the person to whom such duty is delegated.
+
+(e) Any firm which operates as a sole proprietorship must be owned entirely by a licensed broker. The qualifying broker for a firm which operates as a partnership must be a partner. If all partners of a partnership are corporations, the qualifying broker of such a partnership must be one of the partner corporation’s officers whose actions are binding on both that corporation and the partnership. The qualifying broker for a firm which operates as a limited partnership must be the general partner. If the general partner of a limited partnership is a corporation, the qualifying broker of such a limited partnership must be one of that corporation’s officers whose actions are binding on both the corporation and the general partner. The qualifying broker for a firm which operates as a limited liability company must be a member or, if the articles of organization or a written operating agreement vests management of the limited liability company in a manager or managers, a manager may serve as the qualifying broker. The qualifying broker for a firm which operates as a corporation must be an officer of the corporation. The broker or qualifying broker of any real estate firm must have signatory powers on all trust accounts which the firm maintains.
+
+*History:* Code 1981, § 43-40-18 , enacted by Ga. L. 1993, p. 123, § 55; Ga. L. 1993, p. 1292, § 1; Ga. L. 1994, p. 1168, § 3; Ga. L. 1995, p. 1216, § 8; Ga. L. 2016, p. 516, § 1/HB 869.
+
+<!-- section us-ga/statutes/43/43-40-19 -->
+<a name="43-40-19"></a>
+
+## O.C.G.A. § 43-40-19. Change of place of business; transfer of salesperson, associate broker, or community association manager.
+
+<sub>[us-ga/statutes/43/43-40-19](#43-40-19)</sub>
+
+(a) Should a broker change the address of the broker’s place of business, the broker shall notify the commission, in writing, within 30 days of such change.
+
+(b) When an affiliated licensee leaves a broker for whom such licensee is acting, the broker shall immediately cause the license of that licensee to be forwarded either to the commission or to the new broker for whom the licensee will act. If the wall certificate of licensure is forwarded to the new broker for whom the licensee will act, the broker releasing the licensee shall notify the commission in writing of that action. The releasing broker shall furnish such other information regarding the termination of said licensee as the commission may require. Any licensee whose license is released by a broker shall not engage in the activities of a real estate licensee until the licensee:
+
+(1) Personally delivers to the commission a commission approved application to transfer such licensee’s license to a new broker or has the United States Postal Service postmark a letter containing such an application; or
+
+(2) Receives from the commission a wall certificate of licensure authorizing the licensee to serve as the broker or the qualifying broker of a firm.
+
+(c) A licensee transferring to a new broker may continue to act as a licensee for the former broker with regard to transactions begun prior to the transfer, provided:
+
+(1) Both brokers agree in writing to the licensee’s actions on behalf of the former broker;
+
+(2) The transactions on which the licensee will act on behalf of the former broker are enumerated in the written agreement between the brokers;
+
+(3) The former broker agrees in writing to assume full responsibility for the licensee’s activities in the enumerated transactions; and
+
+(4) The written agreement expresses the terms under which the licensee shall be compensated by the former broker.
+
+(d) A salesperson or community association manager shall not act as a licensee for any broker other than the broker holding the salesperson’s or community association manager’s license except as provided in subsection (c) of this Code section.
+
+*History:* Code 1933, § 84-1418, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1977, p. 880, § 4; Ga. L. 1980, p. 1398, § 7; Ga. L. 1984, p. 844, § 7; Ga. L. 1985, p. 360, § 9; Ga. L. 1986, p. 364, § 7; Ga. L. 1991, p. 642, § 6; Ga. L. 1993, p. 123, § 56; Ga. L. 1996, p. 194, § 9; Ga. L. 1998, p. 196, § 5; Ga. L. 2000, p. 1527, § 18.
+
+<!-- section us-ga/statutes/43/43-40-20 -->
+<a name="43-40-20"></a>
+
+## O.C.G.A. § 43-40-20. Trust or escrow checking account for real estate business; when entitled to commission.
+
+<sub>[us-ga/statutes/43/43-40-20](#43-40-20)</sub>
+
+(a) Each broker who accepts down payments, earnest money deposits, security deposits, rents, association fees, or other trust funds in a real estate brokerage transaction or whose affiliated licensees accept such trust funds shall maintain a separate, federally insured account at a financial institution in this state which shall be designated a trust or escrow account wherein all down payments, earnest money deposits, or other trust funds received by the broker or the broker’s affiliated licensees, on behalf of a principal or any other person, shall be deposited. An account so designated and registered with the commission shall not be subject to attachment or garnishment. A broker who does not accept trust funds in real estate brokerage transactions is not required to maintain a designated trust or escrow account; provided, however, that if a broker does not maintain such a trust or escrow account and later receives trust funds in a real estate brokerage transaction, such broker must open the designated trust or escrow account required by this subsection within one business day of the receipt of such trust funds.
+
+(b) Each broker who is required to maintain a trust or escrow account shall notify the commission of the name of the bank in which the trust account is maintained and also the number of the account or, if the bank does not use numbered accounts, the name of the account on forms provided therefor.
+
+(c) Each broker who maintains a trust account shall authorize the commission to examine such trust account by a duly authorized representative of the commission. The commission may examine such account at any time upon reasonable cause. The commission shall examine each broker’s trust account or accounts during each renewal period. In lieu of an examination of any such account or accounts by a duly authorized representative of the commission, the commission, in its discretion, may accept a written report from a certified public accountant that the broker’s trust account or accounts are maintained in accordance with the provisions of this chapter and its attendant rules and regulations. In lieu of the renewal period examination by a duly authorized representative of the commission, the commission may accept with the broker’s renewal application and fee a summary of data on the broker’s trust account or accounts on a form prepared by or approved by the commission if that data appears complete and includes no indication of irregularities. The commission, after initiating an authorized investigation, may require that a broker supply to it written reports on the status of the broker’s designated trust account or accounts.
+
+(d) A broker may maintain more than one trust account if the commission is advised of such account, as specified in subsections (a), (b), and (c) of this Code section.
+
+(e) A broker shall not be entitled to any part of the earnest money, security deposit, or other trust funds paid to the broker in connection with any real estate transaction as part or all of the broker’s commission or fee until the transaction has been consummated or terminated.
+
+(f) Any licensee, acting in the capacity of principal in the sale of interests in real estate owned by such licensee, shall deposit in a trust account in a state bank or trust company or any foreign bank which authorizes the commission to examine its records of such deposits those parts of all payments received on contracts which are necessary to meet any amounts concurrently due and payable on any existing mortgages, contracts for deed or other conveyancing instruments, reserves for taxes and insurance, or any other encumbrance on such receipts. Such deposits shall be maintained until disbursement is made under the terms of the encumbrance pertaining thereto and proper accounting on such property is made to the parties entitled thereto.
+
+(g) The commission, in its discretion, may allow a nonresident broker who accepts any trust funds in a real estate brokerage transaction to maintain the trust account required in subsection (a) of this Code section in a bank of such nonresident broker’s state of residence, provided that the commission is authorized to examine the account at such time or times as the commission may elect and that the licensee meets the requirements of any rules which the commission may establish regarding the maintenance of such accounts.
+
+(h) Community association managers, salespersons, or associate brokers who receive security deposits or other trust funds on property they own or who receive payments as described in subsection (f) of this Code section must deposit those funds into a designated trust account maintained by the broker with whom their licenses are affiliated or in a designated trust account approved by that broker. If the broker approves the affiliated licensee’s holding such trust funds in a designated trust account owned by the licensee, the broker shall assure that the bank in which the account is maintained designates the account as a trust account and the broker shall notify the commission of the name of the bank in which the account is maintained, the number of the account, and the name of the licensee who owns the account. The licensee who owns such account shall maintain such records on the account as are required by this chapter and the applicable rules and regulations for brokers in maintaining their trust accounts. The licensee who owns such account shall provide to such licensee’s broker on at least a quarterly basis a written reconciliation statement comparing the licensee’s total trust liability with the reconciled bank balance of the licensee’s trust account.
+
+*History:* Code 1933, § 84-1419, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1981, p. 1311, § 5; Ga. L. 1982, p. 1001, §§ 7, 14; Ga. L. 1983, p. 1411, § 3; Ga. L. 1984, p. 844, § 8; Ga. L. 1985, p. 360, § 10; Ga. L. 1986, p. 364, § 8; Ga. L. 1987, p. 252, § 5; Ga. L. 1992, p. 1541, § 1; Ga. L. 1996, p. 194, § 10; Ga. L. 1998, p. 196, § 6; Ga. L. 2007, p. 483, § 8/SB 114; Ga. L. 2015, p. 1208, § 1/SB 95.
+
+<!-- section us-ga/statutes/43/43-40-21 -->
+<a name="43-40-21"></a>
+
+## O.C.G.A. § 43-40-21. Violations involving real estate accounts; report to Attorney General; injunctions; appointment of receiver.
+
+<sub>[us-ga/statutes/43/43-40-21](#43-40-21)</sub>
+
+Whenever it shall appear to the commission from any examination or report provided by the laws of this state that a broker has failed to comply with Code Section 43-40-20 or if any broker or the officers, members, or partners of any firm licensed as a real estate broker shall refuse to submit their books, papers, and affairs to the inspection of any examiner, the commission shall have reason to conclude that the trust account of such broker is in an unsafe or unsound condition; and the commission shall immediately submit a complete report of all information available to it to the Attorney General. An action may be brought by this state to enjoin such broker from engaging in or continuing such violation or doing any act or acts in furtherance thereof. In any such action, an order or judgment may be entered awarding such preliminary or final injunctions as may be deemed proper. In addition to all other means provided by law for the enforcement of a restraining order or injunction, the court in which such action is brought shall have power and jurisdiction to impound and appoint a receiver for the property and business of the defendant, including books, papers, documents, and records pertaining thereto, or as much thereof as the court may deem reasonably necessary to prevent violations of the law or injury to the public through, or by means of, the use of such property and business. Such receiver, when so appointed and qualified, shall have such powers and duties as to custody, collection, administration, winding up, and liquidation of such property and business as shall, from time to time, be conferred upon such receiver by the court.
+
+*History:* Code 1933, § 84-1424, enacted by Ga. L. 1958, p. 334, § 1; Code 1933, § 84-1420, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 2000, p. 1527, § 19.
+
+<!-- section us-ga/statutes/43/43-40-22 -->
+<a name="43-40-22"></a>
+
+## O.C.G.A. § 43-40-22. Real estate education, research, and recovery fund; revocation of license upon court order for payment from fund; subrogation.
+
+<sub>[us-ga/statutes/43/43-40-22](#43-40-22)</sub>
+
+(a) The commission is authorized and directed to establish and maintain a real estate education, research, and recovery fund. All funds in the real estate recovery fund established by Ga. L. 1973, p. 100, shall be transferred to and utilized through the real estate education, research, and recovery fund.
+
+(b) The commission shall maintain a minimum balance of $1 million in the real estate education, research, and recovery fund from which any person, except bonding companies when they are not principals in a real estate transaction, aggrieved by an act, representation, transaction, or conduct of a licensee which is in violation of this chapter or of the rules and regulations of the commission promulgated pursuant thereto, may recover, by order of any court having competent jurisdiction, actual or compensatory damages, not including interests and costs sustained by the act, representation, transaction, or conduct, provided that nothing shall be construed to obligate the fund for more than $25,000.00 per transaction regardless of the number of persons aggrieved or parcels of real estate involved in such transaction. In addition:
+
+(1) The liability of the fund for the acts of a licensee, when acting as such, is terminated upon the issuance of court orders authorizing payments from the fund for judgments, or any unsatisfied portion of judgments, in an aggregate amount of $75,000.00 on behalf of such licensee;
+
+(2) A licensee acting as a principal or agent in a real estate transaction has no claim against the fund; and
+
+(3) No person who establishes a proper claim or claims under this Code section shall ever obtain more than $25,000.00 from the fund.
+
+(c) When any person makes application for an original license to practice as a licensee, that person shall pay, in addition to the original license fee, a fee in an amount established by the commission for deposit in the education, research, and recovery fund.
+
+(d)
+
+(1) No action for a judgment which subsequently results in an order for collection from the real estate education, research, and recovery fund shall be started later than two years from the accrual of the cause of action thereon. The commission shall have the right to intervene in and defend any such action.
+
+(2) When any aggrieved person recovers a valid judgment in any court of competent jurisdiction against any licensee for any act, representation, transaction, or conduct which is in violation of this chapter, or of the regulations promulgated pursuant thereto, which act occurred on or after July 1, 1973, the aggrieved person may, upon termination of all proceedings, including reviews and appeals in connection with the judgment, file a verified claim in the court in which the judgment was entered and, upon 30 days’ written notice to the commission, may apply to the court for an order directing payment out of the real estate education, research, and recovery fund of the amount unpaid upon the judgment, subject to the limitations stated in this Code section. The commission shall have the right to intervene in and object to such verified claim on the issue of whether or not the claim was in violation of this chapter or of the rules and regulations of the commission promulgated pursuant thereto.
+
+(3) The court shall proceed upon such application in a summary manner and, upon the hearing thereof, the aggrieved person shall be required to show that such person:
+
+(A) At the time of the cause of action, was not a spouse of the judgment debtor; or a parent, sibling, or child of the judgment debtor or the judgment debtor’s spouse; or the personal representative of such person or persons;
+
+(B) Has complied with all the requirements of this Code section;
+
+(C) Has obtained a judgment, as set out in paragraph (2) of this subsection, stating the amount thereof and the amount owing thereon at the date of the application; and that, in such action, the aggrieved person had joined any and all bonding companies which issued corporate surety bonds to the judgment debtors as principals and all other necessary parties;
+
+(D) Has caused to be issued a writ of execution upon such judgment and the officer executing the same has made a return showing that no personal or real property of the judgment debtor liable to be levied upon in satisfaction of the judgment could be found or that the amount realized on the sale of them or of such of them as were found, under such execution, was insufficient to satisfy the judgment, stating the amount so realized and the balance remaining due to the judgment after application thereon of the amount realized;
+
+(E) Has caused the judgment debtor to make discovery under oath concerning the judgment debtor’s property, in accordance with Chapter 11 of Title 9, the “Georgia Civil Practice Act”;
+
+(F) Has made all reasonable searches and inquiries to ascertain whether the judgment debtor is possessed of real or personal property or other assets liable to be sold or applied in satisfaction of the judgment;
+
+(G) Has discovered by such search no personal or real property or other assets liable to be sold or applied or that certain of them, being described, owned by the judgment debtor and liable to be so applied have been discovered and that the aggrieved person has taken all necessary action and proceedings for the realization thereof and that the amount thereby realized was insufficient to satisfy the judgment, stating the amount so realized and the balance remaining due on the judgment after application of the amount realized; and
+
+(H) Has applied the following items, if any, as recovered by the aggrieved person, to the actual or compensatory damages awarded by the court:
+
+(i) Any amount recovered from the judgment debtor or debtors;
+
+(ii) Any amount recovered from the bonding company or companies; or
+
+(iii) Any amount recovered in out-of-court settlements as to particular defendants.
+
+(4) Whenever the aggrieved person satisfies the court that it is not practical to comply with one or more of the requirements enumerated in subparagraphs (D), (E), (F), (G), and (H) of paragraph (3) of this subsection and that the aggrieved person has taken all reasonable steps to collect the amount of the judgment or the unsatisfied part thereof and has been unable to collect the same, the court may, in its discretion, dispense with the necessity for complying with such requirements.
+
+(5) The court shall make an order directed to the commission requiring payment from the real estate education, research, and recovery fund of whatever sum it shall find to be payable upon the claim, pursuant to the provisions of and in accordance with the limitations contained in this Code section, if the court is satisfied, upon the hearing, of the truth of all matters required to be shown by the aggrieved person by paragraph (3) of this subsection and is satisfied that the aggrieved person has fully pursued and exhausted all remedies available to him or her for recovering the amount awarded by the judgment of the court.
+
+(6) Should the commission pay from the real estate education, research, and recovery fund any amount in settlement of a claim or toward satisfaction of a judgment against a licensee, the license of such licensee shall be automatically revoked upon the issuance of a court order authorizing payment from the real estate education, research, and recovery fund. If such license is that of a firm, the license of the qualifying broker of the firm shall automatically be revoked upon the issuance of a court order authorizing payment from the real estate education, research, and recovery fund. No such licensee shall be eligible to receive a new license until such licensee has repaid in full, plus interest at the judgment rate in accordance with Code Section 7-4-12, the amount paid from the real estate education, research, and recovery fund on such licensee’s account. A discharge in bankruptcy shall not relieve a person from the penalties and disabilities provided in this subsection.
+
+(7) If, at any time, the money deposited in the real estate education, research, and recovery fund is insufficient to satisfy any duly authorized claim or portion thereof, the commission shall, when sufficient money has been deposited in the real estate education, research, and recovery fund, satisfy such unpaid claims or portions thereof in the order that such claims or portions thereof were originally filed, plus accumulated interest at the rate of 4 percent a year.
+
+(e) The sums received by the commission pursuant to any provisions of this Code section shall be deposited into the state treasury and held in a special fund to be known as the “Real Estate Education, Research, and Recovery Fund” and shall be held by the commission in trust for carrying out the purposes of this Code section. These funds may be invested in any investments which are legal for domestic insurance companies under Articles 1 and 3 of Chapter 11 of Title 33, and the interest from these investments shall be deposited to the credit of the real estate education, research, and recovery fund and shall be available for the same purposes as all other money deposited in the real estate education, research, and recovery fund.
+
+(f) It shall be unlawful for any person or his agent to file with the commission any notice, statement, or other document required under this Code section which is false, untrue, or contains any material misstatement of fact and shall constitute a misdemeanor.
+
+(g) When the commission receives notice, as provided in subsection (d) of this Code section, the commission may enter an appearance, file an answer, appear at the court hearing, defend the action, or take whatever other action it may deem appropriate on behalf and in the name of the defendant and take recourse through any appropriate method of review on behalf of and in the name of the defendant.
+
+(h) When, upon the order of the court, the commission has paid from the real estate education, research, and recovery fund any sum to the judgment creditor, the commission shall be subrogated to all of the rights of the judgment creditor. The judgment creditor shall assign all his right, title, and interest in the judgment to the commission before any payment is made from the fund, and any amount and interest so recovered by the commission on the judgment shall be deposited to the fund. If the total amount collected on the judgment by the commission exceeds the amount paid from the fund to the original judgment creditor plus interest and the cost of collection, the commission may elect to pay any overage collected to the original judgment creditor or reassign the remaining interest in the judgment to the original judgment creditor. The payment or reassignment to the original judgment creditor shall not subject the fund to further liability for payment to the original judgment creditor based on that transaction or judgment. Any costs incurred by the commission attempting to collect assigned judgments shall be paid from the fund.
+
+(i) The failure of an aggrieved person to comply with all of the provisions of this Code section shall constitute a waiver of any rights under this Code section.
+
+(j) The commission, in its discretion, may use any and all funds from new licensee payments to the real estate education, research, and recovery fund or from accrued interest earned on the fund for the purpose of helping to underwrite the cost of developing courses, conducting seminars, conducting research projects on matters affecting real estate brokerage, publishing and distributing educational materials, or other education and research programs for the benefit of licensees and the public as the commission may approve in accordance with the provisions of this chapter and its rules and regulations; provided, however, that the commission shall not expend or commit sums for educational or research purposes in such amounts as would cause the real estate education, research, and recovery fund to be reduced to an amount less than $1 million.
+
+(k) In addition to the license fees provided for in this chapter, the commission, in its discretion and based upon the need to ensure that a minimum balance of $1 million is maintained in the real estate education, research, and recovery fund, may assess each licensee, only upon renewal of the license, an amount not to exceed $30.00 per year.
+
+*History:* Code 1933, § 84-1424, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1979, p. 1203, § 4; Ga. L. 1981, p. 1311, § 7; Ga. L. 1982, p. 1001, §§ 8, 15; Ga. L. 1985, p. 360, §§ 11-13; Ga. L. 1986, p. 10, § 43; Ga. L. 1988, p. 1395, § 1; Ga. L. 1989, p. 1619, § 7; Ga. L. 1993, p. 123, § 57; Ga. L. 1999, p. 592, § 18; Ga. L. 2000, p. 1527, § 20; Ga. L. 2000, p. 1589, § 3; Ga. L. 2012, p. 1099, §§ 10, 11/SB 365.
+
+<!-- section us-ga/statutes/43/43-40-22.1 -->
+<a name="43-40-22.1"></a>
+
+## O.C.G.A. § 43-40-22.1. Fidelity bond or insurance requirements for broker providing community management services.
+
+<sub>[us-ga/statutes/43/43-40-22.1](#43-40-22.1)</sub>
+
+(a) The commission may require that each broker who provides community association management services under this chapter and who collects, controls, has access to, or disburses community association funds shall at all times provide or be covered by a fidelity bond or fidelity insurance coverage protecting the community associations being managed by the broker against loss of any funds belonging to those community associations being held or controlled by the broker.
+
+(b) The commission shall establish through its rules and regulations the criteria that such fidelity bonds or fidelity insurance, if required, must meet.
+
+(c) Each broker providing community association management services shall maintain a copy of any mandatory fidelity bond or fidelity insurance policy and a current certificate of each such bond or insurance policy showing current coverage, shall provide a copy thereof to the community association, and shall produce a copy thereof at the reasonable request of the commission or any of its agents for their inspection.
+
+*History:* Code 1981, § 43-40-22.1 , enacted by Ga. L. 1996, p. 194, § 11.
+
+<!-- section us-ga/statutes/43/43-40-23 -->
+<a name="43-40-23"></a>
+
+## O.C.G.A. § 43-40-23. Applicability of county or municipal license, occupational, or professional taxes.
+
+<sub>[us-ga/statutes/43/43-40-23](#43-40-23)</sub>
+
+No county or municipal corporation shall levy or collect any fixed amount license, occupational, or professional tax upon real estate brokers, except as provided for in Code Section 48-13-17.
+
+*History:* Code 1981, § 43-40-23 , enacted by Ga. L. 1993, p. 1292, § 2.
+
+<!-- section us-ga/statutes/43/43-40-24 -->
+<a name="43-40-24"></a>
+
+## O.C.G.A. § 43-40-24. Requisites for maintenance of action under chapter.
+
+<sub>[us-ga/statutes/43/43-40-24](#43-40-24)</sub>
+
+(a) No person shall bring or maintain any action in the courts of this state for the collection of compensation for the performance of any of the acts mentioned in this chapter without alleging and proving that he was a licensed broker in Georgia at the time the alleged cause of action arose.
+
+(b) No broker shall bring or maintain any action in the courts of this state for the collection of compensation for the performance of any of the acts mentioned in this chapter without alleging and proving that any person acting in the broker’s behalf was duly licensed in Georgia at the time the alleged cause of action arose.
+
+(c) No broker shall bring or maintain any action against another broker nor shall any affiliated licensee bring or maintain any action against the broker holding his or her license for the collection of compensation under this chapter without alleging and proving that he or she was a licensee in Georgia at the time the alleged cause of action arose.
+
+(d) The commission by and through its commissioner may bring an action for any violation of this chapter.
+
+*History:* Code 1933, § 84-1404, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1982, p. 3, § 43; Ga. L. 1982, p. 1001, §§ 1, 16; Ga. L. 1983, p. 1411, § 4; Ga. L. 1985, p. 360, § 14; Ga. L. 1987, p. 252, § 6.
+
+<!-- section us-ga/statutes/43/43-40-25 -->
+<a name="43-40-25"></a>
+
+## O.C.G.A. § 43-40-25. Violations by licensees, schools, and instructors; sanctions; unfair trade practices.
+
+<sub>[us-ga/statutes/43/43-40-25](#43-40-25)</sub>
+
+(a) In accordance with the hearing procedures established for contested cases by Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” whenever a license, a school approval, or an instructor approval has been obtained by false or fraudulent representation, or whenever a licensee, an approved school, or an approved instructor has been found guilty of a violation of this chapter, of the rules and regulations promulgated by the commission, or of any unfair trade practices, including, but not limited to, those listed in this Code section, the commission shall have the power to take any one or more of the following actions:
+
+(1) Refuse to grant or renew a license to an applicant;
+
+(2) Administer a reprimand;
+
+(3) Suspend any license or approval for a definite period of time or for an indefinite period of time in connection with any condition that may be attached to the restoration of the license or approval;
+
+(4) Revoke any license or approval;
+
+(5) Revoke the license of a broker, qualifying broker, or associate broker and simultaneously issue such licensee a salesperson’s license;
+
+(6) Impose on a licensee, applicant, approved school, or approved instructor monetary assessments in an amount necessary to reimburse the commission for the administrative, investigative, and legal costs and expenses incurred by the commission in conducting any proceeding authorized under this chapter or Chapter 13 of Title 50, the “Georgia Administrative Procedure Act”;
+
+(7) Impose a fine not to exceed $1,000.00 for each violation of this chapter or its rules and regulations with fines for multiple violations limited to $5,000.00 in any one disciplinary proceeding or such other amount as the parties may agree;
+
+(8) Require completion of a course of study in real estate brokerage or instruction;
+
+(9) Require the filing of periodic reports by an independent accountant on a real estate broker’s designated trust account; or
+
+(10) Limit or restrict any license or approval as the commission deems necessary for the protection of the public.
+
+Any action taken by the commission pursuant to this subsection may, at its discretion, be construed as a “disciplinary sanction” or “sanction” as such terms are used in this chapter.
+
+(b) Licensees shall not engage in any of the following unfair trade practices:
+
+(1) Because of race, color, religion, sex, disability, familial status, or national origin:
+
+(A) Refusing to sell or rent after the making of a bona fide offer, or refusing to negotiate for the sale or rental of, or otherwise making unavailable or denying, real estate to any person;
+
+(B) Discriminating against any person in the terms, conditions, or privileges of sale or rental of real estate or in the provision of services or facilities in connection therewith;
+
+(C) Making, printing, or publishing or causing to be made, printed, or published any notice, statement, or advertisement, with respect to the sale or rental of real estate, that indicates any preference, limitation, or discrimination or an intention to make any such preference, limitation, or discrimination;
+
+(D) Representing to any person that any real estate is not available for inspection, sale, or rental when such real estate is in fact so available; or
+
+(E) Representing explicitly or implicitly that a change has or will or may occur in a block, neighborhood, or area in order to induce or discourage the listing, purchasing, selling, or renting of real estate;
+
+(2) Intentionally advertising material which is misleading or inaccurate or which in any way misrepresents any property, terms, values, policies, or services of the business conducted;
+
+(3) Failing to account for and remit any money coming into the licensee’s possession which belongs to others;
+
+(4) Commingling the money or other property of the licensee’s principals with the licensee’s own;
+
+(5) Failing to maintain and deposit in a separate, federally insured account at a financial institution all money received by such broker acting in such capacity, or as escrow agent or the temporary custodian of the funds of others, in a real estate transaction unless all parties having an interest in such funds have agreed otherwise in writing;
+
+(6) Failing to disclose in writing to a principal in a real estate transaction any of the following:
+
+(A) The receipt of a fee, rebate, or other thing of value on expenditures made on behalf of the principal for which the principal is reimbursing the licensee;
+
+(B) The payment to another broker of a commission, fee, or other thing of value for the referral of the principal for brokerage or relocation services; or
+
+(C) The receipt of anything of value for the referral of any service or product in a real estate transaction to a principal;
+
+(7) Representing or attempting to represent a real estate broker, other than the broker holding the licensee’s license, without the express knowledge and consent of the broker holding the licensee’s license;
+
+(8) Accepting a commission or other valuable consideration by a licensee from anyone other than the broker holding that licensee’s license without the consent of that broker;
+
+(9) Acting in the dual capacity of agent and undisclosed principal in any transaction;
+
+(10) Guaranteeing or authorizing any person to guarantee future profits which may result from the resale of real property;
+
+(11) Placing a sign on any property offering it for sale or rent without the written consent of the owner or the owner’s authorized agent and failing to remove such sign within ten days after the expiration of listing;
+
+(12) Offering real estate for sale or lease without the knowledge and consent of the owner or the owner’s authorized agent or on terms other than those authorized by the owner or the owner’s authorized agent;
+
+(13) Inducing any party to a contract of sale or lease, or a brokerage agreement to break such contract or brokerage agreement for the purpose of substituting in lieu thereof any other contract or brokerage agreement with another principal;
+
+(14) Negotiating a sale, exchange, or lease of real estate directly with an owner, a lessor, a purchaser, or a tenant if the licensee knows that such owner or lessor has a written outstanding listing contract in connection with such property granting an exclusive agency or an exclusive right to sell to another broker or that such purchaser or tenant has a written outstanding exclusive brokerage agreement with another broker, unless the outstanding listing or brokerage agreement provides that the licensee holding such agreement will not provide negotiation services to the client;
+
+(15) Indicating that an opinion given to a potential seller, purchaser, landlord, or tenant regarding a listing, lease, rental, or purchase price is an appraisal unless such licensee holds an appraiser classification in accordance with Chapter 39A of this title;
+
+(16) Performing or attempting to perform any of the acts of a licensee on property located in another state without first having been properly licensed in that state or otherwise having complied fully with that state’s laws regarding real estate brokerage;
+
+(17) Paying a commission or compensation to any person for performing the services of a real estate licensee who has not first secured the appropriate license under this chapter or is not cooperating as a nonresident who is licensed in such nonresident’s state or foreign country of residence, provided that nothing contained in this subsection or any other provision of this Code section shall be construed so as to prohibit the payment of earned commissions:
+
+(A) To the estate or heirs of a deceased real estate licensee when such deceased real estate licensee had a valid Georgia real estate license in effect at the time the commission was earned and at the time of such person’s death;
+
+(B) To a citizen of another country acting as a referral agent if that country does not license real estate brokers and if the Georgia licensee paying such commission or compensation obtains and maintains reasonable written evidence that the payee is a citizen of said other country, is not a resident of this country, and is in the business of brokering real estate in said other country; or
+
+(C) By the brokerage firm holding a licensee’s license to an unlicensed firm in which an individual licensee affiliated with the brokerage firm owns more than a 20 percent interest provided:
+
+(i) Such individual licensee earned the commission on behalf of the brokerage firm;
+
+(ii) Such unlicensed firm does not perform real estate brokerage activity;
+
+(iii) The affiliated licensee and the brokerage firm have a written agreement authorizing the payment to the unlicensed firm; and
+
+(iv) The brokerage firm obtains and retains written evidence that the affiliated licensee owns more than a 20 percent interest in the unlicensed firm to which the compensation will be paid;
+
+(18) Failing to include a fixed date of expiration in any written listing agreement and failing to leave a copy of said agreement with the principal;
+
+(19) Failing to deliver, within a reasonable time, a completed copy of any purchase agreement or offer to buy or sell real estate to the purchaser and to the seller;
+
+(20) Failing to timely ensure that his or her client or customer receives a copy of the closing statement from a real estate transaction if the closing statement is provided to the licensee at closing. The broker shall retain true copies of such closing statements in the broker’s files;
+
+(21) Making any substantial misrepresentations;
+
+(22) Acting for more than one party in a transaction without the express written consent of all parties to the transaction;
+
+(23) Failure of an associate broker, salesperson, or community association manager to place, as soon after receipt as is practicably possible, in the custody of the broker holding the licensee’s license any deposit money or other money or funds entrusted to the licensee by any person dealing with the licensee as the representative of the licensee’s licensed broker;
+
+(24) Filing a listing contract or any document or instrument purporting to create a lien based on a listing contract for the purpose of casting a cloud upon the title to real estate when no valid claim under said listing contract exists;
+
+(25) Having demonstrated incompetency to act as a real estate licensee in such manner as to safeguard the interest of the public or any other conduct whether of the same or a different character than heretofore specified which constitutes dishonest dealing;
+
+(26) Obtaining a brokerage agreement, a sales contract, or a lease from any owner, purchaser, or tenant while knowing or having reason to believe that another broker has an exclusive brokerage agreement with such owner, purchaser, or tenant, unless the licensee has written permission from the broker having the first exclusive brokerage agreement; provided, however, that notwithstanding the provisions of this paragraph, a licensee shall be permitted to present a proposal or bid for community association management if requested to do so in writing from a community association board of directors;
+
+(27) Failing to keep for a period of three years a true and correct copy of all sales contracts, closing statements if provided to the licensee, any offer or other document that resulted in the depositing of trust funds, accounting records related to the maintenance of any trust account required by this chapter, and other documents relating to real estate closings or transactions or failing to produce such documents at the reasonable request of the commission or any of its agents for their inspection;
+
+(28) Being or becoming a party to any falsification of any portion of any contract or other document involved in any real estate transaction;
+
+(29) Failing to obtain the written agreement of the parties indicating to whom the broker shall pay any interest earned on trust funds deposited into an interest-bearing account prior to depositing those funds into such account;
+
+(30) Failing to disclose in a timely manner to all parties in a real estate transaction any agency relationship that the licensee may have with any of the parties;
+
+(31) Attempting to perform any act authorized by this chapter to be performed only by a broker, associate broker, or salesperson while licensed as a community association manager;
+
+(32) Attempting to sell, lease, or exchange the property of any member of a community association to which a licensee is providing community association management services without the express written consent of that association to do so;
+
+(33) Failure to deliver to a community association terminating a management contract within 30 days of the termination, or within such other time period as the management contract shall provide:
+
+(A) A complete and accurate record of all transactions and funds handled during the period of the contract and not previously accounted for;
+
+(B) All records and documents received from the community association or received on the association’s behalf; and
+
+(C) Any funds held on behalf of the community association;
+
+(34) Failure to deliver to a property owner terminating a management contract within 30 days of the termination, or within such other time period as the management contract shall provide:
+
+(A) A complete and accurate record of all transactions and funds handled during the period of the contract and not previously accounted for;
+
+(B) All records and documents received from the property owner or received on the owner’s behalf; and
+
+(C) Any funds held on behalf of the property owner;
+
+(35) Inducing any person to alter, modify, or change another licensee’s fee or commission for real estate brokerage services without that licensee’s prior written consent; or
+
+(36) Failing to obtain a person’s written agreement to refer that person to another licensed broker for brokerage or relocation services and to inform such person being referred whether or not the licensee will receive a valuable consideration for such referral.
+
+(c) When a licensee has previously been sanctioned by the commission or disciplined by any other state’s real estate brokerage licensing authority, the commission may consider any such prior sanctions or disciplinary actions by another state’s real estate brokerage licensing authority in determining the severity of a new sanction which may be imposed upon a finding that the licensee has committed an unfair trade practice, that the licensee has violated any provision of this chapter, or that the licensee has violated any of the rules and regulations of the commission. The failure of a licensee to comply with or to obey a final order of the commission may be cause for suspension or revocation of the individual’s license after opportunity for a hearing.
+
+(d) Whenever a licensee acts in a real estate transaction as a principal or as an officer, employee, or member of a firm or any other entity acting as a principal, the commission may impose any sanction permitted by this chapter if the licensee commits any unfair trade practice enumerated in this Code section or violates any other provision of this chapter or any rules and regulations adopted pursuant to this chapter in such a transaction.
+
+(e) Whenever a community association manager, a salesperson, or an associate broker violates any provision of this chapter or any rules and regulations adopted pursuant to this chapter by performing any duty or act of a broker enumerated in this chapter or any rules and regulations adopted pursuant to this chapter either with the proper delegation of that duty or act by the broker or without the broker’s authorization, the commission may impose any sanction permitted under this chapter on the license of such community association manager, salesperson, or associate broker.
+
+*History:* Ga. L. 1925, p. 325, §§ 11, 12; Ga. L. 1929, p. 316, § 32; Code 1933, §§ 84-1417, 84-1418; Ga. L. 1949, p. 943, § 4; Ga. L. 1965, p. 629, § 9; Code 1933, § 84-1421, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1974, p. 379, § 4; Ga. L. 1977, p. 691, § 1; Ga. L. 1978, p. 231, §§ 5-7; Ga. L. 1980, p. 1398, § 8; Ga. L. 1983, p. 1411, § 5; Ga. L. 1984, p. 844, § 9; Ga. L. 1985, p. 360, §§ 15, 16; Ga. L. 1986, p. 10, § 43; Ga. L. 1986, p. 364, §§ 9, 10, 11, 12; Ga. L. 1987, p. 3, § 43; Ga. L. 1987, p. 252, §§ 7, 8; Ga. L. 1989, p. 1619, § 8; Ga. L. 1990, p. 650, §§ 5-8; Ga. L. 1991, p. 642, § 7; Ga. L. 1992, p. 1402, § 2; Ga. L. 1992, p. 1541, §§ 2, 3; Ga. L. 1993, p. 123, § 58; Ga. L. 1993, p. 376, § 2; Ga. L. 1995, p. 1302, § 13; Ga. L. 1996, p. 194, § 12; Ga. L. 1998, p. 196, § 7; Ga. L. 2000, p. 1527, § 21; Ga. L. 2003, p. 370, § 14; Ga. L. 2004, p. 398, § 1; Ga. L. 2006, p. 792, § 8/SB 547; Ga. L. 2007, p. 483, § 9/SB 114; Ga. L. 2009, p. 319, § 1/HB 315; Ga. L. 2011, p. 415, § 2/HB 53; Ga. L. 2011, p. 613, § 3/HB 423; Ga. L. 2012, p. 1099, §§ 12, 13/SB 365; Ga. L. 2015, p. 1208, § 2/SB 95; Ga. L. 2016, p. 516, § 2/HB 869.
+
+<!-- section us-ga/statutes/43/43-40-25.1 -->
+<a name="43-40-25.1"></a>
+
+## O.C.G.A. § 43-40-25.1. Completion of certain forms not practice of law; contents of certain forms.
+
+<sub>[us-ga/statutes/43/43-40-25.1](#43-40-25.1)</sub>
+
+It shall be lawful for licensees to complete listing or sales contracts or leases whose form has been prepared by legal counsel and such conduct shall not constitute the unauthorized practice of law. In completing a lease or a written offer to buy, sell, lease, rent, or exchange real property, a licensee shall include a description of the property involved, a method of payment, any special stipulations or addenda the offer requires, and, such dates as may be necessary to determine whether the parties have acted timely in meeting their responsibilities under the lease, offer, or contract.
+
+*History:* Code 1981, § 43-40-25.1 , enacted by Ga. L. 1986, p. 364, § 13; Ga. L. 2003, p. 370, § 15.
+
+<!-- section us-ga/statutes/43/43-40-25.2 -->
+<a name="43-40-25.2"></a>
+
+## O.C.G.A. § 43-40-25.2. Alternative disciplinary procedures; citations.
+
+<sub>[us-ga/statutes/43/43-40-25.2](#43-40-25.2)</sub>
+
+(a) It is the intent of the General Assembly to provide the commission with measures to use as alternatives to the sanctions provided for in subsection (a) of Code Section 43-40-25. The citation and letter of findings provided for in this Code section shall not be construed as a disciplinary sanction.
+
+(b) Whenever the evidence gathered in an investigation reveals an apparent violation of this chapter or of the rules and regulations promulgated by the commission or the apparent commission of any unfair trade practice by a licensee, the commission, in its discretion, may:
+
+(1) Initiate the process for the imposition of sanctions, as provided for in subsection (a) of Code Section 43-40-25 and in accordance with the hearing procedures established for contested cases by Chapter 13 of Title 50;
+
+(2) Issue a citation to the licensee. Such citation, which shall be served personally or by mail, shall give notice to the licensee of the alleged violation or violations of this chapter or commission rules or alleged unfair trade practice or practices and inform the licensee of the opportunity to request a contested case hearing to be held in accordance with the procedures established for such hearings by Chapter 13 of Title 50. A citation issued by the commission may include an order to complete a course of study in real estate brokerage or instruction; to file periodic reports by an independent accountant on a real estate broker’s designated trust account; or to pay a fine not to exceed $1,000.00 for each violation of this chapter or its rules and regulations, with fines for multiple violations limited to $5,000.00 in any one citation, or a combination of the above. If the licensee fails to request a hearing within 30 days of the date of service of the citation, the order contained in the citation shall be final. The failure of a licensee to comply with a final order contained in a citation may be cause for the imposition of a sanction on such person’s license, after notice and opportunity for a hearing; or
+
+(3) Issue a letter of findings to the licensee if the alleged violation appears to have done no harm to a third party or to the public. Such letter of findings, which shall be served personally or by mail, shall give notice to the licensee of the alleged violation or violations of this chapter or commission rules or alleged unfair trade practice or practices. A letter of findings shall be confidential and shall not appear on the license history of a licensee. A letter of findings shall not be subject to a subpoena in a civil action, shall not constitute a public record or be available for inspection by the public, and shall not be disclosed to any person or agency, except as provided in subsection (d) of Code Section 43-40-27.
+
+(c) The commission is authorized to promulgate rules and regulations to implement this Code section. Such rules may limit the provisions of this chapter and of its rules and regulations and unfair trade practices which may be the basis for the issuance of a citation or a letter of findings.
+
+*History:* Code 1981, § 43-40-25.2 , enacted by Ga. L. 1999, p. 715, § 6; Ga. L. 2012, p. 1099, § 14/SB 365.
+
+<!-- section us-ga/statutes/43/43-40-26 -->
+<a name="43-40-26"></a>
+
+## O.C.G.A. § 43-40-26. Hearings before commission; judicial review.
+
+<sub>[us-ga/statutes/43/43-40-26](#43-40-26)</sub>
+
+(a) Before the commission shall censure a licensee or before revoking or suspending a license, it shall provide an opportunity for a hearing for such holder of a license in accordance with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.” Unless otherwise agreed to by the commission, all such hearings shall be held in the county of domicile of the commission.
+
+(b) If any licensee or applicant fails to appear at any hearing after reasonable notice, the commission may proceed to hear the evidence against such licensee or applicant and take action as if such licensee or applicant had been present. A notice of hearing, initial or proposed decision, or final decision of the commission in a disciplinary proceeding shall be served upon the licensee or applicant by personal service or by certified mail or statutory overnight delivery, return receipt requested, to the last known address of record with the commission. If such material is returned marked “unclaimed” or “refused” or is undeliverable and if the licensee or applicant cannot, after diligent effort, be located, the real estate commissioner shall be deemed to be the agent for such licensee or applicant for the purposes of this Code section, and service upon the real estate commissioner shall be deemed service upon the licensee or applicant.
+
+(c) Any person who has exhausted all administrative remedies available within this chapter and who is aggrieved by a final decision in a contested case is entitled to judicial review in accordance with Chapter 13 of Title 50. Notwithstanding any provision of subsection (b) of Code Section 50-13-19 to the contrary, initial judicial review of a final decision of the commission shall be available solely in the superior court of the county of domicile of the commission.
+
+*History:* Ga. L. 1925, p. 325, §§ 13, 14; Ga. L. 1929, p. 316, §§ 33, 34; Code 1933, §§ 84-1419, 84-1420, 84-1421; Ga. L. 1949, p. 943, §§ 4, 5; Code 1933, § 84-1422, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1984, p. 844, § 10; Ga. L. 2000, p. 1527, § 22; Ga. L. 2000, p. 1589, § 3; Ga. L. 2003, p. 370, § 16.
+
+<!-- section us-ga/statutes/43/43-40-27 -->
+<a name="43-40-27"></a>
+
+## O.C.G.A. § 43-40-27. Investigation of complaints; subpoenas; confidentiality; publication of licensee name upon revocation or suspension; closed meetings.
+
+<sub>[us-ga/statutes/43/43-40-27](#43-40-27)</sub>
+
+(a) The commission may, upon its own motion, and shall, upon the sworn written request of any person, investigate the actions of any applicant for licensure, licensee, or real estate courses and instructors approved by the commission. Except for investigations of applicants for licensure, investigations of allegations of fraudulent conduct or of mishandling of funds held in a fiduciary capacity, or investigations of possible violations of this chapter which have been litigated in the courts or arise from litigation in the courts, the commission shall not initiate an investigation on its own motion or investigate a licensee’s activity as the result of a sworn written request for investigation unless the act or acts which may constitute a violation of this chapter occurred within three years of the initiation of the investigation.
+
+(b) Any person authorized to conduct an investigation on behalf of the commission shall have access to and may examine any writings, documents, or other material which may be related to an investigation made upon the order of the commission.
+
+(c) In the conduct of an authorized investigation, the commissioner or chairperson of the commission may issue subpoenas to compel production of such writings, documents, or material on behalf of the commission. After the service of a notice of hearing, the commissioner or chairperson of the commission may issue subpoenas to compel production of such writings, documents, or material, either on behalf of the commission or at the request of a respondent. The commission or the respondent may apply to the superior court of the county in which a person disobeying a subpoena resides for an order requiring compliance. Failure to comply with such an order shall be punishable as for contempt of court.
+
+(d) The results of all investigations shall be reported only to the commission or to the commissioner, and the records of such investigations shall not be subject to subpoena in civil actions. Records of investigations shall be kept by the commission and no part of any investigative record shall be released for any purpose other than a hearing before the commission or its designated hearing officer, review by another law enforcement agency or lawful licensing authority upon issuance of a subpoena from such agency or authority or at the discretion of the commission upon an affirmative vote of a majority of the quorum of the commission, review by the licensee or applicant who is the subject of the notice of hearing after its service, review by the commission’s legal counsel, or an appeal of a decision by the commission to a court of competent jurisdiction; provided, however, if an investigation authorized by this chapter results in the commission’s filing a notice of hearing or entering into settlement discussions with a member of the commission, the commission shall immediately notify the Governor or the Governor’s legal counsel of such action by the commission. After service of a notice of hearing, a licensee or applicant who is the subject of the notice of hearing shall have a right to obtain a copy of the investigative record pertaining to the hearing. Nothing in this subsection shall prevent the commission, in its sole discretion, from notifying persons who request investigations or the licensee or applicant who is the subject of the notice of hearing of the receipt of a request for investigation or the commission’s disposition of the investigation nor from making available to the public any document that becomes a public record during the hearing process authorized by Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.”
+
+(e) Whenever the commission revokes or suspends a license, a school approval, or an instructor approval or whenever a licensee, an approved school, or an approved instructor surrenders a license or an approval to the commission in a contested case as defined in Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” the commission may publish the name of such licensee, approved school, or approved instructor on its official website or in any other official publication of the agency.
+
+(f) The commission shall have the authority to exclude all persons during the commission’s or the staff of the commission’s:
+
+(1) Deliberations on disciplinary proceedings;
+
+(2) Meetings with a licensee or an applicant or the legal counsel of that licensee or applicant in which the licensee or applicant seeks to settle a contested case as provided in Chapter 13 of Title 50, the “Georgia Administrative Procedure Act”; and
+
+(3) Review of the results of investigations initiated under this Code section.
+
+*History:* Ga. L. 1925, p. 325, § 11; Ga. L. 1929, p. 316, § 32; Code 1933, § 84-1417; Ga. L. 1949, p. 943, § 4; Code 1933, § 84-1421, enacted by Ga. L. 1973, p. 100, § 1; Ga. L. 1979, p. 1203, § 3; Ga. L. 1981, p. 1311, § 6; Ga. L. 1983, p. 1411, § 6; Ga. L. 1985, p. 360, § 17; Ga. L. 1988, p. 1395, §§ 2, 3; Ga. L. 2003, p. 370, § 17; Ga. L. 2006, p. 792, § 9/SB 547.
+
+<!-- section us-ga/statutes/43/43-40-27.1 -->
+<a name="43-40-27.1"></a>
+
+## O.C.G.A. § 43-40-27.1. Conviction data.
+
+<sub>[us-ga/statutes/43/43-40-27.1](#43-40-27.1)</sub>
+
+(a) As used in this Code section, the term “conviction data” means a record of a finding or verdict of guilty or plea of guilty or plea of nolo contendere with regard to any crime, regardless of whether an appeal of the conviction has been brought, or a record of a sentencing to first offender treatment without an adjudication of guilt.
+
+(b) After the commission has opened an investigation as authorized by Code Section 43-40-27, the commission shall be authorized to obtain conviction data with respect to an applicant or licensee who is the subject of such investigation. The commission may require any applicant or licensee who is the subject of an investigation conducted pursuant to Code Section 43-40-27 and who has been convicted of, pled nolo contendere to, or been granted first offender treatment upon being charged with any criminal offense other than a traffic violation or any traffic violation that involved driving under the influence of alcohol or drugs, homicide or feticide by vehicle, fleeing the scene of an accident, attempting to elude a police officer, or impersonating a law enforcement officer to submit to the commission two complete sets of classifiable fingerprints of the applicant or licensee. Upon receipt thereof, the commission shall submit both sets of fingerprints to the Georgia Crime Information Center which shall promptly transmit one set of fingerprints to the Federal Bureau of Investigation for a search of bureau records and an appropriate report. The Georgia Crime Information Center shall retain the other set of fingerprints and promptly conduct a search of its own records and records to which it has access. The Georgia Crime Information Center shall notify the commission in writing of any derogatory finding, including, but not limited to, any conviction data regarding the fingerprint records check or if there is no such finding. All conviction data received by the commission shall be used by it for the exclusive purpose of carrying out its responsibilities under this chapter, shall not be a public record, shall be privileged, and shall not be disclosed to any other person or agency except as provided in Code Section 43-40-27.
+
+*History:* Code 1981, § 43-40-27.1 , enacted by Ga. L. 2000, p. 1527, § 23.
+
+<!-- section us-ga/statutes/43/43-40-28 -->
+<a name="43-40-28"></a>
+
+## O.C.G.A. § 43-40-28. Injunctive actions.
+
+<sub>[us-ga/statutes/43/43-40-28](#43-40-28)</sub>
+
+Whenever, in the judgment of the commission, any person has engaged in any acts or practices which constitute or will constitute a violation of this chapter, the Attorney General may maintain an action in the name of the state in the superior court of the county in which such violation occurred to abate and enjoin temporarily and permanently such acts and practices and to enforce compliance with this chapter. The plaintiff shall not be required to give any bond.
+
+*History:* Code 1933, § 84-1407, enacted by Ga. L. 1973, p. 100, § 1.
+
+<!-- section us-ga/statutes/43/43-40-29 -->
+<a name="43-40-29"></a>
+
+## O.C.G.A. § 43-40-29. Exceptions to operation of chapter.
+
+<sub>[us-ga/statutes/43/43-40-29](#43-40-29)</sub>
+
+(a) Except as otherwise provided, this chapter shall not apply to:
+
+(1) Any person who, as owner, as the spouse of an owner, as general partner of a limited partnership, as lessor, or as prospective purchaser or their regular employees, performs any act with reference to property owned, leased, or to be acquired by such owner, limited partnership, lessor, or prospective purchaser where such acts are performed in the regular course of, or as incident to, the management of such property and the investment therein or any person who manages residential apartment complexes under a contract approved by any federal agency for an organization which is exempt from federal taxes pursuant to Section 501(c)(3) of the Internal Revenue Code, as defined in Code Section 48-1-2, provided that such person was engaged in managing such property under such type contract prior to January 1, 1989;
+
+(2) An attorney in fact under a duly executed power of attorney to convey real estate from the owner or lessor;
+
+(3) A licensed practicing attorney acting solely as an incident to the practice of law;
+
+(4) Any person acting as receiver, trustee in bankruptcy, administrator, executor, or guardian or acting under a court order or under the authority of a will or of a trust instrument;
+
+(5) Any officer or employee of a government agency in the conduct of official duties;
+
+(6) Any person employed by a public or private utility who performs any act with reference to property owned, leased, or to be acquired by the utility employing that person, where such acts are performed in the regular course of, or as incident to, the management of such property and the investment therein;
+
+(7) Any person who, as owner or through another person engaged by such owner on a full-time basis or as owner of a management company whose principals hold a controlling ownership of such property, provides property management services or community association management services, buys, sells, leases, manages, auctions, or otherwise deals with property owned by such person;
+
+(8) Any person employed on a full-time basis by the owner of property for the purpose of providing property management services or community association management services, selling, buying, leasing, managing, auctioning, or otherwise dealing with such property;
+
+(8.1) Any person employed on a full-time basis by a community association for the purpose of providing community association management services;
+
+(9) Any person acting as a referral agent who is not involved in the actual negotiations, execution of documents, collection of rent, management of property, or other related activity which involves more than the mere referral of one person to another and who:
+
+(A) Does not receive a fee for such referral from the party being referred;
+
+(B) Does not charge an advance fee; and
+
+(C) Does not act as a referral agent in more than three transactions per year;
+
+(10) Any individual employed by a broker to assist in property management services on property on which the broker has a written management agreement that the broker procured from and negotiated with the owner, provided that such individual’s activities are explicitly authorized by the broker in a written agreement between the broker and the employee and provided that such activities are limited to one or more of the following:
+
+(A) Delivering a lease application, a lease, or any amendment thereto to any person;
+
+(B) Receiving a lease application, a lease, or any amendment thereto, a security deposit, rental payment, or any related payment for delivery to and made payable to the broker or the owner;
+
+(C) Showing a rental unit to any person, provided that the employee is acting under the direct instructions of the broker, and executing leases or rental agreements;
+
+(D) Providing information authorized by the broker about a rental unit, a lease application, or a lease;
+
+(E) Providing information to a tenant about the status of such tenant’s security deposit or rent payments or to an owner about the owner’s financial accounts and payments from the owner’s tenants; and
+
+(F) Performing any ministerial acts that are explicitly authorized by the broker in a written agreement between the broker and the employee.
+
+Any broker utilizing the services of such an employee shall be held responsible under this chapter for the activities of that individual;
+
+(11) Any person who provides property management services on properties available for less than 90 days’ occupancy by guests or occupants and meets all of the following conditions:
+
+(A) The property manager enters into a written agreement with the owner specifying all terms and conditions under which the property is to be managed, the reporting of income and expenses, and the remitting of income to the owner;
+
+(B) The management agreement between the property manager and the owner does not allow the property manager to rent or lease the property and any agreement between the property manager and the guest or occupant is not a lease or rental agreement;
+
+(C) Any applicable zoning laws do not prohibit short-term occupancy uses of the property;
+
+(D) The guest’s or occupant’s occupancy is for less than 90 days;
+
+(E) No deposit exceeds the cost of the rental required for the minimum rental period;
+
+(F) The guest or occupant pays any required state or local sales taxes or excise taxes on rooms, lodgings, and accommodations and the property manager has any required state or local business licenses or permits;
+
+(G) The property manager has the authority to specify rooms or units that the guest or occupant will occupy;
+
+(H) No extra charge is made for basic utilities;
+
+(I) Notice is not required for a guest or occupant to terminate occupancy of the room or unit, except as provided under the provisions of Article 1 of Chapter 21 of this title; and
+
+(J) The room or unit is not the permanent residence of the guest or occupant;
+
+(12) Any person who is a member of a community association and who provides community association management services only to one community association of which such person is a member;
+
+(13) Any person who performs only physical maintenance on a property; or
+
+(14) A licensed certified public accountant acting solely as an incident to the practice of public accounting.
+
+(b) The exceptions provided by subsection (a) of this Code section shall not apply to any person, other than an owner or individuals who are full-time employees of the owner, who performs the acts of a broker on property required to be registered under Article 1, 2, or 5 of Chapter 3 of Title 44.
+
+(c) The exceptions provided by subsection (a) of this Code section shall not apply to any person who holds a real estate license.
+
+(d) The exceptions in subsection (a) of this Code section are not applicable to a person who uses or attempts to use them for the purpose of evading licensure required by this chapter.
+
+*History:* Ga. L. 1925, p. 325, § 2; Code 1933, § 84-1403; Ga. L. 1965, p. 629, § 3; Ga. L. 1973, p. 100, § 1; Ga. L. 1980, p. 1398, § 2; Ga. L. 1982, p. 3, § 43; Ga. L. 1985, p. 360, § 18; Ga. L. 1986, p. 364, §§ 14, 15; Ga. L. 1989, p. 1619, § 9; Ga. L. 1995, p. 1216, § 9; Ga. L. 1996, p. 194, § 13; Ga. L. 2003, p. 370, § 18; Ga. L. 2005, p. 1030, § 12/SB 55.

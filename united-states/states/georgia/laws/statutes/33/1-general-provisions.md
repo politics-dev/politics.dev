@@ -1,0 +1,897 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 1. General Provisions"
+sections: 29
+words: 13044
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 1. General Provisions**
+
+29 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-1-1. Short title.](#33-1-1)
+- [O.C.G.A. § 33-1-2. Definitions.](#33-1-2)
+- [O.C.G.A. § 33-1-3. \[Reserved\] Application of title to fraternal benefit societies and farmers’ mutual fire insurance companies.](#33-1-3)
+- [O.C.G.A. § 33-1-4. Use of existing forms and filings.](#33-1-4)
+- [O.C.G.A. § 33-1-5. Provisions of title relating to particular matters to prevail over general provisions.](#33-1-5)
+- [O.C.G.A. § 33-1-6. Requirements for action as insurer generally.](#33-1-6)
+- [O.C.G.A. § 33-1-7. Issuance or delivery of policy in violation of title.](#33-1-7)
+- [O.C.G.A. § 33-1-8. Making of false statements; reporting of such statements.](#33-1-8)
+- [O.C.G.A. § 33-1-9. Insurance fraud; venue; penalty; exemption.](#33-1-9)
+- [O.C.G.A. § 33-1-9.1. Crimes of staging a collision or filing a fraudulent claim; penalty.](#33-1-9.1)
+- [O.C.G.A. § 33-1-10. Limitations upon right to choose funeral services for insured.](#33-1-10)
+- [O.C.G.A. § 33-1-11. Entry into contracts by life insurers with funeral directors or undertakers for conduct of funerals of persons insured.](#33-1-11)
+- [O.C.G.A. § 33-1-12. Entry into contracts by life insurers for provision of funeral merchandise or services to persons insured.](#33-1-12)
+- [O.C.G.A. § 33-1-13. Receiving of compensation from undertakers on account of employment; giving of compensation by undertakers.](#33-1-13)
+- [O.C.G.A. § 33-1-14. Regulation of certain persons providing coverage for medical or dental services.](#33-1-14)
+- [O.C.G.A. § 33-1-15. Affidavit that insured’s motor vehicle stolen.](#33-1-15)
+- [O.C.G.A. § 33-1-16. Investigation of fraudulent insurance act; collection of evidence; immunity from liability; public inspection; enforcement.](#33-1-16)
+- [O.C.G.A. § 33-1-16.1. Excessive, fraudulent, or high-tech drug testing of certain individuals as fraudulent insurance act.](#33-1-16.1)
+- [O.C.G.A. § 33-1-17. Special Insurance Fraud Fund.](#33-1-17)
+- [O.C.G.A. § 33-1-18. Housing tax credit for qualified projects; rules and regulations.](#33-1-18)
+- [O.C.G.A. § 33-1-19. \[Reserved\] Special Advisory Commission on Mandated Health Insurance Benefits.](#33-1-19)
+- [O.C.G.A. § 33-1-20. Health care sharing ministry.](#33-1-20)
+- [O.C.G.A. § 33-1-21. Certain subscription agreements for prepaid air ambulance service not contract of insurance; definitions.](#33-1-21)
+- [O.C.G.A. § 33-1-22. English language version of policy controls.](#33-1-22)
+- [O.C.G.A. § 33-1-23. Establishment of exchange.](#33-1-23)
+- [O.C.G.A. § 33-1-24. Insurance requirements for transportation network companies and their drivers.](#33-1-24)
+- [O.C.G.A. § 33-1-25. Georgia Agribusiness and Rural Jobs Act.](#33-1-25)
+- [O.C.G.A. § 33-1-26. Governor’s request for waiver from federal Patient Protection and Affordable Care Act; expiration of authority.](#33-1-26)
+- [O.C.G.A. § 33-1-27. Insurance coverage for mental health and substance abuse disorders; compliance with mental health parity requirements; complaints and violations; appointment of mental health parity officer.](#33-1-27)
+
+<!-- section us-ga/statutes/33/33-1-1 -->
+<a name="33-1-1"></a>
+
+## O.C.G.A. § 33-1-1. Short title.
+
+<sub>[us-ga/statutes/33/33-1-1](#33-1-1)</sub>
+
+This title shall be known and may be cited as the “Georgia Insurance Code.”
+
+*History:* Code 1933, § 56-101, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1965, p. 371, § 2.
+
+<!-- section us-ga/statutes/33/33-1-2 -->
+<a name="33-1-2"></a>
+
+## O.C.G.A. § 33-1-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-1-2](#33-1-2)</sub>
+
+As used in this title, the term:
+
+(1) “Commissioner of Insurance” or “Commissioner” means the Commissioner of Insurance of the State of Georgia.
+
+(2) “Department of Insurance” or “department” means the Department of Insurance established by Code Section 33-2-1.
+
+(3) “Health benefit policy,” “health benefit plan,” or other similar terms shall not include limited benefit insurance policies designed, advertised, and marketed to supplement major medical insurance such as accident only, CHAMPUS supplement, dental, disability income, fixed indemnity, long-term care, medicare supplement, specified disease, vision, and any other type of accident and sickness insurance other than basic hospital expense, basic medical-surgical expense, or major medical insurance.
+
+(4) “Insurance” means a contract which is an integral part of a plan for distributing individual losses whereby one undertakes to indemnify another or to pay a specified amount or benefits upon determinable contingencies.
+
+(5) “Insurer” means any person engaged as indemnitor, surety, or contractor who issues insurance, annuity or endowment contracts, subscriber certificates, or other contracts of insurance by whatever name called. Burial associations, health care plans, and health maintenance organizations are insurers within the meaning of this title.
+
+(6) “Natural person” means an individual human being and does not include any firm, partnership, association, corporation, or trust.
+
+(7) “Person” means an individual, insurer, company, association, trade association, organization, society, reciprocal or interinsurance exchange, partnership, syndicate, business trust, corporation, Lloyd’s association, and associations, groups, or department of underwriters, and any other legal entity.
+
+(8) “Security,” “security deposit,” “special deposit,” or “deposit,” when used to refer to posted deposits required to be placed in the possession of the Commissioner, shall mean the actual physical evidence of a security, such as a certificate, or an entry made through the federal reserve book-entry system. The federal reserve book-entry system shall be limited in meaning to the computerized systems sponsored by the United States Department of Treasury and certain agencies and instrumentalities of the United States for holding and transferring securities of the United States government and such agencies and instrumentalities, respectively, in federal reserve banks through banks which are members of the Federal Reserve System or which otherwise have access to such computerized systems.
+
+(9) “Transact,” with respect to insurance, includes any of the following:
+
+(A) Solicitation and inducement;
+
+(B) Preliminary negotiations;
+
+(C) Effectuation of a contract of insurance; or
+
+(D) Transaction of matters subsequent to effectuation of the contract and arising out of it.
+
+*History:* Code 1933, §§ 56-102, 56-103, 56-104, 56-105, 56-106, 56-107, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1988, p. 693, § 1; Ga. L. 1989, p. 1119, § 1; Ga. L. 2000, p. 136, § 33; Ga. L. 2003, p. 387, § 1.1; Ga. L. 2003, p. 872, § 1; Ga. L. 2017, p. 164, § 3/HB 127; Ga. L. 2019, p. 337, § 1-1/SB 132.
+
+<!-- section us-ga/statutes/33/33-1-3 -->
+<a name="33-1-3"></a>
+
+## O.C.G.A. § 33-1-3. [Reserved] Application of title to fraternal benefit societies and farmers’ mutual fire insurance companies.
+
+<sub>[us-ga/statutes/33/33-1-3](#33-1-3)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 1960, p. 289, § 1; Ga. L. 1977, p. 1229, § 1; Ga. L. 2017, p. 164, § 4/HB 127; repealed by Ga. L. 2019, p. 337, § 1-2/SB 132, effective July 1, 2019.
+
+<!-- section us-ga/statutes/33/33-1-4 -->
+<a name="33-1-4"></a>
+
+## O.C.G.A. § 33-1-4. Use of existing forms and filings.
+
+<sub>[us-ga/statutes/33/33-1-4](#33-1-4)</sub>
+
+Every form of insurance document and every rate or other filing lawfully in use immediately prior to January 1, 1961, may continue to be so used or be effective until the Commissioner otherwise prescribes in accordance with this title, except that, before the expiration of one year from and after January 1, 1961, neither this title nor the Commissioner shall prohibit the use of any such document, rate, or filing because of any power, prohibition, or requirement contained in this title which did not exist under laws in force immediately prior to January 1, 1961.
+
+*History:* Code 1933, § 56-110, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-1-5 -->
+<a name="33-1-5"></a>
+
+## O.C.G.A. § 33-1-5. Provisions of title relating to particular matters to prevail over general provisions.
+
+<sub>[us-ga/statutes/33/33-1-5](#33-1-5)</sub>
+
+Provisions of this title relating to a particular kind of insurance or to a particular type of insurer or to a particular matter prevail over provisions relating to insurance in general or to insurers in general.
+
+*History:* Code 1933, § 56-113, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-1-6 -->
+<a name="33-1-6"></a>
+
+## O.C.G.A. § 33-1-6. Requirements for action as insurer generally.
+
+<sub>[us-ga/statutes/33/33-1-6](#33-1-6)</sub>
+
+No person shall act as an insurer as defined in Code Section 33-1-2 in this state without complying with the applicable provisions of this title.
+
+*History:* Code 1933, § 56-109, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-1-7 -->
+<a name="33-1-7"></a>
+
+## O.C.G.A. § 33-1-7. Issuance or delivery of policy in violation of title.
+
+<sub>[us-ga/statutes/33/33-1-7](#33-1-7)</sub>
+
+Any insurer, or any officer or agent thereof, issuing or delivering to any person in this state any policy in violation of any provision of this title shall be guilty of a misdemeanor, except as otherwise provided.
+
+*History:* Code 1933, § 56-9907, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 337, § 1-3/SB 132.
+
+<!-- section us-ga/statutes/33/33-1-8 -->
+<a name="33-1-8"></a>
+
+## O.C.G.A. § 33-1-8. Making of false statements; reporting of such statements.
+
+<sub>[us-ga/statutes/33/33-1-8](#33-1-8)</sub>
+
+Any director, officer, agent, or employee of any insurance company who willfully and knowingly subscribes, makes, or concurs in making any annual or other statement required by law containing any material statement which is false shall be guilty of a misdemeanor. It shall be the duty of the Commissioner to report all such misrepresentations and false statements to the appropriate prosecuting attorney of the circuit or county in which they shall occur, except as otherwise provided.
+
+*History:* Code 1933, § 56-9908, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 337, § 1-4/SB 132.
+
+<!-- section us-ga/statutes/33/33-1-9 -->
+<a name="33-1-9"></a>
+
+## O.C.G.A. § 33-1-9. Insurance fraud; venue; penalty; exemption.
+
+<sub>[us-ga/statutes/33/33-1-9](#33-1-9)</sub>
+
+(a) Any natural person who knowingly or willfully:
+
+(1) Makes or aids in the making of any false or fraudulent statement or representation of any material fact or thing:
+
+(A) In any written statement or certificate;
+
+(B) In the filing of a claim;
+
+(C) In the making of an application for a policy of insurance;
+
+(D) In the receiving of such an application for a policy of insurance; or
+
+(E) In the receiving of money for such application for a policy of insurance
+
+for the purpose of procuring or attempting to procure the payment of any false or fraudulent claim or other benefit by an insurer;
+
+(2) Receives money for the purpose of purchasing insurance and converts such money to such person’s own benefit;
+
+(3) Issues fake or counterfeit insurance policies, certificates of insurance, insurance identification cards, or insurance binders; or
+
+(4) Makes any false or fraudulent representation as to the death or disability of a policy or certificate holder in any written statement or certificate for the purpose of fraudulently obtaining money or benefit from an insurer
+
+commits the crime of insurance fraud.
+
+(b) Any natural person who knowingly and willfully or with reckless disregard engages in the following activities, either directly or indirectly, as an agent for, as a representative of, or on behalf of an insurer not authorized to transact insurance in this state commits the crime of insurance fraud:
+
+(1) Soliciting, negotiating, procuring, or effectuating insurance or annuity contracts or renewals thereof;
+
+(2) Soliciting, negotiating, procuring, or effectuating any contract relating to benefits or services;
+
+(3) Disseminating information as to coverage or rates;
+
+(4) Forwarding applications;
+
+(5) Delivering policies or contracts;
+
+(6) Inspecting or assessing risk;
+
+(7) Fixing of rates;
+
+(8) Investigating or adjusting claims or losses;
+
+(9) Collecting or forwarding of premiums; or
+
+(10) In any other manner representing or assisting such an insurer in the transaction of insurance with respect to subjects of insurance resident, located, or to be performed in this state.
+
+(c) Any natural person who knowingly and willfully with intent to defraud subscribes, makes, or concurs in making any annual or other statement required by law to be filed with the Commissioner containing any material statement which is false commits the crime of insurance fraud.
+
+(d) In any prosecution under this Code section, the crime shall be considered as having been committed in the county of the purported loss, in the county in which the insurer or the insurer’s agent received the fraudulent or false claim or application, in the county in which money was received for the fraudulent application, or in any county where any act in furtherance of the criminal scheme was committed.
+
+(e) A natural person convicted of a violation of this Code section shall be guilty of a felony and shall be punished by imprisonment for not less than two nor more than ten years, or by a fine of not more than $10,000.00, or both.
+
+(f) Subsection (b) of this Code section shall not apply to a contract of insurance entered into in accordance with Article 2 of Chapter 5 of this title.
+
+*History:* Code 1933, § 56-9910, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1985, p. 723, § 1; Ga. L. 1991, p. 1608, § 1.1; Ga. L. 1997, p. 1296, § 1; Ga. L. 1998, p. 1064, § 1; Ga. L. 2003, p. 387, § 1.2; Ga. L. 2003, p. 641, § 1; Ga. L. 2004, p. 754, § 1A.
+
+<!-- section us-ga/statutes/33/33-1-9.1 -->
+<a name="33-1-9.1"></a>
+
+## O.C.G.A. § 33-1-9.1. Crimes of staging a collision or filing a fraudulent claim; penalty.
+
+<sub>[us-ga/statutes/33/33-1-9.1](#33-1-9.1)</sub>
+
+(a) A person shall be guilty of the crime of staging a collision when, with intent to commit insurance fraud as defined in Code Section 33-1-9, such person does any of the following:
+
+(1) Intentionally causes or attempts to cause a motor vehicle collision; or
+
+(2) Engages in a scheme to fabricate evidence of a motor vehicle collision that did not occur.
+
+Staging a collision shall constitute a felony punishable by no less than one year nor more than five years’ imprisonment.
+
+(b) A person shall be guilty of the crime of aggravated staging of a collision when, with intent to commit insurance fraud as defined in Code Section 33-1-9, such person commits acts in violation of subsection (a) of this Code section which result in serious personal injury to another. Aggravated staging of a collision shall constitute a felony punishable by no less than two years nor more than ten years’ imprisonment.
+
+(c) A person shall be guilty of the crime of making a fraudulent claim related to a staged collision when such person makes, or assists in making, a claim for insurance benefits of any type or brings, or assists in bringing, a civil lawsuit against another seeking monetary damages with knowledge that the injuries for which insurance benefits or monetary damages are sought resulted from a staged collision, or seeks to obtain any benefit to which such claimant is not legally entitled. Making a fraudulent claim related to a staged collision shall constitute a felony and shall be punishable by no less than one year nor more than five years’ imprisonment.
+
+*History:* Code 1981, § 33-1-9.1 , enacted by Ga. L. 2019, p. 147, § 1/HB 353; Ga. L. 2020, p. 493, § 33/SB 429; Ga. L. 2021, p. 922, § 33/HB 497.
+
+<!-- section us-ga/statutes/33/33-1-10 -->
+<a name="33-1-10"></a>
+
+## O.C.G.A. § 33-1-10. Limitations upon right to choose funeral services for insured.
+
+<sub>[us-ga/statutes/33/33-1-10](#33-1-10)</sub>
+
+It shall be unlawful for any insurer to designate in any policy, contract, certificate, or otherwise the person, firm, or corporation to conduct the funeral of the insured; or to organize, promote, or operate any enterprise or plan; or to enter into any contract with such insured or with any other person, which plan or contract tends to limit or restrict the freedom of choice in the open market of the person or persons having the legal right of such choice regarding contracts, purchases, and arrangements with reference to any part of a funeral service for such insured.
+
+*History:* Code 1933, § 56-9902, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2000, p. 136, § 33.
+
+<!-- section us-ga/statutes/33/33-1-11 -->
+<a name="33-1-11"></a>
+
+## O.C.G.A. § 33-1-11. Entry into contracts by life insurers with funeral directors or undertakers for conduct of funerals of persons insured.
+
+<sub>[us-ga/statutes/33/33-1-11](#33-1-11)</sub>
+
+It shall be unlawful for any insurer writing any type of life insurance, by whatever term described, upon the lives of citizens of this state to enter into any contract with any funeral director or undertaker, providing that such funeral director or undertaker shall conduct the funeral of persons insured by such insurer.
+
+*History:* Code 1933, § 56-9904, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-1-12 -->
+<a name="33-1-12"></a>
+
+## O.C.G.A. § 33-1-12. Entry into contracts by life insurers for provision of funeral merchandise or services to persons insured.
+
+<sub>[us-ga/statutes/33/33-1-12](#33-1-12)</sub>
+
+It shall be unlawful for any insurer writing any type of life insurance upon the lives of citizens of this state to enter into any contract with any citizen of this state contracting and agreeing to furnish funeral merchandise or services upon the death of any person insured.
+
+*History:* Code 1933, § 56-9905, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-1-13 -->
+<a name="33-1-13"></a>
+
+## O.C.G.A. § 33-1-13. Receiving of compensation from undertakers on account of employment; giving of compensation by undertakers.
+
+<sub>[us-ga/statutes/33/33-1-13](#33-1-13)</sub>
+
+No person, firm, or corporation engaged in the life insurance business shall contract for or receive any compensation or gratuity, directly or indirectly, on account of the employment of any undertaker in connection with a burial or preparation for burial of any person whose life is insured by said company; and no undertaker shall give or agree to give any such compensation or commission to such person, firm, or corporation engaged in the insurance business.
+
+*History:* Ga. L. 1933, p. 186, § 1; Code 1933, § 56-9907; Code 1933, § 56-9903, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 337, § 1-5/SB 132.
+
+<!-- section us-ga/statutes/33/33-1-14 -->
+<a name="33-1-14"></a>
+
+## O.C.G.A. § 33-1-14. Regulation of certain persons providing coverage for medical or dental services.
+
+<sub>[us-ga/statutes/33/33-1-14](#33-1-14)</sub>
+
+(a) Notwithstanding any other provision of law and except as provided in this Code section, any person, other than an authorized insurer, the state and its instrumentalities, or political subdivisions of the state and their instrumentalities, who provides coverage in this state for medical, surgical, chiropractic, physical therapy, optometry, speech pathology, podiatry, audiology, psychology, pharmaceutical, dental, or hospital services, whether such coverage is by direct payment, reimbursement, or otherwise, shall be presumed to be subject to the jurisdiction of the Department of Insurance, unless the person shows that, while providing coverage for such services, such person is subject to the jurisdiction of an insurance supervisory official of another state or specifically subject to the exclusive jurisdiction of the federal government.
+
+(b) Any person may show that such person is subject to the jurisdiction of an insurance supervisory official of another state or specifically subject to the exclusive jurisdiction of the federal government by providing to the Commissioner the appropriate certificate, license, or document, issued by the insurance supervisory official of another state or specifically issued to such person by an appropriate official or agency of the federal government which permits such person to provide such coverages.
+
+(c) Any such person who is unable to show under subsection (b) of this Code section that such person is subject to the jurisdiction of an insurance supervisory official of another state or specifically subject to the exclusive jurisdiction of the federal government shall submit to an examination by the Commissioner to determine the organization and solvency of the person and to determine whether or not such person complies with the applicable provisions of this title.
+
+(d) Any person unable to show under subsection (b) of this Code section that such person is subject to the jurisdiction of an insurance supervisory official of another state or specifically subject to the exclusive jurisdiction of the federal government shall be subject to all appropriate provisions of this title regarding the conduct of such person’s business.
+
+(e)
+
+(1) Any production agency or administrator which advertises, sells, transacts, or administers the coverage in this state described in subsection (a) of this Code section and which is required to submit to an examination by the Commissioner under subsection (c) of this Code section shall, if said coverage is not fully insured or otherwise fully covered by an authorized insurer, advise every purchaser, prospective purchaser, and covered person of such lack of insurance or other coverage.
+
+(2) Any administrator which advertises or administers the coverage in this state described in subsection (a) of this Code section and which is required to submit to an examination by the Commissioner under subsection (c) of this Code section shall advise any production agency of the elements of the coverage, including the amount of “stop-loss” insurance in effect.
+
+(f) As used in this Code section, the term “authorized insurer” means any insurer authorized to sell accident and sickness policies, subscriber contracts, certificates, or agreements of any form under Chapter 15, 20, 21, 29, or 30 of this title.
+
+*History:* Code 1981, § 33-1-14 , enacted by Ga. L. 1985, p. 723, § 2; Ga. L. 1987, p. 3, § 33; Ga. L. 2019, p. 337, § 1-6/SB 132.
+
+<!-- section us-ga/statutes/33/33-1-15 -->
+<a name="33-1-15"></a>
+
+## O.C.G.A. § 33-1-15. Affidavit that insured’s motor vehicle stolen.
+
+<sub>[us-ga/statutes/33/33-1-15](#33-1-15)</sub>
+
+(a) In any case where an insured has executed an affidavit affirming that such insured’s motor vehicle has been stolen, the insurer shall be required to accept by-hand delivery of such affidavit from such insured.
+
+(b) It shall be unlawful for any person who executes the affidavit provided for in subsection (a) of this Code section knowing that it purports to be an acknowledgment of a lawful oath or affirmation to hand deliver such affidavit if such person knowingly and willfully made a false statement in such affidavit.
+
+(c) Any person who violates subsection (b) of this Code section shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one nor more than five years or by a fine of not more than $10,000.00, or both.
+
+*History:* Code 1981, § 33-1-15 , enacted by Ga. L. 1989, p. 328, § 1.
+
+<!-- section us-ga/statutes/33/33-1-16 -->
+<a name="33-1-16"></a>
+
+## O.C.G.A. § 33-1-16. Investigation of fraudulent insurance act; collection of evidence; immunity from liability; public inspection; enforcement.
+
+<sub>[us-ga/statutes/33/33-1-16](#33-1-16)</sub>
+
+(a) For the purposes of this Code section, a person commits a “fraudulent insurance act” if he:
+
+(1) Knowingly and with intent to defraud presents, causes to be presented, or prepares with knowledge or belief that it will be presented, to or by an insurer, purported insurer, broker, or any agent thereof, any written statement as part of, or in support of, an application for the issuance of, or the rating of, an insurance policy, or a claim for payment or other benefit pursuant to an insurance policy, which he knows to contain materially false information concerning any fact material thereto or if he conceals, for the purpose of misleading another, information concerning any fact material thereto; or
+
+(2) Knowingly and willfully transacts any contract, agreement, or instrument which violates this title.
+
+(b) If, by his own inquiries or as a result of information received, the Commissioner has reason to believe that a person has engaged in, or is engaging in, a fraudulent insurance act, the Commissioner may administer oaths and affirmations, request the attendance of witnesses or proffering of matter, and collect evidence. The Commissioner shall not compel the attendance of any person or matter in any such investigation except pursuant to subsection (d) of this Code section.
+
+(c) If matter that the Commissioner seeks to obtain by request is located outside the state, the person so requested may make it available to the Commissioner or his representative to examine the matter at the place where it is located. The Commissioner may designate representatives, including officials of the state in which the matter is located, to inspect the matter on his behalf, and he may respond to similar requests from officials of other states.
+
+(d)
+
+(1) The Commissioner may request that an individual who refuses to comply with any such request be ordered by the superior court to provide the testimony or matter. The court shall not order such compliance unless the Commissioner has demonstrated to the satisfaction of the court that the testimony of the witness or the matter under request has a direct bearing on the commission of a fraudulent insurance act or is pertinent or necessary to further such investigation.
+
+(2) Except in a prosecution for perjury, an individual who complies with a court order to provide testimony or matter after asserting a privilege against self-incrimination, to which he is entitled by law, may not be subjected to a criminal proceeding or to a civil penalty with respect to the act concerning which he is required to testify or produce relevant matter.
+
+(3) In the absence of fraud or bad faith, a person is not subject to civil liability for libel, slander, or any other relevant tort by virtue of filing reports, without malice, or furnishing other information, without malice, required by this Code section or required by the Commissioner under the authority granted in this Code section, and no civil cause of action of any nature shall arise against such person:
+
+(A) For any information relating to suspected fraudulent insurance acts furnished to or received from law enforcement officials, their agents, or employees;
+
+(B) For any such information relating to suspected fraudulent insurance acts furnished to or received from other persons subject to the provisions of this title; or
+
+(C) For any such information furnished in reports to the Commissioner or the National Association of Insurance Commissioners.
+
+(4) The Commissioner or any employee or agent is not subject to civil liability for libel, slander, or any other relevant tort, and no civil cause of action of any nature exists against such persons by virtue of the execution of activities or duties of the Commissioner under this Code section or by virtue of the publication of any report or bulletin related to the activities or duties of the Commissioner under this Code section.
+
+(5) This Code section does not abrogate or modify in any way any common law or statutory privilege or immunity heretofore enjoyed by any person.
+
+(e) The papers, documents, reports, or evidence relative to the subject of an investigation under this Code section shall not be subject to public inspection for so long as the Commissioner deems reasonably necessary to complete the investigation, to protect the person investigated from unwarranted injury, or to be in the public interest. Further, such papers, documents, reports, or evidence relative to the subject of an investigation under this Code section shall not be subject to subpoena until opened for public inspection by the Commissioner, unless the Commissioner consents, or until, after notice to the Commissioner and a hearing, a superior court determines the Commissioner would not be unnecessarily hindered by such subpoena. The Commissioner or his employees or agents shall not be subject to subpoena in civil actions by any court of this state to testify concerning any matter of which they have knowledge pursuant to pending investigations of fraudulent insurance acts.
+
+(f) Any person, other than an insurer, agent, or other person licensed under this title, or an employee thereof, having knowledge of or who believes that a fraudulent insurance act is being or has been committed may send to the Commissioner a report of information pertinent to such knowledge of or belief and such additional information relative thereto as the Commissioner may request. Any insurer, agent, or other person licensed under this title, or an employee thereof, having knowledge of or who believes that a fraudulent insurance act is being or has been committed shall send to the Commissioner a report or information pertinent to such knowledge or belief and such additional information relative thereto as the Commissioner or his employees or agents may require. The Commissioner or his employees or agents shall review such information or reports as, in the judgment of the Commissioner or such employees or agents, may require further investigation. The Commissioner shall then cause an investigation of the facts surrounding such information or report to be made to determine the extent, if any, to which a fraudulent insurance act is being committed and shall report any alleged violations of law which the investigations disclose to the appropriate prosecuting attorney having jurisdiction with respect to any such violation. If prosecution by the prosecuting attorney is not begun within 90 days of the report, the prosecuting attorney shall inform the Commissioner of the reasons for the lack of prosecution.
+
+(g) Notwithstanding the provisions of subsection (f) of this Code section, when an insurer or an insured knows or has reasonable grounds to believe that a person committed a fraudulent insurance act and which the insurer reasonably believes not to have been reported to a law enforcement agency in this state, then, for the purpose of notification and investigation, the insurer or an agent authorized by an insurer to act on its behalf or the insured may notify such law enforcement agency of such knowledge or reasonable belief and provide such information relevant to the fraudulent insurance act, including, but not limited to, insurance policy information, including the application for insurance; policy premium payment records; history of previous claims made by the insured; and other information relating to the investigation of the claim, including statements of any person, proofs of loss, and notice of loss. In the absence of fraud or bad faith, no insurer or agent authorized by an insurer to act on its behalf, law enforcement agency, or their respective employees or an insured shall be subject to any civil liability for libel, slander, or related cause of action by virtue of filing reports or for releasing or receiving any information pursuant to this subsection. For the purposes of this Code section, the term “law enforcement agency” shall mean and include any federal, state, county, or consolidated police or law enforcement department and any prosecuting official of the federal, state, county, local, or consolidated government. For the purposes of this Code section, the term “insured” shall mean and include any person who is a named insured or beneficiary under a policy or contract of insurance or a person who is not a named insured or beneficiary under a policy or contract of insurance due to the fraudulent action of another but who in good faith believes himself to be such an insured or beneficiary.
+
+(h) Personnel employed by the Commissioner under this Code section shall have the power to make arrests for criminal violations established as a result of investigations only. The general laws applicable to arrests by peace officers of this state shall also be applicable to such personnel. Such personnel shall have the power to execute arrest warrants and search warrants for the same criminal violations; to serve subpoenas issued for the examination, investigation, and trial of all offenses determined by their investigations; and to arrest upon probable cause without warrant any person found in the act of violating any of the provisions of applicable laws. Personnel empowered to make arrests under this Code section shall be empowered to carry firearms or other weapons in the performance of their duties. It is unlawful for any person to resist an arrest authorized by this Code section or in any manner to interfere, either by abetting or assisting such resistance or otherwise interfering, with personnel employed by the Commissioner under this Code section in the duties imposed upon them by law.
+
+*History:* Code 1981, § 33-1-16 , enacted by Ga. L. 1990, p. 1477, § 1; Ga. L. 1991, p. 1608, §§ 1.2, 1.3.
+
+<!-- section us-ga/statutes/33/33-1-16.1 -->
+<a name="33-1-16.1"></a>
+
+## O.C.G.A. § 33-1-16.1. Excessive, fraudulent, or high-tech drug testing of certain individuals as fraudulent insurance act.
+
+<sub>[us-ga/statutes/33/33-1-16.1](#33-1-16.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “High-tech drug testing” means testing an individual’s specimen for more than one substance and billing and receiving payment separately for each substance tested.
+
+(2) “Person” means an individual, any person who provides coverage under Code Section 33-1-14, and any owner, manager, medical practitioner, employee, or other party involved in a fraudulent insurance act prohibited by this Code section.
+
+(b)
+
+(1) For purposes of this Code section, a person commits a fraudulent insurance act if he or she knowingly and with intent to defraud, presents, causes to be presented, or prepares with knowledge or belief that it will be presented, any billing for excessive testing, fraudulent testing, or high-tech drug testing in the treatment of the elderly, the disabled, or any individual affected by pain, substance abuse, addiction, or any related disorder, to or by an insurer, broker, or any agent thereof, or directly or indirectly to an insured or uninsured patient.
+
+(2) Such billing as provided for in paragraph (1) of this subsection shall include, but shall not be limited to:
+
+(A) Upcoding that results in billing for more expensive services or procedures than were actually provided or performed;
+
+(B) For patients undergoing drug abuse treatment, unbundling of such billing whereby a drug test from a single sample that detects a variety of narcotics is separated into multiple tests and billed separately;
+
+(C) Billing an individual for multiple copayment amounts;
+
+(D) Billing for drug testing that was not performed; and
+
+(E) Billing for an excessive number of drug tests that are found to be medically unnecessary for the treatment.
+
+(c) If, by his or her own inquiries or as a result of information received, the Commissioner has reason to believe that a person has engaged in or is engaging in a fraudulent insurance act under this Code section, the Commissioner shall have all the powers and duties pursuant to Code Section 33-1-16 to investigate such matter.
+
+(d) A natural person convicted of a violation of this Code section shall be guilty of a misdemeanor and shall be punished by imprisonment for not more than 12 months, by a fine of not more than $1,000.00 per violation, or both.
+
+(e) This Code section shall not supersede any investigation audit which involves fraud, willful misrepresentation, or abuse under Article 7 of Chapter 4 of Title 49 or any other statutory provisions which authorize investigation relating to insurance.
+
+*History:* Code 1981, § 33-1-16.1 , enacted by Ga. L. 2021, p. 436, § 2/SB 4.
+
+<!-- section us-ga/statutes/33/33-1-17 -->
+<a name="33-1-17"></a>
+
+## O.C.G.A. § 33-1-17. Special Insurance Fraud Fund.
+
+<sub>[us-ga/statutes/33/33-1-17](#33-1-17)</sub>
+
+(a) The General Assembly finds that the proper and expeditious investigation and prosecution of fraudulent insurance acts are beneficial to the public interest. The General Assembly further finds that proper investigation of fraudulent insurance acts, followed by vigorous prosecution of insurance fraud, will bring about lower insurance rates for the citizens of this state.
+
+(b) There is created a Special Insurance Fraud Fund for the purpose of funding the investigation and prosecution of insurance fraud.
+
+(c)
+
+(1) The Commissioner shall prepare, on an annual basis, a separate budget request to the General Assembly which sets forth the anticipated cost and expense of funding the investigation and prosecution of insurance fraud in this state for the ensuing 12 months. Such budget request shall set forth the annual cost and expense of the investigation and prosecution of insurance fraud in Georgia for the preceding 12 months.
+
+(2) There is imposed upon each foreign, alien, and domestic insurance company doing business in the state an annual assessment under a formula to be established by regulation promulgated by the Commissioner. The formula shall be calculated such that the total proceeds paid or collected from such assessments for any year shall not exceed the amounts appropriated by the General Assembly pursuant to paragraph (3) of this subsection, which appropriation shall be based upon the budget request setting forth the applicable annual cost and expense of the investigation and prosecution of insurance fraud in Georgia submitted by the Commissioner. Such assessments may be measured by kind of company, kind of insurance, income, volume of transactions, or such other factors as the Commissioner determines appropriate. Assessments based on the annual appropriation shall be due on September 1 of the year of the assessment. Any insurance company which fails to report and pay any such assessment shall be subject to penalties and interest as provided by subsection (d) of Code Section 33-8-6. The Commissioner shall provide by regulation for such other terms and conditions for the payment or collection of such assessments as may be necessary to ensure the proper payment and collection thereof. Notwithstanding the foregoing, the provisions of this Code section shall not apply to an agency captive insurance company, dormant captive insurance company, industrial insured captive insurance company, sponsored captive insurance company (including a protected cell thereof), or pure captive insurance company. Foreign and alien captive insurance companies doing business in Georgia shall, however, pay a fixed amount of $100.00 per year into the Special Insurance Fraud Fund without regard to the amount of the Georgia premium written by such foreign or alien captive. No additional amount shall be assessed against the foreign or alien captive insurance company.
+
+(3) The General Assembly may appropriate funds to the department for the investigation of insurance fraud and for the funding of the prosecution of insurance fraud. The Commissioner is authorized to use such funds for investigation of insurance fraud and to reimburse prosecuting attorneys for some or all of the costs of retaining assistant prosecuting attorneys to prosecute insurance fraud cases. The Commissioner shall provide by regulation for such other terms and conditions for the use of the funds for the investigation, reimbursement, and prosecution contemplated by the terms of this paragraph.
+
+(d) Insurers shall make personnel involved in investigating insurance fraud and any files relating to insurance fraud investigation available to the Commissioner, the Attorney General, local prosecuting officials, special prosecuting attorneys, or other law enforcement agencies as needed in order to further the investigation and prosecution of insurance fraud. Information supplied by an insurer and contained in such files shall upon receipt become part of the investigative file and subject to the provisions of Code Section 50-18-72. The insurer and its employees and agents shall be entitled to immunity as provided in Code Section 33-1-16.
+
+(e) Any expenses incurred by insurers as a result of this Code section shall be defrayed by such insurers from their own funds and shall not be borne by the state or by the Special Insurance Fraud Fund.
+
+*History:* Code 1981, § 33-1-17 , enacted by Ga. L. 1995, p. 1242, § 1; Ga. L. 2019, p. 337, § 1-7/SB 132; Ga. L. 2019, p. 533, § 2-15/HB 99; Ga. L. 2020, p. 140, § 1/HB 893.
+
+<!-- section us-ga/statutes/33/33-1-18 -->
+<a name="33-1-18"></a>
+
+## O.C.G.A. § 33-1-18. Housing tax credit for qualified projects; rules and regulations.
+
+<sub>[us-ga/statutes/33/33-1-18](#33-1-18)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Federal housing tax credit” means the federal tax credit as provided in Section 42 of the Internal Revenue Code of 1986, as amended.
+
+(2) “Median income” means those incomes that are determined by the federal Department of Housing and Urban Development guidelines and adjusted for family size.
+
+(3) “Project” means a housing project that has restricted rents that do not exceed 30 percent of median income for at least 40 percent of its units occupied by persons or families having incomes of 60 percent or less of the median income or at least 20 percent of the units occupied by persons or families having incomes of 50 percent or less of the median income.
+
+(4) “Qualified basis” means that portion of the tax basis of a qualified Georgia project eligible for the federal housing tax credit, as that term is defined in Section 42 of the Internal Revenue Code of 1986, as amended.
+
+(5) “Qualified Georgia project” means a qualified low-income building as that term is defined in Section 42 of the Internal Revenue Code of 1986, as amended, that is located in Georgia.
+
+(b)
+
+(1) A tax credit against the taxes imposed under Code Sections 33-5-31, 33-8-4, and 33-40-5, to be termed the Georgia housing tax credit, shall be allowed with respect to each qualified Georgia project placed in service after January 1, 2001. The amount of such credit shall, when combined with the total amount of credit authorized under Code Section 48-7-29.6, in no event exceed an amount equal to the federal housing tax credit allowed with respect to such qualified Georgia project.
+
+(2)
+
+(A) If under Section 42 of the Internal Revenue Code of 1986, as amended, a portion of any federal housing tax credit taken on a project is required to be recaptured as a result of a reduction in the qualified basis of such project, the taxpayer claiming any state tax credit with respect to such project shall also be required to recapture a portion of any state tax credit authorized by this Code section. The state recapture amount shall be equal to the proportion of the state tax credit claimed by the taxpayer that equals the proportion the federal recapture amount bears to the original federal housing tax credit amount subject to recapture. The tax credit under this Code section shall not be subject to recapture if such recapture is due solely to the sale or transfer of any direct or indirect interest in such qualified Georgia project.
+
+(B) In the event that recapture of any Georgia housing tax credit is required, any amended return submitted to the Commissioner as provided in this Code section shall include the proportion of the state tax credit required to be recaptured, the identity of each taxpayer subject to the recapture, and the amount of tax credit previously allocated to such taxpayer.
+
+(3) In no event shall the total amount of the tax credit under this Code section for a taxable year exceed the taxpayer’s tax liability under Code Sections 33-5-31, 33-8-4, and 33-40-5. Any unused tax credit shall be allowed to be carried forward to apply to the taxpayer’s next three succeeding years’ tax liability. No such tax credit shall be allowed the taxpayer against prior years’ tax liability.
+
+(4) The tax credit allowed under this Code section, and any recaptured tax credit, shall be allocated among some or all of the partners, members, or shareholders of the entity owning the project in any manner agreed to by such persons, whether or not such persons are allocated or allowed any portion of the federal housing tax credit with respect to the project.
+
+(c) The commissioner and the state department designated by the Governor as the state housing credit agency for purposes of Section 42(h) of the Internal Revenue Code of 1986, as amended, shall each be authorized to promulgate any rules and regulations necessary to implement and administer this Code section.
+
+*History:* Code 1981, § 33-1-18 , enacted by Ga. L. 2001, p. 1181, § 2; Ga. L. 2002, p. 415, § 33; Ga. L. 2003, p. 640, § 1.
+
+<!-- section us-ga/statutes/33/33-1-19 -->
+<a name="33-1-19"></a>
+
+## O.C.G.A. § 33-1-19. [Reserved] Special Advisory Commission on Mandated Health Insurance Benefits.
+
+<sub>[us-ga/statutes/33/33-1-19](#33-1-19)</sub>
+
+[No text in source]
+
+*History:* Repealed by Ga. L. 2019, p. 919, § 13-1/HB 553, effective July 1, 2019.
+
+<!-- section us-ga/statutes/33/33-1-20 -->
+<a name="33-1-20"></a>
+
+## O.C.G.A. § 33-1-20. Health care sharing ministry.
+
+<sub>[us-ga/statutes/33/33-1-20](#33-1-20)</sub>
+
+(a) As used in this Code section, the term “health care sharing ministry” means a faith based, nonprofit organization that is tax exempt under the Internal Revenue Code which:
+
+(1) Limits its participants to those who are of a similar faith;
+
+(2) Acts as a facilitator among participants who have financial or medical needs and matches those participants with other participants with the present ability to assist those with financial or medical needs in accordance with criteria established by the health care sharing ministry;
+
+(3) Provides for the financial or medical needs of a participant through contributions from one participant to another;
+
+(4) Provides amounts that participants may contribute with no assumption of risk or promise to pay among the participants and no assumption of risk or promise to pay by the health care sharing ministry to the participants;
+
+(5) Provides a written monthly statement to all participants that lists the total dollar amount of qualified needs submitted to the health care sharing ministry, as well as the amount actually published or assigned to participants for their contribution; and
+
+(6) Provides a written disclaimer on or accompanying all applications and guideline materials distributed by or on behalf of the organization that reads, in substance: “Notice: The organization facilitating the sharing of medical expenses is not an insurance company, and neither its guidelines nor plan of operation is an insurance policy. Whether anyone chooses to assist you with your medical bills will be totally voluntary because no other participant will be compelled by law to contribute toward your medical bills. As such, participation in the organization or a subscription to any of its documents should never be considered to be insurance. Regardless of whether you receive any payment for medical expenses or whether this organization continues to operate, you are always personally responsible for the payment of your own medical bills.”
+
+(b) A health care sharing ministry which has entered into a health care cost-sharing arrangement with its participants shall not be considered an insurance company, health maintenance organization, or health benefit plan of any class, kind, or character and shall not be subject to any laws respecting insurance companies, health maintenance organizations, or health benefit plans of any class, kind, or character in this state or subject to regulation under such laws, including, but not limited to, the provisions of this title, and shall not be subject to the jurisdiction of the Commissioner of Insurance.
+
+*History:* Code 1981, § 33-1-20 , enacted by Ga. L. 2011, p. 350, § 1/HB 248; Ga. L. 2020, p. 493, § 33/SB 429.
+
+<!-- section us-ga/statutes/33/33-1-21 -->
+<a name="33-1-21"></a>
+
+## O.C.G.A. § 33-1-21. Certain subscription agreements for prepaid air ambulance service not contract of insurance; definitions.
+
+<sub>[us-ga/statutes/33/33-1-21](#33-1-21)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Air ambulance” means any rotary-wing aircraft used or intended to be used for hire for transportation of sick or injured persons who may need medical attention during transport.
+
+(2) “Air ambulance service” means the for hire providing of emergency care and transportation by means of an air ambulance for an injured or sick person to or from a place where medical or hospital care is furnished.
+
+(3) “Membership fees” means amounts collected by a membership provider as consideration for a membership subscription.
+
+(4) “Membership provider” means an entity that is licensed to provide air ambulance services pursuant to Chapter 11 of Title 31.
+
+(5) “Membership subscription” means an agreement where a membership provider’s charges to a subscription member for air ambulance services are discounted or are prepaid, but only for charges that are not otherwise covered by a third party.
+
+(6) “Subscription member” means an individual who is the beneficiary of a membership subscription.
+
+(b)
+
+(1) The solicitation of membership subscriptions, the acceptance of applications for membership subscriptions, the charging of membership fees, and the furnishing of prepaid or discounted air ambulance service to subscription members by a membership provider shall not constitute the writing of insurance.
+
+(2) A membership subscription shall not constitute a contract of insurance.
+
+*History:* Code 1981, § 33-1-21 , enacted by Ga. L. 2011, p. 350, § 1/HB 248; Ga. L. 2020, p. 493, § 33/SB 429.
+
+<!-- section us-ga/statutes/33/33-1-22 -->
+<a name="33-1-22"></a>
+
+## O.C.G.A. § 33-1-22. English language version of policy controls.
+
+<sub>[us-ga/statutes/33/33-1-22](#33-1-22)</sub>
+
+In the event of a dispute or complaint wherein an insurer provided any material in a language other than English, the English language version of the policy, as that term is defined in Code Section 33-24-1, shall control the resolution of such dispute or complaint; provided, however, that nothing contained in this Code section shall abrogate or supersede the provisions set forth in Chapter 6 of this title, relating to unfair trade practices.
+
+*History:* Code 1981, § 33-1-22 , enacted by Ga. L. 2012, p. 1350, § 8A/HB 1067.
+
+<!-- section us-ga/statutes/33/33-1-23 -->
+<a name="33-1-23"></a>
+
+## O.C.G.A. § 33-1-23. Establishment of exchange.
+
+<sub>[us-ga/statutes/33/33-1-23](#33-1-23)</sub>
+
+(a) As used in this Code section, the term “exchange” shall have the same meaning provided for in paragraph (1) of Code Section 33-23-201.
+
+(b) No department, agency, instrumentality, or political subdivision of this state shall:
+
+(1) Establish any program; promulgate any rule, policy, guideline, or plan; or change any program, rule, policy, or guideline to implement, establish, create, administer, or otherwise operate an exchange; or
+
+(2) Apply for, accept, or expend federal moneys related to the creation, implementation, or operation of an exchange.
+
+(c) Nothing in this Code section shall apply to the Commissioner of Insurance in the implementation or enforcement of the provisions of Article 3 of Chapter 23 of this title.
+
+(d) Neither the state nor any department, agency, bureau, authority, office, or other unit of the state, including the University System of Georgia and its member institutions, nor any political subdivision of the state shall establish, create, implement, or operate a navigator program or its equivalent as defined in Code Section 33-23-201; provided, however, that any grant regarding a navigator program in effect on April 15, 2014, shall be permitted to continue for the term of such grant but shall then terminate upon the expiration of the term of such grant and shall not be renewed, notwithstanding any provision contained within such grant allowing for automatic renewal under certain circumstances.
+
+(e) Nothing in this Code section shall be construed to preclude the state from participating in any Medicaid program.
+
+*History:* Code 1981, § 33-1-23 , enacted by Ga. L. 2014, p. 243, § 1-3/HB 943; Ga. L. 2020, p. 493, § 33/SB 429.
+
+<!-- section us-ga/statutes/33/33-1-24 -->
+<a name="33-1-24"></a>
+
+## O.C.G.A. § 33-1-24. Insurance requirements for transportation network companies and their drivers.
+
+<sub>[us-ga/statutes/33/33-1-24](#33-1-24)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Personal vehicle” means a registered motor vehicle that is used by a transportation network company driver in connection with providing services for a transportation network company.
+
+(2) “Transportation network company” means a corporation, partnership, sole proprietorship, or other entity that uses a digital network or other means to connect customers to transportation network company drivers for the purposes of providing transportation for compensation, including, but not limited to, payment, donation, or other item of value. The term shall not include emergency or nonemergency medical transports.
+
+(3) “Transportation network company customer” or “customer” means an individual who uses a transportation network company to connect with a driver to obtain services in such driver’s personal vehicle, from an agreed upon point of departure to an agreed upon destination.
+
+(4) “Transportation network company driver” or “driver” means an individual who uses or permits to be used his or her personal vehicle to provide transportation network company services. Such driver need not be an employee of a transportation network company.
+
+(5) “Transportation network company services” or “services” means:
+
+(A) The period of time a driver is logged on to the transportation network company’s digital network and available to accept a ride request until the driver is logged off, except for that time period described in subparagraph (B) of this paragraph; and
+
+(B) The period of time a driver accepts a ride request on the transportation network company’s digital network until the driver completes the transaction or the ride is complete, whichever is later.
+
+Transportation network company services shall not include transportation provided using a taxi, a limousine carrier as defined in Code Section 40-1-151, or any other commercially registered motor vehicle and commercially licensed driver.
+
+(b) A transportation network company shall maintain or cause to be maintained a primary motor vehicle insurance policy that:
+
+(1) Recognizes the driver as a transportation network company driver and explicitly covers the driver’s provision of transportation network company services as defined in paragraph (5) of subsection (a) of this Code section;
+
+(2) During the time period defined in subparagraph (a)(5)(A) of this Code section, provides a minimum of $100,000.00 for bodily injuries to or death of all persons in any one accident with a maximum of $50,000.00 for bodily injuries to or death of one person and $50,000.00 for loss of or damage to property of others, excluding cargo, in any one accident; and
+
+(3) During the time period defined in subparagraph (a)(5)(B) of this Code section, provides a minimum of $1 million for death, personal injury, and property damage per occurrence and provides uninsured and underinsured motorist coverage of at least $1 million per incident.
+
+(c) The requirements of subsection (b) of this Code section may be satisfied by either:
+
+(1) A commercial motor vehicle insurance policy purchased by the transportation network company or the driver that provides coverage that meets the requirements set forth in subsection (b) of this Code section; or
+
+(2) An insurance rider to, an endorsement of, or an express provision of coverage for transportation network company services within the driver’s personal private passenger motor vehicle insurance policy required by Code Section 40-9-34 which may be combined with an excess policy provided by the transportation network company to meet the requirements set forth in subsection (b) of this Code section.
+
+(d) A transportation network company that purchases an insurance policy to satisfy any of the requirements under subsection (b) of this Code section shall provide the insurance policy to the Commissioner.
+
+(e) An insurance policy required by subsection (b) of this Code section shall be placed with an insurer licensed under this title or with a surplus lines insurer eligible under Chapter 23 of this title.
+
+(f) To the extent the coverage requirements in subsection (b) of this Code section are met by a driver, then such driver shall submit verification of such coverage to the transportation network company. In the event that the insurance maintained by a driver to fulfill the requirements of subsection (b) of this Code section has lapsed or ceases to exist, then the transportation network company shall provide coverage which shall become primary beginning with the first dollar of a claim.
+
+(g)
+
+(1) Nothing in this Code section shall be construed to require a personal vehicle insurance policy to provide primary or excess coverage for transportation network company services.
+
+(2) Insurers that write motor vehicle insurance policies in this state may exclude any and all coverage afforded under the owner’s insurance policy for any loss or injury that occurs while a driver is logged on to a transportation network company’s digital network or while a driver provides transportation network company services. Notwithstanding any other law, a personal vehicle insurer may, at its discretion, offer a personal vehicle insurance policy, or an amendment or endorsement to an existing policy, that covers a driver’s vehicle while being used for transportation network company services during the time period specified in this paragraph, with or without a separate charge, or the policy contains an amendment or an endorsement to provide such coverage, for which a separately stated premium may be charged.
+
+(h) The transportation network company shall comply with the following requirements for each driver:
+
+(1) The driver shall be provided a disclosure from the transportation network company containing:
+
+(A) All information and documentation required for compliance with Code Section 40-6-10 if the transportation network company provides any insurance policy required by subsection (b) of this Code section;
+
+(B) Notice that the driver’s personal vehicle insurance policy may exclude any and all coverage for injuries to the driver and to others and may exclude the duty to defend or indemnify any person or organization for liability for any loss or injury that occurs while providing transportation network company services; and
+
+(C) Notice that the driver’s personal vehicle insurance policy may exclude coverage for damage to the personal vehicle, medical payments coverage, uninsured and underinsured motorist coverage, and other first-party claims;
+
+(2) Such transportation network company shall make the following disclosure to a driver in the driver’s terms of service: “If the vehicle with which you provide transportation network company services has a lien against it, you must notify the lienholder that you provide transportation network company services with such vehicle. Providing such transportation network company services may violate the terms of your contract with the lienholder.”;
+
+(3) The transportation network company shall include the disclosures required by this subsection in the driver’s terms of service in a distinctive clause; and
+
+(4) For purposes of claims coverage investigation and upon request of the transportation network company driver’s personal vehicle insurer, the transportation network company shall provide, within 15 days of such insurer’s request, the date and times at which an accident occurred that involved a transportation network company driver and the precise times in the 12 hours preceding and following the accident that the driver logged on and off the transportation network company network or application or otherwise signified availability to provide transportation network company services. Coverage under a motor vehicle insurance policy maintained by the transportation network company shall not be dependent on a personal vehicle insurer first denying a claim nor shall a personal vehicle insurance policy be required to first deny a claim.
+
+(i) In the event the transportation network company is providing primary insurance coverage under subsection (b) of this Code section, the transportation network company’s insurer shall assume the costs of defense and indemnification. The transportation network company shall notify the driver and the driver’s insurer of any dispute concerning primary coverage within 25 business days of receiving notice of the accident that gives rise to such claim. A personal vehicle insurer that defends or indemnifies a claim against a driver that is excluded under the terms of its policy shall have a right of contribution against other insurers that provide motor vehicle insurance to the same driver in satisfaction of the coverage requirements of this Code section at the time of loss.
+
+(j) In the event the transportation network company is providing primary insurance coverage under subsection (b) of this Code section and the driver or the driver’s insurer is named as a defendant in a civil action for any loss or injury that occurs while a personal vehicle is available to provide transportation network company services, the transportation network company’s insurer shall have the duty to defend and indemnify the driver and the driver’s insurer.
+
+*History:* Code 1981, § 33-1-24 , enacted by Ga. L. 2015, p. 1280, § 1/HB 190; Ga. L. 2016, p. 864, § 33/HB 737.
+
+<!-- section us-ga/statutes/33/33-1-25 -->
+<a name="33-1-25"></a>
+
+## O.C.G.A. § 33-1-25. Georgia Agribusiness and Rural Jobs Act.
+
+<sub>[us-ga/statutes/33/33-1-25](#33-1-25)</sub>
+
+(a) This Code section shall be known and may be cited as the “Georgia Agribusiness and Rural Jobs Act.”
+
+(b) As used in this Code section, the term:
+
+(1) “Affiliate” means an entity that directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control with another entity. For the purposes of this Code section, an entity is “controlled by” another entity if the controlling entity holds, directly or indirectly, the majority voting or ownership interest in the controlled entity or has control over the day-to-day operations of the controlled entity by contract or by law.
+
+(2) “Applicable percentage” means 0 percent for the first two credit allowance dates and 15 percent for the next four credit allowance dates.
+
+(3) “Capital investment” means any equity investment in a rural fund by a rural investor that:
+
+(A) Is acquired after July 1, 2017, at its original issuance solely in exchange for cash;
+
+(B) Has 100 percent of its cash purchase price used by the rural fund to make qualified investments in eligible businesses located in this state by the second anniversary of the initial credit allowance date; and
+
+(C) Is designated by the rural fund as a capital investment under this Code section and is certified by the department pursuant to subsection (e) of this Code section. This term shall include any capital investment that does not meet the provisions of subsection (e)(1)(A) of this Code section if such investment was a capital investment in the hands of a prior holder.
+
+(4) “Credit allowance date” means the date on which a capital investment is made and each of the five anniversary dates of such date thereafter.
+
+(5) “Department” means the Department of Community Affairs.
+
+(6) “Eligible business” means a business that, at the time of the initial qualified investment in the company:
+
+(A) Has less than 250 employees; and
+
+(B)
+
+(i) Has its principal business operations in one or more rural areas in this state; and
+
+(iii) Produces or provides any goods or services produced in Georgia normally used by farmers, ranchers, or producers and harvesters of aquatic products in their business operations, or to improve the welfare or livelihood of such persons, or is involved in the processing and marketing of agricultural products, farm supplies, and input suppliers, or is engaged in agribusiness as defined by the United States Department of Agriculture, or is engaged in manufacturing, health care, technology, transportation, or related services, or if not engaged in such industries, the department determines that such investment will be beneficial to the rural area and the economic growth of the state. Any business which is classified as an eligible business at the time of the initial investment in said business by a rural fund shall remain classified as an eligible business and may receive follow-on investments from any rural fund, and such follow-on investments shall be qualified investments even though such business may not meet the definition of an eligible business at the time of such follow-on investments.
+
+(7) “Eligible distribution” means:
+
+(A) A distribution of cash to one or more equity owners of a rural investor to fully or partially offset a projected increase in the owner’s federal or state tax liability, including any penalties and interest, related to the owner’s ownership, management, or operation of the rural investor;
+
+(B) A distribution of cash as payment of interest and principal on the debt of the rural investor or rural fund; or
+
+(C) A distribution of cash related to the reasonable costs and expenses of forming, syndicating, managing, and operating the rural investor or the rural fund, or a return of equity to affiliates of a rural investor or rural fund. Such distributions may include reasonable and necessary fees paid for professional services, including legal and accounting services, related to the formation and operation of the rural fund and an annual management fee that shall not exceed 2 percent of the rural fund’s qualified investment authority.
+
+(8) “Principal business operations” means the location where at least 60 percent of a business’s employees work or where employees who are paid at least 60 percent of such business’s payroll work. A business that has agreed to relocate employees using the proceeds of a qualified investment to establish its principal business operations in a new location shall be deemed to have its principal business operations in such new location if it satisfies these requirements no later than 180 days after receiving a qualified investment.
+
+(9) “Purchase price” means the amount paid to the rural fund that issues a capital investment which shall not exceed the amount of capital investment authority certified pursuant to subsection (e) of this Code section.
+
+(10) “Qualified investment” means any investment in an eligible business or any loan to an eligible business with a stated maturity date of at least one year after the date of issuance, excluding revolving lines of credit and senior secured debt unless the eligible business has a credit refusal letter or similar correspondence from a depository institution or a referral letter or similar correspondence from a depository institution referring the business to a rural fund; provided that, with respect to any one eligible business, the maximum amount of investments made in such business by one or more rural funds, on a collective basis with all of the businesses’ affiliates, with the proceeds of capital investments shall be the greater of 20 percent of the rural fund’s capital investment authority or $6.5 million, exclusive of investments made with repaid or redeemed investments or interest or profits realized thereon.
+
+(11) “Rural area” means any county of this state that has a population of less than 50,000 according to the latest decennial census of the United States.
+
+(12) “Rural fund” means an entity certified by the department under subsection (e) of this Code section.
+
+(13) “Rural investor” means an entity that makes a capital investment in a rural fund.
+
+(14) “State tax liability” means any liability incurred by any entity under Code Sections 33-3-26 and 33-8-4 or Code Sections 48-7-21 and 48-7-27, or, if such taxes are eliminated or reduced, the term shall also mean any tax liability imposed on an entity or other person that had tax liability under the laws of this state.
+
+(c) Upon making a capital investment in a rural fund, a rural investor earns a vested right to a credit against such entity’s state tax liability that may be utilized on each credit allowance date of such capital investment in an amount equal to the applicable percentage for such credit allowance date multiplied by the purchase price paid to the rural fund for the capital investment. The amount of the credit claimed by a rural investor shall not exceed the amount of such entity’s state tax liability for the tax year for which the credit is claimed. Any amount of credit that a rural investor is prohibited from claiming in a taxable year as a result of this Code section may be carried forward for use in any subsequent taxable year. It is the intent of this Act that a rural investor claiming a credit under this Code section is not required to pay any additional tax that may arise as a result of claiming such credit.
+
+(d) No credit claimed under this Code section shall be refundable or saleable on the open market. Credits earned by or allocated to a partnership, limited liability company, or S-corporation may be allocated to the partners, members, or shareholders of such entity for their direct use in accordance with the provisions of any agreement among such partners, members, or shareholders, and a rural fund must notify the department of the names of the entities that are eligible to utilize credits pursuant to an allocation of credits or a change in allocation of credits or due to a transfer of a capital investment upon such allocation, change, or transfer. Such allocation shall be not considered a sale for purposes of this Code section.
+
+(e)
+
+(1) A rural fund that seeks to have an equity investment certified as a capital investment and eligible for credits under this Code section shall apply to the department. The department shall begin accepting applications within 90 days of July 1, 2017. The rural fund shall include the following:
+
+(A) The amount of capital investment requested;
+
+(B) A copy of the applicant’s or an affiliate of the applicant’s license as a rural business investment company under 7 U.S.C. Section 2009cc or as a small business investment company under 15 U.S.C. Section 681 and a certificate executed by an executive officer of the applicant attesting that such license remains in effect and has not been revoked;
+
+(C) Evidence that, as of the date the application is submitted, the applicant or affiliates of the applicant have invested at least $100 million in nonpublic companies located in rural areas within the United States;
+
+(D) An estimate of the number of jobs that will be created or retained in this state as a result of the applicant’s qualified investments;
+
+(E) A business plan that includes a revenue impact assessment projecting state and local tax revenue to be generated by the applicant’s proposed qualified investments prepared by a nationally recognized, third-party, independent economic forecasting firm using a dynamic economic forecasting model that analyzes the applicant’s business plan over the ten years following the date the application is submitted to the department; and
+
+(F) A nonrefundable application fee of $5,000.00 payable to the department.
+
+(2) Within 30 days after receipt of a completed application, the department shall grant or deny the application in full or in part. The department shall deny the application if:
+
+(A) The applicant does not satisfy all of the criteria described in paragraph (1) of this subsection;
+
+(B) The revenue impact assessment submitted with the application does not demonstrate that the applicant’s business plan will result in a positive economic impact on this state over a ten-year period that exceeds the cumulative amount of tax credits that would be issued to the applicant if the application were approved; or
+
+(C) The department has already approved the maximum amount of capital investment authority under paragraph (6) of this subsection.
+
+If the department denies any part of the application, it shall inform the applicant of the grounds for the denial. If the applicant provides any additional information required by the department or otherwise completes its application within 15 days of the notice of denial, the application shall be considered completed as of the original date of submission. If the applicant fails to provide the information or fails to complete its application within the 15 day period, the application remains denied and must be resubmitted in full with a new submission date.
+
+(3) If the application is complete, the department shall certify the proposed equity investment as a capital investment that is eligible for credits under this Code section, subject to the limitations contained in paragraph (6) of this subsection. The department shall provide written notice of the certification to the rural fund.
+
+(4) The department shall certify capital investments in the order that the applications were received by the department. Applications received on the same day shall be deemed to have been received simultaneously.
+
+(5) For applications that are complete and received on the same day, the department shall certify applications in proportionate percentages based upon the ratio of the amount of capital investments requested in an application to the total amount of capital investments requested in all applications.
+
+(6) The department shall certify $100 million in capital investments pursuant to this Code section.
+
+(7) Within 60 days of the applicant receiving notice of certification, the rural fund shall issue the capital investment to and receive cash in the amount of the certified amount from a rural investor. At least 50 percent of the rural investor’s capital investment shall be composed of capital raised by the rural investor from sources, including directors, members, employees, officers, and affiliates of the rural investor, other than the amount of capital invested by the allocatee claiming the tax credits in exchange for such allocation of tax credits. The rural fund shall provide the department with evidence of the receipt of the cash investment within 65 days of the applicant receiving notice of certification. If the rural fund does not receive the cash investment and issue the capital investment within such time period following receipt of the certification notice, the certification shall lapse and the rural fund shall not issue the capital investment without reapplying to the department for certification. Lapsed certifications revert to the authority and shall be reissued pro rata to applicants whose capital investment allocations were reduced pursuant to paragraph (5) of this subsection and then in accordance with the application process.
+
+(f)
+
+(1) The department may recapture, from a rural investor that claimed the credit on a tax return, the credit allowed under this Code section if:
+
+(A) The rural fund does not invest 100 percent of its capital investment authority in qualified investments in this state within two years of the closing date, with at least 10 percent of its capital investment authority initially invested in eligible businesses engaged in agribusiness as defined by the United States Department of Agriculture and at least 10 percent of such investment shall be equity investments;
+
+(B) The rural fund, after satisfying subparagraph (A) of this paragraph, fails to maintain qualified investments equal to 100 percent of its capital investment authority until the fifth anniversary of the credit allowance date. For the purposes of this subsection, a qualified investment is considered maintained even if the qualified investment was sold or repaid so long as the rural fund reinvests an amount equal to the capital returned or recovered by the rural fund from the original investment, exclusive of any profits realized, in other qualified investments in this state within 12 months of the receipt of such capital. Amounts received periodically by a rural fund shall be treated as continually invested in qualified investments if the amounts are reinvested in one or more qualified investments by the end of the following calendar year. A rural fund shall not be required to reinvest capital returned from qualified investments after the fourth anniversary of the credit allowance date, and such qualified investments shall be considered held continuously by the rural fund through the fifth anniversary of the credit allowance date;
+
+(C) The rural fund, before exiting the program in accordance with subsection (i) of this Code section, makes a distribution or payment that results in the rural fund having less than 100 percent of its capital investment authority invested in qualified investments in this state or available for investment in qualified investments and held in cash and other marketable securities; or
+
+(D) The rural fund violates subsection (h) of this Code section.
+
+(2) Recaptured credits and the related capital investment authority revert to the department and shall be reissued pro rata to applicants whose capital investment allocations were reduced pursuant to paragraph (5) of subsection (e) of this Code section and then in accordance with the application process.
+
+(g) Enforcement of each of the recapture provisions of paragraph (1) of subsection (f) of this Code section shall be subject to a six-month cure period. No recapture shall occur until the rural fund has been given notice of noncompliance and afforded six months from the date of such notice to cure the noncompliance.
+
+(h) No eligible business that receives a qualified investment under this chapter, or any affiliates of such eligible business, may directly or indirectly:
+
+(1) Own or have the right to acquire an ownership interest in a rural fund or member or affiliate of a rural fund, including, but not limited to, a holder of a capital investment issued by the rural fund; or
+
+(2) Loan to or invest in a rural fund or member or affiliate of a rural fund, including, but not limited to, a holder of a capital investment issued by a rural fund, where the proceeds of such loan or investment are directly or indirectly used to fund or refinance the purchase of a capital investment under this Code section.
+
+(i) On or after the sixth anniversary of the closing date, a rural fund may apply to the department to exit the program and no longer be subject to regulation under this Code section. The department shall respond to the exit application within 30 days of receipt. In evaluating the exit application, the fact that no credits have been recaptured and that the rural fund has not received a notice of recapture that has not been cured pursuant to subsection (g) of this Code section shall be sufficient evidence to prove that the rural fund is eligible for exit. The department shall not unreasonably deny an exit application submitted under this subsection. If the exit application is denied, the notice shall include the reasons for the determination. The state shall receive a 10 percent share of any distributions annually from a rural fund that made a capital investment, other than the amount in excess of equity invested in the rural fund and tax distributions made by the rural fund. A rural fund shall distribute all amounts not held in qualified investments no later than the fourteenth anniversary of the closing date. No claimant of credits pursuant to subsection (c) of this Code section shall receive distributions in excess of an amount that would result in an internal rate of return on capital invested that is more than 20 percent if the number of jobs created is:
+
+(1) Less than 60 percent of the projected jobs in the rural fund’s approved business plan, then the state shall receive a penalty of 10 percent of the total tax credits distributed to the rural fund; or
+
+(2) Greater than 60 percent but less than 80 percent of the projected jobs in the rural fund’s approved business plan, then the state shall receive a penalty of 5 percent of the total tax credits distributed to the rural fund.
+
+(j) A rural fund, before making a qualified investment, may request from the department a written opinion as to whether the business in which it proposes to invest is an eligible business. The department, not later than the twentieth business day after the date of receipt of such request, shall notify the rural fund of its determination. If the department fails to notify the rural fund of its determination by the twentieth business day, the business in which the rural fund proposes to invest shall be considered an eligible business.
+
+(k)
+
+(1) Rural funds shall submit a report to the department within the first 15 business days after the second anniversary of the initial credit allowance date that provides documentation as to the investment of 100 percent of the purchase price of such capital investment in qualified investments. Such report shall include:
+
+(A) The location of each eligible business receiving a qualified investment;
+
+(B) Bank statements of such rural fund evidencing each qualified investment;
+
+(C) A copy of the written opinion of the department set forth in subsection (j) of this Code section or evidence that such business was an eligible business at the time of such qualified investment, as applicable;
+
+(D) The number of employment positions created and retained as a result of qualified investments;
+
+(E) The average annual salary of positions described in subparagraph (D) of this paragraph; and
+
+(F) Such other information required by the department.
+
+(2) Thereafter, rural funds shall submit an annual report to the department within 45 days of the beginning of the calendar year during the compliance period. The report shall include but is not limited to the following:
+
+(A) The number of employment positions created and retained as a result of qualified investments; and
+
+(B) The average annual salary of positions described in subparagraph (A) of this paragraph.
+
+*History:* Code 1981, § 33-1-25 , enacted by Ga. L. 2017, p. 637, § 1-1/SB 133; Ga. L. 2019, p. 1056, § 33/SB 52.
+
+<!-- section us-ga/statutes/33/33-1-26 -->
+<a name="33-1-26"></a>
+
+## O.C.G.A. § 33-1-26. Governor’s request for waiver from federal Patient Protection and Affordable Care Act; expiration of authority.
+
+<sub>[us-ga/statutes/33/33-1-26](#33-1-26)</sub>
+
+(a) The Governor is hereby authorized to submit one or more applications to the United States Secretaries of Health and Human Services and the Treasury for waiver of applicable provisions of the federal Patient Protection and Affordable Care Act (P. L. 111-148) under Section 1332 with respect to health insurance coverage or health insurance products. Any such submission to obtain a state innovation waiver may include multiple waiver submissions. On or after January 1, 2020, upon approval of one or more waivers, the state is authorized to implement such waiver or waivers as provided under Section 1332 of such federal act in a manner consistent with state and federal law.
+
+(b) The authority granted to the Governor in subsection (a) of this Code section to submit one or more applications shall expire on December 31, 2021.
+
+*History:* Code 1981, § 33-1-26 , enacted by Ga. L. 2019, p. 2, § 3-2/SB 106.
+
+<!-- section us-ga/statutes/33/33-1-27 -->
+<a name="33-1-27"></a>
+
+## O.C.G.A. § 33-1-27. Insurance coverage for mental health and substance abuse disorders; compliance with mental health parity requirements; complaints and violations; appointment of mental health parity officer.
+
+<sub>[us-ga/statutes/33/33-1-27](#33-1-27)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Addictive disease” has the same meaning as in Code Section 37-1-1.
+
+(2) “Generally accepted standards of mental health or substance use disorder care” means evidence based independent standards of care and clinical practice that are generally recognized by health care providers practicing in relevant clinical specialties such as psychiatry, psychology, clinical sociology, addiction medicine and counseling, and behavioral health treatment. Valid, evidence based sources reflecting generally accepted standards of mental health or substance use disorder care may include peer reviewed scientific studies and medical literature, consensus guidelines and recommendations of nonprofit health care provider professional associations and specialty societies, and nationally recognized clinical practice guidelines, including, but not limited to, patient placement criteria and clinical practice guidelines; guidelines or recommendations of federal government agencies; and drug labeling approved by the United States Food and Drug Administration.
+
+(3) “Health care plan” means any hospital or medical insurance policy or certificate, health care plan contract or certificate, qualified higher deductible health plan, or health maintenance organization or other managed care subscriber contract.
+
+(4) “Health insurer” means an entity subject to the insurance laws and regulations of this state, or subject to the jurisdiction of the Commissioner, that contracts, offers to contract, or enters into an agreement to provide, deliver, arrange for, pay for, or reimburse any of the costs of health care services, including those of an accident and sickness insurance company, a health maintenance organization, a health care plan, a managed care plan, or any other entity providing a health insurance plan, a health benefit plan, or a health care plan.
+
+(5) “Medically necessary” means, with respect to the treatment of a mental health or substance use disorder, a service or product addressing the specific needs of that patient for the purpose of screening, preventing, diagnosing, managing or treating an illness, injury, condition, or its symptoms, including minimizing the progression of an illness, injury, condition, or its symptoms, in a manner that is:
+
+(A) In accordance with the generally accepted standards of mental health or substance use disorder care;
+
+(B) Clinically appropriate in terms of type, frequency, extent, site, and duration; and
+
+(C) Not primarily for the economic benefit of the insurer, purchaser, or for the convenience of the patient, treating physician, or other health care provider.
+
+(6) “Mental health or substance use disorder” means a mental illness or addictive disease.
+
+(7) “Mental illness” has the same meaning as in Code Section 37-1-1.
+
+(8) “Nonquantitative treatment limitation” or “NQTL” means limitations that are not expressed numerically, but otherwise limit the scope or duration of benefits for treatment. NQTLs include, but are not limited to, the following:
+
+(A) Medical management standards limiting or excluding benefits based on whether the treatment is medically necessary or whether the treatment is experimental or investigative;
+
+(B) Formulary design for prescription drugs;
+
+(C) Standards for provider admission to participate in a network, including average time to obtain, verify, and assess the qualifications of a health practitioner for purposes of credentialing;
+
+(D) Criteria utilized for determining usual, customary, and reasonable charges for out-of-network services, including the threshold percentile utilized and any industry software or other billing, charges, and claims tools utilized;
+
+(E) Restrictions based on geographic location, facility type, provider specialty, and other criteria that limit the scope or duration of benefits for in-network and out-of-network services;
+
+(F) Standards for providing access to out-of-network providers;
+
+(G) Provider reimbursement rates, including rates of reimbursement for mental health or substance use services in primary care; and
+
+(H) Such other limitations as identified by the commissioner.
+
+(b) Every health insurer that provides coverage for mental health or substance use disorders as part of a health care plan shall provide coverage for the treatment of mental health or substance use disorders in accordance with the Mental Health Parity and Addiction Equity Act of 2008, 42 U.S.C. Section 300gg-26, and its implementing and related regulations in any such health care plan it offers and shall:
+
+(1) Provide such coverage for children, adolescents, and adults;
+
+(2) In addition to the requirements of Chapter 46 of this title, apply the definitions of “generally accepted standards of mental health or substance use disorder care,” “medically necessary,” and “mental health or substance use disorder” contained in subsection (a) of this Code section in making any medical necessity, prior authorization, or utilization review determinations under such coverage;
+
+(3) Ensure that any subcontractor or affiliate responsible for management of mental health and substance use disorder care on behalf of the health insurer complies with the requirements of this Code section; and
+
+(4) No later than January 1, 2023, and annually thereafter, submit a report to the Commissioner that contains the designated comparative analyses and other information designated by the Commissioner for that reporting year for insurers under the Mental Health Parity and Addiction Equity Act of 2008, 42 U.S.C. Section 300gg-26(a)(8)(A) and which delineates the comparative analysis and written processes and strategies used to apply benefits for children, adolescents, and adults. No later than January 1, 2024, and annually thereafter, the Commissioner shall publish on the department’s website in a prominent location the reports submitted to the Commissioner pursuant to this paragraph and a list of the designated NQTLs, comparative analyses, and other information required by the Commissioner to be reported in the upcoming reporting year.
+
+(c) The Commissioner shall:
+
+(1)
+
+(A) Conduct an annual data call no later than May 15, 2023, and every May 15 thereafter, of health insurers to ensure compliance with mental health parity requirements, including, but not limited to, compliance with the Mental Health Parity and Addiction Equity Act of 2008, 42 U.S.C. Section 300gg-26. Such data calls shall include a focus on the use of nonquantitative treatment limitations. In the event that information collected from a data call indicates or suggests a potential violation of any mental health parity requirement by a health insurer, the department shall initiate a market conduct examination of such health insurer to determine whether such health insurer is in compliance with mental health parity requirements. All health insurers shall timely respond to and provide to the department any and all sufficient data requested by the department; and
+
+(B) Submit an annual report to the Governor, Lieutenant Governor, and Speaker of the House of Representatives no later than August 15, 2023, and every August 15 thereafter, regarding the data call conducted pursuant to this paragraph, including details regarding any market conduct examinations initiated by the department pursuant to any such data call; and
+
+(2) Include mental health parity compliance by health insurers in the examination conducted pursuant to Code Section 33-2-11 by the Commissioner.
+
+(d) No health insurer shall implement any prohibition on same-day reimbursement for a patient who sees a mental health provider and a primary care provider in the same day.
+
+(e) The Commissioner shall implement and maintain a streamlined process for accepting, evaluating, and responding to complaints from consumers and health care providers regarding suspected mental health parity violations. Such process shall be posted on the department’s website in a prominent location and clearly distinguished from other types of complaints and shall include information on the rights of consumers under Article 2 of Chapter 20A of Title 33, the “Patient’s Right to Independent Review Act,” and other applicable law. To the extent practicable, the Commissioner shall undertake reasonable efforts to make culturally and linguistically sensitive materials available for consumers accessing the complaint process established pursuant to this subsection.
+
+(f) No later than January 1, 2023, the department shall create a repository for tracking, analyzing, and reporting information resulting from complaints received from consumers and health care providers regarding suspected mental health parity violations. Such repository shall include complaints, department reviews, mitigation efforts, and outcomes, among other criteria established by the department.
+
+(g) Beginning January 15, 2024, and no later than January 15 annually thereafter, the Commissioner shall submit a report to the administrator of the Georgia Data Analytic Center and the General Assembly with information regarding the previous year’s complaints and all elements contained in the repository.
+
+(h) The Commissioner shall appoint a mental health parity officer within the department to ensure implementation of the requirements of this Code section.
+
+(i)
+
+(1) If the Commissioner determines that a health insurer failed to submit a timely or sufficient report required under paragraph (4) of subsection (b) of this Code section or failed to submit timely and sufficient data pursuant to a data call conducted pursuant to paragraph (1) of subsection (c) of this Code section, the Commissioner may impose a monetary penalty of up to $2,000.00 for each and every act in violation, unless the insurer knew or reasonably should have known that he or she was in violation, in which case the monetary penalty may be increased to an amount of up to $5,000.00 for each and every act in violation.
+
+(2) If the Commissioner determines that an insurer failed to comply with any provision of this Code section, the Commissioner may take any action authorized, including, but not limited to, issuing an administrative order imposing monetary penalties, imposing a compliance plan, ordering the insurer to develop a compliance plan, or ordering the insurer to reprocess claims.
+
+(j) Nothing contained in this Code section shall abrogate the protections afforded by federal conscience and antidiscrimination laws as further delineated in 45 C.F.R. Part 88 in effect as of June 30, 2022, all of which shall apply to patients, health care providers, and purchasers of health care plans.
+
+*History:* Code 1981, § 33-1-27 , enacted by Ga. L. 2022, p. 26, § 1-2/HB 1013.

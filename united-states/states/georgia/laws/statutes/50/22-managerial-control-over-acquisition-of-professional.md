@@ -1,0 +1,167 @@
+---
+code: us-ga/statutes/50
+place: us-ga
+title: "Title 50. State Government"
+chapter: "Chapter 22. Managerial Control Over Acquisition of Professional Services"
+sections: 9
+words: 1537
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 22. Managerial Control Over Acquisition of Professional Services
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 50. State Government](README.md) › **Chapter 22. Managerial Control Over Acquisition of Professional Services**
+
+9 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 50-22-1. Purpose and policy.](#50-22-1)
+- [O.C.G.A. § 50-22-2. Definitions.](#50-22-2)
+- [O.C.G.A. § 50-22-3. Public notice of proposed project requiring professional services.](#50-22-3)
+- [O.C.G.A. § 50-22-4. Submission of information to state agency by persons desiring to provide professional services; preliminary selections.](#50-22-4)
+- [O.C.G.A. § 50-22-5. \[Reserved\] Final selection of professional by other than contract negotiations.](#50-22-5)
+- [O.C.G.A. § 50-22-6. Selection of professional through contract negotiations; contractual prohibition against contingent fees; right to terminate contract.](#50-22-6)
+- [O.C.G.A. § 50-22-7. Exemptions from requirements; construction with Code Section 50-6-25.](#50-22-7)
+- [O.C.G.A. § 50-22-8. Rules and regulations.](#50-22-8)
+- [O.C.G.A. § 50-22-9. Waiver of chapter requirements in emergencies.](#50-22-9)
+
+<!-- section us-ga/statutes/50/50-22-1 -->
+<a name="50-22-1"></a>
+
+## O.C.G.A. § 50-22-1. Purpose and policy.
+
+<sub>[us-ga/statutes/50/50-22-1](#50-22-1)</sub>
+
+The purpose of this chapter is to provide managerial control by the state over the acquisition of the professional services provided by architects, professional engineers, landscape architects, land surveyors, and interior designers. It is declared to be the policy of this state to announce publicly requirements for such professional services, to encourage all qualified persons to put themselves in a position to be considered for a contract, and to enter into contracts for such professional services on the basis of demonstrated competence and qualification for the types of professional services required at fair and reasonable fees.
+
+*History:* Code 1981, § 50-22-1 , enacted by Ga. L. 1984, p. 1648, § 1; Ga. L. 2005, p. 1139, § 1/HB 155.
+
+<!-- section us-ga/statutes/50/50-22-2 -->
+<a name="50-22-2"></a>
+
+## O.C.G.A. § 50-22-2. Definitions.
+
+<sub>[us-ga/statutes/50/50-22-2](#50-22-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Agency” means every state department, agency, board, bureau, commission, and authority, unless otherwise exempted under the provisions of subsection (b) of Code Section 50-22-7.
+
+(2) “Person” means an individual, a corporation, a partnership, a business trust, an association, a firm, or any other legal entity.
+
+(2.1) “Predesign” means that phase of an activity where requirements programming, site analysis, and other appropriate studies are conducted to develop essential information, including cost estimates, to support and advance the decision-making process prior to the design and implementation phases of an activity.
+
+(3) “Principal representative” means the governing board of a state agency or the executive head of a state agency who is authorized to contract for the agency for professional services.
+
+(4) “Professional services” means those services within the scope of the following:
+
+(A) The practice of architecture, as defined in paragraph (11) of Code Section 43-4-1;
+
+(B) The practice of registered interior design, as defined in Code Section 43-4-30;
+
+(C) The practice of professional engineering, as defined in paragraph (11) of Code Section 43-15-2;
+
+(D) The practice of land surveying, as defined in paragraph (6) of Code Section 43-15-2; or
+
+(E) The practice of landscape architecture, as defined in paragraph (3) of Code Section 43-23-1.
+
+(5) “Project” means any activity requiring professional services estimated by the state agency to have:
+
+(A) A cost in excess of $1 million; or
+
+(B) Costs for professional services in excess of $75,000.00.
+
+*History:* Code 1981, § 50-22-2 , enacted by Ga. L. 1984, p. 1648, § 1; Ga. L. 1998, p. 1372, §§ 3, 4; Ga. L. 2001, p. 4, § 50; Ga. L. 2005, p. 1139, § 2/HB 155; Ga. L. 2010, p. 748, § 5/HB 231.
+
+<!-- section us-ga/statutes/50/50-22-3 -->
+<a name="50-22-3"></a>
+
+## O.C.G.A. § 50-22-3. Public notice of proposed project requiring professional services.
+
+<sub>[us-ga/statutes/50/50-22-3](#50-22-3)</sub>
+
+Public notice shall be required for each proposed project which requires professional services. Such public notice shall be given at least 15 days prior to the selection of the three or more most highly qualified persons by the principal representative or the principal representative’s designee pursuant to subsection (b) of Code Section 50-22-4. Such public notice shall be given by publication at least once in the Georgia Procurement Registry established under subsection (b) of Code Section 50-5-69 and in addition may be given by publication in one or more daily newspapers of general circulation in this state, shall contain a general description of the proposed project, and shall indicate what selection method shall be used and the procedure by which interested persons may apply for consideration for the contract.
+
+*History:* Code 1981, § 50-22-3 , enacted by Ga. L. 1984, p. 1648, § 1; Ga. L. 1998, p. 1372, § 5.
+
+<!-- section us-ga/statutes/50/50-22-4 -->
+<a name="50-22-4"></a>
+
+## O.C.G.A. § 50-22-4. Submission of information to state agency by persons desiring to provide professional services; preliminary selections.
+
+<sub>[us-ga/statutes/50/50-22-4](#50-22-4)</sub>
+
+(a) Any person desiring to provide professional services to a state agency shall submit to the agency a statement of qualifications and performance data and such other information as may be required by the agency. The agency may request such person to update such statement periodically in order to reflect changed conditions in the status of such person.
+
+(b) For each proposed project for which professional services are required, the principal representative or his or her designee of the state agency for which the project is to be done shall evaluate statements of qualifications and performance data as required in the public notice provided for in Code Section 50-22-3 and shall conduct discussions with not less than three persons regarding their qualifications, approaches to the project, abilities to furnish the required professional services, anticipated design concepts, and use of alternative methods of approach for furnishing the required professional services. The principal representative or his or her designee shall then select not less than three nor more than five persons deemed to be most highly qualified to perform the required professional services after considering, and based upon, such factors as the ability of professional personnel, past performance, willingness to meet time requirements, project location, office location, the professional’s current and projected workloads, the professional’s approach, quality control procedures, the volume of work previously awarded to the person by the state agency, and the extent to which said persons have and will involve minority subcontractors, with the object of effecting an equitable distribution of contracts among qualified persons as long as such distribution does not violate the principle of selection of the most highly qualified person. In selection, as mentioned in this Code section, persons who maintain an office in Georgia shall be given preference when qualifications appear to be equal.
+
+*History:* Code 1981, § 50-22-4 , enacted by Ga. L. 1984, p. 1648, § 1; Ga. L. 2005, p. 1139, § 3/HB 155.
+
+<!-- section us-ga/statutes/50/50-22-5 -->
+<a name="50-22-5"></a>
+
+## O.C.G.A. § 50-22-5. [Reserved] Final selection of professional by other than contract negotiations.
+
+<sub>[us-ga/statutes/50/50-22-5](#50-22-5)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 1984, p. 1648, § 1; repealed by Ga. L. 2005, p. 1139, § 4/HB 155, effective July 1, 2005.
+
+<!-- section us-ga/statutes/50/50-22-6 -->
+<a name="50-22-6"></a>
+
+## O.C.G.A. § 50-22-6. Selection of professional through contract negotiations; contractual prohibition against contingent fees; right to terminate contract.
+
+<sub>[us-ga/statutes/50/50-22-6](#50-22-6)</sub>
+
+(a) The principal representative or his or her designee shall rank in order not less than three nor more than five persons deemed most qualified to perform such professional services. The principal representative or his or her designee shall then negotiate a contract with the highest qualified person providing professional services for such services at compensation which the principal representative or his or her designee determines in writing to be fair and reasonable. In making such decision, the principal representative or his or her designee shall take into account the estimated value of the services to be rendered and the scope, complexity, and professional nature thereof.
+
+(b) If the principal representative or his or her designee is unable to negotiate a satisfactory contract with the person considered to be the most qualified at a price the principal representative determines to be fair and reasonable, negotiations with that person shall be formally terminated. The principal representative or his or her designee shall then undertake negotiations with the second most qualified person. If the principal representative or his or her designee fails to negotiate a contract with the second most qualified person, the principal representative or his or her designee shall formally terminate such negotiations. The principal representative or his or her designee shall then undertake negotiations with the third most qualified person.
+
+(c) If the principal representative or his or her designee is unable to negotiate a satisfactory contract with any of the selected persons, the principal representative or his or her designee shall either select additional persons in order of their competence and qualifications and continue negotiations in accordance with this Code section until a contract is reached or review the contract under negotiation to determine the possible cause for failure to achieve a negotiated contract.
+
+(d) Each contract for professional services entered into by the principal representative shall contain a prohibition against contingent fees as follows: the architect, registered land surveyor, professional engineer, landscape architect, or interior designer, as applicable, warrants that he or she has not employed or retained any company or person, other than a bona fide employee working solely for him or her, to solicit or secure this contract and that he or she has not paid or agreed to pay any person, company, corporation, individual, or firm, other than a bona fide employee working solely for him or her, any fee, commission, percentage, gift, or other consideration contingent upon or resulting from the award or the making of this contract.
+
+(e) Upon any violation of this Code section, the principal representative shall have the right to terminate the contract without liability and, at his or her discretion, to deduct from the contract price or recover otherwise the full amount of such fee, commission, percentage, or consideration.
+
+*History:* Code 1981, § 50-22-6 , enacted by Ga. L. 1984, p. 1648, § 1; Ga. L. 2005, p. 1139, § 5/HB 155.
+
+<!-- section us-ga/statutes/50/50-22-7 -->
+<a name="50-22-7"></a>
+
+## O.C.G.A. § 50-22-7. Exemptions from requirements; construction with Code Section 50-6-25.
+
+<sub>[us-ga/statutes/50/50-22-7](#50-22-7)</sub>
+
+(a) Notwithstanding any other provisions of this chapter, there shall be no public notice requirement or utilization of the selection process as provided for in this chapter for projects in which the state agency is able to reuse existing drawings, specifications, designs, or other documents from a prior project by retention of the person who provided the professional services and who prepared the original documents.
+
+(b) Notwithstanding any other provisions of this chapter, the Board of Regents and University System of Georgia shall be exempt from the provisions of this chapter.
+
+(c) The provisions of Code Section 50-6-25, relating to the eligibility of architectural and engineering firms to do business with the state, shall not be affected or superseded by the provisions of this chapter.
+
+(d) Notwithstanding any other provisions of this chapter, there shall be no public notice requirement or utilization of the selection process as provided for in this chapter for services required for the predesign phase of any state agency construction project unless the state agency estimates the predesign phase alone to have costs for professional services in excess of $75,000.00. No award of a contract to provide predesign services under this exemption shall be interpreted to preclude the lawful necessity to give public notice and use the selection process for design of projects meeting the criteria of paragraph (5) of Code Section 50-22-2. Costs for predesign services, whether or not those services are exempt under this subsection, shall be added to any other costs of an activity for purposes of determining whether the activity is a project.
+
+*History:* Code 1981, § 50-22-7 , enacted by Ga. L. 1984, p. 1648, § 1; Ga. L. 1998, p. 1372, § 6.
+
+<!-- section us-ga/statutes/50/50-22-8 -->
+<a name="50-22-8"></a>
+
+## O.C.G.A. § 50-22-8. Rules and regulations.
+
+<sub>[us-ga/statutes/50/50-22-8](#50-22-8)</sub>
+
+A state agency shall be authorized to promulgate rules and regulations to carry out the provisions of this chapter.
+
+*History:* Code 1981, § 50-22-8 , enacted by Ga. L. 1984, p. 1648, § 1.
+
+<!-- section us-ga/statutes/50/50-22-9 -->
+<a name="50-22-9"></a>
+
+## O.C.G.A. § 50-22-9. Waiver of chapter requirements in emergencies.
+
+<sub>[us-ga/statutes/50/50-22-9](#50-22-9)</sub>
+
+In an emergency situation, agencies may waive all the requirements of this chapter and select by the most expeditious means possible the person to provide the professional services.
+
+*History:* Code 1981, § 50-22-9 , enacted by Ga. L. 1984, p. 1648, § 1.

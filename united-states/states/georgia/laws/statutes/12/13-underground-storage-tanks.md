@@ -1,0 +1,561 @@
+---
+code: us-ga/statutes/12
+place: us-ga
+title: "Title 12. Conservation And Natural Resources"
+chapter: "Chapter 13. Underground Storage Tanks"
+sections: 22
+words: 8357
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 13. Underground Storage Tanks
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 12. Conservation And Natural Resources](README.md) › **Chapter 13. Underground Storage Tanks**
+
+22 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 12-13-1. Short title.](#12-13-1)
+- [O.C.G.A. § 12-13-2. Public policy.](#12-13-2)
+- [O.C.G.A. § 12-13-3. Definitions.](#12-13-3)
+- [O.C.G.A. § 12-13-4. Exceptions to chapter.](#12-13-4)
+- [O.C.G.A. § 12-13-5. Rules and regulations; enforcement powers.](#12-13-5)
+- [O.C.G.A. § 12-13-6. Powers and duties of director.](#12-13-6)
+- [O.C.G.A. § 12-13-7. Performance standards applicable until rules and regulations effective.](#12-13-7)
+- [O.C.G.A. § 12-13-8. Investigations.](#12-13-8)
+- [O.C.G.A. § 12-13-9. Establishing financial responsibility; claims against guarantor; Underground Storage Tank Trust Fund.](#12-13-9)
+- [O.C.G.A. § 12-13-10. Environmental assurance fees; late participation fee.](#12-13-10)
+- [O.C.G.A. § 12-13-11. Corrective action for release of petroleum product into environment.](#12-13-11)
+- [O.C.G.A. § 12-13-12. Recovery in event of discharge or threat of discharge of regulated substance; lien.](#12-13-12)
+- [O.C.G.A. § 12-13-13. Notification by owner of underground storage tank.](#12-13-13)
+- [O.C.G.A. § 12-13-14. Corrective action for violations of chapter, rules and regulations, or orders and for release of regulated substance into environment.](#12-13-14)
+- [O.C.G.A. § 12-13-15. Injunctions and restraining orders.](#12-13-15)
+- [O.C.G.A. § 12-13-16. Hearings and review.](#12-13-16)
+- [O.C.G.A. § 12-13-17. Judgment in accordance with division’s order.](#12-13-17)
+- [O.C.G.A. § 12-13-18. Required compliance with chapter; proof that petroleum subjected to environmental fee; violations of chapter; access to property.](#12-13-18)
+- [O.C.G.A. § 12-13-19. Violations; imposition of penalties.](#12-13-19)
+- [O.C.G.A. § 12-13-20. Emergency orders; hearing.](#12-13-20)
+- [O.C.G.A. § 12-13-21. Public access to records.](#12-13-21)
+- [O.C.G.A. § 12-13-22. Representation by Attorney General.](#12-13-22)
+
+<!-- section us-ga/statutes/12/12-13-1 -->
+<a name="12-13-1"></a>
+
+## O.C.G.A. § 12-13-1. Short title.
+
+<sub>[us-ga/statutes/12/12-13-1](#12-13-1)</sub>
+
+This chapter shall be known as and may be cited as the “Georgia Underground Storage Tank Act.”
+
+*History:* Code 1981, § 12-13-1 , enacted by Ga. L. 1988, p. 2072, § 1.
+
+<!-- section us-ga/statutes/12/12-13-2 -->
+<a name="12-13-2"></a>
+
+## O.C.G.A. § 12-13-2. Public policy.
+
+<sub>[us-ga/statutes/12/12-13-2](#12-13-2)</sub>
+
+(a) It is declared to be the public policy of the State of Georgia, in furtherance of its responsibility to protect the public health, safety, and well-being of its citizens and to protect and enhance the quality of its environments, to institute and maintain a comprehensive state-wide program for the management of regulated substances stored in underground tanks.
+
+(b) It is the intent of the General Assembly that the Environmental Protection Division of the Department of Natural Resources shall be designated as the state agency to administer the provisions of this chapter. The director of the Environmental Protection Division of the Department of Natural Resources shall be the official charged with the primary responsibility for the enforcement of this chapter. In exercising any authority or power granted by this chapter and in fulfilling duties under this chapter, the director shall conform to and implement the policies outlined in this chapter.
+
+(c) It is the intent of the General Assembly to create an environmental assurance fund which, in addition to those purposes set forth in subsections (f) and (g) of Code Section 12-13-9, may also be used by owners and operators as an alternate to insurance purchased from insurance companies for purposes of evidencing financial responsibility for taking corrective action and compensation of third parties for bodily injury and property damage caused by sudden and nonsudden accidental releases arising from operating underground storage tanks.
+
+*History:* Code 1981, § 12-13-2 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 14, § 12.
+
+<!-- section us-ga/statutes/12/12-13-3 -->
+<a name="12-13-3"></a>
+
+## O.C.G.A. § 12-13-3. Definitions.
+
+<sub>[us-ga/statutes/12/12-13-3](#12-13-3)</sub>
+
+As used in this chapter, the term:
+
+(1) “Board” means the Board of Natural Resources of the State of Georgia.
+
+(2) “Corrective action” means those activities required for response to and cleanup of releases of regulated substances from underground storage tanks, including, but not limited to, initial response, initial abatement measures and site check, initial site characterization, free product removal, investigations for soil and ground-water cleanup, and preparation and implementation of a corrective action plan.
+
+(3) “Department” means the Department of Natural Resources of the State of Georgia.
+
+(4) “Director” means the director of the Environmental Protection Division of the Department of Natural Resources.
+
+(5) “Division” means the Environmental Protection Division of the Department of Natural Resources of the State of Georgia.
+
+(6) “Federal act” means the Solid Waste Disposal Act, 42 U.S.C. Section 3152, et seq., as amended, particularly by the Hazardous and Solid Waste Amendments of 1984, Public Law 98-616, 42 U.S.C. Section 6991, et seq., as amended by Public Law 99-499, 1986.
+
+(7) “Guarantor” means any person, other than the owner or operator, who provides evidence of financial responsibility for an owner or operator.
+
+(8) “Nonoperational storage tank” means any underground storage tank in which regulated substances will not be deposited or from which regulated substances will not be dispensed after November 8, 1984.
+
+(9) “Operator” means any person in control of or having daily responsibility for the operation of the underground storage tank.
+
+(10) “Owner” means, in the case of an underground storage tank in use on November 8, 1984, or brought into use or capable of being used after that date, any person who owns an underground storage tank used for or capable of being used for the storage or dispensing of regulated substances and, in the case of any underground storage tank in use before November 8, 1984, but no longer in use or capable of being used on November 8, 1984, any person who owned such tank immediately before the discontinuation of its use; provided, however, that such term shall not include any person who, without participating in the management of an underground storage tank and otherwise not engaged in petroleum production, refining, and marketing, holds indicia of ownership primarily to protect that person’s security interest in the underground storage tank.
+
+(11) “Person” means an individual, trust, firm, joint-stock company, corporation, including a government corporation, partnership, association, municipality, commission, political subdivision, or any agency, board, department, or bureau of this state or of any other state or of the federal government.
+
+(12) “Petroleum” means petroleum, including crude oil or any fraction thereof which is liquid at standard conditions of temperature and pressure (60 degrees Fahrenheit and 14.7 pounds per square inch absolute).
+
+(13) “Petroleum product” means petroleum, including gasoline, gasohol, diesel fuel, fuel oils including #2 fuel oil, and kerosene, including jet turbine fuel.
+
+(14) “Regulated substance” means any substance defined in Section 101 of the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, 42 U.S.C. Section 9601, as amended by P.L. 99-499, 1986, et seq., and petroleum, including crude oil or any fraction thereof which is liquid at the standard conditions of temperature and pressure of 60 degrees Fahrenheit and 14.7 pounds per square inch absolute, but not including any substance regulated as a hazardous waste under Part 1 of Article 3 of Chapter 8 of this title, the “Georgia Hazardous Waste Management Act,” as amended.
+
+(15) “Release” means any spilling, leaking, emitting, discharging, escaping, leaching, or disposing from an underground storage tank into ground water, surface water, or subsurface soils.
+
+(16) “Terminal” means a bulk storage facility for storing petroleum products supplied by pipeline or marine vessel.
+
+(17) “Third-party liability” means:
+
+(A) As to bodily injury, specific physical bodily injury proximately resulting from exposure, explosion, or fire caused by the presence of a release from a regulated underground storage tank and which is incurred by a person other than the owner or operator, the landlord of the owner or operator, employees or agents of an owner or operator, or employees or agents of the landlord of an owner or operator; and
+
+(B) As to property damage, actual physical damage or damage due to specific loss of normal use of property owned by a person other than either the owner or operator of an underground storage tank from which a release has occurred or the landlord of an owner or operator of the underground storage tank from which a release has occurred.
+
+(18) “Underground storage tank” means any one or combination of tanks, including underground pipes connected thereto, which is used to contain an accumulation of regulated substances and the volume of which, including the volume of the underground pipes connected thereto, is 10 percent or more beneath the surface of the ground.
+
+*History:* Code 1981, § 12-13-3 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 14, § 12; Ga. L. 1989, p. 256, § 1; Ga. L. 1993, p. 91, § 12; Ga. L. 1994, p. 804, § 1; Ga. L. 2013, p. 141, § 12/HB 79; Ga. L. 2019, p. 1056, § 12/SB 52.
+
+<!-- section us-ga/statutes/12/12-13-4 -->
+<a name="12-13-4"></a>
+
+## O.C.G.A. § 12-13-4. Exceptions to chapter.
+
+<sub>[us-ga/statutes/12/12-13-4](#12-13-4)</sub>
+
+This chapter shall not apply to the following:
+
+(1) Any farm or residential tank of 1,100 gallons or less capacity used for storing motor fuel for noncommercial purposes;
+
+(2) Any tank used for storing heating oil for consumptive use on the premises where stored;
+
+(3) Any septic tank;
+
+(4) Any pipeline facility, including gathering lines:
+
+(A) Regulated under the Natural Gas Pipeline Safety Act of 1968, 49 U.S.C. Section 1671, et seq.;
+
+(B) Regulated under the Hazardous Liquid Pipeline Safety Act of 1979, 49 U.S.C. Section 2001, et seq.; or
+
+(C) Which is an intrastate pipeline facility regulated under state law comparable to the provisions of law referred to in subparagraph (A) or (B) of this paragraph;
+
+(5) Any surface impoundment, pit, pond, or lagoon;
+
+(6) Any storm-water or waste-water collection system;
+
+(7) Any flow-through process tank;
+
+(8) Any liquid trap or associated gathering lines directly related to oil or gas production and gathering operations; or
+
+(9) Any storage tank situated in an underground area (such as a basement, cellar, mine working, drift, shaft, or tunnel), if the storage tank is situated upon or above the surface of the floor.
+
+*History:* Code 1981, § 12-13-4 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 14, § 12.
+
+<!-- section us-ga/statutes/12/12-13-5 -->
+<a name="12-13-5"></a>
+
+## O.C.G.A. § 12-13-5. Rules and regulations; enforcement powers.
+
+<sub>[us-ga/statutes/12/12-13-5](#12-13-5)</sub>
+
+In the performance of its duties, the board shall have and may exercise the power to:
+
+(1) Adopt, promulgate, modify, amend, and repeal rules and regulations to implement and enforce the provisions of this chapter as the board may deem necessary to provide for the management of regulated substances stored in underground tanks to protect the environment and health of humans. Such rules and regulations may be applicable to the state as a whole or may vary from area to area, as may be appropriate to facilitate the accomplishment of the provisions, purposes, and policies of this chapter. The rules and regulations shall include all requirements necessary for consistency with applicable federal law and federal regulations and shall include, but shall not be limited to, the following:
+
+(A) Standards and control measures applicable to underground storage tanks and owners or operators of underground storage tanks. These standards and control measures may include, but are not limited to:
+
+(i) Requirements for maintaining a leak detection system, an inventory control system together with tank testing, or a comparable system or method designed to identify releases in a manner consistent with the protection of human health and the environment;
+
+(ii) Requirements for maintaining records of any monitoring or leak detection system or inventory controls or inventory control system or tank testing or comparable system;
+
+(iii) Requirements for reporting of any releases and corrective actions taken in response to a release from an underground storage tank; and
+
+(iv) Requirements for notification regarding the existence of operational or nonoperational underground storage tanks;
+
+(B) Requirements for maintaining evidence of financial responsibility consistent with applicable federal law and federal regulation; and
+
+(C) Performance standards for underground storage tanks brought into use on or after the effective date of such standards. The performance standards for new underground storage tanks shall include, but are not limited to, design, construction, installation, release detection, and compatibility standards; and
+
+(2) Take all necessary steps to ensure the effective enforcement of this chapter.
+
+*History:* Code 1981, § 12-13-5 , enacted by Ga. L. 1988, p. 2072, § 1.
+
+<!-- section us-ga/statutes/12/12-13-6 -->
+<a name="12-13-6"></a>
+
+## O.C.G.A. § 12-13-6. Powers and duties of director.
+
+<sub>[us-ga/statutes/12/12-13-6](#12-13-6)</sub>
+
+(a) The director shall have and may exercise the following powers and duties:
+
+(1) To exercise general supervision over the administration and enforcement of this chapter and all rules, regulations, and orders issued under this chapter;
+
+(2) To encourage, participate in, or conduct studies, reviews, investigations, research, and demonstrations relating to underground tank storage of regulated substances in this state as he deems advisable and necessary;
+
+(3) To make investigations, analyses, and inspections to determine and ensure compliance with this chapter, the rules and regulations promulgated under this chapter, and any orders which the director may issue;
+
+(4) To enter into such contracts as may be convenient, required, or necessary to effectuate the provisions of this chapter or the rules and regulations promulgated under this chapter, including the administration of the state underground storage tank program;
+
+(5) To prepare, develop, amend, modify, submit, and enforce any comprehensive plan or program sufficient to comply with this chapter and the federal act for the control, regulation, and monitoring of underground tank storage of regulated substances in this state;
+
+(6) To conduct such public hearings as are required by this chapter or as he deems necessary for the proper administration of this chapter and to control and manage the conduct procedure for such public hearings;
+
+(7) To advise, consult, cooperate, and contract on underground tank storage of regulated substance matters with other agencies of this state, political subdivisions thereof, and other designated organizations or entities; and, with the approval of the Governor, to negotiate and enter into agreements with the governments of other states and the United States and their several agencies, subdivisions, or designated organizations or entities;
+
+(8) To collect and disseminate information and to provide for public notification in matters relating to underground tank storage of regulated substances;
+
+(9) To issue, amend, modify, or revoke orders as may be necessary to ensure and enforce compliance with the provisions of this chapter and all rules and regulations promulgated under this chapter;
+
+(10) To institute, in the name of the division, proceedings of mandamus, injunction, or other proper administrative and civil proceedings to enforce the provisions of this chapter, the rules and regulations promulgated under this chapter, or any orders issued under this chapter;
+
+(11) To accept, receive, administer, or disperse funds obtained from bond issues of the state or authorities of the state or from general appropriations or grants from public or private sources for the purpose of proper administration of this chapter or for carrying out any of the duties, powers, or responsibilities under this chapter, to enter into such agreements as the director deems appropriate to accomplish such purpose, and to repay such funds when the terms of the grant, bond issue, or general appropriation require repayment;
+
+(12) To grant variances in accordance with the provisions of this chapter and the rules and regulations promulgated under this chapter, provided such variances are not inconsistent with the federal act and rules or regulations promulgated under such act;
+
+(13) To encourage voluntary cooperation by persons and affected groups to achieve the purposes of this chapter;
+
+(14) To assure that the State of Georgia complies with the federal act and retains maximum control under such act and receives all desired federal grants, aid, and other benefits;
+
+(15) To require any person who is an owner or operator of an underground storage tank to notify the division in writing as provided by this chapter;
+
+(16) To require any person who is an owner of an underground storage tank taken out of operation after January 1, 1974, to notify the division in writing as provided by this chapter;
+
+(17) To maintain an inventory of underground tanks within the state, including such information as location, identity, quantity, method of storage, owners and operators, and any other information which the director may deem necessary to administer and enforce this chapter;
+
+(18) To adopt, promulgate, modify, amend, and repeal criteria for the identification of regulated substances and the determination of whether any substance or combination of substances is regulated for the purposes of this chapter;
+
+(19) To establish underground storage tank technical standards for the state provided they are in all cases consistent with those provided by the federal act;
+
+(20) To take all necessary steps to ensure that the administration of this chapter is consistent with and equivalent to the provisions of the federal act and any standards, rules, or regulations, promulgated under such act; and
+
+(21) To exercise all incidental powers necessary to carry out the purposes of this chapter.
+
+(b) The powers and duties provided for in subsection (a) of this Code section may be exercised and performed by the director through such duly authorized employees of the department as the director deems necessary and proper.
+
+*History:* Code 1981, § 12-13-6 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1999, p. 658, § 1.
+
+<!-- section us-ga/statutes/12/12-13-7 -->
+<a name="12-13-7"></a>
+
+## O.C.G.A. § 12-13-7. Performance standards applicable until rules and regulations effective.
+
+<sub>[us-ga/statutes/12/12-13-7](#12-13-7)</sub>
+
+Until the effective date of rules and regulations adopted by the board pursuant to Code Section 12-13-5, no person may install an underground storage tank for the purpose of storing regulated substances unless such tank meets the performance standards established pursuant to the federal act.
+
+*History:* Code 1981, § 12-13-7 , enacted by Ga. L. 1988, p. 2072, § 1.
+
+<!-- section us-ga/statutes/12/12-13-8 -->
+<a name="12-13-8"></a>
+
+## O.C.G.A. § 12-13-8. Investigations.
+
+<sub>[us-ga/statutes/12/12-13-8](#12-13-8)</sub>
+
+(a) The director, an authorized employee of the department, or an authorized contractor or agent of the department, upon presentation of his or her credentials, shall have a right to enter upon, to, or through premises of persons subject to this chapter, or premises whereon a violation of this chapter or the rules and regulations adopted pursuant to this chapter is reasonably believed to be occurring or is reasonably believed to be about to occur, to investigate, take samples of, and copy all records relating to the storage of regulated substances in underground tanks, and to inspect for compliance with the requirements imposed under this chapter or the rules and regulations adopted pursuant to this chapter, or to determine whether such a violation or threatened violation exists.
+
+(b) In the event any person does not consent to an inspection or investigation, the director or an authorized employee of the department shall have the power to seek a warrant authorizing the inspection or investigation.
+
+(c) The director, an authorized employee of the department, or an authorized contractor or agent of the department, upon presentation of his or her credentials, shall have a right to enter upon, to, or through premises of persons subject to this chapter or premises whereon a release of a regulated substance in violation of this chapter or the rules and regulations adopted pursuant to this chapter is reasonably believed to be occurring or is reasonably believed to have previously occurred to investigate, take samples, copy all records relating to storage of regulated substances in underground storage tanks, and inspect for compliance with the requirements imposed under this chapter or the rules and regulations adopted pursuant to this chapter in order to determine whether such a current release or past release exists and to conduct appropriate corrective action for any release which may currently exist or may have existed.
+
+*History:* Code 1981, § 12-13-8 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1994, p. 804, § 2.
+
+<!-- section us-ga/statutes/12/12-13-9 -->
+<a name="12-13-9"></a>
+
+## O.C.G.A. § 12-13-9. Establishing financial responsibility; claims against guarantor; Underground Storage Tank Trust Fund.
+
+<sub>[us-ga/statutes/12/12-13-9](#12-13-9)</sub>
+
+(a) The board shall promulgate regulations containing requirements for maintaining evidence of financial responsibility as deemed necessary and desirable for taking corrective action and for compensation of third parties for bodily injury and property damage caused by sudden and nonsudden accidental releases arising from operating an underground storage tank.
+
+(b) Financial responsibility required by this Code section may be established in accordance with regulations promulgated by the board by any one or combination of the following: insurance, guarantee, surety bond, letter of credit, qualification as a self-insurer, or any other method satisfactory to the board. In promulgating requirements under this Code section, the board is authorized to specify policy or other contractual terms, conditions, or defenses which are necessary or are acceptable in establishing such evidence of financial responsibility in order to effectuate the purposes of this chapter and comply with financial responsibility requirements.
+
+(c) Financial responsibility programs established pursuant to this chapter and administered by the division may be submitted as evidence of financial responsibility required under this chapter.
+
+(d) In any case where the owner or operator is in bankruptcy, reorganization, or arrangement pursuant to the federal Bankruptcy Code or where, with reasonable diligence, jurisdiction in any state court or the federal courts cannot be obtained over an owner or operator likely to be solvent at the time of judgment, any claim arising from conduct for which evidence of financial responsibility must be provided under this Code section may be asserted directly against the guarantor providing such evidence of financial responsibility. In the case of any action pursuant to this subsection, such guarantor shall be entitled to invoke all rights and defenses which would have been available to the owner or operator if any action had been brought against the owner or operator by the claimant and which would have been available to the guarantor if any action had been brought against the owner or operator by the claimant and which would have been available to the guarantor if an action had been brought against the guarantor by the owner or operator.
+
+(e) The total liability of any guarantor shall be limited to the aggregate amount which the guarantor has provided as evidence of financial responsibility to the owner or operator under this Code section. Nothing in this Code section shall be construed to limit any other state or federal statutory, contractual, or common law liability of a guarantor to its owner or operator including, but not limited to, the liability of such guarantor for bad faith either in negotiating or in failing to negotiate the settlement of any claim. Nothing in this Code section shall be construed to diminish the liability of any person under Sections 107 and 111 of the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, 42 U.S.C. Section 9601, et seq., as amended by P.L. 99-499, 1986.
+
+(f) There is hereby established the Underground Storage Tank Trust Fund. The director shall serve as trustee of this fund. The principal of the moneys deposited in such fund pursuant to Code Section 12-13-10 may be expended by the director for the following purposes:
+
+(1) To take whatever emergency action is necessary or appropriate to assure that the public health or safety is not threatened whenever there is a release or substantial threat of a release of regulated substances from an underground storage tank;
+
+(2) To take preventive or corrective actions where the release of the regulated substances presents an actual or potential threat to human health or the environment where the owner or operator has not been identified or is unable, as determined by the director, to perform corrective action, including but not limited to, provisions for providing alternative water supplies;
+
+(3) To provide compensation for third-party liabilities; provided, however, that any such expenditure shall be subject to the following limitations:
+
+(A) A property owner shall not be considered a third party if the property was transferred by the owner or operator of an underground storage tank in anticipation of damage due to a release;
+
+(B) Third-party liability property damage shall be reimbursed from the Underground Storage Tank Trust Fund based on the rental costs of comparable property during the period of loss of use up to a maximum amount equal to the fair market value. In the case of property that is actually destroyed as a result of a petroleum release, reimbursement shall be an amount necessary to replace or repair the destroyed property, whichever is less; and
+
+(C) Payments for third-party liability damages, as defined in this chapter, shall never exceed the amount of the Underground Storage Tank Trust Fund coverage as provided in this chapter for any owner or operator and shall not include payments for any claims for attorney’s fees for third-party claimants or punitive damages or mental anguish;
+
+(4) To pay for any portion of the administrative cost of administering the Underground Storage Tank Trust Fund which exceeds the amount of interest earned on the corpus of such fund; provided, however, that no more than 10 percent of the fees collected annually pursuant to subsection (a) of Code Section 12-13-10 shall be used for such purpose;
+
+(5) To provide reimbursements to eligible participating owners and operators who have conducted corrective action;
+
+(6) To provide payments to state contractors for eligible participating owners and operators who are unable, as determined by the director, to conduct corrective action for petroleum releases from underground storage tanks; and
+
+(7) To provide repayments for any grant, general appropriation, or bond issue as are authorized by general law which are advanced to the principal of the Underground Storage Tank Trust Fund to accomplish any of the purposes enumerated in paragraphs (1) through (6) of this subsection when the terms of the grant, appropriation, or bond issue require such repayment.
+
+(g) Any interest earned upon the corpus of the Underground Storage Tank Trust Fund shall not become a part thereof but shall be paid over to the division to be utilized by the division for administration of the state Underground Storage Tank Program. Any such funds not expended for this purpose in the fiscal year in which they are generated shall be deposited in the state treasury, provided that nothing in this Code section shall be construed so as to allow the division to retain any funds required by the Constitution of Georgia to be paid into the state treasury; provided, further, that the division shall comply with all provisions of Part 1 of Article 4 of Chapter 12 of Title 45, known as the “Budget Act,” except Code Section 45-12-92, prior to expending any such funds.
+
+(h) If any person chooses to make a claim against the fund and accepts payment from the fund, then the state shall be subrogated to any cause of action that the claimant may have to the extent of such payment or judgment. In any such action, the amount of damages shall be proved by the division by submitting to the court a written report of the amounts paid or owed from the fund to claimants. Such written report shall be admissible in evidence and the amounts paid from or owed by the fund to the claimants stated therein shall be presumed to be the amount of the damages.
+
+(i) Notwithstanding any other provisions of law to the contrary, the Underground Storage Tank Trust Fund shall not be considered an insurance company or insurer under the laws of this state.
+
+*History:* Code 1981, § 12-13-9 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 14, § 12; Ga. L. 1994, p. 804, §§ 3, 4; Ga. L. 1999, p. 658, § 2; Ga. L. 2013, p. 141, § 12/HB 79.
+
+<!-- section us-ga/statutes/12/12-13-10 -->
+<a name="12-13-10"></a>
+
+## O.C.G.A. § 12-13-10. Environmental assurance fees; late participation fee.
+
+<sub>[us-ga/statutes/12/12-13-10](#12-13-10)</sub>
+
+(a) In order to participate in the liability limitations and reimbursement benefits of the Underground Storage Tank Trust Fund, a potential claimant shall pay to the division his or her share of an environmental assurance fee on each gallon of petroleum products imported into this state. Such fees shall be established by the board in such amount as is sufficient to assure the funding of emergency, preventive, or corrective actions necessary when public health or safety is, or potentially may be, threatened from a release of regulated substances from an underground storage tank, at a rate not to exceed 1.0¢ per gallon. This fee shall be collected by the terminal operator upon request of the owner or operator when the petroleum is removed from a terminal by the person who sells the petroleum, or if the petroleum product will never be stored in a terminal in this state then by the importer thereof, and paid to the department. Proof of such payment shall be provided the owner or operator. Exchanges of petroleum products on a gallon-for-gallon basis within a terminal shall be exempt from this fee. Petroleum product which is subsequently exported from this state is exempt from this fee.
+
+(b) Environmental assurance fees as specified in subsection (a) of this Code section shall be paid into the trust fund until the unobligated principal balance of the environmental assurance fees contained in the trust fund equals or exceeds $50 million, regardless of the total balance of the trust fund, at which time no environmental assurance fees shall be levied unless the unobligated balance of environmental assurance fees in the trust fund is less than or equal to $30 million, in which case the collection of the environmental assurance fee will resume within 180 days following the end of the month in which such unobligated balance of environmental assurance fees occurs. No funds paid into the trust fund from any source other than the environmental assurance fees shall be considered in calculating either the $50 million or $30 million balance of environmental assurance fees in the trust fund as provided in this subsection.
+
+(c) If an underground storage tank was in use for the storage of jet turbine fuel prior to the owner’s or operator’s participation in the Underground Storage Tank Trust Fund, the director shall require, as a condition for beginning participation in the fund, the owner or operator to pay into the fund a late participation fee which shall be an amount equal to the environmental assurance fee provided for in subsection (a) of this Code section which would have been paid by the owner or operator, as if the owner or operator had been a participant in the fund, during a period beginning on July 1, 1988, and ending on the beginning date of participation in the fund or beginning on the date the jet turbine fuel underground storage tank was first used, if after July 1, 1988, and ending on the beginning date of participation in the fund.
+
+*History:* Code 1981, § 12-13-10 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 256, § 2; Ga. L. 1991, p. 1421, § 1; Ga. L. 1994, p. 804, § 5; Ga. L. 1999, p. 658, § 3.
+
+<!-- section us-ga/statutes/12/12-13-11 -->
+<a name="12-13-11"></a>
+
+## O.C.G.A. § 12-13-11. Corrective action for release of petroleum product into environment.
+
+<sub>[us-ga/statutes/12/12-13-11](#12-13-11)</sub>
+
+(a) Whenever the director has reason to believe that there is or has been a release of a petroleum product into the environment from an underground tank, regardless of the time at which storage of such material occurred, and has reason to believe that such release poses a danger to health or the environment, the director shall obtain corrective action for such release from any current owner or operator or from any past owner or operator who has contributed to such release, either individually or jointly. Such corrective action shall be performed in accordance with a plan approved by the director.
+
+(b) If the tank owner or operator is unable, as determined by the director, to perform corrective action as provided for in subsection (a) of this Code section, the director may undertake preventive or corrective actions utilizing funds from the Underground Storage Tank Trust Fund.
+
+(b.1) The owner or operator of an underground storage tank shall be liable for all costs of preventive, corrective, and enforcement actions incurred by the State of Georgia as a result of a release or a substantial threat of release of a petroleum product from an underground storage tank unless the owner or operator, or both, are participants in the Underground Storage Tank Trust Fund and enter into a consent agreement with the state. In such consent agreement, at a minimum, the owner or operator, or both, must agree that:
+
+(1) Whenever costs have been incurred by the director pursuant to this subsection for taking corrective or enforcement action, the owner or operator shall be liable for the first $10,000.00 per occurrence for corrective action, such funds to be paid into the Underground Storage Tank Trust Fund within 90 days of notice by the director;
+
+(2) The State of Georgia and the Underground Storage Tank Trust Fund are relieved of all liability for loss of business, damages, and taking of property associated with the corrective action;
+
+(3) The division or its contractors may enter upon the property of the owner or operator or the real property where the underground storage tank of the owner or operator is located if the real property owner and the underground storage tank owner or operator are not the same person, at such time and in such manner as deemed necessary to effectuate corrective action to protect health and the environment, such right-of-entry by the division or its contractors being implied by the willingness of the real property owner to allow the underground storage tank of the owner or operator to be placed on the real property of the real property owner;
+
+(4) The owner or operator shall be fully responsible for replacement or retrofitting or both of leaking tanks and associated piping or shall allow division contractors to refill excavated areas resulting from removal of leaking tanks and associated piping with clean earth to its original elevation;
+
+(5) The liability of the state and the state Underground Storage Tank Trust Fund shall not exceed $1 million per occurrence; and
+
+(6) Such other provisions as are deemed appropriate by the board to ensure adequate protection of health and the environment.
+
+(c) To encourage voluntary corrective action, an owner or operator conducting corrective action under this chapter and participating in the Underground Storage Tank Trust Fund, either through the owner’s or operator’s own personnel or through response action contractors or subcontractors, is entitled, as evidenced by an executed corrective action agreement with the division, to reimbursement of reasonable cost from the trust fund, subject to the following provisions:
+
+(1) Prior to initiating such corrective action, the owner or operator must submit to and receive approval from the division of the proposed corrective action plan, together with projected costs of the corrective action, and once approved the owner or operator shall not substantially deviate from the approved costs and corrective actions without the prior approval of the division;
+
+(2) The owner or operator or the owner’s or operator’s agents shall keep and preserve suitable records demonstrating compliance with the approved corrective action plan and all invoices and financial records associated with costs for which reimbursement will be requested;
+
+(3) Upon receipt of a complete corrective action plan, the director shall make a determination and provide written notice as to whether the owner or operator responsible for corrective action is eligible or ineligible for reimbursement of costs. Should the director determine the owner or operator is ineligible, he or she shall include in his or her written notice an explanation setting forth in detail the reasons for the determination;
+
+(4) The owner or operator shall submit to the director a written notice that corrective action has been completed within 30 days of completing corrective action;
+
+(5) No later than 30 days from the submission of the notice as required by paragraph (4) of this subsection, the owner or operator must submit an application for reimbursement of costs in accordance with criteria established by the director. The application for reimbursement must include the total amount of the corrective action and the amount of reimbursement sought;
+
+(6) The first $10,000.00 of eligible costs incurred by the owner or operator are not eligible for reimbursement from the trust fund nor are costs for replacement or retrofitting of leaking tanks and associated piping; and
+
+(7) No costs may be reimbursed to the owner or operator until such time as corrective action has been completed in accordance with the plan approved by the division; provided, however, that interim payments may be made if the corrective action is being conducted in accordance with a plan approved by the division which allows interim payments.
+
+(d) Notwithstanding the provisions of subsections (b), (b.1), and (c) of this Code section, should the division find that any of the following situations exist, the owner or operator, or both, shall be liable for 100 percent of costs associated with preventive, corrective, or enforcement actions necessary to protect health or the environment:
+
+(1) The release was due to willful or negligent actions by the owner or operator;
+
+(2) The owner or operator is in arrears for moneys owed to the Underground Storage Tank Trust Fund;
+
+(3) The owner or operator moves in any way to obstruct the efforts of the division or its contractors to effectuate corrective action; or
+
+(4) The owner or operator of a petroleum product underground tank has stored a petroleum product, after July 1, 1988, in such tank which has not been subjected to the environmental assurance fee imposed in subsection (a) of Code Section 12-13-10 and the late participation fee provided for in subsection (c) of Code Section 12-13-10.
+
+(e) Notwithstanding the provisions of subsections (b), (b.1), and (c) of this Code section, should the division find, based upon rules promulgated by the board, that any of the following situations exist, the owner or operator, or both, may be liable for up to 100 percent of costs associated with preventive, corrective, or enforcement actions necessary to protect health or the environment:
+
+(1) The release is from a tank not registered in accordance with Code Section 12-13-13;
+
+(2) The owner or operator fails to comply with any provision of the agreement required by subsection (b.1) or (c) of this Code section; or
+
+(3) The owner or operator has failed to comply with any provisions of this chapter or rules promulgated under this chapter.
+
+(f) If no underground storage tank owner or operator can be found, the director may undertake preventive or corrective actions utilizing funds from the Underground Storage Tank Trust Fund or any appropriate federal funds as provided by the federal act, and any real property owner by virtue of the fact that he or she has allowed these underground storage tanks to exist or be placed on his or her real property shall be deemed to have granted permission to the division or its contractors or agents to enter its real property to investigate and take samples and, when deemed necessary by the director, to effectuate the necessary corrective action to protect health and the environment.
+
+*History:* Code 1981, § 12-13-11 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 256, § 3; Ga. L. 1994, p. 804, § 6; Ga. L. 1995, p. 10, § 12; Ga. L. 1996, p. 6, § 12.
+
+<!-- section us-ga/statutes/12/12-13-12 -->
+<a name="12-13-12"></a>
+
+## O.C.G.A. § 12-13-12. Recovery in event of discharge or threat of discharge of regulated substance; lien.
+
+<sub>[us-ga/statutes/12/12-13-12](#12-13-12)</sub>
+
+(a) Except as otherwise provided for in subsections (b), (b.1), and (c) of Code Section 12-13-11, in the event of any discharge or threatened discharge of a regulated substance, the state or any of its agencies may recover in a civil action from any owner, operator, or other responsible person all costs incurred by the state or any of its agencies or moneys from the federal Leaking Underground Storage Tank Trust Fund in the assessment and the cleanup of any release of a regulated substance and all costs incurred in the prevention, abatement, or removal of any threatened discharge of a regulated substance, including reasonable attorney’s fees and any other necessary costs of response incurred by the state or any of its agencies. All moneys recovered for costs incurred under the Underground Storage Tank Trust Fund shall be deposited into the principal of the Underground Storage Tank Trust Fund. The state shall have a lien on the real property on which the underground storage tanks which caused the discharge are located, even if owned by a person other than the owner or operator, provided the owner or operator is in privity with the real property owner.
+
+(b) The lien provided for above shall be perfected by filing a certified copy of any judgment obtained against the owner or operator with the clerk of superior court for entry on the general execution docket in the county in which any real property of the owner or operator is located or where the real property on which the leaking underground storage tanks were operated is located.
+
+*History:* Code 1981, § 12-13-12 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1994, p. 804, § 7; Ga. L. 1995, p. 10, § 12; Ga. L. 2000, p. 136, § 12.
+
+<!-- section us-ga/statutes/12/12-13-13 -->
+<a name="12-13-13"></a>
+
+## O.C.G.A. § 12-13-13. Notification by owner of underground storage tank.
+
+<sub>[us-ga/statutes/12/12-13-13](#12-13-13)</sub>
+
+(a) Unless such notification has been previously provided to the division or to the U.S. Environmental Protection Agency in accordance with the federal act, any person who owns an underground storage tank shall notify the division, on forms provided by the division, within a reasonable number of days which the director shall specify, indicating the age, size, type, location, and uses of such tanks, identifying the regulated substances stored, and providing any other information which may be deemed relevant under such conditions as the director may prescribe.
+
+(b) Unless such notification has been previously provided to the division or to the U.S. Environmental Protection Agency in accordance with the federal act, any person who owns an underground storage tank taken out of service after January 1, 1974, shall notify the division in writing, on forms provided by the division, within a reasonable number of days which the director shall specify, indicating the date the tank was taken out of operation, the age of the tank at the date taken out of operation, the size, type, and location of the tank, and the type and quantity of substances left stored in such tank on the date taken out of operation and shall provide any other information which may be deemed relevant under such conditions as the director may prescribe.
+
+(c) Any owner who brings into use an underground storage tank after July 1, 1988, shall notify the division, on forms provided by the division, within 30 days of the existence of such tank, specifying the age, size, type, location, and uses of such tank.
+
+(d) Beginning 30 days after the board issues new tank performance standard rules and regulations pursuant to Code Section 12-13-5, any person who sells a tank intended to be used as an underground storage tank shall notify the purchaser of such tank of the owner’s notification requirements pursuant to this Code section.
+
+(e)
+
+(1) The owner or operator of an underground storage tank in use or capable of being used shall provide to the division an annual underground storage tank notification for all underground storage tanks for which an initial notification has previously been given or should have been given pursuant to this Code section. Such notification shall be provided on forms as prescribed by the division and shall be submitted in accordance with rules and regulations promulgated by the board. It shall be a violation of this Code section for an owner or operator of an underground storage tank to fail to file an annual notification for an underground storage tank in accordance with such rules and regulations. The division shall issue confirmation of notification to the owner or operator for each facility with regulated underground storage tanks for which annual underground storage tank notifications have been submitted.
+
+(2) Beginning 180 days after rules and regulations are promulgated by the board establishing the requirements for annual tank notification and confirmation of notification as provided in paragraph (1) of this subsection, it shall be a violation of this Code section for any person to place or cause to be placed regulated substances in an underground storage tank for which the tank owner or operator has failed to provide the annual tank notification to the division as required in this subsection.
+
+*History:* Code 1981, § 12-13-13 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 14, § 12; Ga. L. 1994, p. 804, § 8.
+
+<!-- section us-ga/statutes/12/12-13-14 -->
+<a name="12-13-14"></a>
+
+## O.C.G.A. § 12-13-14. Corrective action for violations of chapter, rules and regulations, or orders and for release of regulated substance into environment.
+
+<sub>[us-ga/statutes/12/12-13-14](#12-13-14)</sub>
+
+(a) Whenever the director has reason to believe that a violation of any provision of this chapter, any rule or regulation of the board, or any order of the director has occurred, he shall attempt to remedy the same by conference, conciliation, or persuasion. In case of failure of such conference, conciliation, or persuasion to correct or remedy any violation, the director may issue an order directed to such violator or violators. The order shall specify the provisions of the chapter or rules or regulations or order alleged to have been violated and may order that necessary corrective action be taken within a reasonable time to be prescribed in the order. An order issued by the director under this Code section shall be signed by the director. Any such order shall become final unless the person or persons named therein request in writing a hearing pursuant to Code Section 12-13-16.
+
+(b) Whenever the director has reason to believe that there is or has been a release of a regulated substance into the environment from an underground tank, regardless of the time at which storage of such material occurred, and has reason to believe that such release poses a danger to health or the environment, the director shall attempt to obtain corrective action for such release by conference, conciliation, or persuasion. In the case of failure of such conference, conciliation, or persuasion to obtain corrective action, the director may issue an order directed to any person, including any current owner or operator or any past owner or operator who has contributed to such release. The order may direct that necessary corrective action may be taken within a reasonable time to be prescribed in the order.
+
+*History:* Code 1981, § 12-13-14 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1994, p. 804, § 9.
+
+<!-- section us-ga/statutes/12/12-13-15 -->
+<a name="12-13-15"></a>
+
+## O.C.G.A. § 12-13-15. Injunctions and restraining orders.
+
+<sub>[us-ga/statutes/12/12-13-15](#12-13-15)</sub>
+
+Whenever, in the judgment of the director, any person has engaged in or is about to engage in any act or practice which constitutes or would constitute a violation of this chapter, the rules and regulations, or any order or permit conditions, he may make application to the superior court of the county in which the violative act or practice has been or is about to be engaged in or in which the owner or operator resides for an order enjoining such act or practice or for an order requiring compliance with this chapter, the rules and regulations, or the order; and upon a showing by the director that such person has engaged in or is about to engage in any such violative act or practice, a permanent or temporary injunction, restraining order, or other order shall be granted without the necessity of showing the lack of an adequate remedy at law.
+
+*History:* Code 1981, § 12-13-15 , enacted by Ga. L. 1988, p. 2072, § 1.
+
+<!-- section us-ga/statutes/12/12-13-16 -->
+<a name="12-13-16"></a>
+
+## O.C.G.A. § 12-13-16. Hearings and review.
+
+<sub>[us-ga/statutes/12/12-13-16](#12-13-16)</sub>
+
+All hearings on and review of contested matters and orders and all hearings on and review of any other enforcement actions or orders under this chapter shall be provided and conducted in accordance with subsection (c) of Code Section 12-2-2. The hearing and review procedure provided in such Code section is to the exclusion of all other means of hearing or review.
+
+*History:* Code 1981, § 12-13-16 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1989, p. 14, § 12.
+
+<!-- section us-ga/statutes/12/12-13-17 -->
+<a name="12-13-17"></a>
+
+## O.C.G.A. § 12-13-17. Judgment in accordance with division’s order.
+
+<sub>[us-ga/statutes/12/12-13-17](#12-13-17)</sub>
+
+Any order of a hearing officer issued after a hearing as provided in Code Section 12-13-16 or any order of the director issued pursuant to Code Section 12-13-14, either unappealed from as provided in those Code sections or affirmed or modified on any review or appeal pursuant to Code Section 12-13-16, from which no further review is taken or allowed under Code Section 12-13-16 may be filed, as unappealed from or as affirmed or modified, if reviewed or appealed, by certified copy from the director in superior court of the county wherein the person under order resides or, if said person is a corporation, in the county wherein the corporation maintains its principal place of business or in the county wherein the violation occurred. The superior court shall then render judgment in accordance therewith and notify the parties. Such judgment shall have the same effect and all proceedings in relation thereto shall be the same as though said judgment had been rendered in an action duly heard and determined by such court.
+
+*History:* Code 1981, § 12-13-17 , enacted by Ga. L. 1988, p. 2072, § 1.
+
+<!-- section us-ga/statutes/12/12-13-18 -->
+<a name="12-13-18"></a>
+
+## O.C.G.A. § 12-13-18. Required compliance with chapter; proof that petroleum subjected to environmental fee; violations of chapter; access to property.
+
+<sub>[us-ga/statutes/12/12-13-18](#12-13-18)</sub>
+
+(a) It shall be unlawful for any person to engage in the storage of regulated substances in underground tanks except in such a manner so as to conform to and comply with any provisions of this chapter or any of the rules, regulations, and orders established under this chapter. The owner or operator of any underground storage tank for petroleum shall maintain proof that all petroleum stored in such tank after July 1, 1988, was subjected to the environmental fee imposed in subsection (a) of Code Section 12-13-10.
+
+(b) Notwithstanding the provisions of subsection (a) of this Code section, it shall be a violation of this chapter to:
+
+(1) Cause or permit the release of a regulated substance from an underground storage tank into the environment; or
+
+(2) Install an underground storage tank that does not meet the minimum standards pursuant to this chapter or the rules promulgated pursuant to this chapter.
+
+(c) Any real property owner adjoining a leaking underground storage tank site who refuses to allow either the owner or operator or the division, through its agents or contractors, access for purposes of providing corrective action for any pollution that may have migrated onto the adjoining real property from the leaking underground storage tank site shall be responsible for the remediation and cleanup of that pollution plume should it migrate off that real property onto the real property of another.
+
+*History:* Code 1981, § 12-13-18 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1994, p. 804, § 10.
+
+<!-- section us-ga/statutes/12/12-13-19 -->
+<a name="12-13-19"></a>
+
+## O.C.G.A. § 12-13-19. Violations; imposition of penalties.
+
+<sub>[us-ga/statutes/12/12-13-19](#12-13-19)</sub>
+
+(a) If a person fails to comply with an order under Code Section 12-13-14 within the time specified in the order, he shall be liable for a civil penalty of not more than $25,000.00 for each day of continued noncompliance.
+
+(b) Any person who fails to notify or submits false information pursuant to any provision of this chapter shall be subject to a civil penalty not to exceed $10,000.00 for each tank for which notification is not given or for each time false information is submitted.
+
+(c) Any person who violates any provision of this chapter or any requirement, standard, rule, or regulation promulgated by the board pursuant to this chapter shall be subject to a civil penalty not to exceed $10,000.00 for each day of violation for each underground storage tank in violation thereof.
+
+(d) Any person not subject to the provisions of 18 U.S.C. Section 1905 who knowingly and willfully divulges or discloses any information entitled to protection under Code Section 12-13-21 shall, upon conviction, be subject to a fine of not more than $5,000.00 or to imprisonment not to exceed one year, or both.
+
+(e) Whenever the director has reason to believe that any person has violated any provision of this chapter or any rule or regulation effective under this chapter or has failed or refused to comply with any final order or emergency order of the director, he may upon written request cause a hearing to be conducted before a hearing officer appointed by the board. Upon finding that said person has violated any provision of this chapter or any rule or regulation effective under this chapter or has failed or refused to comply with any final order or emergency order of the director, said hearing officer shall issue his decision imposing civil penalties as provided in this Code section. Such hearing and any administrative or judicial review thereof shall be conducted in accordance with Code Section 12-13-16.
+
+(f) In rendering a decision under this Code section imposing civil penalties, the hearing officer shall consider all factors which are relevant including, but not limited to, the following:
+
+(1) The amount of civil penalty necessary to ensure immediate and continued compliance and the extent to which the violator may have profited by failing or delaying to comply;
+
+(2) The character and degree of impact of the violation or failure on the natural resources of the state, especially any rare or unique natural phenomena;
+
+(3) The conduct of the person incurring the civil penalty in promptly taking all feasible steps or procedures necessary or appropriate to comply or to correct the violation or failure;
+
+(4) Any prior violations or failures to comply by such person with statutes, rules, regulations, or orders administered, adopted, or issued by the director;
+
+(5) The character and degree of injury to or interference with public health or safety which is caused or threatened to be caused by such violation or failure; and
+
+(6) The character and degree of injury to or interference with reasonable use of property which is caused or threatened to be caused by such violation or failure.
+
+(g) All civil penalties recovered by the director as provided in this Code section shall be paid into the Underground Storage Tank Trust Fund established pursuant to the provisions of Code Section 12-13-9.
+
+*History:* Code 1981, § 12-13-19 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1994, p. 804, §§ 11, 12.
+
+<!-- section us-ga/statutes/12/12-13-20 -->
+<a name="12-13-20"></a>
+
+## O.C.G.A. § 12-13-20. Emergency orders; hearing.
+
+<sub>[us-ga/statutes/12/12-13-20](#12-13-20)</sub>
+
+Whenever the director finds that an emergency exists requiring immediate action to protect the public health, safety, or well-being, the director may issue an order declaring the existence of such an emergency and requiring that such action be taken to meet the emergency as the director specifies. Such order shall be effective immediately. Any person to whom such order is directed shall comply therewith immediately but on application to the director shall be afforded a hearing within 48 hours. On the basis of such hearing, the director may continue such order in effect, revoke it, or modify it.
+
+*History:* Code 1981, § 12-13-20 , enacted by Ga. L. 1988, p. 2072, § 1; Ga. L. 1994, p. 804, § 13.
+
+<!-- section us-ga/statutes/12/12-13-21 -->
+<a name="12-13-21"></a>
+
+## O.C.G.A. § 12-13-21. Public access to records.
+
+<sub>[us-ga/statutes/12/12-13-21](#12-13-21)</sub>
+
+(a) Any records, reports, or information obtained from any person pursuant to this chapter shall be available to the public, except that upon a showing satisfactory to the director by any person that such records, reports, or information or a particular part thereof to which the director or any officer, employee, or representative thereof has access pursuant to this chapter, if made public, would divulge information entitled to protection under 18 U.S.C. Section 1905, such information or particular portion thereof shall be considered confidential in accordance with the purposes of that statute. However, such confidential record, report, document, or information may be disclosed to other officers, employees, or authorized representatives of the State of Georgia or the United States concerned with carrying out this chapter or the federal act or, when relevant, in any proceedings under this chapter or the federal act.
+
+(b) In submitting information pursuant to this chapter, a person required to provide such information may:
+
+(1) Designate the information which such person believes is entitled to protection under this Code section; and
+
+(2) Submit such designated information separately from other data submitted under this Code section.
+
+*History:* Code 1981, § 12-13-21 , enacted by Ga. L. 1988, p. 2072, § 1.
+
+<!-- section us-ga/statutes/12/12-13-22 -->
+<a name="12-13-22"></a>
+
+## O.C.G.A. § 12-13-22. Representation by Attorney General.
+
+<sub>[us-ga/statutes/12/12-13-22](#12-13-22)</sub>
+
+It shall be the duty of the Attorney General or his representative to represent the director in all actions in connection with this chapter.
+
+*History:* Code 1981, § 12-13-22 , enacted by Ga. L. 1988, p. 2072, § 1.

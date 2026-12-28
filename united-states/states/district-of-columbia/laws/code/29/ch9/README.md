@@ -1,0 +1,43 @@
+# D.C. Code Title 29, Chapter 9. General Cooperative Associations
+
+[Title 29. Business Organizations. [Enacted title]](../README.md). Code id: `us-dc/code`. 39 sections, 4,801 words.
+
+- [D.C. Code § 29-901. Short title](29-901.md) · 13 words
+- [D.C. Code § 29-902. Definitions](29-902.md) · 286 words
+- [D.C. Code § 29-903. Incorporators](29-903.md) · 19 words
+- [D.C. Code § 29-904. Purposes for incorporation](29-904.md) · 59 words
+- [D.C. Code § 29-905. Powers of association](29-905.md) · 225 words
+- [D.C. Code § 29-906. Articles of incorporation — Contents](29-906.md) · 344 words
+- [D.C. Code § 29-907. Articles of incorporation — Amendments; vote required for proposal and approval of amendments](29-907.md) · 243 words
+- [D.C. Code § 29-908. Bylaws; adoption, amendment, or repeal](29-908.md) · 17 words
+- [D.C. Code § 29-909. Bylaws — Contents](29-909.md) · 137 words
+- [D.C. Code § 29-910. Meetings; regular and special](29-910.md) · 125 words
+- [D.C. Code § 29-911. Meetings; regular and special — Notice](29-911.md) · 80 words
+- [D.C. Code § 29-912. Meetings; regular and special — Units of membership](29-912.md) · 76 words
+- [D.C. Code § 29-913. Voting — Number permitted by each member](29-913.md) · 74 words
+- [D.C. Code § 29-914. Voting — Proxy prohibited](29-914.md) · 7 words
+- [D.C. Code § 29-915. Voting — By mail or by electronic mail](29-915.md) · 187 words
+- [D.C. Code § 29-916. Voting provisions — Application to voting by mail or electronic mail](29-916.md) · 41 words
+- [D.C. Code § 29-917. Voting provisions — Application to voting by delegates](29-917.md) · 41 words
+- [D.C. Code § 29-918. Directors](29-918.md) · 339 words
+- [D.C. Code § 29-919. Officers](29-919.md) · 53 words
+- [D.C. Code § 29-920. Removal of directors and officers; vote required for approval; vacancies](29-920.md) · 82 words
+- [D.C. Code § 29-921. Referendum on acts of directors](29-921.md) · 76 words
+- [D.C. Code § 29-922. Limitations upon the return on capital](29-922.md) · 40 words
+- [D.C. Code § 29-923. Eligibility and admission to membership](29-923.md) · 76 words
+- [D.C. Code § 29-924. Subscribers](29-924.md) · 51 words
+- [D.C. Code § 29-925. Share and membership certificates; issuance and contents](29-925.md) · 46 words
+- [D.C. Code § 29-926. Transfer of shares and memberships; withdrawal](29-926.md) · 179 words
+- [D.C. Code § 29-927. Share and membership certificates — Recall](29-927.md) · 97 words
+- [D.C. Code § 29-928. Share and membership certificates — Exemption for attachment, execution and garnishment](29-928.md) · 74 words
+- [D.C. Code § 29-929. Liability of members](29-929.md) · 83 words
+- [D.C. Code § 29-930. Expulsion of members; procedure; purchase of holdings](29-930.md) · 92 words
+- [D.C. Code § 29-931. Allocation and distribution of net savings](29-931.md) · 822 words
+- [D.C. Code § 29-932. Bonding of officers and employees](29-932.md) · 58 words
+- [D.C. Code § 29-933. Audit](29-933.md) · 107 words
+- [D.C. Code § 29-934. Dissolution; methods; vote required for approval; distribution of assets](29-934.md) · 285 words
+- [D.C. Code § 29-935. Existing cooperative groups; acceptance of act; filing and recordation of amended articles and bylaws](29-935.md) · 84 words
+- [D.C. Code § 29-936. Foreign corporations and associations; admission to do business](29-936.md) · 74 words
+- [D.C. Code § 29-937. Compliance with chapter; not in restraint of trade](29-937.md) · 52 words
+- [D.C. Code § 29-938. Chapter 3 of this title applicable to associations](29-938.md) · 25 words
+- [D.C. Code § 29-939. Taxation; annual license fee](29-939.md) · 32 words

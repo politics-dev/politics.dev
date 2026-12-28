@@ -1,0 +1,129 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 4. Actions Against Insurance Companies"
+sections: 7
+words: 1912
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 4. Actions Against Insurance Companies
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 4. Actions Against Insurance Companies**
+
+7 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-4-1. Venue of actions.](#33-4-1)
+- [O.C.G.A. § 33-4-2. Domestic insurers, service of process.](#33-4-2)
+- [O.C.G.A. § 33-4-3. Alien or foreign insurers, service of process generally.](#33-4-3)
+- [O.C.G.A. § 33-4-4. Alien or foreign insurers, duplicate copies of process upon designated agent or Commissioner.](#33-4-4)
+- [O.C.G.A. § 33-4-5. Service of process upon chief executive officer by alien or foreign insurers.](#33-4-5)
+- [O.C.G.A. § 33-4-6. Liability of insurer for damages and attorney’s fees; notice to Commissioner and consumers’ insurance advocate.](#33-4-6)
+- [O.C.G.A. § 33-4-7. Affirmative duty to fairly and promptly adjust in incidents covered by motor vehicle liability policies; actions for bad faith; notice to Commissioner and consumers’ insurance advocate.](#33-4-7)
+
+<!-- section us-ga/statutes/33/33-4-1 -->
+<a name="33-4-1"></a>
+
+## O.C.G.A. § 33-4-1. Venue of actions.
+
+<sub>[us-ga/statutes/33/33-4-1](#33-4-1)</sub>
+
+Except for actions arising against unauthorized insurers or under surplus line contracts which are provided for in Chapter 5 of this title, whenever any person shall have a claim or demand on any insurer, such person may bring an action in any of the following places:
+
+(1) In the county where the principal office of the company is located;
+
+(2) In any county where the company shall have an agent or place of doing business;
+
+(3) In any county where such agent or place of doing business was located at the time the cause of action accrued or the contract was made out of which such cause of action arose; or
+
+(4) In any county where the property covered by an insurance contract upon which an action is brought is located or where the person entitled to the proceeds of an insurance contract upon which action is brought maintains his legal residence. For the purpose of this paragraph, personal property shall be deemed to be located in the county of the legal residence of the owner of such personal property, and, for the purpose of bringing an action under this paragraph, a company which has written a contract of insurance upon persons or property located in a particular county or which has become surety for the performance of an obligation in a particular county shall be deemed to be transacting business in such county and shall be deemed to be a legal resident of such county; provided, further, that any action on the bond of a sheriff or other arresting or law enforcement officer or superior court clerk or deputy clerk or clerk or deputy of any court of record, upon which any guaranty or surety company or fidelity insurance company is bound and obligated as surety, shall be instituted in the county of the residence of the officer and not in any other county; and the county of the residence of the officer is hereby fixed as the venue of any action on such bond; and the officer may be made a party defendant or may by intervention become a party defendant.
+
+*History:* Ga. L. 1861, p. 58, § 1; Code 1868, § 3331; Code 1873, § 3408; Ga. L. 1878-79, p. 54, § 1; Code 1882, § 3408; Civil Code 1895, § 2145; Ga. L. 1902, p. 53, § 1; Civil Code 1910, § 2563; Code 1933, § 56-601; Code 1933, § 56-1201, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1969, p. 740, § 1.
+
+<!-- section us-ga/statutes/33/33-4-2 -->
+<a name="33-4-2"></a>
+
+## O.C.G.A. § 33-4-2. Domestic insurers, service of process.
+
+<sub>[us-ga/statutes/33/33-4-2](#33-4-2)</sub>
+
+Service of process against a domestic insurer may be made upon the insurer corporation in the manner provided by laws applying to corporations generally or upon the insurer’s attorney in fact if a reciprocal insurer or a Lloyd’s association.
+
+*History:* Code 1933, § 56-1202, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-4-3 -->
+<a name="33-4-3"></a>
+
+## O.C.G.A. § 33-4-3. Alien or foreign insurers, service of process generally.
+
+<sub>[us-ga/statutes/33/33-4-3](#33-4-3)</sub>
+
+Each authorized alien or foreign insurer shall make the following appointments for service of process:
+
+(1) Each insurer shall file with the Commissioner a power of attorney appointing a person who is a resident of this state to receive service of legal process issued against it in this state upon any cause of action arising from its transactions of business in this state. The power of attorney shall be irrevocable and may only be terminated by the filing of a new appointment by the insurer; and
+
+(2) Each insurer shall appoint the Commissioner as its attorney to receive service of legal process issued against it in this state upon any cause of action arising from its transactions of business in this state. The appointment shall be irrevocable, shall bind any successor, and shall remain in effect as long as there is in force in this state any contract made by the insurer or obligations arising therefrom. Each insurer at time of application for a certificate of authority shall file with the Commissioner the designation of the name and address of the person to whom process against it served upon the Commissioner is to be forwarded. The insurer may change such designation by a new filing. Service of process upon the Commissioner, however, shall only be made when service cannot be effected in this state by serving the attorney in fact appointed by the insurer as provided under paragraph (1) of this Code section.
+
+*History:* Ga. L. 1887, p. 113, § 10; Civil Code 1895, § 2057; Civil Code 1910, § 2446; Code 1933, § 56-603; Code 1933, § 56-1203, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-4-4 -->
+<a name="33-4-4"></a>
+
+## O.C.G.A. § 33-4-4. Alien or foreign insurers, duplicate copies of process upon designated agent or Commissioner.
+
+<sub>[us-ga/statutes/33/33-4-4](#33-4-4)</sub>
+
+(a) In addition to other methods of service provided by law, a foreign or alien insurer may be served with legal process by service of duplicate copies of the legal process on the agent for service designated under Code Section 33-4-3 or upon the Commissioner. At the time of service the plaintiff shall pay a fee in an amount as provided in Code Section 33-8-1, taxable as cost in the action. Upon receiving such service the Commissioner shall promptly forward a copy of such service by registered or certified mail or statutory overnight delivery to the person last so designated by the insurer to receive the same.
+
+(b) Process served upon the Commissioner and a copy of such process forwarded as provided in this Code section shall constitute service of such legal process upon the insurer so long as the insurer shall have any obligations or liabilities outstanding, although the company may have withdrawn, have been excluded from, or have ceased to do business in this state.
+
+*History:* Code 1933, § 56-1204, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1985, p. 1399, § 1; Ga. L. 1992, p. 2725, § 8; Ga. L. 2000, p. 1589, § 3.
+
+<!-- section us-ga/statutes/33/33-4-5 -->
+<a name="33-4-5"></a>
+
+## O.C.G.A. § 33-4-5. Service of process upon chief executive officer by alien or foreign insurers.
+
+<sub>[us-ga/statutes/33/33-4-5](#33-4-5)</sub>
+
+In actions upon any certificate or policy issued by a nonresident religious or mutual aid society, cooperative, or assessment life insurance company or society, service upon the chief executive officer, or the person acting officially for or as the chief executive officer of a local lodge, shall be sufficient service upon the society or company. In carrying out the purpose of this Code section, officers of local lodges are deemed to be agents of the nonresident societies or companies and the local lodges are deemed to be agencies of said companies or societies.
+
+*History:* Ga. L. 1861, p. 58, § 2; Code 1868, § 3332; Code 1873, § 3409; Code 1882, § 3409; Ga. L. 1890-91, p. 75, § 1; Civil Code 1895, § 2146; Civil Code 1910, § 2564; Code 1933, § 56-604; Code 1933, § 56-1205, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-4-6 -->
+<a name="33-4-6"></a>
+
+## O.C.G.A. § 33-4-6. Liability of insurer for damages and attorney’s fees; notice to Commissioner and consumers’ insurance advocate.
+
+<sub>[us-ga/statutes/33/33-4-6](#33-4-6)</sub>
+
+(a) In the event of a loss which is covered by a policy of insurance and the refusal of the insurer to pay the same within 60 days after a demand has been made by the holder of the policy and a finding has been made that such refusal was in bad faith, the insurer shall be liable to pay such holder, in addition to the loss, not more than 50 percent of the liability of the insurer for the loss or $5,000.00, whichever is greater, and all reasonable attorney’s fees for the prosecution of the action against the insurer. The action for bad faith shall not be abated by payment after the 60 day period nor shall the testimony or opinion of an expert witness be the sole basis for a summary judgment or directed verdict on the issue of bad faith. The amount of any reasonable attorney’s fees shall be determined by the trial jury and shall be included in any judgment which is rendered in the action; provided, however, that the attorney’s fees shall be fixed on the basis of competent expert evidence as to the reasonable value of the services based on the time spent and legal and factual issues involved in accordance with prevailing fees in the locality where the action is pending; provided, further, that the trial court shall have the discretion, if it finds the jury verdict fixing attorney’s fees to be greatly excessive or inadequate, to review and amend the portion of the verdict fixing attorney’s fees without the necessity of disapproving the entire verdict. The limitations contained in this Code section in reference to the amount of attorney’s fees are not controlling as to the fees which may be agreed upon by the plaintiff and the plaintiff’s attorney for the services of the attorney in the action against the insurer.
+
+(b) In any action brought pursuant to subsection (a) of this Code section, and within 20 days of bringing such action, the plaintiff shall, in addition to service of process in accordance with Code Section 9-11-4, mail to the Commissioner of Insurance a copy of the demand and complaint by first-class mail. Failure to comply with this subsection may be cured by delivering same.
+
+*History:* Ga. L. 1872, p. 43, § 1; Code 1873, § 2850; Code 1882, § 2850; Civil Code 1895, § 2140; Civil Code 1910, § 2549; Code 1933, § 56-706; Code 1933, § 56-1206, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1962, p. 712, § 1; Ga. L. 2001, p. 784, § 1; Ga. L. 2015, p. 1088, § 21/SB 148; Ga. L. 2016, p. 864, § 33/HB 737.
+
+<!-- section us-ga/statutes/33/33-4-7 -->
+<a name="33-4-7"></a>
+
+## O.C.G.A. § 33-4-7. Affirmative duty to fairly and promptly adjust in incidents covered by motor vehicle liability policies; actions for bad faith; notice to Commissioner and consumers’ insurance advocate.
+
+<sub>[us-ga/statutes/33/33-4-7](#33-4-7)</sub>
+
+(a) In the event of a loss because of injury to or destruction of property covered by a motor vehicle liability insurance policy, the insurer issuing such policy has an affirmative duty to adjust that loss fairly and promptly, to make a reasonable effort to investigate and evaluate the claim, and, where liability is reasonably clear, to make a good faith effort to settle with the claimant potentially entitled to recover against the insured under such policy. Any insurer who breaches this duty may be liable to pay the claimant, in addition to the loss, not more than 50 percent of the liability of the insured for the loss or $5,000.00, whichever is greater, and all reasonable attorney’s fees for the prosecution of the action.
+
+(b) An insurer breaches the duty of subsection (a) of this Code section when, after investigation of the claim, liability has become reasonably clear and the insurer in bad faith offers less than the amount reasonably owed under all the circumstances of which the insurer is aware.
+
+(c) A claimant shall be entitled to recover under subsection (a) of this Code section if the claimant or the claimant’s attorney has delivered to the insurer a demand letter, by statutory overnight delivery or certified mail, return receipt requested, offering to settle for an amount certain; the insurer has refused or declined to do so within 60 days of receipt of such demand, thereby compelling the claimant to institute or continue suit to recover; and the claimant ultimately recovers an amount equal to or in excess of the claimant’s demand.
+
+(d) At the expiration of the 60 days set forth in subsection (c) of this Code section, the claimant may serve the insurer issuing such policy by service of the complaint in accordance with law. The insurer shall be an unnamed party, not disclosed to the jury, until there has been a verdict resulting in recovery equal to or in excess of the claimant’s demand. If that occurs, the trial shall be recommenced in order for the trier of fact to receive evidence to make a determination as to whether bad faith existed in the handling or adjustment of the attempted settlement of the claim or action in question.
+
+(e) The action for bad faith shall not be abated by payment after the 60 day period nor shall the testimony or opinion of an expert witness be the sole basis for a summary judgment or directed verdict on the issue of bad faith.
+
+(f) The amount of recovery, including reasonable attorney’s fees, if any, shall be determined by the trier of fact and included in a separate judgment against the insurer rendered in the action; provided, however, that the attorney’s fees shall be fixed on the basis of competent expert evidence as to the reasonable value of the services based on the time spent and legal and factual issues involved in accordance with prevailing fees in the locality where the action is pending; provided, further, that the trial court shall have the discretion, if it finds the jury verdict fixing attorney’s fees to be greatly excessive or inadequate, to review and amend the portion of the verdict fixing attorney’s fees without the necessity of disapproving the entire verdict. The limitations contained in this Code section in reference to the amount of attorney’s fees are not controlling as to the fees which may be agreed upon by the plaintiff and his or her attorney for the services of the attorney.
+
+(g) In any action brought pursuant to subsection (b) of this Code section, and within 20 days of bringing such action, the plaintiff shall, in addition to service of process in accordance with Code Section 9-11-4, mail to the Commissioner a copy of the demand and complaint by first-class mail. Failure to comply with this subsection may be cured by delivering same.
+
+*History:* Code 1981, § 33-4-7 , enacted by Ga. L. 2001, p. 784, § 1; Ga. L. 2015, p. 1088, § 22/SB 148; Ga. L. 2016, p. 864, § 33/HB 737; Ga. L. 2019, p. 337, § 1-22/SB 132.

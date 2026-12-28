@@ -1,0 +1,529 @@
+---
+code: us-ga/statutes/49
+place: us-ga
+title: "Title 49. Social Services"
+chapter: "Chapter 4A. Department of Juvenile Justice"
+sections: 18
+words: 8053
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 4A. Department of Juvenile Justice
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 49. Social Services](README.md) › **Chapter 4A. Department of Juvenile Justice**
+
+18 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 49-4A-1. Definitions.](#49-4A-1)
+- [O.C.G.A. § 49-4A-2. Board of Juvenile Justice created; appointments; terms; vacancies; chairperson; per diem and expenses; responsibilities and duties.](#49-4A-2)
+- [O.C.G.A. § 49-4A-3. Department of Juvenile Justice created; commissioner of juvenile justice; organization and operation of department.](#49-4A-3)
+- [O.C.G.A. § 49-4A-4. Purpose of chapter.](#49-4A-4)
+- [O.C.G.A. § 49-4A-5. Transfer of functions and employees of Division of Youth Services; personnel administration.](#49-4A-5)
+- [O.C.G.A. § 49-4A-6. Rules and regulations.](#49-4A-6)
+- [O.C.G.A. § 49-4A-7. Powers and duties of department.](#49-4A-7)
+- [O.C.G.A. § 49-4A-8. Commitment of delinquent children; procedure; cost; return of mentally ill or developmentally disabled children; escapees; discharge; evidence of commitment; records; restitution.](#49-4A-8)
+- [O.C.G.A. § 49-4A-9. Sentence of youthful offenders; modification of order; review; participation in programs.](#49-4A-9)
+- [O.C.G.A. § 49-4A-10. Escape from juvenile detention facility; petition; commitment.](#49-4A-10)
+- [O.C.G.A. § 49-4A-11. Aiding or encouraging child to escape; hindering apprehension of child.](#49-4A-11)
+- [O.C.G.A. § 49-4A-12. Special school district.](#49-4A-12)
+- [O.C.G.A. § 49-4A-13. Family attention home; assessment of risk and plan of care.](#49-4A-13)
+- [O.C.G.A. § 49-4A-14. Compensation for damage to apparel by youth under custody.](#49-4A-14)
+- [O.C.G.A. § 49-4A-15. Guard lines.](#49-4A-15)
+- [O.C.G.A. § 49-4A-16. Unlawful crossing or passage of certain items across guard lines; penalty.](#49-4A-16)
+- [O.C.G.A. § 49-4A-17. Introduction of certain items into juvenile detention facility prohibited; commerce with incarcerated youth.](#49-4A-17)
+- [O.C.G.A. § 49-4A-18. Prohibited possession of certain goods by youth.](#49-4A-18)
+
+<!-- section us-ga/statutes/49/49-4A-1 -->
+<a name="49-4A-1"></a>
+
+## O.C.G.A. § 49-4A-1. Definitions.
+
+<sub>[us-ga/statutes/49/49-4A-1](#49-4A-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Board” means the Board of Juvenile Justice.
+
+(2) “Child in need of services” means any child so adjudged under Article 5 of Chapter 11 of Title 15.
+
+(3) “Commissioner” means the commissioner of juvenile justice.
+
+(4) “Delinquent child” means any child so adjudged under Article 6 of Chapter 11 of Title 15.
+
+(5) “Department” means the Department of Juvenile Justice.
+
+(6) “Detention assessment” means an actuarial tool, approved by the board and validated on a targeted population, used to make detention decisions and that identifies and calculates specific factors that are likely to indicate a child’s risk to public safety pending adjudication and the likelihood that such child will appear for juvenile proceedings for the act causing the detention decision to be made.
+
+(7) “Evidence based programs or practices” means programs, practices, procedures, and policies that scientific research demonstrates a likelihood to prevent or reduce juvenile delinquency or recidivism.
+
+(8) “Juvenile detention facility” means hardware secure residential institutions or community residential locations operated by or on behalf of the department and may include youth development centers, regional youth detention centers, group homes, emergency shelters, wilderness or outdoor therapeutic programs, or other facilities that provide 24 hour care in a residential setting.
+
+(9) “Recidivism” means a conviction or adjudication of delinquency for an offense or crime committed within three years of being placed on probation or being discharged or released from a juvenile detention facility.
+
+(10) “Risk and needs assessment” means an actuarial tool, approved by the board and validated on a targeted population, that identifies and calculates specific factors that predict a child’s likelihood of recidivating and identifies criminal risk factors that, when properly addressed, can reduce such child’s likelihood of recidivating.
+
+(11) “Risk assessment” means an actuarial tool, approved by the board and validated on a targeted population, that identifies and calculates specific factors that predict a child’s likelihood of recidivating.
+
+*History:* Code 1981, § 49-4A-1 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1997, p. 1453, § 4; Ga. L. 2013, p. 294, § 3-1/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-2 -->
+<a name="49-4A-2"></a>
+
+## O.C.G.A. § 49-4A-2. Board of Juvenile Justice created; appointments; terms; vacancies; chairperson; per diem and expenses; responsibilities and duties.
+
+<sub>[us-ga/statutes/49/49-4A-2](#49-4A-2)</sub>
+
+(a)
+
+(1) There is created a Board of Juvenile Justice which shall establish the general policy to be followed by the Department of Juvenile Justice created in this chapter. The Board of Juvenile Justice shall be the successor entity to the Board of Children and Youth Services and the change is intended to be one of name only. The board shall consist of 15 members, with at least one but not more than two from each congressional district in the state, appointed by the Governor and confirmed by the Senate. The Governor shall make such appointments with a view toward achieving minority representation, representation of women, and equitable geographic representation on the board.
+
+(2) The Governor shall designate the initial terms of the members of the board as follows: three members shall be appointed for one year; three members shall be appointed for two years; three members shall be appointed for three years; three members shall be appointed for four years; and three members shall be appointed for five years. Thereafter, all succeeding appointments shall be for five-year terms from the expiration of the previous term.
+
+(3) Vacancies in office shall be filled by appointment by the Governor in the same manner as the appointment to the position on the board which becomes vacant, and the appointment shall be submitted to the Senate for confirmation at the next session of the General Assembly. An appointment to fill a vacancy, other than by expiration of a term of office, shall be for the balance of the unexpired term.
+
+(4) There shall be a chairperson of the board, elected by and from the membership of the board, who shall be the presiding officer of the board.
+
+(5) The members of the board shall receive per diem and expenses as shall be set and approved by the Office of Planning and Budget and in conformance with rates and allowances set for members of other state boards.
+
+(b) The board shall:
+
+(1) Provide leadership in developing programs to successfully rehabilitate delinquent children committed to the state’s custody;
+
+(2) Provide technical assistance to private and public entities for prevention programs for children at risk;
+
+(3) Ensure that detention assessment, risk assessment, and risk and needs assessment instruments that are utilized by intake personnel and courts are developed in consultation with the Governor’s Office for Children and Families, the Criminal Justice Coordinating Council, and the Council of Juvenile Court Judges and ensure that such instruments are validated at least every five years;
+
+(4) Adopt rules and regulations governing the management and treatment of children committed to the department to ensure that evidence based programs or practices, including the use of a risk and needs assessment and any other method the board deems appropriate, guide decisions related to placing a committed child in a facility or into the community, preparing a child’s release into the community, and managing children probationers in the community;
+
+(5) Require the department to collect and analyze data and performance outcomes, including, but not limited to, data collected and maintained pursuant to subsection (n) of Code Section 49-4A-8 and prepare an annual report regarding such information which shall be submitted to the Governor, the Lieutenant Governor, the Speaker of the House of Representatives, and the chairpersons of the House Committee on Judiciary Non-civil and the Senate Judiciary Committee; and
+
+(6) Adopt rules and regulations governing the transfer of children who are at least 17 years of age and are released from restrictive custody due to an adjudication for a Class A designated felony act or Class B designated felony act, as such terms are defined in Code Section 15-11-2, to the Department of Community Supervision to ensure balanced attention to the protection of the community, the imposition of accountability, and the development of competencies to enable each child to become a responsible and productive member of the community, taking into consideration a child’s level of participation in the department’s educational, vocational, and other services prior to such release.
+
+(c) The board shall perform duties required of it by this chapter and shall, in addition thereto, be responsible for promulgation of all rules and regulations not in conflict with this chapter that may be necessary and appropriate to the administration of the department, to the accomplishment of the purposes of this chapter, and to the performance of the duties and functions of the department as set forth in this chapter.
+
+(d) The board shall establish rules and regulations for the government, operation, and maintenance of all training schools, facilities, and institutions now or hereafter under the jurisdiction and control of the department, bearing in mind at all times that the purpose for existence and operation of such schools, facilities, and institutions and all activities carried on therein shall be to carry out the rehabilitative program provided for by this chapter and to restore and build up the self-respect and self-reliance of children and youths lodged therein so as to qualify and equip them for good citizenship and honorable employment.
+
+*History:* Code 1981, § 49-4A-2 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1997, p. 1453, § 5; Ga. L. 2013, p. 294, § 3-2/HB 242; Ga. L. 2014, p. 866, § 49/SB 340; Ga. L. 2015, p. 890, § 6/HB 263; Ga. L. 2016, p. 443, § 12-1/SB 367.
+
+<!-- section us-ga/statutes/49/49-4A-3 -->
+<a name="49-4A-3"></a>
+
+## O.C.G.A. § 49-4A-3. Department of Juvenile Justice created; commissioner of juvenile justice; organization and operation of department.
+
+<sub>[us-ga/statutes/49/49-4A-3](#49-4A-3)</sub>
+
+(a) There is created the Department of Juvenile Justice and the position of commissioner of juvenile justice. The commissioner shall be the chief administrative officer of the department and shall be both appointed and removed by the board, subject to the approval of the Governor. The commissioner of human services shall not also serve as the commissioner of juvenile justice. Subject to the general policy and rules and regulations of the board, the commissioner shall supervise, direct, account for, organize, plan, administer, and execute the functions of the department.
+
+(b) The department shall provide for supervision, detention, and rehabilitation of delinquent children committed to the state’s custody. The department shall also be authorized to operate prevention programs and to provide assistance to local public and private entities with prevention programs for children at risk. In lieu of commitment, the department shall be authorized to provide for specialized treatment for children adjudicated for delinquent acts involving sexual offenses or controlled substances and who may have behavior disorders. The department’s organization, operation, and implementation shall be based on the following:
+
+(1) Development of a comprehensive continuum of service options using evidence based programs or practices through flexible funding to allow providers to respond to the unique needs and capabilities of individual children and families;
+
+(2) Services implemented so that each child and family served can have a personal relationship with staff, providers, and workers, which staff, providers, and workers shall be trained and treated as professionals, have a range of multidisciplinary skills, and have manageable caseloads;
+
+(3) Services shall be based on evidence based programs or practices and be community centered and responsive to local needs with state and local and public and private entities forming cooperative partnerships that enhance informal support systems for families;
+
+(4) Systems that are accountable, with desired outcomes specified, results measured and evaluated, and cost-efficient options maximized;
+
+(5) Intersystem communication and collaboration that are encouraged and facilitated through coordination of systems so that gaps and unnecessary duplications in planning, funding, and providing services are eliminated;
+
+(6) Being consumer driven and responsive to the changing needs of individual communities; and
+
+(7) Encouraging the central location of various services whenever possible.
+
+*History:* Code 1981, § 49-4A-3 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1997, p. 1453, § 6; Ga. L. 2009, p. 453, § 2-4/HB 228; Ga. L. 2013, p. 294, § 3-3/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-4 -->
+<a name="49-4A-4"></a>
+
+## O.C.G.A. § 49-4A-4. Purpose of chapter.
+
+<sub>[us-ga/statutes/49/49-4A-4](#49-4A-4)</sub>
+
+It is the purpose of this chapter to establish the department as the agency to administer, supervise, and manage juvenile detention facilities.
+
+*History:* Code 1981, § 49-4A-4 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1997, p. 1453, § 7; Ga. L. 2013, p. 294, § 3-4/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-5 -->
+<a name="49-4A-5"></a>
+
+## O.C.G.A. § 49-4A-5. Transfer of functions and employees of Division of Youth Services; personnel administration.
+
+<sub>[us-ga/statutes/49/49-4A-5](#49-4A-5)</sub>
+
+(a) The department shall carry out all functions and exercise all powers relating to the administration, supervision, and management of juvenile detention facilities, and jurisdiction over such juvenile detention facilities is vested in the department.
+
+(b) Any employees of the Department of Juvenile Justice who became so employed by virtue of their transfer from the Division of Youth Services of the Department of Human Resources (now known as the Department of Human Services) on June 30, 1992, shall retain their compensation and benefits and such may not be reduced. Transferred employees who were subject to the state system of personnel administration provided for by Chapter 20 of Title 45 will lose no rights granted under such system as a result of such transfer. Retirement rights of such transferred employees existing under the Employees’ Retirement System of Georgia or other public retirement systems on July 1, 1992, shall not be impaired or interrupted by the transfer of such employees and membership in any such retirement system shall continue in the same status possessed by the transferred employees on June 30, 1992. Accrued annual and sick leave possessed by said employees on June 30, 1992, shall be retained by said employees as employees of the department.
+
+(c)
+
+(1) The department shall conform to federal standards for a merit system of personnel administration in the respects necessary for receiving federal grants and the board is authorized and empowered to effect such changes as may, from time to time, be necessary in order to comply with such standards.
+
+(2) The department is authorized to employ, on a full-time or part-time basis, such medical, psychiatric, social work, supervisory, institutional, and other professional personnel and such clerical and other employees as may be necessary to discharge the duties of the department under this chapter. The department is also authorized to contract for such professional services as may be necessary.
+
+(3) Classified employees of the department under this chapter shall in all instances be employed and dismissed in accordance with rules and regulations of the State Personnel Board.
+
+(4) All personnel of the department are authorized to be members of the Employees’ Retirement System of Georgia created in Chapter 2 of Title 47. All rights, credits, and funds in that retirement system which are possessed by state personnel transferred by provisions of this chapter to the department, or otherwise had by persons at the time of employment with the department, are continued and preserved, it being the intention of the General Assembly that such persons shall not lose any rights, credits, or funds to which they may be entitled prior to becoming employees of the department.
+
+*History:* Code 1981, § 49-4A-5 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1997, p. 1453, § 8; Ga. L. 1998, p. 128, § 49; Ga. L. 2009, p. 453, § 2-22/HB 228; Ga. L. 2009, p. 745, § 2/SB 97; Ga. L. 2012, p. 446, § 2-97/HB 642; Ga. L. 2013, p. 294, § 3-5/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-6 -->
+<a name="49-4A-6"></a>
+
+## O.C.G.A. § 49-4A-6. Rules and regulations.
+
+<sub>[us-ga/statutes/49/49-4A-6](#49-4A-6)</sub>
+
+(a) The board shall adopt rules and regulations for the government, operation, administration, and maintenance of juvenile detention facilities and may also adopt such other rules and regulations for the government and operation of the department as the board may deem necessary consistent with the provisions of this chapter.
+
+(b) Rules and regulations adopted by the board under subsection (a) of this Code section shall recognize that a primary purpose of juvenile detention facilities is to carry out rehabilitative programs using evidence based programs or practices to the end that children housed in such facilities develop self-respect and self-reliance and acquire the necessary knowledge and skills to become good citizens who are qualified for honorable employment.
+
+*History:* Code 1981, § 49-4A-6 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 2013, p. 294, § 3-6/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-7 -->
+<a name="49-4A-7"></a>
+
+## O.C.G.A. § 49-4A-7. Powers and duties of department.
+
+<sub>[us-ga/statutes/49/49-4A-7](#49-4A-7)</sub>
+
+(a) The department shall be authorized to:
+
+(1) Accept for detention in a juvenile detention facility any child who is committed to the department under Article 6 of Chapter 11 of Title 15;
+
+(2) Provide probation and other court services for children pursuant to a request from a court under Article 6 of Chapter 11 of Title 15;
+
+(3) Provide casework services and care or payment of maintenance costs for children who have run away from their home communities within this state or from their home communities in this state to another state or from their home communities in another state to this state; pay the costs of returning such runaway children to their home communities; and provide such services, care, or costs for runaway children as may be required under Chapter 4B of Title 49;
+
+(4) Enter into contracts and cooperative agreements with federal, state, county, and municipal governments and their agencies and departments; enter into contracts with public and private institutions and agencies of this and other states; enter into leases with private vendors selected to operate programs on behalf of the department which shall run concurrently with the department’s service contracts; provided, however, that any such lease shall provide that if the property which is the subject of the lease is sold and conveyed during the term of the lease, such lease shall expire by operation of law 90 days after the closing of such sale and conveyance; and enter into contracts with individuals, as may be necessary or desirable in effectuating the purposes of this chapter; and
+
+(5) Solicit and accept donations, contributions, and gifts and receive, hold, and use grants, devises, and bequests of real, personal, and mixed property on behalf of the state to enable the department to carry out its functions and purposes.
+
+(b) When given legal custody over a child for detention in a juvenile detention facility under court order under Article 6 of Chapter 11 of Title 15, the department shall have:
+
+(1) The right of physical possession of such child;
+
+(2) The right and duty to protect, train, and discipline such child;
+
+(3) The responsibility to provide such child with food, clothing, shelter, and education;
+
+(4) The right to determine in which facility such child shall live and to transfer such child as provided in subsection (b) of Code Section 42-5-52; and
+
+(5) The right and duty to provide or obtain for such child medical, hospital, psychiatric, surgical, or dental care or services as may be considered appropriate and necessary by competent medical authority without securing prior consent of parents or legal guardians.
+
+(c) The board may authorize the commissioner to enter into contracts and agreements provided for in this Code section subject to the approval of the board or may, through appropriate action of the board, delegate such authority to the commissioner; provided, however, that any contract or agreement that provides services to delinquent children shall be a performance based contract that includes financial incentives or consequences based on the results achieved by the contractor as measured by output, quality, or outcome measures.
+
+*History:* Code 1981, § 49-4A-7 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1994, p. 304, § 1; Ga. L. 1995, p. 955, § 1; Ga. L. 1997, p. 1414, § 1; Ga. L. 1998, p. 128, § 49; Ga. L. 2013, p. 294, § 3-7/HB 242; Ga. L. 2014, p. 763, § 3-2/HB 898.
+
+<!-- section us-ga/statutes/49/49-4A-8 -->
+<a name="49-4A-8"></a>
+
+## O.C.G.A. § 49-4A-8. Commitment of delinquent children; procedure; cost; return of mentally ill or developmentally disabled children; escapees; discharge; evidence of commitment; records; restitution.
+
+<sub>[us-ga/statutes/49/49-4A-8](#49-4A-8)</sub>
+
+(a) When the court does not release a delinquent child unconditionally or place him or her on probation or in a suitable public or private institution or agency, the court may commit such child to the department as provided in Article 6 of Chapter 11 of Title 15; provided, however, that no delinquent child shall be committed to the department until the department certifies to the Governor that it has facilities available and personnel ready to assume responsibility for delinquent children.
+
+(b) When the court commits a delinquent child to the department, it may order such child conveyed forthwith to any facility designated by the department or direct that such child be left at liberty until otherwise ordered by the department under such conditions as will ensure his or her availability and submission to any orders of the department. If such delinquent child is ordered conveyed to the department, the court shall assign an officer or other suitable person to convey such child to any facility designated by the department, provided that the person assigned to convey a girl must be female. The cost of conveying such child committed to the department to the facility designated by the department shall be paid by the county from which such child is committed, provided that no compensation shall be allowed beyond the actual and necessary expenses of the party conveying and the child conveyed.
+
+(c) When a court commits a delinquent child to the department, the court shall at once electronically submit a certified copy of the order of commitment to the department, and the court, the juvenile probation officer, the community supervision officer, the prosecuting and police authorities, the school authorities, and other public officials shall make available to the department all pertinent information in their possession pertaining to the case, including, but not limited to, any predisposition investigation report as set forth in Code Section 15-11-590 and any risk assessment. Such reports shall, if the department so requests, be made upon forms furnished by the department or according to an outline provided by the department.
+
+(d)
+
+(1) When a delinquent child has been committed to the department, the department shall, under rules and regulations established by the board, forthwith examine and study such child and investigate all pertinent circumstances of his or her life and behavior. The department shall make periodic reexaminations of all such children within its control, except those on release under supervision of the department. Such reexaminations may be made as frequently as the department considers desirable, and every such child shall be reexamined at intervals not exceeding one year. Failure of the department to examine such a child committed to it or to reexamine him or her within one year of a previous examination shall not of itself entitle such child to discharge from control of the department but shall entitle such child to petition the committing court for an order of discharge; and the court shall discharge him or her unless the department, upon due notice, satisfies the court of the necessity of further control.
+
+(2) The department shall keep written records of all examinations and reexaminations, of conclusions based thereon, and of all orders concerning the disposition or treatment of every delinquent child subject to its control. Records maintained by the department pertaining to a delinquent child committed to the department shall not be public records but shall be privileged records and may be disclosed by direction of the commissioner pursuant to federal law regarding disseminating juvenile criminal history records only to those persons having a legitimate interest therein; provided, however, that the commissioner shall permit the Council of Juvenile Court Judges to inspect and copy such records for the purposes of obtaining statistics on juveniles.
+
+(e) Except as provided by subsection (e.1) of this Code section and subsection (c) or (d) of Code Section 15-11-602, when a delinquent child has been committed to the department for detention and a diagnostic study for the purpose of determining the most satisfactory plan for such child’s care and treatment has been completed, the department may:
+
+(1) Permit such child liberty under supervision and upon such conditions as the department may believe conducive to acceptable behavior;
+
+(2) Order such child’s confinement under such conditions as the department may believe best designed to serve such child’s welfare and as may be in the best interest of the public;
+
+(3) Order reconfinement or renewed release as often as conditions indicate to be desirable;
+
+(4) Revoke or modify any order of the department affecting such child, except an order of final discharge, as often as conditions indicate to be desirable; or
+
+(5) Discharge such child from control of the department pursuant to Code Section 15-11-32 and subsection (c) of Code Section 15-11-607 when it is satisfied that such discharge will best serve such child’s welfare and the protection of the public.
+
+(e.1) (1) When a child who has been adjudicated for the commission of a class A designated felony act or class B designated felony act as defined in Code Section 15-11-2 is released from confinement or custody of the department, it shall be the responsibility of the department to provide notice to any person who was the victim of such child’s acts that such child is being released from confinement or custody.
+
+(f) As a means of correcting the socially harmful tendencies of a delinquent child committed to it, the department may:
+
+(1) Require participation by such child in moral, academic, vocational, physical, and correctional training and activities, and provide such child the opportunity for religious activities where practicable in the institutions under the control and supervision of the department;
+
+(2) Require such modes of life and conduct as may seem best adapted to fit and equip him or her for return to full liberty without danger to the public;
+
+(3) Provide such medical, psychiatric, or casework treatment as is necessary; or
+
+(4) Place him or her, if physically fit, in a park, maintenance camp, or forestry camp or on a ranch owned by the state or by the United States and require any child so housed to perform suitable conservation and maintenance work, provided that the children shall not be exploited and that the dominant purpose of such activities shall be to benefit and rehabilitate the children rather than to make the camps self-sustaining.
+
+(g) When funds are available, the department may:
+
+(1) Establish and operate places for detention and diagnosis of all delinquent children committed to it;
+
+(2) Establish and operate additional treatment and training facilities, including parks, forestry camps, maintenance camps, ranches, and group residences necessary to classify and handle juvenile delinquents of different ages and habits and different mental and physical conditions, according to their needs; and
+
+(3) Establish aftercare supervision to aid children given conditional release to find homes and employment and otherwise to assist them to become reestablished in the community and to lead socially acceptable lives.
+
+(h) Whenever the department finds that any child committed to the department is mentally ill or has a developmental disability, as defined in Code Section 15-11-2, the department shall have the power to return such child to the court of original jurisdiction for appropriate disposition by that court or may, if it so desires, request the court having jurisdiction in the county in which the juvenile detention facility is located to take such action as the condition of the child may require.
+
+(i)
+
+(1) A child who has been committed to the department for detention in a juvenile detention facility or who has been otherwise taken into custody and who has escaped therefrom or who has been placed under supervision and broken the conditions thereof may be taken into custody without a warrant by a sheriff, deputy sheriff, constable, police officer, probation officer, or any other officer of this state authorized to serve criminal process upon a written request made by an employee of the department having knowledge of the escape or of the violation of conditions of supervision. Before a child may be taken into custody for violation of the conditions of supervision, such written request shall be reviewed by the commissioner or his or her designee. If the commissioner or his or her designee finds that probable cause exists to believe that such child has violated his or her conditions of supervision, he or she may issue an order directing that such child be picked up and returned to custody.
+
+(2) The commissioner may designate as a peace officer who is authorized to exercise the power of arrest any employee of the department whose full-time duties include the preservation of public order, the protection of life and property, the detection of crime, or the supervision of delinquent children or children in need of services in its institutions, facilities, or programs, the supervision of delinquent children or children in need of services under intensive supervision in the community, or any employee who is a line supervisor of any such employee. The commissioner also may designate as a peace officer who is authorized to exercise the power of arrest any employee of a person or organization which contracts with the department pertaining to the management, custody, care, and control of delinquent children or children in need of services retained by the person or organization if that employee’s full-time duties include the preservation of public order, the protection of life and property, the detection of crime, or the supervision of delinquent children in the department’s institutions, facilities, or programs, or any employee who is a line supervisor of such employee. The commissioner may designate one or more employees of the department to investigate and apprehend children who have escaped from a juvenile detention facility or who have broken the conditions of supervision; provided, however, that the employees so designated shall only be those with primary responsibility for the security functions of such facilities or whose primary duty consists of the apprehension of youths who have escaped from such facilities or who have broken the conditions of supervision. An employee of the department so designated shall have the police power to investigate, to apprehend such children, and to arrest any person physically interfering with the proper apprehension of such children. An employee of the department so designated in the investigative section of the department shall have the power to obtain a search warrant for the purpose of locating and apprehending such children. Additionally, such employee, while on the grounds or in the buildings of the department’s institutions or facilities, shall have the same law enforcement powers, including the power of arrest, as a law enforcement officer of the local government with police jurisdiction over such institutions or facilities. Such employee shall be authorized to carry weapons, upon written approval of the commissioner, notwithstanding Code Sections 16-11-126 and 16-11-129. The commissioner shall also be authorized to designate any person or organization with whom the department contracts for services pertaining to the management, custody, care, and control of delinquent children or children in need of services detained by the person or organization as a law enforcement unit under paragraph (7) of Code Section 35-8-2. Any employee or person designated under this subsection shall be considered to be a peace officer within the meaning of Chapter 8 of Title 35 and shall be certified under that chapter.
+
+(3) For the purposes of investigation of children who have escaped from juvenile detention facilities of the department or of children who are alleged to have broken the conditions of supervision, the department is empowered and authorized to request and receive from the Georgia Crime Information Center any information in the files of the Georgia Crime Information Center which will aid in the apprehension of such children.
+
+(4) An employee designated pursuant to paragraph (2) of this subsection may take a child into custody without a warrant upon personal knowledge or written request of a person having knowledge of the escape or violation of conditions of supervision, or a child may be taken into custody pursuant to Code Section 15-11-501. When taking a child into custody pursuant to this paragraph, a designated employee of the department shall have the power to use all force reasonably necessary to take such child into custody.
+
+(5) The child shall be kept in custody in a suitable place designated by the department and there detained until such child may be returned to the custody of the department.
+
+(6) Such taking into custody shall not be termed an arrest; provided, however, that any person taking a child into custody pursuant to this subsection shall have the same immunity from civil and criminal liability as a peace officer making an arrest pursuant to a valid warrant.
+
+(j) The department shall ensure that each child it releases under supervision or otherwise has suitable clothing, transportation to his or her home or to the county in which a suitable home or employment has been found for him or her, and such an amount of money as the rules and regulations of the board may authorize. The expenditure for clothing and for transportation and the payment of money to such child released may be made from funds for support and maintenance appropriated by the General Assembly to the department or to the institution from which such child is released or from local funds.
+
+(k) Every child committed to the department, if not already discharged, shall be discharged from custody of the department when he or she reaches his or her twenty-first birthday.
+
+(l) Commitment of a child to the custody of the department shall not operate to disqualify such child in any future examination, appointment, or application for public service under the government either of the state or of any political subdivision thereof.
+
+(m) A commitment to the department shall not be received in evidence or used in any way in any proceedings in any court, except in subsequent proceedings for delinquency or being in need of services involving the same child and except in imposing sentence in any criminal proceeding against the same person.
+
+(n)
+
+(1) The department shall conduct a continuing inquiry into the effectiveness of treatment methods it employs in seeking the rehabilitation of maladjusted children. To this end, the department shall maintain a statistical record of arrests and commitments of its wards subsequent to their discharge from the jurisdiction and control of the department and shall tabulate, analyze, and publish in print or electronically annually these data so that they may be used to evaluate the relative merits of methods of treatment. The department shall cooperate and coordinate with courts, juvenile court clerks, the Governor’s Office for Children and Families, the Criminal Justice Coordinating Council, and public and private agencies in the collection of statistics and information regarding:
+
+(A) Juvenile delinquency;
+
+(B) Arrests made;
+
+(C) Detentions made, the offense for which such detention was authorized, and the reason for each detention;
+
+(D) Complaints filed;
+
+(E) Informations filed;
+
+(F) Petitions filed;
+
+(G) The results of complaints, informations, and petitions, including whether such filings were dismissed, diverted, or adjudicated;
+
+(H) Commitments to the department, the length of such commitment, and releases from the department;
+
+(I) The department’s placement decisions for commitments;
+
+(J) Placement decisions to institutions, camps, or other facilities for delinquent children operated under the direction of courts or other local public authorities;
+
+(K) Community programs utilized and completion data for such programs;
+
+(L) Recidivism;
+
+(M) Data collected by juvenile court clerks pursuant to Code Section 15-11-64; and
+
+(N) Other information useful in determining the amount and causes of juvenile delinquency in this state.
+
+(2) In order to facilitate the collection of the information required by paragraph (1) of this subsection, the department shall be authorized to inspect and copy all records of the court and law enforcement agencies pertaining to juveniles and collect data from juvenile court clerks.
+
+(o) When a child committed to the department is under court order to make certain restitution as a part of his or her treatment by the court, the requirement that the restitution be paid in full shall not cease with the order of commitment. The provision of the order requiring restitution shall remain in force and effect during the period of commitment, and the department is empowered to enforce such restitution requirement and to direct that payment of funds or notification of service completed be made to the clerk of the juvenile court or another employee of that court designated by the judge.
+
+(2) The department and employees of the department shall not be liable for damages incurred by reason of the department’s failure to provide the notice required by paragraph (1) of this subsection.
+
+(3) When a child convicted of a felony offense in a superior court is released from confinement or custody of the department, the department shall provide written notice, including the delinquent act or class A designated felony act or class B designated felony act committed, to the superintendent of the school system in which such child was enrolled or, if the information is known, the school in which such child was enrolled or plans to be enrolled.
+
+(4) The department and employees of the department shall not be liable for damages incurred by reason of the department’s failure to provide notice required by paragraph (3) of this subsection.
+
+*History:* Code 1981, § 49-4A-8 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1993, p. 313, § 1; Ga. L. 1995, p. 619, § 8; Ga. L. 1996, p. 1016, §§ 1, 2; Ga. L. 1997, p. 582, § 3; Ga. L. 2000, p. 20, § 26; Ga. L. 2006, p. 293, § 4/HB 1145; Ga. L. 2010, p. 838, § 10/SB 388; Ga. L. 2010, p. 963, § 2-20/SB 308; Ga. L. 2013, p. 141, § 49/HB 79; Ga. L. 2013, p. 294, § 3-8/HB 242; Ga. L. 2014, p. 382, § 4/SB 324; Ga. L. 2015, p. 422, § 5-101/HB 310; Ga. L. 2015, p. 890, § 7/HB 263.
+
+<!-- section us-ga/statutes/49/49-4A-9 -->
+<a name="49-4A-9"></a>
+
+## O.C.G.A. § 49-4A-9. Sentence of youthful offenders; modification of order; review; participation in programs.
+
+<sub>[us-ga/statutes/49/49-4A-9](#49-4A-9)</sub>
+
+(a) Any child who has previously been adjudged to have committed an act which is a felony if tried in a superior court and who, on a second or subsequent occasion, is convicted of a felony in a superior court may, in the discretion of the court, be sentenced into the custody of the department as otherwise provided by law or be committed as a youthful offender as authorized in Chapter 7 of Title 42; provided, further, that any child convicted of a felony punishable by death or by confinement for life shall only be sentenced into the custody of the Department of Corrections.
+
+(b) Any final order of judgment by the court in the case of any such child shall be subject to such modification from time to time as the court may consider to be for the welfare of such child. No commitment of any child to any institution or other custodial agency shall deprive the court of jurisdiction to change the form of the commitment or transfer the custody of the child to some other institution or agency on such conditions as the court may see fit to impose, the duty being constant upon the court to give to all children subject to its jurisdiction such oversight and control in the premises as will be conducive to the welfare of the child and the best interests of the state; provided, however, that the release of any child committed to the department for detention in any of its institutions under the terms of this chapter during the period of one year from the date of commitment shall be had only with the concurrence and recommendation of the commissioner or the commissioner’s designated representative; provided, further, that upon releasing any child adjudicated for committing a delinquent act for the commission of a class A designated felony act or class B designated felony act as defined in Code Section 15-11-2 and committed to the department for detention in any of its institutions under the terms of this chapter, the department shall provide notice to any person who was the victim of the child’s delinquent acts that the child is being released. So long as a good faith attempt to comply with the notice requirement of this subsection has been made, the department and employees of the department shall not be liable for damages incurred by reason of the department’s failure to provide the notice required by this subsection.
+
+(c) After the expiration of one year from the date of commitment, the committing court shall review the case and make such order with respect to the continued confinement or release of the child back to the committing court for further disposition as the court deems proper.
+
+(d) In the event adequate facilities are not available, the department shall have the right to transfer youths committed to the department under this Code section to the Department of Corrections for incarceration in an appropriate facility designated by the Department of Corrections.
+
+(e) Any child under 17 years of age who is sentenced in the superior court and committed to the department may be eligible to participate in all juvenile detention facility programs and services including community work programs, sheltered workshops, special state sponsored programs for evaluation and services under the Georgia Vocational Rehabilitation Agency and the Department of Behavioral Health and Developmental Disabilities, and under the general supervision of juvenile detention facility staff at special planned activities outside of the juvenile detention facility. When such a child sentenced in the superior court is approaching his or her seventeenth birthday, the department shall notify the court that a further disposition of the child is necessary. The department shall provide the court with information concerning the participation and progress of the child in programs described in this subsection. The court shall review the case and determine if the child, upon becoming 17 years of age, should be placed on probation, have his or her sentence reduced, be transferred to the Department of Corrections for the remainder of the original sentence, or be subject to any other determination authorized by law.
+
+*History:* Code 1981, § 49-4A-9 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1995, p. 619, § 9; Ga. L. 2000, p. 20, § 27; Ga. L. 2000, p. 1137, § 2; Ga. L. 2002, p. 1324, § 1-22; Ga. L. 2009, p. 453, § 3-4/HB 228; Ga. L. 2012, p. 303, § 3/HB 1146; Ga. L. 2013, p. 294, § 3-9/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-10 -->
+<a name="49-4A-10"></a>
+
+## O.C.G.A. § 49-4A-10. Escape from juvenile detention facility; petition; commitment.
+
+<sub>[us-ga/statutes/49/49-4A-10](#49-4A-10)</sub>
+
+Whenever any child shall escape from any juvenile detention facility, the department shall file a petition in the court having jurisdiction and, upon conviction, he or she shall be committed for an additional 12 months in a juvenile detention facility under the jurisdiction of the department or to another institution under the Department of Corrections.
+
+*History:* Code 1981, § 49-4A-10 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 2013, p. 294, § 3-10/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-11 -->
+<a name="49-4A-11"></a>
+
+## O.C.G.A. § 49-4A-11. Aiding or encouraging child to escape; hindering apprehension of child.
+
+<sub>[us-ga/statutes/49/49-4A-11](#49-4A-11)</sub>
+
+(a) Any person who shall knowingly aid, assist, or encourage any child who has been committed to the department to escape or to attempt to escape its control or custody shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one nor more than five years.
+
+(b) Any person who shall knowingly harbor or shelter any child who has escaped the lawful custody or control of the department shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one nor more than five years.
+
+(c) Any person who shall knowingly hinder the apprehension of any child under the supervision of the Department of Community Supervision or the lawful control or custody of the department who has been placed by the department in one of its institutions or facilities and who has escaped therefrom or who has been placed under supervision and is alleged to have broken the conditions thereof shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one nor more than five years.
+
+*History:* Code 1981, § 49-4A-11 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1996, p. 988, § 3; Ga. L. 2012, p. 1339, § 1A/SB 366; Ga. L. 2013, p. 294, § 3-11/HB 242; Ga. L. 2015, p. 422, § 5-102/HB 310.
+
+<!-- section us-ga/statutes/49/49-4A-12 -->
+<a name="49-4A-12"></a>
+
+## O.C.G.A. § 49-4A-12. Special school district.
+
+<sub>[us-ga/statutes/49/49-4A-12](#49-4A-12)</sub>
+
+(a) The Department of Juvenile Justice shall be a special school district which shall be given the same funding consideration for federal funds that school districts within this state are given.
+
+(b)
+
+(1) Except as otherwise provided in paragraph (2) of this subsection, the schools within the department shall be under the control of the commissioner who shall serve as the superintendent of schools for such district. The Board of Juvenile Justice shall serve as the board of education for such district.
+
+(2) Any school within the department that is operated by a state charter school pursuant to a contract entered into in accordance with Code Section 20-2-2084.1 shall be under the control of the State Charter Schools Commission and the governing board of the state charter school, subject to any conditions in the contract. Any such school shall not be considered a part of the special school district established pursuant to this Code section.
+
+(c)
+
+(1) The schools shall meet the requirements of the law for public schools and rules and regulations of the State Board of Education. It is the intent of this Code section to fund educational services and programs in this special school district so that youth served therein shall receive the same quality and content of educational services as provided to youth in school districts within this state.
+
+(2) The State School Superintendent may grant waivers for such provisions of the laws and regulations with which the schools cannot comply because of their functioning on an annual basis and in response to the commissioner or the commissioner’s designee’s written request and justification. Such exceptions shall be in writing.
+
+(d)
+
+(1) Each teacher in the special school district shall receive annual compensation at the rate specified for the type of certificate held by such teacher based on the appropriate teacher salary schedules established pursuant to Code Section 20-2-212.
+
+(2) This provision shall not act to reduce the compensation currently paid any teacher in the special school district.
+
+(3) To the extent such resources are available, federal funding resources shall be utilized to meet increased costs resulting from implementation of this subsection.
+
+(e) The commissioner shall develop and implement a plan whereby there shall be sufficient substitute teachers available for temporary service as needed for each school composing the special school district.
+
+(f)
+
+(1) Nothing in the language of this Code section shall be construed as prohibiting any local school district from issuing a diploma to a youth in the custody of the department, upon certification of the principal of a departmental school.
+
+(2) School records of any juvenile in the department’s programs who is issued a diploma by a local school district shall be maintained by such local school district, provided that all references to the juvenile’s commitment to and treatment by the department are expunged.
+
+(g) The special school district under the department shall have the powers, privileges, and authority exercised or capable of exercise by any other school district.
+
+(h) The effect of this Code section shall not be to provide state funds to the special school district under the department through Part 4 of Article 6 of Chapter 2 of Title 20, except as otherwise provided in Code Section 20-2-2084.1.
+
+*History:* Code 1981, § 49-4A-12 , enacted by Ga. L. 1992, p. 1983, § 24; Ga. L. 1997, p. 1453, §§ 1, 3; Ga. L. 2016, p. 443, § 2-6/SB 367.
+
+<!-- section us-ga/statutes/49/49-4A-13 -->
+<a name="49-4A-13"></a>
+
+## O.C.G.A. § 49-4A-13. Family attention home; assessment of risk and plan of care.
+
+<sub>[us-ga/statutes/49/49-4A-13](#49-4A-13)</sub>
+
+As used in this Code section, the term “family attention home” means a private family home that has contracted with the Department of Juvenile Justice to provide 24 hour, short-term care for youth in the custody of the department and placed by the department in the home. Said youth are either awaiting a juvenile court hearing or have been temporarily removed from their homes for other reasons. Prior to a youth being placed in a private family attention home, an assessment of the youth’s risk to the public will be completed by the department, and based on that assessment a plan of care for each youth will be developed within 72 hours after placement. This plan shall detail the youth’s need for adult supervision, the youth’s need for structured after-school activities, the need for electronic monitoring, if appropriate, and any other additional treatment needs while the youth is in the home. This plan of care shall be developed and implemented to ensure the safety of the children and youth in each private family attention home and the residents of the communities in which the private family attention homes are located.
+
+*History:* Code 1981, § 49-4A-13 , enacted by Ga. L. 1994, p. 495, § 1; Ga. L. 1997, p. 1453, § 1.
+
+<!-- section us-ga/statutes/49/49-4A-14 -->
+<a name="49-4A-14"></a>
+
+## O.C.G.A. § 49-4A-14. Compensation for damage to apparel by youth under custody.
+
+<sub>[us-ga/statutes/49/49-4A-14](#49-4A-14)</sub>
+
+(a) As used in this Code section, the term “apparel” includes eyeglasses, hearing aids, clothing, and similar items worn on the person of the employee.
+
+(b) When action by a youth under the control and custody of the department results in damage to an item of apparel, the department shall compensate the employee for the loss in the amount of either the repair cost, the replacement value, or the actual cost of the item of wearing apparel, whichever is less. Such loss shall be compensated only in accordance with procedures to be established by the department, and no compensation shall be made by the department in excess of $500.00 per incident.
+
+*History:* Code 1981, § 49-4A-14 , enacted by Ga. L. 1997, p. 563, § 1.
+
+<!-- section us-ga/statutes/49/49-4A-15 -->
+<a name="49-4A-15"></a>
+
+## O.C.G.A. § 49-4A-15. Guard lines.
+
+<sub>[us-ga/statutes/49/49-4A-15](#49-4A-15)</sub>
+
+Guard lines shall be established by the commissioner or his or her designated representative in charge at the various juvenile detention centers and youth development centers in the same manner that land lines are established, except that, at each corner of the lines, signs must be used on which shall be plainly stamped or written: “Guard line of _______________.” Signs shall also be placed at all entrances and exits for vehicles and pedestrians at the institutions and at such intervals along the guard lines as will reasonably place all persons approaching the guard lines on notice of the location of the institutions.
+
+*History:* Code 1981, § 49-4A-15 , enacted by Ga. L. 2012, p. 1339, § 2/SB 366.
+
+<!-- section us-ga/statutes/49/49-4A-16 -->
+<a name="49-4A-16"></a>
+
+## O.C.G.A. § 49-4A-16. Unlawful crossing or passage of certain items across guard lines; penalty.
+
+<sub>[us-ga/statutes/49/49-4A-16](#49-4A-16)</sub>
+
+(a) As used in this Code section, the term “guard lines” means the lines established pursuant to Code Section 49-4A-15.
+
+(b) It shall be unlawful for any person to cause to be introduced across guard lines or to come inside such guard lines with:
+
+(1) A gun, pistol, knife, or any other weapon or a bullet, ammunition, or explosive device; or
+
+(2) Any intoxicating liquor, amphetamines, marijuana, or any other hallucinogenic or other drugs.
+
+(c) The provisions of this Code section shall not apply when the commissioner or director of the juvenile detention facility has provided authorization for the introduction of the items listed in subsection (b) of this Code section into such facility.
+
+(d) Any person who violates this Code section shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one year nor more than four years.
+
+*History:* Code 1981, § 49-4A-16 , enacted by Ga. L. 2012, p. 1339, § 2/SB 366; Ga. L. 2013, p. 294, § 3-12/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-17 -->
+<a name="49-4A-17"></a>
+
+## O.C.G.A. § 49-4A-17. Introduction of certain items into juvenile detention facility prohibited; commerce with incarcerated youth.
+
+<sub>[us-ga/statutes/49/49-4A-17](#49-4A-17)</sub>
+
+(a)
+
+(1) Without the knowledge and consent of the commissioner or the director in charge of any juvenile detention facility, it shall be unlawful for any person to take into or cause to be introduced into such facility any item which such person has been directed not to take into such center:
+
+(A) Verbally by a staff member of such facility;
+
+(B) In writing by a staff member of such facility; or
+
+(C) As directed by the rules, regulations, or policies of such facility.
+
+(2) Any item taken into a facility in violation of this subsection shall be deemed contraband and shall be subject to being confiscated and retained as property of the department.
+
+(3) Any person who violates this subsection shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one year nor more than four years.
+
+(b) It shall be unlawful for any person to trade or traffic with, buy from, or sell any article to a child assigned to a juvenile detention facility without the knowledge and consent of the commissioner or the director in charge of such facility. Any person who violates this subsection shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one year nor more than four years.
+
+*History:* Code 1981, § 49-4A-17 , enacted by Ga. L. 2012, p. 1339, § 2/SB 366; Ga. L. 2013, p. 294, § 3-13/HB 242.
+
+<!-- section us-ga/statutes/49/49-4A-18 -->
+<a name="49-4A-18"></a>
+
+## O.C.G.A. § 49-4A-18. Prohibited possession of certain goods by youth.
+
+<sub>[us-ga/statutes/49/49-4A-18](#49-4A-18)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Director” means the commissioner or any director of a juvenile detention center or his or her designee, or any other person who is responsible for the overall management and operation of a center.
+
+(2) “Juvenile detention center” means a regional youth detention center or youth development center operated by or on behalf of the department.
+
+(3) “Telecommunications device” means a device, an apparatus associated with a device, or a component of a device that enables, or may be used to enable, communication with a person outside a place of incarceration, including, but not limited to, a telephone, cellular telephone, personal digital assistant, transmitting radio, or computer connected or capable of being connected to a computer network, by wireless or other technology, or otherwise capable of communicating with a person or device outside of a place of incarceration.
+
+(4) “Youth” means an offender assigned to a juvenile detention center.
+
+(b) Without the authorization of the director, it shall be unlawful for any person to obtain for, to procure for, or to give to a youth a gun, pistol, knife, or any other weapon; a bullet, ammunition, or any other explosive device; tobacco products; intoxicating liquor; marijuana, amphetamines, or any other hallucinogenic drugs or other drugs, regardless of the amount; any telecommunications device; or any other article or item.
+
+(c) Without the authorization of the director, it shall be unlawful for a youth to possess a gun, pistol, knife, or any other weapon; a bullet, ammunition, or any other explosive device; tobacco products; intoxicating liquor; marijuana, amphetamines, or any other hallucinogenic drugs or other drugs, regardless of the amount; any telecommunications device; or any other article or item.
+
+(d) Any person who violates this Code section shall be guilty of a felony and, upon conviction thereof, shall be punished by imprisonment for not less than one year nor more than four years.
+
+*History:* Code 1981, § 49-4A-18 , enacted by Ga. L. 2012, p. 1339, § 2/SB 366.

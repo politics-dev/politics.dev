@@ -1,0 +1,441 @@
+---
+code: us-ga/statutes/10
+place: us-ga
+title: "Title 10. Commerce and Trade"
+chapter: "Chapter 6A. Brokerage Relationships in Real Estate Transactions"
+sections: 16
+words: 5907
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 6A. Brokerage Relationships in Real Estate Transactions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 10. Commerce and Trade](README.md) › **Chapter 6A. Brokerage Relationships in Real Estate Transactions**
+
+16 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 10-6A-1. Short title.](#10-6A-1)
+- [O.C.G.A. § 10-6A-2. Legislative findings; chapter as basis for private rights of actions and defenses.](#10-6A-2)
+- [O.C.G.A. § 10-6A-3. Definitions.](#10-6A-3)
+- [O.C.G.A. § 10-6A-4. Broker’s legal relationship to customers or clients.](#10-6A-4)
+- [O.C.G.A. § 10-6A-5. Duties and responsibilities of broker engaged by seller.](#10-6A-5)
+- [O.C.G.A. § 10-6A-6. Duties of broker engaged by landlord.](#10-6A-6)
+- [O.C.G.A. § 10-6A-7. Duties of broker engaged by buyer.](#10-6A-7)
+- [O.C.G.A. § 10-6A-8. Duties of broker engaged by tenant.](#10-6A-8)
+- [O.C.G.A. § 10-6A-9. Duration of relationships between brokers and clients.](#10-6A-9)
+- [O.C.G.A. § 10-6A-10. Duties of brokers prior to entering into brokerage engagement relationships.](#10-6A-10)
+- [O.C.G.A. § 10-6A-11. Creation of relationship not determined by payment or promise of compensation.](#10-6A-11)
+- [O.C.G.A. § 10-6A-12. Broker acting as dual agent.](#10-6A-12)
+- [O.C.G.A. § 10-6A-13. Exclusive representation; company policies; actual knowledge; confidentiality.](#10-6A-13)
+- [O.C.G.A. § 10-6A-14. Ministerial acts explained; required actions of transaction brokers; false information.](#10-6A-14)
+- [O.C.G.A. § 10-6A-15. Affiliation with common source information company.](#10-6A-15)
+- [O.C.G.A. § 10-6A-16. Regulation.](#10-6A-16)
+
+<!-- section us-ga/statutes/10/10-6A-1 -->
+<a name="10-6A-1"></a>
+
+## O.C.G.A. § 10-6A-1. Short title.
+
+<sub>[us-ga/statutes/10/10-6A-1](#10-6A-1)</sub>
+
+This chapter shall be known as and may be cited as the “Brokerage Relationships in Real Estate Transactions Act.”
+
+*History:* Code 1981, § 10-6A-1 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-2 -->
+<a name="10-6A-2"></a>
+
+## O.C.G.A. § 10-6A-2. Legislative findings; chapter as basis for private rights of actions and defenses.
+
+<sub>[us-ga/statutes/10/10-6A-2](#10-6A-2)</sub>
+
+(a) The General Assembly finds, determines, and declares that application of the common law of agency to the relationships between real estate brokers and persons who are sellers, buyers, landlords and tenants of rights and interests in real property has resulted in misunderstandings and consequences that have been contrary to the best interests of the public; the General Assembly further finds, determines, and declares that the real estate brokerage industry has a significant impact upon the economy of the State of Georgia and that it is in the best interests of the public to provide codification of the relationships between real estate brokers and consumers of brokerage services in order to prevent detrimental misunderstandings and misinterpretations of such relationships by both consumers and real estate brokers and thus promote and provide stability in the real estate market. The provisions of this chapter are enacted to govern the relationships between sellers, landlords, buyers, tenants, and real estate brokers and their affiliated licensees to the extent not governed by specific written agreements between and among the parties.
+
+(b) The General Assembly further finds, determines, and declares that the provisions of this chapter are not intended to prescribe or affect the contractual relationships as between real estate brokers and the broker’s affiliated licensees.
+
+(c) The provisions of this chapter may serve as a basis for private rights of action and defenses by sellers, buyers, landlords, tenants, and real estate brokers.
+
+*History:* Code 1981, § 10-6A-2 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-3 -->
+<a name="10-6A-3"></a>
+
+## O.C.G.A. § 10-6A-3. Definitions.
+
+<sub>[us-ga/statutes/10/10-6A-3](#10-6A-3)</sub>
+
+As used in this chapter, the term:
+
+(1) “Agency” means every relationship in which a real estate broker acts for or represents another as a client by the latter’s written authority in a real property transaction.
+
+(2) “Broker” means any individual or entity issued a broker’s real estate license by the Georgia Real Estate Commission pursuant to Chapter 40 of Title 43. The term “broker” includes the broker’s affiliated licensees except where the context would otherwise indicate.
+
+(3) “Brokerage” means the business or occupation of a real estate broker.
+
+(4) “Brokerage engagement” means a written contract wherein the seller, buyer, landlord, or tenant becomes the client of the broker and promises to pay the broker a valuable consideration or agrees that the broker may receive a valuable consideration from another in consideration of the broker producing a seller, buyer, tenant, or landlord ready, able, and willing to sell, buy, or rent the property or performing other brokerage services.
+
+(5) “Brokerage relationship” means the agency and nonagency relationships which may be formed between the broker and the broker’s clients and customers, as described in this chapter.
+
+(6) “Client” means a person who is being represented by a real estate broker in an agency capacity pursuant to a brokerage engagement.
+
+(7) “Common source information companies” means any person, firm, or corporation that is a source, compiler, or supplier of information regarding real estate for sale or lease and other data and includes but is not limited to multiple listing services.
+
+(8) “Customer” means a person who is not being represented by a real estate broker in an agency capacity pursuant to a brokerage engagement but for whom a broker may perform ministerial acts in a real estate transaction pursuant to either a verbal or written agreement.
+
+(9) “Designated agent” means one or more licensees affiliated with a broker who are assigned by the broker to represent solely one client to the exclusion of all other clients in the same transaction and to the exclusion of all other licensees affiliated with the broker.
+
+(10) “Dual agent” means a broker who simultaneously has a client relationship with both seller and buyer or both landlord and tenant in the same real estate transaction.
+
+(11) “Material facts” means those facts that a party does not know, could not reasonably discover, and would reasonably want to know.
+
+(12) “Ministerial acts” means those acts described in Code Section 10-6A-14 and such other acts which do not require the exercise of the broker’s or the broker’s affiliated licensee’s professional judgment or skill.
+
+(13) “Timely” means a reasonable time under the particular circumstances.
+
+(14) “Transaction broker” means a broker who has not entered into a client relationship with any of the parties to a particular real estate transaction and who performs only ministerial acts on behalf of one or more of the parties, but who is paid valuable consideration by one or more parties to the transaction pursuant to a verbal or written agreement for performing brokerage services.
+
+*History:* Code 1981, § 10-6A-3 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1; Ga. L. 2002, p. 415, § 10.
+
+<!-- section us-ga/statutes/10/10-6A-4 -->
+<a name="10-6A-4"></a>
+
+## O.C.G.A. § 10-6A-4. Broker’s legal relationship to customers or clients.
+
+<sub>[us-ga/statutes/10/10-6A-4](#10-6A-4)</sub>
+
+(a) A broker who performs brokerage services for a client or customer shall owe the client or customer only the duties and obligations set forth in this chapter, unless the parties expressly agree otherwise in a writing signed by the parties. A broker shall not be deemed to have a fiduciary relationship with any party or fiduciary obligations to any party but shall only be responsible for exercising reasonable care in the discharge of its specified duties as provided in this chapter and, in the case of a client, as specified in the brokerage engagement.
+
+(b) Whenever a broker with an existing brokerage relationship with either a customer or a client enters into a new brokerage relationship with the customer or client, the broker shall timely disclose that fact and the new brokerage relationship to all brokers, customers, or clients involved in the contemplated real estate transaction.
+
+*History:* Code 1981, § 10-6A-4 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-5 -->
+<a name="10-6A-5"></a>
+
+## O.C.G.A. § 10-6A-5. Duties and responsibilities of broker engaged by seller.
+
+<sub>[us-ga/statutes/10/10-6A-5](#10-6A-5)</sub>
+
+(a) A broker engaged by a seller shall:
+
+(1) Perform the terms of the brokerage engagement made with the seller;
+
+(2) Promote the interests of the seller by:
+
+(A) Seeking a sale at the price and terms stated in the brokerage engagement or at a price and terms acceptable to the seller; provided, however, the broker shall not be obligated to seek additional offers to purchase the property while the property is subject to a contract of sale, unless the brokerage engagement so provides;
+
+(B) Timely presenting all offers to and from the seller, even when the property is subject to a contract of sale;
+
+(C) Disclosing to the seller material facts which the broker has actual knowledge concerning the transaction;
+
+(D) Advising the seller to obtain expert advice as to material matters which are beyond the expertise of the broker; and
+
+(E) Timely accounting for all money and property received in which the seller has or may have an interest;
+
+(3) Exercise reasonable skill and care in performing the duties set forth in this subsection and such other duties, if any, as may be agreed to by the parties in the brokerage engagement;
+
+(4) Comply with all requirements of this chapter and all applicable statutes and regulations, including but not limited to fair housing and civil rights statutes; and
+
+(5) Keep confidential all information received by the broker during the course of the engagement which is made confidential by an express request or instruction from the seller unless the seller permits such disclosure by subsequent word or conduct, or such disclosure is required by law; provided, however, that disclosures between a broker and any of the broker’s affiliated licensees assisting the broker in representing the seller shall not be deemed to breach the duty of confidentiality described above.
+
+(b) A broker engaged by a seller shall timely disclose the following to all parties with whom the broker is working:
+
+(1) All adverse material facts pertaining to the physical condition of the property and improvements located on such property including but not limited to material defects in the property, environmental contamination, and facts required by statute or regulation to be disclosed which are actually known by the broker which could not be discovered by a reasonably diligent inspection of the property by the buyer; and
+
+(2) All material facts pertaining to existing adverse physical conditions in the immediate neighborhood within one mile of the property which are actually known to the broker and which could not be discovered by the buyer upon a diligent inspection of the neighborhood or through the review of reasonably available governmental regulations, documents, records, maps, and statistics. Examples of reasonably available governmental regulations, documents, records, maps, and statistics shall include without limitation: land use maps and plans; zoning ordinances; recorded plats and surveys; transportation maps and plans; maps of flood plains; tax maps; school district boundary maps; and maps showing the boundary lines of governmental jurisdictions. Nothing in this subsection shall be deemed to create any duty on the part of a broker to discover or seek to discover either adverse material facts pertaining to the physical condition of the property or existing adverse conditions in the immediate neighborhood. Brokers shall not knowingly give prospective buyers false information; provided, however, that a broker shall not be liable to a buyer for providing false information to the buyer if the broker did not have actual knowledge that the information was false and discloses to the buyer the source of the information. Nothing in this subsection shall limit any obligation of a seller under any applicable law to disclose to prospective buyers all adverse material facts actually known by the seller pertaining to the physical condition of the property nor shall it limit the obligation of prospective buyers to inspect and to familiarize themselves with potentially adverse conditions related to the physical condition of the property, any improvements located on the property, and the neighborhood in which the property is located. No cause of action shall arise on behalf of any person against a broker for revealing information in compliance with this subsection. No broker shall be liable for failure to disclose any matter other than those matters enumerated in this subsection. Violations of this subsection shall not create liability on the part of the broker absent a finding of fraud on the part of the broker.
+
+(c) A broker engaged by a seller in a real estate transaction may provide assistance to the buyer by performing ministerial acts of the type described in Code Section 10-6A-14; and performing such ministerial acts shall not be construed to violate the broker’s brokerage engagement with the seller nor shall performing such ministerial acts for the buyer be construed to form a brokerage engagement with the buyer.
+
+(d) A broker engaged by a seller does not breach any duty or obligation by showing alternative properties to prospective buyers.
+
+*History:* Code 1981, § 10-6A-5 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-6 -->
+<a name="10-6A-6"></a>
+
+## O.C.G.A. § 10-6A-6. Duties of broker engaged by landlord.
+
+<sub>[us-ga/statutes/10/10-6A-6](#10-6A-6)</sub>
+
+(a) A broker engaged by a landlord shall:
+
+(1) Perform the terms of the brokerage engagement made with the landlord;
+
+(2) Promote the interests of the landlord by:
+
+(A) Seeking a tenant at the price and terms stated in the brokerage engagement or at a price and terms acceptable to the landlord; provided, however, the broker shall not be obligated to seek additional offers to lease the property while the property is subject to a lease, or letter of intent to lease, unless the brokerage engagement so provides;
+
+(B) Timely presenting all offers to and from the landlord, even when the property is subject to a lease or a letter of intent to lease;
+
+(C) Disclosing to the landlord adverse material facts of which the broker has actual knowledge concerning the transaction;
+
+(D) Advising the landlord to obtain expert advice as to material matters which are beyond the expertise of the broker; and
+
+(E) Timely accounting for all money and property received in which the landlord has or may have an interest;
+
+(3) Exercise ordinary skill and care in performing the duties set forth in this subsection and such other duties as may be agreed to by the parties in the brokerage agreement;
+
+(4) Comply with all requirements of this chapter and all applicable statutes and regulations, including but not limited to fair housing and civil rights statutes; and
+
+(5) Keep confidential all information received by the broker during the course of the engagement which is made confidential by an express request or instruction from the landlord unless the landlord permits such disclosure by subsequent word or conduct, or such disclosure is required by law; provided, however, that disclosures between a broker and any of the broker’s affiliated licensees assisting the broker in representing the seller shall not be deemed to breach the duty of confidentiality described above.
+
+(b) A broker engaged by a landlord shall timely disclose to prospective tenants with whom the broker is working:
+
+(1) All adverse material facts pertaining to the physical condition of the property and improvements located on the property including, but not limited to, material defects in the property, environmental contamination, and facts required by statute or regulation to be disclosed which are actually known by the broker which could not be discovered by a reasonably diligent inspection of the property by the tenant; and
+
+(2) All material facts pertaining to existing adverse physical conditions in the immediate neighborhood within one mile of the property which are actually known to the broker and which could not be discovered by the tenant upon a diligent inspection of the neighborhood or through the review of reasonably available governmental regulations, documents, records, maps, and statistics. Examples of reasonably available governmental regulations, documents, records, maps, and statistics shall include without limitation: land use maps and plans; zoning ordinances; recorded plats and surveys; transportation maps and plans; maps of flood plains; tax maps; school district boundary maps; and maps showing the boundary lines of governmental jurisdictions. Nothing in this subsection shall be deemed to create any duty on the part of a broker to discover or seek to discover either adverse material facts pertaining to the physical condition of the property or existing adverse conditions in the immediate neighborhood. Brokers shall not knowingly give prospective tenants false information; provided, however, that a broker shall not be liable to a tenant for providing false information to the tenant if the broker did not have actual knowledge that the information was false and discloses to the tenant the source of the information. Nothing in this subsection shall limit any obligation of the landlord under any applicable law to disclose to prospective tenants all adverse material facts actually known by the landlord pertaining to the physical condition of the property nor shall it limit the obligation of prospective tenants to inspect and to familiarize themselves with potentially adverse conditions in the physical condition of the property, any improvements located on the property, and the surrounding neighborhood. No cause of action shall arise on behalf of any person against a broker for revealing information in compliance with this subsection. No broker shall be liable for failure to disclose any matter other than those matters enumerated in this subsection. Violations of this subsection shall not create liability on the part of the broker absent a finding of fraud on the part of the broker.
+
+(c) A broker engaged by a landlord in a real estate transaction may provide assistance to the tenant by performing such ministerial acts of the type described in Code Section 10-6A-14; and performing such ministerial acts shall not be construed to violate the broker’s brokerage engagement with the landlord nor shall performing such ministerial acts for the tenant be construed to form a brokerage engagement with the tenant.
+
+(d) A broker engaged by a landlord does not breach any duty or obligation by showing alternative properties to prospective tenants.
+
+*History:* Code 1981, § 10-6A-6 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-7 -->
+<a name="10-6A-7"></a>
+
+## O.C.G.A. § 10-6A-7. Duties of broker engaged by buyer.
+
+<sub>[us-ga/statutes/10/10-6A-7](#10-6A-7)</sub>
+
+(a) A broker engaged by a buyer shall:
+
+(1) Perform the terms of the brokerage engagement made with the buyer;
+
+(2) Promote the interests of the buyer by:
+
+(A) Seeking a property at a price and terms acceptable to the buyer; provided, however, the broker shall not be obligated to seek other properties for the buyer while the buyer is a party to a contract to purchase property, unless the brokerage engagement so provides;
+
+(B) Timely presenting all offers to and from the buyer, even when the buyer is a party to a contract to purchase property;
+
+(C) Disclosing to the buyer adverse material facts of which the broker has actual knowledge concerning the transaction;
+
+(D) Advising the buyer to obtain expert advice as to material matters which are beyond the expertise of the broker; and
+
+(E) Timely accounting for all money and property received in which the buyer has or may have an interest;
+
+(3) Exercise ordinary skill and care in performing the duties set forth in this subsection and such other duties as may be agreed to by the parties;
+
+(4) Comply with all requirements of this chapter and all applicable statutes and regulations, including but not limited to fair housing and civil rights statutes; and
+
+(5) Keep confidential all information received by the broker during the course of the engagement which is made confidential by an express request or instruction from the buyer unless the buyer permits such disclosure by subsequent word or conduct, or such disclosure is required by law; provided, however, that disclosures between a broker and any of the broker’s affiliated licensees assisting the broker in representing the buyer shall not be deemed to breach the duty of confidentiality described above.
+
+(b) A broker engaged by a buyer shall timely disclose to a prospective seller with whom the broker is working as a customer and who is selling property which will be financed either by a loan assumption or by the seller’s providing a part or all of the financing all material adverse facts actually known by the broker concerning the buyer’s financial ability to perform the terms of the sale and, in the case of a residential transaction, the buyer’s intent to occupy the property as a principal residence. Brokers shall not knowingly give prospective sellers false information; provided, however, that a broker shall not be liable to a seller for providing false information to the seller if the broker did not have actual knowledge that the information was false and discloses to the seller the source of the information. Nothing in this subsection shall limit the obligation of the prospective buyer under any applicable law to disclose to the prospective seller all adverse material facts actually known by the buyer concerning the buyer’s financial ability to perform the terms of the sale and, in the case of a residential transaction, the buyer’s intent to occupy the property as a principal residence. No cause of action shall arise on behalf of any person against a broker for revealing information in compliance with this subsection. Violations of this subsection shall not create liability on the part of the broker absent a finding of fraud on the part of the broker.
+
+(c) A broker engaged by a buyer in a real estate transaction may provide assistance to the seller by performing ministerial acts of the type described in Code Section 10-6A-14; and performing such ministerial acts shall not be construed to violate the broker’s brokerage engagement with the buyer nor shall performing such ministerial acts for the seller be construed to form a brokerage engagement with the seller.
+
+(d) A broker engaged by a buyer does not breach any duty or obligation by showing properties in which the buyer is interested to other prospective buyers.
+
+*History:* Code 1981, § 10-6A-7 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-8 -->
+<a name="10-6A-8"></a>
+
+## O.C.G.A. § 10-6A-8. Duties of broker engaged by tenant.
+
+<sub>[us-ga/statutes/10/10-6A-8](#10-6A-8)</sub>
+
+(a) A broker engaged by a tenant shall:
+
+(1) Perform the terms of the brokerage engagement made with the tenant;
+
+(2) Promote the interests of the tenant by:
+
+(A) Seeking a property to lease at a price and terms acceptable to the tenant; provided, however, the broker shall not be obligated to seek other properties for the tenant while the tenant is a party to a lease or a letter of intent to lease unless the brokerage engagement so provides;
+
+(B) Timely presenting all offers to and from the tenant, even when the tenant is a party to a lease or a letter of intent to lease;
+
+(C) Disclosing to the tenant adverse material facts of which the broker has actual knowledge concerning the transaction;
+
+(D) Advising the tenant to obtain expert advice as to material matters which are beyond the expertise of the broker; and
+
+(E) Timely accounting for all money and property received in which the tenant has or may have an interest;
+
+(3) Exercise ordinary skill and care in performing the duties set forth in this subsection and such other duties as may be agreed to by the parties;
+
+(4) Comply with all requirements of this chapter and all applicable statutes and regulations, including but not limited to fair housing and civil rights statutes; and
+
+(5) Keep confidential all information received by the broker during the course of the engagement which is made confidential by an express request or instruction from the tenant unless the tenant permits such disclosure by subsequent word or conduct, or such disclosure is required by law; provided, however, that disclosures between a broker and any of the broker’s affiliated licensees assisting the broker in representing the seller shall not be deemed to breach the duty of confidentiality described above.
+
+(b) A broker engaged by a tenant shall timely disclose to a prospective landlord with whom the broker is working all adverse material facts actually known by the broker concerning the tenant’s financial ability to perform the terms of the lease or letter of intent to lease or intent to occupy the property. Brokers shall not knowingly give prospective landlords false information; provided, however, that a broker shall not be liable to a landlord for providing false information to the landlord if the broker did not have actual knowledge that the information was false and the broker discloses to the landlord the source of the information. Nothing in this subsection shall limit any obligation of the prospective tenant under any applicable law to disclose to a prospective landlord all adverse material facts actually known by the tenant concerning the tenant’s financial ability to perform the terms of the lease or letter of intent to lease or intent to occupy the property. No cause of action shall arise on behalf of any person against a broker for revealing information in compliance with this subsection. No broker shall be liable for failure to disclose any matter other than those matters enumerated in this subsection. Violations of this subsection shall not create liability on the part of the broker absent a finding of fraud on the part of the broker.
+
+(c) A broker engaged by a tenant in a real estate transaction may provide assistance to the landlord by performing such ministerial acts of the type described in Code Section 10-6A-14; and performing such ministerial acts shall not be construed to violate the broker’s brokerage engagement with the tenant nor shall performing such ministerial acts for the landlord be construed to form a brokerage engagement with the landlord.
+
+(d) A broker engaged by a tenant does not breach any duty or obligation by showing properties in which the tenant is interested to other prospective tenants.
+
+*History:* Code 1981, § 10-6A-8 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-9 -->
+<a name="10-6A-9"></a>
+
+## O.C.G.A. § 10-6A-9. Duration of relationships between brokers and clients.
+
+<sub>[us-ga/statutes/10/10-6A-9](#10-6A-9)</sub>
+
+(a) The relationships set forth in Code Sections 10-6A-4 through 10-6A-8 and Code Sections 10-6A-12 and 10-6A-13 shall commence at the time that the client engages the broker, and shall continue until:
+
+(1) Completion of performance of the engagement; or
+
+(2) If paragraph (1) of this subsection is not applicable, then the earlier of:
+
+(A) Any date of expiration agreed upon by the parties in the brokerage engagement or in any amendments thereto;
+
+(B) Any authorized termination of the relationship; or
+
+(C) If no expiration is provided and no termination has occurred, then one year after initiation of the engagement.
+
+(b) Except as otherwise agreed in writing and as provided in subsection (a) of this Code section, a broker owes no further duties to the client after termination, withdrawal, expiration, or completion of performance of the engagement, except:
+
+(1) To account for all moneys and property relating to the engagement; and
+
+(2) To keep confidential all information received during the course of the engagement which was made confidential by request or instructions from the client, unless:
+
+(A) The client permits the disclosure by subsequent word or conduct;
+
+(B) Such disclosure is required by law; or
+
+(C) The information becomes public from a source other than the broker.
+
+(c) Notwithstanding any other provision to the contrary contained in this chapter, in the event a conflict arises between a broker’s duty to keep the confidence of a client and the duty not to give customers false information, the broker’s duty not to give false information to customers shall prevail and shall govern the broker’s actions. No cause of action shall arise on behalf of any person against a broker or the broker’s affiliated licensees for revealing information in compliance with this subsection.
+
+*History:* Code 1981, § 10-6A-9 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-10 -->
+<a name="10-6A-10"></a>
+
+## O.C.G.A. § 10-6A-10. Duties of brokers prior to entering into brokerage engagement relationships.
+
+<sub>[us-ga/statutes/10/10-6A-10](#10-6A-10)</sub>
+
+All brokerage engagements must:
+
+(1) Advise the prospective client of the types of agency relationships available through the broker;
+
+(2) Advise such prospective client of any brokerage relationships held by such broker with other parties which would conflict with any interests of the prospective client actually known to the broker but excluding the fact that the broker may be representing other sellers and landlords in selling or leasing property or that the broker may be representing other buyers and tenants in buying or leasing other property;
+
+(3) Advise such prospective client as to the broker’s compensation and whether the broker will share such compensation with other brokers who may represent other parties to the transaction in an agency capacity; and
+
+(4) Advise the prospective client of the broker’s obligations to keep information confidential under this chapter.
+
+*History:* Code 1981, § 10-6A-10 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-11 -->
+<a name="10-6A-11"></a>
+
+## O.C.G.A. § 10-6A-11. Creation of relationship not determined by payment or promise of compensation.
+
+<sub>[us-ga/statutes/10/10-6A-11](#10-6A-11)</sub>
+
+The payment or promise of payment of compensation to a broker by a seller, landlord, buyer, or tenant shall not determine whether a brokerage relationship has been created between any broker and a seller, landlord, buyer, or tenant.
+
+*History:* Code 1981, § 10-6A-11 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-12 -->
+<a name="10-6A-12"></a>
+
+## O.C.G.A. § 10-6A-12. Broker acting as dual agent.
+
+<sub>[us-ga/statutes/10/10-6A-12](#10-6A-12)</sub>
+
+(a) A broker may act as a dual agent only with the written consent of all clients. Such written consent shall contain the following:
+
+(1) A description of the transactions or types of transactions in which the broker will serve as a dual agent;
+
+(2) A statement that, in serving as a dual agent, the broker represents two clients whose interests are or at times could be different or even adverse;
+
+(3) A statement that a dual agent will disclose all adverse material facts relevant to the transaction and actually known to the dual agent to all parties in the transaction except for information made confidential by request or instructions from another client which is not allowed to be disclosed by this Code section or required to be disclosed by this Code section;
+
+(4) A statement that the broker or the broker’s affiliated licensees will timely disclose to each client in a real estate transaction the nature of any material relationship the broker and the broker’s affiliated licensees have with the other clients in the transaction other than that incidental to the transaction. For the purposes of this Code section, a material relationship shall mean any actually known personal, familial, or business relationship between the broker or the broker’s affiliated licensees and a client which would impair the ability of the broker or affiliated licensees to exercise fair and independent judgment relative to another client;
+
+(5) A statement that the client does not have to consent to the dual agency; and
+
+(6) A statement that the consent of the client has been given voluntarily and that the engagement has been read and understood.
+
+(b) Upon the client signing a written consent meeting the requirements of this Code section, the consent of the client to dual agency shall conclusively be deemed to have been given and informed.
+
+(c) No cause of action shall arise on behalf of any person against a dual agent for making disclosures allowed or required by this chapter and the dual agent does not terminate any agency by making such allowed or required disclosures.
+
+(d) In the case of dual agency, each client and broker and their respective licensees possess only actual knowledge and information. There shall be no imputation of knowledge or information among or between the clients, brokers, or their affiliated licensees.
+
+(e) In any transaction, a broker may without liability withdraw from representing a client who has not consented to a disclosed dual agency at any time prior to the existence of the dual agency. Such withdrawal shall not prejudice the ability of the broker to continue to represent the other client in the transaction, nor limit the broker from representing the client in other transactions not involving a dual agency. When such withdrawal as contemplated in this subsection occurs, the broker may receive a referral fee for referring a client to a broker employed by a different real estate brokerage firm.
+
+(f) Every broker shall develop and enforce an office brokerage relationship policy among affiliated licensees which either specifically permits or rejects the practice of disclosed dual agency, which office brokerage relationship policy shall be disclosed pursuant to Code Section 10-6A-10 and paragraph (1) of subsection (a) of this Code section.
+
+*History:* Code 1981, § 10-6A-12 , enacted by Ga. L. 1993, p. 376, § 1; Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-13 -->
+<a name="10-6A-13"></a>
+
+## O.C.G.A. § 10-6A-13. Exclusive representation; company policies; actual knowledge; confidentiality.
+
+<sub>[us-ga/statutes/10/10-6A-13](#10-6A-13)</sub>
+
+(a) A broker may assign directly or through the adoption of a company policy different licensees affiliated with the broker as designated agents to exclusively represent different clients in the same transaction. In addition, the broker may delegate such assignment responsibility to other management level personnel acting under a company policy. Any company policy adopted to fulfill the requirements of this subsection shall contain provisions reasonably calculated to ensure each client is represented in accordance with the requirements of this chapter. A designated agent of a seller, landlord, buyer, or tenant shall owe his or her client the duties set forth in Code Section 10-6A-5, 10-6A-6, 10-6A-7, or 10-6A-8 of this chapter, respectively.
+
+(b) If a broker appoints different designated agents in accordance with subsection (a) of this Code section, neither the broker, the broker’s licensees, nor the real estate brokerage firm shall be deemed to be dual agents.
+
+(c) When designated agents are appointed in accordance with subsection (a) of this Code section, the broker, the clients, and the designated agents shall be considered to possess only actual knowledge and information; there shall be no imputation of knowledge or information between and among the broker, the designated agents, and the clients. Designated agents shall not disclose, except to the designated agent’s broker, information made confidential by request or instruction of the client whom the designated agent is representing, except information allowed to be disclosed by this Code section or required to be disclosed by this chapter. Unless required to be disclosed by law, the broker of a designated agent shall not reveal confidential information it receives from either the designated agent or the client with whom the designated agent is working. For the purposes of this Code section, confidential information shall be deemed to be any information the disclosure of which has not been consented to by the client that could harm the negotiating position of the client.
+
+(d) The designation of one or more of a broker’s affiliated licensees as designated agents shall not permit the disclosure by the broker or any of the broker’s affiliated licensees of any information made confidential by an express request or instruction by a party prior to the creation of the designated agency. The broker and the broker’s affiliated licensees shall continue to maintain such confidential information unless the party from whom the confidential information was obtained permits such disclosure by subsequent word or conduct, or such disclosure is required by law. No liability shall be created as a result of a broker and the broker’s affiliated licensee’s compliance with this subsection.
+
+*History:* Code 1981, § 10-6A-13 , enacted by Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-14 -->
+<a name="10-6A-14"></a>
+
+## O.C.G.A. § 10-6A-14. Ministerial acts explained; required actions of transaction brokers; false information.
+
+<sub>[us-ga/statutes/10/10-6A-14](#10-6A-14)</sub>
+
+(a) A broker acting as a transaction broker may provide assistance to buyers, sellers, tenants, and landlords by performing ministerial acts. Examples of ministerial acts which can be performed by the transaction broker on behalf of any of the parties in a real estate transaction include without limitation the following:
+
+(1) Identifying property for sale, lease, or exchange;
+
+(2) Providing real estate statistics and information on property;
+
+(3) Providing preprinted real estate form contracts, leases, and related exhibits and addenda;
+
+(4) Acting as a scribe in the preparation of real estate form contracts, leases, and related exhibits and addenda;
+
+(5) Locating architects, engineers, surveyors, inspectors, lenders, insurance agents, attorneys, and other professionals; and
+
+(6) Identifying schools, shopping facilities, places of worship, and other similar facilities on behalf of any of the parties in a real estate transaction.
+
+(b) A broker acting as a transaction broker shall do the following:
+
+(1) Timely present all offers to and from the parties involving the sale, lease, and exchange of property;
+
+(2) Timely account for all money and property received by the broker on behalf of a party in a real estate transaction; and
+
+(3) Timely disclose the following to all buyers and tenants with whom the broker is working:
+
+(A) All adverse material facts pertaining to the physical condition of the property and improvements located thereon including but not limited to material defects in the property, environmental contamination, and facts required by statute or regulation to be disclosed which are actually known by the broker which could not be discovered by a reasonably diligent inspection of the property by the buyer; and
+
+(B) All material facts pertaining to existing adverse physical conditions in the immediate neighborhood within one mile of the property which are actually known to the broker and which could not be discovered by the buyer upon a diligent inspection of the neighborhood or through the review of reasonably available governmental regulations, documents, records, maps, and statistics. Examples of reasonably available governmental regulations, documents, records, maps, and statistics shall include without limitation: land use maps and plans; zoning ordinances; recorded plats and surveys; transportation maps and plans; maps of flood plains; crime statistics; tax maps; school district boundary maps; and maps showing the boundary lines of governmental jurisdictions.
+
+(c) Transaction brokers shall not knowingly give any party in a real estate transaction false information; provided, however, that a broker shall not be liable to a party for providing false information to the party if broker did not have actual knowledge that the information was false and discloses to the party the source of the information. Nothing in this subsection shall limit any obligation of a seller under any applicable law to disclose to prospective buyers all adverse material facts actually known by the seller pertaining to the physical condition of the property nor shall it limit the obligation of prospective buyers to inspect and to familiarize themselves with potentially adverse conditions related to the physical condition of the property, any improvements located thereon, and the neighborhood in which the property is located. No cause of action shall arise on behalf of any person against a broker for revealing information in compliance with this subsection. No broker shall be liable for failure to disclose any matter other than those matters enumerated in this subsection. Violations of this subsection shall not create liability on the part of the broker absent a finding of fraud on the part of the broker.
+
+*History:* Code 1981, § 10-6A-14 , enacted by Ga. L. 2000, p. 929, § 1; Ga. L. 2017, p. 774, § 10/HB 323.
+
+<!-- section us-ga/statutes/10/10-6A-15 -->
+<a name="10-6A-15"></a>
+
+## O.C.G.A. § 10-6A-15. Affiliation with common source information company.
+
+<sub>[us-ga/statutes/10/10-6A-15](#10-6A-15)</sub>
+
+Except as may be provided in a written agreement between the parties, a broker shall not be deemed to have an agency relationship with a common source information company. No broker shall be deemed to be a subagent of any client of another broker solely by reason of membership or other affiliation by such brokers in a common source information company, including but not limited to multiple listing services.
+
+*History:* Code 1981, § 10-6A-13 , enacted by Ga. L. 1993, p. 376, § 1; Code 1981, § 10-16A-15, as redesignated by Ga. L. 2000, p. 929, § 1.
+
+<!-- section us-ga/statutes/10/10-6A-16 -->
+<a name="10-6A-16"></a>
+
+## O.C.G.A. § 10-6A-16. Regulation.
+
+<sub>[us-ga/statutes/10/10-6A-16](#10-6A-16)</sub>
+
+Nothing contained in this chapter shall limit the Georgia Real Estate Commission in its regulation of brokers and the broker’s affiliated licensees pursuant to Chapter 40 of Title 43 and the substantive rules and regulations adopted by the commission pursuant thereto.
+
+*History:* Code 1981, § 10-6A-14 , enacted by Ga. L. 1993, p. 376, § 1; Code 1981, § 10-6A-16 , as redesignated by Ga. L. 2000, p. 929, § 1.

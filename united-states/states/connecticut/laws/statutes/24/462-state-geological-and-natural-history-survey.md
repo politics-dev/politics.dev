@@ -1,0 +1,85 @@
+---
+code: us-ct/statutes/24
+place: us-ct
+title: "Title 24. State Geological and Natural History Survey. Weather Control Board"
+chapter: "Chapter 462. State Geological and Natural History Survey"
+sections: 5
+words: 570
+as_of: "From the December 2026 release of docketx"
+source: "https://www.cga.ct.gov/current/pub/titles.htm"
+---
+
+# Chapter 462. State Geological and Natural History Survey
+
+[United States](../../../../../README.md) › [Connecticut](../../../README.md) › [General Statutes of Connecticut](../README.md) › [Title 24. State Geological and Natural History Survey. Weather Control Board](README.md) › **Chapter 462. State Geological and Natural History Survey**
+
+5 sections, word for word from the Connecticut General Assembly, by way of docketx us-statutes-full. From the December 2026 release of docketx.
+
+- [Conn. Gen. Stat. § 24-1. Appointment and duties of commission.](#24-1)
+- [Conn. Gen. Stat. § 24-2. Objects of survey.](#24-2)
+- [Conn. Gen. Stat. § 24-2a. Disclosure of the location of rare, threatened or endangered species.](#24-2a)
+- [Conn. Gen. Stat. § 24-3. Distribution of survey reports. Sales and publication account.](#24-3)
+- [Conn. Gen. Stat. § 24-4. Disposition of material collected.](#24-4)
+
+<!-- section us-ct/statutes/24/24-1 -->
+<a name="24-1"></a>
+
+## Conn. Gen. Stat. § 24-1. Appointment and duties of commission.
+
+<sub>[us-ct/statutes/24/24-1](#24-1) · [official page](https://www.cga.ct.gov/current/pub/chap_462.htm#sec_24-1)</sub>
+
+is repealed.
+
+*History:* (1949, Rev., S. 3542; 1971, P.A. 872, S. 433.)
+
+<!-- section us-ct/statutes/24/24-2 -->
+<a name="24-2"></a>
+
+## Conn. Gen. Stat. § 24-2. Objects of survey.
+
+<sub>[us-ct/statutes/24/24-2](#24-2) · [official page](https://www.cga.ct.gov/current/pub/chap_462.htm#sec_24-2)</sub>
+
+The state geological and natural history survey shall be under the direction of the Commissioner of Energy and Environmental Protection. Said survey shall have for its objects: (1) An examination of the geological formation of the state, with special reference to such economic products as building stones, clays, ores and other mineral substances; (2) an examination of the animal and plant life of the state, with special reference to its economic and educational value; (3) the preparation of special maps to illustrate the resources of the state; (4) the preparation of special reports, with necessary illustrations and maps, which shall embrace both a general and detailed description of the geology and natural history of the state.
+
+History: 1971 act placed geological survey under environmental protection commissioner's direction; pursuant to P.A. 11-80, “Commissioner of Environmental Protection” was changed editorially by the Revisors to “Commissioner of Energy and Environmental Protection”, effective July 1, 2011.
+
+*History:* (1949 Rev., S. 3543; 1971, P.A. 872, S. 434; P.A. 11-80, S. 1.)
+
+<!-- section us-ct/statutes/24/24-2a -->
+<a name="24-2a"></a>
+
+## Conn. Gen. Stat. § 24-2a. Disclosure of the location of rare, threatened or endangered species.
+
+<sub>[us-ct/statutes/24/24-2a](#24-2a) · [official page](https://www.cga.ct.gov/current/pub/chap_462.htm#sec_24-2a)</sub>
+
+is repealed.
+
+*History:* (P.A. 84-283, S. 1; P.A. 89-224, S. 21, 22.)
+
+<!-- section us-ct/statutes/24/24-3 -->
+<a name="24-3"></a>
+
+## Conn. Gen. Stat. § 24-3. Distribution of survey reports. Sales and publication account.
+
+<sub>[us-ct/statutes/24/24-3](#24-3) · [official page](https://www.cga.ct.gov/current/pub/chap_462.htm#sec_24-3)</sub>
+
+(a) Said commissioner shall cause to be prepared a report to the General Assembly before each regular session of the same in the odd-numbered years, showing the progress and condition of the survey, together with such other information as he deems useful or as the General Assembly requires. The regular and special reports of the survey, with illustrations and maps, shall be produced for public use and shall be distributed or sold by the commissioner as the interests of the state and of science may demand.
+
+(b) There is established a separate account within the General Fund, to be known as the state geological and natural history survey sales and publication account, for the purpose of providing moneys for production of environmental publications and purchase, for resale, of related materials and products. All moneys obtained from the sale of such publications, materials and products shall be paid to the State Treasurer and credited to said account and the commissioner may expend moneys of said account for the production and distribution of such publications and the purchase, for resale, of such materials and products.
+
+History: 1971 act replaced references to commissioners, presumably members of a commission consisting of governor and representatives of various colleges in the state but having no specific title, which was abolished by same act, with references to environmental protection commissioner; P.A. 80-426 added Subsec. (b) establishing geological and natural history survey sales and publication fund; P.A. 86-312 changed sales and publication “fund” from a revolving fund to a separate “account” within the general fund; P.A. 88-168 amended Subsec. (b) to authorize expenditures for editing and to increase the amount authorized to remain in the fund at the end of the fiscal year from $10,000 to $30,000; P.A. 93-256 expanded authority for production of reports under this section and removed cap on fees retained in account, effective July 1, 1993.
+
+*History:* (1949 Rev., S. 3544; 1971, P.A. 872, S. 435; P.A. 80-426, S. 1, 3; P.A. 86-312, S. 11, 21; P.A. 88-168, S. 1, 2; P.A. 93-256, S. 3, 6.)
+
+<!-- section us-ct/statutes/24/24-4 -->
+<a name="24-4"></a>
+
+## Conn. Gen. Stat. § 24-4. Disposition of material collected.
+
+<sub>[us-ct/statutes/24/24-4](#24-4) · [official page](https://www.cga.ct.gov/current/pub/chap_462.htm#sec_24-4)</sub>
+
+All material collected, after having served the purposes of the survey, shall be distributed by the commissioner to the educational institutions of the state in such manner as to be of the greatest advantage to the educational interests of the state, or, if deemed advisable by said commissioner, the whole or any part of such material shall be put on permanent exhibition.
+
+History: 1971 act replaced reference to commissioners, members of a commission consisting of governor and representatives of various colleges in the state but having no specific title, which was abolished by the same act, with references to environmental protection commissioner.
+
+*History:* (1949 Rev., S. 3545; 1971, P.A. 872, S. 436.)

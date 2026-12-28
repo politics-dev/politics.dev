@@ -1,0 +1,181 @@
+---
+code: us-ca/statutes/PRC
+place: us-ca
+title: "Public Resources Code"
+chapter: "Division 44, Part 3"
+sections: 2
+words: 3363
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 44, Part 3
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Public Resources Code](README.md) › **Division 44, Part 3**
+
+2 sections, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Public Resources Code § 75230. \[Amended by Stats. 2026, Ch. 259, Sec. 9. (SB 193) Effective September 18, 2026. Superseded January 1, 2027 …](#75230)
+- [Cal. Public Resources Code § 75231. (a) A recipient transit agency under the program created pursuant to Section 75230 may apply to the …](#75231)
+
+<!-- section us-ca/statutes/PRC/75230 -->
+<a name="75230"></a>
+
+## Cal. Public Resources Code § 75230
+
+<sub>[us-ca/statutes/PRC/75230](#75230) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=75230.)</sub>
+
+[Amended by Stats. 2026, Ch. 259, Sec. 9. (SB 193) Effective September 18, 2026. Superseded January 1, 2027; see amendment by Stats. 2026, Ch. 259.]
+
+(a) The Low Carbon Transit Operations Program is hereby created to provide operating and capital assistance for transit agencies to reduce the emissions of greenhouse gases and improve mobility, with a priority on serving disadvantaged communities.
+
+(b) Funding for the program is continuously appropriated pursuant to Section 39719.4 of the Health and Safety Code from the Greenhouse Gas Reduction Fund established pursuant to Section 16428.8 of the Government Code. The Department of Transportation may provide administrative support for the program.
+
+(c) (1) Except as provided in paragraph (2), funding shall be allocated by the Controller on a formula basis consistent with the requirements of this part, upon a determination by the Department of Transportation that the expenditures proposed by a recipient transit agency meet the requirements of this part and guidelines developed pursuant to this section, and that the amount of funding requested is currently available.
+
+(2) For the portion of funding allocated pursuant to paragraph (1) under the formula set forth in Section 99314 of the Public Utilities Code, the Controller shall allocate that funding for the 2019–20 to 2025–26, inclusive, fiscal years based on the individual operator ratios described in Section 99314.10 of the Public Utilities Code.
+
+(d) A recipient transit agency shall demonstrate that each expenditure of program moneys allocated to the agency reduces the emissions of greenhouse gases.
+
+(e) A recipient transit agency shall demonstrate that each expenditure of program moneys does not supplant another source of funds.
+
+(f) Moneys for the program shall be expended to provide transit operating or capital assistance that meets any of the following:
+
+(1) Expenditures that directly enhance or expand transit service by supporting new or expanded bus or rail services, new or expanded waterborne transit, or expanded intermodal transit facilities, and may include equipment acquisition, fueling, and maintenance, and other costs to operate those services or facilities.
+
+(2) Operational expenditures that increase transit mode share.
+
+(3) Expenditures related to the purchase of zero-emission buses, including electric buses, and the installation of the necessary equipment and infrastructure to operate and support these zero-emission buses.
+
+(g) (1) For a recipient transit agency whose service area includes disadvantaged communities, as identified pursuant to Section 39711 of the Health and Safety Code, at least 50 percent of the total moneys received pursuant to this part shall be expended on projects or services that meet the requirements of subdivisions (d), (e), and (f) and benefit the disadvantaged communities, as identified consistent with the guidance developed by the State Air Resources Board pursuant to Section 39715 of the Health and Safety Code.
+
+(2) The requirement of paragraph (1) is waived if the recipient transit agency expends the funding provided pursuant to this section on any of the following:
+
+(A) New or expanded transit service that connects with transit service serving disadvantaged communities, as identified pursuant to Section 39711 of, or in low-income communities, as defined in paragraph (2) of subdivision (d) of Section 39713 of, the Health and Safety Code.
+
+(B) Transit fare subsidies and network and fare integration technology improvements, including, but not limited to, discounted or free student transit passes.
+
+(C) The purchase of zero-emission transit buses and supporting infrastructure.
+
+(3) Expenditures made pursuant to paragraph (2) shall be deemed to have met all applicable requirements established pursuant to Section 39713 of the Health and Safety Code.
+
+(4) This section does not require a recipient transit agency to provide individual rider data to the Department of Transportation or to the State Air Resources Board.
+
+(h) The Department of Transportation, in coordination with the State Air Resources Board, shall develop guidelines that describe the methodologies that a recipient transit agency shall use to demonstrate that proposed expenditures will meet the criteria in subdivisions (d), (e), (f), and (g) and establish the reporting requirements for documenting ongoing compliance with those criteria.
+
+(i) Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code does not apply to the development of guidelines for the program pursuant to this section.
+
+(j) A recipient transit agency shall submit the following information to the Department of Transportation before seeking a disbursement of funds pursuant to this part:
+
+(1) A list of proposed expense types for anticipated funding levels.
+
+(2) The documentation required by the guidelines developed pursuant to this section to demonstrate compliance with subdivisions (d), (e), (f), and (g).
+
+(k) For capital projects, a recipient transit agency shall also do all of the following:
+
+(1) Specify the phases of work for which the recipient transit agency is seeking an allocation of moneys from the program.
+
+(2) Identify the sources and timing of all moneys required to undertake and complete any phase of a project for which the recipient transit agency is seeking an allocation of moneys from the program.
+
+(3) Describe intended sources and timing of funding to complete any subsequent phases of the project, through construction or procurement.
+
+(l) Except as specified in subdivision (m), a recipient transit agency that has used program moneys for any type of operational assistance allowed by subdivision (f) in a previous fiscal year may use program moneys to continue the same service or program in any subsequent fiscal year if the agency can demonstrate that reductions in the emissions of greenhouse gases can be realized.
+
+(m) A recipient transit agency using program moneys for the continuation of a free or reduced fare transit program shall not be subject to subdivision (l) and may continue to use program moneys for that purpose without any restriction to length of time. The recipient transit agency shall submit an initial allocation request to the department and meet all requirements of this section, except subdivision (l). After the initial allocation for a recipient transit agency’s free or reduced fare transit program is funded pursuant to this subdivision, the recipient transit agency shall not be required to submit an additional allocation request for the next three fiscal years, but instead shall provide documentation necessary to meet the requirements of subdivision (s) and for the free or reduced fare transit program to maintain compliance with this section as detailed in the initial allocation request submitted to the department. A recipient transit agency using funds for a free or reduced fare transit program funded pursuant to this subdivision shall submit the reports required by subdivision (s).
+
+(n) Before authorizing the disbursement of funds, the Department of Transportation, in coordination with the State Air Resources Board, shall determine the eligibility, in whole or in part, of the proposed list of expense types, based on the documentation provided by a recipient transit agency to ensure ongoing compliance with the guidelines developed pursuant to this section.
+
+(o) The Department of Transportation shall notify the Controller of approved expenditures for each recipient transit agency, and the amount of the allocation for each agency determined to be available at that time of approval.
+
+(p) A recipient transit agency that does not submit an expenditure for funding in a particular fiscal year may retain its funding share, and may accumulate and use that funding share in a subsequent fiscal year for a larger expenditure, including operating assistance. The recipient transit agency shall first specify the number of fiscal years that it intends to retain its funding share and the expenditure for which the agency intends to use these moneys. A recipient transit agency may only retain its funding share for a maximum of four fiscal years.
+
+(q) A recipient transit agency may, in any particular fiscal year, loan or transfer its funding share to another recipient transit agency within the same region for any identified eligible expenditure under the program, including operating assistance, in accordance with procedures incorporated by the Department of Transportation in the guidelines developed pursuant to this section, which procedures shall be consistent with the requirement in subdivision (g).
+
+(r) A recipient transit agency may apply to the Department of Transportation to reassign any savings of surplus moneys allocated under this section to the agency for an expenditure that has been completed to another eligible expenditure under the program, including operating assistance. A recipient transit agency may also apply to the Department of Transportation to reassign to another eligible expenditure any moneys from the program previously allocated to the agency for an expenditure that the agency has determined is no longer a priority for the use of those moneys.
+
+(s) A recipient transit agency shall provide annual reports to the Department of Transportation, in the format and manner prescribed by the department, consistent with the internal administrative procedures for the use of the fund proceeds developed by the State Air Resources Board.
+
+(t) The Department of Transportation and recipient transit agencies shall comply with the guidelines developed by the State Air Resources Board pursuant to Section 39715 of the Health and Safety Code to ensure that the requirements of Section 39713 of the Health and Safety Code are met to maximize the benefits to disadvantaged communities, as identified pursuant to Section 39711 of the Health and Safety Code.
+
+(u) A recipient transit agency shall comply with all applicable legal requirements, including the requirements of the California Environmental Quality Act (Division 13 (commencing with Section 21000)), and civil rights and environmental justice obligations under state and federal law. This section does not expand or extend the applicability of those laws to recipient transit agencies.
+
+(v) The audit of public transportation operator finances already required under the Mills-Alquist-Deddeh Act (Chapter 4 (commencing with Section 99200) of Part 11 of Division 10 of the Public Utilities Code) pursuant to Section 99245 of the Public Utilities Code shall be expanded to include verification of receipt and appropriate expenditure of moneys from the program. Each recipient transit agency receiving moneys from the program in a fiscal year for which an audit is conducted shall transmit a copy of the audit to the Department of Transportation, and the department shall make the audits available to the Legislature and the Controller for review on request.
+
+[Amended by Stats. 2026, Ch. 259, Sec. 9.5. (SB 193) Effective September 18, 2026. Operative January 1, 2027, pursuant to Sec. 13 of Stats. 2026, Ch. 259.]
+
+(a) The Low Carbon Transit Operations Program is hereby created to provide operating and capital assistance for transit agencies to reduce the emissions of greenhouse gases and improve mobility, with a priority on serving disadvantaged communities.
+
+(b) Funding for the program is continuously appropriated pursuant to Section 39719.4 of the Health and Safety Code from the Greenhouse Gas Reduction Fund established pursuant to Section 16428.8 of the Government Code. The department may provide administrative support for the program.
+
+(c) (1) Except as provided in paragraph (2), funding shall be allocated by the Controller on a formula basis consistent with the requirements of this part, upon a determination by the department that the expenditures proposed by a recipient transit agency meet the requirements of this part and guidelines developed pursuant to this section, and that the amount of funding requested is currently available.
+
+(2) For the portion of funding allocated pursuant to paragraph (1) under the formula set forth in Section 99314 of the Public Utilities Code, the Controller shall allocate that funding for the 2019–20 to 2025–26, inclusive, fiscal years based on the individual operator ratios described in Section 99314.10 of the Public Utilities Code.
+
+(d) (1) Program funds shall be expended only on the following services and programs:
+
+(A) Maintenance or expansion of bus, rail, or ferry services, including, but not limited to, equipment acquisition, vehicles, fueling, maintenance, and other costs to operate bus, rail, and ferry services. The expenditure of program funds on buses shall be in accordance with the State Air Resources Board’s Innovative Clean Transit Regulations (Article 4.3 (commencing with Section 2023) of Chapter 1 of Division 3 of Title 13 of the California Code of Regulations).
+
+(B) Transit fare subsidies, including, but not limited to, discounted and free student transit passes.
+
+(C) Network and fare integration technology improvements.
+
+(2) An expenditure made pursuant to paragraph (1) shall be deemed to reduce greenhouse gas emissions.
+
+(e) (1) For a recipient transit agency whose service area includes disadvantaged communities, as identified pursuant to Section 39711 of the Health and Safety Code, at least 50 percent of the total moneys received pursuant to this part shall be expended on projects or services that meet the requirements of subdivision (d) and benefit the disadvantaged communities, as identified consistent with the guidance developed by the State Air Resources Board pursuant to Section 39715 of the Health and Safety Code.
+
+(2) The requirement of paragraph (1) is waived if the recipient transit agency expends the funding provided pursuant to this section on any of the following:
+
+(A) New or expanded transit service that connects with transit service that serves disadvantaged communities, as identified pursuant to Section 39711 of the Health and Safety Code, or in low-income communities, as defined in paragraph (2) of subdivision (d) of Section 39713 of the Health and Safety Code.
+
+(B) Transit fare subsidies and network and fare integration technology improvements, including, but not limited to, discounted or free student transit passes.
+
+(C) The purchase of zero-emission transit buses and supporting infrastructure.
+
+(3) Expenditures made pursuant to paragraph (2) shall be deemed to have met all applicable requirements established pursuant to Section 39713 of the Health and Safety Code.
+
+(4) This section does not require a recipient transit agency to provide individual rider data to the Department of Transportation or to the State Air Resources Board.
+
+(f) (1) Before receiving an allocation of funds pursuant to subdivision (c) from the Controller in a fiscal year, a recipient transit agency shall submit to the department a list of services or programs proposed to be funded with the funds. The list of services or programs proposed to be funded by the program may be for a single year or for multiple years. The list of services or programs proposed to be funded with the funds shall include a description and location of each proposed service or program. The list of services or programs submitted to the department shall not limit the flexibility of a recipient transit agency to fund services or programs in accordance with local needs and priorities if the services or programs are consistent with subdivision (d).
+
+(2) The department shall report to the Controller a recipient transit agency that has submitted a list of services or programs as described in this subdivision and that is therefore eligible to receive an allocation of funds for the applicable fiscal year. The Controller, upon receipt of the report, shall allocate funds consistent with subdivision (c).
+
+(g) For each fiscal year, a recipient transit agency receiving an allocation of funds pursuant to subdivision (f) shall, upon expending those funds, submit documentation to the department that includes a description and location of each completed service or program, and the amount of funds expended on the service or program.
+
+(h) A recipient transit agency that has used program moneys for any type of service or program allowed by subdivision (d) in a previous fiscal year may use program moneys to continue the same service or program in a subsequent fiscal year.
+
+(i) A recipient transit agency that does not submit a list pursuant to paragraph (1) of subdivision (f) in a particular fiscal year may retain its funding share, and may accumulate and use that funding share in a subsequent fiscal year for a larger expenditure. The recipient transit agency shall first specify the number of fiscal years that it intends to retain its funding share and the program or service for which the agency intends to use these moneys. A recipient transit agency may only retain its funding share for a maximum of four fiscal years.
+
+(j) A recipient transit agency may, in any particular fiscal year, loan or transfer its funding share to another recipient transit agency within the same region for any identified eligible program or service under the program, in accordance with procedures developed and adopted by the department.
+
+(k) A recipient transit agency may apply to the department to reassign any savings of surplus moneys allocated under this section to the agency for a program or service that has been completed to another eligible program or service under the program. A recipient transit agency may also apply to the department to reassign to another eligible program or service any moneys from the program previously allocated to the agency for a program or service that the agency has determined is no longer a priority for the use of those moneys.
+
+(l) A recipient transit agency shall comply with all applicable legal requirements, including the requirements of the California Environmental Quality Act (Division 13 (commencing with Section 21000)), and civil rights and environmental justice obligations under state and federal law. This section does not expand or extend the applicability of those laws to recipient transit agencies.
+
+(m) The audit of public transportation operator finances already required under the Mills-Alquist-Deddeh Act (Chapter 4 (commencing with Section 99200) of Part 11 of Division 10 of the Public Utilities Code) pursuant to Section 99245 of the Public Utilities Code shall be expanded to include verification of receipt and appropriate expenditure of moneys from the program. Each recipient transit agency receiving moneys from the program in a fiscal year for which an audit is conducted shall transmit a copy of the audit to the department, and the department shall make the audits available to the Legislature and the Controller for review on request.
+
+(n) Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code does not apply to the development of guidelines or procedures for the program pursuant to this section.
+
+(o) For purposes of this section, “department” means the Department of Transportation.
+
+<!-- section us-ca/statutes/PRC/75231 -->
+<a name="75231"></a>
+
+## Cal. Public Resources Code § 75231
+
+<sub>[us-ca/statutes/PRC/75231](#75231) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=75231.)</sub>
+
+(a) A recipient transit agency under the program created pursuant to Section 75230 may apply to the Department of Transportation for a letter of no prejudice for any eligible expenditures under the program, including operating assistance, for which the department has authorized a disbursement of funds. If approved by the department, the letter of no prejudice shall allow the recipient transit agency to expend its own moneys for the expenditures and to be eligible for future reimbursement from moneys available for the program.
+
+(b) The amount expended under subdivision (a) shall be reimbursed by the state from moneys available for the program if all of the following conditions are met:
+
+(1) The expenditures for which the letter of no prejudice was requested have commenced, and any regional or local expenditures, if applicable, have been incurred.
+
+(2) The expenditures made by the recipient transit agency are eligible under the program. If expenditures made by the recipient transit agency are determined to be ineligible, the state has no obligation to reimburse those expenditures.
+
+(3) The recipient transit agency complies with all applicable legal requirements for the expenditures, including the requirements of the California Environmental Quality Act (Division 13 (commencing with Section 21000)), and civil rights and environmental justice obligations under state and federal law. Nothing in this section shall be construed to expand or extend the applicability of those laws to recipient transit agencies.
+
+(4) There are moneys in the Greenhouse Gas Reduction Fund designated for the program and from the recipient transit agency’s formula allocation share as determined pursuant to subparagraph (B) of paragraph (1) of subdivision (b) of Section 39719 of, or subparagraph (D) of paragraph (1) of subdivision (c) of Section 39719.4 of, the Health and Safety Code that are sufficient to make the reimbursement payment.
+
+(c) The recipient transit agency and the Department of Transportation shall enter into an agreement governing reimbursement as described in this section. The timing and final amount of reimbursement shall be dependent on the terms of the agreement and the availability of moneys in the Greenhouse Gas Reduction Fund for the program.
+
+(d) The Department of Transportation, in consultation with recipient public transit agencies, may develop guidelines to implement this section.

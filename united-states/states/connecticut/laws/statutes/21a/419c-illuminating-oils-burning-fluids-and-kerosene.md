@@ -1,0 +1,61 @@
+---
+code: us-ct/statutes/21a
+place: us-ct
+title: "Title 21a. Consumer Protection"
+chapter: "Chapter 419c. Illuminating Oils, Burning Fluids and Kerosene"
+sections: 3
+words: 321
+as_of: "From the December 2026 release of docketx"
+source: "https://www.cga.ct.gov/current/pub/titles.htm"
+---
+
+# Chapter 419c. Illuminating Oils, Burning Fluids and Kerosene
+
+[United States](../../../../../README.md) › [Connecticut](../../../README.md) › [General Statutes of Connecticut](../README.md) › [Title 21a. Consumer Protection](README.md) › **Chapter 419c. Illuminating Oils, Burning Fluids and Kerosene**
+
+3 sections, word for word from the Connecticut General Assembly, by way of docketx us-statutes-full. From the December 2026 release of docketx.
+
+- [Conn. Gen. Stat. § 21a-165. (Formerly Sec. 19-292). Legal test for oil.](#21a-165)
+- [Conn. Gen. Stat. § 21a-166. Regulation of the sale, transport and delivery of kerosene.](#21a-166)
+- [Conn. Gen. Stat. § 21a-167 to 21a-174. Reserved for future use.](#21a-167-to-21a-174)
+
+<!-- section us-ct/statutes/21a/21a-165 -->
+<a name="21a-165"></a>
+
+## Conn. Gen. Stat. § 21a-165. (Formerly Sec. 19-292). Legal test for oil.
+
+<sub>[us-ct/statutes/21a/21a-165](#21a-165) · [official page](https://www.cga.ct.gov/current/pub/chap_419c.htm#sec_21a-165)</sub>
+
+No person shall sell or give away, for use in this state in wick lamps or wick stoves, oil or liquid product of petroleum of any kind standing less than one hundred and ten degrees Fahrenheit flash test or one hundred and forty degrees Fahrenheit fire test, both of said tests to be determined by the use of C. J. Tagliabue's open test cup method, and either of said tests shall be the legal test. Any person who violates any provision of this section shall be fined not more than three thousand five hundred dollars or imprisoned not more than two years, or both.
+
+History: Sec. 19-292 transferred to Sec. 21a-165 in 1983; P.A. 13-258 changed maximum fine from $300 to $3,500 and made a technical change.
+
+Annotation to former section 19-292:
+
+Previous law. 79 C. 463.
+
+*History:* (1949 Rev., S. 6731; P.A. 13-258, S. 12.)
+
+<!-- section us-ct/statutes/21a/21a-166 -->
+<a name="21a-166"></a>
+
+## Conn. Gen. Stat. § 21a-166. Regulation of the sale, transport and delivery of kerosene.
+
+<sub>[us-ct/statutes/21a/21a-166](#21a-166) · [official page](https://www.cga.ct.gov/current/pub/chap_419c.htm#sec_21a-166)</sub>
+
+(a) No person shall sell or offer for sale at retail any crude oil distillate in a container or from a pump, labeled “1-K Kerosene”, or with any similar term indicating that the product being sold is 1-K kerosene, unless such distillate meets standards established by the American Society for Testing and Materials for use in non-flue-connected kerosene burner appliances and contains not more than four one hundredths of one per cent sulfur by weight.
+
+(b) Kerosene shall not be transported or delivered in a vehicle tank containing gasoline and no seller or dispenser of kerosene shall store kerosene in a red container. Each item dispensing kerosene for retail sale shall bear a printed sign or placard containing the following information concerning containers for kerosene: Portable containers should be completely empty prior to filling, be constructed of metal or other approved material, have a tight closure, be designed so that contents can be poured without spillage and have a warning label affixed.
+
+(c) A violation of subsection (a) or (b) of this section shall be deemed a class C misdemeanor.
+
+*History:* (P.A. 83-386, S. 1–3.)
+
+<!-- section us-ct/statutes/21a/21a-167-to-21a-174 -->
+<a name="21a-167-to-21a-174"></a>
+
+## Conn. Gen. Stat. § 21a-167 to 21a-174
+
+<sub>[us-ct/statutes/21a/21a-167-to-21a-174](#21a-167-to-21a-174) · [official page](https://www.cga.ct.gov/current/pub/chap_419c.htm#secs_21a-167_to_21a-174)</sub>
+
+Reserved for future use.

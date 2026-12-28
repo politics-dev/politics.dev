@@ -1,0 +1,61 @@
+---
+code: us-ca/statutes/WIC
+place: us-ca
+title: "Welfare and Institutions Code"
+chapter: "Division 8.5, Chapter 4.3"
+sections: 1
+words: 347
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 8.5, Chapter 4.3
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Welfare and Institutions Code](README.md) › **Division 8.5, Chapter 4.3**
+
+1 section, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Welfare and Institutions Code § 9320. (a) The department shall establish a task force to study and make recommendations, including action steps and …](#9320)
+
+<!-- section us-ca/statutes/WIC/9320 -->
+<a name="9320"></a>
+
+## Cal. Welfare and Institutions Code § 9320
+
+<sub>[us-ca/statutes/WIC/9320](#9320) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=9320.)</sub>
+
+(a) The department shall establish a task force to study and make recommendations, including action steps and timelines, on the improvement of legal services delivery to older adults in California by exploring the following matters:
+
+(1) Actions to ensure that all area agencies on aging allocate sufficient funding to local legal assistance providers. Actions may include, but not be limited to, the establishment of a minimum percentage of area agency on aging funding for legal assistance providers in California.
+
+(2) Ways to ensure uniformity in the provision of legal services throughout the state, including, but not limited to, possible development of uniform statewide standards for the delivery of legal services in California.
+
+(3) Measures to evaluate and monitor local legal assistance programs to ensure compliance with the federal Older Americans Act and its implementing regulations.
+
+(4) Establishment of statewide reporting system to assess the effectiveness of a legal assistance program for older adults in the state.
+
+(5) The possible establishment of a statewide legal hotline for older adults.
+
+(6) Opportunities to enhance communications among the various service providers and to ensure efficient service delivery involving local programs and a statewide hotline, should it come into existence.
+
+(7) Opportunities for joint training for legal older adult services advocates around the state.
+
+(8) Other states’ legal services delivery networks.
+
+(b) The director shall serve on or appoint a representative to the task force, and shall appoint the following additional members:
+
+(1) One member of the Legislature or their representative.
+
+(2) Three legal service director representatives of existing legal service programs for older adults.
+
+(3) The Legal Services Developer at the California Department of Aging.
+
+(4) Two area agency on aging directors.
+
+(5) Two representatives of older adult advocacy organizations.
+
+(6) A representative of the State Bar of California.
+
+(c) The Member of the Legislature, or their representative, shall serve on the task force to the extent that the service is compatible with the duties of a Member of the Legislature.
+
+(d) The task force shall report and make its recommendations to the Legislature on or before September 1, 2002.

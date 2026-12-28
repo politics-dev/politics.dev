@@ -1,0 +1,471 @@
+---
+code: us-ga/statutes/51
+place: us-ga
+title: "Title 51. Torts"
+chapter: "Chapter 14. Asbestos and Silica Claims"
+sections: 13
+words: 8391
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 14. Asbestos and Silica Claims
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 51. Torts](README.md) › **Chapter 14. Asbestos and Silica Claims**
+
+13 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 51-14-1. Legislative findings and purpose.](#51-14-1)
+- [O.C.G.A. § 51-14-2. Applicability.](#51-14-2)
+- [O.C.G.A. § 51-14-3. Definitions.](#51-14-3)
+- [O.C.G.A. § 51-14-4. Prima-facie evidence of physical impairment a prerequisite of asbestos or silica claims.](#51-14-4)
+- [O.C.G.A. § 51-14-5. When limitations period begins to run.](#51-14-5)
+- [O.C.G.A. § 51-14-6. Dismissal for failure to establish prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim; procedure; evidentiary requirements.](#51-14-6)
+- [O.C.G.A. § 51-14-7. Sworn information form providing required information; failure to state a claim; class actions barred.](#51-14-7)
+- [O.C.G.A. § 51-14-8. Limitations on discovery; satisfaction of medical criteria necessary to establish prima-facie evidence of medical impairment; admissibility of expert reports.](#51-14-8)
+- [O.C.G.A. § 51-14-9. Who may bring a claim; claims in multiple jurisdictions.](#51-14-9)
+- [O.C.G.A. § 51-14-10. Venue.](#51-14-10)
+- [O.C.G.A. § 51-14-11. Consolidation of claims.](#51-14-11)
+- [O.C.G.A. § 51-14-12. Application of chapter dependent upon date claim accrues.](#51-14-12)
+- [O.C.G.A. § 51-14-13. Severability.](#51-14-13)
+
+<!-- section us-ga/statutes/51/51-14-1 -->
+<a name="51-14-1"></a>
+
+## O.C.G.A. § 51-14-1. Legislative findings and purpose.
+
+<sub>[us-ga/statutes/51/51-14-1](#51-14-1)</sub>
+
+(a) The General Assembly finds that:
+
+(1) Asbestos is a mineral that was widely used prior to the 1980s for insulation, fire-proofing, and other purposes;
+
+(2) Many American workers and others were exposed to asbestos, especially during and after World War II, at shipyards and other sites, prior to the advent of regulation by the United States Occupational Safety and Health Administration in the early 1970s;
+
+(3) Exposure to asbestos is associated with various types of cancer, including mesothelioma, as well as nonmalignant conditions such as asbestosis and diffuse pleural thickening;
+
+(4) Diseases caused by asbestos exposure often have long latency periods;
+
+(5) Silica is a naturally occurring mineral and is the second most common constituent of the earth’s crust. Crystalline silica in the form of quartz is present in sand, gravel, soil, and rocks;
+
+(6) Silica related illnesses, including silicosis, can develop from the inhalation of respirable silica dust. Silicosis was widely recognized as an occupational disease many years ago;
+
+(7) Concerns about statutes of limitations may prompt unimpaired asbestos and silica claimants to bring lawsuits to protect their ability to recover for their potentially progressive occupational disease;
+
+(8) It is proper for the General Assembly to support and protect the Georgia courts from the massive litigation expense and the crowding of trial dockets caused by asbestos and silica litigation;
+
+(9) The cost of compensating exposed individuals who are not sick and legal costs spent on their claims jeopardize recoveries both now and in the future by people with cancer or other serious asbestos related injuries; threaten the savings, retirement benefits, and jobs of current and retired employees of the defendants; and adversely affect the communities in which the defendants operate;
+
+(10) In February, 2003, the American Bar Association Commission on Asbestos Litigation, with input from ten of the nation’s most prominent physicians in the area of pulmonary function, adopted the “ABA Standard For Non-Malignant Asbestos-Related Disease Claims,” which sets forth medical criteria for demonstrating asbestos related impairment that provide the underlying framework for the criteria set forth in this chapter and in similar legislation adopted in several other states;
+
+(11) Ohio, Florida, Texas, Kansas, South Carolina, and Tennessee have enacted legislation similar to this chapter that, among other things, sets medical criteria governing asbestos or silica claims or both, tolls statutes of limitations, and requires persons alleging nonmalignant disease claims to demonstrate physical impairment as a prerequisite to filing or maintaining such claims; and
+
+(12) Sound public policy requires deferring the claims of persons exposed to asbestos or silica and who are not presently impaired in order to give priority to those cases that involve claims of actual and current conditions of impairment; preserve compensation for people with cancer and other serious injuries; and safeguard the jobs, benefits, and savings of workers.
+
+(b) It is the purpose of this chapter to:
+
+(1) Give priority to claimants who can demonstrate actual physical harm or illness caused by asbestos or silica;
+
+(2) Preserve the rights of claimants to pursue asbestos or silica claims if an exposed person becomes sick in the future;
+
+(3) Enhance the ability of the courts to supervise and control asbestos litigation and silica litigation; and
+
+(4) Conserve resources to allow compensation of claimants who have cancer and others who are impaired as a result of exposure to asbestos or silica while securing the right to similar compensation for those who may suffer physical impairment in the future.
+
+*History:* Code 1981, § 51-14-1 , enacted by Ga. L. 2007, p. 4, § 1/SB 182; Ga. L. 2017, p. 774, § 51/HB 323.
+
+<!-- section us-ga/statutes/51/51-14-2 -->
+<a name="51-14-2"></a>
+
+## O.C.G.A. § 51-14-2. Applicability.
+
+<sub>[us-ga/statutes/51/51-14-2](#51-14-2)</sub>
+
+This chapter applies to any claim defined in this chapter as an asbestos claim or as a silica claim.
+
+*History:* Code 1981, § 51-14-2 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-3 -->
+<a name="51-14-3"></a>
+
+## O.C.G.A. § 51-14-3. Definitions.
+
+<sub>[us-ga/statutes/51/51-14-3](#51-14-3)</sub>
+
+As used in this chapter, the term:
+
+(1) “Asbestos” means chrysotile, amosite, crocidolite, tremolite asbestos, anthophyllite asbestos, actinolite asbestos, and any of these minerals that have been chemically treated or altered, including but not limited to all minerals defined as asbestos in 29 C.F.R. 1910.
+
+(2)
+
+(A) “Asbestos claim” means any claim, wherever or whenever made, for damages, losses, indemnification, contribution, loss of consortium, or other relief arising out of, based on, or in any way related to the health effects of exposure to asbestos, including, but not limited to:
+
+(i) Any claim, to the extent recognized by applicable state law now or in the future, for:
+
+(I) Personal injury or death;
+
+(II) Mental or emotional injury;
+
+(III) Risk or fear of disease or other injury;
+
+(IV) The costs of medical monitoring or surveillance; or
+
+(V) Damage or loss caused by the installation, presence, or removal of asbestos; and
+
+(iii) Any claim made by or on behalf of an exposed person or based on that exposed person’s exposure to asbestos, including a representative, spouse, parent, child, or other relative of the exposed person.
+
+(B) “Asbestos claim” shall not mean a claim brought under:
+
+(i) A workers’ compensation law administered by this state to provide benefits, funded by a responsible employer or its insurance carrier, for occupational diseases or injuries or for disability or death caused by occupational diseases or injuries;
+
+(ii) The Act of April 22, 1908, known as the Federal Employers’ Liability Act, 45 U.S.C. Section 51, et seq.;
+
+(iii) The Longshore and Harbor Workers’ Compensation Act, 33 U.S.C. Sections 901-944, 948-950; or
+
+(iv) The Federal Employees Compensation Act, 5 U.S.C. Chapter 81.
+
+(3) “Asbestosis” means bilateral diffuse interstitial fibrosis of the lungs caused by inhalation of asbestos.
+
+(4) “Board certified internist” means a qualified physician licensed to practice medicine who is currently certified by the American Board of Internal Medicine.
+
+(5) “Board certified occupational medicine physician” means a qualified physician licensed to practice medicine who is currently certified in the subspecialty of occupational medicine by the American Board of Preventive Medicine.
+
+(6) “Board certified oncologist” means a qualified physician licensed to practice medicine who is currently certified in the subspecialty of medical oncology by the American Board of Internal Medicine.
+
+(7) “Board certified pathologist” means a qualified physician licensed to practice medicine who holds primary certification in anatomic pathology or combined anatomic or clinical pathology from the American Board of Pathology and whose professional practice is principally in the field of pathology and involves regular evaluation of pathology materials obtained from surgical or post-mortem specimens.
+
+(8) “Board certified pulmonologist” means a qualified physician licensed to practice medicine who is currently certified in the subspecialty of pulmonary medicine by the American Board of Internal Medicine.
+
+(9) “Certified B-reader” means a qualified physician who has successfully passed the B-reader certification examination for X-ray interpretation sponsored by the National Institute for Occupational Safety and Health and whose certification was current at the time of any readings required by this chapter.
+
+(10) “Chest X-rays” means films taken in two views (PA and Lateral) for reading in accordance with the radiological standards established by the International Labor Office, as interpreted by a certified B-reader.
+
+(11) “Claimant” means a party seeking recovery of damages for an asbestos claim or silica claim, including the exposed person, any other plaintiff making a claim as a result of the exposed person’s exposure to asbestos or silica, counterclaimant, cross-claimant, or third-party plaintiff. If a claim is brought through or on behalf of an estate, the term includes the claimant’s decedent; if a claim is brought through or on behalf of a minor or incompetent, the term includes the claimant’s parent or guardian.
+
+(12) “Exposed person” means any person whose exposure to asbestos or silica is the basis for an asbestos claim or a silica claim.
+
+(13) “FEV-1” means forced expiratory volume in the first second, which is the maximal volume of air expelled in one second during performance of simple spirometric tests.
+
+(14) “FVC” means forced vital capacity, which is the maximal volume of air expired with maximum effort from a position of full inspiration.
+
+(15) “ILO system” means the radiological ratings of the International Labor Office set forth in Guidelines for the Use of ILO International Classification of Radiographs of Pneumoconioses, revised edition, as amended from time to time by the International Labor Office.
+
+(16) “Lower limit of normal” means the fifth percentile of healthy populations based on age, height, and gender, as referenced in the American Medical Association’s Guides to the Evaluation of Permanent Impairment, fifth edition, as amended from time to time by the American Medical Association.
+
+(17) In the context of an asbestos claim, “prima-facie evidence of physical impairment” means:
+
+(A) For an asbestos claim that accrued before April 12, 2005:
+
+(i) For an asbestos claim alleging mesothelioma: that a claimant alleges mesothelioma caused by exposure to asbestos, and no further prima-facie evidence of physical impairment shall be required;
+
+(ii) For an asbestos claim alleging cancer other than mesothelioma: that a physician licensed to practice medicine (who need not be a “qualified physician” as defined in this Code section) has signed a medical report certifying to a reasonable degree of medical probability that the exposed person’s exposure to asbestos was a contributing factor to the diagnosed cancer other than mesothelioma and attaching whatever evidence the physician relied upon in determining that the exposed person has or had an asbestos related cancer; and
+
+(iii) For an asbestos claim alleging nonmalignant injury: that a physician licensed to practice medicine (who need not be a “qualified physician” as defined in this Code section) has signed a medical report certifying to a reasonable degree of medical probability that the exposed person’s exposure to asbestos was a contributing factor to the diagnosed nonmalignant asbestos injury and attaching whatever evidence the physician relied upon in determining that the exposed person has or had a nonmalignant asbestos injury;
+
+(B) For an asbestos claim that accrued on or after May 1, 2007:
+
+(i) For an asbestos claim alleging mesothelioma: that a claimant alleges mesothelioma caused by exposure to asbestos, and no further prima-facie evidence of physical impairment shall be required;
+
+(ii) For an asbestos claim alleging cancer other than mesothelioma: that a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist has signed a medical report certifying to a reasonable degree of medical probability that the exposed person has or had a cancer other than mesothelioma; that the cancer is a primary cancer; that exposure to asbestos was a substantial contributing factor to the diagnosed cancer; and that other potential causes (such as smoking) were not the sole or most likely cause of the injury at issue;
+
+(iii) For an asbestos claim alleging nonmalignant injury: that a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist has signed a medical report stating that the exposed person suffers or suffered from a nonmalignant asbestos injury and:
+
+(I) Verifying that the doctor signing the medical report or a medical professional or professionals employed by and under the direct supervision and control of that doctor has taken histories as defined below or, alternatively, confirming that the signing doctor is relying on such histories taken or obtained by another physician or physicians who actually treated the exposed person or who had a doctor-patient relationship with the exposed person or by a medical professional or professionals employed by and under the direct supervision and control of such other physician or physicians, with such histories to consist of the following:
+
+(II) Setting out the details of the exposed person’s occupational, medical, and smoking histories and verifying that at least 15 years have elapsed between the exposed person’s first exposure to asbestos and the time of diagnosis;
+
+(III) Verifying that the exposed person has:
+
+(IV) Verifying that the exposed person has pulmonary impairment related to asbestos as demonstrated by pulmonary function testing, performed using equipment, methods of calibration, and techniques that meet the criteria incorporated in the American Medical Association’s Guides to the Evaluation of Permanent Impairment, fifth edition, and reported as set forth in 20 C.F.R. 404, Subpt. P. App 1, Part (A) Section 3.00 (E) and (F), as amended from time to time by the American Medical Association, and the interpretative standards of the American Thoracic Society, Lung Function Testing: Selection of Reference Values and Interpretive Strategies, 144 Am. Rev. Resp. Dis. 1202-1218 (1991), as amended from time to time by the American Thoracic Society, that shows:
+
+(V) (a) Exception to pulmonary function test requirement in subdivision (17)(B)(iii)(IV) of this Code section: If the doctor signing the medical report states in the medical report that the exposed person’s medical condition or process prevents the pulmonary function test described in subdivision (17)(B)(iii)(IV) of this Code section from being performed or makes the results of such test an unreliable indicator of physical impairment, a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist (none of whom need be a “qualified physician” as defined in this Code section), independent from the physician signing the report required in this subdivision, must provide a report which states to a reasonable degree of medical probability that the exposed person has or had a nonmalignant asbestos related condition causing physical impairment equivalent to that required in subdivision (17)(B)(iii)(IV) of this Code section and states the reasons why the pulmonary function test could not be performed or would be an unreliable indicator of physical impairment.
+
+(VI) Verifies that the doctor signing the medical report has concluded to a reasonable degree of medical probability that exposure to asbestos was a substantial contributing factor to the exposed person’s physical impairment.
+
+(a) A detailed occupational and exposure history from the exposed person or, if the exposed person is deceased or incapable of providing such history, from the person or persons most knowledgeable about the exposures that form the basis for the asbestos claim. The history shall include all of the exposed person’s principal employments and his or her exposures to airborne contaminants that can cause pulmonary impairment, including, but not limited to, asbestos, silica, and other disease-causing dusts, and the nature, duration, and level of any such exposure; and
+
+(b) A detailed medical and smoking history from the exposed person or, if the exposed person is deceased or incapable of providing such history, from the person or persons most knowledgeable about the exposed person’s medical and smoking history, or the exposed person’s medical records, or both, that includes a thorough review of the exposed person’s past and present medical problems and their most probable cause;
+
+except that this subdivision (17)(B)(iii)(IV) shall not apply if the medical report includes the pathological evidence set forth in clause (17)(B)(iii)(III)(b) of this Code section;
+
+Copies of the B-reading, the pulmonary function tests, including printouts of the flow volume loops and all other elements required to demonstrate compliance with the equipment, quality, interpretation, and reporting standards set forth in this paragraph (17), the medical report (in the form of an affidavit as required by subparagraph (A) of paragraph (2) of Code Section 51-14-6), and all other required reports shall be submitted as required by this chapter. All such reports, as well as all other evidence used to establish prima-facie evidence of physical impairment, must comply, to the extent applicable, with the technical recommendations for examinations, testing procedures, quality assurance, quality controls, and equipment in the American Medical Association’s Guides to the Evaluation of Permanent Impairment, fifth edition, as amended from time to time by the American Medical Association, and the most current version of the Official Statements of the American Thoracic Society regarding lung function testing. Testing performed in a hospital or other medical facility that is fully licensed and accredited by all appropriate regulatory bodies in the state in which the facility is located is presumed to meet the requirements of this chapter. This presumption may be rebutted by evidence demonstrating that the accreditation or licensing of the hospital or other medical facility has lapsed or by providing specific facts demonstrating that the technical recommendations for examinations, testing procedures, quality assurance, quality control, and equipment have not been followed. All such reports, as well as all other evidence used to establish prima-facie evidence of physical impairment, must not be obtained through testing or examinations that violate any applicable law, regulation, licensing requirement, or medical code of practice and must not be obtained under the condition that the exposed person retain legal services in exchange for the examination, testing, or screening. Failure to attach the required reports or demonstration by any party that the reports do not satisfy the standards set forth in this paragraph (17) shall result in the dismissal of the asbestos claim, without prejudice, upon motion of any party.
+
+(18) In the context of a silica claim, “prima-facie evidence of physical impairment” means:
+
+(A) For a silica claim that accrued before April 12, 2005, that a physician licensed to practice medicine (who need not be a “qualified physician” as defined in this Code section) has signed a medical report certifying to a reasonable degree of medical probability that the exposed person’s exposure to silica was a contributing factor to the claimed injury and attached whatever evidence the physician relied upon in determining that the exposed person has or had a silica related injury; and
+
+(B) For a silica claim that accrued on or after May 1, 2007:
+
+(i) A medical report asserting that the exposed person has or had a silica related lung cancer and:
+
+(I) Certifying to a reasonable degree of medical probability that the cancer is a primary lung cancer; and
+
+(II) Signed by a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist stating to a reasonable degree of medical probability that exposure to silica was a substantial contributing factor to the lung cancer with underlying silicosis demonstrated by an X-ray that has been read by a certified B-reader according to the ILO system of classification as showing bilateral nodular opacities (p, q, or r) occurring primarily in the upper lung fields, graded 1/1 or higher, and that the lung cancer was not more probably the sole result of causes other than the silica exposure revealed by the exposed person’s occupational, silica exposure, medical, and smoking histories;
+
+(iii) A medical report asserting that the exposed person has or had silica related progressive massive fibrosis or acute silicoproteinosis, or silicosis complicated by documented tuberculosis, signed by a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist; or
+
+(iiii) A medical report signed by a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist stating that the exposed person suffers from other stages of nonmalignant disease related to silicosis other than those set forth in divisions (i) and (ii) of this subparagraph, and:
+
+(I) Verifying that the doctor signing the medical report or a medical professional or professionals employed by and under the direct supervision and control of that doctor has taken histories as defined below or, alternatively, confirming that the signing doctor is relying on such histories taken or obtained by another physician or physicians who actually treated the exposed person or who had a doctor-patient relationship with the exposed person or by a medical professional or professionals employed by and under the direct supervision and control of such other physician or physicians, with such histories to consist of the following:
+
+(II) Setting out the details of the exposed person’s occupational, medical, and smoking histories and verifying a sufficient latency period for the applicable stage of silicosis;
+
+(III) Verifying that the exposed person has at least Class 2 or higher impairment due to silicosis, as set forth in the American Medical Association’s Guides to the Evaluation of Permanent Impairment, fifth edition, as amended from time to time by the American Medical Association and:
+
+(IV) Verifying that the doctor signing the medical report has concluded to a reasonable degree of medical probability that the exposure to silica was a substantial contributing factor to the exposed person’s physical impairment.
+
+(a) A detailed occupational and exposure history from the exposed person or, if the exposed person is deceased or incapable of providing such history, from the person or persons most knowledgeable about the exposures that form the basis for the silica claim. The history shall include all of the exposed person’s principal employments and his or her exposures to airborne contaminants that can cause pulmonary impairment, including, but not limited to, asbestos, silica, and other disease-causing dusts, and the nature, duration, and level of any such exposure; and
+
+(b) A detailed medical and smoking history from the exposed person or, if the exposed person is deceased or incapable of providing such history, from the person or persons most knowledgeable about the exposed person’s medical and smoking history, or the exposed person’s medical records, or both, that includes a thorough review of the exposed person’s past and present medical problems and their most probable cause;
+
+(a) Has an ILO quality 1 chest X-ray taken in accordance with all applicable state and federal regulatory standards, and that the X-ray has been read by a certified B-reader according to the ILO system of classification as showing bilateral nodular opacities (p, q, or r) occurring primarily in the upper lung fields, graded 1/1 or higher; provided, however, that in a death case where no pathology is available, the necessary radiologic findings may be made with a quality 2 film if a quality 1 film is not available; or
+
+(b) Has pathological demonstration of classic silicotic nodules exceeding 1 centimeter in diameter as set forth in 112 Archives of Pathological & Laboratory Medicine 7 (July 1988), as amended from time to time; and
+
+Copies of the B-reading, the pulmonary function tests, including printouts of the flow volume loops and all other elements required to demonstrate compliance with the equipment, quality, interpretation, and reporting standards set forth in this paragraph (18), and the medical report (in the form of an affidavit as required by subparagraph (A) of paragraph (2) of Code Section 51-14-6), and all other required reports shall be submitted as required by this chapter. All such reports, as well as all other evidence used to establish prima-facie evidence of physical impairment, must comply, to the extent applicable, with the technical recommendations for examinations, testing procedures, quality assurance, quality controls, and equipment in the American Medical Association’s Guides to the Evaluation of Permanent Impairment, fifth edition, as amended from time to time by the American Medical Association, and the most current version of the Official Statements of the American Thoracic Society regarding lung function testing. Testing performed in a hospital or other medical facility that is fully licensed and accredited by all appropriate regulatory bodies in the state in which the facility is located is presumed to meet the requirements of this chapter. This presumption may be rebutted by evidence demonstrating that the accreditation or licensing of the hospital or other medical facility has lapsed or by providing specific facts demonstrating that the technical recommendations for examinations, testing procedures, quality assurance, quality control, and equipment have not been followed. All such reports, as well as all other evidence used to establish prima-facie evidence of physical impairment, must not be obtained through testing or examinations that violate any applicable law, regulation, licensing requirement, or medical code of practice, and must not be obtained under the condition that the exposed person retain legal services in exchange for the examination, testing, or screening. Failure to attach the required reports or demonstration by any party that the reports do not satisfy the standards set forth in this paragraph (18) shall result in the dismissal of the silica claim, without prejudice, upon motion of any party.
+
+(19) “Qualified physician” means a medical doctor, who:
+
+(A) Spends no more than 35 percent of his or her professional practice time in providing consulting or expert services in connection with actual or potential civil actions, and whose medical group, professional corporation, clinic, or other affiliated group earns not more than 50 percent of its revenues from providing such services; provided, however, that the trial court, in its discretion, may allow a physician who meets the other requirements of this chapter but does not meet the time and revenue requirements of this subparagraph to submit a report required by this chapter if the trial court first makes an evidentiary finding (after all parties have had a reasonable opportunity to present evidence) that it would be manifestly unjust not to allow the physician at issue to submit the report and makes specific and detailed findings, setting forth the bases therefor, that the physician’s opinions appear to be reliable medical opinions in that they are supported by documented, reliable medical evidence that was obtained through testing or examinations that comply with and do not violate any applicable law, regulation, licensing requirement, or medical code of practice and that the opinions are not the product of bias or the result of financial influence due to his or her role as a paid expert. The cost of retaining another physician who is qualified pursuant to this subparagraph for the purpose of submitting a report required by this chapter may not be considered in determining manifest injustice, but the availability or unavailability of other physicians who meet the time and revenue requirements of this subparagraph shall be considered as a relevant factor; and
+
+(B) Does not require as a condition of diagnosing, examining, testing, screening, or treating the exposed person that legal services be retained by the exposed person or any other person pursuing an asbestos or silica claim based on the exposed person’s exposure to asbestos or silica.
+
+The board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist who submits a report under this chapter may be an expert witness retained by counsel for the exposed person or claimant, so long as the physician otherwise meets the requirements of this chapter and any other applicable Code sections governing the qualifications of expert witnesses.
+
+(20) “Silica” means a group of naturally occurring crystalline forms of silicon dioxide, including, but not limited to, quartz and silica sand, whether in the form of respirable free silica or any quartz-containing or crystalline silica-containing dust, in the form of a quartz-containing by-product or crystalline silica-containing by-product, or dust released from individual or commercial use, release, or disturbance of silica sand, silicon dioxide, or crystalline-silica containing media, consumables, or materials.
+
+(21)
+
+(A) “Silica claim” means any claim, wherever or whenever made, for damages, losses, indemnification, contribution, loss of consortium, or other relief arising out of, based on, or in any way related to the health effects of exposure to silica, including, but not limited to:
+
+(i) Any claim, to the extent recognized by applicable state law now or in the future, for:
+
+(I) Personal injury or death;
+
+(II) Mental or emotional injury;
+
+(III) Risk or fear of disease or other injury; or
+
+(IV) The costs of medical monitoring or surveillance; and
+
+(iii) Any claim made by or on behalf of an exposed person or based on that exposed person’s exposure to silica, including a representative, spouse, parent, child, or other relative of the exposed person.
+
+(B) “Silica claim” shall not mean a claim brought under:
+
+(i) A workers’ compensation law administered by this state to provide benefits, funded by a responsible employer or its insurance carrier, for occupational diseases or injuries or for disability or death caused by occupational diseases or injuries;
+
+(ii) The Act of April 22, 1908, known as the Federal Employers’ Liability Act, 45 U.S.C. Section 51, et seq.;
+
+(iii) The Longshore and Harbor Workers’ Compensation Act, 33 U.S.C. Sections 901-944, 948-950; or
+
+(iv) The Federal Employees Compensation Act, 5 U.S.C. Chapter 81.
+
+(22) “Silicosis” means nodular interstitial fibrosis of the lung produced by inhalation of silica.
+
+(23) “Substantial contributing factor” means that exposure to asbestos or silica took place on a regular basis over an extended period of time and in close proximity to the exposed person and was a factor without which the physical impairment in question would not have occurred.
+
+(24) “Total lung capacity” means the volume of gas contained in the lungs at the end of a maximal inspiration.
+
+(a) An ILO quality 1 chest X-ray taken in accordance with all applicable state and federal regulatory standards, and that the X-ray has been read by a certified B-reader according to the ILO system of classification as showing bilateral small irregular opacities (s, t, or u) graded 1/1 or higher or bilateral diffuse pleural thickening graded b2 or higher including blunting of the costophrenic angle; provided, however, that in a death case where no pathology is available, the necessary radiologic findings may be made with a quality 2 film if a quality 1 film is not available; or
+
+(b) Pathological asbestosis graded 1(B) or higher under the criteria published in the Asbestos-Associated Diseases, Special Issue of the Archives of Pathological and Laboratory Medicine, Volume 106, Number 11, Appendix 3, as amended from time to time;
+
+(a) Forced vital capacity below the lower limit of normal and FEV1/FVC ratio, using actual values, at or above the lower limit of normal; or
+
+(b) Total lung capacity, by plethysmography or timed gas dilution, below the lower limit of normal,
+
+(b) Exception to X-ray requirement in clause (17)(B)(iii)(III)(a) of this Code section: Alternatively and not to be used in conjunction with clause (17)(B)(iii)(V)(a) of this Code section, if the doctor signing the medical report states in the medical report that the exposed person’s medical condition or process prevents a physician from being able to diagnose or evaluate that exposed person sufficiently to make a determination as to whether that exposed person meets the requirements of clause (17)(B)(iii)(III)(a) of this Code section, the claimant may serve on each defendant a report by a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, or board certified oncologist (none of whom need be a “qualified physician” as defined in this Code section) that:
+
+(1) Verifies that the physician has or had a doctor patient relationship with the exposed person;
+
+(2) Verifies that the exposed person has or had asbestos related pulmonary impairment as demonstrated by pulmonary function testing showing:
+
+(A) Forced vital capacity below the lower limit of normal and total lung capacity, by plethysmography, below the lower limit of normal; or
+
+(B) Forced vital capacity below the lower limit of normal and FEV1/FVC ratio (using actual values) at or above the lower limit of normal; and
+
+(3) Verifies that the exposed person has a chest X-ray and computed tomography scan or high resolution computed tomography scan read by the physician or a board certified internist, board certified pulmonologist, board certified pathologist, board certified occupational medicine physician, board certified oncologist, or board certified radiologist (none of whom need be a “qualified physician” as defined in this Code section) showing either bilateral pleural disease or bilateral parenchymal disease diagnosed and reported as being a consequence of asbestos exposure; and
+
+*History:* Code 1981, § 51-14-3 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-4 -->
+<a name="51-14-4"></a>
+
+## O.C.G.A. § 51-14-4. Prima-facie evidence of physical impairment a prerequisite of asbestos or silica claims.
+
+<sub>[us-ga/statutes/51/51-14-4](#51-14-4)</sub>
+
+(a) Prima-facie evidence of physical impairment of the exposed person as defined in paragraph (17) or (18) of Code Section 51-14-3 shall be an essential element of an asbestos claim or silica claim.
+
+(b) In order to bring or maintain an asbestos claim or silica claim, the claimant shall submit prima-facie evidence of physical impairment in accordance with the requirements of this chapter.
+
+*History:* Code 1981, § 51-14-4 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-5 -->
+<a name="51-14-5"></a>
+
+## O.C.G.A. § 51-14-5. When limitations period begins to run.
+
+<sub>[us-ga/statutes/51/51-14-5](#51-14-5)</sub>
+
+Notwithstanding any other provision of law, with respect to any asbestos claim or silica claim not barred as of May 1, 2007, the limitations period shall not begin to run until the exposed person, or any plaintiff making an asbestos claim or silica claim based on the exposed person’s exposure to asbestos or silica, obtains, or through the exercise of reasonable diligence should have obtained, prima-facie evidence of physical impairment, as defined in paragraph (17) or (18) of Code Section 51-14-3.
+
+*History:* Code 1981, § 51-14-5 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-6 -->
+<a name="51-14-6"></a>
+
+## O.C.G.A. § 51-14-6. Dismissal for failure to establish prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim; procedure; evidentiary requirements.
+
+<sub>[us-ga/statutes/51/51-14-6](#51-14-6)</sub>
+
+Subject to the provisions of Code Section 51-14-12:
+
+(1) Any asbestos claim or silica claim pending in this state on May 1, 2007, shall be dismissed within 180 days after May 1, 2007, without prejudice unless:
+
+(A) All parties stipulate by no less than 60 days prior to the commencement of trial that the plaintiff has established prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim; or
+
+(B) The trial court in which the complaint was initially filed issues an order that the plaintiff has established prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim. Such an order shall be issued only if the following conditions and procedures are met:
+
+(i) By no less than 60 days prior to the commencement of trial, the plaintiff files with the trial court and serves on each defendant named in the complaint or on counsel designated by each defendant the medical documentation necessary to establish prima-facie evidence of physical impairment;
+
+(ii) Within 30 days of service of plaintiff’s documentation establishing prima-facie evidence of physical impairment, any defendant may file an opposition with the trial court challenging plaintiff’s prima-facie evidence of physical impairment. To the extent any such opposition is based upon the medical opinion of a licensed physician, that physician shall be a qualified physician, as that term is defined in subparagraph (A) of paragraph (19) of Code Section 51-14-3, and shall be either a board certified internist, a board certified pathologist, a board certified pulmonologist, a board certified occupational medicine physician, a board certified oncologist, or a certified B-reader. Defendant’s opposition shall be filed with the trial court and served on plaintiff’s counsel and each defendant;
+
+(iii) If a defendant does not file an opposition within the time permitted, the trial court shall determine if the plaintiff has established prima-facie evidence of physical impairment in a timely manner based on the papers and documentation submitted to the trial court;
+
+(iv) If a defendant files an objection, then within ten days of service of defendant’s opposition, the plaintiff may file a reply with the trial court. The reply must be served on each defendant; and
+
+(v) The trial court shall determine if the plaintiff has established prima-facie evidence of physical impairment in a timely manner based on the papers and documentation submitted to the trial court. A hearing will be conducted only if the trial court so orders on its own motion or if, in the exercise of discretion, the trial court grants a party’s request for a hearing. No testimony shall be taken at the hearing. A decision of the trial court not to grant a request for a hearing may not be appealed and does not constitute reversible error. If the trial court determines that the plaintiff has failed to establish prima-facie evidence of physical impairment, it shall dismiss the plaintiff’s complaint without prejudice;
+
+In the event a trial is scheduled to commence in less than 60 days after May 1, 2007, a trial court can shorten the deadlines contained in this paragraph as necessary in order to make a determination regarding the prima-facie evidence of physical impairment before trial commences; and
+
+(2)
+
+(A) The plaintiff in any asbestos claim or silica claim filed in this state on or after May 1, 2007, shall file together with the complaint a medical report (which shall be in the form of an affidavit) and accompanying documentation setting forth the medical findings necessary to establish prima-facie evidence of physical impairment as provided in paragraph (17) or (18) of Code Section 51-14-3. In addition, the plaintiff’s complaint shall allege with specificity that the plaintiff satisfies the prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim.
+
+(B) Within 90 days of service of plaintiff’s complaint, any defendant may file an opposition with the trial court challenging plaintiff’s prima-facie evidence of physical impairment. To the extent any such opposition is based upon the medical opinion of a licensed physician, that physician shall be a qualified physician, as that term is defined in subparagraph (A) of paragraph (19) of Code Section 51-14-3, and shall be either a board certified internist, a board certified pathologist, a board certified pulmonologist, a board certified occupational medicine physician, a board certified oncologist, or a certified B-reader. Defendant’s opposition shall be filed with the trial court and served on plaintiff’s counsel and each defendant.
+
+(C) If the defendant does not file an opposition challenging plaintiff’s prima-facie evidence of physical impairment within the time permitted, the trial court shall determine if the plaintiff has established prima-facie evidence of physical impairment based on the papers and documentation submitted to the trial court. The trial court’s decision shall be made in a timely manner.
+
+(D) If the defendant files an objection, the plaintiff may file a reply with the trial court within ten days of service of defendant’s opposition. The reply must be served on each defendant.
+
+(E) The trial court shall determine if the plaintiff has established prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim in a timely manner based on the papers and documentation submitted to the trial court. A hearing will be conducted only if the trial court so orders on its own motion, or if, in the exercise of discretion, the trial court grants a party’s request for a hearing. No testimony shall be taken at the hearing. A decision of the trial court not to grant a request for a hearing may not be appealed and does not constitute reversible error. If the trial court determines that the plaintiff has failed to establish prima-facie evidence of physical impairment, it shall dismiss the plaintiff’s complaint without prejudice.
+
+*History:* Code 1981, § 51-14-6 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-7 -->
+<a name="51-14-7"></a>
+
+## O.C.G.A. § 51-14-7. Sworn information form providing required information; failure to state a claim; class actions barred.
+
+<sub>[us-ga/statutes/51/51-14-7](#51-14-7)</sub>
+
+(a) All asbestos claims and silica claims filed in this state on or after May 1, 2007, shall include with the complaint a sworn information form containing the following information:
+
+(1) The exposed person’s name, address, date of birth, social security number, and marital status;
+
+(2) If the exposed person alleges exposure to asbestos or silica through the testimony of another person or other than by direct or bystander exposure to a product or products, the name, address, date of birth, social security number, and marital status for each person by which claimant alleges exposure, hereafter the “index person,” and the claimant’s relationship to each such person;
+
+(3) The specific location of each alleged exposure;
+
+(4) The specific asbestos-containing product or silica-containing product to which the exposed person was exposed and the manufacturer of each product;
+
+(5) The beginning and ending dates of each alleged exposure as to each asbestos-containing product or silica-containing product for each location at which exposure allegedly took place for plaintiff and for each index person;
+
+(6) The occupation and name of employer of the exposed person at the time of each alleged exposure;
+
+(7) The specific condition related to asbestos or silica claimed to exist;
+
+(8) Any supporting documentation of the condition claimed to exist; and
+
+(9) The identity of any bankruptcy trust to which a claim has been submitted concerning any asbestos or silica injury of the exposed person, attaching any claim form or other information submitted to such trust or trusts with respect to the exposed person. Plaintiff must also identify any bankruptcy trust that the plaintiff believes is or may be liable for all or part of the injury at issue, even if a claim has not been submitted to that trust at the time the complaint is filed.
+
+(b) If a plaintiff filing an asbestos claim or silica claim fails to file with the complaint a sworn information form or files a sworn information form that is allegedly defective or incomplete, and one or more defendants allege, with specificity, by motion to dismiss filed on or before the close of discovery, that said sworn information form is missing, defective, or incomplete, the plaintiff’s complaint shall be dismissed without prejudice for failure to state a claim, except that the plaintiff may file the sworn information form or cure the alleged defect or omission any time between service of the motion to dismiss and 30 days after any order of dismissal identifying the defective or missing item or items. The trial court may, in the exercise of its discretion, extend the time for filing the missing information as it shall determine justice requires.
+
+(c) All asbestos claims and silica claims along with sworn information forms must be individually filed in separate civil actions except that claims relating to the exposure to asbestos or silica for the same exposed person whose alleged injury is the basis for the civil action may be joined in a single action. Otherwise, no claims on behalf of a group or class of persons shall be joined in single civil action.
+
+*History:* Code 1981, § 51-14-7 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-8 -->
+<a name="51-14-8"></a>
+
+## O.C.G.A. § 51-14-8. Limitations on discovery; satisfaction of medical criteria necessary to establish prima-facie evidence of medical impairment; admissibility of expert reports.
+
+<sub>[us-ga/statutes/51/51-14-8](#51-14-8)</sub>
+
+(a) Until such time as the trial court enters an order determining that the plaintiff has established prima-facie evidence of physical impairment, no asbestos claim or silica claim shall be subject to discovery, except discovery related to establishing or challenging the prima-facie evidence of physical impairment or by order of the trial court upon motion of one of the parties and for good cause shown.
+
+(b) The medical criteria set forth in this chapter to establish prima-facie evidence of physical impairment are solely for the purpose of determining whether a claim meets the criteria to proceed in court. The fact that a plaintiff satisfies the criteria necessary to establish prima-facie evidence of physical impairment for an asbestos claim or silica claim shall not be construed as an admission or determination that the exposed person in fact has a condition related to exposure to asbestos or silica and shall not be cited, referred to, or otherwise used at trial.
+
+(c) Unless stipulated to by the parties, an expert report submitted for the purpose of establishing or challenging prima-facie evidence of physical impairment is inadmissible for any other purpose.
+
+*History:* Code 1981, § 51-14-8 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-9 -->
+<a name="51-14-9"></a>
+
+## O.C.G.A. § 51-14-9. Who may bring a claim; claims in multiple jurisdictions.
+
+<sub>[us-ga/statutes/51/51-14-9](#51-14-9)</sub>
+
+(a) Notwithstanding Code Section 1-2-6 or 1-2-10, a civil action alleging an asbestos claim or silica claim may only be brought or maintained in the courts of Georgia if the plaintiff, whether a citizen of Georgia or a citizen of some other state, is a resident of Georgia at the time of filing the action or the exposure to asbestos or silica on which the claim is based occurred in Georgia; provided, however, nothing contained in this chapter shall preclude a nonresident of Georgia who currently has a case pending in this state that was filed before April 12, 2005, from maintaining that asbestos claim or silica claim if that nonresident can establish prima-facie evidence of physical impairment with respect to an asbestos claim or silica claim as provided in paragraph (17) or (18) of Code Section 51-14-3. Civil actions alleging an asbestos claim or silica claim filed on or after May 1, 2007, must comply with the forum provisions set forth in this Code section. Civil actions alleging an asbestos claim or silica claim filed on or after April 12, 2005, and before May 1, 2007, must comply with the forum provisions of Code Section 51-14-8, as enacted on April 12, 2005, by 2005 Act No. 29 (Ga. L. 2005, p. 145) as they existed prior to May 1, 2007.
+
+(b) The trial court, on motion of a defendant, shall dismiss each asbestos claim or silica claim that is subject to this chapter against the defendant unless the plaintiff files a written statement with the trial court electing to abate the plaintiff’s claim against the defendant for a period of 180 days from the date the trial court disposes of the defendant’s motions in order to afford the plaintiff an opportunity to file a new action on the claims in another state of the United States.
+
+(c)
+
+(1) A trial court may not abate or dismiss a claim under this Code section until the defendant files with the trial court or with the clerk of the court a written stipulation that, with respect to a new action on the claim commenced by the plaintiff, the defendant waives the right to assert a statute of limitations defense in all other states of the United States in which the claim was not barred by limitations at the time the claim was filed in this state as necessary to effect a tolling of the limitations periods in those states beginning on the date the claim was filed in this state and ending on the date the claim is dismissed or the period of abatement ends. The fact that a claim subject to this Code section was barred by the statute of limitations in all other states of the United States at the time it was filed in this state shall not prevent the claim from being dismissed pursuant to this Code section and such claim shall be dismissed even if it cannot be filed in another state. The trial court may not abate or dismiss a claim under this Code section until the defendant files with the trial court or with the clerk of the court a written stipulation that, with respect to a new action on the claim commenced by the plaintiff in another state of the United States, the plaintiff may elect that the plaintiff and the defendant may rely on responses to discovery already provided under Georgia law, plus any additional discovery that may be conducted under the rules of civil procedure in another state, or use responses to discovery already provided and conduct additional discovery as permitted under the rules of civil procedure in such other state.
+
+(2) If less than all of the defendants agree to provide the stipulations set forth in paragraph (1) of this subsection, then the court shall dismiss the claims against those defendants who so stipulate.
+
+(d) To comply with this Code section in relation to an action that involves both claims that arose in this state and claims that arose outside this state, a trial court shall consider each claim individually and shall sever from the action the claims that are subject to this Code section.
+
+(e) If a plaintiff alleges that the exposed person was exposed to asbestos or silica while located in more than one jurisdiction, the trial court shall determine, for purposes of this Code section, which of the jurisdictions is the most appropriate forum for the claim, considering the relative amounts and lengths of the exposed person’s exposure to asbestos or silica in each jurisdiction.
+
+*History:* Code 1981, § 51-14-9 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-10 -->
+<a name="51-14-10"></a>
+
+## O.C.G.A. § 51-14-10. Venue.
+
+<sub>[us-ga/statutes/51/51-14-10](#51-14-10)</sub>
+
+Notwithstanding any other provision of law, an asbestos claim or silica claim that meets the requirements of this chapter permitting a claim to be filed in this state may only be filed in the county where the plaintiff resides or a county in which the exposure to asbestos or silica on which the claim is based occurred. If a plaintiff alleges that an exposed person was exposed to asbestos or silica while located in more than one county, the trial court shall determine which of the counties is the most appropriate forum for the claim, considering the relative amounts and lengths of the exposed person’s exposure to asbestos or silica in each of those counties.
+
+*History:* Code 1981, § 51-14-10 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-11 -->
+<a name="51-14-11"></a>
+
+## O.C.G.A. § 51-14-11. Consolidation of claims.
+
+<sub>[us-ga/statutes/51/51-14-11](#51-14-11)</sub>
+
+A trial court may consolidate for trial any number and type of asbestos claims or silica claims with the consent of all the parties. In the absence of such consent, the trial court may consolidate for trial only asbestos claims or silica claims relating to the same exposed person and members of his or her household.
+
+*History:* Code 1981, § 51-14-11 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-12 -->
+<a name="51-14-12"></a>
+
+## O.C.G.A. § 51-14-12. Application of chapter dependent upon date claim accrues.
+
+<sub>[us-ga/statutes/51/51-14-12](#51-14-12)</sub>
+
+(a) Asbestos claims and silica claims that accrued before April 12, 2005, or that will accrue on or after May 1, 2007, shall be governed by this chapter, as it exists on May 1, 2007. Asbestos claims and silica claims that accrued on or after April 12, 2005, and before May 1, 2007, shall be governed by Chapter 14 of Title 51, as enacted on April 12, 2005, by 2005 Act No. 29 (Ga. L. 2005, p. 145).
+
+(b) Notwithstanding the foregoing, all asbestos claims and silica claims filed on or after April 12, 2005, and before May 1, 2007, shall be subject to and comply with the provisions of Code Sections 51-14-6, 51-14-7, 51-14-8, 51-14-9, and 51-14-10, as enacted on April 12, 2005, by 2005 Act No. 29 (Ga. L. 2005, p. 145). All asbestos claims and silica claims filed on or after May 1, 2007, shall be subject to and comply with Code Sections 51-14-7, 51-14-8, 51-14-9, 51-14-10, and 51-14-11, as they exist on May 1, 2007.
+
+*History:* Code 1981, § 51-14-12 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.
+
+<!-- section us-ga/statutes/51/51-14-13 -->
+<a name="51-14-13"></a>
+
+## O.C.G.A. § 51-14-13. Severability.
+
+<sub>[us-ga/statutes/51/51-14-13](#51-14-13)</sub>
+
+In the event any part, portion, section, subsection, paragraph, sentence, clause, phrase, or word of this chapter shall be declared or adjudged invalid or unconstitutional, such adjudication shall in no manner affect the other parts, portions, sections, subsections, paragraphs, sentences, clauses, phrases, or words of this chapter which shall remain of full force and effect as if the part, portion, section, subsection, paragraph, sentence, clause, phrase, or word so declared or adjudged invalid or unconstitutional were not originally a part hereof. For example, if a court determines that a particular word renders any portion or application of this chapter unconstitutional, in that event, the court shall strike that word and apply this chapter as if it were enacted without that word. The General Assembly declares that it would have passed the remaining parts of this chapter if it had known that such part or parts hereof would be declared or adjudged invalid or unconstitutional. The General Assembly does not intend for this chapter to make any substantive change in the law governing claims that accrued before April 12, 2005, and has only included procedural provisions that govern where such claims can be filed and what early reports must be filed in such cases. This chapter shall be interpreted consistently with the General Assembly’s intention not to make any substantive changes in the law applicable to cases that accrued before April 12, 2005. The General Assembly expressly declares its intent that Code Section 51-14-9 remain in full force and effect if any other part or parts of this chapter shall be declared or adjudged invalid or unconstitutional. The General Assembly further expressly declares its intent that, in the event any part, portion, section, subsection, paragraph, sentence, clause, phrase, or word of this chapter shall be declared or adjudged invalid or unconstitutional as applied to asbestos claims or silica claims that accrued before April 12, 2005, such adjudication shall in no manner affect the applicability of any part, portion, section, subsection, paragraph, sentence, clause, phrase, or word of this chapter to asbestos claims or silica claims that accrued or may accrue on or after May 1, 2007.
+
+*History:* Code 1981, § 51-14-13 , enacted by Ga. L. 2007, p. 4, § 1/SB 182.

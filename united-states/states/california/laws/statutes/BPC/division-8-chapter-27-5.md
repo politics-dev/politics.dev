@@ -1,0 +1,41 @@
+---
+code: us-ca/statutes/BPC
+place: us-ca
+title: "Business and Professions Code"
+chapter: "Division 8, Chapter 27.5"
+sections: 1
+words: 181
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 8, Chapter 27.5
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Business and Professions Code](README.md) › **Division 8, Chapter 27.5**
+
+1 section, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Business and Professions Code § 22780. (a) A commercial mail receiving agency shall not accept a Postal Service Form 1583 until positive …](#22780)
+
+<!-- section us-ca/statutes/BPC/22780 -->
+<a name="22780"></a>
+
+## Cal. Business and Professions Code § 22780
+
+<sub>[us-ca/statutes/BPC/22780](#22780) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22780.)</sub>
+
+(a) A commercial mail receiving agency shall not accept a Postal Service Form 1583 until positive identification has been established for the person filing the form. For purposes of this section, positive identification means any one of the following:
+
+(1) Driver’s license.
+
+(2) State identification card.
+
+(3) Armed forces identification card.
+
+(4) Employment identification card which contains the bearer’s signature and photograph.
+
+(5) Any similar documentation which provides the agency with reasonable assurance of the identity of the filer.
+
+(b) A commercial mail receiving agency shall maintain a copy of any Postal Service Form 1583 filed with the United States Postal Service. Upon the request of any law enforcement agency conducting an investigation, the commercial mail receiving agency shall make available to that law enforcement agency for purposes of that investigation and copying, its copy of the Postal Service Form 1583.
+
+(c) A violation of this chapter is an infraction punishable by a fine of not less than one hundred dollars ($100) for the first offense, and a fine of not less than five hundred dollars ($500) for each subsequent offense.

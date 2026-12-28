@@ -1,0 +1,467 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 8. Fees and Taxes"
+sections: 21
+words: 8408
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 8. Fees and Taxes
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 8. Fees and Taxes**
+
+21 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-8-1. Fees and charges generally.](#33-8-1)
+- [O.C.G.A. § 33-8-2. Fees and taxes imposed upon representatives of insurers of other states.](#33-8-2)
+- [O.C.G.A. § 33-8-3. License fees of insurance companies generally.](#33-8-3)
+- [O.C.G.A. § 33-8-4. Amount and method of computing tax on insurance premiums generally; exclusion of annuity considerations.](#33-8-4)
+- [O.C.G.A. § 33-8-4.1. State insurance premiums tax credits for insurance companies located in certain counties designated as less developed areas; authority of commissioner of community affairs and Commissioner.](#33-8-4.1)
+- [O.C.G.A. § 33-8-4.2. Assignment, carryover, and liability regarding tax credits.](#33-8-4.2)
+- [O.C.G.A. § 33-8-5. Abatement or reduction of tax on insurance premiums.](#33-8-5)
+- [O.C.G.A. § 33-8-6. Time of payment of tax on insurance premiums; filing of returns; penalties.](#33-8-6)
+- [O.C.G.A. § 33-8-7. Deduction from taxes of retaliatory taxes paid other states.](#33-8-7)
+- [O.C.G.A. § 33-8-8. Preemption of taxation of insurance companies by state; exceptions; collection of license fees by municipal corporations.](#33-8-8)
+- [O.C.G.A. § 33-8-8.1. County and municipal corporation taxes on life insurance companies.](#33-8-8.1)
+- [O.C.G.A. § 33-8-8.2. County and municipal corporation taxes on other than life insurance companies.](#33-8-8.2)
+- [O.C.G.A. § 33-8-8.3. Funding of services, or reduction of ad valorem taxes, in unincorporated areas of counties; powers and duties of governing authority.](#33-8-8.3)
+- [O.C.G.A. § 33-8-8.4. Inactive municipalities.](#33-8-8.4)
+- [O.C.G.A. § 33-8-8.5. Distribution of reimbursement of illegally assessed tax by insurance companies.](#33-8-8.5)
+- [O.C.G.A. § 33-8-8.6. Nonprotested premium taxes.](#33-8-8.6)
+- [O.C.G.A. § 33-8-9. Granting of refunds and credits by Commissioner.](#33-8-9)
+- [O.C.G.A. § 33-8-10. Confidential treatment of tax information; information to be disclosed by local officials engaged in collection of taxes; violations.](#33-8-10)
+- [O.C.G.A. § 33-8-11. Issuance of execution against persons delinquent in payment of fees or taxes.](#33-8-11)
+- [O.C.G.A. § 33-8-12. Waiver of penalties and interest.](#33-8-12)
+- [O.C.G.A. § 33-8-13. Exemption of certain insurance companies from taxes.](#33-8-13)
+
+<!-- section us-ga/statutes/33/33-8-1 -->
+<a name="33-8-1"></a>
+
+## O.C.G.A. § 33-8-1. Fees and charges generally.
+
+<sub>[us-ga/statutes/33/33-8-1](#33-8-1)</sub>
+
+The Commissioner is authorized to assess and collect in advance, and persons so assessed shall pay in advance to the Commissioner, fees and charges under this title as follows:
+
+(1) Unless specifically provided otherwise, for each certificate of authority, original license, renewal of a certificate of authority, or renewal of a license: (A) Agent, subagent, counselor, adjuster, or principal office of an insurance agency (new license) $ 100.00 (B) Agent, subagent, counselor, adjuster, or principal office of an insurance agency (biennial license renewal) 100.00 (B.1) Each branch office of an insurance agency other than the principal office (new license) 20.00 (B.2) Each branch office of an insurance agency other than the principal office (biennial license renewal) 20.00 (C) Agent certificate of authority for subagent 5.00 (D) Automobile self-insurance 100.00 (E) Captive insurance company: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (F) Continuing care provider 75.00 (G) Duplicate certificate of authority, license, or permit 25.00 (H) Farmers mutual fire insurance company: (i) Original license or certificate 500.00 (ii) Renewal license or certificate 25.00 (I) Fraternal benefit society: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (I.1) Health care corporations: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (J) Health maintenance organization: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (K) Insurer certificate of authority for agent 10.00 (L) Life, accident, and sickness insurance company: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (M) Managing general agent: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (N) Multiple employer self-insurance plan 400.00 (O) Premium finance company (full power) 500.00 (P) Premium finance company (limited power) 300.00 (Q) Reserved. (R) Prepaid legal services plans 500.00 (S) Private review agents: (i) Original license or certificate 1,000.00 (ii) Renewal license or certificate 500.00 (T) Property and casualty insurance company: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (U) Reserved. (V) Rating or advisory organization 100.00 (W) Reinsurance intermediary 50.00 (X) Surplus lines broker 600.00 (Y) Third-party administrators: (i) Original license or certificate 500.00 (ii) Renewal license or certificate 400.00 (Z) Title insurance company: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (AA) Utilization review agent 200.00 (BB) Each vending machine licensed under Chapter 23 of this title 25.00 (CC) Workers’ compensation group self-insurance fund: (i) Original license or certificate 600.00 (ii) Renewal license or certificate 500.00 (2) Bond or security deposits: (A) Not over $5,000.00 4.00 (B) Not over $10,000.00 8.00 (C) Not over $25,000.00 15.00 (D) Not over $50,000.00 25.00 (E) Over $50,000.00 but less than $100,000.00 40.00 (F) $100,000.00 or more 50.00 (3) Examination fee for agent’s, subagent’s, counselor’s, or adjuster’s license 25.00 (4) Application fee for agent’s, subagent’s, adjuster’s, or counselor’s license 15.00 (5) Status letter for agent, subagent, counselor, or adjuster 10.00 (6) For the following filings: (A) Bylaws amendments 25.00 (B) Certification of annual statement 10.00 (C) Certification of examination report 10.00 (D) Certification of other documents 5.00 (E) Charter amendments 25.00 (F) Education course provider (original filing) 100.00 (G) Education course provider (renewal filing) 50.00 (H) Education course or program 10.00 (I) Education course instructor 10.00 (J) Financial statement 50.00 (K) Form A 5,000.00 (L) Form A exemption 1,000.00 (M) Form B 500.00 (N) Form B exemption 100.00 (O) Individual risk rate or form 10.00 (P) Insurance policy form 25.00 (Q) Insurance rate filing 75.00 (R) Listing of licensed agents, subagents, counselors, or adjusters 1,000.00 (S) Listing of insurer’s certificates of authority filed for agents 5.00 (T) Listing of agent’s certificates of authority filed for subagents 5.00 (U) List of licensees or permit or certificate holders other than agents, subagents, counselors, or adjusters 40.00 (V) License, permit, or certificate of authority amendment 25.00 (W) Late fee for filings 15.00 (X) Registration of risk retention groups 100.00 (Y) Registration of purchasing groups 100.00 (Z) Filing of other documents 50.00 (AA) Amendment of filings 25.00 Provided, however, that the Commissioner, in his or her discretion, may exempt from such fee change of address filings done offline by agents, subagents, counselors, and adjusters. (AA.1) Change of address filings done online by agents, No charge subagents, counselors, and adjusters (BB) Service of process 15.00 (7) For refiling of corrected documents under this Code section, provided that fees were paid with original filing No charge
+
+Click to view
+
+*History:* Code 1933, § 56-1301, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1973, p. 499, § 3; Ga. L. 1976, p. 535, § 3; Ga. L. 1983, p. 729, § 1; Ga. L. 1985, p. 1399, § 4; Ga. L. 1987, p. 3, § 33; Ga. L. 1988, p. 1519, §§ 2, 3; Ga. L. 1992, p. 2725, § 11; Ga. L. 1994, p. 858, § 1; Ga. L. 1995, p. 745, §§ 2.2, 2.3; Ga. L. 1997, p. 1296, § 2; Ga. L. 2000, p. 882, § 3; Ga. L. 2006, p. 652, § 6/HB 1257; Ga. L. 2011, p. 623, § 1/SB 251; Ga. L. 2017, p. 164, § 7/HB 127; Ga. L. 2018, p. 1112, § 33/SB 365; Ga. L. 2019, p. 337, § 1-39/SB 132.
+
+<!-- section us-ga/statutes/33/33-8-2 -->
+<a name="33-8-2"></a>
+
+## O.C.G.A. § 33-8-2. Fees and taxes imposed upon representatives of insurers of other states.
+
+<sub>[us-ga/statutes/33/33-8-2](#33-8-2)</sub>
+
+The same fees or taxes imposed upon Georgia agents, brokers, adjusters, or any other representatives of insurers, as listed in this chapter, for the privilege of doing business in another state shall be imposed upon agents, brokers, adjusters, or any other representatives of insurers of such other state doing business in this state, in accordance with Code Section 33-3-26.
+
+*History:* Code 1933, § 56-1302, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1983, p. 3, § 24.
+
+<!-- section us-ga/statutes/33/33-8-3 -->
+<a name="33-8-3"></a>
+
+## O.C.G.A. § 33-8-3. License fees of insurance companies generally.
+
+<sub>[us-ga/statutes/33/33-8-3](#33-8-3)</sub>
+
+(a) Each and every insurance company, domestic, foreign, or alien, carrying on an insurance business in Georgia shall pay to the Commissioner, annually in advance, on or before July 1, a license fee in an amount as provided in Code Section 33-8-1, which payment shall be in lieu of all other license fees of said companies. Foreign companies entering the state and domestic companies beginning business at any time during the license year as fixed by this Code section shall pay said license fee in full for the remaining portion of that license year.
+
+(b) The license fees provided for in Code Section 33-8-1 are expressly imposed on and shall be the obligation of the licensees.
+
+*History:* Code 1933, § 56-1309, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1983, p. 729, § 2; Ga. L. 1984, p. 22, § 33; Ga. L. 1985, p. 1399, § 5; Ga. L. 1992, p. 2725, § 12.
+
+<!-- section us-ga/statutes/33/33-8-4 -->
+<a name="33-8-4"></a>
+
+## O.C.G.A. § 33-8-4. Amount and method of computing tax on insurance premiums generally; exclusion of annuity considerations.
+
+<sub>[us-ga/statutes/33/33-8-4](#33-8-4)</sub>
+
+(a) All foreign, alien, and domestic insurance companies doing business in this state shall pay a tax of 2 1/4 percent upon the gross direct premiums received by them. The tax shall be levied upon persons, property, or risks in Georgia, from January 1 to December 31, both inclusive, of each year without regard to business ceded to or assumed from other companies. The tax shall be imposed upon gross premiums received from direct writings without any deductions allowed for premium abatements of any kind or character or for reinsurance or for cash surrender values paid, or for losses or expenses of any kind; provided, however, that deductions shall be allowed for premiums returned on change of rate or canceled policies; provided, further, that deductions may be permitted for return premiums or assessments, including all policy dividends, refunds, or other similar returns paid or credited to policyholders and not reapplied as premium for additional or extended life insurance. The term “gross direct premiums” shall not include annuity considerations.
+
+(b) For purposes of this chapter, annuity considerations received by nonprofit corporations licensed to do business in this state issuing annuities to fund retirement benefits for teachers and staff personnel of private secondary schools and colleges and universities shall not be considered gross direct premium.
+
+(c) Insurers shall be exempt from otherwise applicable state premium taxes as provided for in subsection (a) of this Code section on premiums paid by Georgia residents for high deductible health plans as defined by Section 223 of the Internal Revenue Code.
+
+*History:* Code 1933, § 56-1303, enacted by Ga. L. 1960, p. 289, § 1; Code 1933, § 56-1312, enacted by Ga. L. 1973, p. 499, § 4; Ga. L. 1976, p. 1080, § 2; Ga. L. 1979, p. 850, § 2; Ga. L. 2008, p. 292, § 1/HB 977; Ga. L. 2009, p. 652, § 1/HB 410; Ga. L. 2019, p. 337 § 1-40/SB 132.
+
+<!-- section us-ga/statutes/33/33-8-4.1 -->
+<a name="33-8-4.1"></a>
+
+## O.C.G.A. § 33-8-4.1. State insurance premiums tax credits for insurance companies located in certain counties designated as less developed areas; authority of commissioner of community affairs and Commissioner.
+
+<sub>[us-ga/statutes/33/33-8-4.1](#33-8-4.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Business enterprise” means any insurance company or the headquarters of any insurance company required to pay the tax under Code Section 33-8-4.
+
+(2) “Existing business enterprise” means any insurance company or the headquarters of any insurance company required to pay the tax under Code Section 33-8-4 which has operated for the immediately preceding three years a facility in this state.
+
+(b)
+
+(1) Not later than December 31 of each year, using the most current data available from the Department of Labor and the United States Department of Commerce, the commissioner of community affairs shall rank and designate as less developed areas all 159 counties in this state using a combination of the following equally weighted factors:
+
+(A) Highest unemployment rate for the most recent 36 month period;
+
+(B) Lowest per capita income for the most recent 36 month period; and
+
+(C) Highest percentage of residents whose incomes are below the poverty level according to the most recent data available.
+
+(2) Counties ranked and designated as the first through seventy-first least developed counties shall be classified as tier 1, counties ranked and designated as the seventy-second through one hundred sixth least developed counties shall be classified as tier 2, counties ranked and designated as the one hundred seventh through one hundred forty-first least developed counties shall be classified as tier 3, and counties ranked and designated as the one hundred forty-second through one hundred fifty-ninth least developed counties shall be classified as tier 4.
+
+(c) The commissioner of community affairs shall be authorized to include in the tier 2 designation provided for in subsection (b) of this Code section any tier 3 county which, in the opinion of the commissioner of community affairs, undergoes a sudden and severe period of economic distress caused by the closing of one or more business enterprises located in such county. No designation made pursuant to this subsection shall operate to displace or remove any other county previously designated as a tier 2 county.
+
+(d) The commissioner of community affairs shall be authorized to include in the tier 1 designation provided for in subsection (b) of this Code section any tier 2 county which, in the opinion of the commissioner of community affairs, undergoes a sudden and severe period of economic distress caused by the closing of one or more business enterprises located in such county. No designation made pursuant to this subsection shall operate to displace or remove any other county previously designated as a tier 1 county.
+
+(e) For business enterprises which plan a significant expansion in their labor forces, the commissioner of community affairs shall prescribe redesignation procedures to ensure that the business enterprises can claim credits in future years without regard to whether or not a particular county is reclassified in a different tier.
+
+(f)
+
+(1) Business enterprises in counties designated by the commissioner of community affairs as tier 1 counties shall be allowed a job tax credit for taxes imposed under Code Section 33-8-4 equal to $3,500.00 annually per eligible new full-time employee job for five years beginning with years two through six after the creation of such job. Business enterprises in counties designated by the commissioner of community affairs as tier 2 counties shall be allowed a job tax credit for taxes imposed under Code Section 33-8-4 equal to $2,500.00 annually, business enterprises in counties designated by the commissioner of community affairs as tier 3 counties shall be allowed a job tax credit for taxes imposed under Code Section 33-8-4 equal to $1,250.00 annually, and business enterprises in counties designated by the commissioner of community affairs as tier 4 counties shall be allowed a job tax credit for taxes imposed under Code Section 33-8-4 equal to $750.00 annually for each new full-time employee job for five years beginning with years two through six after the creation of the job. The number of new full-time jobs shall be determined by comparing the monthly average number of full-time employees subject to Georgia income tax withholding for the calendar year with the corresponding period of the prior calendar year. In tier 1 counties, those business enterprises that increase employment by five or more shall be eligible for the credit. In tier 2 counties, only those business enterprises that increase employment by ten or more shall be eligible for the credit. In tier 3 counties, only those business enterprises that increase employment by 15 or more shall be eligible for the credit. In tier 4 counties, only those business enterprises that increase employment by 25 or more shall be eligible for the credit. The average wage of the new jobs created must be above the average wage of the county that has the lowest average wage of any county in the state to qualify as reported in the most recently available annual issue of the Georgia Employment and Wages Averages Report of the Department of Labor. To qualify for a credit under this paragraph, the employer must make health insurance coverage available to the employee filling the new full-time job; provided, however, that nothing in this paragraph shall be construed to require the employer to pay for all or any part of health insurance coverage for such an employee in order to claim the credit provided for in this paragraph if such employer does not pay for all or any part of health insurance coverage for other employees. Credit shall not be allowed during a year if the net employment increase falls below the number required in such tier. Any credit received for years prior to the year in which the net employment increase falls below the number required in such tier shall not be affected. The Commissioner of Insurance shall adjust the credit allowed each year for net new employment fluctuations above the minimum level of the number required in such tier.
+
+(2) Existing business enterprises as defined under paragraph (2) of subsection (a) of this Code section shall be allowed an additional tax credit for taxes imposed under Code Section 33-8-4 equal to $500.00 per eligible new full-time employee job for one year after the creation of such job. The additional credit shall be claimed in year two after the creation of such job. The number of new full-time jobs shall be determined by comparing the monthly average number of full-time employees subject to Georgia income tax withholding for the calendar year with the corresponding period of the prior calendar year. In tier 1 counties, those existing business enterprises that increase employment by five or more shall be eligible for the credit. In tier 2 counties, only those existing business enterprises that increase employment by ten or more shall be eligible for the credit. In tier 3 counties, only those existing business enterprises that increase employment by 15 or more shall be eligible for the credit. In tier 4 counties, only those existing business enterprises that increase employment by 25 or more shall be eligible for the credit. The average wage of the new jobs created must be above the average wage of the county that has the lowest average wage of any county in the state to qualify as reported in the most recently available annual issue of the Georgia Employment and Wages Averages Report of the Department of Labor. To qualify for a credit under this paragraph, the employer must make health insurance coverage available to the employee filling the new full-time job; provided, however, that nothing in this paragraph shall be construed to require the employer to pay for all or any part of health insurance coverage for such an employee in order to claim the credit provided for in this paragraph if such employer does not pay for all or any part of health insurance coverage for other employees. Credit shall not be allowed during a year if the net employment increase falls below the number required in such tier. Any credit received for years prior to the year in which the net employment increase falls below the number required in such tier shall not be affected. The Commissioner of Insurance shall adjust the credit allowed each year for net new employment fluctuations above the minimum level of the number required in such tier.
+
+(g) Tax credits for five years for the taxes imposed under Code Section 33-8-4 shall be awarded for additional new full-time jobs created by business enterprises qualified under subsection (b), (c), or (d) of this Code section. Additional new full-time jobs shall be determined by subtracting the highest total employment of the business enterprise during years two through six, or whatever portion of years two through six which has been completed, from the total increased employment. The Commissioner of Insurance shall adjust the credit allowed in the event of employment fluctuations during the additional five years of credit.
+
+(h) The sale, merger, acquisition, or bankruptcy of any business enterprise shall not create new eligibility in any succeeding business entity, but any unused job tax credit may be transferred and continued by any transferee of the business enterprise. The commissioner of community affairs shall determine whether or not qualifying net increases or decreases have occurred and may require reports, promulgate regulations, and hold hearings as needed for substantiation and qualification.
+
+(i)
+
+(1) Except as provided in paragraph (2) of this subsection, any credit claimed under this Code section but not used in that calendar year may be carried forward for ten years from the close of the calendar year in which the qualified jobs were established, but in tiers 3 and 4 the credit established by this Code section taken in any one calendar year shall be limited to an amount not greater than 50 percent of the taxpayer’s tax liability under Code Section 33-8-4 which is attributable to operations in this state for that calendar year. In tier 1 and 2 counties, the credit allowed under this Code section against taxes imposed under Code Section 33-8-4 in any calendar year shall be limited to an amount not greater than 100 percent of the taxpayer’s tax liability under Code Section 33-8-4 attributable to operations in this state for such calendar year.
+
+(2) The additional credit claimed by an existing business enterprise pursuant to the provisions of paragraph (2) of subsection (f) of this Code section must be applied against taxes imposed for the calendar year in which such credit is available and may not be carried forward to any subsequent calendar year.
+
+(j) The Commissioner of Insurance may require such reports, promulgate such regulations, and gather such relevant data necessary and advisable for the evaluation of the job tax credits established by this Code section.
+
+*History:* Code 1981, § 33-8-4.1 , enacted by Ga. L. 2008, p. 874, § 7/HB 1246; Ga. L. 2019, p. 337, § 1-41/SB 132.
+
+<!-- section us-ga/statutes/33/33-8-4.2 -->
+<a name="33-8-4.2"></a>
+
+## O.C.G.A. § 33-8-4.2. Assignment, carryover, and liability regarding tax credits.
+
+<sub>[us-ga/statutes/33/33-8-4.2](#33-8-4.2)</sub>
+
+(a) As used in this Code section, the term “affiliated entity” means:
+
+(1) A corporation that is a member of the taxpayer’s “affiliated group” within the meaning of Section 1504(a) of the Internal Revenue Code and which corporation has a tax liability under Code Section 33-8-4; or
+
+(2) An entity affiliated with a corporation, business, partnership, or limited liability company taxpayer, which entity has a tax liability under Code Section 33-8-4 and which entity:
+
+(A) Owns or leases the land on which a project is constructed;
+
+(B) Provides capital for construction of the project; and
+
+(C) Is the grantor or owner under a management agreement with a managing company of the project.
+
+(b) In lieu of claiming any tax credit under Code Section 33-8-4.1 for which a taxpayer otherwise is eligible for the calendar year (such eligibility being determined for this purpose without regard to any limitation imposed by reason of the taxpayer’s precredit tax liability under Code Section 33-8-4), the taxpayer may elect to assign such credit in whole or in part to one or more affiliated entities for such calendar year by attaching a statement to the taxpayer’s return for the calendar year; provided, however, that no carryover attributable to the unused portion of any previously claimed or assigned credit may be assigned or reassigned, except as provided in subsection (d) of this Code section. Such election must be made on or before the due date for filing the applicable tax return under Code Section 33-8-4, including any extensions which have been granted. In the case of any credit that must be claimed in installments in more than one calendar year, the election under this subsection may be made on an annual basis with respect to each such installment, provided that the taxpayer shall notify the Commissioner with respect to the assignment of each such installment by filing a separate copy of the election statement for such installment no later than the due date for filing the applicable tax return under Code Section 33-8-4, including any extensions which have been granted. Once made, an election under this subsection shall be irrevocable.
+
+(c) The recipient of a tax credit assigned under subsection (b) of this Code section shall attach a statement to its tax return under Code Section 33-8-4 identifying the assignor of the tax credit, in addition to providing any other information required to be provided by a claimant of the assigned tax credit.
+
+(d) If the assignor and the recipient of a tax credit assigned under subsection (b) of this Code section cease to be affiliated entities, any carryover attributable to the unused portion of such credit shall be transferred back to the assignor of the credit. Such assignor shall be permitted to use any such carryover itself and also shall be permitted to assign such carryover to one or more affiliated entities, as if such carryover were a tax credit under Code Section 33-8-4.1 for which the assignor became eligible in the calendar year in which the carryover was transferred back to the assignor.
+
+(e) The assignor and recipient of a tax credit assigned under subsection (b) of this Code section shall be jointly and severally liable for any tax under Code Section 33-8-4 (plus interest and penalties, if any) attributable to the disallowance or recapture of the assigned credit.
+
+*History:* Code 1981, § 33-8-4.2 , enacted by Ga. L. 2008, p. 874, § 8/HB 1246; Ga. L. 2019, p. 337, § 1-42/SB 132.
+
+<!-- section us-ga/statutes/33/33-8-5 -->
+<a name="33-8-5"></a>
+
+## O.C.G.A. § 33-8-5. Abatement or reduction of tax on insurance premiums.
+
+<sub>[us-ga/statutes/33/33-8-5](#33-8-5)</sub>
+
+Whenever any insurance company doing business in this state shall make it appear to the Commissioner, by evidence satisfactory to him, that one-fourth of its total assets, as of December 31 of any taxable year, exclusive of direct obligations of the United States, consists of or is invested in any or all of the following classes of property:
+
+(1) General obligation bonds of this state or of any political subdivision of the State of Georgia;
+
+(2) Revenue bonds or revenue anticipation certificates of any county, municipality, or political subdivision of this state;
+
+(3) Revenue bonds or revenue anticipation certificates of any authority or public corporation created by or pursuant to the laws of this state;
+
+(4) Real estate situated in and subject to taxation by this state or its political subdivisions;
+
+(5) Tangible personal property located in this state and subject to taxation by this state or its political subdivisions;
+
+(6) Loans secured by liens on real estate situated in this state;
+
+(7) Policy loans on insurance policies issued by the company on lives of persons resident in this state;
+
+(8) Intangible property having a taxable situs in this state; or
+
+(9) Shares in Georgia corporations in which the insurance companies are authorized to invest under the laws of this state,
+
+then the gross premium tax levied by Code Section 33-8-4 shall be abated or reduced to 1 1/4 percent upon the gross premium of any company subject to taxation by said Code section and, if the amount so invested by any company shall be as much as three-fourths of its total assets, exclusive of direct obligations of the United States, then the said premium tax shall be abated or reduced to one-half of 1 percent upon the gross premiums of the company subject to taxation by said Code section.
+
+*History:* Code 1933, § 56-1305, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-8-6 -->
+<a name="33-8-6"></a>
+
+## O.C.G.A. § 33-8-6. Time of payment of tax on insurance premiums; filing of returns; penalties.
+
+<sub>[us-ga/statutes/33/33-8-6](#33-8-6)</sub>
+
+(a) The annual premium taxes required in this chapter shall be paid to the Commissioner annually on or before March 1 following the close of the preceding calendar year upon all the premiums received during that calendar year. At the same time each such insurance company shall file with the Commissioner an annual return on a form prescribed by the Commissioner showing, by quarters, the gross direct premiums received during the preceding calendar year and the installment payments made during that year.
+
+(b) Installments of the annual premium taxes shall be due and payable for each calendar quarter on the twentieth day of March, June, September, and December in each year based upon the estimated amount of gross direct premiums received during that calendar quarter. A final payment of tax due for the year shall be made at the time each such insurance company files its annual return for such year.
+
+(c) Any insurance company which fails to report and pay any installment of tax or which estimates any installment of tax to be less than 80 percent of the amount finally shown to be due in any quarter shall be subject to penalty and interest as provided in subsection (d) of this Code section for any underpayment of taxes due and payable for that quarter. Any insurance company paying, for each installment required in this chapter, 25 percent of the amount of the annual premium taxes reported on its annual return for the preceding year shall not be subject to any penalty or interest for such underpayment.
+
+(d) A penalty of 10 percent of the amount owed, together with interest on the principal amount at the rate of 1 percent per month, or any part of a month, from the date due until the date paid shall be imposed for late payment, underpayment, or nonpayment of any taxes or amounts imposed under this chapter.
+
+(e) When the date prescribed by or imposed pursuant to law for the making of any return, the filing of any paper or document, or the payment of any tax or license fee pursuant to this chapter falls on a Saturday, Sunday, or legal holiday, the making of the return, the filing of the paper or document, or the payment of the tax or license fee shall be postponed until the first day following which is not a Saturday, Sunday, or legal holiday.
+
+(f) Subsections (b) and (c) of this Code section shall not apply to any such insurance company whose annual premium taxes for the immediately preceding calendar year was less than $500.00.
+
+*History:* Code 1933, § 56-1304, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1974, p. 4, § 1; Ga. L. 1984, p. 1284, § 1.
+
+<!-- section us-ga/statutes/33/33-8-7 -->
+<a name="33-8-7"></a>
+
+## O.C.G.A. § 33-8-7. Deduction from taxes of retaliatory taxes paid other states.
+
+<sub>[us-ga/statutes/33/33-8-7](#33-8-7)</sub>
+
+Any insurance company, corporation, or association domiciled in this state and issuing insurance policies on fire, lightning, extended coverage, and windstorm, which policy covers property within this state, may deduct any retaliatory tax actually paid to another state from their Georgia taxes due for the tax year for which such retaliatory tax was paid only at the time when such Georgia taxes for that year are paid and upon furnishing proof of payment of the retaliatory tax to the Commissioner.
+
+*History:* Code 1933, § 56-1306, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-8-8 -->
+<a name="33-8-8"></a>
+
+## O.C.G.A. § 33-8-8. Preemption of taxation of insurance companies by state; exceptions; collection of license fees by municipal corporations.
+
+<sub>[us-ga/statutes/33/33-8-8](#33-8-8)</sub>
+
+(a) Except as otherwise provided in this chapter, the State of Georgia preempts the field of imposing taxes, except taxes on real property and tangible personal property taxed ad valorem, upon insurance companies and their agents and other representatives, including, but not limited to, excise, privilege, franchise, income, license, permit, registration, and similar taxes and fees measured by premiums, income, or volume of transactions; and no county or unincorporated area of such county, city, municipality, district, school district, or other political subdivision or agency of this state shall impose, levy, charge, or require the same, except as provided in this chapter.
+
+(b) Municipal corporations are authorized, in conformity with the requirements of their charters, to impose and collect the following license fees upon insurance companies for the privilege of engaging in the business of insurance within said municipal corporation:
+
+(1) An annual license fee on each insurance company doing business within the municipal corporate limits not to exceed the following schedule:
+
+Click to view
+
+and an additional annual license fee in the same amount for each separate business location in excess of one operated and maintained by such company within the same municipality; and
+
+(2) An additional annual license fee of $10.00 or 35 percent of the schedule set forth in paragraph (1) of this subsection, whichever amount is greater, on each insurance company for each separate business location not otherwise subject to a license fee under this Code section, which company is operated and maintained by a business organization which is engaged in the business of lending money or transacting sales involving term financing and which, in connection with the loans or sales involving term financing, offers, solicits, or takes applications for insurance through a licensed agent of the insurance company for insurance.
+
+(c) Within 45 days after the date of their enactment, each municipal corporation shall file with the Commissioner a certified copy of the pertinent parts of all ordinances and amendments thereto which impose any such license fee, and such filing shall be a condition to the validity and enforceability of such an ordinance.
+
+(d) Insurance agencies which are maintained and operated by a company may not be separately licensed by municipal corporations except under the provisions of this Code section; but nothing contained in this Code section shall prevent municipal corporations from separately imposing and collecting business licenses from independent insurance agencies or brokers doing an insurance business not otherwise taxed under this Code section. No such license may be imposed on such independent agents or brokers, which license is measured by the premiums of insurance companies.
+
+(e) Life insurance companies may deduct from premium taxes otherwise payable to this state under Code Section 33-8-4, in addition to all credits and abatements allowed by law, the license fees imposed pursuant to this Code section and paid to any municipal corporation during the preceding calendar year.
+
+(f) As used in this Code section, the term “life insurance company” means a company which is authorized to transact only the class of insurance designated in Code Section 33-3-5 as class (1).
+
+Population of Municipal Corporation Amount Under 1,000 $ 15.00 1,000 - 1,999 25.00 2,000 - 4,999 40.00 5,000 - 9,999 50.00 10,000 - 24,999 75.00 25,000 - 49,999 100.00 50,000 and over 150.00
+
+*History:* Code 1933, § 56-1310, enacted by Ga. L. 1964, p. 122, § 2; Ga. L. 1967, p. 631, § 1; Ga. L. 1968, p. 1396, § 1; Ga. L. 1981, p. 380, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1983, p. 1595, § 1; Ga. L. 1984, p. 1284, § 2.
+
+<!-- section us-ga/statutes/33/33-8-8.1 -->
+<a name="33-8-8.1"></a>
+
+## O.C.G.A. § 33-8-8.1. County and municipal corporation taxes on life insurance companies.
+
+<sub>[us-ga/statutes/33/33-8-8.1](#33-8-8.1)</sub>
+
+(a) As used in this Code section, the term “life insurance company” means a company which is authorized to transact only the class of insurance designated in Code Section 33-3-5 as class (1).
+
+(b) Life insurance companies are subject to county and municipal corporation taxes levied as follows:
+
+(1) There is imposed a county tax for county purposes on each life insurance company doing business within the state, which tax shall be based solely upon gross direct premiums, as defined in Code Section 33-8-4, which are received during the preceding calendar year from policies insuring persons residing within the unincorporated area of the counties pursuant to the provisions of this Code section. The rate of such tax shall be 1 percent of such premiums, except that such tax shall not apply to the gross direct premiums of an insurance company which qualifies, pursuant to Code Section 33-8-5, for the reduction to one-half of 1 percent of the state tax imposed by Code Section 33-8-4. The tax imposed by this Code section shall not apply to annuity considerations; and
+
+(2) Municipal corporations whose ordinances have been filed with the Commissioner are authorized to impose a tax on each life insurance company doing business within the state, which tax shall be based solely upon the gross direct premiums, as defined in Code Section 33-8-4, which are received during the preceding calendar year from policies insuring persons residing within the corporate limits of the municipal corporation pursuant to the provisions of this Code section; provided, however, that the rate of the tax may not exceed 1 percent of the premiums. The tax imposed shall not apply to annuity considerations.
+
+(c)
+
+(1) On March 1 of each year, each life insurance company shall file a certified return on a form prescribed by the Commissioner showing gross direct premiums received during the preceding calendar year that will appear in the company’s certified annual statement.
+
+(2) Reserved.
+
+(3) On or before August 1 of each year, the Commissioner shall collect taxes imposed pursuant to subsection (b) of this Code section on behalf of counties and municipal corporations whose ordinances have been filed with the Commissioner. The tax collected for each year shall be based upon gross direct premiums written during the preceding calendar year. Penalty and interest as prescribed in subsection (d) of Code Section 33-8-6 shall be imposed for late payment, underpayment, or nonpayment of such taxes.
+
+(d) Taxes imposed by subsection (b) of this Code section shall be allocated and distributed to counties and municipal corporations as follows:
+
+(1) A portion of the total amount of life insurance premiums taxable by the state, exclusive of premiums collected by companies which qualify for the reduction to one-half of 1 percent of the state tax, shall be allocated to counties based upon the ratio that the total population of all unincorporated areas in the state bears to the total population in the state. The amount of the tax base so allocated to counties shall be taxed at the rate levied for county purposes. The tax shall be distributed to each county governing authority by the Commissioner based upon a fraction, the numerator of which is the population of the unincorporated area of that county and the denominator of which is the population of all unincorporated areas of the state; and
+
+(2) A portion of the total amount of life insurance premiums taxable by the state shall be allocated to all municipal corporations based upon the ratio that the total population of all municipal corporations bears to the total state population. The amount of the tax base so allocated to municipalities shall be distributed to each municipal corporation based upon the fraction, the numerator of which is the population of that municipal corporation and the denominator of which is the population of all municipal corporations in the state. The amount of the tax base so distributed to each municipality shall be taxed at the rate levied by that municipality; and taxes levied by each municipal corporation shall be distributed based upon the tax rate levied by each such municipal corporation.
+
+(e) On or before January 1 of the first year that the tax is levied, each municipal corporation levying the tax shall file with the Commissioner a certified copy of the pertinent parts of all ordinances and amendments thereto which impose the tax, and such filing shall be a condition to the validity and enforceability of such an ordinance. On or before February 1 of each year the Commissioner shall furnish a list of all municipal corporations levying the tax for that year to each life insurance company in the state.
+
+(f) Life insurance companies may deduct from premium taxes otherwise payable to this state under Code Section 33-8-4, in addition to all credits and abatements allowed by law, the taxes imposed pursuant to subsection (b) of this Code section and paid to the Commissioner on behalf of any county and municipal corporation during the preceding calendar year.
+
+(g) On or before October 15 of each year, the Commissioner shall distribute the taxes imposed by counties and municipal corporations which are actually remitted to and collected by the Commissioner. On or before October 15 of each year, the Commissioner shall distribute any delinquent taxes actually collected by the Commissioner for a previous year, exclusive of any interest or penalty on such delinquent taxes, which delinquent taxes have not previously been distributed.
+
+(h) For purposes of this Code section, population shall be measured by the United States decennial census of 1990 or any future such census plus any corrections or revisions contained in official statements by the United States Bureau of the Census made prior to the first day of September immediately preceding the distribution of the proceeds of such taxes by the Commissioner and any additional official census data received by the Commissioner from the United States Bureau of the Census or its successor agency pertaining to any newly incorporated municipality. Such corrections, revisions, or additional data shall be certified to the Commissioner by the Office of Planning and Budget on or before August 31 of each year.
+
+*History:* Code 1933, § 56-1310.1, enacted by Ga. L. 1981, p. 380, § 2; Ga. L. 1983, p. 1595, § 2; Ga. L. 1984, p. 22, § 33; Ga. L. 1984, p. 1284, § 2; Ga. L. 1988, p. 13, § 33; Ga. L. 1988, p. 1581, § 1; Ga. L. 1994, p. 528, § 1; Ga. L. 2009, p. 652, § 2/HB 410; Ga. L. 2019, p. 337, § 1-43/SB 132.
+
+<!-- section us-ga/statutes/33/33-8-8.2 -->
+<a name="33-8-8.2"></a>
+
+## O.C.G.A. § 33-8-8.2. County and municipal corporation taxes on other than life insurance companies.
+
+<sub>[us-ga/statutes/33/33-8-8.2](#33-8-8.2)</sub>
+
+(a) Counties and municipal corporations are authorized to levy tax at a rate not to exceed 2.5 percent upon the gross direct premiums of all foreign, alien, and domestic insurance companies doing business in this state other than life insurance companies. The tax shall be in addition to the taxes levied by Code Section 33-8-4, and it may be levied upon the gross direct premiums received by such companies during the preceding calendar year. The tax shall be levied upon premiums derived from policies insuring persons, property, or risks in Georgia from January 1 to December 31, both inclusive, of each year without regard to business ceded to or assumed from other companies. The tax shall be imposed upon gross premiums received during the preceding calendar year from direct writing without any deductions allowed from premium abatement of any kind or character or for reinsurance or for losses or expenses of any kind; provided, however, deductions shall be allowed for premiums returned or change of rate or canceled policies; provided, further, that deductions shall be permitted for returned premiums or assessments, including all policy dividends, refunds, or other similar returns paid or credited to policyholders.
+
+(b) The taxes provided in this Code section are county and municipal taxes and shall be levied for county and municipal purposes and shall be collected and distributed as follows:
+
+(1) On or before January 1 of the first year that the tax is levied, each county and municipal corporation levying the tax shall file with the Commissioner a certified copy of the pertinent parts of all ordinances and resolutions and amendments thereto which impose the tax, and such filing shall be a condition to the validity and enforceability of such an ordinance or resolution;
+
+(2) On or before February 1 of each year, the Commissioner shall furnish to each insurance company a list of all counties and municipal corporations where the tax as authorized by this Code section has been imposed for the then current year together with the applicable tax rate levied by each such county and municipal corporation and the population percentages by which the taxes are to be allocated to each such county and municipal corporation as provided in this Code section;
+
+(3)
+
+(A) On March 1 of each year, each insurance company upon which a tax is imposed by subsection (b) of this Code section shall file a certified return on a form prescribed by the Commissioner showing gross direct premiums received during the preceding calendar year that will appear in the company’s certified annual statement.
+
+(B) Reserved.
+
+(C) On or before August 1 of each year, the Commissioner shall collect taxes imposed pursuant to this Code section on behalf of counties and municipal corporations whose ordinances have been filed with the Commissioner. The premiums tax collected for each year shall be based upon gross direct premiums written during the preceding calendar year. Penalty and interest as prescribed in subsection (d) of Code Section 33-8-6 shall be imposed for late payment, underpayment, or nonpayment of such taxes;
+
+(4) The total amount of premiums taxable by the state on insurance companies as defined in this Code section shall be allocated to each county unincorporated area and each municipal corporation based upon a fraction, the numerator of which is the population of the unincorporated area or municipal corporation and the denominator of which is the total population of the state. Tax rates levied by each county shall be applied to the premiums allocated to its unincorporated area, and tax rates levied by each municipal corporation shall be applied to the premiums allocated to it; and
+
+(5) On or before October 15 of each year, the Commissioner shall distribute the taxes imposed by counties and municipal corporations which are actually remitted to and collected by the Commissioner. On or before October 15 of each year, the Commissioner shall distribute any delinquent taxes actually collected by the Commissioner for a previous year, exclusive of any interest or penalty on such delinquent taxes, which delinquent taxes have not previously been distributed.
+
+(c) For purposes of this Code section, population shall be measured by the United States decennial census of 1990 or any future such census plus any corrections or revisions contained in official statements by the United States Bureau of the Census made prior to the first day of September immediately preceding the distribution of the proceeds of such taxes by the Commissioner and any additional official census data received by the Commissioner from the United States Bureau of the Census or its successor agency pertaining to any newly incorporated municipality. Such corrections, revisions, or additional data shall be certified to the Commissioner by the Office of Planning and Budget on or before August 31 of each year.
+
+(d) Any county or municipal corporation which, on January 1, 1983, levied a tax on all premiums of insurance companies, other than life insurance companies, at a rate in excess of 2.5 percent may continue to levy the tax at a rate in excess of 2.5 percent, provided that the rate of such tax shall not exceed the rate which was in effect in such county or municipal corporation on January 1, 1983, reduced annually beginning January 1, 1984, by one-third of the difference between such January 1, 1983, rate and 2.5 percent, so that the rate levied on January 1, 1986, shall not exceed 2.5 percent.
+
+(e) It shall be in contravention of public policy for a county or a municipal corporation that levies taxes for county or municipal purposes on foreign, alien, and domestic insurance companies doing business in this state, as provided in subsection (a) of this Code section, to impose additional taxes or any other fees of any kind for services provided by such county or municipal corporation to such insurance companies for accidents involving motor vehicles except for the following:
+
+(1) Where the coverage for such services is expressly provided by an insurance company to the insured and the services are lawfully billed to the insured;
+
+(2) Where emergency medical services are provided to the insured by the county or municipal corporation, whenever the insured’s medical insurance covers the services provided and the insured assigns the right to collect to the service provider; or
+
+(3) Where other services are provided to the insured by the county or municipal corporation which are expressly authorized by state or federal law to be billed directly to an insurance company.
+
+*History:* Code 1981, § 33-8-8.2 , enacted by Ga. L. 1983, p. 1595, § 3; Ga. L. 1984, p. 22, § 33; Ga. L. 1984, p. 1284, § 2; Ga. L. 1985, p. 149, § 33; Ga. L. 1988, p. 1581, § 1; Ga. L. 1994, p. 528, § 2; Ga. L. 2008, p. 292, § 2/HB 977; Ga. L. 2008, p. 490, § 1/SB 348; Ga. L. 2009, p. 652, § 3/HB 410; Ga. L. 2019, p. 337, § 1-44/SB 132.
+
+<!-- section us-ga/statutes/33/33-8-8.3 -->
+<a name="33-8-8.3"></a>
+
+## O.C.G.A. § 33-8-8.3. Funding of services, or reduction of ad valorem taxes, in unincorporated areas of counties; powers and duties of governing authority.
+
+<sub>[us-ga/statutes/33/33-8-8.3](#33-8-8.3)</sub>
+
+(a) The proceeds from the county taxes levied for county purposes, as provided by this chapter, shall be separated from other county funds and shall be used by the county governing authorities solely for the purpose of either:
+
+(1) Funding the provision of the following services to inhabitants of the unincorporated areas of such counties directly or by intergovernmental contract as authorized by Article IX, Section III, Paragraph I of the Constitution of the State of Georgia:
+
+(A) Police protection, except such protection provided by the county sheriff;
+
+(B) Fire protection;
+
+(C) Curbside or on-site residential or commercial garbage and solid waste collection;
+
+(D) Curbs, sidewalks, and street lights;
+
+(E) Flood risk reduction, which, for purposes of this paragraph, such term shall mean policies adopted or projects implemented by a county to reduce the risks from flood events to residents of or property located in unincorporated areas of such county that are prone to experiencing floods. Such policies or projects may include but are not limited to the creation of flood risk management strategies and plans, installation of storm-water management infrastructure, and acquisition of high-risk properties; and
+
+(F) Such other services as may be provided by the county governing authority for the primary benefit of the inhabitants of the unincorporated area of the county; or
+
+(2) Reducing ad valorem taxes of the inhabitants of the unincorporated areas of those counties in which the governing authority of a county does not provide any of the services enumerated in paragraph (1) of this subsection to inhabitants of the unincorporated areas. In fixing the ad valorem tax millage rate for the year, the governing authorities of such counties shall be authorized and directed to reduce such ad valorem tax millage rate on taxable property within the unincorporated areas of such counties to offset any of the proceeds derived from any tax provided for in this chapter which cannot be expended pursuant to paragraph (1) of this subsection.
+
+(b) In the adoption of the budget utilizing any of the funds derived from the tax imposed by Code Sections 33-8-8.1 and 33-8-8.2 the governing authority of a county shall specify in such budget the amount of such funds expended as authorized by paragraph (1) of subsection (a) of this Code section or used to reduce ad valorem taxes as provided in paragraph (2) of subsection (a) of this Code section. Said budget shall also specify the amount of any other funds expended for such purpose or purposes as are authorized to be expended for services referred to in paragraph (1) of subsection (a) of this Code section. Such provisions shall be spread on the minutes of the meeting at which such budget is adopted.
+
+*History:* Code 1981, § 33-8-8.3 , enacted by Ga. L. 1983, p. 1595, § 4; Ga. L. 1984, p. 22, § 33; Ga. L. 1988, p. 1581, § 1; Ga. L. 1989, p. 1151, § 1; Ga. L. 1997, p. 561, § 1; Ga. L. 2015, p. 5, § 33/HB 90; Ga. L. 2019, p. 337, § 1-45/SB 132; Ga. L. 2021, p. 84, § 1/HB 244.
+
+<!-- section us-ga/statutes/33/33-8-8.4 -->
+<a name="33-8-8.4"></a>
+
+## O.C.G.A. § 33-8-8.4. Inactive municipalities.
+
+<sub>[us-ga/statutes/33/33-8-8.4](#33-8-8.4)</sub>
+
+For purposes of levying, collecting, distributing, and applying the proceeds of local insurance taxes and for all other purposes of Code Sections 33-8-8.1, 33-8-8.2, and 33-8-8.3, the population of an inactive municipality shall be considered to be population of the unincorporated area of the county or counties within which the municipality is located. Any municipality whose governing authority has neither met nor taken any official action during a calendar year shall be considered to be an inactive municipality during the next calendar year.
+
+*History:* Code 1981, § 33-8-8.4 , enacted by Ga. L. 1984, p. 1284, § 3; Ga. L. 1984, p. 1294, § 1.
+
+<!-- section us-ga/statutes/33/33-8-8.5 -->
+<a name="33-8-8.5"></a>
+
+## O.C.G.A. § 33-8-8.5. Distribution of reimbursement of illegally assessed tax by insurance companies.
+
+<sub>[us-ga/statutes/33/33-8-8.5](#33-8-8.5)</sub>
+
+Any insurance company, other than a life insurance company, which receives reimbursement for the payment of an insurance premium tax levied by a county or municipality which was illegally assessed and collected shall distribute on a pro rata basis the proceeds of such reimbursement to its policyholders of record for the year the tax was levied. The distribution of the reimbursement shall be made as soon as practicable and in no event later than 90 days after such reimbursement is received by the insurance company.
+
+*History:* Code 1981, § 33-8-8.5 , enacted by Ga. L. 1984, p. 1294, § 2.
+
+<!-- section us-ga/statutes/33/33-8-8.6 -->
+<a name="33-8-8.6"></a>
+
+## O.C.G.A. § 33-8-8.6. Nonprotested premium taxes.
+
+<sub>[us-ga/statutes/33/33-8-8.6](#33-8-8.6)</sub>
+
+Notwithstanding any other provision of law, any payment by an insurance company, other than a life insurance company, of premium taxes levied by a county or municipality heretofore made which when made was not accompanied by a written protest of the legality or amount of such tax shall be deemed to have been a voluntary payment and shall not be recoverable from such county or municipality.
+
+*History:* Code 1981, § 33-8-8.6 , enacted by Ga. L. 1984, p. 1294, § 3.
+
+<!-- section us-ga/statutes/33/33-8-9 -->
+<a name="33-8-9"></a>
+
+## O.C.G.A. § 33-8-9. Granting of refunds and credits by Commissioner.
+
+<sub>[us-ga/statutes/33/33-8-9](#33-8-9)</sub>
+
+Refunds and credits of license fees and taxes levied by this chapter shall be made by the Commissioner in accordance with the provisions of Code Sections 33-2-29 through 33-2-31.
+
+*History:* Code 1933, § 56-1312, enacted by Ga. L. 1973, p. 499, § 4; Ga. L. 1976, p. 1080, § 2.
+
+<!-- section us-ga/statutes/33/33-8-10 -->
+<a name="33-8-10"></a>
+
+## O.C.G.A. § 33-8-10. Confidential treatment of tax information; information to be disclosed by local officials engaged in collection of taxes; violations.
+
+<sub>[us-ga/statutes/33/33-8-10](#33-8-10)</sub>
+
+(a) The information secured by the Commissioner incident to the administration of any tax provided for in this title shall be confidential and privileged. Neither the Commissioner nor any members of his staff nor any of his authorized representatives shall without prior written consent of the taxpayer divulge or disclose any confidential information obtained from the department’s records or from an examination of the business of the taxpayer to any person, except that upon request the information shall be divulged and disclosed to any officer or representative of any political subdivision of the state which has an ordinance on file with the Commissioner, as contemplated by subsection (c) of Code Section 33-8-8, and which has designated the officer or representative to the Commissioner in writing over the signature of an officer of the political subdivision. Information so divulged and disclosed shall be used by the political subdivisions, their agents, employees, officers, or representatives only for the purpose of assisting in the enforcement of local ordinances and shall not be divulged by the agents, employees, officers, or representatives of the political subdivisions except as may be reasonably required in connection with the enforcement and collection of any taxes due under the ordinances. The Commissioner shall not be responsible for the use or disclosure of any information by the political subdivisions or by their agents, employees, officers, or representatives. The information may also be disclosed to any other officer or representative of a state or local government entitled to such information in his official capacity or to the taxpayer or his authorized representative, provided that the Commissioner may furnish the confidential information to the appropriate insurance regulatory, tax, or legal official of another state, territory, country, or of the United States government if the office or officer of such state, territory, country, or of the United States government makes its own records available to the Commissioner.
+
+(b) Any person who is designated by a local government or any other political subdivision of this state to assist in the collection of any tax relating to the transaction of insurance shall disclose to the Commissioner in writing annually any and all commissions, fees, or any other payments which such person receives for the assistance in the collection of any such tax. All disclosures which are filed with the Commissioner shall be available for public inspection and shall in no manner be treated as confidential information.
+
+(c) Any person who violates this Code section shall be guilty of a misdemeanor and, upon conviction thereof, shall be fined not less than $500.00 nor more than $1,000.00 or imprisoned for not less than one month nor more than 12 months, or both; and, if the offender is an officer or employee of the state, he shall be dismissed from office and shall be incapable of holding any public office in this state for a period of five years thereafter.
+
+*History:* Code 1933, § 56-1313, enacted by Ga. L. 1976, p. 1517, § 1; Ga. L. 1978, p. 215, § 1; Code 1933, § 56-9912, enacted by Ga. L. 1978, p. 215, § 2; Ga. L. 1979, p. 786, § 1; Ga. L. 1992, p. 6, § 33.
+
+<!-- section us-ga/statutes/33/33-8-11 -->
+<a name="33-8-11"></a>
+
+## O.C.G.A. § 33-8-11. Issuance of execution against persons delinquent in payment of fees or taxes.
+
+<sub>[us-ga/statutes/33/33-8-11](#33-8-11)</sub>
+
+In addition to other remedies provided for in this title for the collection of fees and taxes, the Commissioner is authorized to issue executions against delinquents who have failed to pay the fees and taxes when due.
+
+*History:* Code 1933, § 56-1311, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-8-12 -->
+<a name="33-8-12"></a>
+
+## O.C.G.A. § 33-8-12. Waiver of penalties and interest.
+
+<sub>[us-ga/statutes/33/33-8-12](#33-8-12)</sub>
+
+The Commissioner is authorized to waive the collection of any amount due the state as a penalty under provisions of this title providing for fees, premium taxes, or other miscellaneous charges collected by the Commissioner, whenever or to the extent that he may determine that the default giving rise to the penalty was due to reasonable cause and not due to gross or willful neglect or disregard of the law, regulations, or instructions pertaining thereto. The Commissioner may waive the collection of any interest, in whole or in part, due the state on any unpaid taxes whenever or to the extent that he reasonably determines that the delay in payment of the taxes was attributable to the action or inaction of the department.
+
+*History:* Code 1933, § 56-1314, enacted by Ga. L. 1977, p. 1281, § 1; Ga. L. 1984, p. 1284, § 4.
+
+<!-- section us-ga/statutes/33/33-8-13 -->
+<a name="33-8-13"></a>
+
+## O.C.G.A. § 33-8-13. Exemption of certain insurance companies from taxes.
+
+<sub>[us-ga/statutes/33/33-8-13](#33-8-13)</sub>
+
+Any other provision of this chapter to the contrary notwithstanding, an insurance company exempt from federal income tax pursuant to the provisions of 26 U.S.C. Section 501(c)(3) or (4) and which only insures the risks of places of worship shall be exempt from the taxes levied upon insurance companies pursuant to Code Sections 33-8-4, 33-8-8, 33-8-8.1, and 33-8-8.2. Any insurance company desiring the exemption provided by this Code section shall present to the Commissioner the certificate issued by the federal Internal Revenue Service demonstrating the company’s tax exempt status and such evidence of the scope of the company’s business as the Commissioner shall deem necessary.
+
+*History:* Code 1981, § 33-8-13 , enacted by Ga. L. 1996, p. 1264, § 1.

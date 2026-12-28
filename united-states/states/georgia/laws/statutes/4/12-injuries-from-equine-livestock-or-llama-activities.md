@@ -1,0 +1,241 @@
+---
+code: us-ga/statutes/4
+place: us-ga
+title: "Title 4. Animals"
+chapter: "Chapter 12. Injuries from Equine, Livestock, or Llama Activities"
+sections: 7
+words: 2631
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 12. Injuries from Equine, Livestock, or Llama Activities
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 4. Animals](README.md) › **Chapter 12. Injuries from Equine, Livestock, or Llama Activities**
+
+7 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 4-12-1. Legislative findings.](#4-12-1)
+- [O.C.G.A. § 4-12-2. Definitions.](#4-12-2)
+- [O.C.G.A. § 4-12-3. Immunity from liability for injury or death; exceptions.](#4-12-3)
+- [O.C.G.A. § 4-12-4. Warning required; effect of failure to comply with notice requirement.](#4-12-4)
+- [O.C.G.A. § 4-12-5. Warning signs or notices posted by llama activity sponsors or llama professionals.](#4-12-5)
+- [O.C.G.A. § 4-12-6. Warning notices; impact of noncompliance.](#4-12-6)
+- [O.C.G.A. § 4-12-7. Construction with other statutory provisions.](#4-12-7)
+
+<!-- section us-ga/statutes/4/4-12-1 -->
+<a name="4-12-1"></a>
+
+## O.C.G.A. § 4-12-1. Legislative findings.
+
+<sub>[us-ga/statutes/4/4-12-1](#4-12-1)</sub>
+
+The General Assembly recognizes that persons who participate in equine activities, livestock activities, or llama activities may incur injuries as a result of the risks involved in such activities. The General Assembly also finds that the state and its citizens derive numerous economic and personal benefits from such activities. The General Assembly finds, determines, and declares that this chapter is necessary for the immediate preservation of the public peace, health, and safety. It is, therefore, the intent of the General Assembly to encourage equine activities, livestock activities, and llama activities by limiting the civil liability of those involved in such activities.
+
+*History:* Code 1981, § 4-12-1 , enacted by Ga. L. 1991, p. 680, § 1; Ga. L. 1995, p. 335, § 1; Ga. L. 2017, p. 134, § 1/HB 50.
+
+<!-- section us-ga/statutes/4/4-12-2 -->
+<a name="4-12-2"></a>
+
+## O.C.G.A. § 4-12-2. Definitions.
+
+<sub>[us-ga/statutes/4/4-12-2](#4-12-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Engages in a llama activity” means riding, training, assisting in providing medical treatment of, driving, or being a passenger upon a llama, whether mounted or unmounted, or any person assisting a participant or show management. The term “engages in a llama activity” does not include being a spectator at a llama activity, except in cases where the spectator places himself or herself in an unauthorized area and in immediate proximity to the llama activity.
+
+(2) “Engages in an equine activity” means riding, training, assisting in providing medical treatment of, driving, or being a passenger upon an equine, whether mounted or unmounted, or any person assisting a participant or show management. The term “engages in an equine activity” does not include being a spectator at an equine activity, except in cases where the spectator places himself or herself in an unauthorized area and in immediate proximity to the equine activity.
+
+(3) “Equine” means a horse, pony, mule, donkey, or hinny.
+
+(4) “Equine activity” means:
+
+(A) Equine shows, fairs, competitions, performances, or parades that involve any or all breeds of equines and any of the equine disciplines, including, but not limited to, dressage, hunter and jumper horse shows, grand prix jumping, three-day events, combined training, rodeos, driving, pulling, cutting, polo, steeplechasing, English and western performance riding, endurance trail riding and western games, and hunting;
+
+(B) Equine training or teaching activities, or both;
+
+(C) Boarding equines;
+
+(D) Riding, inspecting, or evaluating an equine belonging to another, whether or not the owner has received some monetary consideration or other thing of value for the use of the equine or is permitting a prospective purchaser of the equine to ride, inspect, or evaluate the equine;
+
+(E) Rides, trips, hunts, or other equine activities of any type however informal or impromptu that are sponsored by an equine activity sponsor;
+
+(F) Placing or replacing horseshoes on an equine; and
+
+(G) Examining or administering medical treatment to an equine by a veterinarian.
+
+(5) “Equine activity sponsor” means an entity which sponsors, organizes, or provides the facilities for an equine activity, including, but not limited to, pony clubs; 4-H clubs; hunt clubs; riding clubs; school and college sponsored classes, programs, and activities; therapeutic riding programs; and operators, instructors, and promoters of equine facilities, including, but not limited to, stables, clubhouses, ponyride strings, fairs, and arenas at which the activity is held.
+
+(6) “Equine professional” means an entity engaged for compensation in:
+
+(A) Instructing a participant or renting to a participant an equine for the purpose of riding, driving, or being a passenger upon the equine;
+
+(B) Renting equipment or tack to a participant; or
+
+(C) Examining or administering medical treatment to an equine as a veterinarian.
+
+(7) “Inherent risks of animal activities” means those dangers or conditions which are an integral part of equine activities, livestock activities, or llama activities, as the case may be, including, but not limited to:
+
+(A) The propensity of the animal to behave in ways that may result in injury, harm, or death to persons on or around them;
+
+(B) The unpredictability of the animal’s reaction to such things as sounds, sudden movement, and unfamiliar objects, persons, or other animals;
+
+(C) Certain hazards such as surface and subsurface conditions;
+
+(D) Collisions with other animals or objects; and
+
+(E) The potential of a participant to act in a negligent manner that may contribute to injury to the participant or others, such as failing to maintain control over the animal or not acting within his or her ability.
+
+(7.1) “Livestock” means swine, cattle, sheep, and goats.
+
+(7.2) “Livestock activity” means any event in which participants are engaged in the grazing, herding, feeding, branding, boarding, milking, inspecting, or evaluating of livestock, or taking part in any other activity that involves the care or maintenance of livestock wherein such participants are not charged a fee for their participation, unless such fees charged are used exclusively for educational, scholarship, or training purposes for participants who are 23 years of age or younger; the care and maintenance of the equipment, tack, or livestock in use during such participation; or for facility overhead costs.
+
+(7.3) “Livestock activity sponsor” means an entity sponsoring, organizing, or providing facilities for a livestock activity, and includes all employees of such entity.
+
+(7.4) “Livestock facility” means a property or facility at which a livestock activity is held.
+
+(7.5) “Livestock professional” means an entity owning livestock that is involved in a livestock activity.
+
+(8) “Llama” means a South American camelid which is an animal of the genus lama, commonly referred to as a “one llama,” including llamas, alpacas, guanacos, and vicunas.
+
+(9) “Llama activity” means:
+
+(A) Llama shows, fairs, competitions, performances, packing events, or parades that involve any or all breeds of llamas;
+
+(B) Using llamas to pull carts or to carry packs or other items;
+
+(C) Using llamas to pull travois-type carriers during rescue or emergency situations;
+
+(D) Llama training or teaching activities or both;
+
+(E) Taking llamas on public relations trips or visits to schools or nursing homes;
+
+(F) Participating in commercial packing trips in which participants pay a llama professional to be a guide on a hike leading llamas;
+
+(G) Boarding llamas;
+
+(H) Riding, inspecting, or evaluating a llama belonging to another, whether or not the owner has received some monetary consideration or other thing of value for the use of the llama or is permitting a prospective purchaser of the llama to ride, inspect, or evaluate the llama;
+
+(I) Using llamas in wool production;
+
+(J) Rides, trips, or other llama activities of any type however informal or impromptu that are sponsored by a llama activity sponsor; and
+
+(K) Trimming the nails of a llama.
+
+(10) “Llama activity sponsor” means an entity which sponsors, organizes, or provides the facilities for a llama activity, including, but not limited to, llama clubs; 4-H clubs; hunt clubs; riding clubs; school and college sponsored classes, programs, and activities; therapeutic riding programs; and operators, instructors, and promoters of llama facilities, including, but not limited to, stables, clubhouses, fairs, and arenas at which the activity is held.
+
+(11) “Llama professional” means an entity engaged for compensation:
+
+(A) In instructing a participant or renting to a participant a llama for the purpose of riding, driving, or being a passenger upon the llama; or
+
+(B) In renting equipment or tack to a participant.
+
+(12) “Participant” means any person, whether amateur or professional, who engages in an equine activity, a livestock activity, or a llama activity, whether or not a fee is paid to participate in such activity.
+
+*History:* Code 1981, § 4-12-2 , enacted by Ga. L. 1991, p. 680, § 1; Ga. L. 1995, p. 335, § 2; Ga. L. 2013, p. 141, § 4/HB 79; Ga. L. 2017, p. 134, § 1/HB 50.
+
+<!-- section us-ga/statutes/4/4-12-3 -->
+<a name="4-12-3"></a>
+
+## O.C.G.A. § 4-12-3. Immunity from liability for injury or death; exceptions.
+
+<sub>[us-ga/statutes/4/4-12-3](#4-12-3)</sub>
+
+(a) Except as provided in subsection (b) of this Code section, an equine activity sponsor, an equine professional, a livestock activity sponsor, a livestock professional, an owner of a livestock facility, a llama activity sponsor, a llama professional, or any other person, which shall include a corporation or partnership, shall not be liable for an injury to or the death of a participant resulting from the inherent risks of animal activities and, except as provided in subsection (b) of this Code section, no participant or participant’s representative shall make any claim against, maintain an action against, or recover from an equine activity sponsor, an equine professional, a livestock activity sponsor, a livestock professional, an owner of a livestock facility, a llama activity sponsor, a llama professional, or any other person for injury, loss, damage, or death of the participant resulting from any of the inherent risks of animal activities during the course of any equine activity, livestock activity, or llama activity.
+
+(b) Nothing in subsection (a) of this Code section shall prevent or limit the liability of an equine activity sponsor, an equine professional, a livestock activity sponsor, a livestock professional, an owner of a livestock facility, a llama activity sponsor, a llama professional, or any other person if the equine activity sponsor, equine professional, livestock activity sponsor, livestock professional, owner of the livestock facility, llama activity sponsor, llama professional, or person:
+
+(1)
+
+(A) Provided equipment or tack for the activity, and knew or should have known that the equipment or tack was faulty, and such equipment or tack was faulty to the extent that it caused the injury;
+
+(B) Provided the animal and failed to make reasonable and prudent efforts to determine the ability of the participant to engage safely in the activity and to safely manage the particular animal based on the participant’s representations of his or her ability; or
+
+(C) With respect to livestock activities, provided the livestock and failed to make reasonable efforts to determine the propensity of the particular livestock to cause harm or failed to make reasonable efforts to determine the ability of the participant to engage safely in the activity based on the participant’s representations of his or her ability and based on propensity of the particular livestock to cause harm;
+
+(2) Owns, leases, rents, or otherwise is in lawful possession and control of the land or facilities upon which the participant sustained injuries because of a dangerous latent condition which was known or should have been known to the equine activity sponsor, equine professional, livestock activity sponsor, livestock professional, owner of a livestock facility, llama activity sponsor, llama professional, or person and for which warning signs have not been conspicuously posted;
+
+(3) Commits an act or omission that constitutes willful or wanton disregard for the safety of the participant, and that act or omission caused the injury; or
+
+(4) Intentionally injures the participant.
+
+(c) Nothing in subsection (a) of this Code section shall prevent or limit the liability of an equine activity sponsor, equine professional, a livestock activity sponsor, a livestock professional, an owner of a livestock facility, llama activity sponsor, or llama professional under liability provisions as set forth in the products liability laws.
+
+(d) Nothing in this Code section nor any provision of the laws of this state recognizing equine activity, livestock activity, or llama activity as inherently dangerous shall serve as a basis for liability on the part of any person who encourages, promotes, or instructs others in equine activities, livestock activities, or llama activities.
+
+*History:* Code 1981, § 4-12-3 , enacted by Ga. L. 1991, p. 680, § 1; Ga. L. 1995, p. 335, § 3; Ga. L. 2017, p. 134, § 1/HB 50; Ga. L. 2018, p. 1112, § 4/SB 365.
+
+<!-- section us-ga/statutes/4/4-12-4 -->
+<a name="4-12-4"></a>
+
+## O.C.G.A. § 4-12-4. Warning required; effect of failure to comply with notice requirement.
+
+<sub>[us-ga/statutes/4/4-12-4](#4-12-4)</sub>
+
+(a) Every equine professional and every equine activity sponsor shall post and maintain signs which contain the warning notice specified in subsection (b) of this Code section. Such signs shall be placed in a clearly visible location on or near stables, corrals, or arenas where the equine professional or the equine activity sponsor conducts equine activities. The warning notice specified in subsection (b) of this Code section shall appear on the sign in black letters, with each letter to be a minimum of one inch in height. Every written contract entered into by an equine professional or by an equine activity sponsor for the providing of professional services, instruction, or the rental of equipment or tack or an equine to a participant, whether or not the contract involves equine activities on the business location or site of the equine professional or the equine activity sponsor, shall contain in clearly readable print the warning notice specified in subsection (b) of this Code section.
+
+(b) The signs and contracts described in subsection (a) of this Code section shall contain language substantially similar to the following warning notice:
+
+Click to view
+
+(c) Failure to comply with the requirements concerning warning signs and notices provided in this Code section shall prevent an equine activity sponsor or equine professional from invoking the privileges of immunity provided by this chapter.
+
+WARNING
+
+Under Georgia law, an equine activity sponsor or equine professional is not liable for an injury to or the death of a participant in equine activities resulting from the inherent risks of animal activities, pursuant to Chapter 12 of Title 4 of the Official Code of Georgia Annotated.
+
+*History:* Code 1981, § 4-12-4 , enacted by Ga. L. 1991, p. 680, § 1; Ga. L. 2017, p. 134, § 1/HB 50.
+
+<!-- section us-ga/statutes/4/4-12-5 -->
+<a name="4-12-5"></a>
+
+## O.C.G.A. § 4-12-5. Warning signs or notices posted by llama activity sponsors or llama professionals.
+
+<sub>[us-ga/statutes/4/4-12-5](#4-12-5)</sub>
+
+(a) Every llama professional and every llama activity sponsor shall post and maintain signs which contain the warning notice specified in subsection (b) of this Code section. Such signs shall be placed in a clearly visible location on or near stables, corrals, pens, or arenas where the llama professional or the llama activity sponsor conducts llama activities. The warning notice specified in subsection (b) of this Code section shall appear on the sign in black letters, with each letter to be a minimum of one inch in height. Every written contract entered into by a llama professional or by a llama activity sponsor for the providing of professional services, instruction, or the rental of equipment or tack or a llama to a participant, whether or not the contract involves llama activities on the business location or site of the llama professional or the llama activity sponsor, shall contain in clearly readable print the warning notice specified in subsection (b) of this Code section.
+
+(b) The signs and contracts described in subsection (a) of this Code section shall contain language substantially similar to the following warning notice:
+
+Click to view
+
+(c) Failure to comply with the requirements concerning warning signs and notices provided in this Code section shall prevent a llama activity sponsor or llama professional from invoking the privileges of immunity provided by this chapter.
+
+WARNING
+
+Under Georgia law, a llama activity sponsor or llama professional is not liable for an injury to or the death of a participant in llama activities resulting from the inherent risks of animal activities, pursuant to Chapter 12 of Title 4 of the Official Code of Georgia Annotated.
+
+*History:* Code 1981, § 4-12-5 , enacted by Ga. L. 1995, p. 335, § 4; Ga. L. 2017, p. 134, § 1/HB 50.
+
+<!-- section us-ga/statutes/4/4-12-6 -->
+<a name="4-12-6"></a>
+
+## O.C.G.A. § 4-12-6. Warning notices; impact of noncompliance.
+
+<sub>[us-ga/statutes/4/4-12-6](#4-12-6)</sub>
+
+(a) Every livestock activity sponsor, livestock professional, and owner of a livestock facility shall post and maintain signs which contain the warning notice specified in subsection (b) of this Code section. Such signs shall be placed in a clearly visible location on or near stables, corrals, or arenas where the livestock activity sponsor conducts livestock activities. The warning notice specified in subsection (b) of this Code section shall appear on the sign in black letters, with each letter to be a minimum of one inch in height. Every written contract entered into by a livestock activity sponsor, livestock professional, or livestock owner for the providing of professional services, instruction, or the rental of equipment, tack, or livestock to a participant, whether or not the contract involves livestock activities on the business location or site of such livestock activity sponsor, livestock professional, or livestock owner, shall contain in clearly readable print the warning notice specified in subsection (b) of this Code section.
+
+(b) The signs and contracts described in subsection (a) of this Code section shall contain language substantially similar to the following warning notice:
+
+Click to view
+
+(c) Failure to comply with the requirements concerning warning signs and notices provided in this Code section shall prevent a livestock activity sponsor, livestock professional, or owner of a livestock facility from invoking the privileges of immunity provided by this chapter.
+
+WARNING
+
+Under Georgia law, a livestock activity sponsor, livestock professional, or owner of a livestock facility is not liable for an injury to or the death of a participant in livestock activities resulting from the inherent risks of animal activities, pursuant to Chapter 12 of Title 4 of the Official Code of Georgia Annotated.
+
+*History:* Code 1981, § 4-12-6 , enacted by Ga. L. 2017, p. 134, § 1/HB 50.
+
+<!-- section us-ga/statutes/4/4-12-7 -->
+<a name="4-12-7"></a>
+
+## O.C.G.A. § 4-12-7. Construction with other statutory provisions.
+
+<sub>[us-ga/statutes/4/4-12-7](#4-12-7)</sub>
+
+Nothing in this chapter shall be construed so as to abrogate or otherwise affect the provisions of Chapter 3 of this title.
+
+*History:* Code 1981, § 4-12-7 , enacted by Ga. L. 2017, p. 134, § 1/HB 50.

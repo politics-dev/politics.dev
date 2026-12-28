@@ -1,0 +1,439 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 35. Prepaid Legal Services Plans"
+sections: 23
+words: 5137
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 35. Prepaid Legal Services Plans
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 35. Prepaid Legal Services Plans**
+
+23 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-35-1. Purposes of chapter; legislative findings of fact.](#33-35-1)
+- [O.C.G.A. § 33-35-2. Definitions.](#33-35-2)
+- [O.C.G.A. § 33-35-3. Benefits excluded from chapter application.](#33-35-3)
+- [O.C.G.A. § 33-35-4. Licenses required for sponsors of prepaid legal services plans; license fee; endorsement of change of address on license; requirements as to applications for licenses generally.](#33-35-4)
+- [O.C.G.A. § 33-35-5. Procedure for issuance or denial of licenses generally; standards for issuance or renewal of licenses generally.](#33-35-5)
+- [O.C.G.A. § 33-35-6. Minimum capital, surplus, and bond requirements.](#33-35-6)
+- [O.C.G.A. § 33-35-7. Grounds and procedure for revocation, suspension, or refusal to renew licenses; imposition of probation or fine; review.](#33-35-7)
+- [O.C.G.A. § 33-35-8. Execution, contents, and filing of subscription contracts generally.](#33-35-8)
+- [O.C.G.A. § 33-35-9. Sale of subscription contracts.](#33-35-9)
+- [O.C.G.A. § 33-35-10. Powers of sponsors to contract for provision of legal and administrative services.](#33-35-10)
+- [O.C.G.A. § 33-35-11. Submission to Commissioner of underwriting rules and rates, premiums, or fees; approval or disapproval.](#33-35-11)
+- [O.C.G.A. § 33-35-12. Standards for advertising and solicitation.](#33-35-12)
+- [O.C.G.A. § 33-35-13. Investment of funds of plans.](#33-35-13)
+- [O.C.G.A. § 33-35-14. Administration of deposits of plans.](#33-35-14)
+- [O.C.G.A. § 33-35-15. Maintenance of books and records by sponsors; examination by Commissioner; reports of examinations; payment of expenses of examinations.](#33-35-15)
+- [O.C.G.A. § 33-35-16. Annual filing of information by sponsors.](#33-35-16)
+- [O.C.G.A. § 33-35-17. Conduct of hearings and proceedings.](#33-35-17)
+- [O.C.G.A. § 33-35-18. Issuance of injunctions against transaction of business by plans; appointment of receivers; institution of criminal proceedings.](#33-35-18)
+- [O.C.G.A. § 33-35-19. Venue of actions against sponsors.](#33-35-19)
+- [O.C.G.A. § 33-35-20. \[Reserved\] Promulgation of rules and regulations by Commissioner.](#33-35-20)
+- [O.C.G.A. § 33-35-21. Applicability of chapter generally.](#33-35-21)
+- [O.C.G.A. § 33-35-22. Applicability of chapter to other insurers.](#33-35-22)
+- [O.C.G.A. § 33-35-23. Applicability of Chapter 6 of title.](#33-35-23)
+
+<!-- section us-ga/statutes/33/33-35-1 -->
+<a name="33-35-1"></a>
+
+## O.C.G.A. § 33-35-1. Purposes of chapter; legislative findings of fact.
+
+<sub>[us-ga/statutes/33/33-35-1](#33-35-1)</sub>
+
+(a) The purposes of this chapter are to provide for the registration of prepaid legal services plans, to promote access to quality legal services at the lowest possible price, and to regulate the development and operation of prepaid legal services plans; and it is the intention of the General Assembly that this chapter be interpreted as liberally as necessary to accomplish these purposes.
+
+(b) The General Assembly finds that insurers authorized to transact casualty, life, or accident and sickness insurance in this state are authorized to write policies for prepaid legal services. The General Assembly further finds that there exists no other specific framework within the insurance laws of this state designed to regulate prepaid legal services. Because of the interest of the state in the controlled development of new methods for providing legal services, exertion of the state’s power is necessary for the protection of its citizens.
+
+*History:* Code 1933, § 56-3501, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 1; Ga. L. 1990, p. 8, § 33; Ga. L. 2019, p. 386, § 117/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-2 -->
+<a name="33-35-2"></a>
+
+## O.C.G.A. § 33-35-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-35-2](#33-35-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Advertising” means any communication, other than a solicitation, as defined in paragraph (5) of this Code section, to the public or any segment of the public by means of radio, television, newspaper, magazine, periodical, brochure, pamphlet, circular, or any other means, the apparent purpose or reasonable effect of which would be to convey information purporting to relate to or describe legal rights, legal services, attorneys, or prepaid legal services plans.
+
+(2) “Insurer” means an insurer authorized to transact casualty, life, or accident and sickness insurance in this state.
+
+(3) “Legal services” means any services normally provided by an attorney as well as the payment of court costs and related expenses incurred in the exercise of any right, but not including the payment of fines, penalties, judgments, or assessments.
+
+(4) “Prepaid legal services plan” or “plan” means any arrangement whereby responsibility is undertaken to provide, arrange for, pay for, or reimburse any part of the cost of any legal services for a consideration consisting in part of prepaid or periodic charges or dues.
+
+(5) “Solicitation” means any written or oral communication in person or by means of telephone, radio, television, newspaper, magazine, periodical, brochure, circular, or otherwise of any offer of coverage in a prepaid legal services plan, any invitation or request to enroll in a prepaid legal services plan, any attempt to obtain consideration for the coverage of a prepaid legal services plan, or any other device, the apparent purpose or reasonable effect of which would be to induce the recipient of such communication to enroll in or pay any consideration for the coverage provided by a prepaid legal services plan.
+
+(6) “Sponsor” means any person, group, or fraternal or benevolent organization, including but not limited to insurers; corporations; partnerships; trusts; labor, craft, or other unions; or other entities which establish or operate prepaid legal services plans.
+
+(7) “Subscriber” means any person who has been enrolled in a prepaid legal services plan and is entitled to receive the benefits provided in the plan.
+
+(8) “Subscription contract” means any contract signed by an authorized representative of a prepaid legal services plan and an individual or an authorized representative of his group or employer or labor union or other entity with which he is affiliated under which the individual becomes a subscriber to the plan.
+
+*History:* Code 1933, § 56-3503, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 2; Ga. L. 1990, p. 8, § 33; Ga. L. 2019, p. 386, § 118/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-3 -->
+<a name="33-35-3"></a>
+
+## O.C.G.A. § 33-35-3. Benefits excluded from chapter application.
+
+<sub>[us-ga/statutes/33/33-35-3](#33-35-3)</sub>
+
+This chapter shall not apply to the benefits available under automobile club membership contracts and automobile liability insurance policies which supply limited legal services or reimbursement for legal services in automobile related matters under certificates of authority issued by the Commissioner, to any legal aid or other legal services program for the indigent, or to any employer-employee legal services plan which is excluded from this chapter by the federal Employee Retirement Income Security Act of 1974.
+
+*History:* Code 1933, § 56-3503, enacted by Ga. L. 1975, p. 1268, § 1.
+
+<!-- section us-ga/statutes/33/33-35-4 -->
+<a name="33-35-4"></a>
+
+## O.C.G.A. § 33-35-4. Licenses required for sponsors of prepaid legal services plans; license fee; endorsement of change of address on license; requirements as to applications for licenses generally.
+
+<sub>[us-ga/statutes/33/33-35-4](#33-35-4)</sub>
+
+(a) No person other than an insurer, as defined in paragraph (2) of Code Section 33-35-2, shall act as a sponsor or enter into any contract with an individual person or persons whereby such person or persons become subscribers to a prepaid legal services plan without first having obtained a license from the Commissioner to act as sponsor of prepaid legal services in this state.
+
+(b) The annual license fee shall be as provided in Code Section 33-8-1. The fee for the license shall be paid to the Commissioner for the use of the state on or before March 1 of each year.
+
+(c) Before any licensee changes his address, he shall return his license to the Commissioner who shall endorse the license, indicating the change.
+
+(d) The person to whom the license or the renewal of such license may be issued shall file sworn answers, subject to the penalties of perjury, to such interrogatories as the Commissioner may require. The Commissioner shall have authority at any time to require the applicant fully to disclose the identity of all stockholders, partners, officers, and employees; and he may in his discretion refuse to issue or renew a license in the name of any firm, partnership, or corporation if he is not satisfied that any officer, employee, stockholder, or partner of the firm, partnership, or corporation who may materially influence the applicant’s conduct meets the standards of this chapter.
+
+*History:* Code 1933, § 56-3504, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1990, p. 8, § 33; Ga. L. 1992, p. 2725, § 28.
+
+<!-- section us-ga/statutes/33/33-35-5 -->
+<a name="33-35-5"></a>
+
+## O.C.G.A. § 33-35-5. Procedure for issuance or denial of licenses generally; standards for issuance or renewal of licenses generally.
+
+<sub>[us-ga/statutes/33/33-35-5](#33-35-5)</sub>
+
+(a) Upon the filing of an application and the payment of the license fee, the Commissioner shall make an investigation of each applicant and shall issue a license if he finds the applicant is qualified in accordance with this chapter. If the Commissioner does not so find, he shall within 90 days after he has received such application notify the applicant and, at the request of the applicant, give the applicant a full hearing.
+
+(b) The Commissioner shall issue or renew a license as may be applied for when he is satisfied that the person to be licensed:
+
+(1) Is competent and trustworthy and intends to act in good faith as a sponsor of prepaid legal services plans in this state;
+
+(2) Has a good business reputation and has had experience, training, or education so as to be qualified to act as a sponsor of prepaid legal services plans; and
+
+(3) If a corporation, is a corporation incorporated under the laws of this state or a foreign corporation authorized to transact business in this state.
+
+*History:* Code 1933, § 56-3505, enacted by Ga. L. 1975, p. 1268, § 1.
+
+<!-- section us-ga/statutes/33/33-35-6 -->
+<a name="33-35-6"></a>
+
+## O.C.G.A. § 33-35-6. Minimum capital, surplus, and bond requirements.
+
+<sub>[us-ga/statutes/33/33-35-6](#33-35-6)</sub>
+
+No license or renewal license under this chapter shall be issued to a sponsor other than an insurer as defined in paragraph (2) of Code Section 33-35-2, unless such sponsor:
+
+(1) Shall possess as minimum capital and thereafter maintain a minimum balance of at least $5,000.00 in its capital accounts as shown in its annual report to the Commissioner; provided, however, that the Commissioner shall in his discretion require such higher amounts of capital as he deems necessary for the protection of the public;
+
+(2) Shall deposit with the Commissioner securities acceptable to the Commissioner in the amount of $25,000.00 or shall file with the Commissioner a bond to be approved by the Commissioner and made payable to the Commissioner or his successors in office, which bond is executed by such applicant as principal and by a corporate surety authorized to do business in this state in the penal sum of $25,000.00, conditioned that the sponsor will conduct his business in accordance with this chapter and the laws of this state and that the sponsor will properly account for all moneys collected in connection therewith. The bond shall remain in full force and effect until the surety is released from liability by the Commissioner or until the bond is canceled by the surety and the bond shall not be canceled or terminated unless prior to the cancellation or termination 30 days’ written notice is filed with the Commissioner; and
+
+(3) Shall maintain such minimum surplus as the Commissioner may require, which shall be at least 25 percent of its anticipated income over a two-year period calculated on the basis of estimates of premium writings for two-year and five-year periods which shall be filed with the Commissioner as a part of the sponsors’ rate filing required under Code Section 33-35-11.
+
+*History:* Code 1933, § 56-3512, enacted by Ga. L. 1975, p. 1268, § 1.
+
+<!-- section us-ga/statutes/33/33-35-7 -->
+<a name="33-35-7"></a>
+
+## O.C.G.A. § 33-35-7. Grounds and procedure for revocation, suspension, or refusal to renew licenses; imposition of probation or fine; review.
+
+<sub>[us-ga/statutes/33/33-35-7](#33-35-7)</sub>
+
+(a) The Commissioner may revoke, suspend, or refuse to renew the license of any sponsor when and if, after investigation, the Commissioner finds that:
+
+(1) Any license issued to the sponsor was obtained by fraud;
+
+(2) There was any misrepresentation in the application for the license;
+
+(3) The sponsor has otherwise shown itself untrustworthy or incompetent to act as a sponsor;
+
+(4) The sponsor has violated any of the provisions of this chapter or of the rules and regulations of the Commissioner;
+
+(5) The sponsor has misappropriated, converted, illegally withheld, or refused to pay over upon proper demand any moneys entrusted to the sponsor in its fiduciary capacity belonging to an insurer or insured; or
+
+(6) The sponsor is found to be in an unsound condition or in such condition as to render the future transaction of business in this state hazardous to the public.
+
+(b) Before the Commissioner shall revoke, suspend, or refuse to renew the license of any sponsor, he shall give to that person an opportunity to be heard fully and to introduce evidence in his behalf.
+
+(c) In lieu of revoking, suspending, or refusing to renew the license for any of the causes enumerated in subsection (a) of this Code section, after hearing as provided in this subsection the Commissioner may place the sponsor on probation for a period of time not to exceed one year or may fine the sponsor not more than $2,000.00 for each offense, or do both, when, in the Commissioner’s judgment he or she finds that the public interest would not be harmed by the continued operation of the sponsor. The amount of any penalty shall be paid by such sponsor to the Commissioner for the use of the state.
+
+(d) At any hearing provided by this Code section, the Commissioner shall have authority to administer oaths to witnesses. Anyone testifying falsely after having been administered the oath shall be subject to the penalty of perjury.
+
+(e) Any action of the Commissioner taken pursuant to this Code section shall be subject to such review as may be provided in Chapter 2 of this title.
+
+*History:* Code 1933, § 56-3506, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 2019, p. 386, § 119/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-8 -->
+<a name="33-35-8"></a>
+
+## O.C.G.A. § 33-35-8. Execution, contents, and filing of subscription contracts generally.
+
+<sub>[us-ga/statutes/33/33-35-8](#33-35-8)</sub>
+
+(a) Any sponsor of any prepaid legal services plan or authorized representative of any prepaid legal services plan may enter into a subscription contract with any person, with any person’s employer, or with any other person or group acting in his or its behalf under which a minimum of 80 percent of all individuals lawfully represented by such person or group become subscribers to the prepaid legal services plan; provided, however, that: (1) no subscription contract shall be written for a period longer than one year; and (2) in the case of subscription contracts issued to groups, no member of the group shall be bound by the subscription contract unless he indicates in writing to the group no earlier than ten days after the date on which he has received effective notice of the terms and benefits of the plan and of the intention of his group to contract for the plan that he does wish to become a subscriber and to be bound by the subscription contract. The notice received by the member shall contain without limitation the provisions itemized in subsection (b) of this Code section.
+
+(b) Every subscription contract shall be in writing and shall contain the following provisions:
+
+(1) A brief statement of the plan’s financial structure, including a statement of the amount of any premiums, charges, or dues to be charged or currently being charged and the manner in which such amount is to be paid;
+
+(2) A statement of the amount of benefits, reimbursement, or indemnity to be furnished to each subscriber and the period during which it will be furnished and, if there are exceptions, reductions, exclusions, limitations, or restrictions of such reimbursement or indemnity, a detailed statement of such exceptions, reductions, exclusions, limitations, or restrictions;
+
+(3) A statement of the terms and conditions upon which the subscription contract may be canceled or otherwise terminated by the sponsor or by the subscriber or by his employer or by his group; provided, however, that any cancellation or termination by the sponsor shall not become effective unless accomplished in accordance with Code Section 33-24-44;
+
+(4) A statement describing the applicability or nonapplicability of the benefits of the plan to the family dependents of the subscriber;
+
+(5) A statement of the period of grace which will be allowed the subscriber or his employer or group for making any payment due under the subscription contract, which period shall not be less than ten days;
+
+(6) A statement describing a procedure for settling disputes between or among the sponsor, participating or staff attorneys, and the subscribers;
+
+(7) A statement that the subscription contract includes the endorsements on the contract and attached papers, if any, and contains the entire contract; and
+
+(8) A statement that no statements by the subscriber or his employer or group in the application for the contract shall void the subscription contract or be used in any legal proceeding under the contract, unless such application or an exact copy of the application is included in or attached to such subscription contract.
+
+(c) If a prepaid legal services plan is sponsored by an insurer or is underwritten by an insurer pursuant to subsection (a) of Code Section 33-35-10, the subscription contract of the plan shall contain a provision which shall provide that nothing contained in the subscription contract shall interfere in any way with the right of any individual subscriber to retain any attorney of his free choice at the expense of the plan.
+
+(d) Every subscriber shall be furnished a copy of his subscription contract, and every employer or other group shall be furnished a copy of the subscription contract signed by it.
+
+(e) The sponsor shall be required to file every subscription contract and a copy of its underwriting rules with the Commissioner; also a copy of such subscription contract and underwriting rules shall be sent to the State Bar of Georgia by the sponsor. The filings with the Commissioner shall be deemed approved 90 days after the date the filing is received by the Commissioner, unless prior to the expiration of said 90 day period the Commissioner notifies the sponsor of the prepaid legal services plan in writing of the Commissioner’s disapproval. The Commissioner shall require that all subscription contracts shall be fair and reasonable and shall not approve any subscription contracts or underwriting rules that are unfair or inequitable or contrary to the public policy of this state or would, because the provisions are unclear or deceptively worded, encourage misrepresentation.
+
+*History:* Code 1933, § 56-3507, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-35-9 -->
+<a name="33-35-9"></a>
+
+## O.C.G.A. § 33-35-9. Sale of subscription contracts.
+
+<sub>[us-ga/statutes/33/33-35-9](#33-35-9)</sub>
+
+(a) Nothing contained in this Code section shall be deemed to prohibit an insurer authorized to transact casualty, life, or accident and sickness insurance in this state from selling or offering for sale in this state individually underwritten and individually issued policies of prepaid legal services insurance on policy forms which have been approved by the Commissioner pursuant to Chapter 9 of this title.
+
+(b) This Code section shall not apply to any subscription contracts negotiated and issued in accordance with Section 302C of the Labor Management Relations Act of 1947 (87 Stat. 314, 29 U.S.C.A. Section 186(c)(8)).
+
+(c) This Code section shall not apply in the event that prior to April 1, 1976, legal services plans’ coverages are mandated by any applicable state or federal laws or court decisions.
+
+*History:* Code 1933, § 56-3522, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 3; Ga. L. 2019, p. 386, § 120/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-10 -->
+<a name="33-35-10"></a>
+
+## O.C.G.A. § 33-35-10. Powers of sponsors to contract for provision of legal and administrative services.
+
+<sub>[us-ga/statutes/33/33-35-10](#33-35-10)</sub>
+
+(a)
+
+(1) The sponsor of any prepaid legal services plan or authorized representative of the plan may contract with any company licensed to transact casualty, life, or accident and sickness insurance in this state under which contracts the company agrees for a consideration consisting of a specified premium to assume the monetary obligations of the plan to provide or pay for the legal services covered by the subscription contracts issued under such plan upon the failure of the plan itself to meet such obligations within a specified period. The duration of the contract shall not be longer than three years and each contract shall be filed with and subject to the approval of the Commissioner for the fairness of its terms and premiums. The contracts shall be deemed to be approved 90 days after the date of filing with the Commissioner, unless prior to the expiration of such 90 day period the Commissioner notifies the sponsor of the prepaid legal services plan in writing of the Commissioner’s disapproval.
+
+(2) Any sponsor entering into such contracts shall fairly disclose to all subscribers affected by them the nature and extent of the extra protection provided by them. Any plan having lawful access to any other source of funds besides the premiums collected, which may be used to meet the obligations of the plan under its subscription contracts, shall make similar fair disclosure to affected subscribers.
+
+(3) Any sponsor which seeks to limit its liability under its subscription contracts to the total of funds collected in premiums from subscribers shall state such limitation clearly and prominently in all subscription contracts.
+
+(b) Any sponsor of any prepaid legal services plan or authorized representative of the plan may contract with any person to provide administrative services necessary to the administration of the plan and the subscription contracts issued under such plan. The duration of the contracts shall not be longer than three years, and each contract shall be filed with and subject to the approval of the Commissioner as to the fairness of its terms. The contracts shall be deemed to be approved 90 days after the date of filing with the Commissioner, unless prior to the expiration of the 90 day period the Commissioner notifies the sponsor of the prepaid legal services plan in writing of the Commissioner’s disapproval.
+
+*History:* Code 1933, § 56-3508, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 4; Ga. L. 1990, p. 8, § 33; Ga. L. 2019, p. 386, § 121/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-11 -->
+<a name="33-35-11"></a>
+
+## O.C.G.A. § 33-35-11. Submission to Commissioner of underwriting rules and rates, premiums, or fees; approval or disapproval.
+
+<sub>[us-ga/statutes/33/33-35-11](#33-35-11)</sub>
+
+(a) No sponsor of any prepaid legal services plan or authorized representative of the plan shall enter into any contract with subscribers unless and until the sponsor has filed with the Commissioner a copy of its underwriting rules and a full schedule of the rates, premiums, or membership fees to be charged to the subscribers. These filings shall be deemed to be approved by the Commissioner 90 days after the date of filing with the Commissioner, unless prior to the expiration of the 90 day period the Commissioner notifies the sponsor of the prepaid legal services plan in writing of the Commissioner’s disapproval.
+
+(b) In considering whether or not to approve a given rate schedule, the Commissioner shall consider the following factors:
+
+(1) Whether the rates are adequate to ensure that all the benefits contracted for will be supplied;
+
+(2) Whether the rates are excessive;
+
+(3) Whether the rates are unfairly discriminatory; and
+
+(4) Whether the rates are otherwise contrary to the laws or public policies of this state.
+
+(c) Insurers authorized to transact casualty, life, or accident and sickness insurance in this state shall be required to comply with the requirements of this Code section if they sell or offer for sale policies of prepaid legal services insurance in this state or if they underwrite prepaid legal services plans of sponsors licensed to operate prepaid legal services plans in this state; provided, however, that nothing contained in this Code section shall be deemed to relieve any insurer authorized to transact casualty, life, or accident and sickness insurance in this state from complying with the requirements of this title and the laws of this state.
+
+*History:* Code 1933, § 56-3509, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 5; Ga. L. 1990, p. 8, § 33; Ga. L. 1992, p. 6, § 33; Ga. L. 2019, p. 386, § 122/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-12 -->
+<a name="33-35-12"></a>
+
+## O.C.G.A. § 33-35-12. Standards for advertising and solicitation.
+
+<sub>[us-ga/statutes/33/33-35-12](#33-35-12)</sub>
+
+All advertising and solicitation concerning prepaid legal services plans shall be conducted in a simple, dignified manner. Every item of advertising or solicitation shall conform with the following standards:
+
+(1) The form and content of any advertisement or solicitation shall be accurate and shall be sufficiently complete and clear to avoid deception or the capacity or tendency to mislead or deceive. Whether an advertisement has a capacity or tendency to mislead or deceive shall be determined by the Commissioner from the overall impression that the advertisement may be reasonably expected to create upon a person of average education or intelligence within the segment of the public to which it is directed or within a segment of the public to which such advertisement may be reasonably calculated to reach;
+
+(2) All advertisements and solicitations shall be truthful and not misleading in fact or in implication. Words or phrases, the meaning of which is clear only by implications or by familiarity with insurance terminology, shall not be used;
+
+(3) Advertising and solicitation which include references to the legal rights or remedies of citizens shall be legally accurate;
+
+(4) Advertising and solicitation which include references to the particular characteristics of one or more sponsors or prepaid legal services plans or which compare one or more sponsors or prepaid legal services plans shall be truthful and not misleading; and
+
+(5) No advertising or solicitation shall contain the name, address, telephone number, or any other identifying information about any attorney; and no such advertising or solicitation shall extol the alleged virtues or qualifications or point out the alleged shortcomings of any attorney, whether named or not; provided, however, that communications directed solely to existing subscribers of prepaid legal services plans which restrict their benefits to services rendered by attorneys preselected by the plan may include the names, addresses, and telephone numbers of participating attorneys.
+
+*History:* Code 1933, § 56-3510, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1990, p. 8, § 33.
+
+<!-- section us-ga/statutes/33/33-35-13 -->
+<a name="33-35-13"></a>
+
+## O.C.G.A. § 33-35-13. Investment of funds of plans.
+
+<sub>[us-ga/statutes/33/33-35-13](#33-35-13)</sub>
+
+A sponsor shall invest the funds of a prepaid legal services plan only in such investments as are authorized by the laws of this state for the investment of assets of insurance companies and subject to the limitations placed on the investments.
+
+*History:* Code 1933, § 56-3520, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 6; Ga. L. 2019, p. 386, § 123/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-14 -->
+<a name="33-35-14"></a>
+
+## O.C.G.A. § 33-35-14. Administration of deposits of plans.
+
+<sub>[us-ga/statutes/33/33-35-14](#33-35-14)</sub>
+
+Any deposits of a sponsor of a prepaid legal services plan deposited with the Commissioner pursuant to this chapter shall be administered by the Commissioner in accordance with Chapter 12 of this title as though deposited by a domestic casualty, life, or accident and sickness insurer authorized to transact insurance in this state.
+
+*History:* Code 1933, § 56-3521, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 7; Ga. L. 2019, p. 386, § 124/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-15 -->
+<a name="33-35-15"></a>
+
+## O.C.G.A. § 33-35-15. Maintenance of books and records by sponsors; examination by Commissioner; reports of examinations; payment of expenses of examinations.
+
+<sub>[us-ga/statutes/33/33-35-15](#33-35-15)</sub>
+
+(a) The Commissioner shall require every sponsor of a prepaid legal services plan to retain at the address shown on its license the plan related books, records, accounts, and vouchers for a term of three years beginning immediately after the completion of the transaction and shall require that they be kept in such manner that the Commissioner or his authorized representatives may readily verify its annual statements and determine whether the plan and the sponsor are in compliance with the law.
+
+(b) The Commissioner or his designee shall at least every three years visit each sponsor of a prepaid legal services plan and examine into such of its affairs as relate to the business of operating the plan. The Commissioner shall have free access to all plan related books, records, accounts, and vouchers of the plan and may summon and examine under oath officers, trustees, agents, and employees of the plan and any other persons regarding the affairs and condition of the plan; provided, however, that no written or oral information need be supplied under this or any other subsection of this chapter in violation of the attorney-client privilege as it is construed by the courts of this state.
+
+(c) Every sponsor of a plan being examined and its officers, employees, and representatives shall produce and make freely accessible to the Commissioner the accounts, records, documents, and files in its possession or control relating to the subject of the examination. The officers, employees, and representatives shall facilitate such examination and aid the examiners as far as it is in their power in making the examination.
+
+(d)
+
+(1) The Commissioner shall make a full written report of each examination made by him containing only facts ascertained from the accounts, records, and documents examined and from the sworn testimony of witnesses.
+
+(2) The report shall be certified by the Commissioner or by the examiner in charge of the examination and when so certified, after filing as provided in paragraph (3) of this subsection, shall be admissible in evidence in any proceeding brought by the Commissioner against the sponsor of the plan examined or any officer or agent of such sponsor and shall be prima-facie evidence of the facts stated in the report.
+
+(3) The Commissioner shall furnish a copy of the proposed report to the sponsor of the plan examined not less than 20 days prior to filing the report. If the plan so requests in writing within the 20 day period or such longer period as the Commissioner may grant, the Commissioner shall grant a hearing with respect to the report and shall not file the report until after the hearing and such modifications have been made in the report as the Commissioner may deem proper.
+
+(4) The Commissioner may withhold from public inspection the report of any examination or investigation for so long as he deems it to be in the public interest or necessary to protect the plan examined from unwarranted injury.
+
+(5) After the report has been filed, the Commissioner may publish the report or the results of the report in one or more newspapers published in this state if he should deem it to be in the public interest.
+
+(e) The sponsor of the plan so examined shall pay at the direction of the Commissioner all the actual travel and living expenses of the examination. When the examination is made by an examiner who is not a regular employee of the department, the sponsor examined shall pay the proper charges for the services of the examiner and his assistants in an amount approved by the Commissioner. A consolidated account for the examination shall be filed by the examiner with the Commissioner. No sponsor or other entity shall pay and no examiner shall accept any additional emolument on account of any examination. When the examination is conducted in whole or in part by regular salaried employees of the department, payment for the services and proper expenses shall be made by the sponsor examined to the Commissioner; and the payment shall be deposited with the Office of the State Treasurer.
+
+*History:* Code 1933, § 56-3514, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1990, p. 8, § 33; Ga. L. 1993, p. 1402, § 18; Ga. L. 2010, p. 863, § 2/SB 296.
+
+<!-- section us-ga/statutes/33/33-35-16 -->
+<a name="33-35-16"></a>
+
+## O.C.G.A. § 33-35-16. Annual filing of information by sponsors.
+
+<sub>[us-ga/statutes/33/33-35-16](#33-35-16)</sub>
+
+Every sponsor of a prepaid legal services plan shall annually on or before March 1 file in the office of the Commissioner the following items:
+
+(1) A statement verified by at least two of its principal officers or trustees showing the financial condition of the plan on December 31 of the preceding year, which statement shall be in such form and shall contain such matters as the Commissioner shall prescribe. A copy of such statement shall also be sent to each subscriber to the plan on or before March 31 unless such sponsor is an insurer as defined in Code Section 33-35-2 whose annual report of its affairs and operations has been filed with the Commissioner in accordance with Code Section 33-3-21;
+
+(2) A statistical summary listing the numbers and types of claims paid and the average dollar amount of each type of claim;
+
+(3) A list of the groups currently subscribing to the plan;
+
+(4) A statement of the name, organizational form, and principal place of business of the plan and the name, organizational form, and principal place of business of the sponsor of the plan;
+
+(5) Copies of all advertising or solicitation material which the plan is using; and
+
+(6) Such other pertinent and relevant information as the Commissioner may reasonably require for the proper administration of this chapter; provided, however, that all information furnished under this paragraph shall be kept confidential by the Commissioner and shall not be made public by the Commissioner or any other person without the prior written consent of the sponsor or insurer to which it pertains, unless the Commissioner, after giving the sponsor or insurer who would be affected by the information notice and opportunity to be heard, determines that the interests of the subscribers, policyholders, or the public will be served by the publication of the information, in which event he may publish all or any part thereof in such manner as he may deem appropriate except to the extent that it may be produced in any judicial or administrative proceeding and may be admissible in evidence therein.
+
+*History:* Code 1933, § 56-3513, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1985, p. 1087, § 5.
+
+<!-- section us-ga/statutes/33/33-35-17 -->
+<a name="33-35-17"></a>
+
+## O.C.G.A. § 33-35-17. Conduct of hearings and proceedings.
+
+<sub>[us-ga/statutes/33/33-35-17](#33-35-17)</sub>
+
+Except as otherwise provided in this chapter, all hearings and proceedings held under this chapter shall be conducted in accordance with Chapter 2 of this title and the Commissioner shall have all the powers granted to him in Chapter 2 of this title.
+
+*History:* Code 1933, § 56-3515, enacted by Ga. L. 1975, p. 1268, § 1.
+
+<!-- section us-ga/statutes/33/33-35-18 -->
+<a name="33-35-18"></a>
+
+## O.C.G.A. § 33-35-18. Issuance of injunctions against transaction of business by plans; appointment of receivers; institution of criminal proceedings.
+
+<sub>[us-ga/statutes/33/33-35-18](#33-35-18)</sub>
+
+If the Commissioner finds that any prepaid legal services plan or its sponsor: (1) has failed to comply with any provision of this chapter; (2) is fraudulently operated; (3) is in such condition as to render further plan operations hazardous to the public interest or the interest of subscribers; (4) is financially unable to meet its obligations and claims as they come due; or (5) has violated any other law, he may apply to the Superior Court of Fulton County for an injunction. The court may immediately issue a temporary injunction restraining the transaction of any business by the plan; and it may after a full hearing make the injunction permanent and appoint one or more receivers to take possession of the books, papers, moneys, and other assets of the plan to settle its affairs and distribute its funds to those entitled to such funds, subject to such rules and orders as the court may prescribe. If it appears that a crime has been committed in connection with the sale, advertisement, administration, or management of any prepaid legal services plan, the Attorney General of this state may pursue the appropriate criminal action.
+
+*History:* Code 1933, § 56-3516, enacted by Ga. L. 1975, p. 1268, § 1.
+
+<!-- section us-ga/statutes/33/33-35-19 -->
+<a name="33-35-19"></a>
+
+## O.C.G.A. § 33-35-19. Venue of actions against sponsors.
+
+<sub>[us-ga/statutes/33/33-35-19](#33-35-19)</sub>
+
+The venue provisions applicable to insurers under Chapter 4 of this title shall apply to sponsors as defined in paragraph (6) of Code Section 33-35-2.
+
+*History:* Code 1933, § 56-3517, enacted by Ga. L. 1975, p. 1268, § 1.
+
+<!-- section us-ga/statutes/33/33-35-20 -->
+<a name="33-35-20"></a>
+
+## O.C.G.A. § 33-35-20. [Reserved] Promulgation of rules and regulations by Commissioner.
+
+<sub>[us-ga/statutes/33/33-35-20](#33-35-20)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 1975, p. 1268, § 1; repealed by Ga. L. 2019, p. 386, § 125/SB 133, effective July 1, 2019.
+
+<!-- section us-ga/statutes/33/33-35-21 -->
+<a name="33-35-21"></a>
+
+## O.C.G.A. § 33-35-21. Applicability of chapter generally.
+
+<sub>[us-ga/statutes/33/33-35-21](#33-35-21)</sub>
+
+This chapter shall apply to all persons, groups, or fraternal or benevolent organizations, including but not limited to insurers; corporations; partnerships; trusts; labor, craft, or other unions; or any other entities who propose to operate or are operating or participating in the operation of a prepaid legal services plan as such plan is defined in paragraph (4) of Code Section 33-35-2.
+
+*History:* Code 1933, § 56-3502, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1990, p. 8, § 33.
+
+<!-- section us-ga/statutes/33/33-35-22 -->
+<a name="33-35-22"></a>
+
+## O.C.G.A. § 33-35-22. Applicability of chapter to other insurers.
+
+<sub>[us-ga/statutes/33/33-35-22](#33-35-22)</sub>
+
+All insurers authorized to transact casualty, life, or accident and sickness insurance in this state which is authorized to issue policies of prepaid legal services insurance in this state shall be required to meet all the requirements of this chapter unless specifically excepted from the requirements by this chapter, provided that nothing contained in this chapter shall be deemed to relieve the obligations of an insurer authorized to transact casualty, life, or accident and sickness insurance in this state from complying with any other applicable requirements of this title and any other applicable laws of this state.
+
+*History:* Code 1933, § 56-3519, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 1983, p. 748, § 8; Ga. L. 2019, p. 386, § 126/SB 133.
+
+<!-- section us-ga/statutes/33/33-35-23 -->
+<a name="33-35-23"></a>
+
+## O.C.G.A. § 33-35-23. Applicability of Chapter 6 of title.
+
+<sub>[us-ga/statutes/33/33-35-23](#33-35-23)</sub>
+
+Chapter 6 of this title, applicable to insurers, shall apply to sponsors as defined in paragraph (6) of Code Section 33-35-2; and, for the purpose of determining whether a violation of Chapter 6 of this title has occurred, a subscriber, as defined in paragraph (7) of Code Section 33-35-2, shall be deemed to be an insured or a policyholder as used in Chapter 6 of this title, whichever is applicable.
+
+*History:* Code 1933, § 56-3511, enacted by Ga. L. 1975, p. 1268, § 1; Ga. L. 2005, p. 60, § 33/HB 95.

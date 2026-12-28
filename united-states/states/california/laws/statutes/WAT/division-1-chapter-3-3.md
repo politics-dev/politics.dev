@@ -1,0 +1,91 @@
+---
+code: us-ca/statutes/WAT
+place: us-ca
+title: "Water Code"
+chapter: "Division 1, Chapter 3.3"
+sections: 3
+words: 950
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 1, Chapter 3.3
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Water Code](README.md) › **Division 1, Chapter 3.3**
+
+3 sections, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Water Code § 365. (a) The Legislature finds and declares that this chapter furthers important state policies of encouraging …](#365)
+- [Cal. Water Code § 366. (a) During periods described in subdivision (a) of Section 367, excessive water use is prohibited by a …](#366)
+- [Cal. Water Code § 367. (a) This chapter applies only as follows:](#367)
+
+<!-- section us-ca/statutes/WAT/365 -->
+<a name="365"></a>
+
+## Cal. Water Code § 365
+
+<sub>[us-ca/statutes/WAT/365](#365) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=365.)</sub>
+
+(a) The Legislature finds and declares that this chapter furthers important state policies of encouraging water conservation and protecting water resources in the interest of the people and for the public welfare.
+
+(b) For the purposes of this chapter, “urban retail water supplier” has the same meaning as provided in Section 10608.12.
+
+<!-- section us-ca/statutes/WAT/366 -->
+<a name="366"></a>
+
+## Cal. Water Code § 366
+
+<sub>[us-ca/statutes/WAT/366](#366) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=366.)</sub>
+
+(a) During periods described in subdivision (a) of Section 367, excessive water use is prohibited by a residential customer in a single-family residence or by a customer in a multiunit housing complex in which each unit is individually metered or submetered by the urban retail water supplier.
+
+(b) Each urban retail water supplier shall establish a method to identify and discourage excessive water use, through one of the following options:
+
+(1) Establishing a rate structure, subject to applicable constitutional and statutory limitations, that includes block tiers, water budgets, or rate surcharges over and above base rates for excessive water use by a residential water customer.
+
+(2) (A) Establishing an excessive water use ordinance, rule, or tariff condition, or amending an existing ordinance, rule, or tariff condition, that includes a definition of or a procedure to identify and address excessive water use by metered single-family residential customers and customers in multiunit housing complexes in which each unit is individually metered or submetered and may include a process to issue written warnings to a customer and perform a site audit of customer water usage prior to deeming the customer in violation.
+
+(B) For the purposes of subparagraph (A), excessive water use shall be measured in terms of either gallons or hundreds of cubic feet of water used during the urban retail water supplier’s regular billing cycle. In establishing the definition of excessive use, the urban retail water supplier may consider factors that include, but are not limited to, all of the following:
+
+(i) Average daily use.
+
+(ii) Full-time occupancy of households.
+
+(iii) Amount of landscaped land on a property.
+
+(iv) Rate of evapotranspiration.
+
+(v) Seasonal weather changes.
+
+(C) (i) A violation of an excessive use ordinance, rule, or tariff condition established pursuant to subparagraph (A) shall result in an infraction or administrative civil penalty. The penalty for a violation may be based on conditions identified by the urban retail water supplier and may include, but is not limited to, a fine of up to five hundred dollars ($500) for each hundred cubic feet of water, or 748 gallons, used above the excessive water use threshold established by the urban retail water supplier in a billing cycle.
+
+(ii) Any fine imposed pursuant to this subparagraph shall be added to the customer’s water bill and is due and payable with that water bill.
+
+(iii) Each urban retail water supplier shall have a process for nonpayment of the fine, which shall be consistent with due process and reasonably similar to the water supplier’s existing process for nonpayment of a water bill.
+
+(D) (i) Consistent with due process, an urban retail water supplier shall establish a process and conditions for the appeal of a fine imposed pursuant to subparagraph (C) whereby the customer may contest the imposition of the fine for excessive water use.
+
+(ii) As part of the appeal process, the customer shall be provided with an opportunity to provide evidence that there was no excessive water use or of a bona fide reason for the excessive water use, including evidence of a water leak, a medical reason, or any other reasonable justification for the water use, as determined by the urban retail water supplier.
+
+(iii) As part of the appeal process, the urban retail water supplier shall provide documentation demonstrating the excessive water use.
+
+(c) (1) The provisions of subdivision (b) do not apply to an urban retail water supplier that is not fully metered in accordance with Section 527. An urban retail water supplier shall comply with the provisions of subdivision (b) when all of the water supplier’s residential water service connections are being billed based on metered water usage.
+
+(2) An urban retail water supplier that is not fully metered shall prohibit water use practices by an ordinance, resolution, rule, or tariff condition that imposes penalties for prohibited uses of water supplied by the water supplier. The urban retail water supplier may include a process to issue written warnings prior to imposing penalties as well as increased penalty amounts for successive violations.
+
+<!-- section us-ca/statutes/WAT/367 -->
+<a name="367"></a>
+
+## Cal. Water Code § 367
+
+<sub>[us-ca/statutes/WAT/367](#367) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=367.)</sub>
+
+(a) This chapter applies only as follows:
+
+(1) During a period for which the Governor has issued a proclamation of a state of emergency under the California Emergency Services Act (Chapter 7 (commencing with Section 8550) of Division 1 of Title 2 of the Government Code) based on statewide drought conditions to an urban retail water supplier that has moved to a stage of action in response to a local water supply shortage condition under the water supplier’s contingency plan pursuant to paragraph (1) of subdivision (a) of Section 10632 that requires mandatory water use reductions.
+
+(2) To an urban retail water supplier during a period in which the water supplier has moved to a stage of action in response to a local water supply shortage condition under the water supplier’s contingency plan pursuant to paragraph (1) of subdivision (a) of Section 10632 that requires mandatory water use reductions.
+
+(3) To an urban retail water supplier affected during a period for which the Governor has issued a proclamation of a state of emergency under the California Emergency Services Act (Chapter 7 (commencing with Section 8550) of Division 1 of Title 2 of the Government Code) based on local drought conditions.
+
+(b) The provisions of this chapter are in addition to, and do not supersede or limit, any other measures or remedies implemented by an urban retail water supplier.

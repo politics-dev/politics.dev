@@ -1,0 +1,457 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 45. Continuing Care Providers and Facilities"
+sections: 15
+words: 7223
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 45. Continuing Care Providers and Facilities
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 45. Continuing Care Providers and Facilities**
+
+15 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-45-1. Definitions.](#33-45-1)
+- [O.C.G.A. § 33-45-2. Use of powers; providers or facilities charging an entrance fee.](#33-45-2)
+- [O.C.G.A. § 33-45-3. Certificate of authority required for operation of life plan communities.](#33-45-3)
+- [O.C.G.A. § 33-45-4. Administration by Insurance Department.](#33-45-4)
+- [O.C.G.A. § 33-45-5. Application for approval or renewal of certificate of authority.](#33-45-5)
+- [O.C.G.A. § 33-45-6. Annual revised disclosure statement; statement to be made available to all residents of facility; submission of other necessary information as determined by Commissioner.](#33-45-6)
+- [O.C.G.A. § 33-45-7. Requirements for continuing care agreements, addenda, and amendments.](#33-45-7)
+- [O.C.G.A. § 33-45-7.1. Provider authorized to offer continuing care when resident purchases resident owned living unit.](#33-45-7.1)
+- [O.C.G.A. § 33-45-8. Portion of entrance fee paid by resident to be held in escrow account.](#33-45-8)
+- [O.C.G.A. § 33-45-9. Provisions of this chapter not subject to waiver.](#33-45-9)
+- [O.C.G.A. § 33-45-10. Information disclosure requirements.](#33-45-10)
+- [O.C.G.A. § 33-45-11. Maintaining financial reserves; requirements.](#33-45-11)
+- [O.C.G.A. § 33-45-12. Actions for recovery of damages and attorney’s fees.](#33-45-12)
+- [O.C.G.A. § 33-45-13. Penalties for violation of chapter provisions; department authorized to take remedial action, including suspension and revocation of certificate of authority.](#33-45-13)
+- [O.C.G.A. § 33-45-14. Period of applicability of chapter.](#33-45-14)
+
+<!-- section us-ga/statutes/33/33-45-1 -->
+<a name="33-45-1"></a>
+
+## O.C.G.A. § 33-45-1. Definitions.
+
+<sub>[us-ga/statutes/33/33-45-1](#33-45-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Continuing care” means furnishing pursuant to a continuing care agreement:
+
+(A) Lodging that is not:
+
+(i) In a skilled nursing facility, as such term is defined in Code Section 31-6-2;
+
+(ii) An intermediate care facility, as such term is defined in Code Section 31-6-2;
+
+(iii) An assisted living community, as such term is defined in Code Section 31-7-12.2; or
+
+(iv) A personal care home, as such term is defined in Code Section 31-7-12;
+
+(B) Food; and
+
+(C) Nursing care provided in a facility or in another setting designated by the agreement for continuing care to an individual not related by consanguinity or affinity to the provider furnishing such care upon payment of an entrance fee including skilled or intermediate nursing services and, at the discretion of the continuing care provider, personal care services including, without limitation, assisted living care services designated by the continuing care agreement, including such services being provided pursuant to a contract to ensure the availability of such services to an individual not related by consanguinity or affinity to the provider furnishing such care upon payment of an entrance fee.
+
+Such term shall not include continuing care at home.
+
+(2) “Continuing care agreement” means a contract or agreement to provide continuing care, continuing care at home, or limited continuing care. Continuing care agreements include agreements to provide care for any duration, including agreements that are terminable by either party.
+
+(3) “Continuing care at home” means the furnishing of services pursuant to a continuing care agreement at a location other than at a facility and which includes the obligation to provide nursing care, assisted living care, or personal care home services. A continuing care at home agreement may, but is not required to, include an obligation to provide food.
+
+(4) “Entrance fee” means an initial or deferred payment of a sum of money or property made as full or partial payment to assure the resident continuing care, limited continuing care, or continuing care upon the purchase of a resident owned living unit; provided, however, that any such initial or deferred payment which is greater than or equal to 12 times the monthly care fee shall be presumed to be an entrance fee so long as such payment is intended to be a full or partial payment to assure the resident lodging in a residential unit. An accommodation fee, admission fee, or other fee of similar form and application greater than or equal to 12 times the monthly care fee shall be considered to be an entrance fee. Such term shall not include any portion of the purchase or sale of a resident owned living unit.
+
+(5) “Facility” means a place which is owned or operated by a provider and provides continuing care or limited continuing care. Such term includes a facility which contains resident owned living units.
+
+(6) “Licensed” means that the provider has obtained a certificate of authority from the department.
+
+(7) “Life plan community” means a licensed provider furnishing continuing care or limited continuing care which has been issued a certificate of authority pursuant to this chapter.
+
+(8) “Limited continuing care” means furnishing pursuant to a continuing care agreement:
+
+(A) Lodging that is not:
+
+(i) In a skilled nursing facility, as such term is defined in Code Section 31-6-2;
+
+(ii) An intermediate care facility, as such term is defined in Code Section 31-6-2;
+
+(iii) An assisted living community, as such term is defined in Code Section 31-7-12.2; or
+
+(iv) A personal care home, as such term is defined in Code Section 31-7-12;
+
+(B) Food; and
+
+(C) Personal services, whether such personal services are provided in a facility such as a personal care home or an assisted living community or in another setting designated by the continuing care agreement, to an individual not related by consanguinity or affinity to the provider furnishing such care upon payment of an entrance fee.
+
+Such term shall not include continuing care at home.
+
+(9) “Monthly care fee” means the fee charged to a resident for continuing care or limited continuing care on a monthly or periodic basis. Monthly care fees may be increased by the provider to provide care to the resident as outlined in the continuing care agreement. Periodic fee payments or other prepayments shall not be monthly care fees.
+
+(10) “Nursing care” means services which are provided to residents of skilled nursing facilities or intermediate care facilities.
+
+(11) “Personal services” means, but is not limited to, such services as individual assistance with eating, bathing, grooming, dressing, ambulation, and housekeeping; supervision of self-administered medication; arrangement for or provision of social and leisure services; arrangement for appropriate medical, dental, nursing, or mental health services; and other similar services which the department may define. Personal services may be provided at a facility or at a home on or off site of a facility. Personal services shall not be construed to mean the provision of medical, nursing, dental, or mental health services. Personal services provided, if any, shall be designated in the continuing care agreement.
+
+(12) “Provider” means the owner or operator, whether a natural person, partnership, or other unincorporated association, however organized, trust, or corporation, of an institution, building, residence, or other place, whether operated for profit or not, which owner or operator undertakes to provide continuing care, limited continuing care, or continuing care at home for a fixed or variable fee, or for any other remuneration of any type for the period of care, payable in a lump sum or lump sum and monthly maintenance charges or in installments.
+
+(13) “Resident” means a purchaser of or a nominee of or a subscriber to a continuing care agreement. Such an agreement may permit a resident to live at a home on or off site of a facility but shall not be construed to give the resident a part ownership of the facility in which the resident is to reside unless expressly provided for in the agreement.
+
+(14) “Resident owned living unit” means a residence or apartment, the purchase or sale of which is not included in an entrance fee, which is a component part of a facility and in which the resident has an individual real property ownership interest.
+
+(15) “Residential unit” means a residence or apartment in which a resident lives that is not a skilled nursing facility as defined in Code Section 31-6-2, an intermediate care facility as defined in Code Section 31-6-2, an assisted living community as defined in Code Section 31-7-12.2, or a personal care home as defined in Code Section 31-7-12.
+
+*History:* Code 1981, § 33-45-1 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2014, p. 375, § 1/SB 304; Ga. L. 2015, p. 5, § 33/HB 90; Ga. L. 2015, p. 581, § 1/SB 111; Ga. L. 2019, p. 945, § 4/HB 300.
+
+<!-- section us-ga/statutes/33/33-45-2 -->
+<a name="33-45-2"></a>
+
+## O.C.G.A. § 33-45-2. Use of powers; providers or facilities charging an entrance fee.
+
+<sub>[us-ga/statutes/33/33-45-2](#33-45-2)</sub>
+
+(a) For the purpose of enforcing the requirements of this chapter, the Commissioner and the department shall be authorized to use the powers granted in Chapters 1 and 2 of this title.
+
+(b) A provider or facility which charges a resident an entrance fee for lodging in a residential unit and provides limited continuing care shall not call itself nor be considered a provider of continuing care, but such provider or facility shall otherwise be subject to the requirements imposed upon the providers and facilities regulated by this chapter; provided, however, that a facility that has received a certificate of authority and has been in conformance with the provisions of this chapter prior to July 1, 2011, may continue to call and present itself to the public as a provider of continuing care.
+
+*History:* Code 1981, § 33-45-2 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 2011, p. 315, § 1/SB 166.
+
+<!-- section us-ga/statutes/33/33-45-3 -->
+<a name="33-45-3"></a>
+
+## O.C.G.A. § 33-45-3. Certificate of authority required for operation of life plan communities.
+
+<sub>[us-ga/statutes/33/33-45-3](#33-45-3)</sub>
+
+(a) Nothing in this title or chapter shall be deemed to authorize any provider to transact any insurance business other than that of continuing care insurance or limited continuing care insurance or otherwise to engage in any other type of insurance unless it is authorized under a certificate of authority issued by the department under this title. Nothing in this chapter shall be construed so as to interfere with the jurisdiction of the Department of Community Health or any other regulatory body exercising authority over providers regulated by this chapter or real property law related to the purchase and sale of resident owned living units.
+
+(b) Nothing in this chapter shall be construed so as to modify or limit in any way:
+
+(1) Provisions of Article 3 of Chapter 6 of Title 31 and any rules and regulations promulgated by the Department of Community Health pursuant to such article relating to certificates of need for life plan communities or home health agencies, as such terms are defined in Code Section 31-6-2; or
+
+(2) Provisions of Chapter 7 of Title 31 relating to licensure or permit requirements and any rules and regulations promulgated by the Department of Community Health pursuant to such chapter, including, without limitation, licensure or permit requirements for nursing home care, assisted living care, personal care home services, home health services, and private home care services.
+
+(c) Nothing in this chapter shall be construed so as to allow private home care services to be provided by any person or entity other than a licensed private home care provider.
+
+(d) A provider of continuing care at home may contract with a licensed home health agency to provide home health services to a resident. In order to provide home health services directly, a provider of continuing care at home shall obtain a certificate of need for a home health agency, as such term is defined in Code Section 31-6-2, pursuant to the same criteria and rules as are applicable to freestanding home health agencies that are not components of life plan communities.
+
+*History:* Code 1981, § 33-45-3 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 1999, p. 296, § 22; Ga. L. 2000, p. 136, § 33; Ga. L. 2009, p. 453, § 1-43/HB 228; Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2014, p. 375, § 2/SB 304; Ga. L. 2015, p. 581, § 2/SB 111; Ga. L. 2019, p. 945, § 5/HB 300.
+
+<!-- section us-ga/statutes/33/33-45-4 -->
+<a name="33-45-4"></a>
+
+## O.C.G.A. § 33-45-4. Administration by Insurance Department.
+
+<sub>[us-ga/statutes/33/33-45-4](#33-45-4)</sub>
+
+The administration of this chapter is vested in the department, which shall:
+
+(1) Prepare and furnish all forms necessary under the provisions of this chapter;
+
+(2) Collect in advance, and the applicant shall pay in advance at the time of filing, a fee for an application for a certificate of authority or a renewal of a certificate of authority, both as provided in Code Section 33-8-1, and a late fee to be determined by the department. The department may also levy a fine not to exceed $50.00 a day for each day of noncompliance; and
+
+(3) Adopt rules, within the standards of this chapter, necessary to effect the purposes of this chapter. Specific provisions in this chapter relating to any subject shall not preclude the department from adopting rules concerning such subject if such rules are within the standards and purposes of this chapter.
+
+*History:* Code 1981, § 33-45-4 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 1992, p. 2725, § 32; Ga. L. 2005, p. 60, § 33/HB 95; Ga. L. 2011, p. 315, § 1/SB 166.
+
+<!-- section us-ga/statutes/33/33-45-5 -->
+<a name="33-45-5"></a>
+
+## O.C.G.A. § 33-45-5. Application for approval or renewal of certificate of authority.
+
+<sub>[us-ga/statutes/33/33-45-5](#33-45-5)</sub>
+
+No person may engage in the business of providing continuing care or limited continuing care or issuing continuing care agreements in this state without a certificate of authority therefor obtained from the department as provided in this chapter. For purposes of this Code section, the term “engage in the business of” shall include the development or construction of a facility subject to regulation under this chapter or the holding of oneself out to the public as a provider. The application for approval or renewal of a certificate of authority shall be on such forms as provided by the department. The department shall issue such certificate of authority if the applicant pays the required fees, and the continuing care agreement for the applicant meets the requirements of Code Section 33-45-7. The department shall renew a certificate of authority if the provider pays the required fees and furnishes the annual disclosure statement required by Code Section 33-45-6 and is otherwise not in violation of this chapter.
+
+*History:* Code 1981, § 33-45-5 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2012, p. 775, § 33/HB 942.
+
+<!-- section us-ga/statutes/33/33-45-6 -->
+<a name="33-45-6"></a>
+
+## O.C.G.A. § 33-45-6. Annual revised disclosure statement; statement to be made available to all residents of facility; submission of other necessary information as determined by Commissioner.
+
+<sub>[us-ga/statutes/33/33-45-6](#33-45-6)</sub>
+
+(a) Annually, on or before June 1, the provider shall file a revised disclosure statement and such other information and data showing its condition as of the last day of the preceding calendar year or fiscal year of the provider. If the department does not receive the required information on or before June 1, a late fee may be charged. The department may approve an extension of up to 30 days.
+
+(b)
+
+(1) The provider shall also make the revised disclosure statement available to all the residents of the facility.
+
+(2) A provider shall also revise its disclosure statement and have the revised disclosure statement recorded at any other time if revision is necessary to prevent an otherwise current disclosure statement from containing a material misstatement of fact or omitting a material fact required to be stated therein. Only the most recently recorded disclosure statement, with respect to a facility, and in any event, only a disclosure statement dated within one year plus 120 days prior to the due date of the time of renewal of a certificate of authority required by this chapter, shall be considered current.
+
+(c) Notwithstanding the provisions of Code Section 33-45-9, the Commissioner may require a provider to submit such other information as he or she deems necessary to enforce this chapter.
+
+*History:* Code 1981, § 33-45-6 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 2011, p. 315, § 1/SB 166.
+
+<!-- section us-ga/statutes/33/33-45-7 -->
+<a name="33-45-7"></a>
+
+## O.C.G.A. § 33-45-7. Requirements for continuing care agreements, addenda, and amendments.
+
+<sub>[us-ga/statutes/33/33-45-7](#33-45-7)</sub>
+
+(a) In addition to other provisions considered proper to effectuate any continuing care agreement, addendum, or amendment, each such agreement, addendum, or amendment shall be in writing and shall:
+
+(1) Provide for the continuing care or limited continuing care of only one resident, or for two persons occupying space designed for double occupancy under appropriate regulations established by the provider, and shall state the total consideration to be paid, including a list of all properties transferred and their market value at the time of transfer, including donations, subscriptions, fees, and any other amounts paid or payable by, or on behalf of, the resident or residents;
+
+(2) Specify all services which are to be provided by the provider to each resident, including, in detail, all items which each resident will receive, whether the items will be provided for a designated time period or for life, and whether the services will be available on the premises or at another specified location. The provider shall indicate which services or items are included in the monthly care fee and which services or items are made available at or by the facility at extra charge. Such items may include, but are not limited to, food, lodging, personal services or nursing care, drugs, burial, and incidentals;
+
+(3) Describe the terms and conditions under which the continuing care agreement may be canceled by the provider or by a resident and the conditions, if any, under which all or any portion of the entrance fee will be refunded in the event of cancellation of the continuing care agreement by the provider or by the resident, including the effect of death of or any change in the health or financial condition of a person between the date of entering a continuing care agreement and the date of initial occupancy of a residential unit by that person;
+
+(4) Describe:
+
+(A) The residential unit;
+
+(B) Any property rights of the resident;
+
+(C) The health and financial conditions required for a person to be accepted as a resident and to continue as a resident, once accepted, including the effect of any change in the health or financial condition of a person between the date of entering into a continuing care agreement and the date of taking occupancy in a residential unit;
+
+(D) The conditions under which a residential unit occupied by a resident may be made available by the provider to a different or new resident other than on the death of the prior resident;
+
+(E) The policies to be implemented and the circumstances under which the resident will be permitted to remain in the facility in the event of financial difficulties of the resident; and
+
+(F) The procedures the provider shall follow to change the resident’s accommodation if necessary for the protection of the health or safety of the resident or of the general and economic welfare of the facility;
+
+(5) State the fees that will be charged if the resident marries while at the designated facility, the terms concerning the entry of a spouse to the facility, and the consequences if the spouse does not meet the requirements for entry;
+
+(6) State whether the funds or property transferred for the care of the resident is:
+
+(A) Nonrefundable, in which event the continuing care agreement shall comply with this subparagraph. Such continuing care agreement shall allow a 90 day trial period of residency in the facility during which time the provider, resident, or person who provided the transfer of funds or property for the care of such resident may cancel the agreement after written notice. A refund shall be made of such funds, property, or both within 120 days after the receipt of such notice and shall be calculated on a pro rata basis with the provider retaining no more than 10 percent of the amount of the entry fee. Notwithstanding the provisions of this subparagraph, the provisions of paragraph (7) of this subsection and the provisions of subsections (b) and (e) of this Code section shall apply to nonrefundable continuing care agreements; or
+
+(B) Refundable, in which event the continuing care agreement shall comply with this subparagraph. Such continuing care agreement may be canceled upon the giving of written notice of cancellation of at least 30 days by the provider, the resident, or the person who provided the transfer of property or funds for the care of such resident; provided, however, that if a continuing care agreement is canceled because there has been a good faith determination that a resident is a threat to his or her health or safety or to the health or safety of others, only such notice as is reasonable under the circumstances shall be required. The continuing care agreement shall further provide in clear and understandable language, in print no smaller than the largest type used in the body of the continuing care agreement, the terms governing the refund of any portion of the entrance fee, which terms shall include a provision that all refunds be made within 120 days of notification. The moneys refunded to the resident may be from the escrow account required by Code Section 33-45-8 or from other funds available to the provider, and the continuing care agreement shall further comply with the following requirements:
+
+(i) For a resident whose continuing care agreement with the facility provides that the resident does not receive a transferable membership or ownership right in the facility and who has occupied his or her residential unit, the refund shall be calculated on a pro rata basis with the facility retaining no more than 2 percent per month of occupancy by the resident and no more than a 4 percent fee for processing. Such refund shall be paid no later than 120 days after the giving of notice of intention to cancel; or
+
+(ii) If the continuing care agreement provides for the facility to retain no more than 1 percent per month of occupancy by the resident, it may provide that such refund will be payable upon receipt by the provider of the next entrance fee for any comparable residential unit upon which there is no prior claim by any resident; provided, however, that the agreement may define the term “comparable residential unit upon which there is no prior claim”; specifically delineate when such refund is due; and establish the order of priority of refunds to residents. Unless the provisions of subsection (e) of this Code section apply, for any prospective resident, except when such resident receives a transferable membership or ownership right in a resident owned living unit, who cancels the agreement prior to occupancy of the residential unit, the refund shall be the entire amount paid toward the entrance fee, less a processing fee not to exceed 4 percent of the entire entrance fee, but in no event shall such processing fee exceed the amount paid by the prospective resident. Such refund shall be paid no later than 60 days after the giving of notice of intention to cancel. For a resident who has occupied his or her residential unit and who has received a transferable membership or ownership right in the facility, the foregoing refund provisions shall not apply but shall be deemed satisfied by the acquisition or receipt of a transferable membership or an ownership right in the facility. The provider shall not charge any fee for the transfer of membership or sale of an ownership right. Nothing in this paragraph shall be construed to require a continuing care agreement to provide a refund to more than one resident at a time upon the vacation of a specific comparable residential unit;
+
+(7) State the terms under which a continuing care agreement is canceled by the death of the resident. These terms may contain a provision that, upon the death of a resident, the entrance fee of such resident shall be considered earned and shall become the property of the provider. When the unit is shared, the conditions with respect to the effect of the death or removal of one of the residents shall be included in the continuing care agreement;
+
+(8) Require:
+
+(A) The continuing care agreement to provide for advance notice to the resident, of not less than 60 days, before any change in fees or charges or the scope of care or services may be effective, except for changes required by state or federal assistance programs;
+
+(B) A description of the manner by which the provider may adjust periodic charges or other recurring fees and the limitations on these adjustments, if any; and
+
+(C) A description of any policy regarding fee adjustments if the resident is voluntarily absent from the facility;
+
+(9) Provide that charges for care paid in one lump sum shall not be increased or changed during the duration of the agreed upon care, except for changes required by state or federal assistance programs; and
+
+(10) Describe the policy of the provider regarding reserve funding.
+
+(b) Notwithstanding the provisions of subparagraph (a)(6)(A) of this Code section, a resident has the right to rescind a continuing care agreement, without penalty or forfeiture, within seven days after executing such continuing care agreement. During the seven-day period, the resident’s funds shall be retained in an escrow account in accordance with the provisions of subsection (a) of Code Section 33-45-8. A resident shall not be required to move into the facility designated in the continuing care agreement before the expiration of the seven-day period. In the event that the prospective resident exercises his or her right to rescind the continuing care agreement within seven days of executing such continuing care agreement, the facility shall return any portion of the entrance fee paid by the resident within 30 days of receipt of the prospective resident’s notice of rescission.
+
+(c) The continuing care agreement shall include or shall be accompanied by a statement, printed in boldface type, which reads: “This facility and all continuing care agreements in this state are regulated by Chapter 45 of Title 33 of the Official Code of Georgia Annotated. A copy of the law is on file in this facility. The law gives you or your legal representative the right to inspect our most recent disclosure statement before signing the agreement.”
+
+(d) Before the transfer of any money or other property, other than an application fee which shall not exceed $1,500.00, to a provider by or on behalf of a prospective resident, the provider shall present a typewritten or printed copy of the continuing care agreement and the disclosure statement required pursuant to Code Section 33-45-10 to the prospective resident and all other parties to the agreement. The provider shall secure a signed, dated statement from each party to the contract certifying that a copy of the continuing care agreement and the disclosure statement was received.
+
+(e) If a resident dies before occupying the facility or, through illness, injury, or incapacity, is precluded from becoming a resident under the terms of the continuing care agreement, the agreement shall be automatically canceled, and the resident or his or her legal representative shall receive a full refund of all moneys paid to the facility, except those costs specifically incurred by the facility at the request of the resident and set forth in writing in a separate addendum, signed by both parties, to the agreement.
+
+(f) In order to comply with this Code section, a provider may furnish information not contained in the continuing care agreement through an addendum.
+
+(g) The Commissioner may also require the provider to submit to him or her a copy of the continuing care agreement generally used by the provider; provided, however, that nothing in this subsection shall prohibit the department from requiring the submission of an individual contract between the provider and the resident.
+
+*History:* Code 1981, § 33-45-7 , enacted by Ga. L. 1990, p. 1817, § 1; Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2012, p. 775, § 33/HB 942; Ga. L. 2014, p. 375, § 3/SB 304.
+
+<!-- section us-ga/statutes/33/33-45-7.1 -->
+<a name="33-45-7.1"></a>
+
+## O.C.G.A. § 33-45-7.1. Provider authorized to offer continuing care when resident purchases resident owned living unit.
+
+<sub>[us-ga/statutes/33/33-45-7.1](#33-45-7.1)</sub>
+
+A provider which has obtained a certificate of authority pursuant to Code Section 33-45-5 and the written approval of the Commissioner is authorized to offer, as a part of the continuing care agreement, continuing care at home or continuing care in which the resident purchases a resident owned living unit, subject to the provisions of Chapters 6 and 7 of Title 31 and rules and regulations promulgated by the Department of Community Health pursuant to such chapters relating to certificate of need and licensure requirements.
+
+*History:* Code 1981, § 33-45-7.1 , enacted by Ga. L. 2014, p. 375, § 4/SB 304; Ga. L. 2015, p. 581, § 3/SB 111; Ga. L. 2019, p. 533, § 1-10/HB 99.
+
+<!-- section us-ga/statutes/33/33-45-8 -->
+<a name="33-45-8"></a>
+
+## O.C.G.A. § 33-45-8. Portion of entrance fee paid by resident to be held in escrow account.
+
+<sub>[us-ga/statutes/33/33-45-8](#33-45-8)</sub>
+
+(a) Any portion of the entrance fee paid by a resident to the provider shall be held in an escrow account. The escrow agreement shall state that its purpose is to protect the resident or the prospective resident. Escrow funds may be released to the resident, prospective resident, or provider in accordance with the provisions of this Code section.
+
+(b) Entrance fees placed in escrow may be released in accordance with the provisions of this subsection as follows:
+
+(1) Escrow funds may be released to the resident during or following the seven-day right of rescission period required in subsection (b) of Code Section 33-45-7. Such release shall be in accordance with the provisions of that Code section;
+
+(2) When a continuing care agreement between a resident and provider is nonrefundable, escrow funds or a portion thereof may be released to the resident if the resident exercises his or her right to receive a refund as provided in subparagraph (a)(6)(A) of Code Section 33-45-7. The amount and timing of the release of funds to the resident shall be in compliance with the provisions of that subparagraph;
+
+(3) When the continuing care agreement between a provider and resident or prospective resident is refundable, escrow funds may be released by the provider to such resident or prospective resident. The amount and timing of the release of funds to the resident shall be in compliance with the provisions of subparagraph (a)(6)(B) of Code Section 33-45-7;
+
+(4) For a facility under construction or in development, escrow funds may be released to the provider when:
+
+(A) The provider has presold at least 50 percent of the residential units, having received a minimum 10 percent deposit on each of the presold residential units;
+
+(B) The provider has received a commitment for any first mortgage loan or other financing, and any conditions of the commitment prior to disbursement of funds thereunder have been substantially satisfied; and
+
+(C) Aggregate entrance fees received or receivable by the provider pursuant to binding continuing care agreements, plus the anticipated proceeds of any first mortgage loan or other financing commitment, are equal to not less than 90 percent of the aggregate cost of constructing or purchasing, equipping, and furnishing the facility, and not less than 90 percent of the funds estimated in the statement of cash flows submitted by the provider as that part of the disclosure statement required by this chapter, to be necessary to fund start-up losses and assure full performance of the obligations of the provider pursuant to continuing care contracts shall be on hand;
+
+(5) At the time a new project is financed or after the opening of a facility by a provider, escrow funds may be released to the provider, so long as the provider is in compliance with the financial reserves required by Code Section 33-45-11 and sufficient funds are maintained in escrow to meet the provider’s obligations under subparagraphs (1) and (2) of this subsection; or
+
+(6) Escrow funds may be released to the provider under terms submitted to and approved by the Commissioner.
+
+*History:* Code 1981, § 33-45-8 , enacted by Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2012, p. 775, § 33/HB 942.
+
+<!-- section us-ga/statutes/33/33-45-9 -->
+<a name="33-45-9"></a>
+
+## O.C.G.A. § 33-45-9. Provisions of this chapter not subject to waiver.
+
+<sub>[us-ga/statutes/33/33-45-9](#33-45-9)</sub>
+
+No act, agreement, or statement of any resident, or of an individual purchasing continuing care or limited continuing care for a resident, under any continuing care agreement to furnish care to the resident shall constitute a valid waiver of any provision of this chapter intended for the benefit or protection of the resident or the individual purchasing care for the resident; provided, however, that nothing in this Code section shall be construed to prohibit a continuing care agreement from providing for a resident or prospective resident to agree to arbitration prior to bringing any action pursuant to Code Section 33-45-12.
+
+*History:* Code 1981, § 33-45-8 , enacted by Ga. L. 1990, p. 1817, § 1; Code 1981, § 33-45-9 , as redesignated by Ga. L. 2011, p. 315, § 1/SB 166.
+
+<!-- section us-ga/statutes/33/33-45-10 -->
+<a name="33-45-10"></a>
+
+## O.C.G.A. § 33-45-10. Information disclosure requirements.
+
+<sub>[us-ga/statutes/33/33-45-10](#33-45-10)</sub>
+
+(a) Each facility shall maintain as public information, available upon request, a copy of its current disclosure statement and the disclosure and all previous disclosure statements that have been filed with the department. Each facility shall post in a prominent position in the facility, so as to be accessible to all residents and to the general public, a notice explaining where such disclosure statements may be viewed. In conjunction with the disclosure statement, the facility shall notify residents of any proposed changes in policies, programs, and services.
+
+(b) Each facility shall post in a prominent position in the facility so as to be accessible to all residents and to the general public a brief summary of the disclosure statement required pursuant to subsection (a) of this Code section, indicating in the summary where the full disclosure statement may be inspected in the facility. A listing of any proposed changes in policies, programs, and services shall also be posted.
+
+(c) Before entering into a continuing care agreement to furnish continuing care or at the time of, or prior to, the transfer of any money or other property to a provider by or on behalf of a prospective resident, whichever occurs first, the provider undertaking to furnish the care, or the agent of the provider, shall provide the current disclosure statement required pursuant to subsection (a) of this Code section and copies to the prospective resident, or his or her legal representative, of the continuing care agreement.
+
+(d) The text of the disclosure statement required by this Code section shall contain at least:
+
+(1) The name and business address of the provider and a statement as to whether the provider is a partnership, corporation, or other type of legal entity;
+
+(2) The names and business addresses and description of the business experience of the person, if any, in the operation or management of similar facilities of the officers, directors, trustees, managing or general partners, any person having a 10 percent or greater equity or beneficial interest in the provider, and any person who will be managing the facility on a day to day basis and a description of these persons’ interests in or occupations with the provider;
+
+(3) Information on all persons named in response to paragraph (2) of this subsection which details:
+
+(A) Any conflict or potential conflict of interest; and
+
+(B) Any relevant criminal record, including a plea of nolo contendere, background on relevant civil judicial proceedings, and relevant action brought by a governmental agency or department, if the order or action arose out of or related to business activity of health care;
+
+(4) A statement as to whether the provider is or is not affiliated with a religious, charitable, or other nonprofit organization; the extent of the affiliation, if any; the extent to which the affiliate organization will be responsible for the financial and contract obligations of the provider; and the provision of the federal Internal Revenue Code, if any, under which the provider or affiliate is exempt from the payment of income tax;
+
+(5) An estimate of the number of residents of the facility to be provided services;
+
+(6) The location and description of the physical property or properties of the facility, existing or proposed, and to the extent proposed, the estimated completion date or dates, whether construction has begun, and the contingencies subject to which construction may be deferred;
+
+(7) The location of other facilities, if any, which the provider owns or operates;
+
+(8) A statement that the provider maintains financial reserves in conformance with the requirements of Code Section 33-45-11 or otherwise meets the requirements of that Code section; the provisions that the provider has made or will make to provide reserve funding or security to enable the provider to perform its obligations fully under continuing care agreements to provide continuing care or limited continuing care at the facility, including the establishment of escrow accounts, trusts, or reserve funds, together with the manner in which these funds will be invested; and the names and experience of any individuals in the direct employment of the provider who will make the investment decisions;
+
+(9) A financial statement audited by an independent certified public accountant which shall provide the information required by this Code section for two or more fiscal years if the facility has been in existence that long. If the facility has been in existence for a lesser length of time, the financial statements of the provider shall be for the most recent fiscal year or such shorter period of time as the provider shall have been in existence. If the provider’s fiscal year ended more than 120 days prior to the date the disclosure statement is recorded, interim financial statements as of a date not more than 90 days prior to the date of recording the statement shall also be included but need not be certified to by an independent certified public accountant. The financial statement shall contain the following:
+
+(A) An accountant’s opinion and, in accordance with generally accepted accounting principles:
+
+(i) A balance sheet;
+
+(ii) A statement of income and expenses;
+
+(iii) A statement of equity or fund balances; and
+
+(iv) A statement of changes in financial position; and
+
+(B) Notes to the financial statements considered customary or necessary for full disclosure or adequate understanding of the financial statements, financial condition, and operation and additional costs to the resident;
+
+(10) The level of participation in medicare or Medicaid programs, or both; and
+
+(11) A statement concerning all fees required of residents, including, but not limited to:
+
+(A) A statement of the entrance fee charged, the monthly service charges, the proposed application of the proceeds of the entrance fee by the provider, and the plan by which the amount of the entrance fee is determined if the entrance fee is not the same in all cases; and
+
+(B) A record of past increases in entrance fees and monthly care fees and other similar charges during the previous three years;
+
+(12) If a facility is in a stage of being proposed or developed, it shall additionally provide:
+
+(A) The summary of the report of an actuary estimating the capacity of the provider to meet its contractual obligation to the residents; and
+
+(B) A statement of cash flows and narrative disclosure detailing all significant assumptions used in the preparation of the statement of cash flows. The Commissioner may establish by rule or regulation the necessary and significant assumptions used in the preparation of the statements of cash flow; and
+
+(13) Any additional costs to the resident.
+
+(e) The cover page of the disclosure statement shall state, in a prominent location and in boldface type, the date of the disclosure statement, the last date through which the disclosure statement may be delivered if not earlier revised, and that the delivery of the disclosure statement to a contracting party before the execution of a continuing care agreement is required by this chapter, but that the disclosure statement has not been reviewed or approved by any government agency or representative to ensure accuracy or completeness of the information set out.
+
+(f) A copy of the continuing care agreement generally used by the provider shall be attached to each disclosure statement.
+
+(g) The Commissioner may prescribe a standardized format for the disclosure statement required by this Code section.
+
+(h) The department may require a provider to alter or amend its disclosure statement in order to provide full and fair disclosure to prospective residents. The department may also require the revision of a disclosure statement which it finds to be unnecessarily complex, confusing, or illegible.
+
+*History:* Code 1981, § 33-45-9 , enacted by Ga. L. 1990, p. 1817, § 1; Code 1981, § 33-45-10 , as redesignated by Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2014, p. 375, § 5/SB 304; Ga. L. 2017, p. 774, § 33/HB 323.
+
+<!-- section us-ga/statutes/33/33-45-11 -->
+<a name="33-45-11"></a>
+
+## O.C.G.A. § 33-45-11. Maintaining financial reserves; requirements.
+
+<sub>[us-ga/statutes/33/33-45-11](#33-45-11)</sub>
+
+(a) A provider or facility shall maintain financial reserves equal to 25 percent of the total operating costs of the facility projected for the 12 month period following the period covered by the most recent audited financial statements included in the disclosure statement required by Code Section 33-45-10. In addition to total operating expenses, total operating costs shall include debt service, consisting of principal and interest payments, along with taxes and insurance on any mortgage loan or other financing, but shall exclude depreciation, amortized expenses, and extraordinary items as approved by the Commissioner. If the debt service portion is accounted for by way of another reserve account, the debt service portion may be excluded.
+
+(b) A provider or facility which has opened but not yet achieved full occupancy, as defined by its lender or financing documents, if any, or 95 percent occupancy of its residential units; or a provider or facility that has received a certificate of authority and has been in conformance with the provisions of this chapter shall be required to achieve the level of financial reserves required by subsection (a) of this Code section as follows:
+
+(1) The provider or facility shall submit a plan to the Commissioner the terms of which assure that the provider or facility shall maintain sufficient progress to achieving the level of financial reserves required by this Code section; and
+
+(2) The plan demonstrates that the provider or facility is substantially likely to achieve the required level of financial reserves within five years of opening. For purposes of this paragraph, the term “substantially likely” means a provider or facility shall meet the level of financial reserves required by subsection (a) of this Code section at a minimum rate of 20 percent per year as of the end of each fiscal year after the date the facility opens, up to a total of 100 percent as of the end of the fifth fiscal year.
+
+(c) The financial reserves required by this Code section may be funded by cash, by invested cash, or by investment grade securities, including bonds, stocks, United States Treasury obligations, obligations of United States government agencies, any reserves required by lenders or established by the facility, or any other financial resources approved by the Commissioner that can be used by the facility to meet its operating reserve.
+
+(d) The provider or facility shall notify the Commissioner as soon as the provider or facility has knowledge of the need to expend any funds which reduce the balance in the financial reserves to an amount less than the amount required by this Code section. Such notice shall be made within at least 30 business days of the provider or facility having such knowledge. If the provider or facility does not have such knowledge within 30 business days, the provider or facility shall notify the Commissioner as soon as possible, but not more than 30 business days after the expenditure of such funds. In the event that the amount in the reserves falls to an amount less than the amount required by this Code section, the Commissioner:
+
+(1) Shall require that the provider or facility submit a corrective action plan to be approved by the department such that the Commissioner finds that the provider or facility can be reasonably expected to be able to reinstate the level of financial reserves required by this Code section within sufficient time to ensure that the contractual liabilities of the provider and the best interests of the residents of the facility will be adequately protected; and
+
+(2) May require the provider or facility to make additional financial arrangements to ensure that the contractual liabilities of the provider and the best interests of the residents of the facility are adequately protected. Such arrangements may include:
+
+(A) The posting of a security bond;
+
+(B) Requiring that the proceeds from any entrance fees from new residents be placed in escrow. Any requirement to escrow funds shall not be applied to funds which are subject to prior claims by a resident of the facility;
+
+(C) Any other security which the Commissioner determines provides adequate assurance that the provider or facility will be able to fulfill its obligations to its residents to the same extent as it would be if the financial reserves were funded at the amount required by this Code section; or
+
+(D) Requiring the provider or facility to work with lenders to refinance or reevaluate the current debt of the provider or facility.
+
+(e) Upon written application by a provider, the Commissioner may authorize a facility to maintain financial reserves in an amount less than the amount set forth in this Code section, or at a lesser rate than the minimum rate of 20 percent per year as of the end of each fiscal year set forth in paragraph (2) of subsection (b) of this Code section, if the Commissioner determines that the contractual liabilities of the provider and the best interests of the residents of the facility may be adequately protected by the financial reserves in a lesser amount or by achieving the required financial reserves at a lesser rate than 20 percent per year.
+
+*History:* Code 1981, § 33-45-11 , enacted by Ga. L. 2011, p. 315, § 1/SB 166; Ga. L. 2019, p. 533, § 1-11/HB 99.
+
+<!-- section us-ga/statutes/33/33-45-12 -->
+<a name="33-45-12"></a>
+
+## O.C.G.A. § 33-45-12. Actions for recovery of damages and attorney’s fees.
+
+<sub>[us-ga/statutes/33/33-45-12](#33-45-12)</sub>
+
+Any resident injured by a violation of this chapter may bring an action for the recovery of damages plus reasonable attorney’s fees.
+
+*History:* Code 1981, § 33-45-11 , enacted by Ga. L. 1990, p. 1817, § 1; Code 1981, § 33-45-12 , as redesignated by Ga. L. 2011, p. 315, § 1/SB 166.
+
+<!-- section us-ga/statutes/33/33-45-13 -->
+<a name="33-45-13"></a>
+
+## O.C.G.A. § 33-45-13. Penalties for violation of chapter provisions; department authorized to take remedial action, including suspension and revocation of certificate of authority.
+
+<sub>[us-ga/statutes/33/33-45-13](#33-45-13)</sub>
+
+(a) Any person who knowingly maintains, enters into, performs, or, as manager or officer or in any other administrative capacity, assists in entering into, maintaining, or performing any continuing care agreement subject to this chapter without a valid certificate of authority or renewal thereof, as contemplated by or provided in this chapter, or who otherwise violates any provision of this chapter, is guilty of a misdemeanor. Each violation of this chapter constitutes a separate offense.
+
+(b) In addition to the powers granted pursuant to Chapters 1 and 2 of this title, the department may bring an action to enjoin a violation, threatened violation, or continued violation of this chapter in the superior court of the county in which the violation occurred, is occurring, or is about to occur.
+
+(c) If, after a period of 180 days, or such additional time as the department shall deem appropriate, the corrective action plan required by paragraph (1) of subsection (d) of Code Section 33-45-11 has been submitted and approved by the department and the department deems the facility or provider to be unable to achieve the necessary financial reserves or is not making substantial progress toward achieving the required financial reserves, the department shall be authorized to take immediate action against the facility or provider’s certificate of authority, including suspension or revocation of the certificate of authority; provided, however, that before the Commissioner suspends or revokes a certificate of authority, the Commissioner shall conduct a hearing in accordance with Chapter 2 of this title.
+
+(d) Any action brought by the department against a provider shall not abate by reason of a sale or other transfer of ownership of the facility used to provide care, which provider is a party to the action, except with the express written consent of the Commissioner.
+
+*History:* Code 1981, § 33-45-10 , enacted by Ga. L. 1990, p. 1817, § 1; Code 1981, § 33-45-13 , as redesignated by Ga. L. 2011, p. 315, § 1/SB 166.
+
+<!-- section us-ga/statutes/33/33-45-14 -->
+<a name="33-45-14"></a>
+
+## O.C.G.A. § 33-45-14. Period of applicability of chapter.
+
+<sub>[us-ga/statutes/33/33-45-14](#33-45-14)</sub>
+
+Any contract or continuing care agreement executed before July 1, 1991, which is amended or renewed subsequent to July 1, 1991, and any contract or continuing care agreement executed on or after July 1, 1991, shall be subject to this chapter.
+
+*History:* Code 1981, § 33-45-12 , enacted by Ga. L. 1990, p. 1817, § 1; Code 1981, § 33-45-14 , as redesignated by Ga. L. 2011, p. 315, § 1/SB 166.

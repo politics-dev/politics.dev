@@ -1,0 +1,141 @@
+---
+code: us-ga/statutes/10
+place: us-ga
+title: "Title 10. Commerce and Trade"
+chapter: "Chapter 13. Tobacco Product Manufacturers"
+sections: 4
+words: 2142
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 13. Tobacco Product Manufacturers
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 10. Commerce and Trade](README.md) › **Chapter 13. Tobacco Product Manufacturers**
+
+4 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 10-13-1. Legislative findings; Master Settlement Agreement.](#10-13-1)
+- [O.C.G.A. § 10-13-2. Definitions.](#10-13-2)
+- [O.C.G.A. § 10-13-3. Deposits into escrow accounts; violations.](#10-13-3)
+- [O.C.G.A. § 10-13-4. Copies of Master Settlement Agreement available to the public.](#10-13-4)
+
+<!-- section us-ga/statutes/10/10-13-1 -->
+<a name="10-13-1"></a>
+
+## O.C.G.A. § 10-13-1. Legislative findings; Master Settlement Agreement.
+
+<sub>[us-ga/statutes/10/10-13-1](#10-13-1)</sub>
+
+(a) Cigarette smoking presents serious public health concerns to the state and to the citizens of the state. The Surgeon General has determined that smoking causes lung cancer, heart disease, and other serious diseases, and that there are hundreds of thousands of tobacco-related deaths in the United States each year. These diseases most often do not appear until many years after the person in question begins smoking.
+
+(b) Cigarette smoking also presents serious financial concerns for the state. Under certain health-care programs, the state may have a legal obligation to provide medical assistance to eligible persons for health conditions associated with cigarette smoking, and those persons may have a legal entitlement to receive such medical assistance.
+
+(c) Under these programs, the state pays millions of dollars each year to provide medical assistance for these persons for health conditions associated with cigarette smoking.
+
+(d) It is the policy of the state that financial burdens imposed on the state by cigarette smoking be borne by tobacco product manufacturers rather than by the state to the extent that such manufacturers either determine to enter into a settlement with the state or are found culpable by the courts.
+
+(e) On November 23, 1998, leading United States tobacco product manufacturers entered into a settlement agreement, entitled the “Master Settlement Agreement,” with the state. The Master Settlement Agreement obligates these manufacturers, in return for a release of past, present, and certain future claims against them as described therein, to pay substantial sums to the state (tied in part to their volume of sales); to fund a national foundation devoted to the interests of public health; and to make substantial changes in their advertising and marketing practices and corporate culture, with the intention of reducing underage smoking.
+
+(f) It would be contrary to the policy of the state if tobacco product manufacturers who determine not to enter into such a settlement could use a resulting cost advantage to derive large, short-term profits in the years before liability may arise without ensuring that the state will have an eventual source of recovery from them if they are proven to have acted culpably. It is thus in the interest of the state to require that such manufacturers establish a reserve fund to guarantee a source of compensation and to prevent such manufacturers from deriving large, short-term profits and then becoming judgment-proof before liability may arise.
+
+*History:* Code 1981, § 10-13-1 , enacted by Ga. L. 1999, p. 725, § 1.
+
+<!-- section us-ga/statutes/10/10-13-2 -->
+<a name="10-13-2"></a>
+
+## O.C.G.A. § 10-13-2. Definitions.
+
+<sub>[us-ga/statutes/10/10-13-2](#10-13-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Adjusted for inflation” means increased in accordance with the formula for inflation adjustment set forth in Exhibit C to the Master Settlement Agreement.
+
+(2) “Affiliate” means a person who directly or indirectly owns or controls, is owned or controlled by, or is under common ownership or control with, another person. Solely for purposes of this definition, the terms “owns,” “is owned,” and “ownership” mean ownership of an equity interest, or the equivalent thereof of 10 percent or more, and the term “person” means an individual, partnership, committee, association, corporation, or any other organization or group of persons.
+
+(3) “Allocable share” means Allocable Share as that term is defined in the Master Settlement Agreement.
+
+(4) “Cigarette” means any product that contains nicotine, is intended to be burned or heated under ordinary conditions of use, and consists of or contains (A) any roll of tobacco wrapped in paper or in any substance not containing tobacco; or (B) tobacco, in any form, that is functional in the product, which, because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, is likely to be offered to, or purchased by, consumers as a cigarette; or (C) any roll of tobacco wrapped in any substance containing tobacco which, because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, is likely to be offered to, or purchased by, consumers as a cigarette described in clause (A) of this definition. The term “cigarette” includes “roll-your-own” (i.e., any tobacco which, because of its appearance, type, packaging, or labeling is suitable for use and likely to be offered to, or purchased by, consumers as tobacco for making cigarettes). For purposes of this definition of “cigarette,” 0.09 ounces of “roll-your-own” tobacco shall constitute one individual “cigarette.”
+
+(5) “Importer” means any person in the United States to whom nonfederal excise tax-paid cigarettes manufactured in a foreign country are shipped or consigned, any person who removes cigarettes for sale or consumption in the United States from a customs bonded manufacturing warehouse, or any person who smuggles or otherwise unlawfully brings cigarettes into the United States.
+
+(6) “Master Settlement Agreement” means the settlement agreement (and related documents) entered into on November 23, 1998, by the state and leading United States tobacco product manufacturers.
+
+(7) “Qualified escrow fund” means an escrow arrangement with a federally or state chartered financial institution having no affiliation with any tobacco product manufacturer and having assets of at least $1 billion where such arrangement requires that such financial institution hold the escrowed funds’ principal for the benefit of releasing parties and prohibits the tobacco product manufacturer placing the funds into escrow from using, accessing, or directing the use of the funds’ principal except as consistent with subparagraph (B) of paragraph (2) of Code Section 10-13-3. The principal balance in the qualified escrow fund must always be maintained so that both the face value and the cost basis of the account are each equal to or greater than the accumulated principal deposits.
+
+(8) “Released claims” means Released Claims as that term is defined in the Master Settlement Agreement.
+
+(9) “Releasing parties” means Releasing Parties as that term is defined in the Master Settlement Agreement.
+
+(10) “Tobacco product manufacturer” means an entity that after April 28, 1999, directly (and not exclusively through any affiliate):
+
+(A) Manufactures cigarettes anywhere that such manufacturer intends to be sold in the United States, including cigarettes intended to be sold in the United States through an importer (except where such importer is an original participating manufacturer (as that term is defined in the Master Settlement Agreement) that will be responsible for the payments under the Master Settlement Agreement with respect to such cigarettes as a result of the provisions of subsection II(mm) of the Master Settlement Agreement and that pays the taxes specified in subsection II(z) of the Master Settlement Agreement, and provided that the manufacturer of such cigarettes does not market or advertise such cigarettes in the United States);
+
+(B) Is the first purchaser anywhere for resale in the United States of cigarettes manufactured anywhere that the manufacturer does not intend to be sold in the United States; or
+
+(C) Becomes a successor of an entity described in subparagraph (A) or (B) of this paragraph.
+
+The term “tobacco product manufacturer” shall not include an affiliate of a tobacco product manufacturer unless such affiliate itself falls within subparagraphs (A) through (C) of this paragraph.
+
+(11) “Units sold” means the number of individual cigarettes sold in the state by the applicable tobacco product manufacturer (whether directly or through a distributor, retailer, or similar intermediary or intermediaries) during the year in question, on packs required to bear a tax stamp pursuant to Code Section 48-11-3 and on “roll-your-own” tobacco on which excise tax is due either by tax stamp or pursuant to an alternate method of taxation. “Units sold” does not include cigarettes the purchase or use of which the state is prohibited from taxing under the Constitution or statutes of the United States. The state revenue commissioner and the Attorney General may promulgate such regulations as are necessary to ascertain the amount of state excise tax paid on the cigarettes of such tobacco product manufacturer for each year.
+
+*History:* Code 1981, § 10-13-2 , enacted by Ga. L. 1999, p. 725, § 1; Ga. L. 2016, p. 528, § 1/HB 899; Ga. L. 2017, p. 774, § 10/HB 323.
+
+<!-- section us-ga/statutes/10/10-13-3 -->
+<a name="10-13-3"></a>
+
+## O.C.G.A. § 10-13-3. Deposits into escrow accounts; violations.
+
+<sub>[us-ga/statutes/10/10-13-3](#10-13-3)</sub>
+
+Any tobacco product manufacturer selling cigarettes to consumers within the state (whether directly or through a distributor, retailer, or similar intermediary or intermediaries) after the date of enactment of this chapter shall do one of the following:
+
+(1) Become a participating manufacturer (as that term is defined in section II(jj) of the Master Settlement Agreement) and generally perform its financial obligations under the Master Settlement Agreement; or
+
+(2)
+
+(A) Place into a qualified escrow fund on a quarterly basis, no later than 30 days after the end of each calendar quarter in which sales are made, the following amounts (as such amounts are adjusted for inflation):
+
+(i) 1999: $0.0094241 per unit sold after the date of enactment of this chapter;
+
+(ii) 2000: $0.0104712 per unit sold;
+
+(iii) For each of 2001 and 2002: $0.0136125 per unit sold;
+
+(iv) For each of 2003 through 2006: $0.0167539 per unit sold; and
+
+(v) For each of 2007 and each year thereafter: $0.0188482 per unit sold.
+
+(B) A tobacco product manufacturer that places funds into escrow pursuant to subparagraph (A) of this paragraph shall receive the interest or other appreciation on such funds as earned. Such funds themselves shall be released from escrow only under the following circumstances:
+
+(i) To pay a judgment or settlement on any released claim brought against such tobacco product manufacturer by the state or any releasing party located or residing in the state. Funds shall be released from escrow under this division: (I) in the order in which they were placed into escrow; and (II) only to the extent and at the time necessary to make payments required under such judgment or settlement;
+
+(ii) To the extent that a tobacco product manufacturer establishes that the amount it was required to place into escrow on account of units sold in the state in a particular year was greater than the Master Settlement Agreement payments, as determined pursuant to section IX(i) of that Agreement including, after final determination of all adjustments, that such manufacturer would have been required to make on account of such units sold had it been a participating manufacturer, the excess shall be released from escrow and revert back to such tobacco product manufacturer; or
+
+(iii) To the extent not released from escrow under division (i) or (ii) of this subparagraph, funds shall be released from escrow and revert back to such tobacco product manufacturer 25 years after the date on which they were placed into escrow.
+
+(C) Each tobacco product manufacturer that elects to place funds into escrow pursuant to this paragraph shall quarterly and annually certify to the Attorney General that it is in compliance with this paragraph. The Attorney General may bring a civil action on behalf of the state against any tobacco product manufacturer that fails to place into escrow the funds required under this paragraph. Any tobacco product manufacturer that fails in any calendar quarter or year to place into escrow the funds required under this paragraph shall:
+
+(i) Be required within 15 days to place such funds into escrow as shall bring it into compliance with this paragraph. The court, upon a finding of a violation of this paragraph, may impose a civil penalty (to be paid to the general fund of the state) in an amount not to exceed 5 percent of the amount improperly withheld from escrow per day of the violation and in a total amount not to exceed 100 percent of the original amount improperly withheld from escrow;
+
+(ii) In the case of a knowing violation, be required within 15 days to place such funds into escrow as shall bring it into compliance with this Code section. The court, upon a finding of a knowing violation of this paragraph, may impose a civil penalty (to be paid to the general fund of the state) in an amount not to exceed 15 percent of the amount improperly withheld from escrow per day of the violation and in a total amount not to exceed 300 percent of the original amount improperly withheld from escrow; and
+
+(iii) In the case of a second knowing violation, be prohibited from selling cigarettes to consumers within the state (whether directly or through a distributor, retailer, or similar intermediary) for a period not to exceed two years.
+
+(D) An importer shall be jointly and severally liable for escrow deposits due from a nonparticipating manufacturer with respect to any nonparticipating manufacturer cigarettes that it imported and which were then sold in this state.
+
+Each failure to make a quarterly or annual deposit required under this Code section shall constitute a separate violation.
+
+*History:* Code 1981, § 10-13-3 , enacted by Ga. L. 1999, p. 725, § 1; Ga. L. 2000, p. 136, § 10; Ga. L. 2004, p. 340, § 1; Ga. L. 2016, p. 528, § 2/HB 899.
+
+<!-- section us-ga/statutes/10/10-13-4 -->
+<a name="10-13-4"></a>
+
+## O.C.G.A. § 10-13-4. Copies of Master Settlement Agreement available to the public.
+
+<sub>[us-ga/statutes/10/10-13-4](#10-13-4)</sub>
+
+The “Master Settlement Agreement” referred to in subsection (e) of Code Section 10-13-1 and other provisions of this chapter has been transmitted by the Attorney General to the Secretary of State and shall be maintained as a permanent record in the office of the Secretary of State, together with the enrolled Act by which this chapter is enacted. The Master Settlement Agreement shall not be published with the Act, but the Secretary of State shall, upon request and payment of copying costs, make a copy or certified copy of such document available to any member of the public.
+
+*History:* Code 1981, § 10-13-4 , enacted by Ga. L. 1999, p. 725, § 1.

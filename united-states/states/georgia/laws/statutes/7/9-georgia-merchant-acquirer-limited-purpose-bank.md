@@ -1,0 +1,581 @@
+---
+code: us-ga/statutes/7
+place: us-ga
+title: "Title 7. Banking And Finance"
+chapter: "Chapter 9. Georgia Merchant Acquirer Limited Purpose Bank"
+sections: 26
+words: 7691
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 9. Georgia Merchant Acquirer Limited Purpose Bank
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 7. Banking And Finance](README.md) › **Chapter 9. Georgia Merchant Acquirer Limited Purpose Bank**
+
+26 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 7-9-1. Short title.](#7-9-1)
+- [O.C.G.A. § 7-9-2. Definitions.](#7-9-2)
+- [O.C.G.A. § 7-9-3. Chartering of merchant acquirer limited purpose banks; regulation limited.](#7-9-3)
+- [O.C.G.A. § 7-9-4. Application; fees; minimum number of employees.](#7-9-4)
+- [O.C.G.A. § 7-9-5. Articles of incorporation; filing; publication; registered agent; administration by board of directors.](#7-9-5)
+- [O.C.G.A. § 7-9-5.1. Meetings.](#7-9-5.1)
+- [O.C.G.A. § 7-9-5.2. Bylaws.](#7-9-5.2)
+- [O.C.G.A. § 7-9-5.3. Merchant acquirer limited purpose bank.](#7-9-5.3)
+- [O.C.G.A. § 7-9-5.4. Oath of office; administration of affairs.](#7-9-5.4)
+- [O.C.G.A. § 7-9-6. Information to be included on charter application.](#7-9-6)
+- [O.C.G.A. § 7-9-7. Investigation; approval or disapproval of charter application; “conviction data” defined; background checks; impact of disapproval.](#7-9-7)
+- [O.C.G.A. § 7-9-8. Issuance of certificate of incorporation by Secretary of State.](#7-9-8)
+- [O.C.G.A. § 7-9-9. Corporate existence; shareholders; authority to regulate and supervise sale of shares; legal effect of incorporation certificate; when business may begin.](#7-9-9)
+- [O.C.G.A. § 7-9-10. Liability of applicant beginning business before authorized.](#7-9-10)
+- [O.C.G.A. § 7-9-11. Capital stock and paid-in surplus requirements.](#7-9-11)
+- [O.C.G.A. § 7-9-11.1. Merger or consolidation of limited purpose bank; compliance with provisions of Chapter 9.](#7-9-11.1)
+- [O.C.G.A. § 7-9-11.2. Terms and conditions of merger or consolidation.](#7-9-11.2)
+- [O.C.G.A. § 7-9-11.3. Notice of merger or consolidation; filing.](#7-9-11.3)
+- [O.C.G.A. § 7-9-11.4. Parties to merger or consolidation plan to file application; requirements.](#7-9-11.4)
+- [O.C.G.A. § 7-9-11.5. Investigation of merger or consolidation plan; approval or disapproval.](#7-9-11.5)
+- [O.C.G.A. § 7-9-11.6. Issuance of certificate of merger or consolidation.](#7-9-11.6)
+- [O.C.G.A. § 7-9-11.7. Certificate effective upon issuance by Secretary of State; evidence of satisfactory performance; effect of merger.](#7-9-11.7)
+- [O.C.G.A. § 7-9-11.8. Rights and remedies of shareholders.](#7-9-11.8)
+- [O.C.G.A. § 7-9-12. Limitations on depositors and deposit-taking activities; deposit insurance; self-acquiring activities not permitted.](#7-9-12)
+- [O.C.G.A. § 7-9-12.1. Treatment of merchant funds.](#7-9-12.1)
+- [O.C.G.A. § 7-9-13. Enforcement by department; rules and regulations.](#7-9-13)
+
+<!-- section us-ga/statutes/7/7-9-1 -->
+<a name="7-9-1"></a>
+
+## O.C.G.A. § 7-9-1. Short title.
+
+<sub>[us-ga/statutes/7/7-9-1](#7-9-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Merchant Acquirer Limited Purpose Bank Act.”
+
+*History:* Code 1981, § 7-9-1 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-2 -->
+<a name="7-9-2"></a>
+
+## O.C.G.A. § 7-9-2. Definitions.
+
+<sub>[us-ga/statutes/7/7-9-2](#7-9-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Commissioner” means the commissioner of banking and finance.
+
+(1.1) “Control person” means any individual who directs the affairs or controls or establishes policy for a merchant acquirer limited purpose bank.
+
+(2) “Corporation” means a corporation organized under the laws of this state, the United States, or any other state, territory, or dependency of the United States or under the laws of a foreign country.
+
+(3) “Department” means the Department of Banking and Finance.
+
+(4) “Eligible organization” means a corporation that at all times maintains an office in the State of Georgia at which it or its parent, affiliates, or subsidiaries employ at least 250 persons residing in this state who are directly or indirectly engaged in merchant acquiring activities or settlement activities, including providing the following services related to merchant acquiring activities or settlement activities, either for the eligible organization or on behalf of others:
+
+(A) Administrative support;
+
+(B) Information technology support;
+
+(C) Financial support; and
+
+(D) Tax and finance support.
+
+(5) “Holding company” means any company that controls a merchant acquirer limited purpose bank. For purposes of this paragraph, the terms “company” and “control” shall have the meanings set forth in Code Section 7-1-605.
+
+(6) “Merchant” means an individual or entity authorized by a payment card network to accept payments in exchange for goods or services.
+
+(7) “Merchant acquirer limited purpose bank” means a corporation organized under this chapter and the activities of which are limited to those permitted under Code Section 7-9-12.
+
+(8) “Merchant acquiring activities” means the various activities associated with effecting transactions within payment card networks, including obtaining and maintaining membership in one or more payment card networks; signing up and underwriting merchants to accept payment card network branded payment cards; providing the means to authorize valid card transactions at client merchant locations; facilitating the clearing and settlement of the transactions through a payment card network; providing access to one or more payment card networks to merchant acquirer limited purpose bank affiliates, customers, or customers of its affiliates; sponsoring the participation of merchant acquirer limited purpose bank affiliates, customers, or customers of its affiliates in one or more payment card networks; and conducting such other activities as may be necessary, convenient, or incidental to effecting transactions within payment card networks.
+
+(8.1) “Merchant funds” means funds received by a merchant acquirer limited purpose bank as a result of its performance of clearing, settlement, or any other authorized activities which are ultimately payable to a merchant.
+
+(9) “Payment card network” means any organization, group, system, or other collection of individuals or entities that is organized to allow participants to accept or make payments for goods or services using a credit card, debit card, or any other payment device.
+
+(10) “Self-acquiring activities” means the act of a merchant, for itself or through an affiliated entity, engaging in merchant acquiring or settlement activities on its own behalf for payments it, or its affiliated entity, receives for goods and services it, or its affiliated entity, provides to consumers.
+
+(11) “Settlement activities” means the processing of payment card transactions to send to a payment card network for processing, to make payments to a merchant, and, ultimately, for cardholder billing.
+
+*History:* Code 1981, § 7-9-2 , enacted by Ga. L. 2012, p. 43, § 1/HB 898; Ga. L. 2014, p. 226, § 1/HB 883; Ga. L. 2015, p. 344, § 35/HB 184.
+
+<!-- section us-ga/statutes/7/7-9-3 -->
+<a name="7-9-3"></a>
+
+## O.C.G.A. § 7-9-3. Chartering of merchant acquirer limited purpose banks; regulation limited.
+
+<sub>[us-ga/statutes/7/7-9-3](#7-9-3)</sub>
+
+A corporation that performs merchant acquiring activities or settlement activities in this state may elect to obtain a charter from the department. Those corporations chartered by the department shall be subject to the provisions of this chapter and any rules and regulations adopted by the department for purposes of regulating chartered merchant acquirer limited purpose banks. The department shall have no authority to regulate a corporation performing merchant acquiring activities or settlement activities that has not been chartered by the department.
+
+*History:* Code 1981, § 7-9-3 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-4 -->
+<a name="7-9-4"></a>
+
+## O.C.G.A. § 7-9-4. Application; fees; minimum number of employees.
+
+<sub>[us-ga/statutes/7/7-9-4](#7-9-4)</sub>
+
+(a) A corporation that seeks to be chartered shall file an application with the department and shall pay applicable fees established by regulation of the department to defray the costs of the investigation and review of the application.
+
+(b) The department shall, by regulation, prescribe annual examination fees, charter fees, registration fees, and supervision fees to be paid by each merchant acquirer limited purpose bank. In addition, the department may, by regulation, prescribe reasonable application and related fees, special investigation fees, hearing fees, and fees to provide copies of any book, account, report, or other paper filed in its office or for any certification thereof or for processing any papers as required by this title. The department, in its discretion, may require the payment of such fees in any manner deemed to be efficient, including collection through automated clearing-house arrangements or other electronic means, so that the state receives funds no later than the date the payment is required to be made. The department is authorized to net the fees authorized in this subsection to recover any costs incurred by the department related to any investigation or examination of a merchant acquirer limited purpose bank.
+
+(c) The merchant acquirer limited purpose bank shall have, within one year after the date it receives its charter, no fewer than 50 employees located in this state devoted to merchant acquiring activities; provided, however, that a merchant acquirer limited purpose bank may contract with an eligible organization for the performance of merchant acquiring activities, settlement activities, or any of the other services identified in paragraph (4) of Code Section 7-9-2, and when a merchant acquirer limited purpose bank enters into such contracts with an eligible organization for merchant acquiring activities, settlement activities, or any other services identified in paragraph (4) of Code Section 7-9-2, the minimum number of employees in this state shall be determined by the commissioner at a level to assure the continued and substantive presence of the merchant acquirer limited purpose bank in this state for the purpose of conducting its corporate affairs and operations. If a merchant acquirer limited purpose bank contracts with an eligible organization that is an affiliate of the merchant acquirer limited purpose bank, the commissioner shall consider the eligible organization’s or its parent’s, affiliates’, or subsidiaries’ employees engaged on behalf of the merchant acquirer limited purpose bank as employees of the merchant acquirer limited purpose bank for purposes of complying with this subsection.
+
+*History:* Code 1981, § 7-9-4 , enacted by Ga. L. 2012, p. 43, § 1/HB 898; Ga. L. 2015, p. 344, § 36/HB 184; Ga. L. 2020, p. 493, § 7/SB 429.
+
+<!-- section us-ga/statutes/7/7-9-5 -->
+<a name="7-9-5"></a>
+
+## O.C.G.A. § 7-9-5. Articles of incorporation; filing; publication; registered agent; administration by board of directors.
+
+<sub>[us-ga/statutes/7/7-9-5](#7-9-5)</sub>
+
+(a) A merchant acquirer limited purpose bank shall have articles of incorporation signed by the incorporator and shall set forth in the English language:
+
+(1) The name of the merchant acquirer limited purpose bank;
+
+(2) The street address and county where the main office will be located;
+
+(3) The name of the initial registered agent;
+
+(4) The street address where its initial registered office will be located;
+
+(5) A statement that “This corporation is subject to the ‘Georgia Merchant Acquirer Limited Purpose Bank Act’ ”;
+
+(6) The aggregate number of shares which the merchant acquirer limited purpose bank shall have authority to issue, and:
+
+(A) If the shares are to consist of one class only, the par value of each of the shares; or
+
+(B) If the shares are to be divided into classes, the number of shares of each class, the par value of each share of each class, a description of each class, and a statement of the preferences, redemption provisions, qualifications, limitations, restrictions, and the special or relative rights granted to or imposed upon the shares of each class;
+
+(7) The term for which the merchant acquirer limited purpose bank is to exist, which shall be perpetual unless otherwise limited; and
+
+(8) Any provision not inconsistent with law which the incorporators may choose to include for the regulation of the internal affairs and business of the merchant acquirer limited purpose bank.
+
+(b) It shall not be necessary to set forth in the articles of incorporation any of the corporate or operational powers set forth in this chapter.
+
+(c) The applicant shall file with the department the articles of incorporation, together with any fee required by the department. Such filing shall constitute an application for a charter and approval to operate as a merchant acquirer limited purpose bank. Immediately upon the filing of the articles of incorporation, the department shall certify a copy of the articles and return it to the applicant, who shall, in conformity with Code Section 7-1-7 and on the next business day following the filing of the articles, transmit for publication in the newspaper which is the official organ of the county where the merchant acquirer limited purpose bank will be located a copy of the articles or, in lieu thereof, a statement that reads substantially as follows:
+
+“An application for a charter to operate as a merchant acquirer limited purpose bank to be known as the _______________ and to be located at _______________ in _______________ County, Georgia, will be made to the Secretary of State of Georgia in accordance with Chapter 9 of Title 7 of the Official Code of Georgia Annotated, the ‘Georgia Merchant Acquirer Limited Purpose Bank Act.’ A copy of the articles of incorporation of the proposed merchant acquirer limited purpose bank and the application have been filed with the Department of Banking and Finance.”
+
+The articles of incorporation or the statement must be published once a week for two consecutive weeks with the first publication occurring within ten days of receipt by the newspaper of the articles of incorporation or statement.
+
+(d) Each merchant acquirer limited purpose bank shall name a registered agent and inform the department and the Secretary of State of its current registered agent.
+
+(e) The administration of business and affairs of a merchant acquirer limited purpose bank shall be the responsibility of a board of directors consisting of at least three directors, a majority of whom shall be residents of this state.
+
+*History:* Code 1981, § 7-9-5 , enacted by Ga. L. 2012, p. 43, § 1/HB 898; Ga. L. 2015, p. 344, § 37/HB 184.
+
+<!-- section us-ga/statutes/7/7-9-5.1 -->
+<a name="7-9-5.1"></a>
+
+## O.C.G.A. § 7-9-5.1. Meetings.
+
+<sub>[us-ga/statutes/7/7-9-5.1](#7-9-5.1)</sub>
+
+(a) The board of directors shall hold regular meetings at such times as may be fixed by the bylaws and shall, at all times, be subject to call by the chairperson of the board, the chief executive officer, the president, or any two members of the board. The board shall meet at least once in ten different months of each calendar year unless an alternative schedule is approved in writing by the department, but in no event shall the board meet less frequently than once in each calendar quarter.
+
+(b) Unless otherwise provided in the articles or bylaws:
+
+(1) A majority of all the directors in office shall constitute a quorum for the transaction of business; and actions of a majority of those present at a meeting at which a quorum is present shall be actions of the board;
+
+(2) The board of directors may designate by resolution three or more of its number to constitute an executive committee or other committee which, to the extent provided in such resolution, shall have and exercise the authority of the board of directors in regard to the business of the merchant acquirer limited purpose bank; and
+
+(3) Any action which may be taken at a meeting of the directors or of the members of an executive or other committee may be taken without a meeting if a consent or consents in writing setting forth the action shall be signed by all of the directors or all of the members of the executive or other committee and filed with the secretary of the merchant acquirer limited purpose bank.
+
+*History:* Code 1981, § 7-9-5.1 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-5.2 -->
+<a name="7-9-5.2"></a>
+
+## O.C.G.A. § 7-9-5.2. Bylaws.
+
+<sub>[us-ga/statutes/7/7-9-5.2](#7-9-5.2)</sub>
+
+The board of directors shall have the power to adopt, amend, or repeal bylaws governing the regulation and management of affairs of the merchant acquirer limited purpose bank unless such power is reserved exclusively to the shareholders by the articles or bylaws previously adopted by shareholders; provided, however, that any bylaws adopted by the board of directors may be altered, amended, or repealed and new bylaws adopted by shareholders. Shareholders may prescribe that any bylaw or bylaws adopted shall not be altered, amended, or repealed by the board of directors. Copies of the bylaws and any change, addition, or amendment thereto shall be filed with the department immediately upon adoption by the directors or the shareholders.
+
+*History:* Code 1981, § 7-9-5.2 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-5.3 -->
+<a name="7-9-5.3"></a>
+
+## O.C.G.A. § 7-9-5.3. Merchant acquirer limited purpose bank.
+
+<sub>[us-ga/statutes/7/7-9-5.3](#7-9-5.3)</sub>
+
+(a) A merchant acquirer limited purpose bank shall maintain a chief executive officer, chief information officer, chief risk officer, and such other officers the department may require by rule or regulation. A person may hold more than one office; provided, however, that no person shall serve as both chief executive officer and chief risk officer.
+
+(b) Except as otherwise provided for in the articles or bylaws, the board of directors shall elect officers, fix their compensation, and fill vacancies. An officer elected or appointed by the board may be removed without prejudice to any contract right of such officer upon determination by the board that such removal is in the best interests of the merchant acquirer limited purpose bank. The merchant acquirer limited purpose bank shall immediately notify the department in writing upon a change in the position of chief executive officer or president.
+
+(c) Officers of a merchant acquirer limited purpose bank shall have such authority and perform such duties as provided for in the bylaws adopted by the board.
+
+(d) A merchant acquirer limited purpose bank may employ such agents or employees as necessary for the prompt and orderly discharge of its business.
+
+*History:* Code 1981, § 7-9-5.3 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-5.4 -->
+<a name="7-9-5.4"></a>
+
+## O.C.G.A. § 7-9-5.4. Oath of office; administration of affairs.
+
+<sub>[us-ga/statutes/7/7-9-5.4](#7-9-5.4)</sub>
+
+(a) Prior to assuming office, each director shall take an oath or affirmation that he or she will diligently and honestly perform his or her duties in the administration of the affairs of the merchant acquirer limited purpose bank; he or she will not permit a willful violation of law by the merchant acquirer limited purpose bank; and he or she meets the eligibility requirements of this chapter, the regulations of the department, and the articles and bylaws of the merchant acquirer limited purpose bank.
+
+(b) Each director shall sign a copy of the oath required by this Code section and include such documentation in the meeting minutes. No director shall participate in the affairs of the board or receive any compensation for service as a director until such oath has been executed. Any person seeking to act in the capacity of a director before subscribing to the oath required by this Code section or otherwise qualifying for service pursuant to the bylaws of the merchant acquirer limited purpose bank or the laws and regulations governing the operations of the merchant acquirer limited purpose bank shall be liable for his or her actions to the same extent as if that person had qualified to serve as a director of the merchant acquirer limited purpose bank.
+
+*History:* Code 1981, § 7-9-5.4 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-6 -->
+<a name="7-9-6"></a>
+
+## O.C.G.A. § 7-9-6. Information to be included on charter application.
+
+<sub>[us-ga/statutes/7/7-9-6](#7-9-6)</sub>
+
+(a) An application to the department to charter a merchant acquirer limited purpose bank shall include:
+
+(1) Any information desired by the department in order to evaluate the proposed institution which shall be made available in the form specified by the department;
+
+(2) A certificate of the Secretary of State showing that the proposed name of the merchant acquirer limited purpose bank has been reserved pursuant to Code Section 7-1-131; and
+
+(3) Applicable fees established by regulation of the department to defray the expense of the investigation required by Code Section 7-9-7.
+
+(b) An application to the department to own or control a merchant acquirer limited purpose bank shall include:
+
+(1) Any information desired by the department in order to evaluate the proposed transaction which shall be made available in the form specified by the department; and
+
+(2) Applicable fees established by regulation of the department to defray the expense of the investigation.
+
+*History:* Code 1981, § 7-9-6 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-7 -->
+<a name="7-9-7"></a>
+
+## O.C.G.A. § 7-9-7. Investigation; approval or disapproval of charter application; “conviction data” defined; background checks; impact of disapproval.
+
+<sub>[us-ga/statutes/7/7-9-7](#7-9-7)</sub>
+
+(a)
+
+(1) Upon receipt of the articles of incorporation and the filings and fees from the applicant as required under this chapter, the department shall conduct such investigation as it may deem necessary to ascertain whether it should approve the proposed merchant acquirer limited purpose bank. The department shall approve the charter of a merchant acquirer limited purpose bank if it determines in its discretion that:
+
+(A) The articles of incorporation and supporting items satisfy the requirements of this chapter;
+
+(B) The character and fitness of the applicant, directors, and proposed officers are such as to warrant the belief that the business of the proposed merchant acquirer limited purpose bank will be honestly and efficiently conducted; and
+
+(C) The capital structure of the merchant acquirer limited purpose bank is adequate in relation to the amount and character of the anticipated business of the merchant acquirer limited purpose bank.
+
+(2) Within 90 days after receipt of the articles of incorporation and the filings and fees from the applicant as required by this chapter, the department shall approve or disapprove the charter of the proposed merchant acquirer limited purpose bank. The department may impose conditions to be satisfied prior to the issuance of its approval of the charter of a merchant acquirer limited purpose bank. If the department, in its discretion, approves the charter of the proposed merchant acquirer limited purpose bank with or without conditions, it shall deliver its written approval of the articles of incorporation and charter to the Secretary of State and notify the applicant of its action. If the department, in its discretion, disapproves the charter of the proposed merchant acquirer limited purpose bank, it shall notify the applicant of its disapproval of the charter and state generally the unfavorable factors influencing its decision. The decision of the department shall be conclusive, except that it may be subject to judicial review as provided in Code Section 7-1-90.
+
+(b) No charter shall be issued if the department finds that the applicant, or any holding company, control person, director, officer, partner, or employee of the applicant, has been convicted of a felony in any jurisdiction or of a crime which, if committed within this state, would constitute a felony under the laws of this state. No control person, director, officer, partner, or employee of a merchant acquirer limited purpose bank shall have been convicted of a felony in any jurisdiction or of a crime which, if committed within this state, would constitute a felony under the laws of this state. For any merchant acquirer limited purpose bank that is transacting business under a charter approved by the department, the department shall have the suspension and removal powers provided for in Code Section 7-1-71 with respect to any control person, director, officer, partner, or employee of the merchant acquirer limited purpose bank who has been convicted of a felony in any jurisdiction or of a crime which, if committed within this state, would constitute a felony under the laws of this state. For the purposes of this article, a person shall be deemed to have been convicted of a crime if such person shall have pleaded guilty or nolo contendere to a charge thereof before a court or federal magistrate or shall have been found guilty thereof by the decision or judgment of a court or federal magistrate or by the verdict of a jury, irrespective of the pronouncement of sentence or the suspension thereof, and regardless of whether first offender treatment without adjudication of guilt pursuant to the charge was entered, or an adjudication or sentence was otherwise withheld or not entered on that charge, unless and until such plea of guilty or such decision, judgment, or verdict shall have been set aside, reversed, or otherwise abrogated by lawful judicial process or until probation, sentence, or both probation and sentence of a first offender have been successfully completed and documented, or unless the person convicted of the crime shall have received a pardon thereon from the President of the United States or the governor or other pardoning authority in the jurisdiction where the conviction occurred, or shall have received an official certification of pardon granted by the state’s pardoning body where the conviction occurred which removes the legal disabilities resulting from such conviction and restores civil and political rights.
+
+(c) As used in this Code section, the term “conviction data” means a record of a finding, verdict, or plea of guilty or plea of nolo contendere with regard to any crime, regardless of whether an appeal of the conviction has been sought. The department shall be authorized to obtain conviction data with respect to any applicant, holding company, merchant acquirer limited purpose bank, or person who is a control person, director, officer, partner, or employee of the applicant or merchant acquirer limited purpose bank. The department may directly submit to the Georgia Crime Information Center two complete sets of fingerprints of such person, together with the required records search fees and such other information as may be required. Fees for background checks that the department administers shall be sent to the department by applicants and merchant acquirer limited purpose banks together with such fingerprints.
+
+(d) Upon request by the department, each applicant, holding company, or merchant acquirer limited purpose bank or any person who is a control person, director, officer, partner, or employee of the applicant or merchant acquirer limited purpose bank shall submit to the department two complete sets of fingerprints, the required records search fees, and such other information as may be required. Fees for background checks that the department administers shall be submitted to the department by applicants and merchant acquirer limited purpose banks together with two complete sets of fingerprints, and the department is authorized to net such fees to recover any costs incurred by the department related to running the background checks. Upon receipt of fingerprints, fees, and other required information, the Georgia Crime Information Center shall promptly transmit one set of fingerprints to the Federal Bureau of Investigation for a search of bureau records and an appropriate report and shall retain the other set and promptly conduct a search of its own records and records to which it has access. The Georgia Crime Information Center shall notify the department in writing of any derogatory finding, including, but not limited to, any conviction data regarding the fingerprint records check, or if there is no such finding. All conviction data received by the department or by the applicant or merchant acquirer limited purpose bank shall be used by the party requesting such data for the exclusive purpose of carrying out the responsibilities of this article, shall not be a public record, shall be confidential, and shall not be disclosed to any other person or agency except to any person or agency which otherwise has a legal right to inspect the file. All such records shall be maintained by the department and the applicant or merchant acquirer limited purpose bank pursuant to laws regarding such records and the rules and regulations of the Federal Bureau of Investigation and the Georgia Crime Information Center, as applicable.
+
+(e) Every applicant and merchant acquirer limited purpose bank shall be authorized and required to obtain and maintain the results of background checks on employees. Such background checks shall be handled by the Georgia Crime Information Center pursuant to Code Section 35-3-34 and the rules and regulations of the Georgia Crime Information Center. Applicants and merchant acquirer limited purpose banks shall be responsible for any applicable fees charged by the Georgia Crime Information Center. An applicant or merchant acquirer limited purpose bank may only employ a person whose background data has been checked and been found to be in compliance with all lawful requirements prior to the initial date of hire. This provision does not apply to control persons, directors, officers, or partners, whose backgrounds have been investigated through the department before taking office, beginning employment, or securing ownership. Upon receipt of information from the Georgia Crime Information Center that is incomplete or that indicates an employee has a criminal record in any state other than Georgia, the employer shall submit to the department two complete sets of fingerprints for such person, together with the applicable fees and any other required information. The department shall submit such fingerprints as provided in subsection (d) of this Code section.
+
+(f) Upon request by the department, an applicant or merchant acquirer limited purpose bank must take all steps necessary to have an international criminal history background check performed on any control person, director, officer, partner, or employee. The results of such international criminal history background check must be provided to the department.
+
+(g) Applicants and merchant acquirer limited purpose banks shall have the primary responsibility for obtaining background checks on employees. The department shall be entitled to review the files of any applicant or merchant acquirer limited purpose bank to determine whether the required background checks have been run and whether all employees are qualified. The department shall be authorized to discuss the status of employee background checks with applicants or merchant acquirer limited purpose banks. Notwithstanding any other provisions in this article, the department shall retain the right to obtain conviction data on employees of applicants and merchant acquirer limited purpose banks.
+
+(h) In the event the department denies an application to charter a merchant acquirer limited purpose bank or an application to own or control a merchant acquirer limited purpose bank, the applicant may submit a new application at any time following notice of final denial. The applicant shall not be prejudiced by any prior denials by the department.
+
+*History:* Code 1981, § 7-9-7 , enacted by Ga. L. 2012, p. 43, § 1/HB 898; Ga. L. 2015, p. 344, § 38/HB 184; Ga. L. 2016, p. 864, § 7/HB 737.
+
+<!-- section us-ga/statutes/7/7-9-8 -->
+<a name="7-9-8"></a>
+
+## O.C.G.A. § 7-9-8. Issuance of certificate of incorporation by Secretary of State.
+
+<sub>[us-ga/statutes/7/7-9-8](#7-9-8)</sub>
+
+The Secretary of State shall immediately issue a certificate of incorporation to a proposed merchant acquirer limited purpose bank upon submission of:
+
+(1) Written approval of the articles of incorporation by the department with a copy attached;
+
+(2) An affidavit executed by the duly authorized agent or publisher of a newspaper swearing that the articles of incorporation or a summary statement publication as provided for in Code Section 7-9-5 have been published; and
+
+(3) All required fees and charges required by law
+
+so long as name of the proposed merchant acquirer limited purpose bank continues to be reserved or is available. The Secretary of State shall retain on file a copy of the certificate, the articles of incorporation, the department’s approval of the articles of incorporation, and the publisher’s certificate.
+
+*History:* Code 1981, § 7-9-8 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-9 -->
+<a name="7-9-9"></a>
+
+## O.C.G.A. § 7-9-9. Corporate existence; shareholders; authority to regulate and supervise sale of shares; legal effect of incorporation certificate; when business may begin.
+
+<sub>[us-ga/statutes/7/7-9-9](#7-9-9)</sub>
+
+(a) The corporate existence of the merchant acquirer limited purpose bank shall begin upon the issuance of a certificate of incorporation by the Secretary of State. Those persons who subscribed for shares prior to filing of the articles, or their assignees, shall be shareholders in the merchant acquirer limited purpose bank. The department shall have full authority to regulate and supervise the activities of promoters, incorporators, subscribers for shares, and all persons soliciting offers to subscribe for shares in any merchant acquirer limited purpose bank established under this chapter. Any corporation in the process of seeking approval of a charter as a merchant acquirer limited purpose bank shall be classified as a merchant acquirer limited purpose bank in formation and persons named in the articles of incorporation or approved by the department as initial directors of such entity shall not be considered “agents” or “broker-dealers” as defined in Code Section 10-5-2.
+
+(b) A certificate of incorporation shall be conclusive evidence that a merchant acquirer limited purpose bank has been incorporated; however, the state may institute proceedings to dissolve, wind up, and terminate a merchant acquirer limited purpose bank in conformity with Code Section 7-1-92 and applicable provisions of this chapter.
+
+(c) A merchant acquirer limited purpose bank may begin business when:
+
+(1) Capital stock of the merchant acquirer limited purpose bank satisfies the requirements of Code Section 7-9-11;
+
+(2) Bylaws of the merchant acquirer limited purpose bank have been filed with the department;
+
+(3) A registered agent and registered office for the merchant acquirer limited purpose bank has been designated in conformity with Code Section 7-1-132;
+
+(4) The merchant acquirer limited purpose bank has been organized and is ready to begin the business for which it was incorporated;
+
+(5) All conditions imposed by the department in giving its approval of the charter of the proposed merchant acquirer limited purpose bank under this chapter have been satisfied; and
+
+(6) The department has received an affidavit attesting that the requirements of this subsection have been satisfied signed by the president or secretary and at least a majority of the directors of the merchant acquirer limited purpose bank.
+
+*History:* Code 1981, § 7-9-9 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-10 -->
+<a name="7-9-10"></a>
+
+## O.C.G.A. § 7-9-10. Liability of applicant beginning business before authorized.
+
+<sub>[us-ga/statutes/7/7-9-10](#7-9-10)</sub>
+
+The applicant who charters a merchant acquirer limited purpose bank which transacts business before its capital stock have been paid in as required under this chapter shall be jointly and severally liable to creditors for the amounts not paid in by subscribers or any other deficiencies. Such liability shall be deemed an asset of the merchant acquirer limited purpose bank and may be enforced by it, its successors or assignees, by a shareholder suing derivatively, or by a receiver appointed by the department.
+
+*History:* Code 1981, § 7-9-10 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-11 -->
+<a name="7-9-11"></a>
+
+## O.C.G.A. § 7-9-11. Capital stock and paid-in surplus requirements.
+
+<sub>[us-ga/statutes/7/7-9-11](#7-9-11)</sub>
+
+A merchant acquirer limited purpose bank shall at all times maintain capital stock and paid-in surplus as required by policies of the department but in no event less than $3 million.
+
+*History:* Code 1981, § 7-9-11 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-11.1 -->
+<a name="7-9-11.1"></a>
+
+## O.C.G.A. § 7-9-11.1. Merger or consolidation of limited purpose bank; compliance with provisions of Chapter 9.
+
+<sub>[us-ga/statutes/7/7-9-11.1](#7-9-11.1)</sub>
+
+(a) Merchant acquirer limited purpose banks may merge or consolidate upon compliance with the requirements of this chapter and other applicable laws and regulations.
+
+(b) A corporation other than a merchant acquirer limited purpose bank may be merged into or may be consolidated with a merchant acquirer limited purpose bank, provided that:
+
+(1) The resulting institution of the merger or consolidation is a merchant acquirer limited purpose bank;
+
+(2) The resulting institution of the merger or consolidation holds only assets and liabilities and is engaged only in activities which may be held or engaged in by a merchant acquirer limited purpose bank; and
+
+(3) The merger or consolidation is not otherwise unlawful.
+
+(c) A merger or consolidation pursuant to subsection (b) of this Code section shall be made by compliance with the requirements of this chapter. Title 14 shall not be applicable to such a merger or consolidation.
+
+(d) In the case of a merger of a merchant acquirer limited purpose bank with any other corporation or corporations, with the merchant acquirer limited purpose bank as the resulting entity, any assets, lines of business, activities, or powers which may accrue to the resulting entity which would be prohibited for a merchant acquirer limited purpose bank shall be provided for in the plan of merger. Such plan shall include a proposal for the disposal of such prohibited assets or the termination of such prohibited line of business, activity, or power. The department shall review such plan to determine whether the prohibited asset, line of business, activity, or power should be a basis for denial of the requested merger or consolidation or phased out within a reasonable period of time, which shall be determined by the department.
+
+*History:* Code 1981, § 7-9-11.1 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.2 -->
+<a name="7-9-11.2"></a>
+
+## O.C.G.A. § 7-9-11.2. Terms and conditions of merger or consolidation.
+
+<sub>[us-ga/statutes/7/7-9-11.2](#7-9-11.2)</sub>
+
+(a) The parties to a merger or consolidation of a merchant acquirer limited purpose bank shall:
+
+(1) Adopt a plan stating the method, terms, and conditions of the merger or consolidation, including the rights under the plan of the shareholders of each of the parties and any agreement concerning the merger or consolidation. Such plan shall specify:
+
+(A) The name that such merchant acquirer limited purpose bank shall have upon and after such merger or consolidation;
+
+(B) The persons who shall constitute the board of directors of the merchant acquirer limited purpose bank after the merger or consolidation;
+
+(C) The manner and basis of converting the shares of each merged or consolidated entity into shares or other securities or obligations of the surviving merchant acquirer limited purpose bank and, if any shares of any of the merged or consolidated entities are not to be converted solely into shares or other securities of the surviving merchant acquirer limited purpose bank, the amount of cash or securities of any other corporation, or combination of cash and such securities, which is to be paid or delivered to the holders of such shares in exchange for, or upon the surrender of, such shares. Such cash or securities may be in addition to, or in lieu of, the shares or other securities of the surviving merchant acquirer limited purpose bank;
+
+(D) Such other provisions with respect to the proposed merger or consolidation which are deemed desirable to the parties of the merger or consolidation plan; and
+
+(E) Any other requirements of the department, adopted through rule or regulation, deemed essential to ensure protection of creditors or shareholders of the merging or consolidating entities;
+
+(2) Adopt a merger or consolidation plan upon affirmative vote of at least:
+
+(A) A majority of the directors; and
+
+(B) At a meeting of shareholders, a majority of the shareholders entitled to cast votes or the majority of holders of outstanding shares of a class, if a class of shares is entitled to vote thereon as a class; and
+
+(3) Include a copy or summary of the merger or consolidation plan and a full statement of the rights and remedies of dissenting shareholders, the method of exercising such rights, and any limitations on such rights and remedies in the meeting notice for which a merger or consolidation is to be voted upon.
+
+(b) Any modification of a merger or consolidation plan which has been adopted shall be made by any method provided therein or, in the absence of such provision, by the same vote as required for adoption.
+
+*History:* Code 1981, § 7-9-11.2 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.3 -->
+<a name="7-9-11.3"></a>
+
+## O.C.G.A. § 7-9-11.3. Notice of merger or consolidation; filing.
+
+<sub>[us-ga/statutes/7/7-9-11.3](#7-9-11.3)</sub>
+
+(a) Upon adoption of the plan of merger or consolidation as provided in Code Section 7-9-11.2, parties to a merger or consolidation shall file with the department articles of a merger or consolidation pursuant to the requirements of this Code section together with the fee required by Code Section 7-1-862.
+
+(b) The articles of merger or consolidation shall be signed by two duly authorized officers of each party to a merger or consolidation plan under their respective seals and shall contain:
+
+(1) The names of parties to a merger or consolidation plan and the name of the resulting merchant acquirer limited purpose bank;
+
+(2) The street address and county location of the main office and registered agent and office of each party;
+
+(3) The votes by which the merger or consolidation plan was adopted, a copy of the notice of each meeting held in connection with such adoption, and the time and place such meeting or meetings were held;
+
+(4) The names and addresses of the initial directors of the resulting merchant acquirer limited purpose bank;
+
+(5) In the case of a merger, any amendments to the articles of the resulting merchant acquirer limited purpose bank;
+
+(6) In the case of a consolidation, the requirements for articles of a new merchant acquirer limited purpose bank as provided for by paragraphs (4) through (8) of subsection (a) of Code Section 7-9-5; and
+
+(7) The merger or consolidation plan.
+
+(c) Together with the articles of merger or consolidation, parties to a merger or consolidation shall deliver to the department a copy of the notice of merger or consolidation and an undertaking, which may appear in the articles of merger or consolidation or be set forth in a letter or other instrument executed by an officer or any person authorized to act on behalf of such merchant acquirer limited purpose bank, that the request for publication of a notice of filing the articles of merger or consolidation and payment therefor will be made as required by subsection (d) of this Code section.
+
+(d) No later than the next business day after filing the articles of merger or consolidation with the department, parties to a merger or consolidation shall transmit for publication, to the publisher of a newspaper which is the official organ of the county where the main office of each party is located, a notice which shall contain a statement that the articles of merger or consolidation have been filed with the department, the names of entities which are parties to the proposed merger or consolidation, and, in the case of a merger, the proposed name of the surviving merchant acquirer limited purpose bank. The parties shall include in the notice a designated location where a copy of the articles of merger or consolidation may be examined. Such notice shall be published once a week for two consecutive weeks commencing within ten days after receipt of the notice by the newspaper.
+
+(e) In the event a merger or consolidation plan is amended as provided for in Code Section 7-9-11.2, parties shall promptly file with the department an amendment to the articles of consolidation or merger reflecting such amendment of the merger or consolidation plan.
+
+*History:* Code 1981, § 7-9-11.3 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.4 -->
+<a name="7-9-11.4"></a>
+
+## O.C.G.A. § 7-9-11.4. Parties to merger or consolidation plan to file application; requirements.
+
+<sub>[us-ga/statutes/7/7-9-11.4](#7-9-11.4)</sub>
+
+In addition to the filing of articles of merger and consolidation under Code Section 7-9-11.3, the parties to a merger or consolidation plan shall also file with the department:
+
+(1) An application including any information desired by the department in order to evaluate the proposed merger or consolidation, which shall be made available in the form specified by the department;
+
+(2) Applicable fees established by regulation of the department to defray the expenses of the investigation required by Code Section 7-9-11.5; and
+
+(3) If the merger or consolidation involves the adoption of a new name, a certificate issued by the Secretary of State reserving such name under Code Section 7-1-131.
+
+*History:* Code 1981, § 7-9-11.4 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.5 -->
+<a name="7-9-11.5"></a>
+
+## O.C.G.A. § 7-9-11.5. Investigation of merger or consolidation plan; approval or disapproval.
+
+<sub>[us-ga/statutes/7/7-9-11.5](#7-9-11.5)</sub>
+
+(a) Upon receipt of the articles of merger or consolidation and the filings required by Code Section 7-9-11.4, the department shall conduct such investigation as it may deem necessary to ascertain whether:
+
+(1) The articles of merger or consolidation and supporting items satisfy the requirements of this chapter;
+
+(2) The merger or consolidation plan and any modification thereof adequately protect the interests of creditors and shareholders;
+
+(3) The requirements for a merger or consolidation under all applicable laws have been satisfied and the resulting merchant acquirer limited purpose bank would satisfy the applicable requirements of this chapter; and
+
+(4) The merger or consolidation would not adversely impact the merchant acquirer limited purpose bank, entities engaged in merchant acquiring activities or settlement activities, or the payment card network. In making such a determination, the department will take into consideration competitive, financial, managerial, safety and soundness, compliance, and other concerns with respect to the merger or consolidation plan and all parties.
+
+(b) Within 90 days after receipt of the articles of merger or consolidation and the filings required by Code Section 7-9-11.4 or within an additional period of not more than 30 days after an amendment to the application is received within the initial 90 day period, the department shall, in its discretion, approve or disapprove such articles on the basis of its investigation and the criteria set forth in subsection (a) of this Code section. Except as provided in Code Section 7-9-11.6, the department shall provide written notice of its approval along with a copy of the articles of merger or consolidation to the Secretary of State. The department shall provide parties to the merger or consolidation plan written notice of its decision and, in the event of disapproval, a general statement of explanation for its decision. The decision of the department shall be conclusive; provided, however, that such decision may be subject to judicial review as provided for in Code Section 7-1-90.
+
+*History:* Code 1981, § 7-9-11.5 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.6 -->
+<a name="7-9-11.6"></a>
+
+## O.C.G.A. § 7-9-11.6. Issuance of certificate of merger or consolidation.
+
+<sub>[us-ga/statutes/7/7-9-11.6](#7-9-11.6)</sub>
+
+Upon payment of all required taxes, fees, and charges, the Secretary of State shall issue to any resulting merchant acquirer limited purpose bank a certificate of merger or consolidation with the approved articles of merger or consolidation attached thereto, provided that the name of the resulting merchant acquirer limited purpose bank in a merger or consolidation has been reserved by a merging or consolidating party or is available on the records of the Secretary of State. The resulting merchant acquirer limited purpose bank shall retain a copy of such certificate, articles, and approval by the department.
+
+*History:* Code 1981, § 7-9-11.6 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.7 -->
+<a name="7-9-11.7"></a>
+
+## O.C.G.A. § 7-9-11.7. Certificate effective upon issuance by Secretary of State; evidence of satisfactory performance; effect of merger.
+
+<sub>[us-ga/statutes/7/7-9-11.7](#7-9-11.7)</sub>
+
+(a) A merger or consolidation of a merchant acquirer limited purpose bank shall become effective upon the issuance of a certificate of merger or consolidation by the Secretary of State.
+
+(b) A certificate of merger or consolidation shall be conclusive evidence of satisfactory performance of all conditions precedent to a merger or consolidation and of the existence or creation of a merchant acquirer limited purpose bank, except as against the state.
+
+(c) When a merger or consolidation becomes effective, each party to the merger or consolidation plan, except the resulting merchant acquirer limited purpose bank, shall cease to exist as a separate entity. Upon merger or consolidation, any parties to a merger or consolidation plan shall become a single corporation which shall be the merchant acquirer limited purpose bank and which shall have, without further act or deed, all property, rights, powers, duties, and obligations of each party to a merger or consolidation plan.
+
+(d) The articles of a resulting merchant acquirer limited purpose bank established from a merger shall be the same as its articles prior to the merger with any change stated in the articles of merger. The articles of a resulting merchant acquirer limited purpose bank established from a consolidation shall be the same as its articles prior to the consolidation with any change stated in the articles of consolidation.
+
+(e) A resulting merchant acquirer limited purpose bank shall be authorized to engage only in such business and exercise only such powers as are then permissible upon original incorporation under this chapter and shall be subject to the same prohibitions and limitations as it would then be subject to upon original incorporation.
+
+(f) No liability of any party to a merger or consolidation plan or of its shareholders, directors, or officers shall be affected nor shall any lien on any property of a party to the plan be impaired by a merger or consolidation. Any claim existing or action pending by or against any party to a merger or consolidation plan may be prosecuted to judgment as if a merger or consolidation had not taken place or a resulting merchant acquirer limited purpose bank may be substituted in place of such appropriate party of a plan of proposed merger or consolidation.
+
+*History:* Code 1981, § 7-9-11.7 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-11.8 -->
+<a name="7-9-11.8"></a>
+
+## O.C.G.A. § 7-9-11.8. Rights and remedies of shareholders.
+
+<sub>[us-ga/statutes/7/7-9-11.8](#7-9-11.8)</sub>
+
+(a) A shareholder of a merchant acquirer limited purpose bank which is a party to a plan of proposed merger or consolidation under this chapter who objects to such plan shall be entitled to the rights and remedies of a dissenting shareholder as determined under Chapter 2 of Title 14, known as the “Georgia Business Corporation Code.”
+
+(b) A resulting merchant acquirer limited purpose bank into which other or others have been merged or consolidated may require the return of original certificates of stock held by each shareholder in each or either of the merged or consolidated institutions, or in lieu thereof may:
+
+(1) Issue to each shareholder new certificates for such number of shares of the resulting acquirer limited purpose bank; or
+
+(2) Cause to be paid or delivered to each shareholder the amount of cash or securities of any other corporation or combination of cash and such securities as, under the plan of merger or consolidation, such shareholder is entitled to receive.
+
+*History:* Code 1981, § 7-9-11.8 , enacted by Ga. L. 2016, p. 390, § 4-1/HB 811.
+
+<!-- section us-ga/statutes/7/7-9-12 -->
+<a name="7-9-12"></a>
+
+## O.C.G.A. § 7-9-12. Limitations on depositors and deposit-taking activities; deposit insurance; self-acquiring activities not permitted.
+
+<sub>[us-ga/statutes/7/7-9-12](#7-9-12)</sub>
+
+(a) A merchant acquirer limited purpose bank shall only accept deposits from a corporation that owns a majority of the shares of the merchant acquirer limited purpose bank. A merchant acquirer limited purpose bank shall not operate in any manner that attracts depositors from the general public, and no deposit shall be withdrawn by the depositor by check or similar means for payment to third parties or others. A merchant acquirer limited purpose bank shall not accept “brokered deposits” as that term is defined in the Federal Deposit Insurance Act as such existed on January 1, 2012, or the regulations adopted by the Federal Deposit Insurance Corporation in force and effect on January 1, 2012.
+
+(b) A merchant acquirer limited purpose bank shall conduct its deposit-taking activities only from a single location within this state.
+
+(c) A merchant acquirer limited purpose bank may apply to receive deposit insurance from the Federal Deposit Insurance Corporation or its successor agency.
+
+(d) Notwithstanding subsection (a) of this Code section, the business conducted by a merchant acquirer limited purpose bank shall be merchant acquiring activities.
+
+(e) A merchant acquirer limited purpose bank shall not engage in self-acquiring activities.
+
+*History:* Code 1981, § 7-9-12 , enacted by Ga. L. 2012, p. 43, § 1/HB 898.
+
+<!-- section us-ga/statutes/7/7-9-12.1 -->
+<a name="7-9-12.1"></a>
+
+## O.C.G.A. § 7-9-12.1. Treatment of merchant funds.
+
+<sub>[us-ga/statutes/7/7-9-12.1](#7-9-12.1)</sub>
+
+(a) All merchant funds shall constitute a trust fund until paid to the individual merchant. A merchant acquirer limited purpose bank shall have a fiduciary duty to preserve and account for merchant funds, and merchant acquirer limited purpose banks shall be liable for merchant funds.
+
+(b) All merchant funds shall be deposited immediately by the merchant acquirer limited purpose bank and shall remain in an account at a financial institution that is federally insured and authorized to do business in this state until paid over to the individual merchant; provided, however, that nothing in this Code section shall preclude a merchant acquirer limited purpose bank from making appropriate deductions for chargebacks, fees, reserves, and other costs related to providing authorized merchant acquiring services owed by the individual merchant prior to remitting the net amount to the individual merchant. At the time of deposit into the account, the funds of the individual merchant in the account shall be deemed to be the property of the individual merchant. The merchant acquirer limited purpose bank shall maintain account records that identify individual merchants and the total amount held for each individual merchant. Such records shall be maintained in good faith and in the ordinary course of business and in a manner that can be readily ascertained.
+
+*History:* Code 1981, § 7-9-12.1 , enacted by Ga. L. 2015, p. 344, § 39/HB 184.
+
+<!-- section us-ga/statutes/7/7-9-13 -->
+<a name="7-9-13"></a>
+
+## O.C.G.A. § 7-9-13. Enforcement by department; rules and regulations.
+
+<sub>[us-ga/statutes/7/7-9-13](#7-9-13)</sub>
+
+(a) All merchant acquirer limited purpose banks chartered by the department shall be subject to supervision, regulation, and examination by the department, including, but not limited to, the examination powers as provided in Code Sections 7-1-64 through 7-1-73, and the department shall have all enforcement powers provided in this title.
+
+(b) In the event any chartered merchant acquirer limited purpose bank does not conduct its activities within the limitations provided in Code Section 7-9-12, the department may require such merchant acquirer limited purpose bank to cease all unauthorized activities. In the event such chartered merchant acquirer limited purpose bank fails to abide by such order, the department may:
+
+(1) Impose upon the chartered merchant acquirer limited purpose bank or its parent holding company a penalty of up to $10,000.00 per day for each day such order is violated; and
+
+(2) Require divestiture of such chartered merchant acquirer limited purpose bank by any holding company not qualified to acquire such chartered merchant acquirer limited purpose bank on the date it ceased to operate within the limitations imposed by Code Section 7-9-12 and became a bank for purposes of this title.
+
+(c) The department shall have the power to promulgate rules and regulations implementing the provisions of this chapter.
+
+*History:* Code 1981, § 7-9-13 , enacted by Ga. L. 2012, p. 43, § 1/HB 898; Ga. L. 2014, p. 226, § 2/HB 883.

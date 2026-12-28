@@ -1,0 +1,125 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 48. Producer Controlled Property and Casualty Insurers"
+sections: 4
+words: 1456
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 48. Producer Controlled Property and Casualty Insurers
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 48. Producer Controlled Property and Casualty Insurers**
+
+4 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-48-1. Short title.](#33-48-1)
+- [O.C.G.A. § 33-48-2. Definitions.](#33-48-2)
+- [O.C.G.A. § 33-48-3. Limitations on producer who has control of licensed property and casualty insurer; limitations on reinsurance intermediary.](#33-48-3)
+- [O.C.G.A. § 33-48-4. Proceedings upon violation of chapter; burden of proof; penalties.](#33-48-4)
+
+<!-- section us-ga/statutes/33/33-48-1 -->
+<a name="33-48-1"></a>
+
+## O.C.G.A. § 33-48-1. Short title.
+
+<sub>[us-ga/statutes/33/33-48-1](#33-48-1)</sub>
+
+This chapter shall be known and may be cited as the “Business Transacted with Producer Controlled Property and Casualty Insurer Act.”
+
+*History:* Code 1981, § 33-48-1 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-48-2 -->
+<a name="33-48-2"></a>
+
+## O.C.G.A. § 33-48-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-48-2](#33-48-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Control” or “controlled” shall have the same meaning as provided in paragraph (3) of Code Section 33-13-1, relating to definitions used with regard to insurance company holding systems.
+
+(2) “Independent casualty actuary” means a casualty actuary who is a member of the American Academy of Actuaries and who is not affiliated with; an employee, principal, or direct or indirect owner of; or in any way controlled by the insurer or producer.
+
+(3) “Licensed property and casualty insurer” or “insurer” means any person, firm, association, or corporation duly licensed to transact a property and casualty insurance business in this state and which issues policies covered by Chapter 36 of this title. The following, inter alia, are not licensed property and casualty insurers for the purposes of this chapter:
+
+(A) All nonadmitted insurers;
+
+(B) All risk retention groups as defined in the Superfund Amendments Reauthorization Act of 1986, P.L. No. 99-499, 100 Stat. 1613 (1986) and the Risk Retention Act, 15 U.S.C. Section 3901, et seq. (1982 & Supp. 1986) and Chapter 40 of this title;
+
+(C) All residual market pools and joint underwriting authorities or associations; and
+
+(D) All captive insurers as defined in Chapter 41 of this title.
+
+(4) “Producer” means an insurance agent or broker or agents or brokers or any other person, firm, association, or corporation, when, for any compensation, commission, or other thing of value, such person, firm, association, or corporation acts or aids in any manner in soliciting, negotiating, or procuring the making of any insurance contract on behalf of an insured other than himself or itself.
+
+(5) “Reinsurance intermediary” means any person, firm, association, or corporation who acts as a producer in soliciting, negotiating, or procuring the making of any reinsurance contract or binder on behalf of a ceding insurer or acts as a producer in accepting any reinsurance contract or binder on behalf of an assuming insurer.
+
+(6) “Violation” means, for purposes of this chapter, a finding by the Commissioner that:
+
+(A) The controlling producer did not materially comply with Code Section 33-48-3;
+
+(B) The controlled insurer, with respect to business placed by the controlling producer, engaged in a pattern of charging premiums that were lower than those being charged by such insurer or other insurers for similar risks written during the same period and placed by noncontrolling producers. When determining whether premiums were lower than those prevailing in the market, the Commissioner shall take into consideration applicable industry or actuarial standards at the time the business was written;
+
+(C) The controlling producer failed to maintain records, sufficient:
+
+(i) To demonstrate that such producer’s dealings with its controlled insurer were fair and equitable and in compliance with Chapter 13 of this title; or
+
+(ii) To accurately disclose the nature and details of its transactions with the controlled insurer, including such information as is necessary to support the charges or fees to the respective parties;
+
+(D) The controlled insurer, with respect to business placed by the controlling producer, either failed to establish or deviated from its underwriting procedures;
+
+(E) The controlled insurer’s capitalization at the time the business was placed by the controlling producer and with respect to such business was not in compliance with criteria established by the Commissioner or this title; or
+
+(F) The controlling producer or the controlled insurer failed to comply substantially with Chapter 13 of this title and any rules and regulations promulgated by the Commissioner pursuant to such chapter.
+
+*History:* Code 1981, § 33-48-2 , enacted by Ga. L. 1991, p. 1424, § 8; Ga. L. 1992, p. 2877, § 11; Ga. L. 1993, p. 91, § 33; Ga. L. 1995, p. 1348, § 7.
+
+<!-- section us-ga/statutes/33/33-48-3 -->
+<a name="33-48-3"></a>
+
+## O.C.G.A. § 33-48-3. Limitations on producer who has control of licensed property and casualty insurer; limitations on reinsurance intermediary.
+
+<sub>[us-ga/statutes/33/33-48-3](#33-48-3)</sub>
+
+(a) No producer which has control of a licensed property and casualty insurer may directly or indirectly place business with such insurer in any transaction in which such producer, at the time the business is placed, is acting as such on behalf of the insured for any compensation, commission, or other thing of value, unless:
+
+(1) There is a written contract between the controlling producer and the insurer, which contract has been approved by the board of directors of the insurer;
+
+(2) Such producer, prior to the effective date of the policy, shall deliver written notice to the prospective insured disclosing the relationship between such producer and the controlled insurer. Such disclosure, signed by the insured, shall be retained in the underwriting file until the filing of the report on examination covering the period in which the coverage is in effect. Except that, if the business is placed through a subproducer who is not a controlling producer, the controlling producer shall retain in his records a signed commitment from the subproducer that the subproducer is aware of the relationship between the insurer and the producer and that the subproducer has or will notify the insured;
+
+(3) All funds collected for the account of the insurer by the controlling producer must be paid, net of commissions, cancellations, and other adjustments, to the insurer no less often than quarterly;
+
+(4) In addition to any other required loss reserve certification, the controlled insurer shall annually, on April 1 of each year, file with the Commissioner an opinion of an independent casualty actuary or other independent loss reserve specialist acceptable to the Commissioner reporting loss ratios for each line of business written and attesting to the adequacy of loss reserves established for losses incurred, including losses incurred but not reported, and outstanding as of the end of the current year on business placed by such producer;
+
+(5) The controlled insurer shall annually report to the Commissioner the amount of commissions paid to such producer, the percentage such amount represents of the net premiums written, and comparable amounts and percentages paid to noncontrolling producers for placements of the same kinds of insurance; and
+
+(6) Every controlled insurer shall have an audit committee of the board of directors composed of independent directors. Prior to approval of the annual financial statement, the audit committee shall meet with management, the insurer’s independent certified public accountants, and an independent casualty actuary or other independent loss reserve specialist acceptable to the Commissioner to review the adequacy of the insurer’s loss reserves.
+
+(b) No reinsurance intermediary which has control of an assuming insurer may directly or indirectly place business with such insurer in any transaction in which such reinsurance intermediary is acting as a broker on behalf of the ceding insurer. No reinsurance intermediary which has control of a ceding insurer may directly or indirectly accept business from such insurer in any transaction in which such reinsurance intermediary is acting as a producer on behalf of the assuming insurer. The prohibitions in this subsection shall not apply to a reinsurance intermediary which makes a full and complete written disclosure to the parties of its relationship with the assuming or ceding insurer prior to completion of the transaction.
+
+*History:* Code 1981, § 33-48-3 , enacted by Ga. L. 1991, p. 1424, § 8.
+
+<!-- section us-ga/statutes/33/33-48-4 -->
+<a name="33-48-4"></a>
+
+## O.C.G.A. § 33-48-4. Proceedings upon violation of chapter; burden of proof; penalties.
+
+<sub>[us-ga/statutes/33/33-48-4](#33-48-4)</sub>
+
+(a)
+
+(1) If the Commissioner has reason to believe that a controlling producer has committed or is committing an act which could be determined to be a violation, as defined in paragraph (6) of Code Section 33-48-2, he shall serve upon the controlling producer a statement of the charges and notice of a hearing to be conducted in accordance with Chapter 2 of this title at a time not less than 30 days after the service of the notice and at a place fixed in the notice.
+
+(2) At such hearing, the Commissioner must establish that the controlling producer engaged in a violation, as defined in paragraph (6) of Code Section 33-48-2. The controlling producer shall have an opportunity to be heard and to present evidence rebutting the charges and to establish that the insolvency of the controlled insurer arose out of events not attributable to the violation. The decision, determination, or order of the Commissioner shall be subject to judicial review pursuant to Chapter 2 of this title.
+
+(3) Upon the finding, pursuant to the proceeding set forth in this subsection that the controlling producer committed a violation, as defined in paragraph (6) of Code Section 33-48-2, and the controlling producer failed to establish that such violation did not substantially contribute to the insolvency, the controlling producer shall reimburse the Georgia Insurers Insolvency Pool or the Georgia Life and Health Insurance Guaranty Association for all payments made for losses, loss adjustment, and administrative expenses on the business placed by such producer in excess of gross earned premiums and investment income earned on premiums and loss reserves for such business.
+
+(4) Nothing contained in this Code section shall affect the right of the Commissioner to impose any other penalties provided for in this title.
+
+(b) Nothing contained in this chapter is intended to or shall in any manner alter or affect the rights of policyholders, claimants, creditors, or other third parties.
+
+*History:* Code 1981, § 33-48-4 , enacted by Ga. L. 1991, p. 1424, § 8; Ga. L. 1992, p. 6, § 33; Ga. L. 1993, p. 91, § 33.

@@ -1,0 +1,133 @@
+---
+code: us-ca/statutes/FAM
+place: us-ca
+title: "Family Code"
+chapter: "Division 8, Part 1"
+sections: 9
+words: 909
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 8, Part 1
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Family Code](README.md) › **Division 8, Part 1**
+
+9 sections, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Family Code § 3000. Unless the provision or context otherwise requires, the definitions in this chapter govern the construction …](#3000)
+- [Cal. Family Code § 3002. “Joint custody” means joint physical custody and joint legal custody.](#3002)
+- [Cal. Family Code § 3003. “Joint legal custody” means that both parents shall share the right and the responsibility to make the …](#3003)
+- [Cal. Family Code § 3004. “Joint physical custody” means that each of the parents shall have significant periods of physical custody. …](#3004)
+- [Cal. Family Code § 3006. “Sole legal custody” means that one parent shall have the right and the responsibility to make the decisions …](#3006)
+- [Cal. Family Code § 3007. “Sole physical custody” means that a child shall reside with and be under the supervision of one parent …](#3007)
+- [Cal. Family Code § 3010. (a) The mother of an unemancipated minor child and the father, if presumed to be the father under Section …](#3010)
+- [Cal. Family Code § 3011. (a) In making a determination of the best interests of the child in a proceeding described in Section 3021 …](#3011)
+- [Cal. Family Code § 3012. (a) If a party’s deportation or detention by the United States Immigration and Customs Enforcement of the …](#3012)
+
+<!-- section us-ca/statutes/FAM/3000 -->
+<a name="3000"></a>
+
+## Cal. Family Code § 3000
+
+<sub>[us-ca/statutes/FAM/3000](#3000) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3000.)</sub>
+
+Unless the provision or context otherwise requires, the definitions in this chapter govern the construction of this division.
+
+<!-- section us-ca/statutes/FAM/3002 -->
+<a name="3002"></a>
+
+## Cal. Family Code § 3002
+
+<sub>[us-ca/statutes/FAM/3002](#3002) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3002.)</sub>
+
+“Joint custody” means joint physical custody and joint legal custody.
+
+<!-- section us-ca/statutes/FAM/3003 -->
+<a name="3003"></a>
+
+## Cal. Family Code § 3003
+
+<sub>[us-ca/statutes/FAM/3003](#3003) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3003.)</sub>
+
+“Joint legal custody” means that both parents shall share the right and the responsibility to make the decisions relating to the health, education, and welfare of a child.
+
+<!-- section us-ca/statutes/FAM/3004 -->
+<a name="3004"></a>
+
+## Cal. Family Code § 3004
+
+<sub>[us-ca/statutes/FAM/3004](#3004) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3004.)</sub>
+
+“Joint physical custody” means that each of the parents shall have significant periods of physical custody. Joint physical custody shall be shared by the parents in such a way so as to assure a child of frequent and continuing contact with both parents, subject to Sections 3011 and 3020.
+
+<!-- section us-ca/statutes/FAM/3006 -->
+<a name="3006"></a>
+
+## Cal. Family Code § 3006
+
+<sub>[us-ca/statutes/FAM/3006](#3006) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3006.)</sub>
+
+“Sole legal custody” means that one parent shall have the right and the responsibility to make the decisions relating to the health, education, and welfare of a child.
+
+<!-- section us-ca/statutes/FAM/3007 -->
+<a name="3007"></a>
+
+## Cal. Family Code § 3007
+
+<sub>[us-ca/statutes/FAM/3007](#3007) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3007.)</sub>
+
+“Sole physical custody” means that a child shall reside with and be under the supervision of one parent, subject to the power of the court to order visitation.
+
+<!-- section us-ca/statutes/FAM/3010 -->
+<a name="3010"></a>
+
+## Cal. Family Code § 3010
+
+<sub>[us-ca/statutes/FAM/3010](#3010) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3010.)</sub>
+
+(a) The mother of an unemancipated minor child and the father, if presumed to be the father under Section 7611, are equally entitled to the custody of the child.
+
+(b) If one parent is dead, is unable or refuses to take custody, or has abandoned the child, the other parent is entitled to custody of the child.
+
+<!-- section us-ca/statutes/FAM/3011 -->
+<a name="3011"></a>
+
+## Cal. Family Code § 3011
+
+<sub>[us-ca/statutes/FAM/3011](#3011) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3011.)</sub>
+
+(a) In making a determination of the best interests of the child in a proceeding described in Section 3021, the court shall, among any other factors it finds relevant and consistent with Section 3020, consider all of the following:
+
+(1) The health, safety, and welfare of the child.
+
+(2) (A) A history of abuse by one parent or any other person seeking custody against any of the following:
+
+(i) A child to whom the parent or person seeking custody is related by blood or affinity or with whom the parent or person seeking custody has had a caretaking relationship, no matter how temporary.
+
+(ii) The other parent.
+
+(iii) A parent, current spouse, or cohabitant, of the parent or person seeking custody, or a person with whom the parent or person seeking custody has a dating or engagement relationship.
+
+(B) As a prerequisite to considering allegations of abuse, the court may require independent corroboration, including, but not limited to, written reports by law enforcement agencies, child protective services or other social welfare agencies, courts, medical facilities, or other public agencies or private nonprofit organizations providing services to victims of sexual assault or domestic violence. As used in this paragraph, “abuse against a child” means “child abuse and neglect” as defined in Section 11165.6 of the Penal Code and abuse against any other person described in clause (ii) or (iii) of subparagraph (A) means “abuse” as defined in Section 6203.
+
+(3) The nature and amount of contact with both parents, including as provided in Sections 3046 and 3100.
+
+(4) The habitual or continual illegal use of controlled substances, the habitual or continual abuse of alcohol, or the habitual or continual abuse of prescribed controlled substances by either parent. Before considering these allegations, the court may first require independent corroboration, including, but not limited to, written reports from law enforcement agencies, courts, probation departments, social welfare agencies, medical facilities, rehabilitation facilities, or other public agencies or nonprofit organizations providing drug and alcohol abuse services. As used in this paragraph, “controlled substances” has the same meaning as defined in the California Uniform Controlled Substances Act (Division 10 (commencing with Section 11000) of the Health and Safety Code).
+
+(5) (A) When allegations about a parent pursuant to paragraph (2) or (4) have been brought to the attention of the court in the current proceeding, and the court makes an order for sole or joint custody or unsupervised visitation to that parent, the court shall state its reasons in writing or on the record that the order is in the best interest of the child and protects the safety of the parties and the child. In these circumstances, the court shall ensure that any order regarding custody or visitation is specific as to time, day, place, and manner of transfer of the child as set forth in subdivision (c) of Section 6323.
+
+(B) Nothing in this paragraph eliminates the requirement that the contents of the stipulation be in the best interest of the child and be specific as to time, day, place, and manner of transfer of the child if the parties do stipulate in writing or on the record regarding custody or visitation.
+
+(b) Notwithstanding subdivision (a), the court shall not consider the sex, gender identity, gender expression, or sexual orientation of a parent, legal guardian, or relative in determining the best interests of the child.
+
+<!-- section us-ca/statutes/FAM/3012 -->
+<a name="3012"></a>
+
+## Cal. Family Code § 3012
+
+<sub>[us-ca/statutes/FAM/3012](#3012) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3012.)</sub>
+
+(a) If a party’s deportation or detention by the United States Immigration and Customs Enforcement of the Department of Homeland Security will have a material effect on the person’s ability, or anticipated ability, to appear in person at a child custody proceeding, the court shall, upon motion of the party, allow the party to present testimony and evidence and participate in mandatory child custody mediation by electronic means, including, but not limited to, telephone, video teleconferencing, or other electronic means that provide remote access to the hearing, to the extent that this technology is reasonably available to the court and protects the due process rights of all parties.
+
+(b) This section does not authorize the use of electronic recording for the purpose of taking the official record of these proceedings.

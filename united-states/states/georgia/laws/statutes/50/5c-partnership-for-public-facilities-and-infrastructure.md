@@ -1,0 +1,263 @@
+---
+code: us-ga/statutes/50
+place: us-ga
+title: "Title 50. State Government"
+chapter: "Chapter 5C. Partnership for Public Facilities and Infrastructure"
+sections: 10
+words: 2922
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 5C. Partnership for Public Facilities and Infrastructure
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 50. State Government](README.md) › **Chapter 5C. Partnership for Public Facilities and Infrastructure**
+
+10 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 50-5C-1. Definitions.](#50-5C-1)
+- [O.C.G.A. § 50-5C-2. Authority to develop guidelines.](#50-5C-2)
+- [O.C.G.A. § 50-5C-3. Unsolicited proposals by private entities; requirements.](#50-5C-3)
+- [O.C.G.A. § 50-5C-4. Approval of unsolicited proposals; responsibilities of approving public entity; factors for consideration; cancelation of proposal request; loans.](#50-5C-4)
+- [O.C.G.A. § 50-5C-5. Requirements of comprehensive agreement.](#50-5C-5)
+- [O.C.G.A. § 50-5C-6. Termination for default; assumption of responsibilities and duties; eminent domain power not delegated; other powers.](#50-5C-6)
+- [O.C.G.A. § 50-5C-7. Supplemental authority.](#50-5C-7)
+- [O.C.G.A. § 50-5C-8. No waiver of sovereign immunity.](#50-5C-8)
+- [O.C.G.A. § 50-5C-9. Authority of law enforcement officers.](#50-5C-9)
+- [O.C.G.A. § 50-5C-10. Exception for compliance with chapter.](#50-5C-10)
+
+<!-- section us-ga/statutes/50/50-5C-1 -->
+<a name="50-5C-1"></a>
+
+## O.C.G.A. § 50-5C-1. Definitions.
+
+<sub>[us-ga/statutes/50/50-5C-1](#50-5C-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Affected local jurisdiction” means any county, municipality, or school district in which all or a portion of a qualifying project is located.
+
+(2) “Comprehensive agreement” means the written agreement between the private entity and the responsible public entity required by Code Section 50-5C-5.
+
+(3) “Develop” or “development” means to plan, design, develop, finance, lease, acquire, install, construct, operate, maintain, or expand.
+
+(4) “Person” means an individual, corporation, partnership, trust, association, or other legal entity.
+
+(5) “Private entity” means any natural person, corporation, general partnership, limited liability company, limited partnership, joint venture, business trust, public benefit corporation, nonprofit entity, or other business entity.
+
+(6) “Public entity” means a department, agency, board, bureau, commission, authority, or instrumentality of the State of Georgia, including the Board of Regents of the University System of Georgia as well as a local government or local authority.
+
+(7) “Qualifying project” means any project submitted by a private entity as an unsolicited proposal in accordance with this chapter and subsequently reviewed and approved by a responsible public entity, within its sole discretion, as meeting a public purpose or public need. This term shall not include and shall have no application to any project involving:
+
+(A) The generation of electric energy for sale pursuant to Chapter 3 of Title 46;
+
+(B) Communications services pursuant to Articles 4 and 7 of Chapter 5 of Title 46;
+
+(C) Cable and video services pursuant to Chapter 76 of Title 36; or
+
+(D) Water reservoir projects as defined in paragraph (10) of Code Section 12-5-471, which shall be governed by Article 4 of Chapter 91 of Title 36.
+
+(8) “Responsible public entity” means a public entity that has the power to contract with a private entity to develop an identified qualifying project. For any unsolicited proposal for a project at one or more institutions of the University System of Georgia, the responsible public entity shall be the Board of Regents of the University System of Georgia or its designees. For any unsolicited proposal for a project for one or more state government entities, other than an institution of the University System of Georgia, the responsible public entity shall be the State Properties Commission.
+
+(9) “Revenue” means all revenues, income, earnings, user fees, lease payments, or other service payments arising out of or in connection with supporting the development or operation of a qualifying project.
+
+(10) “Unsolicited proposal” means a written proposal for a qualifying project that is received by a responsible public entity and is not in response to any request for proposal issued by a responsible public entity.
+
+*History:* Code 1981, § 50-5C-1 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-2 -->
+<a name="50-5C-2"></a>
+
+## O.C.G.A. § 50-5C-2. Authority to develop guidelines.
+
+<sub>[us-ga/statutes/50/50-5C-2](#50-5C-2)</sub>
+
+For any qualifying project undertaken by the State Properties Commission, the Georgia State Financing and Investment Commission shall be solely authorized to develop guidelines for this process. For any qualifying project undertaken by the University System of Georgia, the Board of Regents of the University System of Georgia shall be solely authorized to develop guidelines for this process.
+
+*History:* Code 1981, § 50-5C-2 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-3 -->
+<a name="50-5C-3"></a>
+
+## O.C.G.A. § 50-5C-3. Unsolicited proposals by private entities; requirements.
+
+<sub>[us-ga/statutes/50/50-5C-3](#50-5C-3)</sub>
+
+(a) Between May 1 and June 30 of each year, a private entity may submit an unsolicited proposal for a project to the responsible public entity for review and determination as a qualifying project in accordance with the guidelines established by Code Section 50-5C-2. Any such unsolicited proposal shall be accompanied by the following material and information:
+
+(1) A project description, including the location of the project, the conceptual design of such facility or facilities, and a conceptual plan for the provision of services or technology infrastructure;
+
+(2) A feasibility statement that includes:
+
+(A) The method by which the private entity proposes to secure any necessary property interests required for the project;
+
+(B) A list of all permits and approvals required for the project from local, state, or federal agencies; and
+
+(C) A list of public utility facilities, if any, that will be crossed by the project and a statement of the plans of the private entity to accommodate such crossings;
+
+(3) A schedule for the initiation and completion of the project to include the proposed major responsibilities and timeline for activities to be performed by both the public and private entity as well as a proposed schedule for obtaining the permits and approvals required in subparagraph (B) of paragraph (2) of this subsection;
+
+(4) A financial plan setting forth the private entity’s general plans for financing the project, including the sources of the private entity’s funds and identification of any dedicated revenue source or proposed debt or equity investment on behalf of the private entity; a description of user fees, lease payments, and other service payments over the term of the comprehensive agreement pursuant to Code Section 50-5C-5; and the methodology and circumstances for changes to such user fees, lease payments, and other service payments over time;
+
+(5) A business case statement that shall include a basic description of any direct and indirect benefits that the private entity can provide in delivering the project, including relevant cost, quality, methodology, and process for identifying the project and time frame data;
+
+(6) The names and addresses of the persons who may be contacted for further information concerning the unsolicited proposal; and
+
+(7) Such additional material and information as the responsible public entity may reasonably request.
+
+(b) For any unsolicited proposal for the development of a project received by a responsible public entity, the private entity shall reimburse the responsible public entity for the actual costs incurred to process, review, and evaluate the unsolicited proposal, including, without limitation, reasonable attorney’s fees and fees for financial, technical, and other necessary advisers or consultants.
+
+(c) Any private entity submitting an unsolicited proposal under subsection (a) of this Code section to a responsible public entity shall also notify each affected local jurisdiction by furnishing a copy of its unsolicited proposal to each affected local jurisdiction.
+
+(d) Each affected local jurisdiction that is not a responsible public entity for the respective project may, within 45 days after receiving such notice, submit any comments regarding the unsolicited proposal it may have in writing to the responsible public entity and indicate whether the project is compatible with local plans and budgets. A project shall be consistent with zoning and land use regulations of the responsible public entity and each affected local jurisdiction.
+
+(e) The responsible public entity may reject any proposal or unsolicited proposal at any time and shall not be required to provide a reason for its denial. If the responsible public entity rejects a proposal or unsolicited proposal submitted by a private entity, it shall have no obligation to return the proposal, unsolicited proposal, or any related materials following such rejection.
+
+(f) A private entity assumes all risks in submission of a proposal or unsolicited proposal in accordance with subsections (a) and (b) of this Code section, and a responsible public entity shall not incur any obligation to reimburse a private entity for any costs, damages, or loss of intellectual property incurred by a private entity in the creation, development, or submission of a proposal or unsolicited proposal for a qualifying project.
+
+*History:* Code 1981, § 50-5C-3 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-4 -->
+<a name="50-5C-4"></a>
+
+## O.C.G.A. § 50-5C-4. Approval of unsolicited proposals; responsibilities of approving public entity; factors for consideration; cancelation of proposal request; loans.
+
+<sub>[us-ga/statutes/50/50-5C-4](#50-5C-4)</sub>
+
+(a) The responsible public entity may approve the project in an unsolicited proposal submitted by a private entity pursuant to Code Section 50-5C-3 as a qualifying project. Determination by the responsible public entity of a qualifying project shall not bind the responsible public entity or the private entity to proceed with the qualifying project.
+
+(b) Upon the responsible public entity’s determination of a qualifying project as provided in subsection (a) of this Code section, the responsible public entity shall:
+
+(1) Seek competing proposals for the qualifying project by issuing a request for proposals for not less than 90 days; and
+
+(2) Review all proposals submitted in response to the request for proposals based on the criteria established in the request for proposals.
+
+(c) When the time for receiving proposals expires, the responsible public entity shall first rank the proposals in accordance with the factors set forth in the request for proposal or invitation for bids. The responsible public entity shall not be required to select the proposal with the lowest price offer, but it may consider price as one of various factors in evaluating the proposals received in response to the request for proposals for a qualifying project. Factors that may be considered include:
+
+(1) The proposed cost of the qualifying project;
+
+(2) The general reputation, industry experience, and financial capacity of the private entity;
+
+(3) The proposed design of the qualifying project;
+
+(4) The eligibility of the facility for accelerated selection, review, and documentation timelines under the responsible public entity’s guidelines;
+
+(5) Benefits to the public;
+
+(6) The private entity’s compliance with a minority business enterprise participation plan;
+
+(7) The private entity’s plans to employ local contractors and residents; and
+
+(8) Other criteria that the responsible public entity deems appropriate.
+
+(d) After ranking the proposals, the responsible public entity shall begin negotiations with the first ranked private entity. If the responsible public entity and the first ranked private entity do not reach a comprehensive agreement or interim agreement, then the responsible public entity may conduct negotiations with the next ranked private entity. This process shall continue until the responsible public entity either voluntarily abandons the process or executes a comprehensive agreement or interim agreement with a private entity.
+
+(e) At any time during the process outlined in this Code section but before full execution of a comprehensive agreement, the responsible public entity may, without liability to any private entity or third party, cancel its request for proposals or reject all proposals received in response to its request for proposals, including the unsolicited proposal, for any reason whatsoever.
+
+(f) Nothing in this chapter shall enlarge, diminish, or affect the authority, if any, otherwise possessed by the responsible public entity to take action that would impact the debt capacity of the State of Georgia. The credit of this state shall not be pledged or loaned to any private entity. The responsible public entity shall not loan money to the private entity in order to finance all or a portion of the qualifying project. All power or authority granted by this chapter to public entities shall be in addition to and supplemental to, and not in substitution for, the powers conferred by any other general, special, or local law. The limitations imposed by this chapter shall not affect the powers conferred by any other general, special, or local law and shall apply only to the extent that a public entity elects to proceed under this chapter. A multiyear lease entered into by the state as lessee under this Code section which is not terminable at the end of each fiscal year during the term of the lease shall be subject to and comply with the provisions of Code Section 50-16-41, specifically including compliance with any multiyear contract value authority adopted by the Georgia State Financing and Investment Commission for each fiscal year.
+
+*History:* Code 1981, § 50-5C-4 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-5 -->
+<a name="50-5C-5"></a>
+
+## O.C.G.A. § 50-5C-5. Requirements of comprehensive agreement.
+
+<sub>[us-ga/statutes/50/50-5C-5](#50-5C-5)</sub>
+
+(a) The comprehensive agreement entered into between the responsible public entity and the private entity selected in accordance with this chapter shall include:
+
+(1) A thorough description of the duties of each party in the completion and operation of the qualifying project;
+
+(2) Dates and schedules for the completion of the qualifying project;
+
+(3) Any user fees, lease payments, or service payments as may be established by agreement of the parties, as well as any process for changing such fees or payments throughout the term of the agreement, and a copy of any service contract;
+
+(4) Any reimbursements to be paid to the responsible public entity for services provided by the responsible public entity;
+
+(5) A process for the review of plans and specifications for the qualifying project by the responsible public entity and approval by the responsible public entity if the plans and specifications conform to reasonable standards acceptable to the responsible public entity;
+
+(6) A process for the periodic and final inspection of the qualifying project by the responsible public entity to ensure that the private entity’s activities are in accordance with the provisions of the comprehensive agreement;
+
+(7) Delivery of performance and payment bonds in the amounts required in Code Sections 13-10-40, 13-10-41, and 13-10-60 and in a form acceptable to the responsible public entity for those components of the qualifying project that involve construction, and bonds, letters of credit, or other forms of security acceptable to the responsible public entity for other phases and components of the development of the qualifying project;
+
+(8) Submission of a policy or policies of public liability insurance, copies of which shall be filed with the responsible public entity accompanied by proofs of coverage, or self-insurance, each in form and amount satisfactory to the responsible public entity and reasonably sufficient to ensure coverage of tort liability to the public and employees and to enable the continued operation of the qualifying project;
+
+(9) A process for monitoring the practices of the private entity by the responsible public entity to ensure that the qualifying project is properly maintained;
+
+(10) The filing of appropriate financial statements to the responsible public entity on a periodic basis; and
+
+(11) Provisions governing the rights and responsibilities of the responsible public entity and the private entity in the event the comprehensive agreement is terminated or there is a material default by the private entity, including conditions governing assumption of the duties and responsibilities of the private entity by the responsible public entity and the transfer or purchase of property or other interests of the private entity by the responsible public entity, including provisions compliant with state constitutional limitations on public debt.
+
+(b) The comprehensive agreement may include such other terms and conditions that the responsible public entity determines will serve the public purpose of this chapter and to which the private entity and the responsible public entity mutually agree, including, without limitation, provisions regarding unavoidable delays and provisions where the authority and duties of the private entity under this chapter shall cease, and the qualifying project is dedicated to the responsible public entity.
+
+(c) Any changes in the terms of the comprehensive agreement, as may be agreed upon by the parties from time to time, shall be added to the comprehensive agreement by written amendment.
+
+(d) The comprehensive agreement may provide for the development of phases or segments of the qualifying project.
+
+*History:* Code 1981, § 50-5C-5 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-6 -->
+<a name="50-5C-6"></a>
+
+## O.C.G.A. § 50-5C-6. Termination for default; assumption of responsibilities and duties; eminent domain power not delegated; other powers.
+
+<sub>[us-ga/statutes/50/50-5C-6](#50-5C-6)</sub>
+
+(a) In the event of a material default by the private entity, the responsible public entity may terminate, with cause, the comprehensive agreement and exercise any other rights and remedies that may be available to it at law or in equity, including, but not limited to, claims under the maintenance, performance, or payment bonds; other forms of security; or letters of credit required by Code Section 50-5C-5 in accordance with Code Sections 13-10-40 through 13-10-65.
+
+(b) The responsible public entity may elect to assume the responsibilities and duties of the private entity of the qualifying project, and in such case, it shall succeed to all of the rights, title, and interest in such qualifying project.
+
+(c) The power of eminent domain shall not be delegated to any private entity with respect to any project commenced or proposed pursuant to this chapter. Any responsible public entity having the power of condemnation under state law may exercise such power of condemnation to acquire the qualifying project in the event of a material default by the private entity. Any person who has perfected a security interest in the qualifying project may participate in the condemnation proceedings with the standing of a property owner.
+
+(d) In the event the responsible public entity elects to take over a qualifying project pursuant to subsection (b) of this Code section, the responsible public entity may develop the qualifying project, impose user fees, and impose and collect lease payments for the use thereof.
+
+*History:* Code 1981, § 50-5C-6 , enacted by Ga. L. 2015, p. 406, § 3/SB 59; Ga. L. 2017, p. 774, § 50/HB 323.
+
+<!-- section us-ga/statutes/50/50-5C-7 -->
+<a name="50-5C-7"></a>
+
+## O.C.G.A. § 50-5C-7. Supplemental authority.
+
+<sub>[us-ga/statutes/50/50-5C-7](#50-5C-7)</sub>
+
+All power or authority granted by this chapter to public entities shall be in addition and supplemental to, and not in substitution for, the powers conferred by any other general or special law. The limitations imposed by this chapter shall not affect the powers conferred by any other general, special, or local law and shall apply only to the extent that a public entity elects to proceed under this chapter.
+
+*History:* Code 1981, § 50-5C-7 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-8 -->
+<a name="50-5C-8"></a>
+
+## O.C.G.A. § 50-5C-8. No waiver of sovereign immunity.
+
+<sub>[us-ga/statutes/50/50-5C-8](#50-5C-8)</sub>
+
+Nothing in this chapter shall be construed as or deemed a waiver of the sovereign or official immunity of any responsible public entity or any officer or employee thereof with respect to the participation in, or approval of, all or any part of the qualifying project or its operation, including, but not limited to, interconnection of the qualifying project with any other infrastructure or project.
+
+*History:* Code 1981, § 50-5C-8 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-9 -->
+<a name="50-5C-9"></a>
+
+## O.C.G.A. § 50-5C-9. Authority of law enforcement officers.
+
+<sub>[us-ga/statutes/50/50-5C-9](#50-5C-9)</sub>
+
+Any law enforcement officers of the public entity shall have the same powers and jurisdiction within the portion of such qualifying project as they have in their respective areas of jurisdiction, and such law enforcement officers shall have access to the qualifying project at any time for the purpose of exercising such powers and jurisdiction.
+
+*History:* Code 1981, § 50-5C-9 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.
+
+<!-- section us-ga/statutes/50/50-5C-10 -->
+<a name="50-5C-10"></a>
+
+## O.C.G.A. § 50-5C-10. Exception for compliance with chapter.
+
+<sub>[us-ga/statutes/50/50-5C-10](#50-5C-10)</sub>
+
+(a) Responsible public entities that proceed with procurement pursuant to competitive sealed bidding pursuant to Code Section 50-5-67, or any other purchasing options available to them under current law, shall not be required to comply with this chapter.
+
+(b) Nothing in this chapter shall apply to or affect the State Transportation Board, the Department of Transportation, or the State Road and Tollway Authority, or any project thereof.
+
+(c) Nothing in this chapter shall abrogate the obligations of a responsible public entity or private entity to comply with the public meetings requirement in accordance with Chapter 14 of this title or to disclose public information in accordance with Article 4 of Chapter 18 of this title.
+
+*History:* Code 1981, § 50-5C-10 , enacted by Ga. L. 2015, p. 406, § 3/SB 59.

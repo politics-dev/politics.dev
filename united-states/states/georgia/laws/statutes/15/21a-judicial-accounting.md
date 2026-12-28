@@ -1,0 +1,265 @@
+---
+code: us-ga/statutes/15
+place: us-ga
+title: "Title 15. Courts"
+chapter: "Chapter 21A. Judicial Accounting"
+sections: 12
+words: 4283
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 21A. Judicial Accounting
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 15. Courts](README.md) › **Chapter 21A. Judicial Accounting**
+
+12 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 15-21A-1. Legislative findings and intent.](#15-21A-1)
+- [O.C.G.A. § 15-21A-2. “Authority” defined.](#15-21A-2)
+- [O.C.G.A. § 15-21A-3. Georgia Superior Court Clerks’ Cooperative Authority as custodial trustee.](#15-21A-3)
+- [O.C.G.A. § 15-21A-4. Procedure for reporting and remittance of funds.](#15-21A-4)
+- [O.C.G.A. § 15-21A-5. Retention of funds by authority; remittance to general fund of state treasury; accumulation of interest.](#15-21A-5)
+- [O.C.G.A. § 15-21A-6. \[Effective until July 1, 2023. See note.\] Additional filing fees; application fee for indigent defense services; remittance of funds.](#15-21A-6)
+- [O.C.G.A. § 15-21A-6. \[Effective July 1, 2023. See note.\] Additional filing fees; application fee for indigent defense services; remittance of funds.](#15-21A-6-second)
+- [O.C.G.A. § 15-21A-6.1. \[Effective until July 1, 2023. See note.\] Judicial operations fund fee; collection and reporting procedure.](#15-21A-6.1)
+- [O.C.G.A. § 15-21A-6.1. \[Effective July 1, 2023. See note.\] Judicial operations fund fee; collection and reporting procedure.](#15-21A-6.1-second)
+- [O.C.G.A. § 15-21A-6.2. Exemption from judicial operations fund fee; collection and reporting procedures.](#15-21A-6.2)
+- [O.C.G.A. § 15-21A-7. Rules, regulations, reporting, and accounting; priority of distributions.](#15-21A-7)
+- [O.C.G.A. § 15-21A-8. Penalty for failure to remit funds.](#15-21A-8)
+
+<!-- section us-ga/statutes/15/15-21A-1 -->
+<a name="15-21A-1"></a>
+
+## O.C.G.A. § 15-21A-1. Legislative findings and intent.
+
+<sub>[us-ga/statutes/15/15-21A-1](#15-21A-1)</sub>
+
+(a) The General Assembly finds that over the years, at various times, there have been enacted into the law and Constitution of this state numerous provisions relating to court costs, fees, and criminal penalty and bond surcharges for various stated purposes and that additional costs, fees, and surcharges may be added in the future. Because of the seriatim nature of these enactments, little or no consideration has been given to the interaction of the enacting provisions. There exists a lack of fiscal data concerning such fees. State law has in some cases provided insufficient guidance for local officials with respect to the priority and manner of distribution of such costs, fees, and surcharges. There exists a need for a centralized agency to act as the collecting and remitting agent for such costs, fees, and surcharges in order to provide for uniform practices and fiscal accountability with respect to such collection and remittance.
+
+(b) It is the intent of this chapter to meet the needs identified in subsection (a) of this Code section and to provide for certain new fees and surcharges in order that funds may be made available for appropriation and may be appropriated for purposes of indigent defense.
+
+*History:* Code 1981, § 15-21A-1 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX.
+
+<!-- section us-ga/statutes/15/15-21A-2 -->
+<a name="15-21A-2"></a>
+
+## O.C.G.A. § 15-21A-2. “Authority” defined.
+
+<sub>[us-ga/statutes/15/15-21A-2](#15-21A-2)</sub>
+
+As used in this chapter, the term “authority” means the Georgia Superior Court Clerks’ Cooperative Authority established pursuant to Code Section 15-6-94.
+
+*History:* Code 1981, § 15-21A-2 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX.
+
+<!-- section us-ga/statutes/15/15-21A-3 -->
+<a name="15-21A-3"></a>
+
+## O.C.G.A. § 15-21A-3. Georgia Superior Court Clerks’ Cooperative Authority as custodial trustee.
+
+<sub>[us-ga/statutes/15/15-21A-3](#15-21A-3)</sub>
+
+(a) As used in this Code section the term “court” means all trial courts within this state including, but not limited to, superior, juvenile, state, magistrate, probate, municipal, and special courts, whether called mayor’s courts, recorder’s courts, police courts, civil courts, traffic courts, or miscellaneous courts or any other trial court created in this state under any other name.
+
+(b) The authority shall act as collecting and remitting agent with respect to the costs, fees, and surcharges for certain costs, fees, or surcharges by any clerk of court or other officer or agent of any court. The authority in performing this function shall receive and disburse such funds only in the capacity of a custodial trustee, and such funds shall not in the process of receipt and disbursement become funds of the authority. The costs, fees, and surcharges subject to this Code section are:
+
+(1) The additional divorce case filing fee under Code Section 15-6-77.4 and the additional marriage license fee under Code Section 15-9-60.1;
+
+(2) The surcharge on fines and bonds imposed for the training of law enforcement and prosecutorial officers and for indigent defense purposes under Code Section 15-21-73;
+
+(3) The additional penalties imposed in cases of driving under the influence for purposes of state crime victims compensation under Code Section 15-21-112;
+
+(4) The additional penalties imposed in cases of driving under the influence for purposes of the Brain and Spinal Injury Trust Fund under Code Section 15-21-149;
+
+(5) Fees collected by the courts under Code Section 42-8-34; and
+
+(6) Local victim assistance funds collected pursuant to Article 8 of Chapter 21 of this title.
+
+*History:* Code 1981, § 15-21A-3 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX.
+
+<!-- section us-ga/statutes/15/15-21A-4 -->
+<a name="15-21A-4"></a>
+
+## O.C.G.A. § 15-21A-4. Procedure for reporting and remittance of funds.
+
+<sub>[us-ga/statutes/15/15-21A-4](#15-21A-4)</sub>
+
+(a)
+
+(1) Each clerk of any court or any other officer or agent of any court receiving any funds required to be remitted to the authority under this chapter on or after July 1, 2004, shall remit all such funds to the authority by the end of the month following the month in which such funds are received. Each clerk of any court or other officer or agent of any court receiving any funds required to be reported to the authority by this chapter or the rules and regulations of the authority promulgated in accordance with Code Section 15-21A-7 shall report such funds to the authority no later than 60 days after the last day of the month in which such funds are received.
+
+(2) The chief judge of superior court for each county shall have the authority to require compliance with this chapter and with the rules and regulations of the authority promulgated by the authority in accordance with Code Section 15-21A-7 by any clerk, officer, or agent of any court within the county. If any court is more than 60 days delinquent or is habitually delinquent in remitting any funds or reports required under this chapter or by the rules and regulations of the authority promulgated in accordance with Code Section 15-21A-7, the authority shall notify the chief judge of superior court of the county in which the court is located.
+
+(b) The authority shall prescribe uniform procedures and forms for the reporting and remittance of all funds subject to this chapter or the rules and regulations of the authority promulgated in accordance with Code Section 15-21A-7; and all clerks or other officers or agents remitting or reporting such funds shall use the prescribed procedures and forms in reporting and remitting funds to the authority.
+
+(c) The authority shall prescribe uniform rules, procedures, and forms relative to the partial or installment collection and remittance of funds subject to reporting or remittance to the authority under this chapter or rules and regulations promulgated by the authority in accordance with Code Section 15-21A-7. Any funds held by any court or unit of local government on July 1, 2004, consisting of previously collected partial or installment payments shall be subject to the rules, procedures, and forms so prescribed and shall be remitted to the authority to the extent provided for in such rules and procedures. Funds collected that are partial or installment payments of costs, fees, and surcharges that are required by this chapter to be remitted to the authority shall be remitted to the authority by the end of the month following the month in which they were collected; provided, however, that the authority is authorized to provide by rules and regulations for a longer period of time for remitting such funds not to exceed six months.
+
+(d) The authority shall remit all funds collected to the designated receiving entities or general fund of the state treasury within 60 days of receiving such funds.
+
+*History:* Code 1981, § 15-21A-4 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX; Ga. L. 2006, p. 710, § 2/SB 203.
+
+<!-- section us-ga/statutes/15/15-21A-5 -->
+<a name="15-21A-5"></a>
+
+## O.C.G.A. § 15-21A-5. Retention of funds by authority; remittance to general fund of state treasury; accumulation of interest.
+
+<sub>[us-ga/statutes/15/15-21A-5](#15-21A-5)</sub>
+
+(a) The authority shall be entitled to retain from the funds received by the authority under Code Sections 15-21A-3 and 15-21A-6 an amount equal to 1 percent of such funds, but in no event more than $500,000.00 per fiscal year, to reimburse the authority for its costs in administering this chapter. The net proceeds, after deduction of such administrative costs, from the funds received by the authority under Code Section 15-21A-3 shall be remitted by the authority as follows:
+
+(1) The net proceeds received pursuant to paragraph (1) of subsection (b) of Code Section 15-21A-3 shall be remitted to the general fund of the state treasury;
+
+(2) The net proceeds received pursuant to paragraph (2) of subsection (b) of Code Section 15-21A-3 shall be remitted to the general fund of the state treasury;
+
+(3) The net proceeds received pursuant to paragraph (3) of subsection (b) of Code Section 15-21A-3 shall be remitted to the Georgia Crime Victims Compensation Board to be deposited into the Georgia Crime Victims Emergency Fund;
+
+(4) The net proceeds received pursuant to paragraph (4) of subsection (b) of Code Section 15-21A-3 shall be remitted to the Brain and Spinal Injury Trust Fund Commission for deposit into the Brain and Spinal Injury Trust Fund;
+
+(5) The net proceeds received pursuant to paragraph (5) of subsection (b) of Code Section 15-21A-3 shall be remitted to the general fund of the state treasury; and
+
+(6) The net proceeds received pursuant to paragraph (6) of subsection (b) of Code Section 15-21A-3 shall be remitted pursuant to Code Section 15-21-132 for local victim assistance.
+
+(b) The net proceeds received pursuant to Code Section 15-21A-6 shall be remitted to the general fund of the state treasury.
+
+(c) Any interest earned on funds subject to this chapter while in the custody of the authority shall be remitted to the general fund of the state treasury.
+
+*History:* Code 1981, § 15-21A-5 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX; Ga. L. 2005, p. 60, § 15/HB 95.
+
+<!-- section us-ga/statutes/15/15-21A-6 -->
+<a name="15-21A-6"></a>
+
+## O.C.G.A. § 15-21A-6. [Effective until July 1, 2023. See note.] Additional filing fees; application fee for indigent defense services; remittance of funds.
+
+<sub>[us-ga/statutes/15/15-21A-6](#15-21A-6)</sub>
+
+(a) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional filing fee of $15.00 in each civil action or case filed in the superior, state, recorder’s, mayor’s, and magistrate courts except that municipalities, counties, and political subdivisions shall be exempt from such fee. Without limiting the generality of the foregoing, such fee shall apply to all adoptions, certiorari, trade name registrations, applications for change of name, and all other proceedings of a civil nature. Any matter which is docketed upon the official dockets of the enumerated courts and to which a number is assigned shall be subject to such fee, whether such matter is contested or not.
+
+(b)
+
+(1) As used in this subsection, the term “civil action” means:
+
+(A) With regard to decedents’ estates, the following proceedings: petition for letters of administration; petition to probate a will in solemn form; petition for an order declaring no administration necessary; petition to probate a will in solemn form and for letters of administration with will annexed; and petition for year’s support;
+
+(B) With regard to a minor guardianship matter as set forth in paragraph (1) of subsection (f) of Code Section 15-9-60, the proceeding by which the jurisdiction of the probate court is first invoked;
+
+(C) With regard to an adult guardianship matter as set forth in paragraph (1) of subsection (g) of Code Section 15-9-60, the proceeding by which the jurisdiction of the probate court is first invoked; and
+
+(D) An application for writ of habeas corpus.
+
+(2) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional fee of $15.00 in each civil action filed in the probate court. For the purposes of the imposition of the civil filing fee required by this subsection, the probate court shall collect the civil filing fee on each proceeding listed in subparagraph (A) of paragraph (1) of this subsection involving a decedent but once only in a guardianship matter involving the same ward or an application for writ of habeas corpus involving the same applicant.
+
+(c) Any person who applies for or receives legal defense services under Chapter 12 of Title 17 shall pay the entity providing such services a single fee of $50.00 for the application for, receipt of, or application for and receipt of such services. The application fee shall not be imposed if the payment of the fee is waived by the court. The court shall waive the fee if it finds that the applicant is unable to pay the fee or that measurable hardship will result if the fee is charged. If the application fee required by this subsection has not been paid prior to the time the defendant is sentenced, the court shall impose such fee as a condition of probation.
+
+(d) Each clerk of court, each indigent defense program, or any other officer or agent of any court receiving any funds subject to this Code section shall collect the fees provided for in subsection (c) of this Code section and, if the governing authority has a procedure to verify the applicant’s income as set forth in Code Section 17-12-80, shall pay such moneys over to the entity providing legal defense services under Chapter 12 of Title 17 by the last day of the month after the month of collection, and such funds shall not be subject to payment to the authority. If the governing authority does not have such verification procedure, the moneys shall be paid over to the authority by the last day of the month after the month of collection, to be deposited by the authority into the general fund of the state treasury.
+
+(e) A public entity other than an entity providing legal defense services under Chapter 12 of Title 17 may charge, in addition to any other fee or surcharge authorized by law, a $50.00 application fee unless such fee is waived by the court for inability to pay or measurable hardship. If the application fee required by this subsection has not been paid prior to the time the defendant is sentenced, the court shall impose such fee as a condition of probation. Any such fee shall be retained by the entity providing such services or used as otherwise provided by law and shall not be subject to payment to the authority or deposit into the state treasury.
+
+(f) For the purposes of this Code section, a county or municipality that provides indigent defense services or that contracts with a circuit public defender office for the provision of indigent defense services in courts other than the superior and juvenile court shall be deemed to be the entity providing the legal defense services and shall be entitled to impose and collect the application fee authorized by subsection (e) of this Code section.
+
+*History:* Code 1981, § 15-21A-6 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX; Ga. L. 2006, p. 710, § 3/SB 203; Ga. L. 2006, p. 752, § 1/SB 503; Ga. L. 2008, p. 846, § 14/HB 1245; Ga. L. 2010, p. 9, § 1-43.1/HB 1055.
+
+<!-- section us-ga/statutes/15/15-21A-6-second -->
+<a name="15-21A-6-second"></a>
+
+## O.C.G.A. § 15-21A-6. [Effective July 1, 2023. See note.] Additional filing fees; application fee for indigent defense services; remittance of funds.
+
+<sub>[us-ga/statutes/15/15-21A-6-second](#15-21A-6-second)</sub>
+
+(a) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional filing fee of $15.00 in each civil action or case filed in the superior, state, recorder’s, mayor’s, and magistrate courts except that municipalities, counties, and political subdivisions shall be exempt from such fee. Without limiting the generality of the foregoing, such fee shall apply to all adoptions, petitions for review, trade name registrations, applications for change of name, and all other proceedings of a civil nature. Any matter which is docketed upon the official dockets of the enumerated courts and to which a number is assigned shall be subject to such fee, whether such matter is contested or not.
+
+(b)
+
+(1) As used in this subsection, the term “civil action” means:
+
+(A) With regard to decedents’ estates, the following proceedings: petition for letters of administration; petition to probate a will in solemn form; petition for an order declaring no administration necessary; petition to probate a will in solemn form and for letters of administration with will annexed; and petition for year’s support;
+
+(B) With regard to a minor guardianship matter as set forth in paragraph (1) of subsection (f) of Code Section 15-9-60, the proceeding by which the jurisdiction of the probate court is first invoked;
+
+(C) With regard to an adult guardianship matter as set forth in paragraph (1) of subsection (g) of Code Section 15-9-60, the proceeding by which the jurisdiction of the probate court is first invoked; and
+
+(D) An application for writ of habeas corpus.
+
+(2) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional fee of $15.00 in each civil action filed in the probate court. For the purposes of the imposition of the civil filing fee required by this subsection, the probate court shall collect the civil filing fee on each proceeding listed in subparagraph (A) of paragraph (1) of this subsection involving a decedent but once only in a guardianship matter involving the same ward or an application for writ of habeas corpus involving the same applicant.
+
+(c) Any person who applies for or receives legal defense services under Chapter 12 of Title 17 shall pay the entity providing such services a single fee of $50.00 for the application for, receipt of, or application for and receipt of such services. The application fee shall not be imposed if the payment of the fee is waived by the court. The court shall waive the fee if it finds that the applicant is unable to pay the fee or that measurable hardship will result if the fee is charged. If the application fee required by this subsection has not been paid prior to the time the defendant is sentenced, the court shall impose such fee as a condition of probation.
+
+(d) Each clerk of court, each indigent defense program, or any other officer or agent of any court receiving any funds subject to this Code section shall collect the fees provided for in subsection (c) of this Code section and, if the governing authority has a procedure to verify the applicant’s income as set forth in Code Section 17-12-80, shall pay such moneys over to the entity providing legal defense services under Chapter 12 of Title 17 by the last day of the month after the month of collection, and such funds shall not be subject to payment to the authority. If the governing authority does not have such verification procedure, the moneys shall be paid over to the authority by the last day of the month after the month of collection, to be deposited by the authority into the general fund of the state treasury.
+
+(e) A public entity other than an entity providing legal defense services under Chapter 12 of Title 17 may charge, in addition to any other fee or surcharge authorized by law, a $50.00 application fee unless such fee is waived by the court for inability to pay or measurable hardship. If the application fee required by this subsection has not been paid prior to the time the defendant is sentenced, the court shall impose such fee as a condition of probation. Any such fee shall be retained by the entity providing such services or used as otherwise provided by law and shall not be subject to payment to the authority or deposit into the state treasury.
+
+(f) For the purposes of this Code section, a county or municipality that provides indigent defense services or that contracts with a circuit public defender office for the provision of indigent defense services in courts other than the superior and juvenile court shall be deemed to be the entity providing the legal defense services and shall be entitled to impose and collect the application fee authorized by subsection (e) of this Code section.
+
+*History:* Code 1981, § 15-21A-6 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX; Ga. L. 2006, p. 710, § 3/SB 203; Ga. L. 2006, p. 752, § 1/SB 503; Ga. L. 2008, p. 846, § 14/HB 1245; Ga. L. 2010, p. 9, § 1-43.1/HB 1055; Ga. L. 2022, p. 767, § 2-12/HB 916.
+
+<!-- section us-ga/statutes/15/15-21A-6.1 -->
+<a name="15-21A-6.1"></a>
+
+## O.C.G.A. § 15-21A-6.1. [Effective until July 1, 2023. See note.] Judicial operations fund fee; collection and reporting procedure.
+
+<sub>[us-ga/statutes/15/15-21A-6.1](#15-21A-6.1)</sub>
+
+(a) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional filing fee of $125.00, to be known as a judicial operations fund fee, in each civil action or case filed in a superior court except that the state, including, but not limited to, its departments, agencies, boards, bureaus, commissions, public corporations, and authorities, municipalities, counties, and political subdivisions shall be exempt from such fee. Without limiting the generality of the foregoing, such fee shall apply to all adoptions, certiorari, trade name registrations, applications for change of name, and all other proceedings of a civil nature. Any matter which is docketed upon the official dockets of the superior court and to which a number is assigned shall be subject to such fee, whether such matter is contested or not; provided, however, that the judicial operations fund fee shall not apply to the issuance of certificates of appointment and reappointment of notaries public.
+
+(b) Each superior court clerk shall collect the fees provided in this Code section and the moneys shall be paid over to the authority by the last day of the month after the month of collection, to be deposited by the authority into the general fund of the state treasury.
+
+(c) The authority shall, on a quarterly basis, make a report and accounting of all funds collected pursuant to this Code section and shall submit such report and accounting to the Office of Planning and Budget, the House Budget and Research Office, and the Senate Budget and Evaluation Office no later than 60 days after the last day of the preceding quarter.
+
+*History:* Code 1981, § 15-21A-6.1 , enacted by Ga. L. 2010, p. 9, § 1-44/HB 1055; Ga. L. 2011, p. 24, § 3/HB 41; Ga. L. 2014, p. 866, § 15/SB 340.
+
+<!-- section us-ga/statutes/15/15-21A-6.1-second -->
+<a name="15-21A-6.1-second"></a>
+
+## O.C.G.A. § 15-21A-6.1. [Effective July 1, 2023. See note.] Judicial operations fund fee; collection and reporting procedure.
+
+<sub>[us-ga/statutes/15/15-21A-6.1-second](#15-21A-6.1-second)</sub>
+
+(a) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional filing fee of $125.00, to be known as a judicial operations fund fee, in each civil action or case filed in a superior court except that the state, including, but not limited to, its departments, agencies, boards, bureaus, commissions, public corporations, and authorities, municipalities, counties, and political subdivisions shall be exempt from such fee. Without limiting the generality of the foregoing, such fee shall apply to all adoptions, petitions for review, trade name registrations, applications for change of name, and all other proceedings of a civil nature. Any matter which is docketed upon the official dockets of the superior court and to which a number is assigned shall be subject to such fee, whether such matter is contested or not; provided, however, that the judicial operations fund fee shall not apply to the issuance of certificates of appointment and reappointment of notaries public.
+
+(b) Each superior court clerk shall collect the fees provided in this Code section and the moneys shall be paid over to the authority by the last day of the month after the month of collection, to be deposited by the authority into the general fund of the state treasury.
+
+(c) The authority shall, on a quarterly basis, make a report and accounting of all funds collected pursuant to this Code section and shall submit such report and accounting to the Office of Planning and Budget, the House Budget and Research Office, and the Senate Budget and Evaluation Office no later than 60 days after the last day of the preceding quarter.
+
+*History:* Code 1981, § 15-21A-6.1 , enacted by Ga. L. 2010, p. 9, § 1-44/HB 1055; Ga. L. 2011, p. 24, § 3/HB 41; Ga. L. 2014, p. 866, § 15/SB 340; Ga. L. 2022, p. 767, § 2-13/HB 916.
+
+<!-- section us-ga/statutes/15/15-21A-6.2 -->
+<a name="15-21A-6.2"></a>
+
+## O.C.G.A. § 15-21A-6.2. Exemption from judicial operations fund fee; collection and reporting procedures.
+
+<sub>[us-ga/statutes/15/15-21A-6.2](#15-21A-6.2)</sub>
+
+(a) In addition to all other legal costs, there shall be charged to the filing party and collected by the clerk an additional filing fee of $125.00, to be known as a judicial operations fund fee, in each civil action or case filed in a state court except that the state, including, but not limited to, its departments, agencies, boards, bureaus, commissions, public corporations, and authorities, municipalities, counties, and political subdivisions shall be exempt from such fee. Without limiting the generality of the foregoing, such fee shall apply to any matter which is docketed upon the official dockets of the state court and to which a number is assigned, whether such matter is contested or not.
+
+(b) Each state court clerk shall collect the fees provided in this Code section and the moneys due the authority shall be paid over to the authority by the last day of the month after the month of collection with $75.00 of these moneys paid to the authority to be deposited by the authority into the general fund of the state treasury and $50.00 of these moneys shall be retained by the local governing authority.
+
+(c) The authority shall, on a quarterly basis, make a report and accounting of all funds collected pursuant to this Code section and shall submit such report and accounting to the Office of Planning and Budget, the House Budget and Research Office, and the Senate Budget and Evaluation Office no later than 60 days after the last day of the preceding quarter.
+
+*History:* Code 1981, § 15-21A-6.2 , enacted by Ga. L. 2010, p. 9, § 1-44/HB 1055; Ga. L. 2014, p. 866, § 15/SB 340.
+
+<!-- section us-ga/statutes/15/15-21A-7 -->
+<a name="15-21A-7"></a>
+
+## O.C.G.A. § 15-21A-7. Rules, regulations, reporting, and accounting; priority of distributions.
+
+<sub>[us-ga/statutes/15/15-21A-7](#15-21A-7)</sub>
+
+(a) As used in this Code section the term “court” means all trial courts within this state including, but not limited to, superior, juvenile, state, magistrate, probate, municipal, and special courts, whether called mayor’s courts, recorder’s courts, police courts, civil courts, traffic courts, or miscellaneous courts or any other trial court created in this state under any other name.
+
+(b) The authority shall promulgate rules and regulations for the administration of this chapter. Such rules and regulations shall include but not be limited to a reporting and accounting system for all court fines and fees and all surcharges on and deductions from any court fines and fees that are authorized to be collected or disbursed in any court. The authority shall develop a system that employs controls necessary to determine the accuracy of the fine and fee collections and disbursement by each clerk of court or other officer or agent of any court receiving any fines and fees. No later than 60 days after the end of the last day of each month, each such clerk of court and, if there is no clerk of court, any court officer, judge, or other agent of the court shall report to the authority on a reporting system prescribed by the authority. Any entity doing business with any court and all agencies and instrumentalities of the state shall provide any information or data requested by the authority in a format prescribed by the authority by rule or regulation. The authority is authorized to make inquiries to clerks of court, court officers, judges, or agents of any court and agencies or instrumentalities of the state as well as any other parties for the purpose of determining the accuracy of any fines and fees collected or disbursed by a court and is authorized where it determines appropriate to conduct audits of any parties to assist in ensuring the accuracy of the system developed by the authority.
+
+(c) The authority shall, on a quarterly basis, make a detailed report and accounting of all fines and fees collected and remitted by any court and shall submit such report and accounting to the Legislative Oversight Committee for the Georgia Public Defender Council, the Office of Planning and Budget, the Chief Justice of the Supreme Court of Georgia, the House Budget and Research Office, and the Senate Budget and Evaluation Office no later than 60 days after the last day of the preceding quarter.
+
+(d) In promulgating rules and regulations regarding the priority of distributions of partial payments of fines, bond forfeitures, and costs from courts other than the superior and state courts, the authority shall follow the priority provisions of Code Section 15-6-95 insofar as practicable.
+
+*History:* Code 1981, § 15-21A-7 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX; Ga. L. 2006, p. 710, § 4/SB 203; Ga. L. 2008, p. VO1, § 1-8/HB 529; Ga. L. 2010, p. 878, § 15/HB 1387; Ga. L. 2014, p. 866, § 15/SB 340; Ga. L. 2015, p. 519, § 8-7/HB 328; Ga. L. 2020, p. 586, § 2/HB 576.
+
+<!-- section us-ga/statutes/15/15-21A-8 -->
+<a name="15-21A-8"></a>
+
+## O.C.G.A. § 15-21A-8. Penalty for failure to remit funds.
+
+<sub>[us-ga/statutes/15/15-21A-8](#15-21A-8)</sub>
+
+Any clerk of court or any other officer or agent receiving any funds subject to this chapter who knowingly fails to pay over any such funds to the authority as required by this chapter, after receiving notice from the authority that such funds are delinquent, shall be guilty of a misdemeanor, except that if the amount of funds knowingly not paid over is $10,000.00 or more then such person shall be guilty of a felony and punished by imprisonment for not less than one nor more than ten years. The offense created by this Code section shall not merge with any other offense.
+
+*History:* Code 1981, § 15-21A-8 , enacted by Ga. L. 2004, Ex. Sess., p. ES3, § 10/HB 1EX.

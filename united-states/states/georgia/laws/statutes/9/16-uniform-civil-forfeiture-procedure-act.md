@@ -1,0 +1,835 @@
+---
+code: us-ga/statutes/9
+place: us-ga
+title: "Title 9. Civil Practice"
+chapter: "Chapter 16. Uniform Civil Forfeiture Procedure Act"
+sections: 22
+words: 11618
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 16. Uniform Civil Forfeiture Procedure Act
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 9. Civil Practice](README.md) › **Chapter 16. Uniform Civil Forfeiture Procedure Act**
+
+22 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 9-16-1. Short title.](#9-16-1)
+- [O.C.G.A. § 9-16-2. Definitions.](#9-16-2)
+- [O.C.G.A. § 9-16-3. Jurisdiction.](#9-16-3)
+- [O.C.G.A. § 9-16-4. Venue.](#9-16-4)
+- [O.C.G.A. § 9-16-5. Notice to owner of seizure of vehicle.](#9-16-5)
+- [O.C.G.A. § 9-16-6. Seizure of property.](#9-16-6)
+- [O.C.G.A. § 9-16-7. Reporting of seizure; role of state attorney.](#9-16-7)
+- [O.C.G.A. § 9-16-8. Forfeiture lien.](#9-16-8)
+- [O.C.G.A. § 9-16-9. Seized property not subject to replevin, conveyance, sequestration, or attachment; release of property; assignment of complaint for forfeiture; custodian of property.](#9-16-9)
+- [O.C.G.A. § 9-16-10. Disposition of seized property.](#9-16-10)
+- [O.C.G.A. § 9-16-11. Quasi-judicial forfeiture for property valued at $25,000.00 or less; notice; procedure.](#9-16-11)
+- [O.C.G.A. § 9-16-12. In rem forfeiture.](#9-16-12)
+- [O.C.G.A. § 9-16-13. In personam forfeiture.](#9-16-13)
+- [O.C.G.A. § 9-16-14. Restraining order, injunction, and other measures to seize, maintain, or preserve property; hearing.](#9-16-14)
+- [O.C.G.A. § 9-16-15. Stay of civil forfeiture proceedings during pendency of criminal proceedings; effect of criminal conviction.](#9-16-15)
+- [O.C.G.A. § 9-16-16. Recovery by an injured person.](#9-16-16)
+- [O.C.G.A. § 9-16-17. Burden of proof and presumptions.](#9-16-17)
+- [O.C.G.A. § 9-16-18. Forfeited property vests in state at time conduct giving rise to forfeiture committed; release of property upon entry of judgment in favor of owner.](#9-16-18)
+- [O.C.G.A. § 9-16-19. Disposition of forfeited property; order of distribution; annual report.](#9-16-19)
+- [O.C.G.A. § 9-16-20. Court may order forfeiture of other property under certain circumstances; civil action; enforcement of judgments; persons having interest in property barred from collaterally attacking forfeiture proceedings; limitations.](#9-16-20)
+- [O.C.G.A. § 9-16-21. Effect of federal law forfeitures; annual report.](#9-16-21)
+- [O.C.G.A. § 9-16-22. Construction.](#9-16-22)
+
+<!-- section us-ga/statutes/9/9-16-1 -->
+<a name="9-16-1"></a>
+
+## O.C.G.A. § 9-16-1. Short title.
+
+<sub>[us-ga/statutes/9/9-16-1](#9-16-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Uniform Civil Forfeiture Procedure Act.”
+
+*History:* Code 1981, § 9-16-1 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-2 -->
+<a name="9-16-2"></a>
+
+## O.C.G.A. § 9-16-2. Definitions.
+
+<sub>[us-ga/statutes/9/9-16-2](#9-16-2)</sub>
+
+As used in this chapter, the term:
+
+(1)
+
+(A) “Beneficial interest” means either of the following:
+
+(i) The interest of a person as a beneficiary under any written trust arrangement pursuant to which a trustee holds legal or record title to real property for the benefit of such person; or
+
+(ii) The interest of a person under any other written form of express fiduciary arrangement pursuant to which any other person holds legal or record title to real property for the benefit of such person.
+
+(B) Such term shall not include the interest of a stockholder in a corporation, the interest of a partner in either a general partnership or limited partnership, or an equitable interest.
+
+(2) “Civil forfeiture proceeding” means a quasi-judicial forfeiture initiated pursuant to Code Section 9-16-11 or a complaint for forfeiture initiated pursuant to Code Section 9-16-12 or 9-16-13.
+
+(3) “Costs” means, but shall not be limited to:
+
+(A) All expenses associated with the seizure, towing, storage, maintenance, custody, preservation, operation, or sale of property; and
+
+(B) Satisfaction of any security interest or lien not subject to forfeiture under this chapter.
+
+(4) “Court costs” means, but shall not be limited to:
+
+(A) Charges and fees taxed by the court, including filing, transcription, and court reporter fees, and advertisement costs; and
+
+(B) Payment of receivers, conservators, appraisers, accountants, or trustees appointed by the court pursuant to Code Section 9-16-10 or 9-16-14.
+
+(5) “Financial institution” means a bank, trust company, national banking association, industrial bank, savings institution, or credit union chartered and supervised under state or federal law.
+
+(6) “Governmental agency” means any department, office, council, commission, committee, authority, board, bureau, or division of the executive, judicial, or legislative branch of a state, the United States, or any political subdivision thereof.
+
+(7) “Interest holder” means a secured party within the meaning of Code Section 11-9-102, the claim of a beneficial interest, or a perfected encumbrance pertaining to an interest in property.
+
+(8) “Owner” means a person, other than an interest holder, who has an interest in property and is in compliance with any statute requiring its recordation or reflection in public records in order to perfect the interest against a bona fide purchaser for value.
+
+(9) “Proceeds” means property derived directly or indirectly from, maintained by, or realized through an act or omission relating to criminal conduct and includes any benefit, interest, or property of any kind without reduction for expenses incurred for acquisition, maintenance, or any other purpose.
+
+(10) “Property” means anything of value and includes any interest in anything of value, including real property and any fixtures thereon, and tangible and intangible personal property, including but not limited to currency, instruments, securities, or any other kind of privilege, interest, claim, or right.
+
+(11) “Real property” means any real property situated in this state or any interest in such real property, including, but not limited to, any lease of or mortgage upon such real property.
+
+(12) “State attorney” means a district attorney of this state or his or her designee or, when specifically authorized by law, the Attorney General or his or her designee.
+
+(13)
+
+(A) “Trustee” means either of the following:
+
+(i) Any person who holds legal or record title to real property for which any other person has a beneficial interest; or
+
+(ii) Any successor trustee or trustees to any of the foregoing persons.
+
+(B) Such term shall not include the following:
+
+(i) Any person appointed or acting as:
+
+(I) A guardian, conservator, or personal representative under Title 29 or Chapters 1 through 11 of Title 53, the “Revised Probate Code of 1998”; or
+
+(II) A personal representative under former Chapter 6 of Title 53 as such existed on December 31, 1997; or
+
+(iii) Any person appointed or acting as a trustee of any testamentary trust or as trustee of any indenture of trust under which any bonds are issued.
+
+(14) “United States” means the United States and its territories and possessions, the 50 states, and the District of Columbia.
+
+*History:* Code 1981, § 9-16-2 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-3 -->
+<a name="9-16-3"></a>
+
+## O.C.G.A. § 9-16-3. Jurisdiction.
+
+<sub>[us-ga/statutes/9/9-16-3](#9-16-3)</sub>
+
+(a) A civil forfeiture proceeding shall be filed by a state attorney in the name of the State of Georgia in any superior court of this state and may be brought:
+
+(1) In the case of an in rem action, in the judicial circuit where the property is located;
+
+(2) In the case of an in personam action, in the judicial circuit in which the defendant resides; or
+
+(3) By the state attorney having jurisdiction over any offense which arose out of the same conduct which made the property subject to forfeiture.
+
+(b) If more than one state attorney has jurisdiction to file a civil forfeiture proceeding, the state attorney having primary jurisdiction over the conduct giving rise to the forfeiture shall, in the event of a conflict, have priority over any other state attorney.
+
+(c) A civil forfeiture proceeding may be compromised or settled in the same manner as other civil actions.
+
+*History:* Code 1981, § 9-16-3 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-4 -->
+<a name="9-16-4"></a>
+
+## O.C.G.A. § 9-16-4. Venue.
+
+<sub>[us-ga/statutes/9/9-16-4](#9-16-4)</sub>
+
+A complaint for forfeiture pursuant to Code Section 9-16-12 or 9-16-13 shall be tried:
+
+(1) If the complaint for forfeiture is in rem against real property, in the county where the property is located, except where a single tract is divided by a county line, in which case the superior court of either county shall have jurisdiction;
+
+(2) If the complaint for forfeiture is in rem against tangible or intangible personal property, in any county where the property is located or will be located during the pendency of the action; or
+
+(3) If the complaint for forfeiture is in personam, as provided in Article VI, Section II of the Constitution.
+
+*History:* Code 1981, § 9-16-4 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-5 -->
+<a name="9-16-5"></a>
+
+## O.C.G.A. § 9-16-5. Notice to owner of seizure of vehicle.
+
+<sub>[us-ga/statutes/9/9-16-5](#9-16-5)</sub>
+
+If a seized vehicle is registered to a person or entity that was not present at the scene of the seizure and whose conduct did not give rise to the seizure, the seizing officer or his or her designee shall make a reasonable effort to determine the name of the registered owner of the seized vehicle and, upon learning such registered owner’s telephone number or address, inform such registered owner that the vehicle has been seized.
+
+*History:* Code 1981, § 9-16-5 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-6 -->
+<a name="9-16-6"></a>
+
+## O.C.G.A. § 9-16-6. Seizure of property.
+
+<sub>[us-ga/statutes/9/9-16-6](#9-16-6)</sub>
+
+(a) Property subject to forfeiture may be seized by any law enforcement officer of this state or any political subdivision thereof who has power to make arrests or execute process or a search warrant issued by any court having jurisdiction over the property. A court issued warrant authorizing seizure of property subject to forfeiture may be issued on an affidavit demonstrating that probable cause exists for its forfeiture or that the property has been the subject of a previous final judgment of forfeiture in the courts of the United States. The court may order that the property be seized on such terms and conditions as are reasonable.
+
+(b) Property subject to forfeiture may be seized without process if probable cause exists to believe that the property is subject to forfeiture or the seizure is incident to an arrest or search pursuant to a search warrant or to an inspection under an inspection warrant.
+
+(c) The court’s jurisdiction over any civil forfeiture proceeding shall not be affected by a seizure in violation of the Constitution of Georgia or the Constitution of the United States made with process or in a good faith belief of probable cause.
+
+*History:* Code 1981, § 9-16-6 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-7 -->
+<a name="9-16-7"></a>
+
+## O.C.G.A. § 9-16-7. Reporting of seizure; role of state attorney.
+
+<sub>[us-ga/statutes/9/9-16-7](#9-16-7)</sub>
+
+(a) When property that is intended to be forfeited is taken by any law enforcement officer of this state, within 30 days thereof the seizing officer shall, in writing, report the fact of seizure and conduct an inventory and estimate the value of the property seized and provide such information to the district attorney of the judicial circuit having jurisdiction in the county where the seizure was made.
+
+(b) Within 60 days from the date of seizure, the state attorney shall:
+
+(1) Initiate a quasi-judicial forfeiture as provided for in Code Section 9-16-11; or
+
+(2) File a complaint for forfeiture as provided for in Code Section 9-16-12 or 9-16-13.
+
+(c) If the seizing officer fails to comply with subsection (a) of this Code section or the state attorney fails to comply with subsection (b) of this Code section, the property shall be released on the request of an owner or interest holder, pending a complaint for forfeiture pursuant to Code Section 9-16-12 or 9-16-13, unless the property is being held as evidence. When the court releases property pursuant to this subsection, upon application by the state attorney, it may impose conditions as specified in paragraph (1) of Code Section 9-16-14.
+
+*History:* Code 1981, § 9-16-7 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-8 -->
+<a name="9-16-8"></a>
+
+## O.C.G.A. § 9-16-8. Forfeiture lien.
+
+<sub>[us-ga/statutes/9/9-16-8](#9-16-8)</sub>
+
+(a) A state attorney may file, without a filing fee, a forfeiture lien upon the initiation of any civil forfeiture proceeding or criminal proceeding or upon seizure for forfeiture. The forfeiture lien filing shall constitute notice to any person claiming an interest in the property owned by the named person. The forfeiture lien shall include the following information:
+
+(1) The name of each person who has a known interest in the seized property and, in the discretion of the state attorney, any alias and any corporations, partnerships, trusts, or other entities, including nominees, that are either owned entirely or in part or controlled by such persons; and
+
+(2) A description of the property, the value of the property claimed by the state attorney, the name of the court where the civil forfeiture proceeding or criminal proceeding has been brought, and the case number of the civil forfeiture proceeding or criminal proceeding if known at the time of filing the forfeiture lien.
+
+(b) A forfeiture lien filed pursuant to this Code section shall apply to:
+
+(1) The described property;
+
+(2) Each named person and any aliases, fictitious names, or other names, including names of corporations, partnerships, trusts, or other entities that are either owned entirely or in part or controlled by each named person; and
+
+(3) Any interest in real property owned or controlled by each named person.
+
+(c) A forfeiture lien creates, upon filing, a lien in favor of the state as it relates to the seized property or to any named person or related entities with respect to such property. Such forfeiture lien secures the amount of potential liability for civil judgment and, if applicable, the fair market value of seized property relating to any civil forfeiture proceeding enforcing such lien. A forfeiture lien referred to in this Code section shall be filed in accordance with the provisions of the laws in this state pertaining to the type of property that is subject to the forfeiture lien. The state attorney may amend or release, in whole or in part, a forfeiture lien filed under this Code section at any time by filing, without a filing fee, an amended forfeiture lien in accordance with this Code section which identifies the forfeiture lien amended. The state attorney, as soon as practical after filing a forfeiture lien, shall furnish to any person named in the forfeiture lien a notice of the filing of the forfeiture lien. Failure to furnish such notice shall not invalidate or otherwise affect a forfeiture lien filed in accordance with this Code section.
+
+(d) Upon entry of judgment in favor of the state, the state attorney may proceed to execute on the forfeiture lien as in the case of any other judgment.
+
+(e) A trustee, constructive or otherwise, who has notice that a forfeiture lien, a notice of pending forfeiture, or a complaint for forfeiture has been filed against the property or against any person or entity for whom the person holds title or appears as the owner of record shall furnish, within ten days of receiving notice as provided by this subsection, to the state attorney the following information:
+
+(1) The name and address of the person or entity for whom the property is held;
+
+(2) The names and addresses of all beneficiaries for whose benefit legal title to the seized property, or property of the named person or related entity, is held; and
+
+(3) A copy of the applicable trust agreement or other instrument, if any, under which the trustee or other person holds legal title or appears as the owner of record of the property.
+
+(f) A trustee, constructive or otherwise, who fails to comply with subsection (e) of this Code section shall be guilty of a misdemeanor.
+
+*History:* Code 1981, § 9-16-8 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-9 -->
+<a name="9-16-9"></a>
+
+## O.C.G.A. § 9-16-9. Seized property not subject to replevin, conveyance, sequestration, or attachment; release of property; assignment of complaint for forfeiture; custodian of property.
+
+<sub>[us-ga/statutes/9/9-16-9](#9-16-9)</sub>
+
+(a) Property attached or seized under this chapter shall not be subject to replevin, conveyance, sequestration, or attachment.
+
+(b) The seizing law enforcement agency or the state attorney may authorize the release of the attached or seized property if the forfeiture or retention is unnecessary or may transfer the civil forfeiture proceeding to another agency or state attorney by discontinuing such proceeding in favor of a civil forfeiture proceeding initiated by another law enforcement agency or state attorney.
+
+(c) A complaint for forfeiture pursuant to Code Section 9-16-12 or 9-16-13 may be assigned to the same judge hearing any other complaint for forfeiture or criminal proceeding involving substantially the same parties or same property in accordance with the Uniform Superior Court Rules.
+
+(d) Property shall be deemed to be in the custody of the State of Georgia subject only to the orders and decrees of the superior court having jurisdiction over the civil forfeiture proceeding.
+
+*History:* Code 1981, § 9-16-9 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-10 -->
+<a name="9-16-10"></a>
+
+## O.C.G.A. § 9-16-10. Disposition of seized property.
+
+<sub>[us-ga/statutes/9/9-16-10](#9-16-10)</sub>
+
+(a) If property is seized, the state attorney may:
+
+(1) Remove the property to a place designated by the superior court having jurisdiction over a civil forfeiture proceeding;
+
+(2) Place the property under constructive seizure by giving notice of pending forfeiture to its owners and interest holders and filing notice of seizure in any appropriate public record relating to the property. Notice of a pending forfeiture may be posted in a prominent location in the courthouse for the jurisdiction having venue for the forfeiture if the owners’ and interest holders’ names are not known;
+
+(3) Remove the property to a storage area within the jurisdiction of the court for safekeeping;
+
+(4) Provide for another governmental agency, a receiver appointed by the court pursuant to Chapter 8 of this title, an owner, or an interest holder to take custody of the property and remove it to an appropriate location within the county where the property was seized; or
+
+(5) Require the sheriff or chief of police of the political subdivision where the property was seized to take custody of the property and remove it to an appropriate location for disposition in accordance with law.
+
+(b)
+
+(1) The court, upon motion of the state attorney, a claimant, or the custodian of the property, may order property or any portion thereof to be sold upon such terms and conditions as may be prescribed by the court if the expense of keeping such property which has been attached or seized is excessive or disproportionate to the value of such property or such property:
+
+(A) Is a depreciating asset;
+
+(B) Is perishable or is liable to perish or waste; or
+
+(C) May be greatly reduced in value by keeping it.
+
+(2) The income from such sale shall be paid into the registry of the court pending final disposition of a civil forfeiture proceeding.
+
+(c)
+
+(1) If the property is currency and is not needed for evidentiary purposes, within 60 days of the seizure the seizing agency, or the state attorney if he or she has possession of such currency, shall deposit the currency into an account:
+
+(A) That is separate from other operating accounts;
+
+(B) That bears interest, if such account is available; and
+
+(C) At a financial institution that has a branch location within the county where the civil forfeiture proceeding is located, and if such financial institution is not available, at a financial institution approved by the chief superior court judge of the circuit in which such county is located.
+
+(2) If the property is a negotiable instrument and is not needed for evidentiary purposes, within 60 days of the seizure the seizing agency, or the state attorney if he or she has possession of such item, shall secure the negotiable instrument in a financial institution that has a branch location within the county where the civil forfeiture proceeding is located, and if such financial institution is not available, at a financial institution approved by the chief superior court judge of the circuit in which such county is located. If such instrument is converted to currency, it shall be deposited in accordance with paragraph (1) of this subsection.
+
+(3) The account holder shall annually pay any interest that accrues under this subsection into the County Drug Abuse Treatment and Education Fund established pursuant to Article 6 of Chapter 21 of Title 15 at the same time the account holder files its annual report in accordance with subsection (g) of Code Section 9-16-19.
+
+*History:* Code 1981, § 9-16-10 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-11 -->
+<a name="9-16-11"></a>
+
+## O.C.G.A. § 9-16-11. Quasi-judicial forfeiture for property valued at $25,000.00 or less; notice; procedure.
+
+<sub>[us-ga/statutes/9/9-16-11](#9-16-11)</sub>
+
+(a) If the estimated value of personal property seized is $25,000.00 or less, the state attorney shall post a notice of the seizure of such property in a prominent location in the courthouse of the county in which the property was seized. Such notice shall include:
+
+(1) A description of the property;
+
+(2) The date and place of seizure;
+
+(3) The conduct giving rise to forfeiture;
+
+(4) The alleged violation of law; and
+
+(5) A statement that the owner or interest holder of such property has 30 days within which a claim must be served on the state attorney by certified mail or statutory overnight delivery, return receipt requested, and that such claim shall be signed by the owner or interest holder and shall provide:
+
+(A) The name of the claimant;
+
+(B) The address at which the claimant resides;
+
+(C) A description of the claimant’s interest in the property;
+
+(D) A description of the circumstances of the claimant’s obtaining an interest in the property and, to the best of the claimant’s knowledge, the date the claimant obtained the interest and the name of the person or entity that transferred the interest to the claimant;
+
+(E) The nature of the relationship between the claimant and the person who possessed the property at the time of the seizure;
+
+(F) A copy of any documentation in the claimant’s possession supporting his or her claim; and
+
+(G) Any additional facts supporting his or her claim.
+
+(b) The state attorney shall serve a copy of the notice specified in subsection (a) of this Code section upon an owner, interest holder, and person in possession of the property at the time of seizure as follows:
+
+(1) If the name and current address of the person in possession of the property at the time of the seizure, owner, or interest holder are known, provide notice by either personal service or mailing a copy of the notice by certified mail or statutory overnight delivery, return receipt requested, to that address;
+
+(2) If the name and address of the person in possession of the property at the time of seizure, owner, or interest holder are required by law to be on public record with a governmental agency to perfect an interest in the property but the owner’s or interest holder’s current address is not known, mail a copy of the notice by certified mail or statutory overnight delivery, return receipt requested, to any address on the record; or
+
+(3) If the current address of the person in possession of the property at the time of the seizure, owner, or interest holder is not known and is not on record as provided in paragraph (2) of this subsection or the name of the person in possession of the property at the time of the seizure, owner, or interest holder is not known, publish a copy of the notice of seizure once a week for two consecutive weeks in the legal organ for the county in which the seizure occurs.
+
+(c)
+
+(1) The owner or interest holder may serve a claim to the seized property within 30 days after being served or within 30 days after the second publication of the notice of seizure, whichever occurs last, by sending the claim to the state attorney by certified mail or statutory overnight delivery, return receipt requested.
+
+(2) The claim shall be signed by the owner or interest holder and shall provide:
+
+(A) The name of the claimant;
+
+(B) The address at which the claimant resides;
+
+(C) A description of the claimant’s interest in the property;
+
+(D) A description of the circumstances of the claimant’s obtaining an interest in the property and, to the best of the claimant’s knowledge, the date the claimant obtained the interest and the name of the person or entity that transferred the interest to the claimant;
+
+(E) The nature of the relationship between the claimant and the person who possessed the property at the time of the seizure;
+
+(F) A copy of any documentation in the claimant’s possession supporting his or her claim; and
+
+(G) Any additional facts supporting his or her claim.
+
+(3) If any claim is served, even when the state attorney determines that the information provided by the claimant pursuant to paragraph (2) of this subsection is insufficient, the state attorney shall file a complaint for forfeiture as provided in Code Section 9-16-12 or 9-16-13 within 30 days of the actual receipt of the claim. Such complaint shall be filed specifically as to the property claimed and the state attorney shall join as a party any person who serves the state attorney with a claim.
+
+(4) As to any property to which no claim is received within 30 days after service of the notice of seizure or the second publication of the notice of seizure, whichever occurs last, all right, title, and interest in the property shall be forfeited to the state by operation of law and the state attorney shall dispose of the property as provided in Code Section 9-16-19. The state attorney shall serve a copy of the order forfeiting the property by first-class mail upon any person who was served with a notice of seizure.
+
+*History:* Code 1981, § 9-16-11 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-12 -->
+<a name="9-16-12"></a>
+
+## O.C.G.A. § 9-16-12. In rem forfeiture.
+
+<sub>[us-ga/statutes/9/9-16-12](#9-16-12)</sub>
+
+(a) In actions in rem, the property which is the subject of the complaint for forfeiture shall be named as the defendant. The complaint shall be verified on oath or affirmation by a duly authorized agent of the state in a manner consistent with Article 5 of Chapter 10 of this title. Such complaint shall describe the property with reasonable particularity; state that it is located within the county or will be located within the county during the pendency of the action; state its present custodian; state the name of the owner or interest holder, if known; allege the essential elements of the criminal violation which is claimed to exist; state the place of seizure, if the property was seized; and conclude with a prayer of due process to enforce the forfeiture.
+
+(b)
+
+(1) A copy of the complaint and summons shall be served on any person known to be an owner or interest holder and any person who is in possession of the property.
+
+(2) Issuance of the summons, form of the summons, and service of the complaint and summons shall be as provided in subsections (a), (b), (c), and (e) of Code Section 9-11-4.
+
+(3) If real property is the subject of the complaint for forfeiture or the owner or interest holder is unknown or resides out of this state or departs this state or cannot after due diligence be found within this state or conceals himself or herself so as to avoid service, a copy of the notice of the complaint for forfeiture shall be published once a week for two consecutive weeks in the legal organ of the county in which the complaint for forfeiture is pending. Such publication shall be deemed notice to any and all persons having an interest in or right affected by such complaint for forfeiture and from any sale of the property resulting therefrom, but shall not constitute notice to an interest holder unless that person is unknown or resides out of this state or departs this state or cannot after due diligence be found within this state or conceals himself or herself to avoid service.
+
+(4) If tangible property which has not been seized is the subject of the complaint for forfeiture, the court may order the sheriff or another law enforcement officer to take possession of the property. If the character or situation of the property is such that the taking of actual possession is impracticable, the sheriff shall execute process by affixing a copy of the complaint and summons to the property in a conspicuous place and by leaving another copy of the complaint and summons with the person having possession or his or her agent. In cases involving a vessel or aircraft, the sheriff or other law enforcement officer shall be authorized to make a written request with the appropriate governmental agency not to permit the departure of such vessel or aircraft until notified by the sheriff or the sheriff’s deputy that the vessel or aircraft has been released.
+
+(c)
+
+(1) An owner of or interest holder in the property may file an answer asserting a claim against the property in the action in rem. Any such answer shall be filed within 30 days after the service of the summons and complaint. If service is made by publication and personal service has not been made, an owner or interest holder shall file an answer within 30 days of the date of final publication. An answer shall be verified by the owner or interest holder under penalty of perjury. In addition to complying with the general rules applicable to filing an answer in civil actions as set forth in Article 3 of Chapter 11 of this title, the answer shall set forth:
+
+(A) The name of the claimant;
+
+(B) The address at which the claimant resides;
+
+(C) A description of the claimant’s interest in the property;
+
+(D) A description of the circumstances of the claimant’s obtaining an interest in the property and, to the best of the claimant’s knowledge, the date the claimant obtained the interest and the name of the person or entity that transferred the interest to the claimant;
+
+(E) The nature of the relationship between the claimant and the person who possessed the property at the time of the seizure;
+
+(F) A copy of any documentation in the claimant’s possession supporting his or her answer; and
+
+(G) Any additional facts supporting the claimant’s answer.
+
+(2) If the state attorney determines that an answer is deficient in some manner, he or she may file a motion for a more definite statement. The motion shall point out the defects complained of and the details desired. If the motion is granted and the order of the court is not obeyed within 15 days after notice of the order, or within such other time as the court may fix, the court may strike the pleading to which the motion was directed or make such order as it deems just. If a motion for a more definite statement is filed, the time requirements for a trial set forth in subsection (f) of this Code section shall not commence until a sufficient answer has been filed.
+
+(d) In addition to any injured person’s right of intervention pursuant to Code Section 9-16-16, any owner or interest holder or person in possession of the property who suffers a pecuniary loss or physical injury due to a violation of Code Section 16-5-46, Article 4 or 5 of Chapter 8 of Title 16, or Chapter 14 of Title 16 may be permitted to intervene in any civil action brought pursuant to this Code section or Code Section 9-16-13 as provided by Chapter 11 of this title.
+
+(e) If at the expiration of the period set forth in subsection (c) of this Code section no answer has been filed, the state attorney may seek a default judgment as provided in Code Section 9-11-55 and, if granted, the court shall order the disposition of the seized property as provided for in Code Section 9-16-19.
+
+(f) If an answer is filed, a bench trial shall be held within 60 days after the last claimant was served with the complaint; provided, however, that such trial may be continued by the court for good cause shown. Discovery as provided for in Article 5 of Chapter 11 of this title shall not be allowed; however, prior to trial, any party may apply to the court to allow for such discovery, and if discovery is allowed, the court may provide for the scope and duration of discovery and may continue the trial to a date not more than 60 days after the end of the discovery period unless continued by the court for good cause shown.
+
+(g) An action in rem may be brought by the state attorney in addition to or in lieu of any other in rem or in personam action brought pursuant to this chapter.
+
+*History:* Code 1981, § 9-16-12 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-13 -->
+<a name="9-16-13"></a>
+
+## O.C.G.A. § 9-16-13. In personam forfeiture.
+
+<sub>[us-ga/statutes/9/9-16-13](#9-16-13)</sub>
+
+(a) In actions in personam, the complaint shall be verified on oath or affirmation by a duly authorized agent of the state in a manner consistent with Article 5 of Chapter 10 of this title. The complaint shall:
+
+(1) Describe with reasonable particularity the property which is sought to be forfeited;
+
+(2) State the property’s present custodian;
+
+(3) State the name of the owner or interest holder, if known;
+
+(4) Allege the essential elements of the criminal violation which is claimed to exist;
+
+(5) State the place of seizure, if the property was seized; and
+
+(6) Conclude with a prayer of due process to enforce the forfeiture.
+
+(b) Service of the complaint and summons shall be as follows:
+
+(1) Except as otherwise provided in this Code section, issuance of the summons, form of the summons, and service of the complaint and summons shall be as provided by subsections (a), (b), (c), and (d) of Code Section 9-11-4; and
+
+(2) If the defendant is unknown or resides out of this state or departs this state or cannot after due diligence be found within this state or conceals himself or herself so as to avoid service, notice of the complaint for forfeiture shall be published once a week for two consecutive weeks in the legal organ of the county in which the complaint for forfeiture is pending. Such publication shall be deemed sufficient notice to any such defendant.
+
+(c) A defendant shall file a verified answer within 30 days after the service of the summons and complaint. If service is made by publication and personal service has not been made, a defendant shall file such answer within 30 days of the date of final publication. In addition to complying with the general rules applicable to filing an answer in civil actions as set forth in Article 3 of Chapter 11 of this title, the answer shall contain all of the elements set forth in subsection (c) of Code Section 9-16-12. If the state attorney determines that an answer is deficient in some manner, he or she may file a motion for a more definite statement. The motion shall point out the defects complained of and the details desired. If the motion is granted and the order of the court is not obeyed within 15 days after notice of the order, or within such other time as the court may fix, the court may strike the pleading to which the motion was directed or make such order as it deems just. If a motion for a more definite statement is filed, the time requirements for a trial set forth in subsection (f) of this Code section shall not commence until a sufficient answer has been filed.
+
+(d) In addition to any injured person’s right of intervention pursuant to Code Section 9-16-16, any owner or interest holder or person in possession of the property who suffers a pecuniary loss or physical injury due to a violation of Code Section 16-5-46, Article 4 or 5 of Chapter 8 of Title 16, or Chapter 14 of Title 16 may be permitted to intervene in any civil action brought pursuant to this Code section or Code Section 9-16-12 as provided by Chapter 11 of this title.
+
+(e) If at the expiration of the period set forth in subsection (c) of this Code section no answer has been filed, the state attorney may seek a default judgment as provided in Code Section 9-11-55 and, if granted, the court shall order the disposition of the seized property as provided for in Code Section 9-16-19.
+
+(f) If an answer is filed, a bench trial shall be held within 60 days after the last claimant was served with the complaint; provided, however, that such trial may be continued by the court for good cause shown. Discovery as provided for in Article 5 of Chapter 11 of this title shall not be allowed; however, prior to trial any party may apply to the court to allow for such discovery, and if discovery is allowed, the court may provide for the scope and duration of discovery and may continue the trial to a date not more than 60 days after the end of the discovery period unless continued by the court for good cause shown.
+
+(g) On a determination of liability of a person for conduct giving rise to forfeiture, the court shall enter a judgment of forfeiture of the property described in the complaint and shall also authorize the state attorney or his or her agent or any law enforcement officer or peace officer to seize all property ordered to be forfeited which was not previously seized or was not then under seizure. Following the entry of an order declaring the property forfeited, the court, on application of the state attorney, may enter any appropriate order to protect the interest of the state in the property ordered to be forfeited.
+
+*History:* Code 1981, § 9-16-13 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-14 -->
+<a name="9-16-14"></a>
+
+## O.C.G.A. § 9-16-14. Restraining order, injunction, and other measures to seize, maintain, or preserve property; hearing.
+
+<sub>[us-ga/statutes/9/9-16-14](#9-16-14)</sub>
+
+In conjunction with any civil forfeiture proceeding or criminal proceeding involving forfeiture:
+
+(1) The court, upon application of the state attorney, may enter any restraining order or injunction; require the execution of satisfactory performance bonds; appoint receivers, conservators, appraisers, accountants, or trustees; or take any action to seize, secure, maintain, or preserve the availability of property subject to forfeiture, including issuing a warrant for its seizure and writ of attachment, whether before or after the filing of a complaint for forfeiture;
+
+(2) A temporary restraining order under this Code section may be entered on application of the state attorney, without notice or an opportunity for a hearing, if the state attorney demonstrates that:
+
+(A) There is probable cause to believe that the property subject to the order, in the event of final judgment or conviction, would be subject to forfeiture; and
+
+(B) Provision of notice would jeopardize the availability of the property for forfeiture;
+
+(3) Notice of the entry of a restraining order and an opportunity for a hearing shall be afforded to persons known to have an interest in the property. The hearing shall be held at the earliest possible date consistent with subsection (b) of Code Section 9-11-65 and shall be limited to the issues of whether:
+
+(A) There is a probability that the state will prevail on the issue of forfeiture and that failure to enter the order will result in the property’s being destroyed, conveyed, encumbered, removed from the jurisdiction of the court, concealed, or otherwise made unavailable for forfeiture; and
+
+(B) The need to preserve the availability of the property through the entry of the requested order outweighs the hardship on any owner or interest holder against whom the order is to be entered;
+
+(4) If property is seized for forfeiture or a forfeiture lien is filed without a previous judicial determination of probable cause or order of forfeiture or a hearing under paragraph (2) of this Code section, the court, on an application filed by an owner of or interest holder in the property within 30 days after notice of its seizure or forfeiture lien or actual knowledge of such seizure or lien, whichever is earlier, and complying with the requirements for an answer to an in rem complaint, and after five days’ notice to the district attorney of the judicial circuit where the property was seized or, in the case of a forfeiture lien, to the state attorney filing such lien, may issue an order to show cause to the state attorney and seizing law enforcement agency for a hearing on the sole issue of whether probable cause for forfeiture of the property then exists. The hearing shall be held within 30 days unless continued for good cause on motion of either party. If the court finds that there is no probable cause for forfeiture of the property, the property shall be released. In determining probable cause, the court shall apply the rules of evidence; provided, however, that hearsay shall be admissible; and
+
+(5) The court may order property that has been seized for forfeiture to be sold to satisfy a specified interest of any interest holder, on motion of any party, and after notice and a hearing, on the conditions that:
+
+(A) The interest holder has filed a proper claim and has an interest that the state attorney has stipulated is exempt from forfeiture, provided that if the interest holder is a financial institution, it is also authorized to do business in this state and is under the jurisdiction of a governmental agency which regulates financial institutions, securities, insurance, or real estate;
+
+(B) The interest holder shall dispose of the property by commercially reasonable public sale and apply the income first to its interest and then to its reasonable expenses incurred in connection with the sale or disposal; and
+
+(C) The balance of the income, if any, shall be returned to the actual or constructive custody of the court, in an interest bearing account, subject to further proceedings under this chapter.
+
+*History:* Code 1981, § 9-16-14 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-15 -->
+<a name="9-16-15"></a>
+
+## O.C.G.A. § 9-16-15. Stay of civil forfeiture proceedings during pendency of criminal proceedings; effect of criminal conviction.
+
+<sub>[us-ga/statutes/9/9-16-15](#9-16-15)</sub>
+
+(a) For good cause shown by the state or the owner or interest holder of the property, the court may stay civil forfeiture proceedings during the pendency of criminal proceedings resulting from a related indictment or accusation until such time as the criminal proceedings result in a plea of guilty, a conviction after trial, or an acquittal after trial or are otherwise concluded before the trial court.
+
+(b) An acquittal or dismissal in a criminal proceeding shall not preclude civil forfeiture proceedings.
+
+(c) A defendant convicted in any criminal proceeding shall be precluded from later denying the essential allegations of the criminal offense of which the defendant was convicted in any civil forfeiture proceeding against such defendant pursuant to this chapter, regardless of the pendency of an appeal from that conviction; provided, however, that the evidence of the pendency of an appeal shall be admissible. For the purposes of this subsection, the term “conviction” means the result from a verdict or plea of guilty, including a plea of nolo contendere.
+
+*History:* Code 1981, § 9-16-15 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-16 -->
+<a name="9-16-16"></a>
+
+## O.C.G.A. § 9-16-16. Recovery by an injured person.
+
+<sub>[us-ga/statutes/9/9-16-16](#9-16-16)</sub>
+
+(a) As used in this Code section, the term “injured person” means any person who suffers a pecuniary loss or physical injury due to a violation of Code Section 16-5-46, Article 4 or 5 of Chapter 8 of Title 16, or Chapter 14 of Title 16. In the event that such person is a child or deceased, the provisions of subparagraphs (B) and (C) of paragraph (11) of Code Section 17-17-3 shall apply.
+
+(b) If an injured person has provided contact information pursuant to Chapter 17 of Title 17, a state attorney shall serve every known injured person, if he or she has not previously been served, with a copy of the complaint for forfeiture and a notice of such person’s right of intervention at least 30 days prior to the entry of a final judgment.
+
+(c) Notwithstanding the distribution of forfeiture proceeds as set forth in Code Section 9-16-19, any injured person shall have a right or claim to forfeited property or to the proceeds superior to any right or claim the state or local government has in the same property or proceeds other than for costs. To enforce such a claim, the injured person must intervene in the civil forfeiture proceeding prior to the entry of a final judgment.
+
+*History:* Code 1981, § 9-16-16 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-17 -->
+<a name="9-16-17"></a>
+
+## O.C.G.A. § 9-16-17. Burden of proof and presumptions.
+
+<sub>[us-ga/statutes/9/9-16-17](#9-16-17)</sub>
+
+(a)
+
+(1) The state’s burden of proof shall be to show by a preponderance of the evidence that seized property is subject to forfeiture.
+
+(2) A property interest shall not be subject to forfeiture under this chapter if the owner of the interest or interest holder establishes that the owner or interest holder:
+
+(A) Is not privy to criminal conduct giving rise to its forfeiture;
+
+(B) Did not consent to the conduct giving rise to the forfeiture;
+
+(C) Did not know of the conduct giving rise to the forfeiture;
+
+(D) Did not know the conduct giving rise to the forfeiture was likely to occur;
+
+(E) Should not have reasonably known the conduct giving rise to the forfeiture was likely to occur;
+
+(F) Had not acquired and did not stand to acquire substantial proceeds from the conduct giving rise to its forfeiture other than as an interest holder in an arm’s length commercial transaction;
+
+(G) With respect to conveyances for transportation only, did not hold the property jointly, in common, or in community with a person whose conduct gave rise to the forfeiture;
+
+(H) Does not hold the property for the benefit of or as nominee for any person whose conduct gave rise to its forfeiture, and, if the owner or interest holder acquired the interest through any such person, the owner or interest holder acquired it as a bona fide purchaser for value without knowingly taking part in an illegal transaction; and
+
+(b) There shall be a rebuttable presumption that any property of a person is subject to forfeiture under this chapter if the state attorney establishes by a preponderance of the evidence that:
+
+(I) Acquired the interest:
+
+(i) Before the completion of the conduct giving rise to its forfeiture and the person whose conduct gave rise to its forfeiture did not have the authority to convey the interest to a bona fide purchaser for value at the time of the conduct; or
+
+(ii) After the completion of the conduct giving rise to its forfeiture:
+
+(I) As a bona fide purchaser for value without knowingly taking part in an illegal transaction;
+
+(II) Before the filing of a forfeiture lien on it and before the effective date of a notice of pending forfeiture relating to it and without notice of its seizure for forfeiture; and
+
+(III) At the time the interest was acquired, was reasonably without cause to believe that the property was subject to forfeiture or likely to become subject to forfeiture.
+
+(1) The person has engaged in conduct giving rise to forfeiture;
+
+(2) The property was acquired by the person during the period of the conduct giving rise to forfeiture or within a reasonable time after such period; and
+
+(3) There was no likely source for the property other than the conduct giving rise to forfeiture.
+
+*History:* Code 1981, § 9-16-17 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-18 -->
+<a name="9-16-18"></a>
+
+## O.C.G.A. § 9-16-18. Forfeited property vests in state at time conduct giving rise to forfeiture committed; release of property upon entry of judgment in favor of owner.
+
+<sub>[us-ga/statutes/9/9-16-18](#9-16-18)</sub>
+
+(a) All property declared to be forfeited vests in the state at the time of commission of the conduct giving rise to forfeiture together with the proceeds of the property after that time. Any property or proceeds transferred later to any person remain subject to forfeiture and thereafter shall be ordered to be forfeited unless the transferee claims and establishes in a hearing under this chapter that the transferee is a bona fide purchaser for value and the transferee’s interest is exempt under paragraph (2) of subsection (a) of Code Section 9-16-17.
+
+(b) On entry of judgment for a person claiming an interest in the property that is subject to a civil forfeiture proceeding, the court shall order that the property or interest in the property be released or delivered promptly to that person free of liens and encumbrances.
+
+*History:* Code 1981, § 9-16-18 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-19 -->
+<a name="9-16-19"></a>
+
+## O.C.G.A. § 9-16-19. Disposition of forfeited property; order of distribution; annual report.
+
+<sub>[us-ga/statutes/9/9-16-19](#9-16-19)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Entity” means and includes, but shall not be limited to, a law enforcement agency, multijurisdictional task force, or office, agency, authority, department, commission, board, body, division, instrumentality, or institution of the state or any political subdivision.
+
+(2) “Law enforcement agency” means a governmental unit of one or more persons employed full time or part time by the state, a state agency or department, or a political subdivision for the purposes of preventing and detecting crime and enforcing state laws or local ordinances, employees of which unit are authorized to make arrests for crimes or seize property while acting within the scope of their authority.
+
+(3) “Multijurisdictional task force” means a cooperative law enforcement effort involving personnel from two or more law enforcement agencies who are employed by or acting under the authority of different governmental authorities.
+
+(4) “Official law enforcement purpose” means expenditures associated with investigations; training; travel; the purchase, lease, maintenance, and improvement of equipment, law enforcement facilities, and detention facilities; capital improvements; victim assistance and witness assistance services; the costs of accounting, auditing, and tracking of expenditures for federally shared cash, proceeds, and tangible property; awards, museums, and memorials directly related to law enforcement; drug and gang education and awareness programs; the payment of matching funds for state or federal grant programs that enhance law enforcement services to the community or judicial circuit; and reimbursement to a governing authority for a pro rata share of the indirect costs incurred by the governing authority for a common or joint purpose benefiting the law enforcement agency and other local government agencies which are not readily assignable to any particular agency.
+
+(5) “Official prosecutorial purpose” means expenditures associated with investigations; hearings; trials; appeals; forensic services; language interpreters or interpreters for the hearing impaired; travel expenses that conform to the provisions set forth in Code Sections 15-18-12 and 50-5B-5; training related to the official functions of the district attorney; the purchase, lease, maintenance, and improvement of equipment; victim assistance and witness assistance services; the payment of matching funds for state or federal grant programs that enhance prosecution, victim, or witness services to the community or judicial circuit; reimbursement to a governing authority for a pro rata share of the indirect costs incurred by the governing authority for a common or joint purpose benefiting the district attorney’s office and other local government agencies which are not readily assignable to any particular agency; and the payment of salaries and benefits in conformity with subsection (e) of Code Section 15-18-19 and Code Section 15-18-20.1.
+
+(6) “Prosecuting Attorneys’ Council” means the Prosecuting Attorneys’ Council of the State of Georgia.
+
+(b) Whenever property is forfeited under this chapter, any property which is required by order of the court or by law to be destroyed or which is harmful to the public shall, when no longer needed for evidentiary purposes, be destroyed or forwarded to the Division of Forensic Sciences of the Georgia Bureau of Investigation or any other agency of state or local government for destruction or for any medical or scientific use not prohibited under the laws of this state or of the United States.
+
+(c) When property, other than currency or real property, is forfeited under this chapter, the court may:
+
+(1) Order the property to be sold, with the income from the sale to be distributed as provided in subsection (f) of this Code section; or
+
+(2) Provide for the in-kind distribution of the property as provided for in subsection (f) of this Code section.
+
+(d) When real property is forfeited, the court may appoint a person to act as the receiver of such property for the limited purpose of holding and transferring title and may order that:
+
+(1) The title to the real property be placed in the name of the state;
+
+(2) The title to the real property be placed in the name of the political subdivision which will be taking charge of such property. Such political subdivision shall then:
+
+(A) Sell the property with such conditions as the court deems proper and distribute the income as provided in subsection (f) of this Code section; or
+
+(B) Hold the property for use by one or more law enforcement agencies;
+
+(3) The real property be turned over to an appropriate political subdivision without restrictions;
+
+(4) The real property be deeded to a land bank authority as provided in Article 4 of Chapter 4 of Title 48; or
+
+(5) The real property be disposed of in any commercially reasonable manner as the court deems proper.
+
+(e) When property is to be sold pursuant to this Code section:
+
+(1) The court may direct that such property be sold by:
+
+(A) Judicial sale as provided in Article 7 of Chapter 13 of this title; provided, however, that the court may establish a minimum acceptable price for such property; or
+
+(B) Any commercially feasible means, including, but not limited to, in the case of real property, listing such property with a licensed real estate broker, selected by a state attorney through competitive bids; and
+
+(2) The income from such sale shall be paid into the registry of the court or deposited into an account as specified in paragraph (1) of subsection (c) of Code Section 9-16-10 as directed by the court.
+
+(f)
+
+(1) The state attorney shall submit a proposed order of distribution to the court and the court shall issue an order of distribution. Such order shall specify the time frame for the transfer of forfeited property and the entity responsible for effectuating the transfer of such property. The state attorney shall provide a copy of the order of distribution to any entity responsible for effectuating such transfer. The state attorney shall provide a copy of the order of distribution to the chief executive officer of each political subdivision whose law enforcement agency will receive a distribution pursuant to such order.
+
+(2) All property forfeited in the same civil forfeiture proceeding shall be pooled together and a fair market value shall be assigned to each item of property other than currency in such pool. A total value shall be established for the pool by adding together the fair market value of all such property in the pool, the amount of currency in the pool, and any accrued interest.
+
+(3)
+
+(A) The first distribution from the pool shall be to pay costs and court costs to the entity incurring the costs or court costs.
+
+(B) Except as provided in subparagraph (E) of this paragraph, the second distribution from the pool, upon the request of the district attorney, shall be 10 percent of such pool which shall be paid to the district attorney’s office, in recognition of the district attorney’s effort in completing the civil forfeiture proceeding, and shall be used by a district attorney for official prosecutorial purposes. Forfeited property and the sums held by a district attorney shall be in addition to the respective budgets of the state and the counties comprising the judicial circuit for a district attorney and shall not supplant such appropriations.
+
+(C) Except as provided in subparagraph (E) of this paragraph, the third distribution from the pool shall be pro rata to law enforcement agencies and multijurisdictional task forces according to the role each law enforcement agency or multijurisdictional task force played in the seizure and forfeiture of the forfeited property up to the limits set forth in division (4)(A)(ii) of this subsection.
+
+(D) If there remains currency in the pool after the distributions set forth in subparagraphs (A) through (C) of this paragraph, it may be distributed as further set forth in division (4)(A)(iii) or (4)(B)(ii) of this subsection, as applicable.
+
+(E) If the civil forfeiture proceeding results from criminal conduct in violation of Article 11 of Chapter 1 of Title 7, Code Section 16-5-46, Article 5 of Chapter 8 of Title 16, or Chapter 14 of Title 16, after satisfaction of the interest of any innocent party, the court may make any division of the pool among the state, political subdivisions, or agencies or departments of the state or political subdivisions commensurate with the assistance each contributed to the underlying criminal prosecution or civil forfeiture proceeding, or both such actions.
+
+(4) Property distribution shall be as follows:
+
+(A) With respect to political subdivisions:
+
+(i) Property distributed in kind to a political subdivision or multijurisdictional task force for use by an agency, department, or officer of a political subdivision for official law enforcement purposes shall be designated in the order of distribution and shall be titled accordingly; provided, however, that property may be distributed for other purposes to any other entity so long as such designation is made in the order of distribution and reported in accordance with subsection (g) of this Code section. If real property is distributed to a political subdivision, the political subdivision may transfer the real property to a land bank authority as provided in Article 4 of Chapter 4 of Title 48. When in-kind property is no longer needed by the recipient, it shall be disposed of in accordance with the political subdivision’s policy and procedure;
+
+(ii) Currency distributed to local law enforcement agencies or to multijurisdictional task forces shall be paid or credited to such agencies or task forces as provided in the order of distribution; provided, however, that such agency or task force shall not be eligible to receive more than 33 1/3 percent of the amount of local funds appropriated or otherwise made available to such agency or task force for the fiscal year in which such funds are distributed. Such currency may be used for any official law enforcement purpose at the discretion of the chief officer of the law enforcement agency receiving such distribution, provided that such distribution shall not be used to supplant any other local, state, or federal funds appropriated for staff or operations or to pay salaries or rewards to law enforcement personnel;
+
+(iii) Currency not distributed pursuant to division (ii) of this subparagraph shall be expended for any official law enforcement purpose; for the representation of indigents in criminal cases; for drug treatment, mental health treatment, rehabilitation, prevention, or education or any other program which deters drug or substance abuse or responds to problems created by drug or substance abuse; for use as matching funds for grant programs related to drug treatment or prevention; to fund victim assistance; or for any combination of the foregoing; and
+
+(iv) When a chief officer of a law enforcement agency does not qualify as a candidate for reelection or has been defeated in any election, he or she shall not transfer any currency or property received due to civil forfeiture proceedings to any other entity prior to leaving office; provided, however, that he or she may continue to expend such currency or make use of such property for any official law enforcement purpose within his or her law enforcement agency; and
+
+(B) With respect to the state:
+
+(i) Property distributed in kind to the state for use by a state agency, officer of the state, or district attorney shall be designated in the order of distribution; provided, however, that property may be distributed for other purposes to any other entity so long as such designation is made in the order of distribution and reported in accordance with subsection (g) of this Code section. When a state agency, officer of the state, or district attorney determines that in-kind property is no longer needed by the recipient, it shall be delivered over to the Department of Administrative Services for such use or disposition as may be determined by the commissioner of administrative services;
+
+(ii) Currency distributed to the state for use by a state agency, officer of the state, district attorney, or as further set forth in this division shall be paid as provided in the order of distribution. It is the intent of the General Assembly that the currency otherwise distributed to the state be used, subject to appropriation from the general fund in the manner provided by law, for funding of Article 2 of Chapter 12 of Title 17, the “Georgia Indigent Defense Act of 2003,’ for representation of indigents in criminal cases; for funding of the Georgia Crime Victims Emergency Fund; for law enforcement and prosecution agency programs and particularly for funding of advanced drug investigation and prosecution training for law enforcement officers and prosecuting attorneys; for drug treatment, mental health treatment, rehabilitation, prevention, or education or any other program which deters drug or substance abuse or responds to problems created by drug or substance abuse; for use as matching funds for grant programs related to drug treatment or prevention; or for financing the judicial system of the state; and
+
+(iii) When a district attorney does not qualify as a candidate for reelection or has been defeated in any election, he or she shall not transfer any currency or property received due to civil forfeiture proceedings to any other entity prior to leaving office; provided, however, that he or she may continue to expend such currency or make use of such property for any official prosecutorial purpose within his or her office.
+
+(g)
+
+(1) Property and proceeds forfeited pursuant to this chapter and any income resulting from the sale of forfeited property is government property. It is the intent of the General Assembly that there be accountability and transparency applicable to the distribution of forfeited property and income from the sale of forfeited property. The appropriate accounting and auditing standards shall be applicable to such distribution.
+
+(2) Any law enforcement agency, multijurisdictional task force, district attorney, or state agency receiving property and proceeds forfeited pursuant to this chapter and any income resulting from the sale of forfeited property, including property distributed in kind, shall submit an annual report specifying the property and proceeds forfeited pursuant to this chapter and any income resulting from the sale of forfeited property received during its reporting year and shall clearly identify the use of such property, proceeds, and income, including the specifics of all monetary expenditures and funds on deposit with a financial institution. Such report shall not include any information that is likely to disclose the identity of a confidential source, disclose confidential investigative or prosecution material which could endanger the life or physical safety of any person, disclose the existence of a confidential surveillance or investigation, or disclose techniques and procedures for law enforcement investigations or prosecutions. Such annual report shall be appropriately completed and legible. Such report shall be:
+
+(A) With respect to law enforcement agencies, multijurisdictional task forces, and state agencies:
+
+(i) Submitted on a form promulgated by the Prosecuting Attorneys’ Council, as provided in subparagraph (A) of paragraph (3) of this subsection;
+
+(ii) Submitted by each local law enforcement agency to the political subdivision governing its jurisdiction;
+
+(iii) Submitted by multijurisdictional task forces to each political subdivision governing the jurisdictions involved;
+
+(iv) Submitted by state agencies to the state auditor;
+
+(v) Submitted by January 31 each year for the previous calendar year; and
+
+(vi) Copied and submitted to the Carl Vinson Institute of Government of the University of Georgia as provided in Code Section 36-80-21; and
+
+(B) With respect to district attorneys:
+
+(i) Submitted on a form promulgated by the Prosecuting Attorneys’ Council, as provided in subparagraph (B) of paragraph (3) of this subsection;
+
+(ii) Submitted by district attorneys to the Prosecuting Attorneys’ Council according to the rules and regulations adopted by the Prosecuting Attorneys’ Council;
+
+(iii) Submitted to the state auditor;
+
+(iv) Submitted by January 31 each year for the previous calendar year; and
+
+(v) Copied and submitted to the Carl Vinson Institute of Government of the University of Georgia as provided in Code Section 36-80-21.
+
+(3)
+
+(A) The Prosecuting Attorneys’ Council shall promulgate and from time to time amend as necessary and post on its website an annual reporting form for use by law enforcement agencies, multijurisdictional task forces, and state agencies to report the information required by this subsection. In creating this form, the Prosecuting Attorneys’ Council shall consider input from the Georgia Peace Officer Standards and Training Council, the Georgia Sheriffs’ Association, and the Georgia Association of Chiefs of Police. Such form shall include, but shall not be limited to, the following information:
+
+(i) As to property, other than currency, an itemization specifying:
+
+(I) The date the property was received by the entity;
+
+(II) The make, model, and serial number, when relevant; provided, however, that such details shall not be required when such details would disclose the identification of property being used in a confidential investigation or would compromise an ongoing investigation;
+
+(III) The statutes upon which the property was subject to forfeiture;
+
+(IV) The estimated value of the property received;
+
+(V) If the property was sold, the date of the sale and the gross and net income received;
+
+(VI) If the property was retained, the purpose for which it was used; provided, however, that such details shall not be required when such details would disclose the identification of property being used in a confidential investigation or would compromise an ongoing investigation; and
+
+(VII) If the property was destroyed, the date of the destruction;
+
+(iii) As to currency, an itemization specifying:
+
+(I) The amount of currency forfeited and the date the currency was received; and
+
+(II) The statutes upon which the currency was subject to forfeiture;
+
+(iiiiii) If property was returned to an owner or interest holder, by the seizing law enforcement agency or in the order of distribution, a description of such property and date of return of such property;
+
+(iiiiv) The total for the reporting year of the amount of currency forfeited and net income from the sale of forfeited property which the entity received;
+
+(iiiv) A description of the use and expenditure of forfeited funds for the reporting year, specifying for each expenditure the amount expended and the purpose for which each expenditure was made; and
+
+(iiivi) The total amount of forfeited currency held in a financial institution at the end of the reporting year, including the net income from the sale of forfeited property and interest earned.
+
+(B) The Prosecuting Attorneys’ Council shall promulgate and from time to time amend as necessary and post on its website an annual reporting form for district attorneys to use to report the information required by this subsection. In creating this form, the Prosecuting Attorneys’ Council shall consider input from the District Attorneys’ Association of Georgia. Such form shall include, but shall not be limited to, the following information:
+
+(i) As to in-kind property received, an itemization specifying:
+
+(I) The date the property was received;
+
+(II) The make, model, and serial number, when relevant; provided, however, that such details shall not be required when such details would disclose the identification of property being used in a confidential investigation or would compromise an ongoing investigation;
+
+(III) The statutes upon which the property was subject to forfeiture; and
+
+(IV) A description of the purpose to which the property was put;
+
+(iii) As to currency received, an itemization specifying:
+
+(I) The amount of currency and the date the currency was received; and
+
+(II) A description of the use and expenditure of forfeited currency for the reporting year, specifying for each expenditure the amount expended and the purpose for which each expenditure was made; and
+
+(iiiiii) The total amount of currency received by the district attorney during the reporting year and the amount remaining that has not been expended, including any interest earned.
+
+(4) The annual report required by this subsection may be submitted electronically, provided the submission complies with Chapter 12 of Title 10.
+
+(5)
+
+(A) The district attorney having jurisdiction where the local law enforcement agency or multijurisdictional task force is located shall be authorized to conduct an investigation and bring any criminal prosecution or civil action he or she deems necessary to ensure compliance with this subsection. The district attorney shall provide an entity required to comply with the reporting requirements of this subsection and found to have committed a violation of this subsection 60 days to demonstrate to the district attorney that such entity has come into compliance with this subsection. If, after 60 days, the entity has failed to correct all deficiencies, such entity shall be prohibited from being eligible to receive property derived or resulting from civil forfeiture proceedings until such time as the entity demonstrates to the district attorney that such entity has corrected all deficiencies and is in compliance with this subsection; provided, however, that if the chief officer of the entity has resigned or has been removed from office, the prohibition shall not apply so long as his or her successor in office corrects all deficiencies within 180 days of taking office. At any time after the district attorney finds an entity to be in violation of this subsection, such entity may seek administrative relief through the Office of State Administrative Hearings. If an entity seeks administrative relief, the time for correcting deficiencies shall be tolled, and any action to exclude the entity from receiving property derived or resulting from civil forfeiture proceedings shall be suspended until such time as a final ruling upholding the findings of the district attorney is issued.
+
+(B) If the district attorney is disqualified from conducting any investigation under this paragraph, the district attorney shall notify the Attorney General in accordance with Code Section 15-18-5.
+
+(6) If an audit concludes that a district attorney has used property in violation of this Code section and the auditor notifies the district attorney of such violation, he or she shall take appropriate action to remedy the audit’s findings and repay or redistribute property improperly used. If the district attorney fails to remedy the audit’s findings within 60 days of such notification, the auditor shall notify the Attorney General for further legal action.
+
+(7) Any person who knowingly and willfully makes a false, fictitious, or fraudulent annual report pursuant to this subsection shall be guilty of a violation of Code Section 16-10-20 and, upon conviction, shall be punished as provided in such Code section. Any entity that employed a person convicted of false statements based on a violation of this subsection shall be prohibited from being eligible to receive property derived or resulting from civil forfeiture proceedings for a period of two years commencing from the date of such conviction, unless such entity no longer employs such person.
+
+*History:* Code 1981, § 9-16-19 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-20 -->
+<a name="9-16-20"></a>
+
+## O.C.G.A. § 9-16-20. Court may order forfeiture of other property under certain circumstances; civil action; enforcement of judgments; persons having interest in property barred from collaterally attacking forfeiture proceedings; limitations.
+
+<sub>[us-ga/statutes/9/9-16-20](#9-16-20)</sub>
+
+(a) The court shall order the forfeiture of any property of a claimant or defendant up to the value of property found by the court to be subject to forfeiture if any of the forfeited property:
+
+(1) Cannot be located;
+
+(2) Has been transferred or conveyed to, sold to, or deposited with a third party;
+
+(3) Is beyond the jurisdiction of the court;
+
+(4) Has been substantially diminished in value while not in the actual physical custody of the receiver or governmental agency directed to maintain custody of the property; or
+
+(5) Has been commingled with other property that cannot be divided without difficulty.
+
+(b) In addition to any other remedy provided for by law, a state attorney on behalf of the state may institute a civil action in any court of the United States against any person acting with knowledge or any person to whom notice of a forfeiture lien has been provided in accordance with Code Section 9-16-8; to whom notice of seizure has been provided in accordance with Code Section 9-16-11; or to whom notice of a civil forfeiture proceeding has been provided, if property subject to forfeiture is conveyed, alienated, disposed of, or otherwise rendered unavailable for forfeiture after the filing of a forfeiture lien, filing of a complaint for forfeiture pursuant to Code Section 9-16-12 or 9-16-13, or the service of a notice of seizure pursuant to Code Section 9-16-11, as the case may be. The state may recover judgment in an amount equal to the value of the forfeiture lien but not to exceed the fair market value of the property or, if there is no forfeiture lien, in an amount not to exceed the fair market value of the property, together with reasonable investigative expenses and attorney’s fees.
+
+(c) A state attorney may file and prosecute in any of the courts of the United States or as may be necessary to enforce any judgment rendered pursuant to this chapter.
+
+(d) No person claiming an interest in property subject to forfeiture may commence or maintain any civil action concerning the validity of the alleged interest other than as provided in this chapter. No person claiming an interest in property subject to forfeiture may file any counterclaim or cross-claim to any action brought pursuant to this chapter. Except as specifically authorized by subsection (d) of Code Section 9-16-12, subsection (d) of Code Section 9-16-13, or Code Section 9-16-16, providing for intervention, no person claiming an interest in such property may intervene in any civil forfeiture proceeding.
+
+(e) A civil forfeiture proceeding shall be commenced within four years after the last conduct giving rise to forfeiture or to the claim for relief became known or should have become known, excluding any time during which either the property or defendant is out of the state or in confinement or during which criminal proceedings relating to the same conduct are in progress.
+
+*History:* Code 1981, § 9-16-20 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-21 -->
+<a name="9-16-21"></a>
+
+## O.C.G.A. § 9-16-21. Effect of federal law forfeitures; annual report.
+
+<sub>[us-ga/statutes/9/9-16-21](#9-16-21)</sub>
+
+(a) Property seized or forfeited pursuant to federal law, and such property or proceeds, authorized by such federal law to be transferred to a cooperating law enforcement agency of this state or any political subdivision thereof shall be utilized by the law enforcement agency or political subdivision to which the property or proceeds are so transferred as authorized by such federal law and regulations or guidelines promulgated thereunder. If federal law and regulations or guidelines promulgated thereunder are silent as to the utilization of such property or proceeds, the property and proceeds shall be disposed of and utilized as set forth in Code Section 9-16-19.
+
+(b) Any law enforcement agency receiving property or proceeds pursuant to federal law shall also comply with subsection (g) of Code Section 9-16-19.
+
+*History:* Code 1981, § 9-16-21 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.
+
+<!-- section us-ga/statutes/9/9-16-22 -->
+<a name="9-16-22"></a>
+
+## O.C.G.A. § 9-16-22. Construction.
+
+<sub>[us-ga/statutes/9/9-16-22](#9-16-22)</sub>
+
+This chapter shall be liberally construed to effectuate its remedial purposes.
+
+*History:* Code 1981, § 9-16-22 , enacted by Ga. L. 2015, p. 693, § 1-1/HB 233.

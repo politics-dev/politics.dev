@@ -1,0 +1,149 @@
+---
+code: us-ga/statutes/31
+place: us-ga
+title: "Title 31. Health"
+chapter: "Chapter 46. Newborn Umbilical Cord Blood Bank"
+sections: 5
+words: 1579
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 46. Newborn Umbilical Cord Blood Bank
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 31. Health](README.md) › **Chapter 46. Newborn Umbilical Cord Blood Bank**
+
+5 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 31-46-1. Legislative findings.](#31-46-1)
+- [O.C.G.A. § 31-46-2. Definitions.](#31-46-2)
+- [O.C.G.A. § 31-46-3. Newborn Umbilical Cord Blood Bank for postnatal tissue and fluid; creation; donations and information concerning donations.](#31-46-3)
+- [O.C.G.A. § 31-46-4. Georgia Commission for Saving the Cure; creation; membership; appointment; terms of office; duties.](#31-46-4)
+- [O.C.G.A. § 31-46-5. Funding; requirements of federal law.](#31-46-5)
+
+<!-- section us-ga/statutes/31/31-46-1 -->
+<a name="31-46-1"></a>
+
+## O.C.G.A. § 31-46-1. Legislative findings.
+
+<sub>[us-ga/statutes/31/31-46-1](#31-46-1)</sub>
+
+The General Assembly finds and declares that it shall be the public policy of this state to encourage the donation, collection, and storage of stem cells collected from postnatal tissue and fluid and to make such stem cells available for medical research and treatment; to promote principled and ethical stem cell research; and to encourage stem cell research with immediate clinical and medical applications.
+
+*History:* Code 1981, § 31-46-1 , enacted by Ga. L. 2007, p. 473, § 2/SB 148.
+
+<!-- section us-ga/statutes/31/31-46-2 -->
+<a name="31-46-2"></a>
+
+## O.C.G.A. § 31-46-2. Definitions.
+
+<sub>[us-ga/statutes/31/31-46-2](#31-46-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Amniotic fluid” means the fluid inside the amnion.
+
+(2) “Permitted stem cell research” means stem cell research permitted under federal law and Senate Resolution 30, the “Hope Offered through Principled and Ethical Stem Cell Research Act,” as approved by the United States Senate on April 11, 2007.
+
+(3) “Placenta” means the organ that forms on the inner wall of the human uterus during pregnancy.
+
+(4) “Postnatal tissue and fluid” means the placenta, umbilical cord, and amniotic fluid expelled or extracted in connection with the birth of a human being.
+
+(5) “Stem cells” means unspecialized or undifferentiated cells that can self-renew and have the potential to differentiate into specialized cell types.
+
+(6) “Umbilical cord” means the gelatinous tissue and blood vessels connecting an unborn human being to the placenta.
+
+*History:* Code 1981, § 31-46-2 , enacted by Ga. L. 2007, p. 473, § 2/SB 148.
+
+<!-- section us-ga/statutes/31/31-46-3 -->
+<a name="31-46-3"></a>
+
+## O.C.G.A. § 31-46-3. Newborn Umbilical Cord Blood Bank for postnatal tissue and fluid; creation; donations and information concerning donations.
+
+<sub>[us-ga/statutes/31/31-46-3](#31-46-3)</sub>
+
+(a) Not later than June 30, 2008, the Georgia Commission for Saving the Cure, as created in Code Section 31-46-4, shall establish a network of postnatal tissue and fluid banks in partnership with one or more public or private colleges or universities, public or private hospitals, nonprofit organizations, or private firms in this state for the purpose of collecting and storing postnatal tissue and fluid. The bank network, which shall be known as the Newborn Umbilical Cord Blood Bank, shall make such tissue and fluid available for medical research and treatment in accordance with this chapter.
+
+(b) The Georgia Commission for Saving the Cure shall develop a program to educate pregnant patients with respect to the banking of postnatal tissue and fluid. The program shall include:
+
+(1) Notice of the existence of the Newborn Umbilical Cord Blood Bank;
+
+(2) An explanation of the difference between public and private banking programs;
+
+(3) The medical process involved in the collection and storage of postnatal tissue and fluid;
+
+(4) The current and potential future medical uses of stored postnatal tissue and fluid;
+
+(5) The benefits and risks involved in the banking of postnatal tissue and fluid; and
+
+(6) The availability and cost of storing postnatal tissue and fluid in public and private umbilical cord blood banks.
+
+(c) Beginning June 30, 2009, all physicians and hospitals in this state shall inform pregnant patients of the full range of options for donation of postnatal tissue and fluids no later than 30 days from the commencement of the patient’s third trimester of pregnancy or at the first consultation between the attending physician or the hospital, whichever is later; provided, however, that this subsection shall not be construed to require the participation of any physician who objects to the transfusion or transplantation of blood on the basis of bona fide religious beliefs.
+
+(d) Nothing in this Code section shall be construed to prohibit a person from donating postnatal tissue or fluid to a private blood and tissue bank or storing postnatal tissue or fluid with a private blood and tissue bank.
+
+(e) Any college or university, hospital, nonprofit organization, or private firm participating in the Newborn Umbilical Cord Blood Bank shall have or be subject to an institutional review board which shall be available on an ongoing basis to review the research procedures and conduct of any person desiring to conduct research with postnatal tissue and fluid from the bank. The institutional review board shall establish procedures to protect and ensure the privacy rights of postnatal tissue and fluid donors consistent with applicable federal guidelines.
+
+*History:* Code 1981, § 31-46-3 , enacted by Ga. L. 2007, p. 473, § 2/SB 148.
+
+<!-- section us-ga/statutes/31/31-46-4 -->
+<a name="31-46-4"></a>
+
+## O.C.G.A. § 31-46-4. Georgia Commission for Saving the Cure; creation; membership; appointment; terms of office; duties.
+
+<sub>[us-ga/statutes/31/31-46-4](#31-46-4)</sub>
+
+(a) There is created the Georgia Commission for Saving the Cure which shall consist of 15 members appointed as provided in this Code section. The commission shall be assigned to the Department of Public Health for administrative purposes only, as prescribed in Code Section 50-4-3.
+
+(b) Seven members shall be appointed by the Governor. The Governor shall appoint four members to serve initial terms of three years and three members to serve initial terms of two years. Thereafter, successors to such initial appointees shall serve terms of three years. The Governor shall designate one of the persons so appointed to be the chairperson of the commission. If the chief executive officer of the Georgia Research Alliance is not appointed by the Governor or any other appointing authority to serve on the commission, he or she shall serve as an advisory member.
+
+(c) Four members shall be appointed by the Lieutenant Governor or, if the Lieutenant Governor belongs to a political party other than the political party to which a majority of the members of the Senate belong, by the Senate Committee on Assignments. Of these four members, there shall be at least one of each of the following: a physician licensed to practice medicine in this state; a recognized medical ethicist with an accredited degree in medicine, medical ethics, or theology; a medical researcher in permitted stem cell research; and an attorney with experience in health policy law. The Lieutenant Governor or Senate Committee on Assignments shall appoint two members to serve initial terms of three years and two members to serve initial terms of two years. Thereafter, successors to such initial appointees shall serve terms of three years.
+
+(d) Four members shall be appointed by the Speaker of the House of Representatives. Of these four members, there shall be at least one of each of the following: a physician licensed to practice medicine in this state; a recognized medical ethicist with an accredited degree in medicine, medical ethics, or theology; a medical researcher in permitted stem cell research; and an attorney with experience in health policy law. The Speaker of the House of Representatives shall appoint two members to serve initial terms of three years and two members to serve initial terms of two years. Thereafter, successors to such initial appointees shall serve terms of three years.
+
+(e) Members of the commission shall be eligible to succeed themselves. The initial terms of office shall begin on July 1, 2007. Appointments shall be made by the respective appointing authorities no later than June 15, 2007. Thereafter, appointments of successors shall be made by the respective appointing authority no later than June 1 of the year in which the member’s term of office expires. Vacancies shall be filled for the unexpired term by the respective appointing authority.
+
+(f) The commission shall meet at least four times per year at the call of the chairperson or upon the request of at least seven of its members.
+
+(g) The commission shall have the following duties and responsibilities:
+
+(1) To investigate the implementation of this chapter and to recommend any improvements to the General Assembly;
+
+(2) To make available to the public the records of all meetings of the commission and of all business transacted by the commission;
+
+(3) To oversee the operations of the Newborn Umbilical Cord Blood Bank established in Code Section 31-46-3, including approving all fees established to cover administration, collection, and storage costs;
+
+(4) To undertake the Saving the Cure initiative by promoting awareness of the Newborn Umbilical Cord Blood Bank and encouraging donation of postnatal tissue and fluid to the bank;
+
+(5) To ensure the privacy of persons who donate postnatal tissue and fluid to the Newborn Umbilical Cord Blood Bank pursuant to subsection (a) of Code Section 31-46-3 consistent with applicable federal guidelines;
+
+(6) To develop a plan for making postnatal tissue and fluid collected under the Saving the Cure initiative available for medical research and treatment and to ensure compliance with all relevant national practice and quality standards relating to such use;
+
+(7) To develop a plan for private storage of postnatal tissue and fluid for medical treatment or to make potential donors aware of private storage options for said tissue and fluid as deemed in the public interest;
+
+(8) To participate in the National Cord Blood Program and to register postnatal tissue and fluid collected with registries operating in connection with the program;
+
+(9) To make grants and enter into agreements to support permitted stem cell research with immediate and clinical medical applications;
+
+(10) To employ such staff and to enter into such contracts as may be necessary to fulfill its duties and responsibilities under this chapter subject to funding by the General Assembly; and
+
+(11) To report annually to the General Assembly in December of each year concerning the activities of the commission with recommendations for any legislative changes or funding necessary or desirable to fulfill the goals of this chapter.
+
+(h) The commission shall provide for protection from disclosure of the identity of persons making donations to the Newborn Umbilical Cord Blood Bank pursuant to subsection (a) of Code Section 31-46-3.
+
+(i) The commission may request additional funding from any additional source including, but not limited to, federal and private grants.
+
+(j) The commission may establish a separate not for profit organization or foundation for the purposes of supporting the Newborn Umbilical Cord Blood Bank established pursuant to Code Section 31-46-3.
+
+*History:* Code 1981, § 31-46-4 , enacted by Ga. L. 2007, p. 473, § 2/SB 148; Ga. L. 2009, p. 453, § 1-4/HB 228; Ga. L. 2011, p. 705, § 6-1/HB 214.
+
+<!-- section us-ga/statutes/31/31-46-5 -->
+<a name="31-46-5"></a>
+
+## O.C.G.A. § 31-46-5. Funding; requirements of federal law.
+
+<sub>[us-ga/statutes/31/31-46-5](#31-46-5)</sub>
+
+Any public funds expended for stem cell research shall conform to the requirements set forth in federal law and Senate Resolution 30, the “Hope Offered through Principled and Ethical Stem Cell Research Act,” as approved by the United States Senate on April 11, 2007.
+
+*History:* Code 1981, § 31-46-5 , enacted by Ga. L. 2007, p. 473, § 2/SB 148.

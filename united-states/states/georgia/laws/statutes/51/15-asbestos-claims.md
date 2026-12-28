@@ -1,0 +1,179 @@
+---
+code: us-ga/statutes/51
+place: us-ga
+title: "Title 51. Torts"
+chapter: "Chapter 15. Asbestos Claims"
+sections: 8
+words: 1511
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 15. Asbestos Claims
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 51. Torts](README.md) › **Chapter 15. Asbestos Claims**
+
+8 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 51-15-1. Legislative findings; limitations on liabilities.](#51-15-1)
+- [O.C.G.A. § 51-15-2. Definitions.](#51-15-2)
+- [O.C.G.A. § 51-15-3. Domestic or foreign corporation as successor; exemption from limitations.](#51-15-3)
+- [O.C.G.A. § 51-15-4. Determination of liability and limitation on liability.](#51-15-4)
+- [O.C.G.A. § 51-15-5. Fair market value determinations; gross assets determination.](#51-15-5)
+- [O.C.G.A. § 51-15-6. Market value; prime rate; adjustment.](#51-15-6)
+- [O.C.G.A. § 51-15-7. Liberal interpretation to accomplish remedial purposes.](#51-15-7)
+- [O.C.G.A. § 51-15-8. Severability.](#51-15-8)
+
+<!-- section us-ga/statutes/51/51-15-1 -->
+<a name="51-15-1"></a>
+
+## O.C.G.A. § 51-15-1. Legislative findings; limitations on liabilities.
+
+<sub>[us-ga/statutes/51/51-15-1](#51-15-1)</sub>
+
+The General Assembly finds that the number of asbestos related claims has increased significantly in recent years and threatens the continued viability of a number of uniquely situated companies that have not ever manufactured, sold, or distributed asbestos or asbestos products and are argued to be liable only as successor corporations. This liability has created an overpowering public necessity to provide an immediate, clarifying, and remedial legislative solution. The General Assembly intends that the cumulative recovery by all asbestos claimants from innocent successors be limited, and intends to simply clarify and fix the form of asbestos claimants’ remedies without impairing their substantive rights and finds that there are no alternative means to meet this public necessity. The General Assembly finds that Pennsylvania, Ohio, Texas, Mississippi, Florida, and South Carolina have enacted legislation similar to this chapter that, among other things, provides limitations of liabilities for asbestos claims for innocent successors. The General Assembly finds the public interest as a whole is best served by providing relief to these innocent successors so that they may remain viable and continue to contribute to this state. The General Assembly further finds that Georgia’s successor liability statutes were never intended or contemplated to impose liability on successors in the situation covered by this chapter.
+
+*History:* Code 1981, § 51-15-1 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-2 -->
+<a name="51-15-2"></a>
+
+## O.C.G.A. § 51-15-2. Definitions.
+
+<sub>[us-ga/statutes/51/51-15-2](#51-15-2)</sub>
+
+As used in this chapter, the term:
+
+(1)
+
+(A) “Asbestos claim” means any claim, wherever or whenever made, for damages, losses, indemnification, contribution, loss of consortium, or other relief arising out of, based on, or in any way related to the health effects of exposure to asbestos, including, but not limited to:
+
+(i) Any claim, to the extent recognized by applicable state law now or in the future, for:
+
+(I) Personal injury or death;
+
+(II) Mental or emotional injury;
+
+(III) Risk or fear of disease or other injury;
+
+(IV) The costs of medical monitoring or surveillance; or
+
+(V) Damage or loss caused by the installation, presence, or removal of asbestos; and
+
+(iii) Any claim made by or on behalf of an exposed person or based on that exposed person’s exposure to asbestos, including a representative, spouse, parent, child, or other relative of the exposed person.
+
+(B) “Asbestos claim” shall not mean a claim brought under:
+
+(i) A workers’ compensation law administered by this state to provide benefits, funded by a responsible employer or its insurance carrier, for occupational diseases or injuries or for disability or death caused by occupational diseases or injuries;
+
+(ii) The Act of April 22, 1908, known as the Federal Employers’ Liability Act, 45 U.S.C. Section 51, et seq.;
+
+(iii) The Longshore and Harbor Workers’ Compensation Act, 33 U.S.C. Sections 901-944, 948-950; or
+
+(iv) The Federal Employees Compensation Act, 5 U.S.C. Chapter 81.
+
+(2) “Corporation” means a corporation for profit, including a domestic corporation organized under the laws of this state or a foreign corporation organized under laws other than the laws of this state.
+
+(3) “Successor” means a corporation that assumes or incurs, or has assumed or incurred, successor asbestos related liabilities.
+
+(4) “Successor asbestos related liabilities” means any liabilities, whether known or unknown, asserted or unasserted, absolute or contingent, accrued or unaccrued, liquidated or unliquidated, or due or to become due, which are related in any way to asbestos claims and were assumed or incurred by a corporation as a result of or in connection with a merger or consolidation, or the plan of merger or consolidation related to the merger or consolidation, with or into another corporation, or which are related in any way to asbestos claims based on the exercise of control or the ownership of stock of the corporation before the merger or consolidation. The term includes liabilities that, after the time of the merger or consolidation for which the fair market value of total gross assets is determined under Code Section 51-15-4, were or are paid or otherwise discharged, or committed to be paid or otherwise discharged, by or on behalf of the corporation, or by a successor of the corporation, or by or on behalf of a transferor, in connection with settlements, judgments, or other discharges in this state or another jurisdiction.
+
+(5) “Transferor” means a corporation from which successor asbestos related liabilities are or were assumed or incurred.
+
+*History:* Code 1981, § 51-15-2 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-3 -->
+<a name="51-15-3"></a>
+
+## O.C.G.A. § 51-15-3. Domestic or foreign corporation as successor; exemption from limitations.
+
+<sub>[us-ga/statutes/51/51-15-3](#51-15-3)</sub>
+
+(a) The limitations contained in Code Section 51-15-4 apply to a domestic or foreign corporation that is a successor and became a successor before January 1, 1972, or is any of that successor corporation’s successor corporation.
+
+(b) The limitations contained in Code Section 51-15-4 do not apply to:
+
+(1) Any claim against a corporation that does not constitute a successor asbestos related liability;
+
+(2) An insurance corporation;
+
+(3) Any obligations under the federal National Labor Relations Act or under any collective bargaining agreement; or
+
+(4) A successor that, after a merger or consolidation, continued in the business of mining asbestos, in the business of selling or distributing asbestos fibers, or in the business of manufacturing, distributing, removing, or installing asbestos-containing products that were the same or substantially the same as those products previously manufactured, distributed, removed, or installed by the transferor.
+
+*History:* Code 1981, § 51-15-3 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-4 -->
+<a name="51-15-4"></a>
+
+## O.C.G.A. § 51-15-4. Determination of liability and limitation on liability.
+
+<sub>[us-ga/statutes/51/51-15-4](#51-15-4)</sub>
+
+(a) Except as further limited in subsection (b) of this Code section, the cumulative successor asbestos related liabilities of a corporation are limited to the fair market value of the total gross assets of the transferor determined as of the time of the merger or consolidation. The corporation does not have any responsibility for successor asbestos related liabilities in excess of this limitation.
+
+(b) If the transferor had assumed or incurred successor asbestos related liabilities in connection with a prior merger or consolidation with a prior transferor, the fair market value of the total assets of the prior transferor, determined as of the time of the earlier merger or consolidation, shall be substituted for the limitation set forth in subsection (a) of this Code section for the purpose of determining the limitation of liability of a corporation.
+
+*History:* Code 1981, § 51-15-4 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-5 -->
+<a name="51-15-5"></a>
+
+## O.C.G.A. § 51-15-5. Fair market value determinations; gross assets determination.
+
+<sub>[us-ga/statutes/51/51-15-5](#51-15-5)</sub>
+
+(a) A corporation may establish the fair market value of total gross assets for the purpose of the limitations under Code Section 51-15-4 through any method reasonable under the circumstances, including:
+
+(1) By reference to the going concern value of the assets or to the purchase price attributable to or paid for the assets in an arm’s length transaction; or
+
+(2) In the absence of other readily available information from which fair market value can be determined, by reference to the value of the assets recorded on a balance sheet.
+
+(b) Total gross assets include intangible assets.
+
+(c) Total gross assets include the aggregate coverage under any applicable third-party liability insurance that was issued to the transferor whose assets are being valued for purposes of this Code section, which insurance has been collected or is collectable to cover successor asbestos related liabilities except compensation for liabilities arising from workers’ exposure to asbestos solely during the course of their employment by the transferor. For purposes of this subsection, a settlement with an insurance company shall fix what amount of coverage was collectable.
+
+*History:* Code 1981, § 51-15-5 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-6 -->
+<a name="51-15-6"></a>
+
+## O.C.G.A. § 51-15-6. Market value; prime rate; adjustment.
+
+<sub>[us-ga/statutes/51/51-15-6](#51-15-6)</sub>
+
+(a) Except as provided in subsections (b), (c), and (d) of this Code section, the fair market value of total gross assets at the time of a merger or consolidation shall increase annually at a rate equal to the sum of:
+
+(1) The prime rate as published by the Board of Governors of the Federal Reserve System, as published in statistical release H.15 or any publication that may supersede it, for each calendar year since the merger or consolidation; and
+
+(2) One percent.
+
+(b) The rate provided in subsection (a) of this Code section shall not be compounded.
+
+(c) The adjustment of fair market value of total gross assets shall continue as provided under subsection (a) of this Code section until the date the adjusted value is first exceeded by the cumulative amounts of successor asbestos related liabilities paid or committed to be paid by or on behalf of the corporation or a predecessor, or by or on behalf of a transferor, after the time of the merger or consolidation for which the fair market value of total gross assets is determined.
+
+(d) No adjustment of the fair market value of total gross assets shall be applied to any liability insurance otherwise included in the definition of total gross assets by subsection (c) of Code Section 51-15-5.
+
+*History:* Code 1981, § 51-15-6 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-7 -->
+<a name="51-15-7"></a>
+
+## O.C.G.A. § 51-15-7. Liberal interpretation to accomplish remedial purposes.
+
+<sub>[us-ga/statutes/51/51-15-7](#51-15-7)</sub>
+
+The courts in this state shall apply, to the fullest extent permissible under the United States Constitution, this state’s substantive law, including the limitation under this chapter, to the issue of successor asbestos related liabilities. This chapter shall be construed liberally to accomplish its remedial purposes.
+
+*History:* Code 1981, § 51-15-7 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.
+
+<!-- section us-ga/statutes/51/51-15-8 -->
+<a name="51-15-8"></a>
+
+## O.C.G.A. § 51-15-8. Severability.
+
+<sub>[us-ga/statutes/51/51-15-8](#51-15-8)</sub>
+
+If any part, portion, section, subsection, paragraph, sentence, clause, phrase, or word of this chapter, or the application thereof to any person or circumstance is held invalid, the invalidity shall not affect the other parts, portions, sections, subsections, paragraphs, sentences, clauses, phrases, or words or applications of this chapter that can be given effect without the invalid part, portion, section, subsection, paragraph, sentence, clause, phrase, or word or application, and to this end the parts, portions, sections, subsections, paragraphs, sentences, clauses, phrases, and words of this chapter are declared severable.
+
+*History:* Code 1981, § 51-15-8 , enacted by Ga. L. 2007, p. 4, § 2/SB 182.

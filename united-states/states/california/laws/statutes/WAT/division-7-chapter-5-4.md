@@ -1,0 +1,37 @@
+---
+code: us-ca/statutes/WAT
+place: us-ca
+title: "Water Code"
+chapter: "Division 7, Chapter 5.4"
+sections: 1
+words: 202
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 7, Chapter 5.4
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Water Code](README.md) › **Division 7, Chapter 5.4**
+
+1 section, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Water Code § 13369. (a) The state board, in consultation with the regional boards, the California Coastal Commission, and other …](#13369)
+
+<!-- section us-ca/statutes/WAT/13369 -->
+<a name="13369"></a>
+
+## Cal. Water Code § 13369
+
+<sub>[us-ca/statutes/WAT/13369](#13369) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=13369.)</sub>
+
+(a) The state board, in consultation with the regional boards, the California Coastal Commission, and other appropriate state agencies and advisory groups, as necessary, shall prepare a detailed program for the purpose of implementing the state’s nonpoint source management plan. The board shall address all applicable provisions of the Clean Water Act, including Section 319 (33 U.S.C. Sec. 1329), as well as Section 6217 of the federal Coastal Zone Act Reauthorization Amendments of 1990 (16 U.S.C. Sec. 1455b), and this division in the preparation of this detailed implementation program.
+
+(b) (1) The program shall include all of the following components:
+
+(A) Nonregulatory implementation of best management practices.
+
+(B) Regulatory-based incentives for best management practices.
+
+(C) The adoption and enforcement of waste discharge requirements that will require the implementation of best management practices.
+
+(2) In connection with its duties under this subdivision to prepare and implement the state’s nonpoint source management plan, the state board shall develop, on or before February 1, 2001, guidance to be used by the state board and the regional boards for the purpose of describing the process by which the state board and the regional boards will enforce the state’s nonpoint source management plan, pursuant to this division.

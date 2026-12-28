@@ -1,0 +1,753 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 39. Collection, Use, and Disclosure of Information Gathered by Insurance Institutions"
+sections: 23
+words: 7886
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 39. Collection, Use, and Disclosure of Information Gathered by Insurance Institutions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 39. Collection, Use, and Disclosure of Information Gathered by Insurance Institutions**
+
+23 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-39-1. Purpose of chapter.](#33-39-1)
+- [O.C.G.A. § 33-39-2. Applicability of obligations imposed by chapter; extension of rights granted by chapter; applicability of chapter to information from public records pertaining to title insurance.](#33-39-2)
+- [O.C.G.A. § 33-39-3. Definitions.](#33-39-3)
+- [O.C.G.A. § 33-39-4. Pretext interviews.](#33-39-4)
+- [O.C.G.A. § 33-39-5. Transactions requiring notice of information practices; form and content of notice; abbreviated notice; satisfaction of obligations by another institution or agent.](#33-39-5)
+- [O.C.G.A. § 33-39-6. Specification of questions designed to obtain marketing or research information.](#33-39-6)
+- [O.C.G.A. § 33-39-7. Disclosure authorization forms authorizing disclosure of personal or privileged information.](#33-39-7)
+- [O.C.G.A. § 33-39-8. Investigative consumer reports.](#33-39-8)
+- [O.C.G.A. § 33-39-9. Access to recorded personal information.](#33-39-9)
+- [O.C.G.A. § 33-39-10. Requests to correct, amend, or delete recorded personal information.](#33-39-10)
+- [O.C.G.A. § 33-39-11. Procedure upon adverse underwriting decision; satisfaction of obligations by another institution or agent; adverse decisions upon oral requests or inquiries.](#33-39-11)
+- [O.C.G.A. § 33-39-12. Requests for information regarding previous adverse underwriting decisions or previous coverage obtained through residual market mechanism.](#33-39-12)
+- [O.C.G.A. § 33-39-13. Limitation of adverse underwriting decisions.](#33-39-13)
+- [O.C.G.A. § 33-39-14. Disclosure of personal or privileged information received in connection with insurance transactions.](#33-39-14)
+- [O.C.G.A. § 33-39-15. Investigations by Commissioner into affairs of insurance institutions, agents, or insurance-support organizations.](#33-39-15)
+- [O.C.G.A. § 33-39-16. Violations of chapter; service of statement of charges and notice of hearing; conduct of hearing.](#33-39-16)
+- [O.C.G.A. § 33-39-17. Commissioner as appointed to accept service on behalf of insurance-support organization transacting business outside state.](#33-39-17)
+- [O.C.G.A. § 33-39-18. Service of findings and cease and desist orders of Commissioner; modification or setting aside of order or report.](#33-39-18)
+- [O.C.G.A. § 33-39-19. Monetary penalty for knowing violations of chapter; monetary penalty for violation of cease and desist order.](#33-39-19)
+- [O.C.G.A. § 33-39-20. Order or report of Commissioner.](#33-39-20)
+- [O.C.G.A. § 33-39-21. Equitable relief; damages recoverable; costs and attorney’s fees; statute of limitations; limitation on remedy or recovery.](#33-39-21)
+- [O.C.G.A. § 33-39-22. Availability of remedy for disclosure of personal, privileged, or false information.](#33-39-22)
+- [O.C.G.A. § 33-39-23. Obtaining of information under false pretenses as constituting misdemeanor.](#33-39-23)
+
+<!-- section us-ga/statutes/33/33-39-1 -->
+<a name="33-39-1"></a>
+
+## O.C.G.A. § 33-39-1. Purpose of chapter.
+
+<sub>[us-ga/statutes/33/33-39-1](#33-39-1)</sub>
+
+The purpose of this chapter is to establish standards for the collection, use, and disclosure of information gathered in connection with insurance transactions by insurance institutions, agents, or insurance-support organizations; to maintain a balance between the need for information by those conducting the business of insurance and the public’s need for fairness in insurance information practices, including the need to minimize intrusiveness; to establish a regulatory mechanism to enable natural persons to ascertain what information is being or has been collected about them in connection with insurance transactions and to have access to such information for the purpose of verifying or disputing its accuracy; to limit the disclosure of information collected in connection with insurance transactions; and to enable insurance applicants and policyholders to obtain the reasons for any adverse underwriting decision.
+
+*History:* Code 1981, § 33-39-1 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-2 -->
+<a name="33-39-2"></a>
+
+## O.C.G.A. § 33-39-2. Applicability of obligations imposed by chapter; extension of rights granted by chapter; applicability of chapter to information from public records pertaining to title insurance.
+
+<sub>[us-ga/statutes/33/33-39-2](#33-39-2)</sub>
+
+(a) The obligations imposed by this chapter shall apply to those insurance institutions, agents, or insurance-support organizations which:
+
+(1) In the case of life, health, or disability insurance:
+
+(A) Collect, receive, or maintain information which pertains to natural persons who are residents of this state in connection with insurance transactions; or
+
+(B) Engage in insurance transactions with applicants, individuals, or policyholders who are residents of this state; and
+
+(2) In the case of property or casualty insurance:
+
+(A) Collect, receive, or maintain information in connection with insurance transactions involving policies, contracts, or certificates of insurance delivered, issued for delivery, or renewed in this state; or
+
+(B) Engage in insurance transactions involving policies, contracts, or certificates of insurance delivered, issued for delivery, or renewed in this state.
+
+(b) The rights granted by this chapter shall extend to:
+
+(1) In the case of life, health, or disability insurance, the following persons who are residents of this state:
+
+(A) Natural persons who are the subject of information collected, received, or maintained in connection with insurance transactions; and
+
+(B) Applicants, individuals, or policyholders who engage in or seek to engage in insurance transactions; and
+
+(2) In the case of property or casualty insurance, the following persons:
+
+(A) Natural persons who are the subject of information collected, received, or maintained in connection with insurance transactions involving policies, contracts, or certificates of insurance delivered, issued for delivery, or renewed in this state; and
+
+(B) Applicants, individuals, or policyholders who engage in or seek to engage in insurance transactions involving policies, contracts, or certificates of insurance delivered, issued for delivery, or renewed in this state.
+
+(c) For purposes of this Code section, a person shall be considered a resident of this state if the person’s last known mailing address, as shown in the records of the insurance institution, agent, or insurance-support organization, is located in this state.
+
+(d) Notwithstanding subsections (a) and (b) of this Code section, this chapter shall not apply to information collected from the public records of a governmental authority and maintained by an insurance institution or its representatives for the purpose of insuring the title to real property located in this state.
+
+*History:* Code 1981, § 33-39-2 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1985, p. 149, § 33; Ga. L. 2019, p. 386, § 145/SB 133.
+
+<!-- section us-ga/statutes/33/33-39-3 -->
+<a name="33-39-3"></a>
+
+## O.C.G.A. § 33-39-3. Definitions.
+
+<sub>[us-ga/statutes/33/33-39-3](#33-39-3)</sub>
+
+As used in this chapter:
+
+(1) “Adverse underwriting decision” means:
+
+(A) Any of the following actions with respect to insurance transactions involving insurance coverage which is individually underwritten:
+
+(i) A declination of insurance coverage;
+
+(ii) A termination of insurance coverage;
+
+(iii) Failure of an agent to apply for insurance coverage with a specific insurance institution which the agent represents and which is requested by an applicant;
+
+(iv) In the case of property or casualty insurance coverage:
+
+(I) Placement by an insurance institution or agent of a risk with a residual market mechanism or an unauthorized insurer; or
+
+(II) The charging of a higher rate on the basis of information which differs from that which the applicant or policyholder furnished;
+
+(ivv) In the case of a life, health, or disability insurance coverage, an offer to insure at higher than standard rates; or
+
+(B) Notwithstanding subparagraph (A) of this paragraph, the following actions shall not be considered adverse underwriting decisions but the insurance institution or agent responsible for their occurrence shall nevertheless provide the applicant or policyholder with the specific reason or reasons for their occurrence:
+
+(i) The termination of an individual policy form on a class or state-wide basis;
+
+(ii) A declination of insurance coverage solely because such coverage is not available on a class or state-wide basis;
+
+(iii) The rescission of a policy; or
+
+(iv) The accommodation of an insured by an agent who places insurance for such insured with any insurer, residual market mechanism, or unauthorized insurer which is satisfactory to such insured when such insured has been canceled, nonrenewed, declined, or otherwise unable to obtain coverage for any reason.
+
+(2) “Affiliate” or “affiliated” means a person that directly, or indirectly through one or more intermediaries, controls, is controlled by, or is under common control with another person.
+
+(3) “Agent” means any agent, broker, subagent, counselor, adjustor, solicitor, or service representative as defined in Code Sections 33-23-1 and 33-23-40.
+
+(4) “Applicant” means any person who seeks to contract for insurance coverage other than a person seeking insurance coverage that is not individually underwritten.
+
+(5) “Consumer report” means any written, oral, or other communication of information bearing on a natural person’s credit worthiness, credit standing, credit capacity, character, general reputation, personal characteristics, or mode of living which is used or expected to be used in connection with an insurance transaction.
+
+(6) “Consumer reporting agency” means any person who:
+
+(A) Regularly engages, in whole or in part, in the practice of assembling or preparing consumer reports for a monetary fee;
+
+(B) Obtains information primarily from sources other than insurance institutions; and
+
+(C) Furnishes consumer reports to other persons.
+
+(7) “Control” including the term “controlled by” or “under common control with,” means the possession, direct or indirect, of the power to direct or cause the direction of the management and policies of a person, whether through the ownership of voting securities, by contract other than a commercial contract for goods or nonmanagement services, or otherwise, unless the power is the result of an official position with or corporate office held by the person.
+
+(8) “Declination of insurance coverage” means a denial, in whole or in part, by an insurance institution or agent of requested insurance coverage.
+
+(9) “Individual” means any natural person who:
+
+(A) In the case of property or casualty insurance, is a past, present, or proposed named insured or certificate holder;
+
+(B) In the case of life, health, or disability insurance, is a past, present, or proposed principal insured or certificate holder;
+
+(C) Is a past, present, or proposed policyowner;
+
+(D) Is a past or present applicant;
+
+(E) Is a past or present claimant; or
+
+(F) Derived, derives, or is proposed to derive insurance coverage under an insurance policy or certificate subject to this chapter.
+
+(10) “Institutional source” means any person or governmental entity that provides information about an individual to an agent, insurance institution, or insurance-support organization other than:
+
+(A) An agent;
+
+(B) The individual who is the subject of the information; or
+
+(C) A natural person acting in a personal capacity rather than in a business or professional capacity.
+
+(11) “Insurance institution” means any corporation, association, partnership, reciprocal exchange, interinsurer, Lloyd’s insurer, fraternal benefit society, or other person engaged in the business of insurance, including health care plans and health maintenance organizations as defined in Chapters 20 and 21 of this title. “Insurance institution” shall not include agents or insurance-support organizations.
+
+(12) “Insurance-support organization” means:
+
+(A) Any person who regularly engages, in whole or in part, in the practice of assembling or collecting information about natural persons for the primary purpose of providing the information to an insurance institution or agent for insurance transactions, including:
+
+(i) The furnishing of consumer reports or investigative consumer reports to an insurance institution or agent for use in connection with an insurance transaction; or
+
+(ii) The collection of personal information from insurance institutions, agents, or other insurance-support organizations for the purpose of detecting or preventing fraud, material misrepresentation, or material nondisclosure in connection with insurance underwriting or insurance claim activity.
+
+(B) Notwithstanding subparagraph (A) of this paragraph, the following persons shall not be considered “insurance-support organizations” for purposes of this chapter: agents, government institutions, insurance institutions, medical care institutions, and medical professionals.
+
+(13) “Insurance transaction” means any transaction involving insurance primarily for personal, family, or household needs rather than business or professional needs which entails:
+
+(A) The individual determination of an individual’s eligibility for an insurance coverage, benefit, or payment; or
+
+(B) The servicing of an insurance application, policy, contract, or certificate.
+
+(14) “Investigative consumer report” means a consumer report or portion thereof in which information about a natural person’s character, general reputation, personal characteristics, or mode of living is obtained through personal interviews with the person’s neighbors, friends, associates, acquaintances, or others who may have knowledge concerning such items of information.
+
+(15) “Medical-care institution” means any facility or institution that is licensed to provide health care services to natural persons, including but not limited to: health maintenance organizations, home health agencies, hospitals, medical clinics, public health agencies, rehabilitation agencies, and skilled nursing facilities.
+
+(16) “Medical professional” means any person licensed or certified to provide health care services to natural persons, including but not limited to, a chiropractor, clinical dietitian, clinical psychologist, dentist, nurse, occupational therapist, optometrist, pharmacist, physical therapist, physician, podiatrist, psychiatric social worker, or speech therapist.
+
+(17) “Medical-record information” means personal information which:
+
+(A) Relates to an individual’s physical or mental condition, medical history, or medical treatment; and
+
+(B) Is obtained from a medical professional or medical-care institution, from the individual, or from the individual’s spouse, parent, or legal guardian.
+
+(18) “Person” means any natural person, corporation, association, partnership, or other legal entity.
+
+(19) “Personal information” means any individually identifiable information gathered in connection with an insurance transaction from which judgments can be made about an individual’s character, habits, avocations, finances, occupation, general reputation, credit, health, or any other personal characteristics. “Personal information” does not include an individual’s name, address, and age when no other underwriting information is gathered on that individual nor does it include any “privileged information.”
+
+(20) “Policyholder” means any person who:
+
+(A) In the case of individual property or casualty insurance, is a present named insured;
+
+(B) In the case of individual life, health, or disability insurance, is a present policyholder; or
+
+(C) In the case of group insurance which is individually underwritten, is a present group certificate holder.
+
+(21) “Pretext interview” means an interview whereby a person, in an attempt to obtain information about a natural person, performs one or more of the following acts:
+
+(A) Pretends to be someone he or she is not;
+
+(B) Pretends to represent a person he or she is not in fact representing;
+
+(C) Misrepresents the true purpose of the interview; or
+
+(D) Refuses to identify himself or herself upon request.
+
+(22) “Privileged information” means any individually identifiable information that:
+
+(A) Relates to a claim for insurance benefits or a civil or criminal proceeding involving an individual; and
+
+(B) Is collected in connection with or in reasonable anticipation of a claim for insurance benefits or civil or criminal proceeding involving an individual;
+
+provided, however, that information otherwise meeting the requirements of this paragraph shall nevertheless be considered “personal information” under this chapter if it is disclosed in violation of Code Section 33-39-14.
+
+(23) “Residual market mechanism” means an association, organization, or other entity defined or described in Code Sections 33-9-7, 33-9-8, and 33-9-10.
+
+(24) “Termination of insurance coverage” or “termination of an insurance policy” means either a cancellation or nonrenewal of an insurance policy, in whole or in part, for any reason other than the failure to pay a premium as required by the policy.
+
+(25) “Unauthorized insurer” means an insurance institution that has not been granted a certificate of authority by the Commissioner to transact the business of insurance in this state.
+
+*History:* Code 1981, § 33-39-3 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 1985, p. 149, § 33; Ga. L. 1990, p. 8, § 33; Ga. L. 1995, p. 1070, § 1; Ga. L. 2019, p. 386, § 146/SB 133; Ga. L. 2020, p. 493, § 33/SB 429.
+
+<!-- section us-ga/statutes/33/33-39-4 -->
+<a name="33-39-4"></a>
+
+## O.C.G.A. § 33-39-4. Pretext interviews.
+
+<sub>[us-ga/statutes/33/33-39-4](#33-39-4)</sub>
+
+No insurance institution, agent, or insurance-support organization shall use or authorize the use of pretext interviews to obtain information in connection with an insurance transaction; provided, however, a pretext interview may be undertaken to obtain information from a person or institution that does not have a generally or statutorily recognized privileged relationship with the person about whom the information relates for the purpose of investigating a claim where, based upon specific information available for review by the Commissioner, there is a reasonable basis for suspecting criminal activity, fraud, material misrepresentation, or material nondisclosure in connection with the claim.
+
+*History:* Code 1981, § 33-39-4 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-5 -->
+<a name="33-39-5"></a>
+
+## O.C.G.A. § 33-39-5. Transactions requiring notice of information practices; form and content of notice; abbreviated notice; satisfaction of obligations by another institution or agent.
+
+<sub>[us-ga/statutes/33/33-39-5](#33-39-5)</sub>
+
+(a) An insurance institution or agent shall provide a notice of information practices to all applicants or policyholders in connection with insurance transactions as provided below:
+
+(1) In the case of an application for insurance, a notice shall be provided no later than:
+
+(A) At the time of the delivery of the insurance policy or certificate when personal information is collected only from the applicant or from public records; or
+
+(B) At the time the collection of personal information is initiated when personal information is collected from a source other than the applicant or public records;
+
+(2) In the case of a policy renewal, a notice shall be provided no later than the policy renewal date, except that no notice shall be required in connection with a policy renewal if:
+
+(A) Nonpublic personal information is provided to nonaffiliated third parties only in accordance with this chapter; and
+
+(B) The information collection or sharing practices of the insurance institution or agent relating to nonpublic personal information have not changed since the last notice of such information practices was given to the policyholder in accordance with this chapter;
+
+(3) In the case of a policy reinstatement or change in insurance benefits, a notice shall be provided no later than the time a request for a policy reinstatement or change in insurance benefits is received by the insurance institution, except that no notice shall be required if personal information is collected only from the policyholder or from public records.
+
+(b) The notice required by subsection (a) of this Code section shall be in writing and shall state:
+
+(1) Whether personal information may be collected from persons other than the individual or individuals proposed for coverage;
+
+(2) The types of personal information that may be collected and the types of sources and investigative techniques that may be used to collect such information;
+
+(3) The types of persons identified in paragraphs (2), (3), (4), (5), (6), (9), (11), (12), and (14) of Code Section 33-39-14 and the circumstances under which such disclosures may be made without prior authorization; provided, however, only those circumstances need be described which occur with such frequency as to indicate a general business practice;
+
+(4) A description of the rights established under Code Sections 33-39-9 and 33-39-10 and the manner in which such rights may be exercised; and
+
+(5) That information obtained from a report prepared by an insurance-support organization may be retained by the insurance-support organization and disclosed to other persons.
+
+(c) In lieu of the notice prescribed in subsection (b) of this Code section, the insurance institution or agent may provide an abbreviated notice informing the applicant or policyholder that:
+
+(1) Personal information may be collected from persons other than the individual or individuals proposed for coverage;
+
+(2) Such information as well as other personal or privileged information subsequently collected by the insurance institution or agent may in certain circumstances be disclosed to third parties without authorization;
+
+(3) A right of access and correction exists with respect to all personal information collected; and
+
+(4) The notice prescribed in subsection (b) of this Code section will be furnished to the applicant or policyholder upon request.
+
+(d) The obligations imposed by this Code section upon an insurance institution or agent may be satisfied by another insurance institution or agent authorized to act on its behalf.
+
+*History:* Code 1981, § 33-39-5 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 2018, p. 242, § 1/SB 350.
+
+<!-- section us-ga/statutes/33/33-39-6 -->
+<a name="33-39-6"></a>
+
+## O.C.G.A. § 33-39-6. Specification of questions designed to obtain marketing or research information.
+
+<sub>[us-ga/statutes/33/33-39-6](#33-39-6)</sub>
+
+An insurance institution or agent shall clearly specify those questions designed to obtain information solely for marketing or research purposes from an individual in connection with an insurance transaction.
+
+*History:* Code 1981, § 33-39-6 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-7 -->
+<a name="33-39-7"></a>
+
+## O.C.G.A. § 33-39-7. Disclosure authorization forms authorizing disclosure of personal or privileged information.
+
+<sub>[us-ga/statutes/33/33-39-7](#33-39-7)</sub>
+
+Notwithstanding any other provision of law of this state, no insurance institution, agent, or insurance-support organization may utilize as its disclosure authorization form in connection with insurance transactions a form or statement which authorizes the disclosure of personal or privileged information about an individual to the insurance institution, agent, or insurance-support organization unless the form or statement:
+
+(1) Is written in plain language;
+
+(2) Is dated;
+
+(3) Specifies the types of persons authorized to disclose information about the individual;
+
+(4) Specifies the nature of the information authorized to be disclosed;
+
+(5) Names the insurance institution or agent and identifies by generic reference representatives of the insurance institution to whom the individual is authorizing information to be disclosed;
+
+(6) Specifies the purposes for which the information is collected;
+
+(7) Specifies the length of time such authorization shall remain valid, which shall be no longer than:
+
+(A) In the case of authorizations signed for the purpose of collecting information in connection with an application for an insurance policy, a policy reinstatement or a request for change in policy benefits:
+
+(i) Thirty months from the date the authorization is signed if the application or request involves life, health, or disability insurance;
+
+(ii) One year from the date the authorization is signed if the application or request involves property or casualty insurance; or
+
+(B) In the case of authorizations signed for the purpose of collecting information in connection with a claim for benefits under an insurance policy:
+
+(i) The term of coverage of the policy if the claim is for a health insurance benefit;
+
+(ii) The duration of the claim if the claim is not for a health insurance benefit; and
+
+(8) Advises the individual or person authorized to act on behalf of the individual that the individual or the individual’s authorized representative is entitled to receive a copy of the authorization form.
+
+*History:* Code 1981, § 33-39-7 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-8 -->
+<a name="33-39-8"></a>
+
+## O.C.G.A. § 33-39-8. Investigative consumer reports.
+
+<sub>[us-ga/statutes/33/33-39-8](#33-39-8)</sub>
+
+(a) No insurance institution, agent, or insurance-support organization may prepare or request an investigative consumer report about an individual in connection with an insurance transaction involving an application for insurance, a policy renewal, a policy reinstatement, or a change in insurance benefits unless the insurance institution or agent informs the individual:
+
+(1) That he or she may request to be interviewed in connection with the preparation of the investigative consumer report; and
+
+(2) That upon a request pursuant to Code Section 33-39-9, he or she is entitled to receive a copy of the investigative consumer report.
+
+(b) If an investigative consumer report is to be prepared by an insurance institution or agent, the insurance institution or agent shall institute reasonable procedures to conduct a personal interview requested by an individual.
+
+(c) If an investigative consumer report is to be prepared by an insurance-support organization, the insurance institution or agent desiring such report shall inform the insurance-support organization whether a personal interview has been requested by the individual. The insurance-support organization shall institute reasonable procedures to conduct such interviews, if requested.
+
+*History:* Code 1981, § 33-39-8 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-9 -->
+<a name="33-39-9"></a>
+
+## O.C.G.A. § 33-39-9. Access to recorded personal information.
+
+<sub>[us-ga/statutes/33/33-39-9](#33-39-9)</sub>
+
+(a) If any individual, after proper identification, submits a written request to an insurance institution, agent, or insurance-support organization for access to recorded personal information about the individual which is reasonably described by the individual and reasonably locatable and retrievable by the insurance institution, agent, or insurance-support organization, the insurance institution, agent, or insurance-support organization shall within 30 business days from the date such request is received:
+
+(1) Inform the individual of the nature and substance of such recorded personal information in writing, by telephone, or by other oral communication, whichever the insurance institution, agent, or insurance-support organization prefers;
+
+(2) Permit the individual to see and copy, in person, such recorded personal information pertaining to him or her or to obtain a copy of such recorded personal information by mail, whichever the individual prefers, unless such recorded personal information is in coded form, in which case an accurate translation in plain language shall be provided in writing;
+
+(3) Disclose to the individual the identity, if recorded, of those persons to whom the insurance institution, agent, or insurance-support organization has disclosed such personal information within two years prior to such request and, if the identity is not recorded, the names of those insurance institutions, agents, insurance-support organizations, or other persons to whom such information is normally disclosed; and
+
+(4) Provide the individual with a summary of the procedures by which he or she may request correction, amendment, or deletion of recorded personal information.
+
+(b) Any personal information provided pursuant to subsection (a) of this Code section shall identify the source of the information if such source is an institutional source.
+
+(c) Medical-record information supplied by a medical-care institution or medical professional and requested under subsection (a) of this Code section, together with the identity of the medical professional or medical-care institution which provided such information, shall be supplied either directly to the individual or to a medical professional designated by the individual and licensed to provide medical care with respect to the condition to which the information relates, whichever the insurance institution, agent, or insurance-support organization prefers. If it elects to disclose the information to a medical professional designated by the individual, the insurance institution, agent, or insurance-support organization shall notify the individual, at the time of the disclosure, that it has provided the information to the medical professional.
+
+(d) Except for personal information provided under Code Section 33-39-11, an insurance institution, agent, or insurance-support organization may charge a reasonable fee to cover the costs incurred in providing a copy of recorded personal information to individuals.
+
+(e) The obligations imposed by this Code section upon an insurance institution or agent may be satisfied by another insurance institution or agent authorized to act on its behalf. With respect to the copying and disclosure of recorded personal information pursuant to a request under subsection (a) of this Code section, an insurance institution, agent, or insurance-support organization may make arrangements with an insurance-support organization or a consumer reporting agency to copy and disclose recorded personal information on its behalf.
+
+(f) The rights granted to individuals in this Code section shall extend to all natural persons to the extent information about them is collected and maintained by an insurance institution, agent, or insurance-support organization in connection with an insurance transaction. The rights granted to all natural persons by this subsection shall not extend to information about them that relates to and is collected in connection with or in reasonable anticipation of a claim or civil or criminal proceeding involving them.
+
+(g) For purposes of this Code section, the term “insurance-support organization” does not include “consumer reporting agency.”
+
+*History:* Code 1981, § 33-39-9 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 1990, p. 8, § 33; Ga. L. 1996, p. 6, § 33.
+
+<!-- section us-ga/statutes/33/33-39-10 -->
+<a name="33-39-10"></a>
+
+## O.C.G.A. § 33-39-10. Requests to correct, amend, or delete recorded personal information.
+
+<sub>[us-ga/statutes/33/33-39-10](#33-39-10)</sub>
+
+(a) Within 30 business days from the date of receipt of a written request from an individual to correct, amend, or delete any recorded personal information about the individual within its possession, an insurance institution, agent, or insurance-support organization shall either:
+
+(1) Correct, amend, or delete the portion of the recorded personal information in dispute; or
+
+(2) Notify the individual of:
+
+(A) Its refusal to make such correction, amendment, or deletion;
+
+(B) The reasons for the refusal; and
+
+(C) The individual’s right to file a statement as provided in subsection (c) of this Code section.
+
+(b) If the insurance institution, agent, or insurance-support organization corrects, amends, or deletes recorded personal information in accordance with paragraph (1) of subsection (a) of this Code section, the insurance institution, agent, or insurance-support organization shall so notify the individual in writing and furnish the correction, amendment, or fact of deletion to:
+
+(1) Any person specifically designated by the individual who may have, within the preceding two years, received such recorded personal information;
+
+(2) Any insurance-support organization whose primary source of personal information is insurance institutions if the insurance-support organization has systematically received such recorded personal information from the insurance institution within the preceding seven years; provided, however, that the correction, amendment, or fact of deletion need not be furnished if the insurance-support organization no longer maintains recorded personal information about the individual; and
+
+(3) Any insurance-support organization that furnished the personal information that has been corrected, amended, or deleted.
+
+(c) Whenever an individual disagrees with an insurance institution’s, agent’s, or insurance-support organization’s refusal to correct, amend, or delete recorded personal information, the individual shall be permitted to file with the insurance institution, agent, or insurance-support organization:
+
+(1) A concise statement setting forth what the individual thinks is the correct, relevant, or fair information; and
+
+(2) A concise statement of the reasons why the individual disagrees with the insurance institution’s, agent’s, or insurance-support organization’s refusal to correct, amend, or delete recorded personal information.
+
+(d) In the event an individual files either statement as described in subsection (c) of this Code section, the insurance institution, agent, or support organization shall:
+
+(1) File the statement with the disputed personal information and provide a means by which anyone reviewing the disputed personal information will be made aware of the individual’s statement and have access to it;
+
+(2) In any subsequent disclosure by the insurance institution, agent, or support organization of the recorded personal information that is the subject of disagreement, clearly identify the matter or matters in dispute and provide the individual’s statement along with the recorded personal information being disclosed; and
+
+(3) Furnish the statement to the persons and in the manner specified in subsection (b) of this Code section.
+
+(e) The rights granted to individuals in this Code section shall extend to all natural persons to the extent information about them is collected and maintained by an insurance institution, agent, or insurance-support organization in connection with an insurance transaction. The rights granted to all natural persons by this subsection shall not extend to information about them that relates to and is collected in connection with or in reasonable anticipation of a claim or civil or criminal proceeding involving them.
+
+(f) For purposes of this Code section, the term “insurance-support organization” does not include “consumer reporting agency.”
+
+*History:* Code 1981, § 33-39-10 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33.
+
+<!-- section us-ga/statutes/33/33-39-11 -->
+<a name="33-39-11"></a>
+
+## O.C.G.A. § 33-39-11. Procedure upon adverse underwriting decision; satisfaction of obligations by another institution or agent; adverse decisions upon oral requests or inquiries.
+
+<sub>[us-ga/statutes/33/33-39-11](#33-39-11)</sub>
+
+(a) In the event of an adverse underwriting decision the insurance institution or agent responsible for the decision shall:
+
+(1) Either provide the applicant, policyholder, or individual proposed for coverage with the specific reason or reasons for the adverse underwriting decision in writing or advise such person that upon written request he or she may receive the specific reason or reasons in writing; and
+
+(2) Provide the applicant, policyholder, or individual proposed for coverage with a summary of the rights established under subsection (b) of this Code section and Code Sections 33-39-9 and 33-39-10.
+
+(b) Upon receipt of a written request within 90 business days from the date of the mailing of notice or other communication of an adverse underwriting decision to an applicant, policyholder, or individual proposed for coverage, the insurance institution or agent shall furnish to such person within 21 business days from the date of receipt of such written request:
+
+(1) The specific reason or reasons for the adverse underwriting decision, in writing, if such information was not initially furnished in writing pursuant to paragraph (1) of subsection (a) of this Code section.
+
+(2) The specific items of personal and privileged information that support those reasons; provided, however:
+
+(A) The insurance institution or agent shall not be required to furnish specific items of privileged information if it has a reasonable suspicion, based upon specific information available for review by the Commissioner, that the applicant, policyholder, or individual proposed for coverage has engaged in criminal activity, fraud, material misrepresentation, or material nondisclosure; and
+
+(B) Specific terms of medical-record information supplied by a medical-care institution or medical professional shall be disclosed either directly to the individual about whom the information relates or to a medical professional designated by the individual and licensed to provide medical care with respect to the condition to which the information relates, whichever the insurance institution or agent prefers; and
+
+(3) The names and addresses of the institutional sources that supplied the specific items of information pursuant to paragraph (2) of subsection (b) of this Code section; provided, however, that the identity of any medical professional or medical-care institution shall be disclosed either directly to the individual or to the designated medical professional, whichever the insurance institution or agent prefers.
+
+(c) The obligations imposed by this Code section upon an insurance institution or agent may be satisfied by another insurance institution or agent authorized to act on its behalf.
+
+(d) When an adverse underwriting decision results solely from an oral request or inquiry, the explanation of reasons and summary of rights required by subsection (a) of this Code section may be given orally.
+
+*History:* Code 1981, § 33-39-11 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 1990, p. 8, § 33.
+
+<!-- section us-ga/statutes/33/33-39-12 -->
+<a name="33-39-12"></a>
+
+## O.C.G.A. § 33-39-12. Requests for information regarding previous adverse underwriting decisions or previous coverage obtained through residual market mechanism.
+
+<sub>[us-ga/statutes/33/33-39-12](#33-39-12)</sub>
+
+No insurance institution, agent, or insurance-support organization may seek information in connection with an insurance transaction concerning:
+
+(1) Any previous adverse underwriting decision experienced by an individual; or
+
+(2) Any previous insurance coverage obtained by an individual through a residual market mechanism,
+
+unless such inquiry also requests the reasons for any previous adverse underwriting decision or the reasons why insurance coverage was previously obtained through a residual market mechanism.
+
+*History:* Code 1981, § 33-39-12 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1992, p. 6, § 33.
+
+<!-- section us-ga/statutes/33/33-39-13 -->
+<a name="33-39-13"></a>
+
+## O.C.G.A. § 33-39-13. Limitation of adverse underwriting decisions.
+
+<sub>[us-ga/statutes/33/33-39-13](#33-39-13)</sub>
+
+(a) No insurance institution or agent may base an adverse underwriting decision in whole or in part:
+
+(1) On the fact of a previous adverse underwriting decision or on the fact that an individual previously obtained insurance coverage through a residual market mechanism; provided, however, an insurance institution or agent may base an adverse underwriting decision on further information obtained from an insurance institution or agent responsible for a previous adverse underwriting decision;
+
+(2) On personal information received from an insurance-support organization whose primary source of information is insurance institutions; provided, however, an insurance institution or agent may base an adverse underwriting decision on further personal information obtained as the result of information received from such insurance-support organization.
+
+(b) With respect to a personal or family type policy of motor vehicle insurance, no insurance institution or agent may base an adverse underwriting decision solely on the fact that the applicant has never purchased such a policy of motor vehicle insurance or has not owned or been covered by such a policy of motor vehicle insurance during any specified period immediately preceding the date of application.
+
+*History:* Code 1981, § 33-39-13 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 1989, p. 642, § 1.
+
+<!-- section us-ga/statutes/33/33-39-14 -->
+<a name="33-39-14"></a>
+
+## O.C.G.A. § 33-39-14. Disclosure of personal or privileged information received in connection with insurance transactions.
+
+<sub>[us-ga/statutes/33/33-39-14](#33-39-14)</sub>
+
+An insurance institution, agent, or insurance-support organization shall not disclose any personal or privileged information about an individual collected or received in connection with an insurance transaction unless the disclosure is:
+
+(1) With the written authorization of the individual, provided:
+
+(A) If such authorization is submitted by another insurance institution, agent, or insurance-support organization, the authorization meets the requirement of Code Section 33-39-7; or
+
+(B) If such authorization is submitted by a person other than an insurance institution, agent, or insurance-support organization, the authorization is:
+
+(i) Dated;
+
+(ii) Signed by the individual; and
+
+(iii) Obtained one year or less prior to the date a disclosure is sought pursuant to this subsection; or
+
+(2) To a person other than an insurance institution, agent, or insurance-support organization, provided such disclosure is reasonably necessary:
+
+(A) To enable such person to perform a business, professional, or insurance function for the disclosing insurance institution, agent, or insurance-support organization and such person agrees not to disclose the information further without the individual’s written authorization unless the further disclosure:
+
+(i) Would otherwise be permitted by this Code section if made by an insurance institution, agent, or insurance-support organization; or
+
+(ii) Is reasonably necessary for such person to perform its function for the disclosing insurance institution, agent, or insurance-support organization; or
+
+(B) To enable such person to provide information to the disclosing insurance institution, agent, or insurance-support organization for the purpose of:
+
+(i) Determining an individual’s eligibility for an insurance benefit or payment; or
+
+(ii) Detecting or preventing criminal activity, fraud, material misrepresentation, or material nondisclosure in connection with an insurance transaction; or
+
+(3) To an insurance institution, agent, insurance-support organization, or self-insurer, provided the information disclosed is limited to that which is reasonably necessary:
+
+(A) To detect or prevent criminal activity, fraud, material misrepresentation, or material nondisclosure in connection with insurance transactions; or
+
+(B) For either the disclosing or receiving insurance institution, agent, or insurance-support organization to perform its function in connection with an insurance transaction involving the individual;
+
+(4) To a medical-care institution or medical professional for the purpose of:
+
+(A) Verifying insurance coverage or benefits;
+
+(B) Informing an individual of a medical problem of which the individual may not be aware; or
+
+(C) Conducting an operations or services audit;
+
+provided only such information is disclosed as is reasonably necessary to accomplish the foregoing purposes;
+
+(5) To an insurance regulatory authority;
+
+(6) To a law enforcement or other governmental authority:
+
+(A) To protect the interests of the insurance institution, agent, or insurance-support organization in preventing or prosecuting the perpetration of fraud upon it; or
+
+(B) If the insurance institution, agent, or insurance-support organization reasonably believes that illegal activities have been conducted by the individual;
+
+(7) Otherwise permitted or required by law;
+
+(8) In response to a facially valid administrative or judicial order, including a search warrant or subpoena;
+
+(9) Made for the purpose of conducting actuarial or research studies, provided:
+
+(A) No individual may be identified in any actuarial or research report;
+
+(B) Materials allowing the individual to be identified are returned or destroyed as soon as they are no longer needed; and
+
+(C) The actuarial or research organization agrees not to disclose the information unless the disclosure would otherwise be permitted by this Code section if made by an insurance institution, agent, or insurance-support organization;
+
+(10) To a party or a representative of a party to a proposed or consummated sale, transfer, merger, or consolidation of all or part of the business of the insurance institution, agent, or insurance-support organization, provided:
+
+(A) Prior to the consummation of the sale, transfer, merger, or consolidation only such information is disclosed as is reasonably necessary to enable the recipient to make business decisions about the purchase, transfer, merger, or consolidation; and
+
+(B) The recipient agrees not to disclose the information unless the disclosure would otherwise be permitted by this Code section if made by an insurance institution, agent, or insurance-support organization;
+
+(11) To a person whose only use of such information will be in connection with the marketing of a product or service, provided:
+
+(A) No medical-record information, privileged information, or personal information relating to an individual’s character, personal habits, mode of living, or general reputation is disclosed, and no classification derived from such information is disclosed;
+
+(B) The individual has been given an opportunity to indicate that he or she does not want personal information disclosed for marketing purposes and has given no indication that he or she does not want the information disclosed; and
+
+(C) The person receiving such information agrees not to use it except in connection with the marketing of a product or service;
+
+(12) To an affiliate whose only use of the information will be in connection with an audit of the insurance institution or agent or the marketing of an insurance product or service, provided the affiliate agrees not to disclose the information for any other purpose or to unaffiliated persons;
+
+(13) By a consumer reporting agency, provided the disclosure is to a person other than an insurance institution or agent;
+
+(14) To a group policyholder for the purpose of reporting claims experience or conducting an audit of the insurance institution’s or agent’s operations or services, provided the information disclosed is reasonably necessary for the group policyholder to conduct the review or audit;
+
+(15) To a professional peer review organization for the purpose of reviewing the service or conduct of a medical-care institution or medical professional;
+
+(16) To a governmental authority for the purpose of determining the individual’s eligibility for health benefits for which the governmental authority may be liable;
+
+(17) To a certificate holder or policyholder for the purpose of providing information regarding the status of an insurance transaction; or
+
+(18) To a lienholder, mortgagee, assignee, lessor, or other person shown on the records of an insurance institution or agent as having legal or beneficial interest in a policy of insurance, provided that:
+
+(A) No medical-record information is disclosed unless the disclosure would otherwise be permitted by this Code section; and
+
+(B) The information disclosed is limited to that which is reasonably necessary to permit such person to protect its interest in such policy.
+
+*History:* Code 1981, § 33-39-14 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33.
+
+<!-- section us-ga/statutes/33/33-39-15 -->
+<a name="33-39-15"></a>
+
+## O.C.G.A. § 33-39-15. Investigations by Commissioner into affairs of insurance institutions, agents, or insurance-support organizations.
+
+<sub>[us-ga/statutes/33/33-39-15](#33-39-15)</sub>
+
+(a) The Commissioner shall have power to examine and investigate into the affairs of every insurance institution or agent doing business in this state to determine whether the insurance institution or agent has been or is engaged in any conduct in violation of this chapter.
+
+(b) The Commissioner shall have the power to examine and investigate into the affairs of every insurance-support organization acting on behalf of an insurance institution or agent which either transacts business in this state or transacts business outside this state that has an effect on a person residing in this state in order to determine whether such insurance-support organization has been or is engaged in any conduct in violation of this chapter.
+
+*History:* Code 1981, § 33-39-15 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-16 -->
+<a name="33-39-16"></a>
+
+## O.C.G.A. § 33-39-16. Violations of chapter; service of statement of charges and notice of hearing; conduct of hearing.
+
+<sub>[us-ga/statutes/33/33-39-16](#33-39-16)</sub>
+
+(a) Whenever the Commissioner has reason to believe that an insurance institution, agent, or insurance-support organization has been or is engaged in conduct in this state which violates this chapter, or if the Commissioner believes that an insurance-support organization has been or is engaged in conduct outside this state which has an effect on a person residing in this state and which violates this chapter, the Commissioner shall issue and serve upon such insurance institution, agent, or insurance-support organization a statement of charges and notice of hearing to be held at a time and place fixed in the notice. The date for such hearing shall be not less than 30 days after the date of service.
+
+(b) At the time and place fixed for such hearing the insurance institution, agent, or insurance-support organization charged shall have an opportunity to answer the charges against it and present evidence on its behalf. Upon good cause shown, the Commissioner shall permit any adversely affected person to intervene, appear, and be heard at such hearing by counsel or in person.
+
+(c) At any hearing conducted pursuant to this Code section, the Commissioner may administer oaths, examine and cross-examine witnesses, and receive oral and documentary evidence. The Commissioner shall have the power to subpoena witnesses, compel their attendance, and require the production of books, papers, records, correspondence, and other documents which are relevant to the hearing. A stenographic record of the hearing shall be made upon the request of any party or at the discretion of the Commissioner. If no stenographic record is made and if judicial review is sought, the Commissioner shall prepare a statement of the evidence for use on review. Hearings conducted under this Code section shall be governed by the same rules of evidence and procedure as set forth in Chapter 2 of this title.
+
+(d) Statements of charges, notices, orders, and other processes of the Commissioner under this chapter may be served by anyone duly authorized to act on behalf of the Commissioner. Service of process may be completed in the manner provided by law for service of process in civil actions or by registered mail or statutory overnight delivery. A copy of the statement of charges, notice, order, or other process shall be provided to the person or persons whose rights under this chapter have been allegedly violated. A verified return setting forth the manner of service, or return postcard receipt in the case of registered mail or statutory overnight delivery shall be sufficient proof of service.
+
+*History:* Code 1981, § 33-39-16 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 2000, p. 1589, § 4.
+
+<!-- section us-ga/statutes/33/33-39-17 -->
+<a name="33-39-17"></a>
+
+## O.C.G.A. § 33-39-17. Commissioner as appointed to accept service on behalf of insurance-support organization transacting business outside state.
+
+<sub>[us-ga/statutes/33/33-39-17](#33-39-17)</sub>
+
+For the purpose of this chapter, an insurance-support organization transacting business outside this state which has an effect on a person residing in this state shall be deemed to have appointed the Commissioner to accept service of process on its behalf, provided the Commissioner causes a copy of such service to be mailed forthwith by registered mail or statutory overnight delivery to the insurance-support organization at its last known principal place of business. The return postcard receipt for such mailing shall be sufficient proof that the same was properly mailed by the Commissioner.
+
+*History:* Code 1981, § 33-39-17 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 2000, p. 1589, § 4.
+
+<!-- section us-ga/statutes/33/33-39-18 -->
+<a name="33-39-18"></a>
+
+## O.C.G.A. § 33-39-18. Service of findings and cease and desist orders of Commissioner; modification or setting aside of order or report.
+
+<sub>[us-ga/statutes/33/33-39-18](#33-39-18)</sub>
+
+(a) If, after a hearing pursuant to Code Section 33-39-16, the Commissioner determines that the insurance institution, agent, or insurance-support organization charged has engaged in conduct or practices in violation of this chapter, the Commissioner shall reduce his or her findings to writing and shall issue and cause to be served upon such insurance institution, agent, or insurance-support organization a copy of such findings and an order requiring such insurance institution, agent, or insurance-support organization to cease and desist from the conduct or practices constituting violation of this chapter.
+
+(b) If, after a hearing pursuant to Code Section 33-39-16, the Commissioner determines that the insurance institution, agent, or insurance-support organization charged has not engaged in conduct or practices in violation of this chapter, the Commissioner shall prepare a written report which sets forth findings of fact and conclusions of law. Such report shall be served upon the insurance institution, agent, or insurance-support organization charged and upon the person or persons, if any, whose rights under this chapter were allegedly violated.
+
+(c) Until the expiration of the time allowed under Code Section 33-39-20 for filing a petition for review or until such petition is actually filed, whichever occurs first, the Commissioner may modify or set aside any order or report issued under this Code section. After the expiration of the time allowed under Code Section 33-39-20 for filing a petition for review, if no such petition has been duly filed, the Commissioner may, after notice and opportunity for hearing, alter, modify, or set aside, in whole or in part, any order or report issued under this Code section whenever conditions of fact or law warrant such action or if the public interest so requires.
+
+*History:* Code 1981, § 33-39-18 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33.
+
+<!-- section us-ga/statutes/33/33-39-19 -->
+<a name="33-39-19"></a>
+
+## O.C.G.A. § 33-39-19. Monetary penalty for knowing violations of chapter; monetary penalty for violation of cease and desist order.
+
+<sub>[us-ga/statutes/33/33-39-19](#33-39-19)</sub>
+
+(a) In any case where a hearing pursuant to Code Section 33-39-16 results in the finding of a knowing violation of this chapter, the Commissioner may, in addition to the issuance of a cease and desist order as prescribed in Code Section 33-39-18, order payment of a monetary penalty of not more than $500.00 for each violation but not to exceed $10,000.00 in the aggregate for multiple violations.
+
+(b) Any person who violates a cease and desist order of the Commissioner under Code Section 33-39-18 may, after notice and hearing and upon order of the Commissioner, be subject to one or more of the following penalties, at the discretion of the Commissioner:
+
+(1) A monetary fine of not more than $10,000.00 for each violation;
+
+(2) A monetary fine of not more than $50,000.00 if the Commissioner finds that violations have occurred with such frequency as to constitute a general business practice; or
+
+(3) Suspension or revocation of an insurance institution’s or agent’s license.
+
+*History:* Code 1981, § 33-39-19 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1984, p. 22, § 33.
+
+<!-- section us-ga/statutes/33/33-39-20 -->
+<a name="33-39-20"></a>
+
+## O.C.G.A. § 33-39-20. Order or report of Commissioner.
+
+<sub>[us-ga/statutes/33/33-39-20](#33-39-20)</sub>
+
+(a) Any person subject to an order of the Commissioner under Code Section 33-39-18 or Code Section 33-39-19 or any person whose rights under this chapter were allegedly violated may obtain a review of any order or report of the Commissioner by filing in the Superior Court of Fulton County, within 30 days from the date of the service of such order or report, a written petition requesting that the order or report of the Commissioner be set aside. A copy of such petition shall be simultaneously served upon the Commissioner, who shall forthwith certify and file in such court a transcript of the entire record of the proceeding giving rise to the order or report which is the subject of the petition. Upon filing of the petition and transcript the court shall have jurisdiction to make and enter a decree modifying, affirming, or reversing any order or report of the Commissioner, in whole or in part. The findings of the Commissioner as to the facts supporting any order or report, if supported by any evidence, shall be conclusive.
+
+(b) To the extent an order or report of the Commissioner is affirmed, the court shall issue its own order commanding obedience to the terms of the order or report of the Commissioner. If any party affected by an order or report of the Commissioner shall apply to the court for leave to produce additional evidence and shall show to the satisfaction of the court that such additional evidence is material and that there are reasonable grounds for the failure to produce such evidence in prior proceedings, the court may order such additional evidence to be taken before the Commissioner in such manner and upon such terms and conditions as the court may deem proper. The Commissioner may modify his or her findings of fact or make new findings by reason of the additional evidence so taken and shall file such modified or new findings along with any recommendation, if any, for the modification or revocation of a previous order or report. If supported by clear and convincing evidence, the modified or new findings shall be conclusive as to the matters contained therein.
+
+(c) An order or report issued by the Commissioner under Code Section 33-39-18 or 33-39-19 shall become final:
+
+(1) Upon the expiration of the time allowed for the filing of a petition for review, if no such petition has been duly filed except that the Commissioner may modify or set aside an order or report to the extent provided in subsection (c) of Code Section 33-39-18; or
+
+(2) Upon a final decision of the superior court if it directs that the order or report of the Commissioner be affirmed or the petition for review dismissed.
+
+(d) No order or report of the Commissioner under this chapter or order of the court to enforce the same shall in any way relieve or absolve any person affected by such order or report from any liability under any law of this state.
+
+*History:* Code 1981, § 33-39-20 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1983, p. 3, § 24.
+
+<!-- section us-ga/statutes/33/33-39-21 -->
+<a name="33-39-21"></a>
+
+## O.C.G.A. § 33-39-21. Equitable relief; damages recoverable; costs and attorney’s fees; statute of limitations; limitation on remedy or recovery.
+
+<sub>[us-ga/statutes/33/33-39-21](#33-39-21)</sub>
+
+(a) If any insurance institution, agent, or insurance-support organization fails to comply with Code Section 33-39-9, 33-39-10, or 33-39-11 with respect to the rights granted under those Code sections, any person whose rights are violated may apply to any superior court of this state, having jurisdiction over the defendant, for appropriate equitable relief.
+
+(b) An insurance institution, agent, or insurance-support organization which discloses information in violation of Code Section 33-39-14 shall be liable for damages sustained by the individual about whom the information relates; provided, however, that no individual shall be entitled to a monetary award which exceeds the actual damages sustained by the individual as a result of a violation of Code Section 33-39-14.
+
+(c) In any action brought pursuant to this Code section, the court may award the cost of the action and reasonable attorney’s fees to the prevailing party.
+
+(d) An action under this Code section must be brought within two years from the date the alleged violation is or should have been discovered.
+
+(e) Except as specifically provided in this Code section, there shall be no remedy or recovery available to individuals, in law or in equity, for occurrences constituting a violation of any provision of this chapter.
+
+*History:* Code 1981, § 33-39-21 , enacted by Ga. L. 1982, p. 615, § 1; Ga. L. 1983, p. 3, § 24; Ga. L. 1984, p. 22, § 33.
+
+<!-- section us-ga/statutes/33/33-39-22 -->
+<a name="33-39-22"></a>
+
+## O.C.G.A. § 33-39-22. Availability of remedy for disclosure of personal, privileged, or false information.
+
+<sub>[us-ga/statutes/33/33-39-22](#33-39-22)</sub>
+
+No cause of action in the nature of defamation, invasion of privacy, or negligence shall arise against any person for disclosing personal or privileged information in accordance with this chapter, nor shall such a cause of action arise against any person for furnishing personal or privileged information to an insurance institution, agent, or insurance-support organization; provided, however, this Code section shall provide no immunity for disclosing or furnishing false information with malice or willful intent to injure any person.
+
+*History:* Code 1981, § 33-39-22 , enacted by Ga. L. 1982, p. 615, § 1.
+
+<!-- section us-ga/statutes/33/33-39-23 -->
+<a name="33-39-23"></a>
+
+## O.C.G.A. § 33-39-23. Obtaining of information under false pretenses as constituting misdemeanor.
+
+<sub>[us-ga/statutes/33/33-39-23](#33-39-23)</sub>
+
+Any person who knowingly and willfully obtains information about an individual from an insurance institution, agent, or insurance-support organization under false pretenses shall be guilty of a misdemeanor.
+
+*History:* Code 1981, § 33-39-23 , enacted by Ga. L. 1982, p. 615, § 1.

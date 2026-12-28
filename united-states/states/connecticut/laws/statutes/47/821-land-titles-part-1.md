@@ -1,0 +1,1217 @@
+---
+code: us-ct/statutes/47
+place: us-ct
+title: "Title 47. Land and Land Titles"
+chapter: "Chapter 821. Land Titles (part 1 of 2)"
+sections: 65
+words: 19292
+as_of: "From the December 2026 release of docketx"
+source: "https://www.cga.ct.gov/current/pub/titles.htm"
+---
+
+# Chapter 821. Land Titles (part 1 of 2)
+
+[United States](../../../../../README.md) › [Connecticut](../../../README.md) › [General Statutes of Connecticut](../README.md) › [Title 47. Land and Land Titles](README.md) › **Chapter 821. Land Titles (part 1 of 2)**
+
+65 sections, word for word from the Connecticut General Assembly, by way of docketx us-statutes-full. From the December 2026 release of docketx.
+
+- [Conn. Gen. Stat. § 47-1. Fee simple an absolute property. Colonial grants valid.](#47-1)
+- [Conn. Gen. Stat. § 47-2. Charitable uses.](#47-2)
+- [Conn. Gen. Stat. § 47-3. Estate given in fee tail.](#47-3)
+- [Conn. Gen. Stat. § 47-4. Rule in Shelley's case, and collateral warranties, abolished.](#47-4)
+- [Conn. Gen. Stat. § 47-5. Requirements re conveyances of land. Conveyance pursuant to power of attorney.](#47-5)
+- [Conn. Gen. Stat. § 47-5a. Persons before whom acknowledgment may be made.](#47-5a)
+- [Conn. Gen. Stat. § 47-6. Witnessing and acknowledgment of deeds of corporations and voluntary associations.](#47-6)
+- [Conn. Gen. Stat. § 47-6a. Foreign business trust authorized to purchase, hold, transmit, make mortgages on, acquire and convey interests in real estate; filing of trust declaration.](#47-6a)
+- [Conn. Gen. Stat. § 47-6b. Conveyances to nonprofit land-holding organizations.](#47-6b)
+- [Conn. Gen. Stat. § 47-7. Conveyances and releases executed outside this state. Exception.](#47-7)
+- [Conn. Gen. Stat. § 47-7a. (Formerly Sec. 47-58a). Rights of aliens re real estate. Validation of real estate transfers to aliens.](#47-7a)
+- [Conn. Gen. Stat. § 47-7b. Representation of interests of state when marketability of land titles threatened by claim of Indian tribe.](#47-7b)
+- [Conn. Gen. Stat. § 47-8. Release of mortgage or lien in favor of state.](#47-8)
+- [Conn. Gen. Stat. § 47-9. Deeds of railroad companies.](#47-9)
+- [Conn. Gen. Stat. § 47-10. Conveyance to be recorded. Recorded conveyance not invalid or unenforceable if original documentation converted into digital or electronic form, lost or destroyed.](#47-10)
+- [Conn. Gen. Stat. § 47-11. County clerk's certificates; recording in full not required.](#47-11)
+- [Conn. Gen. Stat. § 47-12. Change in name or status of owner of real estate.](#47-12)
+- [Conn. Gen. Stat. § 47-12a. Affidavit of facts relating to title or interest in real estate.](#47-12a)
+- [Conn. Gen. Stat. § 47-12b. Unlawful restrictive covenants void. Affidavit or form re unlawful restrictive covenants.](#47-12b)
+- [Conn. Gen. Stat. § 47-13. Conveyance of property acquired prior to change of name.](#47-13)
+- [Conn. Gen. Stat. § 47-14. Joint tenancy; release or conveyance to other joint tenants.](#47-14)
+- [Conn. Gen. Stat. § 47-14a. Joint tenancy in fee simple with survivorship.](#47-14a)
+- [Conn. Gen. Stat. § 47-14b. Conveyance or encumbrance by joint tenants.](#47-14b)
+- [Conn. Gen. Stat. § 47-14c. Conveyance by less than all joint tenants.](#47-14c)
+- [Conn. Gen. Stat. § 47-14d. Conveyance to one joint tenant by others.](#47-14d)
+- [Conn. Gen. Stat. § 47-14e. Mortgage or lease by joint tenants.](#47-14e)
+- [Conn. Gen. Stat. § 47-14f. Attachment of or lien on tenant's interest.](#47-14f)
+- [Conn. Gen. Stat. § 47-14g. Divorce or marriage dissolution of husband and wife joint tenants.](#47-14g)
+- [Conn. Gen. Stat. § 47-14h. Provisions applicable to joint tenancies with survivorship.](#47-14h)
+- [Conn. Gen. Stat. § 47-14i. Effect of death on contract by tenant to convey interest.](#47-14i)
+- [Conn. Gen. Stat. § 47-14j. Conveyance to effect change in interests among tenants.](#47-14j)
+- [Conn. Gen. Stat. § 47-14k. Applicability of statutes.](#47-14k)
+- [Conn. Gen. Stat. § 47-15. Certificate of taking land by appraisal to be recorded.](#47-15)
+- [Conn. Gen. Stat. § 47-16. Lost deed of land in two or more towns, copy recorded.](#47-16)
+- [Conn. Gen. Stat. § 47-16a. Recording of certified copy of deed or other instrument recorded in land records of another town.](#47-16a)
+- [Conn. Gen. Stat. § 47-17. Records of documents as notice of equitable rights.](#47-17)
+- [Conn. Gen. Stat. § 47-17a. Private transfer fees.](#47-17a)
+- [Conn. Gen. Stat. § 47-18. Ownership of historic memorials.](#47-18)
+- [Conn. Gen. Stat. § 47-18a. Notice of listing of historic structure on National Register of Historic Places.](#47-18a)
+- [Conn. Gen. Stat. § 47-19. Leases for more than one year.](#47-19)
+- [Conn. Gen. Stat. § 47-20. Use of word “trustee” or “agent” in an instrument affecting real estate.](#47-20)
+- [Conn. Gen. Stat. § 47-21. Deeds of land by persons ousted of possession, void.](#47-21)
+- [Conn. Gen. Stat. § 47-22. Transferred to Chapter 830, Sec. 47a-3d.](#47-22)
+- [Conn. Gen. Stat. § 47-23. Termination of parol leases for nonpayment of rent.](#47-23)
+- [Conn. Gen. Stat. § 47-23a. Transferred to Chapter 831, Sec. 47a-22.](#47-23a)
+- [Conn. Gen. Stat. § 47-23b to 47-23f 47-24. Secs. 47-23b to 47-23f, 47-24. Security deposit refunds. Tenant not liable for rent while premises are untenantable.](#47-23b-to-47-23f-47-24)
+- [Conn. Gen. Stat. § 47-24a. Transferred to Chapter 830, Sec. 47a-5.](#47-24a)
+- [Conn. Gen. Stat. § 47-24b. Covenant that leased property is fit for habitation.](#47-24b)
+- [Conn. Gen. Stat. § 47-24c. Transferred to Chapter 830, Sec. 47a-8.](#47-24c)
+- [Conn. Gen. Stat. § 47-24d. Tenant's waiver of rights, when valid.](#47-24d)
+- [Conn. Gen. Stat. § 47-25. Right to light not gained by adverse possession.](#47-25)
+- [Conn. Gen. Stat. § 47-26. No right to railroad, railway or canal land by adverse possession.](#47-26)
+- [Conn. Gen. Stat. § 47-27. Title by adverse possession by or against railroad or street railway corporation, against nonprofit land-holding organization or against investor-owned water company.](#47-27)
+- [Conn. Gen. Stat. § 47-28. Admissibility of award of arbitrators as evidence.](#47-28)
+- [Conn. Gen. Stat. § 47-29. Right of entry on land by assignee of reversion.](#47-29)
+- [Conn. Gen. Stat. § 47-30. Ejectment. Set-off of defendant's improvements.](#47-30)
+- [Conn. Gen. Stat. § 47-31. Action to settle title or claim interest in real or personal property.](#47-31)
+- [Conn. Gen. Stat. § 47-31a. Petition to invalidate land record that was falsely filed or amended.](#47-31a)
+- [Conn. Gen. Stat. § 47-32. Several defendants may be joined.](#47-32)
+- [Conn. Gen. Stat. § 47-33. Action to settle title to land belonging to estate of deceased person.](#47-33)
+- [Conn. Gen. Stat. § 47-33a. Action on agreement to sell real estate.](#47-33a)
+- [Conn. Gen. Stat. § 47-33b. Marketable record title. Definitions.](#47-33b)
+- [Conn. Gen. Stat. § 47-33c. Chain of title for not less than forty years creates marketable record title.](#47-33c)
+- [Conn. Gen. Stat. § 47-33d. Interests to which title is subject.](#47-33d)
+- [Conn. Gen. Stat. § 47-33e. Prior interests void.](#47-33e)
+
+<!-- section us-ct/statutes/47/47-1 -->
+<a name="47-1"></a>
+
+## Conn. Gen. Stat. § 47-1. Fee simple an absolute property. Colonial grants valid.
+
+<sub>[us-ct/statutes/47/47-1](#47-1) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-1)</sub>
+
+Each proprietor in fee simple of lands has an absolute and direct dominion and property in the same, and all patents and grants of lands from the General Assembly of the colony of Connecticut, pursuant to the charter of Charles II, shall be sufficient evidence of a title in fee simple to the grantees, their heirs, successors and assigns forever.
+
+*History:* (1949 Rev., S. 7081.)
+
+<!-- section us-ct/statutes/47/47-2 -->
+<a name="47-2"></a>
+
+## Conn. Gen. Stat. § 47-2. Charitable uses.
+
+<sub>[us-ct/statutes/47/47-2](#47-2) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-2)</sub>
+
+All estates granted for the maintenance of the ministry of the gospel, or of schools of learning, or for the relief of the poor, or for the preservation, care and maintenance of any cemetery, cemetery lot or monuments thereon, or for any other public and charitable use, shall forever remain to the uses to which they were granted, according to the true intent and meaning of the grantor, and to no other use whatever.
+
+Land conveyed to a society's committee, and their successors, passes to the successors. 2 R. 298. Statute was passed in 1684; but, as it did not appear in the printed statutes before the revision of 1702, it is generally called the statute of “1702”; in 1821, the clause of the original act, exempting such property from taxation, was struck out; who can take under section and what evidence is admissible to identify devisees. 2 R. 298; 6 C. 292; 11 C. 60; 15 C. 274; 16 C. 291; 23 C. 34; 92 C. 110; 98 C. 332. Diversion of fund to another charity illegal. 3 D. 450. Division of church lands between different societies. 4 D. 360. Deaf and dumb asylum a charity. 4 C. 172. “Estates” includes money at interest. 6 C. 227. When land given to charitable uses is exempt from taxation. 7 C. 335; 10 C. 490; 11 C. 251; 14 C. 228; 36 C. 116; 85 C. 674; 87 C. 474; 88 C. 241. Diversion of fund from charitable use by return to donors illegal. 12 C. 113; 54 C. 342; 67 C. 554. Bequest to unincorporated charitable institution sustained; 17 C. 181; and also a devise. 98 C. 333. No exemption from taxation under former exempting clause unless express terms of grant impress upon the land a perpetual sequestration for the pious or charitable use. 21 C. 481. Bequest to “pious indigent young men” void for uncertainty. 22 C. 50. Devise of land to a town, income to be used for repairing highways and bridges, is for a public and charitable use. 24 C. 350. Education of Indian and African youth a charitable use. 30 C. 113. Land devoted to charitable uses, and so exempt from taxation, when conveyed in fee, becomes taxable. Id., 160. Lease for 999 years for a gross sum is practically a conveyance in fee simple, and land is taxable; such a lease is in fraud of statute. 31 C. 407; 72 C. 370. Property conveyed to charitable uses before 1821 is not taxable unless legislature expressly makes it so; property so conveyed after revision of 1821 is taxable. 38 C. 287. Land devoted to a public use cannot be taken for another inconsistent public use without legislative authority, express or necessarily implied. 43 C. 240. Lessee's taxable building on lessor's exempt land. 51 C. 259. What is sufficient description of class of beneficiaries. Id., 377; 52 C. 412; 54 C. 21; Id., 352; 55 C. 166; 57 C. 147; Id., 275; 63 C. 125; Id., 378; 67 C. 566; 68 C. 527; 71 C. 122; 93 C. 351. Charitable trusts are favored; 67 C. 243; 68 C. 532; 93 C. 350; 102 C. 417; 113 C. 232; but if insufficiently created, equity cannot aid them. 82 C. 504. Trust to church of particular denomination is within statute. 67 C. 565; 98 C. 322. Trust cannot be terminated; but as to cy pres doctrine, see 67 C. 566; 85 C. 309; 99 C. 33. Incidental benefit to taxpayers does not take gift out of statute. 68 C. 527. Trusts for cemetery lots. 73 C. 58; Id., 678. Under gift to “Institution for, etc., in New York”, “New York Society for” may take. Id., 670. Trust for benefit of destitute seamen; for a “home for ladies of advanced age”. 74 C. 586. These trusts are not within statute of perpetuities. Id.; 75 C. 86; 109 C. 544. Motive which leads one to establish trust is of no consequence. 74 C. 588. Gift to advent society to combat the idea of immortality. 75 C. 83. Improper acts of trustee will not terminate it. 85 C. 309. See 74 C. 586. Effect of gift to a charitable corporation. Id., 586; 90 C. 592. Trust in aid of destitute children in a home. Id. Power of legislature to order sale of property devoted to charitable trust. 5 Wall. 119. Less certainty in description of ultimate beneficiaries necessary where gift goes to charitable corporation. 100 C. 517. When public charitable corporation need not qualify in Probate Court as testamentary trustee. Id., 520. Where recipients of public charity are unascertainable, Attorney General must represent them. 106 C. 590. Cited. 108 C. 140; 138 C. 146. In the case of gifts to charities, the ordinary rule against accumulations does not apply. 113 C. 205. No distinction in legal effect between a charitable and a religious use. Id., 232. What constitutes a “charitable use”. 123 C. 549. Gift for establishment of chapel a charitable use. 126 C. 290. Ordinarily, a bequest to such educational institutions as trustee may select is charitable. Id., 674. Acceptance of lands for use as a park charitable. 129 C. 112. There can be no essential change in the use of the land. 130 C. 527. The maintenance in perpetuity of testatrix's home as depository for the ashes of herself and daughter not a charitable use. 133 C. 728. Property once dedicated to use of a church of polity may not be diverted to the use of a church of a different polity. 137 C. 1. Does not mean that any particular piece of land which has once been used for a cemetery must continue forever to be used for that purpose. 138 C. 434. Cited. 151 C. 517. Court held that amount in excess of particular purpose was invalid and was intestate property. Id., 527. Statute did not impair state's sovereign power to condemn property accepted and dedicated as public park, but municipal owner is required to hold proceeds of condemnation award subject to substantially same restriction as that placed on lands by their dedication for park purposes. 154 C. 692. Discussed re restrictive covenant for use as addition to public school site, valuation when taken by eminent domain. 164 C. 337. Lands and property owned by a charitable organization devoted to a charitable public use may not be used for commercial purposes unless reasonably necessary to continue the charitable purpose of such organization. 168 C. 447. Cited. 172 C. 496; 209 C. 429; 225 C. 32.
+
+Any organization to be classed as a charitable organization under statute must have the administration of charity as one of its ultimate purposes; a Masonic lodge which practices charity incidental to the accomplishment of its ultimate purpose is not such a charity. 4 CS 14. Testamentary trust for the erection and maintenance of a cemetery chapel to the memory of the testator's mother is not invalid because it is not limited to the period of perpetuities. 7 CS 251. Trust once established for any particular religious or charitable use remains for that use forever and to no other use whatever. 12 CS 352. Not essential to charitable character of use that only the mendicant, impecunious or poor receive its benefactions. 13 CS 372. Section passed in 1684; sometimes variously known as the “Statute of Elizabeth” or as “The Statute of Charitable Uses” or as “The Statute of 1702”. 17 CS 169. Applicability of cy pres doctrine or doctrine of approximation depends on proof of general dominant charitable intent to which particular expressed intent is secondary. 27 CS 176. Since adherence to settlors' religious limitation would defeat their dominant intent, doctrine of approximation should be invoked to allow trustees to ignore limitation. 28 CS 468.
+
+*History:* (1949 Rev., S. 7082.)
+
+<!-- section us-ct/statutes/47/47-3 -->
+<a name="47-3"></a>
+
+## Conn. Gen. Stat. § 47-3. Estate given in fee tail.
+
+<sub>[us-ct/statutes/47/47-3](#47-3) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-3)</sub>
+
+Each estate given in fee tail shall be an absolute estate in fee simple to the named grantee.
+
+History: P.A. 15-234 substituted “Each estate given in fee tail shall be an absolute estate in fee simple to the named grantee” for “Each estate, given in fee tail, shall be an absolute estate in fee simple to the issue of the first donee in tail”.
+
+Section affirms the common law of Connecticut. K. 118; Id., 175; 1 R. 79, 96; 2 R. 39; 3 D. 332. Issue of donee in tail, during life of donee, has no right capable of being transferred by release deed. 7 C. 250; 51 C. 45; 66 C. 408. When a fee tail vests in the immediate descendant of a person in being. 9 C. 114. When a devise vests an estate tail in the devisee. 12 C. 328. When donee in tail liable upon covenants in a deed of warranty. 23 C. 349. Estate tail by implication. 66 C. 407; 72 C. 29; 125 C. 657. Provisions in wills construed. 68 C. 207; 78 C. 362; 124 C. 448; 127 C. 115. How estate in fee tail is created by deed or will; effect. 88 C. 296. Cited. 109 C. 540. “Issue” construed not to mean “children”. 124 C. 448. Statute in terms provides for the invalidation of an estate tail by making it an estate in fee simple in the first donee in tail. 125 C. 661. Identity of the issue of the first donee in tail not ascertainable until death of donee. Id., 662. Meaning of word “issue” not the same as “immediate issue or descendants” in former statute against perpetuities. 127 C. 9.
+
+*History:* (1949 Rev., S. 7083; P.A. 15-234, S. 15.)
+
+<!-- section us-ct/statutes/47/47-4 -->
+<a name="47-4"></a>
+
+## Conn. Gen. Stat. § 47-4. Rule in Shelley's case, and collateral warranties, abolished.
+
+<sub>[us-ct/statutes/47/47-4](#47-4) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-4)</sub>
+
+All grants or devises of an estate in lands, to any person for life and then to his heirs, shall be only an estate for life in the grantee or devisee. All collateral warranties of lands, made by any ancestor who had no estate of inheritance in the same, at the time of making such warranty, shall be void as against his heirs.
+
+History: P.A. 79-602 made slight change in wording, splitting one sentence into two.
+
+Rule in Shelley's case formerly in force in Connecticut. 1 D. 299; 10 C. 448. Act of 1821 abolishing rule does not affect act of 1784 against perpetuities. 60 C. 499. Cited. 74 C. 636; 127 C. 10.
+
+*History:* (1949 Rev., S. 7084; P.A. 79-602, S. 6.)
+
+<!-- section us-ct/statutes/47/47-5 -->
+<a name="47-5"></a>
+
+## Conn. Gen. Stat. § 47-5. Requirements re conveyances of land. Conveyance pursuant to power of attorney.
+
+<sub>[us-ct/statutes/47/47-5](#47-5) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-5)</sub>
+
+(a) All conveyances of land shall be: (1) In writing; (2) if the grantor is (A) a natural person, subscribed, with or without a seal, by the grantor with his own hand or with his mark with his name annexed to it or by his agent authorized for that purpose by a power (i) executed, acknowledged and witnessed in the manner provided for conveyances, or (ii) executed, acknowledged and witnessed in the same manner provided for in section 1-350d, and subsection (a) of section 1-350r; or (B) a corporation, limited liability company or partnership, subscribed by a duly authorized person; (3) acknowledged by the grantor, his agent or such duly authorized person (A) to be his free act and deed, or (B) in any manner permitted under chapter 6 or chapter 8; and (4) attested to by two witnesses with their own hands.
+
+(b) A document conveying land shall also include the current mailing address of the grantee.
+
+(c) In addition to the requirements of subsection (a) of this section, the execution of a deed or other conveyance of real property pursuant to a power of attorney shall be deemed sufficient if done in substantially the following form:
+
+Name of Owner of Record
+
+By: (Signature of Agent) L.S.
+
+Name of Signatory
+
+His/Her Agent
+
+(d) Nothing in subsection (c) of this section precludes the use of any other legal form of execution of deed or other conveyance of real property.
+
+History: P.A. 75-309 made grantor's seal optional rather than mandatory, specified that duly authorized person may subscribe to conveyance where grantor is a corporation or partnership and deleted detailed listing of persons before whom acknowledgment may be made; P.A. 79-602 restated provisions and added Subdiv. indicators; P.A. 87-265 added Subsec. (b) re form for execution of deed or other conveyance of real property pursuant to a power of attorney and Subsec. (c) re use of other legal forms of deed execution or property conveyance; P.A. 96-77 amended Subsec. (a)(2) to add “limited liability company”; P.A. 05-288 made a technical change in Subsec. (c), effective July 13, 2005; P.A. 06-196 made a technical change in Subsec. (b), effective June 7, 2006; P.A. 11-206 amended Subsec. (a)(3) to designate existing provisions re free act and deed as Subpara. (A) and add Subpara. (B) to permit acknowledgment in any manner permitted under Ch. 6 or 8; P.A. 13-87 added new Subsec. (b) re conveyance of land to include current mailing address of the grantee, redesignated existing Subsecs. (b) and (c) as Subsecs. (c) and (d) and made a technical change in redesignated Subsec. (d); P.A. 15-240 amended Subsec. (a) by substituting “agent” for “attorney” and amended Subsec. (c) by substituting “Agent” for “Attorney-in-Fact”, effective July 1, 2016; P.A. 16-40 changed effective date of P.A. 15-240, S. 50, from July 1, 2016, to October 1, 2016, effective May 27, 2016; P.A. 21-39 amended Subsec. (a)(2) by designating existing provision re natural person as Subpara. (A) and amending same to designate existing provision as clause (i) and add clause (ii) re executed, acknowledged and witnessed as provided in Secs. 1-350d and 1-350r(a), designating existing provision re corporation, limited liability corporation or partnership as Subpara. (B) and making a technical and conforming change.
+
+See chapter 821a re forms of deeds and mortgages.
+
+See Sec. 7-34a re recording fees.
+
+When an unacknowledged deed is admissible in evidence. 3 D. 500; 3 C. 398. What defect in certificate of acknowledgment is fatal. 2 C. 527; 3 C. 406; 11 C. 129. Whether a deed attested by only one witness was valid under the colony laws of 1672. 3 C. 35. The acknowledgment cannot be proved by parol. Id., 406; 11 C. 129. When chancery will supply defects in attestation. 4 C. 344; 5 C. 468; 8 C. 549. Cancellation of a deed, duly executed and delivered, does not revest the title. 4 C. 550; 5 C. 86, 262. Record of deed, defectively attested, not constructive notice. 5 C. 468; 87 C. 369. General agent of manufacturing company cannot execute deed of company's real estate. 7 C. 214. Material alteration makes a new attestation necessary. 8 C. 289. Corporation may by vote, without power of attorney, empower agent to convey its real estate; such agent must affix corporate seal to deed. Id., 191; 27 C. 538. Signature must be made by party's own hand. 13 C. 192. Vote of corporation authorizing execution of deed need not be under corporate seal nor recorded with deed. 14 C. 594. Witnesses must be disinterested. 26 C. 195. When “personally appeared ... signer and sealer”, etc., a sufficient acknowledgment. 30 C. 344. Unsigned recorded mortgage absolutely void. 44 C. 321. In equity, an absolute deed can by parol be proved to be a mortgage. 72 C. 720; 74 C. 252; 79 C. 340; 85 C. 46; 89 C. 178; 93 C. 66. Acknowledgment taken by agent of grantee. 77 C. 276. Deed conveys title but does not purport to express agreement of parties; counterclaim for deficiency in acreage. 97 C. 350. Delivery and acceptance necessary; leaving with maker's own attorney is inoperative where no instructions given; requisites for valid gift inter vivos. Id., 483. Applies, by reference, to chattel mortgages. 105 C. 772. Effect of validating acts. 109 C. 312. The attestation clause of a deed which is in the possession of the grantee is prima facie proof of delivery. 146 C. 307. In proceeding to set aside a conveyance, the burden of proof on issue of undue influence rests on the one alleging it, except when it appears that a stranger, holding toward the grantor a relationship of trust and confidence, is the principal beneficiary to the exclusion of others who are the natural objects of grantor's bounty. 147 C. 474. Agreement to divide money representing income from property or proceeds from its sale was a contract and not a conveyance of land and it was not necessary it be executed in accordance with section. 156 C. 12. Cited. 207 C. 555; 218 C. 512; 232 C. 645.
+
+Cited. 5 CA 435; 31 CA 1. Section does not indicate that a flaw in the instrument or its recordation would make it inadmissible as evidence; when read together with Sec. 47-10, indicates that only when a natural person attempts to convey property through a power of attorney must the instrument creating the power be filed with the conveyance, or have been previously filed, to have legal effect. 51 CA 733. Deed was invalid because it lacked the signature of two witnesses. 87 CA 337.
+
+A restrictive covenant and zoning restrictions are two entirely separate and unrelated limitations on the use of property; where the deeds to all the lots sold under a general development scheme contain the same restrictive covenants, each grantee is entitled to enforce them in the absence of conduct on his part constituting laches, waiver or abandonment. 22 CS 235. Where an owner of land causes a map to be made of it showing separate lots, and parks or other open areas and then sells the lots, referring in his conveyances to the map, the lot owners acquire the right to have the parks thereafter kept open for use in connection with their lands. Id., 499. A purchase of property in the name of a husband by money supplied by his wife raises a rebuttable presumption of a gift. 23 CS 1. Restrictive covenants are to be narrowly construed and are not to be extended by implication. Id., 89. Cited. Id., 298. A reservation or other restriction in a deed is the proper subject of an action for a declaratory judgment; reservation should be construed so as to confer a practical right and will include by implication that which is necessary to the reasonable enjoyment of the thing reserved, so long as it is not contrary to ascertained intent of parties. Id, 486. Cited. 30 CS 56; 41 CS 225.
+
+Subsec. (a):
+
+Cited. 221 C. 77.
+
+Cited. 38 CA 639. Lack of adherence to the formalities in Subsec. rendered the subject deed of conveyance voidable, but not void; in the case of the subject deed, where plaintiff gave permission to or granted authority to his father to sign his name on the deed, plaintiff waived directive of Subsec. 67 CA 447. A grantor or a grantee of a deed cannot act as one of the two attesting witnesses required for the conveyance of property because allowing the parties to act as witnesses would negate the purpose of the witness requirement. 134 CA 265.
+
+*History:* (1949 Rev., S. 7085; P.A. 75-309, S. 3; P.A. 79-602, S. 1; P.A. 87-265; P.A. 96-77, S. 16; P.A. 05-288, S. 160; P.A. 06-196, S. 176; P.A. 11-206, S. 1; P.A. 13-87, S. 1; P.A. 15-240, S. 50; P.A. 16-40, S. 9; P.A. 21-39, S. 9.)
+
+<!-- section us-ct/statutes/47/47-5a -->
+<a name="47-5a"></a>
+
+## Conn. Gen. Stat. § 47-5a. Persons before whom acknowledgment may be made.
+
+<sub>[us-ct/statutes/47/47-5a](#47-5a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-5a)</sub>
+
+If the acknowledgment in a conveyance of real estate is made in this state, it may be made before a judge of a court of record of this state or of the United States, a clerk of the Superior Court, a justice of the peace, a commissioner of the Superior Court, a notary public, either with or without his official seal, a town clerk or an assistant town clerk; and, if in any other state or territory of the United States, before a commissioner residing in such other state or territory appointed by the Governor of Connecticut, or an officer authorized to take the acknowledgment of deeds in such state or territory; and, if in a foreign country, before any ambassador, minister, charge d'affaires, consul, vice-consul, deputy-consul, consul-general, vice-consul-general, deputy-consul-general, consular-agent, vice-consular-agent, commercial agent or vice-commercial agent of the United States, representing or acting as agent of the United States in such foreign country, or before any notary public or justice of the peace, or before any other public officer, in such foreign country, before whom oaths or acknowledgments may be given; but no officer shall have power to take such acknowledgment, except within the territorial limits in which he may perform the duties of his office. The authentication of the signature and qualification of the acknowledging officer on any instrument executed out of this state may conform either to the provisions of chapter 6 or to section 47-7.
+
+History: P.A. 76-436 removed clerk of common pleas court as person before whom acknowledgment may be made in this state, that court having been abolished in the act, effective July 1, 1978; P.A. 79-602 made minor changes in wording but made no substantive change.
+
+See chapter 821a re forms of deeds and mortgages.
+
+*History:* (P.A. 75-309, S. 4; P.A. 76-436, S. 646, 681; P.A. 79-602, S. 2.)
+
+<!-- section us-ct/statutes/47/47-6 -->
+<a name="47-6"></a>
+
+## Conn. Gen. Stat. § 47-6. Witnessing and acknowledgment of deeds of corporations and voluntary associations.
+
+<sub>[us-ct/statutes/47/47-6](#47-6) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-6)</sub>
+
+Conveyances of real estate made to or by any corporation, or the trustees of any voluntary association, may be attested by witnesses interested therein, and may be acknowledged before properly authorized persons who are so interested.
+
+Otherwise before statute. 26 C. 195. Effect of pleading admitting execution of deed of corporation. 74 C. 224.
+
+Cited. 7 CA 601.
+
+*History:* (1949 Rev., S. 7086.)
+
+<!-- section us-ct/statutes/47/47-6a -->
+<a name="47-6a"></a>
+
+## Conn. Gen. Stat. § 47-6a. Foreign business trust authorized to purchase, hold, transmit, make mortgages on, acquire and convey interests in real estate; filing of trust declaration.
+
+<sub>[us-ct/statutes/47/47-6a](#47-6a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-6a)</sub>
+
+A trust with transferable shares organized under the laws of any state, commonly known as a business trust, may purchase, hold or transmit real estate, make mortgages thereon, and acquire and convey any interest therein, in the name of such trust in the same manner as a corporation organized under the laws of this state, provided a true copy of the declaration of such trust, duly certified by the proper official of the state in which it is organized or by the secretary of such trust, shall first be filed in the office of the Secretary of the State of Connecticut.
+
+History: P.A. 79-356 expanded provisions to apply with regard to trusts organized under any state's laws where previously applicable only to trusts organized under laws of Massachusetts.
+
+Cited. 179 C. 246.
+
+Massachusetts business trusts are treated as corporations, and Sec. 33-411(c) and (d) probably apply to them; inapplicable to a Maryland business trust. 32 CS 124.
+
+*History:* (P.A. 73-513; P.A. 79-356, S. 12.)
+
+<!-- section us-ct/statutes/47/47-6b -->
+<a name="47-6b"></a>
+
+## Conn. Gen. Stat. § 47-6b. Conveyances to nonprofit land-holding organizations.
+
+<sub>[us-ct/statutes/47/47-6b](#47-6b) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-6b)</sub>
+
+(a) As used in this section:
+
+(1) “Nonprofit land-holding organization” means a nonprofit corporation incorporated pursuant to chapter 602, or any predecessor statute thereto, having as one of its principal purposes the conservation and preservation of land, including, but not limited to, a land trust; and
+
+(2) “Conservation restriction” has the same meaning as provided in section 47-42a.
+
+(b) Any deed or other instrument of conveyance by which an interest in real property, including, but not limited to, a conservation restriction or easement, is conveyed to a nonprofit land-holding organization on or after October 1, 2004, shall, in addition to other requirements of law, be signed by a duly authorized officer of such nonprofit land-holding organization to indicate acceptance of such interest by the nonprofit land-holding organization.
+
+(c) Any person who conveys any interest in real property to a nonprofit land-holding organization on or after October 1, 2004, by a deed or other instrument of conveyance that is not signed by a duly authorized officer of such nonprofit land-holding organization as required under subsection (b) of this section shall be liable for a civil penalty in the amount of five hundred dollars. Any such conveyance shall be deemed an unfair or deceptive trade practice under subsection (a) of section 42-110b.
+
+*History:* (P.A. 04-114, S. 1.)
+
+<!-- section us-ct/statutes/47/47-7 -->
+<a name="47-7"></a>
+
+## Conn. Gen. Stat. § 47-7. Conveyances and releases executed outside this state. Exception.
+
+<sub>[us-ct/statutes/47/47-7](#47-7) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-7)</sub>
+
+(a) Notwithstanding the provisions of section 1-36, any conveyance of real estate situated in this state, any mortgage or release of mortgage or lien upon any real estate situated in this state, and any power of attorney authorizing another to convey any interest in real estate situated in this state, executed and acknowledged in any other state or territory in conformity with the laws of that state or territory relating to the conveyance of real estate therein situated or of any interest therein or with the laws of this state, is valid.
+
+(b) No county clerk's certificate or other authenticating certificate is required for such conveyance, mortgage, release, lien or power of attorney to be valid, provided the officer taking the acknowledgment indicated thereon the date, if any, on which his current commission expires.
+
+(c) The provisions of this section shall not apply to any conveyance of real estate situated in this state, or any mortgage or release of mortgage or lien upon any real estate situated in this state, executed by a remotely located individual, as defined in section 3-95b, in the conduct of a real estate closing, as defined in section 51-88a.
+
+History: 1965 act specified that conveyance's validity does not depend on whether county clerk's certificate has been affixed “provided the officer taking such acknowledgment shall have indicated thereon the date on which his current commission expires”; 1967 act specified that provisions apply “notwithstanding the provisions of section 1-36” and added reference to “other authenticating” certificates; 1969 act rephrased provision re county clerk's or other certificates; P.A. 79-602 divided section into Subsecs. and restated provisions; P.A. 23-28 added Subsec. (c) re section not applicable to any conveyance, mortgage or release of mortgage or lien executed by remotely located individual concerning real estate situated in this state in the conduct of a real estate closing.
+
+Deed of land in Connecticut executed in another state before a Connecticut commissioner must be executed and acknowledged according to Connecticut law. 26 C. 381. Cited. 81 C. 541. Deed of Connecticut property properly executed and acknowledged under laws of a foreign state, valid in this state even though not in conformity with Connecticut law; effect of statute limited to curing defects in the form or manner of execution or acknowledgment; this section supplements Sec. 47-5, it does not deal with the nature or extent of the estate which the deed purports to convey. 144 C. 629.
+
+*History:* (1949 Rev., S. 7087; February, 1965, P.A. 167; 1967, P.A. 300; 1969, P.A. 10; P.A. 79-602, S. 3; P.A. 23-28, S. 3.)
+
+<!-- section us-ct/statutes/47/47-7a -->
+<a name="47-7a"></a>
+
+## Conn. Gen. Stat. § 47-7a. (Formerly Sec. 47-58a). Rights of aliens re real estate. Validation of real estate transfers to aliens.
+
+<sub>[us-ct/statutes/47/47-7a](#47-7a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-7a)</sub>
+
+(a) Any alien, whether or not resident in the United States, may hold, acquire, lease, inherit and transfer real estate in this state in as full a manner as native-born citizens.
+
+(b) Any transfer of real estate to any such alien prior to October 1, 1985, is validated.
+
+History: Sec. 47-58a transferred to Sec. 47-7a in 1989.
+
+*History:* (P.A. 85-211, S. 1.)
+
+<!-- section us-ct/statutes/47/47-7b -->
+<a name="47-7b"></a>
+
+## Conn. Gen. Stat. § 47-7b. Representation of interests of state when marketability of land titles threatened by claim of Indian tribe.
+
+<sub>[us-ct/statutes/47/47-7b](#47-7b) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-7b)</sub>
+
+The General Assembly finds that the state has a significant interest in the stability and marketability of land titles. The Attorney General may, in his discretion, represent the interests of the state in any lawsuit where the marketability of land titles has been threatened by a claim alleging that the disputed land was originally controlled or owned by an Indian tribe and was unlawfully transferred from that tribe.
+
+History: P.A. 93-389 effective June 28, 1993.
+
+*History:* (P.A. 93-389, S. 3, 7.)
+
+<!-- section us-ct/statutes/47/47-8 -->
+<a name="47-8"></a>
+
+## Conn. Gen. Stat. § 47-8. Release of mortgage or lien in favor of state.
+
+<sub>[us-ct/statutes/47/47-8](#47-8) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-8)</sub>
+
+Any mortgage to, or lien in favor of, the state or its Treasurer may be released by the Treasurer under his hand and official seal.
+
+*History:* (1949 Rev., S. 7088.)
+
+<!-- section us-ct/statutes/47/47-9 -->
+<a name="47-9"></a>
+
+## Conn. Gen. Stat. § 47-9. Deeds of railroad companies.
+
+<sub>[us-ct/statutes/47/47-9](#47-9) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-9)</sub>
+
+Whenever any railroad company makes and executes a deed in fee simple of any lands which that company has derived by purchase, that deed effectually conveys the title to those lands to the absolute use of the grantee.
+
+History: P.A. 79-602 rephrased section but made no substantive change.
+
+*History:* (1949 Rev., S. 7089; P.A. 79-602, S. 9.)
+
+<!-- section us-ct/statutes/47/47-10 -->
+<a name="47-10"></a>
+
+## Conn. Gen. Stat. § 47-10. Conveyance to be recorded. Recorded conveyance not invalid or unenforceable if original documentation converted into digital or electronic form, lost or destroyed.
+
+<sub>[us-ct/statutes/47/47-10](#47-10) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-10)</sub>
+
+(a) No conveyance shall be effectual to hold any land against any other person but the grantor and his heirs, unless recorded on the records of the town in which the land lies. When a conveyance is executed by a power of attorney, the power of attorney shall be recorded with the deed, unless it has already been recorded in the records of the town in which the land lies and reference to the power of attorney is made in the deed.
+
+(b) Any conveyance that is otherwise effective and properly recorded before, on or after October 1, 2002, in accordance with subsection (a) of this section shall not be invalid or unenforceable because the original documentation evidencing such conveyance is converted into digital or electronic form or is lost or destroyed at any time after such recordation.
+
+History: P.A. 79-602 restated provisions but made no substantive change; P.A. 02-66 designated existing provisions as Subsec. (a) and added Subsec. (b) re properly recorded conveyance not invalid or unenforceable if original documentation evidencing conveyance is converted into digital or electronic form or is lost or destroyed.
+
+See Secs. 7-35aa to 7-35gg, inclusive, re Uniform Real Property Electronic Recording Act.
+
+When and how delay to record at length affects title of grantee. K. 72; 1 R. 61, 81, 500; 2 R. 287, 298. When parol evidence admissible to show actual time of recording. 1 R. 81. Rule that deed first recorded obtains priority; how qualified. 2 R. 239, 383; 2 C. 467; 4 C. 575; 8 C. 342; 15 C. 307; 71 C. 100. Action lies against clerk for delivering up deed before recording. 2 R. 85. Bona fide later purchaser without notice of former conveyance by unrecorded deed holds against such former purchaser. Id., 420. Whether a deed releasing an equity of redemption is valid without being recorded. 2 D. 280. Unrecorded deed not good against disseizor. 2 C. 92. What writing is not required to be recorded. Id., 467. What notice of encumbrance the condition of a mortgage deed must give; 4 C. 158; 5 C. 442; 6 C. 37, 116; 7 C. 387; 8 C. 215; 9 C. 286; 12 C. 195; 13 C. 165, 376; 14 C. 77; 15 C. 562; 16 C. 260; 18 C. 257; 19 C. 29; 20 C. 240, 427, 603; 31 C. 74, 488; 46 C. 313; 73 C. 318; 74 C. 198; Id., 405; 76 C. 388; 84 C. 329; 85 C. 46; 91 C. 496; U.S. Supreme Court follows rule of state court. 91 U.S. 452. Return to grantor and cancellation of unrecorded deed does not divest grantee's title. 4 C. 550; 5 C. 262. Covenant of seizin may be broken, although grantee by first recording has secured title. Id. Recording of deed, defective in a statute requisite does not give notice. Id., 468; 8 C. 549; 14 C. 135; 87 C. 369. When unrecorded deed admissible in evidence. 7 C. 291. Action lies for fraudulent withdrawal of deed from clerk's office. 8 C. 342. Mortgage deed recorded after death of mortgagor, good. 11 C. 174. Estate by curtesy cannot be divested by disclaimer duly signed, attested, acknowledged and recorded. 13 C. 83. What record of power of attorney sufficient. 14 C. 32. Burden of proof rests on prior grantee who claims against subsequent deed first recorded. 17 C. 594. When conveyances may be proved by copies of records. 18 C. 311. Deed not recorded until after death of grantor good against a purchaser from his heir at law. 24 C. 211. Deed defective in formal requisite is treated in a court of equity as an executory contract for sale of land. 27 C. 104. What is a reasonable time in which to record deed. 40 C. 85. A mortgage not recorded until after attachment of the mortgaged property, where the delay is unreasonable and unexplained, is not good against the attaching creditor. Id., 214. Placing a deed on record with intent to pass title to grantee makes a legal delivery. 49 C. 570. Party lending on mortgage in good faith is not charged with notice of equities which do not appear of record. 50 C. 46. Question of priority between deed with covenants given before grantor acquired title and deed given, after title acquired, to purchaser in good faith, for value, without notice. Id., 113. Casual knowledge of prior unrecorded mortgage does not charge notice thereof against party taking second mortgage on same land 9 years later. Id., 517. Absolute recorded deed, with separate unrecorded defeasance, making it a mortgage, is invalid against grantor's attaching creditor. 51 C. 446. Provision in railroad company's charter may render unnecessary recording conveyance of its property in land records. 52 C. 274. Grantee not affected by mistake in recording his deed; various points about priority of mortgages. 56 C. 55. Failure to discover record, no defense. 68 C. 305. Notice of building restriction by record. Id., 367. Title of trustee in insolvency takes precedence of prior mortgages unrecorded for two years. 71 C. 358. Priorities between purchaser of land and execution creditor; 70 C. 356; between attaching creditor and purchaser failing to record deed. 71 C. 364; 91 C. 423. What is reasonable time for record, question of fact; 71 C. 95; 91 C. 423; when properly recorded, deed dates back to time of delivery. 76 C. 44; 91 C. 423. Policy of our law is to show title by record; 74 C. 405; 84 C. 329; 85 C. 47; 87 C. 99; 108 C. 24; mortgage; 82 C. 306. Withholding record of mortgage to uphold mortgagor's credit is fraudulent. 74 C. 367. Extent of notice by record. Id., 405; 76 C. 50; 80 C. 329; 102 C. 687. Priority where A, having no title, deeds land to B, then gets title and deeds to C. 76 C. 44. Deed endorsed as recorded after mortgage back, held to precede mortgage. Id., 47. Effect of knowledge of right not appearing of record. 83 C. 581; 87 C. 90; Id., 209. Effect of failure to record separate defeasance. 85 C. 46; 89 C. 444. Creditor's rights where deed or mortgage is not recorded. 85 C. 46; Id., 696. Priority where one purchases after mechanic's lien attaches but before record. 87 C. 316. Unrecorded deed; how far good. 89 C. 35, 45. Recording mortgage of street railway. Id., 63. Only creditor who extends credit on strength of record title can prevail over undisclosed equitable rights of third parties. 91 C. 576. Mortgagee without notice and giving value may foreclose regardless of such equities. Id., 580. That land records would have shown true title is no defense in action for fraudulent misrepresentation as to title. 94 C. 226. Distinction between constructive knowledge from land records as regards character and extent of actual title, and such knowledge in creating personal rights related to title. Id., 225. Recording of a map is inoperative unless clearly referred to in properly recorded deed. 108 C. 541. Cited. 109 C. 438; 113 C. 481. Assignment of a mortgage falls within statute. 121 C. 268. Prior assignee of mortgage who failed to record estopped by conduct; one invoking estoppel must exercise good faith and reasonable diligence. 126 C. 101. Mechanic's lien given priority over purchase money mortgage not recorded until after materials were furnished. 130 C. 367. Cited. 132 C. 554. Lack of actual notice of restrictions cannot aid defendant since they were on record. 138 C. 188. If a deed of real property is given to secure a debt, it must describe the indebtedness with reasonable accuracy to be valid against other encumbrances. 146 C. 523. Cited. 182 C. 1; 207 C. 555; 219 C. 810; 221 C. 77.
+
+Cited. 5 CA 429; 31 CA 696; 33 CA 197; 35 CA 682; 41 CA 754. Section does not indicate that a flaw in the instrument or its recordation would make it inadmissible as evidence; when read together with Sec. 47-5, indicates that only when a natural person attempts to convey property through a power of attorney must the instrument creating the power be filed with the conveyance, or have been previously filed, to have legal effect. 51 CA 733. The dictates of Secs. 49-17 and 49-33 trump those in this section, and therefore a valid assignee of a mortgage note has standing to foreclose irrespective of whether that assignee records the assignment prior to instituting the action. 167 CA 183.
+
+Unless a mortgage is recorded within a reasonable time before the execution of a subsequent mortgage, the latter has priority. 6 CS 97. Reasonable time depends upon the facts in each particular case. 11 CS 407. Cited. 15 CS 466. Quitclaim deed executed in 1936 and recorded in 1948 not good against a judgment lien recorded more than 5 months previously. 16 CS 428.
+
+*History:* (1949 Rev., S. 7091; P.A. 79-602, S. 35; P.A. 02-66, S. 1.)
+
+<!-- section us-ct/statutes/47/47-11 -->
+<a name="47-11"></a>
+
+## Conn. Gen. Stat. § 47-11. County clerk's certificates; recording in full not required.
+
+<sub>[us-ct/statutes/47/47-11](#47-11) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-11)</sub>
+
+When any instrument affecting the title to real estate, executed and acknowledged in another state, has a county clerk's certificate attached to it, attesting to the authority of the officer taking the acknowledgment, the town clerk with whom the instrument is filed for record shall not be required to record the certificate or certificates in full, provided he shall note upon the record thereof with a rubber stamp or otherwise the notation “County Clerk's certificate of authority of officer taking acknowledgment was attached to original instrument.” That notation shall be prima facie evidence of the officer's authority to take the acknowledgment.
+
+History: P.A. 79-602 rephrased provisions but made no substantive change.
+
+*History:* (1949 Rev., S. 7092; P.A. 79-602, S. 42.)
+
+<!-- section us-ct/statutes/47/47-12 -->
+<a name="47-12"></a>
+
+## Conn. Gen. Stat. § 47-12. Change in name or status of owner of real estate.
+
+<sub>[us-ct/statutes/47/47-12](#47-12) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-12)</sub>
+
+Any person, corporation, limited liability company or limited liability partnership owning real estate or having an interest therein whose name has been changed, any corporation which has been merged into or consolidated with another, and any general or limited partnership which has converted to a limited liability company or limited liability partnership, shall, within sixty days after the change, merger, consolidation or conversion file with the town clerk of the town in which the real estate is located a certificate, duly acknowledged, giving the name before and after the change, merger, consolidation or conversion and the town clerk shall record and index the certificate in the land records.
+
+History: P.A. 79-602 restated provisions; P.A. 94-217 made provisions applicable to any limited liability company whose name has been changed and any general or limited partnership which has converted to a limited liability company; P.A. 98-137 made provisions applicable to any limited liability partnership whose name has been changed and any general or limited partnership which has converted to a limited liability partnership, effective July 1, 1998; P.A. 98-219 revised effective date of P.A. 98-137, but without affecting this section.
+
+*History:* (1949 Rev., S. 7093; P.A. 79-602, S. 37; P.A. 94-217, S. 33; P.A. 98-137, S. 54, 62; P.A. 98-219, S. 33, 34.)
+
+<!-- section us-ct/statutes/47/47-12a -->
+<a name="47-12a"></a>
+
+## Conn. Gen. Stat. § 47-12a. Affidavit of facts relating to title or interest in real estate.
+
+<sub>[us-ct/statutes/47/47-12a](#47-12a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-12a)</sub>
+
+(a) An affidavit, which states facts relating to the matters named in subsection (b) of this section and which may affect the title to or any interest in real estate in this state, and which is made by any person having knowledge of the facts or competent to testify concerning them in open court, may be recorded in the land records of the town in which the real estate is situated. If so recorded, and if the affiant is dead or otherwise not available to testify in court, then the affidavit, or a certified copy of it, is admissible as prima facie evidence of the facts stated in it, so far as those facts affect title to real estate in any action involving the title to that real estate or any interest in it.
+
+(b) The affidavits provided for in this section may relate to the following matters: Age, sex, birth, death, capacity, relationship, family history, heirship, names, identity of parties, marital status, possession or adverse possession, adverse use, residence, service in the armed forces, conflicts and ambiguities in description of land in recorded instruments, the happening of any condition or event which may terminate an estate or interest, unlawful restrictive covenants and any other state of facts affecting title to real property.
+
+(c) Every affidavit provided for in this section shall include a description of the land, title to which may be affected by facts stated in the affidavit, and shall state the name of the person appearing by the record to be the owner of the land at the time of the recording of the affidavit. The town clerk shall index the affidavit in the name of that record owner.
+
+History: P.A. 79-602 restated provisions; P.A. 05-288 made a technical change in Subsec. (a), effective July 13, 2005; P.A. 16-194 amended Subsec. (b) by adding “and any other state of facts affecting title to real property” and making a technical change; P.A. 21-173 amended Subsec. (b) by adding “, unlawful restrictive covenants”, effective July 1, 2021.
+
+Cited. 211 C. 36.
+
+Under 2005 revision, town clerk required by law to record affidavit of facts relating to title or interest in real estate on land records. 149 CA 239.
+
+*History:* (1967, P.A. 373, S. 1–3; P.A. 79-602, S. 39; P.A. 05-288, S. 161; P.A. 16-194, S. 2; P.A. 21-173, S. 2.)
+
+<!-- section us-ct/statutes/47/47-12b -->
+<a name="47-12b"></a>
+
+## Conn. Gen. Stat. § 47-12b. Unlawful restrictive covenants void. Affidavit or form re unlawful restrictive covenants.
+
+<sub>[us-ct/statutes/47/47-12b](#47-12b) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-12b)</sub>
+
+(a) For purposes of this section, “unlawful restrictive covenant” means a covenant or other provision in an instrument affecting the title to real property that purports to restrict ownership or occupancy of such real property on the basis of race.
+
+(b) Any unlawful restrictive covenant contained in any instrument affecting title to real property that is recorded in the land records of any municipality shall be void. If an unlawful restrictive covenant is contained in any instrument affecting title to real property that also contains any other covenant or provision that is not an unlawful restrictive covenant, the validity and enforceability of the remaining covenants or provisions, as well as the validity of the recorded instrument itself, shall not be affected by the voiding of the unlawful restrictive covenant.
+
+(c) Any owner of real property who identifies an unlawful restrictive covenant in an instrument recorded on the land records that relates to real property owned by such person may file either an affidavit pursuant to section 47-12a or a form described in subsection (f) of this section, with the town clerk in the municipality where the real property is located, identifying the existence of such unlawful restrictive covenant. Such affidavit or form shall (1) be in the form required by section 47-12a; (2) identify the volume and page of the land records for the instrument or instruments that contain the unlawful restrictive covenant; and (3) state that the affidavit or form is being filed to carry out the provisions of this section. Failure to file such affidavit or form shall not otherwise affect the invalidity of the unlawful restrictive covenant under this section. The town clerk shall record such affidavit or form, and, to the extent practicable, notate the indices to the land records accordingly to reflect the invalidity of the unlawful restrictive covenant. No town clerk may assess any recording fee for the filing of such affidavit or form.
+
+(d) A reference in any recorded instrument affecting title to real property, or in any other document, including, but not limited to, a report, opinion, contract or insurance policy, to covenants, conditions, restrictions or provisions contained in an instrument previously recorded in the land records, shall not constitute a revival, reinstatement or republication of an unlawful restrictive covenant. Any affidavit or other form recorded in connection with this section is not an encumbrance on the real property.
+
+(e) If a person causes an affidavit or a form to be recorded under subsection (c) of this section that is not in fact authorized by this section, the town clerk and the municipality shall not be liable for any damages resulting from the recording of the affidavit or form pursuant to this section. Any liability that may result by a recording that is not authorized in fact by subsection (c) of this section shall be the sole responsibility of the person who caused the affidavit or form to be recorded.
+
+(f) Not later than December 1, 2021, the Office of Policy and Management shall develop a standardized form for the purposes of subsection (c) of this section. The town clerk in each municipality shall (1) make such form available on the Internet web site of the municipality and in the area of the town clerk's office where land records are kept, and (2) post a notice informing the public of the provisions of this section in the area of the town clerk's office where land records are kept.
+
+History: P.A. 21-173 effective July 1, 2021.
+
+*History:* (P.A. 21-173, S. 1.)
+
+<!-- section us-ct/statutes/47/47-13 -->
+<a name="47-13"></a>
+
+## Conn. Gen. Stat. § 47-13. Conveyance of property acquired prior to change of name.
+
+<sub>[us-ct/statutes/47/47-13](#47-13) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-13)</sub>
+
+Any person or corporation who conveys property acquired prior to a change of name shall state in the instrument of conveyance the name under which that person or corporation acquired the property, and the town clerk shall index the record of the instrument in the name under which the property was acquired and in the name under which it was transferred.
+
+History: P.A. 75-343 applied provisions with respect to any person conveying property before changing name where previously applicable to married women who conveyed property before their marriage; P.A. 79-602 applied provisions to corporations and replaced “such” with “that” or “the” where appearing.
+
+Social custom of woman to change name upon marriage, recognized. 30 CS 385.
+
+*History:* (1949 Rev., S. 7094; P.A. 75-343, S. 1, 2; P.A. 79-602, S. 38.)
+
+<!-- section us-ct/statutes/47/47-14 -->
+<a name="47-14"></a>
+
+## Conn. Gen. Stat. § 47-14. Joint tenancy; release or conveyance to other joint tenants.
+
+<sub>[us-ct/statutes/47/47-14](#47-14) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14)</sub>
+
+is repealed.
+
+*History:* (1949 Rev., S. 7095; 1959, P.A. 677, S. 12.)
+
+<!-- section us-ct/statutes/47/47-14a -->
+<a name="47-14a"></a>
+
+## Conn. Gen. Stat. § 47-14a. Joint tenancy in fee simple with survivorship.
+
+<sub>[us-ct/statutes/47/47-14a](#47-14a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14a)</sub>
+
+A conveyance of real estate or any interest therein by deed or will or other instrument of conveyance to two or more natural persons, among whom may be the grantor or grantors, in such form that the conveyance runs unto the grantees or devisees, whether as joint tenants or as tenants in common, and unto the survivor of them, or unto the survivor and survivors of them, and unto the last survivor's heirs and assigns, or in such form that the conveyance runs unto the grantees or devisees for their lives, or their joint lives, with a remainder or other interest limited to the survivor of them and to the last survivor's heirs and assigns, or in such form that the conveyance runs unto the grantees or devisees as joint tenants with right of survivorship, or in such form that the conveyance runs unto two grantees or devisees and to their heirs and assigns as tenants by the entirety, or in such form that the conveyance runs unto the grantees or devisees with the words “as joint tenants” added after their names, creates a joint tenancy in fee simple with right of survivorship added and the tenants holding under any such conveyance shall be known as joint tenants. The interests of the grantees under any such conveyance may be held by them in equal or unequal shares. Where words of inheritance are omitted as to any grantee therein except the survivor, any such conveyance otherwise legally sufficient and appropriate to convey any fee simple title to any grantee or person who becomes entitled thereto pursuant to this section and sections 471-4b to 471-4k, inclusive, by reason of any severance or otherwise, is fully effective to convey the title regardless of the omission.
+
+History: P.A. 79-602 made minor changes in wording but made no substantive change; P.A. 84-70 included conveyance of real estate “in such form that the conveyance runs unto the grantees or devisees with the words ‘as joint tenants’ added after their names”; P.A. 99-8 added provision that interests of grantees may be held in equal or unequal shares.
+
+Mere omission of word “heirs” in grant in deed executed in 1948 held not sufficient to defeat otherwise clearly expressed intent to create fee, nor arbitrarily to reduce it to life estate. 149 C. 137. Joint tenant wife was entitled to exoneration of mortgage made by her husband on property he first owned as sole owner and later transferred to them jointly; his estate was liable for all the mortgage as the debt was incurred solely by the decedent. 158 C. 225. Cited. Id., 229; 204 C. 502.
+
+Cited. 32 CS 227.
+
+Although a 1956 instrument of conveyance contained no reference to the creation of a joint tenancy, it did contain some reference to survivorship; consequently, by virtue of statute, the court will hold that a joint tenancy was created. 3 Conn. Cir. Ct. 664, 668.
+
+*History:* (1959, P.A. 677, S. 1; P.A. 79-602, S. 24; P.A. 84-70; P.A. 99-8.)
+
+<!-- section us-ct/statutes/47/47-14b -->
+<a name="47-14b"></a>
+
+## Conn. Gen. Stat. § 47-14b. Conveyance or encumbrance by joint tenants.
+
+<sub>[us-ct/statutes/47/47-14b](#47-14b) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14b)</sub>
+
+Subject to the provisions of section 47-14e, joint tenants may, by an instrument executed by all of them, convey or encumber the estate they hold or any portion of it or interest in it in the same manner as if they held as tenants in common.
+
+History: P.A. 79-602 rephrased section but made no substantive change.
+
+Cited. 204 C. 502.
+
+*History:* (1959, P.A. 677, S. 2; P.A. 79-602, S. 25.)
+
+<!-- section us-ct/statutes/47/47-14c -->
+<a name="47-14c"></a>
+
+## Conn. Gen. Stat. § 47-14c. Conveyance by less than all joint tenants.
+
+<sub>[us-ct/statutes/47/47-14c](#47-14c) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14c)</sub>
+
+Except as otherwise provided in sections 47-14a to 47-14k, inclusive, a conveyance of any interest or interests in any joint tenancy by less than all of the joint tenants to a person or persons other than one of the remaining joint tenants severs the joint tenancy as to the interest or interests so conveyed and the grantee or grantees thereof shall hold the interest or interests as tenant or tenants in common with the remaining joint tenant or tenants. When there is more than one such remaining joint tenant, the conveyance does not alter the character of the tenancy or its incidents among the remaining joint tenants.
+
+History: P.A. 79-602 changed wording slightly but made no substantive change.
+
+Cited. 177 C. 22; 204 C. 502; 219 C. 36.
+
+*History:* (1959, P.A. 677, S. 3; P.A. 79-602, S. 26.)
+
+<!-- section us-ct/statutes/47/47-14d -->
+<a name="47-14d"></a>
+
+## Conn. Gen. Stat. § 47-14d. Conveyance to one joint tenant by others.
+
+<sub>[us-ct/statutes/47/47-14d](#47-14d) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14d)</sub>
+
+A release or other conveyance by all but one joint tenant to the one remaining joint tenant merges the entire estate in the releasee or grantee. When there is more than one such remaining joint tenant, a release or other conveyance by one or more joint tenants to all the remaining joint tenants makes the releasees or grantees joint tenants not only as to their former interests but also as to the interest or interests so released or conveyed, unless otherwise expressly provided in the release or conveyance. A release or other conveyance by one or more joint tenants to less than all the remaining joint tenants, or to some or all of the remaining joint tenants and a person or persons other than one of them, has the same effect as if the interest or interests so released or conveyed had been first conveyed to a stranger and by him conveyed to the releasees or grantees.
+
+History: P.A. 79-602 rephrased provisions but made no substantive change.
+
+Cited. 204 C. 502.
+
+*History:* (1959, P.A. 677, S. 4; P.A. 79-602, S. 27.)
+
+<!-- section us-ct/statutes/47/47-14e -->
+<a name="47-14e"></a>
+
+## Conn. Gen. Stat. § 47-14e. Mortgage or lease by joint tenants.
+
+<sub>[us-ct/statutes/47/47-14e](#47-14e) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14e)</sub>
+
+A mortgage or lease executed by all of the joint tenants does not sever the joint tenancy but is valid according to its terms against the joint tenants and the survivor or survivors of them. A mortgage or lease executed by less than all of the joint tenants is a severance only to the extent that, upon the death of any joint tenant joining in the mortgage or lease, the mortgage or lease will continue to encumber the interest accruing to the surviving joint tenant or tenants by reason of that death.
+
+History: P.A. 79-602 made minor changes in wording but no substantive changes.
+
+Wife, as joint tenant, had an individual interest in property capable of being leased and could be enjoined from leasing to another party where she had discriminated in refusal to rent to plaintiff under Sec. 53-36a (46a-91). 157 C. 20. Cited. 204 C. 502.
+
+*History:* (1959, P.A. 677, S. 5; P.A. 79-602, S. 28.)
+
+<!-- section us-ct/statutes/47/47-14f -->
+<a name="47-14f"></a>
+
+## Conn. Gen. Stat. § 47-14f. Attachment of or lien on tenant's interest.
+
+<sub>[us-ct/statutes/47/47-14f](#47-14f) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14f)</sub>
+
+During the life of any joint tenant his interest may be attached, made subject to a mechanic's lien, judgment lien or other lien authorized by law, or sold on execution, all in the same manner as if he held his interest as a tenant in common; provided, upon the death of any joint tenant owning that interest, the attachment or lien or execution, unless and until it becomes invalid or unenforceable for some reason other than that death, shall likewise continue valid and enforceable against that interest as and when it accrues to the surviving tenants or tenant by reason of that death, but it shall not otherwise affect the rights or interests of any of the joint tenants, nor prevent any severance from being effected by any appropriate act pertaining to the interest of any of the joint tenants.
+
+History: P.A. 79-602 substituted “the” or “that” for “such” where appearing.
+
+Cited. 204 C. 502.
+
+Since the attachment of the interest of a joint tenant continues after his death, the settlement agreement between the lienor and the surviving tenant was not a “voluntary” assumption of the debt by her vis-a-vis those accommodated by the payment because until the payment was made, her interest would never be free. 3 Conn. Cir. Ct. 664, 668.
+
+*History:* (1959, P.A. 677, S. 6; P.A. 79-602, S. 29.)
+
+<!-- section us-ct/statutes/47/47-14g -->
+<a name="47-14g"></a>
+
+## Conn. Gen. Stat. § 47-14g. Divorce or marriage dissolution of husband and wife joint tenants.
+
+<sub>[us-ct/statutes/47/47-14g](#47-14g) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14g)</sub>
+
+Whenever a husband and wife are joint tenants in the same real estate, either together or in conjunction with others, a divorce or dissolution of the marriage, unless the divorce decree or decree of dissolution otherwise provides, severs their interests and converts them into tenants in common as to each other but not as to any remaining joint tenant or joint tenants. Such severance does not become effective as to any other persons until a certified copy of the decree or abstract of it, indicating the effective date of the divorce or dissolution, has been recorded in the land records of the town where the real estate is located.
+
+History: 1967 act rephrased for clarity and specified that severance is effective “as to any other persons until a certified copy of the decree or abstract thereof, indicating the effective date of such divorce, has been recorded in the land records”, replacing provision whereby severance was effective at the time “such divorce becomes absolute and provision authorizing divorced person or other interested person to file copy of decree in town's land records; P.A. 73-373 added references to dissolution of marriage; P.A. 79-602 rephrased provisions but made no substantive change.
+
+Cited. 178 C. 254; 204 C. 502.
+
+Cited. 28 CA 854; judgment reversed, see 228 C. 85.
+
+Cited. 28 CS 383; 42 CS 36.
+
+*History:* (1959, P.A. 677, S. 7; 1967, P.A. 276; P.A. 73-373, S. 32; P.A. 79-602, S. 30.)
+
+<!-- section us-ct/statutes/47/47-14h -->
+<a name="47-14h"></a>
+
+## Conn. Gen. Stat. § 47-14h. Provisions applicable to joint tenancies with survivorship.
+
+<sub>[us-ct/statutes/47/47-14h](#47-14h) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14h)</sub>
+
+All provisions of existing statutes applicable to joint tenancies are applicable to joint tenancies with right of survivorship.
+
+History: P.A. 79-602 substituted “are” for “shall be”.
+
+Cited. 204 C. 502; 224 C. 219.
+
+Cited. 29 CS 465.
+
+*History:* (1959, P.A. 677, S. 8; P.A. 79-602, S. 31.)
+
+<!-- section us-ct/statutes/47/47-14i -->
+<a name="47-14i"></a>
+
+## Conn. Gen. Stat. § 47-14i. Effect of death on contract by tenant to convey interest.
+
+<sub>[us-ct/statutes/47/47-14i](#47-14i) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14i)</sub>
+
+When any joint tenant enters into an enforceable contract to convey his interest, or a portion of his interest, severally or in conjunction with other joint tenants, and dies before the performance of the contract, such contract, to the extent that it would have been enforceable against the deceased joint tenant had he lived, shall be enforceable in rem against the interests accruing to the surviving joint tenant or joint tenants by reason of the death.
+
+History: P.A. 79-602 made minor changes in wording.
+
+Cited. 204 C. 502.
+
+*History:* (1959, P.A. 677, S. 9; P.A. 79-602, S. 32.)
+
+<!-- section us-ct/statutes/47/47-14j -->
+<a name="47-14j"></a>
+
+## Conn. Gen. Stat. § 47-14j. Conveyance to effect change in interests among tenants.
+
+<sub>[us-ct/statutes/47/47-14j](#47-14j) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14j)</sub>
+
+Any change in the nature of the interests held by joint tenants which could be effected by a conveyance or conveyances to a stranger may be effected by an instrument executed with the formalities required for deeds by the joint tenant or tenants whose interests are involved. That instrument shall not be effective until it has been recorded on the land records of the town in which the real estate is located.
+
+History: P.A. 79-602 rephrased provisions but made no substantive change.
+
+Cited. 204 C. 502.
+
+*History:* (1959, P.A. 677, S. 10; P.A. 79-602, S. 33.)
+
+<!-- section us-ct/statutes/47/47-14k -->
+<a name="47-14k"></a>
+
+## Conn. Gen. Stat. § 47-14k. Applicability of statutes.
+
+<sub>[us-ct/statutes/47/47-14k](#47-14k) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-14k)</sub>
+
+The provisions of sections 47-14a to 47-14j, inclusive, apply to any conveyance or devise creating a joint tenancy in the manner provided in section 47-14a made prior to and existing on June 29, 1959, except to the extent that the effect of the conveyance or devise after that date is determined by a court of competent jurisdiction in an action requiring that determination and a lis pendens notice of the action and the purpose of it has been recorded within one year after that date in the land records of the town where the real estate concerned is located or, in the absence of such lis pendens, a certified copy of the judgment has been so recorded within said period of one year; unless a person claims those sections do not apply to the conveyance or devise and, within one year after June 29, 1959, records a notice defining his contrary claim in the land records of the town where the land affected by those sections is located.
+
+History: 1963 act restated provisions for clarity, substituting conveyance or devise “creating a joint tenancy in the manner provided in section 47-14a” for conveyance or devise “within their terms”, i.e. terms of Secs. 47-14a to 47-14j; P.A. 79-602 made minor changes in wording.
+
+Cited. 204 C. 502.
+
+Assent to the applicability of Secs. 47-14a through 47-14j is presumed if the grantees do not take steps to indicate a contrary intent within a year of the effective date of the statute. 3 Conn. Cir. Ct. 664, 667.
+
+*History:* (1959, P.A. 677, S. 11; 1963, P.A. 637, S. 1; P.A. 79-602, S. 34.)
+
+<!-- section us-ct/statutes/47/47-15 -->
+<a name="47-15"></a>
+
+## Conn. Gen. Stat. § 47-15. Certificate of taking land by appraisal to be recorded.
+
+<sub>[us-ct/statutes/47/47-15](#47-15) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-15)</sub>
+
+When any land or interest therein, incorporeal hereditament or right to the use of water is taken by appraisal under proceedings on application or petition to any judge or court therefor, the applicant or petitioner shall, within thirty days after the appraisers have made their report or, if such report is made to a court, within thirty days after its final acceptance, file for record, in the town clerk's office of the town or towns in which such land or interest is situated, a certificate describing the land or interest, signed by the applicant or his attorney, which certificate shall be recorded by the town clerk in the land records of the town.
+
+History: P.A. 79-602 substituted “the” for “such”.
+
+*History:* (1949 Rev., S. 7098; P.A. 79-602, S. 41.)
+
+<!-- section us-ct/statutes/47/47-16 -->
+<a name="47-16"></a>
+
+## Conn. Gen. Stat. § 47-16. Lost deed of land in two or more towns, copy recorded.
+
+<sub>[us-ct/statutes/47/47-16](#47-16) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-16)</sub>
+
+When any conveyance of land, situated in two or more towns, has been lost after being recorded in one or more of such towns, a certified copy of the record thereof may be recorded in the other towns; and, when so recorded, shall have the same effect as a record of the original instrument.
+
+Cited. 228 C. 795; 237 C. 613.
+
+*History:* (1949 Rev., S. 7099.)
+
+<!-- section us-ct/statutes/47/47-16a -->
+<a name="47-16a"></a>
+
+## Conn. Gen. Stat. § 47-16a. Recording of certified copy of deed or other instrument recorded in land records of another town.
+
+<sub>[us-ct/statutes/47/47-16a](#47-16a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-16a)</sub>
+
+The town clerk of any town shall accept for recording any certified copy of a deed or other instrument affecting real property located in such town and recorded in the land records of another town, provided such copy is certified by the town clerk of the other town to be a true copy of the original deed or other instrument recorded in such other town. When such certified copy is so recorded, it shall have the same effect as a record of the original deed or other instrument.
+
+*History:* (P.A. 04-132, S. 1.)
+
+<!-- section us-ct/statutes/47/47-17 -->
+<a name="47-17"></a>
+
+## Conn. Gen. Stat. § 47-17. Records of documents as notice of equitable rights.
+
+<sub>[us-ct/statutes/47/47-17](#47-17) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-17)</sub>
+
+An unacknowledged deed, and any instrument intended as a conveyance of land, but which by reason of a formal defect operates only as a conveyance of an equitable interest in such land, and any contract for the conveyance of land, or of any interest therein, and any instrument by which an equitable interest in land is created, in which such land is particularly described, may be recorded in the records of the town in which such land is situated; and such record shall be notice to all the world of the equitable interest thus created.
+
+Unacknowledged lease for 15 years admissible to show that party was in possession claiming title. 1 D. 17. Recording of deed, defective in statute requisite, is not notice of its existence to third persons. 8 C. 549; 14 C. 135; 87 C. 369. Does not apply to personal property included in defectively witnessed mortgage of real estate. 102 C. 687. A claimed attorney's lien did not constitute “notice” under statute. 123 C. 374. Trust indenture held not a cloud on title. 125 C. 692.
+
+Cited. 26 CA 203.
+
+Essence of attorney's lien. 4 CS 505. A deed purporting to convey property is under a claim and color of right and equivalent to ouster of other claimants as to whom the grantor thereafter holds adversely. 15 CS 467.
+
+*History:* (1949 Rev., S. 7100.)
+
+<!-- section us-ct/statutes/47/47-17a -->
+<a name="47-17a"></a>
+
+## Conn. Gen. Stat. § 47-17a. Private transfer fees.
+
+<sub>[us-ct/statutes/47/47-17a](#47-17a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-17a)</sub>
+
+(a) As used in this section:
+
+(1) “Person” means an individual, corporation, limited liability company, partnership, association, trustee or other entity capable of holding an interest in real property or any combination thereof.
+
+(2) (A) “Private transfer fee” means a fee or charge payable (i) upon the conveyance and subsequent conveyance of an interest in real property located in this state, or (ii) for the right to make or accept such conveyance;
+
+(B) “Private transfer fee” does not include:
+
+(i) Any consideration payable by a grantee to a grantor for the conveyance of an interest in real property located in this state, including any subsequent consideration payable by such grantee for such real property based on subsequent appreciation, development or sale of such real property, provided such subsequent consideration is payable on a one-time basis and the obligation to pay such consideration does not bind successors in title to such real property. For purposes of this subparagraph, “real property” includes a mineral estate, as defined in section 47-33o;
+
+(ii) Any commission payable to a real estate broker or a real estate salesperson for the sale of real property located in this state pursuant to a contract or agreement between such broker or salesperson and a grantee or grantor, including any subsequent commission payable by such grantee or grantor for such real property based on subsequent appreciation, development or sale of such real property;
+
+(iii) Any interest, fee, charge or other amount payable by a borrower to a lender pursuant to a loan secured by a mortgage against real property located in this state, including any fee payable to such lender for consenting to an assumption of such loan or conveyance of such real property subject to such mortgage, any fee or charge payable to such lender for an estoppel letter or certificate issued by such lender, and any shared appreciation interest, profit participation or other consideration payable to the lender in connection with such loan;
+
+(iv) Any rent, reimbursement, fee, charge or other amount payable by a lessee to a lessor, including any fee or charge payable to such lessor for consenting to an assignment, sublease or encumbrance of a rental agreement or lease;
+
+(v) Any consideration payable to the holder of an option to purchase an interest in real property or the holder of a right of first refusal or first offer to purchase an interest in real property located in this state, for such holder's waiver, release or nonexercise of such option or right;
+
+(vi) Any tax, assessment, fine, fee, charge or other amount payable to or imposed by a governmental entity;
+
+(vii) Any dues, assessment, fine, contribution, fee, charge or other amount payable to an association or a unit owners' association of a common interest community as defined by chapter 828, pursuant to any declaration, covenant, law, association bylaw, association rule or association regulation, including a fee or charge payable to such association for an estoppel letter or certificate issued by such association or its authorized agent;
+
+(viii) Any dues, assessment, fine, contribution, fee, charge or other amount imposed by a declaration or covenant encumbering a municipality or a county or any combination thereof or a neighborhood or other area, irrespective of boundaries or political subdivision, in this state, and payable solely to an organization that is tax exempt pursuant to 26 USC 501(c) for the purpose of supporting cultural, educational, charitable, recreational, environmental, conservation or other similar activities that benefit such municipality, county, neighborhood or other area; or
+
+(ix) Any dues, assessment, contribution, fee, charge or other amount payable for the purchase or transfer of a club membership related to real property located in this state.
+
+(3) “Private transfer fee obligation” means an obligation arising under a declaration or a covenant recorded against the title to real property located in this state or under any contractual agreement or promise, whether or not recorded, that requires or purports to require the payment of a private transfer fee upon a conveyance or a subsequent conveyance of an interest in such real property.
+
+(b) On and after June 24, 2013, no person shall impose a private transfer fee obligation. Any such obligation imposed on and after said date and any agreement that violates the provisions of this subsection shall be void and unenforceable. Any person aggrieved by the imposition of a private transfer fee in violation of this subsection may bring a civil action for damages in the Superior Court.
+
+(c) Each contract offered or entered into on or after June 24, 2013, for the sale of real property located in this state that is encumbered by a private transfer fee obligation imposed prior to June 24, 2013, shall include a provision disclosing the existence of such obligation, a description of such obligation and a statement that private transfer fee obligations are subject to the provisions of this section. Any such contract that violates the provisions of this subsection shall be void and unenforceable and no purchaser under such contract shall be liable to the seller for damages under such contract. A purchaser under a contract that is void and unenforceable under this subsection shall be entitled to the return of all deposits made by such purchaser in connection with the sale of such real property.
+
+(d) (1) For each private transfer fee obligation imposed prior to June 24, 2013, the person to which such fee was or is paid shall record against the title of such real property, prior to December 31, 2013, in the land records of the town within which such real property is located, a separate document entitled, in not less than fourteen-point bold type, “Notice of Private Transfer Fee Obligation” that includes the following information:
+
+(A) The dollar amount of such fee if such fee is a flat amount, the percentage of the sales price that constitutes the amount of such fee or such other method by which such fee is calculated;
+
+(B) If such real property is residential, actual dollar-cost examples of such fee for a home priced at two hundred fifty thousand dollars, five hundred thousand dollars and seven hundred fifty thousand dollars;
+
+(C) The date or circumstances under which such obligation expires, if any;
+
+(D) The purpose for which the funds from such fee will be used;
+
+(E) The name of the person to which such fee was or is paid and the specific contact information for where such fee was or is sent;
+
+(F) The acknowledged signature of the person to which such fee was or is paid; and
+
+(G) The legal description of such real property encumbered by such obligation.
+
+(2) The person to which such fee was or is paid may file an amendment to the notice of changes to the contact information for such person, provided such amendment includes the recording information of the notice and the legal description of such real property encumbered by such obligation.
+
+(e) (1) Real property located in this state that is encumbered by a private transfer fee obligation may become unencumbered by such obligation if:
+
+(A) The person to which such fee was or is paid fails to comply with all the requirements of subdivision (1) of subsection (d) of this section prior to December 31, 2013; or
+
+(B) A grantor of such real property requests in writing, to the person to which the private transfer fee was or is paid and the address shown in the contact information of the notice required under subdivision (1) of subsection (d) of this section, a statement showing the private transfer fee amount that is payable upon the conveyance of such real property and such person fails to provide such statement in writing within thirty days of the date of the grantor's written request.
+
+(2) In such event, a grantor of such real property shall:
+
+(A) Record an affidavit conforming to the requirements of section 47-12a in the land records of the town within which such real property is located; and
+
+(B) Upon the filing of such affidavit, not be subject to such obligation. Such grantor may thereafter convey such real property without paying the private transfer fee and such real property shall thereafter be conveyed free and clear of such obligation and fee.
+
+(3) When an affidavit has been recorded as set forth in subdivision (2) of this subsection, it shall be admissible as prima facie evidence that (A) the grantor sent a written request to the person to whom the private transfer fee was or is paid for a statement showing the private transfer fee amount that is payable upon the conveyance of such real property, and (B) such person failed to provide such statement in writing within thirty days of the date of the grantor's written request.
+
+History: P.A. 13-229 effective June 24, 2013; P.A. 14-215 amended Subsec. (a)(2)(B)(vii) by changing “organized under” to “of a common interest community as defined by”.
+
+*History:* (P.A. 13-229, S. 1; P.A. 14-215, S. 6.)
+
+<!-- section us-ct/statutes/47/47-18 -->
+<a name="47-18"></a>
+
+## Conn. Gen. Stat. § 47-18. Ownership of historic memorials.
+
+<sub>[us-ct/statutes/47/47-18](#47-18) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-18)</sub>
+
+The title and ownership of all memorials, tablets and markers, designating any historic place, or in commemoration of any historic event, whether upon public or private buildings, in public parks or cemeteries or upon private grounds, shall be vested in perpetuity in the society or association erecting or placing the same.
+
+*History:* (1949 Rev., S. 7101.)
+
+<!-- section us-ct/statutes/47/47-18a -->
+<a name="47-18a"></a>
+
+## Conn. Gen. Stat. § 47-18a. Notice of listing of historic structure on National Register of Historic Places.
+
+<sub>[us-ct/statutes/47/47-18a](#47-18a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-18a)</sub>
+
+The record owner of any historic structure or landmark in this state which is listed or under consideration for listing on the National Register of Historic Places or is part of a district listed or under consideration for listing on said National Register, shall cause notice of such listing or consideration for listing upon the land records of the town in which such structure or landmark is located.
+
+*History:* (P.A. 82-367, S. 2.)
+
+<!-- section us-ct/statutes/47/47-19 -->
+<a name="47-19"></a>
+
+## Conn. Gen. Stat. § 47-19. Leases for more than one year.
+
+<sub>[us-ct/statutes/47/47-19](#47-19) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-19)</sub>
+
+No lease of any building, land or tenement, for life or for any term exceeding one year or which provides for the renewal thereof or an option to purchase such building, land or tenement, shall be effectual against any persons other than the lessor and lessee and their respective heirs, successors, administrators and executors, unless it is in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land, provided a notice of lease in writing, executed, attested, acknowledged and recorded in the same manner as a deed of land and containing (1) the names and addresses, if any are set forth in the lease, of the parties to the lease, (2) a reference to the lease, with its date of execution, (3) the term of the lease with the date of commencement and the date of termination of such term, (4) a description of the property contained in the lease, (5) a notation if a right of extension or renewal is exercisable, (6) if there is an option to purchase, a notation of the date by which such option must be exercised and (7) a reference to a place where the lease is to be on file shall be sufficient.
+
+History: 1959 act added proviso re sufficiency of lease notice; 1961 act broadened provision re effectual lease to include reference to “lessee”, “successors, administrators and executors”; 1965 act required, for sufficiency of notice of lease, inclusion of addresses of parties to lease, reference to lease with date of execution, dates of commencement and termination of lease term, notation if extension or renewal right may be exercised and if there is a purchase option, notation of deadline for exercising the option.
+
+A writing granting liberty to flow lands for a certain time is a lease within statute. 1 R. 318. When unacknowledged lease admissible in evidence. 1 D. 17; 7 C. 420. Unacknowledged lease for more than 1 year, good for 1 year; such lease not void, but voidable by third party, as lease for more than 1 year. 21 C. 168. Unrecorded lease good to convey an interest against a cotenant. 25 C. 137. Under statute, a lease effectual against the lessor is equally so against the lessee. 46 C. 92. Lease not sealed or acknowledged good between the parties. 47 C. 33. Effect of unrecorded lease. 80 C. 15; Id., 453. Oral lease not to be performed within a year is within statute of frauds. 80 C. 263; Id., 503; 82 C. 413; 86 C. 32. Validating acts inoperative on unrecorded lease for more than 1 year; likewise where recording is after judgment in summary process. 104 C. 295. Subsequent purchaser charged with notice of instrument separate from lease. 113 C. 476. Court properly concluded that defendant was bona fide purchaser. 134 C. 349. Cited. 147 C. 411. Plaintiff had notice of defendant's prior unrecorded lease, hence restrictive covenant in plaintiff's subsequent lease is not enforceable against defendant; an unrecorded lease is not void but voidable by persons protected under statute. 167 C. 294.
+
+Cited. 19 CA 471; 33 CA 197; 42 CA 426.
+
+Lease signed by lessor only is none the less executed in compliance with section. 6 CS 451. Unrecorded lease valid against lessee as well as lessor. 12 CS 55. Cited. 22 CS 452.
+
+*History:* (1949 Rev., S. 7102; 1959, P.A. 173; 1961, P.A. 205; February, 1965, P.A. 402.)
+
+<!-- section us-ct/statutes/47/47-20 -->
+<a name="47-20"></a>
+
+## Conn. Gen. Stat. § 47-20. Use of word “trustee” or “agent” in an instrument affecting real estate.
+
+<sub>[us-ct/statutes/47/47-20](#47-20) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-20)</sub>
+
+The word “trustee” or “agent”, or the words “as trustee”, or words of similar meaning, following the name of the grantee in a duly executed and recorded instrument which conveys, transfers or assigns real estate or any interest therein, with or without the name of a cestui que trust or principal appearing and without any other language expressly limiting the powers, interest or estate of the grantee, do not, in the absence of a separate duly executed and recorded instrument defining the powers of the grantee, affect the right of the grantee to sell, mortgage or otherwise dispose of the real estate or interest therein in the same manner as if those words had not been used. No person to whom such real estate or interest therein has been transferred or mortgaged by such grantee is liable for the claim of any undisclosed beneficiary or principal or for the application of any money which may have been paid by such person therefor.
+
+History: 1969 act added references to “agent” and “mortgage” action; P.A. 79-602 restated provisions but made no substantive changes.
+
+Use of term “trustee” held to be a nullity. 147 C. 451. Section protects only the interests of third parties who obtain property by means of conveyance from a grantor who had received that property as trustee in the first instance and does not apply where conveyance to third-party grantee did not occur. 324 C. 277.
+
+*History:* (1949 Rev., S. 7103; 1969, P.A. 6; P.A. 79-602, S. 8.)
+
+<!-- section us-ct/statutes/47/47-21 -->
+<a name="47-21"></a>
+
+## Conn. Gen. Stat. § 47-21. Deeds of land by persons ousted of possession, void.
+
+<sub>[us-ct/statutes/47/47-21](#47-21) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-21)</sub>
+
+Any conveyance or lease, for any term, of any building, land or tenement, of which the grantor or lessor is ousted by the entry and possession of another, unless made to the person in actual possession, shall be void.
+
+Section does not extend to the state. K. 221. Conveyance prohibited by statute is void. 1 R. 100; Id., 199; Id., 402; 2 D. 151. Possession of mortgagee not adverse. 2 R. 499. What evidence is admissible. Id., 121. Reconveyance of mortgage to mortgagor, both out of possession, not within statute; whether conveyance of incorporeal hereditament falls within statute. 4 D. 234. Mortgage not an alienation so as to make the parties liable. 4 C. 421. When a deed releasing title by execution is void under statute. Id., 575. Landlord is not ousted by possession of tenant; grantee of corporation may be liable. 9 C. 421. Conveyance may be void in part and valid in part under statute. 13 C. 75; 14 C. 104; 109 C. 693. Owner of the soil of a highway may be disseized thereof, subject to the public easement. 19 C. 182. Quitclaim deed is such an alienation. Id., 471; 20 C. 262. Actual possession by any one as owner is sufficient ouster of another. Id. Receipt of rents and profits of land insufficient to prove an ouster of the holder of the legal title. 36 C. 345. Tenant of land under agreement to purchase may, after performing his contract, deny title of vendor, and thereafter his holding will be adverse. 38 C. 262. Quitclaim by ousted mortgagee to third party conveys an equitable, but no legal, title. 40 C. 90. A conveyance by an ousted grantor, made to a party to whom grantor, before ouster, had contracted to convey it, is not within statute. 50 C. 46. Ouster which will render grantor's deed void under section is the same which is required to establish adverse possession. 69 C. 28; 71 C. 574; 74 C. 523; 81 C. 133; 102 C. 56; 103 C. 335; 104 C. 288; 112 C. 6; Id., 125. Existence of way not an ouster; 69 C. 163; nor is building jutting over land; 75 C. 662; 87 C. 31; nor is possession of life tenant ouster of remainderman; 76 C. 594; 77 C. 407. Effect of ouster. 81 C. 551. Grantor, or grantee in grantor's name, may sue for possession of lands from which grantor was ousted. 93 C. 115. Cited. 120 C. 16; 134 C. 342. Ouster which will make deed void is same which is required to establish adverse possession. 135 C. 691. Cited. 137 C. 42. Possession necessary to constitute an ouster under section must be of the type which would ripen into a title by adverse possession if it were continued long enough. 147 C. 689. In action to quiet title under Sec. 47-31, if defendant had been deeded land which plaintiffs occupied, judgment should declare deed to defendant void. 155 C. 327. Possession necessary to constitute an ouster under section is possession that would, if continued for the requisite period, ripen into title by adverse possession. 165 C. 457.
+
+Cited. 1 CA 481; 37 CA 153. Possession necessary to constitute ouster is possession that would ripen into a title by adverse possession if continued for the requisite period. 48 CA 436.
+
+Cited. 3 CS 49; 4 CS 34; 5 CS 477. Defendant's deed from his immediate predecessor in title, delivered more than 15 years after plaintiff's adverse possession began, was unavailing to convey the land in dispute since such predecessor was then out of possession. 6 CS 20. Purpose is to codify the common-law rule against champerty and maintenance; executor's deed issued by order of Probate Court is not within its scope. 34 CS 31.
+
+*History:* (1949 Rev., S. 7105.)
+
+<!-- section us-ct/statutes/47/47-22 -->
+<a name="47-22"></a>
+
+## Conn. Gen. Stat. § 47-22
+
+<sub>[us-ct/statutes/47/47-22](#47-22) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-22)</sub>
+
+Transferred to Chapter 830, Sec. 47a-3d.
+
+<!-- section us-ct/statutes/47/47-23 -->
+<a name="47-23"></a>
+
+## Conn. Gen. Stat. § 47-23. Termination of parol leases for nonpayment of rent.
+
+<sub>[us-ct/statutes/47/47-23](#47-23) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-23)</sub>
+
+is repealed.
+
+*History:* (1949 Rev., S. 7107; P.A. 76-95, S. 26, 27; 76-435, S. 75, 82.)
+
+<!-- section us-ct/statutes/47/47-23a -->
+<a name="47-23a"></a>
+
+## Conn. Gen. Stat. § 47-23a
+
+<sub>[us-ct/statutes/47/47-23a](#47-23a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-23a)</sub>
+
+Transferred to Chapter 831, Sec. 47a-22.
+
+<!-- section us-ct/statutes/47/47-23b-to-47-23f-47-24 -->
+<a name="47-23b-to-47-23f-47-24"></a>
+
+## Conn. Gen. Stat. § 47-23b to 47-23f 47-24. Secs. 47-23b to 47-23f, 47-24. Security deposit refunds. Tenant not liable for rent while premises are untenantable.
+
+<sub>[us-ct/statutes/47/47-23b-to-47-23f-47-24](#47-23b-to-47-23f-47-24) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#secs_47-23b_to_47-23f_47-24)</sub>
+
+Sections 47-23b to 47-23f, inclusive, and 47-24 are repealed.
+
+*History:* (1949, Rev., S. 7108; P.A. 75-614, S. 1–5; P.A. 76-95, S. 26, 27; 76-435, S. 75, 82.)
+
+<!-- section us-ct/statutes/47/47-24a -->
+<a name="47-24a"></a>
+
+## Conn. Gen. Stat. § 47-24a
+
+<sub>[us-ct/statutes/47/47-24a](#47-24a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-24a)</sub>
+
+Transferred to Chapter 830, Sec. 47a-5.
+
+<!-- section us-ct/statutes/47/47-24b -->
+<a name="47-24b"></a>
+
+## Conn. Gen. Stat. § 47-24b. Covenant that leased property is fit for habitation.
+
+<sub>[us-ct/statutes/47/47-24b](#47-24b) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-24b)</sub>
+
+is repealed.
+
+*History:* (1969, P.A. 390; P.A. 76-95, S. 26, 27; 76-435, S. 75, 82.)
+
+<!-- section us-ct/statutes/47/47-24c -->
+<a name="47-24c"></a>
+
+## Conn. Gen. Stat. § 47-24c
+
+<sub>[us-ct/statutes/47/47-24c](#47-24c) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-24c)</sub>
+
+Transferred to Chapter 830, Sec. 47a-8.
+
+<!-- section us-ct/statutes/47/47-24d -->
+<a name="47-24d"></a>
+
+## Conn. Gen. Stat. § 47-24d. Tenant's waiver of rights, when valid.
+
+<sub>[us-ct/statutes/47/47-24d](#47-24d) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-24d)</sub>
+
+is repealed.
+
+*History:* (P.A. 73-238; P.A. 76-95, S. 26, 27; 76-435, S. 75, 82.)
+
+<!-- section us-ct/statutes/47/47-25 -->
+<a name="47-25"></a>
+
+## Conn. Gen. Stat. § 47-25. Right to light not gained by adverse possession.
+
+<sub>[us-ct/statutes/47/47-25](#47-25) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-25)</sub>
+
+No occupant of real estate may acquire, by adverse occupation, the right to keep, sustain or enjoy any window or light, so as to prevent the owner of adjoining premises from erecting and maintaining any building thereon.
+
+History: P.A. 79-602 substituted “may” for “shall”.
+
+When grant of light or air will be implied. 62 C. 383; 79 C. 401; 80 C. 497. Abutter on street has right to light, air and view from space over highway. 104 C. 619. Cited. 208 C. 256.
+
+*History:* (1949 Rev., S. 7109; P.A. 79-602, S. 55.)
+
+<!-- section us-ct/statutes/47/47-26 -->
+<a name="47-26"></a>
+
+## Conn. Gen. Stat. § 47-26. No right to railroad, railway or canal land by adverse possession.
+
+<sub>[us-ct/statutes/47/47-26](#47-26) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-26)</sub>
+
+If the owner or occupant of any land adjoining any railroad or canal has, since June 10, 1831, taken into his enclosure any part of the land belonging to such railroad or canal, as located and established, or since that time has erected any building upon any such land; or, if any person takes into his enclosure any part of land belonging to a railway company within the limits of which such company has located an electric railway, or erects any building upon any part of such land, no adverse possession of the land so enclosed or built upon shall confer any title thereto.
+
+Railroad may abandon right-of-way. 86 C. 275; 88 C. 515.
+
+*History:* (1949 Rev., S. 7110.)
+
+<!-- section us-ct/statutes/47/47-27 -->
+<a name="47-27"></a>
+
+## Conn. Gen. Stat. § 47-27. Title by adverse possession by or against railroad or street railway corporation, against nonprofit land-holding organization or against investor-owned water company.
+
+<sub>[us-ct/statutes/47/47-27](#47-27) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-27)</sub>
+
+(a) No length of possession, use or occupancy of land belonging to a railroad or street railway corporation and used for its corporate purposes shall create or continue any right in or to such land. No length of possession, use or occupancy by a railroad or street railway corporation of land belonging to another shall create or continue any right in or to such land.
+
+(b) No length of possession, use or occupancy of land belonging to a nonprofit land-holding organization or of land subject to a conservation restriction, as defined in section 47-42a, held by a nonprofit land-holding organization shall create or continue any right in or to such land. As used in this subsection, “nonprofit land-holding organization” means a nonprofit corporation incorporated pursuant to chapter 602 or any predecessor statute thereto, having as one of its principal purposes the conservation and preservation of land.
+
+(c) No length of possession, use or occupancy of land classified as class I or class II land under section 25-37c and belonging to an investor-owned water company shall create or continue any right in or to such land. The provisions of this subsection shall not affect any right in or to such land acquired by length of possession, use or occupancy pursuant to law prior to October 1, 2002. As used in this subsection, “water company” has the same meaning as provided in section 16-1.
+
+History: P.A. 99-64 designated existing provisions as Subsec. (a) and added new Subsec. (b) re title by or against a nonprofit land-holding corporation, effective May 27, 1999; P.A. 02-66 made technical changes in Subsecs. (a) and (b) and added Subsec. (c) re adverse possession of class I or II land belonging to an investor-owned water company; P.A. 15-211 amended Subsec. (b) by adding provision re land subject to conservation restriction held by nonprofit land-holding organization.
+
+Cited. 154 C. 674.
+
+Section serves as a toll on time period necessary for creation and perfection of a prescriptive easement re disputed parcel while land is being used for defendant's corporate purposes. 48 CA 251.
+
+Cited. 14 CS 142; 17 CS 305. During the use of disputed parcel by defendant railway for corporate purposes, the time period under Sec. 47-37 (uninterrupted use for 15 years) does not run. 45 CS 251.
+
+*History:* (1949 Rev., S. 7111; P.A. 99-64, S. 1, 2; P.A. 02-66, S. 3; P.A. 15-211, S. 30.)
+
+<!-- section us-ct/statutes/47/47-28 -->
+<a name="47-28"></a>
+
+## Conn. Gen. Stat. § 47-28. Admissibility of award of arbitrators as evidence.
+
+<sub>[us-ct/statutes/47/47-28](#47-28) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-28)</sub>
+
+No award of arbitrators, made since May 20, 1841, purporting to decide the title to real estate, shall be admissible as evidence thereof, unless the submission of the parties to such arbitration is executed, attested and acknowledged as deeds of lands, nor unless such award is in writing and under the hands and seals of the arbitrators; and such submission and award shall not be effectual against any persons but the parties to the same and their heirs, unless recorded by the town clerk of the town where such estate is situated.
+
+If submission is not executed as provided in section, award cannot pass title. 32 C. 115. Relocation of old boundary not within section. 87 C. 684. Cited. 181 C. 449. Parties' failure to comply with requirements of section by recording their agreement to arbitrate land dispute and subsequent arbitration award in town clerk's office did not deprive arbitrator and trial court of subject matter jurisdiction over case; terms of section are not jurisdictional in nature as between parties to the initial dispute, and failure to record or follow directives of Sec. 47-5 affects the award only as it relates to third parties. 276 C. 599.
+
+*History:* (1949 Rev., S. 7117.)
+
+<!-- section us-ct/statutes/47/47-29 -->
+<a name="47-29"></a>
+
+## Conn. Gen. Stat. § 47-29. Right of entry on land by assignee of reversion.
+
+<sub>[us-ct/statutes/47/47-29](#47-29) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-29)</sub>
+
+When, after an estate in real estate has been created by grant or devise upon express condition, the reversion, before breach of the condition, becomes vested in any person other than the grantor or his heirs, that person shall, on breach of the condition, have the same right of entry upon the real estate and the same remedy for the breach, by entry, suit or otherwise, as the original grantor or those who legally represent him would have, if still owning the reversion.
+
+History: P.A. 79-602 substituted “the” or “that” for “such” where appearing.
+
+A right of entry for condition broken was not assignable at common law; 31 C. 478; but is now by virtue of section. 54 C. 62; 110 C. 270. Breach of condition may require reentry to revest title. 74 C. 636. Grantee of estate can avail himself only of breaches subsequent to conveyance to him. 76 C. 594. Grantee has no further rights than grantor. 84 C. 512. Deed construed to convey entire interest of grantor, including possibility of reverter. 110 C. 267.
+
+*History:* (1949 Rev., S. 7118; P.A. 79-602, S. 7.)
+
+<!-- section us-ct/statutes/47/47-30 -->
+<a name="47-30"></a>
+
+## Conn. Gen. Stat. § 47-30. Ejectment. Set-off of defendant's improvements.
+
+<sub>[us-ct/statutes/47/47-30](#47-30) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-30)</sub>
+
+Final judgment shall not be rendered, in any action to recover the possession of land, against any defendant who has, in good faith, believing his title to the land in question absolute, made improvements on the land before the commencement of the action, or whose grantors or ancestors have made the improvements, until the court has ascertained the present value of the improvements and the amount reasonably due the plaintiff from the defendant for the use and occupation of the land. If the value of the improvements exceeds the amount due for use and occupation, execution shall not be issued until the plaintiff has paid the balance to the defendant or into court for his benefit. If the plaintiff elects to have the title confirmed in the defendant and, upon the rendition of the verdict, files notice of the election with the clerk of the court, the court shall ascertain what sum ought in equity to be paid to the plaintiff by the defendant or other parties in interest and, on payment of it, may confirm the title to the land in the parties paying it.
+
+History: P.A. 79-602 made minor changes in wording but no substantive changes.
+
+At common law, betterments could be set off against a claim for the mesne profits. 5 Coke Rep. 30; 8 Wheat. 1. Section does not impair obligation of contracts, nor deprive a person of property without due course of law, nor of his right of trial by jury. 48 C. 577; 74 C. 502. One who takes title without examining land records cannot claim betterments against prior mortgagee. Id., 411; 114 C. 93. As to application to estate upon condition. 76 C. 592. Plaintiff cannot compel defendant to take and pay for title to land. 78 C. 202. Right to betterments cannot be reached by execution against land. 83 C. 346. Statute does not apply where there is no mistake as to ownership and money expended is that of true owner. 91 C. 13. Recovery for taxes, insurance premiums, interest paid on mortgage and rent. 120 C. 528. There could be no claim to recover for occupation after commencement of action. 130 C. 491. Where, on appeal, judgment for defendants based on finding of title in them by adverse possession was reversed, case was remanded to determine damages of plaintiffs and set-off of defendants under statute. 156 C. 510.
+
+Trial court misinterpreted statute to limit award to value of the property and to preclude an award of use and occupancy when statute directs court to determine what equitable sum is due to plaintiff. 51 CA 186.
+
+Defendant not entitled to compensation for alleged improvements and betterments made by her, where it was not shown that they were made in good faith. 12 CS 38.
+
+*History:* (1949 Rev., S. 7119; P.A. 79-602, S. 54.)
+
+<!-- section us-ct/statutes/47/47-31 -->
+<a name="47-31"></a>
+
+## Conn. Gen. Stat. § 47-31. Action to settle title or claim interest in real or personal property.
+
+<sub>[us-ct/statutes/47/47-31](#47-31) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-31)</sub>
+
+(a) An action may be brought by any person claiming title to, or any interest in, real or personal property, or both, against any person who may claim to own the property, or any part of it, or to have any estate in it, either in fee, for years, for life or in reversion or remainder, or to have any interest in the property, or any lien or encumbrance on it, adverse to the plaintiff, or against any person in whom the land records disclose any interest, lien, claim or title conflicting with the plaintiff's claim, title or interest, for the purpose of determining such adverse estate, interest or claim, and to clear up all doubts and disputes and to quiet and settle the title to the property. Such action may be brought whether or not the plaintiff is entitled to the immediate or exclusive possession of the property.
+
+(b) The complaint in such action shall describe the property in question and state the plaintiff's claim, interest or title and the manner in which the plaintiff acquired the claim, interest or title and shall name the person or persons who may claim the adverse estate or interest. In any such action the plaintiff may join as defendants any unknown person or persons who claim or may claim any rights, title, estate or interest in or lien or encumbrance on the property described in the complaint, adverse to that of the plaintiff, whether the claim or possible claim be vested or contingent. If in the complaint, the plaintiff alleges that there are or that there may be persons who have or may have some right, title, estate or interest in or lien or encumbrance on the real or personal property but the persons cannot be located or are unknown to the plaintiff, or both, and describes the actual or possible estate or interest of such person or persons, and how derived, so far as may be known to him from a reasonable search of the available land records or otherwise, he may join as defendants all unknown persons who may have made any such claim by stating in the summons, after setting forth the names of known claimants, the words, “and all unknown persons, claiming or who may claim any rights, title, interest or estate in or lien or encumbrance upon the real property described in this complaint, adverse to the plaintiff, whether such claim or possible claim be vested or contingent”, and it shall not be necessary to set forth therein any further description of the unknown person or persons. If, there are no known claimants, or possible claimants, to the property described in the complaint, the action shall be deemed to be maintained against all unknown persons claiming or who may claim any rights, title, estate, or interest, or lien or encumbrance upon the real or personal property described in the complaint, adverse to that of the plaintiff, whether the claim be vested or contingent, and the action may be prosecuted to judgment in the same manner and with like effect as though there had been known claimants or possible claimants designated as party defendants.
+
+(c) If the plaintiff or his attorney annexes to the complaint in any such action an affidavit setting forth such facts and in addition sets forth the efforts which were made to ascertain the names and addresses as well as the interest or estates of the unknown persons, the court to which the action is brought or a judge thereof may make such order relative to the notice which shall be given in such cause as the court or judge deems reasonable. That notice having been given according to the order and duly proven shall be sufficient to confer jurisdiction of all such unknown persons and the court may proceed to a hearing of the cause at any time that it deems proper. The court shall not be required to appoint any guardian or other person to represent such unknown persons under any legal disabilities and all such persons shall be concluded by any decree or judgment in respect to the real or personal property involved in the action.
+
+(d) Each defendant shall, in his answer, state whether or not he claims any estate or interest in, or encumbrance on, the property, or any part of it, and, if so, the nature and extent of the estate, interest or encumbrance which he claims, and he shall set out the manner in which the estate, interest or encumbrance is claimed to be derived.
+
+(e) No judgment for costs shall be rendered in such action against any defendant, who, by his answer, disclaims all estate or interest in or encumbrance on such property, but costs shall be taxed in his favor at the discretion of the court; and the court shall, in any such case, without further proof, render judgment that such defendant has no estate, interest in or encumbrance on such property or any part of it.
+
+(f) The court shall hear the several claims and determine the rights of the parties, whether derived from deeds, wills or other instruments or sources of title, and may determine the construction of the same, and render judgment determining the questions and disputes and quieting and settling the title to the property.
+
+History: 1969 act added provision re required procedure with respect to unknown persons who may claim interest in subject matter of the action; P.A. 75-38 restated provisions added by 1969 act; P.A. 79-602 divided section into Subsecs. and made minor changes in wording.
+
+Statute valid; meaning of “court”; nature of adverse claims. 68 C. 273; 78 C. 100; 98 C. 554. Receiver seeking to have land freed from fraudulent mortgage should not proceed under statute. 74 C. 368. Action does not lie where suit in ejectment for same land is pending; 76 C. 542; but under present statute does lie although plaintiff is ousted of possession. 105 C. 83; 109 C. 310; Id., 451. If action is used in place of ejectment suit, rules governing latter to be applied. 77 C. 30. Right to jury trial. 78 C. 100; 90 C. 133. Law explained; should only be used where there is no other legal remedy. 78 C. 369. Pleadings. 80 C. 330. Plaintiff must prevail on the strength of his own title; Id., 347; and if complaint fails to uphold it, demurrer lies. Id., 363. Receivership to collect rents pending action. 85 C. 434. Effect of amendment of 1915. 90 C. 73; 91 C. 500; 105 C. 83. Cestui que trust cannot use statute to secure judgment determining effect of will creating trust. 90 C. 64; 91 C. 500. Costs are in discretion of court. 92 C. 345. Title to land under water and to riparian rights may be determined. 93 C. 506. “Cloud on title” defined. Id., 664. “Matter in demand”, as determining jurisdiction of action to remove invalid lien, is amount claimed under it; and it suffices if this appears anywhere in pleadings. 95 C. 66. Proper pleadings. Id., 399. Form of pleading. 78 C. 96, 129; Id., 369; 99 C. 127; 105 C. 84. Is available to one out of possession. 105 C. 83. Title as affected by validating acts. 109 C. 307. Giving effect to reverter does not impose a forfeiture. Id., 529. Broadened scope of statute. 110 C. 214. Action to remove mortgage brought improperly under statute. 117 C. 39. Judgment removing building restrictions would remove them for all time and in this regard it differs from an action to enjoin breach of restrictions. Id., 187. Validity of lien tested. 132 C. 551. One to whom property is transferred pending action may be joined as party plaintiff. 123 C. 372. Attorney who prosecuted action involving real estate acquired no right of lien. Id., 374. Cited. 134 C. 427. Where defendant makes no claim until evidence is all in, that plaintiff failed sufficiently to set forth in his complaint the nature of his claim, title or interest, court will decline to entertain claim. Id., 663. Cited. 137 C. 646. In complaint, ownership or interest of plaintiff in land must be stated and plaintiff must prove that this title or interest is in actual controversy. 146 C. 288. Plaintiff's proof of an interest necessary to enable him to maintain an action under section is technically distinct from his proof of facts necessary to entitle him to an affirmative adjudication in his favor; party can obtain an adjudication of title or interest in himself only on the strength of his own title or interest as distinguished from the weakness of the title or interest of his adversaries; added claims for damages and appropriate equitable relief may be included in complaint. 147 C. 689. Cited. 149 C. 129. An exclusive possession maintained over a marked and readily visible area without the consent or license of the owner may result in the acquisition of title by adverse possession even though the adverse possessor may have believed he was not assuming a possession to which he was not entitled. 151 C. 357, 358. Trial court's judgment that defendant or its assignee was title owner set aside where assignee not made party to action; court failed to make positive and precise determination of where title lies which section requires. 155 C. 287. Plaintiffs, having failed to prove title in themselves by adverse possession, could not question title of defendant and there was no error in judgment of trial court finding issues for defendant. Id., 327. Recognition will be given to expressed intent of parties to deed in which there is ambiguity; to determine meaning of what parties said, testimony of parties was permitted where granting and habendum clauses were patently ambiguous; requirements for answer and judgment in actions to quiet title reviewed. 156 C. 12. Action may be brought under section by executor to determine validity of option to purchase her real estate given by decedent as section applies to personalty as well as realty. Id., 175. Right-of-way appurtenant cannot be created without dominant as well as servient estate; hence plaintiff has burden of proving her predecessor in title owned her land on date he reserved right-of-way in his deed to defendant's predecessor in title. Id., 387. Where executor seeks to institute action to quiet title to real property without alleging and proving that property is needed to settle claims against estate, requirements of section are not met, nor does his statutory power of “possession, care and control” over his decedents' realty alone amount to interest sufficient to satisfy requirements of section. 159 C. 371. Failure of defendant banks to plead the nature and extent of their interest in the property was not detrimental to any of the parties since the banks which took mortgages on the property admit the title of the mortgagor and therefore have an interest essentially identical to the other defendants. 175 C. 308. Title to portion of proposed street could be acquired by adverse possession since town had not expressly or implicitly accepted it for public use. 180 C. 274. Cited. 181 C. 367; Id., 454; 183 C. 289; 211 C. 36; 215 C. 68; 219 C. 36.
+
+Statute is construed as requiring a determination of record title before issue of adverse possession is reached; standard of proof for proving title by adverse possession is “clear and positive proof”; court held “clear and positive” should be equated with “clear and convincing”. 1 CA 481. Cited. 2 CA 715; 3 CA 429; 7 CA 522; 10 CA 54; 13 CA 101; 27 CA 208; 40 CA 404; 42 CA 682; 43 CA 1; Id., 105; 44 CA 683. Sufficiency of chain of title tested. 49 CA 789. The inquiry is not the intent of the parties, but the intent which is expressed in the deed. 130 CA 306. Although section requires the joining of persons who may have an adverse interest in the property, failure to join such persons is not error and does not implicate the court's subject matter jurisdiction or infringe due process rights of adverse party. 138 CA 776. An action to quiet title may be brought by any person claiming any interest in real property; legal title is not required to invoke section. 158 CA 371.
+
+Where party is seeking reformation of a recorded deed and not seeking an action to quiet title, he cannot be required to cite in a stranger to whom he has previously deeded the land. 13 CS 1. Cited. Id., 416; 15 CS 465. Defendant's demurrer attacking legal sufficiency of plaintiff's replication overruled; parties should both file substituted pleadings which comply exactly with mandate of section. 27 CS 349. Cited. 34 CS 31; 42 CS 279; 44 CS 189; Id., 451.
+
+Circuit court lacks jurisdiction of actions to quiet title. 4 Conn. Cir. Ct. 15, 16, 21.
+
+Subsec. (a):
+
+Action to quiet title re conflicting deed provisions. 62 CA 551. A plaintiff who does not currently hold any conservation restrictions on a property does not have standing under section in an action to create and acquire such restrictions. 209 CA 337.
+
+Subsec. (b):
+
+The failure to name parties who may claim an interest is not error; only the parties to an action to quiet title are bound by the judgment. 138 CA 304.
+
+Subsec. (d):
+
+Trial court improperly concluded that defendants failed to plead an estate contrary to that of plaintiffs' alleged easement, because defendants expressly contested the existence of the alleged easement in their answer and therefore impliedly informed plaintiffs and the court that they were reserving their right to contest the scope of the alleged easement. 130 CA 1. Counterclaim plaintiff needs to satisfy Subsec. (d) and not Subsec. (b) because if pleading in accordance with Subsec. (d) is sufficient for defendant to quiet title regarding a disputed parcel, it also should be sufficient for counterclaim plaintiff to use to quiet title. 138 CA 776.
+
+Subsec. (f):
+
+Trial court's decision was grounded in written indicia of title as required by prior interpretations of Subsec. 108 CA 296.
+
+*History:* (1949 Rev., S. 7120; 1969, P.A. 353; P.A. 75-38; P.A. 79-602, S. 50.)
+
+<!-- section us-ct/statutes/47/47-31a -->
+<a name="47-31a"></a>
+
+## Conn. Gen. Stat. § 47-31a. Petition to invalidate land record that was falsely filed or amended.
+
+<sub>[us-ct/statutes/47/47-31a](#47-31a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-31a)</sub>
+
+(a) A person, as defined in section 42a-1-201, who has been identified in a filing pursuant to chapters 821 to 822, inclusive, may petition the Tax and Administrative Appeals Session of the Superior Court to invalidate such filing, or any amendment thereof, when such filing was falsely filed or amended. The court shall review such petition and determine whether cause exists to doubt the validity of such filing or amendment. Upon a determination that such cause exists, the court shall, not later than sixty days after the date of such determination, hold a hearing to determine whether to invalidate such filing or amendment or grant any other relief deemed appropriate by the court. There shall be no fee to petition for a hearing under this section. The person petitioning the court to invalidate a filing shall send a copy of such petition to all parties named in such filing.
+
+(b) A person who files a petition under subsection (a) of this section shall include, as part of such petition, a certified copy of the filing, and any amendment thereof, that such person seeks to invalidate.
+
+(c) In determining whether cause exists to doubt the validity of a filing or amendment under subsection (a) of this section, the court may consider factors that include, but are not limited to, whether (1) the filing or amendment is related to a valid existing commercial, financial or real estate transaction, or a potential commercial, financial or real estate transaction, or a judgment of a court of competent jurisdiction; (2) the same individual is named as both debtor and creditor; (3) an individual is named as a transmitting utility; and (4) the filing or amendment has been filed with the intent to defraud, deceive, injure or harass a person, business or governmental entity.
+
+(d) If the court determines after a hearing that a filing identified in a petition filed pursuant to subsection (a) of this section is not valid, the court shall render a judgment that such filing is void in its entirety and shall direct the custodian of such filing, when feasible, to note that such filing is not valid. The court may grant such other relief as it deems appropriate. The petitioner under subsection (a) of this section shall provide a copy of the petition and the judgment of the court granting such petition to the custodian of the filing adjudged invalid by the court.
+
+History: P.A. 17-99 effective January 1, 2018.
+
+*History:* (P.A. 17-99, S. 48.)
+
+<!-- section us-ct/statutes/47/47-32 -->
+<a name="47-32"></a>
+
+## Conn. Gen. Stat. § 47-32. Several defendants may be joined.
+
+<sub>[us-ct/statutes/47/47-32](#47-32) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-32)</sub>
+
+In any action to quiet title to real estate or to have declared invalid and to discharge any encumbrance on real estate, the plaintiff may join several defendants and all causes of action relating to defects in the title to any property described in the complaint, claims against the property or affecting the title to it and encumbrances on the property. In such case, the defendant shall not be required to answer or plead to any allegation of the complaint or other pleadings of the plaintiff except such as affect or pertain to the claims or defenses which he desires to interpose. When any such action is brought to the Superior Court, the court shall have jurisdiction over all of the causes of action so joined.
+
+History: P.A. 76-436 deleted references to actions brought in court of common pleas, effective July 1, 1978; P.A. 79-602 made minor changes in wording.
+
+Cited. 110 C. 214; 147 C. 689.
+
+Circuit court lacks jurisdiction of actions to quiet title. 4 Conn. Cir. Ct. 15, 16, 21.
+
+*History:* (1949 Rev., S. 7121; P.A. 76-436, S. 647, 681; P.A. 79-602, S. 51.)
+
+<!-- section us-ct/statutes/47/47-33 -->
+<a name="47-33"></a>
+
+## Conn. Gen. Stat. § 47-33. Action to settle title to land belonging to estate of deceased person.
+
+<sub>[us-ct/statutes/47/47-33](#47-33) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-33)</sub>
+
+(a) In any action brought to quiet the title to real estate or to have declared invalid or to discharge or to foreclose any mortgage or lien on real estate, if any record owner of the title to such property or any interest therein, or of property on which there is a cloud, is dead and no notice of his death or of the appointment of an executor of the will or administrator of the estate of the decedent can be found in the land records of the town in which the real estate is situated, it shall be presumed for the purpose of the action, if brought pursuant to the provisions of section 52-69, that there is no such executor or administrator unless it appears in the affidavit filed pursuant to the provisions of said section that the plaintiff or his attorney has actual knowledge to the contrary. If the plaintiff does not know whether the record owner is then living, he may make defendants in the alternative the record owner if living and, if the record owner is not living, the parties designated in said section.
+
+(b) The term “heirs”, as used in designating defendants pursuant to section 52-69, includes the heirs at law, legatees and devisees of the deceased, and all persons who might claim under them, and the term “widow” or “widower”, as thus used, includes all persons who might claim under the widow or widower, and any of those persons may appear and defend.
+
+(c) In any such action, if the complaint is verified by affidavit, or if affidavits of fact are filed in court, the court may render such judgment therein, against any defendant not appearing to defend the action, as may be proper upon the facts so set forth, at any time, at its discretion and without further proof.
+
+History: P.A. 79-602 divided section into Subsecs. and made minor changes in wording.
+
+Action against deceased person not brought in compliance with statute a nullity. 117 C. 47.
+
+Cited. 30 CS 135.
+
+*History:* (1949 Rev., S. 7122; P.A. 79-602, S. 52.)
+
+<!-- section us-ct/statutes/47/47-33a -->
+<a name="47-33a"></a>
+
+## Conn. Gen. Stat. § 47-33a. Action on agreement to sell real estate.
+
+<sub>[us-ct/statutes/47/47-33a](#47-33a) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-33a)</sub>
+
+(a) No interest in real property existing under an executory agreement for the sale of real property or for the sale of an interest in real property or under an option to purchase real property shall survive longer than one year after the date provided in the agreement for the performance of it or, if the date is not so provided, longer than eighteen months after the date on which the agreement was executed, unless the interest is extended as provided herein or unless action is commenced within the period to enforce the agreement and notice of lis pendens is filed as directed by section 52-325.
+
+(b) The interest may be extended only by reexecution of the written agreement or by execution of a new written agreement, provided the agreement, whether reexecuted or newly executed, shall be recorded as directed by sections 47-10 and 47-17. The period provided by this section shall not otherwise be extended, whether because of death, disability or absence from the state or for any other reason. Upon the expiration of an interest the title to property affected by the interest shall not thereafter be considered unmarketable because of the expired interest.
+
+(c) Nothing in this section shall be construed to limit or deny any legal or equitable rights a party may have under the agreement except the right to have the agreement specifically enforced.
+
+History: 1965 act applied Subsec. (a) provisions to options to purchase real property; P.A. 79-602 substituted “the” for “such” and “of it” for “thereof”.
+
+Cited. 174 C. 592; 206 C. 454; 213 C. 676; 216 C. 509; 220 C. 453.
+
+Cited. 6 CA 595; 18 CA 569; 19 CA 413; 23 CA 579; 40 CA 64; 45 CA 466.
+
+Cited. 3 Conn. Cir. Ct. 86.
+
+Subsec. (a):
+
+Option to purchase contained in commercial lease which must be exercised within leasehold term valid without regard to rule against perpetuities. 213 C. 676.
+
+Death of grantor is a specific event that may act as the operative date where no date for exercising an option is otherwise provided. 57 CA 636. “Interest” is plaintiff's ability to purchase the property and seek specific performance once the option has been exercised. 100 CA 155.
+
+*History:* (1959, P.A. 550; February, 1965, P.A. 401, S. 1; P.A. 79-602, S. 125.)
+
+<!-- section us-ct/statutes/47/47-33b -->
+<a name="47-33b"></a>
+
+## Conn. Gen. Stat. § 47-33b. Marketable record title. Definitions.
+
+<sub>[us-ct/statutes/47/47-33b](#47-33b) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-33b)</sub>
+
+As used in sections 47-33b to 47-33l, inclusive:
+
+(a) “Marketable record title” means a title of record which operates to extinguish such interests and claims, existing prior to the effective date of the root of title, as are stated in section 47-33e;
+
+(b) “Records” means the land records of the town where the particular land is located;
+
+(c) “Recorded” means recorded as provided by section 47-10 or section 49-5, as the case may be;
+
+(d) “Person dealing with land” includes a purchaser of any estate or interest therein, a mortgagee, an attaching or judgment creditor, a land contract vendee, or any other person seeking to acquire an estate or interest therein, or impose a lien thereon;
+
+(e) “Root of title” means that conveyance or other title transaction in the chain of title of a person, purporting to create or containing language sufficient to transfer the interest claimed by such person, upon which he relies as a basis for the marketability of his title, and which was the most recent to be recorded as of a date forty years prior to the time when marketability is being determined. The effective date of the root of title is the date on which it is recorded;
+
+(f) “Title transaction” means any transaction affecting title to any interest in land, including, but not limited to, title by will or descent, by public sale, by trustee's, referee's, guardian's, executor's, administrator's, conservator's or committee deed, by warranty or quitclaim deed, by mortgage or by decree of any court.
+
+History: 1969 act redefined “root of title” to change marker date for most recent conveyance or other title transaction from 60 to 40 years before time when marketability is being determined; P.A. 78-105 redefined “root of title” to include conveyances or title transactions “containing language sufficient to transfer” interest claimed.
+
+Cited. 183 C. 59; 219 C. 81; 239 C. 199. Reaffirmed previous holdings that Marketable Title Act extinguishes only those property interests that once existed and cannot be used to create an easement where grantor had no legal right to make the grant. 254 C. 502. Trial court properly determined that Marketable Title Act was not a special defense that had to be pleaded affirmatively by defendants, and it properly placed on plaintiff the burden of proving validity of easement under the act. 270 C. 487.
+
+Cited. 3 CA 550; 44 CA 683; 46 CA 525. Marketable Title Act applies and renders void an equitable claim to a constructive trust in farm. 130 CA 100.
+
+Cited. 34 CS 31. Vague and general reference to “right of way” in chain of title is insufficient notice of existence of an easement and therefore null and void under Marketable Title Act; the reason that a general reference to pre-root of title interests is not sufficient to preserve or prevent extinguishment of those interests is to avoid necessity to search record back to the root of title, as well as to eliminate uncertainties caused by such general references. 51 CS 399.
+
+*History:* (1967, P.A. 553, S. 1; 1969, P.A. 509, S. 1; P.A. 78-105, S. 1, 4.)
+
+<!-- section us-ct/statutes/47/47-33c -->
+<a name="47-33c"></a>
+
+## Conn. Gen. Stat. § 47-33c. Chain of title for not less than forty years creates marketable record title.
+
+<sub>[us-ct/statutes/47/47-33c](#47-33c) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-33c)</sub>
+
+Any person having the legal capacity to own land in this state, who has an unbroken chain of title to any interest in land for forty years or more, shall be deemed to have a marketable record title to that interest, subject only to the matters stated in section 47-33d. A person has such an unbroken chain of title when the land records of the town in which the land is located disclose a conveyance or other title transaction, of record not less than forty years at the time the marketability is to be determined, which conveyance or other title transaction purports to create such interest in land, or which contains language sufficient to transfer the interest, either in (1) the person claiming that interest, or (2) some other person from whom, by one or more conveyances or other title transactions of record, the purported interest has become vested in the person claiming the interest; with nothing appearing of record, in either case, purporting to divest the claimant of the purported interest.
+
+History: 1969 act applied section to cases where unbroken chain of title is at least 40 rather than 60 years; P.A. 78-105 required that conveyance or title transaction contain “language sufficient to transfer the interest”; P.A. 79-602 made minor changes in wording.
+
+Cited. 183 C. 59; 219 C. 81; 239 C. 199. In order to establish marketable record title, a person with the legal capacity of owning land in this state must be able to show an unbroken chain of title to an interest in the land for 40 years or more. 276 C. 782.
+
+Cited. 3 CA 550; 44 CA 683; 46 CA 525.
+
+Cited. 34 CS 31.
+
+*History:* (1967, P.A. 553, S. 2; 1969, P.A. 509, S. 2; P.A. 78-105, S. 2, 4; P.A. 79-602, S. 43.)
+
+<!-- section us-ct/statutes/47/47-33d -->
+<a name="47-33d"></a>
+
+## Conn. Gen. Stat. § 47-33d. Interests to which title is subject.
+
+<sub>[us-ct/statutes/47/47-33d](#47-33d) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-33d)</sub>
+
+Such marketable record title is subject to: (1) All interests and defects which are created by or arise out of the muniments of which the chain of record title is formed; provided a general reference in the muniments, or any of them, to easements, use restrictions or other interests created prior to the root of title are not sufficient to preserve them, unless specific identification is made therein of a recorded title transaction which creates the easement, use restriction or other interest; (2) all interests preserved by the recording of proper notice or by possession by the same owner continuously for a period of forty years or more, in accordance with section 47-33f; (3) the rights of any person arising from a period of adverse possession or use, which was in whole or in part subsequent to the effective date of the root of title; (4) any interest arising out of a title transaction which has been recorded subsequent to the effective date of the root of title from which the unbroken chain of title of record is started; provided such recording shall not revive or give validity to any interest which has been extinguished prior to the time of the recording by the operation of section 47-33e; (5) the exceptions stated in section 47-33h as to rights of reversioners in leases, as to apparent easements and interests in the nature of easements, and as to interests of the United States, this state and political subdivisions thereof, public service companies and natural gas companies.
+
+History: 1969 act substituted “forty” for “sixty” years in Subdiv. (b); P.A. 78-105 referred to defects created by or arising out of muniments forming chain or record rather than to those which are “inherent in” the muniments forming chain of record; P.A. 79-602 replaced alphabetic Subdiv. indicators with numeric indicators and made minor changes in wording; P.A. 94-198 added Subdiv. (6) re environmental use restrictions, effective June 7, 1994; P.A. 95-169 deleted a provision making marketable record title subject to an environmental use restriction registered with the Commissioner of Environmental Protection.
+
+Marketability of title discussed. 183 C. 59. Cited. 219 C. 81; 239 C. 199. Grantee to whom a conveyance is made with reference to a map or plat acquires a private right, or easement, in a park or other open area delineated on such map or plat, in order to secure to persons purchasing lots under such circumstances, those benefits, the promise of which, it is reasonable to infer, has induced them to buy portion of a tract laid out on the plan indicated; recording of development plan in town clerk's office and specific reference to it in root of title and other deeds created an implied easement sufficient to satisfy requirement that an interest in real property must be specifically identified in deed in order for it to be preserved. 276 C. 782.
+
+Cited. 3 CA 550; 44 CA 683; 46 CA 525. Section requires either a specific reference in the muniments of title to easements, use restrictions, or other interests or a general reference to such interests accompanied by a specific identification of a recorded title transaction creating the easement. 169 CA 653.
+
+Cited. 34 CS 31.
+
+*History:* (1967, P.A. 553, S. 3; 1969, P.A. 509, S. 3; P.A. 78-105, S. 3, 4; P.A. 79-602, S. 44; P.A. 94-198, S. 10, 13; P.A. 95-169, S. 3.)
+
+<!-- section us-ct/statutes/47/47-33e -->
+<a name="47-33e"></a>
+
+## Conn. Gen. Stat. § 47-33e. Prior interests void.
+
+<sub>[us-ct/statutes/47/47-33e](#47-33e) · [official page](https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-33e)</sub>
+
+Subject to the matters stated in section 47-33d, such marketable record title shall be held by its owner and shall be taken by any person dealing with the land free and clear of all interests, claims or charges whatsoever, the existence of which depends upon any act, transaction, event or omission that occurred prior to the effective date of the root of title. All such interests, claims or charges, however denominated, whether legal or equitable, present or future, whether those interests, claims or charges are asserted by a person sui juris or under a disability, whether that person is within or without the state, whether that person is natural or corporate, or is private or governmental, are hereby declared to be null and void.
+
+History: P.A. 79-602 substituted “those” or “that” for “such” where appearing.
+
+Cited. 183 C. 59; 219 C. 81; 239 C. 199.
+
+Cited. 3 CA 550; 44 CA 683; 46 CA 525.
+
+Cited. 34 CS 31.
+
+*History:* (1967, P.A. 553, S. 4; P.A. 79-602, S. 45.)

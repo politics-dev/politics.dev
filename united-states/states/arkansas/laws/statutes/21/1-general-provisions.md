@@ -1,0 +1,1173 @@
+---
+code: us-ar/statutes/21
+place: us-ar
+title: "Title 21. Public Officers and Employees"
+chapter: "Chapter 1. General Provisions"
+sections: 45
+words: 9740
+as_of: "Release 78, November 2020"
+source: "https://www.arkleg.state.ar.us/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Arkansas](../../../README.md) › [Arkansas Code of 1987](../README.md) › [Title 21. Public Officers and Employees](README.md) › **Chapter 1. General Provisions**
+
+45 sections, word for word from the Arkansas Code Revision Commission, by way of Public.Resource.Org and UniCourt. Release 78, November 2020.
+
+- [Ark. Code § 21-1-101. Computation of length of service.](#21-1-101)
+- [Ark. Code § 21-1-102. Term of office of certain officers.](#21-1-102)
+- [Ark. Code § 21-1-103. Service recognition program.](#21-1-103)
+- [Ark. Code § 21-1-104. Limitation on judicial employment — State employee.](#21-1-104)
+- [Ark. Code § 21-1-105. Employee benefit programs.](#21-1-105)
+- [Ark. Code § 21-1-106. Public recording and deletion of electronic data — Definitions.](#21-1-106)
+- [Ark. Code § 21-1-201. Gender not a bar to holding office.](#21-1-201)
+- [Ark. Code § 21-1-202. — 21-1-206. \[Repealed.\]](#21-1-202)
+- [Ark. Code § 21-1-207. Public employees.](#21-1-207)
+- [Ark. Code § 21-1-301. Title.](#21-1-301)
+- [Ark. Code § 21-1-302. Legislative intent.](#21-1-302)
+- [Ark. Code § 21-1-303. Definitions.](#21-1-303)
+- [Ark. Code § 21-1-304. Additional successors to Office of Governor.](#21-1-304)
+- [Ark. Code § 21-1-305. \[Repealed.\]](#21-1-305)
+- [Ark. Code § 21-1-306. Emergency interim successors for local officers.](#21-1-306)
+- [Ark. Code § 21-1-307. Special emergency judges.](#21-1-307)
+- [Ark. Code § 21-1-308. Formalities of taking office.](#21-1-308)
+- [Ark. Code § 21-1-309. Period in which authority may be exercised.](#21-1-309)
+- [Ark. Code § 21-1-310. Removal of designees.](#21-1-310)
+- [Ark. Code § 21-1-311. Disputes.](#21-1-311)
+- [Ark. Code § 21-1-401. Definitions.](#21-1-401)
+- [Ark. Code § 21-1-402. Restrictions on other employment.](#21-1-402)
+- [Ark. Code § 21-1-403. Restrictions on lease agreements, contracts, and grants.](#21-1-403)
+- [Ark. Code § 21-1-404. Rules — Disclosure statement.](#21-1-404)
+- [Ark. Code § 21-1-405. Violations.](#21-1-405)
+- [Ark. Code § 21-1-406. Venue for violation proceedings.](#21-1-406)
+- [Ark. Code § 21-1-407. Employment by state agency.](#21-1-407)
+- [Ark. Code § 21-1-408. Investigation of violations.](#21-1-408)
+- [Ark. Code § 21-1-501. Title.](#21-1-501)
+- [Ark. Code § 21-1-502. Definitions.](#21-1-502)
+- [Ark. Code § 21-1-503. Employer not to penalize employee's political activity.](#21-1-503)
+- [Ark. Code § 21-1-601. Title.](#21-1-601)
+- [Ark. Code § 21-1-602. Definitions.](#21-1-602)
+- [Ark. Code § 21-1-603. Public employer conduct prohibited — Good faith communication.](#21-1-603)
+- [Ark. Code § 21-1-604. Civil liability — Definition.](#21-1-604)
+- [Ark. Code § 21-1-605. Remedies.](#21-1-605)
+- [Ark. Code § 21-1-606. Attorney's fees.](#21-1-606)
+- [Ark. Code § 21-1-607. Protection of confidentiality.](#21-1-607)
+- [Ark. Code § 21-1-608. Notification of rights.](#21-1-608)
+- [Ark. Code § 21-1-609. \[Repealed.\]](#21-1-609)
+- [Ark. Code § 21-1-610. Reward to state employee when communication of waste or violation results in savings of state funds — Definitions.](#21-1-610)
+- [Ark. Code § 21-1-701. Definitions.](#21-1-701)
+- [Ark. Code § 21-1-702. Grievances.](#21-1-702)
+- [Ark. Code § 21-1-703. \[Repealed.\]](#21-1-703)
+- [Ark. Code § 21-1-704. \[Repealed.\]](#21-1-704)
+
+<!-- section us-ar/statutes/21/21-1-101 -->
+<a name="21-1-101"></a>
+
+## Ark. Code § 21-1-101. Computation of length of service.
+
+<sub>[us-ar/statutes/21/21-1-101](#21-1-101)</sub>
+
+(a) In computing or granting pensions, retirement pay, eligibility lists based on length of service, or any other right under a civil service or merit system in which length of service is the criterion, time spent by any employee, as defined in subsection (b) of this section, in the United States Armed Forces from September 16, 1940, until December 31, 1946, shall be counted as though the employee had remained continuously in the employment of the agency, department, or office.
+
+(b) The provisions of this section shall apply to any employee of any agency, department, or office supported in whole or in part with tax funds by the State of Arkansas or any county or municipality thereof, whose personnel are regulated by civil service or merit system adopted pursuant to an act of the General Assembly, or the governing body of any county or municipality with the following restrictions:
+
+(1) The employee must have been employed under the civil service or merit system at the time of his or her separation to enter the United States Armed Forces; and
+
+(2) The employee must have entered the United States Armed Forces directly after leaving the employment of the agency, department, or office and must have returned thereto within ninety (90) days after separation from the United States Armed Forces.
+
+*History:* Acts 1947, No. 56, §§ 1-3; A.S.A. 1947, §§ 12-2323 — 12-2325.
+
+<!-- section us-ar/statutes/21/21-1-102 -->
+<a name="21-1-102"></a>
+
+## Ark. Code § 21-1-102. Term of office of certain officers.
+
+<sub>[us-ar/statutes/21/21-1-102](#21-1-102)</sub>
+
+(a)
+
+(1) The terms of office of the Justices of the Supreme Court, all district officers, except state senators, all county officers, except members of the lower house of the General Assembly, and all township officers and road overseers, when road overseers are elected, shall begin on January 1 following their election.
+
+(2) The term of office of the Commissioner of State Lands shall begin on the same date as provided in Arkansas Constitution, Article 6, § 3, for other constitutional officers.
+
+(3) However, in the case of a special election to fill an unexpired term, or to fill an office created after the last preceding general election, the term of the officer so elected shall begin as soon after the election as the result can be ascertained and the person elected can be commissioned and qualified.
+
+(b) All officers shall hold their respective offices for the term prescribed by the law and until their successors are elected and qualified.
+
+*History:* Acts 1917, No. 154, § 1, p. 809; C. & M. Dig., §§ 8071, 8072; Pope's Dig., §§ 10400, 10401; A.S.A. 1947, § 12-112; Acts 2009, No. 646, § 1.
+
+<!-- section us-ar/statutes/21/21-1-103 -->
+<a name="21-1-103"></a>
+
+## Ark. Code § 21-1-103. Service recognition program.
+
+<sub>[us-ar/statutes/21/21-1-103](#21-1-103)</sub>
+
+(a) There is established a method of recognition of service by employees of the State of Arkansas.
+
+(b) The Office of Personnel Management shall coordinate the purchase, distribution, and presentation of service awards based on years of service with the State of Arkansas for full-time employees in all state agencies, boards, commissions, and others under the Governor's direction.
+
+(c) The awards shall be made upon attainment of ten (10), twenty (20), and thirty (30) years of service in state government.
+
+(d) The Secretary of the Department of Transformation and Shared Services shall promulgate reasonable rules as he or she deems necessary in carrying out the provisions of this service recognition program.
+
+*History:* Acts 1989 (1st Ex. Sess.), No. 247, § 19; 1991, No. 786, § 34; 2019, No. 315, § 2313; 2019, No. 910, § 6119.
+
+<!-- section us-ar/statutes/21/21-1-104 -->
+<a name="21-1-104"></a>
+
+## Ark. Code § 21-1-104. Limitation on judicial employment — State employee.
+
+<sub>[us-ar/statutes/21/21-1-104](#21-1-104)</sub>
+
+(a) No state employee shall serve both in a full-time quasi judicial position, or in a full-time position which provides legal assistance to a quasi judicial position, in the Arkansas State Claims Commission, Arkansas Public Service Commission, Workers' Compensation Commission, State Department for Social Security Administration Disability Determination, or any other quasi judicial agency, department, or commission and as an elected judge.
+
+(b) For purposes of this section, the term “state employee” shall mean anyone who works one thousand (1,000) hours or more per year and participates in the Arkansas Public Employees' Retirement System.
+
+*History:* Acts 1993, No. 860, § 29.
+
+<!-- section us-ar/statutes/21/21-1-105 -->
+<a name="21-1-105"></a>
+
+## Ark. Code § 21-1-105. Employee benefit programs.
+
+<sub>[us-ar/statutes/21/21-1-105](#21-1-105)</sub>
+
+(a) Each state agency, board, commission, and institution of higher education shall develop an informational program explaining the various fringe benefit programs that are provided for employees or in which employees may participate.
+
+(b) Each state agency, board, commission, and institution of higher education shall provide each employee with this fringe benefit program information upon the initial employment of an employee at a new employee orientation meeting.
+
+(c)
+
+(1) The program shall include information about the employee's:
+
+(A) Health and life insurance programs;
+
+(B) Social Security benefits;
+
+(C) Retirement system benefits;
+
+(D) Workers' compensation benefits; and
+
+(E) Employee assistance programs.
+
+(2) The program may include information on other optional programs available to employees, such as deferred compensation plans, credit unions, or similar kinds of programs available for employees.
+
+(d) Each state agency, board, commission, and institution of higher education shall provide each employee with an annual employee benefits statement, which shall summarize the status of the benefit plans in which the employee participates.
+
+(e) The Office of Personnel Management and the Employee Benefits Division shall assist each state agency, board, commission, and institution of higher education in developing an employee benefits program and employee benefits statement.
+
+*History:* Acts 2001, No. 1818, § 1; 2019, No. 910, § 6120.
+
+<!-- section us-ar/statutes/21/21-1-106 -->
+<a name="21-1-106"></a>
+
+## Ark. Code § 21-1-106. Public recording and deletion of electronic data — Definitions.
+
+<sub>[us-ar/statutes/21/21-1-106](#21-1-106)</sub>
+
+(a) As used in this section:
+
+(1)
+
+(A) “Prohibit” means to interfere with the physical operation of a recording device by threat, duress, coercion, direct order, arrest, detention, or use of force.
+
+(B) “Prohibit” does not include instances when there is no interference with the operation of the recording device or the person who operates it; and
+
+(2) “Recording device” means a device that captures and records data or information, including without limitation a film camera, digital camera, tape recorder, or electronic sound recorder.
+
+(b)
+
+(1) A public officer or employee shall not:
+
+(A) Prohibit a person from using a recording device carried on or near the person in a place that is open to and accessible to the general public or any private property where the person is lawfully present unless the act of recording or the location of the recording person:
+
+(i) Presents a risk to the physical safety of anyone present, not including the person making the recording;
+
+(ii) Is inside a public drinking water treatment facility and presents a risk to the public drinking water treatment facility;
+
+(iii) Constitutes an element of a criminal offense;
+
+(iv) Could reasonably be expected to lead to the infringement of copyrighted material;
+
+(v) Appears to circumvent established procedures that ordinarily require permission for or payment in exchange for the viewing, use, reproduction, or recordation of data or information; or
+
+(vi) Unreasonably obstructs or inhibits another person's lawful presence or movement;
+
+(B) Delete any electronic data or any other information derived by recording from a recording device carried on or near the person against the wishes of the person possessing the recording device or otherwise destroy information contained in the recording device unless the data are considered contraband; or
+
+(C) Seize or confiscate a recording device carried on or near the person using the recording device unless the recording device appears to be involved in the commission of a crime or unless the seizure is otherwise justified by an exigent circumstance.
+
+(2) If a person uses a recording device to intrude upon the seclusion or solitude of another person or upon the other person's private affairs or concerns, this subsection does not apply if the intrusion:
+
+(A) Violates a reasonable expectation of privacy; and
+
+(B) Would be highly offensive to a reasonable person.
+
+(c)
+
+(1) A violation of this section constitutes a waiving of the sovereign immunity of the state.
+
+(2) A public officer or employee who violates this section may only be sued in his or her official capacity.
+
+(3) A court construing this section shall do so consistently with official capacity claims under the First Amendment to the United States Constitution filed through 42 U.S.C. § 1983 and the Arkansas Civil Rights Act of 1993, § 16-123-101 et seq.
+
+(4) Punitive damages are not provided under this section.
+
+(5) When a party sues for relief under this section or any other applicable law, the party shall only receive a single remedy for a single injury.
+
+(d) A publicly funded school or publicly funded institution of higher education is exempt from this section.
+
+(e) Nothing in this section is intended to change, diminish, or denigrate the powers of those who rightfully control private property to regulate, place conditions on, or prohibit recording activities that take place on that private property.
+
+(f) This section does not:
+
+(1) Imply any kind of right or power of a person to use devices to change the light levels of his or her surroundings, including without limitation umbrellas, reflectors, lights, or flashes;
+
+(2) Change, diminish, or denigrate the inherent or constitutional powers of the courts to issue binding orders or to regulate the absence, presence, or conduct of citizens occupying buildings or real property under the jurisdiction of the courts; or
+
+(3) Apply to the grounds of a hospital or other medical facility governed by the privacy regulations promulgated under the Health Insurance Portability and Accountability Act of 1996, Pub. L. No. 104-191.
+
+(g) A state agency may adopt policies to limit or prohibit the use of recording devices by that state agency's employees or contractors in the course and scope of their employment if those policies are intended to comply with the requirements of the Health Insurance Portability and Accountability Act of 1996, Pub. L. No. 104-191, or the requirements of other state or federal privacy laws.
+
+*History:* Acts 2015, No. 1063, § 1.
+
+<!-- section us-ar/statutes/21/21-1-201 -->
+<a name="21-1-201"></a>
+
+## Ark. Code § 21-1-201. Gender not a bar to holding office.
+
+<sub>[us-ar/statutes/21/21-1-201](#21-1-201)</sub>
+
+(a) Gender shall not be a bar to the holding of any public or civil office in this state.
+
+(b) Women, where otherwise qualified, shall be entitled to hold public or civil office, whether elective or appointive, under the Arkansas Constitution and statutes of this state.
+
+*History:* Acts 1921, No. 59, §§ 1, 2; Pope's Dig., §§ 10436, 10437; A.S.A. 1947, §§ 12-101, 12-102.
+
+<!-- section us-ar/statutes/21/21-1-202 -->
+<a name="21-1-202"></a>
+
+## Ark. Code § 21-1-202. — 21-1-206. [Repealed.]
+
+<sub>[us-ar/statutes/21/21-1-202](#21-1-202)</sub>
+
+Publisher's Notes. These sections, concerning ineligibility of defaulters for office, lists of indebted persons, statement of default on certificate of election, withholding of commission or credentials of defaulter elected to office and the office subsequently being deemed vacant, and failure of officer to comply with §§ 21-1-201 — 21-1-205, were repealed by Acts 1993, No. 1279, § 1. The sections were derived from the following sources:
+
+21-1-202. Rev. Stat., ch. 47, § 1; C. & M. Dig., § 3435; Pope's Dig., § 4278; A.S.A. 1947, § 12-103.
+
+21-1-203. Rev. Stat., ch. 47, §§ 2, 4; C. & M. Dig., §§ 3436, 3438; Pope's Dig., §§ 4279, 4281; A.S.A. 1947, §§ 12-104, 12-106.
+
+21-1-204. Rev. Stat., ch. 47, § 3; C. & M. Dig., § 3437; Pope's Dig., § 4280; A.S.A. 1947, § 12-105.
+
+21-1-205. Rev. Stat., ch. 47, §§ 5-8; C. & M. Dig., §§ 3439-3442; Pope's Dig., §§ 4282-4285; A.S.A. 1947, §§ 12-107 — 12-110.
+
+21-1-206. Rev. Stat., ch. 47, § 9; C. & M. Dig., § 3443; Pope's Dig., § 4286; A.S.A. 1947, § 12-111.
+
+<!-- section us-ar/statutes/21/21-1-207 -->
+<a name="21-1-207"></a>
+
+## Ark. Code § 21-1-207. Public employees.
+
+<sub>[us-ar/statutes/21/21-1-207](#21-1-207)</sub>
+
+No employee of the state, a county, a municipality, a school district, or any other political subdivision of this state shall be deprived of his or her right to run as a candidate for an elective office or to express his or her opinion as a citizen on political subjects, unless as necessary to meet the requirements of federal law as pertains to employees.
+
+*History:* Acts 1997, No. 1214, § 1.
+
+<!-- section us-ar/statutes/21/21-1-301 -->
+<a name="21-1-301"></a>
+
+## Ark. Code § 21-1-301. Title.
+
+<sub>[us-ar/statutes/21/21-1-301](#21-1-301)</sub>
+
+This subchapter shall be known and may be cited as the “Emergency Interim Executive and Judicial Succession Act”.
+
+*History:* Acts 1961, No. 489, § 1; A.S.A. 1947, § 12-114.
+
+<!-- section us-ar/statutes/21/21-1-302 -->
+<a name="21-1-302"></a>
+
+## Ark. Code § 21-1-302. Legislative intent.
+
+<sub>[us-ar/statutes/21/21-1-302](#21-1-302)</sub>
+
+Because of the existing possibility of attack of unprecedented size and destructiveness upon the United States, and in order, in the event of such an attack, to assure continuity of government through legally constituted leadership, authority, and responsibility in offices of the government of the state and its political subdivisions, to provide for the effective operation of governments during an emergency, and to facilitate the early resumption of functions temporarily suspended, it is found and declared to be necessary to provide for:
+
+(1) Additional officers who can exercise the powers and discharge the duties of Governor;
+
+(2) Emergency interim succession to governmental offices of this state and its political subdivisions in the event the incumbents thereof and their deputies, assistants, or other subordinate officers authorized, pursuant to law, to exercise all of the powers and discharge the duties of those offices who are in this subchapter referred to as “deputies” are unavailable to perform the duties and functions of those offices; and
+
+(3) Special emergency judges who can exercise the powers and discharge the duties of judicial offices in the event regular judges are unavailable.
+
+*History:* Acts 1961, No. 489, § 2; A.S.A. 1947, § 12-115.
+
+<!-- section us-ar/statutes/21/21-1-303 -->
+<a name="21-1-303"></a>
+
+## Ark. Code § 21-1-303. Definitions.
+
+<sub>[us-ar/statutes/21/21-1-303](#21-1-303)</sub>
+
+As used in this subchapter:
+
+(1) “Attack” means any attack or series of attacks by an enemy of the United States causing, or which may cause, substantial damage or injury to civilian property or persons in the United States in any manner by sabotage or by the use of bombs, missiles, shellfire, or atomic, radiological, chemical, bacteriological, or biological means or other weapons or processes;
+
+(2) “Emergency interim successor” means a person designated pursuant to this subchapter, in the event the officer is unavailable, to exercise the powers and discharge the duties of an office until a successor is appointed or elected and qualified as may be provided by the Arkansas Constitution, statutes, charters, and ordinances or until the lawful incumbent is able to resume the exercise of the powers and discharge the duties of the office;
+
+(3) “Office” includes all state and local offices, the powers and duties of which are defined by the Arkansas Constitution, statutes, charters, and ordinances, except the Office of Governor, and except those in the General Assembly and the judiciary;
+
+(4) “Political subdivision” includes counties, cities, towns, villages, townships, districts, authorities, and other public corporations and entities whether organized and existing under charter or general law; and
+
+(5) “Unavailable” means either that a vacancy in office exists and there is no deputy authorized to exercise all of the powers and discharge the duties of the office or that the lawful incumbent of the office, including any deputy exercising the powers and discharging the duties of an office because of a vacancy, and his or her duly authorized deputy are absent or unable to exercise the powers and discharge the duties of the office.
+
+*History:* Acts 1961, No. 489, § 3; A.S.A. 1947, § 12-116.
+
+<!-- section us-ar/statutes/21/21-1-304 -->
+<a name="21-1-304"></a>
+
+## Ark. Code § 21-1-304. Additional successors to Office of Governor.
+
+<sub>[us-ar/statutes/21/21-1-304](#21-1-304)</sub>
+
+(a) In the event that the Governor, for any of the reasons specified in the Arkansas Constitution, is not able to exercise the powers and discharge the duties of his or her office, or is unavailable, and in the event the Lieutenant Governor, President Pro Tempore of the Senate, and the Speaker of the House of Representatives are not able, for any of the reasons specified in the Arkansas Constitution, to exercise the powers and discharge the duties of the Office of Governor, or are unavailable, then the Attorney General, Secretary of State, Treasurer of State, Auditor of State, or Commissioner of State Lands, in the order named, shall exercise the powers and discharge the duties of the Office of Governor until a new Governor is elected and qualified, or until one (1) of the officers who precedes him or her in the order of succession becomes available.
+
+(b) However, no emergency interim successor to the offices mentioned in subsection (a) of this section may serve as Governor.
+
+*History:* Acts 1961, No. 489, § 4; A.S.A. 1947, § 12-117; Acts 2017, No. 380, § 1.
+
+<!-- section us-ar/statutes/21/21-1-305 -->
+<a name="21-1-305"></a>
+
+## Ark. Code § 21-1-305. [Repealed.]
+
+<sub>[us-ar/statutes/21/21-1-305](#21-1-305)</sub>
+
+[No text in source]
+
+<!-- section us-ar/statutes/21/21-1-306 -->
+<a name="21-1-306"></a>
+
+## Ark. Code § 21-1-306. Emergency interim successors for local officers.
+
+<sub>[us-ar/statutes/21/21-1-306](#21-1-306)</sub>
+
+(a)
+
+(1) With respect to local offices for which the legislative bodies of cities, towns, villages, townships, and counties may enact resolutions or ordinances relative to the manner in which vacancies will be filled or temporary appointments to office made, the legislative bodies are authorized to enact resolutions or ordinances providing for emergency interim successors to offices of those governmental units.
+
+(2) The resolutions and ordinances shall not be inconsistent with the provisions of this subchapter.
+
+(b)
+
+(1) The provisions of this subsection shall be applicable to officers of political subdivisions including, but not limited to, cities, towns, villages, townships, and counties, as well as school, fire, power, and drainage districts not included in subsection (a) of this section.
+
+(2)
+
+(A) The officers, subject to any regulations which the executive head of the political subdivision may issue, shall designate by title, if feasible, or by named person, emergency interim successors and specify their order of succession.
+
+(B) The officer shall review and revise, as necessary, designations made pursuant to this subchapter to ensure their current status.
+
+(C) The officer will designate a sufficient number of persons so that there will be not less than three (3) nor more than seven (7) deputies or emergency interim successors or any combination thereof, at any time.
+
+(3)
+
+(A) In the event that any officer of any political subdivision or his or her deputy provided for pursuant to law is unavailable, the powers of the office shall be exercised, and the duties shall be discharged, by his or her designated emergency interim successors in the order specified.
+
+(B) The emergency interim successor shall exercise the powers and discharge the duties of the office to which designated until such time as a vacancy which may exist shall be filled in accordance with the Arkansas Constitution or statutes or until the officer, or his or her deputy or a preceding emergency interim successor, again becomes available to exercise the powers and discharge the duties of his or her office.
+
+*History:* Acts 1961, No. 489, §§ 6, 7; A.S.A. 1947, §§ 12-119, 12-120.
+
+<!-- section us-ar/statutes/21/21-1-307 -->
+<a name="21-1-307"></a>
+
+## Ark. Code § 21-1-307. Special emergency judges.
+
+<sub>[us-ar/statutes/21/21-1-307](#21-1-307)</sub>
+
+(a) In the event that any judge of any court is unavailable to exercise the powers and discharge the duties of his or her office and in the event no other judge authorized to act in the event of absence, disability, or vacancy or no special judge appointed in accordance with the provisions of the Arkansas Constitution or statutes is available to exercise the powers and discharge the duties of the office, the duties of the office shall be discharged and the powers exercised by the special emergency judges provided for in this section.
+
+(b)
+
+(1) The Governor shall designate, for each member of the Supreme Court, special emergency justices in the number of not less than three (3) nor more than seven (7) for each member of the court and shall specify the order of their succession.
+
+(2) For each court of record except the Supreme Court, the Chief Justice of the Supreme Court in consultation with the other members of the court shall designate special emergency judges in the number of not less than three (3) nor more than seven (7) for each judge of the courts and shall specify the order of their succession.
+
+(3) The judge of the circuit court shall designate not less than three (3) special emergency judges for courts not of record within that circuit and shall specify their order of succession.
+
+(4) The designating authority shall review and revise, as necessary, designations made pursuant to this subchapter to ensure their current status.
+
+(c)
+
+(1) The special emergency judges shall, in the order specified, exercise the powers and discharge the duties of the office in case of the unavailability of the regular judge or judges or persons immediately preceding them in the designation.
+
+(2) The special emergency judges shall discharge the duties and exercise the powers of the office until such time as a vacancy which may exist shall be filled in accordance with the Arkansas Constitution and statutes or until the regular judge or one preceding the designee in the order of succession becomes available to exercise the powers and discharge the duties of the office.
+
+*History:* Acts 1961, No. 489, § 8; A.S.A. 1947, § 12-121.
+
+<!-- section us-ar/statutes/21/21-1-308 -->
+<a name="21-1-308"></a>
+
+## Ark. Code § 21-1-308. Formalities of taking office.
+
+<sub>[us-ar/statutes/21/21-1-308](#21-1-308)</sub>
+
+(a) At the time of their designation, emergency interim successors and special emergency judges shall take any oath which may be required for them to exercise the powers and discharge the duties of the office to which they may succeed.
+
+(b) Notwithstanding any other provision of law, no person, as a prerequisite to the exercise of the powers or discharge of the duties of an office to which he or she succeeds, shall be required to comply with any other provision of law relative to taking office.
+
+*History:* Acts 1961, No. 489, § 9; A.S.A. 1947, § 12-122.
+
+<!-- section us-ar/statutes/21/21-1-309 -->
+<a name="21-1-309"></a>
+
+## Ark. Code § 21-1-309. Period in which authority may be exercised.
+
+<sub>[us-ar/statutes/21/21-1-309](#21-1-309)</sub>
+
+(a) Officials authorized to act as Governor pursuant to this subchapter, emergency interim successors, and special emergency judges are empowered to exercise the powers and discharge the duties of an office as authorized in this subchapter only after an attack upon the United States, as defined in this subchapter, has occurred.
+
+(b) At any time, the General Assembly by concurrent resolution may terminate the authority of emergency interim successors and special emergency judges to exercise the powers and discharge the duties of office as provided in this subchapter.
+
+*History:* Acts 1961, No. 489, § 10; A.S.A. 1947, § 12-123.
+
+<!-- section us-ar/statutes/21/21-1-310 -->
+<a name="21-1-310"></a>
+
+## Ark. Code § 21-1-310. Removal of designees.
+
+<sub>[us-ar/statutes/21/21-1-310](#21-1-310)</sub>
+
+Until such time as the persons designated as emergency interim successors or special emergency judges are authorized to exercise the powers and discharge the duties of an office in accordance with this subchapter, including § 21-1-309, those persons shall serve in their designated capacities at the pleasure of the designating authority and may be removed or replaced by the designating authority at any time, with or without cause.
+
+*History:* Acts 1961, No. 489, § 11; A.S.A. 1947, § 12-124.
+
+<!-- section us-ar/statutes/21/21-1-311 -->
+<a name="21-1-311"></a>
+
+## Ark. Code § 21-1-311. Disputes.
+
+<sub>[us-ar/statutes/21/21-1-311](#21-1-311)</sub>
+
+Any dispute concerning a question of fact arising under this subchapter with respect to an office in the executive branch of the state government, except a dispute of fact relative to the Office of Governor, shall be adjudicated by the Governor or other official authorized under the Arkansas Constitution and this subchapter to exercise the powers and discharge the duties of the Office of Governor, and his or her decision shall be final.
+
+*History:* Acts 1961, No. 489, § 12; A.S.A. 1947, § 12-125.
+
+<!-- section us-ar/statutes/21/21-1-401 -->
+<a name="21-1-401"></a>
+
+## Ark. Code § 21-1-401. Definitions.
+
+<sub>[us-ar/statutes/21/21-1-401](#21-1-401)</sub>
+
+For purposes of this subchapter:
+
+(1) “Constitutional officer” means Governor, Lieutenant Governor, Secretary of State, Treasurer of State, Attorney General, Commissioner of State Lands, Auditor of State, member of the Arkansas House of Representatives, and member of the Arkansas Senate; and
+
+(2) “State agency” means every board, commission, department, division, institution, and other office of state government whether located within the legislative, executive, or judicial branch of government and including state-supported colleges and universities.
+
+*History:* Acts 1999, No. 34, § 1.
+
+<!-- section us-ar/statutes/21/21-1-402 -->
+<a name="21-1-402"></a>
+
+## Ark. Code § 21-1-402. Restrictions on other employment.
+
+<sub>[us-ar/statutes/21/21-1-402](#21-1-402)</sub>
+
+(a)
+
+(1) Subject to any restriction or condition prescribed by the Arkansas Constitution and except as provided under subdivisions (a)(2) and (3) of this section and subsection (f) of this section, and unless the person resigns before entering into the employment, a person elected to a constitutional office, after being elected to the constitutional office and during the term for which elected, shall not enter into employment with:
+
+(A) Any state agency;
+
+(B) Any public school district of this state in a noncertified position;
+
+(C) Any vocational education school funded by the state; or
+
+(D) Any education service cooperative.
+
+(2)
+
+(A) A constitutional officer who was employed by a state agency, a public school district of this state in a licensed or nonlicensed position, a state-supported vocational education school, an education service cooperative, or a state-supported college or university and who receives the prior approval of the Joint Budget Committee during a legislative session or the Legislative Council between legislative sessions, and the Governor, may:
+
+(i) Transfer employment to or become reemployed by another state agency, public school district of this state, state-supported vocational education school, an educational service cooperative, or a state-supported college or university;
+
+(ii) Change positions under his or her current employer; or
+
+(iii) Upon retirement from a state agency, public school district of this state, state-supported vocational education school, an education service cooperative, or a state-supported college or university, enter into part-time or temporary employment with a state agency, public school district of this state, state-supported vocational education school, an educational service cooperative, or a state-supported college or university.
+
+(B) Employment under this subdivision (a)(2) shall not be approved if the employment will violate §§ 19-11-701 — 19-11-709.
+
+(3) If a constitutional officer is credentialed or certified as a tutor, teacher, professor, or adjunct professor, he or she is not prohibited from employment as a tutor, teacher, professor, or adjunct professor with a public school district, educational service cooperative, state-supported vocational education school, or state-supported college or university in this state.
+
+(4) Subject to any restriction or condition prescribed by the Arkansas Constitution, any constitutional officer who was employed by a state agency prior to being elected a constitutional officer may continue the employment, but the employment shall not thereafter be reclassified unless it is the result of a general reclassification affecting all positions of the class and grade equally, nor shall the constitutional officer receive any pay increase for that employment other than the cost-of-living increases authorized by the General Assembly without the prior approval of the Joint Budget Committee during a legislative session, the Legislative Council between legislative sessions, and the Governor.
+
+(b) No person whose spouse is elected to a constitutional office may, after the spouse is elected to the constitutional office and during the term for which the spouse is elected, enter into employment with any state agency without the prior approval of the Joint Budget Committee during a legislative session, the Legislative Council between legislative sessions, and the Governor.
+
+(c) This subchapter does not prohibit the spouse of any constitutional officer from being elected and serving in an elected office or from being appointed to fill the vacancy in any elected office.
+
+(d) Any person who was employed by a state agency prior to the person's spouse being elected a constitutional officer and any person who entered into employment with a state agency during the spouse's service as a constitutional officer is subject to the following:
+
+(1) The person's position shall not thereafter be reclassified unless it is the result of a general reclassification affecting all positions of the class and grade equally nor shall the person, while the spouse serves as a constitutional officer or within two (2) years after the spouse leaves office, be promoted or transferred without the prior approval of the Joint Budget Committee during a legislative session, the Legislative Council between legislative sessions, and the Governor; and
+
+(2) The person shall not receive any pay increase in excess of fifteen percent (15%) without the prior approval of the Joint Budget Committee during a legislative session, the Legislative Council between legislative sessions, and the Governor.
+
+(e) A former member of the General Assembly and his or her spouse shall not be eligible to be employed by any state agency within twenty-four (24) months after the member leaves office in any job or position that:
+
+(1) Was newly created by legislative action within the twenty-four (24) months prior to the member's leaving office; or
+
+(2) Had a maximum salary level increase of more than fifteen percent (15%) authorized by legislative action within the twenty-four (24) months prior to the member's leaving office.
+
+(f)
+
+(1) A former member of the General Assembly shall not take the following actions until two (2) years after the expiration of the term of office for which he or she was elected:
+
+(A) Register as a lobbyist under § 21-8-601 et seq.; or
+
+(B) Enter into employment as the director of an:
+
+(i) Educational cooperative under The Public School Educational Cooperative Act of 1981, § 6-13-901 et seq.; or
+
+(ii) Area agency on aging.
+
+(2)
+
+(A) Except as provided in subdivision (f)(2)(B) of this section, subdivision (f)(1) of this section applies to a person elected or reelected to the General Assembly on or after November 6, 2018.
+
+(B) Subdivision (f)(1)(A) of this section shall apply to a person elected or reelected to the General Assembly on or after November 4, 2014.
+
+(g) The Governor, Lieutenant Governor, Secretary of State, Attorney General, Treasurer of State, Auditor of State, and Commissioner of State Lands are not eligible to be registered as lobbyists under § 21-8-601 et seq. until one (1) year after the expiration of the respective terms of office to which they were elected.
+
+(h) An individual employed in the office of the Governor, Lieutenant Governor, Secretary of State, Attorney General, Treasurer of State, Auditor of State, or Commissioner of State Lands is not eligible to be registered as a lobbyist under § 21-8-601 et seq. until one (1) year after the expiration of the individual's employment in that office.
+
+*History:* Acts 1999, No. 34, § 2; 2003, No. 1453, § 1; 2005, No. 1962, § 91; 2009, No. 1398, § 1; 2011, No. 48, § 2; 2011, No. 71, § 2; 2013, No. 486, § 1; 2015, No. 1280, § 11; 2017, No. 961, § 1; 2019, No. 661, §§ 2, 3.
+
+<!-- section us-ar/statutes/21/21-1-403 -->
+<a name="21-1-403"></a>
+
+## Ark. Code § 21-1-403. Restrictions on lease agreements, contracts, and grants.
+
+<sub>[us-ar/statutes/21/21-1-403](#21-1-403)</sub>
+
+(a) No constitutional officer may enter into any lease agreement, contract, or grant with any state agency unless:
+
+(1) The lease agreement, contract, or grant is awarded as a result of competitive bidding or a request for proposal and the constitutional officer played no role, directly or indirectly, in the administrative:
+
+(A) Determination of specifications for the bid or request for proposal;
+
+(B) Evaluation or consideration of the bid or request for proposal; or
+
+(C) Decision to accept the bid or request for proposal; or
+
+(2) If competitive bidding or a request for proposal was not required by law, the lease agreement, contract, or grant has received the prior approval of:
+
+(A) The Joint Budget Committee during legislative sessions or the Legislative Council between legislative sessions; and
+
+(B) The Governor.
+
+(b) No constitutional officer may receive any subgrant, subcontract, or assignment of any lease with a state agency unless the constitutional officer:
+
+(1) Is disclosed as a subgrantee or subcontractor in the competitive bid or request for proposal; or
+
+(2) If competitive bidding or a request for proposal was not required by law, receives prior approval from:
+
+(A) The Joint Budget Committee during legislative sessions or the Legislative Council between legislative sessions; and
+
+(B) The Governor.
+
+(c)
+
+(1) Constitutional officers shall not enter into professional and consultant services contracts with state agencies subject to §§ 19-11-1001 — 19-11-1011.
+
+(2) Any professional and consultant services contracts obtained by constitutional officers or their spouses with any state agency exempt from §§ 19-11-1001 — 19-11-1011 must receive prior review of the Joint Budget Committee during legislative sessions and the Legislative Council between legislative sessions.
+
+(d) The restrictions of subsections (a) and (b) of this section also apply to spouses of constitutional officers and to any corporation, limited liability company, partnership, or any other legal entity of which a constitutional officer or the constitutional officer's spouse has an ownership interest of at least ten percent (10%).
+
+(e) If a constitutional officer, a constitutional officer's spouse, or an entity listed in subsection (d) of this section becomes the recipient of a grant, contract, or lease through competitive bidding or a request for proposal, the awarding state agency shall give written notice of the selection of the constitutional officer, constitutional officer's spouse, or entity to:
+
+(1) The Joint Budget Committee during legislative sessions or the Legislative Council between legislative sessions; and
+
+(2) The Governor.
+
+(f) Grants, contracts, and leases entered into prior to the person's becoming a constitutional officer are not subject to the provisions of this section, but renewals and extensions of those grants, contracts, and leases are subject to the provisions of this section.
+
+*History:* Acts 1999, No. 34, § 3; 2003, No. 1315, § 14.
+
+<!-- section us-ar/statutes/21/21-1-404 -->
+<a name="21-1-404"></a>
+
+## Ark. Code § 21-1-404. Rules — Disclosure statement.
+
+<sub>[us-ar/statutes/21/21-1-404](#21-1-404)</sub>
+
+(a) The Secretary of the Department of Finance and Administration is authorized to promulgate and implement any necessary rules or policies to ensure compliance with this subchapter subject to the prior review and approval of the Joint Budget Committee during legislative sessions and the Legislative Council between legislative sessions.
+
+(b) All disclosure statements and other information required to be furnished by constitutional officers and their spouses shall be certified by the constitutional officer or spouse under penalty of perjury.
+
+*History:* Acts 1999, No. 34, § 4; 2019, No. 315, § 2314; 2019, No. 910, § 3489.
+
+<!-- section us-ar/statutes/21/21-1-405 -->
+<a name="21-1-405"></a>
+
+## Ark. Code § 21-1-405. Violations.
+
+<sub>[us-ar/statutes/21/21-1-405](#21-1-405)</sub>
+
+(a) Any knowing violation of this subchapter is a Class D felony.
+
+(b) The violation of any rule or policy promulgated by the Department of Finance and Administration under this subchapter or the failure of a constitutional officer or spouse of a constitutional officer to disclose his or her interest in any contract, grant, or lease agreement or in any subcontract, subgrant, or assignment of lease as required by this subchapter or as required by any rule or policy of the department shall be grounds for voiding the contract, grant, lease agreement, subcontract, subgrant, or lease assignment, and the constitutional officer or spouse may be required to refund any moneys received thereunder.
+
+*History:* Acts 1999, No. 34, § 5; Acts 2007, No. 827, § 172; 2019, No. 315, § 2315.
+
+<!-- section us-ar/statutes/21/21-1-406 -->
+<a name="21-1-406"></a>
+
+## Ark. Code § 21-1-406. Venue for violation proceedings.
+
+<sub>[us-ar/statutes/21/21-1-406](#21-1-406)</sub>
+
+The venue for the judicial proceedings for violating § 21-1-405(a) shall be in the county of the defendant's domicile.
+
+*History:* Acts 1999, No. 34, § 6.
+
+<!-- section us-ar/statutes/21/21-1-407 -->
+<a name="21-1-407"></a>
+
+## Ark. Code § 21-1-407. Employment by state agency.
+
+<sub>[us-ar/statutes/21/21-1-407](#21-1-407)</sub>
+
+A person whose spouse is elected to a constitutional office may be employed by a state agency without the approval of the employment required by § 21-1-402(b) if the person's entry salary does not exceed the amount prescribed by Level 4 of Grade 13 of the state compensation plan found in § 21-5-209.
+
+*History:* Acts 1999, No. 34, § 7.
+
+<!-- section us-ar/statutes/21/21-1-408 -->
+<a name="21-1-408"></a>
+
+## Ark. Code § 21-1-408. Investigation of violations.
+
+<sub>[us-ar/statutes/21/21-1-408](#21-1-408)</sub>
+
+(a) The Arkansas Ethics Commission is authorized to investigate any complaints or allegations of violations of the provisions of this subchapter and to make findings thereon.
+
+(b) In the investigation of such matters, the commission is specifically given all authority and powers as granted to it under the provisions of §§ 7-6-217 and 7-6-218.
+
+*History:* Acts 1999, No. 34, § 8.
+
+<!-- section us-ar/statutes/21/21-1-501 -->
+<a name="21-1-501"></a>
+
+## Ark. Code § 21-1-501. Title.
+
+<sub>[us-ar/statutes/21/21-1-501](#21-1-501)</sub>
+
+This subchapter shall create the “Public Employees' Political Freedom Act of 1999”.
+
+*History:* Acts 1999, No. 658, § 1.
+
+<!-- section us-ar/statutes/21/21-1-502 -->
+<a name="21-1-502"></a>
+
+## Ark. Code § 21-1-502. Definitions.
+
+<sub>[us-ar/statutes/21/21-1-502](#21-1-502)</sub>
+
+As used in this subchapter:
+
+(1) “Elected public official” means the Governor, Lieutenant Governor, Secretary of State, Treasurer of State, Auditor of State, Attorney General, Commissioner of State Lands, a member of the Senate, and a member of the House of Representatives;
+
+(2) “Public employee” means any person providing services for the State of Arkansas, a county, a municipal corporation, or any other political subdivision of this state for which compensation is paid; and
+
+(3) “Public employer” means the State of Arkansas and each political subdivision of the State of Arkansas, as defined in § 21-5-603.
+
+*History:* Acts 1999, No. 658, § 2; 2005, No. 1962, § 92.
+
+<!-- section us-ar/statutes/21/21-1-503 -->
+<a name="21-1-503"></a>
+
+## Ark. Code § 21-1-503. Employer not to penalize employee's political activity.
+
+<sub>[us-ar/statutes/21/21-1-503](#21-1-503)</sub>
+
+(a) A public employee shall not be prohibited from communicating with an elected public official concerning a matter related to the public employee's job, except for a matter exempted under § 25-19-105.
+
+(b) A public employee shall not be prohibited from exercising a right or privilege under the Freedom of Information Act of 1967, § 25-19-101 et seq.
+
+(c)
+
+(1) It shall be unlawful for any public employer to discipline, to threaten to discipline, to reprimand either orally or in writing, to place any notation in a public employee's personnel file disciplining or reprimanding the public employee, or to otherwise discriminate against a public employee because the public employee exercised the right to communicate with an elected public official or exercised a right or privilege under the Freedom of Information Act of 1967, § 25-19-101 et seq., as granted under this subchapter.
+
+(2) A public employer shall not be prohibited from disciplining a public employee who has intentionally made an untrue allegation to an elected public official concerning a matter related to the public employee's job.
+
+(d) Any person willfully violating a provision of this subchapter shall be guilty of a Class A misdemeanor.
+
+*History:* Acts 1999, No. 658, § 3; 2005, No. 1962, § 93; 2009, No. 771, § 1; 2015, No. 102, § 1.
+
+<!-- section us-ar/statutes/21/21-1-601 -->
+<a name="21-1-601"></a>
+
+## Ark. Code § 21-1-601. Title.
+
+<sub>[us-ar/statutes/21/21-1-601](#21-1-601)</sub>
+
+This subchapter shall be known and may be cited as the “Arkansas Whistle-Blower Act”.
+
+*History:* Acts 1999, No. 1523, § 1.
+
+<!-- section us-ar/statutes/21/21-1-602 -->
+<a name="21-1-602"></a>
+
+## Ark. Code § 21-1-602. Definitions.
+
+<sub>[us-ar/statutes/21/21-1-602](#21-1-602)</sub>
+
+As used in this subchapter:
+
+(1) “Adverse action” means to discharge, threaten, or otherwise discriminate or retaliate against a public employee in any manner that affects the employee's employment, including compensation, job location, rights, immunities, promotions, or privileges;
+
+(2)
+
+(A) “Appropriate authority” means:
+
+(i) A state, county, or municipal government department, agency, or organization having jurisdiction over criminal law enforcement, regulatory violations, professional conduct or ethics, or waste; or
+
+(ii) A member, officer, agent, investigator, auditor, representative, or supervisory employee of the body, agency, or organization.
+
+(B) “Appropriate authority” includes, but is not limited to, the office of the Attorney General, the office of the Auditor of State, the Arkansas Ethics Commission, the Legislative Joint Auditing Committee and Arkansas Legislative Audit, and the offices of the various prosecuting attorneys having the power and duty to investigate criminal law enforcement, regulatory violations, professional conduct or ethics, or waste;
+
+(3) “Communicate” means to give a verbal or written report to an appropriate authority;
+
+(4)
+
+(A) “Public employee” means a person who performs a full or part-time service for wages, salary, or other remuneration for a public employer.
+
+(B) “Public employee” includes without limitation a state employee under § 21-1-610;
+
+(5) “Public employer” means any of the following:
+
+(A) An agency, department, board, commission, division, office, bureau, council, authority, or other instrumentality of the State of Arkansas, including the offices of the various Arkansas elected constitutional officers and the General Assembly and its agencies, bureaus, and divisions;
+
+(B) A state-supported college, university, technical college, community college, or other institution of higher education or department, division, or agency of a state institution of higher education;
+
+(C) The Supreme Court, the Court of Appeals, the Administrative Office of the Courts, the circuit courts, and prosecuting attorneys' offices;
+
+(D) An office, department, commission, council, agency, board, bureau, committee, corporation, or other instrumentality of a county government or a municipality or a district court, a county subordinate service district, a municipally owned utility, or a regional or joint governing body of one (1) or more counties or municipalities; or
+
+(E) A public school district, school, or an office or department of a public school district in Arkansas;
+
+(6) “Violation” means an infraction or a breach which is not of a merely technical or minimal nature of a state statute or rule, of a political subdivision ordinance or regulation, or of a code of conduct or code of ethics designed to protect the interest of the public or a public employer;
+
+(7) “Waste” means a public employer's conduct or omissions which result in substantial abuse, misuse, destruction, or loss of public funds, property, or manpower belonging to or derived from the state or local political subdivision's resources; and
+
+(8) “Whistle-blower” means a person who witnesses or has evidence of a waste or violation while employed with a public employer and who communicates in good faith or testifies to the waste or violation, verbally or in writing, to one of the employee's superiors, to an agent of the public employer, or to an appropriate authority, provided that the communication is made prior to any adverse action by the employer.
+
+*History:* Acts 1999, No. 1523, § 2; 2005, No. 2190, § 21; 2013, No. 211, § 1; 2019, No. 315, § 2316.
+
+<!-- section us-ar/statutes/21/21-1-603 -->
+<a name="21-1-603"></a>
+
+## Ark. Code § 21-1-603. Public employer conduct prohibited — Good faith communication.
+
+<sub>[us-ar/statutes/21/21-1-603](#21-1-603)</sub>
+
+(a)
+
+(1) A public employer shall not take adverse action against a public employee because the public employee or a person authorized to act on behalf of the public employee communicates in good faith to an appropriate authority:
+
+(A) The existence of waste of public funds, property, or manpower, including federal funds, property, or manpower administered or controlled by a public employer; or
+
+(B) A violation or suspected violation of a law, rule, or regulation adopted under the law of this state or a political subdivision of the state.
+
+(2) The communication shall be made at a time and in a manner which gives the public employer reasonable notice of need to correct the waste or violation.
+
+(b)
+
+(1) For purposes of subsection (a) of this section, a public employee communicates in good faith if there is a reasonable basis in fact for the communication of the existence of waste or of a violation.
+
+(2) Good faith is lacking when the public employee does not have personal knowledge of a factual basis for the communication or when the public employee knew or reasonably should have known that the communication of the waste or of the violation was malicious, false, or frivolous.
+
+(c) A public employer shall not take an adverse action against a public employee because the employee participates or gives information in an investigation, hearing, court proceeding, legislative or other inquiry, or in any form of administrative review.
+
+(d) A public employer shall not take an adverse action against a public employee because an employee has objected to or refused to carry out a directive that the employee reasonably believes violates a law or a rule or regulation adopted under the authority of laws of the state or a political subdivision of the state.
+
+(e) A public employer shall not take an adverse action against a public employee because of a report of a loss of public funds under § 25-1-124.
+
+*History:* Acts 1999, No. 1523, § 3; 2003, No. 601, § 1; 2015, No. 1103, § 1.
+
+<!-- section us-ar/statutes/21/21-1-604 -->
+<a name="21-1-604"></a>
+
+## Ark. Code § 21-1-604. Civil liability — Definition.
+
+<sub>[us-ar/statutes/21/21-1-604](#21-1-604)</sub>
+
+(a) A public employee who alleges a violation of this subchapter may bring a civil action for appropriate injunctive relief or actual damages, or both, within one hundred eighty (180) calendar days after the occurrence of the alleged violation of this subchapter.
+
+(b) An action commenced under this section may be brought in the circuit court for the county where the alleged violation occurred, for the county where the complainant resides, or in the Pulaski County Circuit Court if the complaint is filed against an agency, department, or institution of state government.
+
+(c) To prevail in an action brought under the authority of this section, the public employee shall establish, by a preponderance of the evidence, that the employee has suffered an adverse action because the employee or a person acting on his or her behalf engaged or intended to engage in an activity protected under this subchapter.
+
+(d) As used in this section, “damages” means damages for a job-related injury or loss caused by each violation of this subchapter, including, but not limited to, fringe benefits, retirement service credit, compensation for lost wages, benefits, and any other remuneration, and reasonable court costs and attorney's fees.
+
+(e)
+
+(1) A public employer shall have an affirmative defense to a civil action brought by a public employee under this subchapter if the adverse action taken against a public employee was due to employee misconduct, poor job performance, or a reduction in workforce unrelated to a communication made pursuant to § 21-1-603.
+
+(2) The public employer must prove the existence of the public employee's misconduct unrelated to the communication by a preponderance of the evidence.
+
+(f)
+
+(1) In the event the Office of Personnel Management implements an employee grievance mediation program, a public employee or public employer may voluntarily participate in mediation under the office's mediation program if either one wishes to resolve a dispute between them that involves an adverse action taken against the public employee.
+
+(2) Voluntary mediation shall occur before a civil action in which the public employee and public employer are parties has been initiated in a court.
+
+(3) The Secretary of the Department of Transformation and Shared Services shall adopt voluntary mediation application and request forms.
+
+*History:* Acts 1999, No. 1523, § 4; 2019, No. 910, § 6121.
+
+<!-- section us-ar/statutes/21/21-1-605 -->
+<a name="21-1-605"></a>
+
+## Ark. Code § 21-1-605. Remedies.
+
+<sub>[us-ar/statutes/21/21-1-605](#21-1-605)</sub>
+
+(a) A court in rendering judgment under this subchapter may order any or all of the following remedies:
+
+(1) An injunction to restrain continued violation of the provisions of this subchapter;
+
+(2) The reinstatement of the public employee to the same position held before the adverse action or to an equivalent position;
+
+(3) The reinstatement of full fringe benefits and retirement service credit;
+
+(4) The compensation for lost wages, benefits, and any other remuneration; or
+
+(5) The payment by the public employer of reasonable court costs and attorney's fees.
+
+(b)
+
+(1) A public employee alleging in a civil action that he or she was terminated from his or her position as the result of adverse action prohibited under § 21-1-603 may request an expedited hearing on the issue of the public employee's being reinstated to the public employee's position until the resolution of the civil action brought under this subchapter.
+
+(2) If at an expedited hearing the public employee demonstrates that a reasonable person would conclude that his or her termination was a result of adverse action prohibited under § 21-1-603, the court shall order that the public employee be:
+
+(A) Reinstated to his or her position until the conclusion of the civil action brought under this subchapter; or
+
+(B) Reinstated to his or her position and placed on paid administrative leave until the conclusion of the civil action brought under this subchapter.
+
+*History:* Acts 1999, No. 1523, § 5; 2017, No. 791, § 1.
+
+<!-- section us-ar/statutes/21/21-1-606 -->
+<a name="21-1-606"></a>
+
+## Ark. Code § 21-1-606. Attorney's fees.
+
+<sub>[us-ar/statutes/21/21-1-606](#21-1-606)</sub>
+
+(a) A court may order that reasonable attorney's fees and court costs be awarded to an employer if the court determines that an action brought by a public employee under this subchapter is without basis in law or fact.
+
+(b) A public employee shall not be assessed attorney's fees under this section if, after exercising reasonable and diligent efforts after filing the suit, the public employee files a voluntary nonsuit concerning the employer within sixty (60) calendar days after determining that the employer would not be liable for damages.
+
+*History:* Acts 1999, No. 1523, § 6.
+
+<!-- section us-ar/statutes/21/21-1-607 -->
+<a name="21-1-607"></a>
+
+## Ark. Code § 21-1-607. Protection of confidentiality.
+
+<sub>[us-ar/statutes/21/21-1-607](#21-1-607)</sub>
+
+(a) This subchapter shall not be construed to permit a disclosure which would diminish or impair the rights of any person or any public official to the continued protection of confidentiality of records or working papers where a statute or the common law provides for protection.
+
+(b)
+
+(1) All materials and documentation, including without limitation notes, memoranda, recordings, preliminary drafts of investigation reports, and other data gathered in connection with a communication regarding the existence of waste or of a violation, are privileged and confidential and are exempt from the Freedom of Information Act of 1967, § 25-19-101 et seq., except as provided in subdivisions (b)(2) and (3) of this section.
+
+(2) Final reports issued by a public employer or an appropriate authority concerning a communication regarding the existence of waste or of a violation and any supporting documentation shall be open to public inspection and copying, except for documents that are exempt from disclosure under other law.
+
+(3) This section does not apply to the name and identifying information of a state employee eligible to receive a reward under § 21-1-610 who does not request confidentiality under § 21-1-610(g).
+
+(c) This section applies without limitation to communications regarding the existence of waste or of a violation received by a telephone hotline allowing for the reporting of fraud, waste, or abuse in government.
+
+*History:* Acts 1999, No. 1523, § 7; 2015, No. 1103, § 2.
+
+<!-- section us-ar/statutes/21/21-1-608 -->
+<a name="21-1-608"></a>
+
+## Ark. Code § 21-1-608. Notification of rights.
+
+<sub>[us-ar/statutes/21/21-1-608](#21-1-608)</sub>
+
+(a) A public employer shall use appropriate means to notify its public employees of their protection and obligations under this subchapter.
+
+(b)
+
+(1) A public employer shall post in a conspicuous place a printed sign at least eight and one-half inches by eleven inches (8½" x 11") in size that:
+
+(A) Informs a public employee of the provisions of this subchapter;
+
+(B) Describes an appropriate authority to whom the public employee may communicate in good faith regarding the existence of waste or of a violation; and
+
+(C) If a telephone hotline exists for the reporting of fraud, waste, or abuse in government, contains the number of the telephone hotline.
+
+(2) Arkansas Legislative Audit shall:
+
+(A) Prepare the printed sign under subdivision (b)(1) of this section; and
+
+(B) Make the sign available electronically on its Internet website in a format that allows it to be printed by a public employer for posting in compliance with subdivision (b)(1) of this section.
+
+*History:* Acts 1999, No. 1523, § 8; 2015, No. 1103, § 3.
+
+<!-- section us-ar/statutes/21/21-1-609 -->
+<a name="21-1-609"></a>
+
+## Ark. Code § 21-1-609. [Repealed.]
+
+<sub>[us-ar/statutes/21/21-1-609](#21-1-609)</sub>
+
+[No text in source]
+
+<!-- section us-ar/statutes/21/21-1-610 -->
+<a name="21-1-610"></a>
+
+## Ark. Code § 21-1-610. Reward to state employee when communication of waste or violation results in savings of state funds — Definitions.
+
+<sub>[us-ar/statutes/21/21-1-610](#21-1-610)</sub>
+
+(a) As used in this section:
+
+(1) “State employee” means a person who performs a full-time or part-time service for wages, salary, or other remuneration for a state employer; and
+
+(2) “State employer” means:
+
+(A) An agency, department, board, commission, division, office, bureau, council, authority, or other instrumentality of the State of Arkansas, including without limitation the:
+
+(i) Offices of the various Arkansas elected constitutional officers; and
+
+(ii) General Assembly and its agencies, bureaus, and divisions; or
+
+(B) A state-supported college, university, technical college, community college, or other institution of higher education or department, division, or agency of a state institution of higher education.
+
+(b) A state employee making a communication under § 21-1-603 shall be eligible to receive a reward in an amount equal to ten percent (10%) of any savings in state funds attributable to changes made based on a communication under § 21-1-603.
+
+(c) Except as provided in subsection (g) of this section, upon the resolution of a matter communicated to an appropriate authority under § 21-1-603, the appropriate authority shall provide a written report detailing the content of the communication and the outcome of the communication to the:
+
+(1) State employee who made the communication; and
+
+(2) State employer that was the subject of the communication.
+
+(d) After receiving a written report under subsection (c) of this section, a state employer shall:
+
+(1) Document the savings in state funds attributable to changes made based on the communication filed under § 21-1-603 for one (1) full fiscal year; and
+
+(2)
+
+(A) Within thirty (30) days of the end of the first full fiscal year in which the changes made based on the communication filed under § 21-1-603 were implemented, issue a report containing:
+
+(i) The total savings in state funds resulting from the communication under § 21-1-603 for the first full fiscal year in which the changes were implemented;
+
+(ii) The name of the state employee who made the communication resulting in the savings of state funds; and
+
+(iii) The amount of the reward for which the state employee is eligible. The amount of the reward shall be equal to ten percent (10%) of the total savings in state funds reported under subdivision (d)(2)(A)(i) of this section. If the state employer concludes that the state employee is not eligible for a reward, the state employer shall state the reasons for that determination in the report.
+
+(B) A report under subdivision (d)(2)(A) of this section shall be submitted to the:
+
+(i) Performance Evaluation and Expenditure Review Subcommittee of the Legislative Council or, if the General Assembly is in session, the Review/PEER Subcommittee of the Joint Budget Committee;
+
+(ii) State employee who made the communication under § 21-1-603 unless the state employee has elected to maintain confidentiality under subsection (g) of this section. The report to the state employee shall include a notice to the state employee of the right to an appeal under subsection (e) of this section; and
+
+(iii) Clerk of the Arkansas State Claims Commission.
+
+(e)
+
+(1) A state employee may appeal to the Arkansas State Claims Commission in the same manner for filing a claim under § 19-10-208 if the state employee believes that:
+
+(A) A report under subdivision (d)(2)(A) of this section does not accurately reflect the savings attributable to the changes made based on the communication under § 21-1-603; or
+
+(B) The state employer did not accurately assess the determination of a reward under this section, including without limitation denying a reward to the state employee.
+
+(2) A state employee who pursues an appeal under subdivision (e)(1) of this section is granted the same protection provided to a public employee under § 21-1-603.
+
+(3)
+
+(A) A written request for an appeal under subdivision (e)(1) of this section shall be filed within forty (40) days of the submission of the report under subdivision (d)(2)(A) of this section.
+
+(B) An appeal to the commission under subdivision (e)(1) of this section shall follow the rules and procedures of the commission.
+
+(4) In an appeal to the commission, a state employee shall have the burden of proving by a preponderance of the evidence that the:
+
+(A) Amount of savings reported by the state employer under subdivision (d)(2)(A) of this section does not accurately reflect the savings attributable to the changes made based on the communication under § 21-1-603; or
+
+(B) State employer did not accurately assess the determination of a reward under this section.
+
+(5)
+
+(A) The decision of the commission in a matter appealed under this subsection may be appealed only to the Claims Review Subcommittee of the Legislative Council or, if the General Assembly is in session, the Claims Subcommittee of the Joint Budget Committee.
+
+(B)
+
+(i) Notice of appeal under subdivision (e)(5)(A) of this section shall be filed with the commission within forty (40) days after the commission renders a decision.
+
+(ii) The commission, in a timely manner, shall notify the Legislative Council or the Joint Budget Committee and all parties to the matter when a notice of appeal to the Claims Review Subcommittee of the Legislative Council or Claims Subcommittee of the Joint Budget Committee is filed with the commission.
+
+(iii) When the commission notifies parties of a decision of the commission, it shall advise the parties of the right of appeal.
+
+(f)
+
+(1)
+
+(A) Except as provided in subdivision (f)(2) of this section, within thirty (30) days of the end of the period for appeal under subdivision (e)(3)(A) of this section or the resolution of an appeal under subsection (e) of this section, whichever is later, the clerk of the commission shall notify a state employer of the amount of a reward to be paid to a state employee.
+
+(B) Upon receipt of notification under subdivision (f)(1) of this section, the state employer shall deliver a check to the clerk of the commission who shall deposit the same as a nonrevenue receipt into the Miscellaneous Revolving Fund from which he or she shall disburse the amount of the reward to the state employee.
+
+(2)
+
+(A) No reward under this section shall be paid in excess of twelve thousand five hundred dollars ($12,500).
+
+(B) If the amount of a reward is greater than twelve thousand five hundred dollars ($12,500), the reward shall be referred to the General Assembly for an appropriation.
+
+(C) If a reward is appropriated to a state employer for the benefit of a state employee, it shall be paid from the funds available to the state employer.
+
+(g)
+
+(1) A state employee wishing to maintain confidentiality under § 21-1-607 or who otherwise chooses to forego a reward under this section shall request to the appropriate authority that the report under subsection (c) of this section not include the state employee's name or identifying information.
+
+(2) A state employee making a request under subdivision (g)(1) of this section shall not receive a reward under this section.
+
+(3) The name and identifying information of a state employee who requests confidentiality under subdivision (g)(1) of this section is not disclosable under applicable state or federal law.
+
+(h)
+
+(1) Except as provided in subdivisions (h)(2) and (3) of this section, a reward under this section shall not be payable for a communication made by a state employee in the normal course of the state employee's job duties.
+
+(2) If a communication in the normal course of a state employee's job duties detailing waste or a violation is not acted upon by the state employer within ninety (90) days, the state employee may make a communication under § 21-1-603 to an appropriate authority and be eligible for a reward under this section.
+
+(3) A report by a state employee of a loss of public funds under § 25-1-124 shall be considered a communication in the normal course of the state employee's job duties if the state employee:
+
+(A) Handles or exerts control over the funds of the state employer;
+
+(B) Participates in making decisions or recommendations concerning the deposit, investment, or expenditure of the funds of the state employer; or
+
+(C) Is responsible for auditing the funds of the state employer.
+
+*History:* Acts 2013, No. 211, § 2; 2013, No. 1080, § 1; 2015, No. 1103, § 4.
+
+<!-- section us-ar/statutes/21/21-1-701 -->
+<a name="21-1-701"></a>
+
+## Ark. Code § 21-1-701. Definitions.
+
+<sub>[us-ar/statutes/21/21-1-701](#21-1-701)</sub>
+
+As used in this subchapter:
+
+(1)
+
+(A) “Employee” means a person regularly appointed or employed in a position of state service by a state agency for which:
+
+(i) He or she is compensated on a full-time basis or on a pro rata basis; and
+
+(ii) A class title and pay grade are established in the appropriation act for the agency or institution in accordance with the Uniform Classification and Compensation Act, § 21-5-201 et seq.
+
+(B) “Employee” does not include a supervisory employee;
+
+(2) “Grievance” means an employee's complaint resulting from a termination or suspension;
+
+(3)
+
+(A) “State agency” means a board, commission, department, division, or office of state government within the executive branch.
+
+(B) “State agency” does not include:
+
+(i) An institution of higher education;
+
+(ii) A public school district;
+
+(iii) The Arkansas Department of Transportation; and
+
+(iv) The Arkansas State Game and Fish Commission; and
+
+(4) “Supervisory employee” means an individual having:
+
+(A) Authority in the interest of a state agency to hire, transfer, suspend, lay off, recall, promote, discharge, assign, reward, or discipline other employees of the state agency; or
+
+(B) If his or her exercise of authority requires the use of independent judgment and is not of a merely routine or clerical nature, the responsibility to direct other employees of the state agency by which he or she is employed.
+
+*History:* Acts 2013, No. 1448, § 1; 2017, No. 707, § 66; 2019, No. 1054, § 1.
+
+<!-- section us-ar/statutes/21/21-1-702 -->
+<a name="21-1-702"></a>
+
+## Ark. Code § 21-1-702. Grievances.
+
+<sub>[us-ar/statutes/21/21-1-702](#21-1-702)</sub>
+
+(a) The Office of Personnel Management shall establish a procedure for the filing, hearing, adjudication, and appeal of grievances by state agencies.
+
+(b)
+
+(1) An employee of a state agency may file a grievance under this subchapter if his or her termination or suspension from employment was inconsistent with the terminating or suspending state agency's disciplinary policy.
+
+(2) At the hearing on or appeal of the grievance filed under this subchapter, the sole issue for the trier of fact shall be whether the state agency's decision concerning termination or suspension was consistent with the state agency's disciplinary policy.
+
+(c)
+
+(1)
+
+(A) The procedure established under subsection (a) of this section shall provide without limitation that an employee be afforded a hearing within fifteen (15) business days of the filing of his or her appeal if the employee alleges that he or she was terminated by a state agency for the following actions under § 21-1-603:
+
+(i) Communicating in good faith to an appropriate authority:
+
+(a) The existence of waste of public funds, property, or manpower, including federal funds, property, or manpower administered or controlled by a public employer; or
+
+(b) A violation or suspected violation of a law or rule adopted under the law of this state or a political subdivision of the state;
+
+(ii) Participating or giving information in an investigation, hearing, court proceeding, legislative or other inquiry, or in any form of administrative review;
+
+(iii) Objecting to or refusing to carry out a directive that the employee reasonably believes violates a law or rule adopted under the authority of the laws of the state or a political subdivision of the state; or
+
+(iv) Reporting a loss of public funds under § 25-1-124.
+
+(B) A hearing under subdivision (c)(1)(A) of this section shall take place before the occurrence of a state agency hearing pursuant to the grievance filed by the person.
+
+(C)
+
+(i)
+
+(a) An employee requesting a hearing under subdivision (c)(1)(A) of this section shall submit with his or her request for a hearing evidence that he or she committed one (1) of the actions under subdivisions (c)(1)(A)(i)-(iv) of this section.
+
+(b) Evidence under this subdivision (c)(1)(C)(i) that is confidential under § 21-1-607 or other provisions of law shall remain confidential when submitted in support of a request for a hearing or otherwise utilized in the appeal of the grievance decision.
+
+(ii) If the person fails to demonstrate that he or she committed one (1) of the actions under subdivisions (c)(1)(A)(i)-(iv) of this section, the office shall not schedule a hearing under subdivision (c)(1)(A) of this section.
+
+(2) If the employee demonstrates at the hearing that a reasonable person would conclude that the state agency terminated the employee as a result of the employee's activities under subdivisions (c)(1)(A)(i)-(iv) of this section, the employee shall be:
+
+(A) Reinstated to his or her position until the conclusion of the grievance review procedure under this section; or
+
+(B) Reinstated to his or her position and placed on administrative leave until the conclusion of the grievance review procedure under this section.
+
+(3) An employee filing an appeal of a grievance decision under this section does not waive his or her right to file a claim under the Arkansas Whistle-Blower Act, § 21-1-601 et seq.
+
+*History:* Acts 2013, No. 1448, § 1; 2019, No. 1054, § 1.
+
+<!-- section us-ar/statutes/21/21-1-703 -->
+<a name="21-1-703"></a>
+
+## Ark. Code § 21-1-703. [Repealed.]
+
+<sub>[us-ar/statutes/21/21-1-703](#21-1-703)</sub>
+
+[No text in source]
+
+<!-- section us-ar/statutes/21/21-1-704 -->
+<a name="21-1-704"></a>
+
+## Ark. Code § 21-1-704. [Repealed.]
+
+<sub>[us-ar/statutes/21/21-1-704](#21-1-704)</sub>
+
+A.C.R.C. Notes. The amendment of this section by Acts 2019, No. 910, is superseded by the repeal of this section by Acts 2019, No. 1054. Acts 2019, No. 910, § 3490, amended subdivision (c)(2)(A)(ii) to read as follows: “(ii) The mediator shall report within ten (10) business days of the nonbinding mediation his or her suggested resolution to the Secretary of the Department of Finance and Administration.”
+
+Acts 2019, No. 910, § 6122, amended subdivision (c)(2)(A)(ii) to read as follows: “(ii) The mediator shall report within ten (10) business days of the nonbinding mediation his or her suggested resolution to the Secretary of the Department of Transformation and Shared Services.”

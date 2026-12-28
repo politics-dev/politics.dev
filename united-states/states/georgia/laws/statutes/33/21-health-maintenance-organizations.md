@@ -1,0 +1,717 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 21. Health Maintenance Organizations"
+sections: 31
+words: 8152
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 21. Health Maintenance Organizations
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 21. Health Maintenance Organizations**
+
+31 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-21-1. Definitions.](#33-21-1)
+- [O.C.G.A. § 33-21-2. Procedure for establishment of health maintenance organizations generally; notice of modification; exemption of item from filing requirements.](#33-21-2)
+- [O.C.G.A. § 33-21-3. Grounds and procedure for issuance or denial of certificate of authority; endorsement of change of address upon certificate of authority.](#33-21-3)
+- [O.C.G.A. § 33-21-4. Annual license fee.](#33-21-4)
+- [O.C.G.A. § 33-21-5. Suspension or revocation of certificate of authority.](#33-21-5)
+- [O.C.G.A. § 33-21-6. Composition of governing body; duty to establish mechanism for participation by enrollees in matters of policy and operation.](#33-21-6)
+- [O.C.G.A. § 33-21-7. Fiduciary responsibilities of directors, officers, or partners.](#33-21-7)
+- [O.C.G.A. § 33-21-8. Powers of organizations generally; filing of notice of exercise of powers.](#33-21-8)
+- [O.C.G.A. § 33-21-9. Establishment and maintenance of complaint system; maintenance of records of complaints; summary reports; examination of system.](#33-21-9)
+- [O.C.G.A. § 33-21-10. Responsibility of organizations for financial risks of providing services generally; reinsurance of risks; deposit of cash or securities with Commissioner.](#33-21-10)
+- [O.C.G.A. § 33-21-11. Investment of funds of organizations.](#33-21-11)
+- [O.C.G.A. § 33-21-12. Participation in organizations by members of associations.](#33-21-12)
+- [O.C.G.A. § 33-21-13. Evidence of coverage; filing and approval of basic rates and method of computation of coverage.](#33-21-13)
+- [O.C.G.A. § 33-21-14. Annual information to enrollees.](#33-21-14)
+- [O.C.G.A. § 33-21-15. Filing of annual reports; contents.](#33-21-15)
+- [O.C.G.A. § 33-21-16. Fees and taxes.](#33-21-16)
+- [O.C.G.A. § 33-21-17. Examinations of organizations and providers; reports of examinations; payment of expenses of examinations.](#33-21-17)
+- [O.C.G.A. § 33-21-18. Adoption of rules and regulations generally.](#33-21-18)
+- [O.C.G.A. § 33-21-18.1. Emergency services requirements; restrictive formulary requirements.](#33-21-18.1)
+- [O.C.G.A. § 33-21-19. Promulgation of rules and regulations for licensing of agents.](#33-21-19)
+- [O.C.G.A. § 33-21-20. Conduct of hearings generally; participation in hearings by commissioner of community health; judicial review.](#33-21-20)
+- [O.C.G.A. § 33-21-20.1. Regulation of HMOs by commissioner of community health.](#33-21-20.1)
+- [O.C.G.A. § 33-21-21. Authority of commissioner of community health to contract for making of recommendations required by chapter; acceptance of recommendations.](#33-21-21)
+- [O.C.G.A. § 33-21-22. Applications, filings, and reports to be treated as public documents.](#33-21-22)
+- [O.C.G.A. § 33-21-23. Confidentiality of medical information; claim of privileges by organizations.](#33-21-23)
+- [O.C.G.A. § 33-21-24. Rehabilitation, liquidation, or conservation of organizations.](#33-21-24)
+- [O.C.G.A. § 33-21-25. Organization and operation of health maintenance organizations by insurers or health care corporations.](#33-21-25)
+- [O.C.G.A. § 33-21-26. Untrue or misleading statements; deceptive evidence of coverage; cancellation or nonrenewal of enrollees.](#33-21-26)
+- [O.C.G.A. § 33-21-27. Enforcement of chapter; penalties for violations of chapter.](#33-21-27)
+- [O.C.G.A. § 33-21-28. Applicability of provisions of title and of other laws to health maintenance organizations and representatives.](#33-21-28)
+- [O.C.G.A. § 33-21-29. Point-of-service option for persons offered health care coverage through health maintenance organization.](#33-21-29)
+
+<!-- section us-ga/statutes/33/33-21-1 -->
+<a name="33-21-1"></a>
+
+## O.C.G.A. § 33-21-1. Definitions.
+
+<sub>[us-ga/statutes/33/33-21-1](#33-21-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Basic health care services” means health care services which an enrolled population might reasonably require in order to be maintained in good health, including as a minimum but not restricted to preventive care, emergency care, inpatient hospital and physician care, and outpatient medical services.
+
+(2) “Enrollee” means an individual who has elected to contract for or participate in a health benefits plan for that individual or for that individual and that individual’s eligible dependents.
+
+(3) “Evidence of coverage” means any certificate, agreement, or contract issued to an enrollee setting out the coverage to which he is entitled.
+
+(4) “Health benefits plan” means any arrangement whereby any person undertakes to provide, arrange for, pay for, or reimburse any part of the cost of any health care services, at least part of which consists of arranging for or the provision of health care services, as distinguished from an arrangement which provides only for indemnification against the cost of such services on a prepaid basis through insurance or otherwise.
+
+(5) “Health care services” means any services included in the furnishing to any individual of medical or dental care or hospitalization or incident to the furnishing of such care or hospitalization, as well as the furnishing to any person of any and all other services for the purpose of preventing, alleviating, curing, or healing human illness or injury.
+
+(6) “Health maintenance organization” means any person who undertakes to provide or arrange for one or more health benefits plans.
+
+(7) “Insurer” means every insurer authorized under this title to issue contracts of accident and sickness insurance. Health care corporations and health maintenance organizations are included within such term.
+
+(7.1) “Patient” means a person who seeks or receives health care services fron a health maintenance organization.
+
+(8) “Person” means any natural or artificial person including but not limited to individuals, partnerships, associations, trusts, or corporations.
+
+(9) “Provider” means any physician, hospital, or other person who is licensed or otherwise authorized in this state to furnish health care services.
+
+*History:* Code 1933, § 56-3601, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 1; Ga. L. 1987, p. 3, § 33; Ga. L. 1995, p. 745, § 2.4; Ga. L. 1996, p. 485, §§ 1.2, 1.3; Ga. L. 2017, p. 164, § 12/HB 127.
+
+<!-- section us-ga/statutes/33/33-21-2 -->
+<a name="33-21-2"></a>
+
+## O.C.G.A. § 33-21-2. Procedure for establishment of health maintenance organizations generally; notice of modification; exemption of item from filing requirements.
+
+<sub>[us-ga/statutes/33/33-21-2](#33-21-2)</sub>
+
+(a) Any domestic stock, mutual, or nonprofit corporation whose charter powers include the business of a health maintenance organization may apply to the Commissioner for and obtain a certificate of authority to establish and operate a health maintenance organization in compliance with this chapter. No person shall establish or operate a health maintenance organization in this state; sell, offer to sell, or solicit offers to purchase; or receive advance or periodic consideration in conjunction with a health maintenance organization without obtaining a certificate of authority under this chapter.
+
+(b) Each application for a certificate of authority shall be verified by an officer or authorized representative of the applicant, shall be in a form prescribed by the Commissioner, and shall set forth or be accompanied by the following:
+
+(1) A copy of the corporation’s charter and all amendments to the charter;
+
+(2) A copy of the bylaws, rules and regulations, or similar document, if any, regulating the conduct of the internal affairs of the applicant;
+
+(3) A list of the names, addresses, and official positions of the persons who are to be responsible for the conduct of the affairs of the applicant, including all members of the board of directors, board of trustees, executive committee, or other governing board or committee, and the principal officers of the corporation;
+
+(4) A copy of any contract made or to be made between any providers or persons listed in paragraph (3) of this subsection and the applicant;
+
+(5) A statement describing in detail the health maintenance organization, its health benefits plan or plans, facilities, and personnel;
+
+(6) A copy of the form of evidence of coverage to be issued to the enrollees;
+
+(7) A copy of the form of the group contract, if any, which is to be issued to employers, unions, trustees, or other organizations;
+
+(8) Financial statements showing the applicant’s assets, liabilities, and sources of financial support. If the applicant’s financial affairs are audited by independent certified public accountants, a copy of the applicant’s most recent regular certified financial statement shall be deemed to satisfy this requirement unless the Commissioner directs that additional or more recent financial information is required for the proper administration of this chapter;
+
+(9) A description of the proposed method of marketing the plan, a financial plan which includes a three-year projection of the initial operating results anticipated, and a statement as to the sources of working capital as well as any other sources of funding;
+
+(10) A power of attorney duly executed by such applicant, if not domiciled in this state, appointing the Commissioner, his successors in office, and duly authorized deputies as the true and lawful attorney of the applicant in and for this state upon whom all lawful process in any legal action or proceeding against the health maintenance organization on a cause of action arising in this state may be served;
+
+(11) A statement describing the geographic area or areas to be served;
+
+(12) A description of the complaint procedures to be utilized as required under Code Section 33-21-9;
+
+(13) A description of the procedures and programs to be implemented to meet the quality of health care requirements in subsection (b) of Code Section 33-21-3;
+
+(14) A description of the mechanism by which enrollees will be afforded an opportunity to participate in matters of policy and operation under subsection (b) of Code Section 33-21-6; and
+
+(15) Such other information as the Commissioner may require.
+
+(c)
+
+(1) A health maintenance organization shall, unless otherwise provided for in this chapter, file a notice describing any modification of the operation set out in the information required by subsection (b) of this Code section. Such notice shall be filed with the Commissioner prior to the modification. If the Commissioner does not disapprove within 60 days of filing, such modification shall be deemed approved.
+
+(2) The Commissioner may promulgate rules and regulations exempting from the filing requirements of paragraph (1) of subsection (b) of this Code section those items he deems unnecessary.
+
+*History:* Code 1933, § 56-3602, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, §§ 2, 3; Ga. L. 1987, p. 3, § 33; Ga. L. 2000, p. 1246, § 5.
+
+<!-- section us-ga/statutes/33/33-21-3 -->
+<a name="33-21-3"></a>
+
+## O.C.G.A. § 33-21-3. Grounds and procedure for issuance or denial of certificate of authority; endorsement of change of address upon certificate of authority.
+
+<sub>[us-ga/statutes/33/33-21-3](#33-21-3)</sub>
+
+(a) Upon receipt of an application for issuance of a certificate of authority, the Commissioner of Insurance shall forthwith transmit copies of such application and accompanying documents to the commissioner of community health; provided, however, that if the applicant meets the standards of subsection (b.1) of this Code section the Commissioner shall not be required to transmit the application and accompanying documents to the commissioner of community health.
+
+(b) The commissioner of community health shall determine whether the applicant for a certificate of authority, with respect to health care services to be furnished:
+
+(1) Has demonstrated the willingness and potential ability to assure that such health care services will be provided in a manner to assure both availability and accessibility of adequate personnel and facilities and in a manner enhancing availability, accessibility, and continuity of service;
+
+(2) Has arrangements, established in accordance with existing laws and regulations promulgated by the commissioner of community health, for an ongoing quality of health care assurance program concerning health care processes and outcomes;
+
+(3) Has a procedure, established in accordance with regulations of the commissioner of community health, to develop, compile, evaluate, and report statistics relating to the cost of its operations, the pattern of utilization of its services, the availability and accessibility of its services, and such other matters as may be reasonably required by the commissioner of community health;
+
+(4) Has arrangements, established in accordance with existing laws and regulations promulgated by the commissioner of community health, for coverage of out-of-area emergency services rendered to its enrollees; and
+
+(5) Has arrangements to comply with the provisions of Code Section 33-20A-9.1, relating to nomination and reimbursement of providers which are not on that health maintenance organization’s provider panel.
+
+(b.1) An applicant that is compliant with or accredited by a nationally recognized accreditation agency or organization shall be deemed to be in compliance with subsection (b) of this Code section; and, upon submission of proof of compliance or accreditation to the Commissioner of Insurance, certification pursuant to subsection (c) of this Code section shall not be required. The Commissioner of Insurance shall be authorized to promulgate rules and regulations to determine which national accreditation agencies shall be used for purposes of this Code section.
+
+(c) Within 90 days of receipt of the application for issuance of a certificate of authority, the commissioner of community health shall certify to the Commissioner of Insurance whether the proposed health maintenance organization meets the requirements of subsection (b) of this Code section. If the commissioner of community health certifies that the health maintenance organization does not meet the requirements, he or she shall specify in what respects it is deficient.
+
+(d) The Commissioner of Insurance shall issue or deny a certificate of authority to any person filing an application pursuant to Code Section 33-21-2 within 90 days of receipt of the certification from the commissioner of community health or upon the applicant’s presentation of proof to the Commissioner of Insurance of its compliance with or accreditation by a national accreditation agency or organization. Issuance of a certificate of authority shall be granted upon payment of the application fees prescribed in Code Sections 33-8-1 and 33-8-3 if the Commissioner of Insurance is satisfied that the following conditions are met:
+
+(1) The persons responsible for the conduct of the affairs of the applicant are competent and trustworthy, possess good reputations, and have had appropriate administrative experience, training, or education in health care delivery systems or allied professions;
+
+(2) The commissioner of community health certifies, in accordance with subsection (a) of this Code section, that the health maintenance organization’s proposed plan of operation meets the requirements of subsection (b) of this Code section or the Commissioner of Insurance has received proof of the health maintenance organization’s compliance with or accreditation by a nationally recognized accreditation agency or organization;
+
+(3) The health benefits plan constitutes an appropriate mechanism whereby the health maintenance organization will effectively provide or arrange for the provision of basic health care services on a prepaid basis, through insurance or otherwise, except to the extent of reasonable requirements for copayments;
+
+(4) The health maintenance organization is financially responsible and may reasonably be expected to meet its obligations to enrollees and prospective enrollees. In making this determination, the Commissioner of Insurance may consider:
+
+(A) The financial soundness of the health benefits plan’s arrangements for health care services and the schedule or charges used in connection with providing health care services;
+
+(B) The adequacy of working capital;
+
+(C) Any agreement with an insurer, a government, or any other organization for insuring the payment of the cost of health care services or the provision for automatic applicability of an alternative coverage in the event of discontinuance of the plan;
+
+(D) Any agreement with providers for the provision of health care services; and
+
+(E) Any deposit of cash or securities submitted in accordance with Code Section 33-21-10 as a guarantee that the obligations will be duly performed;
+
+(5) The enrollees will be afforded an opportunity to participate in matters of policy and operation pursuant to Code Section 33-21-6;
+
+(6) Nothing in the proposed method of operation, as shown by the information submitted pursuant to Code Section 33-21-2 or by independent investigation, is contrary to the public interest; and
+
+(7) Any deficiencies, if applicable, certified by the commissioner of community health have been corrected.
+
+(e) Before any health maintenance organization changes its address, the certificate of authority shall be returned to the Commissioner of Insurance who shall endorse the certificate of authority indicating the change.
+
+*History:* Code 1933, § 56-3603, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 4; Ga. L. 1999, p. 342, § 4; Ga. L. 2004, p. 493, § 1; Ga. L. 2005, p. 60, § 33/HB 95; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-4 -->
+<a name="33-21-4"></a>
+
+## O.C.G.A. § 33-21-4. Annual license fee.
+
+<sub>[us-ga/statutes/33/33-21-4](#33-21-4)</sub>
+
+Every health maintenance organization subject to this chapter shall pay to the Commissioner of Insurance the annual license fee provided in Code Section 33-8-3.
+
+*History:* Code 1933, § 56-3621, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 5.
+
+<!-- section us-ga/statutes/33/33-21-5 -->
+<a name="33-21-5"></a>
+
+## O.C.G.A. § 33-21-5. Suspension or revocation of certificate of authority.
+
+<sub>[us-ga/statutes/33/33-21-5](#33-21-5)</sub>
+
+(a) The Commissioner of Insurance may suspend or revoke any certificate of authority issued to a health maintenance organization under this chapter if he finds that any of the following conditions exist:
+
+(1) The health maintenance organization is operating significantly in contravention of its basic organizational document, its health benefits plan, or in a manner contrary to that described in and reasonably inferred from any other information submitted under Code Section 33-21-2, unless amendments to the submissions have been filed with and approved by the Commissioner of Insurance;
+
+(2) The health maintenance organization issues evidence of coverage or uses a schedule of charges for health care services which do not comply with the requirements of Code Section 33-21-13;
+
+(3) The health benefits plan does not provide or arrange for basic health care services;
+
+(4) The health maintenance organization does not meet the requirements of Code Section 33-21-3 or is unable to fulfill its obligations to furnish health care services as required under its health benefits plan;
+
+(5) The health maintenance organization is no longer financially responsible and may reasonably be expected to be unable to meet its obligations to enrollees or prospective enrollees;
+
+(6) The health maintenance organization has failed to implement a mechanism affording the enrollees an opportunity to participate in matters of policy and operation under Code Section 33-21-6;
+
+(7) The health maintenance organization has failed to implement the complaint system required by Code Section 33-21-9 in a manner to resolve valid complaints reasonably;
+
+(8) The health maintenance organization, or any person on its behalf, has advertised or merchandised its services in an untrue, misrepresentative, misleading, deceptive, or unfair manner;
+
+(9) The continued operation of the health maintenance organization would be hazardous to its enrollees; or
+
+(10) The health maintenance organization has violated any provision of this chapter or of the rules and regulations of the Commissioner of Insurance or of the rules and regulations of the commissioner of community health; provided, however, that health maintenance organizations meeting the requirements of subsection (b.1) of Code Section 33-21-3 shall not be subject to the rules and regulations of the commissioner of community health.
+
+(b) The Commissioner of Insurance may, without advance notice or a hearing thereon, suspend immediately the certificate of authority of any health maintenance organization as to which proceedings for receivership, conservatorship, rehabilitation, or other delinquency proceedings have been commenced in any state.
+
+(c) When the certificate of authority of a health maintenance organization is suspended, the health maintenance organization shall not, during the period of the suspension, enroll any additional enrollees except newborn children or other newly acquired dependents of existing enrollees and shall not engage in any advertising or solicitation whatsoever.
+
+(d) When the certificate of authority of a health maintenance organization is revoked, such organization shall proceed, immediately following the effective date of the order of revocation, to wind up its affairs and shall conduct no further business except as may be essential to the orderly conclusion of the affairs of such organization. It shall engage in no further advertising or solicitation whatsoever. The Commissioner of Insurance may, by written order, permit such further operation of the organization as he may find to be in the best interest of enrollees, to the end that enrollees will be afforded the greatest practical opportunity to obtain continuing health care coverage.
+
+*History:* Code 1933, § 56-3617, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1992, p. 6, § 33; Ga. L. 2004, p. 493, § 2; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-6 -->
+<a name="33-21-6"></a>
+
+## O.C.G.A. § 33-21-6. Composition of governing body; duty to establish mechanism for participation by enrollees in matters of policy and operation.
+
+<sub>[us-ga/statutes/33/33-21-6](#33-21-6)</sub>
+
+(a) The governing body of any health maintenance organization shall include providers and other individuals, provided that at least one-third of the members of the governing body shall be public members.
+
+(b) The governing body shall establish a mechanism to afford the enrollees an opportunity to participate in matters of policy and operation through the establishment of advisory panels, by the use of advisory referendums on major policy decisions, or through the use of other mechanisms.
+
+*History:* Code 1933, § 56-3605, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 2000, p. 136, § 33.
+
+<!-- section us-ga/statutes/33/33-21-7 -->
+<a name="33-21-7"></a>
+
+## O.C.G.A. § 33-21-7. Fiduciary responsibilities of directors, officers, or partners.
+
+<sub>[us-ga/statutes/33/33-21-7](#33-21-7)</sub>
+
+Any director, officer, or partner of a health maintenance organization who receives, collects, disburses, or invests funds in connection with the activities of the organization shall be responsible for the funds in a fiduciary relationship to the health maintenance organization.
+
+*History:* Code 1933, § 56-3606, enacted by Ga. L. 1979, p. 1148, § 1.
+
+<!-- section us-ga/statutes/33/33-21-8 -->
+<a name="33-21-8"></a>
+
+## O.C.G.A. § 33-21-8. Powers of organizations generally; filing of notice of exercise of powers.
+
+<sub>[us-ga/statutes/33/33-21-8](#33-21-8)</sub>
+
+(a) The powers of a health maintenance organization include, but are not limited to, the following:
+
+(1) The purchase, lease, construction, renovation, operation, or maintenance of hospitals, medical facilities, or both, their ancillary equipment, and such property as may reasonably be required for the organization’s principal office or for such other purposes as may be necessary in the transaction of the business of the organization;
+
+(2) The making of loans to a medical group under contract with it in furtherance of its program or the making of loans to a corporation or corporations under its control for the purpose of acquiring or constructing medical facilities and hospitals or in furtherance of a program providing health care services to enrollees;
+
+(3) The furnishing of health care services through providers which are under contract with or employed by the organization;
+
+(4) The contracting with any person for the performance on its behalf of certain functions such as marketing and enrollment;
+
+(5) The contracting with another insurer licensed in this state for the provision of insurance, indemnity, or reimbursement against the cost of health care services provided by the organization;
+
+(6) The offering, in addition to basic health care services, of:
+
+(A) Additional health care services;
+
+(B) Indemnity benefits covering out-of-area or emergency services; and
+
+(C) Indemnity benefits, in addition to those relating to out-of-area and emergency services, provided through insurers; and
+
+(7) The extension of malpractice insurance to a medical group with which it has a mutually exclusive contract to provide medical services to the enrollees of the health maintenance organization; provided, however, that coverage only protects against liability arising from medical care provided to enrollees of the health maintenance organization who receive medical care at a facility under contract with or owned or operated by the health maintenance organization.
+
+(b)
+
+(1) A health maintenance organization shall file notice, with adequate supporting information, with the Commissioner prior to the exercise of any power granted in paragraph (1) or (2) of subsection (a) of this Code section. The Commissioner shall disapprove the exercise of power if in his opinion it would substantially and adversely affect the financial soundness of the health maintenance organization and endanger its ability to meet its obligations. If the Commissioner does not disapprove within 90 days of the filing, it shall be deemed approved.
+
+(2) The Commissioner may promulgate rules and regulations exempting from the filing requirement of paragraph (1) of this subsection those activities having a de minimis effect.
+
+*History:* Code 1933, § 56-3604, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 6; Ga. L. 2013, p. 802, § 2/HB 312.
+
+<!-- section us-ga/statutes/33/33-21-9 -->
+<a name="33-21-9"></a>
+
+## O.C.G.A. § 33-21-9. Establishment and maintenance of complaint system; maintenance of records of complaints; summary reports; examination of system.
+
+<sub>[us-ga/statutes/33/33-21-9](#33-21-9)</sub>
+
+(a) Every health maintenance organization shall establish and maintain a complaint system which has been approved by the Commissioner of Insurance to provide reasonable procedures for the resolution of written complaints initiated by enrollees or providers concerning health care services.
+
+(b) The health maintenance organization shall maintain records of written complaints concerning health care services for five years from the time the complaints are filed and shall submit to the Commissioner of Insurance a summary report at such times and in such format as the Commissioner of Insurance may require.
+
+(c) The Commissioner of Insurance may examine the complaint system at any time.
+
+*History:* Code 1933, § 56-3610, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 7; Ga. L. 2004, p. 493, § 3.
+
+<!-- section us-ga/statutes/33/33-21-10 -->
+<a name="33-21-10"></a>
+
+## O.C.G.A. § 33-21-10. Responsibility of organizations for financial risks of providing services generally; reinsurance of risks; deposit of cash or securities with Commissioner.
+
+<sub>[us-ga/statutes/33/33-21-10](#33-21-10)</sub>
+
+(a) Every health maintenance organization shall be responsible for the assumption of full financial risk of providing basic health services to its members, except that the health maintenance organization may reinsure its risks with solvent reinsurers who qualify to transact reinsurance in this state under Code Section 33-7-14 and may enter into reinsurance treaties or agreements with such reinsurers in order to obtain reinsurance for:
+
+(1) The cost of providing basic health services which exceeds in the aggregate $5,000.00 per member per year;
+
+(2) The cost of providing basic health services to members when they are outside the health maintenance organization’s service area; and
+
+(3) Not more than 90 percent of the amount of which the health maintenance organization’s costs for any fiscal year exceed 115 percent of its income for that fiscal year, provided that all reinsurance treaties and agreements entered into by health maintenance organizations shall under this Code section also be required to meet the same standards as would be required by this title for reinsurance treaties or agreements made by a property and casualty insurer as a ceding insurer.
+
+(b) Each health maintenance organization shall deposit with the Commissioner cash or securities acceptable to the Commissioner in the amount of $100,000.00, provided that the Commissioner shall also have the authority to require such additional amounts of deposits as he may deem necessary to protect the enrollees of the health maintenance organization. The deposits shall be administered by the Commissioner pursuant to Chapter 12 of this title. The Commissioner shall also have the authority to waive, modify, or authorize accumulation and incremental adjustments of such deposits as he deems necessary to protect the enrollees of the health maintenance organization.
+
+*History:* Code 1933, § 56-3612, enacted by Ga. L. 1979, p. 1148, § 1.
+
+<!-- section us-ga/statutes/33/33-21-11 -->
+<a name="33-21-11"></a>
+
+## O.C.G.A. § 33-21-11. Investment of funds of organizations.
+
+<sub>[us-ga/statutes/33/33-21-11](#33-21-11)</sub>
+
+With the exception of investments made in accordance with paragraphs (1) and (2) of subsection (a) and subsection (b) of Code Section 33-21-8, the investable funds of a health maintenance organization shall be invested only in securities or other investments permitted by the laws of this state for the investment of assets constituting the legal reserves of life insurance companies or such other securities or investments as the Commissioner may permit. The investments shall be subject to the same terms, conditions, and limitations which apply to life insurance companies.
+
+*History:* Code 1933, § 56-3611, enacted by Ga. L. 1979, p. 1148, § 1.
+
+<!-- section us-ga/statutes/33/33-21-12 -->
+<a name="33-21-12"></a>
+
+## O.C.G.A. § 33-21-12. Participation in organizations by members of associations.
+
+<sub>[us-ga/statutes/33/33-21-12](#33-21-12)</sub>
+
+No employer, union, trade organization, or any other association shall force its members, either by payroll deduction or other means, to join a health maintenance organization.
+
+*History:* Code 1933, § 56-3628, enacted by Ga. L. 1979, p. 1148, § 1.
+
+<!-- section us-ga/statutes/33/33-21-13 -->
+<a name="33-21-13"></a>
+
+## O.C.G.A. § 33-21-13. Evidence of coverage; filing and approval of basic rates and method of computation of coverage.
+
+<sub>[us-ga/statutes/33/33-21-13](#33-21-13)</sub>
+
+(a) Every enrollee residing in this state is entitled to evidence of coverage under a health benefits plan. The health maintenance organization shall issue the evidence of coverage.
+
+(b) No evidence of coverage or amendment to the evidence of coverage shall be issued or delivered to any person in this state until a copy of the form of the evidence of coverage or amendment thereto has been filed with and approved by the Commissioner.
+
+(c) An evidence of coverage shall contain:
+
+(1) No provisions or statements which are unjust, unfair, inequitable, misleading, or deceptive, which encourage misrepresentation, or which are untrue, misleading, or deceptive as defined in paragraphs (1) through (3) of subsection (a) of Code Section 33-21-26; and
+
+(2) No provisions or statements which are in violation of Code Section 33-24-23 or paragraph (9) of subsection (a) of Code Section 33-29-2; and
+
+(3) A disclosure to enrollees and prospective enrollees who inquire as individuals into the plan or plans offered by the health maintenance organization the information required by this paragraph. In the case of an employer negotiating for a health care plan or plans on behalf of his or her employees, sufficient copies of disclosure information shall be made available to employees upon request. Disclosure under this paragraph shall be readable, understandable, and on a standardized form containing information regarding all of the following for each plan it offers:
+
+(A) The health care services or other benefits under the plan offered as well as limitations on services, kinds of services, benefits, or kinds of benefits to be provided;
+
+(B) Rules regarding copayments, prior authorization, or review requirements including, but not limited to, preauthorization review, concurrent review, postservice review, or postpayment review that could result in the enrollee’s being denied coverage or provision of a particular service;
+
+(C) Potential liability for cost sharing for out of network services, including but not limited to providers, drugs, and devices or surgical procedures that are not on a list or a formulary;
+
+(D) The financial obligations of the enrollee, including premiums, deductibles, copayments, and maximum limits on out-of-pocket expenses for items and services (both in and out of network);
+
+(E) The number, mix, and distribution of participating providers. An enrollee or a prospective enrollee shall be entitled to a list of individual participating providers upon request;
+
+(F) Enrollee rights and responsibilities, including an explanation of the grievance process provided under Chapter 20A of this title;
+
+(G) An explanation of what constitutes an emergency situation and what constitutes emergency services, as defined in Chapter 20A of this title;
+
+(H) The existence of any limited utilization incentive plans as defined in Chapter 20A of this title;
+
+(I) The existence of restrictive formularies or prior approval requirements for prescription drugs. An enrollee or a prospective enrollee shall be entitled, upon request, to a description of specific drug and therapeutic class restrictions;
+
+(J) The existence of limitations on choices of health care providers; and
+
+(K) A summary of any agreements or contracts between the health maintenance organization and any provider in the same manner and subject to the same conditions as required for summaries of managed care plan contracts and agreements under division (1)(A)(xiii) of Code Section 33-20A-5.
+
+(4) Any subsequent change may be evidenced in a separate document issued to the enrollee.
+
+(d) A copy of the form of the evidence of coverage to be used in this state and any amendment thereto shall be subject to the filing and approval requirements of subsection (b) of this Code section unless it is subject to the jurisdiction of the Commissioner under the laws governing health insurance in which event the filing and approval provisions of such laws shall apply. To the extent, however, that the provisions do not apply to the requirements in subsection (c) of this Code section, the requirements in subsection (c) of this Code section shall be applicable.
+
+(e)
+
+(1) Basic rates along with the method of computation of charges for enrollee coverage must be filed with and approved by the Commissioner prior to use.
+
+(2) The basic rates and the method of computation of specific rate charges shall be established in accordance with actuarial principles for various categories of enrollees, provided that charges applicable to an enrollee shall not be individually determined based on the status of his health. Basic rates and charges shall not be excessive, inadequate, or unfairly discriminatory. A certification by a qualified actuary to the appropriateness of the basic rates, based on reasonable assumptions as to expected medical expenses, administrative expenses, and margins for contingencies, shall accompany the filing along with adequate supporting information.
+
+(f) The Commissioner shall, within a reasonable period, approve any form if the requirements of subsections (a) through (e) of this Code section are met. It shall be unlawful to issue the form until approved. If the Commissioner disapproves the filing, he shall notify the filer. The Commissioner shall specify the reasons for his disapproval in the notice. At the expiration of 90 days the form or basic rate or method of computation of charges so filed shall be deemed approved unless prior to such expiration the filing has been approved or disapproved by the Commissioner.
+
+(g) The Commissioner may require the submission of whatever relevant information he deems necessary in determining whether to approve or disapprove a filing made pursuant to this Code section.
+
+*History:* Code 1933, § 56-3607, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 8; Ga. L. 1988, p. 1760, § 1; Ga. L. 1996, p. 485, § 2; Ga. L. 1999, p. 342, § 5.
+
+<!-- section us-ga/statutes/33/33-21-14 -->
+<a name="33-21-14"></a>
+
+## O.C.G.A. § 33-21-14. Annual information to enrollees.
+
+<sub>[us-ga/statutes/33/33-21-14](#33-21-14)</sub>
+
+Every health maintenance organization shall annually provide to its enrollees:
+
+(1) A description of services and information as to where and how to secure them; and
+
+(2) A clear and understandable description of the health maintenance organization’s method for resolving enrollee complaints.
+
+*History:* Code 1933, § 56-3609, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 9.
+
+<!-- section us-ga/statutes/33/33-21-15 -->
+<a name="33-21-15"></a>
+
+## O.C.G.A. § 33-21-15. Filing of annual reports; contents.
+
+<sub>[us-ga/statutes/33/33-21-15](#33-21-15)</sub>
+
+(a) Every health maintenance organization shall annually, on or before March 1, file with the Commissioner of Insurance, on forms to be designated by him and certified by at least two principal officers of said health maintenance organization, an annual statement as of December 31 of the preceding year and a copy of said report shall also be delivered to the commissioner of community health.
+
+(b) Such report shall be on forms prescribed by the Commissioner of Insurance and shall include:
+
+(1) A financial statement of the organization, including its balance sheet and receipts and disbursements for the preceding year certified by an independent public accountant;
+
+(2) Any material changes in the information submitted pursuant to subsection (b) of Code Section 33-21-2;
+
+(3) The number of persons enrolled during the year, the number of enrollees as of the end of the year, and the number of enrollments terminated during the year;
+
+(4) A summary of information compiled pursuant to paragraph (3) of subsection (b) of Code Section 33-21-3 in such form as required by the commissioner of community health; and
+
+(5) Any other information relating to the financial condition or performance of the health maintenance organization as is necessary to enable the Commissioner of Insurance and the commissioner of community health to carry out their duties under this chapter.
+
+*History:* Code 1933, § 56-3608, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1992, p. 6, § 33; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-16 -->
+<a name="33-21-16"></a>
+
+## O.C.G.A. § 33-21-16. Fees and taxes.
+
+<sub>[us-ga/statutes/33/33-21-16](#33-21-16)</sub>
+
+The same fees and taxes provided for in Chapter 8 of this title applicable to life insurers shall apply to and shall be imposed upon each health maintenance organization provided for in this chapter; and the organizations shall also be entitled to the same tax deductions, reductions, abatements, and credits that life insurers are entitled to receive.
+
+*History:* Code 1933, § 56-3627, enacted by Ga. L. 1979, p. 1148, § 1.
+
+<!-- section us-ga/statutes/33/33-21-17 -->
+<a name="33-21-17"></a>
+
+## O.C.G.A. § 33-21-17. Examinations of organizations and providers; reports of examinations; payment of expenses of examinations.
+
+<sub>[us-ga/statutes/33/33-21-17](#33-21-17)</sub>
+
+(a) Whenever the Commissioner of Insurance shall deem it expedient, but not less than once every three years, he or his designee shall visit and examine the transactions, accounts, financial records, and documents of any health maintenance organization and of the providers with whom such organization has contracts, agreements, or other arrangements pursuant to its health benefits plan; and in connection with such examination the Commissioner of Insurance shall also have the authority to conduct an examination into the market conduct of the health maintenance organization.
+
+(b) Whenever the commissioner of community health shall deem it expedient, but not less than once every five years, he or she or his or her designee shall visit and examine all matters relating to the quality of health care services of any health maintenance organization and providers with whom the organization has contracts, agreements, or other arrangements pursuant to its health benefits plan as often as he or she deems it necessary for the protection of the interests of the people of this state; provided, however, that health maintenance organizations meeting the requirements of subsection (b.1) of Code Section 33-21-3 shall not be subject to examination by the commissioner of community health.
+
+(c) Every health maintenance organization, its officers, employees, representatives, and providers shall produce and make freely accessible to the Commissioner of Insurance or the commissioner of community health the accounts, records, documents, and files in its possession or control relating to the subject of the examination. The officers, employees, representatives, and providers shall facilitate such examination and aid the examiners as far as it is in their power in making the examination.
+
+(d) The Commissioner or his or her designee shall make a full written report of each examination made by him or her containing only facts ascertained from the accounts, records, and documents examined and from the sworn testimony of witnesses.
+
+(e) The report shall be certified by the Commissioner of Insurance or by the examiner in charge of the examination and, when so certified and after filing as provided in subsection (f) of this Code section, shall be admissible in evidence in any proceeding brought by the Commissioner against the health maintenance organization examined or any officer or agent of the health maintenance organization and shall be prima-facie evidence of the facts stated in such report.
+
+(f) The Commissioner of Insurance shall furnish a copy of the proposed report to the health maintenance organization examined not less than 20 days prior to filing the report. If the health maintenance organization so requests in writing within such 20 day period or any longer period as the Commissioner may grant, the Commissioner shall grant a hearing with respect to the report and shall not file the report until after the hearing and such modifications have been made in the report as the Commissioner may deem proper.
+
+(g) The Commissioner of Insurance may withhold from public inspection the report of any examination or investigation for so long as he deems it to be in the public interest or necessary to protect the health maintenance organization examined from unwarranted injury.
+
+(h) After the report has been filed, the Commissioner of Insurance may publish the report or the results of such report in one or more newspapers published in this state if he should deem it to be in the public interest.
+
+(i) The health maintenance organization so examined shall pay, at the direction of the Commissioner of Insurance, all the actual travel and living expenses connected with the examination. When the examination is made by an examiner who is not a regular employee of the Department of Insurance, the health maintenance organization examined shall pay the proper charges for the services of the examiner and his assistants in an amount approved by the Commissioner. A consolidated account for the examination shall be filed by the examiner with the Commissioner. No health maintenance organization or other entity shall pay and no examiner shall accept any additional emolument on account of any examination. When the examination is conducted in whole or in part by regular salaried employees of the department, payment for the services and proper expenses shall be made by the health maintenance organization examined to the Commissioner; and such payment shall be deposited with the Office of the State Treasurer.
+
+*History:* Code 1933, § 56-3616, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1992, p. 6, § 33; Ga. L. 1993, p. 1402, § 18; Ga. L. 2004, p. 493, § 4; Ga. L. 2009, p. 453, § 1-6/HB 228; Ga. L. 2010, p. 863, § 2/SB 296; Ga. L. 2019, p. 337, § 1-93/SB 132; Ga. L. 2019, p. 386, § 1/SB 133.
+
+<!-- section us-ga/statutes/33/33-21-18 -->
+<a name="33-21-18"></a>
+
+## O.C.G.A. § 33-21-18. Adoption of rules and regulations generally.
+
+<sub>[us-ga/statutes/33/33-21-18](#33-21-18)</sub>
+
+(a) The Commissioner of Insurance shall adopt rules and regulations necessary for the implementation of this chapter with respect to all matters of organization, control of the matters relating to business, agents, examinations, and all other Code sections not exempted by this Code section.
+
+(b) The commissioner of community health shall adopt rules and regulations for health maintenance organizations subject to his or her jurisdiction which are not inconsistent with this chapter and which are necessary to establish and control the standards of health care which a health maintenance organization shall maintain. Health maintenance organizations meeting the requirements of subsection (b.1) of Code Section 33-21-3 shall not be subject to the jurisdiction of the commissioner of community health.
+
+*History:* Code 1933, § 56-3619, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1992, p. 6, § 33; Ga. L. 2004, p. 493, § 5; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-18.1 -->
+<a name="33-21-18.1"></a>
+
+## O.C.G.A. § 33-21-18.1. Emergency services requirements; restrictive formulary requirements.
+
+<sub>[us-ga/statutes/33/33-21-18.1](#33-21-18.1)</sub>
+
+Every health benefits plan of every health maintenance organization shall include provisions that:
+
+(1) In the event a patient seeks emergency services and if necessary in the opinion of the health care provider responsible for the patient’s emergency care and treatment and warranted by his or her evaluation, such emergency provider may initiate necessary intervention necessary to stabilize the condition of the patient without seeking or receiving prospective authorization by the health maintenance organization or health benefits plan. If in the opinion of the emergency health care provider a patient’s condition has stabilized and the emergency health care provider certifies that the patient can be transported to another facility without suffering detrimental consequences or aggravating the patient’s condition, the patient may be relocated to another facility which will provide continued care and treatment as necessary; and
+
+(2) When a health maintenance organization uses a restrictive formulary for prescription drugs, such use shall include a written procedure whereby patients can obtain, without penalty and in a timely fashion, specific drugs and medications not included in the formulary when:
+
+(A) The formulary’s equivalent has been ineffective in the treatment of the patient’s disease or condition; or
+
+(B) The formulary’s drug causes or is reasonably expected to cause adverse or harmful reactions in the patient.
+
+*History:* Code 1981, § 33-21-18.1 , enacted by Ga. L. 1996, p. 485, § 3.
+
+<!-- section us-ga/statutes/33/33-21-19 -->
+<a name="33-21-19"></a>
+
+## O.C.G.A. § 33-21-19. Promulgation of rules and regulations for licensing of agents.
+
+<sub>[us-ga/statutes/33/33-21-19](#33-21-19)</sub>
+
+The Commissioner of Insurance may, after notice and hearing, promulgate any reasonable rules and regulations which are necessary to provide for the licensing of agents. “Agent” means a person directly or indirectly associated with a health benefits plan who engages in solicitation or enrollment.
+
+*History:* Code 1933, § 56-3614, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1992, p. 6, § 33.
+
+<!-- section us-ga/statutes/33/33-21-20 -->
+<a name="33-21-20"></a>
+
+## O.C.G.A. § 33-21-20. Conduct of hearings generally; participation in hearings by commissioner of community health; judicial review.
+
+<sub>[us-ga/statutes/33/33-21-20](#33-21-20)</sub>
+
+(a) Except as otherwise provided in this chapter, all hearings and proceedings held under this chapter shall be conducted in accordance with Chapter 2 of this title and the Commissioner of Insurance shall have all the powers granted to him in Chapter 2 of this title.
+
+(b) The commissioner of community health, or his or her designated representative, shall be in attendance at the hearings and shall participate in the proceedings. The recommendation and findings of the commissioner of community health with respect to matters regarding health maintenance organizations under his or her jurisdiction relating to the quality of health care services provided in connection with any decision regarding denial, suspension, or revocation of a certificate of authority shall be conclusive and binding upon the Commissioner of Insurance. Health maintenance organizations meeting the requirements of subsection (b.1) of Code Section 33-21-3 shall not be subject to the jurisdiction of the commissioner of community health. After the hearing, or upon the failure of the health maintenance organization to appear at the hearing, the Commissioner of Insurance shall take action as is deemed advisable on written findings which shall be mailed to the health maintenance organization with a copy of the findings mailed to the commissioner of community health. The action of the Commissioner of Insurance and the recommendation and findings of the commissioner of community health shall be subject to review by the superior court having jurisdiction. The court may, in disposing of the issue before it, modify, affirm, or reverse the order of the Commissioner of Insurance in whole or in part.
+
+(c) Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” shall apply to proceedings under this Code section to the extent that they are not in conflict with subsections (a) and (b) of this Code section.
+
+*History:* Code 1933, § 56-3620, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1992, p. 6, § 33; Ga. L. 2004, p. 493, § 6; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-20.1 -->
+<a name="33-21-20.1"></a>
+
+## O.C.G.A. § 33-21-20.1. Regulation of HMOs by commissioner of community health.
+
+<sub>[us-ga/statutes/33/33-21-20.1](#33-21-20.1)</sub>
+
+All health maintenance organizations meeting the requirements of subsection (b.1) of Code Section 33-21-3 shall not be subject to regulation by the commissioner of community health. Upon the Commissioner’s determination that a health maintenance organization no longer meets the requirements of subsection (b.1) of Code Section 33-21-3, the Commissioner shall immediately notify the commissioner of community health and such health maintenance organization shall be subject to regulation by the commissioner of community health until such time as it again meets the requirements of subsection (b.1) of Code Section 33-21-3 as determined by the Commissioner.
+
+*History:* Code 1981, § 33-21-20.1 , enacted by Ga. L. 2004, p. 493, § 7; Ga. L. 2009, p. 453, § 1-40/HB 228; Ga. L. 2019, p. 386, § 2/SB 133.
+
+<!-- section us-ga/statutes/33/33-21-21 -->
+<a name="33-21-21"></a>
+
+## O.C.G.A. § 33-21-21. Authority of commissioner of community health to contract for making of recommendations required by chapter; acceptance of recommendations.
+
+<sub>[us-ga/statutes/33/33-21-21](#33-21-21)</sub>
+
+The commissioner of community health, in carrying out his obligations under subsection (b) of Code Section 33-21-3, paragraph (4) of subsection (a) of Code Section 33-21-5, and subsection (b) of Code Section 33-21-17, may contract with qualified persons to make recommendations concerning the determinations required to be made by him. Such recommendations may be accepted in full or in part by the commissioner of community health.
+
+*History:* Code 1933, § 56-3626, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-22 -->
+<a name="33-21-22"></a>
+
+## O.C.G.A. § 33-21-22. Applications, filings, and reports to be treated as public documents.
+
+<sub>[us-ga/statutes/33/33-21-22](#33-21-22)</sub>
+
+All applications, filings, and reports required under this chapter shall be treated as public documents.
+
+*History:* Code 1933, § 56-3624, enacted by Ga. L. 1979, p. 1148, § 1.
+
+<!-- section us-ga/statutes/33/33-21-23 -->
+<a name="33-21-23"></a>
+
+## O.C.G.A. § 33-21-23. Confidentiality of medical information; claim of privileges by organizations.
+
+<sub>[us-ga/statutes/33/33-21-23](#33-21-23)</sub>
+
+(a) Any data or information pertaining to the diagnosis, treatment, or health of any enrollee or applicant obtained from the person or from any provider by any health maintenance organization shall be held in confidence and shall not be disclosed to any person except:
+
+(1) To the extent that it may be necessary to carry out the purposes of this chapter;
+
+(2) Upon the express consent of the enrollee or applicant;
+
+(3) Pursuant to statute or court order for the production of evidence;
+
+(4) The discovery of evidence; or
+
+(5) In the event of claim or litigation between the person and the health maintenance organization wherein such data or information is pertinent.
+
+(b) A health maintenance organization shall be entitled to claim any statutory privileges against such disclosure which the provider who furnished the information to the health maintenance organization is entitled to claim.
+
+*History:* Code 1933, § 56-3625, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 2019, p. 386, § 3/SB 133.
+
+<!-- section us-ga/statutes/33/33-21-24 -->
+<a name="33-21-24"></a>
+
+## O.C.G.A. § 33-21-24. Rehabilitation, liquidation, or conservation of organizations.
+
+<sub>[us-ga/statutes/33/33-21-24](#33-21-24)</sub>
+
+Any rehabilitation, liquidation, or conservation of a health maintenance organization shall be the rehabilitation, liquidation, or conservation of an insurance company and shall be conducted under the supervision of the Commissioner pursuant to the law governing the rehabilitation, liquidation, or conservation of insurance companies. The Commissioner may apply for an order directing him to rehabilitate, liquidate, or conserve a health maintenance organization upon any one or more grounds set forth in Chapter 37 of this title, relating to the rehabilitation, liquidation, or conservation of insurers or when in his opinion the continued operation of the health maintenance organization would be hazardous either to the enrollees or to the people of this state.
+
+*History:* Code 1933, § 56-3618, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 10.
+
+<!-- section us-ga/statutes/33/33-21-25 -->
+<a name="33-21-25"></a>
+
+## O.C.G.A. § 33-21-25. Organization and operation of health maintenance organizations by insurers or health care corporations.
+
+<sub>[us-ga/statutes/33/33-21-25](#33-21-25)</sub>
+
+Notwithstanding any other law which may be inconsistent with this Code section, an insurer or a health care corporation licensed in this state may directly or through a subsidiary or affiliate organize and operate a health maintenance organization.
+
+*History:* Code 1933, § 56-3615, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 11; Ga. L. 1995, p. 745, § 2.5; Ga. L. 2017, p. 164, § 13/HB 127.
+
+<!-- section us-ga/statutes/33/33-21-26 -->
+<a name="33-21-26"></a>
+
+## O.C.G.A. § 33-21-26. Untrue or misleading statements; deceptive evidence of coverage; cancellation or nonrenewal of enrollees.
+
+<sub>[us-ga/statutes/33/33-21-26](#33-21-26)</sub>
+
+(a) No health maintenance organization or representative of a health maintenance organization may cause or knowingly permit the use of advertising which is untrue or misleading, solicitation which is untrue or misleading, or any form of evidence of coverage which is deceptive. For purposes of this Code section:
+
+(1) A statement or item of information shall be deemed to be untrue if it does not conform to fact in any respect which is or may be significant to an enrollee of, or person considering enrollment in, a health benefits plan;
+
+(2) A statement or item of information shall be deemed to be misleading, whether or not it may be literally untrue, if, in the total context in which the statement is made or the item of information is communicated, the statement or item of information may be reasonably understood by a reasonable person not possessing special knowledge regarding health care coverage as indicating any benefit or advantage or the absence of any exclusion, limitation, or disadvantage of possible significance to an enrollee of, or person considering enrollment in, a health benefits plan, if the benefit or advantage or absence of limitation, exclusion, or disadvantage does not in fact exist; and
+
+(3) An evidence of coverage shall be deemed to be deceptive if the evidence of coverage taken as a whole, and with consideration given to typography and format, as well as language, shall be such as to cause a reasonable person not possessing special knowledge regarding health benefits plans and evidences of coverage for the health benefits plan to expect benefits, services, charges, or other advantages which the evidence of coverage does not provide or which the health benefits plan issuing the evidence of coverage does not regularly make available for enrollees covered under evidence of coverage.
+
+(b) The provisions of Chapter 6 of this title applicable to insurers shall apply to health maintenance organizations in this chapter and, for the purpose of determining whether a violation of Chapter 6 of this title has occurred, an “enrollee” as defined in this chapter shall be deemed to be an insured or a policyholder as used in Chapter 6 of this title, whichever is applicable.
+
+(c) An enrollee may not be canceled or nonrenewed except for the failure to pay the charge for such coverage or for such other reasons as may be promulgated by the Commissioner.
+
+*History:* Code 1933, § 56-3613, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1986, p. 676, § 12.
+
+<!-- section us-ga/statutes/33/33-21-27 -->
+<a name="33-21-27"></a>
+
+## O.C.G.A. § 33-21-27. Enforcement of chapter; penalties for violations of chapter.
+
+<sub>[us-ga/statutes/33/33-21-27](#33-21-27)</sub>
+
+(a)
+
+(1) In lieu of suspension or revocation of a certificate of authority for any of the causes enumerated in Code Section 33-21-5, the Commissioner of Insurance may place a health maintenance organization on probation or may fine the health maintenance organization in accordance with Chapter 2 of this title when, in his judgment, he finds that the public interest would not be harmed by the continued operation of the health maintenance organization. The amount of any penalty shall be paid by the health maintenance organization to the Commissioner for use by the state. At any hearing conducted in accordance with this title, the Commissioner shall have authority to administer oaths to witnesses. Anyone testifying falsely, after having been administered the oath, shall be subject to the penalty of perjury.
+
+(2) Any action of the Commissioner of Insurance taken pursuant to this Code section shall be subject to such review as may be provided in Chapter 2 of this title.
+
+(b)
+
+(1) If the Commissioner of Insurance or the commissioner of community health shall, for any reason, have cause to believe that any violation of this chapter has occurred or is threatened, the Commissioner of Insurance or the commissioner of community health may give notice to the health maintenance organization and to the representatives or other persons who appear to be involved in the suspected violation to arrange a conference with the alleged violators or their authorized representatives for the purpose of attempting to ascertain the facts relating to the suspected violation and, in the event it appears that any violation has occurred or is threatened, to arrive at an adequate and effective means of correcting or preventing such violation.
+
+(2) Proceedings under this subsection shall not be governed by any formal procedural requirements and may be conducted in such manner as the Commissioner of Insurance or the commissioner of community health may deem appropriate under the circumstances.
+
+(c)
+
+(1) The Commissioner of Insurance may issue an order directing a health maintenance organization or a representative of a health maintenance organization to cease and desist from engaging in any act or practice in violation of this chapter.
+
+(2) Within five days after service of the order of cease and desist, the respondent may request a hearing on the question of whether acts or practices in violation of this chapter have occurred. The hearings shall be conducted pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” and judicial review shall be available as provided in Chapter 13 of Title 50.
+
+(d) In the case of any violation of this chapter, if the Commissioner of Insurance elects not to issue a cease and desist order or in the event of noncompliance with a cease and desist order issued pursuant to this Code section, the Commissioner may institute a proceeding to obtain injunctive relief, or seeking other appropriate relief, in the superior court having jurisdiction of the parties.
+
+(e) In addition to any other liability or punishment prescribed, any person who violates this chapter shall be guilty of a misdemeanor.
+
+*History:* Code 1933, § 56-3622, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1992, p. 6, § 33; Ga. L. 2009, p. 453, § 1-6/HB 228.
+
+<!-- section us-ga/statutes/33/33-21-28 -->
+<a name="33-21-28"></a>
+
+## O.C.G.A. § 33-21-28. Applicability of provisions of title and of other laws to health maintenance organizations and representatives.
+
+<sub>[us-ga/statutes/33/33-21-28](#33-21-28)</sub>
+
+(a) Except as otherwise provided by law, all provisions of this title which are not in conflict with this chapter shall apply to health maintenance organizations and all other persons subject to this chapter, and specifically, the requirements and restrictions of Code Sections 33-20A-6, 33-20A-7, 33-20A-8, and 33-20A-9.1 shall apply to health maintenance organizations and all other persons subject to this chapter.
+
+(b) Solicitation of enrollees by a health maintenance organization granted a certificate of authority or its representatives shall not be construed to violate any provision of law relating to solicitation or advertising by health professionals.
+
+(c) Any health maintenance organization authorized under this chapter shall not be deemed to be practicing medicine and shall be exempt from the provision of Chapter 34 of Title 43, relating to the practice of medicine.
+
+*History:* Code 1933, § 56-3623, enacted by Ga. L. 1979, p. 1148, § 1; Ga. L. 1999, p. 342, § 6.
+
+<!-- section us-ga/statutes/33/33-21-29 -->
+<a name="33-21-29"></a>
+
+## O.C.G.A. § 33-21-29. Point-of-service option for persons offered health care coverage through health maintenance organization.
+
+<sub>[us-ga/statutes/33/33-21-29](#33-21-29)</sub>
+
+(a) It is the intent of the General Assembly to allow citizens to have the right to choose their own health care providers with as few mandates from government and business as possible. It is also the intent to allow these choices with no additional cost to any business in this state. With these intentions, and the recognition of necessary governmental involvement through various laws, the General Assembly enacts this Code section.
+
+(b) As used in this Code section, the term:
+
+(1) “Employer” means an employer, association, or other private group arrangement.
+
+(2) “Enrollee” means any person entitled to receive health care services or reimbursement for such services pursuant to a contract with a health maintenance organization, whether the contract is with the person entitled to receive those services or reimbursement or the contract is with an employer of which such person is an employee or member.
+
+(3) “Point-of-service option” means a delivery system that permits an enrollee of a health maintenance organization to receive services outside the provider panel of the health maintenance organization under the terms and conditions of the enrollee’s contract with the health maintenance organization.
+
+(4) “Provider” means a provider or a group of providers designated to provide health care services to the health maintenance organization’s enrollees, as provider is defined in Code Section 33-21-1.
+
+(5) “Provider panel” means those providers with which a health maintenance organization contracts to provide health care services to the health maintenance organization’s enrollees.
+
+(c) If the only type of insurance that an employer offers to eligible employees or individuals is health benefit plan coverage through a health maintenance organization, then the health maintenance organization with which such employer contracts to provide such coverage shall offer or make arrangements for the offering of a point-of-service option to such employer for the employer’s eligible employees or individuals, and each such eligible employee or individual shall have the right to accept or reject such option.
+
+(d) An employer may require an employee or individual who accepts the point-of-service option to be responsible for the payment of a premium over the amount of the premium for the coverage offered by the health maintenance organization or by an arrangement with another entity in conjunction with the health maintenance organization either directly to the health maintenance organization or other entity or by payroll deduction.
+
+(e) A health maintenance organization may impose different cost-sharing provisions for the point-of-service option based on whether the service is provided through the provider panel of the health maintenance organization or outside the provider panel of the health maintenance organization.
+
+(f) This Code section shall not apply to the Department of Community Health with regard to any and all health benefits that the department may provide pursuant to Article 7 of Chapter 4 of Title 49, the “Georgia Medical Assistance Act of 1977,” nor shall this Code section apply to Chapter 9 of Title 34, relating to workers’ compensation.
+
+(g) An employer may charge an employee or individual who accepts the point-of-service option a reasonable administrative fee for costs associated with the employer’s reasonable administration of the point-of-service option.
+
+*History:* Code 1981, § 33-21-29 , enacted by Ga. L. 1996, p. 705, § 8; Ga. L. 1999, p. 296, § 24.

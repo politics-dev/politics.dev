@@ -1,0 +1,297 @@
+---
+code: us-ga/statutes/10
+place: us-ga
+title: "Title 10. Commerce and Trade"
+chapter: "Chapter 13A. Master Settlement Agreement Enhancements"
+sections: 10
+words: 4981
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 13A. Master Settlement Agreement Enhancements
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 10. Commerce and Trade](README.md) › **Chapter 13A. Master Settlement Agreement Enhancements**
+
+10 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 10-13A-1. Legislative findings.](#10-13A-1)
+- [O.C.G.A. § 10-13A-2. Definitions.](#10-13A-2)
+- [O.C.G.A. § 10-13A-3. Certification of compliance with Master Settlement Agreement; requirements; retention of documentation of sales.](#10-13A-3)
+- [O.C.G.A. § 10-13A-4. Directory available via Internet; requirements for inclusion and maintenance; e-mail requirement for distributor.](#10-13A-4)
+- [O.C.G.A. § 10-13A-5. Prohibition against affixing tax stamp to manufacturer or brand not included in directory.](#10-13A-5)
+- [O.C.G.A. § 10-13A-6. Agents of nonresident or foreign nonparticipating manufacturer or importer; directory updating; refunds upon removal from directory.](#10-13A-6)
+- [O.C.G.A. § 10-13A-7. Bond from nonparticipating manufacturers; escrow.](#10-13A-7)
+- [O.C.G.A. § 10-13A-8. Documentation to be supplied by distributor; cooperation between commissioner and Attorney General; promulgation of regulations.](#10-13A-8)
+- [O.C.G.A. § 10-13A-9. Suspension of dealer’s or distributor’s license; other available remedies; falsification of information.](#10-13A-9)
+- [O.C.G.A. § 10-13A-10. Review of Attorney General’s decision on removal from directory; certification of full compliance required; recovery of costs; conflicts with the Master Settlement Agreement.](#10-13A-10)
+
+<!-- section us-ga/statutes/10/10-13A-1 -->
+<a name="10-13A-1"></a>
+
+## O.C.G.A. § 10-13A-1. Legislative findings.
+
+<sub>[us-ga/statutes/10/10-13A-1](#10-13A-1)</sub>
+
+The General Assembly finds that violations of Chapter 13 of this title threaten the integrity of the tobacco Master Settlement Agreement, the fiscal soundness of the state, and the public health. The General Assembly finds that enacting procedural enhancements will aid the enforcement of such chapter and thereby safeguard the Master Settlement Agreement, the fiscal soundness of the state, and the public health.
+
+*History:* Code 1981, § 10-13A-1 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-2 -->
+<a name="10-13A-2"></a>
+
+## O.C.G.A. § 10-13A-2. Definitions.
+
+<sub>[us-ga/statutes/10/10-13A-2](#10-13A-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Brand family” means all styles of cigarettes sold under the same trademark and differentiated from one another by means of additional modifiers or descriptors, including, but not limited to, “menthol,” “lights,” “kings,” and “100s,” and includes any brand name, alone or in conjunction with any other word, trademark, logo, symbol, motto, selling message, recognizable pattern of colors, or any other indicia of product identification identical or similar to or identifiable with a previously known brand of cigarettes.
+
+(2) “Cigarette” means any product that contains nicotine, is intended to be burned or heated under ordinary conditions of use, and consists of or contains (A) any roll of tobacco wrapped in paper or in any substance not containing tobacco; or (B) tobacco, in any form, that is functional in the product, which, because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, is likely to be offered to, or purchased by, consumers as a cigarette; or (C) any roll of tobacco wrapped in any substance containing tobacco which, because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, is likely to be offered to, or purchased by, consumers as a cigarette described in clause (A) of this definition. The term “cigarette” includes “roll-your-own” (i.e., any tobacco which, because of its appearance, type, packaging, or labeling is suitable for use and likely to be offered to, or purchased by, consumers as tobacco for making cigarettes). For purposes of this definition of “cigarette,” 0.09 ounces of “roll-your-own” tobacco shall constitute one individual “cigarette.”
+
+(3) “Commissioner” means the state revenue commissioner.
+
+(4) “Dealer” means cigarette and loose and smokeless dealers as defined in paragraphs (7) and (17) of Code Section 48-11-1.
+
+(5) “Directory” means the directory listing all tobacco product manufacturers that have provided current and accurate certifications conforming to the requirements of Code Section 10-13A-3 and all brand families that are listed in such certifications developed by the Attorney General pursuant to Code Section 10-13A-4, or in the case of reference to another state’s directory, the directory compiled under the similar law of the other state.
+
+(6) “Distributor” means any person who:
+
+(A) Maintains a warehouse, warehouse personnel, and salespersons who regularly contact and call on dealers; and
+
+(B) Is engaged in the business of:
+
+(i) Manufacturing cigarettes in this state, importing cigarettes into this state, or purchasing cigarettes from other manufacturers or distributors; and
+
+(ii) Selling the cigarettes to dealers in this state for resale but is not in the business of selling the cigarettes directly to the ultimate consumer of the cigarettes.
+
+(7) “Importer” means any person in the United States to whom nonfederal excise tax-paid cigarettes manufactured in a foreign country are shipped or consigned, any person who removes cigarettes for sale or consumption in the United States from a customs bonded manufacturing warehouse, or any person who smuggles or otherwise unlawfully brings cigarettes into the United States.
+
+(8) “Master Settlement Agreement” means the settlement agreement (and related documents) entered into on November 23, 1998, by the state and leading United States tobacco product manufacturers.
+
+(9) “Nonparticipating manufacturer” means any tobacco product manufacturer that is not a participating manufacturer.
+
+(10) “Package” means any pack or other container on which a state stamp could be applied consistent with and as required by Code Section 48-11-3 that contains one or more individual cigarettes for sale. Nothing in this paragraph shall alter any other applicable requirements with respect to the minimum number of cigarettes that may be contained in a pack or other container of cigarettes. References to package do not include a container of multiple packages.
+
+(11) “Participating manufacturer” has the meaning given that term in subsection II(jj) of the Master Settlement Agreement and all amendments thereto.
+
+(12) “Person” means any natural person, trustee, company, partnership, corporation, or other legal entity.
+
+(13) “Purchase” means any acquisition in any manner or by any means for any consideration. The term includes transporting or receiving product in connection with a purchase.
+
+(14) “Qualified escrow fund” means an escrow arrangement with a federally or state chartered financial institution having no affiliation with any tobacco product manufacturer and having assets of at least $1 billion where such arrangement requires that such financial institution hold the escrowed funds’ principal for the benefit of releasing parties and prohibits the tobacco product manufacturer placing the funds into escrow from using, accessing, or directing the use of the funds’ principal except as consistent with subparagraph (B) of paragraph (2) of Code Section 10-13-3. The principal balance in the qualified escrow fund must always be maintained so that both the face value and the cost basis of the account are each equal to or greater than the accumulated principal deposits.
+
+(15) “Sale or sell” means any transfer, exchange, or barter in any manner or by any means for any consideration. Sale or sell includes distributing or shipping product in connection with a sale. References to sale “in” or “into” a state refers to the state of the destination point of the product in the sale, without regard to where title was transferred. References to sale “from” the state refers to the sale of cigarettes that are located in the state to the destination in question without regard to where title was transferred.
+
+(16) “Stamping agent” means any person that is authorized to affix stamps to packages or other containers of cigarettes under Code Section 48-11-3 or any person that is required to pay the excise tax under the alternate method of taxation, if so prescribed pursuant to Code Section 48-11-3 on “roll-your-own” tobacco.
+
+(17) “Tobacco product manufacturer” means an entity that after April 28, 1999:
+
+(A) Manufactures cigarettes anywhere that such manufacturer intends to be sold in the United States, including cigarettes intended to be sold in the United States through an importer (except where such importer is an original participating manufacturer (as that term is defined in the Master Settlement Agreement) that will be responsible for the payments under the Master Settlement Agreement with respect to such cigarettes as a result of the provisions of subsection II(mm) of the Master Settlement Agreement and that pays the taxes specified in subsection II(z) of the Master Settlement Agreement, and provided that the manufacturer of such cigarettes does not market or advertise such cigarettes in the United States);
+
+(B) Is the first purchaser anywhere for resale in the United States of cigarettes manufactured anywhere that the manufacturer does not intend to be sold in the United States; or
+
+(C) Becomes a successor of an entity described in subparagraph (A) or (B) of this paragraph.
+
+The term tobacco product manufacturer shall not include an affiliate of a tobacco product manufacturer unless such affiliate itself falls within subparagraphs (A) through (C) of this paragraph.
+
+(18) “Units sold” means the number of individual cigarettes sold in the state by the applicable tobacco product manufacturer (whether directly or through a distributor, retailer, or similar intermediary or intermediaries) during the year in question on cigarette packs required to bear a tax stamp pursuant to Code Section 48-11-3 and on “roll-your-own” tobacco on which excise tax is due either by tax stamp or pursuant to an alternate method of taxation. “Units sold” does not include cigarettes the purchase or use of which the state is prohibited from taxing under the Constitution or statutes of the United States. The state revenue commissioner and the Attorney General may promulgate such regulations as are necessary to ascertain the amount of state excise tax paid on cigarettes of such tobacco product manufacturer for each year.
+
+*History:* Code 1981, § 10-13A-2 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2004, p. 631, § 10; Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-3 -->
+<a name="10-13A-3"></a>
+
+## O.C.G.A. § 10-13A-3. Certification of compliance with Master Settlement Agreement; requirements; retention of documentation of sales.
+
+<sub>[us-ga/statutes/10/10-13A-3](#10-13A-3)</sub>
+
+(a) Every tobacco product manufacturer whose cigarettes are sold in this state, whether directly or through a distributor, retailer, or similar intermediary or intermediaries, shall execute and deliver in the manner prescribed by the Attorney General a certification to the commissioner and Attorney General, no later than the thirtieth day of April each year, certifying that, as of the date of such certification, such tobacco product manufacturer either is a participating manufacturer or is in full compliance with Chapter 13 of this title, including all annual deposits required by paragraph (2) of Code Section 10-13-3.
+
+(b) Every tobacco product manufacturer shall also certify that:
+
+(1) Such manufacturer or its importer holds a valid permit under 26 U.S.C. Section 5713; and
+
+(2) Such manufacturer is in compliance with all reporting and registration requirements of 15 U.S.C. Sections 376 and 376a.
+
+(c) In addition, participating manufacturer shall include in its certification a list of its brand families. A participating manufacturer shall update such list 30 calendar days prior to any addition to or modification of its brand families by executing and delivering a supplemental certification to the Attorney General and commissioner. A participating manufacturer may not include a brand family in its certification unless the participating manufacturer affirms that the brand family is to be deemed to be its cigarettes for purposes of calculating its payments under the Master Settlement Agreement for the relevant year, in the volume and shares determined pursuant to the Master Settlement Agreement.
+
+(d) A nonparticipating manufacturer shall include in its certification a list of all of its brand families and the number of units sold for each brand family that were sold in this state during the preceding calendar year and a list of all of its brand families that have been sold in this state at any time during the current calendar year. Such lists must indicate any brand family sold in this state during the preceding calendar year that is no longer being sold in this state as of the date of such certification, and identification by name and address of any other manufacturer of such brand families in the preceding or current calendar year. The nonparticipating manufacturer shall update such list 30 calendar days prior to any addition to or modification of its brand families by executing and delivering a supplemental certification to the Attorney General and commissioner. A nonparticipating manufacturer may not include a brand family in its certification unless such nonparticipating manufacturer affirms that the brand family is to be deemed to be its cigarettes for purposes of Chapter 13 of this title. Such certification must also certify:
+
+(1) That such nonparticipating manufacturer is registered to do business in this state and has appointed a resident agent for service of process and provided notice thereof as required by Code Section 10-13A-6;
+
+(2) That such nonparticipating manufacturer has established and continues to maintain a qualified escrow fund as required by Code Section 10-13-3 and has executed a qualified escrow agreement that has been reviewed and approved by the Attorney General and that governs the qualified escrow fund;
+
+(3) That such nonparticipating manufacturer is in full compliance with Chapter 13 of this title, this chapter, Chapter 11 of Title 48, and any regulations promulgated pursuant to such chapters;
+
+(4) The name, address, and telephone number of the financial institution where the nonparticipating manufacturer has established such qualified escrow fund required pursuant to Chapter 13 of this title and all regulations promulgated pursuant to such chapter; the account number of such qualified escrow fund and any subaccount number for this state; the amount such nonparticipating manufacturer placed in such fund for cigarettes sold in this state during the preceding calendar year, the date and amount of each such deposit, and such evidence or verification as may be deemed necessary by the Attorney General to confirm the foregoing; and the amount and date of any withdrawal or transfer of funds the nonparticipating manufacturer made at any time from such fund or from any other qualified escrow fund into which it ever made escrow payments pursuant to Chapter 13 of this title and all regulations promulgated pursuant to such chapter;
+
+(5) That such nonparticipating manufacturer consents to be sued in the courts of the State of Georgia for purposes of the state:
+
+(A) Enforcing this chapter, Chapter 13 of this title, Title 48, and any regulations promulgated pursuant to these provisions; or
+
+(B) Bringing a released claim as defined in paragraph (8) of Code Section 10-13-2;
+
+(6) That such nonparticipating manufacturer has posted the appropriate bond required under Code Section 10-13A-7 and the information needed to establish the existence of such bond; and
+
+(7) In the case of a nonparticipating manufacturer located outside of the United States, the nonparticipating manufacturer shall provide a declaration from each of its importers into the United States of any of its brand families to be sold in this state. The declaration shall be on a form prescribed by the Attorney General and shall state the following:
+
+(A) The importer accepts joint and several liability with the nonparticipating manufacturer for all obligations to place funds into a qualified escrow fund and for payment of all civil penalties and all reasonable costs and expenses of investigation and prosecution, including attorney’s fees;
+
+(B) The importer consents to personal jurisdiction in Georgia for the purposes of claims by the state for any obligation to place funds into a qualified escrow fund and for payment of all civil penalties and all reasonable costs and expenses of investigation and prosecution, including attorney’s fees; and
+
+(C) The importer has appointed a registered agent for service of process in Georgia according to the same requirements as established in Code Section 10-13A-6 for any nonresident or foreign nonparticipating manufacturer.
+
+Certification in accordance with this subsection shall be deemed to be in compliance with subparagraph (C) of paragraph (2) of Code Section 10-13-3.
+
+(e) Nothing in this Code section shall be construed as limiting or otherwise affecting the state’s right to maintain that a brand family constitutes cigarettes of a different tobacco product manufacturer for purposes of calculating payments under the Master Settlement Agreement or for purposes of Chapter 13 of this title.
+
+(f) Tobacco product manufacturers shall maintain all invoices and documentation of sales and other such information relied upon for such certification for a period of five years, unless otherwise required by law to maintain them for a greater period of time.
+
+*History:* Code 1981, § 10-13A-3 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-4 -->
+<a name="10-13A-4"></a>
+
+## O.C.G.A. § 10-13A-4. Directory available via Internet; requirements for inclusion and maintenance; e-mail requirement for distributor.
+
+<sub>[us-ga/statutes/10/10-13A-4](#10-13A-4)</sub>
+
+(a) The Attorney General shall develop and make available for public inspection on its website a directory, as defined in paragraph (5) of Code Section 10-13A-2.
+
+(b) The Attorney General shall not include or retain in such directory the name or brand families of any nonparticipating manufacturer that has failed to provide the required certification or whose certification the Attorney General determines is not in compliance with Code Section 10-13A-3, unless the Attorney General has determined that such violation has been cured to the satisfaction of the Attorney General.
+
+(c) Neither a tobacco product manufacturer nor brand family shall be included or retained in the directory if the Attorney General concludes, in the case of a nonparticipating manufacturer, that:
+
+(1) Any escrow payment required pursuant to Chapter 13 of this title for any period for any brand family, whether or not listed by such nonparticipating manufacturer, has not been fully paid into a qualified escrow fund governed by a qualified escrow agreement that has been approved by the Attorney General; or
+
+(2) Any outstanding final judgment, including interest thereon, for a violation of Chapter 13 of this title has not been fully satisfied for such brand family or such manufacturer.
+
+(d) The Attorney General shall update the directory as necessary in order to correct mistakes and to add or remove tobacco product manufacturers or brand families to keep the directory in conformity with the requirements of this chapter.
+
+(e) Every distributor shall provide and update as necessary an e-mail address to the Attorney General for the purpose of receiving any notifications as may be required by this chapter.
+
+*History:* Code 1981, § 10-13A-4 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-5 -->
+<a name="10-13A-5"></a>
+
+## O.C.G.A. § 10-13A-5. Prohibition against affixing tax stamp to manufacturer or brand not included in directory.
+
+<sub>[us-ga/statutes/10/10-13A-5](#10-13A-5)</sub>
+
+It shall be unlawful for any person to affix a tax stamp to a package or other container of cigarettes of a tobacco product manufacturer or brand family not included in the directory or to sell, offer for sale, or possess with intent to sell, or import for personal use, in this state, cigarettes of a tobacco product manufacturer or brand family not included in the directory.
+
+*History:* Code 1981, § 10-13A-5 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-6 -->
+<a name="10-13A-6"></a>
+
+## O.C.G.A. § 10-13A-6. Agents of nonresident or foreign nonparticipating manufacturer or importer; directory updating; refunds upon removal from directory.
+
+<sub>[us-ga/statutes/10/10-13A-6](#10-13A-6)</sub>
+
+(a) Any nonresident or foreign nonparticipating manufacturer or importer that has not registered to do business in this state as a foreign corporation or business entity shall, as a condition precedent to having its brand families included or retained in the directory, appoint and continually engage without interruption the services of an agent in this state as required by Code Section 48-11-5 to act as agent for the service of process on whom all process and any action or proceeding against it concerning or arising out of the enforcement of Chapter 13 of this title or this chapter may be served in any manner authorized by law. Such service shall constitute legal and valid service of process on the nonparticipating manufacturer. The nonparticipating manufacturer shall provide the name, address, phone number, and proof of the appointment and availability of such agent to the satisfaction of the commissioner and Attorney General.
+
+(b) The nonparticipating manufacturer or importer shall provide notice to the commissioner and Attorney General 30 calendar days prior to termination of the authority of an agent and shall further provide proof to the satisfaction of the Attorney General of the appointment of a new agent no less than five calendar days prior to the termination of an existing agent appointment. In the event an agent terminates an agency appointment, the agent and the nonparticipating manufacturer or importer shall notify the commissioner and Attorney General of said termination within five calendar days and shall include proof to the satisfaction of the Attorney General of the appointment of a new agent.
+
+(c) Any nonparticipating manufacturer or importer whose cigarettes are sold in this state who has not appointed and engaged an agent as required in this Code section shall be deemed to have appointed the Secretary of State as such agent and may be proceeded against in courts of this state by service of process upon the Secretary of State; provided, however, that the appointment of the Secretary of State as such agent shall not satisfy the condition precedent for having the brand families of the nonparticipating manufacturer or importer included or retained in the directory.
+
+(d) The Attorney General shall update the directory as necessary in order to correct mistakes and to add or remove a tobacco product manufacturer or brand family to keep the directory in conformity with the requirements of this chapter. The Attorney General shall post in the directory and transmit by e-mail or other practicable means to each notice of any removal from the directory of a tobacco product manufacturer or brand family at least 30 days prior to removal from the directory of such tobacco product manufacturer or brand family. Unless otherwise provided by agreement between the wholesaler and a tobacco product manufacturer, the wholesaler shall be entitled to a refund from a tobacco product manufacturer for any money paid by the wholesaler to the tobacco product manufacturer for any cigarettes of the tobacco product manufacturer in the possession of the wholesaler on the effective date of removal from the directory, or as subsequently received from a retail dealer as provided in this chapter, of products of that tobacco product manufacturer or brand family of cigarettes. Unless otherwise provided by agreement between a retail dealer and the wholesaler or a tobacco product manufacturer, a retail dealer shall be entitled to a refund from the wholesaler or a tobacco product manufacturer for any money paid by the retail dealer to the wholesaler or such tobacco product manufacturer for any cigarettes of the tobacco product manufacturer still in the possession of the retail dealer on the effective date of removal from the directory of that tobacco product manufacturer or brand family.
+
+*History:* Code 1981, § 10-13A-6 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-7 -->
+<a name="10-13A-7"></a>
+
+## O.C.G.A. § 10-13A-7. Bond from nonparticipating manufacturers; escrow.
+
+<sub>[us-ga/statutes/10/10-13A-7](#10-13A-7)</sub>
+
+(a) All nonparticipating manufacturers shall post a bond for the benefit of the state which is subject to execution under subsection (c) of this Code section. The bond shall be posted by a corporate surety located within the United States. The bond shall be posted and evidence of such posting shall be provided to the Attorney General with the nonparticipating manufacturer’s quarterly and annual certifications as a condition of the nonparticipating manufacturer and its brand families being included or remaining in the directory for the following quarter or year.
+
+(b) The amount of the bond shall be the greater of:
+
+(1) Fifty thousand dollars; or
+
+(2) The highest amount of escrow owed in Georgia by the nonparticipating manufacturer or its predecessor in the last 12 quarters.
+
+(c) If a nonparticipating manufacturer that posted a bond has failed to make, or have made on its behalf by an entity with joint and several liability, escrow deposits equal to the full amount owed for a quarter within 15 days following the due date for the quarter under Code Section 10-13-3, the state may execute upon the bond, first to recover delinquent escrow, which amount shall be deposited into a qualified escrow account under Code Section 10-13-3, and then to recover civil penalties and costs authorized under such Code section. Escrow obligations above the amount collected on the bond remain due from that nonparticipating manufacturer and from the importers that sold its cigarettes during that calendar quarter and at any time prior to the removal of the nonparticipating manufacturer and brand from the directory.
+
+*History:* Code 1981, § 10-13A-7 , enacted by Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-8 -->
+<a name="10-13A-8"></a>
+
+## O.C.G.A. § 10-13A-8. Documentation to be supplied by distributor; cooperation between commissioner and Attorney General; promulgation of regulations.
+
+<sub>[us-ga/statutes/10/10-13A-8](#10-13A-8)</sub>
+
+(a) Not later than ten calendar days after the end of each calendar month, and more frequently if so directed by the Attorney General, each distributor shall submit such information as the Attorney General requires to facilitate compliance with this chapter, including, but not limited to, a list by brand family of the total number of cigarettes, or, in the case of “roll-your-own,” the equivalent count, for which the distributor affixed tax stamps during the previous calendar month or otherwise paid the tax due for such cigarettes. The distributor shall also certify that the information provided to the Attorney General is complete and accurate. The distributor shall maintain and make available to the Attorney General all invoices and documentation of sales of all nonparticipating manufacturer cigarettes and any other information relied upon in reporting to the Attorney General for a period of five years.
+
+(b) Notwithstanding any law to the contrary, the commissioner and the Attorney General are authorized to disclose to each other any information received under this chapter, Chapter 13 of this title, and Title 48 for the purposes of determining compliance with and enforcing the provisions of this chapter, Chapter 13 of this title, and Title 48. The commissioner and Attorney General may also share such information with other federal, state, or local courts or agencies for purposes of enforcing the provisions of this chapter, Chapter 13 of this title, or the corresponding laws of other states. The commissioner and Attorney General may also disclose information provided under this Code section, Chapter 13 of this title, and Title 48 that may otherwise be confidential:
+
+(1) In discharge of the duty to enforce or defend the provisions of this part or Chapter 13 of this title;
+
+(2) In the course of any litigation, arbitration, or proceeding related to this part, Chapter 13 of this title, the Master Settlement Agreement, or the NPM Adjustment Settlement Agreement; or
+
+(3) In complying with provisions in the NPM Adjustment Settlement Agreement.
+
+Despite this disclosure, the information shall maintain its confidential status.
+
+(c) Any tobacco sales data provided by another state, a tobacco product manufacturer, or other person or entity to a data clearing-house pursuant to the NPM Adjustment Settlement Agreement that is also provided to the Attorney General or commissioner pursuant to that agreement shall be treated as confidential tax information as defined in Title 48. This subsection only applies to information received by the Attorney General or commissioner solely as a result of the NPM Adjustment Settlement Agreement.
+
+(d) The Attorney General may require at any time from the nonparticipating manufacturer proof from the financial institution in which such manufacturer has established a qualified escrow fund for the purpose of compliance with Chapter 13 of this title of the amount of money in such fund, exclusive of interest, the amount and date of each deposit to such fund, and the amount and date of each withdrawal from such fund.
+
+(e) In addition to the information required to be submitted pursuant to this chapter, the Attorney General may require a distributor, stamping agent, or tobacco product manufacturer to submit any additional information or documentation, including, but not limited to, samples of the packaging or labeling of each brand family, as is necessary to enable the Attorney General to determine whether a tobacco product manufacturer is in compliance with this chapter.
+
+(f) To promote compliance with this chapter, the Attorney General may promulgate regulations. The Attorney General may also require production of information sufficient to enable the Attorney General to determine the adequacy of the amount of the quarterly or annual escrow deposit.
+
+*History:* Code 1981, § 10-13A-7 , enacted by Ga. L. 2003, p. 829, § 1; Code 1981, § 10-13A-8 , as redesignated by Ga. L. 2016, p. 528, § 3/HB 899; Ga. L. 2017, p. 774, § 10/HB 323.
+
+<!-- section us-ga/statutes/10/10-13A-9 -->
+<a name="10-13A-9"></a>
+
+## O.C.G.A. § 10-13A-9. Suspension of dealer’s or distributor’s license; other available remedies; falsification of information.
+
+<sub>[us-ga/statutes/10/10-13A-9](#10-13A-9)</sub>
+
+(a) In addition to or in lieu of any other civil or criminal remedy provided by law, upon a determination that a stamping agent has violated Code Section 10-13A-5 or any regulation adopted pursuant to this chapter, the commissioner may revoke or suspend the dealer or distributor’s license of the stamping agent in the manner provided by Code Section 48-11-6. Each tax stamp affixed and each sale or offer to sell cigarettes in violation of Code Section 10-13A-5 or the rules and regulations adopted pursuant to this chapter shall constitute a separate violation. For each violation, the commissioner may also impose a civil penalty in an amount not to exceed the greater of 500 percent of the retail value of the cigarettes or $5,000.00 upon a determination of a violation of Code Section 10-13A-5 or any regulations adopted pursuant thereto. Such penalty shall be imposed in the manner provided in subsection (c) of Code Section 48-11-24.
+
+(b) A license may also be subject to termination, suspension, or other available remedy found in Code Section 48-11-14, if:
+
+(1) A distributor fails to provide a report required under Code Section 10-13A-8; or
+
+(2) A distributor files an incomplete or inaccurate report required under Code Section 10-13A-8.
+
+(c) Any cigarettes that have been sold, offered for sale, or possessed for sale in this state in violation of Code Section 10-13A-5 or other provisions of this chapter or Chapter 13 of this title shall be deemed contraband under Code Section 48-11-9 and such cigarettes shall be subject to seizure and forfeiture as provided in such Code section.
+
+(d) The Attorney General, on behalf of the commissioner, may seek an injunction to restrain a threatened or actual violation of Code Section 10-13A-5 or of subsection (a) or (e) of Code Section 10-13A-8 by a distributor or stamping agent and to compel the distributor to comply with said Code section or either such subsection. In any action brought pursuant to this Code section, the state shall be entitled to recover the costs of investigation, costs of the action, and reasonable attorney fees.
+
+(e) It shall be unlawful for a person to sell or distribute cigarettes or to acquire, hold, own, possess, transport, import, or cause to be imported cigarettes that the person knows or should know are intended for distribution or sale in this state in violation of Code Section 10-13A-5. Any person who violates this subsection shall be guilty of a misdemeanor.
+
+(f) A violation of Code Section 10-13A-5 shall constitute an unfair and deceptive act or practice under Part 2 of Article 15 of Chapter 1 of this title, the “Fair Business Practices Act of 1975.”
+
+(g) It is unlawful for any person to knowingly submit any false information required pursuant to Chapter 13 of this title or this chapter. A violation of this subsection is a felony. Knowing submission of false information shall also be grounds for removal of a tobacco product manufacturer or brand from the directory.
+
+*History:* Code 1981, § 10-13A-8 , enacted by Ga. L. 2003, p. 829, § 1; Ga. L. 2015, p. 693, § 3-8/HB 233; Code 1981, § 10-13A-9 , as redesignated by Ga. L. 2016, p. 528, § 3/HB 899.
+
+<!-- section us-ga/statutes/10/10-13A-10 -->
+<a name="10-13A-10"></a>
+
+## O.C.G.A. § 10-13A-10. Review of Attorney General’s decision on removal from directory; certification of full compliance required; recovery of costs; conflicts with the Master Settlement Agreement.
+
+<sub>[us-ga/statutes/10/10-13A-10](#10-13A-10)</sub>
+
+(a) A determination of the Attorney General to not include or to remove from the directory a brand family or tobacco product manufacturer shall be subject to review in the manner prescribed by Article 1 of Chapter 13 of Title 50, known as the “Georgia Administrative Procedure Act.”
+
+(b) No person shall be issued a license or granted a renewal of a license under Chapter 11 of Title 48 to act as a distributor unless such person has certified in writing that such person will comply fully with this chapter.
+
+(c) The Attorney General may promulgate rules and regulations necessary to effect the purposes of this chapter.
+
+(d) In any action brought by the state to enforce this chapter, the state shall be entitled to recover the costs of investigation, expert witness fees, costs of the action, and reasonable attorney fees.
+
+(e) If a court of competent jurisdiction finds that the provisions of this chapter and of Chapter 13 of this title conflict and cannot be harmonized, then such provisions of Chapter 13 of this title shall control. If any section, subsection, subdivision, paragraph, sentence, clause, or phrase of this chapter causes Chapter 13 of this title to no longer constitute a qualifying or model statute, as those terms are defined in the Master Settlement Agreement, then that portion of this chapter shall not be valid. If any section, subsection, subdivision, paragraph, sentence, clause or phrase of this chapter is for any reason held to be invalid, unlawful, or unconstitutional, such decision shall not affect the validity of the remaining portions of this chapter or any part thereof.
+
+*History:* Code 1981, § 10-13A-9 , enacted by Ga. L. 2003, p. 829, § 1; Code 1981, § 10-13A-10 , as redesignated by Ga. L. 2016, p. 528, § 3/HB 899.

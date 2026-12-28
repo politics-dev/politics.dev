@@ -1,0 +1,54 @@
+# D.C. Code Title 32, Chapter 15. Workers’ Compensation
+
+[Title 32. Labor](../README.md). Code id: `us-dc/code`. 50 sections, 19,571 words.
+
+- [D.C. Code § 32-1501. Definitions](32-1501.md) · 1,496 words
+- [D.C. Code § 32-1502. Administration; annual report to Council](32-1502.md) · 270 words
+- [D.C. Code § 32-1503. Coverage](32-1503.md) · 483 words
+- [D.C. Code § 32-1504. Exclusiveness of liability and remedy](32-1504.md) · 356 words
+- [D.C. Code § 32-1505. Commencement of compensation; maximum compensation](32-1505.md) · 428 words
+- [D.C. Code § 32-1506. Supplemental allowance](32-1506.md) · 296 words
+- [D.C. Code § 32-1507. Medical services, supplies, and insurance](32-1507.md) · 1,747 words
+- [D.C. Code § 32-1508. Compensation for disability](32-1508.md) · 1,921 words
+- [D.C. Code § 32-1509. Compensation for death](32-1509.md) · 558 words
+- [D.C. Code § 32-1510. Occupational disease](32-1510.md) · 30 words
+- [D.C. Code § 32-1511. Determination of average weekly wage](32-1511.md) · 423 words
+- [D.C. Code § 32-1512. Guardian for minor or incompetent](32-1512.md) · 57 words
+- [D.C. Code § 32-1513. Notice of injury or death](32-1513.md) · 356 words
+- [D.C. Code § 32-1514. Time for filing claims](32-1514.md) · 367 words
+- [D.C. Code § 32-1515. Payment of compensation](32-1515.md) · 794 words
+- [D.C. Code § 32-1516. Invalid agreements](32-1516.md) · 110 words
+- [D.C. Code § 32-1517. Assignment of compensation; exemption from claims of creditors](32-1517.md) · 59 words
+- [D.C. Code § 32-1518. Compensation as lien against assets](32-1518.md) · 66 words
+- [D.C. Code § 32-1519. Collection of defaulted payments](32-1519.md) · 459 words
+- [D.C. Code § 32-1520. Procedure in respect of claims](32-1520.md) · 569 words
+- [D.C. Code § 32-1521. Presumptions](32-1521.md) · 85 words
+- [D.C. Code § 32-1521.01. Establishment of Compensation Order Review Board](32-1521.01.md) · 410 words
+- [D.C. Code § 32-1522. Review of compensation orders](32-1522.md) · 446 words
+- [D.C. Code § 32-1523. Appearance of Attorney General for the District of Columbia for Mayor](32-1523.md) · 58 words
+- [D.C. Code § 32-1524. Modification of awards](32-1524.md) · 380 words
+- [D.C. Code § 32-1525. Hearings before Mayor](32-1525.md) · 192 words
+- [D.C. Code § 32-1526. Attendance of witnesses](32-1526.md) · 79 words
+- [D.C. Code § 32-1527. Witness fees](32-1527.md) · 31 words
+- [D.C. Code § 32-1528. Costs in proceedings brought without reasonable grounds; penalty for unreasonable delay in payment of compensation](32-1528.md) · 136 words
+- [D.C. Code § 32-1529. Powers of Mayor](32-1529.md) · 253 words
+- [D.C. Code § 32-1530. Attorney fees](32-1530.md) · 783 words
+- [D.C. Code § 32-1531. Employer record of injury or death](32-1531.md) · 77 words
+- [D.C. Code § 32-1532. Employer reports](32-1532.md) · 477 words
+- [D.C. Code § 32-1533. Penalty for misrepresentation](32-1533.md) · 61 words
+- [D.C. Code § 32-1534. Security for payment of compensation](32-1534.md) · 353 words
+- [D.C. Code § 32-1535. Compensation for injuries where third persons are liable](32-1535.md) · 763 words
+- [D.C. Code § 32-1536. Notice of compensation secured](32-1536.md) · 92 words
+- [D.C. Code § 32-1537. Discharge of liability](32-1537.md) · 156 words
+- [D.C. Code § 32-1538. Insurance policies](32-1538.md) · 368 words
+- [D.C. Code § 32-1539. Failure to secure payment of compensation](32-1539.md) · 283 words
+- [D.C. Code § 32-1540. Special fund](32-1540.md) · 1,007 words
+- [D.C. Code § 32-1541. Administration fund](32-1541.md) · 801 words
+- [D.C. Code § 32-1542. Retaliatory actions by employer prohibited](32-1542.md) · 215 words
+- [D.C. Code § 32-1542.01. Establishment of Commission](32-1542.01.md) · 374 words
+- [D.C. Code § 32-1542.02. Commissioner of the Department of Insurance, Securities, and Banking; rate filings](32-1542.02.md) · 298 words
+- [D.C. Code § 32-1542.03. Anti-fraud reporting requirement](32-1542.03.md) · 42 words
+- [D.C. Code § 32-1542.04. Compliance](32-1542.04.md) · 87 words
+- [D.C. Code § 32-1543. Appropriations](32-1543.md) · 316 words
+- [D.C. Code § 32-1544. Severability](32-1544.md) · 40 words
+- [D.C. Code § 32-1545. Effective date](32-1545.md) · 63 words

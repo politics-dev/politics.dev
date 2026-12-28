@@ -1,0 +1,117 @@
+---
+code: us-ga/statutes/31
+place: us-ga
+title: "Title 31. Health"
+chapter: "Chapter 20. Performance of Sterilization Procedures"
+sections: 6
+words: 2002
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 20. Performance of Sterilization Procedures
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 31. Health](README.md) › **Chapter 20. Performance of Sterilization Procedures**
+
+6 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 31-20-1. Definitions.](#31-20-1)
+- [O.C.G.A. § 31-20-2. Performance of sterilization procedure upon request.](#31-20-2)
+- [O.C.G.A. § 31-20-3. Sterilization of mentally incompetent persons.](#31-20-3)
+- [O.C.G.A. § 31-20-4. Restriction on performance of sterilization procedure.](#31-20-4)
+- [O.C.G.A. § 31-20-5. Civil and criminal liability; compliance where other medical treatment may result in sterilization.](#31-20-5)
+- [O.C.G.A. § 31-20-6. Exemptions from requirements of chapter.](#31-20-6)
+
+<!-- section us-ga/statutes/31/31-20-1 -->
+<a name="31-20-1"></a>
+
+## O.C.G.A. § 31-20-1. Definitions.
+
+<sub>[us-ga/statutes/31/31-20-1](#31-20-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Accredited hospital” means a hospital licensed by the Department of Community Health and accredited by a nationally recognized health care accreditation body.
+
+(2) “Physician” means a person duly licensed to practice medicine and surgery without restriction in Georgia pursuant to Chapter 34 of Title 43.
+
+(3) “Sterilization procedure” means any procedure which is designed or intended to prevent conception and which is not designed to unsex the patient by removing the ovaries or testicles.
+
+*History:* Ga. L. 1966, p. 453, § 3; Ga. L. 1970, p. 683, § 4; Ga. L. 1982, p. 3, § 31; Ga. L. 2008, p. 12, § 2-30/SB 433; Ga. L. 2012, p. 337, § 7/SB 361.
+
+<!-- section us-ga/statutes/31/31-20-2 -->
+<a name="31-20-2"></a>
+
+## O.C.G.A. § 31-20-2. Performance of sterilization procedure upon request.
+
+<sub>[us-ga/statutes/31/31-20-2](#31-20-2)</sub>
+
+It shall be lawful for any physician to perform a sterilization procedure upon a person 18 years of age or over, or less than 18 years of age if legally married, provided that a request in writing is made by such person and provided, further, that prior to or at the time of such request a full and reasonable medical explanation is given by such physician to such person as to the meaning and consequence of such operation.
+
+*History:* Ga. L. 1966, p. 453, § 2; Ga. L. 1970, p. 683, § 2; Ga. L. 1990, p. 325, § 1.
+
+<!-- section us-ga/statutes/31/31-20-3 -->
+<a name="31-20-3"></a>
+
+## O.C.G.A. § 31-20-3. Sterilization of mentally incompetent persons.
+
+<sub>[us-ga/statutes/31/31-20-3](#31-20-3)</sub>
+
+(a) Declaration of policy. The General Assembly finds that the present laws of this state provide no means for the performance of sterilization procedures upon persons who, because of a developmental disability, brain damage, or both, are irreversibly and incurably mentally incompetent to the degree that such persons, with or without economic aid (charitable or otherwise) from others, could not provide care and support for any children procreated by them in such a way that such children could reasonably be expected to survive to the age of 18 years without suffering or sustaining serious mental or physical harm.
+
+(b) Definitions. As used in this Code section, the term “person subject to this Code section” means a person who, because of a developmental disability, brain damage, or both, is irreversibly and incurably mentally incompetent to the degree that such person, with or without economic aid (charitable or otherwise) from others, could not provide care and support for any children procreated by such person in such a way that such children could reasonably be expected to survive to the age of 18 years without suffering or sustaining serious mental or physical harm, when there has been, according to the procedures of this Code section as hereinafter stated, the required finding that the condition of such person is irreversible and incurable.
+
+(c) Prerequisites to performing a sterilization procedure on a person subject to this Code section. A sterilization procedure may be performed by a physician on a person subject to this Code section pursuant to subsection (d) of this Code section only after satisfaction of all of the following conditions precedent:
+
+(1) A petition shall be filed by one or more of the parents or legal guardian or next of kin of the person alleged to be subject to this Code section stating the reasons why such person is alleged to be subject to this Code section and containing the written consent of the parent or parents not filing the petition, if such parents are surviving, can be found after reasonable effort, and are mentally competent. If no such parent or parents survive or can be found after reasonable effort or if such parent or parents are mentally incompetent, the petition shall contain the written consent of a guardian ad litem who shall be appointed by the probate court and who shall make investigation and report to such court before the hearing shall commence, provided that such guardian ad litem shall be a duly qualified and licensed member of the State Bar of Georgia. The written consent of any parent shall not be required if such parent has not within six months of the date of filing of the petition provided any support or maintenance to the person alleged to be subject to this Code section and such parent does not reside within the same household as such person;
+
+(2) The judge of the probate court shall appoint an examining team composed of a psychologist or psychiatrist qualified in the area of developmental disabilities and brain damage and one physician, neither of whom is the physician who proposes to perform the sterilization procedure on the person alleged to be subject to this Code section and neither of whom is a member of the committee of the accredited hospital described in paragraph (3) of this subsection. Said persons so appointed shall make an investigation and make a consolidated report to the court before the hearing shall commence that they have examined the person alleged to be subject to this Code section and whether or not they find such person to be a person subject to this Code section and whether, in their opinion, the condition of such person is irreversible and incurable. Such report shall include the reasons and factual information as to why such person should be subject to this Code section and the reasons, if any, why such person would not be subject to this Code section. If the examining team determines that such person is subject to this Code section, then the team shall include in its report some of the less permanent methods of preventing conception and shall report on the feasibility of each such method for that person. The person alleged to be subject to this Code section, the applicant, the parents of the person, the guardian ad litem, and the attorney representing the person shall receive a copy of the report not later than five days prior to the hearing and, upon a timely request by any party to the probate court proceedings, each author of that report shall be subject to cross-examination either by testimony in court or by deposition;
+
+(3) Prior to the hearing on the application, evidence shall be presented to the court that a sterilization procedure has been approved for the person alleged to be subject to this Code section by a committee of the medical staff of the accredited hospital in which the operation is to be performed. Such committee shall be one established and maintained in accordance with the standards promulgated by a nationally recognized health care accreditation body, and its approval must be by a majority vote of a membership of not less than three members of the hospital staff, the physician proposing to perform the sterilization procedure not being counted as a member of the committee for this purpose. The approval of such committee as above specified shall be based upon a finding that the condition of the person alleged to be subject to this Code section is irreversible and incurable in the opinion of the majority of the committee as above specified. The person alleged to be subject to this Code section, the applicant, the parents of the person, the guardian ad litem, and the attorney representing the person shall receive a copy of the consolidated report not later than five days prior to the hearing and, upon a timely request by any party to the probate court proceeding, each author of that finding shall be subject to cross-examination either by testimony in court or by deposition;
+
+(4) If the person alleged to be subject to this Code section requests that the hearing be closed to the public, the judge shall close the hearing to the public unless an overriding or compelling reason can be shown as to why such hearing should not be closed to the public. The ruling by the judge whether to open the hearing to the public or not shall be in writing. Notice of the date, time, and location of the hearing shall be provided to the person alleged to be subject to this Code section and the attorney for the person alleged to be subject to this Code section at least ten days prior to the hearing;
+
+(5) After the hearing, if the judge of the probate court shall find by clear and convincing evidence, from the evidence above specified, that the person alleged to be subject to this Code section is a person subject to this Code section and that the condition of such person is irreversible and incurable, he shall enter an order and judgment authorizing the physician to perform such sterilization procedure in accordance with subsection (d) of this Code section;
+
+(6) Except as provided in Article 6 of Chapter 9 of Title 15, an appeal to the superior court may be had by the applicant or person alleged to be subject to this Code section or by any other interested party on such judgment in the probate court as provided in other cases by the laws of this state. The proceedings before the superior court shall constitute a trial de novo and upon application of either party shall be heard before a jury. If the person alleged to be subject to this Code section requests that the trial be closed to the public, the judge shall close the trial to the public unless an overriding or compelling reason can be shown as to why such trial should not be closed to the public. The ruling by the judge whether to open the trial to the public or not shall be in writing. Any decision of the superior court in such cases may be appealed to the higher courts of this state as in other civil cases. The cost of appeal, if any, to the superior and higher courts shall be taxed as in other civil cases. The pendency of any appeal shall stay the proceedings in the probate court until the appeal is finally determined. Affidavits in forma pauperis regarding court costs and costs of appeal may be filed as in other cases made and provided by the laws of this state; and
+
+(7) The person alleged to be subject to this Code section shall have the right to counsel at all stages of the proceedings provided for in this Code section.
+
+(d) Performance of sterilization procedure. After judgment of the court in accordance with the preceding subsections of this Code section shall have become final to the effect that such sterilization shall be performed upon such person subject to this Code section, a sterilization procedure may be performed in an accredited hospital by a physician upon such person subject to this Code section.
+
+*History:* Ga. L. 1970, p. 683, § 3; Ga. L. 1971, p. 869, § 1; Ga. L. 1985, p. 1134, § 1; Ga. L. 1986, p. 982, § 10; Ga. L. 1992, p. 6, § 31; Ga. L. 2009, p. 453, § 3-7/HB 228; Ga. L. 2012, p. 337, § 8/SB 361.
+
+<!-- section us-ga/statutes/31/31-20-4 -->
+<a name="31-20-4"></a>
+
+## O.C.G.A. § 31-20-4. Restriction on performance of sterilization procedure.
+
+<sub>[us-ga/statutes/31/31-20-4](#31-20-4)</sub>
+
+No operation under this chapter shall be performed by any person other than a physician duly licensed without restriction to practice medicine and surgery in this state pursuant to Chapter 34 of Title 43.
+
+*History:* Ga. L. 1966, p. 453, § 4; Ga. L. 1970, p. 683, § 5.
+
+<!-- section us-ga/statutes/31/31-20-5 -->
+<a name="31-20-5"></a>
+
+## O.C.G.A. § 31-20-5. Civil and criminal liability; compliance where other medical treatment may result in sterilization.
+
+<sub>[us-ga/statutes/31/31-20-5](#31-20-5)</sub>
+
+When an operation shall have been performed in compliance with this chapter, no physician duly licensed without restriction to practice medicine and surgery in this state or other person legally participating in the execution of this chapter shall be liable civilly or criminally as a result of such operation or participation therein, except in the case of negligence in the performance of such operation. Nothing in this chapter shall be construed so as to require compliance therewith where medical or surgical treatment for sound therapeutic purposes, by a physician duly licensed without restriction to practice medicine and surgery in this state, is required of any person in this state and where such treatment, at the same time that it serves such purposes, may involve the nullification or destruction of reproductive functions.
+
+*History:* Ga. L. 1966, p. 453, § 5; Ga. L. 1970, p. 683, § 6.
+
+<!-- section us-ga/statutes/31/31-20-6 -->
+<a name="31-20-6"></a>
+
+## O.C.G.A. § 31-20-6. Exemptions from requirements of chapter.
+
+<sub>[us-ga/statutes/31/31-20-6](#31-20-6)</sub>
+
+(a) Nothing in this chapter shall require a hospital to admit any patient for the purpose of performing a sterilization procedure, nor shall any hospital be required to appoint a committee such as contemplated under paragraph (3) of subsection (c) of Code Section 31-20-3.
+
+(b) A physician, or any other person who is a member of or associated with the staff of a hospital, or any employee of a hospital in which a sterilization procedure has been authorized who shall object to such sterilization procedure on moral or religious grounds shall not be required to participate in the medical procedures or the committee procedures leading to such sterilization procedure; the refusal of any such person to participate therein shall not form the basis of any claim for damages resulting from such refusal or for any disciplinary or recriminatory action against such person.
+
+*History:* Ga. L. 1970, p. 683, § 7.

@@ -1,0 +1,693 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 3. Authorization and General Requirements for Transaction of Insurance"
+sections: 34
+words: 7676
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 3. Authorization and General Requirements for Transaction of Insurance
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 3. Authorization and General Requirements for Transaction of Insurance**
+
+34 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-3-1. Definitions.](#33-3-1)
+- [O.C.G.A. § 33-3-2. Certificate of authority required for transaction of insurance within state; exceptions.](#33-3-2)
+- [O.C.G.A. § 33-3-3. Qualifications for transaction of insurance generally; transaction of insurance by insurers owned by states, foreign governments.](#33-3-3)
+- [O.C.G.A. § 33-3-4. Kinds of insurance in which insurers may transact.](#33-3-4)
+- [O.C.G.A. § 33-3-5. Classification of kinds of insurance.](#33-3-5)
+- [O.C.G.A. § 33-3-6. Requirements as to capital stock or surplus generally.](#33-3-6)
+- [O.C.G.A. § 33-3-7. Requirement of surplus for new insurers.](#33-3-7)
+- [O.C.G.A. § 33-3-7.1. \[Repealed\] Compliance with minimum surplus requirements for mutual insurers.](#33-3-7.1)
+- [O.C.G.A. § 33-3-8. Requirements as to deposit of securities generally.](#33-3-8)
+- [O.C.G.A. § 33-3-9. Requirement of additional deposits of securities by foreign and alien insurers.](#33-3-9)
+- [O.C.G.A. § 33-3-10. Requirement of additional special deposits of securities by domestic, foreign, or alien insurers.](#33-3-10)
+- [O.C.G.A. § 33-3-11. \[Reserved\] Requirement of licensed resident agent.](#33-3-11)
+- [O.C.G.A. § 33-3-12. Requirements as to name of insurer.](#33-3-12)
+- [O.C.G.A. § 33-3-13. Information required in or attached to application for certificate of authority.](#33-3-13)
+- [O.C.G.A. § 33-3-14. Application fee.](#33-3-14)
+- [O.C.G.A. § 33-3-15. Issuance or refusal of certificate of authority generally; determining whether insurer meets definition of reinsurer; designation on certificate.](#33-3-15)
+- [O.C.G.A. § 33-3-16. Expiration of certificate; procedure for renewal; amendment of certificate by Commissioner.](#33-3-16)
+- [O.C.G.A. § 33-3-17. Discretionary refusal, revocation, or suspension of certificate generally.](#33-3-17)
+- [O.C.G.A. § 33-3-18. Administrative supervision or suspension of certificate of authority for cause.](#33-3-18)
+- [O.C.G.A. § 33-3-19. Mandatory refusal, revocation, or suspension of certificate.](#33-3-19)
+- [O.C.G.A. § 33-3-20. Imposition of administrative fine upon insurer for certain acts of officers, employees, agents, or representatives.](#33-3-20)
+- [O.C.G.A. § 33-3-21. Reports of business affairs and operations of insurers generally.](#33-3-21)
+- [O.C.G.A. § 33-3-21.1. Submission of reports by property and casualty insurers; types of insurance to which requirement applies; contents of report; public inspection.](#33-3-21.1)
+- [O.C.G.A. § 33-3-21.2. Analysis of adequacy of loss and loss adjustment expense reserves when reserves outside standard range.](#33-3-21.2)
+- [O.C.G.A. § 33-3-21.3. Annual filings with National Association of Insurance Commissioners; agents of Commissioner not subject to civil liability; confidentiality of information.](#33-3-21.3)
+- [O.C.G.A. § 33-3-22. Reports of insurers authorized to transact product liability insurance.](#33-3-22)
+- [O.C.G.A. § 33-3-23. Transaction restrictions on lending institutions and bank holding companies.](#33-3-23)
+- [O.C.G.A. § 33-3-24. Transaction restrictions on institutions of Farm Credit System.](#33-3-24)
+- [O.C.G.A. § 33-3-25. Language simplification and reading ease standards; applicability of Code section.](#33-3-25)
+- [O.C.G.A. § 33-3-26. Retaliation.](#33-3-26)
+- [O.C.G.A. § 33-3-27. Reports of awards under medical malpractice insurance policies.](#33-3-27)
+- [O.C.G.A. § 33-3-28. Request by claimant for information as to name of insurer, name of each insured, and limits of coverage.](#33-3-28)
+- [O.C.G.A. § 33-3-29. Licensing of foreign state insurers as domestic insurers.](#33-3-29)
+- [O.C.G.A. § 33-3-30. Principal United States place of business of alien insurer entering through this state.](#33-3-30)
+
+<!-- section us-ga/statutes/33/33-3-1 -->
+<a name="33-3-1"></a>
+
+## O.C.G.A. § 33-3-1. Definitions.
+
+<sub>[us-ga/statutes/33/33-3-1](#33-3-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Administrative supervision” means the continued operation of the company under supervision of the Commissioner in accordance with regulations promulgated by the Commissioner.
+
+(2) “Alien” insurer means an insurer formed under the laws of a country other than the United States.
+
+(3) “Charter” means articles of incorporation, articles of agreement, articles of association, or other basic constituent document of a corporation; subscribers’ agreement and power of attorney of a reciprocal insurer; or underwriters’ agreement and power of attorney of a Lloyd’s insurer.
+
+(4) “Domestic” insurer means an insurer formed under the laws of Georgia.
+
+(5) “Foreign” insurer means an insurer formed under the laws of another state or government of the United States.
+
+(6) “State” means any state, commonwealth, territory, or district of the United States.
+
+(7) “United States” includes the states, territories, districts, and commonwealths of the United States.
+
+*History:* Code 1933, § 56-301, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1992, p. 2877, § 4.
+
+<!-- section us-ga/statutes/33/33-3-2 -->
+<a name="33-3-2"></a>
+
+## O.C.G.A. § 33-3-2. Certificate of authority required for transaction of insurance within state; exceptions.
+
+<sub>[us-ga/statutes/33/33-3-2](#33-3-2)</sub>
+
+(a) No person shall act as an insurer and no insurer shall transact insurance in Georgia except as authorized by a subsisting certificate of authority granted to it by the Commissioner, except as to any transactions as are expressly otherwise provided for in this title.
+
+(b) The mere investigation and adjustment of any claim in this state arising under an insurance contract and litigation in connection therewith shall not be deemed to constitute the transacting of insurance in this state.
+
+(c) An insurer not transacting new insurance business in Georgia but continuing collection of premiums on and servicing of policies remaining in force as to residents of or risks located in Georgia is transacting insurance in Georgia for the purpose of premium tax requirements only and is not required to have a certificate of authority therefor.
+
+(d) As to an insurance coverage on a subject of insurance not resident, located, or expressly to be performed in Georgia at time of issuance and solicited, written, and delivered outside Georgia, no certificate of authority shall be required of an insurer as to subsequent transactions in Georgia on account of such insurance; and this title shall not apply to such insurance or insurance coverage, except for the purpose of premium tax requirements.
+
+*History:* Code 1933, § 56-302, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-3-3 -->
+<a name="33-3-3"></a>
+
+## O.C.G.A. § 33-3-3. Qualifications for transaction of insurance generally; transaction of insurance by insurers owned by states, foreign governments.
+
+<sub>[us-ga/statutes/33/33-3-3](#33-3-3)</sub>
+
+(a) To qualify for and hold authority to transact insurance in Georgia an insurer must be otherwise in compliance with the provisions of this title and with its charter powers and must be an incorporated stock insurer, an incorporated mutual insurer, a fraternal benefit society, a farmers’ mutual fire insurance company, a Lloyd’s association, or a reciprocal insurer of the same general type as may be formed as a domestic insurer under this title, except that no foreign or alien insurer shall be authorized to transact insurance in Georgia which does not maintain reserves as required by Chapter 10 of this title applicable to the kind or kinds of insurance transacted in the United States by such insurer.
+
+(b) No certificate of authority or license to transact any kind of insurance business in this state shall be issued, renewed, or continued in effect to any domestic, foreign, or alien insurance company or other insurance entity which is owned or financially controlled in whole or in substantial part by any state of the United States, by a foreign government, or by any political subdivision, instrumentality, or agency of either or which is an agency of such state or foreign government or any political subdivision, instrumentality, or agency of either unless such company or entity was so owned, controlled, or constituted prior to January 1, 1957, and was authorized to do business in this state on or prior to said date.
+
+(c) Membership in a mutual insurer, subscribership in a reciprocal insurer, or supervision of an insurer by a public insurance supervisory authority shall not be deemed to be an ownership, control, or operation of the insurer for the purposes of subsection (b) of this Code section.
+
+*History:* Code 1933, § 56-303, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 2017, p. 164, § 5/HB 127.
+
+<!-- section us-ga/statutes/33/33-3-4 -->
+<a name="33-3-4"></a>
+
+## O.C.G.A. § 33-3-4. Kinds of insurance in which insurers may transact.
+
+<sub>[us-ga/statutes/33/33-3-4](#33-3-4)</sub>
+
+An insurer which otherwise qualifies to transact insurance in Georgia may be authorized to transact any one kind or combination of kinds of insurance as defined in Chapter 7 of this title except:
+
+(1) A reciprocal insurer shall not transact life insurance;
+
+(2) A Lloyd’s insurer shall not transact life insurance; and
+
+(3) A title insurer shall be a stock insurer and shall be authorized to transact only title insurance and closing protection letters, pursuant to Code Section 33-7-8.1.
+
+*History:* Code 1933, § 56-304, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 2012, p. 1077, § 1/SB 331; Ga. L. 2019, p. 337, § 1-15/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-5 -->
+<a name="33-3-5"></a>
+
+## O.C.G.A. § 33-3-5. Classification of kinds of insurance.
+
+<sub>[us-ga/statutes/33/33-3-5](#33-3-5)</sub>
+
+For the purpose of this chapter, the kinds of insurance defined in Chapter 7 of this title shall be arranged in the following six classes:
+
+(1) Life, accident, and sickness;
+
+(2) Property, marine, and transportation;
+
+(3) Casualty;
+
+(4) Surety;
+
+(5) Title; and
+
+(6) Health maintenance organization.
+
+Each of the groups numbered (1) through (6) shall constitute a class of insurance.
+
+*History:* Code 1933, § 56-305, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1990, p. 1275, § 1; Ga. L. 2019, p. 337, § 1-16/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-6 -->
+<a name="33-3-6"></a>
+
+## O.C.G.A. § 33-3-6. Requirements as to capital stock or surplus generally.
+
+<sub>[us-ga/statutes/33/33-3-6](#33-3-6)</sub>
+
+(a) On or after July 1, 2000, to qualify for an original certificate of authority to transact one or more classes of insurance, an insurer shall possess and thereafter maintain a minimum of $1.5 million in capital stock or in surplus.
+
+(b) As to surplus required for initial qualification to transact one kind of insurance and thereafter to be maintained, domestic mutual insurers shall be governed by Chapter 14 of this title and domestic reciprocal insurers shall be governed by Chapter 17 of this title. Farmers’ mutual fire insurance companies shall be governed by Chapter 16 of this title.
+
+*History:* Code 1933, § 56-306, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1984, p. 1080, § 1; Ga. L. 1985, p. 149, § 33; Ga. L. 1990, p. 1275, § 2; Ga. L. 1992, p. 1539, § 1; Ga. L. 1995, p. 637, § 1; Ga. L. 2000, p. 1246, § 2; Ga. L. 2017, p. 164, § 6/HB 127.
+
+<!-- section us-ga/statutes/33/33-3-7 -->
+<a name="33-3-7"></a>
+
+## O.C.G.A. § 33-3-7. Requirement of surplus for new insurers.
+
+<sub>[us-ga/statutes/33/33-3-7](#33-3-7)</sub>
+
+In addition to the minimum paid-in capital or minimum surplus of insurers required by this title, an insurer shall possess when first authorized in this state and thereafter maintain surplus or additional surplus equal to the larger of $1.5 million if a stock, mutual, or reciprocal insurer or 50 percent of its paid-in capital stock if a stock insurer or of its surplus if a mutual or reciprocal insurer otherwise required under Code Section 33-3-6 for the kinds of insurance to be transacted.
+
+*History:* Code 1933, § 56-307, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1984, p. 1080, § 2; Ga. L. 1990, p. 1275, § 3; Ga. L. 1992, p. 1539, § 2; Ga. L. 1995, p. 637, § 2.
+
+<!-- section us-ga/statutes/33/33-3-7.1 -->
+<a name="33-3-7.1"></a>
+
+## O.C.G.A. § 33-3-7.1. [Repealed] Compliance with minimum surplus requirements for mutual insurers.
+
+<sub>[us-ga/statutes/33/33-3-7.1](#33-3-7.1)</sub>
+
+[No text in source]
+
+*History:* Code 1981, § 33-3-7.1 , enacted by Ga. L. 1994, p. 1931, § 1; repealed by Ga. L. 2000, p. 1246, § 3, effective July 1, 2000.
+
+<!-- section us-ga/statutes/33/33-3-8 -->
+<a name="33-3-8"></a>
+
+## O.C.G.A. § 33-3-8. Requirements as to deposit of securities generally.
+
+<sub>[us-ga/statutes/33/33-3-8](#33-3-8)</sub>
+
+(a) The Commissioner shall not issue a certificate of authority to transact insurance to any insurer unless the insurer has deposited in trust with this state securities eligible for the investment of capital funds of domestic insurers under this title in an amount not less than that required in subsection (b) of this Code section. This Code section does not apply to farmers’ mutual fire insurance companies.
+
+(b)
+
+(1) Except as otherwise provided in this subsection, the amount of the deposit required under this Code section for a certificate to transact any one class of insurance shall be $100,000.00; to transact each additional class of insurance, the amount of deposit shall be $25,000.00, subject to the limitation that not more than $200,000.00 total deposit shall be required for any combination of classes.
+
+(2) As to any foreign insurer, in lieu of such deposit or part of such deposit in this state, the Commissioner shall accept the current certificate in proper form of the public official having supervision over insurers in any other state to the effect that a like deposit or part of like deposit by such insurer is being maintained in public custody in such state in trust for the purpose, among other reasonable purposes, of protection of policyholders and creditors or of the protection of all the insurer’s policyholders or of all of its policyholders and obligees.
+
+(3) As to any alien insurer, other than a title insurer, which has entered through and the United States branch of which is licensed to transact insurance in another state, in lieu of such deposit or part thereof in this state, the Commissioner shall accept the certificate of the official having supervision over insurance of such other state in the United States, given under his or her hand and seal, that the insurer maintains within the United States by way of deposits with public depositories, or in trust institutions within the United States approved by such official, assets available for discharge of its United States insurance obligations, which assets shall be in an amount not less than the outstanding liabilities of the insurer arising out of its insurance transactions in the United States together with the larger of the following sums: the largest deposit required by this title to be made in this state by any type of domestic insurer transacting like kinds of insurance or $300,000.00.
+
+(4) As to any alien insurer entering through this state to transact insurance in the United States through a United States branch, such insurer shall deposit in accordance with Chapter 12 of this title assets available for discharge of its United States insurance obligations, which assets shall be in an amount not less than the outstanding liabilities of the insurer arising out of its insurance transactions in the United States together with the larger of the following sums: the largest deposit required by this title to be made in this state by any type of domestic insurer transacting like kinds of insurance or $300,000.00.
+
+*History:* Code 1933, § 56-309, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1999, p. 584, § 1.
+
+<!-- section us-ga/statutes/33/33-3-9 -->
+<a name="33-3-9"></a>
+
+## O.C.G.A. § 33-3-9. Requirement of additional deposits of securities by foreign and alien insurers.
+
+<sub>[us-ga/statutes/33/33-3-9](#33-3-9)</sub>
+
+In those instances in which the Commissioner in his or her judgment shall deem it to be in the best interests of the citizens of this state, no certificate of authority shall be issued by the Commissioner to any foreign and alien insurer nor shall any certificate of authority be renewed for any such insurer unless such insurer shall deposit with the Commissioner securities eligible for the investment of capital funds in such amount as the Commissioner shall require. This deposit and the deposit required by paragraph (1) of subsection (b) of Code Section 33-3-8 shall be administered as provided for in Chapter 12 of this title. Deposits under this Code section shall be held for the protection of the insurer’s policyholders in this state and others in this state entitled to the proceeds of its policies.
+
+*History:* Code 1933, § 56-310, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1967, p. 765, § 1; Ga. L. 1972, p. 1015, § 14; Ga. L. 2016, p. 519, § 1/HB 884; Ga. L. 2019, p. 337, § 1-17/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-10 -->
+<a name="33-3-10"></a>
+
+## O.C.G.A. § 33-3-10. Requirement of additional special deposits of securities by domestic, foreign, or alien insurers.
+
+<sub>[us-ga/statutes/33/33-3-10](#33-3-10)</sub>
+
+(a) In addition to the deposits required by Code Sections 33-3-8 and 33-3-9, the Commissioner may require any domestic, foreign, or alien insurer to make such additional special deposits of securities eligible for the investment of capital funds of domestic insurers under this title as he may deem reasonable and necessary for the protection of the public whenever the Commissioner shall determine that the adverse financial condition of the insurer requires such action.
+
+(b) Such additional special deposits shall be deposited with the Commissioner in trust for the protection of all policyholders of the insurer and all others entitled to the proceeds of its policies except in the case of foreign or alien insurers, in which case such additional special deposits shall be deposited with the Commissioner in trust for the protection of all the insurer’s policyholders in Georgia and all others in Georgia entitled to the proceeds of its policies.
+
+(c) The deposits provided for under this Code section shall be administered by the Commissioner in accordance with Chapter 12 of this title.
+
+*History:* Code 1933, § 56-310.1, enacted by Ga. L. 1977, p. 878, § 1.
+
+<!-- section us-ga/statutes/33/33-3-11 -->
+<a name="33-3-11"></a>
+
+## O.C.G.A. § 33-3-11. [Reserved] Requirement of licensed resident agent.
+
+<sub>[us-ga/statutes/33/33-3-11](#33-3-11)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1998, p. 1091, § 1; repealed by Ga. L. 1999, p. 578, § 1, effective July 1, 1999.
+
+<!-- section us-ga/statutes/33/33-3-12 -->
+<a name="33-3-12"></a>
+
+## O.C.G.A. § 33-3-12. Requirements as to name of insurer.
+
+<sub>[us-ga/statutes/33/33-3-12](#33-3-12)</sub>
+
+(a) No insurer shall be authorized to transact insurance in Georgia which has or uses a name so similar to that of any insurer already so authorized as to cause uncertainty or confusion, except that, in case of conflict of names between two insurers, the Commissioner may permit or require as a condition to the issuance of an original certificate of authority to an insurer making application therefor that the insurer use in Georgia any supplementation or modification of its name as may reasonably be necessary to avoid a conflict.
+
+(b) No insurer shall be authorized to transact business in Georgia which has or uses a name which would deceptively mislead as to the type of organization of the insurer.
+
+*History:* Code 1933, § 56-318, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-3-13 -->
+<a name="33-3-13"></a>
+
+## O.C.G.A. § 33-3-13. Information required in or attached to application for certificate of authority.
+
+<sub>[us-ga/statutes/33/33-3-13](#33-3-13)</sub>
+
+To apply for an original certificate of authority an insurer shall file with the Commissioner its application therefor showing its name, location of its home office or its existing or proposed principal office in the United States if an alien insurer, kinds of insurance to be transacted, date of organization or incorporation, form of organization, state or country of domicile, the names and addresses of all general officers of the company with the number of shares of capital stock of the company held by or for each such general officer or by others for his or her benefit, and the percentage of the total capital stock of the company held by each such general officer, the date on which the company began to do business, the states in which it is admitted to do business, and such additional information as the Commissioner may require, together with the following applicable documents:
+
+(1) A copy of its corporate charter with all amendments thereto certified by the public officer with whom the originals are on file in the state or country of domicile;
+
+(2) A copy of its bylaws, as amended, certified by its secretary or other officer having custody thereof;
+
+(3) If a foreign or alien insurer, a copy of its annual statement as of December 31 of the preceding year in a form approved for current use by the Commissioner and certified by two officers of the company. The annual statement of an alien insurer which has entered through and the United States branch of which is licensed to transact insurance in another state shall relate only to the transactions and affairs in the United States unless the Commissioner requires otherwise;
+
+(4) A copy of report of the last examination, if any, made of the insurer, certified by the insurance supervisory official of its state or country of domicile or of entry into the United States;
+
+(5) If a foreign or alien insurer, a copy of the appointment of the Commissioner as its attorney to receive service of legal process;
+
+(6) If a foreign or alien insurer, a certificate of the public official having supervision of insurance in its state or country of domicile showing that it is authorized to transact the kinds of insurance proposed to be transacted in Georgia;
+
+(7) If an alien insurer, a copy of the appointment and authority of its United States manager certified by its officer having custody of its records;
+
+(8) If a foreign or alien insurer, certificate as to deposit if to be tendered pursuant to Code Section 33-3-8; and
+
+(9) If an alien insurer entering through this state to transact insurance in the United States through a United States branch, an English language translation, as necessary, of any of the documents required under this Code section.
+
+*History:* Code 1933, § 56-312, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1974, p. 465, § 1; Ga. L. 1999, p. 584, § 2.
+
+<!-- section us-ga/statutes/33/33-3-14 -->
+<a name="33-3-14"></a>
+
+## O.C.G.A. § 33-3-14. Application fee.
+
+<sub>[us-ga/statutes/33/33-3-14](#33-3-14)</sub>
+
+Every original application shall be accompanied by the fee required by Code Section 33-8-1, which shall be returned to the applicant if the application is finally denied.
+
+*History:* Code 1933, § 56-313, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-3-15 -->
+<a name="33-3-15"></a>
+
+## O.C.G.A. § 33-3-15. Issuance or refusal of certificate of authority generally; determining whether insurer meets definition of reinsurer; designation on certificate.
+
+<sub>[us-ga/statutes/33/33-3-15](#33-3-15)</sub>
+
+(a) Upon filing of an application for an original certificate of authority, the Commissioner shall have 90 days in which to approve the application by issuing an appropriate certificate of authority or disapprove the application by issuing an order setting forth the grounds for such disapproval. The Commissioner may extend such 90 day period for an additional 90 days by notifying the applicant in writing of such extension. If the application is not approved or disapproved within such time period or periods, the application shall be deemed approved and the Commissioner shall thereupon issue the appropriate certificate of authority.
+
+(b) The certificate, if issued, shall specify the kind or kinds of insurance the insurer is authorized to transact in Georgia. At the insurer’s request, the Commissioner may issue a certificate of authority limited to particular types of insurance included within a kind of insurance as defined in this title.
+
+(c) The Commissioner shall determine if the insurer is a reinsurer and shall so designate on the certificate. As used in this subsection, the term “reinsurer” means an insurer that is principally engaged in the business of reinsurance, does not conduct significant amounts of direct insurance as a percentage of its net premiums, and is not engaged in an ongoing basis in the business of soliciting direct insurance.
+
+*History:* Code 1933, § 56-314, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2011, p. 622, § 1/SB 252.
+
+<!-- section us-ga/statutes/33/33-3-16 -->
+<a name="33-3-16"></a>
+
+## O.C.G.A. § 33-3-16. Expiration of certificate; procedure for renewal; amendment of certificate by Commissioner.
+
+<sub>[us-ga/statutes/33/33-3-16](#33-3-16)</sub>
+
+(a) All certificates of authority shall expire at 12:00 Midnight on June 30 of the year following date of issuance or renewal. An insurer desiring renewal shall file on March 1 preceding expiration a copy of its annual statement of December 31 of the preceding year in a form approved for current use by the Commissioner. On or before March 1 of each year, each insurer at its expense shall publish in a newspaper of general circulation published in this state a copy of such statement in short form showing income, assets, expenditures, and liabilities in gross as of December 31 of the preceding year to be sworn to by the officer or agent making the same; and such statement so published must be filed with the Commissioner with a copy of the statement as published attached thereto. Notwithstanding the March 1 deadline, the Commissioner may for good cause grant an extension of time for filing such annual statement not to exceed 60 days. If the insurer qualifies, its certificate shall be renewed annually; provided, however, that any certificate of authority shall continue in full force and effect until the new certificate is issued or specifically refused.
+
+(b) The Commissioner may amend a certificate of authority at any time to accord with changes in the insurer’s charter or insuring powers.
+
+*History:* Code 1933, § 56-315, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-3-17 -->
+<a name="33-3-17"></a>
+
+## O.C.G.A. § 33-3-17. Discretionary refusal, revocation, or suspension of certificate generally.
+
+<sub>[us-ga/statutes/33/33-3-17](#33-3-17)</sub>
+
+In addition to any other grounds set forth in this title, the Commissioner may refuse to issue a certificate of authority or after a hearing refuse to renew or may revoke or suspend an insurer’s certificate of authority or place an insurer under administrative supervision if the insurer:
+
+(1) Violates any provision of this title other than those as to which refusal, suspension, or revocation is mandatory;
+
+(2) Knowingly fails to comply with or violates any rule, regulation, or order of the Commissioner;
+
+(3) Is found by the Commissioner to be in unsound condition or in such condition as to render its further transaction of insurance in Georgia hazardous to its policyholders or to the public;
+
+(4) As a general scheme or plot without just cause compels claimants to accept less than the amount due them or to bring an action against it to secure full payment thereof;
+
+(5) Refuses to be examined or to produce its accounts, records, and files for examination by the Commissioner when required; or refuses to furnish such other additional information as the Commissioner may deem necessary to consider the application for renewal of such insurer’s certificate of authority;
+
+(6) Fails to pay any final judgment rendered against it in Georgia within 30 days after such judgment becomes final; or
+
+(7) Is affiliated with and under the same general management or interlocking directorate or ownership as another insurer which transacts direct insurance in Georgia without having a certificate of authority therefor, except as permitted to a surplus line insurer under Chapter 5 of this title or an insurance holding company under Chapter 13 of this title.
+
+*History:* Code 1933, § 56-317, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1992, p. 2877, § 5.
+
+<!-- section us-ga/statutes/33/33-3-18 -->
+<a name="33-3-18"></a>
+
+## O.C.G.A. § 33-3-18. Administrative supervision or suspension of certificate of authority for cause.
+
+<sub>[us-ga/statutes/33/33-3-18](#33-3-18)</sub>
+
+The Commissioner may, without advance notice or a hearing thereon, place an insurer under administrative supervision or suspend immediately the certificate of authority of any insurer:
+
+(1) As to which proceedings for receivership, conservatorship, rehabilitation, or other delinquency proceedings have been commenced in any state by the public insurance supervisory official of such state;
+
+(2) Whose authority to do business in any state has been revoked, suspended, or restricted in any way by the public insurance supervisory official of such state; or
+
+(3) If upon examination or at any other time it appears in the Commissioner’s discretion that:
+
+(A) The insurer’s condition renders the continuance of its business hazardous to the public or to its insureds;
+
+(B) The insurer exceeded its powers granted under its certificate of authority and applicable law;
+
+(C) The insurer has failed to comply with the applicable provisions of this title;
+
+(D) The business of the insurer is being conducted fraudulently; or
+
+(E) The insurer gives its consent.
+
+*History:* Code 1933, § 56-317.2, enacted by Ga. L. 1969, p. 585, § 1; Ga. L. 1991, p. 1424, § 1; Ga. L. 1992, p. 2877, § 6.
+
+<!-- section us-ga/statutes/33/33-3-19 -->
+<a name="33-3-19"></a>
+
+## O.C.G.A. § 33-3-19. Mandatory refusal, revocation, or suspension of certificate.
+
+<sub>[us-ga/statutes/33/33-3-19](#33-3-19)</sub>
+
+The Commissioner shall refuse to issue or to renew or shall revoke or suspend an insurer’s certificate of authority:
+
+(1) If such action is required by any provision of this title; or
+
+(2) If the insurer no longer meets the requirements for the authority originally granted on account of deficiency in assets or otherwise.
+
+*History:* Code 1933, § 56-316, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-3-20 -->
+<a name="33-3-20"></a>
+
+## O.C.G.A. § 33-3-20. Imposition of administrative fine upon insurer for certain acts of officers, employees, agents, or representatives.
+
+<sub>[us-ga/statutes/33/33-3-20](#33-3-20)</sub>
+
+(a) The Commissioner may, after a hearing, impose upon an insurer an administrative fine if he finds that such insurer through the acts of its officers, employees, agents, or representatives has with such frequency as to indicate its general business practice in this state:
+
+(1) Failed to use due diligence in processing all claims, failed to pay claims in a timely manner, failed to provide proper notice when required with respect to the reasons for the insurer’s failure to make claims payments when due, or refused without just cause to pay proper claims arising under coverage provided by its policies, whether the claim is in favor of an insured or in favor of a third person with respect to the liability of an insured to a third person or in favor of any other person entitled to the proceeds of a policy;
+
+(2) Compelled, without just cause, insureds, claimants, or other persons entitled to the proceeds of its policies in this state to accept less than the amount due them or to bring an action against the insurer or an insured to secure full payment or settlement thereof; or
+
+(3) Accepted money, trade stamps, gifts, or other remuneration of any kind in return for referring automobile and other property repair business including glass breakage to a particular automobile repairer, glass company, construction company, or other repair company of any kind.
+
+(b) The administrative fine imposed for violations set forth in paragraph (1), (2), or (3) of subsection (a) of this Code section shall not exceed $1,000.00 for each act of misconduct constituting a violation; provided, however, a fine of not more than $5,000.00 for each act of willful misconduct constituting a violation may be imposed.
+
+(c) For the purposes of this Code section, the term “insurer” shall include any insurer, nonprofit organization, or any other person authorized to sell accident and sickness insurance policies, subscriber contracts, certificates, or agreements of any form under Chapter 15, 20, 21, 29, or 30 of this title.
+
+*History:* Code 1933, § 56-317.1, enacted by Ga. L. 1969, p. 585, § 1; Ga. L. 1973, p. 668, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1982, p. 1678, §§ 1, 4; Ga. L. 1984, p. 22, § 33; Ga. L. 2019, p. 337, § 1-18/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-21 -->
+<a name="33-3-21"></a>
+
+## O.C.G.A. § 33-3-21. Reports of business affairs and operations of insurers generally.
+
+<sub>[us-ga/statutes/33/33-3-21](#33-3-21)</sub>
+
+On or before March 1 in each year after it shall have commenced to do business pursuant to a certificate of authority, every insurer shall make and file with the Commissioner a report of its affairs and operations during the year ending on December 31 of the preceding year. This annual report shall be made in such form and contain such information as the Commissioner may prescribe by regulation from time to time and may require in protecting the public interest, the interest of the policyholders of any insurer, and the interest of the investors in the securities issued by any insurer. The Commissioner may require by regulation any additional periodic reports as he or she may prescribe from time to time as necessary or appropriate for the protection of policyholders, investors, and the public and necessary to ensure the solvency of any insurer, to inform and protect the investors in any insurer, and to assure fair dealing in the securities of any insurer. The Commissioner may require that the reports be verified under oath by any appropriate officers or agents as he or she may designate by regulation and may require the same to be published. Compliance with this Code section shall be a condition to the renewal of a certificate of authority under Code Section 33-3-16.
+
+*History:* Ga. L. 1887, p. 113, § 16; Civil Code 1895, § 2064; Civil Code 1910, § 2458; Ga. L. 1912, p. 119, § 9; Code 1933, §§ 56-108, 56-232; Code 1933, § 56-319, enacted by Ga. L. 1965, p. 378, § 1; Ga. L. 1992, p. 6, § 33; Ga. L. 2019, p. 337, § 1-19/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-21.1 -->
+<a name="33-3-21.1"></a>
+
+## O.C.G.A. § 33-3-21.1. Submission of reports by property and casualty insurers; types of insurance to which requirement applies; contents of report; public inspection.
+
+<sub>[us-ga/statutes/33/33-3-21.1](#33-3-21.1)</sub>
+
+(a) By rule or regulation, the Commissioner may require each insurer licensed to write property and casualty insurance by the Commissioner to submit a report on a form furnished by the Commissioner showing its direct writings in this state.
+
+(b) The report permitted by subsection (a) of this Code section may include but not be limited to the following types of insurance written by such insurer:
+
+(1) Motor vehicle bodily injury liability insurance, including medical pay insurance;
+
+(2) Products liability insurance;
+
+(3) Medical malpractice insurance;
+
+(4) Architect and engineer malpractice insurance;
+
+(5) Attorney malpractice insurance;
+
+(6) Motor vehicle personal injury protection insurance;
+
+(7) Motor vehicle property liability insurance;
+
+(8) Uninsured motorist insurance;
+
+(9) Underinsured motorist insurance; and
+
+(10) Commercial casualty or property insurance as defined in paragraph (1) of Code Section 33-7-3 or Code Section 33-7-6.
+
+(c) Additionally, the report shall include the following information:
+
+(1) Direct premiums written;
+
+(2) Direct premiums earned;
+
+(3) Net investment income, including net realized capital gains and losses, using appropriate estimates where necessary;
+
+(4) Incurred claims, developed as a sum of, and with figures provided for, the following:
+
+(A) Dollar amount of claims closed with payment; plus
+
+(B) Reserves for reported claims at the end of the current year; minus
+
+(C) Reserves for reported claims at the end of the previous year; plus
+
+(D) Reserves for incurred but not reported claims at the end of the current year; minus
+
+(E) Reserves for incurred but not reported claims at the end of the previous year; plus
+
+(F) Reserves for loss adjustment expense at the end of the current year; minus
+
+(G) Reserves for loss adjustment expense at the end of the previous year;
+
+(5) Actual incurred expenses allocated separately to loss adjustment, commissions, other acquisition costs, general office expenses, taxes, licenses, fees, and all other expenses;
+
+(6) Net underwriting gain or loss; and
+
+(7) Net operation gain or loss, including net investment income.
+
+(d) Any reports provided under this Code section shall be made available to the public for inspection.
+
+*History:* Code 1981, § 33-3-21.1 , enacted by Ga. L. 1986, p. 896, § 1; Ga. L. 1987, p. 3, § 33; Ga. L. 2014, p. 128, § 1/HB 229.
+
+<!-- section us-ga/statutes/33/33-3-21.2 -->
+<a name="33-3-21.2"></a>
+
+## O.C.G.A. § 33-3-21.2. Analysis of adequacy of loss and loss adjustment expense reserves when reserves outside standard range.
+
+<sub>[us-ga/statutes/33/33-3-21.2](#33-3-21.2)</sub>
+
+(a) As used in this Code section, the term “qualified independent loss reserve specialist” means a person who is not an employee, principal, director, or indirect owner of the insurer and either is a member of the casualty actuarial society or possesses such other experience acceptable to the Commissioner to assure a professional opinion on the adequacy of the loss and loss adjustment expense reserves of the insurer.
+
+(b) Every property and casualty insurer required to file an annual report with the Commissioner which has not filed a statement of opinion relating to loss and loss adjustment expense reserves in connection with its last annual statement on file with the department shall engage, whenever the insurer’s loss and loss adjustment expense reserves are outside the standard or average range as designated by the Commissioner and based upon reliable and credible current information, a qualified independent loss reserve specialist to analyze the adequacy of such reserves and file a report with the Commissioner on a date to be specified by the Commissioner.
+
+*History:* Code 1981, § 33-3-21.2 , enacted by Ga. L. 1989, p. 674, § 1.
+
+<!-- section us-ga/statutes/33/33-3-21.3 -->
+<a name="33-3-21.3"></a>
+
+## O.C.G.A. § 33-3-21.3. Annual filings with National Association of Insurance Commissioners; agents of Commissioner not subject to civil liability; confidentiality of information.
+
+<sub>[us-ga/statutes/33/33-3-21.3](#33-3-21.3)</sub>
+
+(a) This Code section shall apply to all domestic, foreign, and alien insurers who are authorized to transact business in this state.
+
+(b)
+
+(1) Each domestic, foreign, and alien insurer who is authorized to transact insurance in this state shall file annually on or before March 1 of each year with the National Association of Insurance Commissioners a copy of its annual statement convention blank along with such additional filings as prescribed by the Commissioner for the preceding year. The information filed with the National Association of Insurance Commissioners shall be in the same format and scope as that required by the Commissioner and shall include the signed jurat page and the actuarial certification. Any amendments and addendums to the annual statement filing subsequently filed with the Commissioner shall also be filed with the National Association of Insurance Commissioners.
+
+(2) Foreign insurers that are domiciled in a state which has a law substantially similar to paragraph (1) of this subsection shall be deemed in compliance with this subsection.
+
+(c) In the absence of actual malice, members of the National Association of Insurance Commissioners; their duly authorized committees, subcommittees, and task forces; their delegates; employees of the National Association of Insurance Commissioners; and all others charged with the responsibility of collecting, reviewing, analyzing, and disseminating the information developed from the filing of the annual statement convention blanks shall be acting as agents of the Commissioner under the authority of this Code section and shall not be subject to civil liability for libel, slander, or any other cause of action by virtue of their collection, review, analysis, and dissemination of the data and information collected from the filings required under this Code section.
+
+(d) Notwithstanding any provision of Article 4 of Chapter 18 of Title 50 to the contrary, all financial analysis ratios and examination synopses concerning insurance companies that are submitted to the department with an expectation of confidentiality by the National Association of Insurance Commissioners’ Insurance Regulatory Information System shall be confidential and may not be disclosed by the department.
+
+(e) The Commissioner may suspend, revoke, or refuse to renew the certificate of authority of any insurer failing to file its annual statement when due or within any extension of time which the Commissioner, for good cause, may have granted.
+
+*History:* Code 1981, § 33-3-21.3 , enacted by Ga. L. 1991, p. 1424, § 2.
+
+<!-- section us-ga/statutes/33/33-3-22 -->
+<a name="33-3-22"></a>
+
+## O.C.G.A. § 33-3-22. Reports of insurers authorized to transact product liability insurance.
+
+<sub>[us-ga/statutes/33/33-3-22](#33-3-22)</sub>
+
+The Commissioner by rule and regulation may require each insurer providing product liability insurance in this state to provide reports of its affairs and operations regarding product liability insurance covering risks located in this state with such frequency and in such form as the Commissioner deems necessary.
+
+*History:* Code 1933, § 56-319.1, enacted by Ga. L. 1978, p. 2023, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1985, p. 228, § 1.
+
+<!-- section us-ga/statutes/33/33-3-23 -->
+<a name="33-3-23"></a>
+
+## O.C.G.A. § 33-3-23. Transaction restrictions on lending institutions and bank holding companies.
+
+<sub>[us-ga/statutes/33/33-3-23](#33-3-23)</sub>
+
+(a) For the purposes of this Code section, the term:
+
+(1) “Bank holding company” means the definition as set forth in Code Section 7-1-600 and in Section 2 of an act of Congress entitled the Bank Holding Company Act of 1956, as amended.
+
+(2) “Lending institution” means any domestic institution that accepts deposits from the public and lends money, including banks and savings and loan associations.
+
+(b) A lending institution, bank holding company, or subsidiary or affiliate of either of the foregoing doing business in this state, or any officer or employee of any of the foregoing, may be licensed to sell insurance, including but not limited to credit insurance, in this state and may engage in underwriting and act as an underwriter for credit life insurance and credit accident and sickness insurance subject to the provisions of this title and in conformity with rules and regulations promulgated by the Commissioner.
+
+(c) Nothing in this chapter shall prohibit the purchase of mortgage guaranty insurance, also called credit loss insurance, by a lending institution from a mortgage guaranty insurance company directly or indirectly.
+
+(d) No lending institution, bank holding company, or any subsidiary or affiliate of any of the foregoing doing business in this state that was not in the business of selling title insurance on or before April 1, 2000, shall be permitted to sell title insurance.
+
+*History:* Code 1933, § 56-322, enacted by Ga. L. 1974, p. 1101, §§ 1, 2; Ga. L. 1983, p. 3, § 24; Ga. L. 1989, p. 14, § 33; Ga. L. 2000, p. 1218, § 1; Ga. L. 2019, p. 337, § 1-20/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-24 -->
+<a name="33-3-24"></a>
+
+## O.C.G.A. § 33-3-24. Transaction restrictions on institutions of Farm Credit System.
+
+<sub>[us-ga/statutes/33/33-3-24](#33-3-24)</sub>
+
+(a) No institution included in the Farm Credit System as set forth and identified in 12 U.S.C.A., Section 2002 (Pub. Law 92-181, Sec. 1.2, Dec. 10, 1971, 85 Stat. 583), any subsidiary or affiliate of such institution doing business in this state, any officer or employee of any institution included in the Farm Credit System, or any subsidiary or affiliate of any institution may directly or indirectly be licensed to sell or solicit any type of insurance, except the following:
+
+(1) Credit life and accident and health in an amount appropriate to insure repayment of the loan;
+
+(2) Crop hail, hail, or wind damage to crops; or
+
+(3) Insurance against loss of any collateral securing a loan extended by an affiliate bank or association of the Farm Credit System for the full value of such collateral. The right to place collateral insurance, however, shall continue only so long as the underlying loan remains outstanding or until the expiration of the policy, but in no event longer than 12 months from the last day the loan was outstanding.
+
+(b) For purposes of this Code section, “collateral securing a loan” shall include only that property which is subject to the formal security interest granted in connection with the secured loan and duly filed and recorded in the county where the debtor resides; provided, however, “collateral securing a loan” shall not include any property acquired by the debtor after the date the underlying loan was made unless the secured party shall make an advance to the debtor or otherwise give new value which is to be secured in whole or in part by after-acquired property.
+
+(c) For the purposes of this Code section, institutions constituting the Farm Credit System shall include the federal land banks, the federal land bank associations, the federal intermediate credit banks, the production credit associations, the banks for cooperatives, and such other institutions as may be made part of the system, all of which are chartered by and subject to the supervision of the Farm Credit Administration; provided, however, that the types of insurance described in paragraphs (1), (2), and (3) of subsection (a) of this Code section may only be transacted, sold, or solicited for the purposes of protecting loans made for agricultural purposes to farmers by an institution of the Farm Credit System or any subsidiary or affiliate thereof doing business in this state.
+
+(d) Any person holding a license to sell or solicit insurance on April 8, 1977, and disqualified under the terms of subsection (a) of this Code section upon termination of his association as an employee or officer, or both, of any Farm Credit System institution or affiliate or subsidiary thereof shall have his license reissued upon request without the necessity of taking or passing any examination. Applications shall be made within 60 days from the date of termination of such employment.
+
+*History:* Code 1933, § 56-323, enacted by Ga. L. 1977, p. 1283, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-3-25 -->
+<a name="33-3-25"></a>
+
+## O.C.G.A. § 33-3-25. Language simplification and reading ease standards; applicability of Code section.
+
+<sub>[us-ga/statutes/33/33-3-25](#33-3-25)</sub>
+
+(a) All homeowner’s insurance policies, including tenant homeowner’s insurance policies, personal automobile insurance policies, individual life or accident and sickness insurance policies, all certificates of group life or accident and sickness insurance coverage, and all coverage booklets provided by insurers to group life or accident and sickness insurance certificate holders which are issued, delivered, or issued for delivery in this state on or after July 1, 1988, shall be written in a simplified form, shall be divided into logically arranged, captioned sections, and shall contain readable language which complies with the standards prescribed in such rules and regulations as may be promulgated by the Commissioner after due notice and hearing.
+
+(b) In establishing the policy language simplification and reading ease standards for such policies, certificates, and coverage booklets, the Commissioner may utilize a minimum score of 40 on the “Flesch reading ease test” as the basic standard, or such other nationally recognized reading ease standards or tests as would produce comparable policy language simplification and readability results, and may also provide for exceptions thereto by appropriate rules and regulations.
+
+(c) This Code section shall apply to all insurers issuing the kinds of insurance policies described in subsection (a) of this Code section in this state, including all insurers, nonprofit corporations, or other organizations issuing policies or contracts of life or accident and sickness coverage under Chapter 15, 20, 21, 29, or 30 of this title.
+
+*History:* Code 1981, § 33-3-25 , enacted by Ga. L. 1982, p. 1244, § 1; Ga. L. 1983, p. 3, § 24; Ga. L. 1983, p. 473, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 1987, p. 1047, § 1; Ga. L. 1988, p. 13, § 33; Ga. L. 2019, p. 337, § 1-21/SB 132.
+
+<!-- section us-ga/statutes/33/33-3-26 -->
+<a name="33-3-26"></a>
+
+## O.C.G.A. § 33-3-26. Retaliation.
+
+<sub>[us-ga/statutes/33/33-3-26](#33-3-26)</sub>
+
+(a) When by or pursuant to the laws of any other state or foreign country any taxes, licenses, and other fees in the aggregate and any fines, penalties, deposit requirements, or other material obligations, prohibitions, or restrictions are or would be imposed upon Georgia insurers or upon the agents or representatives of such insurers which are in excess of such taxes, licenses, and other fees in the aggregate or which are in excess of the fines, penalties, deposit requirements, or other obligations, prohibitions, or restrictions directly imposed upon similar insurers or upon the agents or representatives of such insurers of such other state or country under the statutes of this state, so long as such laws of such other state or country continue in force or are so applied, the same taxes, licenses, and other fees in the aggregate or fines, penalties, deposit requirements, or other material obligations, prohibitions, or restrictions of whatever kind shall be imposed by the Commissioner upon the insurers or upon the agents or representatives of such insurers of such other state or country doing business or seeking to do business in Georgia. Any tax, license, or other fee or other obligation imposed by any city, county, or other political subdivision or agency of such other state or country on Georgia insurers or their agents or representatives shall be deemed to be imposed by such state or country within the meaning of this Code section.
+
+(b) The Commissioner may waive any retaliatory obligations, prohibitions, or restrictions that would prohibit entry into this state of any insurer domiciled in another state and that would otherwise be imposed by subsection (a) of this Code section if, in his or her discretion, the entry of such insurer would be expected to enhance competition in this state and would be in the best interests of the citizens of this state. The discretion provided by this subsection shall not extend to any retaliatory taxes, fees, fines, penalties, or deposit requirements.
+
+(c) This Code section shall not apply as to personal income taxes, as to ad valorem taxes on real or personal property, or as to special purpose obligations or assessments imposed by another state in connection with particular kinds of insurance other than property insurance, except that deductions from premium taxes or other taxes otherwise payable allowed on account of real estate or personal property taxes paid shall be taken into consideration by the Commissioner in determining the propriety and extent of retaliatory action under this Code section.
+
+(d) For the purposes of this Code section, the domicile of an alien insurer other than insurers formed under the laws of Canada shall be that state designated by the insurer in writing filed with the Commissioner at the time of admission to this state and may be any one of the following states:
+
+(1) This state if the insurer is entering through this state to transact insurance in the United States through a United States branch;
+
+(2) That in which the insurer was first authorized to transact insurance;
+
+(3) That in which is located the insurer’s principal place of business in the United States; or
+
+(4) That in which is held the larger deposit of trusteed assets of the insurer for the protection of its policyholders and creditors in the United States.
+
+(e) If the insurer makes no such designation, its domicile shall be deemed to be that state in which is located its principal place of business in the United States.
+
+(f) In the case of an insurer formed under the laws of Canada or a province thereof, its domicile shall be deemed to be that province in which its head office is situated.
+
+*History:* Ga. L. 1869, p. 127, § 5; Code 1873, § 2848; Code 1882, § 2848; Ga. L. 1887, p. 124, § 12; Civil Code 1895, § 2060; Civil Code 1910, § 2449; Code 1933, § 56-315; Code 1933, § 56-321, enacted by Ga. L. 1960, p. 289, § 1; Code 1981, § 33-3-25 ; Ga. L. 1982, p. 3, § 33; Code 1981, § 33-3-26 , as redesignated by Ga. L. 1982, p. 1244, § 1; Ga. L. 1999, p. 584, § 3; Ga. L. 2008, p. 482, § 1/SB 213.
+
+<!-- section us-ga/statutes/33/33-3-27 -->
+<a name="33-3-27"></a>
+
+## O.C.G.A. § 33-3-27. Reports of awards under medical malpractice insurance policies.
+
+<sub>[us-ga/statutes/33/33-3-27](#33-3-27)</sub>
+
+(a) For the purposes of this Code section, the term:
+
+(1) “High/low agreement” means a settlement in which a defendant agrees to pay the plaintiff a minimum recovery in return for the plaintiff’s agreement to accept a maximum amount regardless of the outcome of the trial.
+
+(2) “Low payment” means the defendant pays the plaintiff the minimum recovery under a high/low agreement where the court rules in favor of the defendant.
+
+(3) “Medical malpractice claim” means any claim for damages resulting from the death of or injury to any person arising out of health, medical, or surgical service, diagnosis, prescription, treatment, or care rendered by a person authorized by law to practice medicine in this state or by any person acting under such person’s supervision and control.
+
+(b) Every insurer providing medical malpractice insurance coverage in this state shall notify in writing the Georgia Composite Medical Board when it pays a judgment or enters into an agreement to pay an amount to settle a medical malpractice claim, other than a low payment under a high/low agreement, against a person authorized by law to practice medicine in this state. Such judgments or agreements shall be reported to the board regardless of the dollar amount. Such notice shall be sent within 30 days after the judgment has been paid or the agreement has been entered into by the parties involved in the claim.
+
+*History:* Code 1981, § 33-3-27 , enacted by Ga. L. 1983, p. 882, § 2; Ga. L. 1992, p. 6, § 33; Ga. L. 2005, p. 1, § 8/SB 3; Ga. L. 2009, p. 859, § 2/HB 509; Ga. L. 2019, p. 826, § 1/HB 128.
+
+<!-- section us-ga/statutes/33/33-3-28 -->
+<a name="33-3-28"></a>
+
+## O.C.G.A. § 33-3-28. Request by claimant for information as to name of insurer, name of each insured, and limits of coverage.
+
+<sub>[us-ga/statutes/33/33-3-28](#33-3-28)</sub>
+
+(a)
+
+(1) Every insurer providing liability or casualty insurance coverage in this state and which is or may be liable to pay all or a part of any claim shall provide, within 60 days of receiving a written request from the claimant, a statement, under oath, of a corporate officer or the insurer’s claims manager stating with regard to each known policy of insurance issued by it, including excess or umbrella insurance, the name of the insurer, the name of each insured, and the limits of coverage. Such insurer may provide a copy of the declaration page of each such policy in lieu of providing such information. The claimant’s request shall set forth under oath the specific nature of the claim asserted and shall be mailed to the insurer by certified mail or statutory overnight delivery.
+
+(2) The insured, within 30 days of receiving a written request from a claimant or the claimant’s attorney, shall disclose to the claimant or his attorney the name of each known insurer which may be liable to the claimant upon such claim.
+
+(b) If the request provided in subsection (a) of this Code section contains information insufficient to allow compliance, the insurer or insured upon whom the request was made may so state in writing, stating specifically what additional information is needed, and such compliance shall constitute compliance with this Code section.
+
+(c) The information provided to a claimant or his attorney as required by subsection (a) of this Code section shall not create a waiver of any defenses to coverage available to the insurer and shall not be admissible in evidence unless otherwise admissible under Georgia law.
+
+(d) The information provided to a claimant or his attorney as required by subsection (a) of this Code section shall be amended upon the discovery of facts inconsistent with or in addition to the information provided.
+
+*History:* Code 1981, § 33-3-28 , enacted by Ga. L. 1989, p. 676, § 1; Ga. L. 2000, p. 136, § 33; Ga. L. 2000, p. 1589, § 3.
+
+<!-- section us-ga/statutes/33/33-3-29 -->
+<a name="33-3-29"></a>
+
+## O.C.G.A. § 33-3-29. Licensing of foreign state insurers as domestic insurers.
+
+<sub>[us-ga/statutes/33/33-3-29](#33-3-29)</sub>
+
+(a) Any insurer which is organized under the laws of any other state and is admitted to do business in this state for the purpose of writing insurance may become a domestic insurer by complying with all of the requirements of this title relative to the organization and licensing of a domestic insurer of the same type and by designating its principal place of business at a location in this state. Upon satisfaction of such requirements, the insurer shall be issued a certificate of authority and license to transact business in this state and shall be subject to the authority and jurisdiction of this state as a domestic insurer. The redomesticated insurer may choose to retain its original date of incorporation in lieu of its date of redomestication, provided that the retention of an earlier incorporation date shall not affect the operation or application of other laws.
+
+(b) Any domestic insurer may, upon the approval of the Commissioner, transfer its domicile to any other state in which it is admitted to transact the business of insurance and, upon such a transfer, shall cease to be a domestic insurer and shall be admitted to this state if qualified as a foreign insurer. The Commissioner shall approve any such proposed transfer unless the Commissioner determines such transfer is not in the best interest of the policyholders of this state.
+
+(c) The certificate of authority, agent appointments and licenses, rates, and other items which the Commissioner allows, in his discretion, and which are in existence at the time any insurer licensed to transact the business of insurance in this state transfers its corporate domicile to this or any other state by merger, consolidation, or any other lawful method shall continue in full force and effect upon such transfer if such insurer remains duly authorized to transact the business of insurance in this state. All outstanding policies of any transferring insurer shall remain in full force and effect and need not be endorsed as to the new name of the company or its new location unless so ordered by the Commissioner. Every transferring insurer shall file new policy forms with the Commissioner on or before the effective date of the transfer but may use existing policy forms with appropriate endorsements if allowed by, and under such conditions as approved by, the Commissioner. Every such transferring insurer shall notify the Commissioner of the details of the proposed transfer and shall file promptly any forms, documents, or amendments to forms or documents with the Commissioner. The Commissioner may promulgate rules and regulations necessary to carry out the purposes of this Code section.
+
+*History:* Code 1981, § 33-3-29 , enacted by Ga. L. 1989, p. 1127, § 1.
+
+<!-- section us-ga/statutes/33/33-3-30 -->
+<a name="33-3-30"></a>
+
+## O.C.G.A. § 33-3-30. Principal United States place of business of alien insurer entering through this state.
+
+<sub>[us-ga/statutes/33/33-3-30](#33-3-30)</sub>
+
+(a) Each alien insurer which enters through this state to transact insurance in the United States through a United States branch shall establish and maintain in this state such insurer’s principal place of business in the United States, and shall keep in such principal place of business complete records of the assets, transactions, and affairs in accordance with the methods and systems which are customary or suitable as to the kind or kinds of insurance transacted in the United States.
+
+(b) Concealment from the Commissioner or removal from this state of any material part of the records required to be kept in this state under subsection (a) of this Code section, except for any reasonable purposes and periods of time as may be approved by the Commissioner in writing in advance of such removal, is prohibited. The certificate of authority to do business of any alien insurer which removes or attempts to remove any material part of such records from the principal place of business of the insurer in this state with the intent to remove the same from this state or conceals or attempts to conceal the same from the Commissioner in violation of this subsection shall be revoked. Upon any removal or attempted removal of such records or upon retention of such records or material part of such records outside this state beyond the period specified in the Commissioner’s consent under which such records were permitted to be removed or upon concealment of or attempts to conceal such records in violation of this subsection, the Commissioner may institute proceedings against the insurer pursuant to Chapter 37 of this title.
+
+(c) This Code section shall not be deemed to prohibit or prevent an alien insurer from establishing and maintaining branch offices or regional home offices in other states where necessary or convenient to the transaction of its business and keeping therein the detailed records customary and necessary for the servicing of the insurance in force in the jurisdiction served by such an office as long as such records are made readily available at such office for examination by the Commissioner at his request.
+
+*History:* Code 1981, § 33-3-30 , enacted by Ga. L. 1999, p. 584, § 4.

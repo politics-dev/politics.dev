@@ -1,0 +1,83 @@
+---
+code: us-ga/statutes/31
+place: us-ga
+title: "Title 31. Health"
+chapter: "Chapter 9B. Physician’s Obligation in Performance of Abortions"
+sections: 3
+words: 603
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 9B. Physician’s Obligation in Performance of Abortions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 31. Health](README.md) › **Chapter 9B. Physician’s Obligation in Performance of Abortions**
+
+3 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 31-9B-1. Definitions.](#31-9B-1)
+- [O.C.G.A. § 31-9B-2. Requirement to determine presence of detectable human heartbeat of unborn child.](#31-9B-2)
+- [O.C.G.A. § 31-9B-3. Required reporting of physicians and departments; confidentiality; failure to comply.](#31-9B-3)
+
+<!-- section us-ga/statutes/31/31-9B-1 -->
+<a name="31-9B-1"></a>
+
+## O.C.G.A. § 31-9B-1. Definitions.
+
+<sub>[us-ga/statutes/31/31-9B-1](#31-9B-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Abortion” has the meaning provided by Code Section 31-9A-2.
+
+(2) “Medical emergency” has the meaning provided by Code Section 31-9A-2.
+
+(3) “Medically futile” means that, in reasonable medical judgment, the unborn child has a profound and irremediable congenital or chromosomal anomaly that is incompatible with sustaining life after birth.
+
+(4) “Physician” has the meaning provided by Code Section 31-9A-2.
+
+(5) “Probable gestational age of the unborn child” means what will, in reasonable medical judgment and with reasonable probability, be the postfertilization age of the unborn child at the time the abortion is planned to be performed or induced, as dated from the time of fertilization of the human ovum.
+
+(6) “Reasonable medical judgment” means a medical judgment that would be made by a reasonably prudent physician, knowledgeable about the case and the treatment possibilities with respect to the medical conditions involved.
+
+(7) “Unborn child” has the meaning provided by Code Section 31-9A-2.
+
+*History:* Code 1981, § 31-9B-1 , enacted by Ga. L. 2012, p. 575, § 3/HB 954.
+
+<!-- section us-ga/statutes/31/31-9B-2 -->
+<a name="31-9B-2"></a>
+
+## O.C.G.A. § 31-9B-2. Requirement to determine presence of detectable human heartbeat of unborn child.
+
+<sub>[us-ga/statutes/31/31-9B-2](#31-9B-2)</sub>
+
+(a) Except in the case of a medical emergency or when a pregnancy is diagnosed as medically futile, no abortion shall be performed or attempted to be performed unless the physician performing such procedure has first made a determination of the presence of a detectable human heartbeat, as such term is defined in Code Section 1-2-1, of an unborn child.
+
+(b) In addition to any criminal or civil penalties provided by law, failure by any physician to conform to any requirement of this Code section constitutes unprofessional conduct for purposes of paragraph (7) of subsection (a) of Code Section 43-34-8 relating to medical licensing sanctions.
+
+*History:* Code 1981, § 31-9B-2 , enacted by Ga. L. 2012, p. 575, § 3/HB 954; Ga. L. 2019, p. 711, § 10/HB 481.
+
+<!-- section us-ga/statutes/31/31-9B-3 -->
+<a name="31-9B-3"></a>
+
+## O.C.G.A. § 31-9B-3. Required reporting of physicians and departments; confidentiality; failure to comply.
+
+<sub>[us-ga/statutes/31/31-9B-3](#31-9B-3)</sub>
+
+(a) Any physician who performs or attempts to perform an abortion shall report to the department, in conjunction with the reports required under Code Section 31-9A-6 and in accordance with forms and rules and regulations adopted and promulgated by the department:
+
+(1) If a detectable human heartbeat, as such term is defined in Code Section 1-2-1, exists, the probable gestational age, and the method and basis of the determination;
+
+(2) If a detectable human heartbeat, as such term is defined in Code Section 1-2-1, exists, the basis of the determination that the pregnant woman had a medically futile pregnancy, that a medical emergency existed, or that the pregnancy was the result of rape or incest; and
+
+(3) The method used for the abortion.
+
+(b) By June 30 of each year, the department shall issue a public report providing statistics for the previous calendar year compiled from all of the reports covering that year submitted in accordance with this Code section for each of the items listed in subsection (a) of this Code section. Each such report shall also provide the statistics for all previous calendar years during which this Code section was in effect, adjusted to reflect any additional information from late or corrected reports. The department shall take care to ensure that none of the information included in the public reports could reasonably lead to the identification of any pregnant woman upon whom an abortion was performed.
+
+(c) The department shall ensure that the names and identities of the physicians filing reports under this chapter shall remain confidential. The names and identities of such physicians shall not be subject to Article 4 of Chapter 18 of Title 50.
+
+(d) Any physician who fails to submit a report by the end of the grace period of 30 days following the due date shall be subject to sanctions as specified in subsection (e) of Code Section 31-9A-6.
+
+(e) The department shall adopt such rules and regulations as are reasonable and necessary to implement the provisions of this Code section.
+
+*History:* Code 1981, § 31-9B-3 , enacted by Ga. L. 2012, p. 575, § 3/HB 954; Ga. L. 2019, p. 711, § 11/HB 481.

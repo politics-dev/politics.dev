@@ -1,0 +1,811 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 7. Kinds of Insurance; Limits of Risks; Reinsurance"
+sections: 19
+words: 17193
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 7. Kinds of Insurance; Limits of Risks; Reinsurance
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 7. Kinds of Insurance; Limits of Risks; Reinsurance**
+
+19 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-7-1. Definitions of insurance not deemed mutually exclusive.](#33-7-1)
+- [O.C.G.A. § 33-7-2. Accident and sickness insurance.](#33-7-2)
+- [O.C.G.A. § 33-7-2.1. Direct primary care agreements; no special certificate or license; requirements for agreement and discontinuation of services; refunding.](#33-7-2.1)
+- [O.C.G.A. § 33-7-3. Casualty insurance.](#33-7-3)
+- [O.C.G.A. § 33-7-3.1. Credit insurance.](#33-7-3.1)
+- [O.C.G.A. § 33-7-4. Life insurance.](#33-7-4)
+- [O.C.G.A. § 33-7-5. Marine and transportation insurance.](#33-7-5)
+- [O.C.G.A. § 33-7-6. Property insurance; contract requirements; rules and regulations; exemptions.](#33-7-6)
+- [O.C.G.A. § 33-7-7. Surety insurance.](#33-7-7)
+- [O.C.G.A. § 33-7-8. Title insurance.](#33-7-8)
+- [O.C.G.A. § 33-7-8.1. Closing protection letters; definitions; premiums regarding such letters; maintenance of adequate reserves; rules and regulations.](#33-7-8.1)
+- [O.C.G.A. § 33-7-9. Vehicle insurance.](#33-7-9)
+- [O.C.G.A. § 33-7-10. Persons deemed subject to laws regulating life insurance companies.](#33-7-10)
+- [O.C.G.A. § 33-7-11. Uninsured motorist coverage under motor vehicle liability policies.](#33-7-11)
+- [O.C.G.A. § 33-7-11.1. Commencement of liability of insurer to pay benefits to third party on behalf of insured; applicability of Code section.](#33-7-11.1)
+- [O.C.G.A. § 33-7-12. Effect of policy provision permitting insurer to settle or compromise claims of third persons against insured; release of claims by third persons.](#33-7-12)
+- [O.C.G.A. § 33-7-13. Limitation of risks.](#33-7-13)
+- [O.C.G.A. § 33-7-14. Reinsurance of risks.](#33-7-14)
+- [O.C.G.A. § 33-7-15. Cooperation by insured with insurer in defense of action or threatened action under policy.](#33-7-15)
+
+<!-- section us-ga/statutes/33/33-7-1 -->
+<a name="33-7-1"></a>
+
+## O.C.G.A. § 33-7-1. Definitions of insurance not deemed mutually exclusive.
+
+<sub>[us-ga/statutes/33/33-7-1](#33-7-1)</sub>
+
+It is intended that certain coverages may come within the definitions of two or more kinds of insurance as set forth in this chapter, and the fact that the coverage is included within one definition shall not exclude the coverage as to any other kind of insurance within the definition of which the coverage likewise reasonably is includable.
+
+*History:* Code 1933, § 56-401, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-7-2 -->
+<a name="33-7-2"></a>
+
+## O.C.G.A. § 33-7-2. Accident and sickness insurance.
+
+<sub>[us-ga/statutes/33/33-7-2](#33-7-2)</sub>
+
+Accident and sickness insurance is insurance against bodily injury, disablement, or death by accident or accidental means, or the expense thereof, or against disablement or expense resulting from sickness and every insurance appertaining thereto.
+
+*History:* Code 1933, § 56-404, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-7-2.1 -->
+<a name="33-7-2.1"></a>
+
+## O.C.G.A. § 33-7-2.1. Direct primary care agreements; no special certificate or license; requirements for agreement and discontinuation of services; refunding.
+
+<sub>[us-ga/statutes/33/33-7-2.1](#33-7-2.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Direct primary care agreement” means a contract between a physician and an individual patient or his or her legal representative in which the physician or the physician’s medical practice agrees to provide health care services to the individual patient for an agreed-upon fee and period of time.
+
+(2) “Direct primary care practice” means a physician or physician’s medical practice that charges a periodic fee for services, does not bill any third parties on a fee for service basis, and whose per visit charge is less than the monthly equivalent of the periodic fee.
+
+(3) “Physician” means a person licensed to practice medicine pursuant to Article 2 of Chapter 34 of Title 43.
+
+(b) A direct primary care agreement is not insurance, shall not be deemed an insurance arrangement nor agreement, and is not subject to state insurance laws.
+
+(c) A physician offering, marketing, selling, or entering into a direct primary care agreement shall not be required to obtain a certificate of authority or license other than to maintain a current license to practice medicine with the State of Georgia.
+
+(d) To be considered a direct primary care agreement for the purposes of this Code section, such agreement shall:
+
+(1) Be in writing;
+
+(2) Be signed by a physician or agent of the physician and the individual patient or his or her legal representative;
+
+(3) Allow either party to terminate such agreement upon written notice; provided, however, that a physician shall be required to give a patient adequate notice of at least 30 days to allow a patient a reasonable amount of time to find another health care provider, and a patient shall be required to give a physician notice of no more than 30 days;
+
+(4) Describe the scope of health care services that are covered by the periodic fee;
+
+(5) Specify the periodic fee and any additional fees outside of the periodic fee for ongoing care;
+
+(6) Specify the duration of such agreement and any automatic renewal periods and require that no more than 12 months of the periodic fee be paid in advance; and
+
+(7) Prominently state in writing that such agreement is not health insurance.
+
+(e) A physician providing health care services under a direct primary care agreement may decline to accept a patient if, in the physician’s opinion, such patient’s medical condition is such that the provider is unable to provide the appropriate level and type of health care services such patient requires. The physician may discontinue care for patients under the direct primary care agreement if:
+
+(1) The patient fails to pay the periodic fee or any additional fees specified by the agreement;
+
+(2) The patient has performed an act of fraud;
+
+(3) The patient repeatedly fails to adhere to the recommended treatment plan;
+
+(4) The patient is abusive and presents an emotional or physical danger to the staff or other patients of the direct primary care practice; or
+
+(5) The physician or the physician’s medical practice discontinues operation as a direct primary care practice.
+
+(f) In the event that either party terminates an agreement pursuant to this Code section, any unearned portion of any fees paid pursuant to such agreement shall be refunded by the physician to the patient within 30 days of termination.
+
+*History:* Code 1981, § 33-7-2.1 , enacted by Ga. L. 2019, p. 217, § 2/SB 18.
+
+<!-- section us-ga/statutes/33/33-7-3 -->
+<a name="33-7-3"></a>
+
+## O.C.G.A. § 33-7-3. Casualty insurance.
+
+<sub>[us-ga/statutes/33/33-7-3](#33-7-3)</sub>
+
+Casualty insurance includes vehicle insurance as defined in Code Section 33-7-9 and accident and sickness insurance as defined in Code Section 33-7-2 and in addition includes:
+
+(1) Liability insurance, which is insurance against legal liability for the death, injury, or disability of any human being, or for damage to property, and which provides medical, hospital, surgical, and disability benefits to injured persons and funeral and death benefits to dependents, beneficiaries, or personal representatives of persons killed, irrespective of legal liability of the insured, when issued as an incidental coverage with or supplemental to liability insurance;
+
+(2) Workers’ compensation and employers’ liability insurance, which is insurance of the obligations accepted by, imposed upon, or assumed by employers for death, disablement, or injury of employees;
+
+(3) Burglary and theft insurance, which is insurance against loss or damage by burglary, theft, larceny, robbery, forgery, fraud, vandalism, malicious mischief, confiscation, wrongful conversion, disposal, concealment, mysterious disappearance, destruction of money or securities, or from any attempt at any of the foregoing, including supplemental coverages for medical, hospital, surgical, and funeral expenses incurred by the named insured or other person as a result of bodily injury during the commission of a burglary, robbery, or theft by another; also insurance against loss of or damage to moneys, coins, bullion, securities, notes, drafts, acceptances, or any other valuable papers and documents resulting from any cause;
+
+(4) Personal property floater insurance, which is insurance upon personal effects against loss or damage from any cause;
+
+(5) Glass insurance, which is insurance against loss or damage to glass, including its lettering, ornamentation, and fittings;
+
+(6) Boiler and machinery insurance, which is insurance against any liability and loss or damage to property or interest resulting from accidents to or explosion of boilers, pipes, pressure containers, machinery, or apparatus, and inspection of, and issuing certificates of inspection upon, boilers, machinery, and apparatus of any kind, whether or not insured;
+
+(7) Leakage and fire extinguishing equipment insurance, which is insurance against loss or damage to any property or interest caused by the breakage or leakage of sprinklers, hoses, pumps and other fire extinguishing equipment or apparatus, water pipes and containers, or by water entering through leaks or openings in buildings, and insurance against loss or damage to such sprinklers, hoses, pumps, and other fire extinguishing equipment or apparatus;
+
+(8) Malpractice insurance, which is insurance against legal liability of the insured and against loss, damage, or expense incidental to a claim of such liability, including medical, hospital, surgical, and funeral benefits to injured persons, irrespective of legal liability of the insured, arising out of the death, injury, or disablement of any person, or arising out of damage to the economic interest of any person as the result of negligence in rendering expert, fiduciary, or professional services;
+
+(9) Entertainments insurance, which is insurance indemnifying the producer of any motion picture, television, radio, theatrical, sport, spectacle, entertainment, or similar production, event, or exhibition against loss from interruption, postponement, or cancellation of such event or exhibition due to death, accidental injury, or sickness of performers, participants, directors, or other principals; and
+
+(10) Miscellaneous insurance, which is insurance against any other kind of loss, damage, or liability properly a subject of insurance and not within any other kind of insurance as defined in this title, if the insurance is not disapproved by the Commissioner as being contrary to law or public policy.
+
+*History:* Code 1933, § 56-408, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1995, p. 437, § 1; Ga. L. 1996, p. 912, § 1.
+
+<!-- section us-ga/statutes/33/33-7-3.1 -->
+<a name="33-7-3.1"></a>
+
+## O.C.G.A. § 33-7-3.1. Credit insurance.
+
+<sub>[us-ga/statutes/33/33-7-3.1](#33-7-3.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Credit insurance” means any insurance which is recognized by this title as being applicable or appropriate for use in connection with any loan, retail installment transaction, or any other credit transaction made pursuant to any law of this state. Such insurance includes, but is not limited to, the following:
+
+(A) Credit life insurance;
+
+(B) Credit accident and sickness insurance;
+
+(C) Credit unemployment insurance;
+
+(D) Credit casualty insurance;
+
+(E) Credit property insurance;
+
+(F) Nonrecording insurance or nonfiling insurance which is property insurance utilized in connection with credit transactions in lieu of the actual recording, filing, or releasing of a security instrument or financing statement. The premium charge for this insurance may not exceed the actual official fees which would be payable to file, record, or release a security instrument or financing statement. This insurance provides coverage for any loss or potential loss caused by any means whereby the creditor is prevented from obtaining possession of the covered property, enforcing its rights under a security agreement, or obtaining the proceeds to which it is entitled under the agreement. Nothing shall prohibit nonrecording insurance or nonfiling insurance from being incorporated, by endorsement or rider, into a vendor’s single interest policy or a similar type of policy;
+
+(G) Vendors’ single interest insurance, which is property insurance securing the interest of a creditor as respects potential loss relative to tangible property used as collateral on credit transactions. Such insurance may include but is not limited to the following coverages: vandalism and malicious mischief, flood, collapse, alteration, skip, conversion, concealment, nonrecording insurance, misrepresentation, and embezzlement; and
+
+(H) Any other lines or sublines of insurance which may become accepted as credit insurance by the insurance and lending industries unless otherwise disapproved by the Commissioner.
+
+(2) “Credit loss insurance” means a form of casualty insurance against loss resulting from failure of debtors to pay their obligations to the insured creditor. Such term includes but is not limited to mortgage guaranty insurance, holder-in-due-course insurance, and repossession insurance. Credit loss insurance specifically does not include any of the coverages enumerated in subparagraphs (a)(1)(A) through (a)(1)(H) of this Code section.
+
+(3) “Creditor” means the lender of money or vendor or lessor of goods, services, property, rights, or privileges for which payment is arranged through a credit transaction. Creditor also means any successor to the right, title, or interest of any such lender, vendor, or lessor and an affiliate, associate, or subsidiary of any of them or any director, officer, or employee of any of them or any other person in any way associated with any of them.
+
+(4) “Debtor” means a borrower of money or a purchaser or lessee of goods, services, property, rights, or privileges for which payment is arranged through a credit transaction.
+
+(b) Notwithstanding any law which may be construed to the contrary, neither the premium nor cost for any credit insurance which is written by or through a creditor nor any commission, dividend, or other gain payable by an insurer to a creditor for the sale or provision of credit insurance shall be deemed as interest, time price differential, finance charge, or other charge or amount in excess of permitted charges, in connection with any loan, retail installment transaction, or other credit transaction made pursuant to the laws of this state.
+
+(c) Forms and rates for all lines or sublines of credit insurance shall be filed separately with the Commissioner. Unless disapproved by the Commissioner, pursuant to the authority to disapprove forms or rates under Chapter 9, 24, or 31 of this title, the utilization of such forms and rates shall be deemed in compliance with this title and the premiums developed from such rates shall be deemed reasonable and in compliance with this title.
+
+*History:* Code 1981, § 33-7-3.1 , enacted by Ga. L. 1996, p. 912, § 2.
+
+<!-- section us-ga/statutes/33/33-7-4 -->
+<a name="33-7-4"></a>
+
+## O.C.G.A. § 33-7-4. Life insurance.
+
+<sub>[us-ga/statutes/33/33-7-4](#33-7-4)</sub>
+
+Life insurance is insurance on human lives and insurance appertaining to or connected with human lives. The transacting of life insurance includes the granting of endowment benefits, additional benefits in the event of death or dismemberment by accident or accidental means, additional benefits in the event of the disability of the insured, and optional modes of settlement of proceeds of life insurance. An insurer authorized to transact life insurance may also grant annuities.
+
+*History:* Code 1933, § 56-402, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-7-5 -->
+<a name="33-7-5"></a>
+
+## O.C.G.A. § 33-7-5. Marine and transportation insurance.
+
+<sub>[us-ga/statutes/33/33-7-5](#33-7-5)</sub>
+
+Marine and transportation insurance includes:
+
+(1) Insurance against any and all kinds of loss or damage to vessels, craft, aircraft, cars, automobiles, and vehicles of every kind, as well as all goods, freight, cargoes, merchandise, effects, disbursements, profits, moneys, bullion, precious stones, securities, choses in action, evidence of debt, valuable papers, bottomry and respondentia interests, and all other kinds of property and interests therein in respect to, appertaining to, or in connection with any and all risks or perils of navigation, transit, or transportation, including war risks on or under any seas or other waters, on land or in the air, or while being assembled, packed, crated, baled, compressed, or similarly prepared for shipment, or while awaiting the same, or during any delays, storage, transshipment, or reshipment incident thereto, including marine builders’ risks and all personal property floater risks;
+
+(2) Insurance against any and all kinds of loss or damage to person or to property in connection with or appertaining to a marine, inland marine, transit, or transportation insurance, including liability for loss of or damage to either, arising out of or in connection with the construction, repair, operation, maintenance, or use of the subject matter of such insurance but not including life insurance or surety bonds nor insurance against loss by reason of bodily injury to the person arising out of the ownership, maintenance, or use of automobiles;
+
+(3) Insurance against any and all kinds of loss or damage to precious stones, jewels, jewelry, gold, silver, and other precious metals, whether used in business or trade or otherwise and whether the same be in course of transportation or otherwise;
+
+(4) Insurance against any and all kinds of loss or damage to bridges, tunnels, and other instrumentalities of transportation and communication, excluding buildings, their furniture and furnishings, fixed contents, and supplies held in storage unless fire, tornado, sprinkler leakage, hail, explosion, earthquake, riot, or civil commotion, or any or all of them are the only hazards to be covered;
+
+(5) Insurance against any and all kinds of loss or damage to piers, wharves, docks, and slips, excluding the risks of fire, tornado, sprinkler leakage, hail, explosion, earthquake, riot, and civil commotion, and each of them;
+
+(6) Insurance against any and all kinds of loss or damage to other aids to navigation and transportation, including dry docks and marine railways, dams, and appurtenant facilities for the control of waterways;
+
+(7) Marine protection and indemnity insurance, which is insurance against, or against legal liability of the insured for, loss, damage, or expense arising out of, or incident to, the ownership, operation, chartering, maintenance, use, repair, or construction of any vessel, craft, or instrumentality in use in ocean or inland waterways, including liability of the insured for personal injury, illness, or death or for loss of or damage to the property of another person; and
+
+(8) Travel insurance as such term is defined in subsection (f) of Code Section 33-23-12.
+
+*History:* Code 1933, § 56-406, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2021, p. 349, § 1/HB 205.
+
+<!-- section us-ga/statutes/33/33-7-6 -->
+<a name="33-7-6"></a>
+
+## O.C.G.A. § 33-7-6. Property insurance; contract requirements; rules and regulations; exemptions.
+
+<sub>[us-ga/statutes/33/33-7-6](#33-7-6)</sub>
+
+(a) Property insurance is insurance on real or personal property of every kind and interest therein against loss or damage from any or all hazards or causes and against loss consequential upon such loss or damage other than noncontractual legal liability for any such loss or damage. Property insurance shall also include miscellaneous insurance as defined in paragraph (10) of Code Section 33-7-3, except as to any noncontractual liability coverage includable therein.
+
+(b) Property insurance also includes:
+
+(1) Any contract, agreement, or instrument whereby a person assumes the risk of and the expense or portion thereof for:
+
+(A) The mechanical breakdown or mechanical failure of a motor vehicle; or
+
+(B) The repair of certain reasonable motor vehicle wear and tear sustained in ordinary use, such as:
+
+(i) The removal of dents, dings, or creases in a motor vehicle without affecting the existing paint finish using paintless dent repair techniques;
+
+(ii) The removal of small windshield chips and cracks without replacement of the entire windshield;
+
+(iii) The repair of rips, burns, tears, holes, and punctures to interior fabric or carpet;
+
+(iv) Cosmetic repair of minor scuffs, scratches, scrapes, or rash on exterior plastic surfaces, including, but not limited to, bumpers;
+
+(v) The repair or replacement of wheels on a motor vehicle damaged as a result of coming into contact with road hazards which may include, but are not limited to, potholes, rocks, wood debris, metal parts, plastic, curbs, or composite scraps;
+
+(vi) Exterior reconditioning of foggy or yellowed headlights to restore clarity and luster;
+
+(vii) The repair or replacement of a motor vehicle key or key fob in the event that the key or key fob becomes inoperable or is lost or stolen;
+
+(viii) The repair, replacement, or maintenance of a motor vehicle, or indemnification for the repair, replacement, or maintenance for excess wear to the motor vehicle, resulting in lease-end excess wear and use charges assessed by a lessor pursuant to a motor vehicle lease agreement, provided that the value of any benefits under such contract, agreement, or instrument shall not exceed the purchase price of the vehicle; provided, further, that a person offering a cancellation or waiver of excess wear and use charges in connection with a lease as described in paragraph (6) of Code Section 33-63-3 is not subject to this Code section; or
+
+(ix) The reduction of some or all of the amounts due on a consumer’s finance agreement in the event of a total physical damage loss or unrecovered theft of the motor vehicle;
+
+and shall include those agreements commonly known as vehicle service agreements or extended warranty agreements, if made by a person other than the motor vehicle manufacturer or a subsidiary or affiliate of the motor vehicle manufacturer in exchange for a separately stated charge or the cost of the contract or contracts is included on a nonidentifiable basis in the cost of a motor vehicle sold in conjunction therewith, except that this paragraph shall not apply to an agreement underwritten by an insurer licensed to transact insurance in this state, either directly or through a reinsurance contract or, without regard to the requirement that the insurance cannot be obtained from an insurer authorized to do business in this state as required by Code Section 33-5-21, to an agreement underwritten by a surplus lines insurer which has not been rejected by the Commissioner for such purpose;
+
+(2) Any contract, agreement, or instrument whereby a person assumes the risk of and the expense or portion of such expense for the structural or mechanical breakdown, loss of, or damage to a one-family or two-family residential building structure or any part thereof from any cause, including loss of or damage to or loss of use of the building structure or major components thereof which are attached to and become a part of said structure, if made by a person other than the constructing contractor or manufacturer of the building structure or part thereof in exchange for a separately stated charge or the cost of the contract or contracts is included on a nonidentifiable basis in the cost of such building structure sold in conjunction therewith, except that this paragraph shall not apply to an agreement underwritten by an insurer licensed to transact insurance in this state, either directly or through a reinsurance contract or underwritten by a surplus line insurer approved by the Commissioner nor shall this provision apply to an agreement: (A) the performance of which is guaranteed by a surety bond executed by an authorized corporate surety insurer in favor of and approved by the Commissioner in an amount of not less than $1.5 million; provided further that a surety bond of an additional $100,000.00 shall be required for every additional $500,000.00 in written premium above $2 million in written premium. Any company relying upon one or more bonds pursuant to this subsection shall keep such bonds or equivalent coverage in place until the expiration of the contract, agreement, or instrument contemplated in this paragraph; or (B) notwithstanding with a duration of 13 months or less covering damage to or loss of use of the major appliances located in an existing or resold home where the performance of any covered repair is guaranteed by a surety bond executed by a corporate surety insurer authorized to offer surety insurance in this state in favor of the Commissioner and in an amount which in the discretion of the Commissioner will provide adequate protection to all the residents of this state who are covered by such agreements, provided that such amount shall not be less than $100,000.00; or
+
+(3) Any contract, agreement, or instrument, other than an agreement, contract, or instrument covered by paragraphs (1) and (2) of this subsection, whereby a person assumes the risk of and the expense or portion thereof for the cost of repair or replacement of a product if such contract, agreement, or instrument is made by a person other than the manufacturer or a subsidiary or affiliate of the motor vehicle manufacturer in exchange for a separately stated charge or the cost of the contract or contracts is included on a nonidentifiable basis in the cost of the product sold in conjunction therewith, except that this paragraph shall not apply to:
+
+(A) An agreement underwritten by an insurer licensed to transact insurance in this state, either directly or through a reinsurance contract;
+
+(B) Any contract, agreement, or instrument relating to similar services furnished by any air carrier that provides interstate air transportation;
+
+(C) Any tire replacement contract, agreement, or instrument;
+
+(D) A contract, agreement, or instrument whereby a retailer in the business of selling consumer products or a wholly owned subsidiary of such retailer assumes the risk of and the expense or portion thereof for the cost of repair or replacement of consumer products where such contract, agreement, or instrument is guaranteed by a surety bond executed by a corporate surety insurer authorized to offer surety insurance in this state in favor of and approved by the Commissioner in an amount of not less than $100,000.00; or
+
+(E) Any contract, agreement, or instrument whereby any person assumes the risk of and the expense or portion of such expense for the breakdown, service, repair, or replacement due to normal wear and tear or structural or inherent defect to the major appliances, utility systems, and roofing system of any one-family or two-family residential building structure in exchange for a separately stated consideration and does not otherwise provide direct or consequential coverage under a property contract defined in paragraph (1) or (2) of this subsection or the introductory language of this paragraph and such contract, agreement, or instrument is guaranteed by a surety bond executed by a corporate surety insurer authorized to offer surety insurance in this state in favor of and approved by the Commissioner in an amount of not less than $100,000.00.
+
+(c)
+
+(1) Any contract, agreement, or instrument, as regulated under paragraphs (1), (2), and (3) of subsection (b) of this Code section, shall state clearly and conspicuously in the contract the name and address of the insurer or surety which has guaranteed or underwritten the contract, agreement, or instrument, either directly or through a reinsurance contract.
+
+(2) In the event a regulated contract, agreement, or instrument is issued by a party other than an insurer so that the holder thereof, in the first instance, must make a claim or request for refund pursuant to paragraph (3) of this subsection against a party other than the insurer, the contract, agreement, or instrument shall provide that the holder shall be entitled to make a direct claim against the insurer upon the failure of the issuer to pay any claim or to refund the consideration paid by the holder for the contract, agreement, or instrument within 60 days after proof of loss has been filed with the issuer.
+
+(3)
+
+(A) The regulated contract, agreement, or instrument shall be cancelable by the holder for a full refund minus any claims paid if the holder cancels within 20 days of the date that the contract, agreement, or instrument was mailed to the last known address of the holder or within ten days of delivery if delivered to the holder at the time of sale, or within a longer time period permitted under the contract, agreement, or instrument. Such cancellation shall be effective upon return of the contract, agreement, or instrument to the issuer within the applicable time period. If no claim has been made prior to its return to the issuer, the contract, agreement, or instrument is void by operation of law upon its receipt by the issuer, and such issuer shall refund to the holder, or credit the account of the holder, the full purchase price. The right to void the contract, agreement, or instrument provided in this paragraph is not transferable and shall apply only to the original purchaser, and shall apply only if no claim has been made prior to its return to the issuer. A 10 percent penalty per month shall be added to a refund that is not paid or credited within 45 days after the return of the contract, agreement, or instrument to the issuer.
+
+(B) Subsequent to the expiration of the applicable time period specified in subparagraph (A) of this paragraph, a holder may cancel and the issuer shall refund to the holder 100 percent of the unearned pro rata purchase price, less any claims paid. A reasonable administrative fee may be charged by the issuer not to exceed 10 percent of the unearned pro rata purchase price.
+
+(4) The regulated contract, agreement, or instrument shall be noncancelable by the issuer except for fraud, material misrepresentation, or failure to pay the consideration due therefor. Notice of such cancellation stating the reason for and effective date of the cancellation shall be given to the holder in writing no less than 30 days before the effective date of such cancellation. Following an issuer cancellation, the holder shall be refunded 100 percent of the unearned pro rata purchase price, less any claims paid. A reasonable administrative fee may be charged by the issuer not to exceed 10 percent of the unearned pro rata purchase price.
+
+(5) Any contract, agreement, or instrument exempt under subparagraph (b)(3)(D) or (b)(3)(E) of this Code section shall state clearly and conspicuously substantially the following: “This is not a contract of insurance.”
+
+(d) The Commissioner shall promulgate rules and regulations regarding vehicle service agreements or extended warranty agreements as described in paragraph (1) of subsection (b) of this Code section. Such rules and regulations shall include filing requirements, disclosures for the benefit of the agreement holder, record keeping, and procedures for public complaints. Such rules and regulations shall also include the conditions under which surplus lines insurers may be rejected for the purpose of underwriting vehicle service agreements and extended warranty agreements.
+
+(e)
+
+(1) As used in this subsection, the term “heavy equipment dealer” means a person, firm, or corporation which is primarily engaged in the business of selling, renting, leasing, and servicing heavy equipment, engines, power generation equipment, and parts and attachments to such heavy equipment which is primarily used for construction, industrial, maritime, mining, agriculture, or similar purposes and who is not required to be licensed.
+
+(2) The provisions of this Code section shall not apply to heavy equipment dealers.
+
+(f) Property insurance does not include those agreements commonly known as vehicle service agreements or extended warranty agreements which are issued, sold, or offered for sale by a retail installment seller, as defined in Code Section 10-1-31 in connection with the sale of a motor vehicle by such retail installment seller, provided that such retail installment seller:
+
+(1) Maintains, or has a parent company maintain, a net worth or stockholders’ equity of at least $50 million, provided the parent company guarantees the obligations of the retail installment seller arising from vehicle service agreements or extended warranty agreements underwritten pursuant to this paragraph;
+
+(2) Complies with the registration requirement prescribed by the Commissioner through regulation;
+
+(3) Files with the Commissioner a true and correct copy of the vehicle service agreement or extended warranty agreement that has a term of and is no longer than nine months in a form that is consistent with the terms prescribed by the Commissioner through regulation;
+
+(4) Files a copy of its Form 10-K or Form 20-F disclosure statements, or if it does not file such statements with the United States Securities and Exchange Commission, a copy of its audited financial statements reported on a GAAP basis. If the retail installment seller’s financial statements are consolidated with those of its parent company, then the retail installment seller may comply with this provision by filing the statements of its parent company. The statement shall be filed with the Commissioner 30 days prior to the retail installment seller’s initial offering or delivering of a service agreement or extended warranty agreement, and thereafter, the statement shall be filed with the Commissioner annually; and
+
+(5) Upon the request of the Commissioner, posts a security deposit or surety bond in an amount not to exceed $250,000.00 and in the manner prescribed by the Commissioner through regulation.
+
+*History:* Code 1933, § 56-405, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1979, p. 804, § 1; Ga. L. 1980, p. 760, § 1; Ga. L. 1983, p. 864, § 1; Ga. L. 1984, p. 22, § 33; Ga. L. 1986, p. 1237, § 1; Ga. L. 1987, p. 3, § 33; Ga. L. 1988, p. 1467, §§ 1, 2; Ga. L. 1989, p. 680, § 1; Ga. L. 1992, p. 2389, §§ 1.1, 1.2; Ga. L. 1996, p. 912, § 3; Ga. L. 2000, p. 423, § 1; Ga. L. 2000, p. 859, § 1; Ga. L. 2002, p. 1037, § 1; Ga. L. 2005, p. 953, § 1/HB 428; Ga. L. 2006, p. 72, § 33/SB 465; Ga. L. 2008, p. 1021, § 1/SB 518; Ga. L. 2012, p. 1350, § 10/HB 1067; Ga. L. 2013, p. 679, § 1/SB 140; Ga. L. 2019, p. 337, § 1-36/SB 132; Ga. L. 2021, p. 216, § 1/HB 241; Ga. L. 2022, p. 352, § 33/HB 1428; Ga. L. 2022, p. 578, § 1-1/HB 733.
+
+<!-- section us-ga/statutes/33/33-7-7 -->
+<a name="33-7-7"></a>
+
+## O.C.G.A. § 33-7-7. Surety insurance.
+
+<sub>[us-ga/statutes/33/33-7-7](#33-7-7)</sub>
+
+Surety insurance includes:
+
+(1) Fidelity insurance, which is insurance guaranteeing the fidelity of persons holding positions of public or private trust;
+
+(2) Insurance guaranteeing the performance of contracts other than insurance policies and guaranteeing and executing bonds, undertakings, and contracts of suretyship; and
+
+(3) Insurance indemnifying banks, bankers, brokers, or financial or moneyed corporations or associations against loss resulting from any cause of bills of exchange, notes, bonds, securities, evidences of debt, deeds, mortgages, warehouse receipts or other valuable papers, documents, money, precious metals and articles made from such metals, jewelry, watches, necklaces, bracelets, gems, precious and semiprecious stones, including any loss while the same are being transported in armored motor vehicles or by messenger but not including any other risks of transportation or navigation; also insurance against loss or damage to such an insured’s premises or to his furnishings, fixtures, equipment, safes, and vaults in such an insured’s premises caused by burglary, robbery, theft, vandalism, or malicious mischief or any attempt at burglary, robbery, theft, vandalism, or malicious mischief.
+
+*History:* Code 1933, § 56-409, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-7-8 -->
+<a name="33-7-8"></a>
+
+## O.C.G.A. § 33-7-8. Title insurance.
+
+<sub>[us-ga/statutes/33/33-7-8](#33-7-8)</sub>
+
+Title insurance is insurance of owners of real or personal property or others having an interest in such real or personal property, or liens or encumbrances on such real or personal property, against loss by encumbrance, defective titles, invalidity, adverse claim to title, or unmarketability of title by reason of encumbrance or defects not excepted in the insurance contract, which contract shall be written only upon evidence or opinion of title obtained and preserved by the insurer.
+
+*History:* Code 1933, § 56-410, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 901, § 1/SB 202.
+
+<!-- section us-ga/statutes/33/33-7-8.1 -->
+<a name="33-7-8.1"></a>
+
+## O.C.G.A. § 33-7-8.1. Closing protection letters; definitions; premiums regarding such letters; maintenance of adequate reserves; rules and regulations.
+
+<sub>[us-ga/statutes/33/33-7-8.1](#33-7-8.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Closing protection letter” means insurance that indemnifies a buyer, lender, or seller in transactions where title to real estate is being conveyed solely against losses not to exceed the amount of the settlement funds only because of the following acts of the person responsible for the disbursement of settlement funds:
+
+(A) Acts of fraud, theft, dishonesty, or negligence in handling settlement funds or documents in connection with a closing, but only to the extent that the acts affect status or priority of title in the real estate insured by the title insurance; and
+
+(B) Failure to comply with written closing instructions by a proposed insured when agreed to by the title agency or title agent relating to title insurance coverage, but only to the extent that the acts affect status or priority of title in real estate insured by the title insurance.
+
+(2) “Settlement funds” means the total funds paid by the buyer, lender, or seller as consideration for the conveyance of real estate.
+
+(b) A title insurer may issue closing protection letters only for real estate transactions where its title insurance policies are issued and where its issuing agent or agency is also responsible for the disbursement of settlement funds.
+
+(c) The premium charged by the title insurer for closing protection letters shall be filed with and approved by the Commissioner in accordance with Chapter 9 of this title and shall not be subject to any agreement requiring a division of the premium collected on behalf of the title insurer.
+
+(d) Companies issuing closing protection letters shall maintain adequate reserves for those closing protection letters pursuant to Chapter 10 of this title.
+
+(e) The Commissioner shall promulgate rules and regulations necessary to implement this Code section, which shall include, but shall not be limited to, prescribing standard closing protection letter policy forms.
+
+*History:* Code 1981, § 33-7-8.1 , enacted by Ga. L. 2012, p. 1077, § 2/SB 331; Ga. L. 2019, p. 337, § 1-37/SB 132.
+
+<!-- section us-ga/statutes/33/33-7-9 -->
+<a name="33-7-9"></a>
+
+## O.C.G.A. § 33-7-9. Vehicle insurance.
+
+<sub>[us-ga/statutes/33/33-7-9](#33-7-9)</sub>
+
+Vehicle insurance is insurance against loss of or damage to any land vehicle or aircraft, any draft or riding animal, or to property while contained therein or thereon or being loaded or unloaded therein or therefrom from any hazard or cause, and against any loss, liability, or expense resulting from or incident to ownership, maintenance, or use of any such vehicle, aircraft, or animal, together with insurance against accidental death or accidental injury to individuals, including the named insured, while in, entering, alighting from, adjusting, repairing, cranking, or caused by being struck by a vehicle, aircraft, or draft or riding animal, if such insurance is issued as a part of insurance on the vehicle, aircraft, or draft or riding animal; and provisions of medical, hospital, surgical, and disability benefits to injured persons, funeral and death benefits to dependents, beneficiaries or personal representatives of persons killed, irrespective of legal liability of the insured, when issued as an incidental coverage with or supplemental to liability insurance.
+
+*History:* Code 1933, § 56-407, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-7-10 -->
+<a name="33-7-10"></a>
+
+## O.C.G.A. § 33-7-10. Persons deemed subject to laws regulating life insurance companies.
+
+<sub>[us-ga/statutes/33/33-7-10](#33-7-10)</sub>
+
+Every person writing or issuing contracts of life insurance as described in Code Section 33-7-4 or as defined in Code Section 33-25-1 shall be deemed to be engaged in the business of life insurance and shall be subject to all of the provisions of the laws of Georgia regulating life insurance companies.
+
+*History:* Code 1933, § 56-403, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-7-11 -->
+<a name="33-7-11"></a>
+
+## O.C.G.A. § 33-7-11. Uninsured motorist coverage under motor vehicle liability policies.
+
+<sub>[us-ga/statutes/33/33-7-11](#33-7-11)</sub>
+
+(a)
+
+(1) No automobile liability policy or motor vehicle liability policy shall be issued or delivered in this state to the owner of such vehicle or shall be issued or delivered by any insurer licensed in this state upon any motor vehicle then principally garaged or principally used in this state unless it contains an endorsement or provisions undertaking to pay the insured damages for bodily injury, loss of consortium or death of an insured, or for injury to or destruction of property of an insured under the named insured’s policy sustained from the owner or operator of an uninsured motor vehicle, within limits exclusive of interests and costs which at the option of the insured shall be:
+
+(A) Not less than $25,000.00 because of bodily injury to or death of one person in any one accident, and, subject to such limit for one person, $50,000.00 because of bodily injury to or death of two or more persons in any one accident, and $25,000.00 because of injury to or destruction of property; or
+
+(B) Equal to the limits of liability because of bodily injury to or death of one person in any one accident and of two or more persons in any one accident, and because of injury to or destruction of property of the insured which is contained in the insured’s personal coverage in the automobile liability policy or motor vehicle liability policy issued by the insurer to the insured if those limits of liability exceed the limits of liability set forth in subparagraph (A) of this paragraph. In any event, the insured may affirmatively choose uninsured motorist limits in an amount less than the limits of liability.
+
+(2) The coverages for bodily injury or death or for injury to or destruction of property of an insured person, as provided in paragraph (1) of this subsection, may be subject to deductible amounts as follows:
+
+(A) For bodily injury or death, deductibles of $250.00, $500.00, or $1,000.00, at the option of any named insured in the policy. Deductibles above $1,000.00 may be offered, subject to approval of the Commissioner;
+
+(B) For injury to or destruction of property of the insured, deductibles of $250.00, $500.00, or $1,000.00, at the option of any named insured in the policy. Deductibles above $1,000.00 may be offered, subject to the approval of the Commissioner;
+
+(C) Deductible amounts shown in subparagraphs (A) and (B) of this paragraph may not be reduced below $250.00;
+
+(D) Deductible amounts shown in subparagraphs (A) and (B) of this paragraph shall be made available at a reduced premium; and
+
+(E) Where an insurer has combined into one single limit the coverages required under paragraph (1) of this subsection, any deductible selected under subparagraphs (A) and (B) of this paragraph shall be combined, and the resultant total shall be construed to be a single aggregate deductible.
+
+(3) The coverage required under paragraph (1) of this subsection shall not be applicable where any insured named in the policy shall reject the coverage in writing. The coverage required under paragraph (1) of this subsection excludes umbrella or excess liability policies unless affirmatively provided for in such policies or in a policy endorsement. The coverage need not be provided in or supplemental to a renewal policy where the named insured had rejected the coverage in connection with a policy previously issued to said insured by the same insurer. The amount of coverage need not be increased from the amounts shown on the declarations page on renewal once coverage is issued.
+
+(4) The filing of a petition for relief in bankruptcy under a chapter of Title 11 of the United States Code by an uninsured motorist as described in this Code section, or the appointment of a trustee in bankruptcy for an uninsured motorist as described in this Code section, or the discharge in bankruptcy of an uninsured motorist as described in this Code section shall not affect the legal liability of an uninsured motorist as the term “legal liability” is used in this Code section, and such filing of a petition for relief in voluntary or involuntary bankruptcy, the appointment of a trustee in bankruptcy, or the discharge in bankruptcy of such an uninsured motorist shall not be pleaded by the insurance carrier providing uninsured motorist protection in bar of any claim of an insured as defined in this Code section so as to defeat payment for damages sustained by any insured by the insurance company providing uninsured motorist protection and coverage under the terms of this chapter; but the insurance company or companies shall have the right to defend any such action in its own name or in the name of the uninsured motorist and shall make payment of any judgment up to the limits of the applicable uninsured motorist insurance protection afforded by its policy. In those cases, the uninsured motorist upon being discharged in bankruptcy may plead the discharge in bankruptcy against any subrogation claim of any uninsured motorist carrier making payment of a claim or judgment in favor of an uninsured person, and the uninsured motorist may plead said motorist’s discharge in bankruptcy in bar of all amounts of an insured person’s claim in excess of uninsured motorist protection available to the insured person.
+
+(b)
+
+(1) As used in this Code section, the term:
+
+(A) “Bodily injury” shall include death resulting from bodily injury.
+
+(B) “Insured” means the named insured and, while resident of the same household, the spouse of any such named insured and relatives of either, while in a motor vehicle or otherwise; any person who uses, with the expressed or implied consent of the named insured, the motor vehicle to which the policy applies; a guest in such motor vehicle to which the policy applies; or the personal representatives of any such persons. The term “insured” shall also mean a foster child or ward residing in the household of the named insured pursuant to a court order, guardianship, or placement by the department of family and children services or other department or agency of the state, while in a motor vehicle or otherwise.
+
+(C) “Property of the insured” as used in subsection (a) of this Code section means the insured motor vehicle and includes the personal property owned by the insured and contained in the insured motor vehicle.
+
+(D) “Uninsured motor vehicle” means a motor vehicle, other than a motor vehicle owned by or furnished for the regular use of the named insured, the spouse of the named insured, and, while residents of the same household, the relative of either, as to which there is:
+
+(i) No bodily injury liability insurance and property damage liability insurance;
+
+(ii) Bodily injury liability insurance and property damage liability insurance and the insured has uninsured motorist coverage provided under the insured’s motor vehicle insurance policy; the motor vehicle shall be considered uninsured, and the amount of available coverages shall be as follows:
+
+(I) Such motor vehicle shall be considered uninsured to the full extent of the limits of the uninsured motorist coverage provided under the insured’s motor vehicle insurance policies, and such coverages shall apply to the insured’s losses in addition to the amounts payable under any available bodily injury liability and property damage liability insurance coverages. The insured’s uninsured motorist coverage shall not be used to duplicate payments made under any available bodily injury liability insurance and property damage liability insurance coverages but instead shall be available as additional insurance coverage in excess of any available bodily injury liability insurance and property damage liability insurance coverages; provided, however, that the insured’s combined recovery from the insured’s uninsured motorist coverages and the available coverages under the bodily injury liability insurance and property damage liability insurance on such uninsured motor vehicle shall not exceed the sum of all economic and noneconomic losses sustained by the insured. For purposes of this subdivision, available coverages under the bodily injury liability insurance and property damage liability insurance coverages on such motor vehicle shall be the limits of coverage less any amounts by which the maximum amounts payable under such limits of coverage have, by reason of payment of other claims or otherwise, been reduced below the limits of coverage;
+
+(II) Provided, however, that an insured may reject the coverage referenced in subdivision (I) of this division and select in writing coverage for the occurrence of sustaining losses from the owner or operator of an uninsured motor vehicle that considers such motor vehicle to be uninsured only for the amount of the difference between the available coverages under the bodily injury liability insurance and property damage liability insurance coverages on such motor vehicle and the limits of the uninsured motorist coverages provided under the insured’s motor vehicle insurance policies; and, for purposes of this subdivision, available coverages under the bodily injury liability insurance and property damage liability insurance coverages on such motor vehicle shall be the limits of coverage less any amounts by which the maximum amounts payable under such limits of coverage have, by reason of payment of other claims or otherwise, been reduced below the limits of coverage; and
+
+(III) Neither coverage under subdivision (I) nor (II) of this division shall be applicable if the insured rejects such coverages as provided in paragraph (3) of subsection (a) of this Code section. The coverage set forth in subdivision (I) of this division need not be provided in or supplemental to a renewal policy where the named insured has rejected the coverage set forth in subdivision (I) of this division and selected the coverage set forth in subdivision (II) of this division in connection with a policy previously issued to said insured by the same insurer;
+
+(iiiii) Bodily injury liability insurance and property damage liability insurance in existence but the insurance company writing the insurance has legally denied coverage under its policy;
+
+(iiiv) Bodily injury liability and property damage liability insurance in existence but the insurance company writing the insurance is unable, because of being insolvent, to make either full or partial payment with respect to the legal liability of its insured, provided that in the event that a partial payment is made by or on behalf of the insolvent insurer with respect to the legal liability of its insured, then the motor vehicle shall only be considered to be uninsured for the amount of the difference between the partial payment and the limits of the uninsured motorist coverage provided under the insured’s motor vehicle insurance policy; or
+
+(iiv) No bond or deposit of cash or securities in lieu of bodily injury and property damage liability insurance.
+
+(2) A motor vehicle shall be deemed to be uninsured if the owner or operator of the motor vehicle is unknown. In those cases, recovery under the endorsement or provisions shall be subject to the conditions set forth in subsections (c) through (j) of this Code section, and, in order for the insured to recover under the endorsement where the owner or operator of any motor vehicle which causes bodily injury or property damage to the insured is unknown, actual physical contact shall have occurred between the motor vehicle owned or operated by the unknown person and the person or property of the insured. Such physical contact shall not be required if the description by the claimant of how the occurrence occurred is corroborated by an eyewitness to the occurrence other than the claimant.
+
+(c) If the owner or operator of any motor vehicle which causes bodily injury or property damage to the insured is unknown, the insured, or someone on his behalf, or in the event of a death claim someone on behalf of the party having the claim, in order for the insured to recover under the endorsement, shall report the accident as required by Code Section 40-6-273.
+
+(d) In cases where the owner or operator of any vehicle causing injury or damages is known, and either or both are named as defendants in any action for such injury or damages, and a reasonable belief exists that the vehicle is an uninsured motor vehicle under subparagraph (b)(1)(D) of this Code section, a copy of the action and all pleadings thereto shall be served as prescribed by law upon the insurance company issuing the policy as though the insurance company were actually named as a party defendant. If facts arise after an action has been commenced which create a reasonable belief that a vehicle is an uninsured motor vehicle under subparagraph (b)(1)(D) of this Code section and no such reasonable belief existed prior to the commencement of the action against the defendant, and the complaint was timely served on the defendant, the insurance company issuing the policy shall be served within either the remainder of the time allowed for valid service on the defendant or 90 days after the date on which the party seeking relief discovered, or in the exercise of due diligence should have discovered, that the vehicle was uninsured or underinsured, whichever period is greater. The uninsured motorist carrier may conduct discovery as a matter of right for a period of not less than 120 days after service prior to any hearing on the merits of the action. If either the owner or operator of any vehicle causing injury or damages is unknown, an action may be instituted against the unknown defendant as “John Doe,” and a copy of the action and all pleadings thereto shall be served as prescribed by law upon the insurance company issuing the policy as though the insurance company were actually named as a party defendant; and the insurance company shall have the right to file pleadings and take other action allowable by law in the name of “John Doe” or itself. In any case arising under this Code section where service upon an insurance company is prescribed, the clerk of the court in which the action is brought shall have such service accomplished by issuing a duplicate original copy for the sheriff or marshal to place his or her return of service in the same form and manner as prescribed by law for a party defendant. The return of service upon the insurance company shall in no case appear upon the original pleadings in such case. In the case of a known owner or operator of such vehicle, either or both of whom are named as a defendant in such action, the insurance company issuing the policy shall have the right to file pleadings and take other action allowable by law in the name of either the known owner or operator or both or itself.
+
+(1) In cases where the owner or operator of a vehicle causing injury or damages is unknown and an action is instituted against the unknown defendant as “John Doe,” the residence of such “John Doe” defendant shall be presumed to be in the county in which the accident causing injury or damages occurred, or in the county of residence of the plaintiff, at the election of the plaintiff in the action.
+
+(2) A motor vehicle shall not be deemed to be an uninsured motor vehicle within the meaning of this Code section when the owner or operator of such motor vehicle has deposited security, pursuant to Code Section 40-9-32, in the amounts specified in subparagraph (a)(1)(A) of this Code section.
+
+(e) In cases where the owner or operator of any vehicle causing injury or damage is known and either or both are named as defendants in any action for such injury or damages but the person resides out of the state, has departed from the state, cannot after due diligence be found within the state, or conceals himself to avoid the service of summons, and this fact shall appear by affidavit to the satisfaction of the judge of the court, and it shall appear either by affidavit or by a verified complaint on file that a claim exists against the owner or driver in respect to whom service is to be made and that he is a necessary or proper party to the action, the judge may grant an order that the service be made on the owner or driver by the publication of summons. A copy of any action filed and all pleadings thereto shall be served as prescribed by law upon the insurance company issuing the policy as though the insurance company issuing the policy were actually named as a party defendant. Subsection (d) of this Code section shall govern the rights of the insurance company, the duties of the clerk of court concerning duplicate original copies of the pleadings, and the return of service. Following service on the owner or driver by the publication of the summons as provided in this subsection and service as prescribed by law upon the insurance company issuing the policy, the plaintiff shall have a continuing duty to exercise diligence in attempting to locate the owner or driver against whom the claim exists, but such obligation of diligence shall not extend beyond a period of 12 months following service upon the owner or driver by publication of the summons. However, regardless of such time limitations, should the plaintiff learn of the location of the owner or driver against whom the claim exists, the plaintiff shall exercise due diligence to effect service of process upon that owner or driver within a reasonable time period after receiving such information.
+
+(f) An insurer paying a claim under the endorsement or provisions required by subsection (a) of this Code section shall be subrogated to the rights of the insured to whom the claim was paid against the person causing such injury, death, or damage to the extent that payment was made, including the proceeds recoverable from the assets of the insolvent insurer, provided that the bringing of an action against the unknown owner or operator as “John Doe” or the conclusion of such an action shall not constitute a bar to the insured, if the identity of the owner or operator who caused the injury or damages complained of becomes known, bringing an action against the owner or operator theretofore proceeded against as “John Doe”; provided, further, that any recovery against such owner or operator shall be paid to the insurance company to the extent that the insurance company paid the named insured in the action brought against the owner or operator as “John Doe,” except that the insurance company shall pay its proportionate part of any reasonable costs and expense incurred in connection therewith, including reasonable attorney’s fees. Nothing in an endorsement or provisions made under this Code section nor any other provision of law shall operate to prevent the joining in an action against “John Doe” or the owner or operator of the motor vehicle causing such injury as a party defendant, and joinder is specifically authorized.
+
+(g) No endorsement or provisions shall contain a provision requiring arbitration of any claim arising under any endorsement or provisions, nor may anything be required of the insured, subject to the other provisions of the policy or contract, except the establishment of legal liability; nor shall the insured be restricted or prevented, in any manner, from employing legal counsel or instituting legal proceedings.
+
+(h) Before a motor vehicle shall be deemed to be uninsured because of the insolvency of an insurance company under division (b)(1)(D)(iv) of this Code section, an insurer under the uninsured motorists endorsement provisions of subsection (a) of this Code section must be given notice within a reasonable time by its insured of the pendency of any legal proceeding against such insurance company of which he may have knowledge, and before the insured enters into any negotiation or arrangement with the insurance company, and before the insurer is prejudiced by any action or nonaction of the insured with respect to the determinations of the insolvency of the insurance company.
+
+(i) In addition to any offsets or reductions contained in the provisions of division (b)(1)(D)(ii) of this Code section, an endorsement or the provisions of the policy providing the coverage required by this Code section may contain provisions which exclude any liability of the insurer for injury to or destruction of property of the insured for which such insured has been compensated by other property or physical damage insurance and may contain provisions which exclude any liability of the insurer for personal or bodily injury or death for which the insured has been compensated pursuant to “medical payments coverage,” as such term is defined in paragraph (1) of Code Section 33-34-2, or compensated pursuant to workers’ compensation laws.
+
+(j) If the insurer shall refuse to pay any insured any loss covered by this Code section within 60 days after a demand has been made by the insured and a finding has been made that such refusal was made in bad faith, the insurer shall be liable to the insured in addition to any recovery under this Code section for not more than 25 percent of the recovery or $25,000.00, whichever is greater, and all reasonable attorney’s fees for the prosecution of the case under this Code section. The question of bad faith, the amount of the penalty, if any, and the reasonable attorney’s fees, if any, shall be determined in a separate action filed by the insured against the insurer after a judgment has been rendered against the uninsured motorist in the original tort action. The attorney’s fees shall be fixed on the basis of competent expert evidence as to the reasonable value of the services, based on the time spent and legal and factual issues involved, in accordance with prevailing fees in the locality where the action is pending. The trial court shall have the discretion, if it finds such jury verdict fixing attorney’s fees to be greatly excessive or inadequate, to review and amend such portion of the verdict fixing attorney’s fees without the necessity of disapproving the entire verdict. The limitations contained in this subsection in reference to the amount of attorney’s fees are not controlling as to the fees which may be agreed upon by the plaintiff and his or her attorney for the services of the attorney in the action against the insurer.
+
+*History:* Code 1933, § 56-407A, enacted by Ga. L. 1963, p. 588, § 1; Ga. L. 1964, p. 306, § 1; Ga. L. 1967, p. 463, § 1; Ga. L. 1968, p. 1089, §§ 1, 2; Ga. L. 1968, p. 1415, § 1; Ga. L. 1971, p. 926, §§ 1, 2; Ga. L. 1972, p. 882, § 1; Ga. L. 1973, p. 487, § 1; Ga. L. 1975, p. 1221, § 1; Ga. L. 1976, p. 1195, § 1; Ga. L. 1978, p. 1895, § 1; Ga. L. 1980, p. 1428, § 1; Ga. L. 1983, p. 938, § 1; Ga. L. 1984, p. 839, §§ 1-3; Ga. L. 1985, p. 149, § 33; Ga. L. 1986, p. 394, § 1; Ga. L. 1987, p. 3, § 33; Ga. L. 1991, p. 1608, § 1.4; Ga. L. 1994, p. 97, § 33; Ga. L. 1998, p. 1064, § 3; Ga. L. 2000, p. 1516, § 1; Ga. L. 2001, p. 1228, §§ 1, 2; Ga. L. 2006, p. 72, § 33/SB 465; Ga. L. 2006, p. 815, §§ 1-3/SB 531; Ga. L. 2008, p. 1192, §§ 1, 2/SB 276; Ga. L. 2019, p. 337, § 1-38/SB 132; Ga. L. 2021, p. 431, § 2/HB 714; Ga. L. 2022, p. 352, § 33/HB 1428.
+
+<!-- section us-ga/statutes/33/33-7-11.1 -->
+<a name="33-7-11.1"></a>
+
+## O.C.G.A. § 33-7-11.1. Commencement of liability of insurer to pay benefits to third party on behalf of insured; applicability of Code section.
+
+<sub>[us-ga/statutes/33/33-7-11.1](#33-7-11.1)</sub>
+
+(a) As used in this Code section, the term “liability insurance policy” means an automobile liability or motor vehicle liability insurance policy issued or delivered in this state to the owner of such vehicle or issued or delivered by any insurer licensed in this state upon any such motor vehicle then principally garaged or principally used in this state.
+
+(b) Any insurer, upon acceptance of liability, pursuant to any automobile liability or motor vehicle liability insurance policy, shall pay reasonable benefits for losses, including total losses, to a third party on behalf of an insured for loss of use and towing and storage costs of such a motor vehicle, and the liability of the insurer for payment of benefits for losses, including total losses, to the third party shall commence as of the time of the incident or occurrence which results in such losses; provided, however, in no event shall this Code section be construed so as to relieve the claimant of his or her obligation to mitigate his or her losses or to require the payment of loss of use and towing and storage costs benefits in an amount which is greater than the actual losses suffered.
+
+(c) When making any payment to a third party for damage to an automobile for any loss, the insurer shall have printed on the loss estimate, if prepared directly by the insurer, the following:
+
+“Failure to use the insurance proceeds in accordance with a security agreement between you and a lienholder, if any, may be a violation of Code Section 16-8-4 of the O.C.G.A. If you have any questions, contact your lending institution.”
+
+This subsection does not apply if the insurer does not prepare the loss estimate or if the estimate is not prepared in the State of Georgia.
+
+(d) The provisions of this Code section shall be applicable to all automobile liability or motor vehicle liability insurance policies that pay benefits to a third party on behalf of an insured for the loss of use and towing and storage costs of such motor vehicle issued, delivered, or renewed in this state on or after January 1, 2009.
+
+*History:* Code 1933, § 56-407B, enacted by Ga. L. 1982, p. 802, § 1; Code 1981, § 33-7-11.1 , enacted by Ga. L. 1982, p. 802, § 2; Ga. L. 2002, p. 1192, § 1; Ga. L. 2003, p. 140, § 33; Ga. L. 2008, p. 828, § 1/HB 673.
+
+<!-- section us-ga/statutes/33/33-7-12 -->
+<a name="33-7-12"></a>
+
+## O.C.G.A. § 33-7-12. Effect of policy provision permitting insurer to settle or compromise claims of third persons against insured; release of claims by third persons.
+
+<sub>[us-ga/statutes/33/33-7-12](#33-7-12)</sub>
+
+(a) Any provision in a liability policy of insurance which provides that the insurer shall have the right to compromise or settle claims of third persons against the insured without the consent of the insured shall be deemed to create, as between the insurer and the insured, the relationship of an independent contractor so that the insured shall not be precluded from asserting a claim or cause of action against third persons, notwithstanding the settlement by the insurer of such claims of third persons, unless the insured shall previously have consented in writing to relinquish his claim or cause of action against third persons, provided in all cases where the insurer shall settle the claims of third persons against the insured without written consent that it shall be the duty of the insurer to inform the third persons in writing of the lack of consent of the insured and that the insured is not thereby precluded from the further assertion of claims against the third persons before taking from the third persons any release, covenant not to sue, or other settlement; and upon the failure of the insurer to give the notice to the third persons of the lack of consent of the insured, the release, covenant not to sue, or other settlement shall be of no effect, null, and void.
+
+(b) If such third persons execute a release, covenant not to sue, or other instrument in settlement of their claims after such notice of the lack of consent of the insured, the same shall be deemed and construed as a bar to the further assertion by such third persons of such claims against all persons whomsoever; and such third persons shall not plead such release, covenant not to sue, or settlement in bar of any action or claim asserted by such insured.
+
+*History:* Ga. L. 1963, p. 643, § 1; Ga. L. 1987, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-7-13 -->
+<a name="33-7-13"></a>
+
+## O.C.G.A. § 33-7-13. Limitation of risks.
+
+<sub>[us-ga/statutes/33/33-7-13](#33-7-13)</sub>
+
+(a) A “subject of insurance,” for the purposes of this Code section, as to insurance against fire and hazards other than catastrophic hazards includes all properties insured by the same insurer which are customarily considered by underwriters to be subject to loss or damage from the same fire or other such hazard insured against.
+
+(b) “Surplus to policyholders,” for the purpose of this Code section shall be deemed to include any voluntary reserves which are not required pursuant to law and shall be determined from the last sworn statement of the insurer on file with the Commissioner or by the last report of examination by the Commissioner, whichever is the more recent at the time of assumption of such risk.
+
+(c) No insurer shall retain any risk on any one subject of insurance, whether located or to be performed in Georgia or elsewhere, in an amount exceeding 10 percent of its surplus to policyholders.
+
+(d) Reinsurance authorized by Code Section 33-7-14 shall be deducted in determining risk retained. As to surety risks, deduction shall also be made of the amount assumed by any established incorporated cosurety and the value of any security deposited, pledged, or held subject to the surety’s consent and for the surety’s protection.
+
+(e) As to alien insurers, this Code section shall relate only to risks and surplus to policyholders of the insurer’s United States branch.
+
+(f) This Code section shall not apply to life insurance, accident and sickness insurance, annuities, title insurance, insurance of ocean marine risks or marine protection and indemnity risks, workers’ compensation insurance, employers’ liability coverages, nor to any policy or type of coverage as to which the maximum possible loss to the insurer is not readily ascertainable on issuance of the policy.
+
+*History:* Code 1933, § 56-412, enacted by Ga. L. 1960, p. 289, § 1.
+
+<!-- section us-ga/statutes/33/33-7-14 -->
+<a name="33-7-14"></a>
+
+## O.C.G.A. § 33-7-14. Reinsurance of risks.
+
+<sub>[us-ga/statutes/33/33-7-14](#33-7-14)</sub>
+
+(a) Credit for reinsurance shall be allowed a domestic ceding insurer as either an asset or a deduction from liability on account of reinsurance ceded only when the reinsurer meets the requirements of paragraph (1), (2), (3), (4), (5), (6), or (7) of this subsection, and the Commissioner may adopt by regulation pursuant to subsection (d) of this Code section specific additional requirements relating to or setting forth the valuation of assets or reserve credits, the amount and forms of security supporting reinsurance arrangements described in subsection (d) of this Code section, and the circumstances in which credit will be reduced or eliminated. Credit shall be allowed under paragraph (1), (2), or (3) of this subsection only with respect to cessions of those kinds of classes of business for which the assuming insurer is licensed or otherwise permitted to write or assume in its state of domicile, or in the case of a United States branch of an alien assuming insurer, in the state through which it is entered and licensed to transact insurance or reinsurance. If meeting the requirements of paragraph (3) or (4) of this subsection, the requirements of paragraph (8) of this subsection shall also be met:
+
+(1) Credit shall be allowed when the reinsurance is ceded to an assuming insurer which is licensed to transact insurance or reinsurance in this state;
+
+(2) Credit shall be allowed when the reinsurance is ceded to an assuming insurer which is accredited as a reinsurer by the Commissioner in this state. In order to be eligible for accreditation, a reinsurer shall:
+
+(A) File with the Commissioner evidence of its submission to this state’s jurisdiction;
+
+(B) Submit to this state’s authority to examine its books and records;
+
+(C) Be licensed to transact insurance or reinsurance in at least one state, or in the case of a United States branch of an alien assuming insurer, be entered through and licensed to transact insurance or reinsurance in at least one state;
+
+(D) File annually with the Commissioner a copy of its annual statement filed with the insurance department of its state of domicile and a copy of its most recent audited financial statement; and
+
+(E) Demonstrate to the satisfaction of the Commissioner that it has adequate financial capacity to meet its reinsurance obligations and is otherwise qualified to assume reinsurance from domestic insurers. An assuming insurer is deemed to meet this requirement as of the time of its application if it maintains a surplus as regards policyholders in an amount of not less than $20 million and its accreditation has not been denied by the Commissioner within 90 days after the submission of its application;
+
+(3) Credit shall be allowed when the reinsurance is ceded to an assuming insurer which is domiciled and licensed in, or, in the case of a United States branch of an alien assuming insurer, is entered through a state which employs standards regarding credit for reinsurance substantially similar to those applicable under this Code section and the assuming insurer or United States branch of an alien assuming insurer:
+
+(A) Maintains a surplus with regard to policyholders in an amount not less than $20 million; and
+
+(B) Submits to the authority of this state to examine its books and records.
+
+Subparagraph (A) of this paragraph shall not apply to reinsurance ceded and assumed pursuant to pooling arrangements among insurers in the same holding company system;
+
+(4)
+
+(A) Credit shall be allowed when the reinsurance is ceded to an assuming insurer which maintains a trust fund in a qualified United States financial institution, as defined in subsection (c) of this Code section, for the payment of the valid claims of its United States ceding insurers, their assigns, and successors in interest. The assuming insurer shall report annually to the Commissioner information substantially the same as that required to be reported on the National Association of Insurance Commissioners Annual Statement form by licensed insurers to enable the Commissioner to determine the sufficiency of the trust fund. In the case of a single assuming insurer, the trust shall consist of a trusteed account representing the assuming insurer’s liabilities attributable to business written in the United States and, in addition, the assuming insurer shall maintain a trusteed surplus of not less than $20 million; provided, however, that, at any time after the assuming insurer has permanently discontinued underwriting new business secured by trust for at least three full years, the commissioner with principal regulatory oversight of the trust may authorize a reduction of the required trusteed surplus, but only after a finding, based upon an assessment of the risk, that the new required surplus level is adequate for the protection of United States ceding insurers, policyholders, and claimants in light of reasonably foreseeable adverse loss development. The risk assessment may involve an actuarial review, including an independent analysis of reserves and cash flows, and shall consider all material risk factors, including, when applicable, the lines of business involved, the stability of the incurred loss estimates and the effect of the surplus requirements on the assuming insurer’s liquidity or solvency. The minimum required trusteed surplus may not be reduced to an amount less than 30 percent of the assuming insurer’s liabilities attributable to reinsurance ceded by United States ceding insurers covered by the trust. In the case of a group including incorporated and individual unincorporated underwriters, the trust shall consist of a trusteed account in an amount not less than the respective underwriters’ liabilities attributable to business written in the United States and, in addition, the group shall maintain a trusteed surplus of which $100 million shall be held jointly for the benefit of United States ceding insurers of any member of the group for all years of account; the incorporated members of the group shall not be engaged in any business other than underwriting as a member of the group and shall be subject to the same level of solvency regulation and control by the group’s domiciliary regulator as are the unincorporated members; and, within 90 days after its financial statements are due to be filed with the group’s domiciliary regulator, the group shall provide to the Commissioner an annual certification of the solvency of each underwriter by the group’s domiciliary regulator or, if a certification is unavailable, financial statements prepared by independent public accountants of each member of the group.
+
+(B) In the case of a group of incorporated insurers under common administration which complies with the filing requirements contained in subparagraph (A) of this paragraph and which has continuously transacted an insurance business outside the United States for at least three years immediately prior to making application for accreditation, and submits to this state’s authority to examine its books and records and bears the expense of the examination, and which has aggregate policyholders’ surplus of $10 billion; the trust shall be in an amount equal to the group’s several liabilities attributable to business ceded by the United States ceding insurers to any member of the group pursuant to reinsurance contracts issued in the name of such group; plus the group shall maintain a joint trusteed surplus of which $100 million shall be held jointly for the benefit of United States ceding insurers of any member of the group as additional security for any such liabilities, and within 90 days after its financial statements are due to be filed with the group’s domiciliary regulator, each member of the group shall make available to the Commissioner an annual certification of the member’s solvency by the member’s domiciliary regulator and financial statements prepared by its independent public accountant.
+
+(C) Credit for reinsurance shall not be granted under this paragraph unless the form of the trust and any amendments to the trust have been approved by the commissioner of the state where the trust is domiciled or the commissioner of another state, who, pursuant to the terms of the trust agreement, has accepted principal regulatory oversight of the trust. The form of the trust and any trust amendments also shall be filed with the commissioner of every state in which the ceding insurer beneficiaries of the trust are domiciled. The trust instrument shall provide that contested claims shall be valid and enforceable upon the final order of any court of competent jurisdiction in the United States. The trust shall vest legal title to its assets in the trustees of the trust for its United States ceding insurers, their assigns, and successors in interest. The trust and the assuming insurer shall be subject to examination as determined by the Commissioner. The trust must remain in effect for as long as the assuming insurer shall have outstanding obligations due under the reinsurance agreements subject to the trust.
+
+(D) No later than February 28 of each year the trustees of the trust shall report to the Commissioner in writing setting forth the balance of the trust and listing the trust’s investments as of the end of the preceding year and shall certify the date of termination of the trust, if so planned, or certify that the trust shall not expire prior to the next following December 31;
+
+(5) Credit shall be allowed when the reinsurance is ceded to an assuming insurer not meeting the requirements of paragraph (1), (2), (3), or (4) of this subsection if such assuming insurer has been certified by the Commissioner as a reinsurer in this state and secures its obligations in accordance with the requirements of this subsection.
+
+(A) In order to be eligible for certification, the assuming insurer shall meet the following requirements:
+
+(i) The assuming insurer shall be domiciled and licensed to transact insurance or reinsurance in a qualified jurisdiction, as determined by the Commissioner pursuant to subparagraph (C) of this paragraph;
+
+(ii) The assuming insurer shall maintain minimum capital and surplus, or its equivalent, in an amount to be determined by the Commissioner pursuant to regulation;
+
+(iii) The assuming insurer shall maintain financial strength ratings from two or more rating agencies deemed acceptable by the Commissioner pursuant to regulation;
+
+(iv) The assuming insurer shall agree to submit to the jurisdiction of this state, appoint the Commissioner as its agent for service of process in this state, and agree to provide security for 100 percent of the assuming insurer’s liabilities attributable to reinsurance ceded by United States ceding insurers if it resists enforcement of a final United States judgment;
+
+(v) The assuming insurer shall agree to meet applicable information filing requirements as determined by the Commissioner, both with respect to an initial application for certification and on an ongoing basis; and
+
+(vi) The assuming insurer shall satisfy any other requirements for certification deemed relevant by the Commissioner.
+
+(B) An association including incorporated and individual unincorporated underwriters may be a certified reinsurer. In order to be eligible for certification, in addition to satisfying requirements of subparagraph (A) of this paragraph:
+
+(i) The association shall satisfy its minimum capital and surplus requirements through the capital and surplus equivalents, net of liabilities, of the association and its members, which shall include a joint central fund that may be applied to any unsatisfied obligation of the association of any of its members, in an amount determined by the Commissioner to provide adequate protection;
+
+(ii) The incorporated members of the association shall not be engaged in any business other than underwriting as a member of the association and shall be subject to the same level of regulation and solvency control by the association’s domiciliary regulator as are the unincorporated members; and
+
+(iii) Within 90 days after its financial statements are due to be filed with the association’s domiciliary regulator, the association shall provide to the Commissioner an annual certification by the association’s domiciliary regulator of the solvency of each underwriter member; or if a certification is unavailable, financial statements, prepared by independent public accountants, of each underwriter member of the association.
+
+(C) The Commissioner shall create and publish a list of qualified jurisdictions under which an assuming insurer licensed and domiciled in such jurisdiction is eligible to be considered for certification by the Commissioner as a certified reinsurer.
+
+(i) In order to determine whether the domiciliary jurisdiction of a non-United States assuming insurer is eligible to be recognized as a qualified jurisdiction, the Commissioner shall evaluate the appropriateness and effectiveness of the reinsurance supervisory system of the jurisdiction, both initially and on an ongoing basis, and consider the rights, benefits, and the extent of reciprocal recognition afforded by the non-United States jurisdiction to reinsurers licensed and domiciled in the United States. A qualified jurisdiction shall agree to share information and cooperate with the Commissioner with respect to all certified reinsurers domiciled within that jurisdiction. A jurisdiction may not be recognized as a qualified jurisdiction if the Commissioner has determined that the jurisdiction does not adequately and promptly enforce final United States judgments and arbitration awards. Additional factors may be considered in the discretion of the Commissioner.
+
+(ii) A list of qualified jurisdictions shall be published through the National Association of Insurance Commissioners (NAIC) Committee Process. The Commissioner shall consider this list in determining qualified jurisdictions. If the Commissioner approves a jurisdiction as qualified that does not appear on the list of qualified jurisdictions, the Commissioner shall provide thoroughly documented justification in accordance with criteria to be developed under regulations.
+
+(iii) United States jurisdictions that meet the requirement for accreditation under the NAIC financial standards and accreditation program shall be recognized as qualified jurisdictions.
+
+(iv) If a certified reinsurer’s domiciliary jurisdiction ceases to be a qualified jurisdiction, the Commissioner has the discretion to suspend the reinsurer’s certification indefinitely, in lieu of revocation.
+
+(D) The Commissioner shall assign a rating to each certified reinsurer, giving due consideration to the financial strength ratings that have been assigned by rating agencies deemed acceptable to the Commissioner pursuant to regulation. The Commissioner shall publish a list of all certified reinsurers and their ratings.
+
+(E) A certified reinsurer shall secure obligations assumed from United States ceding insurers under this subparagraph at a level consistent with its rating, as specified in regulations promulgated by the Commissioner.
+
+(i) In order for a domestic ceding insurer to qualify for full financial statement credit for reinsurance ceded to a certified reinsurer, the certified reinsurer shall maintain security in a form acceptable to the Commissioner and consistent with the provisions of subsection (b) of this Code section, or in a multibeneficiary trust in accordance with paragraph (4) of this subsection, except as otherwise provided in this paragraph.
+
+(ii) If a certified reinsurer maintains a trust to fully secure its obligations subject to paragraph (4) of this subsection, and chooses to secure its obligations incurred as a certified reinsurer in the form of a multibeneficiary trust, the certified reinsurer shall maintain separate trust accounts for its obligations incurred under reinsurance agreements issued or renewed as a certified reinsurer with reduced security as permitted by this subsection or comparable laws of other United States jurisdictions and for its obligations subject to paragraph (4) of this subsection. It shall be a condition to the grant of certification under this paragraph that the certified reinsurer shall have bound itself, by the language of the trust and agreement with the commissioner with principal regulatory oversight of each such trust account, to fund, upon termination of any such trust account, out of the remaining surplus of such trust any deficiency of any other such trust account.
+
+(iii) The minimum trusteed surplus requirements provided in paragraph (4) of this subsection are not applicable with respect to a multibeneficiary trust maintained by a certified reinsurer for the purpose of securing obligations incurred under this subsection, except that such trust shall maintain a minimum trusteed surplus of $10 million.
+
+(iv) With respect to obligations incurred by a certified reinsurer under this subparagraph, if the security is insufficient, the Commissioner shall reduce the allowable credit by an amount proportionate to the deficiency, and shall have the discretion to impose further reductions in allowable credit upon finding that there is a material risk that the certified reinsurer’s obligations will not be paid in full when due.
+
+(v) For purposes of this subparagraph, a certified reinsurer whose certification has been terminated for any reason shall be treated as a certified reinsurer required to secure 100 percent of its obligations:
+
+(I) As used in this subparagraph, the term “terminated” refers to revocation, suspension, voluntary surrender, and inactive status.
+
+(II) If the Commissioner continues to assign a higher rating as permitted by other provisions of this paragraph, this requirement shall not apply to a certified reinsurer in inactive status or to a reinsurer whose certification has been suspended.
+
+(F) If an applicant for certification has been certified as a reinsurer in an NAIC accredited jurisdiction, the Commissioner shall have the discretion to defer to that jurisdiction’s certification, and shall have the discretion to defer to the rating assigned by that jurisdiction, and such assuming insurer shall be considered to be a certified reinsurer in this state.
+
+(G) A certified reinsurer that ceases to assume new business in this state may request to maintain its certification in inactive status in order to continue to qualify for a reduction in security for its in-force business. An inactive certified reinsurer shall continue to comply with all applicable requirements of this paragraph, and the Commissioner shall assign a rating that takes into account, if relevant, the reasons why the reinsurer is not assuming new business;
+
+(6)
+
+(A) Credit shall be allowed when the reinsurance is ceded to an assuming insurer meeting each of the conditions set forth below:
+
+(i) The assuming insurer must have its head office or be domiciled in, as applicable, and be licensed in a reciprocal jurisdiction. For purposes of this paragraph, the term “reciprocal jurisdiction” means a jurisdiction that is one of the following:
+
+(I) A non-United States jurisdiction that is subject to an in-force covered agreement with the United States, each within its legal authority, or, in the case of a covered agreement between the United States and European Union, is a member state of the European Union. For purposes of this paragraph, the term “covered agreement” means an agreement entered into pursuant to the federal Dodd-Frank Wall Street Reform and Consumer Protection Act, 31 U.S.C. Sections 313 and 314, that is currently in effect or in a period of provisional application and that addresses the elimination, under specified conditions, of collateral requirements as a condition for entering into any reinsurance agreement with a ceding insurer domiciled in this state or for allowing the ceding insurer to recognize credit for reinsurance;
+
+(II) A United States jurisdiction that meets the requirements for accreditation under the NAIC financial standards and accreditation program; or
+
+(III) A qualified jurisdiction, as determined by the Commissioner pursuant to subparagraph (C) of paragraph (5) of this subsection, which is not otherwise described in subdivision (I) or (II) of this division and which meets certain additional requirements, consistent with the terms and conditions of in-force covered agreements, as specified by the Commissioner in regulation;
+
+(iii) The assuming insurer must have and maintain, on an ongoing basis, minimum capital and surplus, or its equivalent, calculated according to the methodology of its domiciliary jurisdiction, in an amount to be set forth in regulation. If the assuming insurer is an association, including incorporated and individual unincorporated underwriters, it must have and maintain, on an ongoing basis, minimum capital and surplus equivalents, net of liabilities, calculated according to the methodology applicable in its domiciliary jurisdiction and a central fund containing a balance in amounts to be set forth in regulation;
+
+(iiii) The assuming insurer must have and maintain, on an ongoing basis, a minimum solvency or capital ratio, as applicable, which shall be set forth in regulation. If the assuming insurer is an association, including incorporated and individual unincorporated underwriters, it must have and maintain, on an ongoing basis, a minimum solvency or capital ratio in the reciprocal jurisdiction where the assuming insurer has its head office or is domiciled, as applicable, and is also licensed;
+
+(iiv) The assuming insurer must agree and provide adequate assurance to the Commissioner, in a form specified by the Commissioner pursuant to regulation, as follows:
+
+(I) The assuming insurer must provide prompt written notice and explanation to the Commissioner if it falls below the minimum requirements set forth in division (ii) or (iii) of this subparagraph, or if any regulatory action is taken against it for serious noncompliance with applicable law;
+
+(II) The assuming insurer must consent in writing to the jurisdiction of the courts of this state and to the appointment of the Commissioner as agent for service of process. The Commissioner may require that consent for service of process be provided to the Commissioner and included in each reinsurance agreement. Nothing in this subdivision shall limit, or in any way alter, the capacity of parties to a reinsurance agreement to agree to alternative dispute resolution mechanisms, except to the extent such agreements are unenforceable under applicable insolvency or delinquency laws;
+
+(III) The assuming insurer must consent in writing to pay all final judgments, wherever enforcement is sought, obtained by a ceding insurer or its legal successor, that have been declared enforceable in the jurisdiction where the judgment was obtained;
+
+(IV) Each reinsurance agreement must include a provision requiring the assuming insurer to provide security in an amount equal to 100 percent of the assuming insurer’s liabilities attributable to reinsurance ceded pursuant to such agreement if the assuming insurer resists enforcement of a final judgment that is enforceable under the law of the jurisdiction in which it was obtained or a properly enforceable arbitration award, whether obtained by the ceding insurer or by its legal successor on behalf of its resolution estate; and
+
+(V) The assuming insurer must confirm that it is not presently participating in any solvent scheme of arrangement which involves this state’s ceding insurers and agree to notify the ceding insurer and the Commissioner and to provide security in an amount equal to 100 percent of the assuming insurer’s liabilities to the ceding insurer, should the assuming insurer enter into such a solvent scheme of arrangement. Such security shall be in a form consistent with the provisions of paragraph (5) of this subsection and subsection (b) of this Code section and as specified by the Commissioner in regulation;
+
+(iivv) The assuming insurer or its legal successor must provide, if requested by the Commissioner, on behalf of itself and any legal predecessors, certain documentation to the Commissioner, as specified by the Commissioner in regulation;
+
+(iivvi) The assuming insurer must maintain a practice of prompt payment of claims under reinsurance agreements, pursuant to criteria set forth in regulation; and
+
+(iivvii) The assuming insurer’s supervisory authority must confirm to the Commissioner on an annual basis, as of the preceding December 31 or at the annual date otherwise statutorily reported to the reciprocal jurisdiction, that the assuming insurer complies with the requirements set forth in divisions (ii) and (iii) of this subparagraph.
+
+Nothing in this paragraph precludes an assuming insurer from providing the Commissioner with information on a voluntary basis.
+
+(B)
+
+(i) The Commissioner shall timely create and publish a list of reciprocal jurisdictions.
+
+(iii) A list of reciprocal jurisdictions is published through the NAIC Committee Process. The Commissioner’s list shall include any reciprocal jurisdiction as defined in subdivision (A)(i)(I) or (A)(i)(II) of this paragraph and shall consider any other reciprocal jurisdiction included on the NAIC list. The Commissioner may approve a jurisdiction that does not appear on the NAIC list of reciprocal jurisdictions in accordance with criteria to be developed under regulations issued by the Commissioner.
+
+(iiii) The Commissioner may remove a jurisdiction from the list of reciprocal jurisdictions upon a determination that the jurisdiction no longer meets the requirements of a reciprocal jurisdiction, in accordance with a process set forth in regulation issued by the Commissioner, except that the Commissioner shall not remove from the list a reciprocal jurisdiction as defined in subdivision (A)(i)(I) or (A)(i)(II) of this paragraph. Upon removal of a reciprocal jurisdiction from the list, credit for reinsurance ceded to an assuming insurer which has its home office or is domiciled in such jurisdiction shall be allowed, if otherwise allowed pursuant to this Code section.
+
+(C) The Commissioner shall timely create and publish a list of assuming insurers that have satisfied the conditions set forth in this paragraph and to which cessions shall be granted credit in accordance with this paragraph. The Commissioner may add an assuming insurer to such list if an NAIC accredited jurisdiction has added such assuming insurer to a list of such assuming insurers or if, upon initial eligibility, the assuming insurer submits information to the Commissioner as required under division (iv) of subparagraph (A) of this paragraph and complies with any additional requirements that the Commissioner may impose by regulation, except to the extent that they conflict with an applicable covered agreement.
+
+(D)
+
+(i) If the Commissioner determines that an assuming insurer no longer meets one or more of the requirements under this paragraph, the Commissioner may revoke or suspend the eligibility of the assuming insurer for recognition under this paragraph in accordance with procedures set forth in regulation.
+
+(iii) While an assuming insurer’s eligibility is suspended, no reinsurance agreement issued, amended, or renewed after the effective date of the suspension qualifies for credit except to the extent that the assuming insurer’s obligations under the contract are secured in accordance with subsection (b) of this Code section.
+
+(iiii) If an assuming insurer’s eligibility is revoked, no credit for reinsurance may be granted after the effective date of the revocation with respect to any reinsurance agreements entered into by the assuming insurer, including reinsurance agreements entered into prior to the date of revocation, except to the extent that the assuming insurer’s obligations under the contract are secured in a form acceptable to the Commissioner and consistent with the provisions of subsection (b) of this Code section.
+
+(E) If subject to a legal process of rehabilitation, liquidation, or conservation, as applicable, the ceding insurer, or its representative, may seek and, if determined appropriate by the court in which the proceedings are pending, may obtain an order requiring that the assuming insurer post security for all outstanding ceded liabilities.
+
+(F) Nothing in this paragraph shall limit or in any way alter the capacity of parties to a reinsurance agreement to agree on requirements for security or other terms in such reinsurance agreement, except as expressly prohibited by this Code section or other applicable law or regulation.
+
+(G) Credit may be taken under this paragraph only for reinsurance agreements entered into, amended, or renewed on or after July 1, 2020, and only with respect to losses incurred and reserves reported on or after the later of the date on which the assuming insurer has met all eligibility requirements pursuant to subparagraph (A) of this paragraph or the effective date of the new reinsurance agreement, amendment, or renewal; provided, however, that:
+
+(i) This subparagraph shall not alter or impair a ceding insurer’s right to take credit for reinsurance, to the extent that credit is not available under this paragraph, so long as the reinsurance qualifies for credit under any other applicable provision of this Code section;
+
+(ii) Nothing in this paragraph shall authorize an assuming insurer to withdraw or reduce the security provided under any reinsurance agreement except as permitted by the terms of the agreement; and
+
+(iii) Nothing in this paragraph shall limit, or in any way alter, the capacity of parties to any reinsurance agreement to renegotiate the agreement.
+
+(H) This paragraph does not alter or impair a ceding insurer’s right to take credit for reinsurance, to the extent that credit is not available under this paragraph, as long as the reinsurance qualifies for credit under any other applicable provision of this Code section.
+
+(I) Nothing in this paragraph shall authorize an assuming insurer to withdraw or reduce the security provided under any reinsurance agreement except as permitted by the terms of the agreement.
+
+(J) Nothing in this paragraph shall limit, or in any way alter, the capacity of parties to any reinsurance agreement to renegotiate the agreement.
+
+(7) Credit shall be allowed when the reinsurance is ceded to an assuming insurer not meeting the requirements of paragraph (1), (2), (3), (4), (5), or (6) of this subsection, but only as to the insurance of risks located in jurisdictions where the reinsurance is required by applicable law or regulation of that jurisdiction;
+
+(8) If the assuming insurer is not licensed, accredited, or certified to transact insurance or reinsurance in this state, the credit permitted by paragraphs (3) and (4) of this subsection shall not be allowed unless the assuming insurer agrees in the reinsurance agreements:
+
+(A) That, in the event of the failure of the assuming insurer to perform its obligations under the terms of the reinsurance agreement, the assuming insurer, at the request of the ceding insurer, shall submit to the jurisdiction of any court of competent jurisdiction in any state of the United States, shall comply with all requirements necessary to give the court jurisdiction, and shall abide by the final decision of the court or of any appellate court in the event of an appeal; and
+
+(B) To designate the Commissioner or a designated attorney as its true and lawful attorney upon whom may be served any lawful process in any action, suit, or proceeding instituted by or on behalf of the ceding insurer.
+
+This paragraph is not intended to conflict with or override the obligation of the parties to a reinsurance agreement to arbitrate their disputes, if this obligation is created in the agreement;
+
+(9) If the assuming insurer does not meet the requirements of paragraph (1), (2), (3), or (6) of this subsection, the credit permitted by paragraph (4) or (5) of this subsection shall not be allowed unless the assuming insurer agrees in the trust agreements to the following conditions:
+
+(A) Notwithstanding any other provisions in the trust instrument, if the trust fund is inadequate because it contains an amount less than the amount required by subparagraphs (A) and (B) of paragraph (4) of this subsection, as applicable, or if the grantor of the trust has been declared insolvent or placed into receivership, rehabilitation, liquidation, or similar proceedings under the laws of its state or country of domicile, the trustee shall comply with an order of the commissioner with regulatory oversight over the trust or with an order of a court of competent jurisdiction directing the trustee to transfer to the commissioner with regulatory oversight all of the assets of the trust fund;
+
+(B) The assets shall be distributed by and claims shall be filed with and valued by the commissioner with regulatory oversight in accordance with the laws of the state in which the trust is domiciled that are applicable to the liquidation of domestic insurance companies;
+
+(C) If the commissioner with regulatory oversight determines that the assets of the trust fund or any part thereof are not necessary to satisfy the claims of the United States ceding insurers of the grantor of the trust, the assets or part thereof shall be returned by the commissioner with regulatory oversight to the trustee for distribution in accordance with the trust agreement; and
+
+(D) The grantor shall waive any right otherwise available to it under United States law that is inconsistent with this paragraph.
+
+(10) If an accredited or certified reinsurer ceases to meet the requirements for accreditation or certification, the Commissioner may suspend or revoke the reinsurer’s accreditation or certification.
+
+(A) The Commissioner shall give the reinsurer notice and opportunity for hearing. The suspension or revocation shall not take effect until after the Commissioner’s order on hearing, unless:
+
+(i) The reinsurer waives its right to hearing;
+
+(ii) The Commissioner’s order is based on regulatory action by the reinsurer’s domiciliary jurisdiction or the voluntary surrender or termination of the reinsurer’s eligibility to transact insurance or reinsurance business in its domiciliary jurisdiction or in the primary certifying state of the reinsurer under subparagraph (F) of paragraph (5) of this subsection; or
+
+(iii) The Commissioner finds that an emergency requires immediate action and a court of competent jurisdiction has not stayed the Commissioner’s action.
+
+(B) While a reinsurer’s accreditation or certification is suspended, no reinsurance contract issued or renewed after the effective date of the suspension qualifies for credit except to the extent that the reinsurer’s obligations under the contract are secured in accordance with subsection (b) of this Code section. If a reinsurer’s accreditation or certification is revoked, no credit for reinsurance may be granted after the effective date of the revocation except to the extent that the reinsurer’s obligations under the contract are secured in accordance with subparagraph (E) of paragraph (5) of this subsection or subsection (b) of this Code section.
+
+(11) Concentration Risk:
+
+(A) A ceding insurer shall take steps to manage its reinsurance recoverable proportionate to its own book of business. A domestic ceding insurer shall notify the Commissioner within 30 days after reinsurance recoverables from any single assuming insurers, or group of affiliated assuming insurers, exceeds 50 percent of the domestic ceding insurer’s last reported surplus to policyholders, or after it is determined that reinsurance recoverables from any single assuming insurer, or group of affiliated assuming insurers, is likely to exceed this limit. The notification shall demonstrate that the exposure is safely managed by the domestic ceding insurer.
+
+(B) A ceding insurer shall take steps to diversify its reinsurance program. A domestic ceding insurer shall notify the Commissioner within 30 days after ceding to any single assuming insurer, or group of affiliated assuming insurers, more than 20 percent of the ceding insurer’s gross written premium in the prior calendar year, or after it has determined that the reinsurance ceded to any single assuming insurer, or group of affiliated assuming insurers, is likely to exceed this limit. The notification shall demonstrate that the exposure is safely managed by the domestic ceding insurer.
+
+(b) An asset or a reduction from liability for the reinsurance ceded by a domestic insurer to an assuming insurer not meeting the requirements of subsection (a) of this Code section shall be allowed in an amount not exceeding the liabilities carried by the ceding insurer, and the Commissioner may adopt by regulation pursuant to subsection (d) of this Code section specific additional requirements relating to or setting forth the valuation of assets or reserve credits, the amount and forms of security supporting reinsurance arrangements described in subsection (d) of this Code section, and the circumstances in which credit will be reduced or eliminated. Such reduction shall be in the amount of funds held by or on behalf of the ceding insurer, including funds held in trust for the ceding insurer, under a reinsurance contract with such assuming insurer as security for the payment of obligations thereunder, if such security is held in the United States subject to withdrawal solely by, and under the exclusive control of, the ceding insurer; or, in the case of a trust, held in a qualified United States financial institution, as defined in paragraph (2) of subsection (c) of this Code section. This security may be in the form of:
+
+(1) Cash;
+
+(2) Securities listed by the Securities Valuation Office of the National Association of Insurance Commissioners, including those deemed exempt from filing as defined by the Purposes and Procedures Manual of the Securities Validation Office, and qualifying as admitted assets;
+
+(3) Clean, irrevocable, unconditional letters of credit, issued or confirmed by a qualified United States financial institution, as defined in paragraph (1) of subsection (c) of this Code section, no later than December 31 of the year for which filing is being made, and in the possession of, or in the trust for, the ceding insurer on or before the filing date of its annual statement. Letters of credit meeting applicable standards of issuer acceptability as of the dates of their issuance or confirmation shall, notwithstanding the issuing or confirming institution’s subsequent failure to meet applicable standards of issuer acceptability, continue to be acceptable as security until their expiration, extension, renewal, modification, or amendment, whichever first occurs; or
+
+(4) Any other form of security acceptable to the Commissioner.
+
+(c)
+
+(1) For purposes of paragraph (3) of subsection (b) of this Code section, the term “qualified United States financial institution” means an institution that:
+
+(A) Is organized or, in the case of a United States office of a foreign banking organization, licensed under the laws of the United States or any state thereof;
+
+(B) Is regulated, supervised, and examined by the United States federal or state authorities having regulatory authority over banks and trust companies; and
+
+(C) Has been determined by either the Commissioner or the Securities Valuation Office of the National Association of Insurance Commissioners to meet such standards of financial condition and standing as are considered necessary and appropriate to regulate the quality of financial institutions whose letters of credit will be acceptable to the Commissioner.
+
+(2) The term “qualified United States financial institution” means, for the purposes of those provisions of this Code section specifying those institutions that are eligible to act as a fiduciary of a trust, an institution that:
+
+(A) Is organized or, in the case of a United States branch or agency office of a foreign banking organization, licensed under the laws of the United States or any state thereof and has been granted authority to operate with fiduciary powers; and
+
+(B) Is regulated, supervised, and examined by federal or state authorities having regulatory authority over banks and trust companies.
+
+(d)
+
+(1) The Commissioner may adopt rules and regulations implementing the provisions of this Code section.
+
+(2)
+
+(A) The Commissioner is further authorized to adopt rules and regulations applicable to reinsurance arrangements described in subparagraph (B) of this paragraph.
+
+(B) Any regulation adopted pursuant to this paragraph may apply only to reinsurance relating to:
+
+(i) Life insurance policies with guaranteed nonlevel gross premiums or guaranteed nonlevel benefits;
+
+(ii) Universal life insurance policies with provisions resulting in the ability of a policyholder to keep a policy in force over a secondary guarantee period;
+
+(iii) Variable annuities with guaranteed death or living benefits;
+
+(iv) Long-term care insurance policies; or
+
+(v) Such other life and health insurance and annuity products for which the NAIC adopts model regulatory requirements with respect to credit for reinsurance.
+
+(C) A regulation adopted pursuant to division (i) or (ii) of subparagraph (B) of this paragraph may apply to any treaty containing policies issued on or after January 1, 2015, or policies issued prior to January 1, 2015, if risk pertaining to policies issued prior to January 1, 2015, is ceded in connection with the treaty, in whole or in part, on or after January 1, 2015.
+
+(3) A regulation adopted pursuant to this subsection may require the ceding insurer, in calculating the amounts or forms of security required to be held under regulations promulgated under this subsection, to use the valuation manual adopted by the NAIC under Section 11B(1) of the NAIC Standard Valuation Law, including all amendments adopted by the NAIC and in effect on the date on which the calculation is made, to the extent applicable.
+
+(4) A regulation adopted pursuant to this subsection shall not apply to cessions to an assuming insurer that:
+
+(A) Meets the conditions set forth in paragraph (6) of subsection (a) of this Code section;
+
+(B) Is certified in this state or, if this state has not adopted provisions substantially equivalent to Section 2E of the National Association of Insurance Commissioners Credit for Reinsurance Model Law (#785), certified in a minimum of five other states; or
+
+(C) Maintains at least $250 million in capital and surplus when determined in accordance with the NAIC Accounting Practices and Procedures Manual, including all amendments thereto adopted by the NAIC, excluding the impact of any permitted or prescribed practices, and is:
+
+(i) Licensed in at least 26 states; or
+
+(ii) Licensed in at least ten states and licensed or accredited in at least 35 states.
+
+(5) The authority to adopt regulations pursuant to this subsection shall not limit the Commissioner’s general authority to adopt regulations pursuant to paragraph (1) of this subsection.
+
+*History:* Code 1933, § 56-413, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1980, p. 1108, § 1; Ga. L. 1990, p. 1275, § 4; Ga. L. 1991, p. 1424, § 3; Ga. L. 1995, p. 1165, § 7; Ga. L. 1996, p. 705, § 2; Ga. L. 2012, p. 1117, § 5/SB 385; Ga. L. 2020, p. 141, § 1/SB 188; Ga. L. 2021, p. 922, § 33/HB 497.
+
+<!-- section us-ga/statutes/33/33-7-15 -->
+<a name="33-7-15"></a>
+
+## O.C.G.A. § 33-7-15. Cooperation by insured with insurer in defense of action or threatened action under policy.
+
+<sub>[us-ga/statutes/33/33-7-15](#33-7-15)</sub>
+
+(a) No motor vehicle liability insurance policy covering a motor vehicle principally garaged or principally used in this state shall be issued, delivered or issued for delivery, or renewed in this state unless such policy contains provisions or has an endorsement thereto which specifically requires the insured to send his insurer, as soon as practicable after the receipt thereof, a copy of every summons or other process relating to the coverage under the policy and to cooperate otherwise with the insurer in connection with the defense of any action or threatened action covered under the policy.
+
+(b) Noncompliance by the insured with this required provision or endorsement shall constitute a breach of the insurance contract which, if prejudicial to the insurer, shall relieve the insurer of its obligation to defend its insureds under the policy and of any liability to pay any judgment or other sum on behalf of its insureds.
+
+(b.1) In the event the insurer denies coverage and it is determined by declaratory judgment or other civil process that there is in fact coverage, the insurer shall be liable to the insured for legal cost and attorney’s fees as may be awarded by the court.
+
+(c) Subsections (a) and (b) of this Code section shall not operate to deny coverage for failure to send a copy of a summons or other process relating to policy coverage if such documents are sent by a third party to the insurer or to the insurer’s agent by certified mail or statutory overnight delivery within ten days of the filing of such documents with the clerk of the court. If the name of the insurer or the insurer’s agent is unknown, the third party shall have a period of 30 days from the date the insurer or agent becomes known in which to send these required documents. Such documents must be sent to the insurer or agent at least 30 days prior to the entry of any judgment against the insured.
+
+*History:* Code 1933, § 56-414, enacted by Ga. L. 1982, p. 1624, § 1; Code 1981, § 33-7-15 , enacted by Ga. L. 1982, p. 1624, § 3; Ga. L. 1983, p. 3, § 24; Ga. L. 1984, p. 22, § 33; Ga. L. 2000, p. 1589, § 3.

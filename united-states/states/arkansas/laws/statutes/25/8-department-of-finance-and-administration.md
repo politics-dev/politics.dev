@@ -1,0 +1,231 @@
+---
+code: us-ar/statutes/25
+place: us-ar
+title: "Title 25. State Government"
+chapter: "Chapter 8. Department of Finance and Administration"
+sections: 10
+words: 2083
+as_of: "Release 78, November 2020"
+source: "https://www.arkleg.state.ar.us/"
+---
+
+# Chapter 8. Department of Finance and Administration
+
+[United States](../../../../../README.md) › [Arkansas](../../../README.md) › [Arkansas Code of 1987](../README.md) › [Title 25. State Government](README.md) › **Chapter 8. Department of Finance and Administration**
+
+10 sections, word for word from the Arkansas Code Revision Commission, by way of Public.Resource.Org and UniCourt. Release 78, November 2020.
+
+- [Ark. Code § 25-8-101. Secretary — Organization — Personnel — Definition.](#25-8-101)
+- [Ark. Code § 25-8-102. Authority of secretary generally.](#25-8-102)
+- [Ark. Code § 25-8-103. \[Repealed.\]](#25-8-103)
+- [Ark. Code § 25-8-104. Director of Division of Budgets and Accounting.](#25-8-104)
+- [Ark. Code § 25-8-105. Federal aid programs.](#25-8-105)
+- [Ark. Code § 25-8-106. Marketing and redistribution of state personal property.](#25-8-106)
+- [Ark. Code § 25-8-107. Office of Child Support Enforcement.](#25-8-107)
+- [Ark. Code § 25-8-108. Contract labor.](#25-8-108)
+- [Ark. Code § 25-8-109. Loans to marketing and redistribution.](#25-8-109)
+- [Ark. Code § 25-8-110. Duties of Department of Transformation and Shared Services and Department of Finance and Administration.](#25-8-110)
+
+<!-- section us-ar/statutes/25/25-8-101 -->
+<a name="25-8-101"></a>
+
+## Ark. Code § 25-8-101. Secretary — Organization — Personnel — Definition.
+
+<sub>[us-ar/statutes/25/25-8-101](#25-8-101)</sub>
+
+(a)
+
+(1) The Department of Finance and Administration shall consist of the divisions which existed as of July 1, 1971, within the State Administration Department and the Department of Revenues and any other divisions which may be created by law and placed under the Department of Finance and Administration, subject to the transfer of a division or department of the Department of Finance and Administration as a state entity under this act.
+
+(2) There is created a Racing Division and an Alcoholic Beverage Control Division within the Department of Finance and Administration.
+
+(b) The Secretary of the Department of Finance and Administration, with the advice and consent of the Governor, shall appoint the heads of the respective divisions. The secretary may appoint an Administrative Assistant for Revenue to serve as the secretary's agent. All other personnel of the Department of Finance and Administration shall be employed by and serve at the pleasure of the secretary, provided that nothing in this section shall be so construed as to reduce any right which an employee of the Department of Finance and Administration shall have under any civil service or merit system.
+
+(c) Each division of the Department of Finance and Administration shall be under the direction, control, and supervision of the secretary. The secretary may delegate his or her functions, powers, and duties to the various divisions of the Department of Finance and Administration as he or she shall deem desirable and necessary for the effective and efficient operation of the Department of Finance and Administration.
+
+(d) For the purposes of the tax, driver's license, and motor vehicle registration and licensing laws, the term “secretary” shall mean the Secretary of the Department of Finance and Administration, the Administrative Assistant for Revenue, or his or her authorized agent. The Administrative Assistant for Revenue shall act as the secretary's agent and take any and all actions necessary to administer the laws.
+
+*History:* Acts 1971, No. 38, § 5; A.S.A. 1947, § 5-905; Acts 1993, No. 332, §§ 1, 2; 2019, No. 910, § 3564.
+
+<!-- section us-ar/statutes/25/25-8-102 -->
+<a name="25-8-102"></a>
+
+## Ark. Code § 25-8-102. Authority of secretary generally.
+
+<sub>[us-ar/statutes/25/25-8-102](#25-8-102)</sub>
+
+(a) The Secretary of the Department of Finance and Administration, with the approval of the Governor, may adopt reasonable rules and procedures, not inconsistent with the law, which he or she deems desirable for the effective administration of the Department of Finance and Administration and any of its divisions.
+
+(b) The secretary shall have authority to install any recordkeeping and other procedures in his or her office and in other offices and departments of the state which he or she shall deem necessary or advisable to carry out his or her functions and duties. However, nothing in this section shall be construed to grant the secretary any authority to establish recordkeeping or other procedures, or rules with respect to the elected constitutional officers of the state, the General Assembly and its committees, or other agencies who are exempt from all or a part of the procedures set forth in the Arkansas Procurement Law, § 19-11-201 et seq., and the General Accounting and Budgetary Procedures Law, § 19-4-101 et seq.
+
+(c) The secretary may from time to time establish within the department any sections or other administrative units which he or she may deem desirable for the effective operation of the department and any division thereof, provided that the duties and functions of the sections or administrative units are within the purpose authorized by law.
+
+(d) The secretary may appoint a designee to appear on behalf of the secretary at meetings of any board or commission of which the secretary is a member in his or her capacity as Secretary of the Department of Finance and Administration or Chief Fiscal Officer of the State. The designee may vote on behalf of the secretary.
+
+*History:* Acts 1967, No. 468, § 8; A.S.A. 1947, § 5-808; Acts 2001, No. 243, § 1; 2019, No. 315, § 2912; 2019, No. 910, § 3565.
+
+<!-- section us-ar/statutes/25/25-8-103 -->
+<a name="25-8-103"></a>
+
+## Ark. Code § 25-8-103. [Repealed.]
+
+<sub>[us-ar/statutes/25/25-8-103](#25-8-103)</sub>
+
+[No text in source]
+
+<!-- section us-ar/statutes/25/25-8-104 -->
+<a name="25-8-104"></a>
+
+## Ark. Code § 25-8-104. Director of Division of Budgets and Accounting.
+
+<sub>[us-ar/statutes/25/25-8-104](#25-8-104)</sub>
+
+The Director of the Division of Budgets and Accounting shall be the Deputy Director of the Department of Finance and Administration. He or she shall have all functions, powers, and duties granted under § 19-1-203 and all other laws pertaining to his or her office and any other functions, powers, and duties which are assigned and delegated to him or her by the Secretary of the Department of Finance and Administration.
+
+*History:* Acts 1967, No. 468, § 4; A.S.A. 1947, § 5-804; Acts 2019, No. 910, § 3566.
+
+<!-- section us-ar/statutes/25/25-8-105 -->
+<a name="25-8-105"></a>
+
+## Ark. Code § 25-8-105. Federal aid programs.
+
+<sub>[us-ar/statutes/25/25-8-105](#25-8-105)</sub>
+
+(a) The Department of Finance and Administration shall have and establish the functions, duties, powers, and responsibilities for the coordination of all federal aid programs within the state and shall provide assistance to any department seeking federal aid.
+
+(b) All applications for federal grants submitted by state agencies shall be processed through the department. However, the Secretary of the Department of Finance and Administration shall have the discretion to authorize state agencies to file copies of grant applications with the department as a substitute for the processing requirement.
+
+*History:* Acts 1971, No. 38, § 5; 1973, No. 710, § 2; A.S.A. 1947, § 5-905; Acts 2019, No. 910, § 3567.
+
+<!-- section us-ar/statutes/25/25-8-106 -->
+<a name="25-8-106"></a>
+
+## Ark. Code § 25-8-106. Marketing and redistribution of state personal property.
+
+<sub>[us-ar/statutes/25/25-8-106](#25-8-106)</sub>
+
+(a)
+
+(1) This section applies only with respect to personal property.
+
+(2) This section does not apply to or affect the:
+
+(A) Disposition of surplus real property of the state; or
+
+(B) Sale of plants, animals, or commodities of plants or animals by a public institution of higher education if the proceeds from the sale are used solely for agricultural research, extension, or teaching programs, including without limitation 4-H programs and Future Farmers of America programs.
+
+(b)
+
+(1) There is created within the Office of State Procurement a Marketing and Redistribution Section for the purpose of promoting and ensuring effective utilization of surplus state property.
+
+(2)
+
+(A) All state agencies, boards, commissions, departments, and colleges and universities are required and county, municipal, or other tax-supported institutions are authorized to utilize the services of the Marketing and Redistribution Section, unless specifically exempted in writing by the State Procurement Director.
+
+(B)
+
+(i) Nothing in this section shall be construed to make it mandatory that county, municipal, or other local government units utilize the services of the Marketing and Redistribution Section.
+
+(ii) Nothing in this section shall be construed to make it mandatory that any agency, department, division, office, board, commission, or institution of this state, including state-supported institutions of higher education, utilize the services of the Marketing and Redistribution Section in the sale of surplus computer equipment and electronics to state agency employees for a price not less than ten percent (10%) above depreciated value.
+
+(3) The Department of Transformation and Shared Services shall maintain adequate and accurate records of the costs for operating the Marketing and Redistribution Section and is authorized to establish fair and reasonable charges for the services of the section. The charges for services shall be deposited in the State Treasury as nonrevenue receipts, there to be credited to the Property Sales Holding Fund for the operation, maintenance, and improvement of the Marketing and Redistribution Section.
+
+(c) The office may maintain an inventory of furniture, equipment, and other items which shall be made available to state agencies on rental agreements based upon fair and reasonable rental values.
+
+(d) The department is authorized to establish a fair and reasonable fee schedule for redistributing property between state agencies upon their request.
+
+(e) Proceeds from the sale, transfer, or rental of property by the director shall be accounted for as follows:
+
+(1) The purchasers, transferees, and lessees of property available for such purposes as are authorized by this section shall transmit to the office the agreed sale price, service charge, or rental fee;
+
+(2) The office shall deposit the full amount of proceeds received, as set out above, in the State Treasury in the manner as provided by law; and
+
+(3)
+
+(A) Proceeds from the sale or transfer of property deposited in the State Treasury shall be classified as nonrevenue receipts and credited to the Property Sales Holding Fund herein created on the books of the Treasurer of State as a trust fund.
+
+(B) Funds deposited in the Property Sales Holding Fund may be expended only by the selling or transferring agency under procedures established by the Chief Fiscal Officer of the State and appropriations provided by the General Assembly.
+
+(C) However, funds deposited in the Property Sales Holding Fund from the sale of property purchased from agency cash funds may be refunded to the agency cash fund from which the original expenditure was made by the issuance of a warrant under procedures established by the Chief Fiscal Officer of the State and the Auditor of State to be payable from appropriations provided by the General Assembly for disposition of the proceeds.
+
+(f) The Secretary of the Department of Transformation and Shared Services is authorized to promulgate reasonable rules, not inconsistent with law, for compliance with the provisions of this section, the Arkansas Procurement Law, § 19-11-201 et seq., the General Accounting and Budgetary Procedures Law, § 19-4-101 et seq., and the sale of surplus commodities to not-for-profit organizations under § 22-1-101.
+
+*History:* Acts 1968 (1st Ex. Sess.), No. 44, §§ 1-7; 1972 (1st Ex. Sess.), No. 50, § 1; 1973, No. 806, §§ 4, 5; 1973, No. 876, § 30; 1977, No. 436, § 1; A.S.A. 1947, §§ 5-812 — 5-818; Acts 2001, No. 589, § 1; 2001, No. 1410, § 13; 2013, No. 1020, § 3; 2015, No. 686, § 1; 2017, No. 307, § 1; 2019, No. 910, §§ 3568-3570.
+
+<!-- section us-ar/statutes/25/25-8-107 -->
+<a name="25-8-107"></a>
+
+## Ark. Code § 25-8-107. Office of Child Support Enforcement.
+
+<sub>[us-ar/statutes/25/25-8-107](#25-8-107)</sub>
+
+(a) The Child Support Enforcement Unit of the Division of Economic and Medical Services of the Department of Human Services is hereby transferred by a type 2 transfer pursuant to § 25-2-105 to the Revenue Division of the Department of Finance and Administration and shall be known as the “Office of Child Support Enforcement”.
+
+(b) All powers, duties, functions, records, property, and funds administered or provided by other support divisions within the Department of Human Services shall be transferred to the Office of Child Support Enforcement of the Revenue Division of the Department of Finance and Administration on July 1, 1993.
+
+(c) The Department of Human Services and the Division of Information Systems shall grant access to and provide information determined by the Office of Child Support Enforcement to be necessary to successfully accomplish its mission.
+
+*History:* Acts 1993, No. 957, §§ 4, 7, 8; 2019, No. 910, § 6302.
+
+<!-- section us-ar/statutes/25/25-8-108 -->
+<a name="25-8-108"></a>
+
+## Ark. Code § 25-8-108. Contract labor.
+
+<sub>[us-ar/statutes/25/25-8-108](#25-8-108)</sub>
+
+The Secretary of the Department of Finance and Administration may authorize use of contract labor in the Revenue Division from January until July of a given year without regard to any limitation of duration or hours.
+
+*History:* Acts 1993, No. 931, § 28; 1995, No. 226, § 26; 2019, No. 910, § 3571.
+
+<!-- section us-ar/statutes/25/25-8-109 -->
+<a name="25-8-109"></a>
+
+## Ark. Code § 25-8-109. Loans to marketing and redistribution.
+
+<sub>[us-ar/statutes/25/25-8-109](#25-8-109)</sub>
+
+In the event the moneys available in the Property Sales Holding Fund are not adequate during any month of each year of the fiscal biennium to meet the payroll commitments of the Marketing and Redistribution Section for the regular salaries and personal services matching appropriation, the Chief Fiscal Officer of the State is hereby authorized to make loans, from time to time as needed, from the Budget Stabilization Trust Fund to the Property Sales Holding Fund to provide the moneys required to meet the payroll and personal services matching appropriation requirements for any such month. Provided that, if at the end of each fiscal year the Property Sales Holding Fund did not receive sufficient income to repay the entire amount of any such moneys borrowed from the Budget Stabilization Trust Fund for the purposes as authorized herein, the Chief Fiscal Officer of the State is hereby authorized to transfer from the State Central Services Fund such amount as is necessary to reimburse the Budget Stabilization Trust Fund in behalf of loans made to the Property Sales Holding Fund to reimburse the Budget Stabilization Trust Fund for the amount of any such loan remaining unpaid at the end of each fiscal year.
+
+*History:* Acts 1999, No. 1428, § 24; 2019, No. 910, § 3572.
+
+<!-- section us-ar/statutes/25/25-8-110 -->
+<a name="25-8-110"></a>
+
+## Ark. Code § 25-8-110. Duties of Department of Transformation and Shared Services and Department of Finance and Administration.
+
+<sub>[us-ar/statutes/25/25-8-110](#25-8-110)</sub>
+
+(a) The Department of Transformation and Shared Services shall:
+
+(1) Develop retention schedules for control, preservation, protection, and disposition of the electronic records of state agencies under § 25-18-601 et seq.;
+
+(2) Direct the development of policies and procedures that state agencies shall follow in developing information technology plans and technology-related budgets and technology project justification;
+
+(3) Review procurements to ensure conformity with information policies and standards and state-level plans and implementation strategies;
+
+(4) Advise state agencies on information technology contracts and agreements; and
+
+(5) Develop and promulgate rules and guidelines governing the retention and management of public records commonly found in most state agencies under § 25-18-601 et seq.
+
+(b)
+
+(1) With assistance from the Division of Workforce Services, the Department of Finance and Administration shall establish and maintain a web page to:
+
+(A) Provide a menu of links to employer-related state web applications for required reporting, tax payments, and other data submissions;
+
+(B) Allow an employer to select a link based upon a desired type of function or application and be redirected to the appropriate agency web application; and
+
+(C) Provide information about tax submissions, employment reports, and child support submissions on the respective agency sites, including without limitation due dates, payment options, and agency contact information.
+
+(2) The initial scope of the web page shall include links to:
+
+(A) Online taxpayer services administered by the Department of Finance and Administration through the Arkansas Taxpayer Access Point web page;
+
+(B) Unemployment and new hire submissions administered by the division; and
+
+(C) Information concerning employer reporting and payment functions provided by the Office of Child Support Enforcement.
+
+(3) The web page shall be designed with sufficient flexibility to allow additional links to other state agencies to be added as appropriate.
+
+*History:* Acts 2007, No. 751, § 22; 2013, No. 1458, § 2; 2019, No. 910, § 3573.

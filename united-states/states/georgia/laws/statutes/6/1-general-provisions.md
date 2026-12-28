@@ -1,0 +1,133 @@
+---
+code: us-ga/statutes/6
+place: us-ga
+title: "Title 6. Aviation"
+chapter: "Chapter 1. General Provisions"
+sections: 4
+words: 1792
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 6. Aviation](README.md) › **Chapter 1. General Provisions**
+
+4 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 6-1-1. Powers and duties of Department of Transportation — Aviation and aviation facilities generally.](#6-1-1)
+- [O.C.G.A. § 6-1-2. Powers and duties of Department of Transportation — Establishment of air markers.](#6-1-2)
+- [O.C.G.A. § 6-1-3. Installation of safety markers on utility lines to provide for adequate visual warning in use of private airstrips; definitions; powers and duties of department.](#6-1-3)
+- [O.C.G.A. § 6-1-4. Unmanned aircraft system defined; preemption for unmanned aircraft systems; operations.](#6-1-4)
+
+<!-- section us-ga/statutes/6/6-1-1 -->
+<a name="6-1-1"></a>
+
+## O.C.G.A. § 6-1-1. Powers and duties of Department of Transportation — Aviation and aviation facilities generally.
+
+<sub>[us-ga/statutes/6/6-1-1](#6-1-1)</sub>
+
+The Department of Transportation shall have the following powers and duties:
+
+(1) To plan for and establish a long-term policy in regard to the establishment, development, and maintenance of aviation and aviation facilities in the state;
+
+(2) To promote and encourage the use of aviation facilities of the state for air commerce in the state and between the state, other states, and foreign countries;
+
+(3) To cooperate, counsel, and advise with the State Transportation Board in regard to the planning, construction, development, and maintenance of airports, landing fields, and air navigation facilities in the state;
+
+(4) To cooperate, counsel, and advise with municipalities and other political subdivisions of the state and with other departments, boards, bureaus, commissions, agencies, or establishments, whether federal, state, or local, or public or private, for the purpose of promoting and obtaining coordination in the planning for and in the establishment of development, maintenance, and protection of a system of air routes, airports, landing fields, and other aviation facilities in the state.
+
+*History:* Ga. L. 1949, p. 249, § 14; Ga. L. 1959, p. 262, § 15; Ga. L. 1962, p. 694, § 7; Ga. L. 1972, p. 1015, § 2005.
+
+<!-- section us-ga/statutes/6/6-1-2 -->
+<a name="6-1-2"></a>
+
+## O.C.G.A. § 6-1-2. Powers and duties of Department of Transportation — Establishment of air markers.
+
+<sub>[us-ga/statutes/6/6-1-2](#6-1-2)</sub>
+
+(a) The Department of Transportation is authorized to establish air markers at appropriate locations throughout the state to facilitate air navigation within the state. Said markers shall consist of painting on appropriately located roofs of buildings the names of towns or cities within which such buildings are located, such names to be painted in sufficient size to be legible under good visibility conditions from a height of at least 3,000 feet.
+
+(b) The department is authorized to obtain roof releases from the owners of buildings upon which air markers are to be painted, or otherwise to obtain permission from such owners to use such roofs for such purposes, and to pay the owners reasonable and nominal rentals therefor, if payment is necessary in order to obtain the appropriate permission for the use of such roofs for such purposes.
+
+*History:* Ga. L. 1965, p. 105, §§ 1, 2; Ga. L. 1972, p. 1015, § 2005.
+
+<!-- section us-ga/statutes/6/6-1-3 -->
+<a name="6-1-3"></a>
+
+## O.C.G.A. § 6-1-3. Installation of safety markers on utility lines to provide for adequate visual warning in use of private airstrips; definitions; powers and duties of department.
+
+<sub>[us-ga/statutes/6/6-1-3](#6-1-3)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Appurtenant utility line” means an above ground electrical power line or nonelectrical cable or wire that penetrates a 20:1 approach slope as measured from the runway threshold at either end of the private airstrip.
+
+(2) “Installation fee schedule” means a listing of fees necessary to purchase and install safety markers as determined by the department.
+
+(3) “Private airstrip” means a privately owned landing strip for airplanes, gliders, or helicopters for personal or private use that is not open to the general public and not subject to the provisions of Code Section 32-9-8.
+
+(4) “Safety marker” means a highly visible object or device affixed to an appurtenant utility line which alerts operators of aircraft to the existence of the appurtenant utility line.
+
+(b) Any owner of a private airstrip may make a written notice, either by certified mail or statutory overnight delivery, return receipt requested, to an owner of an appurtenant utility line requesting the installation of safety markers. Such notice shall be accompanied by a check or money order in the amount of $100.00 made payable to the owner of the appurtenant utility line for the work to be performed by the owner of the appurtenant utility line under paragraphs (1) and (2) of this subsection. Within 90 days of the owner of an appurtenant utility line’s receipt of such written notice, the owner of the appurtenant utility line shall:
+
+(1) Determine the appropriate type, number, and location of safety markers to be installed on the appurtenant utility line which will provide adequate visual warning to the flying public of the close proximity of the appurtenant utility lines to the private airstrip;
+
+(2) Determine the installation fee costs for the installation of such safety markers based on the installation fee schedule developed by the department; and
+
+(3) Provide notice to the owner of the private airstrip as to the type, number, location, and installation fee of the requisite safety markers.
+
+The owner of the appurtenant utility line shall file a request for review pursuant to subsection (e) of this Code section if such owner is unable to comply or anticipates being unable to comply with this subsection for any reason, including but not limited to the time provided for responding to the owner of the private airstrip, the time provided for installation, or the fees set in the installation fee schedule.
+
+(c) The owner of the private airstrip shall have 90 days from the receipt of notice under paragraph (3) of subsection (b) of this Code section to:
+
+(1) Remit to the owner of the appurtenant utility line the full amount of the installation fee;
+
+(2) File a request for review pursuant to subsection (e) of this Code section; or
+
+(3) Provide written notice to the owner of the appurtenant utility line of his or her decision not to pursue the installation of the safety markers. If the owner of the private airstrip provides such written notice or does not take any action under paragraph (1) or (2) of this subsection, the owner of the appurtenant utility line shall have no further obligation under this Code section; provided, however, that this paragraph shall not be construed to prohibit the owner of the private airstrip from sending written notice pursuant to subsection (b) of this Code section to the same owner of an appurtenant utility line in any subsequent calendar year so long as the owner of the private airstrip does not exceed one written notice to the same owner of an appurtenant utility line in any calendar year.
+
+(d) If the owner of the private airstrip pays the full amount of the installation fee under paragraph (1) of subsection (c) of this Code section, the owner of the appurtenant utility line shall have 90 days from receipt of payment to purchase the safety markers and complete the installation. The owner of the appurtenant utility line shall file a request for review pursuant to subsection (e) of this Code section and may be granted up to two extensions of time not to exceed 90 days total upon a showing that the need for an extension is the result of force majeure, grid reliability, work scheduling conflicts, or the lack of market supply of the requisite safety markers and other necessary equipment.
+
+(e) If any owner of an appurtenant utility line fails to comply with any provision of this Code section or any owner of an appurtenant utility line anticipates an inability to comply with any provision of this Code section, then an order enforcing this Code section or granting an exception may be sought from the department. Either party may file with the department a written request for review of the matter. Any such request for review shall be accompanied by a filing fee of $50.00 and shall include any documents or forms required by the department. A copy of such request for review shall be served upon the other party by certified mail or statutory overnight delivery, return receipt requested. The department shall within 30 days after the filing of such request investigate the matter and issue an order either requiring the owner of the appurtenant utility line to take such action as is necessary for purposes of compliance with this Code section or grant an exception to the owner of the appurtenant utility line as to time for compliance or a deviation from the installation fee schedule of the department. Copies of any such order of the department shall be served upon all parties by certified mail or statutory overnight delivery, return receipt requested. The department shall keep detailed records of its costs of investigation and review for purposes of this subsection, and such records shall be subject to public inspection as provided by Article 4 of Chapter 18 of Title 50.
+
+(f) If any owner of an appurtenant utility line fails to comply with any order of the department under subsection (e) of this Code section within 15 days after receipt of such order, then after notice and opportunity for a hearing, such owner of an appurtenant utility line shall be subject to a civil penalty in the amount of $1,000.00 per day beginning 15 days after the date of receipt of the order of the department until the owner of the appurtenant utility line has complied with the order of the department; provided, however, that the department may grant an extension of time for compliance without penalty upon a showing that the owner of the appurtenant utility line’s failure to timely comply was due to force majeure. Any fine under this subsection shall be tolled for the period from the filing of a petition for a judicial review and shall be subject to judicial review in such manner as is provided by law for judicial review of contested cases under Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” until the rendering of a final decision.
+
+(g) The department shall promulgate such rules and regulations as are necessary to implement the provisions of this Code section, including, but not limited to, the promulgation of rules and regulations to establish installation fee schedules based on utility best practices.
+
+(h) An owner of a private airstrip shall have immunity from any civil liability that would otherwise be incurred or imposed as a result of taking or failing to take any action pursuant to this Code section. This Code section shall not be construed as imposing any additional duty on an owner of a private airstrip which is not already otherwise imposed by law.
+
+*History:* Code 1981, § 32-9-8.1 , enacted by Ga. L. 2014, p. 825, § 1/HB 494; Code 1981, § 6-1-3 , as redesignated by Ga. L. 2016, p. 864, § 32/HB 737.
+
+<!-- section us-ga/statutes/6/6-1-4 -->
+<a name="6-1-4"></a>
+
+## O.C.G.A. § 6-1-4. Unmanned aircraft system defined; preemption for unmanned aircraft systems; operations.
+
+<sub>[us-ga/statutes/6/6-1-4](#6-1-4)</sub>
+
+(a)
+
+(1) As used in this Code section, the term “unmanned aircraft system” means a powered, aerial vehicle that:
+
+(A) Does not carry a human operator and is operated without the possibility of direct human intervention from within or on the aircraft;
+
+(B) Uses aerodynamic forces to provide vehicle lift;
+
+(C) Can fly autonomously or be piloted remotely; and
+
+(D) Can be expendable or recoverable.
+
+(2) Such term shall not include a satellite.
+
+(b) Any ordinance, resolution, regulation, or policy of any county, municipality, or other political subdivision of this state regulating the testing or operation of unmanned aircraft systems shall be deemed preempted and shall be null, void, and of no force and effect; provided, however, that a county, municipality, or other political subdivision of this state may:
+
+(1) Enforce any ordinance that was adopted on or before April 1, 2017;
+
+(2) Adopt an ordinance that enforces Federal Aviation Administration restrictions; or
+
+(3) Adopt an ordinance that provides for or prohibits the launch or intentional landing of an unmanned aircraft system from or on its public property except with respect to the operation of an unmanned aircraft system for commercial purposes.
+
+(c) The state, through agency or departmental rules and regulations, may provide for or prohibit the launch or intentional landing of an unmanned aircraft system from or on its public property.
+
+*History:* Code 1981, § 6-1-4 , enacted by Ga. L. 2017, p. 758, § 1/HB 481.

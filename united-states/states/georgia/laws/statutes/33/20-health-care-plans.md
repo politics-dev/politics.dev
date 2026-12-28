@@ -1,0 +1,555 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 20. Health Care Plans"
+sections: 34
+words: 5614
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 20. Health Care Plans
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 20. Health Care Plans**
+
+34 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-20-1. Short title.](#33-20-1)
+- [O.C.G.A. § 33-20-2. Purpose and construction of chapter.](#33-20-2)
+- [O.C.G.A. § 33-20-3. Definitions.](#33-20-3)
+- [O.C.G.A. § 33-20-4. Authorization of formation of health care corporations generally.](#33-20-4)
+- [O.C.G.A. § 33-20-5. Procedure for formation of health care corporations; regulation and supervision of corporations by Commissioner generally.](#33-20-5)
+- [O.C.G.A. § 33-20-6. \[Reserved\] Board of directors; merger or consolidation of medical service corporations and hospital service corporations; powers of health care corporations generally.](#33-20-6)
+- [O.C.G.A. § 33-20-7. Bond of treasurer; deposit of funds collected from subscribers.](#33-20-7)
+- [O.C.G.A. § 33-20-8. Requirements for certificate of authority; application.](#33-20-8)
+- [O.C.G.A. § 33-20-9. Certificate of authority issuance.](#33-20-9)
+- [O.C.G.A. § 33-20-10. Expiration, renewal, and amendment of certificate of authority.](#33-20-10)
+- [O.C.G.A. § 33-20-11. Refusal, revocation, or suspension of certificate of authority generally.](#33-20-11)
+- [O.C.G.A. § 33-20-12. Mandatory refusal, revocation, or suspension.](#33-20-12)
+- [O.C.G.A. § 33-20-13. Management of corporations; general powers; requirements as to reserves, minimum subscriber’s surpluses, and charges.](#33-20-13)
+- [O.C.G.A. § 33-20-14. Acceptance of applications.](#33-20-14)
+- [O.C.G.A. § 33-20-15. Issuance and contents of membership certificates.](#33-20-15)
+- [O.C.G.A. § 33-20-16. Right to become participating physician or approved health care provider.](#33-20-16)
+- [O.C.G.A. § 33-20-17. Powers of corporations to contract for provision of health care services; receipt of payments.](#33-20-17)
+- [O.C.G.A. § 33-20-18. Sale of contracts providing for payment of specified charges made by participating physicians; right of subscribers to select physicians; liability of corporations for negligence of physicians.](#33-20-18)
+- [O.C.G.A. § 33-20-19. Regulation and supervision of corporations by Commissioner generally; payment of fees and taxes by corporations generally.](#33-20-19)
+- [O.C.G.A. § 33-20-20. Submission to Commissioner of operating plan, schedule of rates, and amount of service; approval by Commissioner.](#33-20-20)
+- [O.C.G.A. § 33-20-21. Approval of Commissioner of rates to be paid to providers of services.](#33-20-21)
+- [O.C.G.A. § 33-20-22. Investment of funds of corporations.](#33-20-22)
+- [O.C.G.A. § 33-20-23. Maintenance of books and records showing funds collected and disbursed; examination of books and records by Commissioner.](#33-20-23)
+- [O.C.G.A. § 33-20-24. Filing of reports with Commissioner.](#33-20-24)
+- [O.C.G.A. § 33-20-25. Liability for expenses of Commissioner’s supervisory and other activities.](#33-20-25)
+- [O.C.G.A. § 33-20-26. Powers of Commissioner as to protection of subscribers and public health and welfare.](#33-20-26)
+- [O.C.G.A. § 33-20-27. Imposition by Commissioner of administrative fine for certain acts of officers, employees, agents, or representatives of corporations.](#33-20-27)
+- [O.C.G.A. § 33-20-28. Termination of organizers, agents, solicitors engaging in unfair or deceptive practices.](#33-20-28)
+- [O.C.G.A. § 33-20-29. Unlawful actions by unauthorized persons.](#33-20-29)
+- [O.C.G.A. § 33-20-30. Resolution of disputes.](#33-20-30)
+- [O.C.G.A. § 33-20-31. Applicability and construction of chapter.](#33-20-31)
+- [O.C.G.A. § 33-20-32. Application of other provisions of Code to health care corporations.](#33-20-32)
+- [O.C.G.A. § 33-20-33. Payment of distribution of reserved funds or surplus; requirements for initial public offering; fees, taxes, and assessments; applicability of other provisions of Title 33; regulation.](#33-20-33)
+- [O.C.G.A. § 33-20-34. Conversion of nonprofit health care corporation; requirements and procedures; rules and regulations.](#33-20-34)
+
+<!-- section us-ga/statutes/33/33-20-1 -->
+<a name="33-20-1"></a>
+
+## O.C.G.A. § 33-20-1. Short title.
+
+<sub>[us-ga/statutes/33/33-20-1](#33-20-1)</sub>
+
+This chapter shall be known and may be cited as the “Health Care Plan Act.”
+
+*History:* Code 1933, § 56-1700a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-2 -->
+<a name="33-20-2"></a>
+
+## O.C.G.A. § 33-20-2. Purpose and construction of chapter.
+
+<sub>[us-ga/statutes/33/33-20-2](#33-20-2)</sub>
+
+It is the purpose and intent of this chapter and the policy of this state to promote and finance quality health care services of demonstrated need, efficiently provided and properly utilized at a reasonable cost, in order to maintain the standing and promote the progress of comprehensive health care services in this state. This chapter shall be construed liberally to promote its humanitarian purposes.
+
+*History:* Code 1933, § 56-1700a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1991, p. 724, § 1.
+
+<!-- section us-ga/statutes/33/33-20-3 -->
+<a name="33-20-3"></a>
+
+## O.C.G.A. § 33-20-3. Definitions.
+
+<sub>[us-ga/statutes/33/33-20-3](#33-20-3)</sub>
+
+As used in this chapter, the term:
+
+(1) “Beneficiary” or “covered dependent” means a person designated in the subscription certificate or application therefor of a subscriber as entitled to health care service with respect to whom appropriate periodic payments are made, all subject to acceptance by the health care corporation.
+
+(2) “Health care corporation” means a corporation established in accordance with the provisions of this chapter to administer one or more health care plans.
+
+(3) “Health care plan” means a plan or arrangement under which health care services are or may be rendered to a subscriber or a covered dependent or other beneficiary at the expense of a health care corporation in consideration of periodic payments made by the subscriber or another in his or her behalf.
+
+(4) “Health care services” means the examination or treatment of persons for the prevention of illness or the correction or treatment of any physical or mental condition resulting from illness, injury, or other human physical problem and includes but is not limited to:
+
+(A) Hospital services which include the general and usual care, services, supplies, and equipment furnished by hospitals;
+
+(B) Medical services which include the general and usual services and care rendered and administered by doctors of medicine, doctors of dental surgery, and doctors of podiatry; and
+
+(C) Other health care services which include appliances and supplies; nursing care by a registered nurse or a licensed practical nurse; care furnished by such other licensed practitioners as may be expressly approved by the board of directors from time to time; institutional services including the general and usual care, services, supplies, and equipment furnished by health care institutions and agencies or entities other than hospitals; physiotherapy; ambulance services; drugs and medications; therapeutic services and equipment including oxygen and the rental of oxygen equipment; hospital beds; iron lungs; orthopedic services and appliances including wheelchairs, trusses, braces, crutches, and prosthetic devices including artificial limbs and eyes; and any other appliance, supply, or service related to health care.
+
+(5) “Income at risk” means the amount of income earned on an account in which a risk of underwriting loss due to adverse claims experience exists. In the case of any risk account as to which the rate is not established directly by the health care corporation, income at risk shall be the sum total of benefits paid and administrative costs incurred for such account for which the health care corporation has been or will be reimbursed.
+
+(6) “Participating facility” means a hospital, extended care facility, or other facility, institution, agency, or entity providing health care services which agrees in writing with a health care corporation to provide services specified in the subscription contracts issued by the corporation at such rates of compensation as shall be determined by the board of directors of the corporation and which agrees to abide by the bylaws, rules, and regulations of the corporation applicable to participating facilities. A participating facility must be licensed or approved as such by the appropriate agency of this state, some other state, or the federal government or shall meet such requirements as shall be established by the health care corporation if no regulatory license or approval is required.
+
+(7) “Participating physician” means a doctor of medicine licensed to practice medicine or surgery in this state under Chapter 34 of Title 43, a dental surgeon licensed to practice dental surgery in this state under Chapter 11 of Title 43, or a podiatrist licensed to practice podiatry in this state under Chapter 35 of Title 43 who agrees with a health care corporation to perform medical services under the conditions specified in the subscription contracts issued by the corporation.
+
+(8) “Person” means a natural person, a partnership, an association, a common-law trust, or a corporation.
+
+(9) “Provider” means any physician, hospital, or other person who is licensed or otherwise authorized in this state to furnish health care services.
+
+(10) “Subscriber” or “member” means a person to whom a subscriber’s certificate is issued by a health care corporation, which certificate sets forth the kinds and extent of the health care services which may be all or a part of the total health care services used by or provided to a subscriber for which the corporation is liable to make total or partial payment.
+
+(11) “Subscriber surplus” means the excess of the admitted assets of a health care corporation over its liabilities as reported in the annual statement filed with the Commissioner.
+
+(12) “Surviving corporation” means a health care corporation which is:
+
+(A) The surviving corporation in a merger which includes one or more health care corporations;
+
+(B) A health care corporation which has amended its articles of incorporation to become a corporation governed by Chapter 2 of Title 14, the “Georgia Business Corporation Code”; or
+
+(C) The subsidiary of a corporation described in subparagraph (A) or (B) of this paragraph.
+
+*History:* Code 1933, § 56-1702a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, §§ 1.1, 1.2; Ga. L. 1996, p. 6, § 33; Ga. L. 2019, p. 337, § 1-85/SB 132.
+
+<!-- section us-ga/statutes/33/33-20-4 -->
+<a name="33-20-4"></a>
+
+## O.C.G.A. § 33-20-4. Authorization of formation of health care corporations generally.
+
+<sub>[us-ga/statutes/33/33-20-4](#33-20-4)</sub>
+
+Health care corporations may be incorporated for the purpose of establishing, maintaining, and operating one or more health care plans, providing administrative or other services to employers or others that offer plans furnishing or reimbursing for health care services, including without limitation establishing, administrating, promoting, and developing programs requested, desired, or sponsored by employers or other groups, and for the other purposes authorized by this chapter.
+
+*History:* Code 1933, § 56-1705a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1991, p. 724, § 2; Ga. L. 1995, p. 745, § 1.3.
+
+<!-- section us-ga/statutes/33/33-20-5 -->
+<a name="33-20-5"></a>
+
+## O.C.G.A. § 33-20-5. Procedure for formation of health care corporations; regulation and supervision of corporations by Commissioner generally.
+
+<sub>[us-ga/statutes/33/33-20-5](#33-20-5)</sub>
+
+(a) Any five or more persons, all of whom shall be residents of this state, upon filing a petition with the Secretary of State for a corporate charter as provided in Chapter 3 of Title 14, the “Georgia Nonprofit Corporation Code,” or, if the resulting health care corporation is to be a surviving corporation, Chapter 2 of Title 14, the “Georgia Business Corporation Code,” which petition shall also contain the information required by Chapter 14 of this title, may form a health care corporation under and in conformity with this chapter for the purpose of establishing, maintaining, and operating one or more health care plans, whereby health care services are or may be provided at the expense of the corporation. Other benefits including complete employee welfare and employee benefit programs may be added from time to time as the corporation may determine with the approval of the Commissioner.
+
+(b) A health care corporation shall be subject to regulation and supervision by the Commissioner in the same manner as life insurers are subject to such regulation and supervision and shall be governed by the corporation laws of this state.
+
+*History:* Code 1933, § 56-1703a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.4; Ga. L. 1999, p. 81, § 33.
+
+<!-- section us-ga/statutes/33/33-20-6 -->
+<a name="33-20-6"></a>
+
+## O.C.G.A. § 33-20-6. [Reserved] Board of directors; merger or consolidation of medical service corporations and hospital service corporations; powers of health care corporations generally.
+
+<sub>[us-ga/statutes/33/33-20-6](#33-20-6)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 1976, p. 1461, § 1; Ga. L. 1991, p. 724, § 3; repealed by Ga. L. 2017, p. 164, § 9/HB 127, effective July 1, 2017.
+
+<!-- section us-ga/statutes/33/33-20-7 -->
+<a name="33-20-7"></a>
+
+## O.C.G.A. § 33-20-7. Bond of treasurer; deposit of funds collected from subscribers.
+
+<sub>[us-ga/statutes/33/33-20-7](#33-20-7)</sub>
+
+The treasurer of a health care corporation shall be required to give a fidelity bond with corporate surety in such sum as may be determined by the directors of the corporation and all funds collected from the subscribers of the corporation shall be deposited to the account of the corporation in a bank which is a state depository.
+
+*History:* Code 1933, § 56-1713a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-8 -->
+<a name="33-20-8"></a>
+
+## O.C.G.A. § 33-20-8. Requirements for certificate of authority; application.
+
+<sub>[us-ga/statutes/33/33-20-8](#33-20-8)</sub>
+
+(a) Except for corporations subject to this chapter which are surviving corporations, a health care corporation may issue contracts only after the Commissioner has authorized it to do so.
+
+(b) Every application for a certificate of authority shall be accompanied by copies of the following documents and information:
+
+(1) A certified copy of its charter or certificate of incorporation;
+
+(2) A copy of its bylaws certified by the lawful custodian of the original;
+
+(3) Proposed contracts between the corporation and participating physicians, participating facilities, or other providers of health care services showing the terms under which health care service is to be furnished to subscribers, beneficiaries, and covered dependents;
+
+(4) A statement of the county or counties in which it proposes to operate health care plans;
+
+(5) A statement of its financial condition and business in such form and detail as the Commissioner may require including the amounts of contributions paid for working capital, the name or names of each contributor, and the terms of such contributions signed and sworn to by its president and secretary or other proper officers. Contributions not paid, but agreed to be paid, may be reported as a separate item but shall not be admitted assets of the corporation; and
+
+(6) Such other documents and information as the Commissioner may reasonably require to be filed.
+
+*History:* Code 1933, § 56-1718a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.5.
+
+<!-- section us-ga/statutes/33/33-20-9 -->
+<a name="33-20-9"></a>
+
+## O.C.G.A. § 33-20-9. Certificate of authority issuance.
+
+<sub>[us-ga/statutes/33/33-20-9](#33-20-9)</sub>
+
+(a) The Commissioner shall be authorized to issue a certificate of authority in accordance with this chapter and other proper requirements of the Commissioner if the Commissioner is satisfied that:
+
+(1) All items required to be filed are in proper form and meet his approval;
+
+(2) The applicant is established as a bona fide health care corporation;
+
+(3) The services rendered by the corporation are not an unnecessary duplication of similar services in the community served and are desirable for the public necessity and convenience;
+
+(4) The applicant’s proposed methods of solicitation of contracts and its proposed conditions or methods of operation appear to be fair and reasonable;
+
+(5) The method of establishing rates charged is fair, reasonable, and adequate and the benefits to be provided are fair and reasonable, provided that rates established in accordance with the applicable provisions of this chapter and Chapter 24 of this title may differ for separate services or classes or kinds of service, including service in different facilities, and between subscribers in different groups if based upon the experience of the group or locality and between subscribers in groups and individual subscribers not in groups; and
+
+(6) The amount provided as working capital is only provided by individuals or groups which have no financial interest in the activities of the health care corporation. Interest charged for working capital, if any, shall be reasonable, shall be subject to the general laws of this state governing permissible rates of interest, and shall be approved by the Commissioner; and payment of interest, if any, and repayment of such working capital shall be permitted only after provision has been adequately made for operating expenses, payments of benefits, and the establishment of required services.
+
+(b) On an application for an original certificate of authority, the Commissioner may, in his discretion, consider and rely upon recommendations of the medical societies, the hospitals, or any other persons in the areas in which the health care corporation proposes to operate.
+
+*History:* Code 1933, § 56-1719a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-10 -->
+<a name="33-20-10"></a>
+
+## O.C.G.A. § 33-20-10. Expiration, renewal, and amendment of certificate of authority.
+
+<sub>[us-ga/statutes/33/33-20-10](#33-20-10)</sub>
+
+(a) All certificates of authority shall expire at 12:00 Midnight on June 30 following the date of issuance or renewal. A health care corporation desiring renewal shall file on March 1 preceding expiration a copy of its annual statement as of December 31 of the preceding year in a form approved for current use by the Commissioner, provided that the Commissioner may for good cause grant an extension of time for filing such annual statement not to exceed 60 days. If the health care corporation qualifies therefor its certificate shall be renewed annually; provided, however, that any certificate of authority shall continue in full force and effect until the new certificate is issued or specifically refused.
+
+(b) The Commissioner may amend a certificate of authority at any time to accord with changes in the health care corporation’s charter or powers.
+
+*History:* Code 1933, § 56-1722a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-11 -->
+<a name="33-20-11"></a>
+
+## O.C.G.A. § 33-20-11. Refusal, revocation, or suspension of certificate of authority generally.
+
+<sub>[us-ga/statutes/33/33-20-11](#33-20-11)</sub>
+
+The Commissioner may refuse to issue, or after a hearing refuse to renew, or revoke or suspend a health care corporation’s certificate of authority in addition to other grounds provided for in this title if the corporation:
+
+(1) Violates any provision of this title other than the provisions of Code Section 33-20-12 as to which refusal, suspension, or revocation is mandatory;
+
+(2) Knowingly fails to comply with any lawful rule, regulation, or order of the Commissioner;
+
+(3) Is found by the Commissioner to be in unsound condition or in such condition as to render its further transaction of business in this state hazardous to its subscribers or to the public;
+
+(4) As a general scheme or plot, without just cause compels claimants to accept less than the amount due them or to bring action against it to secure full payment of claims;
+
+(5) Refuses to be examined or to produce its accounts, records, and files for examination by the Commissioner when required or refuses to furnish such other additional information as the Commissioner may deem advisable to consider the application for renewal of the corporation’s certificate of authority;
+
+(6) Fails to pay any final judgment rendered against it in this state within 30 days after the judgment becomes final; or
+
+(7) Is affiliated with and under the same general management or interlocking directorate or ownership as another insurer or person which transacts direct insurance or other business in this state without having a certificate of authority or otherwise being authorized to do so, except as permitted under Chapter 5 of this title.
+
+*History:* Code 1933, § 56-1724a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-12 -->
+<a name="33-20-12"></a>
+
+## O.C.G.A. § 33-20-12. Mandatory refusal, revocation, or suspension.
+
+<sub>[us-ga/statutes/33/33-20-12](#33-20-12)</sub>
+
+The Commissioner shall refuse to issue or to renew or shall revoke or suspend a health care corporation’s certificate of authority:
+
+(1) If such action is required by any provision of this title; or
+
+(2) If the health care corporation no longer meets the requirements for the authority originally granted on account of deficiency in assets or otherwise.
+
+*History:* Code 1933, § 56-1723a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-13 -->
+<a name="33-20-13"></a>
+
+## O.C.G.A. § 33-20-13. Management of corporations; general powers; requirements as to reserves, minimum subscriber’s surpluses, and charges.
+
+<sub>[us-ga/statutes/33/33-20-13](#33-20-13)</sub>
+
+(a) Health care corporations shall be governed and conducted as corporations and the necessary expenses of administering the affairs of the corporations may be paid from the payments collected from subscribers.
+
+(b) A health care corporation may in its discretion limit the benefits that it will furnish, may divide such benefits as it elects to furnish into classes or kinds, and may furnish different benefits with different kinds or classes of contracts. A health care corporation may also select the hospitals and other participating facilities with which it shall contract and may establish its own standards for approval of such facilities or classes of facilities as it shall determine appropriate, as well as levels of payment which may differ between participating and nonparticipating facilities and different classes of facilities, provided that the contracts shall be fair and reasonable and the standards and levels of payment shall be fair and reasonable and shall not be unfairly discriminatory against any persons or facilities or classes of persons or facilities.
+
+(c) A health care corporation shall establish and maintain at all times proper reserves subject to the approval of the Commissioner in accordance with such standards and requirements as the Commissioner may establish by rule or regulation after any notice and hearing required for unearned subscription fees, for unpaid claims, for unreported claims, and for other known liabilities.
+
+(d) A health care corporation shall at all times maintain a minimum subscriber’s surplus of not less than $1 million or such higher amount as the Commissioner may require by rule or regulation after any required notice and hearing for the protection of the subscribers.
+
+(e) A health care corporation shall be required to charge a minimum of one-half of 1 percent of income at risk on all accounts as a contribution towards subscriber’s surplus and such funds derived therefrom shall be contributed to such health care corporation’s subscriber’s surplus under such terms and conditions as the Commissioner may reasonably require by order or regulation after any required notice and hearing, provided that, if the Commissioner determines after notice and hearing that the level of accumulated subscriber’s surplus for a health care corporation is in excess of that reasonably required for the protection of the corporation’s subscribers, the Commissioner shall have the authority to suspend the operation of this subsection until such time as the corporation’s accumulated subscriber’s surplus has returned to a level which is adequate for the protection of policyholders but not excessive.
+
+*History:* Code 1933, § 56-1706a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1995, p. 745, § 1.6.
+
+<!-- section us-ga/statutes/33/33-20-14 -->
+<a name="33-20-14"></a>
+
+## O.C.G.A. § 33-20-14. Acceptance of applications.
+
+<sub>[us-ga/statutes/33/33-20-14](#33-20-14)</sub>
+
+When organized, health care corporations shall be authorized to accept applicants individually or in groups who may become subscribers of the corporation furnishing health care services under a contract which shall entitle each subscriber, beneficiary, and covered dependent to the health care services for such period of time as is provided in the contract.
+
+*History:* Code 1933, § 56-1709a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-15 -->
+<a name="33-20-15"></a>
+
+## O.C.G.A. § 33-20-15. Issuance and contents of membership certificates.
+
+<sub>[us-ga/statutes/33/33-20-15](#33-20-15)</sub>
+
+(a) Every health care corporation shall issue to its subscribers a membership certificate which shall describe the health care plan under which the subscriber is enrolled and shall specify how the holder of such contract may obtain the name or names and addresses of participating providers of health care services upon whom the subscriber shall have the right to call for health care services and the nature of such services. The description in the membership certificate shall be consistent with this chapter and the purposes thereof.
+
+(b) The form, size of type, general arrangement, and contents of the membership certificate shall be subject to the approval of the Commissioner and shall be filed with and approved by him in accordance with Chapter 24 of this title and such rules, regulations, and procedures as the Commissioner may from time to time prescribe.
+
+*History:* Code 1933, § 56-1710a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-16 -->
+<a name="33-20-16"></a>
+
+## O.C.G.A. § 33-20-16. Right to become participating physician or approved health care provider.
+
+<sub>[us-ga/statutes/33/33-20-16](#33-20-16)</sub>
+
+Every doctor of medicine, every doctor of dental surgery, every podiatrist, and every health care provider within a class approved by the health care corporation who is appropriately licensed to practice and who is reputable and in good standing shall have the right to become a participating physician or approved health care provider for medical or surgical care, or both, as the case may be, under such terms or conditions as are imposed on other participating physicians or approved health care providers within such approved class under similar circumstances in accordance with this chapter.
+
+*History:* Code 1933, § 56-1712a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-17 -->
+<a name="33-20-17"></a>
+
+## O.C.G.A. § 33-20-17. Powers of corporations to contract for provision of health care services; receipt of payments.
+
+<sub>[us-ga/statutes/33/33-20-17](#33-20-17)</sub>
+
+(a) Any health care corporation organized or operated under this chapter and engaged in the operation of a health care plan may contract with any agency, instrumentality, or political subdivision of the United States of America or of this state for the furnishing of health care services and in aid or furtherance of said contract, may accept, receive, and administer in trust funds directly or indirectly made available by the agency, instrumentality, or political subdivision and, further, any health care corporation may subcontract with any organization which has contracted with any agency, instrumentality, or political subdivision of the United States of America or of this state for the furnishing of medical, hospital, and other health care services, by which subcontract the health care corporation undertakes to furnish the services required by the basic contract.
+
+(b) A health care corporation may enter into contracts with a corporation or association in this state or elsewhere so that reciprocity of benefits may be provided to subscribers; transfer of subscribers from one corporation to another may be effected to conform to the subscriber’s place of residence; uniform benefits may be provided for all or for separate categories of employees and the dependents of such employees of corporations and other organizations transacting business in this state or elsewhere and a composite rate, that is, a rate representing the composite experience of the areas involved, may be charged for such employees and their dependents; or hospital or other health care services may be provided for subscribers of the corporation or other corporations or associations by means of risk sharing and other joint undertakings, including reinsurance, which the directors of the corporation may from time to time approve in accordance with the laws of this state. Group master contracts and the contracts issued to subscribers by a corporation subject to this chapter may specify the circumstances under which payments will be made and the rates of such payment to hospitals or other health care providers, wherever located, with which the corporation has no contract for hospital service or other health care service furnished the subscribers and other beneficiaries under the contract.
+
+(c) Each health care corporation may in its discretion receive and accept from governmental agencies payment covering all or part of the cost to provide health care services for needy or other persons. Each health care corporation may in its discretion receive and accept payments from private agencies, corporations, associations, groups of individuals, or others covering all or part of the cost of subscriptions to provide health care service for needy and other persons.
+
+*History:* Code 1933, § 56-1707a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-20-18 -->
+<a name="33-20-18"></a>
+
+## O.C.G.A. § 33-20-18. Sale of contracts providing for payment of specified charges made by participating physicians; right of subscribers to select physicians; liability of corporations for negligence of physicians.
+
+<sub>[us-ga/statutes/33/33-20-18](#33-20-18)</sub>
+
+(a) Health care corporations shall have the right to sell contracts providing for the payment of specified charges made by participating physicians furnishing medical or surgical care, or both, to the holders of such contracts, their beneficiaries, and covered dependents as provided for in this Code section.
+
+(b) The contracts shall not in any manner restrict the right of the holder to obtain the services of any physician nor shall such contracts attempt to control the relationship existing between any holder or beneficiary of any such contract and his physician.
+
+(c) The private physician-patient relationship shall be maintained, and a subscriber shall at all times have free choice of any physician or of any health care provider or facility within a class approved by the corporation in accordance with this chapter; provided, however, that nothing contained in this Code section shall be deemed to prohibit the use of either a group of participating physicians or approved health care providers and representatives of approved facilities which have been approved by the medical societies in the county or counties in which corporations operate to review charges made by physicians or other providers of health care services participating in the plan so as to ensure that the charges do not exceed the usual, customary, and reasonable charges made by other physicians or other providers of health care services for similar services and that such services are necessary and do not involve unnecessary utilization of services or facilities.
+
+(d) No provision of this chapter shall be construed as authorizing the corporate practice of medicine; and health care corporations shall not practice medicine. No physician rendering service or called on to render service to a member, beneficiary, or covered dependent and no other provider of health care services shall be construed to be an agent or employee of such corporation; and such corporation shall not be liable for the negligence, misfeasance, malfeasance, or nonfeasance of any provider of health care services or of any physician rendering medical or surgical services to any member, beneficiary, or covered dependent.
+
+*History:* Code 1933, § 56-1711a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 2000, p. 136, § 33.
+
+<!-- section us-ga/statutes/33/33-20-19 -->
+<a name="33-20-19"></a>
+
+## O.C.G.A. § 33-20-19. Regulation and supervision of corporations by Commissioner generally; payment of fees and taxes by corporations generally.
+
+<sub>[us-ga/statutes/33/33-20-19](#33-20-19)</sub>
+
+Health care corporations shall be subject to regulation and supervision by the Commissioner and shall be required to pay any fees and taxes, including premium taxes, as are now or may hereafter be required of life insurers under this title in accordance with Chapters 2, 3, 8, and 12 of this title and the other applicable provisions of this title.
+
+*History:* Code 1933, § 56-1715a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-20 -->
+<a name="33-20-20"></a>
+
+## O.C.G.A. § 33-20-20. Submission to Commissioner of operating plan, schedule of rates, and amount of service; approval by Commissioner.
+
+<sub>[us-ga/statutes/33/33-20-20](#33-20-20)</sub>
+
+Except for corporations subject to this chapter which are surviving corporations, health care corporations shall before accepting applications from subscribers in a nonprofit health care plan submit to the Commissioner a plan of operating and overhead expenses, operation cost, and salaries paid or to be paid during any current year together with a schedule of its rates to be charged and the amount of health care service contracted to be rendered, which plan, rates, and amount of service shall be first approved by the Commissioner as fair and reasonable before the corporation shall engage in business.
+
+*History:* Code 1933, § 56-1716a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.7.
+
+<!-- section us-ga/statutes/33/33-20-21 -->
+<a name="33-20-21"></a>
+
+## O.C.G.A. § 33-20-21. Approval of Commissioner of rates to be paid to providers of services.
+
+<sub>[us-ga/statutes/33/33-20-21](#33-20-21)</sub>
+
+Except for corporations subject to this chapter which are surviving corporations, the Commissioner shall first approve the rates of payment to be made by health care corporations to providers of health care services on behalf of said corporation, its subscribers, beneficiaries, and covered dependents as being fair and reasonable before said corporation shall engage in business.
+
+*History:* Code 1933, § 56-1717a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.8.
+
+<!-- section us-ga/statutes/33/33-20-22 -->
+<a name="33-20-22"></a>
+
+## O.C.G.A. § 33-20-22. Investment of funds of corporations.
+
+<sub>[us-ga/statutes/33/33-20-22](#33-20-22)</sub>
+
+Health care corporations shall invest in or lend their funds on security of and shall hold as invested assets only such assets as are authorized by Articles 1 and 3 of Chapter 11 of this title for the investments of assets of domestic insurance companies and such investments shall be subject to the same requirements, conditions, restrictions, and limitations as are applicable to the investments by such insurers.
+
+*History:* Code 1933, § 56-1714a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1999, p. 592, § 16.
+
+<!-- section us-ga/statutes/33/33-20-23 -->
+<a name="33-20-23"></a>
+
+## O.C.G.A. § 33-20-23. Maintenance of books and records showing funds collected and disbursed; examination of books and records by Commissioner.
+
+<sub>[us-ga/statutes/33/33-20-23](#33-20-23)</sub>
+
+Every health care corporation shall keep complete books and records in accordance with the requirements of the Commissioner showing all funds collected and disbursed. All books and records shall be subject to examination by the Commissioner in accordance with Chapter 2 of this title applicable to life insurers and the expenses of the examination borne by said corporation.
+
+*History:* Code 1933, § 56-1720a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-24 -->
+<a name="33-20-24"></a>
+
+## O.C.G.A. § 33-20-24. Filing of reports with Commissioner.
+
+<sub>[us-ga/statutes/33/33-20-24](#33-20-24)</sub>
+
+Every health care corporation shall on or before March 1 in each year after it shall have commenced to do business pursuant to a certificate of authority make and file with the Commissioner a report of its affairs and operations during the year ending December 31 of the preceding year. The annual report shall be made in such form and contain such information as the Commissioner may by regulation from time to time prescribe and require in protecting the public interest and the interest of the subscribers of any health care corporation. The Commissioner may by regulation require such additional periodic reports as he may from time to time prescribe as necessary or appropriate to protect the policyholders and the public and to ensure the solvency of any health care corporation. The Commissioner may require that the reports be verified under oath by such appropriate officers or agents as he may designate by regulation and may require the reports to be published. Compliance with this Code section shall be a condition to the renewal of a certificate of authority under Code Section 33-20-10.
+
+*History:* Code 1933, § 56-1721a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-25 -->
+<a name="33-20-25"></a>
+
+## O.C.G.A. § 33-20-25. Liability for expenses of Commissioner’s supervisory and other activities.
+
+<sub>[us-ga/statutes/33/33-20-25](#33-20-25)</sub>
+
+Any and all supervision, conservation, rehabilitation, liquidation, or examination of the affairs of any corporation by the Commissioner shall be at the expense of the corporation.
+
+*History:* Code 1933, § 56-1729a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.9.
+
+<!-- section us-ga/statutes/33/33-20-26 -->
+<a name="33-20-26"></a>
+
+## O.C.G.A. § 33-20-26. Powers of Commissioner as to protection of subscribers and public health and welfare.
+
+<sub>[us-ga/statutes/33/33-20-26](#33-20-26)</sub>
+
+The Commissioner shall have the authority to take appropriate actions authorized by this title for the protection of a health care corporation’s subscribers and the public health and welfare, including but not limited to those authorized in Code Section 33-2-24, and shall have authority to institute civil actions and other appropriate proceedings authorized by and in accordance with Chapter 37 of this title to conserve the assets of, rehabilitate, or liquidate a health care corporation organized under or subject to this chapter in the same manner and under the same conditions and causes applicable to domestic life insurers under Chapter 37 of this title.
+
+*History:* Code 1933, § 56-1727a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-27 -->
+<a name="33-20-27"></a>
+
+## O.C.G.A. § 33-20-27. Imposition by Commissioner of administrative fine for certain acts of officers, employees, agents, or representatives of corporations.
+
+<sub>[us-ga/statutes/33/33-20-27](#33-20-27)</sub>
+
+(a) The Commissioner may after a hearing impose upon a health care corporation an administrative fine if he finds that the corporation through the acts of its officers, employees, agents, or representatives has with such frequency as to indicate its general business practice in this state:
+
+(1) Refused without just cause to pay proper claims arising under coverage provided by its contracts whether the claim is in favor of a subscriber or in favor of any other person entitled to the proceeds of a contract; or
+
+(2) Compelled without just cause subscribers, claimants, or other persons entitled to the proceeds of its contracts in this state to accept less than the amount due them or to bring action against the corporation to secure full payment or settlement of their claims.
+
+(b) The administrative fine imposed for violations set forth in paragraph (1) or (2) of subsection (a) of this Code section shall not exceed $1,000.00 for each act of misconduct constituting a violation; provided, however, that a fine of not more than $5,000.00 for each act of willful misconduct constituting a violation may be imposed.
+
+*History:* Code 1933, § 56-1725a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-28 -->
+<a name="33-20-28"></a>
+
+## O.C.G.A. § 33-20-28. Termination of organizers, agents, solicitors engaging in unfair or deceptive practices.
+
+<sub>[us-ga/statutes/33/33-20-28](#33-20-28)</sub>
+
+Whenever the Commissioner finds after investigation that an organizer, agent, or solicitor of a health care corporation has unfairly or improperly solicited subscription certificates by misrepresenting the terms of the certificates or has engaged in any other unfair or deceptive practice, or for any reason is incompetent to serve as an organizer, agent, or solicitor, or that his or her services are not, in fact, needed, he or she shall order such corporation to dispense with the services and the organizer, agent, or solicitor of the corporation. The corporation shall be subject to the fines, penalties, and provisions of Chapter 6 of this title and Code Section 33-2-24 that are applicable to life insurers and their agents and that are not inconsistent with this chapter.
+
+*History:* Code 1933, § 56-1726a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 2019, p. 337, § 1-86/SB 132.
+
+<!-- section us-ga/statutes/33/33-20-29 -->
+<a name="33-20-29"></a>
+
+## O.C.G.A. § 33-20-29. Unlawful actions by unauthorized persons.
+
+<sub>[us-ga/statutes/33/33-20-29](#33-20-29)</sub>
+
+It shall be unlawful for any person except a health care corporation established in accordance with this chapter and operating in accordance with authority from the Commissioner to establish, maintain, or operate a health care plan or to solicit subscribers to or enter into contracts with respect to a health care plan, provided that nothing in this chapter shall be construed as preventing a person from furnishing medical services for the prevention of disease among his employees or from furnishing such medical services as are required under the workers’ compensation law or other laws of this state, as preventing any duly licensed insurance company from writing medical indemnity insurance or otherwise operating in accordance with this title, as preventing any duly authorized corporation from operating in accordance with Chapter 18 or 19 of this title, or as preventing any other duly authorized person or entity from operating in accordance with any other provisions of this title.
+
+*History:* Code 1933, § 56-1708a, enacted by Ga. L. 1976, p. 1461, § 1.
+
+<!-- section us-ga/statutes/33/33-20-30 -->
+<a name="33-20-30"></a>
+
+## O.C.G.A. § 33-20-30. Resolution of disputes.
+
+<sub>[us-ga/statutes/33/33-20-30](#33-20-30)</sub>
+
+Any dispute arising within the purview of this chapter with reference to the regulation and supervision of any health care corporation shall within 30 days after such dispute arises be submitted by the aggrieved person to the Commissioner for his decision with reference thereto, provided nothing in this Code section shall authorize or require the Commissioner to determine the contractual rights between the parties interested in any such corporations. After proper notice and hearing, any decisions and order of the Commissioner made pursuant to this chapter shall be binding on the persons involved unless set aside on review as provided by this Code section.
+
+*History:* Code 1933, § 56-1728a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-20-31 -->
+<a name="33-20-31"></a>
+
+## O.C.G.A. § 33-20-31. Applicability and construction of chapter.
+
+<sub>[us-ga/statutes/33/33-20-31](#33-20-31)</sub>
+
+Except for corporations subject to this chapter which are surviving corporations, this chapter shall not apply to nor govern any corporation which is organized for profit or which contemplates any pecuniary gain to its shareholders or members. A corporation subject to this chapter may organize subsidiary or affiliated corporations to engage in allied business ventures in accordance with Chapters 13 and 14 of this title.
+
+*History:* Code 1933, § 56-1701a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.10.
+
+<!-- section us-ga/statutes/33/33-20-32 -->
+<a name="33-20-32"></a>
+
+## O.C.G.A. § 33-20-32. Application of other provisions of Code to health care corporations.
+
+<sub>[us-ga/statutes/33/33-20-32](#33-20-32)</sub>
+
+Except where the context otherwise requires, the applicable provisions of Title 14 shall govern a health care corporation. A health care corporation shall not be considered to be a corporation described in paragraph (2) of subsection (a) of Code Section 14-3-1302. All of the provisions of this title which are not in conflict with this chapter shall be applicable to any health care corporation subject to such modifications as the Commissioner may prescribe by order, directive, interpretation, guideline, or rule or regulation after any notice and hearing as may be required by this title.
+
+*History:* Code 1933, § 56-1730a, enacted by Ga. L. 1976, p. 1461, § 1; Ga. L. 1995, p. 745, § 1.11.
+
+<!-- section us-ga/statutes/33/33-20-33 -->
+<a name="33-20-33"></a>
+
+## O.C.G.A. § 33-20-33. Payment of distribution of reserved funds or surplus; requirements for initial public offering; fees, taxes, and assessments; applicability of other provisions of Title 33; regulation.
+
+<sub>[us-ga/statutes/33/33-20-33](#33-20-33)</sub>
+
+(a) No reserved funds as defined in subsection (b) of this Code section or surplus of such nonprofit health care corporation as increased pursuant to the charge required in subsection (e) of Code Section 33-20-13 shall be distributed or paid to any person as a part of any plan of conversion of a nonprofit health care corporation to a for profit health care corporation.
+
+(b) For the purposes of this Code section, “reserved funds” means those funds as described and defined in subsection (c) of Code Section 33-20-13 and any unassigned funds.
+
+(c) A health care corporation which issues shares in connection with an initial public offering shall first offer such shares to its subscribers on similar terms as such shares are offered to the public consistent with applicable federal law and regulations.
+
+(d) No options, warrants, or fees shall be paid to any officer, director, or trustee of a nonprofit health care corporation in connection with a conversion from a nonprofit to a for profit health care corporation or in regard to the initial public offering of a health care corporation.
+
+(e) A health care corporation shall be required to pay any and all fees, taxes, including premium taxes, and assessments, specifically excluding assessments with respect to the Georgia Life and Health Insurance Guaranty Association, as are required of other companies which provide life and accident and sickness insurance under Georgia law.
+
+(f) A health care corporation, including a surviving corporation, subject to this chapter shall be subject to all the provisions of this title not otherwise provided for in this chapter which are applicable to other insurers which provide life or accident and sickness insurance.
+
+(g) Any distribution of surplus funds by a surviving corporation shall be subject to regulation by the Commissioner pursuant to the provisions of this title governing distributions by insurers which provide life or accident and sickness insurance and shall in no event cause the surplus funds of the surviving corporation to be less than that of the predecessor corporation as of the date of the conversion, unless the Commissioner finds that such distribution is in the public interest.
+
+*History:* Code 1981, § 33-20-33 , enacted by Ga. L. 1995, p. 745, § 1.12.
+
+<!-- section us-ga/statutes/33/33-20-34 -->
+<a name="33-20-34"></a>
+
+## O.C.G.A. § 33-20-34. Conversion of nonprofit health care corporation; requirements and procedures; rules and regulations.
+
+<sub>[us-ga/statutes/33/33-20-34](#33-20-34)</sub>
+
+(a)
+
+(1) Any health care corporation which is governed generally by Chapter 3 of Title 14, the “Georgia Nonprofit Corporation Code,” and authorized under this chapter may merge with, or amend its articles of incorporation to become, a corporation governed by Chapter 2 of Title 14, the “Georgia Business Corporation Code,” provided a detailed, written plan is submitted to the Commissioner for such conversion, written notice of such submission is given to the Attorney General, and, after a public hearing thereon, such plan is approved by the Commissioner after being found to be in the best interest of the company, its policyholders, and the general public.
+
+(2) In any such public hearing, the Attorney General may appear before the Commissioner and make such presentation as he or she shall deem to be in the public’s interest. The Attorney General shall provide representation to the Commissioner in any other legal action relating thereto. Nothing in this Code section shall be construed as a limitation upon the Attorney General in providing legal representation to the Commissioner during the pendency of any decision concerning conversion.
+
+(b) The Commissioner may promulgate rules and regulations which are necessary to implement the provisions of this Code section.
+
+*History:* Code 1981, § 33-20-34 , enacted by Ga. L. 1995, p. 745, § 1.12; Ga. L. 2019, p. 337, § 1-87/SB 132.

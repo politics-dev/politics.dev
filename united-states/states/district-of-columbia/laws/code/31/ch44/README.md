@@ -1,0 +1,50 @@
+# D.C. Code Title 31, Chapter 44. Domestic Life Companies
+
+[Title 31. Insurance and Securities](../README.md). Code id: `us-dc/code`. 46 sections, 9,484 words.
+
+- [D.C. Code § 31-4401. Formation — Required contents of articles of incorporation](31-4401.md) · 369 words
+- [D.C. Code § 31-4402. Formation — Filing, notice and bond requirements](31-4402.md) · 209 words
+- [D.C. Code § 31-4403. Formation — Corporate powers during completion of organization; issuance of certificate of authority](31-4403.md) · 308 words
+- [D.C. Code § 31-4404. Formation — Authority to solicit stock subscriptions or insurance applications](31-4404.md) · 55 words
+- [D.C. Code § 31-4405. Formation — Disposition of sums paid upon stock subscriptions](31-4405.md) · 99 words
+- [D.C. Code § 31-4406. Formation — Examination of company; revocation and reinstatement of company’s permit or agent’s authority](31-4406.md) · 149 words
+- [D.C. Code § 31-4407. Formation — Time limitation for issuance of policies](31-4407.md) · 110 words
+- [D.C. Code § 31-4408. Minimum capital and surplus requirements](31-4408.md) · 164 words
+- [D.C. Code § 31-4409. Amendment of articles of incorporation](31-4409.md) · 200 words
+- [D.C. Code § 31-4410. Increase of capital stock](31-4410.md) · 495 words
+- [D.C. Code § 31-4411. Decrease of capital stock](31-4411.md) · 164 words
+- [D.C. Code § 31-4412. Liability of stockholders; rights of fiduciary stockholders and persons pledging stock](31-4412.md) · 262 words
+- [D.C. Code § 31-4413. Payments for capital stock](31-4413.md) · 133 words
+- [D.C. Code § 31-4414. Capital stock transfers](31-4414.md) · 173 words
+- [D.C. Code § 31-4415. Capital stock records](31-4415.md) · 357 words
+- [D.C. Code § 31-4416. Mutual companies — Corporations, boards, or associations as agents or members thereof](31-4416.md) · 69 words
+- [D.C. Code § 31-4417. Mutual companies — Requirements before doing business](31-4417.md) · 41 words
+- [D.C. Code § 31-4418. Reincorporation of existing corporations](31-4418.md) · 445 words
+- [D.C. Code § 31-4419. Conversion of stock companies into mutual life companies](31-4419.md) · 537 words
+- [D.C. Code § 31-4420. Applicability of provisions to existing corporations](31-4420.md) · 76 words
+- [D.C. Code § 31-4421. Directors — Annual election; qualifications; limitation on proxies](31-4421.md) · 81 words
+- [D.C. Code § 31-4422. Directors — Power to make bylaws](31-4422.md) · 81 words
+- [D.C. Code § 31-4423. Directors — General election procedure](31-4423.md) · 190 words
+- [D.C. Code § 31-4424. Directors — Cumulative voting in stock company election](31-4424.md) · 135 words
+- [D.C. Code § 31-4425. Voting powers under group policies](31-4425.md) · 45 words
+- [D.C. Code § 31-4426. Liability of directors](31-4426.md) · 193 words
+- [D.C. Code § 31-4427. Salaries to be authorized by directors](31-4427.md) · 40 words
+- [D.C. Code § 31-4428. Limitation of payments to stockholders and policyholders](31-4428.md) · 125 words
+- [D.C. Code § 31-4429. Election or appointment of officers; required security](31-4429.md) · 60 words
+- [D.C. Code § 31-4430. Officers and directors not to be pecuniarily interested in transactions](31-4430.md) · 246 words
+- [D.C. Code § 31-4431. Voting-trust agreements](31-4431.md) · 93 words
+- [D.C. Code § 31-4433. Classification of risks and members, payment of dividends, and creation of surplus by mutual companies](31-4433.md) · 37 words
+- [D.C. Code § 31-4434. Power of mutual company to borrow or assume liability](31-4434.md) · 278 words
+- [D.C. Code § 31-4439. Vouchers or affidavits as evidence of disbursements](31-4439.md) · 112 words
+- [D.C. Code § 31-4440. Manner of keeping books, records, accounts, and vouchers](31-4440.md) · 35 words
+- [D.C. Code § 31-4442. Variable or modified guaranteed contracts](31-4442.md) · 1,292 words
+- [D.C. Code § 31-4443. Effect of merger or consolidation](31-4443.md) · 377 words
+- [D.C. Code § 31-4444. Procedure for merger of domestic companies](31-4444.md) · 139 words
+- [D.C. Code § 31-4445. Procedure for consolidating domestic companies](31-4445.md) · 141 words
+- [D.C. Code § 31-4446. Merger or consolidation of domestic and foreign companies](31-4446.md) · 225 words
+- [D.C. Code § 31-4447. Merger or consolidation — Approval by Mayor](31-4447.md) · 85 words
+- [D.C. Code § 31-4448. Merger or consolidation — Procedures before voting](31-4448.md) · 128 words
+- [D.C. Code § 31-4449. Merger or consolidation — Approval by shareholders](31-4449.md) · 113 words
+- [D.C. Code § 31-4450. Merger or consolidation — Rights of dissenting shareholders](31-4450.md) · 562 words
+- [D.C. Code § 31-4451. Articles of merger or consolidation](31-4451.md) · 230 words
+- [D.C. Code § 31-4452. Date merger or consolidation completed](31-4452.md) · 26 words

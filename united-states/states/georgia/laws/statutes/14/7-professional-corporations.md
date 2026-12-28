@@ -1,0 +1,129 @@
+---
+code: us-ga/statutes/14
+place: us-ga
+title: "Title 14. Corporations, Partnerships, and Associations"
+chapter: "Chapter 7. Professional Corporations"
+sections: 7
+words: 1723
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 7. Professional Corporations
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 14. Corporations, Partnerships, and Associations](README.md) › **Chapter 7. Professional Corporations**
+
+7 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 14-7-1. Short title.](#14-7-1)
+- [O.C.G.A. § 14-7-2. Definitions.](#14-7-2)
+- [O.C.G.A. § 14-7-3. Election to practice as professional corporation; application.](#14-7-3)
+- [O.C.G.A. § 14-7-4. Professional services.](#14-7-4)
+- [O.C.G.A. § 14-7-5. Stock.](#14-7-5)
+- [O.C.G.A. § 14-7-6. Name.](#14-7-6)
+- [O.C.G.A. § 14-7-7. Standards of practice; standards applicable to professional relationship and legal liabilities.](#14-7-7)
+
+<!-- section us-ga/statutes/14/14-7-1 -->
+<a name="14-7-1"></a>
+
+## O.C.G.A. § 14-7-1. Short title.
+
+<sub>[us-ga/statutes/14/14-7-1](#14-7-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Professional Corporation Act.”
+
+*History:* Ga. L. 1970, p. 243, § 1.
+
+<!-- section us-ga/statutes/14/14-7-2 -->
+<a name="14-7-2"></a>
+
+## O.C.G.A. § 14-7-2. Definitions.
+
+<sub>[us-ga/statutes/14/14-7-2](#14-7-2)</sub>
+
+As used in this chapter, the definitions contained in Chapter 2 of this title apply, and the term:
+
+(1) “Licensed” includes registered, certified, admitted to practice, or otherwise legally authorized under the laws of this state by the appropriate regulating board.
+
+(2) “Profession” means the profession of certified public accountancy, architecture, chiropractic, dentistry, professional engineering, land surveying, law, pharmacy, psychology, medicine and surgery, optometry, osteopathy, podiatry, veterinary medicine, registered professional nursing, or harbor piloting.
+
+(3) “Professional corporation” means a corporation, whether domestic or foreign, organized under Chapter 2 of this title which has elected to become subject to this chapter.
+
+(4) “Regulating board” means any board, commission, court, or governmental authority which, under the laws of this state, is charged with the licensing, registration, certification, admission to practice, or other legal authorization of the practitioners of any profession.
+
+*History:* Ga. L. 1970, p. 243, § 2; Ga. L. 1981, p. 976, § 1; Ga. L. 1986, p. 1454, § 10; Ga. L. 1987, p. 3, § 14; Ga. L. 1996, p. 352, § 1.
+
+<!-- section us-ga/statutes/14/14-7-3 -->
+<a name="14-7-3"></a>
+
+## O.C.G.A. § 14-7-3. Election to practice as professional corporation; application.
+
+<sub>[us-ga/statutes/14/14-7-3](#14-7-3)</sub>
+
+A person or a group of persons licensed to practice a profession in this state may elect to practice as a professional corporation by complying with this chapter, irrespective of any law which, on March 11, 1970, prohibited the practice of the profession by a corporation. The articles of incorporation of a professional corporation shall be filed, and the professional corporation shall be organized, under Chapter 2 of this title; and the professional corporation shall pay the fees and costs prescribed therein. The articles shall state that the purpose of the corporation is to practice the profession named in the articles and that the corporation elects to be governed by this chapter. Any corporation organized under the general corporation laws of this state or any professional association organized under Chapter 10 of this title may elect to be governed by this chapter by amending its articles of association so as to make such election and so as to comply with the other requirements of this chapter and with the laws applicable to corporations generally in this state which are not inconsistent with the express provisions of this chapter. A professional corporation and the shareholders of the corporation in their capacity as shareholders shall enjoy the rights, privileges, and immunities and shall be subject to the obligations and liabilities of other corporations organized for profit under Chapter 2 of this title and those of the shareholders of such corporations, except as changed, restricted, or enlarged by this chapter. Professional associations organized under Chapter 10 of this title are expressly authorized to continue to perform professional services pursuant to that Chapter 10 of this title without electing to comply with this chapter.
+
+*History:* Ga. L. 1970, p. 243, § 3.
+
+<!-- section us-ga/statutes/14/14-7-4 -->
+<a name="14-7-4"></a>
+
+## O.C.G.A. § 14-7-4. Professional services.
+
+<sub>[us-ga/statutes/14/14-7-4](#14-7-4)</sub>
+
+(a) A professional corporation may practice only one profession, but for the purpose of this chapter:
+
+(1) The practice of architecture, professional engineering, and land surveying shall be considered the practice of only one profession to the extent that existing laws permit overlapping practices by members of those specific professions not inconsistent with the ethics of the professions involved;
+
+(2) To the extent not inconsistent with the ethics of the professions involved or otherwise prohibited by law, physicians specializing in ophthalmology who are practicing within their scope of practice as established by law may organize and jointly own a professional corporation with optometrists who are practicing within their scope of practice as established by law; provided, however, that nothing in this paragraph shall authorize optometrists to attach the title “physician” to such optometrists’ names or to the name of the professional corporation;
+
+(3) To the extent not inconsistent with the ethics of the professions involved or otherwise prohibited by law, Doctors of Podiatric Medicine who are practicing within their scope of practice as established by law may organize and jointly own a professional corporation with any Doctors of Medicine or Doctors of Osteopathy who are practicing within their own scope of practice as established by law; and
+
+(4) To the extent not inconsistent with the ethics of the professions involved or otherwise prohibited by law, chiropractors who are practicing within their scope of practice as established by law may organize and jointly own a professional corporation with physicians who are practicing within their scope of practice as established by law; provided, however, that nothing in this paragraph shall authorize chiropractors to attach the title “physician” to such chiropractors’ names or to the name of the professional corporation.
+
+(b) A professional corporation shall engage in the practice of a profession only through its officers, employees, and agents who are duly licensed or otherwise legally authorized to practice the profession in this state. This restriction shall not, however, prevent the corporation from employing unlicensed persons in capacities in which they are not rendering professional services to the public in the course of their employment.
+
+(c) At least one member of the board of directors and the president of a professional corporation shall be licensed to practice the profession for which the corporation is organized. If the governing board of a professional corporation includes persons not so licensed, the corporation shall, by creation of a standing committee of the board or otherwise, vest the responsibility for decisions relating wholly to professional considerations in persons who are so licensed.
+
+*History:* Ga. L. 1970, p. 243, § 4; Ga. L. 2015, p. 1261, § 1/HB 316; Ga. L. 2020, p. 225, § 1/HB 932; Ga. L. 2021, p. 109, § 1/HB 119.
+
+<!-- section us-ga/statutes/14/14-7-5 -->
+<a name="14-7-5"></a>
+
+## O.C.G.A. § 14-7-5. Stock.
+
+<sub>[us-ga/statutes/14/14-7-5](#14-7-5)</sub>
+
+(a) Shares in a professional corporation may only be issued to, held by, or transferred to a person who is licensed to practice the profession for which the corporation is organized and who, unless disabled, is actively engaged in such practice as an active practicing member of the issuing corporation, except as otherwise permitted under this Code section. Each stock certificate shall be appropriately endorsed disclosing this restriction and stating that shares standing in the name of a disqualified or retired person, or in the name of the personal representative of a deceased person, except during the holding period provided in this Code section, are void.
+
+(b) Shares in a professional corporation shall be voted by the holder of record or by another shareholder in the same corporation in accordance with a proxy or an agreement providing for the voting of the shares.
+
+(c) Shares in a professional corporation held by a deceased or retired shareholder shall, within six months after the date of death or retirement of such shareholder, be either redeemed or canceled by the corporation or transferred to a person or persons authorized to hold the shares unless transferred under a written agreement to an authorized shareholder pursuant to subsection (d) of this Code section. The shares held by a shareholder who becomes legally disqualified from practicing the profession for which the corporation is organized or who is disqualified as a shareholder under subsection (a) of this Code section shall be so redeemed, canceled, or transferred within 90 days after the disqualification becomes final. In the absence of an article or bylaw provision or an agreement providing for the redemption or transfer of such shares or, if the shares are not redeemed or transferred pursuant to such a provision or agreement within the required period of time, the corporation is authorized to and shall cancel the shares on its books at the termination of the required period. If valuation and payment terms are not fixed under such an existing provision or agreement and are not agreed upon either prior to or at any time after the termination of the required period, the fair value of the redeemed or canceled shares shall be determined and paid in the same manner as if the personal representative of the deceased shareholder, or the retired or disqualified shareholder, were a shareholder entitled to valuation and payment for his shares under Code Section 14-2-1327. The personal representative of the deceased shareholder, or the retired or disqualified shareholder, shall not be authorized at any time to participate in or vote on any matter concerning the rendering of professional services by the corporation. Upon the actual transfer or redemption or termination of the required holding period, whichever first occurs, the personal representative of the deceased shareholder, or the retired or disqualified shareholder, shall cease to be a holder of record for all purposes and shall deliver the share certificates to the purchaser or to the corporation with any required endorsement.
+
+(d) Shares held in a professional corporation and owned by a shareholder may be transferred under a written agreement to an authorized shareholder which allows the shares to remain outstanding provided that the shares are collateral under a security agreement for the purchase price of the shares. In the event that the purchase price is not paid and the shares held as collateral are returned to the selling shareholder, the selling shareholder shall have a reasonable period of time, not to exceed one year after the return of the shares, to transfer the shares to an authorized shareholder. During that period the shareholder, if an active or inactive member of his profession, may vote the shares.
+
+(e) If a professional corporation at any time ceases to have a shareholder licensed or otherwise authorized to practice and actually practicing, the profession for which the corporation is organized, or if a professional corporation does not redeem, cancel, or transfer the shares of a disqualified, retired, or deceased person in accordance with this Code section, the corporation shall cease to be a professional corporation and shall operate as a corporation for profit organized under Chapter 2 of this title for the sole purpose of liquidation. The corporation may at any time after it ceases to be a professional corporation change its purpose by amending its articles.
+
+*History:* Ga. L. 1970, p. 243, § 5; Ga. L. 1988, p. 1369, § 1; Ga. L. 1989, p. 946, § 107.
+
+<!-- section us-ga/statutes/14/14-7-6 -->
+<a name="14-7-6"></a>
+
+## O.C.G.A. § 14-7-6. Name.
+
+<sub>[us-ga/statutes/14/14-7-6](#14-7-6)</sub>
+
+The name of a professional corporation shall satisfy the requirements of Code Section 14-2-401; provided, however, that, in lieu of the use of a word or abbreviation as required by paragraph (1) of subsection (a) of that Code section, the word “associated,” the phrase “professional association,” the phrase “professional corporation,” or an abbreviation of any of them may be used.
+
+*History:* Ga. L. 1970, p. 243, § 6; Ga. L. 1989, p. 946, § 108.
+
+<!-- section us-ga/statutes/14/14-7-7 -->
+<a name="14-7-7"></a>
+
+## O.C.G.A. § 14-7-7. Standards of practice; standards applicable to professional relationship and legal liabilities.
+
+<sub>[us-ga/statutes/14/14-7-7](#14-7-7)</sub>
+
+Nothing contained in this chapter shall limit the authority and duty of any regulating board to regulate the several professions including the right to establish and enforce standards of practice, and nothing contained in this chapter shall change the law or existing standards applicable to the relationship between the person furnishing a professional service and the person receiving such service, including, but not by way of limitation, the rules of privileged communication and the contract, tort, and other legal liabilities and professional relationships between such persons.
+
+*History:* Ga. L. 1970, p. 243, § 7.

@@ -1,0 +1,213 @@
+---
+code: us-ct/statutes/20
+place: us-ct
+title: "Title 20. Professional and Occupational Licensing, Certification, Title Protection and Registration. Examining Boards"
+chapter: "Chapter 396a. Interior Designers"
+sections: 12
+words: 2087
+as_of: "From the December 2026 release of docketx"
+source: "https://www.cga.ct.gov/current/pub/titles.htm"
+---
+
+# Chapter 396a. Interior Designers
+
+[United States](../../../../../README.md) › [Connecticut](../../../README.md) › [General Statutes of Connecticut](../README.md) › [Title 20. Professional and Occupational Licensing, Certification, Title Protection and Registration. Examining Boards](README.md) › **Chapter 396a. Interior Designers**
+
+12 sections, word for word from the Connecticut General Assembly, by way of docketx us-statutes-full. From the December 2026 release of docketx.
+
+- [Conn. Gen. Stat. § 20-377k. Definitions.](#20-377k)
+- [Conn. Gen. Stat. § 20-377l. Use of title. Use of seal.](#20-377l)
+- [Conn. Gen. Stat. § 20-377m. Application for certificate of registration. Fee.](#20-377m)
+- [Conn. Gen. Stat. § 20-377n. Qualifications for certificate of registration. Reciprocity.](#20-377n)
+- [Conn. Gen. Stat. § 20-377o. Issuance of certificate of registration. Suspension, revocation, refusal to issue or renew. Notice and hearing.](#20-377o)
+- [Conn. Gen. Stat. § 20-377p. Certificate of registration. Roster of registered interior designers, licensed architects and other information. Index and record.](#20-377p)
+- [Conn. Gen. Stat. § 20-377q. Investigations. Subpoenas. Injunctions.](#20-377q)
+- [Conn. Gen. Stat. § 20-377r. Grounds for revocation or suspension of certificate of registration. Notice and hearing.](#20-377r)
+- [Conn. Gen. Stat. § 20-377s. Inclusion of certificate of registration number in advertisement and written communication. Prohibited acts. License nontransferable. Expiration of certificate. Renewal fees. Continuing education.](#20-377s)
+- [Conn. Gen. Stat. § 20-377t. Regulations.](#20-377t)
+- [Conn. Gen. Stat. § 20-377u. Appeals.](#20-377u)
+- [Conn. Gen. Stat. § 20-377v. Penalties.](#20-377v)
+
+<!-- section us-ct/statutes/20/20-377k -->
+<a name="20-377k"></a>
+
+## Conn. Gen. Stat. § 20-377k. Definitions.
+
+<sub>[us-ct/statutes/20/20-377k](#20-377k) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377k)</sub>
+
+As used in this chapter: (1) “Commissioner” means the Commissioner of Consumer Protection; and (2) “interior designer” means a person qualified by education, experience and examination who (A) identifies, researches and creatively solves problems pertaining to the function and quality of the interior environment; and (B) performs services relative to interior spaces, including programming, design analysis, space planning and aesthetics, using specialized knowledge of non-load-bearing interior construction, building systems and components, building codes, equipment, materials and furnishings; and (C) prepares plans and specifications for non-load-bearing interior construction, materials, finishes, space planning, reflected ceiling plans, furnishings, fixtures and equipment relative to the design of interior spaces in order to enhance and protect the health, safety and welfare of the public.
+
+History: P.A. 87-519 added definition of “commissioner”, effective July 1, 1988; P.A. 92-43 amended the definition of “interior designer” to clarify that such designers' knowledge deals with “non-load-bearing” interior construction and added new language indicating that interior designers prepare “plans and specifications for non-load-bearing interior construction, materials, finishes, space planning, reflected ceiling plans, furnishings, fixtures and equipment” relative to the design of interior spaces; June 30 Sp. Sess. P.A. 03-6 replaced Commissioner of Consumer Protection with Commissioner of Agriculture and Consumer Protection, effective July 1, 2004; P.A. 04-189 repealed Sec. 146 of June 30 Sp. Sess. P.A. 03-6, thereby reversing the merger of the Departments of Agriculture and Consumer Protection, effective June 1, 2004.
+
+*History:* (P.A. 83-347, S. 1; P.A. 87-519, S. 1, 13; P.A. 92-43; June 30 Sp. Sess. P.A. 03-6, S. 146(c); P.A. 04-189, S. 1.)
+
+<!-- section us-ct/statutes/20/20-377l -->
+<a name="20-377l"></a>
+
+## Conn. Gen. Stat. § 20-377l. Use of title. Use of seal.
+
+<sub>[us-ct/statutes/20/20-377l](#20-377l) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377l)</sub>
+
+(a) No person shall use the title “registered interior designer” or display or use any words, letters, figures, title, sign, seal, advertisement or other device to indicate that such person is a registered interior designer in this state, unless such person (1) has obtained a certificate of registration as provided in sections 20-377k to 20-377v, inclusive; or (2) is an architect licensed in this state.
+
+(b) Any person holding a certificate of registration under this chapter may utilize a seal. Such seal shall only include: (1) The name of such person, (2) the words “Registered Interior Designer, State of Connecticut”, and (3) such person's registration number.
+
+History: P.A. 87-519 made a technical change, removing mention of the required passing of the uniform national examination and replacing it with the requirement of obtaining a certificate of registration, effective October 1, 1988; P.A. 10-52 substituted title “registered interior designer” for “interior designer”, made technical changes and deleted former Subdiv. (3) re use of title “interior designer” for at least 1 year immediately preceding October 1, 1983, effective May 18, 2010; P.A. 12-169 added sign and seal to list of display or use prohibitions and made a technical change, effective July 1, 2012; P.A. 13-110 designated existing provisions as Subsec. (a) and added Subsec. (b) re utilization of seal, effective July 1, 2014.
+
+*History:* (P.A. 83-347, S. 2; P.A. 87-519, S. 2, 13; P.A. 10-52, S. 2; P.A. 12-169, S. 1; P.A. 13-110, S. 1.)
+
+<!-- section us-ct/statutes/20/20-377m -->
+<a name="20-377m"></a>
+
+## Conn. Gen. Stat. § 20-377m. Application for certificate of registration. Fee.
+
+<sub>[us-ct/statutes/20/20-377m](#20-377m) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377m)</sub>
+
+(a) A person seeking a certificate of registration as an interior designer shall apply to the commissioner in writing, on a form provided by the commissioner. Such application shall include the applicant's name, residence address, business address and such other information as the commissioner may by regulation require.
+
+(b) Each application for a certificate of registration shall be accompanied by a fee of one hundred ninety dollars, provided any architect licensed in this state shall not be required to pay such fee.
+
+History: P.A. 87-519, S. 3 effective July 1, 1988; P.A. 89-251 amended Subsec. (b) to increase the registration fee from $75 to $150; P.A. 98-3 made technical changes in Subsec. (a); June Sp. Sess. P.A. 09-3 amended Subsec. (b) to increase registration fee from $150 to $190.
+
+*History:* (P.A. 87-519, S. 3, 13; P.A. 89-251, S. 141, 203; P.A. 98-3, S. 54; June Sp. Sess. P.A. 09-3, S. 253.)
+
+<!-- section us-ct/statutes/20/20-377n -->
+<a name="20-377n"></a>
+
+## Conn. Gen. Stat. § 20-377n. Qualifications for certificate of registration. Reciprocity.
+
+<sub>[us-ct/statutes/20/20-377n](#20-377n) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377n)</sub>
+
+(a) Except as provided in subsection (b) of this section, no person shall be issued a certificate of registration as an interior designer unless such person submits satisfactory proof that such person has passed (1) the uniform national examination established by the National Council for Interior Design Qualifications or (2) any other examination with standards or requirements equal to or greater than those established by such council, provided the requirements of this subsection shall not apply to an architect licensed in this state.
+
+(b) The commissioner may issue a certificate of registration as an interior designer, without examination, to any person who is currently registered or licensed in another state having registration or licensing standards or requirements equal to or greater than the standards or requirements established in sections 20-377k to 20-377v, inclusive.
+
+History: P.A. 87-519, S. 4 effective July 1, 1988; P.A. 88-364 added Subsec. (d) concerning persons who have passed the examination of the Interior Design Society of Chicago, Illinois; P.A. 90-139 extended deadline for registration to July 1, 1991; P.A. 98-3 made technical changes in Subsec. (a) and deleted obsolete Subsecs. (c) and (d).
+
+*History:* (P.A. 87-519, S. 4, 13; P.A. 88-364, S. 121, 123; P.A. 90-139, S. 1, 2; P.A. 98-3, S. 55.)
+
+<!-- section us-ct/statutes/20/20-377o -->
+<a name="20-377o"></a>
+
+## Conn. Gen. Stat. § 20-377o. Issuance of certificate of registration. Suspension, revocation, refusal to issue or renew. Notice and hearing.
+
+<sub>[us-ct/statutes/20/20-377o](#20-377o) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377o)</sub>
+
+(a) Upon receipt of a completed application and fee, the commissioner shall: (1) Issue and deliver to the applicant a certificate of registration as an interior designer; or (2) refuse to issue such certificate. The commissioner may suspend, revoke or refuse to issue or renew any certificate issued under sections 20-377k to 20-377v, inclusive, for any of the reasons stated in section 20-377s.
+
+(b) Upon refusal to issue a certificate, the commissioner shall notify the applicant of the denial and of the applicant's right to request a hearing within ten days from the date of receipt of the notice of denial.
+
+(c) If the applicant requests a hearing within such ten days, the commissioner shall give notice of the grounds for the commissioner's refusal and shall conduct a hearing concerning such refusal in accordance with the provisions of chapter 54 concerning contested cases.
+
+History: P.A. 87-519, S. 5 effective July 1, 1988; P.A. 98-3 made technical changes; P.A. 99-73 amended Subsec. (a) to permit the commissioner to refuse to issue a certificate issued under Secs. 20-377k to 20-377v, inclusive, for any of the reasons stated in Sec. 20-377s.
+
+*History:* (P.A. 87-519, S. 5, 13; P.A. 98-3, S. 56; P.A. 99-73, S. 7.)
+
+<!-- section us-ct/statutes/20/20-377p -->
+<a name="20-377p"></a>
+
+## Conn. Gen. Stat. § 20-377p. Certificate of registration. Roster of registered interior designers, licensed architects and other information. Index and record.
+
+<sub>[us-ct/statutes/20/20-377p](#20-377p) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377p)</sub>
+
+A certificate of registration as an interior designer shall be evidence that the person named in the certificate is entitled to the rights and privileges of a registered interior designer while such certificate remains in effect. The commissioner shall keep a roster of the names and addresses of all registered interior designers, all architects licensed in accordance with the provisions of chapter 390 and of such other information as the commissioner may by regulation require. Annually, during the month of September, the commissioner shall place such roster on file with the Secretary of the State and with the building department and library of each town. The commissioner shall maintain an index and record of each certificate of registration. A certificate shall remain in effect until revoked or suspended as provided in section 20-377s. The posting of such roster on the Department of Consumer Protection's Internet web site shall constitute compliance with the requirements of this section.
+
+History: P.A. 87-519, S. 6 effective July 1, 1988; P.A. 10-32 made a technical change, effective May 10, 2010; P.A. 13-196 added provision re posting of roster on department's Internet web site constituting compliance with requirements of section, effective June 21, 2013.
+
+*History:* (P.A. 87-519, S. 6, 13; P.A. 10-32, S. 77; P.A. 13-196, S. 4.)
+
+<!-- section us-ct/statutes/20/20-377q -->
+<a name="20-377q"></a>
+
+## Conn. Gen. Stat. § 20-377q. Investigations. Subpoenas. Injunctions.
+
+<sub>[us-ct/statutes/20/20-377q](#20-377q) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377q)</sub>
+
+(a) The commissioner may conduct investigations and hold hearings on any matter under the provisions of sections 20-377k to 20-377v, inclusive. The commissioner may issue subpoenas, administer oaths, compel testimony and order the production of books, records and documents. If any person refuses to appear, to testify or to produce any book, record, paper or document when so ordered, upon application of the commissioner, a judge of the Superior Court may make such order as may be appropriate to aid in the enforcement of this section.
+
+(b) The Attorney General, at the request of the commissioner, is authorized to apply in the name of the state of Connecticut to the Superior Court for an order temporarily or permanently restraining and enjoining any person from violating any provision of sections 20-377k to 20-377v, inclusive.
+
+History: P.A. 87-519, S. 7 effective July 1, 1988; P.A. 98-3 made a technical change in Subsec. (a).
+
+*History:* (P.A. 87-519, S. 7, 13; P.A. 98-3, S. 57.)
+
+<!-- section us-ct/statutes/20/20-377r -->
+<a name="20-377r"></a>
+
+## Conn. Gen. Stat. § 20-377r. Grounds for revocation or suspension of certificate of registration. Notice and hearing.
+
+<sub>[us-ct/statutes/20/20-377r](#20-377r) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377r)</sub>
+
+(a) The commissioner may revoke or suspend any certificate of registration as an interior designer for: (1) Conduct of a character likely to mislead, deceive or defraud the public or the commissioner; (2) gross incompetence or (3) violation of any of the provisions of sections 20-377k to 20-377v, inclusive, or any regulation adopted pursuant to any of such provisions.
+
+(b) The commissioner shall not revoke or suspend any certificate of registration as an interior designer except upon notice and hearing in accordance with chapter 54.
+
+History: P.A. 87-519, S. 8 effective July 1, 1988; P.A. 98-3 made technical changes in Subsec. (a).
+
+*History:* (P.A. 87-519, S. 8, 13; P.A. 98-3, S. 58.)
+
+<!-- section us-ct/statutes/20/20-377s -->
+<a name="20-377s"></a>
+
+## Conn. Gen. Stat. § 20-377s. Inclusion of certificate of registration number in advertisement and written communication. Prohibited acts. License nontransferable. Expiration of certificate. Renewal fees. Continuing education.
+
+<sub>[us-ct/statutes/20/20-377s](#20-377s) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377s)</sub>
+
+(a) A registered interior designer shall include his or her certificate of registration number in any advertisement and may include his or her certificate of registration number in any written communication.
+
+(b) No person shall: (1) Present or attempt to present, as his or her own, the certificate of another, (2) knowingly give false evidence of a material nature to the commissioner for the purpose of procuring a certificate, (3) use or attempt to use a certificate which has expired or which has been suspended or revoked, (4) represent himself or herself falsely as, or impersonate, a registered interior designer, or (5) represent in any manner that his or her certificate of registration constitutes an endorsement of the quality of his or her workmanship or of his or her competency by the commissioner.
+
+(c) Certificates of registration issued to an interior designer shall not be transferable or assignable.
+
+(d) All certificates of registration issued under the provisions of sections 20-377k to 20-377v, inclusive, shall expire annually.
+
+(e) A registered interior designer may apply for renewal of a certificate of registration. The fee for renewal of such certificate of registration shall be one hundred ninety dollars, provided any architect licensed in this state shall not be required to pay such fee.
+
+(f) A registered interior designer shall complete a minimum of four hours of continuing education every three years. Such three-year period shall commence on the first date of renewal of the applicant's certificate of registration on or after October 1, 2015. The continuing education shall be in areas related to the application of the State Building Code and the Fire Safety Code.
+
+(g) A registered interior designer who applies for a renewal of a certificate of registration on or after October 1, 2018, shall sign a statement on a form prescribed by the commissioner attesting that he or she has satisfied the continuing education requirements of subsection (f) of this section. Such applicant shall retain records of attendance or certificates of completion that demonstrate compliance with such continuing education requirements for a minimum of three years following the year in which the continuing education activities were completed. Such applicant shall submit such records to the commissioner for inspection not later than forty-five days after a request by the commissioner for such records.
+
+History: P.A. 87-519, S. 9 effective July 1, 1988; P.A. 89-251 amended Subsec. (e) to increase the registration fee from $75 to $150; P.A. 94-36 amended Subsec. (d) to delete expiration schedule, amended Subsec. (f) to eliminate reference to prorated fees for license applications and deleted Subsec. (g) which allowed late fees for license renewals, effective January 1, 1995; P.A. 98-3 deleted obsolete provision from Subsec. (d) and deleted obsolete Subsec. (f); June Sp. Sess. P.A. 09-3 amended Subsec. (e) to increase registration fee from $150 to $190; P.A. 12-169 amended Subsec. (a) to replace requirement to exhibit certificate of registration upon request with provision requiring inclusion of certificate of registration number in any advertisement and allowing inclusion of such number in any written communication and amended Subsec. (b)(5) to delete provision re inclusion of certificate number as part of any advertisement, effective July 1, 2012; P.A. 15-210 amended Subsecs. (b) and (e) by making technical changes and added Subsecs. (f) and (g) re continuing education requirements.
+
+See Sec. 21a-4(c) re fines for late certificate renewals.
+
+*History:* (P.A. 87-519, S. 9, 13; P.A. 89-251, S. 142, 203; P.A. 94-36, S. 3, 42; P.A. 98-3, S. 59; June Sp. Sess. P.A. 09-3, S. 254; P.A. 12-169, S. 2; P.A. 15-210, S. 1.)
+
+<!-- section us-ct/statutes/20/20-377t -->
+<a name="20-377t"></a>
+
+## Conn. Gen. Stat. § 20-377t. Regulations.
+
+<sub>[us-ct/statutes/20/20-377t](#20-377t) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377t)</sub>
+
+The commissioner shall adopt regulations in accordance with chapter 54, in order to carry out the provisions of sections 20-377k to 20-377v, inclusive.
+
+History: P.A. 87-519, S. 10 effective July 1, 1988; P.A. 98-3 made technical changes.
+
+*History:* (P.A. 87-519, S. 10, 13; P.A. 98-3, S. 60.)
+
+<!-- section us-ct/statutes/20/20-377u -->
+<a name="20-377u"></a>
+
+## Conn. Gen. Stat. § 20-377u. Appeals.
+
+<sub>[us-ct/statutes/20/20-377u](#20-377u) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377u)</sub>
+
+Any person aggrieved by an order or decision of the commissioner under sections 20-377k to 20-377v, inclusive, may appeal therefrom in accordance with the provisions of section 4-183.
+
+History: P.A. 87-519, S. 11 effective July 1, 1988.
+
+*History:* (P.A. 87-519, S. 11, 13.)
+
+<!-- section us-ct/statutes/20/20-377v -->
+<a name="20-377v"></a>
+
+## Conn. Gen. Stat. § 20-377v. Penalties.
+
+<sub>[us-ct/statutes/20/20-377v](#20-377v) · [official page](https://www.cga.ct.gov/current/pub/chap_396a.htm#sec_20-377v)</sub>
+
+Any person who knowingly, wilfully or intentionally violates any provision of sections 20-377k to 20-377u, inclusive, shall be fined not more than five hundred dollars or imprisoned not more than one year or be both fined and imprisoned.
+
+History: P.A. 87-519, S. 12 effective July 1, 1988.
+
+*History:* (P.A. 87-519, S. 12, 13.)

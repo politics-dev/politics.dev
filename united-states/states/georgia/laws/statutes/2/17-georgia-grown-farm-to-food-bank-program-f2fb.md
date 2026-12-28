@@ -1,0 +1,115 @@
+---
+code: us-ga/statutes/2
+place: us-ga
+title: "Title 2. Agriculture"
+chapter: "Chapter 17. Georgia Grown Farm to Food Bank Program (F2FB)"
+sections: 6
+words: 906
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 17. Georgia Grown Farm to Food Bank Program (F2FB)
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 2. Agriculture](README.md) › **Chapter 17. Georgia Grown Farm to Food Bank Program (F2FB)**
+
+6 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 2-17-1. Short title.](#2-17-1)
+- [O.C.G.A. § 2-17-2. Definitions.](#2-17-2)
+- [O.C.G.A. § 2-17-3. Grants to regional food banks; administration; powers and duties of Department of Agriculture.](#2-17-3)
+- [O.C.G.A. § 2-17-4. Annual review and audit.](#2-17-4)
+- [O.C.G.A. § 2-17-5. Annual report.](#2-17-5)
+- [O.C.G.A. § 2-17-6. Violations; penalty.](#2-17-6)
+
+<!-- section us-ga/statutes/2/2-17-1 -->
+<a name="2-17-1"></a>
+
+## O.C.G.A. § 2-17-1. Short title.
+
+<sub>[us-ga/statutes/2/2-17-1](#2-17-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Grown Farm to Food Bank Program (F2FB).”
+
+*History:* Code 1981, § 2-17-1 , enacted by Ga. L. 1998, p. 1129, § 1; Ga. L. 2022, p. 91, § 1/SB 396.
+
+<!-- section us-ga/statutes/2/2-17-2 -->
+<a name="2-17-2"></a>
+
+## O.C.G.A. § 2-17-2. Definitions.
+
+<sub>[us-ga/statutes/2/2-17-2](#2-17-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Department” means the Georgia Department of Agriculture.
+
+(2) “Emergency food provider” means a nonprofit, charitable organization that offers groceries or meals to people who are in need of food assistance and who reside in this state.
+
+(3) “Program” means the Georgia Grown Farm to Food Bank Program (F2FB) created by this chapter.
+
+(4) “Program participant” means an individual or household which is in need of short-term food assistance to supplement the diet in order to prevent hunger or malnutrition, or both.
+
+(5) “Regional food bank” means an established nonprofit charitable organization which is qualified as exempt from taxation under the provisions of Section 501(c)(3) of the Internal Revenue Code of 1986 and which, as part of an existing food bank network, maintains a food distribution operation providing food to nonprofit food pantries and feeding centers that offer groceries or meals to people in need of food assistance.
+
+(6) “State nutrition information organization” means an established nonprofit charitable organization which is qualified as exempt from taxation under the provisions of Section 501(c)(3) of the Internal Revenue Code of 1986 and which, as part of its mission, fosters and promotes general health through nutrition education of the public.
+
+*History:* Code 1981, § 2-17-2 , enacted by Ga. L. 1998, p. 1129, § 1; Ga. L. 2022, p. 91, § 1/SB 396.
+
+<!-- section us-ga/statutes/2/2-17-3 -->
+<a name="2-17-3"></a>
+
+## O.C.G.A. § 2-17-3. Grants to regional food banks; administration; powers and duties of Department of Agriculture.
+
+<sub>[us-ga/statutes/2/2-17-3](#2-17-3)</sub>
+
+(a) The Georgia Grown Farm to Food Bank Program (F2FB) is established to provide grants to regional food banks within this state for the purchase, transportation, storage, and distribution of food to emergency food providers and program participants. Such grants shall be made from funds available to the department for such purpose. Grants made pursuant to the program shall be used only for the purchase of food or agricultural commodities from Georgia grown products, as that term is used in Code Section 2-8-90, purveyors, producers, or processors for repacking or processing, or both, of food for distribution to emergency food providers and program participants.
+
+(b) The program shall be administered by the department.
+
+(c) All food purchases made through the use of program funds shall be made in accordance with the following standards:
+
+(1) All food shall be procured from Georgia grown sources;
+
+(2) Food shall be purchased at a level equal to or greater than the seller’s input costs plus one-half of the projected appreciation costs; and
+
+(3) Food purchased with funds through the program shall not duplicate food available through the federal commodities program of the United States Department of Agriculture.
+
+(d) The department shall contract with regional food banks for the operation of the program. The department, in conjunction with regional food banks, is authorized to take appropriate actions, including the entry of subcontracts, to ensure uniform access to the program by needy residents of this state. The department may allow a state nutrition information organization to provide free nutrition education as part of the program to residents of this state.
+
+(e) The department shall, by rule or regulation, establish and enforce procedures and guidelines for the determination of eligibility for participation in the program. Such rules, regulations, and procedures shall not limit or affect the established guidelines used by emergency food providers for any of their programs for which no funds are provided through the program established pursuant to this chapter. No person who is eligible for food funded by the program shall be charged for food or encouraged to contribute money in order to receive food under the program.
+
+*History:* Code 1981, § 2-17-3 , enacted by Ga. L. 1998, p. 1129, § 1; Ga. L. 2022, p. 91, § 1/SB 396.
+
+<!-- section us-ga/statutes/2/2-17-4 -->
+<a name="2-17-4"></a>
+
+## O.C.G.A. § 2-17-4. Annual review and audit.
+
+<sub>[us-ga/statutes/2/2-17-4](#2-17-4)</sub>
+
+The program established pursuant to this chapter and any funds granted pursuant to this chapter or expenditures made with such funds are subject to review and audit by the department and the state auditor to determine proper operation of the program and compliance with statutes, regulations, and policies. Contractors, subcontractors, and others receiving funds or commodities under this chapter shall be subject to audit and review by the state auditor at reasonable times.
+
+*History:* Code 1981, § 2-17-4 , enacted by Ga. L. 1998, p. 1129, § 1; Ga. L. 2022, p. 91, § 1/SB 396.
+
+<!-- section us-ga/statutes/2/2-17-5 -->
+<a name="2-17-5"></a>
+
+## O.C.G.A. § 2-17-5. Annual report.
+
+<sub>[us-ga/statutes/2/2-17-5](#2-17-5)</sub>
+
+Within 90 days of the conclusion of the state’s fiscal year, any entity with which the department has contracted for the operation of the program shall submit to the department an annual report which shall account fully for and shall specify the expenditure of funds made pursuant to the program, the dollar value of Georgia grown products distributed, the number of people and households served in each county, the type and weight of food purchased, and the names of each Georgia grown product purveyor, producer, or processor from whom the program participant procured food. Within 180 days of the end of the state’s fiscal year, the Commissioner shall submit an annual report to the Governor, the President of the Senate, and the Speaker of the House of Representatives. Such report shall include, but not be limited to, relevant information concerning the operation of the program for the preceding fiscal year, the quantity and dollar value of Georgia products distributed, the number of people and households served in each county, and the type and weight of food purchased.
+
+*History:* Code 1981, § 2-17-5 , enacted by Ga. L. 1998, p. 1129, § 1; Ga. L. 2022, p. 91, § 1/SB 396.
+
+<!-- section us-ga/statutes/2/2-17-6 -->
+<a name="2-17-6"></a>
+
+## O.C.G.A. § 2-17-6. Violations; penalty.
+
+<sub>[us-ga/statutes/2/2-17-6](#2-17-6)</sub>
+
+It shall be unlawful for any person providing services to the department or to any regional food bank or emergency food provider which receives funds or food through the program or for any official or employee of the department to receive food for personal use, unless qualified as a recipient through the program, or to provide services for profit pursuant to the program created by this chapter. Any person violating this Code section shall be guilty of a misdemeanor.
+
+*History:* Code 1981, § 2-17-6 , enacted by Ga. L. 1998, p. 1129, § 1; Ga. L. 2022, p. 91, § 1/SB 396.

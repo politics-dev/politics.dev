@@ -1,0 +1,31 @@
+---
+code: us-ca/statutes/BPC
+place: us-ca
+title: "Business and Professions Code"
+chapter: "Division 2, Chapter 1.2"
+sections: 1
+words: 173
+as_of: "From the September 2026 release of Open US Law"
+source: "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+---
+
+# Division 2, Chapter 1.2
+
+[United States](../../../../../README.md) › [California](../../../README.md) › [California Codes](../README.md) › [Business and Professions Code](README.md) › **Division 2, Chapter 1.2**
+
+1 section, word for word from the California Legislative Counsel, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Cal. Business and Professions Code § 870. (a) The Medical Board of California, the Osteopathic Medical Board of California, the Board of Registered …](#870)
+
+<!-- section us-ca/statutes/BPC/870 -->
+<a name="870"></a>
+
+## Cal. Business and Professions Code § 870
+
+<sub>[us-ca/statutes/BPC/870](#870) · [official page](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=870.)</sub>
+
+(a) The Medical Board of California, the Osteopathic Medical Board of California, the Board of Registered Nursing, and the Physician Assistant Board shall expedite the licensure process for an applicant who demonstrates that they intend to provide abortions, as defined in Section 123464 of the Health and Safety Code, within the scope of practice of their license.
+
+(b) An applicant shall demonstrate their intent to provide abortions by providing a letter declaring the applicant’s intention to provide abortions and a letter from an employer or health care entity indicating that the applicant has accepted employment or entered into a contract to provide abortions, the applicant’s starting date, the location where the applicant will be providing abortions, and that the applicant will be providing abortions within the scope of practice of their license in accordance with Sections 2253, 2725.4, and 3502.4, as applicable.
+
+(c) Nothing in this section shall be construed as changing existing licensure requirements. An applicant applying for expedited licensure under subdivision (a) shall meet all applicable statutory and regulatory licensure requirements.

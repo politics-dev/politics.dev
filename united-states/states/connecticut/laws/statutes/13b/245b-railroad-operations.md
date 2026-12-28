@@ -1,0 +1,737 @@
+---
+code: us-ct/statutes/13b
+place: us-ct
+title: "Title 13b. Transportation"
+chapter: "Chapter 245b. Railroad Operations"
+sections: 45
+words: 7268
+as_of: "From the December 2026 release of docketx"
+source: "https://www.cga.ct.gov/current/pub/titles.htm"
+---
+
+# Chapter 245b. Railroad Operations
+
+[United States](../../../../../README.md) › [Connecticut](../../../README.md) › [General Statutes of Connecticut](../README.md) › [Title 13b. Transportation](README.md) › **Chapter 245b. Railroad Operations**
+
+45 sections, word for word from the Connecticut General Assembly, by way of docketx us-statutes-full. From the December 2026 release of docketx.
+
+- [Conn. Gen. Stat. § 13b-324. (Formerly Sec. 16-140). Compliance with orders re operation of trains. Accident notification requirements.](#13b-324)
+- [Conn. Gen. Stat. § 13b-325. (Formerly Sec. 16-141). Operation of motor buses.](#13b-325)
+- [Conn. Gen. Stat. § 13b-326 to 13b-328. (Formerly Secs. 16-142 to 16-144). Operation: Of gasoline cars; by electricity; of aircraft.](#13b-326-to-13b-328)
+- [Conn. Gen. Stat. § 13b-329. (Formerly Sec. 16-145). Audible signals; distance from grade crossing when sounding is to commence; maximum decibel level regulations.](#13b-329)
+- [Conn. Gen. Stat. § 13b-330. (Formerly Sec. 16-146). Warning device on gasoline motor car.](#13b-330)
+- [Conn. Gen. Stat. § 13b-331. (Formerly Sec. 16-147). Engineers to have copies of law and be sworn.](#13b-331)
+- [Conn. Gen. Stat. § 13b-332. (Formerly Sec. 16-148). Assistant engineer or fireman may signal.](#13b-332)
+- [Conn. Gen. Stat. § 13b-333. (Formerly Sec. 16-149). Signal at crossing not at grade.](#13b-333)
+- [Conn. Gen. Stat. § 13b-334. (Formerly Sec. 16-150). Commissioner of Transportation may regulate signals.](#13b-334)
+- [Conn. Gen. Stat. § 13b-335. (Formerly Sec. 16-151). Change of signals.](#13b-335)
+- [Conn. Gen. Stat. § 13b-336. (Formerly Sec. 16-152). Lights on track motor cars.](#13b-336)
+- [Conn. Gen. Stat. § 13b-337. (Formerly Sec. 16-153). Windshields and tops on track motor cars.](#13b-337)
+- [Conn. Gen. Stat. § 13b-338. (Formerly Sec. 16-154). Obstruction of streets by railroad cars.](#13b-338)
+- [Conn. Gen. Stat. § 13b-339. (Formerly Sec. 16-155). Obstruction of highway at crossing.](#13b-339)
+- [Conn. Gen. Stat. § 13b-340. (Formerly Sec. 16-156). Use of highway for switching.](#13b-340)
+- [Conn. Gen. Stat. § 13b-341. (Formerly Sec. 16-157). Use for switching regulated on petition.](#13b-341)
+- [Conn. Gen. Stat. § 13b-342. (Formerly Sec. 16-158). General orders regarding crossings. Forfeiture.](#13b-342)
+- [Conn. Gen. Stat. § 13b-343. (Formerly Sec. 16-159). Gates, flagmen and signals at grade crossings. Forfeiture. Notice and hearing re reactivation of railroad line.](#13b-343)
+- [Conn. Gen. Stat. § 13b-344. (Formerly Sec. 16-160). Signs at grade crossings. Notification of locations of railroad crossings. Local police or firemen to direct traffic at crossings with malfunctioning gates or signals.](#13b-344)
+- [Conn. Gen. Stat. § 13b-344a. Person not to cross tracks when warned by signal, gates, flagmen or law enforcement officer of approach of railroad locomotive or equipment on tracks.](#13b-344a)
+- [Conn. Gen. Stat. § 13b-345. (Formerly Sec. 16-161). Duties of commissioner re grade crossings. Traffic control devices and measures. Signs. Log, investigation and repair of malfunctioning crossing gates or signals.](#13b-345)
+- [Conn. Gen. Stat. § 13b-345a. Towns authorized to petition the department to install a mandatory stop on any municipal or state highway approaching a crossing at grade.](#13b-345a)
+- [Conn. Gen. Stat. § 13b-345b. Regulations to ensure safe maintenance, inspection and testing of signal systems and devices at railroad crossings.](#13b-345b)
+- [Conn. Gen. Stat. § 13b-346. (Formerly Sec. 16-162). Penalty.](#13b-346)
+- [Conn. Gen. Stat. § 13b-347. (Formerly Sec. 16-163). Warnings at grade crossings.](#13b-347)
+- [Conn. Gen. Stat. § 13b-348. (Formerly Sec. 16-164). Speed of trains in cities and boroughs.](#13b-348)
+- [Conn. Gen. Stat. § 13b-349. (Formerly Sec. 16-165). Cars at rear of locomotive.](#13b-349)
+- [Conn. Gen. Stat. § 13b-350. (Formerly Sec. 16-166). Standard time.](#13b-350)
+- [Conn. Gen. Stat. § 13b-351. (Formerly Sec. 16-167). Approach to station. Forfeiture.](#13b-351)
+- [Conn. Gen. Stat. § 13b-352. (Formerly Sec. 16-168). Platforms; hand cars; water; baggage checks; stations posted.](#13b-352)
+- [Conn. Gen. Stat. § 13b-353. (Formerly Sec. 16-169). Water closets at stations.](#13b-353)
+- [Conn. Gen. Stat. § 13b-354. (Formerly Sec. 16-169a). Maintenance of station and working yard areas.](#13b-354)
+- [Conn. Gen. Stat. § 13b-354a. Maintenance of margins alongside tracks and rights-of-way. Filing complaint by railroad labor representative. Regulations.](#13b-354a)
+- [Conn. Gen. Stat. § 13b-354b. Maintenance of way crews or employees working in area of double or multiple railroad tracks.](#13b-354b)
+- [Conn. Gen. Stat. § 13b-355. (Formerly Sec. 16-170). Bulletin of late trains. Forfeiture.](#13b-355)
+- [Conn. Gen. Stat. § 13b-356 to 13b-359. (Formerly Secs. 16-171 to 16-174). Transportation of explosives; forfeiture. Charge for storage; forfeiture. Lien for transportation charges. Receipt; forfeiture.](#13b-356-to-13b-359)
+- [Conn. Gen. Stat. § 13b-360. (Formerly Sec. 16-175). Fire caused by engine; insurable interest.](#13b-360)
+- [Conn. Gen. Stat. § 13b-361. (Formerly Sec. 16-176). Notice of claim.](#13b-361)
+- [Conn. Gen. Stat. § 13b-362. (Formerly Sec. 16-177). Fire communicated by railway engine.](#13b-362)
+- [Conn. Gen. Stat. § 13b-363 and 13b-364. Secs. 13b-363 and 13b-364. (Formerly Secs. 16-178 and 16-179). Clearing land adjacent to railroad right-of-way. Land damages not affected by fire risk.](#13b-363-and-13b-364)
+- [Conn. Gen. Stat. § 13b-365. (Formerly Sec. 16-180). Certain employees to wear badges.](#13b-365)
+- [Conn. Gen. Stat. § 13b-366 to 13b-374. (Formerly Secs. 16-182 to 16-190). Trains to stop before crossing drawbridge or railroad. Interference with navigation. Drawbridges. Passing switches, stations and crossings without stopping; forfeiture. Platforms for shipment of livestock. Hospital stretchers. Hours of labor of telegraph and telephone operators and train dispatchers. Passenger car regulations. Heating and lighting cars.](#13b-366-to-13b-374)
+- [Conn. Gen. Stat. § 13b-375. Enforcement of statutory provisions and orders of commissioner.](#13b-375)
+- [Conn. Gen. Stat. § 13b-376. Operation lifesaver program. Operation Lifesaver Committee. Grants. Regulations.](#13b-376)
+- [Conn. Gen. Stat. § 13b-377 to 13b-386. Reserved for future use.](#13b-377-to-13b-386)
+
+<!-- section us-ct/statutes/13b/13b-324 -->
+<a name="13b-324"></a>
+
+## Conn. Gen. Stat. § 13b-324. (Formerly Sec. 16-140). Compliance with orders re operation of trains. Accident notification requirements.
+
+<sub>[us-ct/statutes/13b/13b-324](#13b-324) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-324)</sub>
+
+(a) The Commissioner of Transportation shall investigate the operating and manning of passenger and freight trains and make such orders, regulations or recommendations as, upon investigation, the commissioner deems necessary for the safety and protection of the public or of the employees of any railroad company operating such trains. Any railroad company that fails to comply with any valid order of the commissioner shall be fined not more that one thousand dollars for each offense and be liable in double damages for any resulting injury or damages to any person.
+
+(b) In the event of an accident involving personal injury or affecting the public safety occurring on any of its property or involving any of its equipment, a railroad company shall notify the commissioner as soon as possible after the accident. Any notice given orally shall be confirmed in writing within five days. Any railroad company that fails to comply with this subsection shall be fined not more than five hundred dollars for each offense.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission”, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 Sec. 16-140 transferred to Sec. 13b-324; P.A. 81-435 imposed penalties for failure to comply with any valid order of the commissioner and added Subsec. (b) imposing notification requirements in case of an accident.
+
+*History:* (1949 Rev., S. 5525; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; P.A. 81-435, S. 2.)
+
+<!-- section us-ct/statutes/13b/13b-325 -->
+<a name="13b-325"></a>
+
+## Conn. Gen. Stat. § 13b-325. (Formerly Sec. 16-141). Operation of motor buses.
+
+<sub>[us-ct/statutes/13b/13b-325](#13b-325) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-325)</sub>
+
+Any railroad company operating a railroad in the state may apply to the Department of Transportation for certificates of public convenience and necessity pursuant to the provisions of chapter 244 and, subject to the provisions thereof, so far as the same may be applicable, may acquire, own and operate motor vehicles for the purpose of carrying passengers for hire upon the highways of the state at a fixed individual or per capita fare and for the purpose of transporting property for hire upon such highways.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, effective December 1, 1975; P.A. 77-614 substituted “division of public utility control within the department of business regulation” for “public utilities control authority”, effective January 1, 1979; P.A. 79-610 substituted “department of transportation” for “division of public utility control within the department of business regulation”; in 1981 Sec. 16-141 transferred to Sec. 13b-325.
+
+*History:* (1949 Rev., S. 5526; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 162, 571, 610; P.A. 79-610, S. 40, 47.)
+
+<!-- section us-ct/statutes/13b/13b-326-to-13b-328 -->
+<a name="13b-326-to-13b-328"></a>
+
+## Conn. Gen. Stat. § 13b-326 to 13b-328. (Formerly Secs. 16-142 to 16-144). Operation: Of gasoline cars; by electricity; of aircraft.
+
+<sub>[us-ct/statutes/13b/13b-326-to-13b-328](#13b-326-to-13b-328) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#secs_13b-326_to_13b-328)</sub>
+
+Sections 13b-326 to 13b-328, inclusive, are repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5527–5529; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-329 -->
+<a name="13b-329"></a>
+
+## Conn. Gen. Stat. § 13b-329. (Formerly Sec. 16-145). Audible signals; distance from grade crossing when sounding is to commence; maximum decibel level regulations.
+
+<sub>[us-ct/statutes/13b/13b-329](#13b-329) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-329)</sub>
+
+(a) Each engine used upon a railroad shall be supplied with an audible signal of sufficient amplification for existing circumstances, which audible signal shall be so attached to such engine as to be conveniently accessible to the engineer and in good order for use. Except where a wayside horn has been installed pursuant to subsection (b) of this section, each person controlling the motions of an engine on a railroad shall commence sounding the audible signal when such engine is approaching and is within eighty rods of the place where such railroad crosses any highway at grade and shall keep such audible signal occasionally sounding until such engine has crossed such highway, provided when it appears to the Commissioner of Transportation upon the written complaint of an elected official of any town, city or borough wherein such crossing at grade is located that public safety requires the commencing of the sounding of the audible signal at a distance greater or lesser than eighty rods from such crossing at grade, the Commissioner of Transportation shall make such order in relation thereto as he deems advisable, provided in no event shall said Commissioner of Transportation order the sounding of any audible signal to commence at a distance of less than twenty-seven rods from any crossing at grade. The company in whose service such person may be shall pay all damages which may accrue to any person in consequence of any omission to comply with any provision of this subsection; and no railroad company shall knowingly employ an engineer who has been twice convicted of violating any provision of this subsection.
+
+(b) A wayside horn may be used in lieu of a horn attached to an engine at any highway-rail grade crossing equipped with an active warning system consisting of, at a minimum, flashing lights and gates. Such wayside horn shall conform to the federal requirements for wayside horn use set forth in 49 CFR 222.59, as amended from time to time. Any entity installing a wayside horn shall comply with the federal requirements for written notice set forth in 49 CFR 222. For the purposes of this section, “wayside horn” has the same meaning as provided in 49 CFR 222.9, as amended from time to time.
+
+(c) The Commissioner of Transportation, with the advice of the Commissioner of Energy and Environmental Protection, may establish by regulation the maximum decibel levels which may be emitted by any audible signal attached to a train engine, provided such maximum decibel level shall not be less than eighty-seven decibels.
+
+(d) Any railroad company operating any train engine which is equipped with an audible signal which produces noise emissions in excess of the maximum decibel levels allowed for such devices as established by said Commissioner of Transportation is in violation of this section.
+
+History: P.A. 77-175 provided for sounding of bell or whistle at greater distance then already established where public safety requires and also provided for a minimum distance and provided that the public utilities control authority with advice of commissioners of environmental protection and transportation may establish maximum decibel levels for noise emitting devices and set a minimum level of eighty-seven decibels and that company's failing to comply with levels once established, shall be in violation of the section; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority”, effective January 1, 1979; P.A. 79-59 deleted references to bells and whistles and substituted therefor, “audible signal” and deleted provision for air whistle in lieu of steam whistle; in 1981 Sec. 16-145 transferred to Sec. 13b-329; pursuant to P.A. 11-80, “Commissioner of Environmental Protection” was changed editorially by the Revisors to “Commissioner of Energy and Environmental Protection” in Subsec. (b), effective July 1, 2011; P.A. 14-199 amended Subsec. (a) by adding provision re exception for wayside horn, added new Subsec. (b) re requirements for use of wayside horn in lieu of horn attached to engine and redesignated existing Subsecs. (b) and (c) as Subsecs. (c) and (d), effective June 12, 2014; P.A. 17-230 amended Subsec. (b) by deleting Subdiv. (1) designator, deleting former Subdiv. (2) re sound of wayside horn and adding provision re use of wayside horn to conform to requirements in 49 CFR 222.59.
+
+Annotations to former section 16-145:
+
+Company owes only ordinary care to persons on highway near railroad. 56 C. 457. Engineer is not usually required to sound both whistle and bell, but must use both if circumstances require. 59 C. 369. Engineer's acts to be judged by circumstances as they appeared to him at the time. 60 C. 299. If engineer complies with statute as to signals, he fulfills his whole duty, in the absence of special circumstances. 72 C. 212. Failure to give warnings as negligence. 82 C. 144. Statute is for protection of users of highway crossings. 127 C. 331. Applies only to grade crossings over highways which are public ways. 136 C. 670. Reversible error for court to fail to refer to conflict in evidence as to whether crossing was a highway or private way crossing. 137 C. 353.
+
+Cited. 15 CS 109; 21 CS 282.
+
+*History:* (1949 Rev., S. 5530; 1957, P.A. 382; P.A. 77-175; 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136; P.A. 79-59, S. 1, 2; P.A. 11-80, S. 1; P.A. 14-199, S. 17; P.A. 17-230, S. 5.)
+
+<!-- section us-ct/statutes/13b/13b-330 -->
+<a name="13b-330"></a>
+
+## Conn. Gen. Stat. § 13b-330. (Formerly Sec. 16-146). Warning device on gasoline motor car.
+
+<sub>[us-ct/statutes/13b/13b-330](#13b-330) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-330)</sub>
+
+Any railroad company operating a gasoline motor car upon its railroad shall use on such car such device or devices, for giving warning of the approach of such car to crossings of such railroad by highways, as are approved by the Commissioner of Transportation, and the use of such device or devices on such cars shall be construed to be a compliance with the requirements of section 13b-329.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority”, effective January 1, 1979; in 1981 Sec. 16-146 transferred to Sec. 13b-330.
+
+*History:* (1949 Rev., S. 5531; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610.)
+
+<!-- section us-ct/statutes/13b/13b-331 -->
+<a name="13b-331"></a>
+
+## Conn. Gen. Stat. § 13b-331. (Formerly Sec. 16-147). Engineers to have copies of law and be sworn.
+
+<sub>[us-ct/statutes/13b/13b-331](#13b-331) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-331)</sub>
+
+No company shall permit any person to drive an engine upon a railroad operated by it, unless he has first received a printed copy of section 13b-329 and of this section and has made oath that he will faithfully comply with their provisions.
+
+History: In 1981 Sec. 16-147 transferred to Sec. 13b-331.
+
+*History:* (1949 Rev., S. 5532.)
+
+<!-- section us-ct/statutes/13b/13b-332 -->
+<a name="13b-332"></a>
+
+## Conn. Gen. Stat. § 13b-332. (Formerly Sec. 16-148). Assistant engineer or fireman may signal.
+
+<sub>[us-ct/statutes/13b/13b-332](#13b-332) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-332)</sub>
+
+Each engineer in charge of an engine may direct and authorize any fireman or assistant engineer, who is under his authority at the time, to perform the duties imposed upon him as such engineer by section 13b-329, but nothing in this section shall relieve the engineer from any liability or responsibility.
+
+History: In 1981 Sec. 16-148 transferred to Sec. 13b-332.
+
+Annotation to former section 16-148:
+
+Cited. 15 CS 109.
+
+*History:* (1949 Rev., S. 5533.)
+
+<!-- section us-ct/statutes/13b/13b-333 -->
+<a name="13b-333"></a>
+
+## Conn. Gen. Stat. § 13b-333. (Formerly Sec. 16-149). Signal at crossing not at grade.
+
+<sub>[us-ct/statutes/13b/13b-333](#13b-333) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-333)</sub>
+
+is repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5534; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-334 -->
+<a name="13b-334"></a>
+
+## Conn. Gen. Stat. § 13b-334. (Formerly Sec. 16-150). Commissioner of Transportation may regulate signals.
+
+<sub>[us-ct/statutes/13b/13b-334](#13b-334) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-334)</sub>
+
+When the selectmen of any town, the mayor and common council of any city or the warden and burgesses of any borough bring their petition in writing to the Commissioner of Transportation, representing that the public interest requires that the blowing of the engine whistle at certain points within the limits of such town, city or borough shall be dispensed with, the commissioner shall appoint a time and place for hearing such petition and shall give reasonable notice thereof to the petitioners and the company operating such railroad. If, after such hearing, the commissioner is of the opinion that the sounding of the whistle can be safely dispensed with, he shall direct such company to omit such signal and require any other signal in lieu thereof which he judges best. The commissioner may, at any time, modify or annul any such order.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, where first appearing and “authority” for “commission” where appearing subsequently, effective December 1, 1975; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority” where appearing, effective January 1, 1979; in 1981 Sec. 16-150 transferred to Sec. 13b-334.
+
+Annotation to former section 16-150:
+
+Railroad stationing flagman at crossing on order of commissioners ordinarily performs its full duty in protecting travelers. 90 C. 52.
+
+*History:* (1949 Rev., S. 5535; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136.)
+
+<!-- section us-ct/statutes/13b/13b-335 -->
+<a name="13b-335"></a>
+
+## Conn. Gen. Stat. § 13b-335. (Formerly Sec. 16-151). Change of signals.
+
+<sub>[us-ct/statutes/13b/13b-335](#13b-335) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-335)</sub>
+
+is repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5536; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-336 -->
+<a name="13b-336"></a>
+
+## Conn. Gen. Stat. § 13b-336. (Formerly Sec. 16-152). Lights on track motor cars.
+
+<sub>[us-ct/statutes/13b/13b-336](#13b-336) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-336)</sub>
+
+Each person, firm or corporation operating or controlling any railroad running through or within the state shall equip each of its track motor cars, used during the period from thirty minutes before sunset to thirty minutes after sunrise, with an electric headlight of such construction and with sufficient candlepower to render plainly visible, at a distance of not less than three hundred feet in advance of such track motor car, any track obstruction, landmark, warning sign or grade crossing, and shall equip such track motor car with a red rear electric light of such construction and with sufficient candlepower as to be plainly visible at a distance of three hundred feet. Any person, firm or corporation operating or controlling any railroad running through or within this state using or permitting to be used on its lines in this state a track motor car in violation of the provisions of this section shall be fined one hundred dollars for each violation.
+
+History: In 1981 Sec. 16-152 transferred to Sec. 13b-336.
+
+*History:* (1951, S. 2612d.)
+
+<!-- section us-ct/statutes/13b/13b-337 -->
+<a name="13b-337"></a>
+
+## Conn. Gen. Stat. § 13b-337. (Formerly Sec. 16-153). Windshields and tops on track motor cars.
+
+<sub>[us-ct/statutes/13b/13b-337](#13b-337) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-337)</sub>
+
+(a) Each person, firm or corporation operating or controlling any railroad running through or within this state shall equip each of its track motor cars with (1) a windshield and a device for cleaning rain, snow and other moisture from such windshield, which device shall be maintained in good order and so constructed as to be controlled or operated by the operator of such track motor car, and (2) a canopy or top of such construction as to adequately protect the occupants thereof from the rays of the sun, rain, snow or other inclement weather.
+
+(b) Any person, firm or corporation operating or controlling any railroad running through or within this state using or permitting to be used on its lines in this state a track motor car in violation of the provisions of subsection (a) of this section shall be fined one hundred dollars for each violation.
+
+History: In 1981 Sec. 16-153 transferred to Sec. 13b-337; P.A. 03-115 divided existing provisions into Subsecs. (a) and (b) and made technical changes.
+
+*History:* (1951, S. 2613d; P.A. 03-115, S. 78.)
+
+<!-- section us-ct/statutes/13b/13b-338 -->
+<a name="13b-338"></a>
+
+## Conn. Gen. Stat. § 13b-338. (Formerly Sec. 16-154). Obstruction of streets by railroad cars.
+
+<sub>[us-ct/statutes/13b/13b-338](#13b-338) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-338)</sub>
+
+No railroad corporation or receiver or assignee thereof, or its or his servant or agent, shall wilfully or negligently obstruct or unnecessarily and unreasonably use or occupy any highway or street, or shall in any case obstruct, use or occupy a highway or street with cars or engines for more than five minutes at one time. Any railroad corporation, or receiver or assignee thereof, violating any provision of this section shall be fined not more than one hundred dollars.
+
+History: In 1981 Sec. 16-154 transferred to Sec. 13b-338.
+
+Annotation to former section 16-154:
+
+Former statute upheld and applied. 82 C. 1.
+
+*History:* (1949 Rev., S. 2164.)
+
+<!-- section us-ct/statutes/13b/13b-339 -->
+<a name="13b-339"></a>
+
+## Conn. Gen. Stat. § 13b-339. (Formerly Sec. 16-155). Obstruction of highway at crossing.
+
+<sub>[us-ct/statutes/13b/13b-339](#13b-339) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-339)</sub>
+
+Any person traveling upon any public highway, which is crossed by the tracks of any railroad company, who is obstructed or prevented from crossing such tracks for a longer time than five minutes, by reason of any train, car or locomotive using or occupying such highway, or by any gate, may recover twenty-five dollars and costs from the corporation or person owning or operating such railroad, provided suit shall be brought within thirty days from the date of such obstruction. The person first filing notice with the Commissioner of Transportation of intention to bring suit under the provisions of this section shall be entitled to the only recovery for any such obstruction.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority”, effective January 1, 1979; in 1981 Sec. 16-155 transferred to Sec. Sec. 13b-339.
+
+Annotation to former section 16-155:
+
+Cited. 136 C. 683.
+
+*History:* (1949 Rev., S. 5537; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610.)
+
+<!-- section us-ct/statutes/13b/13b-340 -->
+<a name="13b-340"></a>
+
+## Conn. Gen. Stat. § 13b-340. (Formerly Sec. 16-156). Use of highway for switching.
+
+<sub>[us-ct/statutes/13b/13b-340](#13b-340) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-340)</sub>
+
+The Commissioner of Transportation may forbid any railroad company to use for switching purposes or standing trains such portion of its tracks upon or across any highway as in his opinion public convenience requires should not be so used; and he may limit the number of tracks which a company may lay upon or across a highway for side tracks or switching purposes, and may order any such company to remove such of the side tracks or switching tracks upon or across any highway as the commissioner deems public convenience or safety requires should be removed.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission” where next appearing, effective December 1, 1975; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 Sec. 16-156 transferred to Sec. 13b-340.
+
+Annotation to former section 16-156:
+
+Origin and purpose of section. 82 C. 3.
+
+*History:* (1949 Rev., S. 5538; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136.)
+
+<!-- section us-ct/statutes/13b/13b-341 -->
+<a name="13b-341"></a>
+
+## Conn. Gen. Stat. § 13b-341. (Formerly Sec. 16-157). Use for switching regulated on petition.
+
+<sub>[us-ct/statutes/13b/13b-341](#13b-341) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-341)</sub>
+
+The Commissioner of Transportation, when requested in writing by the selectmen of any town, the mayor of any city or the warden of any borough to forbid the use for switching purposes of the tracks of any company where the same cross any highway within such town, city or borough, shall visit such crossing, first giving reasonable notice to the authorities making such request and to such company, and, if he finds that public convenience requires, shall order the company operating such railroad not to use the same, or such part thereof as may be specified in such order, for switching purposes, and may make any order regulating such switching that he deems advisable; and, upon like application and notice, shall make such orders in regard to the laying of side tracks or tracks for switching purposes upon or across such highways, or for the removal of such tracks already laid, as he deems advisable. The commissioner may change any such order, after giving such town, city or borough and such company an opportunity to be heard.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission” where next appearing, effective December 1, 1975; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 Sec. 16-157 transferred to Sec. 13b-341.
+
+Annotation to former section 16-157:
+
+Purpose and effect of section. 84 C. 581.
+
+*History:* (1949 Rev., S. 5539; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136.)
+
+<!-- section us-ct/statutes/13b/13b-342 -->
+<a name="13b-342"></a>
+
+## Conn. Gen. Stat. § 13b-342. (Formerly Sec. 16-158). General orders regarding crossings. Forfeiture.
+
+<sub>[us-ct/statutes/13b/13b-342](#13b-342) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-342)</sub>
+
+The Commissioner of Transportation may make orders for the regulation of the speed at which locomotives and cars shall cross highways and generally may make all orders which he deems necessary to prevent inconvenience to the public relating to the crossing or obstruction of highways by locomotives and cars. Any company which violates any such order shall forfeit to the state fifty dollars for each day of such violation.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, effective December 1, 1975; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority”, effective January 1, 1979; in 1981 Sec. 16-158 transferred to Sec. 13b-342.
+
+See Sec. 13b-348 re regulation of trains' speed in cities and boroughs.
+
+Annotations to former section 16-158:
+
+In absence of order, whether speed is excessive is question of fact. 81 C. 609; 82 C. 3; 83 C. 323. Cited. 122 C. 293; 136 C. 683.
+
+Cited. 15 CS 109.
+
+Annotation to present section:
+
+Cited. 33 CA 775.
+
+*History:* (1949 Rev., S. 5540; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136.)
+
+<!-- section us-ct/statutes/13b/13b-343 -->
+<a name="13b-343"></a>
+
+## Conn. Gen. Stat. § 13b-343. (Formerly Sec. 16-159). Gates, flagmen and signals at grade crossings. Forfeiture. Notice and hearing re reactivation of railroad line.
+
+<sub>[us-ct/statutes/13b/13b-343](#13b-343) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-343)</sub>
+
+The Commissioner of Transportation, when requested in writing by the selectmen of any town, the mayor and common council of any city or the warden and burgesses of any borough to order gates, a flagman or electric signals or other signal device to be installed and maintained at any railroad crossing where a railroad crosses a public highway at grade within such town, city or borough, shall hold a hearing thereon or may, of his own motion, hold such hearing, first giving the town, city or borough wherein the crossing is located, and the company operating the railroad, reasonable notice thereof. If the commissioner upon such hearing finds that public safety requires it, the commissioner shall order such company to install and maintain, at such crossing, gates, a flagman or such electric signals or other signal device as may be approved by the commissioner, or to do any other act deemed necessary for the protection of the public. The commissioner may rescind, alter or amend any such order, whenever the commissioner deems it necessary, upon first giving the municipality wherein the crossing is located and the railroad company an opportunity to be heard thereon. If any such company fails to comply with any order of the commissioner made pursuant to this section, it shall forfeit to the state fifty dollars for each day of such failure. The commissioner shall notify state and municipal elected officials of affected towns of the reactivation of any railroad line not later than forty-five days from notification to the Department of Transportation, by the railroad, of such reactivation. The commissioner, or the commissioner's designee, shall determine if a public hearing on the safety of rail crossings is required on the reactivated railroad line, provided, if a state or municipal official requests a public hearing, the commissioner shall hold a public hearing. Any such hearing shall be scheduled not later than ninety days prior to the reactivation of such railroad line. Any comments or recommendations on railroad safety that are provided to the public hearing officer during the public hearing shall be reviewed and incorporated, as deemed appropriate by the commissioner, to address concerns raised at the hearing.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission” where appearing thereafter, effective December 1, 1975; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 Sec. 16-159 transferred to Sec. 13b-343; P.A. 07-232 added provisions re notice and hearing prior to reactivation of a railroad line.
+
+Annotations to former section 16-159:
+
+Requirements of commission are not exhaustive; railroad may be negligent in not providing other safeguards. 102 C. 750; 103 C. 508; but see 90 C. 56; 81 C. 609. Cited. 136 C. 683.
+
+Cited. 15 CS 109.
+
+Annotation to present section:
+
+Cited. 33 CA 775.
+
+*History:* (1949 Rev., S. 5541; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136; P.A. 07-232, S. 45.)
+
+<!-- section us-ct/statutes/13b/13b-344 -->
+<a name="13b-344"></a>
+
+## Conn. Gen. Stat. § 13b-344. (Formerly Sec. 16-160). Signs at grade crossings. Notification of locations of railroad crossings. Local police or firemen to direct traffic at crossings with malfunctioning gates or signals.
+
+<sub>[us-ct/statutes/13b/13b-344](#13b-344) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-344)</sub>
+
+(a) Each town, city or borough shall place, inspect and maintain warning signs and pavement markings consisting of stop lines and advance warning markings on each highway approaching a crossing at grade of such highway and the tracks of any railroad within the respective limits of such town, city or borough. Such signs shall be furnished by the railroad company crossing such highway. Such signs and pavement markings shall conform with the Federal Highway Administration's Manual on Uniform Traffic Control Devices and shall be placed in a manner that conforms with said manual. If in the case of any such crossing it appears that the placing of the signs prescribed by this section is impracticable or unnecessary, the Commissioner of Transportation may release such municipality from the obligation of placing and maintaining such signs on the highway near such crossing. The Department of Transportation shall annually notify in writing the appropriate town, city or borough of the location of all railroad crossings within the respective limits of such town, city or borough and the obligations of such town, city or borough under the provisions of this subsection.
+
+(b) Each town, city or borough, upon receipt of a report of a malfunctioning grade crossing gate or signal shall dispatch local police or firemen to the crossing who shall, upon consultation with the railroad company crossing such highway, either direct traffic across the crossing or to an alternate route until such time as the railroad company crossing such highway repairs the gate or signal or assumes responsibility for directing traffic.
+
+History: P.A. 75-486 substituted public utilities control “authority” for public utilities “commission”, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “authority”, effective January 1, 1979; in 1981 Sec. 16-160 transferred to Sec. 13b-344; P.A. 90-329 added a new Subsec. (b) requiring local police or firemen to direct traffic at crossings at grade with malfunctioning gates or signals; P.A. 00-148 amended Subsec. (a) by requiring the inspection of warning signs and the placement, inspection and maintenance of certain pavement markings, by replacing requirements that signs and pavement markings conform with standards set by the American Association of State Highway Officials and be placed in conspicuous locations with requirement that signs and pavement markings conform with the Federal Highway Administration's Manual on Uniform Traffic Control Devices, by deleting provision re petition of municipality and by adding procedure for notification to the appropriate municipality of all railroad crossings within the limits of the municipality, and amended Subsec. (b) by requiring municipal police or firemen to consult with the railroad company crossing the highway re a report of a malfunctioning grade crossing gate or signal, effective May 26, 2000; P.A. 08-101 amended Subsec. (a) to replace former requirements re notification to municipalities and provision of list with requirement that Department of Transportation provide notification of crossing locations and obligations to municipalities.
+
+Annotation to former section 16-160:
+
+Cited. 136 C. 683.
+
+Annotation to present section:
+
+Cited. 33 CA 775.
+
+*History:* (1949 Rev., S. 5542; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; P.A. 90-329, S. 1; P.A. 00-148, S. 12, 41; P.A. 08-101, S. 3.)
+
+<!-- section us-ct/statutes/13b/13b-344a -->
+<a name="13b-344a"></a>
+
+## Conn. Gen. Stat. § 13b-344a. Person not to cross tracks when warned by signal, gates, flagmen or law enforcement officer of approach of railroad locomotive or equipment on tracks.
+
+<sub>[us-ct/statutes/13b/13b-344a](#13b-344a) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-344a)</sub>
+
+No person shall cross railroad tracks at a designated railroad grade crossing when warned by an automatic signal, crossing gates, flagman or law enforcement officer of the approach of a railroad locomotive, a railroad car or train or other equipment on the railroad tracks or when otherwise warned of the approach of such locomotive, car or train or equipment. Violation of this section shall be an infraction.
+
+History: P.A. 19-119 added provision re other equipment on railroad tracks and made technical and conforming changes.
+
+*History:* (P.A. 05-210, S. 34; P.A. 19-119, S. 13.)
+
+<!-- section us-ct/statutes/13b/13b-345 -->
+<a name="13b-345"></a>
+
+## Conn. Gen. Stat. § 13b-345. (Formerly Sec. 16-161). Duties of commissioner re grade crossings. Traffic control devices and measures. Signs. Log, investigation and repair of malfunctioning crossing gates or signals.
+
+<sub>[us-ct/statutes/13b/13b-345](#13b-345) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-345)</sub>
+
+(a) The Commissioner of Transportation shall investigate conditions surrounding all railroad crossings with public highways at grade and determine at which of such crossings public safety reasonably requires that any person traveling upon the highway shall come to a stop or proceed with caution before passing over the tracks at such crossing. The commissioner may require the railroad company at each of such crossings so determined to erect and maintain on the highway and within the limits of its right-of-way a “stop”, “caution” or other sign of a type approved by the commissioner, and may require the company at any grade crossing to erect and maintain stop, caution, warning or other signs of a type approved by the commissioner, but where the tracks cross at grade on state highways, the commissioner shall prescribe the nature of traffic control devices and traffic control measures to be installed at such grade crossings. When traffic control measures are to be installed on state highways, they shall be furnished and installed by the Commissioner of Transportation.
+
+(b) The commissioner shall require each railroad company operating trains at or above twenty-five miles per hour, at all of its crossings at grade with gates or signals, to erect and maintain, within the limits of its right-of-way, a sign advising the public to call the 911 emergency telecommunications number upon the malfunctioning of any grade crossing gates or signals. Such sign shall be of a type approved by the commissioner.
+
+(c) The commissioner shall require each railroad company to maintain logs, subject to the inspection of the department, listing all reports of the malfunctioning of its grade crossing gates or signals. Each log shall contain information concerning all investigations and actions taken by the company to repair the malfunctioning gates or signals. Each company shall report to the municipality all actions taken to repair any malfunctioning gates or signals within the municipality.
+
+(d) Each railroad company, upon receiving a report of the malfunctioning of one of its crossing gates or signals, shall immediately investigate such report and repair any malfunction. Such inspection shall not be completed from a moving train.
+
+History: 1963 act provided for state traffic commission to prescribe traffic control devices and measures where trucks cross at grade on state highways and for the state highway commissioner to furnish and install traffic control measures on state highways; 1969 act substituted “commissioner of transportation” for “state highway commissioner”; P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission” where appearing thereafter, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority” where appearing, effective January 1, 1979; in 1981 Sec. 16-161 transferred to Sec. 13b-345; P.A. 90-329 added a new Subsec. (b) requiring railroad companies to erect signs with the 911 emergency telecommunications telephone number at all of crossings at grade, a new Subsec. (c) requiring railroad companies to maintain logs of all malfunctioning gates or signals, a new Subsec. (d) requiring railroad companies to immediately investigate and repair all malfunctioning gates or signals and a new Subsec. (e) exempting trains which do not exceed 25 miles per hour from the provisions of the section; P.A. 00-148 amended Subsec. (b) by adding provision limiting the requirements of subsection to railroad companies operating trains at or above 25 miles per hour and deleted former Subsec. (e) re exemption of railroad companies operating trains which do not exceed 25 miles per hour, effective May 26, 2000; P.A. 12-132 amended Subsec. (a) by replacing reference to State Traffic Commission with reference to commissioner and amended Subsec. (b) by deleting provision re State Traffic Commission, effective July 1, 2012.
+
+Annotation to former section 16-161:
+
+Cited. 136 C. 683.
+
+Annotations to present section:
+
+Cited. 26 CA 74; 33 CA 775.
+
+*History:* (1949 Rev., S. 5543; 1963, P.A. 246; 1969, P.A. 768, S. 224; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; P.A. 90-329, S. 2; P.A. 00-148, S. 13, 41; P.A. 12-132, S. 13.)
+
+<!-- section us-ct/statutes/13b/13b-345a -->
+<a name="13b-345a"></a>
+
+## Conn. Gen. Stat. § 13b-345a. Towns authorized to petition the department to install a mandatory stop on any municipal or state highway approaching a crossing at grade.
+
+<sub>[us-ct/statutes/13b/13b-345a](#13b-345a) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-345a)</sub>
+
+Any town, city or borough may petition the Department of Transportation to provide a mandatory stop on any municipal or state highway approaching a crossing at grade. Upon receipt of any such petition, the department shall fix a time and place of hearing, within a reasonable time, and shall provide notice of such hearing to the public through publication of notice in a newspaper having general circulation in the town, city or borough where such crossing is located. Within sixty days of the hearing the department shall render a written decision on the petition.
+
+Cited. 33 CA 775.
+
+*History:* (P.A. 90-329, S. 3.)
+
+<!-- section us-ct/statutes/13b/13b-345b -->
+<a name="13b-345b"></a>
+
+## Conn. Gen. Stat. § 13b-345b. Regulations to ensure safe maintenance, inspection and testing of signal systems and devices at railroad crossings.
+
+<sub>[us-ct/statutes/13b/13b-345b](#13b-345b) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-345b)</sub>
+
+is repealed, effective July 1, 1998.
+
+*History:* (P.A. 90-329, S. 4; P.A. 98-182, S. 21, 22.)
+
+<!-- section us-ct/statutes/13b/13b-346 -->
+<a name="13b-346"></a>
+
+## Conn. Gen. Stat. § 13b-346. (Formerly Sec. 16-162). Penalty.
+
+<sub>[us-ct/statutes/13b/13b-346](#13b-346) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-346)</sub>
+
+is repealed, effective October 1, 2012.
+
+*History:* (1949 Rev., S. 5544; P.A. 12-80, S. 193.)
+
+<!-- section us-ct/statutes/13b/13b-347 -->
+<a name="13b-347"></a>
+
+## Conn. Gen. Stat. § 13b-347. (Formerly Sec. 16-163). Warnings at grade crossings.
+
+<sub>[us-ct/statutes/13b/13b-347](#13b-347) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-347)</sub>
+
+is repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5545; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; P.A. 02-89, S. 90.)
+
+<!-- section us-ct/statutes/13b/13b-348 -->
+<a name="13b-348"></a>
+
+## Conn. Gen. Stat. § 13b-348. (Formerly Sec. 16-164). Speed of trains in cities and boroughs.
+
+<sub>[us-ct/statutes/13b/13b-348](#13b-348) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-348)</sub>
+
+The power to regulate the speed of railroad trains within the limits of cities and boroughs shall be vested exclusively in the Commissioner of Transportation.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority”, effective January 1, 1979; in 1981 Sec. 16-164 transferred to Sec. 13b-348.
+
+See Sec. 13b-342 re general orders regarding crossings.
+
+*History:* (1949 Rev., S. 5546; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610.)
+
+<!-- section us-ct/statutes/13b/13b-349 -->
+<a name="13b-349"></a>
+
+## Conn. Gen. Stat. § 13b-349. (Formerly Sec. 16-165). Cars at rear of locomotive.
+
+<sub>[us-ct/statutes/13b/13b-349](#13b-349) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-349)</sub>
+
+No railroad company shall operate any regularly scheduled train for the transportation of passengers which is propelled by a locomotive attached to the cars in any other manner than at the rear of such locomotive, unless authorized by the Commissioner of Transportation after hearing and under such limitations as the commissioner may prescribe. The provisions of this section shall not apply to locomotives while trains are being made up in yards, or while switching, or in emergencies which interrupt the regular schedule of trains. Any railroad company which operates any train in violation of the provisions of this section shall forfeit fifty dollars to the state.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission” where appearing thereafter, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 section 16-165 transferred to section 13b-349.
+
+*History:* (1949 Rev., S. 5547; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610.)
+
+<!-- section us-ct/statutes/13b/13b-350 -->
+<a name="13b-350"></a>
+
+## Conn. Gen. Stat. § 13b-350. (Formerly Sec. 16-166). Standard time.
+
+<sub>[us-ct/statutes/13b/13b-350](#13b-350) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-350)</sub>
+
+is repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5548; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-351 -->
+<a name="13b-351"></a>
+
+## Conn. Gen. Stat. § 13b-351. (Formerly Sec. 16-167). Approach to station. Forfeiture.
+
+<sub>[us-ct/statutes/13b/13b-351](#13b-351) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-351)</sub>
+
+Each railroad company shall maintain a convenient and safe approach for vehicles to each of its passenger stations from the highway and, for a reasonable time before and after the arrival of any passenger train stopping at such station, shall keep such approach free from obstruction. The Commissioner of Transportation may make such orders as he deems necessary and reasonable in each such case to which his attention is called. Any company violating such an order shall forfeit to the state one hundred dollars for each day of such violation.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, effective December 1, 1975; P.A. 77-614 and P.A. 78-303 substituted “commissioner of transportation” for “public utilities control authority”, effective January 1, 1979; in 1981 Sec. 16-167 transferred to Sec. 13b-351.
+
+*History:* (1949 Rev., S. 5549; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136.)
+
+<!-- section us-ct/statutes/13b/13b-352 -->
+<a name="13b-352"></a>
+
+## Conn. Gen. Stat. § 13b-352. (Formerly Sec. 16-168). Platforms; hand cars; water; baggage checks; stations posted.
+
+<sub>[us-ct/statutes/13b/13b-352](#13b-352) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-352)</sub>
+
+is repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5550; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-353 -->
+<a name="13b-353"></a>
+
+## Conn. Gen. Stat. § 13b-353. (Formerly Sec. 16-169). Water closets at stations.
+
+<sub>[us-ct/statutes/13b/13b-353](#13b-353) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-353)</sub>
+
+Each company operating a railroad shall maintain at each regular passenger station such suitable water closets as in the judgment of the Commissioner of Transportation the public convenience may require. The commissioner may make all necessary orders relating thereto and enforce the same by mandamus in the name of the state.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission”, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 Sec. 16-169 transferred to Sec. 13b-353.
+
+*History:* (1949 Rev., S. 5551; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610.)
+
+<!-- section us-ct/statutes/13b/13b-354 -->
+<a name="13b-354"></a>
+
+## Conn. Gen. Stat. § 13b-354. (Formerly Sec. 16-169a). Maintenance of station and working yard areas.
+
+<sub>[us-ct/statutes/13b/13b-354](#13b-354) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-354)</sub>
+
+As used in this section “working yard area” means the area used for the classification and storage of passenger and freight cars. Each railroad company shall maintain its station and working yard areas free from debris, weeds and vegetation.
+
+History: In 1981 Sec. 16-169a transferred to Sec. 13b-354.
+
+*History:* (1969, P.A. 329, S. 1, 2.)
+
+<!-- section us-ct/statutes/13b/13b-354a -->
+<a name="13b-354a"></a>
+
+## Conn. Gen. Stat. § 13b-354a. Maintenance of margins alongside tracks and rights-of-way. Filing complaint by railroad labor representative. Regulations.
+
+<sub>[us-ct/statutes/13b/13b-354a](#13b-354a) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-354a)</sub>
+
+(a) Every railroad shall maintain and keep clear of debris the margins alongside their tracks on their right-of-way and alongside their yard tracks used for switching operations where railroad employees are required to walk in the course of their duties. Such margins constitute the area between the ends of the ties and a distance of nine feet on either side of the center line of any track in any yard. Each railroad shall keep the area around any switch in any such yard clear of debris for a distance of nine feet on either side of the center line of any tracks wherein any such switch is located. Such debris shall include, but not be limited to, used or discarded brake shoes, air hoses, railroad ties, or portions thereof, parts of railroad cars or locomotives, lumber and oil, grease or waste of any type. Debris does not include track materials being placed on or removed from the tracks under maintenance or replacement programs concerning which the railroad has notified its employees of the presence and location of such materials.
+
+(b) If after fifteen days all normal collective bargaining procedures or those specified in state or federal regulations have failed to resolve a debris condition as specified in this section, upon the filing by a recognized railroad labor representative, as defined by the Railway Labor Act, 45 USC 151 to 159a, inclusive, as from time to time amended, of a written, verified complaint with the railroad superintendent of the division involved and with the Department of Transportation, designating the nature of the debris and the particular area or location where any of the above-described debris has existed for a period of at least seventy-two hours, the superintendent of the division shall advise the complainant as well as the Department of Transportation within ten days as to the specific remedies or actions said superintendent intends to take to resolve the complaint. If the superintendent takes issue or disagrees with the verified complaint filed by the designated railroad labor representative, he shall within ten days so notify said representative and the Department of Transportation. The Department of Transportation shall be allowed a period of fifteen days to determine the veracity of said complaint. If the complaint proves to be correct as verified by the Department of Transportation inspector, the Department of Transportation shall then issue appropriate orders to the railroad specifying that the conditions be rectified within ten days. At the end of the tenth day, if the conditions still persist, the Department of Transportation shall be empowered to fine the railroad the sum of fifty dollars per day until such time as the complaint has been rectified.
+
+(c) The Department of Transportation shall adopt regulations, in accordance with chapter 54, to carry out the provisions of this section.
+
+History: P.A. 03-115 amended Subsec. (c) to make a technical change.
+
+*History:* (P.A. 89-372, S. 3, 4; P.A. 03-115, S. 79.)
+
+<!-- section us-ct/statutes/13b/13b-354b -->
+<a name="13b-354b"></a>
+
+## Conn. Gen. Stat. § 13b-354b. Maintenance of way crews or employees working in area of double or multiple railroad tracks.
+
+<sub>[us-ct/statutes/13b/13b-354b](#13b-354b) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-354b)</sub>
+
+Whenever maintenance of way crews or employees are working in the area of double or multiple railroad tracks the following safety precautions are required:
+
+(1) All trains shall be notified of the location, by mile post, of the crews or employees working on the track, such notification shall be in writing to the train engineer from the carrier;
+
+(2) all trains operating on such tracks shall operate at a speed not to exceed fifty miles per hour;
+
+(3) one member of the crew shall be assigned as a flag person to warn other crewmen or employees of approaching trains and such flagperson shall be equipped with a radio, horn and flag; and (4) no work shall be conducted and all crewmen or employees shall stand clear while a train is approaching and passing through a work area.
+
+*History:* (P.A. 90-258.)
+
+<!-- section us-ct/statutes/13b/13b-355 -->
+<a name="13b-355"></a>
+
+## Conn. Gen. Stat. § 13b-355. (Formerly Sec. 16-170). Bulletin of late trains. Forfeiture.
+
+<sub>[us-ct/statutes/13b/13b-355](#13b-355) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-355)</sub>
+
+The Commissioner of Transportation, whenever requested by twenty electors residing within two miles of any station on a railroad in this state, or by the first selectman of the town, the mayor of the city or the warden of the borough in which such station is located, shall require the company owning such station to bulletin the arrival and departure of all trains over ten minutes late. No such order shall be rescinded except after hearing by the commissioner held at or near such station, after reasonable notice by mail to the signers of such request. Any company failing to comply with such order shall forfeit to the state fifty dollars for each day of such neglect.
+
+History: P.A. 75-486 substituted “public utilities control authority” for “commission”, i.e. public utilities commission, and “authority” for “commission” thereafter, effective December 1, 1975; P.A. 77-614 substituted “commissioner of transportation” for “public utilities control authority” and “commissioner” for “authority”, effective January 1, 1979; in 1981 Sec. 16-170 transferred to Sec. 13b-355.
+
+*History:* (1949 Rev., S. 5552; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610.)
+
+<!-- section us-ct/statutes/13b/13b-356-to-13b-359 -->
+<a name="13b-356-to-13b-359"></a>
+
+## Conn. Gen. Stat. § 13b-356 to 13b-359. (Formerly Secs. 16-171 to 16-174). Transportation of explosives; forfeiture. Charge for storage; forfeiture. Lien for transportation charges. Receipt; forfeiture.
+
+<sub>[us-ct/statutes/13b/13b-356-to-13b-359](#13b-356-to-13b-359) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#secs_13b-356_to_13b-359)</sub>
+
+Sections 13b-356 to 13b-359, inclusive, are repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5553–5556; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 610; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-360 -->
+<a name="13b-360"></a>
+
+## Conn. Gen. Stat. § 13b-360. (Formerly Sec. 16-175). Fire caused by engine; insurable interest.
+
+<sub>[us-ct/statutes/13b/13b-360](#13b-360) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-360)</sub>
+
+When property is injured by fire communicated by an engine of a railroad company, without contributory negligence on the part of the person entitled to the care and possession of such property, such company shall be held responsible in damages to the extent of such injury to the person so injured. Each such company shall have an insurable interest in the property for which it may be so held responsible in damages and may procure insurance thereon in its own behalf.
+
+History: In 1981 Sec. 16-175 transferred to Sec. 13b-360.
+
+See Sec. 23-42 et seq. re liability of railroads for damages caused by sparks and railroad fire hazards generally.
+
+Annotations to former section 16-175:
+
+Company held for damage to B's property caused by fire starting on A's land, and left burning at A's request. 52 C. 271. Statute held constitutional; “property” included fences and trees. 54 C. 447. Statute is not penal, and action thereon is not barred for 6 years. 56 C. 21. Company cannot have advantage of owner's insurance on property destroyed. 60 C. 129. Liability statutory, not for negligence. 62 C. 339; 93 C. 79. Contributory negligence will defeat recovery on statute. 72 C. 28. Nature of evidence admissible; other fires set by sparks from engine. 93 C. 79. What evidence of damage is admissible; 106 C. 424; where equitable relief is also claimed; Id., 434; measure of damage where property has no real market value. Id., 430.
+
+*History:* (1949 Rev., S. 5557.)
+
+<!-- section us-ct/statutes/13b/13b-361 -->
+<a name="13b-361"></a>
+
+## Conn. Gen. Stat. § 13b-361. (Formerly Sec. 16-176). Notice of claim.
+
+<sub>[us-ct/statutes/13b/13b-361](#13b-361) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-361)</sub>
+
+No action shall be brought under section 13b-360 unless written notice of the claim is given to such company within twenty days after the fire, specifying the day of the fire, giving a general description of the property injured and stating the amount claimed as damages. Such notice may be given by a letter signed by the claimant or his agent, mailed to the superintendent of the railroad or delivered to its station agent at a station in the town where the fire occurred.
+
+History: In 1981 Sec. 16-176 transferred to Sec. 13b-361.
+
+*History:* (1949 Rev., S. 5558.)
+
+<!-- section us-ct/statutes/13b/13b-362 -->
+<a name="13b-362"></a>
+
+## Conn. Gen. Stat. § 13b-362. (Formerly Sec. 16-177). Fire communicated by railway engine.
+
+<sub>[us-ct/statutes/13b/13b-362](#13b-362) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-362)</sub>
+
+In an action to recover for any injury occasioned by fire communicated by any railroad locomotive engine in this state, the fact that such fire was so communicated shall be prima facie evidence of negligence on the part of the person or corporation who, at the time of such injury by fire, is in the use and occupation of such railroad, either as owner, lessee or mortgagee, and of those who at such time have the care and management of such engine.
+
+History: In 1981 Sec. 16-177 transferred to Sec. 13b-362.
+
+Annotations to former section 16-177:
+
+Cited. 60 C. 135; 62 C. 338, 339. Doctrine of contributory negligence as applied to such fires. 72 C. 24. Injunctive relief against operating trains so as to cause further fires. 106 C. 425.
+
+*History:* (1949 Rev., S. 7899.)
+
+<!-- section us-ct/statutes/13b/13b-363-and-13b-364 -->
+<a name="13b-363-and-13b-364"></a>
+
+## Conn. Gen. Stat. § 13b-363 and 13b-364. Secs. 13b-363 and 13b-364. (Formerly Secs. 16-178 and 16-179). Clearing land adjacent to railroad right-of-way. Land damages not affected by fire risk.
+
+<sub>[us-ct/statutes/13b/13b-363-and-13b-364](#13b-363-and-13b-364) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#secs_13b-363_and_13b-364)</sub>
+
+Sections 13b-363 and 13b-364 are repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5560, 5561; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-365 -->
+<a name="13b-365"></a>
+
+## Conn. Gen. Stat. § 13b-365. (Formerly Sec. 16-180). Certain employees to wear badges.
+
+<sub>[us-ct/statutes/13b/13b-365](#13b-365) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-365)</sub>
+
+All the conductors, brakemen and baggagemen employed upon the passenger trains of any company, when on duty, shall wear, in a conspicuous place, a badge showing their respective duties and the name of such company.
+
+History: In 1981 Sec. 16-180 transferred to Sec. 13b-365.
+
+*History:* (1949 Rev., S. 5562.)
+
+<!-- section us-ct/statutes/13b/13b-366-to-13b-374 -->
+<a name="13b-366-to-13b-374"></a>
+
+## Conn. Gen. Stat. § 13b-366 to 13b-374. (Formerly Secs. 16-182 to 16-190). Trains to stop before crossing drawbridge or railroad. Interference with navigation. Drawbridges. Passing switches, stations and crossings without stopping; forfeiture. Platforms for shipment of livestock. Hospital stretchers. Hours of labor of telegraph and telephone operators and train dispatchers. Passenger car regulations. Heating and lighting cars.
+
+<sub>[us-ct/statutes/13b/13b-366-to-13b-374](#13b-366-to-13b-374) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#secs_13b-366_to_13b-374)</sub>
+
+Sections 13b-366 to 13b-374, inclusive, are repealed, effective October 1, 2002.
+
+*History:* (1949 Rev., S. 5564–5572; P.A. 75-486, S. 1, 69; P.A. 77-614, S. 571, 587, 610; P.A. 78-303, S. 85, 136; P.A. 02-89, S. 90; S.A. 02-12, S. 1.)
+
+<!-- section us-ct/statutes/13b/13b-375 -->
+<a name="13b-375"></a>
+
+## Conn. Gen. Stat. § 13b-375. Enforcement of statutory provisions and orders of commissioner.
+
+<sub>[us-ct/statutes/13b/13b-375](#13b-375) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-375)</sub>
+
+On application of the Commissioner of Transportation or of the Attorney General, the superior court for the judicial district of Hartford may enforce, by appropriate decree or process, any provision of this chapter and chapters 245 and 245a or any valid order of the Commissioner of Transportation pursuant to these chapters.
+
+History: P.A. 88-230 replaced “judicial district of Hartford-New Britain” with “judicial district of Hartford”, effective September 1, 1991; P.A. 90-98 changed effective date of P.A. 88-230 from September 1, 1991, to September 1, 1993; P.A. 93-142 changed the effective date of P.A. 88-230 from September 1, 1993, to September 1, 1996, effective June 14, 1993; P.A. 95-220 changed the effective date of P.A. 88-230 from September 1, 1996, to September 1, 1998, effective July 1, 1995.
+
+*History:* (P.A. 81-435, S. 3; P.A. 88-230, S. 1, 12; P.A. 90-98, S. 1, 2; P.A. 93-142, S. 4, 7, 8; P.A. 95-220, S. 4–6.)
+
+<!-- section us-ct/statutes/13b/13b-376 -->
+<a name="13b-376"></a>
+
+## Conn. Gen. Stat. § 13b-376. Operation lifesaver program. Operation Lifesaver Committee. Grants. Regulations.
+
+<sub>[us-ct/statutes/13b/13b-376](#13b-376) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#sec_13b-376)</sub>
+
+(a) The Commissioner of Transportation shall establish and operate an operation lifesaver program designed to reduce the number of accidents at railway crossings and to increase the public awareness of railroad crossing hazards. The commissioner may enter into agreements with any national nonprofit organization dedicated to increasing public safety and providing education regarding railroad crossing hazards to establish, operate and maintain the program.
+
+(b) The Commissioner of Transportation shall: (1) Ensure the Operation Lifesaver Committee, established pursuant to subsection (c) of this section, guides and promotes the program on the local level; (2) educate the public with information designed to reduce the number of accidents, deaths and injuries at railroad and at-grade crossings; (3) encourage state and local law enforcement agencies to vigorously enforce the law governing motorist and pedestrian rights and responsibilities; (4) encourage the development of engineering and safety improvements; (5) encourage the maintenance of railroad and at-grade crossings; (6) if a national nonprofit organization operates and maintains the program, require such organization to submit an annual report regarding the status of the program and make any recommendations regarding additional goals or objectives of the program to the Operation Lifesaver Committee; and (7) adhere to the goals and objectives of the program.
+
+(c) There is established an Operation Lifesaver Committee which shall be within the Department of Transportation. The committee shall consist of the Commissioner of Transportation or the commissioner's designee, the Commissioner of Emergency Services and Public Protection or the commissioner's designee and the Commissioner of Motor Vehicles or the commissioner's designee. The Commissioner of Transportation or the commissioner's designee shall serve as chairperson of the committee. The committee shall meet at such times as it deems necessary.
+
+(d) The Commissioner of Transportation may, within available federal resources, make grants and otherwise administer funds to public or private school systems to assist such school systems to establish, operate or maintain an operation lifesaver training program. The commissioner may apply for, receive and accept grants, gifts and bequests of funds made available by any person, political subdivision or entity, or any other agency, governmental or private, including the United States or any of its agencies and instrumentalities, to carry out the purposes of this section.
+
+(e) The Department of Transportation may adopt regulations, in accordance with the provisions of chapter 54, to carry out the purposes of this section.
+
+History: Pursuant to P.A. 11-51, “Commissioner of Public Safety” was changed editorially by the Revisors to “Commissioner of Emergency Services and Public Protection”, effective July 1, 2011; P.A. 19-161 amended Subsec. (a) to replace provisions re Operation Lifesaver Committee with provisions re Commissioner of Transportation to enter into agreements with national nonprofit organization, amended Subsec. (b) to replace “Operation Lifesaver Committee” with “Commissioner of Transportation”, delete former Subdiv. (1) re administration and operation of operation lifesaver program, redesignate existing Subdivs. (2) to (7) as Subdivs. (1) to (6), amend redesignated Subdiv. (6) by replacing provision re annual report by committee with provision re annual report by national nonprofit organization and add new Subdiv. (7) re goals and objectives, added new Subsec. (c) re Operation Lifesaver Committee, added Subsec. (d) re grants to public and private school systems and applications to receive and accept grants, gifts and bequests of funds, and redesignated existing Subsec. (c) as Subsec. (e), effective July 12, 2019; P.A. 21-40 made a technical change in Subsec. (c).
+
+See Sec. 4-38f for definition of “administrative purposes only”.
+
+*History:* (P.A. 92-98, S. 1–3; P.A. 11-51, S. 134; P.A. 19-161, S. 1; P.A. 21-40, S. 13.)
+
+<!-- section us-ct/statutes/13b/13b-377-to-13b-386 -->
+<a name="13b-377-to-13b-386"></a>
+
+## Conn. Gen. Stat. § 13b-377 to 13b-386
+
+<sub>[us-ct/statutes/13b/13b-377-to-13b-386](#13b-377-to-13b-386) · [official page](https://www.cga.ct.gov/current/pub/chap_245b.htm#secs_13b-377_to_13b-386)</sub>
+
+Reserved for future use.

@@ -1,0 +1,65 @@
+---
+code: us-il/statutes/215
+place: us-il
+title: "Chapter 215"
+chapter: "Act 215 ILCS 124. Network Adequacy and Transparency Act (part 1 of 3)"
+sections: 3
+words: 957
+as_of: "From the September 2026 release of Open US Law"
+source: "https://www.ilga.gov/legislation/ilcs/ilcs.asp"
+---
+
+# Act 215 ILCS 124. Network Adequacy and Transparency Act (part 1 of 3)
+
+[United States](../../../../../README.md) › [Illinois](../../../README.md) › [Illinois Compiled Statutes](../README.md) › [Chapter 215](README.md) › **Act 215 ILCS 124. Network Adequacy and Transparency Act (part 1 of 3)**
+
+3 sections, word for word from the Illinois General Assembly, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [215 ILCS 124/1. Short title.](#124-1)
+- [215 ILCS 124/3. Applicability of Act.](#124-3)
+- [215 ILCS 124/5. Definitions.](#124-5)
+
+<!-- section us-il/statutes/215/124-1 -->
+<a name="124-1"></a>
+
+## 215 ILCS 124/1. Short title.
+
+<sub>[us-il/statutes/215/124-1](#124-1) · [official page](https://www.ilga.gov/ftp/ILCS/Ch%200215/Act%200124/021501240K1.html)</sub>
+
+This Act may be cited as the Network Adequacy and Transparency Act.
+
+*History:* (Source: P.A. 100-502, eff. 9-15-17.)
+
+<!-- section us-il/statutes/215/124-3 -->
+<a name="124-3"></a>
+
+## 215 ILCS 124/3. Applicability of Act.
+
+<sub>[us-il/statutes/215/124-3](#124-3) · [official page](https://www.ilga.gov/ftp/ILCS/Ch%200215/Act%200124/021501240K3.html)</sub>
+
+This Act applies to an individual or group policy of health insurance coverage with a network plan amended, delivered, issued, or renewed in this State on or after January 1, 2019. This Act does not apply to an individual or group policy for excepted benefits or short-term, limited-duration health insurance coverage with a network plan. This Act does not apply to stand-alone dental plans. If federal law establishes network adequacy and transparency standards for stand-alone dental plans, the Department shall enforce those applicable federal requirements.
+
+*History:* (Source: P.A. 103-650, eff. 1-1-25; 103-777, eff. 1-1-25; 104-334, eff. 8-15-25; 104-417, eff. 8-15-25.)
+
+<!-- section us-il/statutes/215/124-5 -->
+<a name="124-5"></a>
+
+## 215 ILCS 124/5. Definitions.
+
+<sub>[us-il/statutes/215/124-5](#124-5) · [official page](https://www.ilga.gov/ftp/ILCS/Ch%200215/Act%200124/021501240K5.html)</sub>
+
+In this Act: "Authorized representative" means a person to whom a beneficiary has given express written consent to represent the beneficiary; a person authorized by law to provide substituted consent for a beneficiary; or the beneficiary's treating provider only when the beneficiary or his or her family member is unable to provide consent. "Beneficiary" means an individual, an enrollee, an insured, a participant, or any other person entitled to reimbursement for covered expenses of or the discounting of provider fees for health care services under a program in which the beneficiary has an incentive to utilize the services of a provider that has entered into an agreement or arrangement with an issuer. "Department" means the Department of Insurance. "Director" means the Director of Insurance. "Essential community provider" has the meaning given to that term in 45 CFR 156.235. "Excepted benefits" has the meaning given to that term in 42 U.S.C. 300gg-91(c) and implementing regulations. "Excepted benefits" includes individual, group, or blanket coverage. "Exchange" has the meaning given to that term in 45 CFR 155.20. "Family caregiver" means a relative, partner, friend, or neighbor who has a significant relationship with the patient and administers or assists the patient with activities of daily living, instrumental activities of daily living, or other medical or nursing tasks for the quality and welfare of that patient. "Group health plan" has the meaning given to that term in Section 5 of the Illinois Health Insurance Portability and Accountability Act. "Health insurance coverage" has the meaning given to that term in Section 5 of the Illinois Health Insurance Portability and Accountability Act. "Health insurance coverage" does not include any coverage or benefits under Medicare or under the medical assistance program established under Article V of the Illinois Public Aid Code. "Issuer" means a "health insurance issuer" as defined in Section 5 of the Illinois Health Insurance Portability and Accountability Act. "Material change" means a significant reduction in the number of providers available in a network plan, including, but not limited to, a reduction of 10% or more in a specific type of providers within any county, the removal of a major health system that causes a network to be significantly different within any county from the network when the beneficiary purchased the network plan, or any change that would cause the network to no longer satisfy the requirements of this Act or the Department's rules for network adequacy and transparency. "Network" means the group or groups of preferred providers providing services to a network plan. "Network plan" means an individual or group policy of health insurance coverage that either requires a covered person to use or creates incentives, including financial incentives, for a covered person to use providers managed, owned, under contract with, or employed by the issuer or by a third party contracted to arrange, contract for, or administer such provider-related incentives for the issuer. "Ongoing course of treatment" means (1) treatment for a life-threatening condition, which is a disease or condition for which likelihood of death is probable unless the course of the disease or condition is interrupted;
+
+(2) treatment for a serious acute condition, defined as a disease or condition requiring complex ongoing care that the covered person is currently receiving, such as chemotherapy, radiation therapy, post-operative visits, or a serious and complex condition as defined under 42 U.S.C. 300gg-113(b)(2);
+
+(3) a course of treatment for a health condition that a treating provider attests that discontinuing care by that provider would worsen the condition or interfere with anticipated outcomes;
+
+(4) the third trimester of pregnancy through the post-partum period;
+
+(5) undergoing a course of institutional or inpatient care from the provider within the meaning of 42 U.S.C. 300gg-113(b)(1)(B);
+
+(6) being scheduled to undergo nonelective surgery from the provider, including receipt of preoperative or postoperative care from such provider with respect to such a surgery;
+
+(7) being determined to be terminally ill, as determined under 42 U.S.C. 1395x(dd)(3)(A), and receiving treatment for such illness from such provider; or (8) any other treatment of a condition or disease that requires repeated health care services pursuant to a plan of treatment by a provider because of the potential for changes in the therapeutic regimen or because of the potential for a recurrence of symptoms. "Preferred provider" means any provider who has entered, either directly or indirectly, into an agreement with an employer or risk-bearing entity relating to health care services that may be rendered to beneficiaries under a network plan. "Providers" means physicians licensed to practice medicine in all its branches, other health care professionals, hospitals, or other health care institutions or facilities that provide health care services. "Stand-alone dental plan" has the meaning given to that term in 45 CFR 156.400. "Telehealth" has the meaning given to that term in Section 356z.22 of the Illinois Insurance Code. "Telemedicine" has the meaning given to that term in Section 49.5 of the Medical Practice Act of 1987. "Tiered network" means a network that identifies and groups some or all types of provider and facilities into specific groups to which different provider reimbursement, covered person cost-sharing or provider access requirements, or any combination thereof, apply for the same services.
+
+*History:* (Source: P.A. 103-650, eff. 1-1-25; 103-718, eff. 7-19-24; 103-777, eff. 1-1-25; 104-334, eff. 8-15-25.)

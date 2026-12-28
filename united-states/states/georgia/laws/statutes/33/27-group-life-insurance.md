@@ -1,0 +1,271 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 27. Group Life Insurance"
+sections: 9
+words: 5843
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 27. Group Life Insurance
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 27. Group Life Insurance**
+
+9 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-27-1. Group requirements generally.](#33-27-1)
+- [O.C.G.A. § 33-27-2. Extension of policy coverage to dependents of employees or members.](#33-27-2)
+- [O.C.G.A. § 33-27-3. Required policy provisions.](#33-27-3)
+- [O.C.G.A. § 33-27-4. Payment of interest on proceeds or payments under policies of group life insurance.](#33-27-4)
+- [O.C.G.A. § 33-27-5. Notification of policyholder of right to convert group policy to individual life insurance policy.](#33-27-5)
+- [O.C.G.A. § 33-27-6. Assignment of incidents of ownership in group life insurance policies.](#33-27-6)
+- [O.C.G.A. § 33-27-7. Right of beneficiaries and assignees of insurance policies to proceeds as against creditors and representatives of insured.](#33-27-7)
+- [O.C.G.A. § 33-27-8. Standards and requirements for rating of small groups under group life insurance; exemptions.](#33-27-8)
+- [O.C.G.A. § 33-27-9. Notices of life insurance premium increases to be mailed or delivered to group life insurance policyholder.](#33-27-9)
+
+<!-- section us-ga/statutes/33/33-27-1 -->
+<a name="33-27-1"></a>
+
+## O.C.G.A. § 33-27-1. Group requirements generally.
+
+<sub>[us-ga/statutes/33/33-27-1](#33-27-1)</sub>
+
+No policy of group life insurance shall be delivered in this state unless it conforms to one of the following descriptions:
+
+(1) Employee groups. A policy issued to an employer or to the trustees of a fund established by an employer, which employer or trustee shall be deemed the policyholder, to insure employees of the employer for the benefit of persons other than the employer, subject to the following requirements:
+
+(A) The employees eligible for insurance under the policy shall be all of the employees of the employer or all of any class or classes thereof determined by conditions pertaining to their employment. The policy may provide that the term “employees” shall include the employees of one or more subsidiary corporations and the employees, individual proprietors, and partners of one or more affiliated corporations, proprietors, or partnerships, if the business of the employer and of such affiliated corporations, proprietors, or partnerships is under common control through stock ownership or contract or otherwise. The policy may provide that the term “employees” shall include the individual proprietor or partners if the employer is an individual proprietor or a partnership. The policy may provide that the term “employees” shall include retired employees. No individual proprietor or partner shall be eligible for insurance under the policy unless he is actively engaged in and devotes a substantial part of his time to the conduct of the business of the proprietor or partnership. A policy issued to insure the employees of a public body may provide that the term “employees” shall include elected or appointed officials;
+
+(B) The premium for the policy shall be paid by the policyholder either from the employer’s own funds or from charges collected from the insured employee specifically for such insurance or from funds contributed by both the employer and the employee. A policy in which no part of the premium is to be derived from funds contributed by the insured employee must insure each eligible employee, except for any employee as to whom evidence of individual insurability is not satisfactory to the insurer;
+
+(C) The policy must cover at least two employees at date of issue; and
+
+(D) The amounts of insurance under the policy must be based upon some plan precluding individual selection either by the employees or by the employer or trustee.
+
+(2) Debtor groups. A policy issued to a creditor or to a trustee or agent appointed by two or more creditors, which creditor, trustee, or agent shall be deemed the policyholder, to insure debtors of the creditor, subject to the following requirements:
+
+(A) The debtors eligible for insurance under the policy shall be all of the debtors of the creditor whose indebtedness is repayable either in installments, including any extraordinary payment of an installment or lease-purchase obligation, or in one sum at the end of a period not in excess of 24 months from the initial date of debt or all of any class or classes thereof determined by conditions pertaining to the indebtedness or to the purchase giving rise to the indebtedness. The policy may provide that the term “debtors” shall include the debtors of one or more subsidiary corporations and the debtors of one or more affiliated corporations, proprietors, or partnerships, if the business of the policyholder and of such affiliated corporations, proprietors, or partnerships is under common control through stock ownership, contract, or otherwise. No debtor shall be eligible unless the indebtedness constitutes an irrevocable obligation to repay which is binding upon him during his lifetime at the time the insurance becomes effective upon his life;
+
+(B) The premium for the policy shall be paid by the policyholder either from the creditor’s funds, from charges collected from the insured debtors, or from both. A policy on which part or all of the premium is to be derived from the collection from the insured debtors of identifiable charges not required of uninsured debtors shall not include, in the class or classes of debtors eligible for insurance, debtors under obligations outstanding at its date of issue without evidence of individual insurability unless at least 75 percent of the then eligible debtors elect to pay the required charges. A policy on which no part of the premium is to be derived from the collection of such identifiable charges must insure all eligible debtors or all except any as to whom evidence of individual insurability is not satisfactory to the insurer;
+
+(C) The policy may be issued only if the policy reserves to the insurer the right to require evidence of individual insurability if less than 75 percent of the new entrants become insured. The policy may exclude from the classes eligible for insurance classes of debtors determined by age;
+
+(D) The amount of insurance on the life of any debtor shall at no time exceed the amount owed by him which is repayable in installments, the amount of the unpaid indebtedness, or $75,000.00, whichever is less. Where the indebtedness is repayable in one sum to the creditor, the insurance on the life of any debtor shall in no instance be in effect for a period in excess of 24 months, except that such insurance may be continued for an additional period not exceeding six months in the case of default, extension, or recasting of the loan; and
+
+(E) The insurance shall be payable to the policyholder. Such payment shall reduce or extinguish the unpaid indebtedness of the debtor to the extent of such payment.
+
+(3) Mortgagee group. A policy issued to a creditor, or to a trustee or agent appointed by two or more creditors, which creditor, trustee, or agent shall be deemed the policyholder, to insure mortgagors of the creditor. The insurance must be written in connection with a credit transaction that is secured by a first mortgage or deed of trust; made to finance the purchase of real property or the construction of a dwelling thereon, or to refinance a prior credit transaction made for the purpose; and shall be payable to the policyholder. Such payment shall reduce or extinguish the unpaid mortgage of the mortgagor to the extent of such payment.
+
+(4) Agricultural loans. Notwithstanding the provisions of this Code section, group life insurance in connection with agricultural loans may be written up to the amount of the loan or loan commitment on the nondecreasing or level term plan; however, the amount of insurance on the life of any such debtor shall not on any anniversary date of the insurance exceed the amount then owed by him which is repayable in installments, the amount of the then unpaid indebtedness, or $75,000.00, whichever is less.
+
+(5) Labor union groups. A policy issued to a labor union, which shall be deemed the policyholder, to insure members of such union for the benefit of persons other than the union or any of its officials, representatives, or agents, subject to the following requirements:
+
+(A) The members eligible for insurance under the policy shall be all of the members of the union or all of any class or classes thereof determined by conditions pertaining to their employment or to membership in the union, or both;
+
+(B) The premium for the policy shall be paid by the policyholder either wholly from the union’s funds or partly from such funds and partly from funds contributed by the insured members specifically for their insurance. No policy may be issued on which the entire premium is to be derived from funds contributed by the insured members specifically for their insurance. A policy on which no part of the premium is to be derived from funds contributed by the insured members specifically for their insurance must insure all eligible members or all except any as to whom evidence of individual insurability is not satisfactory to the insurer;
+
+(C) The policy must cover at least 25 members at date of issue; and
+
+(D) The amounts of insurance under the policy must be based upon some plan precluding individual selection either by the members or by the union.
+
+(6) Trustee groups. A policy issued to the trustees of a fund established by two or more employers or by one or more labor unions or by one or more employers and one or more labor unions, which trustees shall be deemed the policyholder, to insure employees of the employers or members of the unions for the benefit of persons other than the employers or the unions, subject to the following requirements:
+
+(A) The persons eligible for insurance shall be all of the employees of the employers, all of the members of the unions, or all of any class or classes of employees or union members determined by conditions pertaining to their employment, to membership in the unions, or to both. The policy may provide that the term “employees” shall include retired employees and the individual proprietor or partners if an employer is an individual proprietor or a partnership. No director of a corporate employer shall be eligible for insurance under the policy unless such person is otherwise eligible as a bona fide employee of the corporation by performing services other than the usual duties of a director. No individual proprietor or partner shall be eligible for insurance under the policy unless he is actively engaged in and devotes a substantial part of his time to the conduct of the business of the proprietor or partnership. The policy may provide that the term “employees” shall include the trustees or their employees, or both, if their duties are principally connected with such trusteeship;
+
+(B) The premium for the policy shall be paid by the trustees wholly from funds contributed by the employer or employers of the insured persons, by the union or unions, or by both or partly from such funds and partly from funds contributed by the insured persons. No policy may be issued on which the entire premium is to be derived from funds contributed by the insured persons specifically for their insurance. A policy on which no part of the premium is to be derived from funds contributed by the insured persons specifically for their insurance must insure all eligible persons or all except any as to whom evidence of individual insurability is not satisfactory to the insurer;
+
+(C) The policy must cover at date of issue at least 100 persons; and, if the fund is established by the members of an association of employers, the policy may be issued only if either the participating employers constitute at date of issue at least 60 percent of those employer members whose employees are not already covered for group life insurance or the total number of persons covered at date of issue exceeds 600; and the policy shall not require that, if a participating employer discontinues membership in the association, the insurance of his employees shall cease solely by reason of the discontinuance; and
+
+(D) The amounts of insurance under the policy must be based upon some plan precluding individual selection either by the insured persons or by the policyholder, employers, or unions.
+
+(7) Association groups. The lives of a group of individuals may be insured under a policy issued to an association, which shall be deemed the policyholder, to insure members of such association for the benefit of persons other than the association. As used in this paragraph, the term “association” means an association of governmental or public employees, an association of employees of a common employer, or an organization formed and operated in good faith for purposes other than that of procuring insurance and composed of members engaged in a common trade, business, or profession. The policy shall be subject to the following requirements:
+
+(A) The members eligible for insurance under the policy shall be all of the members of the association or all of any class or classes of the association determined by conditions pertaining to their employment, to their trade, business, or profession, to their membership in the association, or to any two or more of such conditions. The policy may provide that officers and employees of the association who are bona fide members may be insured under the policy;
+
+(B) The policy must cover at least 25 members at date of issue;
+
+(C) The amounts of insurance under the policy must be based upon some plan precluding individual selection either by the association or by the members; and
+
+(D) The premium for the policy shall be paid by the policyholder either from the association’s own funds, or from charges collected from the insured members specifically for the insurance, or from both.
+
+(8) Bank and credit union groups. A bank authorized to do business in this state may carry insurance upon its depositors for amounts not to exceed the savings deposit balances of each depositor or $5,000.00, whichever is less, and a credit union organized pursuant to the laws of this state or the Federal Credit Union Act may carry insurance upon its members for amounts not to exceed the share and deposit balances of each member or $5,000.00, whichever is less. Such insurance shall be subject to the requirements of subparagraphs (A) through (D) of paragraph (7) of this Code section.
+
+(9) Multiple employer welfare arrangements.
+
+(A) The lives of a group of individuals may be insured under a policy issued to a legal entity providing a multiple employer welfare arrangement. As used in this paragraph, the term “multiple employer welfare arrangement” means any employee benefit plan which is established or maintained for the purpose of offering or providing life insurance benefits to the employees of two or more employers, including self-employed individuals and their dependents. The term does not apply to any plan or arrangement which is established or maintained by a tax-exempt rural electric cooperative or a collective bargaining agreement.
+
+(B) The amounts of insurance under the policy must be based upon some plan precluding individual selection either by the employees, employers, or trustee.
+
+(10) Special employee groups. An entity or a trustee of a trust established by an entity which has an insurable interest in employees pursuant to subsection (d) of Code Section 33-24-3 and authority to effectuate insurance on employees pursuant to paragraph (4) or (5) of subsection (a) of Code Section 33-24-6 may establish an employee group to effectuate group life insurance policies on employees when such corporation or trustee of a trust is providing life, health, disability, retirement, or similar benefits to employees, provided that the premium for such group policies is wholly paid by the corporation or trustee of the trust and the proceeds of such policies are used to provide supplemental funding for such employee benefit plans.
+
+(11) Discretionary groups. Group life insurance offered to a resident of this state under a group life insurance policy issued to a group other than one described in paragraphs (1) through (10) of this Code section shall be subject to the following requirements:
+
+(A) No such group life insurance policy shall be delivered in this state unless the Commissioner finds that:
+
+(i) The issuance of such group policy is not contrary to the best interest of the public;
+
+(ii) The issuance of the group policy would result in economies of acquisition or administration; and
+
+(iii) The benefits are reasonable in relation to the premiums charged;
+
+(B) No such group life insurance coverage may be offered in this state by an insurer under a policy issued in another state unless this state or such other state having requirements substantially similar to those contained in divisions (i) through (iii) of subparagraph (A) of this paragraph has made a determination that the requirements have been met;
+
+(C) The premium for the policy shall be paid either from the policyholder’s funds or from funds contributed by the covered persons, or from both; and
+
+(D) An insurer may exclude or limit the coverage on any person as to whom evidence of individual insurability is not satisfactory to the insurer.
+
+*History:* Code 1933, § 56-2701, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1981, p. 1814, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1983, p. 464, §§ 1, 2; Ga. L. 1985, p. 616, § 1; Ga. L. 1987, p. 1333, § 1; Ga. L. 1987, p. 1486, §§ 1-5; Ga. L. 1989, p. 883, § 1; Ga. L. 1990, p. 8, § 33; Ga. L. 1990, p. 1402, § 1; Ga. L. 1993, p. 1721, § 5; Ga. L. 1994, p. 97, § 33; Ga. L. 1998, p. 768, § 1; Ga. L. 2005, p. 481, § 4/HB 291; Ga. L. 2006, p. 869, § 3/HB 1484; Ga. L. 2013, p. 762, § 1/HB 103.
+
+<!-- section us-ga/statutes/33/33-27-2 -->
+<a name="33-27-2"></a>
+
+## O.C.G.A. § 33-27-2. Extension of policy coverage to dependents of employees or members.
+
+<sub>[us-ga/statutes/33/33-27-2](#33-27-2)</sub>
+
+(a) Any policy issued pursuant to paragraphs (1), (4), and (5) of Code Section 33-27-1 may be extended to insure the employees or members against loss due to the death of their spouses and dependent or minor children or any class or classes thereof, subject to the following requirements:
+
+(1) The premium for the insurance shall be paid by the policyholder either from the employer’s or union’s funds or funds contributed by the insured employees or members, or from both. If no part of the premium is to be derived from funds contributed by the employees or members, all eligible employees or members, excluding any as to whose family members’ evidence of insurability is not satisfactory to the insurer, must be insured with respect to their spouses and children;
+
+(2) The insurance must be based on some plan precluding individual selection by the employees or members or by the policyholder, employer, or union;
+
+(3) Upon termination of the insurance with respect to the members of the family of any employee or member by reason of the employee’s or member’s termination of employment, termination of membership in the class or classes eligible for coverage under the policy, or death, the spouse shall be entitled to have issued by the insurer without evidence of insurability an individual policy of life insurance without disability or other supplementary benefits, providing application for the individual policy shall be made and the first premium paid to the insurer within 31 days after such termination, subject to the requirements of paragraph (8) of subsection (a) of Code Section 33-27-3. If the group policy terminates or is amended so as to terminate the insurance of any class of employees or members and the employee or member is entitled to have issued an individual policy under paragraph (9) of subsection (a) of Code Section 33-27-3, the spouse shall also be entitled to have issued by the insurer an individual policy, subject to the conditions and limitations provided in this Code section. If the spouse dies within the period during which the spouse would have been entitled to have an individual policy issued in accordance with this provision, the amount of life insurance which the spouse would have been entitled to have issued under such individual policy shall be payable as a claim under the group policy, whether or not application for the individual policy or the payment of the first premium therefor has been made.
+
+(b) Notwithstanding paragraph (7) of subsection (a) of Code Section 33-27-3, only one certificate need be issued for delivery to an insured person if a statement concerning any dependent’s coverage is included in the certificate.
+
+*History:* Code 1933, § 56-2703, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1969, p. 22, § 1; Ga. L. 1969, p. 430, § 1; Ga. L. 1969, p. 612, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1982, p. 822, §§ 1, 2; Ga. L. 1985, p. 998, § 1; Ga. L. 2013, p. 141, § 33/HB 79; Ga. L. 2013, p. 762, § 2/HB 103.
+
+<!-- section us-ga/statutes/33/33-27-3 -->
+<a name="33-27-3"></a>
+
+## O.C.G.A. § 33-27-3. Required policy provisions.
+
+<sub>[us-ga/statutes/33/33-27-3](#33-27-3)</sub>
+
+(a) No policy of group insurance shall be delivered in this state unless it contains in substance the following provisions or provisions which in the opinion of the Commissioner are more favorable to the persons insured or at least as favorable to the persons insured and more favorable to the policyholder:
+
+(1) A provision that the policyholder is entitled to a grace period of not less than 31 days for the payment of any premium due except the first, during which grace period the death benefit coverage shall continue in force, unless the policyholder shall have given the insurer written notice of discontinuance in advance of the date of discontinuance and in accordance with the terms of the policy. The policy may provide that the policyholder shall be liable to the insurer for the payment of a pro rata premium for the time the policy was in force during such grace period;
+
+(2) A provision that the validity of the policy shall not be contested, except for nonpayment of premiums, after it has been in force for two years from its date of issue and that no statement made by any person insured under the policy relating to his or her insurability shall be used in contesting the validity of the insurance, with respect to which the statement was made, after the insurance has been in force prior to the contest for a period of two years during such person’s lifetime nor unless it is contained in a written instrument signed by him or her;
+
+(3) A provision that a copy of the application, if any, of the policyholder shall be attached to the policy when issued, that all statements made by the policyholder or by the persons insured shall be deemed representations and not warranties, and that no statement made by any person insured shall be used in any contest unless a copy of the instrument containing the statement is or has been furnished to the person or to his or her beneficiary;
+
+(4) A provision setting forth the conditions, if any, under which the insurer reserves the right to require a person eligible for insurance to furnish evidence of individual insurability satisfactory to the insurer as a condition to part or all of his or her coverage;
+
+(5) A provision specifying an equitable adjustment of premiums or of benefits or of both to be made in the event the age of a person insured has been misstated, such provision to contain a clear statement of the method of adjustment to be used;
+
+(6) A provision that any sum becoming due by reason of the death of the person insured shall be payable to the beneficiary designated by the person insured, except as otherwise provided in paragraph (11) of this subsection, subject to the provisions of the policy, in the event there is no designated beneficiary living at the death of the person insured, as to all or any part of such sum and subject to any right reserved by the insurer in the policy and set forth in the certificate to pay at its option a part of such sum not exceeding $500.00 to any person appearing to the insurer to be entitled equitably thereto by reason of having incurred funeral or other expenses incident to the last illness or death of the person insured;
+
+(7) A provision that the insurer will issue to the policyholder for delivery to each person insured an individual certificate setting forth a statement as to the insurance protection to which he or she is entitled, the person to whom the insurance benefits are payable, and the rights and conditions set forth in paragraphs (8) through (10) of this subsection;
+
+(8) A provision that, if the insurance or any portion of it on a person covered under the policy other than the child of an employee insured pursuant to Code Section 33-27-2 ceases because of termination of employment or of membership in the class or classes eligible for coverage under the policy, the person shall be entitled to have issued to him or her by the insurer without evidence of insurability an individual policy of life insurance without disability or other supplementary benefits. Application for the individual policy shall be made and the first premium paid to the insurer within 31 days after termination of employment or of membership in the class or classes eligible for coverage under the policy. The individual policy shall at the option of the person be on any one of the forms, except term insurance, then customarily issued by the insurer at the age and for the amount applied for. The individual policy shall be in an amount not in excess of the amount of life insurance which ceases because of the termination, less the amount of any life insurance for which such person is or becomes eligible within 31 days after termination under the same or any other group policy, provided that any amount of insurance which shall have matured on or before the date of the termination as an endowment payable to the person insured, whether in one sum or in installments or in the form of an annuity, shall not for the purposes of this paragraph be included in the amount which is considered to cease because of such termination. The premium on the individual policy shall be at the insurer’s then customary rate applicable to the form and amount of the individual policy, to the class of risk to which such person then belongs, and to his or her age attained on the effective date of the individual policy;
+
+(9) A provision that, if the group policy terminates or is amended so as to terminate the insurance of any class of insured persons, every person insured under the group policy at the date of such termination, other than a child of an employee insured pursuant to Code Section 33-27-2, whose insurance terminates and who has been so insured for at least five years prior to such termination date shall be entitled to have issued to him or her by the insurer an individual policy of life insurance, subject to the same conditions and limitations as are provided by paragraph (8) of this subsection, except that the group policy may provide that the amount of such individual policy shall not exceed the smaller of the amount of the person’s life insurance protection ceasing because of the termination or amendment of the group policy, less the amount of any life insurance for which he or she is or becomes eligible under any group policy issued or reinstated by the same or another insurer within 31 days after such termination, and $2,000.00;
+
+(10) A provision that, if a person insured under the group policy dies during the period within which he or she would have been entitled to have an individual policy issued to him or her in accordance with paragraph (8) or (9) of this subsection, before such an individual policy shall have become effective, the amount of life insurance which he or she would have been entitled to have issued to him or her under such individual policy shall be payable as a claim under the group policy, whether or not application for the individual policy or the payment of the first premium therefor has been made; and
+
+(11) An entity or trustee of a trust having an insurable interest pursuant to subsection (d) of Code Section 33-24-3 and effectuation authority pursuant to paragraph (4) or (5) of subsection (a) of Code Section 33-24-6, providing life, health, disability, retirement, or similar benefits to employees may designate the beneficiary of a group life insurance policy, provided that the corporation or trustee of a trust uses the insurance proceeds to provide life, health, disability, retirement, or similar benefits to such employees. As used in this paragraph, the term “employees” shall include directors, officers, employees, retired employees, or the dependents of such persons. The term “employee” shall include any former employee, but only for the purpose of replacing existing life insurance that will be surrendered in exchange for new life insurance in an amount not exceeding the insurance being surrendered.
+
+(b)
+
+(1) The provisions of paragraphs (6), (8), (9), and (10) of subsection (a) of this Code section shall not apply to policies issued to a creditor to insure debtors or mortgagors of such creditor.
+
+(2) The standard provisions required for individual life insurance policies shall not apply to group insurance policies.
+
+(3) If the group life insurance policy is on a plan of insurance other than the term plan, it shall contain a nonforfeiture provision or provisions which in the opinion of the Commissioner is or are equitable to the insured persons and to the policyholder, but nothing in this Code section shall be construed to require that group life insurance policies contain the same nonforfeiture provisions as are required for individual life insurance policies.
+
+(4) The provisions of paragraphs (6), (7), (8), (9), and (10) of subsection (a) of this Code section shall not apply to policies issued to a corporation or trustee of a trust pursuant to paragraph (9) of Code Section 33-27-1.
+
+*History:* Code 1933, § 56-2704, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33; Ga. L. 1983, p. 3, § 24; Ga. L. 1985, p. 149, § 33; Ga. L. 1993, p. 1721, §§ 6, 7; Ga. L. 1995, p. 776, § 4; Ga. L. 2005, p. 481, § 5/HB 291; Ga. L. 2006, p. 869, § 4/HB 1484.
+
+<!-- section us-ga/statutes/33/33-27-4 -->
+<a name="33-27-4"></a>
+
+## O.C.G.A. § 33-27-4. Payment of interest on proceeds or payments under policies of group life insurance.
+
+<sub>[us-ga/statutes/33/33-27-4](#33-27-4)</sub>
+
+Each insurer admitted to transact life insurance in this state shall pay interest on proceeds or payments under any policy of group life insurance payable to a beneficiary residing in this state, to a beneficiary under a policy issued in this state, or to a beneficiary under a policy insuring a person resident in this state at the time of death, in accordance with Code Section 33-25-10.
+
+*History:* Code 1933, § 56-2503.1, enacted by Ga. L. 1978, p. 2297, § 1.
+
+<!-- section us-ga/statutes/33/33-27-5 -->
+<a name="33-27-5"></a>
+
+## O.C.G.A. § 33-27-5. Notification of policyholder of right to convert group policy to individual life insurance policy.
+
+<sub>[us-ga/statutes/33/33-27-5](#33-27-5)</sub>
+
+(a) If any individual insured under a group insurance policy delivered in this state becomes entitled under the terms of the policy to have an individual policy of life insurance issued to him or her without evidence of insurability, subject to making of application therefor and payment of the first premium within the period specified in such policy and, if such individual is not given notice of the existence of the right at least 15 days prior to the expiration date of the period, in such event the individual shall have an additional period within which to exercise the right, but nothing contained in this Code section shall be construed to continue any insurance beyond the period provided in the policy. This additional period shall expire 15 days after such individual is given notice, but in no event shall the additional period extend beyond 60 days after the expiration date of the period provided in the policy.
+
+(b) Written notice presented to the individual or mailed by the policyholders to the last known address of the individual or mailed by the insurer to the last known address of the individual as furnished by the policyholder shall constitute notice for the purpose of this Code section.
+
+(c) Nothing in this Code section shall have the effect of extending the time within which a death claim shall be paid under the policy as provided in paragraph (10) of subsection (a) of Code Section 33-27-3.
+
+(d) Inclusion of a statement of this conversion privilege in the insurance certificate issued to the individual insured shall constitute a notice of conversion privileges to the individual insured as required by this Code section.
+
+*History:* Code 1933, § 56-2705, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 2019, p. 386, § 81/SB 133.
+
+<!-- section us-ga/statutes/33/33-27-6 -->
+<a name="33-27-6"></a>
+
+## O.C.G.A. § 33-27-6. Assignment of incidents of ownership in group life insurance policies.
+
+<sub>[us-ga/statutes/33/33-27-6](#33-27-6)</sub>
+
+Nothing in this title or in any other law shall be construed to prohibit any person insured under a group life insurance policy from making an assignment of all or any part of his or her incidents of ownership under the policy, including, but not limited to, the privilege to have issued to him or her an individual policy of life insurance pursuant and subject to paragraphs (8) and (9) of subsection (a) of Code Section 33-27-3 and Code Section 33-27-5 and the right to name a beneficiary. Subject to the terms of the policy or agreement between the insured, the group policyholder and the insurer relating to assignment of incidents of ownership under the policy, an assignment made by an insured is valid for the purpose of vesting in the assignee, in accordance with any provisions included in the policy as to the time at which it is to be effective, all of the incidents of ownership so assigned without prejudice to the insurer on account of any payment it may make or individual policy it may issue in accordance with paragraphs (8) and (9) of subsection (a) of Code Section 33-27-3 prior to receipt of notice of the assignment.
+
+*History:* Code 1933, § 56-2707, enacted by Ga. L. 1969, p. 32, § 1; Ga. L. 2019, p. 386, § 82/SB 133.
+
+<!-- section us-ga/statutes/33/33-27-7 -->
+<a name="33-27-7"></a>
+
+## O.C.G.A. § 33-27-7. Right of beneficiaries and assignees of insurance policies to proceeds as against creditors and representatives of insured.
+
+<sub>[us-ga/statutes/33/33-27-7](#33-27-7)</sub>
+
+(a) The proceeds and avails of any group life insurance policy shall be free from the claims of creditors and representatives of the insured and of the person effecting the same to the same extent and under the same conditions as provided for in the case of other life insurance policies under Code Section 33-25-11.
+
+(b) This Code section shall not apply to group life insurance issued to a creditor covering his debtors to the extent that the proceeds are applied to payment of the obligation for the purpose of which the insurance was issued.
+
+*History:* Code 1933, § 56-2706, enacted by Ga. L. 1960, p. 289, § 1; Ga. L. 1982, p. 3, § 33.
+
+<!-- section us-ga/statutes/33/33-27-8 -->
+<a name="33-27-8"></a>
+
+## O.C.G.A. § 33-27-8. Standards and requirements for rating of small groups under group life insurance; exemptions.
+
+<sub>[us-ga/statutes/33/33-27-8](#33-27-8)</sub>
+
+(a) As used in this Code section, the term “small group” means a group or subgroup of 50 or fewer employees, members, or enrollees.
+
+(b) The claims experience produced by small groups covered under group life insurance for each insurer shall be fully pooled for rating purposes. Except to the extent that the claims experience of an individual small group affects the overall experience of the small group pool, the claims experience produced by any individual small group of an insurer shall not be used in any manner for rating purposes or solely as a reason for termination of any individual small group.
+
+(c) Each insurer’s small group pool shall consist of each insurer’s total claims experience produced by all small groups in this state, regardless of the marketing mechanism or distribution system utilized in the sale of the group life insurance. The pool shall include the experience generated under separate group contracts; contracts issued to trusts, multiple employer trusts, or association groups or trusts; or any other group-type coverage. The experience produced under multiple employer trusts or arrangements through contracts issued in this state or provided by solicitation and sale to Georgia residents through an out-of-state multiple employer trust or arrangement for all the Georgia small groups shall be fully pooled for rating purposes. Multiple employer trusts or arrangements shall include any group or group-type coverage issued to a trust or association or to any other group policyholder where such group or group-type contract provides coverage, primarily or incidentally, for sole proprietors, employers, or both.
+
+(d) Notwithstanding subsection (b) of this Code section, age, sex, area, industry, occupational, and avocational factors may be considered in the initial and renewal rating of each small group. Durations since issue and tier factors may not be considered. Substandard rating in accordance with recognized underwriting practices may be applied to each employee, member, or enrollee and to each dependent member of the small group in the initial underwriting of a new or replacement group or when the member or dependent enters the small group for the first time but shall not be used for renewal rating purposes. Notwithstanding subsection (b) of this Code section, the total premium calculated for any individual small group may deviate from the pool rate by not more than plus or minus 25 percent based upon individual small group experience factors. The direct premium result of select or substandard underwriting practices shall not be considered a deviation from the pool rate.
+
+(e) If standard or substandard rating cannot be offered to any individual according to recognized underwriting practices, coverage may be declined if the balance of the small group is accepted.
+
+(f) This Code section shall not apply to:
+
+(1) Policies issued to an employer in another state which provides coverage for employees of this state employed by such employer policyholder;
+
+(2) Policies issued to true association groups, which shall be defined as an association of governmental or public employees, an association of employees of a common employer, or an organization formed and operated in good faith for purposes other than that of procuring insurance and composed of members engaged in a common trade, business, or profession; or
+
+(3) A policy negotiated in connection with a collective bargaining agreement.
+
+*History:* Code 1981, § 33-27-8 , enacted by Ga. L. 1990, p. 1402, § 2.
+
+<!-- section us-ga/statutes/33/33-27-9 -->
+<a name="33-27-9"></a>
+
+## O.C.G.A. § 33-27-9. Notices of life insurance premium increases to be mailed or delivered to group life insurance policyholder.
+
+<sub>[us-ga/statutes/33/33-27-9](#33-27-9)</sub>
+
+Notice of the maximum amount of a group life insurance premium increase shall be mailed or delivered to the group policyholder and to each employer group or subgroup insured under the group policy not less than 60 days prior to the effective date of the premium increase.
+
+*History:* Code 1981, § 33-27-9 , enacted by Ga. L. 1990, p. 1402, § 2; Ga. L. 2019, p. 386, § 83/SB 133.

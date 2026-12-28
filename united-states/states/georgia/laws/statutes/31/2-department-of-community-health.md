@@ -1,0 +1,635 @@
+---
+code: us-ga/statutes/31
+place: us-ga
+title: "Title 31. Health"
+chapter: "Chapter 2. Department of Community Health"
+sections: 21
+words: 8792
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 2. Department of Community Health
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 31. Health](README.md) › **Chapter 2. Department of Community Health**
+
+21 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 31-2-1. Legislative intent; grant of authority.](#31-2-1)
+- [O.C.G.A. § 31-2-2. Definitions.](#31-2-2)
+- [O.C.G.A. § 31-2-3. Board of Community Health reconstituted; powers, functions, and duties; terms of board members; vacancies; removal; chairperson; expenses.](#31-2-3)
+- [O.C.G.A. § 31-2-4. Department’s powers, duties, functions, and responsibilities; divisions; directors; contracts for health benefits.](#31-2-4)
+- [O.C.G.A. § 31-2-5. Transfer of personnel and functions; conforming to federal standards of personnel administration; existing procedures, regulations, and agreements; rules adoption and implementation.](#31-2-5)
+- [O.C.G.A. § 31-2-6. Commissioner of community health created; creation of divisions; allocation of functions.](#31-2-6)
+- [O.C.G.A. § 31-2-7. Rules and regulations; variances and waivers to rules and regulations establishing licensure standards for facilities; exemption of classes of facilities from regulation.](#31-2-7)
+- [O.C.G.A. § 31-2-8. Actions against certain applicants or licensees.](#31-2-8)
+- [O.C.G.A. § 31-2-9. \[Repealed\] Records check requirement for certain health care facilities; definitions; use of information gathered in investigation; penalties for unauthorized release or disclosure; rules and regulations; retention of fingerprints.](#31-2-9)
+- [O.C.G.A. § 31-2-10. Information and comparisons regarding state-wide cost and quality of health care.](#31-2-10)
+- [O.C.G.A. § 31-2-11. Biopharmaceuticals; expedited review for Georgia based companies.](#31-2-11)
+- [O.C.G.A. § 31-2-12. \[Reserved\] Pilot program to provide coverage for bariatric surgical procedures for treatment of obesity and related conditions; definitions; eligibility; requirements; evaluation report on two-year pilot program.](#31-2-12)
+- [O.C.G.A. § 31-2-13. Inspection warrant.](#31-2-13)
+- [O.C.G.A. § 31-2-14. Nurse aide registry; complaint filing; public access.](#31-2-14)
+- [O.C.G.A. § 31-2-15. Streamlining and expediting credentialing and billing processes.](#31-2-15)
+- [O.C.G.A. § 31-2-16. Rural Health System Innovation Center created; purposes and duties; reporting.](#31-2-16)
+- [O.C.G.A. § 31-2-17. \[Repealed effective December 1, 2022\] Study of mental health care services; reporting; repealer.](#31-2-17)
+- [O.C.G.A. § 31-2-17.1. Redesignated.](#31-2-17.1)
+- [O.C.G.A. § 31-2-18. Website reporting on state health plans.](#31-2-18)
+- [O.C.G.A. § 31-2-19. \[Repealed\] Advisory Council for Public Health; members; meetings.](#31-2-19)
+- [O.C.G.A. § 31-2-20. \[Repealed\] Public Health Commission; members; purpose; authority.](#31-2-20)
+
+<!-- section us-ga/statutes/31/31-2-1 -->
+<a name="31-2-1"></a>
+
+## O.C.G.A. § 31-2-1. Legislative intent; grant of authority.
+
+<sub>[us-ga/statutes/31/31-2-1](#31-2-1)</sub>
+
+Given the growing concern and complexities of health issues in this state, it is the intent of the General Assembly to create a Department of Community Health dedicated to health issues. Illustrating, without limiting, the foregoing grant of authority, the department is empowered to:
+
+(1) Serve as the lead planning agency for all health issues in the state to remedy the current situation wherein the responsibility for health care policy, purchasing, planning, and regulation is spread among many different agencies and achieve determinations of Medicaid eligibility for inmates to attain services at long-term care facilities when he or she is being considered for parole;
+
+(2) Permit the state to maximize its purchasing power and to administer its operations in a manner so as to receive the maximum amount of federal financial participation available in expenditures of the department;
+
+(3) Minimize duplication and maximize administrative efficiency in the state’s health care systems by removing overlapping functions and streamlining uncoordinated programs;
+
+(4) Allow the state to develop a better health care infrastructure that is more responsive to the consumers it serves while improving access to and coverage for health care;
+
+(5) Focus more attention and departmental procedures on the issue of wellness, including diet, exercise, and personal responsibility;
+
+(6) Enter into or upon public or private property at reasonable times for the purpose of inspecting same to determine the presence of conditions deleterious to health or to determine compliance with applicable laws and rules, regulations, and standards thereunder; and
+
+(7) Promulgate and enforce rules and regulations for the licensing of medical facilities wherein abortion procedures under subsections (b) and (c) of Code Section 16-12-141 are to be performed.
+
+*History:* Code 1981, § 31-5A-1 , enacted by Ga. L. 1999, p. 296, § 1; Code 1981, § 31-2-1 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Ga. L. 2011, p. 705, § 4-1/HB 214; Ga. L. 2018, p. 550, § 3-1/SB 407.
+
+<!-- section us-ga/statutes/31/31-2-2 -->
+<a name="31-2-2"></a>
+
+## O.C.G.A. § 31-2-2. Definitions.
+
+<sub>[us-ga/statutes/31/31-2-2](#31-2-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Board” means the Board of Community Health established under Code Section 31-2-3.
+
+(2) “Commissioner” means the commissioner of community health established under Code Section 31-2-6.
+
+(3) “Department” means the Department of Community Health established under Code Section 31-2-4.
+
+(4) “Predecessor agency or unit” means the Department of Community Health, the Division of Public Health of the Department of Human Resources, and the Office of Regulatory Services of the Department of Human Resources.
+
+(5) “State health benefit plan” means the health insurance plan authorized under Article 1 of Chapter 18 of Title 45 and Part 6 of Article 17 of Chapter 2 of Title 20.
+
+(6) “State Personnel Board” means the board established under Article IV, Section III of the Constitution.
+
+*History:* Code 1981, § 31-5A-2, enacted by Ga. L. 1999, p. 296, § 1; Code 1981, § 31-2-2 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228.
+
+<!-- section us-ga/statutes/31/31-2-3 -->
+<a name="31-2-3"></a>
+
+## O.C.G.A. § 31-2-3. Board of Community Health reconstituted; powers, functions, and duties; terms of board members; vacancies; removal; chairperson; expenses.
+
+<sub>[us-ga/statutes/31/31-2-3](#31-2-3)</sub>
+
+(a) There is reconstituted the Board of Community Health, as of July 1, 2009, which shall establish the general policy to be followed by the Department of Community Health. The powers, functions, and duties of the Board of Community Health as they existed on June 30, 2009, are transferred to the reconstituted Board of Community Health effective July 1, 2009. The board shall consist of nine members appointed by the Governor and confirmed by the Senate.
+
+(b) Board members in office on June 30, 2009, shall serve out the remainder of their respective terms and successors to these board seats shall be appointed in accordance with this Code section. Thereafter, all succeeding appointments shall be for three-year terms from the expiration of the previous term.
+
+(c) Vacancies in office shall be filled by appointment by the Governor in the same manner as the appointment to the position on the board which becomes vacant, and the appointment shall be submitted to the Senate for confirmation at the next session of the General Assembly. An appointment to fill a vacancy other than by expiration of a term of office shall be for the balance of the unexpired term.
+
+(d) Members of the board may be removed from office under the same conditions for removal from office of members of professional licensing boards provided in Code Section 43-1-17.
+
+(e) There shall be a chairperson of the board elected by and from the membership of the board who shall be the presiding officer of the board.
+
+(f) The members of the board shall receive a per diem allowance and expenses as shall be set and approved by the Office of Planning and Budget in conformance with rates and allowances set for members of other state boards.
+
+*History:* Code 1981, § 31-5A-3, enacted by Ga. L. 1999, p. 296, § 1; Ga. L. 2000, p. 1706, § 19; Code 1981, § 31-2-3 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228.
+
+<!-- section us-ga/statutes/31/31-2-4 -->
+<a name="31-2-4"></a>
+
+## O.C.G.A. § 31-2-4. Department’s powers, duties, functions, and responsibilities; divisions; directors; contracts for health benefits.
+
+<sub>[us-ga/statutes/31/31-2-4](#31-2-4)</sub>
+
+(a)
+
+(1)
+
+(A) The Department of Community Health is re-created and established to perform the functions and assume the duties and powers exercised on June 30, 2009, by the Department of Community Health, the Division of Public Health of the Department of Human Resources, and the Office of Regulatory Services of the Department of Human Resources, unless specifically transferred to the Department of Human Services, and such department, division, and office shall be reconstituted as the Department of Community Health effective July 1, 2009. The department shall retain powers and responsibility with respect to the expenditure of any funds appropriated to the department including, without being limited to, funds received by the state pursuant to the settlement of the lawsuit filed by the state against certain tobacco companies, State of Georgia, et al. v. Philip Morris, Inc., et al., Civil Action #E-61692, V19/246 (Fulton County Superior Court, December 9, 1998).
+
+(B) On and after July 1, 2011, the functions, duties, and powers of the Department of Community Health relating to the former Division of Public Health of the Department of Human Resources shall be performed and exercised by the Department of Public Health pursuant to Code Section 31-2A-2. No power, function, responsibility, duty, or similar authority held by the Department of Community Health as of June 30, 2009, shall be diminished or lost due to the creation of the Department of Public Health.
+
+(2) The director of the Division of Public Health in office on June 30, 2009, and the director of the Office of Regulatory Services in office on June 30, 2009, shall become directors of the respective division or office which those predecessor agencies or units have become on and after July 1, 2009, and until such time as the commissioner appoints other directors of such divisions or units. The position of director of the Division of Public Health shall be abolished effective July 1, 2011.
+
+(b) Reserved.
+
+(c) The Board of Regents of the University System of Georgia is authorized to contract with the department for health benefits for members, employees, and retirees of the board of regents and the dependents of such members, employees, and retirees and for the administration of such health benefits. The department is also authorized to contract with the board of regents for such purposes.
+
+(d) In addition to its other powers, duties, and functions, the department:
+
+(1) Shall be the lead agency in coordinating and purchasing health care benefit plans for state and public employees, dependents, and retirees and may also coordinate with the board of regents for the purchase and administration of such health care benefit plans for its members, employees, dependents, and retirees;
+
+(2) Is authorized to plan and coordinate medical education and physician work force issues;
+
+(3) Shall investigate the lack of availability of health insurance coverage and the issues associated with the uninsured population of this state. In particular, the department is authorized to investigate the feasibility of creating and administering insurance programs for small businesses and political subdivisions of the state and to propose cost-effective solutions to reducing the numbers of uninsured in this state;
+
+(4) Is authorized to appoint a health care work force policy advisory committee to oversee and coordinate work force planning activities;
+
+(5) Is authorized to solicit and accept donations, contributions, and gifts and receive, hold, and use grants, devises, and bequests of real, personal, and mixed property on behalf of the state to enable the department to carry out its functions and purposes;
+
+(6) Is authorized to award grants, as funds are available, to hospital authorities, hospitals, and medical-legal partnerships for public health purposes, pursuant to Code Sections 31-7-94 and 31-7-94.1 and paragraph (11) of this subsection;
+
+(7) Shall make provision for meeting the cost of hospital care of persons eligible for public assistance to the extent that federal matching funds are available for such expenditures for hospital care. To accomplish this purpose, the department is authorized to pay from funds appropriated for such purposes the amount required under this paragraph into a trust fund account which shall be available for disbursement for the cost of hospital care of public assistance recipients. The commissioner, subject to the approval of the Office of Planning and Budget, on the basis of the funds appropriated in any year, shall estimate the scope of hospital care available to public assistance recipients and the approximate per capita cost of such care. Monthly payments into the trust fund for hospital care shall be made on behalf of each public assistance recipient and such payments shall be deemed encumbered for assistance payable. Ledger accounts reflecting payments into and out of the hospital care fund shall be maintained for each of the categories of public assistance established under Code Section 49-4-3. The balance of state funds in such trust fund for the payment of hospital costs in an amount not to exceed the amount of federal funds held in the trust fund by the department available for expenditure under this paragraph shall be deemed encumbered and held in trust for the payment of the costs of hospital care and shall be rebudgeted for this purpose on each quarterly budget required under the laws governing the expenditure of state funds. The state auditor shall audit the funds in the trust fund established under this paragraph in the same manner that any other funds disbursed by the department are audited;
+
+(8) Shall classify and license community living arrangements in accordance with the rules and regulations promulgated by the department for the licensing and enforcement of licensing requirements for persons whose services are financially supported, in whole or in part, by funds authorized through the Department of Behavioral Health and Developmental Disabilities. To be eligible for licensing as a community living arrangement, the residence and services provided must be integrated within the local community. All community living arrangements licensed by the department shall be subject to the provisions of Code Sections 31-2-8 and 31-7-2.2. No person, business entity, corporation, or association, whether operated for profit or not for profit, may operate a community living arrangement without first obtaining a license or provisional license from the department. A license issued pursuant to this paragraph is not assignable or transferable. As used in this paragraph, the term “community living arrangement” means any residence, whether operated for profit or not, which undertakes through its ownership or management to provide or arrange for the provision of housing, food, one or more personal services, support, care, or treatment exclusively for two or more persons who are not related to the owner or administrator of the residence by blood or marriage;
+
+(9) Shall establish, by rule adopted pursuant to Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” a schedule of fees for licensure activities for institutions and other health care related entities required to be licensed, permitted, registered, certificated, or commissioned by the department pursuant to Chapter 7, 13, 23, or 44 of this title, Chapter 5 of Title 26, paragraph (8) of this subsection, or Article 7 of Chapter 6 of Title 49. Such schedules shall be determined in a manner so as to help defray the costs incurred by the department, but in no event to exceed such costs, both direct and indirect, in providing such licensure activities. Such fees may be annually adjusted by the department but shall not be increased by more than the annual rate of inflation as measured by the Consumer Price Index, as reported by the Bureau of Labor Statistics of the United States Department of Labor. All fees paid thereunder shall be paid into the general funds of the State of Georgia. It is the intent of the General Assembly that the proceeds from all fees imposed pursuant to this paragraph be used to support and improve the quality of licensing services provided by the department;
+
+(10)
+
+(A) May accept the certification or accreditation of an entity or program by a certification or accreditation body, in accordance with specific standards, as evidence of compliance by the entity or program with the substantially equivalent departmental requirements for issuance or renewal of a permit or provisional permit, provided that such certification or accreditation is established prior to the issuance or renewal of such permits. The department may not require an additional departmental inspection of any entity or program whose certification or accreditation has been accepted by the department, except to the extent that such specific standards are less rigorous or less comprehensive than departmental requirements. Nothing in this Code section shall prohibit either departmental inspections for violations of such standards or requirements or the revocation of or refusal to issue or renew permits, as authorized by applicable law, or for violation of any other applicable law or regulation pursuant thereto.
+
+(B) For purposes of this paragraph, the term:
+
+(i) “Entity or program” means an agency, center, facility, institution, community living arrangement, drug abuse treatment and education program, or entity subject to regulation by the department under Chapters 7, 13, 22, 23, and 44 of this title; Chapter 5 of Title 26; paragraph (8) of this subsection; and Article 7 of Chapter 6 of Title 49.
+
+(ii) “Permit” means any license, permit, registration, certificate, or commission issued by the department pursuant to the provisions of the law cited in division (i) of this subparagraph;
+
+(11)
+
+(A) Is authorized to approve medical-legal partnerships that comply with standards and guidelines established for such programs for purposes of determining eligibility for grants. The department shall seek input from legal services organizations, community health advocacy organizations, hospitals, diagnostic and treatment centers, and other primary and specialty health care providers in establishing such standards and guidelines.
+
+(B) For purposes of this paragraph, the term “medical-legal partnership” means a program conducted or established by a nonprofit entity through a collaboration pursuant to a written agreement between one or more medical service providers and one or more legal services programs, including those based within a law school, to provide legal services without charge to assist income-eligible individuals and their families in resolving legal matters or other needs that have an impact on the health of such individuals and families. Written agreements may include a memorandum of understanding or other agreement relating to the operations of the partnership and encompassing the rights and responsibilities of each party thereto. The medical service provider or providers may provide referrals of its patients to the legal services program or programs on matters that may potentially impact the health, health care, or the health care costs of a patient.
+
+(C) A medical-legal partnership that complies with the standards and guidelines established pursuant to this paragraph and has demonstrated the ability and experience to provide high quality patient centered legal services regarding legal matters or other needs that have an impact on the health of individuals and families shall be approved by the department.
+
+(D) This paragraph shall not be construed to require any medical-legal partnership or similar entity to seek or attain approval pursuant to this paragraph in order to operate;
+
+(12) In cooperation with the Department of Corrections and the State Board of Pardons and Paroles, shall establish and implement a Medicaid eligibility determination procedure so that inmates being considered for parole who are eligible for long-term care services may apply for Medicaid; and
+
+(13) Shall request federal approval for and facilitate the application of certificates of need for facilities capable of providing long-term care services, with Medicaid as the primary funding source, to inmates who are eligible for such services and funding upon his or her release from a public institution, as such term is defined in Code Section 49-4-31.
+
+*History:* Code 1981, § 31-5A-4, enacted by Ga. L. 1999, p. 296, § 1; Ga. L. 2001, p. 1240, § 1; Ga. L. 2002, p. 1132, § 1; Ga. L. 2002, p. 1324, § 1-4; Code 1981 § 31-2-4 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Ga. L. 2009, p. 745, § 2/SB 97; Ga. L. 2010, p. 1014, § 1/HB 994; Ga. L. 2011, p. 705, § 4-2/HB 214; Ga. L. 2014, p. 397, § 1/SB 352; Ga. L. 2018, p. 550, § 3-2/SB 407; Ga. L. 2019, p. 1056, § 31/SB 52; Ga. L. 2020, p. 95, § 2/HB 987.
+
+<!-- section us-ga/statutes/31/31-2-5 -->
+<a name="31-2-5"></a>
+
+## O.C.G.A. § 31-2-5. Transfer of personnel and functions; conforming to federal standards of personnel administration; existing procedures, regulations, and agreements; rules adoption and implementation.
+
+<sub>[us-ga/statutes/31/31-2-5](#31-2-5)</sub>
+
+(a) All persons employed in a predecessor agency or unit on June 30, 2009, shall, on July 1, 2009, become employees of the department. Such employees shall be subject to the employment practices and policies of the department on and after July 1, 2009, but the compensation and benefits of such transferred employees shall not be reduced as a result of such transfer. Employees who are subject to the rules of the State Personnel Board and who are transferred to the department shall retain all existing rights under such rules. Retirement rights of such transferred employees existing under the Employees’ Retirement System of Georgia or other public retirement systems on June 30, 2009, shall not be impaired or interrupted by the transfer of such employees and membership in any such retirement system shall continue in the same status possessed by the transferred employees on June 30, 2009. Accrued annual and sick leave possessed by said employees on June 30, 2009, shall be retained by said employees as employees of the department.
+
+(b)
+
+(1) The department shall conform to federal standards for a merit system of personnel administration in any respects necessary for receiving federal grants, and the board is authorized and empowered to effect such changes as may, from time to time, be necessary in order to comply with such standards.
+
+(2) The department is authorized to employ, on a full-time or part-time basis, such medical, supervisory, institutional, and other professional personnel and such clerical and other employees as may be necessary to discharge the duties of the department under this chapter. The department is also authorized to contract for such professional services as may be necessary.
+
+(3) Classified employees of the department under this chapter shall in all instances be employed and dismissed in accordance with rules of the State Personnel Board.
+
+(4) All personnel of the department are authorized to be members of the Employees’ Retirement System of Georgia as provided in Chapter 2 of Title 47. All rights, credits, and funds in that retirement system which are possessed by state personnel transferred by provisions of this chapter to the department, or otherwise had by persons at the time of employment with the department, are continued and preserved, it being the intention of the General Assembly that such persons shall not lose any rights, credits, or funds to which they may be entitled prior to becoming employees of the department.
+
+(c) The department shall succeed to all rules, regulations, policies, procedures, and administrative orders of the predecessor agency or unit which were in effect on June 30, 2009, or scheduled to go into effect on or after July 1, 2009, and which relate to the functions transferred to the department by this chapter. Such rules, regulations, policies, procedures, and administrative orders shall remain in effect until amended, repealed, superseded, or nullified by proper authority or as otherwise provided by law. Rules of the department shall be adopted, promulgated, and implemented as provided in Chapter 13 of Title 50, the “Georgia Administrative Procedure Act,” except that only rules promulgated pursuant to Chapter 6 of this title shall be subject to the provisions of Code Section 31-6-21.1.
+
+(d) The rights, privileges, entitlements, and duties of parties to contracts, leases, agreements, and other transactions entered into before July 1, 2009, by any predecessor agency or unit and which pertain to the functions transferred to the department by this chapter shall continue to exist; and none of these rights, privileges, entitlements, and duties are impaired or diminished by reason of the transfer of the functions to the department. In all such instances, the Department of Community Health shall be substituted for the predecessor agency or unit, and the Department of Community Health shall succeed to the rights and duties under such contracts, leases, agreements, and other transactions.
+
+(e) On July 1, 2009, the department shall receive custody of the state owned real property in the custody of the predecessor agency or unit on June 30, 2009, and which pertains to the functions transferred to the department by this chapter.
+
+*History:* Code 1981, § 31-5A-5, enacted by Ga. L. 1999, p. 296, § 1; Ga. L. 2001, p. 1240, § 2; Code 1981, § 31-2-5 , as redesignated by Ga. L. 2009, p. 453 § 1-1/HB 228; Ga. L. 2009, p. 745, § 2/SB 97; Ga. L. 2012, p. 446, § 2-33/HB 642.
+
+<!-- section us-ga/statutes/31/31-2-6 -->
+<a name="31-2-6"></a>
+
+## O.C.G.A. § 31-2-6. Commissioner of community health created; creation of divisions; allocation of functions.
+
+<sub>[us-ga/statutes/31/31-2-6](#31-2-6)</sub>
+
+(a) There is created the position of commissioner of community health. The commissioner shall be the chief administrative officer of the department and shall be subject to appointment and removal by the Governor. Subject to the general policy established by the board, the commissioner shall supervise, direct, account for, organize, plan, administer, and execute the functions vested in the department.
+
+(b) There shall be created in the department such divisions as may be found necessary for its effective operation. The commissioner shall have the power to allocate and reallocate functions among the divisions within the department.
+
+*History:* Code 1981, § 31-5A-6, enacted by Ga. L. 1999, p. 296, § 1; Code 1981, § 31-2-6 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Ga. L. 2011, p. 705, § 4-3/HB 214; Ga. L. 2011, p. 752, § 31/HB 142.
+
+<!-- section us-ga/statutes/31/31-2-7 -->
+<a name="31-2-7"></a>
+
+## O.C.G.A. § 31-2-7. Rules and regulations; variances and waivers to rules and regulations establishing licensure standards for facilities; exemption of classes of facilities from regulation.
+
+<sub>[us-ga/statutes/31/31-2-7](#31-2-7)</sub>
+
+(a) The department is authorized to adopt and promulgate rules and regulations to effect prevention, abatement, and correction of situations and conditions which, if not promptly checked, would militate against the health of the people of this state. Such rules and regulations shall be adapted to the purposes intended, within the purview of the powers and duties imposed upon the department by this chapter, and supersede conflicting rules, regulations, and orders adopted pursuant to the authority of Chapter 3 of this title.
+
+(b) The department upon application or petition may grant variances and waivers to specific rules and regulations which establish standards for facilities or entities regulated by the department as follows:
+
+(1) The department may authorize departure from the literal requirements of a rule or regulation by granting a variance upon a showing by the applicant or petitioner that the particular rule or regulation that is the subject of the variance request should not be applied as written because strict application would cause undue hardship. The applicant or petitioner additionally must show that adequate standards affording protection of health, safety, and care exist and will be met in lieu of the exact requirements of the rule or regulation in question;
+
+(2) The department may dispense entirely with the enforcement of a rule or regulation by granting a waiver upon a showing by the applicant or petitioner that the purpose of the rule or regulation is met through equivalent standards affording equivalent protection of health, safety, and care;
+
+(3) The department may grant waivers and variances to allow experimentation and demonstration of new and innovative approaches to delivery of services upon a showing by the applicant or petitioner that the intended protections afforded by the rule or regulation which is the subject of the request are met and that the innovative approach has the potential to improve service delivery;
+
+(4) Waivers or variances which affect an entire class of facilities may only be approved by the Board of Community Health and shall be for a time certain, as determined by the board. A notice of the proposed variance or waiver affecting an entire class of facilities shall be made in accordance with the requirements for notice of rule making in Chapter 13 of Title 50, the “Georgia Administrative Procedure Act”; or
+
+(5) Variances or waivers which affect only one facility in a class may be approved or denied by the department and shall be for a time certain, as determined by the department. The department shall maintain a record of such action and shall make this information available to the board and all other persons who request it.
+
+This subsection shall not apply to rules adopted by the department pursuant to Code Section 31-6-21.1.
+
+(c) The department may exempt classes of facilities from regulation when, in the department’s judgment, regulation would not permit the purpose intended or the class of facilities is subject to similar requirements under other rules and regulations. Such exemptions shall be provided in rules and regulations promulgated by the board.
+
+*History:* Code 1933, § 88-110, enacted by Ga. L. 1964, p. 499, § 1; Code 1981, § 31-2-4 ; Ga. L. 1982, p. 1592, §§ 1, 2; Ga. L. 1990, p. 791, § 1; Ga. L. 2003, p. 569, § 1; Code 1981, § 31-2-9 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Code 1981, § 31-2-7 , as redesignated by Ga. L. 2011, p. 705, § 4-4/HB 214.
+
+<!-- section us-ga/statutes/31/31-2-8 -->
+<a name="31-2-8"></a>
+
+## O.C.G.A. § 31-2-8. Actions against certain applicants or licensees.
+
+<sub>[us-ga/statutes/31/31-2-8](#31-2-8)</sub>
+
+(a) This Code section shall be applicable to any agency, center, facility, institution, community living arrangement, drug abuse treatment and education program, or entity subject to regulation by the department under Chapters 7, 13, 22, 23, and 44 of this title; Chapter 5 of Title 26; paragraph (8) of subsection (d) of Code Section 31-2-4; and Article 7 of Chapter 6 of Title 49. For purposes of this Code section, the term “license” shall be used to refer to any license, permit, registration, or commission issued by the department pursuant to the provisions of the law cited in this subsection.
+
+(b) The department shall have the authority to take any of the actions enumerated in subsection (c) of this Code section upon a finding that the applicant or licensee has:
+
+(1) Knowingly made any false statement of material information in connection with the application for a license, or in statements made or on documents submitted to the department as part of an inspection, survey, or investigation, or in the alteration or falsification of records maintained by the agency, facility, institution, or entity;
+
+(2) Failed or refused to provide the department with access to the premises subject to regulation or information pertinent to the initial or continued licensing of the agency, facility, institution, or entity;
+
+(3) Failed to comply with the licensing requirements of this state; or
+
+(4) Failed to comply with any provision of this Code section.
+
+(c) When the department finds that any applicant or licensee has violated any provision of subsection (b) of this Code section or laws, rules, regulations, or formal orders related to the initial or continued licensing of the agency, facility, institution, or entity, the department, subject to notice and opportunity for hearing, may take any of the following actions:
+
+(1) Refuse to grant a license; provided, however, that the department may refuse to grant a license without holding a hearing prior to taking such action;
+
+(2) Administer a public reprimand;
+
+(3) Suspend any license for a definite period or for an indefinite period in connection with any condition which may be attached to the restoration of said license;
+
+(4) Prohibit any applicant or licensee from allowing a person who previously was involved in the management or control, as defined by rule, of any agency, facility, institution, or entity which has had its license or application revoked or denied within the past 12 months to be involved in the management or control of such agency, facility, institution, or entity;
+
+(5) Revoke any license;
+
+(6)
+
+(A) Except as otherwise provided in subparagraph (B) of this paragraph, impose a fine of up to $2,000.00 per day for each violation of a law, rule, regulation, or formal order related to the initial or ongoing licensing of any agency, facility, institution, or entity, up to a total of $40,000.00;
+
+(B) Impose a mandatory fine of no less than $5,000.00 for a violation of a law, rule, regulation, or formal order related to the initial or ongoing licensing of a long-term care facility which has caused the death of or serious physical harm to a resident in such facility. For purposes of this subparagraph, the term “serious physical harm” means an injury which causes any significant impairment of the physical condition of the resident as determined by qualified medical personnel;
+
+(C) No fine may be imposed pursuant to this paragraph against any nursing facility, nursing home, or intermediate care facility which is subject to intermediate sanctions under the provisions of 42 U.S.C. Section 1396r(h)(2)(A), as amended, whether or not those sanctions are actually imposed; or
+
+(7) Limit or restrict any license as the department deems necessary for the protection of the public, including, but not limited to, restricting some or all services of or admissions into an agency, facility, institution, or entity for a time certain.
+
+In taking any of the actions enumerated in this subsection, the department shall consider the seriousness of the violation, including the circumstances, extent, and gravity of the prohibited acts, and the hazard or potential hazard created to the health or safety of the public.
+
+(d)
+
+(1) With respect to any facility classified as a nursing facility, nursing home, or intermediate care home, the department may not take an action to fine or restrict the license of any such facility based on the same act, occurrence, or omission for which:
+
+(A) The facility has received an intermediate sanction under the provisions of 42 U.S.C. Section 1396r(h)(2)(A), as amended, or 42 U.S.C. Section 1395i-3(h)(2)(B); or
+
+(B) Such facility has been served formal notice of intent to take such a sanction which the department based on administrative review or any other appropriate body based on administrative or judicial review determines not to impose; provided, however, that nothing in this subsection shall prohibit the department from utilizing the provisions authorized under subsection (f) of this Code section.
+
+(2) When any civil monetary penalty is recommended and imposed against such facility, and the department does not resurvey the facility within 48 hours after the date by which all items on a plan of correction submitted by the facility are to be completed, the accrual of any resulting civil monetary penalties shall be suspended until the facility is resurveyed by the department.
+
+(3) If the department resurveys such facility beyond 48 hours after the final date for completion of all items on the plan of correction submitted by the facility, and the facility is not in substantial compliance with the applicable standards, any civil monetary penalties imposed shall relate back to the date on which such penalties were suspended.
+
+(4) Notwithstanding the provisions of paragraphs (2) and (3) of this subsection, nothing contained in said paragraphs shall be construed as requiring the state survey agency to act in violation of applicable federal law, regulations, and guidelines.
+
+(e) The department may deny a license or otherwise restrict a license for any applicant who has had a license denied, revoked, or suspended within one year of the date of an application or who has transferred ownership or governing authority of an agency, facility, institution, or entity subject to regulation by the department within one year of the date of a new application when such transfer was made in order to avert denial, revocation, or suspension of a license or to avert the payment of fines assessed by the department pursuant to this Code section.
+
+(f) With regard to any contested case instituted by the department pursuant to this Code section or other provisions of law which may now or hereafter authorize remedial or disciplinary grounds and action, the department may, in its discretion, dispose of the action so instituted by settlement. In such cases, all parties, successors, and assigns to any settlement agreement shall be bound by the terms specified therein, and violation thereof by any applicant or licensee shall constitute grounds for any action enumerated in subsection (c) of this Code section.
+
+(g) The department shall have the authority to make public or private investigations or examinations inside or outside of this state to determine whether the provisions of this Code section or any other law, rule, regulation, or formal order relating to the licensing of any agency, facility, institution, or entity has been violated. Such investigations may be initiated at any time, in the discretion of the department, and may continue during the pendency of any action initiated by the department pursuant to subsection (c) of this Code section.
+
+(h) For the purpose of conducting any investigation, inspection, or survey, the department shall have the authority to require the production of any books, records, papers, or other information related to the initial or continued licensing of any agency, facility, institution, or entity.
+
+(i) Pursuant to the investigation, inspection, and enforcement powers given to the department by this Code section and other applicable laws, the department may assess against an agency, facility, institution, or entity reasonable and necessary expenses incurred by the department pursuant to any administrative or legal action required by the failure of the agency, facility, institution, or entity to fully comply with the provisions of any law, rule, regulation, or formal order related to the initial or continued licensing. Assessments shall not include attorney’s fees and expenses of litigation, shall not exceed other actual expenses, and shall only be assessed if such investigations, inspection, or enforcement actions result in adverse findings, as finally determined by the department, pursuant to administrative or legal action.
+
+(j) For any action taken or any proceeding held under this Code section or under color of law, except for gross negligence or willful or wanton misconduct, the department, when acting in its official capacity, shall be immune from liability and suit to the same extent that any judge of any court of general jurisdiction in this state would be immune.
+
+(k) In an administrative or legal proceeding under this Code section, a person or entity claiming an exemption or an exception granted by law, rule, regulation, or formal order has the burden of proving this exemption or exception.
+
+(l) This Code section and all actions resulting from its provisions shall be administered in accordance with Chapter 13 of Title 50, the “Georgia Administrative Procedure Act.”
+
+(m) The provisions of this Code section shall be supplemental to and shall not operate to prohibit the department from acting pursuant to those provisions of law which may now or hereafter authorize remedial or disciplinary grounds and action for the department. In cases where those other provisions of law so authorize other disciplinary grounds and actions, but this Code section limits such grounds or actions, those other provisions shall apply.
+
+(n) The department is authorized to promulgate rules and regulations to implement the provisions of this Code section.
+
+*History:* Code 1981, § 31-2-6 , enacted by Ga. L. 1991, p. 341, § 1; Ga. L. 1993, p. 1290, § 1; Ga. L. 1994, p. 1856, § 1; Ga. L. 1999, p. 296, § 24; Ga. L. 2000, p. 526, § 2; Ga. L. 2001, p. 1230, § 1; Ga. L. 2003, p. 298, § 2; Ga. L. 2003, p. 558, § 1; Code 1981, § 31-2-11 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Code 1981, § 31-2-8 , as redesignated by Ga. L. 2011, p. 705, § 4-4/HB 214; Ga. L. 2020, p. 95, § 3/HB 987; Ga. L. 2021, p. 922, § 31/HB 497.
+
+<!-- section us-ga/statutes/31/31-2-9 -->
+<a name="31-2-9"></a>
+
+## O.C.G.A. § 31-2-9. [Repealed] Records check requirement for certain health care facilities; definitions; use of information gathered in investigation; penalties for unauthorized release or disclosure; rules and regulations; retention of fingerprints.
+
+<sub>[us-ga/statutes/31/31-2-9](#31-2-9)</sub>
+
+[No text in source]
+
+*History:* Ga. L. 2009, p. 453, § 1-1/HB 228; Ga. L. 2010, p. 878, § 31/HB 1387; Ga. L. 2011, p. 227, § 10/SB 178; Code 1981, § 31-2-9 , as redesignated by Ga. L. 2011, p. 705, § 4-4/HB 214; Ga. L. 2012, p. 351, § 2/HB 1110; Ga. L. 2013, p. 524, § 3-2/HB 78; Ga. L. 2014, p. 444, § 2-8/HB 271; Ga. L. 2015, p. 598, § 1-8/HB 72; Ga. L. 2018, p. 507, § 2-6/SB 336; repealed by Ga. L. 2018, p. 611, § 1-1/SB 406, effective October 1, 2019.
+
+<!-- section us-ga/statutes/31/31-2-10 -->
+<a name="31-2-10"></a>
+
+## O.C.G.A. § 31-2-10. Information and comparisons regarding state-wide cost and quality of health care.
+
+<sub>[us-ga/statutes/31/31-2-10](#31-2-10)</sub>
+
+Performance and outcome data and pricing data for selected medical conditions, surgeries, and procedures in hospitals, ambulatory surgery centers, nursing homes, and rehabilitation centers in Georgia shall be reported to the Department of Community Health on a regular basis. The department shall provide for the establishment of a website for the purpose of providing consumers information on the cost and quality of health care in Georgia to include but not be limited to cost comparison information on certain prescription drugs at different pharmacies in Georgia, hospitals, ambulatory surgery centers, nursing homes, and rehabilitation centers and facilities in Georgia.
+
+*History:* Code 1981, § 31-5A-7, enacted by Ga. L. 2007, p. 133, § 19/HB 24; Ga. L. 2008, p. 324, § 31/SB 455; Code 1981, § 31-2-15 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Code 1981, § 31-2-10 , as redesignated by Ga. L. 2011, p. 705, § 4-4/HB 214.
+
+<!-- section us-ga/statutes/31/31-2-11 -->
+<a name="31-2-11"></a>
+
+## O.C.G.A. § 31-2-11. Biopharmaceuticals; expedited review for Georgia based companies.
+
+<sub>[us-ga/statutes/31/31-2-11](#31-2-11)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Biopharmaceutical” means the application of biotechnology to the development of pharmaceutical products that improve human health.
+
+(2) “Biotechnology” means any technological application that uses biological systems, living organisms, or derivatives thereof to make or modify products or processes for specific use.
+
+(3) “Georgia biotechnology, biopharmaceutical, or pharmaceutical company” means a biotechnology, biopharmaceutical, or pharmaceutical company, or a corporate division of such a company:
+
+(A) The principal activity of which is research or development, manufacturing, or sales of health care products in this state; and
+
+(B)
+
+(i) That had a total economic impact in this state of not less than $60 million during the most recent taxable year;
+
+(iii) That has total capital investment in this state of not less than $100 million; and
+
+(iiii) That employs at least 200 Georgia residents.
+
+Such term shall not mean a warehouse used to store health care products.
+
+(4) “Pharmaceutical” means of or pertaining to the knowledge or art of pharmacy or to the art of preparing medicines according to the rules or formulas of pharmacy.
+
+(5) “Research and development” means experimental or laboratory activity for the ultimate purpose of developing new products, improving existing products, developing new uses for existing products, or developing or improving methods for producing products.
+
+(6) “Total economic impact” means the sum of total employee payroll, investment in external research and development, the value of prescription drug samples provided to physicians, and the value of prescription drugs donated to low-income individuals through patient assistance programs.
+
+(b) The Department of Community Health shall expedite the review of any prescription drug or other health care product having an approved indication from the federal Food and Drug Administration for use with humans and that is produced by a Georgia biotechnology, biopharmaceutical, or pharmaceutical company for any health care coverage provided under the state health benefit plan under Article 1 of Chapter 18 of Title 45, the medical assistance program under Article 7 of Chapter 4 of Title 49, the PeachCare for Kids Program under Article 13 of Chapter 5 of Title 49, or any other health benefit plan or policy administered by or on behalf of the state. Such review shall take place as soon as practicable following the date that such drug or health care product becomes available for public consumption. This subsection shall apply to all contracts entered into or renewed by the Department of Community Health on or after July 1, 2008.
+
+(c) In complying with the provisions of this Code section, the department shall consider the nexus of a biotechnology, biopharmaceutical, or pharmaceutical company in relation to the state along with the financial impact on the state, the quality of the product, and other relevant factors.
+
+*History:* Code 1981, § 31-5A-8, enacted by Ga. L. 2008, p. 121, § 1/HB 180; Ga. L. 2009, p. 8, § 31/SB46; Code 1981, § 31-2-16 , as redesignated by Ga. L. 2009, p. 453, § 1-1/HB 228; Code 1981, § 31-2-11 , as redesignated by Ga. L. 2011, p. 705, § 4-4/HB 214; Ga. L. 2012, p. 775, § 31/HB 942.
+
+<!-- section us-ga/statutes/31/31-2-12 -->
+<a name="31-2-12"></a>
+
+## O.C.G.A. § 31-2-12. [Reserved] Pilot program to provide coverage for bariatric surgical procedures for treatment of obesity and related conditions; definitions; eligibility; requirements; evaluation report on two-year pilot program.
+
+<sub>[us-ga/statutes/31/31-2-12](#31-2-12)</sub>
+
+[No text in source]
+
+*History:* Repealed by Ga. L. 2014, p. 172, § 1/HB 511, effective December 31, 2018.
+
+<!-- section us-ga/statutes/31/31-2-13 -->
+<a name="31-2-13"></a>
+
+## O.C.G.A. § 31-2-13. Inspection warrant.
+
+<sub>[us-ga/statutes/31/31-2-13](#31-2-13)</sub>
+
+(a) As used in this Code section, the term “commissioner” means the commissioner of community health or his or her designee.
+
+(b) Nothing in this Code section shall be construed to require an inspection warrant when a warrantless inspection is authorized by law or pursuant to a rule or regulation enacted pursuant to this title.
+
+(c) An inspection warrant is an order, in writing, signed by a judicial officer, directed to the commissioner or any person authorized to make inspections for such commissioner and commanding him or her to conduct an inspection required or authorized by:
+
+(1) This title;
+
+(2) Any other law administered by the commissioner;
+
+(3) Rules or regulations promulgated pursuant to this title; or
+
+(4) Rules or regulations promulgated pursuant to any other law administered by the commissioner.
+
+(d) The commissioner or any person authorized to make inspections for such commissioner shall make application for an inspection warrant to a person who is a judicial officer within the meaning of Code Section 17-5-21.
+
+(e)
+
+(1) An inspection warrant shall be issued only upon cause and when supported by an affidavit which:
+
+(A) Particularly describes the place, dwelling, structure, premises, or vehicle to be inspected;
+
+(B) Particularly describes the purpose for which the inspection is to be made; and
+
+(C) Contains either a statement that consent to inspect has been sought and refused or facts or circumstances reasonably justifying the failure to seek such consent.
+
+(2) Cause to support the issuance of an inspection warrant shall be deemed to exist if:
+
+(A) Reasonable legislative or administrative standards for conducting a routine or area inspection are satisfied with respect to the particular place, dwelling, structure, premises, or vehicle; or
+
+(B) There is reason to believe that a condition of nonconformity exists with respect to the particular place, dwelling, structure, premises, or vehicle.
+
+(f) An inspection warrant shall be effective for the time specified therein, but not for a period of more than 14 days, unless extended or renewed by the judicial officer who signed and issued the original warrant, upon satisfaction that such extension or renewal is in the public interest. Such inspection warrant shall be executed and returned to the judicial officer by whom it was issued within the time specified in such warrant or within the extended or renewed time. After the expiration of such time, the inspection warrant, unless executed, shall be void.
+
+(g) An inspection pursuant to an inspection warrant:
+
+(1) May be executed at any time as deemed appropriate by the individual executing such warrant but whenever possible shall be made at any time during operating or regular business hours;
+
+(2) Should not be performed in the absence of an owner or occupant of the particular place, dwelling, structure, premises, or vehicle being inspected unless specifically authorized by the judicial officer upon a showing that such authority is reasonably necessary to effectuate the purpose of the law, rule, or regulation being enforced; and
+
+(3) Shall not be made by means of forcible entry, except that the judicial officer may expressly authorize a forcible entry when facts are shown:
+
+(A) Which are sufficient to create a reasonable suspicion of a violation of this title or any other law, rule, or regulation administered by the commissioner or the department, which, if such violation existed, would be an immediate threat to health or safety; or
+
+(B) Establishing that a reasonable attempt to serve a previous inspection warrant has been unsuccessful.
+
+(h) When prior consent for an inspection has been sought and refused and an investigation warrant has been issued, an inspection warrant may be executed without further notice to the owner or occupant of the particular place, dwelling, structure, premises, or vehicle being inspected.
+
+(i) It shall be unlawful for any owner, operator, or employee of the particular place, dwelling, structure, premises, or vehicle being inspected to refuse to allow an inspection pursuant to an inspection warrant issued as provided in this Code section. Any person violating this Code section shall be guilty of a misdemeanor.
+
+*History:* Code 1981, § 31-2-13 , enacted by Ga. L. 2015, p. 598, § 1-9/HB 72.
+
+<!-- section us-ga/statutes/31/31-2-14 -->
+<a name="31-2-14"></a>
+
+## O.C.G.A. § 31-2-14. Nurse aide registry; complaint filing; public access.
+
+<sub>[us-ga/statutes/31/31-2-14](#31-2-14)</sub>
+
+(a) The nurse aide registry established and maintained by the department as required by 42 C.F.R. Section 483.156 shall include, in addition to nurse aides who work in licensed facilities, nurse aides who provide services in this state in temporary or permanent private residences.
+
+(b) The registry shall provide a method for an inquiry or complaint to be submitted by the public regarding a nurse aide providing services in private residences. Any such inquiries or complaints shall be handled in the same manner as required for nurse aides who work in licensed facilities.
+
+(c) The department shall ensure that the registry is posted or a link to it is provided in a prominent location on the department’s website.
+
+*History:* Code 1981, § 31-2-14 , enacted by Ga. L. 2016, p. 201, § 1/HB 1037.
+
+<!-- section us-ga/statutes/31/31-2-15 -->
+<a name="31-2-15"></a>
+
+## O.C.G.A. § 31-2-15. Streamlining and expediting credentialing and billing processes.
+
+<sub>[us-ga/statutes/31/31-2-15](#31-2-15)</sub>
+
+(a) As used in this Code section, the term “state medical plan” means the state health benefit plan under Article 1 of Chapter 18 of Title 45, the medical assistance program under Article 7 of Chapter 4 of Title 49, the PeachCare for Kids Program under Article 13 of Chapter 5 of Title 49, and any other health benefit plan or policy administered by or on behalf of the state.
+
+(b) The department shall take all reasonable steps to streamline and expedite the credentialing and billing processes for state medical plans, including but not limited to examining the potential for a uniform billing platform or portal; examining the potential for the standardization of billing codes among providers; posting billing criteria and codes on the department’s website; enabling a dual track process for credentialing and contract negotiation for new providers; allowing billing for telehealth delivered care and allowing payment for both the on-site provider and off-site provider; and maximizing billing for multiple specialists and multiple encounters with one provider at a single visit in safety net settings, critical access settings, federally qualified health centers, and general practitioner settings.
+
+(c) This Code section shall not be construed to require the department to act in violation of any federal law, rule, or regulation.
+
+*History:* Code 1981, § 31-2-15 , enacted by Ga. L. 2018, p. 132, § 3B/HB 769.
+
+<!-- section us-ga/statutes/31/31-2-16 -->
+<a name="31-2-16"></a>
+
+## O.C.G.A. § 31-2-16. Rural Health System Innovation Center created; purposes and duties; reporting.
+
+<sub>[us-ga/statutes/31/31-2-16](#31-2-16)</sub>
+
+(a) There is created and established the Rural Health System Innovation Center within the department’s State Office of Rural Health to serve as a research organization that utilizes Georgia’s academic, public health policy, data, and workforce resources to develop new approaches for financing and delivering health care in this state. The department shall release a request for proposals, no later than December 1, 2018, to identify a postsecondary institution within the state in which the center shall be located. Such postsecondary institution shall have a health program or college that focuses on rural and underserved areas of the state. The department shall reissue a request for proposal after seven years and every five years thereafter.
+
+(b) The purposes and duties of the Rural Health System Innovation Center shall be to:
+
+(1) Develop a research program to identify and analyze significant health system problems and to propose solutions and best practices to such problems;
+
+(2) Focus on access improvement to affordable health care in rural Georgia;
+
+(3) Synthesize existing studies, reports, and data to provide a baseline assessment and set measurable goals as part of Georgia’s strategic reform plan;
+
+(4) Incorporate recommendations from state reform efforts to build the state’s reform plan;
+
+(5) Evaluate and make recommendations for the fiscal stabilization of rural health care delivery systems and ensure their design is appropriate for the community served by such systems;
+
+(6) Provide technical assistance and expertise to address immediate needs of rural communities;
+
+(7) Develop state-wide pilot projects, identify innovative approaches to funding these projects, and track and evaluate the projects’ performance;
+
+(8) Connect to a central health data repository for collection and dissemination of health data and serve as a clearinghouse for data integration and analysis;
+
+(9) Produce studies that address cost-drivers and duplication to eliminate barriers to health care and reduce costs;
+
+(10) Monitor current and future health care workforce needs and advise the Georgia Board of Health Care Workforce of significant changes in need or demand;
+
+(11) Participate in other state-wide health initiatives or programs affecting the entire state and nonrural areas of Georgia. The center shall cooperate with other health related state entities, including but not limited to the department, the Department of Public Health, the Department of Human Services, the Department of Behavioral Health and Developmental Disabilities, and the Office of Health Strategy and Coordination and all other health related state boards, commissions, committees, councils, offices, and other entities on state-wide health initiatives or programs; and
+
+(12)
+
+(A) In conjunction with the State Office of Rural Health, develop standards for education curriculum no later than January 1, 2019, which will be provided to leadership, including, but not limited to, hospital executive leadership, hospital board members, and hospital authority members of rural hospital organizations, as defined in Code Section 31-8-9.1, and to other rural health care facilities upon request. The curriculum shall include, at a minimum, legal, fiduciary, grant management, planning, and compliance training. The center shall approve education programs by any entity that the center determines to meet such standards.
+
+(B) The chief executive officer, the chief financial officer, every board member, and every hospital authority member, if operated by a hospital authority pursuant to Article 4 of Chapter 7 of this title, of a rural hospital organization as defined in Code Section 31-8-9.1, shall be required to complete an education program approved by the center pursuant to this paragraph no later than December 31, 2020, or within 12 months of initial hiring or appointment and every two years thereafter.
+
+(C) Any board member or hospital authority member who does not complete the education program as required pursuant to subparagraph (B) of this paragraph shall be ineligible to continue serving as a board member or hospital authority member. The center may provide for notice and a grace period for board members and hospital authority members to come into compliance with such requirement. A vacancy created pursuant to this subparagraph on the board of a hospital authority shall be filled in the same manner as provided in subsection (c) of Code Section 31-7-72 for the initial appointment of members of the hospital authority.
+
+(D) At the discretion of the department, any rural hospital organization that fails to ensure compliance by the chief executive officer, the chief financial officer, every board member, and every hospital authority member with the education requirements contained in subparagraph (B) of this paragraph shall be deemed:
+
+(i) Ineligible to receive contributions from the tax credit provided pursuant to Code Section 48-7-29.20;
+
+(ii) Ineligible to participate in any grant programs offered by the state; and
+
+(iii) Subject to a fine of $10,000.00 per violation.
+
+(c) The center is authorized to make application for and receive funds and grants as may be necessary to, and utilize and disburse such funds for such purposes and projects as will, carry out the purposes of the center.
+
+(d) The center is authorized to enter into contracts, agreements, and arrangements with colleges and universities to advance the work of the center. The center shall also be authorized to enter into contracts and agreements with the federal government; political subdivisions of this state; private firms, foundations, or institutions; or individuals for specific research on any aspects of rural health care as may be related to the purposes of this Code section. The center shall contract with a school of medicine in this state to provide clinical health care expertise to the center.
+
+(e) On or before October 1 of each year, the center shall file a report to the Governor, the President of the Senate, the Speaker of the House of Representatives, and the chairpersons of the House Committee on Health and Human Services, the Senate Health and Human Services Committee, the House Committee on Appropriations, the Senate Appropriations Committee, and the Office of Health Strategy and Coordination. The report shall include a summary of the activities of the center during the calendar year, including but not limited to the total number of hospital executives, hospital board members, and hospital authority members who received training from the center; the status of rural health care in the state; and recommendations, if any, for legislation as may be necessary to improve the programs and services offered by the center.
+
+*History:* Code 1981, § 31-2-16 , enacted by Ga. L. 2018, p. 132, § 3B/HB 769; Ga. L. 2019, p. 148, § 2-4/HB 186; Ga. L. 2019, p. 224, § 2/SB 207; Ga. L. 2019, p. 1056, § 31/SB 52.
+
+<!-- section us-ga/statutes/31/31-2-17 -->
+<a name="31-2-17"></a>
+
+## O.C.G.A. § 31-2-17. [Repealed effective December 1, 2022] Study of mental health care services; reporting; repealer.
+
+<sub>[us-ga/statutes/31/31-2-17](#31-2-17)</sub>
+
+(a) The department shall undertake a study of the following:
+
+(1) Comparison of reimbursement rates for mental health services under Medicaid, PeachCare for Kids, and the state health benefit plan with other states;
+
+(2) Reimbursement for health care providers providing mental health care services under Medicaid, PeachCare for Kids, and the state health benefit plan and comparison with other states;
+
+(3) Reimbursement for hospitals caring for uninsured patients with mental health and substance abuse disorders in the emergency department for extended periods of time while the patient is waiting on placement and transfer to a behavioral health facility for evaluation and treatment;
+
+(4) An accurate accounting of mental health fund distribution across state agencies, including, but not limited to, the department, the Department of Behavioral Health and Developmental Disabilities, the Department of Human Services, and the Department of Juvenile Justice;
+
+(5) Medical necessity denials for adolescent mental and behavioral health services; and
+
+(6) Implementation of coordinated health care for any child who enters foster care such that Medicaid claims data shall be shared immediately with the Division of Family and Children Services of the Department of Human Services.
+
+(b) The department shall complete such study and submit its findings and recommendations to the Governor, General Assembly, the Office of Health Strategy and Coordination, and the Behavioral Health Reform and Innovation Commission no later than December 31, 2022.
+
+(c) This Code section shall stand repealed in its entirety by operation of law on December 31, 2022.
+
+*History:* Code 1981, § 31-2-17 , enacted by Ga. L. 2022, p. 26, § 6-1/HB 1013.
+
+<!-- section us-ga/statutes/31/31-2-17.1 -->
+<a name="31-2-17.1"></a>
+
+## O.C.G.A. § 31-2-17.1. Redesignated.
+
+<sub>[us-ga/statutes/31/31-2-17.1](#31-2-17.1)</sub>
+
+[No text in source]
+
+<!-- section us-ga/statutes/31/31-2-18 -->
+<a name="31-2-18"></a>
+
+## O.C.G.A. § 31-2-18. Website reporting on state health plans.
+
+<sub>[us-ga/statutes/31/31-2-18](#31-2-18)</sub>
+
+(a) As used in this Code section, the term “state health plan” means:
+
+(1) Medical assistance program provided pursuant to Article 7 of Chapter 4 of Title 49;
+
+(2) PeachCare for Kids Program provided pursuant to Article 13 of Chapter 5 of Title 49;
+
+(3) The state employees’ health insurance plan established pursuant to Article 1 of Chapter 18 of Title 45;
+
+(4) The health insurance plan for public school teachers established pursuant to Subpart 2 of Part 6 of Article 17 of Chapter 2 of Title 20; and
+
+(5) The health insurance plan for public school employees established pursuant to Subpart 3 of Part 6 of Article 17 of Chapter 2 of Title 20.
+
+(b) On and after July 1, 2022, the department shall post in a prominent location on the department website a statistical report or reports containing data relating to the state health plans administered by the department. Such reports shall be updated and posted no less than biannually and shall contain, but shall not be limited to, the following metrics:
+
+(1) The number of, type of, and changes in enrolled providers;
+
+(2) County-level data on primary care providers enrolled per 1,000 people and indicating which counties fall below defined benchmarks;
+
+(3) Data on hospital utilization and costs, including but not limited to, the number of inpatient admissions, average length of stay, readmission rate, emergency department utilization information, including diagnosis and non-emergent utilization, and amounts paid per facility, including plan paid amounts or net payment per admission;
+
+(4) Membership or beneficiary enrollment data including demographic and population based reporting on common disease states;
+
+(5) Data on prescription drug spending, including data on aggregate payment amounts for the ten most frequently prescribed medications and the ten most costly medications, as well as historical data related to the volume and cost of such medications, whether brand name drug or generic brand drug utilization, and costs;
+
+(6) Financial results by aid category or plan group, as applicable, including per-member per-month cost figures for low-income Medicaid, PeachCare for Kids, and fee-for-service program categories; and
+
+(7) Long-term care data, including waiver services participation and net payments by category of service.
+
+(c) Nothing in this Code section shall be construed to require the inclusion in the report or reports posted pursuant to subsection (b) of this Code section of any information which would violate the federal Health Insurance Portability and Accountability Act of 1996, P.L. 104-191, or which is exempt from disclosure under the provisions of Article 4 of Chapter 18 of Title 50, relating to open records.
+
+*History:* Code 1981, § 31-2-18 , enacted by Ga. L. 2022, p. 312, § 1/HB 1276.
+
+<!-- section us-ga/statutes/31/31-2-19 -->
+<a name="31-2-19"></a>
+
+## O.C.G.A. § 31-2-19. [Repealed] Advisory Council for Public Health; members; meetings.
+
+<sub>[us-ga/statutes/31/31-2-19](#31-2-19)</sub>
+
+[No text in source]
+
+*History:* Code 1981, § 31-2-19 , enacted by Ga. L. 2009, p. 453, § 1-1/HB 228; repealed by Ga. L. 2011, p. 705, § 4-5/HB 214, effective July 1, 2011.
+
+<!-- section us-ga/statutes/31/31-2-20 -->
+<a name="31-2-20"></a>
+
+## O.C.G.A. § 31-2-20. [Repealed] Public Health Commission; members; purpose; authority.
+
+<sub>[us-ga/statutes/31/31-2-20](#31-2-20)</sub>
+
+[No text in source]
+
+*History:* Code 1981, § 31-2-20 , enacted by Ga. L. 2009, p. 453, § 1-1/HB 228; repealed by Ga. L. 2009, p. 453, § 1-1/HB 228, effective December 31, 2010.

@@ -1,0 +1,285 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 20C. Accurate Provider Directories"
+sections: 7
+words: 2514
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 20C. Accurate Provider Directories
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 20C. Accurate Provider Directories**
+
+7 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-20C-1. Definitions.](#33-20C-1)
+- [O.C.G.A. § 33-20C-2. Online provider directories; printed directories by request; required content; accessibility; public health emergency.](#33-20C-2)
+- [O.C.G.A. § 33-20C-3. Required and accurate information in directories; reporting; reimbursement for reliance.](#33-20C-3)
+- [O.C.G.A. § 33-20C-4. Information and searchable format for directories; exclusion for dental plans.](#33-20C-4)
+- [O.C.G.A. § 33-20C-5. Printed directories; accuracy; application to standalone dental plans.](#33-20C-5)
+- [O.C.G.A. § 33-20C-6. Exclusion for services provided through Department of Community Health.](#33-20C-6)
+- [O.C.G.A. § 33-20C-7. Disclosure of health benefit plan surprise bill rating in advertisement; other disclosures; regulation; optional annual reporting.](#33-20C-7)
+
+<!-- section us-ga/statutes/33/33-20C-1 -->
+<a name="33-20C-1"></a>
+
+## O.C.G.A. § 33-20C-1. Definitions.
+
+<sub>[us-ga/statutes/33/33-20C-1](#33-20C-1)</sub>
+
+As used in this chapter, the term:
+
+(1) “Covered person” means a policyholder, subscriber, enrollee, or other individual participating in a health benefit plan.
+
+(2) “Facility” means an institution providing physical, mental, or behavioral health care services or a healthcare setting, including, but not limited to, hospitals; licensed inpatient centers; ambulatory surgical centers; skilled nursing facilities; residential treatment centers; diagnostic, treatment, or rehabilitation centers; imaging centers; and rehabilitation and other therapeutic health settings.
+
+(3) “Health benefit plan” means a policy, contract, certificate, or agreement entered into, offered by, or issued by an insurer to provide, deliver, arrange for, pay for, or reimburse any of the costs of healthcare services, including a standalone dental plan.
+
+(4) “Health benefit plan surprise bill rating” means the number of checkmarks and X-marks between zero and four that a health benefit plan’s in-network hospital has earned based upon the number of qualified hospital based specialty group types with which such health benefit plan is contracted for the provision of healthcare services. Each checkmark indicates the presence of a in-network particular type of qualified hospital based specialty group. An X-mark indicates the absence of an in-network particular type of qualified hospital based specialty group. If a hospital does not provide one of the qualified hospital based specialties, the absence of that specialty shall be designated by a green N/A mark. Any color advertisement which includes a health benefit plan surprise bill rating shall use green checkmarks, red X-marks, and green N/A marks.
+
+(5) “Healthcare professional” means a physician or other healthcare practitioner licensed, accredited, or certified to perform specified physical, mental, or behavioral healthcare services consistent with his or her scope of practice under state law.
+
+(6) “Healthcare provider” or “provider” means a healthcare professional, pharmacy, or facility.
+
+(7) “Healthcare services” means services for the diagnosis, prevention, treatment, cure, or relief of a physical, mental, or behavioral health condition, illness, injury, or disease, including mental health and substance abuse disorders.
+
+(8) “Insurer” means an entity subject to the insurance laws and regulations of this state, or subject to the jurisdiction of the Commissioner, that contracts, offers to contract, or enters into an agreement to provide, deliver, arrange for, pay for, or reimburse any of the costs of healthcare services, including an accident and sickness insurance company, a health maintenance organization, a healthcare plan, or any other entity providing a health insurance plan, a health benefit plan, or healthcare services.
+
+(9) “Network” means the group or groups of participating healthcare providers providing services under a network plan.
+
+(10) “Network plan” means a health benefit plan of an insurer that either requires a covered person to use healthcare providers managed by, owned by, under contract with, or employed by the insurer or that creates incentives, including financial incentives, for a covered person to use such healthcare providers.
+
+(11) “Qualified hospital based specialty group” means a medical group of anesthesiologists, pathologists, radiologists, or emergency medicine physicians.
+
+(12) “Standalone dental plan” means a plan of an insurer that provides coverage substantially all of which is for treatment of the mouth, including any organ or structure within the mouth, which is provided under a separate policy, certificate, or contract of insurance or is otherwise not an integral part of a group benefit plan.
+
+(13) “Tiers” or “tiered network” means a network that identifies and groups some or all types of providers and facilities into specific groups to which different provider reimbursement, covered person cost sharing, or provider access requirements, or any combination thereof, apply for the same services.
+
+*History:* Code 1981, § 33-20C-1 , enacted by Ga. L. 2016, p. 149, § 1/SB 302; Ga. L. 2017, p. 164, § 11/HB 127; Ga. L. 2017, p. 774, § 33/HB 323; Ga. L. 2020, p. 228, § 2/HB 789.
+
+<!-- section us-ga/statutes/33/33-20C-2 -->
+<a name="33-20C-2"></a>
+
+## O.C.G.A. § 33-20C-2. Online provider directories; printed directories by request; required content; accessibility; public health emergency.
+
+<sub>[us-ga/statutes/33/33-20C-2](#33-20C-2)</sub>
+
+(a)
+
+(1) An insurer shall post on its website a current and accurate electronic provider directory for each of its network plans with the information described in Code Section 33-20C-4. Such online provider directory shall be easily accessible in a standardized, downloadable, searchable, and machine readable format.
+
+(2) In making the provider directory available online, the insurer shall ensure that the general public is able to view all of the current providers for a network plan through a clearly identifiable link or tab and without creating or accessing an account or entering a policy or contract number.
+
+(3) The insurer shall update each network plan on the online provider directory no less than every 30 days.
+
+(b) An insurer shall provide a print copy of a current provider directory, or a print copy of the requested directory information, with the information described in Code Section 33-20C-5 upon request by a covered person or a prospective covered person.
+
+(c) For each network plan, an insurer shall include in plain language, in both the online and print directory, the following general information:
+
+(1) A description of the criteria the insurer has used to build its provider network;
+
+(2) If applicable, a description of the criteria the insurer has used to tier providers;
+
+(3) If applicable, how the insurer designates the different provider tiers or levels, such as by name, symbols, or grouping, in the network and for each specific provider in the network, which tier each is placed in order for a covered person or a prospective covered person to be able to identify the provider tier; and
+
+(4) If applicable, a notice that authorization or referral may be required to access some providers.
+
+(d) The insurer shall make clear for both its online and print directories the provider directory that applies to each network plan by identifying the specific name of the network plan as marketed and issued in this state.
+
+(e) The insurer shall make available through its online and print directories the source of the information required pursuant to Code Sections 33-20C-4 and 33-20C-5 pertaining to each health care provider and any limitations, if applicable.
+
+(f) Provider directories, whether in electronic or print format, shall be accessible to individuals with disabilities and individuals with limited English proficiency as defined in 45 C.F.R. Section 92.201 and 45 C.F.R. Section 155.205(c).
+
+(g)
+
+(1) When an insurer’s provider directory accessed through the insurer’s website includes a provider as a participating provider for a network plan at such time as a prospective covered person selects his or her health benefit plan during the designated open enrollment time frame, and subsequent to open enrollment in the succeeding plan year, the provider is no longer in-network for the covered person’s benefit plan, such insurer shall, subject to the coverage terms of the health benefit plan, reimburse the provider at its most recent contracted in-network rates for a period ending 180 days after the date upon which the provider contract terminates or ending on the last day of the covered person’s coverage, whichever occurs sooner. The provider shall accept the insurer’s payment in full. Any amount paid to the provider by the insurer pursuant to this subsection shall not be required to include any amount of coinsurance, copayment, or deductible owed by the covered person or already paid by such covered person.
+
+(2) In the event of a public health emergency, including but not limited to a public health emergency as defined in Code Section 31-12-1.1, an insurer shall, for a period commencing on the effective date of the public health emergency and ending 150 days after the expiration of such public health emergency:
+
+(A) Be prohibited from terminating a provider from the insurer’s network; and
+
+(B) Reimburse a provider at its most recent contracted in-network rates.
+
+(3) This subsection shall not apply if the:
+
+(A) Provider becomes out-of-network due to suspension, expiration, or revocation of such provider’s license;
+
+(B) Provider unilaterally terminates participation in the insurer’s network plan without cause; or
+
+(C) Insurer terminates the provider for cause for fraud, misrepresentation, or other actions constituting a termination for cause under such provider’s contract.
+
+(4) Paragraph (1) of this subsection shall not apply if the insurer’s provider directory accessed through the insurer’s website accurately displayed any future date on which such provider would become out of network, 15 days prior to the beginning of and all during, the designated open enrollment time frame.
+
+(5) The provisions of subsection (d) of Code Section 33-20C-3 shall not apply to the circumstances described in paragraph (1) of this subsection.
+
+*History:* Code 1981, § 33-20C-2 , enacted by Ga. L. 2016, p. 149, § 1/SB 302; Ga. L. 2021, p. 402, § 1/HB 454; Ga. L. 2022, p. 352, § 33/HB 1428.
+
+<!-- section us-ga/statutes/33/33-20C-3 -->
+<a name="33-20C-3"></a>
+
+## O.C.G.A. § 33-20C-3. Required and accurate information in directories; reporting; reimbursement for reliance.
+
+<sub>[us-ga/statutes/33/33-20C-3](#33-20C-3)</sub>
+
+(a) The insurer shall include in both its online and print directories a clearly identifiable telephone number and either a dedicated e-mail address or a link to a dedicated webpage that covered persons or the general public may use to report to the insurer inaccurate information listed in the provider directory. Whenever an insurer receives such a report, it shall promptly investigate such report and no later than 30 days following receipt of such report either verify the accuracy of the information or update the information, as applicable.
+
+(b)
+
+(1) An insurer shall take appropriate steps to ensure the accuracy of the information concerning each provider listed in the insurer’s provider directory and shall, no later than January 1, 2017, review and update the entire provider directory for each network plan offered. Thereafter, the insurer shall, at least annually, audit at least a reasonable sample size of its provider directories for accuracy, retain documentation of such an audit to be made available to the Commissioner upon request, and based on the results of such an audit, verify the accuracy of the information or update the information, if applicable.
+
+(2) The insurer shall notify any provider in its network that has not submitted claims to the insurer or otherwise communicated intent to continue participation in the insurer’s network within a 12 month period. Such notice shall be accomplished in accordance with provisions of the contract entered into between the insurer and the provider regarding notice, if applicable. If the insurer does not receive a response from the provider within 30 days of such notification confirming that the information regarding the provider is current and accurate or, as an alternative, updating any information, the insurer shall remove the provider from the network; provided, however, that prior to removal, the insurer may use any other available information or means to determine if the provider is still participating in the insurer’s network, including any means delineated in the contract entered into between the insurer and the provider.
+
+(c) The insurer shall report to the Commissioner, in accordance with timeframes and requirements established by the Commissioner:
+
+(1) The number of reports received pursuant to subsection (a) of this Code section, the timeliness of the insurer’s response, and the corrective actions taken; and
+
+(2) All auditing reports conducted by the insurer pursuant to subsection (b) of this Code section.
+
+(d) In circumstances where the Commissioner finds that a covered person reasonably relied upon materially inaccurate information contained in an insurer’s provider directory, the Commissioner may require the insurer to provide coverage for all covered health care services provided to the covered person and to reimburse the covered person for any amount that he or she would have paid, had the services been delivered by an in-network provider under the insurer’s network plan; provided, however, that the Commissioner shall take into consideration that insurers are relying on health care providers to report changes to their information prior to requiring any reimbursement to a covered person. Prior to requiring reimbursement in these circumstances, the Commissioner shall conclude that the services received by the insurer were covered services under the covered person’s network plan. In such circumstances, the fact that the services were rendered or delivered by a noncontracting or out-of-network provider shall not be used as a basis to deny reimbursement to the covered person.
+
+*History:* Code 1981, § 33-20C-3 , enacted by Ga. L. 2016, p. 149, § 1/SB 302; Ga. L. 2018, p. 1112, § 33/SB 365.
+
+<!-- section us-ga/statutes/33/33-20C-4 -->
+<a name="33-20C-4"></a>
+
+## O.C.G.A. § 33-20C-4. Information and searchable format for directories; exclusion for dental plans.
+
+<sub>[us-ga/statutes/33/33-20C-4](#33-20C-4)</sub>
+
+(a) The insurer shall make available through an online provider directory, for each network plan, the following information, in a searchable format:
+
+(1) For healthcare professionals:
+
+(A) Name;
+
+(B) Gender;
+
+(C) Contact information;
+
+(D) Participating office location or locations;
+
+(E) Specialty, if applicable;
+
+(F) Board certifications, if applicable;
+
+(G) Medical group affiliations, if applicable;
+
+(H) Participating facility affiliations, if applicable;
+
+(I) Languages spoken other than English by the healthcare professional or clinical staff, if applicable;
+
+(J) Tier; and
+
+(K) Whether they are accepting new patients;
+
+(2) For hospitals:
+
+(A) Hospital name;
+
+(B) Hospital type, such as acute, rehabilitation, children’s, or cancer;
+
+(C) Participating hospital location;
+
+(D) Hospital accreditation status;
+
+(E) Telephone number; and
+
+(F) Health benefit plan surprise bill rating; and
+
+(3) For facilities other than hospitals:
+
+(A) Facility name;
+
+(B) Facility type;
+
+(C) Types of services performed;
+
+(D) Participating facility location or locations; and
+
+(E) Telephone number.
+
+(b) Paragraphs (2) and (3) of subsection (a) of this Code section shall not apply to standalone dental plans.
+
+*History:* Code 1981, § 33-20C-4 , enacted by Ga. L. 2016, p. 149, § 1/SB 302; Ga. L. 2020, p. 228, § 2/HB 789.
+
+<!-- section us-ga/statutes/33/33-20C-5 -->
+<a name="33-20C-5"></a>
+
+## O.C.G.A. § 33-20C-5. Printed directories; accuracy; application to standalone dental plans.
+
+<sub>[us-ga/statutes/33/33-20C-5](#33-20C-5)</sub>
+
+(a) The insurer shall make available in print, upon request, the following provider directory information for the applicable network plan:
+
+(1) For healthcare professionals:
+
+(A) Name;
+
+(B) Contact information;
+
+(C) Participating office location or locations;
+
+(D) Specialty, if applicable;
+
+(E) Languages spoken other than English, if applicable; and
+
+(F) Whether accepting new patients;
+
+(2) For hospitals:
+
+(A) Hospital name;
+
+(B) Hospital type, such as acute, rehabilitation, children’s, or cancer;
+
+(C) Participating hospital location and telephone number; and
+
+(D) Health benefit plan surprise bill rating; and
+
+(3) For facilities other than hospitals:
+
+(A) Facility name;
+
+(B) Facility type;
+
+(C) Types of services performed; and
+
+(D) Participating facility location or locations and telephone number.
+
+(b) The insurer shall include a disclosure in the print directory that the information in subsection (a) of this Code section and included in the directory is accurate as of the date of printing and that covered persons or prospective covered persons should consult the insurer’s electronic provider directory on its website or call a specified customer service telephone number to obtain current provider directory information.
+
+(c) Paragraphs (2) and (3) of subsection (a) of this Code section shall not apply to standalone dental plans.
+
+*History:* Code 1981, § 33-20C-5 , enacted by Ga. L. 2016, p. 149, § 1/SB 302; Ga. L. 2017, p. 713, § 1/HB 262; Ga. L. 2020, p. 228, § 3/HB 789.
+
+<!-- section us-ga/statutes/33/33-20C-6 -->
+<a name="33-20C-6"></a>
+
+## O.C.G.A. § 33-20C-6. Exclusion for services provided through Department of Community Health.
+
+<sub>[us-ga/statutes/33/33-20C-6](#33-20C-6)</sub>
+
+This chapter shall not apply to the provision of health care services pursuant to a contract entered into by an insurer and the Department of Community Health for recipients of Medicaid or PeachCare for Kids and the state health benefit plan under Article 1 of Chapter 18 of Title 45.
+
+*History:* Code 1981, § 33-20C-6 , enacted by Ga. L. 2016, p. 149, § 1/SB 302.
+
+<!-- section us-ga/statutes/33/33-20C-7 -->
+<a name="33-20C-7"></a>
+
+## O.C.G.A. § 33-20C-7. Disclosure of health benefit plan surprise bill rating in advertisement; other disclosures; regulation; optional annual reporting.
+
+<sub>[us-ga/statutes/33/33-20C-7](#33-20C-7)</sub>
+
+(a) Each insurer that advertises or designates any hospital as in-network shall be required to disclose the relevant health benefit plan surprise bill rating within such advertisement, notwithstanding the type or form of such advertisement.
+
+(b) If a health benefit plan surprise bill rating is less than four checkmarks, each insurer advertising a hospital as in-network shall describe which qualified hospital based specialty group types are not contracted with such health benefit plan.
+
+(c) The Commissioner may promulgate rules and regulations which require insurers to provide explanatory footnotes to each health benefit plan surprise bill rating in such special circumstances as the Commissioner may determine to be appropriate.
+
+(d) If an insurer processes a claim on a covered person from an out-of-network qualified hospital based specialty group provider at out-of-network rates, such insurer shall update the relevant health benefit plan surprise bill rating within 30 days to reflect any necessary reduction in such rating.
+
+(e) The Commissioner may submit an annual report to the House Committee on Insurance and the Senate Insurance and Labor Committee beginning January 1, 2022. Such report may include such aggregate data as the Commissioner determines beneficial to share with such committees.
+
+*History:* Code 1981, § 33-20C-7 , enacted by Ga. L. 2020, p. 228, § 4/HB 789.

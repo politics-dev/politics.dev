@@ -1,0 +1,1003 @@
+---
+code: us-ga/statutes/15
+place: us-ga
+title: "Title 15. Courts"
+chapter: "Chapter 1. General Provisions"
+sections: 27
+words: 16361
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 1. General Provisions
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 15. Courts](README.md) › **Chapter 1. General Provisions**
+
+27 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 15-1-1. Where judicial power vested.](#15-1-1)
+- [O.C.G.A. § 15-1-2. No jurisdiction by consent; waiver of personal jurisdiction.](#15-1-2)
+- [O.C.G.A. § 15-1-3. Powers of courts generally.](#15-1-3)
+- [O.C.G.A. § 15-1-4. Extent of contempt power.](#15-1-4)
+- [O.C.G.A. § 15-1-5. Effect of rules of court.](#15-1-5)
+- [O.C.G.A. § 15-1-6. Court’s acts not invalid without clerk.](#15-1-6)
+- [O.C.G.A. § 15-1-7. Grounds for impeachment.](#15-1-7)
+- [O.C.G.A. § 15-1-8. When judge or judicial officer disqualified.](#15-1-8)
+- [O.C.G.A. § 15-1-9. When judge not disqualified.](#15-1-9)
+- [O.C.G.A. § 15-1-9.1. Requesting judicial assistance from other courts.](#15-1-9.1)
+- [O.C.G.A. § 15-1-9.2. Senior judge of superior courts.](#15-1-9.2)
+- [O.C.G.A. § 15-1-9.3. Senior judge of state court, probate court, or juvenile court; capital cases.](#15-1-9.3)
+- [O.C.G.A. § 15-1-10. Removal of court records; storage.](#15-1-10)
+- [O.C.G.A. § 15-1-10.1. Standards in determining grant of requests for televising, videotaping, or motion picture filming of judicial proceedings.](#15-1-10.1)
+- [O.C.G.A. § 15-1-11. Attendance of judges and court personnel at educational programs.](#15-1-11)
+- [O.C.G.A. § 15-1-12. Compensation of probate court judges and superior court clerks for certain services.](#15-1-12)
+- [O.C.G.A. § 15-1-13. Prior removal from judicial office as affecting qualification for judicial office.](#15-1-13)
+- [O.C.G.A. § 15-1-14. Rules and requirements for foreign language and hearing impaired interpreters.](#15-1-14)
+- [O.C.G.A. § 15-1-15. Drug court divisions.](#15-1-15)
+- [O.C.G.A. § 15-1-16. Mental health court divisions.](#15-1-16)
+- [O.C.G.A. § 15-1-17. Veterans court divisions.](#15-1-17)
+- [O.C.G.A. § 15-1-18. Council of Accountability Court Judges of Georgia; creation; membership; funding; support.](#15-1-18)
+- [O.C.G.A. § 15-1-19. Creation of operating under the influence court divisions; organization and functions.](#15-1-19)
+- [O.C.G.A. § 15-1-20. Definitions; restrictions on dissemination of criminal history record information; conditions under which inspection, copying, and use of restricted criminal history record information available.](#15-1-20)
+- [O.C.G.A. § 15-1-21. Judicial Qualifications Commission created; powers, composition, and appointment; term and removal of member; procedures; confidentiality.](#15-1-21)
+- [O.C.G.A. § 15-1-22. Exclusive agreement for electronic filing service prohibited.](#15-1-22)
+- [O.C.G.A. § 15-1-23. Grant program for accountability courts serving mental health and substance use disorder population; technical assistance.](#15-1-23)
+
+<!-- section us-ga/statutes/15/15-1-1 -->
+<a name="15-1-1"></a>
+
+## O.C.G.A. § 15-1-1. Where judicial power vested.
+
+<sub>[us-ga/statutes/15/15-1-1](#15-1-1)</sub>
+
+The judicial power is vested in such tribunals as are created by the Constitution of this state, such other inferior courts as are or may be established by law, and such persons as are or may be specially invested with powers of a judicial nature.
+
+*History:* Orig. Code 1863, § 197; Code 1868, § 191; Code 1873, § 203; Code 1882, § 203; Civil Code 1895, § 4043; Civil Code 1910, § 4640; Code 1933, § 24-101.
+
+<!-- section us-ga/statutes/15/15-1-2 -->
+<a name="15-1-2"></a>
+
+## O.C.G.A. § 15-1-2. No jurisdiction by consent; waiver of personal jurisdiction.
+
+<sub>[us-ga/statutes/15/15-1-2](#15-1-2)</sub>
+
+Parties may not give jurisdiction to a court by consent, express or implied, as to the person or subject matter of an action. However, lack of jurisdiction of the person may be waived, insofar as the rights of the parties are concerned, but not so as to prejudice third persons.
+
+*History:* Orig. Code 1863, § 3389; Code 1868, § 3408; Code 1873, § 3460; Code 1882, § 3460; Civil Code 1895, § 5079; Civil Code 1910, § 5663; Code 1933, § 24-112.
+
+<!-- section us-ga/statutes/15/15-1-3 -->
+<a name="15-1-3"></a>
+
+## O.C.G.A. § 15-1-3. Powers of courts generally.
+
+<sub>[us-ga/statutes/15/15-1-3](#15-1-3)</sub>
+
+Every court has power:
+
+(1) To preserve and enforce order in its immediate presence and, as near thereto as is necessary, to prevent interruption, disturbance, or hindrance to its proceedings;
+
+(2) To enforce order before a person or body empowered to conduct a judicial investigation under its authority;
+
+(3) To compel obedience to its judgments, orders, and process and to the orders of a judge out of court in an action or proceeding therein;
+
+(4) To control, in the furtherance of justice, the conduct of its officers and all other persons connected with a judicial proceeding before it, in every matter appertaining thereto;
+
+(5) To administer oaths in an action or proceeding pending therein and in all other cases when it may be necessary in the exercise of its powers and duties;
+
+(6) To amend and control its processes and orders, so as to make them conformable to law and justice, and to amend its own records, so as to make them conform to the truth; and
+
+(7) To correct its own proceedings before final judgment.
+
+*History:* Orig. Code 1863, §§ 200, 3428; Code 1868, §§ 194, 3448; Code 1873, §§ 206, 3499; Code 1882, §§ 206, 3499; Civil Code 1895, §§ 4047, 5118; Civil Code 1910, §§ 4644, 5702; Code 1933, §§ 24-104, 81-1202.
+
+<!-- section us-ga/statutes/15/15-1-4 -->
+<a name="15-1-4"></a>
+
+## O.C.G.A. § 15-1-4. Extent of contempt power.
+
+<sub>[us-ga/statutes/15/15-1-4](#15-1-4)</sub>
+
+(a) The powers of the several courts to issue attachments and inflict summary punishment for contempt of court shall extend only to cases of:
+
+(1) Misbehavior of any person or persons in the presence of such courts or so near thereto as to obstruct the administration of justice;
+
+(2) Misbehavior of any of the officers of the courts in their official transactions;
+
+(3) Disobedience or resistance by any officer of the courts, party, juror, witness, or other person or persons to any lawful writ, process, order, rule, decree, or command of the courts;
+
+(4) Violation of subsection (a) of Code Section 34-1-3, relating to prohibited conduct of employers with respect to employees who are required to attend judicial proceedings; and
+
+(5) Violation of a court order relating to the televising, videotaping, or motion picture filming of judicial proceedings.
+
+(b) No person shall be imprisoned for contempt for failing or refusing to pay over money under any order, decree, or judgment of any court of law or any other court of this state when he denies that the money ordered or decreed to be paid over is in his power, custody, or control until he has a trial by jury in accordance with the following provisions:
+
+(1) The allegation of the plaintiff, receiver, referee, or any other person or persons that the defendant accused of contempt has a certain sum of money within his power, custody, or control, which he is withholding or refuses or fails to pay over, and the denial of the defendant that he has the power, custody, or control of the money shall form the issue to be tried by the jury, and the jury shall decide the issue of fact;
+
+(2) The issue being made, a bond may be required in the discretion of the court for the appearance of the defendant for trial, which bond shall be of sufficient size to ensure the attendance of the defendant to appear and answer the final judgment or decree in the case and shall be approved by the judge. On failure of the defendant to appear, the bond shall be forfeited as in criminal cases. If bond is required but not posted the defendant may be committed to jail for safekeeping until trial; and
+
+(3) The judge presiding shall cause questions to be propounded in writing to the jury and every question propounded shall be answered by the jury in its verdict. Upon the answers made, the judge shall adjudge or decree whether the defendant is in contempt. Either party shall have the right to move for a new trial and to appeal as in other civil cases.
+
+(c) When a person who is gainfully employed violates an order of the court granting temporary or permanent alimony or child support and the judge finds the person in contempt of court, the sentencing judge may sentence the respondent to a term of confinement in a diversion center and participation in a diversion program if such a program has been established by a county pursuant to the provisions of Article 5 of Chapter 3 of Title 42.
+
+*History:* Orig. Code 1863, § 4593; Code 1868, § 4614; Code 1873, § 4711; Code 1882, § 4711; Ga. L. 1892, p. 65, § 1; Civil Code 1895, § 4046; Civil Code 1910, § 4643; Code 1933, § 24-105; Ga. L. 1987, p. 1156, § 2; Ga. L. 1990, p. 590, § 1; Ga. L. 1996, p. 649, § 2; Ga. L. 1996, p. 734, § 1; Ga. L. 2015, p. 422, § 5-1/HB 310.
+
+<!-- section us-ga/statutes/15/15-1-5 -->
+<a name="15-1-5"></a>
+
+## O.C.G.A. § 15-1-5. Effect of rules of court.
+
+<sub>[us-ga/statutes/15/15-1-5](#15-1-5)</sub>
+
+The rules of the respective courts, legally adopted and not in conflict with the Constitution of the United States or of this state, or the laws thereof, are binding and must be observed.
+
+*History:* Orig. Code 1863, § 198; Code 1868, § 192; Code 1873, § 204; Code 1882, § 204; Civil Code 1895, § 4044; Civil Code 1910, § 4641; Code 1933, § 24-106.
+
+<!-- section us-ga/statutes/15/15-1-6 -->
+<a name="15-1-6"></a>
+
+## O.C.G.A. § 15-1-6. Court’s acts not invalid without clerk.
+
+<sub>[us-ga/statutes/15/15-1-6](#15-1-6)</sub>
+
+The acts of a court shall not lack validity for the want of a clerk. Whenever there is no clerk, or none to be had, or the clerk is incapable of discharging his duty, and any court performs that duty itself, its action as such is valid.
+
+*History:* Orig. Code 1863, § 203; Code 1868, § 197; Code 1873, § 209; Code 1882, § 209; Civil Code 1895, § 4050; Civil Code 1910, § 4647; Code 1933, § 24-109.
+
+<!-- section us-ga/statutes/15/15-1-7 -->
+<a name="15-1-7"></a>
+
+## O.C.G.A. § 15-1-7. Grounds for impeachment.
+
+<sub>[us-ga/statutes/15/15-1-7](#15-1-7)</sub>
+
+It shall be unlawful for any Justice of the Supreme Court, Judge of the Court of Appeals, or judge of the superior courts to receive for himself or any member of his family, either directly or indirectly, any favor from any railroad company or any free railroad pass or any like favor not enjoyed by the general public from any telephone, telegraph, or express company or like quasi-public corporation. Any violation of this Code section shall be a ground for impeachment.
+
+*History:* Ga. L. 1904, p. 72, § 2; Civil Code 1910, § 324; Code 1933, § 24-103.
+
+<!-- section us-ga/statutes/15/15-1-8 -->
+<a name="15-1-8"></a>
+
+## O.C.G.A. § 15-1-8. When judge or judicial officer disqualified.
+
+<sub>[us-ga/statutes/15/15-1-8](#15-1-8)</sub>
+
+(a) No judge or Justice of any court, magistrate, nor presiding officer of any inferior judicature or commission shall:
+
+(1) Sit in any case or proceeding in which he is pecuniarily interested;
+
+(2) Preside, act, or serve in any case or matter when such judge is related by consanguinity or affinity within the third degree as computed according to the civil law to any party interested in the result of the case or matter; or
+
+(3) Sit in any case or proceeding in which he has been of counsel, nor in which he has presided in any inferior judicature, when his ruling or decision is the subject of review, without the consent of all parties in interest. In all cases in which the presiding judge of the superior court was employed as counsel before his appointment as judge, he shall preside in such cases if the opposite party or counsel agree in writing that he may preside, unless he declines to do so.
+
+(b) No judge or Justice of any court, magistrate, nor presiding officer of any inferior judicature or commission shall be disqualified from sitting in any case or proceeding because of the fact that he is a policyholder or is related to a policyholder of any mutual insurance company which has no capital stock.
+
+(c) Nothing in this Code section shall be construed as applying to the qualifications of trial jurors.
+
+(d) In all cases in which a part-time judge has a conflict because such judge or his or her partner or associate represents a governmental agency or entity, a subdivision of government, or any other client, the judge will recuse himself or herself or, with the permission of the parties, transfer the case to the state or superior court, but such judge will not otherwise be disqualified or prohibited from serving as attorney for such governmental entities.
+
+*History:* Laws 1801, Cobb’s 1851 Digest, p. 460.; Code 1863, § 199; Ga. L. 1868, p. 129, § 2; Code 1868, § 193; Code 1873, § 205; Ga. L. 1880-81, p. 58, § 1; Code 1882, § 205; Civil Code 1895, § 4045; Civil Code 1910, § 4642; Code 1933, § 24-102; Ga. L. 1935, p. 396, § 1; Ga. L. 1943, p. 322, §§ 1, 2; Ga. L. 1983, p. 884, § 4-1; Ga. L. 1984, p. 22, § 15; Ga. L. 1993, p. 981, § 1; Ga. L. 2016, p. 242, § 1/SB 262.
+
+<!-- section us-ga/statutes/15/15-1-9 -->
+<a name="15-1-9"></a>
+
+## O.C.G.A. § 15-1-9. When judge not disqualified.
+
+<sub>[us-ga/statutes/15/15-1-9](#15-1-9)</sub>
+
+Any judge, irrespective of his relationship to a party to the case or his interest in the case, shall be qualified to try any civil case in his court where there is no defense filed in the case, except where either party to the case objects to the related judge.
+
+*History:* Ga. L. 1933, p. 187, § 1; Code 1933, § 24-111.
+
+<!-- section us-ga/statutes/15/15-1-9.1 -->
+<a name="15-1-9.1"></a>
+
+## O.C.G.A. § 15-1-9.1. Requesting judicial assistance from other courts.
+
+<sub>[us-ga/statutes/15/15-1-9.1](#15-1-9.1)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Administrative judge” means a superior court judge or senior judge of the superior court elected within an administrative district as provided by Code Section 15-5-4.
+
+(2) “Chief judge” means the judge most senior in time of service or, if applicable, the judge to whom the administrative duties of a court have been assigned.
+
+(3) “Judge” includes Justices, judges, senior judges, magistrates, and every other such judicial officer of whatever name existing or created.
+
+(4) “Part-time judge” means a judge who serves on a continuing or periodic basis but who is permitted by law to devote time to some other profession or occupation and whose compensation for that reason is less than that of a full-time judge.
+
+(b)
+
+(1) If assistance is needed from a judge outside of the county, a superior court judge of this state or the chief judge of a class of courts other than an appellate court may make a request for judicial assistance in the court served by said requesting judge to the administrative judge of the judicial administrative district in which said requesting judge’s court is located, if any of the following circumstances arises:
+
+(A) A judge of the requesting court is disqualified for any cause from presiding in any matter pending before the court;
+
+(B) A judge of the requesting court is unable to preside because of disability, illness, or absence;
+
+(C) A judge of the requesting court is unable to preside because such judge is performing ordered military duty as such term is defined in Code Section 38-2-279; or
+
+(D) A majority of the judges of the requesting court determines that the business of the court requires the temporary assistance of an additional judge or additional judges.
+
+(2) If assistance is needed from a judge from the same county, the chief judge of any court within such county of this state may make a written request for assistance to the chief judge of any other court within such county, a senior judge of the superior court, a retired judge, or a judge emeritus of any court within the county. The request by the chief judge may be made if any of the following circumstances arises:
+
+(A) A judge of the requesting court is disqualified for any cause from presiding in any matter pending before the court;
+
+(B) A judge of the requesting court is unable to preside because of disability, illness, or absence;
+
+(C) A judge of the requesting court is unable to preside because such judge is performing ordered military duty as such term is defined in Code Section 38-2-279;
+
+(D) A majority of the judges of the requesting court determines that the business of the court requires the temporary assistance of an additional judge or additional judges; or
+
+(E) A majority of the judges of the requesting court determines that the business of the court requires the permanent assistance of an additional judge or additional judges. If the requesting court is a state or superior court, the assisting judge or assisting judges may hear and decide matters otherwise in the exclusive jurisdiction of the state or superior court without regard to time, type of case, or limitations contained in the rules of such state or superior court; provided, however, that a chief magistrate or magistrate may serve as a permanent assisting judge only in counties having a population of 180,000 or more according to the United States decennial census of 1990 or any future such census.
+
+(3) When a petition for habeas corpus is filed challenging for the first time state court proceedings resulting in a death sentence, the clerk of the superior court acting on behalf of the chief judge shall make a request for judicial assistance to the president of The Council of Superior Court Judges of Georgia. Within 30 days of receipt of a request for judicial assistance, the president of The Council of Superior Court Judges of Georgia shall, under guidelines promulgated by the executive committee of said council, assign the case to a judge of a circuit other than the circuit in which the conviction and sentence were imposed.
+
+(4) In petitions under this article challenging for a second or subsequent time a state court proceeding resulting in a death sentence, the chief judge of the court where the petition is filed may make a request for judicial assistance to the president of The Council of Superior Court Judges of Georgia upon certifying that the business of the court will be impaired unless assistance is obtained. Within 30 days of receipt of a request for judicial assistance, the president of The Council of Superior Court Judges of Georgia shall, under guidelines promulgated by the executive committee of said council, assign the case to a judge of a circuit other than the circuit in which the conviction and sentence were imposed.
+
+(c) A chief judge of a requesting court or assisting court shall be presumed to act with the consent of all judges of the court. However, if a judge of a court shall insist, all judges of that court shall vote upon whether to ratify the action taken by the chief judge under this Code section.
+
+(d)
+
+(1) If the chief judge is unable because of disability, illness, or absence to make a request for assistance, a majority of the judges of the court may make such a request for him. If a court is served by only one judge who, himself, is unable to make a request because of disability, illness, or absence, or when the judge or judges of the court fail to procure assistance in the event of the absence, illness, disability, or disqualification of one of the judges, and it is satisfactorily made to appear to the Governor that any regular or special term of any court will not be held or continued in session because of such failure to procure assistance, the Governor shall request the administrative judge of the judicial administrative district within which district the court in need of assistance lies to assign another judge to hold the regular or special term of such court. However, no judge shall be named or assigned to hold court when the time fixed by law for holding the term of court conflicts with the holding of any regular or special term already called by him in his own court.
+
+(2) If a vacancy shall occur in the judicial office for which the Governor has had to request assistance from the administrative judge of the judicial administrative district in a situation wherein the conditions exist as provided in paragraph (1) of this subsection, the Governor may appoint a judge of a court of record as an interim judge to fill temporarily such vacancy until the vacancy is permanently filled as provided by law.
+
+(e) The administrative judge of the district receiving a request for assistance shall designate a judge to preside as requested. The designated judge may consent to preside in the requesting court provided he is otherwise qualified to serve as a judge in the requesting court. The qualifications of residency within a particular political or geographic subdivision of the state shall not apply to a designated judge. The designation shall be made in writing and delivered to the judge requesting assistance.
+
+(f) The written designation shall identify the court in need of assistance, the county where located, the time period covered, the specific case or cases for which assistance is sought if applicable, and the reason that assistance is needed. The written designation shall be filed and recorded on the minutes of the clerk of the court requesting assistance. Any amendment to the designation shall be written, filed, and recorded as is the original designation.
+
+(g) A judge rendering assistance in accordance with this Code section shall discharge all the duties and shall exercise all of the powers and authority of a judge of the court in which he is presiding.
+
+(h) The governing authority responsible for funding the operation of the requesting court shall bear the expenses of the judge rendering assistance in accordance with this Code section, except that such judges presiding in the appellate or superior courts in accordance with this Code section shall be compensated by state funds appropriated or otherwise available for the operation of these courts.
+
+(i) Senior judges of the superior courts, senior judges appointed pursuant to Code Section 15-1-9.3, part-time judges, and retired judges or judges emeritus of the state courts shall receive the amount of compensation and payment for expenses as provided by Code Section 15-1-9.2. All other judges rendering assistance in accordance with this Code section shall be entitled to actual travel and lodging expenses but shall not be entitled to any additional compensation for this assistance.
+
+(j) The court reporter, support personnel, facilities, equipment, and supplies necessary to perform the duties requested shall be provided to any judge rendering assistance in accordance with this Code section by the requesting court, unless otherwise agreed.
+
+(k) In the event that the judge requesting assistance is a superior court judge other than a chief judge, then a copy of the assignment shall also be filed with the chief judge of the court to be assisted.
+
+(l) As an alternative to the other provisions of this Code section, any judge other than a superior court judge may, under the circumstances described in subparagraph (b)(1)(B) or (b)(1)(C) of this Code section, request judicial assistance from any other judge who is not a superior court judge and who is otherwise qualified; and the judge so requested may agree to so serve. When one judge serves in the court of another pursuant to this subsection, a written designation by the requesting judge shall be filed and recorded on the minutes in the same general manner as provided for in subsection (f) of this Code section and the provisions of subsection (h) of this Code section shall apply with respect to the payment of expenses. The provisions of this subsection are supplementary to the provisions of the other subsections of this Code section.
+
+(m) This Code section shall be supplementary to other laws relating to the authorization of replacement judges.
+
+(n) Notwithstanding the provisions of this Code section, a senior judge shall not be assigned, designated, or preside in any criminal case involving a capital offense for which the death penalty may be imposed once the state has filed a notice of its intention to seek the death penalty; provided, however, that a senior judge may be assigned, designated, or preside in such a case if the judge had previously been assigned or designated and presided over such case while serving as an elected superior court judge prior to attaining senior judge status.
+
+*History:* Code 1981, § 15-1-9.1 , enacted by Ga. L. 1983, p. 961, § 1; Ga. L. 1984, p. 22, § 15; Ga. L. 1985, p. 245, § 1; Ga. L. 1988, p. 1958, § 1; Ga. L. 1990, p. 8, § 15; Ga. L. 1990, p. 343, § 1; Ga. L. 1990, p. 497, § 1; Ga. L. 1990, p. 920, § 1; Ga. L. 1995, p. 381, § 7; Ga. L. 1996, p. 1231, § 1; Ga. L. 1998, p. 268, § 1; Ga. L. 2000, p. 421, § 1; Ga. L. 2008, p. 540, § 1/SB 11; Ga. L. 2008, p. 846, § 1/HB 1245.
+
+<!-- section us-ga/statutes/15/15-1-9.2 -->
+<a name="15-1-9.2"></a>
+
+## O.C.G.A. § 15-1-9.2. Senior judge of superior courts.
+
+<sub>[us-ga/statutes/15/15-1-9.2](#15-1-9.2)</sub>
+
+(a) The office of senior judge of the superior courts is created, and judges of the superior courts or former judges of the superior courts may become senior judges as follows:
+
+(1) Any judge of the superior courts who retires pursuant to the provisions of Chapter 8 or Chapter 23 of Title 47 and any such judge who receives a disability retirement benefit under such chapter may become a senior judge beginning on the effective date of the judge’s retirement; and
+
+(2) Any judge of the superior courts, whether or not said judge is a member of the retirement system created by Chapter 23 of Title 47, who ceases holding office as a judge of the superior courts and who has at least ten years of service as a judge of the superior courts at the time of ceasing to hold office and who is not eligible for appointment to the office of senior judge under any other law of this state may become a senior judge.
+
+(a.1) Notwithstanding the provisions of subsection (a) of this Code section, any Justice of the Supreme Court of Georgia, Judge of the Court of Appeals, superior court judge, state court judge, magistrate court judge, or juvenile court judge who ceases holding office as a judge and who has a total of ten years of service in any combination of such offices or a total of nine years of service in any combination of such offices plus at least one year of service as chairperson of the State Board of Workers’ Compensation may become a senior judge. Said combination must include at least five years’ service as a Justice of the Supreme Court, Judge of the Court of Appeals, or judge of the superior court or at least five years as total served in combination as Justice of the Supreme Court, Judge of the Court of Appeals, or judge of the superior court.
+
+(a.2) Senior judge status as provided in this Code section shall be acquired by a qualified former judge’s applying to the Governor for appointment as senior judge. The Governor shall appoint each qualified applicant as a senior judge.
+
+(b) The chief judge of any appellate or superior court of this state may make a written request for assistance to a senior judge. The request by the chief judge may be made if one of the following circumstances arise:
+
+(1) A judge of the requesting court is disqualified for any cause from presiding in any matter pending before the court;
+
+(2) A judge of the requesting court is unable to preside because of disability, illness, or absence; or
+
+(3) A majority of the judges of the requesting court determines that the business of the court requires the temporary assistance of an additional judge or additional judges as provided for in Code Section 15-1-9.1.
+
+(c) An active judge may call upon a senior judge to serve in an emergency or when the volume of cases or other unusual circumstances cause such service to be necessary in order to provide for the speedy and efficient disposition of the business of the circuit.
+
+(d)
+
+(1) Senior judges serving as judges of an appellate or superior court under this Code section or any other provision of law shall receive compensation from state funds for each day of service, in the amount of the annual state salary of a judge of the applicable court, divided by 235. In addition to such compensation, such senior judges shall receive their actual expenses or, at the judge’s option, in the event of service outside the county of the judge’s residence, the same per diem expense authorized by law for members of the General Assembly and shall receive mileage at the same rate as other state employees for such services. Such compensation, expenses, and mileage shall be paid from state funds appropriated or otherwise available for the operation of the appellate or superior courts, upon a certificate by the senior judge as to the number of days served or the expenses and mileage. Such compensation shall not affect, diminish, or otherwise impair the payment or receipt of any retirement or pension benefits, when applicable, of such judge.
+
+(2) Senior judges serving as judges of any court other than an appellate or superior court under this Code section or any other provision of law shall receive compensation for each day of service, in the amount of the annual salary of a judge of the applicable court, divided by 235. In addition to such compensation, such senior judges shall receive their actual expenses or, at the judge’s option, in the event of service outside the county of the judge’s residence, the same per diem expense authorized by law for members of the General Assembly and shall receive mileage at the same rate as state employees for such services. Such compensation, expenses, and mileage shall be paid from funds appropriated or otherwise available for the operation of the applicable court, upon a certificate by the senior judge as to the number of days served or the expenses and mileage. Such compensation shall not affect, diminish, or otherwise impair the payment or receipt of any retirement or pension benefits, when applicable, of such judge.
+
+(e) Notwithstanding the provisions of this Code section, a senior judge shall not be assigned, designated, or preside in any criminal case involving a capital offense for which the death penalty may be imposed once the state has filed a notice of its intention to seek the death penalty; provided, however, that a senior judge may be assigned, designated, or preside in such a case if the judge had previously been assigned or designated and presided over such case while serving as an elected superior court judge prior to attaining senior judge status.
+
+*History:* Code 1981, § 15-1-9.2 , enacted by Ga. L. 1989, p. 832, § 1; Ga. L. 1995, p. 916, § 1; Ga. L. 1998, p. 268, § 2; Ga. L. 1998, p. 513, § 3; Ga. L. 1998, p. 1666, § 1; Ga. L. 1999, p. 81, § 15; Ga. L. 2000, p. 421, § 2; Ga. L. 2001, p. 1102, § 1; Ga. L. 2008, p. 846, § 2/HB 1245.
+
+<!-- section us-ga/statutes/15/15-1-9.3 -->
+<a name="15-1-9.3"></a>
+
+## O.C.G.A. § 15-1-9.3. Senior judge of state court, probate court, or juvenile court; capital cases.
+
+<sub>[us-ga/statutes/15/15-1-9.3](#15-1-9.3)</sub>
+
+(a)
+
+(1) Any state court judge or juvenile court judge who retires pursuant to the provisions of Chapter 23 of Title 47 after having served for ten or more years in any combination of service as a judge of a state court or juvenile court may be appointed a senior judge of the type of court from which the judge retired.
+
+(2) Any state court or juvenile court judge, whether or not said judge is a member of the retirement fund created by Chapter 23 of Title 47, who ceases holding office as a judge and who has at least ten years in any combination of service as judge of a state court or juvenile court at the time of ceasing to hold office and who is not eligible for appointment to the office of senior judge under any other law of this state may be appointed as a senior judge as provided in this Code section.
+
+(3) No judge of a state court or juvenile court who retires because of disability pursuant to the provisions of Chapter 23 of Title 47 shall be eligible for appointment as a senior judge pursuant to the provisions of this Code section.
+
+(4) In this paragraph, “probate court” has the same meaning as set out in paragraph (2) of Code Section 15-9-120. Any judge of the probate court who ceases holding office as a judge of the probate court after serving as such for at least ten years and who has not been appointed to the office of senior judge under any other law of this state may be appointed as a senior judge as provided in this Code section.
+
+(b) Upon becoming eligible for appointment pursuant to the provisions of this Code section, a judge who ceases to hold office may become a senior judge and in that capacity may be called upon to serve as a justice or judge in any court of this state.
+
+(c) Senior judge status shall be acquired by a qualified former judge’s applying to the Governor for appointment as senior judge. The Governor shall appoint each qualified applicant as a senior judge.
+
+(d) The judge of any court of this state may make a written request for assistance to a senior judge. The request by the judge may be made if one of the following circumstances arise:
+
+(1) A judge of the requesting court is disqualified for any cause from presiding in any matter pending before the court;
+
+(2) A judge of the requesting court is unable to preside because of disability, illness, or absence; or
+
+(3) A majority of the judges of the requesting court determines that the business of the court requires the temporary assistance of an additional judge or additional judges as provided for in Code Section 15-1-9.1.
+
+(e) An active judge may call upon a senior judge to serve in an emergency or when the volume of cases or other unusual circumstances cause such service to be necessary in order to provide for the timely and efficient disposition of the business of the court.
+
+(f) A senior judge shall receive compensation and expenses as provided in subsection (d) of Code Section 15-1-9.2.
+
+(g) Notwithstanding the provisions of this Code section, a senior judge shall not be assigned, designated, or preside in any criminal case involving a capital offense for which the death penalty may be imposed once the state has filed a notice of its intention to seek the death penalty; provided, however, that a senior judge may be assigned, designated, or preside in such a case if the judge had previously been assigned or designated and presided over such case while serving as an elected superior court judge prior to attaining senior judge status.
+
+*History:* Code 1981, § 15-1-9.3 , enacted by Ga. L. 1992, p. 1112, § 4; Ga. L. 1998, p. 513, § 3; Ga. L. 2000, p. 421, § 3; Ga. L. 2000, p. 838, § 1; Ga. L. 2008, p. 846, § 3/HB 1245.
+
+<!-- section us-ga/statutes/15/15-1-10 -->
+<a name="15-1-10"></a>
+
+## O.C.G.A. § 15-1-10. Removal of court records; storage.
+
+<sub>[us-ga/statutes/15/15-1-10](#15-1-10)</sub>
+
+(a) No records or papers of any court shall be removed out of the county, except in cases of invasion whereby the same may be endangered, by order of the court, or as otherwise provided in this Code section.
+
+(b) Notwithstanding any other provision of this Code section, such records may be stored in accordance with the provisions of subsection (b) of Code Section 15-6-86 or subsection (c) of this Code section.
+
+(c) With the prior written consent of the governing authority of the county or municipality and the prior written consent of the chief judge, judge of the probate court, or chief magistrate of the affected court, the clerk of each superior court, state court, probate court, magistrate court, juvenile court, or municipal court in this state is authorized, but not required, to create and maintain digital copies of records, pleadings, orders, writs, process, and other documents submitted to or issued by the court in criminal, quasi-criminal, juvenile, or civil proceedings or in any proceedings involving the enforcement of ordinances of local governments. All digital copies created pursuant to this subsection shall be accurate copies of the original documents and shall be stored and indexed in such manner as to be readily retrievable in the office of the clerk during normal business hours. It shall be the duty of the clerk to provide and maintain software and computers, readers, printers, and other necessary equipment in sufficient numbers to permit the retrieval, duplication, and printing of such digitally stored documents in a timely fashion when copies are requested. A copy of such digitally stored document retrieved by the clerk shall be admissible in all courts in the same manner as the original document. If a backup copy is created pursuant to the process prescribed by subsections (b) and (c) of Code Section 15-6-62, the clerk is authorized to destroy the original document. This subsection shall not apply to documents or records which have been ordered sealed by the court nor to documents which are placed in evidence in a proceeding. The costs of creating and storing digital copies of documents and providing the necessary software and equipment to retrieve and reproduce such documents shall be paid from funds available for the operation of the court. The provisions of this subsection shall constitute an additional and alternative method of records management and shall not supersede or repeal Code Section 15-6-62, 15-6-62.1, 15-6-86, or 15-6-87.
+
+*History:* Orig. Code 1863, § 201; Code 1868, § 195; Code 1873, § 207; Code 1882, § 207; Civil Code 1895, § 4048; Civil Code 1910, § 4645; Code 1933, § 24-108; Ga. L. 1997, p. 925, § 1; Ga. L. 2005, p. 1505, § 1/HB 254; Ga. L. 2012, p. 173, § 2-2/HB 665.
+
+<!-- section us-ga/statutes/15/15-1-10.1 -->
+<a name="15-1-10.1"></a>
+
+## O.C.G.A. § 15-1-10.1. Standards in determining grant of requests for televising, videotaping, or motion picture filming of judicial proceedings.
+
+<sub>[us-ga/statutes/15/15-1-10.1](#15-1-10.1)</sub>
+
+(a) It is declared to be the purpose and intent of the General Assembly that certain standards be considered by the courts in determining whether to grant requests for the televising, videotaping, or motion picture filming of judicial proceedings. Such standards are intended to provide an evaluation of the impact on the public interest and the rights of the parties in open judicial proceedings, the impact upon the integrity and dignity of the court, and whether the proposed activity would contribute to the enhancement of or detract from the ends of justice.
+
+(b) In considering a request for the televising, videotaping, or motion picture filming of judicial proceedings, the court shall consider the following factors in determining whether to grant such request:
+
+(1) The nature of the particular proceeding at issue;
+
+(2) The consent or objection of the parties or witnesses whose testimony will be presented in the proceedings;
+
+(3) Whether the proposed coverage will promote increased public access to the courts and openness of judicial proceedings;
+
+(4) The impact upon the integrity and dignity of the court;
+
+(5) The impact upon the administration of the court;
+
+(6) The impact upon due process and the truth finding function of the judicial proceeding;
+
+(7) Whether the proposed coverage would contribute to the enhancement of or detract from the ends of justice;
+
+(8) Any special circumstances of the parties, victims, witnesses, or other participants such as the need to protect children or factors involving the safety of participants in the judicial proceeding; and
+
+(9) Any other factors which the court may determine to be important under the circumstances of the case.
+
+(c) The court may hear from the parties, witnesses, or other interested persons and from the person or entity requesting coverage during the court’s consideration of the factors set forth in this Code section.
+
+(d) This Code section shall not apply to the use of electronic or photographic means for the presentation of evidence or the perpetuation of a record.
+
+(e) The court in its discretion may grant requests made under this Code section for all or portions of judicial proceedings.
+
+*History:* Code 1981, § 15-1-10.1 , enacted by Ga. L. 1996, p. 734, § 2.
+
+<!-- section us-ga/statutes/15/15-1-11 -->
+<a name="15-1-11"></a>
+
+## O.C.G.A. § 15-1-11. Attendance of judges and court personnel at educational programs.
+
+<sub>[us-ga/statutes/15/15-1-11](#15-1-11)</sub>
+
+(a) Judges of the courts of this state, the clerks thereof, and the prosecuting officials and public defenders, both full-time and part-time, attached thereto are authorized to attend institutes, seminars, conferences, and other programs of an educational nature in order to become better informed and better qualified relative to the duties of their offices and the more effective administration thereof.
+
+(b) The expense incurred in connection with the attendance at such institutes, seminars, conferences, and other programs shall be a proper expenditure of public funds. Any such person, prior to attendance at any of the above, must obtain approval therefor from the governing authority of any county or municipality located in whole or in part within the jurisdiction of the court to which the applicant is attached. When approval has been received, the expense of attendance shall be paid out of the public funds of such county or municipality or out of the funds provided for the operation of the court involved, upon the proper itemized expense voucher’s being submitted.
+
+(c) This Code section shall be cumulative of other provisions of law and shall not be construed as repealing, restricting, or limiting alternative provisions for accomplishing the same purpose.
+
+*History:* Code 1933, § 24-113, enacted by Ga. L. 1968, p. 1191, § 1; Ga. L. 1990, p. 8, § 15.
+
+<!-- section us-ga/statutes/15/15-1-12 -->
+<a name="15-1-12"></a>
+
+## O.C.G.A. § 15-1-12. Compensation of probate court judges and superior court clerks for certain services.
+
+<sub>[us-ga/statutes/15/15-1-12](#15-1-12)</sub>
+
+(a) The judges of the probate court who by law are vested with the management of the county business and for whom no compensation is provided and the clerks of the superior courts, for public services in relation to which no compensation is provided by law, shall be compensated in accordance with this Code section.
+
+(b) Such officers shall state their respective claims in writing and make an affidavit to the correctness and justice thereof. After the services are rendered, the claims so made out and verified shall be submitted to the grand juries of their respective counties at any regular term at which a grand jury is impaneled, provided that, if the statement is not submitted at that term or at the next succeeding term at which a grand jury is impaneled, such claim for services shall be barred. The grand juries may in their discretion require other proof of the justness and correctness of such claims and, when satisfied that the claims are just and correct, may allow the sum claimed or so much thereof as they may deem right and proper. When allowed, the judge of the probate court of the county or other authority levying county taxes shall assess so much with the other county taxes as will pay the same, which, when collected and paid over to the county treasurer of such county, shall be paid to the parties without further order, he taking a proper receipt therefor.
+
+(c) The compensation provided for in this Code section shall be in full compensation of such officers for such services.
+
+*History:* Ga. L. 1871-72, p. 51, §§ 1, 2; Code 1873, § 3697; Ga. L. 1880-81, p. 92, §§ 1, 2; Code 1882, § 3697; Civil Code 1895, § 5402; Civil Code 1910, § 6001; Ga. L. 1929, p. 169, § 1; Code 1933, § 24-110; Ga. L. 1999, p. 81, § 15.
+
+<!-- section us-ga/statutes/15/15-1-13 -->
+<a name="15-1-13"></a>
+
+## O.C.G.A. § 15-1-13. Prior removal from judicial office as affecting qualification for judicial office.
+
+<sub>[us-ga/statutes/15/15-1-13](#15-1-13)</sub>
+
+(a) In addition to any other qualification for judicial office, if a person has been removed from any judicial office upon order of the Supreme Court after review, that person shall not be eligible to be elected or appointed to any judicial office in this state until seven years have elapsed from the time of such removal.
+
+(b) This Code section shall not apply with respect to any removal from office in which the order of the Supreme Court was entered prior to April 9, 1996.
+
+*History:* Code 1981, § 15-1-13 , enacted by Ga. L. 1996, p. 747, § 1.
+
+<!-- section us-ga/statutes/15/15-1-14 -->
+<a name="15-1-14"></a>
+
+## O.C.G.A. § 15-1-14. Rules and requirements for foreign language and hearing impaired interpreters.
+
+<sub>[us-ga/statutes/15/15-1-14](#15-1-14)</sub>
+
+(a) The Supreme Court of Georgia shall establish rules and requirements for foreign language interpreters and interpreters for the hearing impaired utilized in the courts of this state and provide for the administration and enforcement of such rules. The Administrative Office of the Courts shall administer such rules, requirements, and enforcement.
+
+(b) The Supreme Court may establish fees to be paid by persons desiring certification to cover the costs of certifying, regulating, and training court qualified interpreters.
+
+(c) The Supreme Court may enter into and participate in the Consortium for Language Access in the Courts and in other similar multistate agreements and cooperative programs for the training, testing, and certification of interpreters. Such consortia, multistate agreements, and cooperative programs may:
+
+(1) Utilize the auspices and services of the National Center for State Courts;
+
+(2) Provide for the common development, sharing, and distribution of tests, standards, educational materials, and programs and related work, and further provide for the copyright and other protection of intellectual property;
+
+(3) Charge fees for membership and other services and retain funds;
+
+(4) Provide for governance and management; and
+
+(5) Perform such other services and functions as may be reasonably related to such purposes and functions.
+
+*History:* Code 1981, § 15-1-14 , enacted by Ga. L. 2000, p. 838, § 2; Ga. L. 2011, p. 99, § 20/HB 24.
+
+<!-- section us-ga/statutes/15/15-1-15 -->
+<a name="15-1-15"></a>
+
+## O.C.G.A. § 15-1-15. Drug court divisions.
+
+<sub>[us-ga/statutes/15/15-1-15](#15-1-15)</sub>
+
+(a)
+
+(1) Any court that has jurisdiction over any criminal case which arises from the use, sale, possession, delivery, distribution, purchase, or manufacture of a controlled substance, noncontrolled substance, dangerous drug, or other drug may establish a drug court division to provide an alternative to the traditional judicial system for disposition of such cases.
+
+(2) In any case which arises from the use, addiction, dependency, sale, possession, delivery, distribution, purchase, or manufacture of a controlled substance, noncontrolled substance, dangerous drug, or other drug or is ancillary to such conduct and the defendant meets the eligibility criteria for the drug court division, the court may assign the case to the drug court division:
+
+(A) Prior to the entry of the sentence, if the prosecuting attorney consents;
+
+(B) As part of a sentence in a case; or
+
+(C) Upon consideration of a petition to revoke probation.
+
+(3) Each drug court division shall establish a planning group to develop a work plan. The planning group shall include the judges, prosecuting attorneys, public defenders, community supervision officers, and persons having expertise in the field of substance abuse. The work plan shall address the operational, coordination, resource, information management, and evaluation needs of the drug court division. The work plan shall include drug court division policies and practices related to implementing the standards and practices developed pursuant to paragraph (4) of this subsection. The work plan shall ensure a risk and needs assessment is used to identify the likelihood of recidivating and identify the needs that, when met, reduce recidivism. The work plan shall ensure that drug court division eligibility shall be focused on moderate-risk and high-risk offenders as determined by a risk and needs assessment. The drug court division shall combine judicial supervision, treatment of drug court division participants, and drug testing.
+
+(4)
+
+(A) The Council of Accountability Court Judges of Georgia shall establish standards and practices for drug court divisions taking into consideration guidelines and principles based on current research and findings published by the National Drug Court Institute and the Substance Abuse and Mental Health Services Administration, relating to practices shown to reduce recidivism of offenders with drug abuse problems. Standards and practices shall include, but shall not be limited to, the use of a risk and needs assessment to identify the likelihood of recidivating and identify the needs that, when met, reduce recidivism. The Council of Accountability Court Judges of Georgia shall update its standards and practices to incorporate research, findings, and developments in the drug court field. Each drug court division shall adopt policies and practices that are consistent with the standards and practices published by the Council of Accountability Court Judges of Georgia.
+
+(B) The Council of Accountability Court Judges of Georgia shall provide technical assistance to drug court divisions to assist them with the implementation of policies and practices, including, but not limited to, guidance on the implementation of risk and needs assessments in drug court divisions.
+
+(C) The Council of Accountability Court Judges of Georgia shall create and manage a certification and peer review process to ensure drug court divisions are adhering to the Council of Accountability Court Judges of Georgia’s standards and practices and shall create a waiver process for drug court divisions to seek an exception to the Council of Accountability Court Judges of Georgia’s standards and practices. In order to receive state appropriated funds, any drug court division established on and after July 1, 2013, shall be certified pursuant to this subparagraph or, for good cause shown to the Council of Accountability Court Judges of Georgia, shall receive a waiver from the Council of Accountability Court Judges of Georgia.
+
+(D) On and after July 1, 2013, the award of any state funds for a drug court division shall be conditioned upon a drug court division attaining certification or a waiver by the Council of Accountability Court Judges of Georgia. On or before September 1, the Council of Accountability Court Judges of Georgia shall publish an annual report listing certified drug court divisions.
+
+(E) The Council of Accountability Court Judges of Georgia and the Georgia Council on Criminal Justice Reform shall develop and manage an electronic information system for performance measurement and accept submission of performance data in a consistent format from all drug court divisions. The Council of Accountability Court Judges of Georgia shall identify elements necessary for performance measurement, including, but not limited to, recidivism, the number of moderate-risk and high-risk participants in a drug court division, drug testing results, drug testing failures, participant employment, the number of participants who successfully complete the program, and the number of participants who fail to complete the program.
+
+(F) On or before July 1, 2015, and every three years thereafter, the Council of Accountability Court Judges of Georgia shall conduct a performance peer review of the drug court divisions for the purpose of improving drug court division policies and practices and the certification and recertification process.
+
+(5) The court instituting the drug court division may request the prosecuting attorney for the jurisdiction to designate one or more prosecuting attorneys to serve in the drug court division and may request the public defender, if any, to designate one or more assistant public defenders to serve in the drug court division.
+
+(6) The clerk of the court instituting the drug court division or such clerk’s designee shall serve as the clerk of the drug court division.
+
+(7) The court instituting the drug court division may request community supervision officers and other employees of the court to perform duties for the drug court division. Such employees shall perform duties as directed by the judges of the drug court division.
+
+(8) The court instituting the drug court division may enter into agreements with other courts and agencies for the assignment of personnel from other courts and agencies to the drug court division.
+
+(9) Expenses for salaries, equipment, services, and supplies incurred in implementing this Code section may be paid from state funds, funds of the county or political subdivision implementing such drug court division, federal grant funds, and funds from private donations.
+
+(10) As used in this Code section, the term “risk and needs assessment” means an actuarial tool, approved by the Council of Accountability Court Judges of Georgia and validated on a targeted population, scientifically proven to determine a person’s risk to recidivate and to identify criminal risk factors that, when properly addressed, can reduce that person’s likelihood of committing future criminal behavior.
+
+(b)
+
+(1) Each drug court division shall establish criteria which define the successful completion of the drug court division program.
+
+(2) If the drug court division participant successfully completes the drug court division program prior to the entry of judgment, the case against the drug court division participant may be dismissed by the prosecuting attorney.
+
+(3) If the drug court division participant successfully completes the drug court division program as part of a sentence imposed by the court, the sentence of the drug court division participant may be reduced or modified.
+
+(4) Any plea of guilty or nolo contendere entered pursuant to this Code section may not be withdrawn without the consent of the court.
+
+(c) Any statement made by a drug court division participant as part of participation in such court, or any report made by the staff of the court or program connected to the court, regarding a participant’s substance usage shall not be admissible as evidence against the participant in any legal proceeding or prosecution; provided, however, if the participant violates the conditions of his or her participation in the program or is terminated from the drug court division, the reasons for the violation or termination may be considered in sanctioning, sentencing, or otherwise disposing of the participant’s case.
+
+(d) Nothing contained in this Code section shall be construed to permit a judge to impose, modify, or reduce a sentence below the minimum sentence required by law.
+
+(e) Notwithstanding any provision of law to the contrary, drug court division staff shall be provided, upon request, with access to all records relevant to the treatment of the drug court division participant from any state or local government agency. All such records and the contents thereof shall be treated as confidential, shall not be disclosed to any person outside of the drug court division, and shall not be subject to Article 4 of Chapter 18 of Title 50, relating to open records, or subject to subpoena, discovery, or introduction into evidence in any civil or criminal proceeding. Such records and the contents thereof shall be maintained by the drug court division and originating court in a confidential file not available to the public.
+
+(f) Any fees received by a drug court division from a drug court division participant as payment for substance abuse treatment and services shall not be considered as court costs or a fine.
+
+(g) The court may have the authority to accept grants and donations and other proceeds from outside sources for the purpose of supporting the drug court division. Any such grants, donations, or proceeds shall be retained by the drug court division for expenses.
+
+*History:* Code 1981, § 15-1-15 , enacted by Ga. L. 2005, p. 1505, § 2/HB 254; Ga. L. 2012, p. 899, § 2-1/HB 1176; Ga. L. 2015, p. 422, § 5-2/HB 310; Ga. L. 2015, p. 519, § 5-1/HB 328.
+
+<!-- section us-ga/statutes/15/15-1-16 -->
+<a name="15-1-16"></a>
+
+## O.C.G.A. § 15-1-16. Mental health court divisions.
+
+<sub>[us-ga/statutes/15/15-1-16](#15-1-16)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Developmental disability” shall have the same meaning as set forth in Code Section 37-1-1.
+
+(2) “Mental illness” shall have the same meaning as set forth in Code Section 37-1-1.
+
+(3) “Risk and needs assessment” means an actuarial tool, approved by the Council of Accountability Court Judges of Georgia and validated on a targeted population, scientifically proven to determine a person’s risk to recidivate and to identify criminal risk factors that, when properly addressed, can reduce that person’s likelihood of committing future criminal behavior.
+
+(b)
+
+(1) To achieve a reduction in recidivism and symptoms of mental illness among mentally ill offenders in criminal cases and to increase their likelihood of successful rehabilitation through early, continuous, and intense judicially supervised treatment, any court that has jurisdiction over a criminal case in which a defendant has a mental illness or developmental disability, or a co-occurring mental illness and substance abuse disorder, may establish a mental health court division to provide an alternative to the traditional judicial system for disposition of such cases. A mental health court division will bring together mental health professionals, local social programs, and intensive judicial monitoring.
+
+(2) In any criminal case in which a defendant suffers from a mental illness or developmental disability, or a co-occurring mental illness and substance abuse disorder, and the defendant meets the eligibility criteria for the mental health court division, the court may refer the case to the mental health court division:
+
+(A) Prior to the entry of the sentence, if the prosecuting attorney consents;
+
+(B) As part of a sentence in a case; or
+
+(C) Upon consideration of a petition to revoke probation.
+
+(3) Each mental health court division shall establish a planning group to develop a written work plan. The planning group shall include judges, prosecuting attorneys, sheriffs or their designees, public defenders, community supervision officers, and persons having expertise in the field of mental health. The work plan shall address the operational, coordination, resource, information management, and evaluation needs of the mental health court division. The work plan shall include mental health court division policies and practices related to implementing the standards and practices developed pursuant to paragraph (4) of this subsection. The work plan shall ensure a risk and needs assessment is used to identify the likelihood of recidivating and identify the needs that, when met, reduce recidivism. The work plan shall ensure that mental health court division eligibility shall be focused on moderate-risk and high-risk offenders as determined by a risk and needs assessment. The mental health court division shall combine judicial supervision, treatment of mental health court division participants, and drug and mental health testing. Defendants charged with murder, murder in the second degree, armed robbery, rape, aggravated sodomy, aggravated sexual battery, aggravated child molestation, or child molestation shall not be eligible for entry into the mental health court division, except in the case of a separate court supervised reentry program designed to more closely monitor mentally ill offenders returning to the community after having served a term of incarceration. Any such court supervised community reentry program for mentally ill offenders shall be subject to the work plan as provided for in this paragraph.
+
+(4)
+
+(A) The Council of Accountability Court Judges of Georgia shall establish standards and practices for mental health court divisions taking into consideration guidelines and principles based on current research and findings published by expert organizations, including, but not limited to, the United States Substance Abuse and Mental Health Services Administration, the Council of State Governments Consensus Project, and the National GAINS Center, relating to practices shown to reduce recidivism of offenders with mental illness or developmental disabilities. Standards and practices shall include, but shall not be limited to, the use of a risk and needs assessment to identify the likelihood of recidivating and identify the needs that, when met, reduce recidivism. The Council of Accountability Court Judges of Georgia shall update its standards and practices to incorporate research, findings, and developments in the mental health court field. Each mental health court division shall adopt policies and practices that are consistent with the standards and practices published by the Council of Accountability Court Judges of Georgia.
+
+(B) The Council of Accountability Court Judges of Georgia shall provide technical assistance to mental health court divisions to assist them with the implementation of policies and practices, including, but not limited to, guidance on the implementation of risk and needs assessments in mental health court divisions.
+
+(C) The Council of Accountability Court Judges of Georgia shall create and manage a certification and peer review process to ensure mental health court divisions are adhering to the Council of Accountability Court Judges of Georgia’s standards and practices and shall create a waiver process for mental health court divisions to seek an exception to the Council of Accountability Court Judges of Georgia’s standards and practices. In order to receive state appropriated funds, any mental health court division established on and after July 1, 2013, shall be certified pursuant to this subparagraph or, for good cause shown to the Council of Accountability Court Judges of Georgia, shall receive a waiver from the Council of Accountability Court Judges of Georgia.
+
+(D) On and after July 1, 2013, the award of any state funds for a mental health court division shall be conditioned upon a mental health court division attaining certification or a waiver by the Council of Accountability Court Judges of Georgia. On or before September 1, the Council of Accountability Court Judges of Georgia shall publish an annual report listing certified mental health court divisions.
+
+(E) Pursuant to Code Section 15-5-24, the Administrative Office of the Courts shall develop and manage an electronic information system for performance measurement and accept submission of performance data in a consistent format from all mental health court divisions. The Council of Accountability Court Judges of Georgia shall identify elements necessary for performance measurement, including, but not limited to, recidivism, the number of moderate-risk and high-risk participants in a mental health court division, drug testing results, drug testing failures, the number of participants who successfully complete the program, and the number of participants who fail to complete the program.
+
+(F) On or before July 1, 2015, and every three years thereafter, the Council of Accountability Court Judges of Georgia shall conduct a performance peer review of the mental health court divisions for the purpose of improving mental health court division policy and practices and the certification and recertification process.
+
+(5) The court instituting the mental health court division may request the district attorney for the judicial circuit or solicitor-general for the state court for the jurisdiction to designate one or more prosecuting attorneys to serve in the mental health court division and may request the circuit public defender, if any, to designate one or more assistant public defenders to serve in the mental health court division.
+
+(6) The clerk of the court instituting the mental health court division or such clerk’s designee shall serve as the clerk of the mental health court division.
+
+(7) The court instituting the mental health court division may request other employees of the court to perform duties for the mental health court division. Such employees shall perform duties as directed by the judges of the mental health court division.
+
+(8) The court instituting the mental health court division may enter into agreements with other courts and agencies for the assignment of personnel from other courts and agencies to the mental health court division, including probation supervision.
+
+(9) Expenses for salaries, equipment, services, and supplies incurred in implementing this Code section may be paid from state funds, funds of the county or political subdivision implementing such mental health court division, federal grant funds, and funds from private donations.
+
+(c)
+
+(1) Each mental health court division shall establish written criteria that define the successful completion of the mental health court division program.
+
+(2) If the mental health court division participant successfully completes the mental health court division program prior to the entry of judgment, the case against the mental health court division participant may be dismissed by the prosecuting attorney.
+
+(3) If the mental health court division participant successfully completes the mental health court division program as part of a sentence imposed by the court, the sentence of the mental health court division participant may be reduced or modified.
+
+(4) Any plea of guilty or nolo contendere entered pursuant to this Code section shall not be withdrawn without the consent of the court.
+
+(d) Any statement made by a mental health court division participant as part of participation in such court, or any report made by the staff of the court or program connected to the court, regarding a participant’s mental health shall not be admissible as evidence against the participant in any legal proceeding or prosecution; provided, however, that if the participant violates the conditions of his or her participation in the division or is terminated from the mental health court division, the reasons for the violation or termination may be considered in sanctioning, sentencing, or otherwise disposing of the participant’s case.
+
+(e) Nothing contained in this Code section shall be construed to permit a judge to impose, modify, or reduce a sentence below the minimum sentence required by law.
+
+(f) Notwithstanding any provision of law to the contrary, mental health court division staff shall be provided, upon request, with access to all records relevant to the treatment of the mental health court division participant from any state or local government agency, except records declared confidential by Code Section 49-5-40 to which access may be obtained pursuant to Code Section 49-5-41. All records and the contents thereof shall be treated as confidential, shall not be disclosed to any person outside of the mental health court division, and shall not be subject to Article 4 of Chapter 18 of Title 50 or subject to subpoena, discovery, or introduction into evidence in any civil or criminal proceeding. Such records and the contents thereof shall be maintained by the mental health court division and originating court in a confidential file not available to the public.
+
+(g) Any fees received by a mental health court division from a mental health court division participant as payment for mental health treatment and services shall not be considered as court costs or a fine.
+
+(h) The court shall have the authority to accept grants and donations and other proceeds from outside sources for the purpose of supporting the mental health court division. Any such grants, donations, or proceeds shall be retained by the mental health court division for expenses.
+
+*History:* Code 1981, § 15-1-16 , enacted by Ga. L. 2011, p. 224, § 1/SB 39; Ga. L. 2012, p. 899, § 2-2/HB 1176; Ga. L. 2014, p. 444, § 2-1/HB 271; Ga. L. 2014, p. 866, § 15/SB 340; Ga. L. 2015, p. 5, § 15/HB 90; Ga. L. 2015, p. 422, § 5-3/HB 310; Ga. L. 2015, p. 519, § 5-2/HB 328.
+
+<!-- section us-ga/statutes/15/15-1-17 -->
+<a name="15-1-17"></a>
+
+## O.C.G.A. § 15-1-17. Veterans court divisions.
+
+<sub>[us-ga/statutes/15/15-1-17](#15-1-17)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “VA” means the United States Department of Veterans Affairs.
+
+(2) “Veteran” means a person who is a former member of the armed forces of the United States or a state’s National Guard.
+
+(b)
+
+(1) Any court that has jurisdiction over criminal cases may establish a veterans court division to provide an alternative to the traditional judicial system for disposition of cases in which the defendant is a veteran.
+
+(2) In any criminal case in which a defendant is a veteran and the defendant meets the eligibility criteria for the veterans court division, the court may refer the case to the veterans court division:
+
+(A) Prior to the entry of the sentence, if the prosecuting attorney consents;
+
+(B) As part of a sentence in a case; or
+
+(C) Upon consideration of a petition to revoke probation.
+
+(3) Each veterans court division shall establish a planning group to develop a written work plan. The planning group shall include judges, prosecuting attorneys, sheriffs or their designees, public defenders, community supervision officers, and persons having expertise in services available to veterans. The work plan shall address the operational, coordination, resource, information management, and evaluation needs of the veterans court division. The work plan shall include veterans court division policies and practices related to implementing the standards and practices developed pursuant to paragraph (4) of this subsection. The veterans court division shall combine judicial supervision, treatment of veterans court division participants, and drug and mental health testing. The work plan shall include eligibility criteria for the veterans court division. Defendants charged with murder, armed robbery, rape, aggravated sodomy, aggravated sexual battery, aggravated child molestation, or child molestation shall not be eligible for entry into the veterans court division, except in the case of a separate court supervised reentry program designed to more closely monitor veterans returning to the community after having served a term of incarceration. Any such court supervised community reentry program for mentally ill offenders shall be subject to the work plan as provided for in this paragraph.
+
+(4)
+
+(A) The Council of Accountability Court Judges of Georgia shall adopt standards and practices for veterans court divisions, taking into consideration guidelines and principles based on available current research and findings published by experts on veterans’ health needs and treatment options, including, but not limited to, the VA and the Georgia Department of Veterans Service. The Council of Accountability Court Judges of Georgia shall update its standards and practices to incorporate research, findings, and developments in the veterans court field if any such research, findings, or developments are created. Each veterans court division shall adopt policies and practices that will be consistent with any standards and practices published by the Council of Accountability Court Judges of Georgia.
+
+(B) The Council of Accountability Court Judges of Georgia shall provide technical assistance to veterans court divisions to assist them with the implementation of policies and practices, including, but not limited to, guidance on the implementation of risk and needs assessments in veterans court divisions.
+
+(C) The Council of Accountability Court Judges of Georgia shall create and manage a certification and peer review process to ensure veterans court divisions are adhering to the Council of Accountability Court Judges of Georgia’s standards and practices and shall create a waiver process for veterans court divisions to seek an exception to the Council of Accountability Court Judges of Georgia’s standards and practices. In order to receive state appropriated funds, any veterans court division established on and after July 1, 2017, shall be certified pursuant to this subparagraph or, for good cause shown to the Council of Accountability Court Judges of Georgia, shall receive a waiver from the Council of Accountability Court Judges of Georgia.
+
+(D) On and after July 1, 2017, the award of any state funds for a veterans court division shall be conditioned upon a veterans court division attaining certification or a waiver by the Council of Accountability Court Judges of Georgia. On or before September 1, the Council of Accountability Court Judges of Georgia shall publish an annual report listing certified veterans court divisions.
+
+(E) The Council of Accountability Court Judges of Georgia and the Georgia Council on Criminal Justice Reform shall develop and manage an electronic information system for performance measurement and accept submission of performance data in a consistent format from all veterans court divisions. The Council of Accountability Court Judges of Georgia shall identify elements necessary for performance measurement, including, but not limited to, recidivism, the number of moderate-risk and high-risk participants in a veterans court division, drug testing results, drug testing failures, participant employment, the number of participants who successfully complete the program, and the number of participants who fail to complete the program.
+
+(F) On or before July 1, 2018, and every three years thereafter, the Council of Accountability Court Judges of Georgia shall conduct a performance peer review of the veterans court divisions for the purpose of improving veterans court division policies and practices and the certification and recertification process.
+
+(5) The court instituting the veterans court division may request the district attorney for the judicial circuit or solicitor-general for the state court for the jurisdiction to designate one or more prosecuting attorneys to serve in the veterans court division and may request the circuit public defender, if any, to designate one or more assistant public defenders to serve in the veterans court division.
+
+(6) The clerk of the court instituting the veterans court division or such clerk’s designee shall serve as the clerk of the veterans court division.
+
+(7) The court instituting the veterans court division may request other employees of the court to perform duties for the veterans court division. Such employees shall perform duties as directed by the judges of the veterans court division.
+
+(8) The court instituting the veterans court division may enter into agreements with other courts and agencies for the assignment of personnel from other courts and agencies to the veterans court division, including probation supervision.
+
+(9) Expenses for salaries, equipment, services, and supplies incurred in implementing this Code section may be paid from state funds, funds of the county or political subdivision implementing such veterans court division, federal grant funds, and funds from private donations.
+
+(c)
+
+(1) Each veterans court division shall establish written criteria that define the successful completion of the veterans court division program.
+
+(2) If the veterans court division participant successfully completes the veterans court division program prior to the entry of judgment, the case against the veterans court division participant may be dismissed by the prosecuting attorney.
+
+(3) If the veterans court division participant successfully completes the veterans court division program as part of a sentence imposed by the court, the sentence of the veterans court division participant may be reduced or modified.
+
+(4) Any plea of guilty or nolo contendere entered pursuant to this Code section shall not be withdrawn without the consent of the court.
+
+(d) Any statement made by a veterans court division participant as part of participation in such court, or any report made by the staff of the court or program connected to the court, regarding a participant’s mental health shall not be admissible as evidence against the participant in any legal proceeding or prosecution; provided, however, that if the participant violates the conditions of his or her participation in the division or is terminated from the veterans court division, the reasons for the violation or termination may be considered in sanctioning, sentencing, or otherwise disposing of the participant’s case.
+
+(e) Nothing contained in this Code section shall be construed to permit a judge to impose, modify, or reduce a sentence below the minimum sentence required by law.
+
+(f) Notwithstanding any provision of law to the contrary, veterans court division staff shall be provided, upon request, with access to all records relevant to the treatment of the veterans court division participant from any state or local government agency, except records declared confidential by Code Section 49-5-40 to which access may be obtained pursuant to Code Section 49-5-41. All records and the contents thereof shall be treated as confidential, shall not be disclosed to any person outside of the veterans court division, and shall not be subject to Article 4 of Chapter 18 of Title 50 or subject to subpoena, discovery, or introduction into evidence in any civil or criminal proceeding. Such records and the contents thereof shall be maintained by the veterans court division and originating court in a confidential file not available to the public.
+
+(g) Any fees received by a veterans court division from a veterans court division participant as payment for veterans services shall not be considered as court costs or a fine.
+
+(h) The court shall have the authority to accept grants, donations, and other proceeds from outside sources for the purpose of supporting the veterans court division. Any such grants, donations, or proceeds shall be retained by the veterans court division for expenses and shall be accounted for as set forth in subparagraph (b)(4)(F) of this Code section.
+
+*History:* Code 1981, § 15-1-17 , enacted by Ga. L. 2014, p. 79, § 2/SB 320; Ga. L. 2015, p. 422, § 5-4/HB 310; Ga. L. 2015, p. 519, § 5-3/HB 328; Ga. L. 2017, p. 585, § 1-1/SB 174.
+
+<!-- section us-ga/statutes/15/15-1-18 -->
+<a name="15-1-18"></a>
+
+## O.C.G.A. § 15-1-18. Council of Accountability Court Judges of Georgia; creation; membership; funding; support.
+
+<sub>[us-ga/statutes/15/15-1-18](#15-1-18)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Accountability court” means a superior, state, or juvenile court that has a drug court division, mental health court division, veterans court division, or operating under the influence court division or a juvenile court that has a family treatment court division.
+
+(2) “Council” means the Council of Accountability Court Judges of Georgia.
+
+(b) There is created an accountability court judges’ council to be known as the “Council of Accountability Court Judges of Georgia.” Such council shall be composed of the judges, senior judges, and judges emeriti of the accountability courts of this state.
+
+(c) The council shall be authorized to organize itself and to develop a constitution and bylaws. The council shall promulgate rules and regulations as it deems necessary. The council shall annually elect a chairperson from among its membership. The council may appoint such committees as it considers necessary to carry out its duties and responsibilities, including appointing judges serving in other courts to serve in an advisory capacity to the council.
+
+(d) It shall be the purpose of the council to effectuate the constitutional and statutory responsibilities conferred upon it by law and to further the improvement of accountability courts, the quality and expertise of the judges thereof, and the administration of justice.
+
+(e) Expenses of the administration of the council shall be paid from state funds appropriated for that purpose, from federal funds available to the council for such purpose, or from other appropriate sources. The council shall be authorized to accept and use gifts, grants, and donations for the purposes of carrying out this Code section. The council shall be authorized to accept and use property, both real and personal, and services for the purposes of carrying out this Code section.
+
+(f) The Criminal Justice Coordinating Council shall provide technical services to the council and shall assist the council in complying with all its legal requirements.
+
+(g) The Administrative Office of the Courts shall provide the council with office space and administrative support, including staff for record keeping, reporting, and related administrative and clerical functions.
+
+(h) Appropriations to the Administrative Office of the Courts for functions transferred to the Criminal Justice Coordinating Council pursuant to this Code section shall be transferred as provided in Code Section 45-12-90. Personnel previously employed by the Administrative Office of the Courts and equipment and facilities of the Administrative Office of the Courts shall likewise be transferred to the Criminal Justice Coordinating Council. Such transfers shall be as determined by the director of the Administrative Office of the Courts.
+
+*History:* Code 1981, § 15-1-18 , enacted by Ga. L. 2015, p. 519, § 5-4/HB 328; Ga. L. 2016, p. 443, § 1-1/SB 367.
+
+<!-- section us-ga/statutes/15/15-1-19 -->
+<a name="15-1-19"></a>
+
+## O.C.G.A. § 15-1-19. Creation of operating under the influence court divisions; organization and functions.
+
+<sub>[us-ga/statutes/15/15-1-19](#15-1-19)</sub>
+
+(a)
+
+(1) As used in this subsection, the term “risk and needs assessment” means an actuarial tool, approved by the Council of Accountability Court Judges of Georgia and validated on a targeted population, scientifically proven to determine an individual’s risk to recidivate and to identify criminal risk factors that, when properly addressed, can reduce such individual’s likelihood of committing future criminal behavior.
+
+(2) Any superior, state, or juvenile court that has jurisdiction over a violation of Code Section 40-6-391 or 52-7-12 may establish an operating under the influence court division to provide an alternative to the traditional judicial system for disposition of such cases.
+
+(3) In any case which arises from a violation of Code Section 40-6-391 or 52-7-12 or is ancillary to such conduct and the defendant meets the eligibility criteria for the operating under the influence court division, the court may assign the case to the operating under the influence court division:
+
+(A) Prior to the entry of the sentence, if the prosecuting attorney consents;
+
+(B) As part of a sentence in a case; or
+
+(C) Upon consideration of a petition to revoke probation.
+
+(4) Each operating under the influence court division shall establish a planning group to develop a work plan. The planning group shall include the judges, prosecuting attorneys, public defenders, community supervision officers, probation officers serving pursuant to Article 6 of Chapter 8 of Title 42, and persons having expertise in the field of substance abuse. The work plan shall address the operational, coordination, resource, information management, and evaluation needs of the operating under the influence court division. The work plan shall include operating under the influence court division policies and practices related to implementing the standards and practices developed pursuant to paragraph (5) of this subsection. The work plan shall ensure a risk and needs assessment is used to identify the likelihood of recidivating and identify the needs that, when met, reduce recidivism. The work plan also shall ensure that operating under the influence court division eligibility shall be focused on moderate-risk and high-risk offenders as determined by a risk and needs assessment. The operating under the influence court division shall combine judicial supervision, treatment of operating under the influence court division participants, and drug testing.
+
+(5)
+
+(A) The Council of Accountability Court Judges of Georgia shall establish standards and practices for operating under the influence court divisions, taking into consideration guidelines and principles based on current research and findings that are published by the National Drug Court Institute, the National Center for DWI Courts, and the Substance Abuse and Mental Health Services Administration and related to practices shown to reduce recidivism of offenders with alcohol or drug abuse problems. Standards and practices shall include, but shall not be limited to, the use of a risk and needs assessment to identify the likelihood of recidivating and identify the needs that, when met, reduce recidivism. The Council of Accountability Court Judges of Georgia shall update its standards and practices to incorporate research, findings, and developments in the operating under the influence court field. Each operating under the influence court division shall adopt policies and practices that are consistent with the standards and practices published by the Council of Accountability Court Judges of Georgia.
+
+(B) The Council of Accountability Court Judges of Georgia shall provide technical assistance to operating under the influence court divisions to assist them with the implementation of policies and practices, including, but not limited to, guidance on the implementation of risk and needs assessments in operating under the influence court divisions.
+
+(C) The Council of Accountability Court Judges of Georgia shall create and manage a certification and peer review process to ensure operating under the influence court divisions are adhering to the Council of Accountability Court Judges of Georgia’s standards and practices and shall create a waiver process for operating under the influence court divisions to seek an exception to the Council of Accountability Court Judges of Georgia’s standards and practices. In order to receive state appropriated funds, any operating under the influence court division established on and after July 1, 2017, shall be certified pursuant to this subparagraph or, for good cause shown to the Council of Accountability Court Judges of Georgia, shall receive a waiver from the Council of Accountability Court Judges of Georgia.
+
+(D) On and after July 1, 2017, the award of any state funds for an operating under the influence court division shall be conditioned upon an operating under the influence court division attaining certification or a waiver by the Council of Accountability Court Judges of Georgia. On or before September 1, the Council of Accountability Court Judges of Georgia shall publish an annual report listing certified operating under the influence court divisions.
+
+(E) The Council of Accountability Court Judges of Georgia shall develop and manage an electronic information system for performance measurement and accept submission of performance data in a consistent format from all operating under the influence court divisions. The Council of Accountability Court Judges of Georgia shall identify elements necessary for performance measurement, including, but not limited to, recidivism, the number of moderate-risk and high-risk participants in an operating under the influence court division, drug testing results, drug testing failures, participant employment, the number of participants who successfully complete the program, and the number of participants who fail to complete the program.
+
+(F) On or before July 1, 2017, and every three years thereafter, the Council of Accountability Court Judges of Georgia shall conduct a performance peer review of the operating under the influence court divisions for the purpose of improving operating under the influence court division policies and practices and the certification and recertification process.
+
+(6) A court instituting the operating under the influence court division may request the prosecuting attorney for the jurisdiction to designate one or more prosecuting attorneys to serve in the operating under the influence court division and may request the public defender, if any, to designate one or more assistant public defenders to serve in the operating under the influence court division.
+
+(7) The clerk of court for the court that is instituting the operating under the influence court division or such clerk’s designee shall serve as the clerk of the operating under the influence court division.
+
+(8) The court instituting the operating under the influence court division may request community supervision officers, probation officers serving pursuant to Article 6 of Chapter 8 of Title 42, and other employees of the court to perform duties for the operating under the influence court division. Such individuals shall perform duties as directed by the judges of the operating under the influence court division.
+
+(9) The court instituting the operating under the influence court division may enter into agreements with other courts, agencies, and private corporations, private enterprises, private agencies, or private entities providing services pursuant to Article 6 of Chapter 8 of Title 42 for the assignment of personnel from such other entities to the operating under the influence court division.
+
+(10) Expenses for salaries, equipment, services, and supplies incurred in implementing this Code section may be paid from state funds, funds of the county or political subdivision implementing such operating under the influence court division, federal grant funds, and funds from private donations.
+
+(b)
+
+(1) Each operating under the influence court division shall establish criteria which define the successful completion of the operating under the influence court division program.
+
+(2) If the operating under the influence court division participant successfully completes the operating under the influence court division program as part of a sentence imposed by the court:
+
+(A) A judge presiding in such court division shall not order the dismissal of any offense involving or arising from a violation of Code Section 40-6-391 or 52-7-12; and
+
+(B) A judge presiding in such court division shall not order the restriction or vacation of a conviction of any offense involving or arising from a violation of Code Section 40-6-391 or 52-7-12.
+
+(3) If the operating under the influence court division participant successfully completes the operating under the influence court division program as part of a sentence imposed by the court, the sentence of the operating under the influence court division participant may be reduced or modified.
+
+(4) Any plea of guilty or nolo contendere entered pursuant to this Code section shall not be withdrawn without the consent of the court.
+
+(c) Any statement made by an operating under the influence court division participant as part of participation in such court division, or any report made by the staff of such court division or program connected to such court division, regarding a participant’s substance usage shall not be admissible as evidence against the participant in any legal proceeding or prosecution; provided, however, that, if the participant violates the conditions of his or her participation in the program or is terminated from the operating under the influence court division, the reasons for the violation or termination may be considered in sanctioning, sentencing, or otherwise disposing of the participant’s case.
+
+(d) Notwithstanding any provision of law to the contrary, operating under the influence court division staff shall be provided, upon request, with access to all records relevant to the treatment of the operating under the influence court division participant from any state or local government agency. All such records and the contents thereof shall be treated as confidential, shall not be disclosed to any person outside of the operating under the influence court division, and shall not be subject to Article 4 of Chapter 18 of Title 50, relating to open records, or subject to subpoena, discovery, or introduction into evidence in any civil or criminal proceeding. Such records and the contents thereof shall be maintained by the operating under the influence court division and originating court in a confidential file not available to the public.
+
+(e) Any fees received by an operating under the influence court division from an operating under the influence court division participant as payment for substance abuse treatment and services shall not be considered as court costs or a fine.
+
+(f) The court may have the authority to accept grants, donations, and other proceeds from outside sources for the purpose of supporting the operating under the influence court division. Any such grants, donations, or proceeds shall be retained by the operating under the influence court division for expenses.
+
+*History:* Code 1981, § 15-1-19 , enacted by Ga. L. 2016, p. 443, § 1-2/SB 367.
+
+<!-- section us-ga/statutes/15/15-1-20 -->
+<a name="15-1-20"></a>
+
+## O.C.G.A. § 15-1-20. Definitions; restrictions on dissemination of criminal history record information; conditions under which inspection, copying, and use of restricted criminal history record information available.
+
+<sub>[us-ga/statutes/15/15-1-20](#15-1-20)</sub>
+
+(a) As used in this Code section, the term:
+
+(1) “Accountability court” means a superior or state court that has a drug court division, mental health court division, or veterans court division or a juvenile court that has a family treatment court division.
+
+(2) “Criminal history record information” shall have the same meaning as set forth in Code Section 35-3-30.
+
+(3) “Criminal justice agencies” shall have the same meaning as set forth in Code Section 35-3-30.
+
+(4) “Restrict,” “restricted,” or “restriction” means that criminal history record information shall not be disclosed or otherwise made available to any private persons or businesses pursuant to Code Section 35-3-34 or to governmental agencies or licensing and regulating agencies pursuant to Code Section 35-3-35.
+
+(b) When a case is assigned to an accountability court and the defendant is required to complete a drug court division program, mental health court division program, veterans court division program, or family treatment court division program, as applicable, prior to the entry of the judgment, in contemplation that the defendant’s case will be dismissed or nolle prossed, the court may, in its discretion, restrict the dissemination of the defendant’s criminal history record information by the Georgia Crime Information Center for the prosecution of the case assigned to such court. The court shall specify the date such restriction shall take effect. The court may revoke such order at any time.
+
+(c)
+
+(1) Criminal history record information restricted pursuant to this Code section shall always be available for inspection, copying, and use:
+
+(A) To criminal justice agencies for law enforcement or criminal investigative purposes or for purposes of criminal justice agency employment;
+
+(B) To judicial officials;
+
+(C) By the Judicial Qualifications Commission;
+
+(D) By a prosecuting attorney or public defender who submits a sworn affidavit to the clerk of court that attests that such information is relevant to a criminal proceeding;
+
+(E) Pursuant to a court order; and
+
+(F) By an individual who is the subject of restricted criminal history record information upon court order.
+
+(2) The confidentiality of such information shall be maintained insofar as practical.
+
+*History:* Code 1981, § 15-1-20 , enacted by Ga. L. 2016, p. 443, § 1-3/SB 367.
+
+<!-- section us-ga/statutes/15/15-1-21 -->
+<a name="15-1-21"></a>
+
+## O.C.G.A. § 15-1-21. Judicial Qualifications Commission created; powers, composition, and appointment; term and removal of member; procedures; confidentiality.
+
+<sub>[us-ga/statutes/15/15-1-21](#15-1-21)</sub>
+
+(a) Pursuant to Article VI, Section VII, Paragraph VI of the Constitution, there is hereby created the Judicial Qualifications Commission, which shall have the power to discipline, remove, and cause involuntary retirement of judges in accordance with such Paragraph. As used in this Code section, the term “commission” means the Judicial Qualifications Commission.
+
+(b) The commission shall consist of ten members who shall be subject to confirmation by the Senate.
+
+(c) From January 1, 2017, until June 30, 2017, the members of the commission shall be as follows:
+
+(1) Two judges of any court of record, appointed by the Supreme Court;
+
+(2) One member of the State Bar of Georgia who shall have been an active status member of the State Bar of Georgia for at least ten years and shall be a registered voter of this state, appointed by the President of the Senate from a list of at least ten nominees from the board of governors of the State Bar of Georgia; provided, however, that if a nominee is not selected from such list, the board of governors shall submit another slate of ten nominees;
+
+(3) One member of the State Bar of Georgia who shall have been an active status member of the State Bar of Georgia for at least ten years and shall be a registered voter of this state, appointed by the Speaker of the House of Representatives from a list of at least ten nominees from the board of governors of the State Bar of Georgia; provided, however, that if a nominee is not selected from such list, the board of governors shall submit another slate of ten nominees;
+
+(4) One citizen member, who shall be a registered voter of this state but shall not be a member of the State Bar of Georgia, appointed by the Speaker of the House of Representatives;
+
+(5) One citizen member, who shall be a registered voter of this state but shall not be a member of the State Bar of Georgia, appointed by the President of the Senate; and
+
+(6) One member of the State Bar of Georgia, who shall have been an active status member of the State Bar of Georgia for at least ten years and shall be a registered voter of this state, appointed by the Governor to serve as chairperson of the commission.
+
+(d) Effective July 1, 2017, the commission shall be reconstituted. The members serving on the commission immediately prior to July 1, 2017, shall cease to serve on that date, but such prior members shall be eligible for reappointment to succeed themselves or to fill another position on the commission as further set forth in subsection (f) of this Code section. The powers, functions, and duties of the former commission with regard to the investigation, discipline, removal, and involuntary retirement of judges are transferred to the commission created effective July 1, 2017; provided, however, that the formal advisory opinions, pending and former complaints and disciplinary actions, records, orders, contracts, agreements with judges, and rules of the former commission shall be retained by the commission created effective July 1, 2017. Appropriations to the former commission for functions transferred to the commission created effective July 1, 2017, shall be transferred to the commission created effective July 1, 2017, as provided for in Code Section 45-12-90. Personnel previously employed by the former commission and the equipment and facilities of the former commission for functions transferred to the commission created effective July 1, 2017, shall likewise be transferred to the commission created effective July 1, 2017.
+
+(e)
+
+(1) Effective July 1, 2017, the commission shall be divided into a seven-member investigative panel and a three-member hearing panel.
+
+(2) The investigative panel shall be responsible for:
+
+(A) The investigative, prosecutorial, and administrative functions of the commission;
+
+(B) Promulgating rules of the commission as set forth in subsection (j) of this Code section;
+
+(C) The selection of an individual to serve as the director of the commission who shall be an active status member of the State Bar of Georgia and who shall not engage in the practice of law, other than to represent the commission, or serve in a judicial capacity; and
+
+(D) Authorization of employment of such additional staff as the commission deems necessary to carry out the powers assigned to the commission.
+
+(3) The hearing panel shall be responsible for:
+
+(A) Adjudicating formal charges filed by the investigative panel;
+
+(B) Making recommendations to the Supreme Court as to disciplinary and incapacity orders; and
+
+(C) Issuing formal advisory opinions on its own initiative or on the recommendation of the investigative panel, subject to review by the Supreme Court, regarding the Georgia Code of Judicial Conduct.
+
+(f)
+
+(1) As used in this subsection, the term:
+
+(2) The State Bar of Georgia may recommend to the respective appointing authorities a list of the names of individuals for consideration to serve as attorney commission members.
+
+(3)
+
+(A) The seven members of the commission’s investigative panel shall be appointed as follows:
+
+(i) One attorney member shall be appointed by the Governor and shall serve a term of four years; provided, however, that the initial appointment shall be for two years, and thereafter, successors to such member shall serve terms of four years;
+
+(ii) Two judge members shall be appointed by the Supreme Court and each shall serve terms of four years; provided, however, that the initial appointments shall be for two and four years, respectively, as designated by the Supreme Court for each appointment, and thereafter, successors to such members shall serve terms of four years;
+
+(iii) Two members, consisting of one attorney and one citizen, shall be appointed by the President of the Senate and each shall serve terms of four years; provided, however, that the initial appointment of the attorney member shall be for four years and the initial appointment of the citizen member shall be for one year, and thereafter, successors to such members shall serve terms of four years; and
+
+(iv) Two members, consisting of one attorney and one citizen, shall be appointed by the Speaker of the House of Representatives and each shall serve terms of four years; provided, however, that the initial appointment of the attorney member shall be for three years and the initial appointment of the citizen member shall be for two years, and thereafter, successors to such members shall serve terms of four years.
+
+(B) The investigative panel members shall annually elect a chairperson and vice chairperson for such panel.
+
+(4)
+
+(A) The three members of the commission’s hearing panel shall be appointed as follows:
+
+(i) One citizen member shall be appointed by the Governor for a term of four years and his or her successors shall serve terms of four years; and
+
+(ii) One judge member and one attorney member shall be appointed by the Supreme Court and each shall serve terms of four years; provided, however, that the initial appointment of the judge member shall be for three years and the initial appointment of the attorney member shall be for one year, and thereafter, successors to such members shall serve terms of four years.
+
+(B) The judge member shall serve as the presiding officer of such panel.
+
+(5) All members’ initial terms shall begin on July 1, 2017, and their successors’ terms shall begin on July 1 following their appointment.
+
+(6) A commission member shall be eligible to serve so long as he or she retains his or her status as an attorney, citizen, or judge, but a vacancy shall be created by operation of law when he or she no longer has the designation for which he or she was appointed. Any vacancy for a member shall be filled by the appointing authority, and such appointee shall serve the balance of the vacating member’s unexpired term; provided, however, that if the appointing authority fails to fill a vacancy within 60 days of being notified of such vacancy by the commission, the Governor shall appoint a replacement member from the same category of member. Any member of the commission may serve two full terms. Any member appointed pursuant to subsection (c) of this Code section, for an initial term as provided by this subsection, or to fill a vacancy may serve an additional two full terms.
+
+(g)
+
+(1) The names of the appointees required by this Code section shall be submitted by the appointing authorities to the Senate no later than the third Monday in January. Any member appointed to the commission shall serve until the Senate confirms such appointee, and if an individual’s name is not submitted by such deadline, he or she shall not be eligible for confirmation.
+
+(2) If an appointee is not confirmed by the Senate, the appointing authority shall promptly submit another appointee’s name, notwithstanding the deadline expressed in paragraph (1) of this subsection.
+
+(3) If the Senate is not in session at the time an appointee’s term begins or a vacancy is created, an appointee for such term or to fill such vacancy shall be effective until his or her name can be submitted to the Senate and his or her appointment can be confirmed at the next regular session.
+
+(h) Members and staff of the hearing panel shall not engage in any ex parte communications regarding a disciplinary or incapacity matter of a judge, including with members and staff of the investigative panel.
+
+(i)
+
+(1) Each member of the commission shall be entitled to vote on any matter coming before his or her respective panel unless otherwise provided by rules adopted by the commission concerning recusal. The chairperson of the investigative panel and the presiding officer of the hearing panel shall retain a vote on all matters except those in which such chairperson or presiding officer has been recused. No commission member present at a panel meeting shall abstain from voting unless he or she is recused. The rules of the commission shall establish grounds for recusal and the process for allowing a temporary replacement of a commission member in such circumstance.
+
+(2)
+
+(A) As used in this paragraph, the term “for cause” shall include indictment for or conviction of a felony or any offense involving moral turpitude; misconduct, malpractice, malfeasance, misfeasance, nonfeasance, or incapacity; failure to attend three or more panel meetings or hearings in a one-year period without good and sufficient reason; or abstaining from voting, unless recused.
+
+(B) Removal of a panel member for cause shall be by a unanimous vote of all of the appointing authorities for the members of that particular panel.
+
+(3) A quorum of the investigative panel shall require at least four members to be present and shall consist of at least one judge, one attorney, and one citizen. A quorum of the hearing panel shall require all members to be present. A decision by a panel shall be by majority vote of the members present except for minor procedural or administrative matters assigned to the director, chairperson, or presiding officer, as applicable, for a decision as provided by the rules of the commission.
+
+(4)
+
+(A) Members of the commission shall serve without compensation but shall receive the same daily expense allowance as members of the General Assembly receive, as set forth in Code Section 28-1-8, for each day such member is in physical attendance at a panel meeting or hearing, plus either reimbursement for actual transportation costs while traveling by public transportation or the same mileage allowance for use of a personal motor vehicle in connection with such attendance as members of the General Assembly receive.
+
+(B) Notwithstanding subparagraph (A) of this paragraph, no member shall receive such expense allowance or travel reimbursement if he or she is entitled to receive an expense allowance, travel reimbursement, or salary for performance of duties as a state employee.
+
+(C) Expense allowances and travel reimbursement shall be paid from moneys appropriated or otherwise available to the commission.
+
+(j) The investigative panel shall promulgate rules for the commission’s governance which comport with due process and are not otherwise provided by the Georgia Constitution or this Code section; provided, however, that such rules shall be effective only upon review and adoption by the Supreme Court. Such rules shall allow for a full investigation of a judge only upon the approval of the investigative panel, not upon the request of an individual panel member or the director. When a commission member receives information relating to the conduct of a judge, such member shall provide such information to the commission’s director for appropriate action.
+
+(k)
+
+(1) All information regarding a disciplinary or incapacity matter of a judge shall be kept confidential by the investigative panel and commission staff before formal charges are filed; provided, however, that if prior to filing formal charges such judge and investigative panel agree to a satisfactory disposition of a disciplinary matter other than by a private admonition or deferred discipline agreement, a report of such disposition shall be publicly filed in the Supreme Court.
+
+(2) After the filing and service of formal charges:
+
+(A) With respect to an incapacity matter of a judge, all pleadings, information, hearings, and proceedings shall remain confidential; and
+
+(B) With respect to a disciplinary matter of a judge, all pleadings and information shall be subject to disclosure to the public and all hearings and proceedings shall be open and available to the public except to the extent that such pleadings and information or hearings and proceedings could be properly sealed or closed by a court as provided by law.
+
+(3) With respect to administrative and other matters, all records and information shall be subject to disclosure to the public and all meetings, or portions thereof, shall be open and available to the public except to the extent such records, information, and meetings would:
+
+(A) Disclose disciplinary matters of a judge protected in paragraph (1) of this subsection;
+
+(B) Disclose incapacity matters of a judge protected in paragraph (1) or subparagraph (A) of paragraph (2) of this subsection;
+
+(C) Be considered a matter subject to executive session, if the commission were considered to be an agency under Chapter 14 of Title 50; or
+
+(D) Not be required under Code Section 50-18-72, if the commission were considered to be an agency.
+
+(4) The work product of the commission and its staff and the deliberations of the commission shall remain confidential.
+
+(l) Notwithstanding subsection (k) of this Code section, information regarding a disciplinary or incapacity matter of a judge may be disclosed or the confidentiality of such information may be removed, when:
+
+(1) The privilege of confidentiality has been waived by the individual who was the subject of the commission’s investigation; or
+
+(2) The commission’s rules provide for disclosure:
+
+(A) In the interest of justice and to protect the public;
+
+(B) When an emergency situation exists; or
+
+(C) When a judge is under consideration for another state or federal position.
+
+(m) Information submitted to the commission or its staff, and testimony given in any proceeding before the commission or one of its panels, shall be absolutely privileged, and no civil action predicated upon such information or testimony shall be instituted against any complainant, witness, or his or her counsel.
+
+(n) A respondent who is recommended for public reprimand, censure, limitation on the performance of judicial duties, suspension, retirement, or removal shall be entitled to a copy of the proposed record to be filed with the Supreme Court, and if the respondent has objections to it, to have the record settled by the hearing panel’s presiding officer. The hearing panel’s recommendation as to an order in a disciplinary or incapacity matter shall be reviewed by the Supreme Court in accordance with its rules and the rules of the commission.
+
+(o) When a judge knows that he or she is under investigation by the commission and a commission member is representing a party before such judge, the judge shall be disqualified from presiding over such matter.
+
+(A) “Attorney” means a lawyer who has been an active status member of the State Bar of Georgia for at least ten years and is a registered voter in this state.
+
+(B) “Citizen” means an individual who is neither an attorney nor a judge and who is a registered voter in this state.
+
+(C) “Judge” means an elected or appointed public official who presides over a court of record.
+
+*History:* Code 1981, § 15-1-21 , enacted by Ga. L. 2016, p. 806, § 1/HB 808; Ga. L. 2017, p. 157, § 2-2/HB 126.
+
+<!-- section us-ga/statutes/15/15-1-22 -->
+<a name="15-1-22"></a>
+
+## O.C.G.A. § 15-1-22. Exclusive agreement for electronic filing service prohibited.
+
+<sub>[us-ga/statutes/15/15-1-22](#15-1-22)</sub>
+
+On and after January 1, 2019, no court or clerk of court shall enter into any exclusive agreement or contract that prohibits more than one electronic filing service provider to serve a court or clerk of court; provided, however, that such prohibition shall not require a court or clerk of court to enter into more than one agreement or contract with an electronic service provider.
+
+*History:* Code 1981, § 15-1-22 , enacted by Ga. L. 2018, p. 550, § 1A-2/SB 407.
+
+<!-- section us-ga/statutes/15/15-1-23 -->
+<a name="15-1-23"></a>
+
+## O.C.G.A. § 15-1-23. Grant program for accountability courts serving mental health and substance use disorder population; technical assistance.
+
+<sub>[us-ga/statutes/15/15-1-23](#15-1-23)</sub>
+
+(a) As used in this Code section, the term “accountability court” has the same meaning as in Code Section 15-1-18.
+
+(b) Subject to appropriations, the Criminal Justice Coordinating Council shall establish a grant program for the provision of funds to accountability courts that serve the mental health and co-occurring substance use disorder population to facilitate the implementation of trauma-informed treatment.
+
+(c) The Criminal Justice Coordinating Council shall designate an employee to provide technical assistance to accountability courts. Such technical assistance shall include, but not be limited to, assistance interpreting data analysis reports to better identify and serve the mental health population.
+
+*History:* Code 1981, § 15-1-23 , enacted by Ga. L. 2022, p. 26, § 4-1/HB 1013.

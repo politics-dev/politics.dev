@@ -1,0 +1,355 @@
+---
+code: us-ga/statutes/31
+place: us-ga
+title: "Title 31. Health"
+chapter: "Chapter 32. Advance Directives for Health Care"
+sections: 14
+words: 8585
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 32. Advance Directives for Health Care
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 31. Health](README.md) › **Chapter 32. Advance Directives for Health Care**
+
+14 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 31-32-1. Short title.](#31-32-1)
+- [O.C.G.A. § 31-32-2. Definitions.](#31-32-2)
+- [O.C.G.A. § 31-32-3. Savings clause for existing living wills and durable powers of attorney for health care.](#31-32-3)
+- [O.C.G.A. § 31-32-4. Form.](#31-32-4)
+- [O.C.G.A. § 31-32-5. Execution; use of form or other forms; witnesses; copies; amendment.](#31-32-5)
+- [O.C.G.A. § 31-32-6. Revocation; declarant’s marriage or appointment of a guardian.](#31-32-6)
+- [O.C.G.A. § 31-32-7. Duties and responsibilities of health care agents.](#31-32-7)
+- [O.C.G.A. § 31-32-8. Duties and responsibilities of health care providers.](#31-32-8)
+- [O.C.G.A. § 31-32-9. Conditions precedent to carrying out health care treatment preferences; physician’s failure to comply with treatment preferences.](#31-32-9)
+- [O.C.G.A. § 31-32-10. Immunity from liability or disciplinary action.](#31-32-10)
+- [O.C.G.A. § 31-32-11. Advance directive for health care’s relationship to criminal and insurance laws.](#31-32-11)
+- [O.C.G.A. § 31-32-12. Restriction on requiring and preparing advance directives for health care.](#31-32-12)
+- [O.C.G.A. § 31-32-13. Penalties and legal sanctions for violations.](#31-32-13)
+- [O.C.G.A. § 31-32-14. Effect of chapter on other legal rights and duties.](#31-32-14)
+
+<!-- section us-ga/statutes/31/31-32-1 -->
+<a name="31-32-1"></a>
+
+## O.C.G.A. § 31-32-1. Short title.
+
+<sub>[us-ga/statutes/31/31-32-1](#31-32-1)</sub>
+
+This chapter shall be known and may be cited as the “Georgia Advance Directive for Health Care Act.”
+
+*History:* Code 1981, § 31-32-1 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-2 -->
+<a name="31-32-2"></a>
+
+## O.C.G.A. § 31-32-2. Definitions.
+
+<sub>[us-ga/statutes/31/31-32-2](#31-32-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Advance directive for health care” means a written document voluntarily executed by a declarant in accordance with the requirements of Code Section 31-32-5.
+
+(2) “Attending physician” means the physician who has primary responsibility at the time of reference for the treatment and care of the declarant.
+
+(3) “Declarant” means a person who has executed an advance directive for health care authorized by this chapter.
+
+(4) “Durable power of attorney for health care” means a written document voluntarily executed by an individual creating a health care agency in accordance with Chapter 36 of this title, as such chapter existed on and before June 30, 2007.
+
+(5) “Health care” means any care, treatment, service, or procedure to maintain, diagnose, treat, or provide for a declarant’s physical or mental health or personal care.
+
+(6) “Health care agent” means a person appointed by a declarant to act for and on behalf of the declarant to make decisions related to consent, refusal, or withdrawal of any type of health care and decisions related to autopsy, anatomical gifts, and final disposition of a declarant’s body when a declarant is unable or chooses not to make health care decisions for himself or herself. The term “health care agent” shall include any back-up or successor agent appointed by the declarant.
+
+(7) “Health care facility” means a hospital, skilled nursing facility, hospice, institution, home, residential or nursing facility, treatment facility, and any other facility or service which has a valid permit or provisional permit issued under Chapter 7 of this title or which is licensed, accredited, or approved under the laws of any state, and includes hospitals operated by the United States government or by any state or subdivision thereof.
+
+(8) “Health care provider” means the attending physician and any other person administering health care to the declarant at the time of reference who is licensed, certified, or otherwise authorized or permitted by law to administer health care in the ordinary course of business or the practice of a profession, including any person employed by or acting for any such authorized person.
+
+(9) “Life-sustaining procedures” means medications, machines, or other medical procedures or interventions which, when applied to a declarant in a terminal condition or in a state of permanent unconsciousness, could in reasonable medical judgment keep the declarant alive but cannot cure the declarant and where, in the judgment of the attending physician and a second physician, death will occur without such procedures or interventions. The term “life-sustaining procedures” shall not include the provision of nourishment or hydration but a declarant may direct the withholding or withdrawal of the provision of nourishment or hydration in an advance directive for health care. The term “life-sustaining procedures” shall not include the administration of medication to alleviate pain or the performance of any medical procedure deemed necessary to alleviate pain.
+
+(10) “Living will” means a written document voluntarily executed by an individual directing the withholding or withdrawal of life-sustaining procedures when an individual is in a terminal condition, coma, or persistent vegetative state in accordance with this chapter, as such chapter existed on and before June 30, 2007.
+
+(10.1) “Mental health care” shall have the same meaning as in Code Section 37-11-3.
+
+(10.2) “Mental health care agent” means an agent appointed under a psychiatric advance directive in accordance with Chapter 11 of Title 37.
+
+(11) “Physician” means a person lawfully licensed in this state to practice medicine and surgery pursuant to Article 2 of Chapter 34 of Title 43; and if the declarant is receiving health care in another state, a person lawfully licensed in such state.
+
+(12) “Provision of nourishment or hydration” means the provision of nutrition or fluids by tube or other medical means.
+
+(12.1) “Psychiatric advance directive” means a written document voluntarily executed by an individual in accordance with the requirements of Code Section 37-11-9.
+
+(13) “State of permanent unconsciousness” means an incurable or irreversible condition in which the declarant is not aware of himself or herself or his or her environment and in which the declarant is showing no behavioral response to his or her environment.
+
+(14) “Terminal condition” means an incurable or irreversible condition which would result in the declarant’s death in a relatively short period of time.
+
+*History:* Code 1981, § 31-32-2 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2022, p. 611, § 2-11/HB 752.
+
+<!-- section us-ga/statutes/31/31-32-3 -->
+<a name="31-32-3"></a>
+
+## O.C.G.A. § 31-32-3. Savings clause for existing living wills and durable powers of attorney for health care.
+
+<sub>[us-ga/statutes/31/31-32-3](#31-32-3)</sub>
+
+The provisions of this chapter shall not apply to, affect, or invalidate a living will or durable power of attorney for health care executed prior to July 1, 2007, to which the provisions of former Chapter 32 or Chapter 36 of this title shall continue to apply, nor shall it affect any claim, right, or remedy that accrued prior to July 1, 2007.
+
+*History:* Code 1981, § 31-32-3 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-4 -->
+<a name="31-32-4"></a>
+
+## O.C.G.A. § 31-32-4. Form.
+
+<sub>[us-ga/statutes/31/31-32-4](#31-32-4)</sub>
+
+“GEORGIA ADVANCE DIRECTIVE FOR HEALTH CARE By: Date of Birth: (Print Name) (Month/Day/ Year) This advance directive for health care has four parts: PART ONE HEALTH CARE AGENT. This part allows you to choose someone to make health care decisions for you when you cannot (or do not want to) make health care decisions for yourself. The person you choose is called a health care agent. You may also have your health care agent make decisions for you after your death with respect to an autopsy, organ donation, body donation, and final disposition of your body. You should talk to your health care agent about this important role. PART TWO TREATMENT PREFERENCES. This part allows you to state your treatment preferences if you have a terminal condition or if you are in a state of permanent unconsciousness. PART TWO will become effective only if you are unable to communicate your treatment preferences. Reasonable and appropriate efforts will be made to communicate with you about your treatment preferences before PART TWO becomes effective. You should talk to your family and others close to you about your treatment preferences. PART THREE GUARDIANSHIP. This part allows you to nominate a person to be your guardian should one ever be needed. PART FOUR EFFECTIVENESS AND SIGNATURES. This part requires your signature and the signatures of two witnesses. You must complete PART FOUR if you have filled out any other part of this form. You may fill out any or all of the first three parts listed above. You must fill out PART FOUR of this form in order for this form to be effective. You should give a copy of this completed form to people who might need it, such as your health care agent, your family, and your physician. Keep a copy of this completed form at home in a place where it can easily be found if it is needed. Review this completed form periodically to make sure it still reflects your preferences. If your preferences change, complete a new advance directive for health care. Using this form of advance directive for health care is completely optional. Other forms of advance directives for health care may be used in Georgia. You may revoke this completed form at any time. This completed form will replace any advance directive for health care, durable power of attorney for health care, health care proxy, or living will that you have completed before completing this form. PART ONE: HEALTH CARE AGENT [PART ONE will be effective even if PART TWO is not completed. A physician or health care provider who is directly involved in your health care may not serve as your health care agent. If you are married, a future divorce or annulment of your marriage will revoke the selection of your current spouse as your health care agent. If you are not married, a future marriage will revoke the selection of your health care agent unless the person you selected as your health care agent is your new spouse.] (1) Health Care Agent I select the following person as my health care agent to make health care decisions for me: Name: Address: Telephone Numbers: (Home, Work, and Mobile) (2) Back-up Health Care Agent [This section is optional. PART ONE will be effective even if this section is left blank.] If my health care agent cannot be contacted in a reasonable time period and cannot be located with reasonable efforts or for any reason my health care agent is unavailable or unable or unwilling to act as my health care agent, then I select the following, each to act successively in the order named, as my back-up health care agent(s): Name: Address: Telephone Numbers: (Home, Work, and Mobile) Name: Address: Telephone Numbers: (Home, Work, and Mobile) (3) General Powers of Health Care Agent My health care agent will make health care decisions for me when I am unable to communicate my health care decisions or I choose to have my health care agent communicate my health care decisions. My health care agent will have the same authority to make any health care decision that I could make. My health care agent’s authority includes, for example, the power to: • Admit me to or discharge me from any hospital, skilled nursing facility, hospice, or other health care facility or service; • Request, consent to, withhold, or withdraw any type of health care; and • Contract for any health care facility or service for me, and to obligate me to pay for these services (and my health care agent will not be financially liable for any services or care contracted for me or on my behalf). My health care agent will be my personal representative for all purposes of federal or state law related to privacy of medical records (including the Health Insurance Portability and Accountability Act of 1996) and will have the same access to my medical records that I have and can disclose the contents of my medical records to others for my ongoing health care. My health care agent may accompany me in an ambulance or air ambulance if in the opinion of the ambulance personnel protocol permits a passenger, and my health care agent may visit or consult with me in person while I am in a hospital, skilled nursing facility, hospice, or other health care facility or service if its protocol permits visitation. My health care agent may present a copy of this advance directive for health care in lieu of the original and the copy will have the same meaning and effect as the original. I understand that under Georgia law: • My health care agent may refuse to act as my health care agent; • A court can take away the powers of my health care agent if it finds that my health care agent is not acting properly; • My health care agent does not have the power to make health care decisions for me regarding sterilization, involuntary hospitalization, or involuntary treatment for mental or emotional illness, developmental disability, or addictive disease; and • My health care agent does not have the power to make health care decisions that are otherwise covered under a psychiatric advance directive that I have executed pursuant to Chapter 11 of Title 37 of the Official Code of Georgia Annotated, including decisions related to treatment or hospitalization for mental or emotional illness, developmental disability, or addictive disease. (4) Guidance for Health Care Agent When making health care decisions for me, my health care agent should think about what action would be consistent with past conversations we have had, my treatment preferences as expressed in PART TWO (if I have filled out PART TWO), my religious and other beliefs and values, and how I have handled medical and other important issues in the past. If what I would decide is still unclear, then my health care agent should make decisions for me that my health care agent believes are in my best interest, considering the benefits, burdens, and risks of my current circumstances and treatment options. (5) Powers of Health Care Agent After Death (A) Autopsy My health care agent will have the power to authorize an autopsy of my body unless I have limited my health care agent’s power by initialing below. (Initials) My health care agent will not have the power to authorize an autopsy of my body (unless an autopsy is required by law). (B) Organ Donation and Donation of Body My health care agent will have the power to make a disposition of any part or all of my body for medical purposes pursuant to the Georgia Revised Uniform Anatomical Gift Act, unless I have limited my health care agent’s power by initialing below. [Initial each statement that you want to apply.] (Initials) My health care agent will not have the power to make a disposition of my body for use in a medical study program. (Initials) My health care agent will not have the power to donate any of my organs. (C) Final Disposition of Body My health care agent will have the power to make decisions about the final disposition of my body unless I have initialed below. (Initials) I want the following person to make decisions about the final disposition of my body: Name: Address: Telephone Numbers: (Home, Work, and Mobile) I wish for my body to be: (Initials) Buried OR (Initials) Cremated PART TWO: TREATMENT PREFERENCES [PART TWO will be effective only if you are unable to communicate your treatment preferences after reasonable and appropriate efforts have been made to communicate with you about your treatment preferences. PART TWO will be effective even if PART ONE is not completed. If you have not selected a health care agent in PART ONE, or if your health care agent is not available, then PART TWO will provide your physician and other health care providers with your treatment preferences. If you have selected a health care agent in PART ONE, then your health care agent will have the authority to make all health care decisions for you regarding matters covered by PART TWO. Your health care agent will be guided by your treatment preferences and other factors described in Section (4) of PART ONE.] (6) Conditions PART TWO will be effective if I am in any of the following conditions: [Initial each condition in which you want PART TWO to be effective.] (Initials) A terminal condition, which means I have an incurable or irreversible condition that will result in my death in a relatively short period of time. (Initials) A state of permanent unconsciousness, which means I am in an incurable or irreversible condition in which I am not aware of myself or my environment and I show no behavioral response to my environment. My condition will be determined in writing after personal examination by my attending physician and a second physician in accordance with currently accepted medical standards. (7) Treatment Preferences [State your treatment preference by initialing (A), (B), or (C). If you choose (C), state your additional treatment preferences by initialing one or more of the statements following (C). You may provide additional instructions about your treatment preferences in the next section. You will be provided with comfort care, including pain relief, but you may also want to state your specific preferences regarding pain relief in the next section.] If I am in any condition that I initialed in Section (6) above and I can no longer communicate my treatment preferences after reasonable and appropriate efforts have been made to communicate with me about my treatment preferences, then: (A) (Initials) Try to extend my life for as long as possible, using all medications, machines, or other medical procedures that in reasonable medical judgment could keep me alive. If I am unable to take nutrition or fluids by mouth, then I want to receive nutrition or fluids by tube or other medical means. OR (B) (Initials) Allow my natural death to occur. I do not want any medications, machines, or other medical procedures that in reasonable medical judgment could keep me alive but cannot cure me. I do not want to receive nutrition or fluids by tube or other medical means except as needed to provide pain medication. OR (C) (Initials) I do not want any medications, machines, or other medical procedures that in reasonable medical judgment could keep me alive but cannot cure me, except as follows: [Initial each statement that you want to apply to option (C).] (Initials) If I am unable to take nutrition by mouth, I want to receive nutrition by tube or other medical means. (Initials) If I am unable to take fluids by mouth, I want to receive fluids by tube or other medical means. (Initials) If I need assistance to breathe, I want to have a ventilator used. (Initials) If my heart or pulse has stopped, I want to have cardiopulmonary resuscitation (CPR) used. (8) Additional Statements [This section is optional. PART TWO will be effective even if this section is left blank. This section allows you to state additional treatment preferences, to provide additional guidance to your health care agent (if you have selected a health care agent in PART ONE), or to provide information about your personal and religious values about your medical treatment. For example, you may want to state your treatment preferences regarding medications to fight infection, surgery, amputation, blood transfusion, or kidney dialysis. Understanding that you cannot foresee everything that could happen to you after you can no longer communicate your treatment preferences, you may want to provide guidance to your health care agent (if you have selected a health care agent in PART ONE) about following your treatment preferences. You may want to state your specific preferences regarding pain relief.] (9) In Case of Pregnancy [PART TWO will be effective even if this section is left blank.] I understand that under Georgia law, PART TWO generally will have no force and effect if I am pregnant unless the fetus is not viable and I indicate by initialing below that I want PART TWO to be carried out. (Initials) I want PART TWO to be carried out if my fetus is not viable. PART THREE: GUARDIANSHIP (10) Guardianship [PART THREE is optional. This advance directive for health care will be effective even if PART THREE is left blank. If you wish to nominate a person to be your guardian in the event a court decides that a guardian should be appointed, complete PART THREE. A court will appoint a guardian for you if the court finds that you are not able to make significant responsible decisions for yourself regarding your personal support, safety, or welfare. A court will appoint the person nominated by you if the court finds that the appointment will serve your best interest and welfare. If you have selected a health care agent in PART ONE, you may (but are not required to) nominate the same person to be your guardian. If your health care agent and guardian are not the same person, your health care agent will have priority over your guardian in making your health care decisions, unless a court determines otherwise.] [State your preference by initialing (A) or (B). Choose (A) only if you have also completed PART ONE.] (A) (Initials) I nominate the person serving as my health care agent under PART ONE to serve as my guardian. OR (B) (Initials) I nominate the following person to serve as my guardian: Name: Address: Telephone Numbers: (Home, Work, and Mobile) PART FOUR: EFFECTIVENESS AND SIGNATURES This advance directive for health care will become effective only if I am unable or choose not to make or communicate my own health care decisions. This form revokes any advance directive for health care, durable power of attorney for health care, health care proxy, or living will that I have completed before this date. Unless I have initialed below and have provided alternative future dates or events, this advance directive for health care will become effective at the time I sign it and will remain effective until my death (and after my death to the extent authorized in Section (5) of PART ONE). (Initials) This advance directive for health care will become effective on or upon and will terminate on or upon. [You must sign and date or acknowledge signing and dating this form in the presence of two witnesses. Both witnesses must be of sound mind and must be at least 18 years of age, but the witnesses do not have to be together or present with you when you sign this form. A witness: • Cannot be a person who was selected to be your health care agent or back-up health care agent in PART ONE; • Cannot be a person who will knowingly inherit anything from you or otherwise knowingly gain a financial benefit from your death; or • Cannot be a person who is directly involved in your health care. Only one of the witnesses may be an employee, agent, or medical staff member of the hospital, skilled nursing facility, hospice, or other health care facility in which you are receiving health care (but this witness cannot be directly involved in your health care).] By signing below, I state that I am emotionally and mentally capable of making this advance directive for health care and that I understand its purpose and effect. (Signature of Declarant) (Date) The declarant signed this form in my presence or acknowledged signing this form to me. Based upon my personal observation, the declarant appeared to be emotionally and mentally capable of making this advance directive for health care and signed this form willingly and voluntarily. (Signature of First Witness) (Date) Print Name: Address: (Signature of Second Witness) (Date) Print Name: Address: ” [This form does not need to be notarized.]
+
+Click to view
+
+*History:* Code 1981, § 31-32-4 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2008, p. 503, § 4/SB 405; Ga. L. 2009, p. 453, § 3-6/HB 228; Ga. L. 2022, p. HB 752, § 2-12/HB 752.
+
+<!-- section us-ga/statutes/31/31-32-5 -->
+<a name="31-32-5"></a>
+
+## O.C.G.A. § 31-32-5. Execution; use of form or other forms; witnesses; copies; amendment.
+
+<sub>[us-ga/statutes/31/31-32-5](#31-32-5)</sub>
+
+(a) Any person of sound mind who is emancipated or 18 years of age or older may execute a document which:
+
+(1) Appoints a health care agent;
+
+(2) Directs the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration when the declarant is in a terminal condition or state of permanent unconsciousness; or
+
+(3) Covers matters contained in both paragraphs (1) and (2) of this subsection.
+
+Such document shall be in writing, signed by the declarant or by some other person in the declarant’s presence and at the declarant’s express direction, and witnessed in accordance with the provisions of subsection (c) of this Code section.
+
+(b) When a document substantially complying with Code Section 31-32-4 is executed in accordance with this Code section, it shall be treated as an advance directive for health care which complies with this Code section. No provision of this chapter shall be construed to bar a declarant from using any other form of advance directive for health care which complies with this Code section. A document covering any matter contained in paragraph (1), (2), or (3) of subsection (a) of this Code section which was executed in another state and is valid under the laws of the state where executed shall be treated as an advance directive for health care which complies with this Code section.
+
+(c)
+
+(1) An advance directive for health care shall be attested and subscribed in the presence of the declarant by two witnesses who are of sound mind and at least 18 years of age, but such witnesses do not have to be together or present when the declarant signs the advance directive for health care.
+
+(2) Neither witness can be a person who:
+
+(A) Was selected to serve as the declarant’s health care agent;
+
+(B) Will knowingly inherit anything from the declarant or otherwise knowingly gain a financial benefit from the declarant’s death; or
+
+(C) Is directly involved in the declarant’s health care.
+
+(3) Not more than one of the witnesses may be an employee, agent, or medical staff member of the health care facility in which the declarant is receiving health care.
+
+(d) A physician or health care provider who is directly involved in the declarant’s health care may not serve as the declarant’s health care agent.
+
+(e) A copy of an advance directive for health care executed in accordance with this Code section shall be valid and have the same meaning and effect as the original document.
+
+(f) An advance directive for health care may be amended at any time by a written document signed by the declarant or by some other person in the declarant’s presence and at the declarant’s express direction, and witnessed in accordance with the provisions of subsection (c) of this Code section.
+
+*History:* Code 1981, § 31-32-5 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-6 -->
+<a name="31-32-6"></a>
+
+## O.C.G.A. § 31-32-6. Revocation; declarant’s marriage or appointment of a guardian.
+
+<sub>[us-ga/statutes/31/31-32-6](#31-32-6)</sub>
+
+(a) An advance directive for health care may be revoked at any time by the declarant, without regard to the declarant’s mental state or competency, by any of the following methods:
+
+(1) By completing a new advance directive for health care that has provisions which are inconsistent with the provisions of a previously executed advance directive for health care, living will, or durable power of attorney for health care; provided, however, that such revocation shall extend only so far as the inconsistency exists between the documents and any part of a prior document that is not inconsistent with a subsequent document shall remain unrevoked;
+
+(2) By being obliterated, burned, torn, or otherwise destroyed by the declarant or by some person in the declarant’s presence and at the declarant’s direction indicating an intention to revoke;
+
+(3) By a written revocation clearly expressing the intent of the declarant to revoke the advance directive for health care signed and dated by the declarant or by a person acting at the declarant’s direction. If the declarant is receiving health care in a health care facility, revocation of an advance directive for health care will become effective only upon communication to the attending physician by the declarant or by a person acting at the declarant’s direction. The attending physician shall record in the declarant’s medical record the time and date when the attending physician received notification of the written revocation; or
+
+(4) By an oral or any other clear expression of the intent to revoke the advance directive for health care in the presence of a witness 18 years of age or older who, within 30 days of the expression of such intent, signs and dates a writing confirming that such expression of intent was made. If the declarant is receiving health care in a health care facility, revocation of an advance directive for health care will become effective only upon communication to the attending physician by the declarant or by a person acting at the declarant’s direction. The attending physician shall record in the declarant’s medical record the time, date, and place of the revocation and the time, date, and place, if different, when the attending physician received notification of the revocation. Any person, other than the health care agent, to whom an oral or other nonwritten revocation of an advance directive for health care is communicated or delivered shall make all reasonable efforts to inform the health care agent of that fact as promptly as possible.
+
+(b) Unless an advance directive for health care expressly provides otherwise, if after executing an advance directive for health care, the declarant marries, such marriage shall revoke the designation of a person other than the declarant’s spouse as the declarant’s health care agent, and if, after executing an advance directive for health care, the declarant’s marriage is dissolved or annulled, such dissolution or annulment shall revoke the designation of the declarant’s former spouse as the declarant’s health care agent.
+
+(c) An advance directive for health care which survives disability, incapacity, or incompetency shall not be revoked solely by the appointment of a guardian or receiver for the declarant. Absent an order of the probate court or superior court having jurisdiction directing a guardian of the person to exercise the powers of the declarant under an advance directive for health care which survives disability, incapacity, or incompetency, the guardian of the person has no power, duty, or liability with respect to any health care matters covered by the advance directive for health care; provided, however, that no order usurping the authority of a health care agent known to the proposed guardian shall be entered unless notice is sent by first-class mail to the health care agent’s last known address and it is shown by clear and convincing evidence that the health care agent is acting in a manner inconsistent with the power of attorney.
+
+*History:* Code 1981, § 31-32-6 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-7 -->
+<a name="31-32-7"></a>
+
+## O.C.G.A. § 31-32-7. Duties and responsibilities of health care agents.
+
+<sub>[us-ga/statutes/31/31-32-7](#31-32-7)</sub>
+
+(a) A health care agent shall not have the authority to make a particular health care decision different from or contrary to the declarant’s decision, if any, if the declarant is able to understand the general nature of the health care procedure being consented to or refused, as determined by the declarant’s attending physician based on such physician’s good faith judgment.
+
+(b) A health care agent shall be under no duty to exercise granted powers or to assume control of or responsibility for the declarant’s health care; provided, however, that when granted powers are exercised, the health care agent shall use due care to act for the benefit of the declarant in accordance with the terms of the advance directive for health care. A health care agent shall exercise granted powers in such manner as the health care agent deems consistent with the intentions and desires of the declarant. If a declarant’s intentions and desires are unclear, the health care agent shall act in the declarant’s best interest considering the benefits, burdens, and risks of the declarant’s circumstances and treatment options.
+
+(c) A health care agent may act in person or through others reasonably employed by the health care agent for that purpose but may not delegate authority to make health care decisions.
+
+(d) A health care agent may sign and deliver all instruments, negotiate and enter into all agreements, and do all other acts reasonably necessary to implement the exercise of the powers granted to the health care agent. A health care agent shall be authorized to accompany a declarant in an ambulance or air ambulance if in the opinion of the ambulance personnel protocol permits a passenger and to visit or consult in person with a declarant who is admitted to a health care facility if the health care facility’s protocol permits such visitation.
+
+(e) The form of advance directive for health care contained in Code Section 31-32-4 shall, and any different form of advance directive for health care may, include the following powers, subject to any limitations appearing on the face of the form:
+
+(1) The health care agent is authorized to consent to and authorize or refuse, or to withhold or withdraw consent to, any and all types of medical care, treatment, or procedures relating to the physical or mental health of the declarant, including any medication program, surgical procedures, life-sustaining procedures, or provision of nourishment or hydration for the declarant, but not including sterilization or involuntary hospitalization or involuntary treatment covered by Title 37;
+
+(2) The health care agent is authorized to admit the declarant to or discharge the declarant from any health care facility;
+
+(3) The health care agent is authorized to contract for any health care facility or service in the name of and on behalf of the declarant and to bind the declarant to pay for all such services, and the health care agent shall not be personally liable for any services or care contracted for or on behalf of the declarant;
+
+(4) At the declarant’s expense and subject to reasonable rules of the health care provider to prevent disruption of the declarant’s health care, the health care agent shall have the same right the declarant has to examine and copy and consent to disclosure of all the declarant’s medical records that the health care agent deems relevant to the exercise of the agent’s powers, whether the records relate to mental health or any other medical condition and whether they are in the possession of or maintained by any physician, psychiatrist, psychologist, therapist, health care facility, or other health care provider, notwithstanding the provisions of any statute or other rule of law to the contrary; and
+
+(5) Unless otherwise provided, the health care agent is authorized to direct that an autopsy of the declarant’s body be made; to make an anatomical gift of any part or all of the declarant’s body pursuant to Article 6 of Chapter 5 of Title 44, the “Georgia Revised Uniform Anatomical Gift Act”; and to direct the final disposition of the declarant’s body, including funeral arrangements, burial, or cremation.
+
+(f) A court may remove a health care agent if it finds that the health care agent is not acting properly.
+
+(g) With respect to mental health care, the duties and responsibilities of a health care agent under this chapter shall be subordinate to the duties and responsibilities of a mental health care agent under Chapter 11 of Title 37 and subject to the terms of a psychiatric advance directive executed by the declarant before, simultaneously with, or after the advance directive for health care under which the health care agent is acting.
+
+*History:* Code 1981, § 31-32-7 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2008, p. 503, § 4/SB 405; Ga. L. 2022, p. 611, § 2-13/HB 752.
+
+<!-- section us-ga/statutes/31/31-32-8 -->
+<a name="31-32-8"></a>
+
+## O.C.G.A. § 31-32-8. Duties and responsibilities of health care providers.
+
+<sub>[us-ga/statutes/31/31-32-8](#31-32-8)</sub>
+
+Each health care provider and each other person with whom a health care agent interacts under an advance directive for health care shall be subject to the following duties and responsibilities:
+
+(1) It is the responsibility of the health care agent or declarant to notify the health care provider of the existence of the advance directive for health care and any amendment or revocation thereof. A health care provider furnished with a copy of an advance directive for health care shall make such copy a part of the declarant’s medical records and shall enter in the records any change in or termination of the advance directive for health care by the declarant that becomes known to the health care provider. A health care provider shall grant a health care agent adequate access to a declarant when a declarant is admitted to any health care facility. Whenever a health care provider believes a declarant is unable to understand the general nature of the health care procedure which the provider deems necessary, the health care provider shall consult with any available health care agent known to the health care provider who then has power to act for the declarant under an advance directive for health care;
+
+(2) A health care decision made by a health care agent in accordance with the terms of an advance directive for health care shall be complied with by every health care provider to whom the decision is communicated, subject to the health care provider’s right to administer treatment for the declarant’s comfort or alleviation of pain; provided, however, that if the health care provider is unwilling to comply with the health care agent’s decision, the health care provider shall promptly inform the health care agent who shall then be responsible for arranging for the declarant’s transfer to another health care provider. A health care provider who is unwilling to comply with the health care agent’s decision shall provide reasonably necessary consultation and care in connection with the pending transfer;
+
+(3) At the declarant’s expense and subject to reasonable rules of the health care provider to prevent disruption of the declarant’s health care, each health care provider shall give a health care agent authorized to receive such information under an advance directive for health care the same right the declarant has to examine and copy any part or all of the declarant’s medical records that the health care agent deems relevant to the exercise of the health care agent’s powers, whether the records relate to mental health or any other medical condition and whether they are in the possession of or maintained by any physician, psychiatrist, psychologist, therapist, health care facility, or other health care provider, notwithstanding the provisions of any statute or rule of law to the contrary; and
+
+(4) If and to the extent an advance directive for health care empowers the health care agent to direct that an autopsy of the declarant’s body be made; to make an anatomical gift of any part or all of the declarant’s body pursuant to Article 6 of Chapter 5 of Title 44, the “Georgia Revised Uniform Anatomical Gift Act”; or to direct the final disposition of the declarant’s body, including funeral arrangements, burial, or cremation, the decisions of the health care agent on such matters shall be deemed the act of the declarant or of the person who has priority under law to make the necessary decisions, and each person to whom a direction by the health care agent in accordance with the terms of the agency is communicated shall comply with such direction to the extent it is in accord with reasonable medical standards or other relevant standards at the time of reference.
+
+*History:* Code 1981, § 31-32-8 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2008, p. 503, § 4/SB 405.
+
+<!-- section us-ga/statutes/31/31-32-9 -->
+<a name="31-32-9"></a>
+
+## O.C.G.A. § 31-32-9. Conditions precedent to carrying out health care treatment preferences; physician’s failure to comply with treatment preferences.
+
+<sub>[us-ga/statutes/31/31-32-9](#31-32-9)</sub>
+
+(a) Prior to effecting a withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration from a declarant pursuant to a declarant’s directions in an advance directive for health care, the attending physician:
+
+(1) Shall determine that, to the best of that attending physician’s knowledge, the declarant is not pregnant, or if she is, that the fetus is not viable and that the declarant has specifically indicated in the advance directive for health care that the declarant’s directions regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration are to be carried out;
+
+(2) Shall, without delay after the diagnosis of a terminal condition or state of permanent unconsciousness of the declarant, take the necessary steps to provide for the written certification of the declarant’s terminal condition or state of permanent unconsciousness in accordance with the procedure set forth in subsection (b) of this Code section;
+
+(3) Shall make a reasonable effort to determine that the advance directive for health care complies with Code Section 31-32-5; and
+
+(4) Shall make the advance directive for health care and the written certification of the terminal condition or state of permanent unconsciousness a part of the declarant patient’s medical records.
+
+(b) The procedure for establishing a terminal condition or state of permanent unconsciousness is as follows: two physicians, one of whom shall be the attending physician, who, after personally examining the declarant, shall certify in writing, based upon conditions found during the course of their examination and in accordance with currently accepted medical standards, that the declarant is in a terminal condition or state of permanent unconsciousness.
+
+(c) The advance directive for health care shall be presumed, unless revoked, to be the directions of the declarant regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration.
+
+(d) The attending physician who fails or refuses to comply with the declarant’s directions regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration shall advise promptly the health care agent, if one is appointed, and, otherwise, next of kin or legal guardian of the declarant that such physician is unwilling to effectuate such directions. The attending physician shall thereafter at the election of the health care agent, if one is appointed, and, otherwise, next of kin or legal guardian of the declarant:
+
+(1) Make a good faith attempt to effect the transfer of the declarant to another physician who will comply with the declarant’s directions regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration; or
+
+(2) Permit the health care agent, if one is appointed, and, otherwise, next of kin or legal guardian of the declarant to obtain another physician who will comply with the declarant’s directions regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration.
+
+*History:* Code 1981, § 31-32-9 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-10 -->
+<a name="31-32-10"></a>
+
+## O.C.G.A. § 31-32-10. Immunity from liability or disciplinary action.
+
+<sub>[us-ga/statutes/31/31-32-10](#31-32-10)</sub>
+
+(a) Each health care provider, health care facility, and any other person who acts in good faith reliance on any direction or decision by the health care agent shall be protected and released to the same extent as though such person had interacted directly with the declarant as a fully competent person. Without limiting the generality of the foregoing, the following specific provisions shall also govern, protect, and validate the acts of the health care agent and each such health care provider, health care facility, and any other person acting in good faith reliance on such direction or decision:
+
+(1) No such health care provider, health care facility, or person shall be subject to civil or criminal liability or discipline for unprofessional conduct solely for complying with any direction or decision by the health care agent, even if death or injury to the declarant ensues;
+
+(2) No such health care provider, health care facility, or person shall be subject to civil or criminal liability or discipline for unprofessional conduct solely for failure to comply with any direction or decision by the health care agent, as long as such health care provider, health care facility, or person promptly informs the health care agent of such health care provider’s, health care facility’s, or person’s refusal or failure to comply with such direction or decision by the health care agent. The health care agent shall then be responsible for arranging the declarant’s transfer to another health care provider. A health care provider who is unwilling to comply with the health care agent’s decision shall continue to provide reasonably necessary consultation and care in connection with the pending transfer;
+
+(3) If the actions of a health care provider, health care facility, or person who fails to comply with any direction or decision by the health care agent are substantially in accord with reasonable medical standards at the time of reference and the provider cooperates in the transfer of the declarant pursuant to paragraph (2) of Code Section 31-32-8, the health care provider, health care facility, or person shall not be subject to civil or criminal liability or discipline for unprofessional conduct for failure to comply with the advance directive for health care;
+
+(4) No health care agent who, in good faith, acts with due care for the benefit of the declarant and in accordance with the terms of an advance directive for health care, or who fails to act, shall be subject to civil or criminal liability for such action or inaction;
+
+(5) If the authority granted by an advance directive for health care is revoked under Code Section 31-32-6, a person shall not be subject to criminal prosecution or civil liability for acting in good faith reliance upon such advance directive for health care unless such person had actual knowledge of the revocation; and
+
+(6) In the event a declarant has appointed a mental health care agent, no health care provider, health care facility, or person who relies in good faith on the direction of such mental health care agent shall be subject to civil or criminal liability or discipline for unprofessional conduct for complying with any direction or decision of such mental health care agent in the event the declarant’s condition is subsequently determined to be a non-mental health care related condition.
+
+(b) No person shall be civilly liable for failing or refusing in good faith to effectuate the declarant’s directions regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration.
+
+(c) No physician or any person acting under a physician’s direction and no health care facility or any agent or employee thereof who, acting in good faith in accordance with the requirements of this chapter, causes the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration from a declarant or who otherwise participates in good faith therein shall be subject to any civil or criminal liability or guilty of unprofessional conduct therefor.
+
+(d) No person who witnesses an advance directive for health care in good faith and in accordance with subsection (c) of Code Section 31-32-5 shall be civilly or criminally liable or guilty of unprofessional conduct for such action.
+
+(e) Any person who participates in the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration pursuant to an advance directive for health care and who has actual knowledge that such advance directive for health care has been properly revoked shall not have any civil or criminal immunity otherwise granted under this chapter for such conduct.
+
+*History:* Code 1981, § 31-32-10 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2022, p. 611, § 2-14/HB 752.
+
+<!-- section us-ga/statutes/31/31-32-11 -->
+<a name="31-32-11"></a>
+
+## O.C.G.A. § 31-32-11. Advance directive for health care’s relationship to criminal and insurance laws.
+
+<sub>[us-ga/statutes/31/31-32-11](#31-32-11)</sub>
+
+(a) The making of an advance directive for health care containing a declarant’s directions regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration, shall not, for any purpose, constitute a suicide. If the declarant’s death results from the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration in accordance with the terms of an advance directive for health care, the death shall not constitute a suicide or homicide for any purpose under any statute or other rule of law.
+
+(b) The making of an advance directive for health care shall not restrict, inhibit, or impair in any manner the sale, procurement, issuance, or enforceability of any policy of life insurance, annuity, or other contract that is conditioned on the life or death of the declarant nor shall it be deemed to modify the terms of an existing policy of life insurance, annuity, or other contract that is conditioned on the life or death of the declarant, notwithstanding any term of the policy to the contrary. No policy of life insurance, annuity, or other contract that is conditioned on the life or death of the declarant shall be legally impaired or invalidated in any manner by the making of an advance directive for health care pursuant to this chapter or by the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration from an insured declarant, nor shall the making of such an advance directive for health care or the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration operate to deny any additional insurance benefits for accidental death of the declarant in any case in which the terminal condition of the declarant is the result of accident, notwithstanding any term of the policy to the contrary.
+
+*History:* Code 1981, § 31-32-11 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-12 -->
+<a name="31-32-12"></a>
+
+## O.C.G.A. § 31-32-12. Restriction on requiring and preparing advance directives for health care.
+
+<sub>[us-ga/statutes/31/31-32-12](#31-32-12)</sub>
+
+(a) No physician, health care facility, or health care provider and no health care service plan, insurer issuing disability insurance, or self-insured employee welfare benefit plan shall require any person to execute an advance directive for health care as a condition for being insured for or receiving health care services.
+
+(b) A health care facility shall only be authorized to prepare or offer to prepare an advance directive for health care if specifically requested to do so by a person desiring to execute an advance directive for health care or, if such health care facility’s offer is not coercive in nature and such person consents to such offer. For purposes of this subsection, the Department of Corrections shall not be deemed to be a health care facility.
+
+*History:* Code 1981, § 31-32-12 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2017, p. 164, § 57/HB 127; Ga. L. 2022, p. 611, § 2-15/HB 752.
+
+<!-- section us-ga/statutes/31/31-32-13 -->
+<a name="31-32-13"></a>
+
+## O.C.G.A. § 31-32-13. Penalties and legal sanctions for violations.
+
+<sub>[us-ga/statutes/31/31-32-13](#31-32-13)</sub>
+
+All persons shall be subject to the following sanctions in relation to advance directives for health care, in addition to all other sanctions applicable under any other law or rule of professional conduct:
+
+(1) Any person who, without the declarant’s consent, willfully conceals, cancels, or alters an advance directive for health care or any amendment or revocation of the advance directive for health care or who falsifies or forges an advance directive for health care, amendment, or revocation shall be civilly liable and guilty of a misdemeanor;
+
+(2) Any person who falsifies or forges an advance directive for health care of another or who willfully conceals or withholds personal knowledge of an amendment or revocation of an advance directive for health care with the intent to cause a withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration contrary to the intent of the declarant and thereby, because of such act, directly causes life-sustaining procedures or the provision of nourishment or hydration to be withheld or withdrawn and death thereby to be hastened shall be subject to prosecution for criminal homicide as provided in Chapter 5 of Title 16;
+
+(3) Any person who requires or prevents execution of an advance directive for health care as a condition of ensuring or providing any type of health care services to an individual shall be civilly liable and guilty of a misdemeanor; and
+
+(4) Any person who willfully witnesses an advance directive for health care knowing at the time he or she is not eligible to witness such advance directive under subsection (c) of Code Section 31-32-5 or who coerces or attempts to coerce a person into making an advance directive for health care shall be civilly liable and guilty of a misdemeanor.
+
+*History:* Code 1981, § 31-32-13 , enacted by Ga. L. 2007, p. 133, § 2/HB 24.
+
+<!-- section us-ga/statutes/31/31-32-14 -->
+<a name="31-32-14"></a>
+
+## O.C.G.A. § 31-32-14. Effect of chapter on other legal rights and duties.
+
+<sub>[us-ga/statutes/31/31-32-14](#31-32-14)</sub>
+
+(a) Nothing in this chapter shall impair or supersede any legal right or legal responsibility which any person may have to effect the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration in any lawful manner.
+
+(b) Nothing in this chapter shall be construed to condone, authorize, or approve mercy killing or to permit any affirmative or deliberate act or omission to end life other than to permit the process of dying as provided in this chapter. Furthermore, nothing in this chapter shall be construed to condone, authorize, or approve abortion.
+
+(c) This chapter shall create no presumption concerning the intention of an individual who has not executed an advance directive for health care to consent to the use or withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration in the event of a terminal condition or state of permanent unconsciousness.
+
+(d) Except to the extent provided in an advance directive for health care and subject to the health care agent’s duty to exercise granted powers in such manner as the health care agent deems consistent with the intentions and desires of the declarant pursuant to subsection (b) of Code Section 31-32-7, a declarant’s directions in an advance directive for health care regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration shall be ineffective as long as there is a health care agent available and willing to make decisions for and on behalf of the declarant regarding the withholding or withdrawal of life-sustaining procedures or the withholding or withdrawal of the provision of nourishment or hydration when the declarant is in a terminal condition or state of permanent unconsciousness.
+
+(e) Unless an advance directive for health care provides otherwise, a health care agent who is known to a health care provider to be available and willing to make health care decisions for a declarant has priority over any other person, including any guardian, to act for the declarant in all matters covered by the advance directive for health care.
+
+(f) Nothing in this chapter shall affect the delegation of a parent’s power to control the health care of a minor child.
+
+(g) With respect to mental health care, nothing in this chapter shall supersede the duties and responsibilities of a mental health care agent under Chapter 11 of Title 37 or the terms of a psychiatric advance directive executed by the declarant before, simultaneously with, or after the advance directive for health care under which the health care agent is acting.
+
+*History:* Code 1981, § 31-32-14 , enacted by Ga. L. 2007, p. 133, § 2/HB 24; Ga. L. 2022, p. 611, § 2-16/HB 752.

@@ -1,0 +1,209 @@
+---
+code: us-ga/statutes/33
+place: us-ga
+title: "Title 33. Insurance"
+chapter: "Chapter 13A. Mutual Insurance Holding Companies"
+sections: 13
+words: 2788
+as_of: "Release 86, November 2022"
+source: "https://www.legis.ga.gov/"
+---
+
+# Chapter 13A. Mutual Insurance Holding Companies
+
+[United States](../../../../../README.md) › [Georgia](../../../README.md) › [Official Code of Georgia](../README.md) › [Title 33. Insurance](README.md) › **Chapter 13A. Mutual Insurance Holding Companies**
+
+13 sections, word for word from the Georgia General Assembly, by way of Public.Resource.Org and UniCourt. Release 86, November 2022.
+
+- [O.C.G.A. § 33-13A-1. Short title.](#33-13A-1)
+- [O.C.G.A. § 33-13A-2. Definitions.](#33-13A-2)
+- [O.C.G.A. § 33-13A-3. Reorganization plans.](#33-13A-3)
+- [O.C.G.A. § 33-13A-4. Procedure for reorganization.](#33-13A-4)
+- [O.C.G.A. § 33-13A-5. Incorporation of reorganized insurer.](#33-13A-5)
+- [O.C.G.A. § 33-13A-6. Required compliance; treatment of assets.](#33-13A-6)
+- [O.C.G.A. § 33-13A-7. Application of other statutory provisions.](#33-13A-7)
+- [O.C.G.A. § 33-13A-8. Effect of membership interest.](#33-13A-8)
+- [O.C.G.A. § 33-13A-9. Offerings of voting stock; duties of Commissioner.](#33-13A-9)
+- [O.C.G.A. § 33-13A-10. Policyholder meetings.](#33-13A-10)
+- [O.C.G.A. § 33-13A-11. Treatment of stock.](#33-13A-11)
+- [O.C.G.A. § 33-13A-12. Legislative intent regarding impact on taxation.](#33-13A-12)
+- [O.C.G.A. § 33-13A-13. Regulatory authority.](#33-13A-13)
+
+<!-- section us-ga/statutes/33/33-13A-1 -->
+<a name="33-13A-1"></a>
+
+## O.C.G.A. § 33-13A-1. Short title.
+
+<sub>[us-ga/statutes/33/33-13A-1](#33-13A-1)</sub>
+
+This chapter shall be known and may be cited as the “Mutual Insurance Holding Company Act.”
+
+*History:* Code 1981, § 33-13A-1 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-2 -->
+<a name="33-13A-2"></a>
+
+## O.C.G.A. § 33-13A-2. Definitions.
+
+<sub>[us-ga/statutes/33/33-13A-2](#33-13A-2)</sub>
+
+As used in this chapter, the term:
+
+(1) “Intermediate stock holding company” means one or more stock corporations that own all of the shares of voting stock of one or more reorganized stock insurers after a reorganization under Code Section 33-13A-3 or a merger under Code Section 33-13A-4.
+
+(2) “Majority of the voting stock of the reorganized stock insurer” means shares of the capital stock of the reorganized stock insurer that carry the right to cast a majority of the votes entitled to be cast by all of the outstanding shares of the capital stock of the reorganized stock insurer for the election of directors and on all other matters submitted to a vote of the shareholders of the reorganized stock insurer. The ownership of a majority of the voting stock of the reorganized stock insurer that is required pursuant to this chapter to be at all times owned by a mutual insurance holding company includes indirect ownership through one or more intermediate stock holding companies in a corporate structure approved by the Commissioner. However, indirect ownership through one or more intermediate stock holding companies shall not result in the mutual insurance holding company owning less than the equivalent of a majority of the voting stock of the reorganized stock insurer. The Commissioner shall have jurisdiction over an intermediate stock holding company as if it were a mutual insurance holding company.
+
+(3) “Member” means a person who obtains a membership interest in a mutual insurance holding company by virtue of being a policyholder of a mutual insurer that is the subject of a reorganization plan under Code Section 33-13A-3 or a merger plan under Code Section 33-13A-4.
+
+(4) “Merger plan” means a plan approved by a mutual insurer’s board of directors under Code Section 33-13A-4 which proposes to merge a domestic or foreign mutual insurer into an existing mutual insurance holding company or into an intermediate stock holding company, thereby converting the domestic or foreign mutual insurer into a stock insurer.
+
+(5) “Mutual insurance holding company” means a domestic corporation incorporated pursuant to a reorganization plan under Code Section 33-13A-3 or a merger plan under Code Section 33-13A-4, which company is the ultimate parent of a reorganized stock insurer and which may be the parent company of one or more intermediate stock holding companies.
+
+(6) “Policyholder” means a person who is insured under one or more insurance policies or annuity contracts by a mutual insurer at the time of a reorganization under Code Section 33-13A-3 or a merger under Code Section 33-13A-4.
+
+(7) “Reorganization plan” means a reorganization plan adopted by a mutual insurer’s board of directors in accordance with Code Section 33-13A-3 or 33-13A-4 which proposes to convert the domestic or foreign mutual insurer into a stock insurer.
+
+(8) “Reorganized stock insurer” means the domestic or foreign stock insurer resulting from a domestic or foreign mutual insurer’s reorganization under Code Section 33-13A-3 or merger under Code Section 33-13A-4.
+
+(9) “Voting stock” means securities of any class or any ownership interest having voting power for the election of directors, trustees, or management of a corporation. Voting stock shall also mean any security convertible into or evidencing a right to acquire a voting security.
+
+*History:* Code 1981, § 33-13A-2 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-3 -->
+<a name="33-13A-3"></a>
+
+## O.C.G.A. § 33-13A-3. Reorganization plans.
+
+<sub>[us-ga/statutes/33/33-13A-3](#33-13A-3)</sub>
+
+(a) A domestic mutual insurer, upon approval of the Commissioner, may reorganize by forming an insurance holding company system, which shall be designated as a mutual insurance holding company, based upon a reorganization plan and continuing the corporate existence of the reorganizing insurer as a stock insurer. Such a reorganization plan must be adopted by the affirmative vote of not less than two-thirds of the mutual insurer’s board of directors. The Commissioner, after a public hearing as provided in paragraph (2) of subsection (d) of Code Section 33-13-3, if satisfied that the interests of the policyholders are properly protected and that the reorganization plan is fair and equitable to the policyholders, may approve the proposed reorganization plan and may require as a condition of approval such modifications of the reorganization plan as the Commissioner finds necessary for the protection of the policyholders’ interests. A reorganization pursuant to this Code section is subject to the requirements of Code Section 33-13-3. The Commissioner shall retain jurisdiction over a mutual insurance holding company organized pursuant to this Code section to ensure that policyholder interests are protected.
+
+(b) All of the initial shares of the capital stock of the reorganized stock insurer shall be issued to the mutual insurance holding company or to an intermediate stock holding company. The membership interests of the policyholders of the reorganized stock insurer shall become membership interests in the mutual insurance holding company. Policyholders of the reorganized stock insurer shall be members of the mutual insurance holding company in accordance with the articles of incorporation and bylaws of the mutual insurance holding company. The mutual insurance holding company shall at all times own a majority of the voting stock of the reorganized stock insurer or an intermediate stock holding company.
+
+(c) The reorganization plan shall provide that all of the initial shares of capital stock of the reorganized stock insurer shall be issued to the mutual insurance holding company or to an intermediate stock holding company. The reorganization plan shall provide that the mutual insurance holding company shall at all times own a majority of the voting stock of the reorganized stock insurer or, alternatively, that the mutual insurance holding company shall at all times own the majority of voting stock in an intermediate stock holding company, which intermediate stock holding company shall at all times own all of the voting stock of the reorganized stock insurer. The shares of voting stock required to be owned by the mutual insurance holding company or by an intermediate stock holding company shall not be pledged, hypothecated, or in any way encumbered with regard to any obligation, guaranty, or commitment undertaken by or on behalf of the mutual insurance holding company or the intermediate stock holding company, if any. The reorganization plan shall also provide that the board of directors of the mutual insurance holding company will be elected by the members.
+
+(d) The reorganization plan shall provide that membership interests of the policyholders of the mutual insurer shall automatically convert to membership interests in the mutual insurance holding company so long as the policy is in force as of the date the reorganization plan was adopted by the board of directors of the mutual insurer and that, concurrently upon the effective date of the reorganization, the policyholder’s membership interests in the mutual insurer shall be extinguished.
+
+*History:* Code 1981, § 33-13A-3 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-4 -->
+<a name="33-13A-4"></a>
+
+## O.C.G.A. § 33-13A-4. Procedure for reorganization.
+
+<sub>[us-ga/statutes/33/33-13A-4](#33-13A-4)</sub>
+
+(a) A domestic mutual insurer, upon the approval of the Commissioner, may reorganize by merging its policyholders’ membership interests into a mutual insurance holding company formed pursuant to Code Section 33-13A-3 and continuing the corporate existence of the reorganizing insurer as a stock insurer subsidiary of the mutual insurance holding company or an intermediate stock holding company. The Commissioner, after a public hearing as provided in paragraph (2) of subsection (d) of Code Section 33-13-3, if satisfied that the interests of the policyholders are properly protected and that the merger plan is fair and equitable to the policyholders, may approve the merger plan and may require as a condition of approval such modifications of the merger plan as the Commissioner finds necessary for the protection of the policyholders’ interests. The Commissioner shall retain jurisdiction over the mutual insurance holding company organized pursuant to this Code section to ensure that policyholder interests are protected.
+
+(b) All of the initial shares of the capital stock of the reorganized stock insurer shall be issued to the mutual insurance holding company or to an intermediate stock holding company. The membership interests of the policyholders of the reorganized stock insurer shall become membership interests in the mutual insurance holding company. Policyholders of the reorganized stock insurer shall be members of the mutual insurance holding company in accordance with the articles of incorporation and bylaws of the mutual insurance holding company. The mutual insurance holding company shall at all times own a majority of the voting stock of the reorganized stock insurer or an intermediate stock holding company. A merger of policyholders’ membership interests in a mutual insurer into a mutual insurance holding company shall be deemed to be the acquisition of an insurance control company pursuant to Code Section 33-13-3 and is subject to the requirements of Code Section 33-13-3.
+
+(c) A foreign mutual insurer which, if a domestic mutual insurer, would be organized under Chapter 14 of this title may reorganize upon the approval of the Commissioner and in compliance with the requirements of any law or rule applicable to the foreign mutual insurer by merging its policyholders’ membership interests into a mutual insurance holding company formed pursuant to Code Section 33-13A-3 and continuing the corporate existence of the reorganizing foreign mutual insurer as a foreign stock insurer subsidiary of the mutual insurance holding company or one or more intermediate stock holding companies. The Commissioner, after a public hearing as provided in paragraph (2) of subsection (d) of Code Section 33-13-3, may approve the proposed merger. The reorganizing foreign mutual insurer may remain a foreign company or foreign corporation after the merger and may be admitted to do business in this state, upon approval by the Commissioner. A foreign mutual insurer that is a party to the merger may at the same time redomesticate in this state by complying with the applicable requirements of this state and its state of domicile. The provisions of subsection (b) of this Code section shall apply to a merger authorized under this subsection.
+
+*History:* Code 1981, § 33-13A-4 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-5 -->
+<a name="33-13A-5"></a>
+
+## O.C.G.A. § 33-13A-5. Incorporation of reorganized insurer.
+
+<sub>[us-ga/statutes/33/33-13A-5](#33-13A-5)</sub>
+
+A mutual insurance holding company resulting from the reorganization of a domestic mutual insurer and the reorganized stock insurer shall be incorporated and governed pursuant to Chapter 14 of this title and subject to Chapter 13 of this title. This requirement shall supersede any conflicting provisions of Chapter 2 of Title 14. The articles of incorporation and any amendments to such articles of the mutual insurance holding company shall be subject to approval of the Commissioner in the same manner as those of an insurer. An intermediate stock holding company shall be incorporated and governed pursuant to Chapter 2 of Title 14.
+
+*History:* Code 1981, § 33-13A-5 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-6 -->
+<a name="33-13A-6"></a>
+
+## O.C.G.A. § 33-13A-6. Required compliance; treatment of assets.
+
+<sub>[us-ga/statutes/33/33-13A-6](#33-13A-6)</sub>
+
+A mutual insurance holding company is deemed to be an insurer subject to this title and shall automatically be a party to any proceeding under this title involving an insurer that, as a result of a reorganization pursuant to Code Section 33-13A-3 or a merger pursuant to Code Section 33-13A-4, is a subsidiary of the mutual insurance holding company or one or more intermediate stock holding companies. In any proceeding involving the reorganized stock insurer, the assets of the mutual insurance holding company are deemed to be assets of the estate of the reorganized stock insurer for purposes of satisfying the claims of the reorganized stock insurer’s policyholders. A mutual insurance holding company shall not be dissolved or liquidated without the prior approval of the Commissioner.
+
+*History:* Code 1981, § 33-13A-6 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-7 -->
+<a name="33-13A-7"></a>
+
+## O.C.G.A. § 33-13A-7. Application of other statutory provisions.
+
+<sub>[us-ga/statutes/33/33-13A-7](#33-13A-7)</sub>
+
+(a) Code Section 33-14-76 is not applicable to a reorganization or merger pursuant to this chapter.
+
+(b) The demutualization of a mutual insurance holding company is subject to the requirements of Code Section 33-14-76.
+
+*History:* Code 1981, § 33-13A-7 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-8 -->
+<a name="33-13A-8"></a>
+
+## O.C.G.A. § 33-13A-8. Effect of membership interest.
+
+<sub>[us-ga/statutes/33/33-13A-8](#33-13A-8)</sub>
+
+A membership interest in a mutual insurance holding company shall not constitute a security as such term is defined in Code Section 11-8-102.
+
+*History:* Code 1981, § 33-13A-8 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-9 -->
+<a name="33-13A-9"></a>
+
+## O.C.G.A. § 33-13A-9. Offerings of voting stock; duties of Commissioner.
+
+<sub>[us-ga/statutes/33/33-13A-9](#33-13A-9)</sub>
+
+(a) The offerings of voting stock by a reorganized stock insurer or intermediate stock holding company to any person other than the mutual insurance holding company or a wholly owned subsidiary thereof, which offering is to occur in connection with the reorganization or merger or is the first to occur after the effective date of the reorganization or merger, shall be made only in accordance with such provisions as the reorganization plan or merger plan may contain governing such an initial offering or with the prior approval of the Commissioner after submission of an application by the proposed issuer. The reorganization plan or merger plan shall describe the terms on which members, officers, and directors of the mutual insurance holding company, as well as any other persons, may participate in such offering. The Commissioner may approve any such application unless the Commissioner finds that the offering would be prejudicial to the members of the mutual holding company.
+
+(b) The Commissioner may retain any attorneys, actuaries, accountants, and other experts not otherwise a part of the Commissioner’s staff as may be reasonably necessary to assist the Commissioner in reviewing an application submitted pursuant to this Code section, the cost of which shall be borne by the proposed issuer submitting such application.
+
+*History:* Code 1981, § 33-13A-9 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-10 -->
+<a name="33-13A-10"></a>
+
+## O.C.G.A. § 33-13A-10. Policyholder meetings.
+
+<sub>[us-ga/statutes/33/33-13A-10](#33-13A-10)</sub>
+
+(a) Within 45 days after the date of the Commissioner’s approval of a reorganization plan or merger plan pursuant to this chapter, unless extended by the Commissioner for good cause, the mutual insurer shall hold a meeting of its policyholders to vote upon such plan. The mutual insurer shall give notice at least 30 days before the time fixed for the meeting, by first-class mail to the last known address of each policyholder, that the reorganization plan or merger plan will be voted upon at a regular or special meeting of the policyholders. The notice shall include a brief description of the reorganization plan or merger plan and a statement that the Commissioner has approved such plan. The notice shall also include information regarding where the policyholder can obtain copies of the full reorganization plan or merger at no cost to the policyholder. The notice to each policyholder shall also include a written proxy permitting the policyholder to vote for or against the reorganization plan or merger plan. A reorganization plan or merger plan shall be approved only if not less than two-thirds of the policyholders voting in person or by proxy at the meeting vote in favor of such plan. Each policyholder shall be entitled to only one vote regardless of the number of policies owned by the policyholder.
+
+(b) If a mutual insurer complies substantially and in good faith with the notice requirements of this Code section, the mutual insurer’s failure to give any policyholder any required notice does not impair the validity of any action taken under this Code section.
+
+(c) For purposes of voting, policyholder means a person who is eligible to vote under the mutual insurer’s articles of incorporation or bylaws and who is also a policyholder of the mutual insurer as of the date on which the reorganization plan or merger plan is initially approved by the board of directors of the mutual insurer.
+
+*History:* Code 1981, § 33-13A-10 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-11 -->
+<a name="33-13A-11"></a>
+
+## O.C.G.A. § 33-13A-11. Treatment of stock.
+
+<sub>[us-ga/statutes/33/33-13A-11](#33-13A-11)</sub>
+
+The majority of the voting stock of the reorganized stock insurer, which is required by this Code section to be at all times owned by a mutual insurance holding company, shall not be conveyed, transferred, assigned, pledged, subject to a security interest or lien, encumbered, or otherwise hypothecated or alienated by the mutual insurance holding company or intermediate stock holding company. Any conveyance, transfer, assignment, pledge, security interest, lien, encumbrance, hypothecation, or alienation of, in or on the majority of the voting stock of the reorganized stock insurer that is required by this Code section to be at all times owned by a mutual insurance holding company, is in violation of the provisions of this Code section and shall be void in inverse chronological order of the date of such conveyance, transfer, assignment, pledge, security interest, lien, encumbrance, hypothecation, or alienation as to the shares necessary to constitute a majority of such voting stock. The majority of the voting stock of the reorganized stock insurer that is required by this Code section to be at all times owned by a mutual insurance holding company shall not be subject to execution and levy. The shares of the capital stock of the surviving or new company resulting from a merger or consolidation of two or more reorganized stock insurers or two or more intermediate stock holding companies that were subsidiaries of the same mutual insurance holding company are subject to the same requirements, restrictions, and limitations as provided in this Code section to which the shares of the merging or consolidating reorganized stock insurers or intermediate stock holding companies were subject as provided in this Code section prior to the merger or consolidation.
+
+*History:* Code 1981, § 33-13A-11 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-12 -->
+<a name="33-13A-12"></a>
+
+## O.C.G.A. § 33-13A-12. Legislative intent regarding impact on taxation.
+
+<sub>[us-ga/statutes/33/33-13A-12](#33-13A-12)</sub>
+
+It is the intent of the General Assembly that the formation of a mutual insurance holding company shall not increase the Georgia tax burden of the mutual insurance holding company system and that a reorganized stock insurer shall continue to be subject to Georgia insurance premium taxation in lieu of all other taxes except as provided in Chapter 8 of this title.
+
+*History:* Code 1981, § 33-13A-12 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
+
+<!-- section us-ga/statutes/33/33-13A-13 -->
+<a name="33-13A-13"></a>
+
+## O.C.G.A. § 33-13A-13. Regulatory authority.
+
+<sub>[us-ga/statutes/33/33-13A-13](#33-13A-13)</sub>
+
+The Commissioner shall have the authority to promulgate rules and regulations to implement and enforce the provisions of this chapter.
+
+*History:* Code 1981, § 33-13A-13 , enacted by Ga. L. 2015, p. 846, § 3/HB 185.
