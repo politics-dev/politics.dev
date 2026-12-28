@@ -1,0 +1,592 @@
+{
+ "us-nc-hyde-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 437,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, adopting ordinance, certificate of adoption, session law chapters",
+    "first": 8,
+    "last": 32,
+    "sections": 13
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, rules of construction, severability, general penalty, amendments",
+    "first": 34,
+    "last": 42,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Stray animals, rabies vaccination, vicious animals, impounding, kennels, dangerous dogs",
+    "first": 47,
+    "last": 64,
+    "sections": 18
+   },
+   {
+    "key": "6",
+    "file": "06-airport-rules.md",
+    "label": "Chapter 6. Airport rules",
+    "name": "Airport rules",
+    "about": "Airfield operations, fixed-base operators, height zones, permits, board of adjustment, enforcement",
+    "first": 72,
+    "last": 110,
+    "sections": 38
+   },
+   {
+    "key": "8",
+    "file": "08-housing-and-building-permits.md",
+    "label": "Chapter 8. Housing and building permits",
+    "name": "Housing and building permits",
+    "about": "Building permits, roominghouse licenses, unfit dwellings, complaint hearings, orders, repairs",
+    "first": 118,
+    "last": 147,
+    "sections": 27
+   },
+   {
+    "key": "10",
+    "file": "10-alcohol-sales-rules.md",
+    "label": "Chapter 10. Alcohol sales rules",
+    "name": "Alcohol sales rules",
+    "about": "Sunday alcohol sales before noon, definitions, penalties",
+    "first": 152,
+    "last": 158,
+    "sections": 6
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator powers, curfews, alcohol and weapons restrictions, evacuations",
+    "first": 165,
+    "last": 203,
+    "sections": 39
+   },
+   {
+    "key": "14",
+    "file": "14-ambulance-service-rules.md",
+    "label": "Chapter 14. Ambulance service rules",
+    "name": "Ambulance service rules",
+    "about": "Ambulance franchise requirements, drivers, vehicles, communications, insurance, records, rates",
+    "first": 209,
+    "last": 222,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-noise-and-wind-energy.md",
+    "label": "Chapter 16. Noise and wind energy",
+    "name": "Noise and wind energy",
+    "about": "Noise limits, wind energy permits, setbacks, shadow flicker, decommissioning, fees",
+    "first": 228,
+    "last": 251,
+    "sections": 23
+   },
+   {
+    "key": "18",
+    "file": "18-fireworks-rules.md",
+    "label": "Chapter 18. Fireworks rules",
+    "name": "Fireworks rules",
+    "about": "Prohibited fireworks activities, permits, enforcement penalties",
+    "first": 257,
+    "last": 260,
+    "sections": 4
+   },
+   {
+    "key": "20",
+    "file": "20-flood-damage-prevention.md",
+    "label": "Chapter 20. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, floodway, coastal high hazard zones, manufactured homes, variances, shallow flooding",
+    "first": 269,
+    "last": 303,
+    "sections": 32
+   },
+   {
+    "key": "24",
+    "file": "24-mobile-home-parks.md",
+    "label": "Chapter 24. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park plans, streets, utilities, sanitation, registration, inspections, operating permits",
+    "first": 321,
+    "last": 352,
+    "sections": 30
+   },
+   {
+    "key": "26",
+    "file": "26-abandoned-vessels.md",
+    "label": "Chapter 26. Abandoned vessels",
+    "name": "Abandoned vessels",
+    "about": "Abandoned vessel ban, enforcement, disposal of vessels",
+    "first": 356,
+    "last": 361,
+    "sections": 6
+   },
+   {
+    "key": "27",
+    "file": "27-abandoned-vessel-liability.md",
+    "label": "Chapter 27. Abandoned vessel liability",
+    "name": "Abandoned vessel liability",
+    "about": "No county liability for disposing of abandoned vessels",
+    "first": 362,
+    "last": 362,
+    "sections": 1
+   },
+   {
+    "key": "28",
+    "file": "28.md",
+    "label": "Chapter 28",
+    "name": "",
+    "about": "Committee creation, members, appointments, meetings, compensation, officers, by-laws",
+    "first": 368,
+    "last": 379,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30.md",
+    "label": "Chapter 30",
+    "name": "",
+    "about": "Establishment, jurisdiction, composition, powers and duties, conflicts",
+    "first": 385,
+    "last": 388,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-solid-waste-franchises-and-licenses.md",
+    "label": "Chapter 32. Solid waste franchises and licenses",
+    "name": "Solid waste franchises and licenses",
+    "about": "Franchise terms, transfers, forfeiture, disposal and tipping fees, licenses",
+    "first": 395,
+    "last": 419,
+    "sections": 24
+   },
+   {
+    "key": "34",
+    "file": "34-junked-vehicles-and-towing.md",
+    "label": "Chapter 34. Junked vehicles and towing",
+    "name": "Junked vehicles and towing",
+    "about": "Towing permits, abandoned vehicle removal, golf cart use, concealed handgun posting",
+    "first": 425,
+    "last": 443,
+    "sections": 17
+   },
+   {
+    "key": "36",
+    "file": "36-subdivisions-and-zoning-1.md",
+    "label": "Chapter 36. Subdivisions and zoning (part 1 of 2)",
+    "name": "Subdivisions and zoning",
+    "about": "Subdivision categories, plats, improvement guarantees, stormwater plans, roadways, easements",
+    "part": 1,
+    "parts": 2,
+    "first": 459,
+    "last": 524,
+    "sections": 63
+   },
+   {
+    "key": "36",
+    "file": "36-subdivisions-and-zoning-2.md",
+    "label": "Chapter 36. Subdivisions and zoning (part 2 of 2)",
+    "name": "Subdivisions and zoning",
+    "about": "Nonconforming uses, certificates of occupancy, signs, parking, fences, boat storage, home occupations, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 525,
+    "last": 551,
+    "sections": 25
+   },
+   {
+    "key": "38",
+    "file": "38.md",
+    "label": "Chapter 38",
+    "name": "",
+    "about": "Tax authorization, collection, use of tax revenue, advisory committee, repeal",
+    "first": 558,
+    "last": 564,
+    "sections": 7
+   },
+   {
+    "key": "40",
+    "file": "40-telecommunication-towers.md",
+    "label": "Chapter 40. Telecommunication towers",
+    "name": "Telecommunication towers",
+    "about": "Tower review, need demonstration, setbacks, fencing, lights, abandoned towers, variances",
+    "first": 572,
+    "last": 585,
+    "sections": 14
+   },
+   {
+    "key": "42",
+    "file": "42-water-connections-and-shortages.md",
+    "label": "Chapter 42. Water connections and shortages",
+    "name": "Water connections and shortages",
+    "about": "Connection bans, water shortage alerts and emergencies, mandatory conservation, shortage rates",
+    "first": 591,
+    "last": 602,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for any construction project valued at $500.00 or more in the county. A septic completion permit also requires a building permit first.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 8-1",
+      "file": "08-housing-and-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes in county-approved disposal bags inside a durable container. Residential solid waste must be removed at least weekly. Bulky waste may sit outside no more than seven days.",
+    "sections": [
+     409
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 32-51",
+      "file": "32-solid-waste-franchises-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable, disturbing noise is unlawful. Examples include amplified sound that disturbs neighbors, and noise from 10:00 p.m. to 7:00 a.m. across a residential property line, except emergency work.",
+    "sections": [
+     232,
+     229
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "Environment",
+      "file": "16-noise-and-wind-energy.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 16-19",
+      "file": "16-noise-and-wind-energy.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over four months must display a current rabies tag. A dog declared a public nuisance must stay on its property or be leashed.",
+    "sections": [
+     51,
+     55
+    ],
+    "cites": [
+     {
+      "n": 51,
+      "name": "§ 4-5",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 55,
+      "name": "§ 4-8",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The county sheriff decides whether a dog is dangerous or potentially dangerous (G.S. 67-4.1). Vicious animals may leave premises only on a leash with a responsible person.",
+    "sections": [
+     64,
+     54
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "§ 4-16",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 54,
+      "name": "§ 4-7",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned or junked vehicles may not sit on public or private land. Junked means partly wrecked, unable to move, over five years old and worth under $100, or without a plate.",
+    "sections": [
+     425
+    ],
+    "cites": [
+     {
+      "n": 425,
+      "name": "§ 34-1",
+      "file": "34-junked-vehicles-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "On public roads posted 35 mph or less, golf carts need two headlamps, two red rear lamps, and a permanent seat for each rider. Operators must be at least 16.",
+    "sections": [
+     426
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 34-2",
+      "file": "34-junked-vehicles-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In Ocracoke, a home business may use up to 400 square feet, open 8:00 a.m. to 7:00 p.m., and needs a change of use permit. On-site alcohol sales are barred.",
+    "sections": [
+     536
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 36-183",
+      "file": "36-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In Ocracoke, detached accessory structures like sheds must meet setbacks and may be at most one story and 25 feet. Well houses under 25 square feet are exempt from setbacks.",
+    "sections": [
+     533
+    ],
+    "cites": [
+     {
+      "n": 533,
+      "name": "§ 36-180",
+      "file": "36-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool water up to 500 square feet is exempt from lot coverage; decks and aprons count. In VE flood zones, pools must be elevated, breakaway, or designed for flood loads.",
+    "sections": [
+     512,
+     297
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "Subdivisions",
+      "file": "36-subdivisions-and-zoning-1.md"
+     },
+     {
+      "n": 297,
+      "name": "§ 20-107",
+      "file": "20-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In Ocracoke, fences or shrubs may not be built or kept in a way that interferes with visibility or the operation of motor vehicles.",
+    "sections": [
+     531
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 36-178",
+      "file": "36-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew is set by a proclamation of the county chairman, naming the area, hours and exempt classes. In Ocracoke, the Ocracoke commissioner issues it.",
+    "sections": [
+     177,
+     192
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 12-50",
+      "file": "12-emergency-management.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 12-84",
+      "file": "12-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unfit dwelling can be ordered repaired or demolished. If the owner ignores the order, the county may close or demolish it after the board orders so by ordinance.",
+    "sections": [
+     134,
+     143
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 8-71",
+      "file": "08-housing-and-building-permits.md"
+     },
+     {
+      "n": 143,
+      "name": "§ 8-98",
+      "file": "08-housing-and-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At the county airport, no smoking or open flame is allowed within 50 feet of aircraft, hangars, fuel trucks or tank farms, or where signs are posted.",
+    "sections": [
+     81
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "§ 6-26",
+      "file": "06-airport-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks for concerts or public exhibitions need county commissioner approval and a fire inspector's permit. Apply at least 45 days before the event.",
+    "sections": [
+     260
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 18-24",
+      "file": "18-fireworks-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "In Ocracoke, temporary yard and rummage sales are exempt from the outdoor sales rules, as are sales run by anyone under 16.",
+    "sections": [
+     538,
+     539
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 36-185",
+      "file": "36-subdivisions-and-zoning-2.md"
+     },
+     {
+      "n": 539,
+      "name": "Subdivisions",
+      "file": "36-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Criminal penalties apply only where a section names them, such as up to $50 for a building permit violation. Otherwise, the county may seek a court order to stop or correct a violation.",
+    "sections": [
+     39,
+     118
+    ],
+    "cites": [
+     {
+      "n": 39,
+      "name": "§ 1-6",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 8-1",
+      "file": "08-housing-and-building-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The state building code, which the county building inspector enforces (§ 8-1).",
+   "The FEMA flood insurance study and flood maps for special flood hazard areas (§ 20-42).",
+   "The county airport height restriction map and its height zones (§ 6-77)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "fences": 2,
+   "noise": 11,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 9,
+   "traffic": 4,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 39,
+   "zoning": 141,
+   "housing-and-rentals": 41,
+   "nuisances": 21,
+   "home-business": 2,
+   "business-licenses": 52,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 7,
+   "signs": 6,
+   "utilities": 37,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 37,
+   "public-offenses": 15,
+   "health": 32,
+   "emergencies": 79,
+   "enforcement": 59,
+   "government": 83
+  }
+ }
+}

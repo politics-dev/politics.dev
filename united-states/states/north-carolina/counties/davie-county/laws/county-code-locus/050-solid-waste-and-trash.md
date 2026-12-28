@@ -1,0 +1,675 @@
+---
+code: us-nc-davie-county/code
+place: us-nc-davie-county
+chapter: "Chapter 50. Solid waste and trash"
+sections: "46-66"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_1d973d16948747ec4e5b0df9"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 50. Solid waste and trash
+
+[United States](../../../../../../README.md) › [North Carolina](../../../../README.md) › [Davie County, NC](../../README.md) › [All chapters](README.md) › **Chapter 50. Solid waste and trash**
+
+Garbage collection permits, disposal rules, facility siting, illegal dumping, fees
+
+21 sections. The law starts [below the list](#46): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 50.01 Definitions](#46) | Defines bulky waste, commercial establishment and other solid waste terms used in the county waste chapter. |
+| [§ 50.02 Areas where exclusive collection permits may be granted](#47) | The board may create specific areas where exclusive collection permits can be granted for solid waste. |
+| [§ 50.03 Collection rates and services](#48) | Residential trash rates are set by board resolution, with weekly pickup for up to three garbage cans in the base fee. |
+| [§ 50.04 Collection and transportation requirements](#49) | Licensed haulers must take waste to county sites and keep covered, leakproof trucks and bins cleaned twice a year. |
+| [§ 50.05 Storage, accumulation, and disposal of solid waste](#50) | Garbage must sit in durable covered containers up to 35 gallons, and perishable waste cannot be stored over one week. |
+| [§ 50.20 Licenses and permits; application](#51) | Trash haulers need a county license or permit that lasts up to seven years, and unlicensed hauling outside towns is unlawful. |
+| [§ 50.21 Bond; permit fee](#52) | Trash licensees need a bond or insurance of at least $10,000 and pay $50 for each permit. |
+| [§ 50.22 Transferability; compliance](#53) | Trash licenses cannot be sold, assigned or transferred, including by stock change, without written county approval. |
+| [§ 50.23 Revocation](#54) | Trash license may be revoked after notice and hearing for loss of state permit, rule violations, or poor service. |
+| [§ 50.35 Title](#55) | Titles this subchapter the County Disposal Subchapter. |
+| [§ 50.36 Preamble](#56) | Preamble says the county may run solid waste facilities and towns agreed to county control of waste regulation. |
+| [§ 50.37 Findings](#57) | Board finds that more packaging and growth have increased discarded material needing management. |
+| [§ 50.38 Definitions](#58) | Defines availability fee, county and other solid waste terms used in the disposal subchapter. |
+| [§ 50.39 Purposes and intent](#59) | Aims to regulate solid waste collection, recycling and disposal safely to protect health and recover resources. |
+| [§ 50.40 Administration and enforcement](#60) | Chapter governs all county waste disposal and recycling, including in towns that signed interlocal agreements. |
+| [§ 50.41 Fees](#61) | Disposal costs are recovered through regulated fees, and trash is weighed on arrival with a tipping fee paid at delivery. |
+| [§ 50.42 Designation of facility site; exclusivity](#62) | All waste generated in the county must go to the county landfill on Dalton Road or county convenience centers. |
+| [§ 50.43 Alternative requirement](#63) | If the exclusivity rule violates the Commerce Clause, waste must go to designated in-state facilities or compliant out-of-state landfills. |
+| [§ 50.44 Conflict with other regulations](#64) | Chapter does not repeal other county or town rules, but controls where they conflict. |
+| [§ 50.45 Unlawful dumping](#65) | Dumping solid waste anywhere in the county except as this chapter allows is unlawful. |
+| [§ 50.99 Penalty](#66) | Waste chapter violations are misdemeanors with fines of $50 minimum, plus civil penalties of $300 to $500. |
+
+<!-- section us-nc-davie-county/code/46 -->
+<a name="46"></a>
+
+## § 50.01 DEFINITIONS.
+
+<sub>[us-nc-davie-county/code/46](#46)</sub>
+
+For the purpose of this chapter, the following definitions shall apply unless the context clearly indicates or requires a different meaning.
+
+**BULKY WASTE.** Large items of solid waste such as household appliances, furniture, machinery, automobiles, large auto parts, trees, branches, stumps, and other oversized waste, both combustible and noncombustible, whose large size precludes or complicates their handling by normal waste collection and disposal methods.
+
+**COMMERCIAL ESTABLISHMENT.** Any retail, wholesale, institutional, religious, governmental, service establishment or other nonresidential establishment which may generate garbage, litter or other solid waste.
+
+**COMMERCIAL SOLID WASTE.** Solid waste generated by stores, offices, restaurants, warehouses, and other non-manufacturing activities.
+
+**CONSTRUCTION AND DEMOLITION WASTE.** Solid waste resulting solely from construction, remodeling, repair, or demolition operations on buildings, other structures, but does not include inert debris, land-clearing debris, yard debris, used asphalt, asphalt mixed with dirt, sand, gravel, rock, concrete, or similar nonhazardous material.
+
+**CONSTRUCTION OR DEMOLITION.** When used in connection with waste or debris, means solid waste resulting solely from construction, remodeling, repair or demolition operations on pavement, buildings or other structures.
+
+**CONVENIENCE CENTER.** Facilities owned, leased, rented or otherwise operated by Davie County at which refuse,
+garbage, other solid waste or recyclables are collected, transported or disposed of. These centers are fenced and are attended by County employees under set operational schedules for the disposal of solid waste or acceptable recyclables from authorized households within Davie County.
+
+**DEBRIS.** The remains of, or pieces and parts of destroyed buildings, automobiles, machinery, furniture and other non-putrescible solid waste, combustible and noncombustible.
+
+**DEMOLITION PITS.** A pit approved and licensed by the State Department of Human Resources, Division of Health Services for stumps, limbs, and demolition waste not acceptable or too large for the county landfill.
+
+**DISPOSAL.** The discharge, deposit, injection, dumping, spilling, leaking, or placing of any solid waste into or on any land so that such solid waste or any continuant thereof may enter the environment or be emitted into the air or discharged into any waters, including groundwaters.
+
+**GARBAGE.** All putrescible solid waste, including vegetable matter, animal offal, carcasses of animals, and recognizable industrial byproducts, but excluding human body waste and animal manure. Used milk cartons or other discarded food containers shall be included in this definition.
+
+**HAZARDOUS WASTE.** A solid waste, or combination of solid wastes, which because of its quantity, concentration, or physical, chemical, or infectious characteristics may:
+
+(1) Cause or significantly contribute to an increase in mortality or an increase in serious irreversible or incapacitating reversible illness; or
+
+(2) Pose a substantial present or potential hazard to human health or the environment when improperly treated, stored, transported, or disposed of, or otherwise managed.
+
+**HEALTH DIRECTOR.** County Health Director or his or her duly authorized representative.
+
+**INDUSTRIAL SOLID WASTE.** Solid waste generated by industrial processes or manufacturing that is not hazardous waste.
+
+**INERT DEBRIS.** Solid waste that consists solely of material that is virtually inert and that is likely to retain its physical and chemical structure under expected conditions of disposal such as brick, concrete, rock and clean soil.
+
+**INSTITUTIONAL SOLID WASTE.** Solid waste generated by educational, health care, correctional, and other institutional facilities.
+
+**JUNK DEALER.** Any person who is licensed to operate a junkyard as specified in the Zoning Chapter regulating junkyards and JUNK DEALERS.
+
+**LAND-CLEARING DEBRIS.** Solid Waste that is generated solely from landclearing activities such as stumps, trees, etc.
+
+**MEDICAL WASTE.** Any solid waste which is generated in the diagnosis, treatment or immunization of human beings or animals, in research pertaining hereto, or in the production or testing of biologicals, but does not include any hazardous waste, radioactive waste or those substances excluded from the definition of solid waste.
+
+**OPEN BURNING.** Any fire wherein the products of combustion are emitted directly into the outdoor atmosphere and are not directed thereto through a stack or chimney, incinerator, or other similar devices.
+
+**OPEN DUMP.** A solid waste disposal site which is not a sanitary landfill or an incinerator.
+
+**PERSON.** Any individual, firm, governmental unit, organization, partnership, corporation, company, or other legal entity.
+
+**PREMISES.** Each single residential dwelling unit housed in a building used for residential purposes, or mobile home, or a structure used for residential purposes on any property. PREMISES also means each unit contained in any structure serving a separate owner, tenant, or lessee, or used for any purpose other than residential.
+
+**PUTRESCIBLE.** Solid waste capable of being decomposed by mirco-organisms with sufficient rapidity as to cause nuisances from odors or gases, such as kitchen wastes, offal and animal carcasses.
+
+**RESIDENTIAL HOUSEHOLD GARBAGE.** All putrescible waste, including food waste and non-putrescible waste both combustible and non-combustible, originating from residences, including paper, cardboard, plastic or metal food or household chemical containers, wood objects, glass, bedding, crockery, metals, and other similar objects or materials, but specifically excluding bulky waste, animal offal and carcasses.
+
+**RUBBISH.** Non-putrescible solid wastes. Rubbish contains both combustible and noncombustible materials such as paper, cardboard, tin cans, yard waste, wood, glass, bedding, crockery, metals and similar objects and materials.
+
+**REFUSE.** Solid waste, other than garbage or ashes from residences, commercial establishments and institutions.
+
+**SANITARY LANDFILL.** A method of disposing of solid waste on land in a sanitary manner without creating nuisances or hazards to public health or safety by utilizing the principles of engineering to confine the solid waste to the smallest practical area, to reduce it to the smallest practical volume, and to cover it with a layer of compacted earth at the conclusion of each day’s operation or at such more frequent intervals as may be necessary.
+
+**SCRAP METAL.** Discarded steel, ferrous, copper and other metallic articles generated from residential, commercial, and
+industrial sources such as bedsprings, machiner, auto parts, lighting fixtures, shelving units and similar units.
+
+**SCRAP TIRE.** A tire that is no longer suitable for its original, intended purpose because of wear, damage or defect.
+
+**SHARPS.** Needles, syringes and scalpel blades.
+
+**SOLID WASTE.** Any hazardous or non-hazardous garbage, refuse, sludge from a waste treatment plant, water supply treatment plant, or air pollution control facility and other discarded material, including solid, liquid, semisolid, or containing gaseous material resulting from industrial, institutional, commercial, and agricultural operations, and from community activities. Such term does not include:
+
+(1) Fowl and animal fecal waste;
+
+(2) Solid or dissolved material in:
+
+(a) Domestic sewage and sludges generated by the treatment thereof in sanitary sewage disposal systems which have a design capacity of more than 3,000 gallons or which discharge effluents to the surface waters;
+
+(b) Irrigation return flows; and
+
+(c) Wastewater discharges and the sludges incidental thereto and generated by the treatment thereof which are point sources subject to permits granted under § 402 of the Federal Water Pollution Control Act, as amended (Pub. L. No. 92-500), being 33 U.S.C. § 1342, and permits granted under G.S. § 143-215.1 by the Environmental Management Commission.
+
+(3) Oils and other liquid hydrocarbons controlled under G.S. Chapter 143, Article 21A;
+
+(4) Any radioactive material as defined by the State Radiation Protection Act, G.S. §§ 104E-1 through 104E-23; or
+
+(5) Mining refuse covered by the State Mining Act, G.S. §§ 74-46 through 74-68, and regulated by the State Mining Commission (as defined under G.S. § 143B-293.1).
+
+**SOLID WASTE COLLECTOR.** Any person who collects and transports solid waste.
+
+**SPOILED FOOD.** Any food which has been removed from sale by the U.S. Department of Agriculture, State Department of Agriculture, Food and Drug Administration, or any other regulatory agency having jurisdiction in determining that food is unfit for consumption.
+
+**UNSANITARY ACCUMULATION.** Any amount of solid waste which is odoriferous, pestiferous or otherwise threatening to human health as determined by the Health Department.
+
+**WHITE GOODS.** Inoperative and discarded refrigerators, ranges, water heaters, freezers and other similar domestic and commercial large appliances.
+
+**YARD TRASH.** Solid waste solely consisting of vegetative matter resulting from landscaping maintenance, including glass clippings.
+
+(1996 Code, § 50.01) (Ord. passed 5-6-1985; Ord. passed 10-3-2016)
+
+<!-- section us-nc-davie-county/code/47 -->
+<a name="47"></a>
+
+## § 50.02 AREAS WHERE EXCLUSIVE COLLECTION PERMITS MAY BE GRANTED.
+
+<sub>[us-nc-davie-county/code/47](#47)</sub>
+
+For the purpose of providing for proper collection, transportation, and disposal of solid waste within the county, the Board may create specific geographic areas where exclusive collection permits may be granted.
+
+(1996 Code, § 50.02) (Ord. passed 5-6-1985)
+
+<!-- section us-nc-davie-county/code/48 -->
+<a name="48"></a>
+
+## § 50.03 COLLECTION RATES AND SERVICES.
+
+<sub>[us-nc-davie-county/code/48](#48)</sub>
+
+(A) All residential service rates shall be approved by the Board.
+
+(B) The licensee shall be responsible for the collection of all fees for his or her services to be rendered to the citizens and customers within his or her assigned area.
+
+(C) The licensee shall collect and the customer shall pay a monthly fee, approved by a resolution of the Board, for roadside collection and disposal of solid waste from residential premises at least once a week, including a base rate fee for collecting, transporting, and disposing of not exceeding three conventional size garbage cans or containers or their equivalent in acceptable conventional garbage bags and an additional charge per can and/or bag in excess thereof. Such additional charge shall be considered additional services under division (E) below.
+
+(D) The licensee may provide special haul services to all persons within the county, at a rate approved by the Board.
+
+(E) For additional services, and for commercial customers, the customer and the licensee may enter into agreements satisfactory to them as to fees and the services to be rendered. In the event a licensee and customer are unable to agree upon the special services to be rendered and the remuneration to be paid therefor, the Board will, upon application of either the licensee or the customer or both of them, mediate the dispute at a hearing of the matter at its next regular meeting subsequent to the expiration of not less than ten days after the applicant for a hearing has given the other party involved written notice of his or her intent to present the matter to the Board, or as soon after the expiration of the ten days as is convenient.
+(F) Any change in residential hauling rates must be justified to the Board and agreed to, and approved by, the Board.
+
+(G) Billing to residential customers:
+
+(1) Quarterly advance billing applies to all new customers and all accounts that are reinstated, after having been stopped for nonpayment; and
+
+(2) Service will be terminated on accounts which are 30 days or more in arrears in payment.
+
+(1996 Code, § 50.03) (Ord. passed 5-6-1985; Ord. passed 6-18-1990; Ord. passed 10-18-1993; Ord. passed - -; Ord. passed 2-15-1999)
+
+<!-- section us-nc-davie-county/code/49 -->
+<a name="49"></a>
+
+## § 50.04 COLLECTION AND TRANSPORTATION REQUIREMENTS.
+
+<sub>[us-nc-davie-county/code/49](#49)</sub>
+
+(A) The licensee shall be responsible for the satisfactory collection and transportation of all solid waste in his or her area to a county-operated disposal site or facility.
+
+(B) Vehicles or solid waste containers used by the licensee for the collection and transportation of garbage, or refuse containing garbage, shall be covered, leakproof, durable, and of easily cleanable construction. These shall be cleaned as often as necessary but not less than twice a year to prevent a nuisance or insect breeding, and shall be maintained in good repair. The licensee shall have adequate solid waste container and vehicle cleaning facilities. The licensee shall close all lids on solid waste containers after the containers are emptied and shall plug all drains in solid waste containers (where required by local and state regulations). Vehicles shall display, in three-inch letters, the name and address of the hauler and the cubic yardage of the vehicle.
+
+(C) Vehicles or containers used for the collection and transportation of any solid waste shall be loaded and moved in such a manner that the contents will not fall, leak, or spill therefrom, and shall be adequately secured and/or covered to prevent spillage therefrom. Should spillage occur, the material shall be recovered immediately by the solid waste hauler and returned to the vehicle or container, and the area properly cleaned.
+
+(D) All trucks and other equipment and methods of disposal shall conform with the State Department of Human Resources, Division of Health Services Environmental Health Section Bulletin No. 411 establishing solid waste management rules, or as amended or reprinted.
+
+(E) The licensee shall maintain in his or her employment a sufficient number of employees to adequately serve the area herein assigned to him or her and shall own and control sufficient equipment and machinery to perform the duties and services of collecting, transporting, and disposing of the solid waste in the county.
+
+(F) The licensee shall submit an annual report to the County Manager, which shall contain but not be limited to the following:
+
+(1) The total number of residential customers and the number of residential customers added and dropped;
+
+(2) The total number of industrial customers and the number of industrial customers added and dropped;
+
+(3) The number of complaints which are filed, organized in categories such as districts or type of complaints but not limited to those with a report on their final disposition;
+
+(4) Changes in routes;
+
+(5) New and replacement equipment;
+
+(6) Any other information which the Board or the licensee believes to be of importance; and
+
+(7) Figures for the month in question of the previous year.
+
+(G) The licensee shall be responsible for actively campaigning for new customers by using all available sources and for working toward the goal of 100% collection in his or her designated area.
+
+(H) The licensee(s) as designated by the Board shall be responsible for keeping the county-owned solid waste containers sites in a clean and sanitary condition and shall deposit the container solid waste at the county sanitary landfill as often as necessary to eliminate unsanitary conditions at the container sites.
+
+(1996 Code, § 50.04) (Ord. passed 5-6-1985) Penalty, see § 50.99
+
+<!-- section us-nc-davie-county/code/50 -->
+<a name="50"></a>
+
+## § 50.05 STORAGE, ACCUMULATION, AND DISPOSAL OF SOLID WASTE.
+
+<sub>[us-nc-davie-county/code/50](#50)</sub>
+
+(A) Prohibited. No owner, occupant, tenant, or lessee of any property shall deposit, store, or permit to accumulate any garbage or solid waste upon such property that is not stored, or disposed of, in the following manner.
+
+(1) It shall be unlawful for any person to store any garbage in any container that is not durable, rust-resistant, nonabsorbent, watertight, rodent-proof, and easily cleanable with a close-fitting, fly-tight cover in place with adequate handles or bails to facilitate handling, not to exceed 35 gallons capacity, or other types of containers conforming to the intent of this law. It shall also be unlawful for any person to store garbage of a perishable or offensive nature for more than one week in any type of container.
+
+(2) Solid waste or garbage shall not be deposited, stored, or permitted to accumulate on any property in such a manner
+that it will provide food or harborage for rodents and vermin or will create a fire or safety hazard.
+
+(3) It shall be unlawful for any occupant of any dwelling or dwelling unit to place or leave outside of any building longer than 72 hours any dilapidated furniture, icebox, refrigerator, stove, or other appliance, machinery, equipment, building material, or other item which is either in a wholly or partially rusted, wrecked, junked, dismantled, or inoperative condition, which in the opinion of the Health Director constitutes a potential public health problem. This section shall not apply to a licensed junk dealer.
+
+(4) It shall be unlawful for any person to leave outside of any building or dwelling, in a place accessible to children, any abandoned, unattended, or discarded icebox, refrigerator, or any other container of any kind which has an airtight snap lock or other device thereon without first removing the snap lock or doors from the icebox, refrigerator, or any other container of any kind which is crated, strapped, or locked to such an extent that it is impossible for a child to obtain access to any airtight compartment thereof.
+
+(5) No person shall throw, dump, deposit or cause to be thrown, dumped, or deposited solid waste on property owned by himself, herself, or another person, or on any public highway, street, or road, upon public parks or recreation areas, or upon any other public property except that property specifically designated for that use.
+
+(6) It shall be unlawful for any person to dispose of garbage or solid waste at any place other than in a manner approved by law. Acceptable means of solid waste disposal includes the following:
+
+(a) Contracting with franchised garbage service;
+
+(b) Hauling garbage and solid waste to a public sanitary landfill site;
+
+(c) Burying garbage and solid waste on the property owners’ property in a safe and sanitary manner and at a depth and with proper cover sufficient to prevent the uncovering of the same by animals or fowl, and at a distance from any body of water sufficient to prevent contamination;
+
+(d) Burning solid waste in an incinerator that has all required local, state, and federal air pollution control permits; and
+
+(e) By any other method, including reclamation and recycling processes, that has been approved by the State Division of Health Services.
+
+(7) Where there is more than one premises located in a residential building or mobile home park, it shall be the responsibility of the owner or person in charge of each building or mobile home park to contract with the licensed garbage collector and to pay for the regular collection of all garbage from each premises. An owner of a multi-premises building or mobile home park may apply to the Health Director for an exemption if he or she can show that he or she is now disposing of garbage in a safe and sanitary manner as outlined in this chapter. It is the responsibility of the owner or person managing rental property to see that the residents dispose of their garbage in a lawful manner.
+
+(B) Sanitary landfills. Any landfill located in the county shall be operated according to rules and regulations providing standards for solid waste disposal adopted by the Commission for Health Services (Bulletin No. 411). The operational requirements for a sanitary landfill as outlined in 15A NCAC 13B. 0505, or as amended, are made a part of this chapter by reference.
+
+(1) The sanitary landfill of the county may be used for the disposal of solid wastes by any person who is a resident of the county during regular hours of operation of the landfill. Solid wastes shall be disposed of at the landfill in the manner and according to the procedures required by the Landfill Superintendent or his or her representative.
+
+(2) The following waste may not be disposed of in the landfill:
+
+(a) Radioactive wastes;
+
+(b) Hazardous waste;
+
+(c) Infectious wastes;
+
+(d) Wet sludge;
+
+(e) Bulky wastes;
+
+(f) Any solid waste that creates a difficult operational problem at the landfill;
+
+(g) Burning material;
+
+(h) Cable, wire, springs, steel, and similar materials in large quantities or in lengths exceeding three feet; or
+
+(i) Dead animals, unless with written permission of the County Manager.
+
+(j) Construction & demolition waste
+
+(C) Illegal dump. Any person or persons having an illegal solid waste dump shall upon notification by the Health Director take the following action:
+
+(1) Implement effective rat control measures for at least two weeks after closing the dump to prevent rat migration to adjacent properties (if determined necessary by the Health Director);
+(2) Compact and cover existing solid waste with at least two feet or more of compacted earth approximately two weeks after any necessary rat control baiting;
+
+(3) Implement erosion control measures by grading and seeding as necessary; and
+
+(4) Post signs indicating the dump site closure.
+
+(D) New buildings. No building or buildings shall be erected on any land or lands where there has been, or is being, any garbage or solid waste deposited until tests are made of property showing there is no danger in future of settling or explosion due to methane gas being formed from the solid waste that has been deposited.
+
+(E) Self-transport. Any person collecting and transporting solid waste generated on his or her own property for disposal at an approved disposal site shall comply with § 50.04(C) concerning vehicles and containers.
+
+(F) Open burning prohibited. There shall be no open burning of garbage by any person.
+
+(G) Demolition pit. Anyone wishing to operate a demolition pit shall make a written request to the Health Director, listing the names of persons who will be using the pit, what type of solid waste is to be put into the pit, and to what use will the land be put when filled. Demolition pits shall be operated in accordance with solid waste rules and regulation of the State Department of Human Resources, Division of Health Services, and shall be approved by the Division of Health Services.
+
+(H) Private container. It is unlawful for an person other than the county to deposit solid waste in a private container without the owner’s permission.
+
+(I) Administration and enforcement. The Davie County Board of Commissioners authorizes the administration and enforcement of this section. The administration and enforcement of this section shall be vested with the County Manager, the Solid Waste Director, the Health Director and shall be administered in cooperation with the Environmental Health Division of the Davie County Health Department and the Davie County Sheriff Department.
+
+(1996 Code, § 50.05) (Ord. passed 5-6-1985; Ord. passed 10-3-2016) Penalty, see § 50.99
+
+<!-- section us-nc-davie-county/code/51 -->
+<a name="51"></a>
+
+## § 50.20 LICENSES AND PERMITS; APPLICATION.
+
+<sub>[us-nc-davie-county/code/51](#51)</sub>
+
+(A) Pursuant to G.S. § 153A-82, the County Manager, as agent, may prepare a resolution for the Board granting a license to any person, firm, or corporation to engage in the collection and disposal of solid waste. The Board may grant to those licensed under this chapter the exclusive right to collect, transport, and dispose of solid waste for compensation within the entire county or within specified areas of the county and prohibit unauthorized persons, firms, or corporations from engaging in the same service within the area where the exclusive right has been granted. The permit shall be displayed at the licensee’s place of business.
+
+(B) All applicants for permits to collect, transport, and dispose of solid waste for any fiscal year, commencing July 1, 1985, shall file written application with the County Manager on or before the February 15 prior to the year in question and shall furnish the following information:
+
+(1) Name and address of the applicant and whether a sole proprietorship, corporation, or partnership, with disclosure of the ownership interests;
+
+(2) A list of the equipment possessed, available, or to be obtained by the applicant;
+
+(3) Number of employees the applicant expects to use in the business;
+
+(4) Experience of the applicant in solid waste collection;
+
+(5) Balance sheet or equivalent financial statement prepared by a certified public accountant or other person satisfactory to the Board as of the close of the applicant’s last business year, showing the net worth of the business. All financial data submitted in compliance with the requirements of this division (B)(5) shall be confidential and shall not be regarded as public information;
+
+(6) Planned routes and areas of the county the application expects to serve;
+
+(7) Schedule of fees the applicant plans to charge; and
+
+(8) Any information the Board may hereafter request.
+
+(C) Existing contracts shall be subject to a yearly review with the information designated in the above division (B) being presented to the County Manager on or before February 15 of the year in question.
+
+(D) The County Manager shall bring before the Board, in the month of March, applications for permits and a review of existing contracts to collect, transport, and dispose of solid waste for the fiscal year following the meeting commencing July 1, and may grant to the applicants adjudged by the Board to be most suitable an exclusive permit for the collection of solid waste in each of the areas. The term of the permit(s) shall not exceed seven years from the effective date and shall be renewable.
+
+(E) The Board reserves the right to receive applications for permits and the right to create additional areas out of any one or more of the areas previously designated following the date for applications to be filed with the County Manager. In such
+event all applicants with pending applications shall be given ten days’ written notice by mail of such intent. The Board further reserves the right to revoke any permit granted, upon satisfactory proof of the inability or failure of the licensee to properly perform the duties covered by the permit and contract in a satisfactory manner or for any of the grounds set out in § 50.23 after the licensee has been given an opportunity for a hearing upon ten days’ written notice by mail before the hearing setting forth the grounds for revocation.
+
+(F) In the event a permit has been granted to a licensee for any one or more of the areas and the licensee, for any cause, ceases to perform the services required of him or her, and it is determined that his or her license shall be revoked, or in the event the licensee, otherwise for any cause, ceases to perform the services required by the permit and contract, the Board shall, at its first meeting, held subsequent to the expiration of 15 days after the cessation of service or the surrender of the permit, receive applications for a permit for the area involved and at the meeting or as soon thereafter as practicable grant to the applicants who, in the judgment of the Board, are suitable, a permit for the period commencing with the date of the meeting above provided for and ending the June 13 subsequent thereto.
+
+(G) The licensee shall serve every person who contracts with him or her for solid waste collection in such a manner that the licensee does not cause the person to be in violation of this chapter. The licensee shall not discriminate against any person for contract purposes in violation of the Civil Rights Act, as amended, 42 U.S.C. §§ 1981 et seq., on the basis of race, color, creed, religion, national origin, physical impairment, or sex.
+
+(H) Before the county issues a permit pursuant to this subchapter, the County Manager or his or her duly authorized representative shall determine that all facilities, equipment, and proposed operating methods the applicant plans to use in the solid waste collection business are in compliance with this chapter and applicable regulations of the State Commission for Health Services.
+
+(I) It shall be unlawful for any person, firm, or corporation to engage in the business of collecting, transporting, and disposing of solid waste in the county outside of any municipality, except under the authority in full force and effect given by a permit as hereinabove provided for.
+
+(1996 Code, § 50.20) (Ord. passed 5-6-1985) Penalty, see § 50.99
+
+<!-- section us-nc-davie-county/code/52 -->
+<a name="52"></a>
+
+## § 50.21 BOND; PERMIT FEE.
+
+<sub>[us-nc-davie-county/code/52](#52)</sub>
+
+(A) The applicant, upon being awarded the right to collect and dispose of solid waste by the Board as hereinabove provided for, shall secure and present to the County Manager a good and sufficient surety bond or liability insurance policy covering and insuring the payment of such damages as may be done by the licensee to the premises or property upon which he or she may enter for the purpose of collecting or disposing of solid waste, in the sum of not less than $10,000 together with an insurance policy in an amount, determined by the County Manager, not to be less than the amount the county carried upon itself, insuring the licensee and his or her employees from personal injury and property damages that may be occasioned by occupational hazards. Such policy shall contain a “hold harmless clause” indemnifying the county against claims made against the licensee.
+
+(B) The licensee shall pay to the county the sum of $50 for the issuance of each permit.
+
+(1996 Code, § 50.21) (Ord. passed 5-6-1985)
+
+<!-- section us-nc-davie-county/code/53 -->
+<a name="53"></a>
+
+## § 50.22 TRANSFERABILITY; COMPLIANCE.
+
+<sub>[us-nc-davie-county/code/53](#53)</sub>
+
+(A) No license, now existing or hereafter granted under the provisions of this chapter, shall be sold, assigned, pledged, or transferred, nor shall control thereof be changed by stock transfer or otherwise, or any rights thereunder leased nor shall any merger of combination affecting the license be made through acquisition or control by stock purchase or otherwise, except after application for and written approval, which shall be given if justified by the facts then existing.
+
+(B) Any and every license now existing or hereafter issued shall be subject to the provisions of this chapter, as it may hereafter be amended from time to time, except any amendment or amendments that may be made from time to time affecting the duration of a license or licenses existing at the time of the enactment of the amendment or amendments. Any license transferred or assigned without the express written authority of the Board of County Commissioners or its designee shall be void and no effect, and any collection thereunder is in violation of this chapter.
+
+(1996 Code, § 50.22) (Ord. passed 5-6-1985) Penalty, see § 50.99
+
+<!-- section us-nc-davie-county/code/54 -->
+<a name="54"></a>
+
+## § 50.23 REVOCATION.
+
+<sub>[us-nc-davie-county/code/54](#54)</sub>
+
+(A) A permit or license granted under this chapter may be revoked after notice and hearing as provided in §50.20(E) upon the grounds set forth in that division and for the following reasons:
+
+(1) Loss of solid waste permit issued by the state;
+
+(2) Noncompliance with the provisions of this chapter and the rate schedule promulgated by the Board of Commissioners;
+
+(3) Failure to render prompt and effective service to any person within the area in which the licensee had a license or permit to operate; or
+
+(4) Any failure to comply with the provisions of this chapter.
+(B) Complaints or grievances may be brought to the Board’s attention by submitting same in writing to the County Manager.
+
+(1996 Code, § 50.23) (Ord. passed 5-6-1985)
+
+<!-- section us-nc-davie-county/code/55 -->
+<a name="55"></a>
+
+## § 50.35 TITLE.
+
+<sub>[us-nc-davie-county/code/55](#55)</sub>
+
+This subchapter shall be known and may be cited as the County Disposal Subchapter.
+
+(1996 Code, § 50.35) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/56 -->
+<a name="56"></a>
+
+## § 50.36 PREAMBLE.
+
+<sub>[us-nc-davie-county/code/56](#56)</sub>
+
+This subchapter has been enacted pursuant to the following reasons:
+
+(A) The county is a body politic in the state and is able to operate solid waste facilities in accordance with the General Statutes;
+
+(B) The municipalities within the county by the execution of interlocal solid waste management agreements have expressed their intent and desire to have the regulation of solid waste generated and collected within their borders subject to the control of the county;
+
+(C) The county proposes to own, operate, and/or designate from time to time solid waste disposal facilities which are to be used for the management of solid waste generated within the county service area;
+
+(D) It is the intent of the county that the existing landfill in the county be closed and solid waste generated within the designated geographic area be delivered to predetermined county solid waste disposal facilities;
+
+(E) The municipalities within the service area have expressed their intent to be included in a designated geographic area within which designated geographic area the collection, transportation, storage, separation, treatment, processing, recycling, resource recovery, composting, and management of all solid waste shall be accomplished in accordance with a solid waste management plan;
+
+(F) It is necessary for the promotion of the health, safety, and welfare of the citizens of the county and its municipalities comprising the designated geographic area of the county to have an adequate system of solid waste disposal and resource recovery which both comply with federal and state environmental standards and afford the utmost protection against environmental contamination caused by solid waste disposal;
+
+(G) The county has proposed and proceeded with plans to build solid waste disposal facilities in order to meet the requirements of the Federal Resource Conservation and Recovery Act, 42 U.S.C. §§ 6901 et seq.;
+
+(H) It is necessary for the county to assure that solid waste disposal facilities can be effectively managed and to control solid waste in a safe manner within the designated geographic area of the county; and
+
+(I) The county is given the power to issue ordinances, rules, regulations, and fees relating to solid waste disposal and resource recovery within its designated geographic area pursuant to state law.
+
+(1996 Code, § 50.36) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/57 -->
+<a name="57"></a>
+
+## § 50.37 FINDINGS.
+
+<sub>[us-nc-davie-county/code/57](#57)</sub>
+
+It is found and declared by the County Board of Commissioners, in regular session duly convened:
+
+(A) That the continuing technological progress and improvement in methods of manufacture, packaging, and marketing of consumer products has resulted in an ever-mounting increase in, and in a change in the characteristics of, the mass material discarded by the purchaser of such products;
+
+(B) That the economic and population growth of the county and the improvements in the standard of living enjoyed by the county’s population have required increased industrial production to meet county needs, and have made necessary the demolition of old buildings, the construction of new buildings, and the provision of highways and other avenues of transportation, which, together with related industrial, commercial, and agricultural operations, have resulted in a rising tide of scrap, discarded, and waste materials;
+
+(C) That the continuing concentration of the county’s population in expanding areas has presented communities within the service area with serious financial, management, intergovernmental, and technical problems in the disposal of solid wastes resulting from the industrial, commercial, domestic, and other activities carried on in such areas;
+
+(D) That the receiving and disposal of solid wastes should be primarily the function of the county;
+
+(E) That the problems of waste disposal as set forth above have become a matter regional in scope and in concern and necessitate county action through financial and technical assistance and leadership in the development, demonstration, and application of new and improved methods and processes to reduce the amount of waste and unsalvageable materials and to provide for proper and economical solid waste disposal practices;
+
+(F) That land is too valuable a regional resource to be needlessly polluted by discarded materials, although most solid
+waste is disposed of on land in open dumps and a sanitary landfill;
+
+(G) That disposal of solid waste in, or on, the land without careful planning and management can present a danger to human health and the environment;
+
+(H) That as a result of the Clean Air Act (42 U.S.C. §§ 7401 et seq.), the Water Pollution Control Act (33 U.S.C. §§ 1251 et seq.), and other federal and state laws respecting public health and environment, greater amounts of solid waste (in the form of sludge and other pollution treatment residues) have been created, and that similarly, inadequate and environmentally unsound practices for the disposal or use of solid waste have created greater amounts of air and water pollution and other problems for the environment and for health;
+
+(I) That open dumping is particularly harmful to health, contaminates drinking water from underground and surface supplies, and pollutes the air and the land;
+
+(J) That the placement of inadequate controls on solid waste management will result in substantial risks to human health and the environment;
+
+(K) That if solid waste management is improperly performed in the first instance, corrective action is likely to be expensive, complex, and time consuming;
+
+(L) That certain classes of land disposal facilities are not capable of assuring long-term containment of certain wastes, and to avoid risk to human health and the environment, reliance on land disposal should be minimized or eliminated, and land disposal, particularly landfill and surface impoundment, should be the least favored method for managing hazardous waste;
+
+(M) That tons of recoverable material which could be used are needlessly buried each year;
+
+(N) That methods are available to separate usable materials from solid waste;
+
+(O) That inefficient and improper methods of managing solid waste create hazards to public health, cause pollution to air and water resources, constitute a waste of natural resources, have an adverse effect on land values, and create public nuisances;
+
+(P) That the continuing technological progress and improvements in methods of manufacture, packaging, and marketing of consumer products have resulted in an ever-mounting increase of the mass of material discarded by the purchasers of products;
+
+(Q) That the economic growth and population growth of the service area have required increased industrial production together with related commercial and agricultural operations to meet county needs, resulting in a rising tide of unwanted and discarded materials; and
+
+(R) That the failure or inability to economically recover material and energy resources from solid waste results in the unnecessary waste and depletion of the county’s natural resources, such that maximum resource recovery from solid waste and maximum recycling and reuse of the resources must be considered goals of the county.
+
+(1996 Code, § 50.37) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/58 -->
+<a name="58"></a>
+
+## § 50.38 DEFINITIONS.
+
+<sub>[us-nc-davie-county/code/58](#58)</sub>
+
+For the purpose of this subchapter, the following definitions shall apply unless the context clearly indicates or requires a different meaning.
+
+**AVAILABILITY FEE.** Rates, fees, and charges imposed, or caused to be imposed, by the county pursuant to the provisions of G.S. § 153A-292(b) for the availability of the solid waste disposal facilities.
+
+**COUNTY.** Davie County, a political subdivision of the state.
+
+**DESIGNATED FACILITY.** A permitted solid waste disposal facility or facilities serving the designated geographic area as more specifically set forth in § 50.42(A) and as the same may be amended from time to time by the county, and to which it is required by this chapter that all solid waste generated within the designated geographic area that is placed in the wastestream for disposal be transported in order to be disposed of at such solid waste disposal facility.
+
+**DESIGNATED GEOGRAPHIC AREA.** An area approved and designated as the county’s DESIGNATED GEOGRAPHIC AREA by the State Department of Environment, Health, and Natural Resources, and as the same may be amended by the Department from time to time, as a specified geographic area within which all solid waste generated and placed in the wastestream for management is required to be delivered to the designated facility.
+
+**DISPOSAL.** The discharge, deposit, injection, dumping, spilling, leaking, or placing of any solid waste into, or on, any land so that such solid waste or any constituent thereof may enter the environment or be emitted into the air or discharged into any water, including groundwaters.
+
+**INCORPORATED AREAS.** The area located within the municipal boundaries of any of the municipalities.
+
+**INTERLOCAL SOLID WASTE MANAGEMENT AGREEMENT.** Agreements of the same title entered into between the county and municipalities.
+
+**MUNICIPALITY.** A municipal corporation located within the county.
+**PERSON.** An individual, corporation, company, association, partnership, unit of local government, authority, state agency, federal agency, or other legal entity.
+
+**RECYCLING.** The process by which recovered resources are transformed into new products in such a manner that the original products lose their identity.
+
+**SERVICE AREA.** The incorporated areas and the unincorporated areas within the county.
+
+**SOLID WASTE.** Any SOLID WASTE, as defined in G.S. Chapter 130A, resulting from the operation of residential, commercial, industrial, federal, state, special district, other governmental or institutional establishments that would normally be collected, processed, and disposed of through a public or private solid waste management service. SOLID WASTE does not include hazardous waste or solid waste from mining or agricultural operations as defined in G.S. Chapter 130A. SOLID WASTE also does not include trees, shrubbery, bushes, or any other like foliage, limbs, or any other portion of trees, shrubbery, bushes or any like foliage, wood products of any sort, leaves, mulch, grass, and any similar substance removed from commercial and residential yards, lots, and areas.
+
+**SOLID WASTE DISPOSAL FACILITIES.** Any and all facilities owned, operated, or designated by county, permitted by the State Department of Environment, Health, and Natural Resources, if applicable, and used in the collection, transportation, management, processing, or disposal of solid waste, including but not limited to recycling facilities, composting facilities, volume reduction plants, sanitary landfills, resource recovery facilities, and transfer stations. Subsequent to October 9, 1993, such facility, if a sanitary landfill, must also meet the requirements of the regulations set forth in 40 C.F.R. § 258, including 258.40 (Subpart D), enacted pursuant to the Resource Conservation and Recovery Act, 42 U.S.C. §§ 6901 et seq.
+
+**SOLID WASTE MANAGEMENT.** Purposeful, systematic management control of the storage, transport, separation, treatment, processing, recycling, recovery, and disposal of solid waste.
+
+**SOLID WASTE MANAGEMENT PLAN.** A solid waste management plan approved by the State Department of Environment, Health, and Natural Resources.
+
+**TIPPING FEES.** Rates, fees, and charges imposed by the authority for the use of the solid waste disposal facilities, whether such rates, fees, or charges are imposed at such solid waste disposal facilities or through other billing mechanisms.
+
+**UNINCORPORATED AREAS.** The area lying within the boundaries of the county, but does not include any area lying within the boundaries of any municipality located within the county.
+
+**UNIT OF LOCAL GOVERNMENT.** A county, city, consolidated city-county, sanitary district, or other local political subdivision, authority, or agency of local government, within the county.
+
+(1996 Code, § 50.38) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/59 -->
+<a name="59"></a>
+
+## § 50.39 PURPOSES AND INTENT.
+
+<sub>[us-nc-davie-county/code/59](#59)</sub>
+
+The intent and purposes of this chapter are:
+
+(A) To regulate in an environmentally safe manner the collection, transport, separation, processing, recycling, and disposal of solid waste in order to protect the public health, safety, and welfare; enhance the environment for the citizens of the county service area; and recover resources which have the potential for further usefulness;
+
+(B) To adequately plan and provide efficient, environmentally acceptable solid waste management programs;
+
+(C) To utilize all means reasonably available to promote efficient and proper methods of managing solid waste and to promote the economical recovery of material and energy resources from solid waste;
+
+(D) To promote the education of the general public and the training of solid waste professionals to reduce the production of solid waste, to ensure proper disposal of solid waste, and to encourage recycling; and
+
+(E) To develop and implement recycling programs so that valuable materials may be returned to productive use, energy and natural resources conserved, and the useful life of solid waste disposal facilities extended.
+
+(1996 Code, § 50.39) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/60 -->
+<a name="60"></a>
+
+## § 50.40 ADMINISTRATION AND ENFORCEMENT.
+
+<sub>[us-nc-davie-county/code/60](#60)</sub>
+
+(A) This chapter shall govern the disposal of all solid waste generated within the designated geographic area and placed in the wastestream for disposal and shall also govern the disposition of all recyclable materials, if requested by a municipality within such municipality’s jurisdictional boundaries, within the designated geographic area of the county. This chapter is made applicable within each municipality and the county service area by virtue of separate interlocal solid waste management agreements entered into, by, and between the county and the municipality.
+
+(B) The county has authorized the operation of designated facilities to serve the citizens of the designated geographic area. These designated facilities shall be utilized in accordance with the provisions of this chapter and in compliance with applicable state and federal regulations.
+
+(C) The administration and enforcement of this chapter in both incorporated areas and unincorporated areas shall be the duty of the county.
+(1996 Code, § 50.40) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/61 -->
+<a name="61"></a>
+
+## § 50.41 FEES.
+
+<sub>[us-nc-davie-county/code/61](#61)</sub>
+
+(A) The cost of operation, maintenance, and debt service of the designated facility shall be recovered by fees as set forth in regulations duly adopted by the county.
+
+(B) All solid waste disposed of pursuant to this chapter shall be weighed upon arrival at the designated facility and a tipping fee shall be charged based upon the weight. Unless prior arrangements have been made with the county for periodic billing, all tipping fees must be paid at the time of delivery to the landfill. Regular billing will be accomplished in a manner as authorized by the county.
+
+(1996 Code, § 50.41) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/62 -->
+<a name="62"></a>
+
+## § 50.42 DESIGNATION OF FACILITY SITE; EXCLUSIVITY.
+
+<sub>[us-nc-davie-county/code/62](#62)</sub>
+
+(A) *Designation.* The county shall designate the facilities to be used for the disposal of solid waste collected within the service area. The county designates the following facilities for the disposal of solid waste collected within the designated geographic area:
+
+(1) County landfill on Dalton Road (SR 1605); and
+
+(2) Convenience centers owned or operated by, or on behalf of, the county when available.
+
+(B) *Exclusivity.*
+
+(1) All solid waste generated within the designated geographic area of the county and placed in the wastestream for disposal shall be transported to, and disposed of, exclusively at the designated facilities specified in division (A) above. No person shall dispose of any solid waste generated within the designated geographic area and placed in the wastestream for disposal, except at a designated facility. Any person disposing of solid waste generated within the designated geographic area and placed in the wastestream for disposal shall comply with the provisions of this chapter.
+
+(2) Contracts for the disposal of solid waste at sites or facilities other than the county’s designated facilities which were entered into before the effective date of this chapter and which have an expiration date no later than December 31, 1994 shall be exempted from this requirement until expiration of such contracts or until December 31, 1994, whichever date is earlier.
+
+(1996 Code, § 50.42) (Ord. passed 1-18-1994) Penalty, see § 50.99
+
+<!-- section us-nc-davie-county/code/63 -->
+<a name="63"></a>
+
+## § 50.43 ALTERNATIVE REQUIREMENT.
+
+<sub>[us-nc-davie-county/code/63](#63)</sub>
+
+In the event that the foregoing exclusivity requirement should be determined, whether by preliminary injunction or otherwise, to violate the provisions of the Commerce Clause as set forth in Article 1, § 8, cl. 3 of the U.S. Constitution, then all solid waste must be disposed of as follows:
+
+(A) If such solid waste is to be disposed of within the state, all solid waste shall be delivered exclusively to the solid waste disposal facility designated by the authority;
+
+(B) If such solid waste is to be disposed of in a landfill in any state of the U.S. other than North Carolina, the solid waste must be delivered to a landfill which fulfills the requirements set forth in 40 C.F.R. § 258.40 (Subpart D) of the regulations enacted pursuant to the Federal Resource Conservation and Recovery Act, 42 U.S.C. §§ 6901 et seq.; or
+
+(C) If such solid waste is to be disposed of in a solid waste management facility in any state of the U.S. other than North Carolina other than such as hereinabove specified and division (B) of this section, the solid waste must be delivered to a solid waste management facility which complies with the provisions of federal environmental laws, rules, and regulations.
+
+(1996 Code, § 50.43) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/64 -->
+<a name="64"></a>
+
+## § 50.44 CONFLICT WITH OTHER REGULATIONS.
+
+<sub>[us-nc-davie-county/code/64](#64)</sub>
+
+It is not intended that this chapter repeal, abrogate, annul, or in any way impair or interfere with any existing ordinances or regulations adopted by the county or by any municipalities within the county. However, to the extent that it does conflict, the provisions of this chapter shall control.
+
+(1996 Code, § 50.44) (Ord. passed 1-18-1994)
+
+<!-- section us-nc-davie-county/code/65 -->
+<a name="65"></a>
+
+## § 50.45 UNLAWFUL DUMPING.
+
+<sub>[us-nc-davie-county/code/65](#65)</sub>
+
+(A) It shall be unlawful for any person to throw, dump, or cause to be dumped any solid waste generated within the designated geographic area anywhere within the designated geographic area except as provided in this chapter.
+
+(B) Penalties and remedies for violations of this chapter shall be as hereinafter provided in this chapter.
+
+(1996 Code, § 50.45) (Ord. passed 1-18-1994) Penalty, see § 50.99
+
+<!-- section us-nc-davie-county/code/66 -->
+<a name="66"></a>
+
+## § 50.99 PENALTY.
+
+<sub>[us-nc-davie-county/code/66](#66)</sub>
+
+(A) In addition to, and separate and apart from, the specific remedies set forth in this chapter, any person who violates any provision of this chapter shall be guilty of a misdemeanor and shall be subject to a fine of not less than $50 and cost and/or imprisonment for a minimum of 30 days, or both. A separate and distinct violation shall be deemed to have occurred upon each and every day during which such violation continues. Any violation may result in the suspension or loss of license to the licensee.
+
+(B) All persons failing to comply with §50.05(B)(2) shall be guilty of a misdemeanor and shall be fined up to $100 on first offense in the discretion of the court, with each day that the violation continues to exist being considered a separate and distinct offense until the dumping site has been corrected as requested.
+
+(C) All persons using sanitary landfills or solid waste containers operated by the county shall abide by the rules and regulations governing their use, and a violation of such rules and regulations shall constitute a violation of this chapter and violators may be fined up to $100 in the discretion of the court, with each day a violation continues to exist being considered a separate and distinct offense.
+
+(D) Disposal of solid waste:
+
+(1) Misdemeanor. A violation of any of the provisions of §§ 50.35 through 50.45 shall constitute a misdemeanor, punishable by a fine not exceeding $500 or by imprisonment not to exceed 30 days, or both, in the discretion of the court. Each day that a violation continues after the offender has been notified of the violation shall constitute a separate offense;
+
+(2) Civil penalty.
+
+(a) A violation of §§ 50.35 through 50.45 shall also subject the offender to a civil penalty of $300 for the first violation, $400 for the second violation, and $500 for the third and subsequent violations.
+
+(b) After the effective date of §§ 50.35 through 50.45, each delivery of solid waste to a facility other than the county’s designated facility shall be considered a separate violation.
+
+(c) If a person fails to pay this civil penalty within ten days after being cited for a violation, the county may seek to recover the penalty by filing a civil action.
+
+(3) Equitable remedy. The provisions of §§ 50.35 through 50.45 may be enforced by injunctive relief as provided in Rule 65 of the State Rules of Civil Procedure, abatement, or other appropriate available remedy, and it shall not be a defense thereto that there is an adequate remedy at law.
+
+(E) Further, a violation of the above section of this code shall be a violation of G.S. § 14-4 and such violation shall be classified as a Class 3 misdemeanor with a maximum fine of up to $450, except that any violations of §§ 150.999, 154.99, 155.999, and 156.999 shall not be a violation of G.S. § 14-4 and shall not be considered a misdemeanor.
+
+(1996 Code, § 50.99) (Ord. passed 5-6-1985; Ord. passed 1-18-1994)
+
+---

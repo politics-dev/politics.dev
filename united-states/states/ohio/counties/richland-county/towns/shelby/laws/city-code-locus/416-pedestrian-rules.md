@@ -1,0 +1,284 @@
+---
+code: us-oh-shelby/code
+place: us-oh-shelby
+chapter: "Chapter 416. Pedestrian rules"
+sections: "404-415"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_57920ff0a79676f7543c95b6"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 416. Pedestrian rules
+
+[United States](../../../../../../../../README.md) › [Ohio](../../../../../../README.md) › [Richland County, OH](../../../../README.md) › [Shelby, OH](../../README.md) › [All chapters](README.md) › **Chapter 416. Pedestrian rules**
+
+Crosswalks, pedestrian right-of-way, sidewalks, soliciting from vehicles, intoxicated pedestrians, motorized wheelchairs
+
+12 sections. The law starts [below the list](#404): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 416.01 Duties of pedestrians and drivers at crosswalks](#404) | Drivers yield to crosswalk pedestrians when signals are absent or unclear and may not pass a stopped car. |
+| [§ 416.02 Right-of-way of blind person](#405) | Drivers must yield to blind pedestrians with guide dogs or white or metallic canes; only blind people may carry them. |
+| [§ 416.03 Right-of-way yielded by pedestrian; crossing roadways](#406) | Pedestrians crossing away from a crosswalk must yield to cars, and may cross between signaled intersections only in marked crosswalks. |
+| [§ 416.04 Moving in crosswalks](#407) | Pedestrians must use the right half of a crosswalk when practical; violating it is a minor misdemeanor. |
+| [§ 416.05 Walking on sidewalks and streets](#408) | Pedestrians must use a usable sidewalk instead of the road, otherwise the shoulder or roadway edge. |
+| [§ 416.06 Soliciting rides or business; riding on outside of vehicle or in cargo storage area](#409) | Bans hitchhiking, panhandling from a roadway and riding outside moving vehicles; councils may permit charity solicitation. |
+| [§ 416.07 Passing through bridge signals or railroad barriers](#410) | Pedestrians may not pass a closed railroad gate or go past a bridge signal once it is given. |
+| [§ 416.08 Right-of-way of public safety vehicles](#411) | Pedestrians must yield to an approaching public safety vehicle, and its drivers must still use due care to avoid pedestrians. |
+| [§ 416.09 Right-of-way on sidewalks](#412) | Drivers must yield to pedestrians on sidewalks; violations are minor misdemeanors, higher for repeat offenses. |
+| [§ 416.10 Intoxication](#413) | Pedestrians under the influence who are a hazard may not walk on a highway. |
+| [§ 416.11 Motorized wheelchair operators](#414) | Motorized wheelchair users have the same rights and duties as pedestrians under this chapter, where those rules apply to them. |
+| [§ 416.12 Operation of electric personal assistive mobility devices](#415) | Personal mobility devices may use streets, sidewalks and paths with a white front light; riders under 18 need helmets. |
+
+<!-- section us-oh-shelby/code/404 -->
+<a name="404"></a>
+
+## § 416.01 DUTIES OF PEDESTRIANS AND DRIVERS AT CROSSWALKS.
+
+<sub>[us-oh-shelby/code/404](#404)</sub>
+
+(a) When traffic-control signals are not in place, not in operation or are not clearly assigning the right-of-way, the driver of a vehicle shall yield the right-of-way, slowing down or stopping if need be to so yield, or if required by R.C. § 4511.132, or a substantially equivalent municipal ordinance, to a pedestrian crossing the roadway within a crosswalk when the pedestrian is upon the half of the roadway upon which the vehicle is traveling, or when the pedestrian is approaching so closely from the opposite half of the roadway as to be in danger.
+
+(b) No pedestrian shall suddenly leave a curb or other place of safety and walk or run into the path of a vehicle which is so close as to constitute an immediate hazard.
+
+(c) Division (a) of this section does not apply under the conditions stated in R.C. § 4511.48(B), or a substantially equivalent municipal ordinance.
+
+(d) Whenever any vehicle is stopped at a marked crosswalk or at any unmarked crosswalk at an intersection to permit a pedestrian to cross the roadway, the driver of any other vehicle approaching from the rear shall not overtake and pass the stopped vehicle.
+
+(e) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.46)
+
+<!-- section us-oh-shelby/code/405 -->
+<a name="405"></a>
+
+## § 416.02 RIGHT-OF-WAY OF BLIND PERSON.
+
+<sub>[us-oh-shelby/code/405](#405)</sub>
+
+(a) (1) As used in this section "blind person" or "blind pedestrian" means a person having not more than 20/200 visual acuity in the better eye with correcting lenses, or visual acuity greater than 20/200, but with a limitation in the fields of vision such that the widest diameter of the visual field subtends an angle no greater than 20 degrees.
+
+(2) The driver of every vehicle shall yield the right-of-way to every blind pedestrian guided by a guide dog, or carrying a cane which is predominantly white or metallic in color, with or without a red tip.
+
+(b) No person, other than a blind person, while on any public highway, street, alley or other public thoroughfare, shall carry a white or metallic cane, with or without a red tip.
+
+(c) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.47)
+
+<!-- section us-oh-shelby/code/406 -->
+<a name="406"></a>
+
+## § 416.03 RIGHT-OF-WAY YIELDED BY PEDESTRIAN; CROSSING ROADWAYS.
+
+<sub>[us-oh-shelby/code/406](#406)</sub>
+
+(a) Every pedestrian crossing a roadway at any point other than within a marked crosswalk or within an unmarked crosswalk at an intersection shall yield the right-of-way to all vehicles upon the roadway.
+
+(b) Any pedestrian crossing a roadway at a point where a pedestrian tunnel or overhead pedestrian crossing has been provided shall yield the right-of-way to all traffic upon the roadway.
+
+(c) Between adjacent intersections at which traffic-control signals are in operation, pedestrians shall not cross at any place except in a marked crosswalk.
+
+(d) No pedestrian shall cross a roadway intersection diagonally unless authorized by official traffic-control devices; and when authorized to cross diagonally, pedestrians shall cross only in accordance with the official traffic-control devices pertaining to such crossing movements.
+
+(e) This section does not relieve the operator of a vehicle from exercising due care to avoid colliding with any pedestrian upon any roadway.
+
+(f) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.48)
+
+<!-- section us-oh-shelby/code/407 -->
+<a name="407"></a>
+
+## § 416.04 MOVING IN CROSSWALKS.
+
+<sub>[us-oh-shelby/code/407](#407)</sub>
+
+(a) Pedestrians shall move, whenever practicable, upon the right half of crosswalks.
+
+(b) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.49)
+
+<!-- section us-oh-shelby/code/408 -->
+<a name="408"></a>
+
+## § 416.05 WALKING ON SIDEWALKS AND STREETS.
+
+<sub>[us-oh-shelby/code/408](#408)</sub>
+
+(a) Where a sidewalk is provided and its use is practicable, it shall be unlawful for any pedestrian to walk along and upon an adjacent roadway.
+
+(b) Where a sidewalk is not available, any pedestrian walking along and upon a highway shall walk only on a shoulder, as far as practicable from the edge of the roadway.
+
+(c) Where neither a sidewalk nor a shoulder is available, any pedestrian walking along and upon a highway shall walk as near as practicable to an outside edge of the roadway, and, if on a two-way roadway, shall walk only on the left side of the roadway.
+
+(d) Except as otherwise provided in R.C. §§ 4511.13 and 4511.46, or any substantially equivalent municipal ordinances, any pedestrian upon a roadway shall yield the right-of-way to all vehicles upon the roadway.
+
+(e) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.50)
+
+<!-- section us-oh-shelby/code/409 -->
+<a name="409"></a>
+
+## § 416.06 SOLICITING RIDES OR BUSINESS; RIDING ON OUTSIDE OF VEHICLE OR IN CARGO STORAGE AREA.
+
+<sub>[us-oh-shelby/code/409](#409)</sub>
+
+(a) No person while on a roadway outside a safety zone shall solicit a ride from the driver of any vehicle.
+
+(b) (1) Except as provided in division (b)(2) of this section, no person shall stand on a highway for the purpose of soliciting employment, business or contributions from the occupant of any vehicle.
+
+(2) The Council, by ordinance, may authorize the issuance of a permit to a charitable organization to allow a person acting on behalf of the organization to solicit charitable contributions from the occupant of a vehicle by standing on a highway, other than a freeway as provided in R.C. § 4511.051(A), that is under the jurisdiction of the municipality. The permit shall be valid for only one period of time, which shall be specified in the permit, in any calendar year. The Council also may specify the locations where contributions may be solicited and may impose any other restrictions on or requirements regarding the manner in which the solicitations are to be conducted that the Council considers advisable.
+
+(3) As used in division (b)(2) of this section, "charitable organization" means an organization that has received from the Internal Revenue Service a currently valid ruling or determination letter recognizing the tax-exempt status of the organization pursuant to IRC § 501(c)(3).
+
+(c) No person shall hang onto or ride on the outside of any motor vehicle while it is moving upon a roadway, except mechanics or test engineers making repairs or adjustments, or workers performing specialized highway or street maintenance or construction
+under authority of a public agency.
+
+(d) No operator shall knowingly permit any person to hang onto or ride on the outside of any motor vehicle while it is moving upon a roadway, except mechanics or test engineers making repairs or adjustments, or workers performing specialized highway or street maintenance or construction under authority of a public agency.
+
+(e) No driver of a truck, trailer or semitrailer shall knowingly permit any person who has not attained the age of 16 years to ride in the unenclosed or unroofed cargo storage area of the driver’s vehicle if the vehicle is traveling faster than 25 miles per hour, unless either of the following applies:
+
+(1) The cargo storage area of the vehicle is equipped with a properly secured seat to which is attached a seat safety belt that is in compliance with federal standards for an occupant restraining device as defined in R.C. § 4513.263(A)(2), the seat and seat safety belt were installed at the time the vehicle was originally assembled, and the person riding in the cargo storage area is in the seat and is wearing the seat safety belt; or
+
+(2) An emergency exists that threatens the life of the driver or the person being transported in the cargo storage area of the truck, trailer or semitrailer.
+
+(f) No driver of a truck, trailer or semitrailer shall permit any person, except for those workers performing specialized highway or street maintenance or construction under authority of a public agency, to ride in the cargo storage area or on a tailgate of the driver’s vehicle while the tailgate is unlatched.
+
+(g) (1) Except as otherwise provided in this division, whoever violates any provision of divisions (a) to (d) of this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates any provision of divisions (a) to (d) of this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates any provision of divisions (a) to (d) of this section is guilty of a misdemeanor of the third degree.
+
+(2) Whoever violates division (e) or (f) of this section is guilty of a minor misdemeanor.
+
+(R.C. § 4511.51)
+
+<!-- section us-oh-shelby/code/410 -->
+<a name="410"></a>
+
+## § 416.07 PASSING THROUGH BRIDGE SIGNALS OR RAILROAD BARRIERS.
+
+<sub>[us-oh-shelby/code/410](#410)</sub>
+
+(a) No pedestrian shall enter or remain upon any bridge or approach thereto beyond the bridge signal, gate or barrier after a bridge operation signal indication has been given.
+
+(b) No pedestrian shall pass through, around, over or under any crossing gate or barrier at a railroad grade crossing or bridge while the gate or barrier is closed or is being opened or closed.
+
+(c) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.511)
+
+<!-- section us-oh-shelby/code/411 -->
+<a name="411"></a>
+
+## § 416.08 RIGHT-OF-WAY OF PUBLIC SAFETY VEHICLES.
+
+<sub>[us-oh-shelby/code/411](#411)</sub>
+
+(a) Upon the immediate approach of a public safety vehicle, as stated in R.C. § 4511.45 or a substantially equivalent municipal ordinance, every pedestrian shall yield the right-of-way to the public safety vehicle.
+
+(b) This section shall not relieve the driver of a public safety vehicle from the duty to exercise due care to avoid colliding with any pedestrian.
+
+(c) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.452)
+
+<!-- section us-oh-shelby/code/412 -->
+<a name="412"></a>
+
+## § 416.09 RIGHT-OF-WAY ON SIDEWALKS.
+
+<sub>[us-oh-shelby/code/412](#412)</sub>
+
+(a) The driver of a vehicle shall yield the right-of-way to any pedestrian on a sidewalk.
+
+(b) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.441)
+
+<!-- section us-oh-shelby/code/413 -->
+<a name="413"></a>
+
+## § 416.10 INTOXICATION.
+
+<sub>[us-oh-shelby/code/413](#413)</sub>
+
+(a) A pedestrian who is under the influence of alcohol, any drug of abuse, or any combination of them, to a degree that renders
+the pedestrian a hazard shall not walk or be upon a highway.
+
+(b) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one year of the offense, the offender previously has been convicted of or pleaded guilty to one predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one year of the offense, the offender previously has been convicted of two or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree.
+
+(R.C. § 4511.481)
+
+<!-- section us-oh-shelby/code/414 -->
+<a name="414"></a>
+
+## § 416.11 MOTORIZED WHEELCHAIR OPERATORS.
+
+<sub>[us-oh-shelby/code/414](#414)</sub>
+
+Every person operating a motorized wheelchair shall have all of the rights and duties applicable to a pedestrian that are contained in this chapter, except those provisions which by their nature can have no application.
+
+(R.C. § 4511.491)
+
+<!-- section us-oh-shelby/code/415 -->
+<a name="415"></a>
+
+## § 416.12 OPERATION OF ELECTRIC PERSONAL ASSISTIVE MOBILITY DEVICES.
+
+<sub>[us-oh-shelby/code/415](#415)</sub>
+
+(a) (1) Electric personal assistive mobility devices may be operated on the public streets, highways, sidewalks and paths and portions of roadways set aside for the exclusive use of bicycles in accordance with this section.
+
+(2) Except as otherwise provided in this section, those sections of this traffic code that by their nature are applicable to an electric personal assistive mobility device apply to the device and the person operating it whenever it is operated upon any public street, highway, sidewalk or path or upon any portion of a roadway set aside for the exclusive use of bicycles.
+
+(3) The municipality may regulate or prohibit the operation of electric personal assistive mobility devices on public streets, highways, sidewalks and paths, or portions of roadways set aside for the exclusive use of bicycles, under its jurisdiction.
+
+(b) No operator of an electric personal assistive mobility device shall do any of the following:
+
+(1) Fail to yield the right-of-way to all pedestrians and human-powered vehicles at all times;
+
+(2) Fail to give an audible signal before overtaking and passing a pedestrian;
+
+(3) Operate the device at night unless the device or its operator is equipped with or wearing both of the following:
+
+A. A lamp pointing to the front that emits a white light visible from a distance of not less than 500 feet;
+
+B. A red reflector facing the rear that is visible from all distances from 100 feet to 600 feet when directly in front of lawful lower beams of head lamps on a motor vehicle;
+
+(4) Operate the device on any portion of a street or highway that has an established speed limit of 55 miles per hour or more;
+
+(5) Operate the device upon any path set aside for the exclusive use of pedestrians or other specialized use when an appropriate sign giving notice of the specialized use is posted on the path;
+
+(6) If under 18 years of age, operate the device unless wearing a protective helmet on the person’s head with the chin strap properly fastened;
+
+(7) If under 16 years of age, operate the device unless, during the operation, the person is under the direct visual and audible supervision of another person who is 18 years of age or older and is responsible for the immediate care of the person under 16 years of age.
+
+(c) No person who is under 14 years of age shall operate an electric personal assistive mobility device.
+
+(d) No person shall distribute or sell an electric personal assistive mobility device unless the device is accompanied by a written statement that is substantially equivalent to the following: "WARNING: TO REDUCE THE RISK OF SERIOUS INJURY, USE ONLY WHILE WEARING FULL PROTECTIVE EQUIPMENT – HELMET, WRIST GUARDS, ELBOW PADS AND KNEE PADS."
+
+(e) Nothing in this section affects or shall be construed to affect any rule of the Director of Natural Resources or a Board of Park District Commissioners governing the operation of vehicles on lands under the control of the Director or Board, as applicable.
+
+(f) Penalty.
+
+(1) Whoever violates division (b) or (c) of this section is guilty of a minor misdemeanor and shall be punished as follows:
+
+A. The offender shall be fined $10;
+
+B. If the offender previously has been convicted of or pleaded guilty to a violation of division (b) or (c) of this section, or any substantially equivalent state law or municipal ordinance, the court, in addition to imposing the fine required under division (f)(1)A. of this section, shall do one of the following:
+
+1. Order the impoundment for not less than one day but no more than 30 days of the electric personal assistive mobility device that was involved in the current violation of that division. The court shall order the device to be impounded at a safe indoor location designated by the court and may assess storage fees of not more than $5 per day; provided the total storage, processing and release fees assessed against the offender or the device in connection with the device’s impoundment or subsequent release shall not exceed $50.
+
+2. If the court does not issue an impoundment order pursuant to division (f)(1)B.1. of this section, issue an order prohibiting the offender from operating any electric personal assistive mobility device on the public streets, highways, sidewalks and paths and portions of roadways set aside for the exclusive use of bicycles for not less than one day but not more than 30 days.
+(2) Whoever violates division (d) of this section is guilty of a minor misdemeanor.
+
+(R.C. § 4511.512)
+
+(g) As used in this code, "electric personal assistive mobility device" means a self-balancing two non-tandem wheeled device that is designed to transport only one person, has an electric propulsion system of an average of 750 watts, and when ridden on a paved level surface by an operator who weighs 170 pounds has a maximum speed of less than 20 miles per hour.
+
+(R.C. § 4501.01(TT))

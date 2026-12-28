@@ -1,0 +1,529 @@
+{
+ "us-nc-yadkin-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 661,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, ordinance numbers",
+    "first": 7,
+    "last": 11,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, definitions, amendments, severability, general penalty",
+    "first": 22,
+    "last": 33,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "County manager, county attorney, clerk to board, appointments, terms",
+    "first": 38,
+    "last": 45,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-road-names-and-addresses.md",
+    "label": "Chapter 4. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming, address numbers, address coordinator, road signs, enforcement",
+    "first": 49,
+    "last": 57,
+    "sections": 8
+   },
+   {
+    "key": "6",
+    "file": "06-agricultural-districts.md",
+    "label": "Chapter 6. Agricultural districts",
+    "name": "Agricultural districts",
+    "about": "Voluntary agricultural districts, approvals, appeals, public notices, assessments",
+    "first": 82,
+    "last": 123,
+    "sections": 38
+   },
+   {
+    "key": "7",
+    "file": "07-sunday-alcohol-sales.md",
+    "label": "Chapter 7. Sunday alcohol sales",
+    "name": "Sunday alcohol sales",
+    "about": "Sunday alcohol sales allowed from 10 AM in unincorporated areas",
+    "first": 125,
+    "last": 125,
+    "sections": 1
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Chapter 8. Animal control",
+    "name": "Animal control",
+    "about": "Animal definitions, prohibited possession, exceptions",
+    "first": 130,
+    "last": 134,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-building-inspections-and-permits.md",
+    "label": "Chapter 10. Building inspections and permits",
+    "name": "Building inspections and permits",
+    "about": "Building, electrical, HVAC permits, inspections, certificates of occupancy, demolition orders",
+    "first": 152,
+    "last": 201,
+    "sections": 47
+   },
+   {
+    "key": "12",
+    "file": "12-emergencies-and-ambulance-service.md",
+    "label": "Chapter 12. Emergencies and ambulance service",
+    "name": "Emergencies and ambulance service",
+    "about": "9-1-1 misuse, curfews, emergency restrictions, ambulance franchises, fees",
+    "first": 207,
+    "last": 242,
+    "sections": 35
+   },
+   {
+    "key": "16",
+    "file": "16-burning-and-fire-bans.md",
+    "label": "Chapter 16. Burning and fire bans",
+    "name": "Burning and fire bans",
+    "about": "Burn bans, illegal burning, fire marshal powers, contraband to inmates",
+    "first": 252,
+    "last": 269,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-parks-and-recreation.md",
+    "label": "Chapter 18. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, gatherings, camping, boats, fees, hunting, alcohol, fires",
+    "first": 274,
+    "last": 308,
+    "sections": 34
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Residential assessments, billing, decals on vehicles, manufactured home parks, enforcement",
+    "first": 315,
+    "last": 328,
+    "sections": 14
+   },
+   {
+    "key": "103",
+    "file": "103-flood-damage-prevention.md",
+    "label": "Chapter 103. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, variances, construction standards, floodways",
+    "first": 333,
+    "last": 359,
+    "sections": 26
+   },
+   {
+    "key": "107",
+    "file": "107-subdivisions-and-plats.md",
+    "label": "Chapter 107. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, minor subdivisions, street and block standards, improvements, variances",
+    "first": 374,
+    "last": 418,
+    "sections": 39
+   },
+   {
+    "key": "109",
+    "file": "109-water-supply-watershed.md",
+    "label": "Chapter 109. Water supply watershed",
+    "name": "Water supply watershed",
+    "about": "Watershed density limits, buffers, cluster development, permits, review board",
+    "first": 426,
+    "last": 466,
+    "sections": 39
+   },
+   {
+    "key": "111",
+    "file": "111-zoning-1.md",
+    "label": "Chapter 111. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Zoning administrator, district rules, watershed overlay, farm exemptions, enforcement",
+    "part": 1,
+    "parts": 5,
+    "first": 499,
+    "last": 582,
+    "sections": 82
+   },
+   {
+    "key": "111",
+    "file": "111-zoning-2.md",
+    "label": "Chapter 111. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Lot sizes, setbacks, building heights, temporary uses, conditional districts, nonconformities",
+    "part": 2,
+    "parts": 5,
+    "first": 583,
+    "last": 652,
+    "sections": 68
+   },
+   {
+    "key": "111",
+    "file": "111-zoning-3.md",
+    "label": "Chapter 111. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Off-street parking, loading, buffers, sign rules, billboards, portable signs",
+    "part": 3,
+    "parts": 5,
+    "first": 653,
+    "last": 709,
+    "sections": 55
+   },
+   {
+    "key": "111",
+    "file": "111-zoning-4.md",
+    "label": "Chapter 111. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Land use plan goals, future land use map, growth areas",
+    "part": 4,
+    "parts": 5,
+    "first": 710,
+    "last": 778,
+    "sections": 60
+   },
+   {
+    "key": "111",
+    "file": "111-zoning-5.md",
+    "label": "Chapter 111. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "County background data, history, housing, income, employers, soils, tourism",
+    "part": 5,
+    "parts": 5,
+    "first": 779,
+    "last": 1082,
+    "sections": 74
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building inspector permits are needed to build, alter, repair or demolish, except jobs under the state cost limit that change no structure or exits. Unpaid county property taxes block permits.",
+    "sections": [
+     166,
+     179
+    ],
+    "cites": [
+     {
+      "n": 166,
+      "name": "§ 10-78",
+      "file": "10-building-inspections-and-permits.md"
+     },
+     {
+      "n": 179,
+      "name": "§ 10-91",
+      "file": "10-building-inspections-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless another law says otherwise, a violation is a misdemeanor fined up to $500, plus up to $50 a day in civil penalties; each day is a separate offense.",
+    "sections": [
+     33
+    ],
+    "cites": [
+     {
+      "n": 33,
+      "name": "§ 1-11",
+      "file": "01-code-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Households pay an annual solid waste fee on the property tax bill and may take bagged trash to county convenience sites. Bulky items and construction waste pay tipping fees.",
+    "sections": [
+     323
+    ],
+    "cites": [
+     {
+      "n": 323,
+      "name": "§ 20-111",
+      "file": "20.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On residential land, inoperative or unlicensed vehicles may not be parked or stored. In business and industrial districts, they're allowed only during commercial repair or in an approved junkyard.",
+    "sections": [
+     663
+    ],
+    "cites": [
+     {
+      "n": 663,
+      "name": "§ 111-509",
+      "file": "111-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential land, only vehicles for personal use may be parked or stored, with no unlicensed or inoperative vehicles.",
+    "sections": [
+     663
+    ],
+    "cites": [
+     {
+      "n": 663,
+      "name": "§ 111-509",
+      "file": "111-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "When the fire marshal issues a burn ban, open burning within 100 feet of a structure is barred. Fully enclosed grills may be used if someone watches them.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 16-21",
+      "file": "16-burning-and-fire-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing noise anywhere in the county is prohibited. Noise from 11 p.m. to 7 a.m. is singled out. Farming, school activities and daytime chimes are exempt.",
+    "sections": [
+     268,
+     269
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 16-149",
+      "file": "16-burning-and-fire-bans.md"
+     },
+     {
+      "n": 269,
+      "name": "§ 16-150",
+      "file": "16-burning-and-fire-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and other animals may not run loose in county recreation facilities, except in areas designated for off-leash use.",
+    "sections": [
+     284
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 18-35",
+      "file": "18-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations must sell no merchandise on site, use no non-household mechanical equipment, and fill no more than 25% of floor area. Signs are capped at four square feet.",
+    "sections": [
+     707
+    ],
+    "cites": [
+     {
+      "n": 707,
+      "name": "Zoning",
+      "file": "111-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings need district setbacks, e.g. 12 feet side and 15 feet rear in RA. In flood hazard areas, sheds can't be temperature-controlled or used for living.",
+    "sections": [
+     583,
+     355
+    ],
+    "cites": [
+     {
+      "n": 583,
+      "name": "§ 111-309",
+      "file": "111-zoning-2.md"
+     },
+     {
+      "n": 355,
+      "name": "(7) Temporary nonresidential structures",
+      "file": "103-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building inspector can declare a dilapidated or unsafe building unsafe, which is an order of condemnation, and act to have it repaired or removed.",
+    "sections": [
+     188,
+     606
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 10-165",
+      "file": "10-building-inspections-and-permits.md"
+     },
+     {
+      "n": 606,
+      "name": "§ 111-400",
+      "file": "111-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No general height for a home fence is set here. Security fences must be at least 8 feet for utility facilities and landfills, and 4 feet for non-farm livestock.",
+    "sections": [
+     651,
+     655
+    ],
+    "cites": [
+     {
+      "n": 651,
+      "name": "Zoning",
+      "file": "111-zoning-2.md"
+     },
+     {
+      "n": 655,
+      "name": "Zoning",
+      "file": "111-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Campgrounds and RV parks must be at least 10 acres, with one RV per site and no RV used as a primary residence.",
+    "sections": [
+     640,
+     641
+    ],
+    "cites": [
+     {
+      "n": 640,
+      "name": "a. Site standards",
+      "file": "111-zoning-2.md"
+     },
+     {
+      "n": 641,
+      "name": "Zoning",
+      "file": "111-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "No standing curfew appears here. The chairperson may declare one for set areas and hours, applying to anyone not in an exempt class.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 12-46",
+      "file": "12-emergencies-and-ambulance-service.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Inherently dangerous exotic mammals include wolves and wolf hybrids, non-domestic cats over 15 pounds, and bears; domestic dogs and cats are excluded. No dog breed is named here.",
+    "sections": [
+     132
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 8-26",
+      "file": "08-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "The North Carolina State Building Code, adopted by reference (§ 10-137).",
+   "The county zoning map, adopted by reference (§ 111-2).",
+   "The FEMA flood insurance study and maps for flood hazard areas, adopted by reference (§ 103-7)."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 4,
+   "fences": 6,
+   "noise": 6,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 19,
+   "traffic": 14,
+   "streets-and-sidewalks": 15,
+   "building-and-permits": 60,
+   "zoning": 339,
+   "housing-and-rentals": 14,
+   "nuisances": 24,
+   "home-business": 1,
+   "business-licenses": 22,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 14,
+   "signs": 29,
+   "utilities": 67,
+   "taxes-and-fees": 16,
+   "parks-and-public-property": 52,
+   "public-offenses": 15,
+   "health": 20,
+   "emergencies": 52,
+   "enforcement": 60,
+   "government": 145
+  }
+ }
+}

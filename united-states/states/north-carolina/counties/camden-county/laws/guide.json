@@ -1,0 +1,572 @@
+{
+ "us-nc-camden-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 377,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance enacting county code, repeal of prior ordinances, emergency declaration",
+    "first": 4,
+    "last": 4,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, definitions, severability, repealed ordinances, general penalty",
+    "first": 6,
+    "last": 27,
+    "sections": 22
+   },
+   {
+    "key": "30",
+    "file": "30-tax-administrator.md",
+    "label": "Chapter 30. Tax administrator",
+    "name": "Tax administrator",
+    "about": "County tax administrator appointment, assessor and collector powers",
+    "first": 30,
+    "last": 30,
+    "sections": 1
+   },
+   {
+    "key": "31",
+    "file": "31-county-administration.md",
+    "label": "Chapter 31. County administration",
+    "name": "County administration",
+    "about": "Smoking policy, emergency declarations, criminal history checks, property disposal",
+    "first": 32,
+    "last": 39,
+    "sections": 8
+   },
+   {
+    "key": "50",
+    "file": "50-water-connections-and-backflow.md",
+    "label": "Chapter 50. Water connections and backflow",
+    "name": "Water connections and backflow",
+    "about": "Water connections, cross connection control, backflow assemblies, fire protection, enforcement",
+    "first": 41,
+    "last": 54,
+    "sections": 14
+   },
+   {
+    "key": "51",
+    "file": "51-solid-waste-collection.md",
+    "label": "Chapter 51. Solid waste collection",
+    "name": "Solid waste collection",
+    "about": "Garbage storage, disposal, waste containers, flow control, penalties",
+    "first": 56,
+    "last": 62,
+    "sections": 6
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-use-and-charges-1.md",
+    "label": "Chapter 52. Sewer use and charges (part 1 of 2)",
+    "name": "Sewer use and charges",
+    "about": "Sewer connections, construction rules, fees, service suspension, penalties, remedies",
+    "part": 1,
+    "parts": 2,
+    "first": 68,
+    "last": 111,
+    "sections": 41
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-use-and-charges-2.md",
+    "label": "Chapter 52. Sewer use and charges (part 2 of 2)",
+    "name": "Sewer use and charges",
+    "about": "User charges, industrial pretreatment, wastewater monitoring and reports, bypass, water impact fees",
+    "part": 2,
+    "parts": 2,
+    "first": 112,
+    "last": 160,
+    "sections": 46
+   },
+   {
+    "key": "53",
+    "file": "53-stormwater-utility-fees.md",
+    "label": "Chapter 53. Stormwater utility fees",
+    "name": "Stormwater utility fees",
+    "about": "Stormwater utility, fee schedule, billing, credits and exemptions, Joyce Creek addendum",
+    "first": 162,
+    "last": 172,
+    "sections": 11
+   },
+   {
+    "key": "70",
+    "file": "70.md",
+    "label": "Chapter 70",
+    "name": "",
+    "about": "Permit required, rules and regulations, liability disclaimer, penalty",
+    "first": 175,
+    "last": 180,
+    "sections": 6
+   },
+   {
+    "key": "90",
+    "file": "90-junked-and-abandoned-vehicles.md",
+    "label": "Chapter 90. Junked and abandoned vehicles",
+    "name": "Junked and abandoned vehicles",
+    "about": "Removing abandoned and junked vehicles, vehicles without plates, enforcement",
+    "first": 183,
+    "last": 195,
+    "sections": 13
+   },
+   {
+    "key": "91",
+    "file": "91-noise-control.md",
+    "label": "Chapter 91. Noise control",
+    "name": "Noise control",
+    "about": "Maximum sound levels, prohibited noise, motor vehicle noise, mufflers, off-road vehicles",
+    "first": 197,
+    "last": 208,
+    "sections": 12
+   },
+   {
+    "key": "92",
+    "file": "92-senior-trail-rules.md",
+    "label": "Chapter 92. Senior trail rules",
+    "name": "Senior trail rules",
+    "about": "Trail closing hours, prohibited uses, special events, penalties",
+    "first": 211,
+    "last": 214,
+    "sections": 4
+   },
+   {
+    "key": "93",
+    "file": "93-animal-control.md",
+    "label": "Chapter 93. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat licenses, rabies vaccination, dangerous dogs, impoundment, wild animals",
+    "first": 220,
+    "last": 243,
+    "sections": 24
+   },
+   {
+    "key": "94",
+    "file": "94-public-nuisances.md",
+    "label": "Chapter 94. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Nuisance complaints, abatement notices, county abatement, chronic violators, penalties",
+    "first": 245,
+    "last": 250,
+    "sections": 6
+   },
+   {
+    "key": "95",
+    "file": "95-alcohol-on-county-property.md",
+    "label": "Chapter 95. Alcohol on county property",
+    "name": "Alcohol on county property",
+    "about": "Definitions, prohibited alcohol conduct on county property, penalties",
+    "first": 252,
+    "last": 254,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-cable-tv-franchise.md",
+    "label": "Chapter 110. Cable TV franchise",
+    "name": "Cable TV franchise",
+    "about": "Franchise terms and fees, system construction, subscriber privacy, reports",
+    "first": 260,
+    "last": 331,
+    "sections": 70
+   },
+   {
+    "key": "111",
+    "file": "111-vehicle-service-franchise.md",
+    "label": "Chapter 111. Vehicle service franchise",
+    "name": "Vehicle service franchise",
+    "about": "Franchise required, driver and vehicle standards, insurance, rates, inspections",
+    "first": 333,
+    "last": 345,
+    "sections": 13
+   },
+   {
+    "key": "112",
+    "file": "112-vehicle-rental-tax.md",
+    "label": "Chapter 112. Vehicle rental tax",
+    "name": "Vehicle rental tax",
+    "about": "Tax on short-term vehicle rentals, payment and returns, penalty",
+    "first": 348,
+    "last": 351,
+    "sections": 4
+   },
+   {
+    "key": "113",
+    "file": "113-permits-and-licenses.md",
+    "label": "Chapter 113. Permits and licenses",
+    "name": "Permits and licenses",
+    "about": "Permit requirements, applications, refusal, suspension and revocation, notice, penalties",
+    "first": 353,
+    "last": 355,
+    "sections": 3
+   },
+   {
+    "key": "130",
+    "file": "130-firearms-and-traffic.md",
+    "label": "Chapter 130. Firearms and traffic",
+    "name": "Firearms and traffic",
+    "about": "Firearms rules, parking, school bus yielding, violation notices, appeals, penalties",
+    "first": 357,
+    "last": 363,
+    "sections": 7
+   },
+   {
+    "key": "150",
+    "file": "150-minimum-housing-standards.md",
+    "label": "Chapter 150. Minimum housing standards",
+    "name": "Minimum housing standards",
+    "about": "Dwelling safety standards, alarms, egress, pool barriers, inspections, penalties",
+    "first": 367,
+    "last": 390,
+    "sections": 24
+   },
+   {
+    "key": "151",
+    "file": "151-unified-development-ordinance.md",
+    "label": "Chapter 151. Unified development ordinance",
+    "name": "Unified development ordinance",
+    "about": "Adopts county unified development ordinance by reference, effective 2019",
+    "first": 392,
+    "last": 392,
+    "sections": 1
+   },
+   {
+    "key": "153",
+    "file": "153-school-capacity-certificates.md",
+    "label": "Chapter 153. School capacity certificates",
+    "name": "School capacity certificates",
+    "about": "School facility adequacy certificates, capacity caps, capital improvements, school funding, appeals",
+    "first": 395,
+    "last": 405,
+    "sections": 11
+   },
+   {
+    "key": "154",
+    "file": "154-adult-business-licensing.md",
+    "label": "Chapter 154. Adult business licensing",
+    "name": "Adult business licensing",
+    "about": "Business licenses, location limits, prohibited activities, injunctions, penalties",
+    "first": 407,
+    "last": 416,
+    "sections": 10
+   },
+   {
+    "key": "155",
+    "file": "155-voluntary-agricultural-districts.md",
+    "label": "Chapter 155. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Farmland certification, district applications, advisory board, water assessment waivers, reviews",
+    "first": 418,
+    "last": 434,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Owners of up to two dogs or four cats must license each one six months or older with the Sheriff's Office, pay the county fee, and display the permanent tag.",
+    "sections": [
+     224
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 93.05",
+      "file": "93-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners must remove solid waste from their property at least once a week, unless it sits in a county-leased container. Disposal is limited to county sites, approved landfills, or approved methods.",
+    "sections": [
+     58
+    ],
+    "cites": [
+     {
+      "n": 58,
+      "name": "§ 51.03",
+      "file": "51-solid-waste-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud sound is unlawful countywide. Amplifiers played on public property or in a vehicle on a street are banned, as are commercial sounds plainly audible 75 feet away.",
+    "sections": [
+     202,
+     197
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 91.05",
+      "file": "91-noise-control.md"
+     },
+     {
+      "n": 197,
+      "name": "§ 91.01",
+      "file": "91-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Within the corporate limits, grass or weeds over 12 inches are a public nuisance on lots within 500 feet of a home. Active farmland and woodland are excluded.",
+    "sections": [
+     245
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 94.01",
+      "file": "94-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry a fine up to $500 or 30 days in jail, and each day counts as a separate offense. A $100-a-day civil penalty may also apply.",
+    "sections": [
+     27
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog can be declared dangerous on probable cause, such as a signed citizen complaint or bite report. Declared dogs must be locked in, posted with signs, and muzzled and leashed outdoors.",
+    "sections": [
+     237,
+     238
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "§ 93.61",
+      "file": "93-animal-control.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 93.62",
+      "file": "93-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Outdoor pools, spas and hot tubs at one- or two-family homes need a barrier at least 48 inches tall, with limits on gap and mesh size, to restrict access.",
+    "sections": [
+     385
+    ],
+    "cites": [
+     {
+      "n": 385,
+      "name": "§ 150.18",
+      "file": "150-minimum-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking tobacco is banned in listed county buildings, including the Courthouse, Administration Building, Senior Center and Social Services Building. Ashes and butts may not be left on surfaces there.",
+    "sections": [
+     32
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "§ 31.01",
+      "file": "31-county-administration.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door selling or solicitation needs a county permit from the Sheriff's Office unless the homeowner invited it. Permits last up to 60 consecutive days.",
+    "sections": [
+     353,
+     355
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "§ 113.01",
+      "file": "113-permits-and-licenses.md"
+     },
+     {
+      "n": 355,
+      "name": "§ 113.99",
+      "file": "113-permits-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may not ride on roads posted over 35 mph and must display a current county permit sticker from the Tax Office, renewed yearly.",
+    "sections": [
+     178,
+     175
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 70.04",
+      "file": "70.md"
+     },
+     {
+      "n": 175,
+      "name": "§ 70.01",
+      "file": "70.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "The county may remove abandoned or junked vehicles. From private property it needs the owner's written request unless the vehicle is a hazard. After 15 days it may sell or destroy it.",
+    "sections": [
+     192,
+     194
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 90.10",
+      "file": "90-junked-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 194,
+      "name": "§ 90.12",
+      "file": "90-junked-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An inspector can post an unsafe-building notice. The owner gets certified-mail notice and 30 days to fix it before a hearing. Removing the posted notice is a misdemeanor.",
+    "sections": [
+     389,
+     367
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 150.22",
+      "file": "150-minimum-housing-standards.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 150.01",
+      "file": "150-minimum-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Residential building permit applications must include a Certificate of Adequate Public School Facilities, unless an exception applies. Construction follows the North Carolina State Building Code.",
+    "sections": [
+     398,
+     367
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 153.04",
+      "file": "153-school-capacity-certificates.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 150.01",
+      "file": "150-minimum-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "During a declared state of emergency, the Board Chairperson may set a curfew for set areas and hours. It applies to anyone not exempted, not only minors.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 31.04",
+      "file": "31-county-administration.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The Camden County Unified Development Ordinance, which holds the zoning and development rules, is adopted by reference in § 151.01.",
+   "The North Carolina State Building Code and electrical code are adopted by reference in § 150.01(B)."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "noise": 12,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 13,
+   "traffic": 15,
+   "streets-and-sidewalks": 15,
+   "building-and-permits": 22,
+   "zoning": 32,
+   "housing-and-rentals": 25,
+   "nuisances": 17,
+   "business-licenses": 98,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 1,
+   "utilities": 103,
+   "taxes-and-fees": 30,
+   "parks-and-public-property": 7,
+   "public-offenses": 5,
+   "health": 28,
+   "emergencies": 2,
+   "enforcement": 65,
+   "government": 71
+  }
+ }
+}

@@ -1,0 +1,809 @@
+{
+ "us-nm-ruidoso-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 572,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system explained, ordinance 98-13",
+    "first": 34,
+    "last": 40,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code designation, definitions, continuations, severability, catchlines, amendments, general penalty",
+    "first": 47,
+    "last": 55,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-village-government.md",
+    "label": "Chapter 2. Village government",
+    "name": "Village government",
+    "about": "Incorporation, officers, terms, bonds, council authority, open meetings, board members",
+    "first": 69,
+    "last": 127,
+    "sections": 55
+   },
+   {
+    "key": "6",
+    "file": "06-alarm-systems.md",
+    "label": "Chapter 6. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm permits and business licenses, prohibited alarms, alarm owner duties, alarm device registration",
+    "first": 130,
+    "last": 142,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-liquor-licenses.md",
+    "label": "Chapter 10. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor license fees, sales restrictions, event security, license tax, dispenser permits",
+    "first": 145,
+    "last": 156,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-citations.md",
+    "label": "Chapter 12. Traffic citations",
+    "name": "Traffic citations",
+    "about": "Traffic code adoption by reference, officer conduct and notices, electronic citations",
+    "first": 159,
+    "last": 161,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control.md",
+    "label": "Chapter 14. Animal control",
+    "name": "Animal control",
+    "about": "Rabies vaccines, microchips, impoundment, animal bites, vicious dogs, breeding permits, shelter",
+    "first": 165,
+    "last": 186,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-airport-rules.md",
+    "label": "Chapter 18. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport rules, state and federal compliance, rates and charges, hangars, ground leases",
+    "first": 189,
+    "last": 196,
+    "sections": 6
+   },
+   {
+    "key": "22",
+    "file": "22-building-codes-and-permits.md",
+    "label": "Chapter 22. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building, electrical, plumbing and fire codes, permits, inspections, demolition",
+    "first": 206,
+    "last": 239,
+    "sections": 29
+   },
+   {
+    "key": "26",
+    "file": "26-vendors-and-solicitors.md",
+    "label": "Chapter 26. Vendors and solicitors",
+    "name": "Vendors and solicitors",
+    "about": "Vendor registration, garage sales, secondhand dealers, contractors, solicitation, fundraisers",
+    "first": 246,
+    "last": 273,
+    "sections": 26
+   },
+   {
+    "key": "30",
+    "file": "30-emergency-management.md",
+    "label": "Chapter 30. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management department, coordinator duties, organization, funding",
+    "first": 277,
+    "last": 280,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-convention-center-operations.md",
+    "label": "Chapter 32. Convention center operations",
+    "name": "Convention center operations",
+    "about": "Convention center operations plan adopted by reference, copy available for inspection",
+    "first": 283,
+    "last": 283,
+    "sections": 1
+   },
+   {
+    "key": "34",
+    "file": "34-municipal-court.md",
+    "label": "Chapter 34. Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judge election and training, contempt, temporary judge, probation, smoking in village buildings",
+    "first": 288,
+    "last": 314,
+    "sections": 15
+   },
+   {
+    "key": "38",
+    "file": "38-noise-and-property-nuisances.md",
+    "label": "Chapter 38. Noise and property nuisances",
+    "name": "Noise and property nuisances",
+    "about": "Noise, property nuisances, nuisance abatement, blight, vacant buildings, smoking areas",
+    "first": 318,
+    "last": 343,
+    "sections": 25
+   },
+   {
+    "key": "42",
+    "file": "42-fire-and-wildfire-rules.md",
+    "label": "Chapter 42. Fire and wildfire rules",
+    "name": "Fire and wildfire rules",
+    "about": "Open burning, fire restrictions, wildfire fuel abatement, vegetation liens, fire codes",
+    "first": 347,
+    "last": 370,
+    "sections": 23
+   },
+   {
+    "key": "46",
+    "file": "46-utility-wires-and-facilities.md",
+    "label": "Chapter 46. Utility wires and facilities",
+    "name": "Utility wires and facilities",
+    "about": "Minimum facility heights, height adjustments, facility removal, low wire damage, unpaid costs",
+    "first": 373,
+    "last": 378,
+    "sections": 6
+   },
+   {
+    "key": "50",
+    "file": "50-fair-housing.md",
+    "label": "Chapter 50. Fair housing",
+    "name": "Fair housing",
+    "about": "Affordable housing policy, discrimination in sales, rentals and financing, enforcement, penalties",
+    "first": 382,
+    "last": 397,
+    "sections": 15
+   },
+   {
+    "key": "54",
+    "file": "54-zoning-and-land-use-1.md",
+    "label": "Chapter 54. Zoning and land use (part 1 of 6)",
+    "name": "Zoning and land use",
+    "about": "Zoning definitions, districts, application fees, violations, variances, rezoning, planned unit developments, annexations",
+    "part": 1,
+    "parts": 6,
+    "first": 416,
+    "last": 442,
+    "sections": 22
+   },
+   {
+    "key": "54",
+    "file": "54-zoning-and-land-use-2.md",
+    "label": "Chapter 54. Zoning and land use (part 2 of 6)",
+    "name": "Zoning and land use",
+    "about": "Annexation, right-of-way vacation, residential, mobile home, commercial and industrial district rules",
+    "part": 2,
+    "parts": 6,
+    "first": 443,
+    "last": 460,
+    "sections": 18
+   },
+   {
+    "key": "54",
+    "file": "54-zoning-and-land-use-3.md",
+    "label": "Chapter 54. Zoning and land use (part 3 of 6)",
+    "name": "Zoning and land use",
+    "about": "Terrain management, architectural design, screening, landscaping, fences, off-street parking, address numbers",
+    "part": 3,
+    "parts": 6,
+    "first": 461,
+    "last": 478,
+    "sections": 18
+   },
+   {
+    "key": "54",
+    "file": "54-zoning-and-land-use-4.md",
+    "label": "Chapter 54. Zoning and land use (part 4 of 6)",
+    "name": "Zoning and land use",
+    "about": "Lots without water or sewer, RV parks, wildland code, signs, home occupations",
+    "part": 4,
+    "parts": 6,
+    "first": 479,
+    "last": 508,
+    "sections": 30
+   },
+   {
+    "key": "54",
+    "file": "54-zoning-and-land-use-5.md",
+    "label": "Chapter 54. Zoning and land use (part 5 of 6)",
+    "name": "Zoning and land use",
+    "about": "Subdivision design standards, improvement completion, subdivision fees, flood damage definitions",
+    "part": 5,
+    "parts": 6,
+    "first": 509,
+    "last": 518,
+    "sections": 10
+   },
+   {
+    "key": "54",
+    "file": "54-zoning-and-land-use-6.md",
+    "label": "Chapter 54. Zoning and land use (part 6 of 6)",
+    "name": "Zoning and land use",
+    "about": "Flood hazard areas, floodways, flood permits, variances, penalties, zoning appeals, judicial review",
+    "part": 6,
+    "parts": 6,
+    "first": 519,
+    "last": 564,
+    "sections": 45
+   },
+   {
+    "key": "58",
+    "file": "58-criminal-offenses.md",
+    "label": "Chapter 58. Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "Assault, disorderly conduct, fireworks, false alarms, overnight camping, marijuana, indecent exposure",
+    "first": 570,
+    "last": 608,
+    "sections": 36
+   },
+   {
+    "key": "62",
+    "file": "62-parks-and-lake-rules.md",
+    "label": "Chapter 62. Parks and lake rules",
+    "name": "Parks and lake rules",
+    "about": "Park hours, permits, lake vessels, fishing, swimming, special events, cemetery fund",
+    "first": 612,
+    "last": 633,
+    "sections": 20
+   },
+   {
+    "key": "66",
+    "file": "66-personnel-policy.md",
+    "label": "Chapter 66. Personnel policy",
+    "name": "Personnel policy",
+    "about": "Personnel policy adopted by council, saved from repeal, collective bargaining",
+    "first": 636,
+    "last": 637,
+    "sections": 2
+   },
+   {
+    "key": "70",
+    "file": "70-garbage-and-refuse.md",
+    "label": "Chapter 70. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Garbage containers, inspections, hazardous waste, unlawful dumping, collection hours, monthly rates",
+    "first": 640,
+    "last": 657,
+    "sections": 17
+   },
+   {
+    "key": "74",
+    "file": "74-street-excavation-permits.md",
+    "label": "Chapter 74. Street excavation permits",
+    "name": "Street excavation permits",
+    "about": "Abutting owner assessments, excavation permits, fees, backfilling, traffic control, restoration, warranties",
+    "first": 663,
+    "last": 687,
+    "sections": 25
+   },
+   {
+    "key": "78",
+    "file": "78-local-vendor-tax.md",
+    "label": "Chapter 78. Local vendor tax",
+    "name": "Local vendor tax",
+    "about": "Tax imposed, exemptions, vendor licenses, collection, audits, use of proceeds",
+    "first": 693,
+    "last": 706,
+    "sections": 14
+   },
+   {
+    "key": "82",
+    "file": "82-abandoned-vehicles.md",
+    "label": "Chapter 82. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Dismantled vehicle removal, hearings, bonds, notice signs, private towing, used car sales",
+    "first": 713,
+    "last": 725,
+    "sections": 13
+   },
+   {
+    "key": "86",
+    "file": "86-water-and-sewer-service.md",
+    "label": "Chapter 86. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water charges, meter fees, delinquency, service termination, well permits, fire lines",
+    "first": 729,
+    "last": 761,
+    "sections": 30
+   },
+   {
+    "key": "90",
+    "file": "90-taxis-and-vehicles-for-hire.md",
+    "label": "Chapter 90. Taxis and vehicles for hire",
+    "name": "Taxis and vehicles for hire",
+    "about": "Certificates of convenience, vehicles for hire, convention center, streets, sidewalks",
+    "first": 766,
+    "last": 776,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in residential districts can be up to eight feet tall. Solid fences parallel to the front line sit at least five feet back. A building permit is required.",
+    "sections": [
+     469
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 54-138",
+      "file": "54-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Common weeds and grasses over one foot tall are banned within 50 feet of Highways 48 and 70, or 30 feet of other all-weather roads. Noxious weeds are banned everywhere.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 38-62",
+      "file": "38-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and refuse must be kept in authorized containers, never dumped on streets, alleys or premises. The council sets container rules; the village manager sets collection hours.",
+    "sections": [
+     424,
+     427,
+     447
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 54-32",
+      "file": "54-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 54-35",
+      "file": "54-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 54-93",
+      "file": "54-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing a dismantled or inoperable vehicle on any land in village limits is unlawful outside a storage area the code allows. Owners get ten days after notice to remove it.",
+    "sections": [
+     713
+    ],
+    "cites": [
+     {
+      "n": 713,
+      "name": "§ 82-36",
+      "file": "82-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds up to 120 sq ft, eaves 10 ft max, 10 ft from other structures and 5 ft from side or back lines need no construction permit.",
+    "sections": [
+     468,
+     208
+    ],
+    "cites": [
+     {
+      "n": 468,
+      "name": "§ 54-137",
+      "file": "54-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 22-31",
+      "file": "22-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Erecting, moving, adding to or structurally altering a building needs a zoning permit. Accessory structures over 120 square feet need a building permit under the adopted codes.",
+    "sections": [
+     435,
+     468,
+     208
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 54-63",
+      "file": "54-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 54-137",
+      "file": "54-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 22-31",
+      "file": "22-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires not for cooking need a village permit, including burning leaves or trash. Recreational fire devices must be listed, at most 36 inches, 15 feet from structures.",
+    "sections": [
+     354,
+     473
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 42-34",
+      "file": "42-fire-and-wildfire-rules.md"
+     },
+     {
+      "n": 473,
+      "name": "§ 54-142",
+      "file": "54-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing fireworks is unlawful. Exempt are toy caps and devices the fire chief approves as safe and sane. Ignition of fireworks is banned under Level II fire restrictions.",
+    "sections": [
+     460,
+     473
+    ],
+    "cites": [
+     {
+      "n": 460,
+      "name": "§ 54-106",
+      "file": "54-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 473,
+      "name": "§ 54-142",
+      "file": "54-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is banned, including loud horns, loud music, and loudspeakers used to attract attention without a written permit from the village clerk.",
+    "sections": [
+     318
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 38-31",
+      "file": "38-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in village limits; cats are exempt. Dangerous dogs need a registration certificate, which requires a village license and current rabies shots.",
+    "sections": [
+     172,
+     186
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 14-8",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 186,
+      "name": "§ 14-22",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breed. A dog is not declared dangerous when police used it, or when it responded to pain, injury, provocation or a trespasser.",
+    "sections": [
+     186,
+     165
+    ],
+    "cites": [
+     {
+      "n": 186,
+      "name": "§ 14-22",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 165,
+      "name": "§ 14-1",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A village permit is required. Up to four garage sales a year per home, each up to three consecutive days, selling only personal used items, with at most three signs.",
+    "sections": [
+     266
+    ],
+    "cites": [
+     {
+      "n": 266,
+      "name": "§ 26-71",
+      "file": "26-vendors-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed in residential zones if run by residents in one room or 25% of one floor, whichever is less. No garage use, outside storage or more than one extra vehicle.",
+    "sections": [
+     502,
+     503
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 54-223",
+      "file": "54-zoning-and-land-use-4.md"
+     },
+     {
+      "n": 503,
+      "name": "§ 54-224",
+      "file": "54-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals are treated as residential use in an overlay zone. A required notice covers occupancy limits, parking, trash, noise and a ban on campfires and fire pits.",
+    "sections": [
+     460
+    ],
+    "cites": [
+     {
+      "n": 460,
+      "name": "§ 54-106",
+      "file": "54-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles used for living must stay in RV parks, which need a conditional use permit and are allowed in C-2 districts.",
+    "sections": [
+     480
+    ],
+    "cites": [
+     {
+      "n": 480,
+      "name": "§ 54-148",
+      "file": "54-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight parking in midtown lots is limited to 24 hours, and overnight camping is restricted there. Recreational vehicles used for living belong only in RV parks.",
+    "sections": [
+     615,
+     480
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 62-4",
+      "file": "62-parks-and-lake-rules.md"
+     },
+     {
+      "n": 480,
+      "name": "§ 54-148",
+      "file": "54-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of vacant buildings must keep their sidewalks free of snow, ice and debris. Sidewalks may not be blocked or have weeds or brush growing on them.",
+    "sections": [
+     336,
+     593
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 38-103",
+      "file": "38-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 593,
+      "name": "§ 58-49",
+      "file": "58-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public 10 p.m. to 5 a.m. Sunday to Thursday, or midnight to 5 a.m. Friday, Saturday and summer. Errands and accompanied trips exempt.",
+    "sections": [
+     605
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 58-141",
+      "file": "58-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Signs must be posted at every public entrance of village buildings showing whether smoking is banned or limited to marked areas. Smoking rules here cover only village buildings.",
+    "sections": [
+     342,
+     338
+    ],
+    "cites": [
+     {
+      "n": 342,
+      "name": "§ 38-115",
+      "file": "38-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 38-111",
+      "file": "38-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A complaint triggers village inspection of vacant buildings, which must meet maintenance standards. Owners need a building permit for repairs.",
+    "sections": [
+     336,
+     474
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 38-103",
+      "file": "38-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 474,
+      "name": "§ 54-143",
+      "file": "54-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no specific penalty applies, violations are fined up to $500, jail up to 90 days or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     52,
+     430
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 430,
+      "name": "§ 54-38",
+      "file": "54-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone going door to door to solicit in the village needs a license. Licenses are valid for up to one year and can be renewed before they expire.",
+    "sections": [
+     268,
+     291
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 26-73",
+      "file": "26-vendors-and-solicitors.md"
+     },
+     {
+      "n": 291,
+      "name": "§ 34-31",
+      "file": "34-municipal-court.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "pools"
+  ],
+  "missing": [
+   "Building, fire, electrical and plumbing codes (2021 IRC, 2021 IBC, 2020 NEC and others): adopted by reference in § 22-31.",
+   "New Mexico Uniform Traffic Ordinance (2010 compilation): adopted by reference in § 12-1.",
+   "Flood Insurance Study and rate maps for flood hazard areas: adopted by reference in § 54-327."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 12,
+   "fences": 3,
+   "noise": 4,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 15,
+   "traffic": 17,
+   "streets-and-sidewalks": 40,
+   "building-and-permits": 56,
+   "zoning": 96,
+   "housing-and-rentals": 28,
+   "nuisances": 29,
+   "home-business": 7,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 27,
+   "signs": 19,
+   "utilities": 49,
+   "taxes-and-fees": 59,
+   "parks-and-public-property": 50,
+   "public-offenses": 37,
+   "health": 8,
+   "emergencies": 38,
+   "enforcement": 69,
+   "government": 101
+  }
+ }
+}

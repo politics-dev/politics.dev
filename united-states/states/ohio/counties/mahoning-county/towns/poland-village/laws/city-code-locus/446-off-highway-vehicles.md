@@ -1,0 +1,250 @@
+---
+code: us-oh-poland-village/code
+place: us-oh-poland-village
+chapter: "Chapter 446. Off-highway vehicles"
+sections: "433-441"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_fe75551af1e87b28d2a8567a"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 446. Off-highway vehicles
+
+[United States](../../../../../../../../README.md) › [Ohio](../../../../../../README.md) › [Mahoning County, OH](../../../../README.md) › [Poland Village, OH](../../README.md) › [All chapters](README.md) › **Chapter 446. Off-highway vehicles**
+
+Off-highway motorcycles, all-purpose vehicles, registration, operator licensing, accident reports
+
+9 sections. The law starts [below the list](#433): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 446.01 Definitions](#433) | Defines all-purpose vehicle as a self-propelled off-road vehicle such as an all-terrain vehicle or trail bike. |
+| [§ 446.02 Equipment](#434) | Snowmobiles, off-highway motorcycles and all-purpose vehicles need a headlight visible 100 feet ahead and a red tail light. |
+| [§ 446.03 Code application; prohibited operation](#435) | Snowmobiles and off-road vehicles may not use state highways or private land without permission; fines $50 to $500. |
+| [§ 446.04 Permitted operation](#436) | Off-road vehicles may cross a highway when safe, and use township or county roads where local authority allows. |
+| [§ 446.05 Licensing requirements of operator](#437) | Off-road vehicle operators need a valid driver's license to use streets or public land; fines $50 to $500. |
+| [§ 446.06 Accident reports](#438) | Off-road vehicle operators must report crashes with injury or over $100 damage to police within forty-eight hours. |
+| [§ 446.07 Local control within police power](#439) | The Municipality may regulate off-road vehicles on its own roads and public land, but cannot require their registration. |
+| [§ 446.08 Registration of vehicles](#440) | Snowmobiles and off-road motorcycles must be state-registered unless used only on the owner's land; fines $50 to $100. |
+| [§ 446.09 Operation of off-highway motorcycle or all-purpose vehicle without certificate of title; failure to surrender](#441) | Off-road vehicles need a required title; operating one without it is banned, with fines up to $200. |
+
+<!-- section us-oh-poland-village/code/433 -->
+<a name="433"></a>
+
+## 446.01 DEFINITIONS.
+
+<sub>[us-oh-poland-village/code/433](#433)</sub>
+
+For the purpose of this chapter, the following definitions shall apply unless the context clearly indicates or requires a different meaning.
+
+(a) “All-purpose vehicle.” Any self-propelled vehicle designed primarily for cross-country travel on land and water, or on more than one type of terrain, and steered by wheels or caterpillar treads, or any combination thereof, including vehicles that operate on a cushion of air, vehicles commonly known as all-terrain vehicles, all season vehicles, mini-bikes and trail bikes. The term does not include a utility vehicle as defined in Ohio R.C. 4501.01 or any vehicle principally used in playing golf, any motor vehicle or aircraft required to be registered under R.C. Chapter 4503 or R.C. Chapter 4561, and any vehicle excepted from definition as a motor vehicle by Ohio R.C. 4501.01(B).
+
+(b) “Dealer.” Any person or firm engaged in the business of manufacturing or selling snowmobiles, off-highway motorcycles or all-purpose vehicles at wholesale or retail, or who rents, leases or otherwise furnishes snowmobiles, off-highway motorcycles or all-purpose vehicles for hire.
+
+(c) “Electronic” and “electronic record.” Have the same meanings as in Ohio R.C. 4501.01.
+
+(d) “Electronic dealer.” A dealer whom the Registrar of Motor Vehicles designates under Ohio R.C. 4519.511.
+
+(e) “Interstate highway.” Any part of the interstate system of highways as defined in subsection (e), 90 Stat. 431 (1976), 23 U.S.C. 103, as amended.
+
+(f) “Limited-access highway” or “freeway.” Have the same meanings as in Ohio R.C. 5511.02.
+
+(g) “Off-highway motorcycle.” Every motorcycle, as defined in Ohio R.C. 4511.01, that is designed to be operated primarily on lands other than a street or highway.
+
+(h) “Operator.” Any person who operates or is in actual physical control of a snowmobile, off-highway motorcycle or all-purpose vehicle.
+
+(i) “Owner.” Any person or firm, other than a lienholder or dealer, having title to a snowmobile, off-highway motorcycle or all-purpose vehicle, or other right to the possession thereof.
+
+(j) “Proof of financial responsibilities.” Has the same meaning as in R.C. § 4509.01.
+
+(k) “Snowmobile.” Any self-propelled vehicle designed primarily for use on snow or ice, and steered by skis, runners or caterpillar treads.
+
+(l) “State highway” and “state route.” Have the same meanings as in R.C. § 4511.01.
+
+(m) “Street” or “highway.” Have the same meaning as in Ohio R.C. 4511.01.
+
+(ORC 4519.01)
+
+<!-- section us-oh-poland-village/code/434 -->
+<a name="434"></a>
+
+## 446.02 EQUIPMENT.
+
+<sub>[us-oh-poland-village/code/434](#434)</sub>
+
+(a) In addition to any rules or regulations promulgated by the Ohio Director of Public Safety pursuant to Ohio R.C. 4519.20 and Ohio R.C. Chapter 119, equipment of snowmobiles, off-highway motorcycles and all-purpose vehicles shall include but not necessarily be limited to requirements for the following items of equipment:
+
+(1) At least one headlight having a minimum candlepower of sufficient intensity to reveal persons and objects at a distance of at least 100 feet ahead under normal atmospheric conditions during hours of darkness;
+(2) At least one red tail light having a minimum candlepower of sufficient intensity to be plainly visible from a distance of 500 feet to the rear under normal atmospheric conditions during hours of darkness;
+
+(3) Every snowmobile, while traveling on packed snow, shall be capable of carrying a driver who weighs 175 pounds or more, and, while carrying the driver, be capable of stopping in no more than forty feet from an initial steady speed of twenty miles per hour, or locking its traction belt; and
+
+(4) A muffler system capable of precluding the emission of excessive smoke or exhaust fumes, and of limiting the engine noise of vehicles. On snowmobiles manufactured after January 1, 1973, the requirement shall include sound dampening equipment such that noise does not exceed 82 decibels on the “A” scale at fifty feet as measured according to SAE J192 (September 1970).
+
+(b) No person shall operate any snowmobile, off-highway motorcycle or all-purpose vehicle in violation of this section, except that equipment specified in division (a)(1) and (a)(2) of this section shall not be required on snowmobiles, off-highway motorcycles or all-purpose vehicles operated during the daylight hours.
+
+(c) Except as otherwise provided in this division, whoever violates division (b) of this section shall be fined not more than fifty dollars ($50.00). If the offender within the preceding year previously has committed a violation of division (b) of this section or of Ohio R.C. 4519.20(B), whoever violates division (b) of this section shall be fined not less than fifteen dollars ($15.00) nor more than one hundred dollars ($100.00), imprisoned not more than three days, or both.
+
+(ORC 4519.20)
+
+<!-- section us-oh-poland-village/code/435 -->
+<a name="435"></a>
+
+## 446.03 CODE APPLICATION; PROHIBITED OPERATION.
+
+<sub>[us-oh-poland-village/code/435](#435)</sub>
+
+(a) The applicable provisions of this traffic code apply to the operation of snowmobiles, off-highway motorcycles, and all-purpose vehicles, except that no person shall operate a snowmobile, off-highway motorcycle, or all-purpose vehicle as follows:
+
+(1) On any state highway, including a limited access highway or freeway or the right-of-way thereof, except for emergency travel during such time and in such manner as the Ohio Director of Public Safety designates or except as authorized by R.C. § 4519.41(F);
+
+(2) On any private property, or in any nursery or planting area, without the permission of the owner or other person having the right to possession of the property;
+
+(3) On any land or waters controlled by the state, except at those locations where a sign has been posted permitting the operation;
+
+(4) On the tracks or right-of-way of any operating railroad;
+
+(5) While transporting any firearm, bow or other implement for hunting that is not unloaded and securely encased;
+
+(6) For the purpose of chasing, pursuing, capturing or killing any animal or wild fowl; or
+
+(7) During the time from sunset to sunrise, unless displaying lighted lights as required by Ohio R.C. 4519.20 or a substantially equivalent municipal ordinance.
+
+(b) Whoever violates this section shall be fined not less than fifty dollars ($50.00) nor more than five hundred dollars ($500.00), or imprisoned not less than three nor more than thirty days, or both.
+
+(ORC 4519.40)
+
+<!-- section us-oh-poland-village/code/436 -->
+<a name="436"></a>
+
+## 446.04 PERMITTED OPERATION.
+
+<sub>[us-oh-poland-village/code/436](#436)</sub>
+
+Snowmobiles, off-highway motorcycles and all-purpose vehicles may be operated as follows:
+
+(a) To make a crossing of a highway, other than a highway as designated in Ohio R.C. 4519.40(A)(1) or a substantially equivalent municipal ordinance, whenever the crossing can be made in safety and will not interfere with the movement of vehicular traffic approaching from any direction on the highway, and provided that the operator yields the right-of-way to any approaching traffic that presents an immediate hazard;
+
+(b) On highways in the county or township road systems whenever the local authority having jurisdiction over the highways so permits;
+
+(c) Off and alongside street or highway for limited distances from the point of unloading from a conveyance to the point at which the snowmobile, off-highway motorcycle or all-purpose vehicle is intended and authorized to be operated;
+
+(d) On the berm or shoulder of a highway, other than a highway as designated in Ohio R.C. 4519.40(A)(1), or a substantially equivalent municipal ordinance, when the terrain permits the operation to be undertaken safely and without the necessity of entering any traffic lane;
+
+(e) On the berm or shoulder or a county or township road, while traveling from one area of operation of the snowmobile, off-highway motorcycle or all-purpose vehicle to another such area.
+
+(f) For snowmobiles without metal studded tracks and all-purpose vehicles, on state highways located on an island in
+Lake Erie, including limited access highways and freeways, between the first day of November and the thirtieth day of April, provided that all of the following conditions apply:
+
+(1) The operator has a valid driver’s license as required under R.C. § 4519.44.
+
+(2) The snowmobile or all-purpose vehicle is in compliance with rules governing safety equipment adopted under R.C. § 4519.20.
+
+(3) The owner of the snowmobile or all-purpose vehicle maintains proof of financial responsibility for both on-road and off-road use of the snowmobile or all-purpose vehicle.
+
+(4) The operator obeys all traffic rules and regulations.
+
+(R.C. § 4519.41)
+
+<!-- section us-oh-poland-village/code/437 -->
+<a name="437"></a>
+
+## 446.05 LICENSING REQUIREMENTS OF OPERATOR.
+
+<sub>[us-oh-poland-village/code/437](#437)</sub>
+
+(a) No person who does not hold a valid, current motor vehicle driver’s or commercial driver’s license, motorcycle operator’s endorsement or probationary license, issued under Ohio R.C. Chapter 4506 or Ohio R.C. Chapter 4507 or a valid, current driver’s license issued by another jurisdiction, shall operate a snowmobile, off-highway motorcycle or all-purpose vehicle on any street or highway in this Municipality, on any portion of the right-of-way thereof, or on any public land or waters.
+
+(b) No person who is less than sixteen years of age shall operate a snowmobile, off-highway motorcycle or all-purpose vehicle on any land or waters other than private property or waters owned by or leased to the person’s parent or guardian, unless accompanied by another person who is eighteen years of age or older, and who holds a license as provided in division (a) of this section, except that the Ohio Department of Natural Resources may permit the operation on state-controlled land under its jurisdiction when the person is less than sixteen years of age and is accompanied by a parent or guardian who is a licensed driver eighteen years of age or older.
+
+(c) Whoever violates this section shall be fined not less than fifty dollars ($50.00) nor more than five hundred dollars ($500.00), or imprisoned not less than three nor more than thirty days, or both.
+
+(ORC 4519.44)
+
+<!-- section us-oh-poland-village/code/438 -->
+<a name="438"></a>
+
+## 446.06 ACCIDENT REPORTS.
+
+<sub>[us-oh-poland-village/code/438](#438)</sub>
+
+(a) The operator of a snowmobile, off-highway motorcycle or all-purpose vehicle involved in any accident resulting in bodily injury to or death of any person or damage to the property of any person in excess of one hundred dollars ($100.00) shall report the accident within forty-eight hours to the Chief of Police, and within thirty days shall forward a written report of the accident to the Ohio Registrar of Motor Vehicles on a form prescribed by the Registrar. If the operator is physically incapable of making the reports and there is another participant in the accident not so incapacitated, the participant shall make the reports. In the event there is no other participant, and the operator is other than the owner, the owner, within the prescribed periods of time, shall make the reports.
+
+(b) Any law enforcement officer or other person authorized by Ohio R.C. 4519.42 and 4519.43 who investigates or receives information of an accident involving a snowmobile, off-highway motorcycle or all-purpose vehicle shall forward to the Registrar a written report of the accident within forty-eight hours.
+
+(ORC 4519.46)
+
+<!-- section us-oh-poland-village/code/439 -->
+<a name="439"></a>
+
+## 446.07 LOCAL CONTROL WITHIN POLICE POWER.
+
+<sub>[us-oh-poland-village/code/439](#439)</sub>
+
+Nothing contained in this chapter shall prevent the Municipality from regulating the operation of snowmobiles, off-highway motorcycle and all-purpose vehicles on streets and highways and other public property under municipal jurisdiction, and within the reasonable exercise of the police power, except that no registration or licensing of any snowmobile, off-highway motorcycle or all-purpose vehicle required to be registered or titled under Ohio R.C. Chapter 4519 shall be required.
+
+(ORC 4519.48)
+
+<!-- section us-oh-poland-village/code/440 -->
+<a name="440"></a>
+
+## 446.08 REGISTRATION OF VEHICLES.
+
+<sub>[us-oh-poland-village/code/440](#440)</sub>
+
+(a) Except as provided in division (b), (c) and (d) of this section, no person shall operate any snowmobile, off-highway motorcycle or all-purpose vehicle within this Municipality unless the snowmobile, off-highway motorcycle or all-purpose vehicle is registered and numbered in accordance with Ohio R.C. 4519.03 and 4519.04.
+
+(b) (1) No registration is required for a snowmobile or off-highway motorcycle that is operated exclusively upon lands owned by the owner of the snowmobile or off-highway motorcycle, or on lands to which the owner of the snowmobile or off-highway motorcycle has a contractual right.
+
+(2) No registration is required for an all-purpose vehicle that is used primarily for agricultural purposes when the owner qualifies for the current agricultural use valuation tax credit, unless it is to be used on any public land, trail, or right-of-way.
+
+(3) Any all-purpose vehicle exempted from registration under division (b)(2) of this section and operated for agricultural
+purposes may use public roads and rights-of-way when traveling from one farm field to another, when such use does not violate Ohio R.C. 4519.41.
+
+(4) No registration is required for a snowmobile or all-purpose vehicle that is operated on a state highway as authorized by R.C. § 4519.41(F).
+
+(c) No registration is required for a snowmobile, off-highway motorcycle or all-purpose vehicle owned and used in this state by a resident of another state whenever that state has in effect a registration law similar to Ohio R.C. Chapter 4519 and the snowmobile, off-highway motorcycle or all-purpose vehicle is properly registered under that state’s law. Any snowmobile, off-highway motorcycle or all-purpose vehicle owned and used in this state by a resident of a state not having a registration law similar to Ohio R.C. Chapter 4519 shall comply with Ohio R.C. 4519.09.
+
+(d) No registration is required for a snowmobile, off-highway motorcycle or all-purpose vehicle owned and used in this Municipality by the United States, another state or a political subdivision thereof, but the snowmobile, off-highway motorcycle or all-purpose vehicle shall display the name of the owner thereon.
+
+(e) The owner or operator of any all-purpose vehicle operated or used upon the waters in this Municipality shall comply with Ohio R.C. Chapters 1547 and 1548 relative to the operation of watercraft.
+
+(f) Whoever violates division (a) of this section shall be fined not less than fifty dollars ($50.00) nor more than one hundred dollars ($100.00).
+
+(ORC 4519.02)
+
+**Statutory reference:**
+
+- Destruction or disposal of vehicle; transfer of ownership; change of address/loss of certificate, see Ohio R.C. 4519.05
+- Registration of emergency vehicles, see Ohio R.C. 4519.08
+- Registration procedure, see Ohio R.C. 4519.03
+- Temporary license placards and fees, see Ohio R.C. 4519.10
+- Temporary operating permit for certain nonresidents, see Ohio R.C. 4519.09
+
+<!-- section us-oh-poland-village/code/441 -->
+<a name="441"></a>
+
+## 446.09 OPERATION OF OFF-HIGHWAY MOTORCYCLE OR ALL-PURPOSE VEHICLE WITHOUT CERTIFICATE OF TITLE; FAILURE TO SURRENDER.
+
+<sub>[us-oh-poland-village/code/441](#441)</sub>
+
+(a) No person shall do any of the following:
+
+(1) Operate in this state an off-highway motorcycle or all-purpose vehicle without having a certificate of title for the off-highway motorcycle or all-purpose vehicle if such a certificate is required by Ohio R.C. Chapter 4519 to be issued for the off-highway motorcycle or all-purpose vehicle, or, if a physical certificate of title has not been issued for it, operate an off-highway motorcycle or all-purpose vehicle knowing that the ownership information related to the motorcycle or vehicle has not been entered into the automated title processing system by a Clerk of a Court of Common Pleas.
+
+(2) Operate in this Municipality an off-highway motorcycle or all-purpose vehicle if a certificate of title to the off-highway motorcycle or all-purpose vehicle has been issued and then has been canceled.
+
+(3) Fail to surrender any certificate of title upon cancellation of it by the Registrar of Motor Vehicles and notice of the cancellation as prescribed in Ohio R.C. Chapter 4519.
+
+(4) Fail to surrender the certificate of title to a Clerk of a Court of Common Pleas as provided in Ohio R.C. Chapter 4519, in case of the destruction or dismantling of, or change in, the off-highway motorcycle or all-purpose vehicle described in the certificate of title.
+
+(5) Violate any provision of Ohio R.C. 4519.51 to 4519.70 for which no penalty is otherwise provided or any lawful rules adopted pursuant to those sections.
+
+(6) Operate in this state an off-highway motorcycle or all-purpose vehicle knowing that the certificate of title to or ownership of the motorcycle or vehicle as otherwise reflected in the automated title processing system has been canceled.
+
+(b) Whoever violates this section shall be fined not more than two hundred dollars ($200.00), or imprisoned not more than ninety days, or both.
+
+(ORC 4519.66)

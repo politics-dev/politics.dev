@@ -1,0 +1,737 @@
+{
+ "us-oh-paulding-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 430,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Short titles, definitions, rules of construction, severability, repeals, general penalty",
+    "first": 4,
+    "last": 23,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-annexed-territory-services.md",
+    "label": "Chapter 30. Annexed territory services",
+    "name": "Annexed territory services",
+    "about": "Services to annexed territory, bridge work authorization, concealed weapons permit holders",
+    "first": 26,
+    "last": 28,
+    "sections": 3
+   },
+   {
+    "key": "31",
+    "file": "31-council-meeting-rules.md",
+    "label": "Chapter 31. Council meeting rules",
+    "name": "Council meeting rules",
+    "about": "Council chair, member duties, order of business, committees, motions",
+    "first": 31,
+    "last": 37,
+    "sections": 7
+   },
+   {
+    "key": "32",
+    "file": "32-village-boards-and-commissions.md",
+    "label": "Chapter 32. Village boards and commissions",
+    "name": "Village boards and commissions",
+    "about": "Tree commission purposes, recreation board, planning commission",
+    "first": 39,
+    "last": 41,
+    "sections": 3
+   },
+   {
+    "key": "33",
+    "file": "33-village-salaries-and-officers.md",
+    "label": "Chapter 33. Village salaries and officers",
+    "name": "Village salaries and officers",
+    "about": "Salaries, village vehicle personal use, solicitor, fiscal officer, clerk and treasurer offices",
+    "first": 45,
+    "last": 51,
+    "sections": 6
+   },
+   {
+    "key": "34",
+    "file": "34-police-department.md",
+    "label": "Chapter 34. Police department",
+    "name": "Police department",
+    "about": "Auxiliary police, disciplinary code, work week, probationary period, sergeant, service rates",
+    "first": 54,
+    "last": 60,
+    "sections": 7
+   },
+   {
+    "key": "35",
+    "file": "35-public-records.md",
+    "label": "Chapter 35. Public records",
+    "name": "Public records",
+    "about": "Record requests, public records costs, email, police reports, press releases",
+    "first": 62,
+    "last": 71,
+    "sections": 10
+   },
+   {
+    "key": "36",
+    "file": "36-village-funds-and-accounts.md",
+    "label": "Chapter 36. Village funds and accounts",
+    "name": "Village funds and accounts",
+    "about": "Forfeited property, investing authority, video service fee, relief funds, water reserves, EMS",
+    "first": 77,
+    "last": 90,
+    "sections": 14
+   },
+   {
+    "key": "37",
+    "file": "37-income-tax-1.md",
+    "label": "Chapter 37. Income tax (part 1 of 2)",
+    "name": "Income tax",
+    "about": "Income tax rates, motor vehicle license tax, refunds, board of review, interest",
+    "part": 1,
+    "parts": 2,
+    "first": 94,
+    "last": 127,
+    "sections": 32
+   },
+   {
+    "key": "37",
+    "file": "37-income-tax-2.md",
+    "label": "Chapter 37. Income tax (part 2 of 2)",
+    "name": "Income tax",
+    "about": "Business net profit tax, job credits, returns and filing, audits, appeals, confidentiality",
+    "part": 2,
+    "parts": 2,
+    "first": 128,
+    "last": 159,
+    "sections": 31
+   },
+   {
+    "key": "50",
+    "file": "50-trash-collection.md",
+    "label": "Chapter 50. Trash collection",
+    "name": "Trash collection",
+    "about": "Monthly trash fees, dumping grounds, private collection ban, containers, billing",
+    "first": 165,
+    "last": 171,
+    "sections": 7
+   },
+   {
+    "key": "51",
+    "file": "51-water-service-and-billing.md",
+    "label": "Chapter 51. Water service and billing",
+    "name": "Water service and billing",
+    "about": "Water charges, tap fees, backflow contamination, emergencies, deposits, billing, sub-metering",
+    "first": 175,
+    "last": 197,
+    "sections": 19
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-service-and-fees.md",
+    "label": "Chapter 52. Sewer service and fees",
+    "name": "Sewer service and fees",
+    "about": "Sewer connections, tap-in fees, debt fee, private disposal, storm water, billing",
+    "first": 202,
+    "last": 228,
+    "sections": 27
+   },
+   {
+    "key": "70",
+    "file": "70-alley-weight-limits.md",
+    "label": "Chapter 70. Alley weight limits",
+    "name": "Alley weight limits",
+    "about": "Alley weight restrictions, engine braking, shortcutting private property, physical control",
+    "first": 231,
+    "last": 235,
+    "sections": 5
+   },
+   {
+    "key": "71",
+    "file": "71-bicycle-and-small-vehicle-rules.md",
+    "label": "Chapter 71. Bicycle and small vehicle rules",
+    "name": "Bicycle and small vehicle rules",
+    "about": "Operator licenses, liability insurance, equipment, bicycle licenses, trick riding, stolen bicycles",
+    "first": 240,
+    "last": 266,
+    "sections": 27
+   },
+   {
+    "key": "72",
+    "file": "72-downtown-traffic-and-parking.md",
+    "label": "Chapter 72. Downtown traffic and parking",
+    "name": "Downtown traffic and parking",
+    "about": "Downtown area, parking tickets, stop and yield intersections, truck traffic, load limits",
+    "first": 268,
+    "last": 275,
+    "sections": 7
+   },
+   {
+    "key": "90",
+    "file": "90-horses-ponies-and-pit-bulls.md",
+    "label": "Chapter 90. Horses, ponies and pit bulls",
+    "name": "Horses, ponies and pit bulls",
+    "about": "Keeping horses and ponies, pit bull dog restrictions, prohibited conduct, permits",
+    "first": 279,
+    "last": 287,
+    "sections": 9
+   },
+   {
+    "key": "91",
+    "file": "91-weeds-and-litter.md",
+    "label": "Chapter 91. Weeds and litter",
+    "name": "Weeds and litter",
+    "about": "Noxious weeds, litter abatement, inspections, fees, liens, penalties",
+    "first": 289,
+    "last": 296,
+    "sections": 8
+   },
+   {
+    "key": "92",
+    "file": "92-sidewalks-and-grass-clippings.md",
+    "label": "Chapter 92. Sidewalks and grass clippings",
+    "name": "Sidewalks and grass clippings",
+    "about": "Sidewalk repair notices, inspections, new walk standards, assessments, grass clipping discards",
+    "first": 300,
+    "last": 314,
+    "sections": 14
+   },
+   {
+    "key": "93",
+    "file": "93-loud-sound-amplification.md",
+    "label": "Chapter 93. Loud sound amplification",
+    "name": "Loud sound amplification",
+    "about": "Loud sound amplification systems, prohibitions, enforcement, penalties",
+    "first": 319,
+    "last": 326,
+    "sections": 7
+   },
+   {
+    "key": "94",
+    "file": "94-tree-lawn-vegetation.md",
+    "label": "Chapter 94. Tree lawn vegetation",
+    "name": "Tree lawn vegetation",
+    "about": "Tree lawn definition, vegetative growth, completion of form, penalty",
+    "first": 328,
+    "last": 331,
+    "sections": 4
+   },
+   {
+    "key": "95",
+    "file": "95-fire-prevention-code.md",
+    "label": "Chapter 95. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Adoption of fire prevention code by reference, file copies",
+    "first": 333,
+    "last": 333,
+    "sections": 1
+   },
+   {
+    "key": "96",
+    "file": "96.md",
+    "label": "Chapter 96",
+    "name": "",
+    "about": "Designation, prohibitions, regulations, smoking, alcohol, pets, permits, conduct",
+    "first": 335,
+    "last": 344,
+    "sections": 10
+   },
+   {
+    "key": "97",
+    "file": "97-discrimination-and-human-rights.md",
+    "label": "Chapter 97. Discrimination and human rights",
+    "name": "Discrimination and human rights",
+    "about": "Unlawful discriminatory practices, human rights board, procedures, enforcement, penalty",
+    "first": 346,
+    "last": 351,
+    "sections": 6
+   },
+   {
+    "key": "98",
+    "file": "98-watercraft-licenses.md",
+    "label": "Chapter 98. Watercraft licenses",
+    "name": "Watercraft licenses",
+    "about": "Unlicensed watercraft ban, licensing, gasoline engine limits, operating restrictions, revenue",
+    "first": 353,
+    "last": 358,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-door-to-door-solicitation.md",
+    "label": "Chapter 110. Door-to-door solicitation",
+    "name": "Door-to-door solicitation",
+    "about": "Door-to-door solicitation ban, charitable and religious exemptions, produce sales",
+    "first": 361,
+    "last": 364,
+    "sections": 4
+   },
+   {
+    "key": "111",
+    "file": "111-cable-television-service.md",
+    "label": "Chapter 111. Cable television service",
+    "name": "Cable television service",
+    "about": "Cable service installation, billing, disconnection, deposits, rates, parental controls, franchise",
+    "first": 368,
+    "last": 388,
+    "sections": 21
+   },
+   {
+    "key": "130",
+    "file": "130-curfew-and-loitering.md",
+    "label": "Chapter 130. Curfew and loitering",
+    "name": "Curfew and loitering",
+    "about": "Funeral picketing, firearms, children's curfew, loitering",
+    "first": 391,
+    "last": 395,
+    "sections": 5
+   },
+   {
+    "key": "150",
+    "file": "150-building-inspections-and-demolition.md",
+    "label": "Chapter 150. Building inspections and demolition",
+    "name": "Building inspections and demolition",
+    "about": "Grace period, property inspections, demolition bids and permits, notices, hearings, appeals",
+    "first": 403,
+    "last": 426,
+    "sections": 23
+   },
+   {
+    "key": "151",
+    "file": "151-enterprise-zone.md",
+    "label": "Chapter 151. Enterprise zone",
+    "name": "Enterprise zone",
+    "about": "Ohio Enterprise Zone Act, county zone agreements, affected municipalities and townships",
+    "first": 428,
+    "last": 428,
+    "sections": 1
+   },
+   {
+    "key": "152",
+    "file": "152-sign-regulations.md",
+    "label": "Chapter 152. Sign regulations",
+    "name": "Sign regulations",
+    "about": "Sign purposes, definitions, placement, nonconforming signs, unauthorized signs, penalties",
+    "first": 430,
+    "last": 438,
+    "sections": 9
+   },
+   {
+    "key": "153",
+    "file": "153-flood-damage-prevention.md",
+    "label": "Chapter 153. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, floodplain administrator, construction standards, floodways, appeals",
+    "first": 440,
+    "last": 464,
+    "sections": 25
+   },
+   {
+    "key": "154",
+    "file": "154-subdivision-approval.md",
+    "label": "Chapter 154. Subdivision approval",
+    "name": "Subdivision approval",
+    "about": "Subdivision improvements, street and utility standards, plats, bonds, design specifications",
+    "first": 466,
+    "last": 482,
+    "sections": 17
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-code-1.md",
+    "label": "Chapter 155. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Zoning intent, residential, business and industrial districts, yards, water and sanitary",
+    "part": 1,
+    "parts": 2,
+    "first": 488,
+    "last": 500,
+    "sections": 13
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-code-2.md",
+    "label": "Chapter 155. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Parking, signs, fences, nonconforming uses, satellite dishes, appeals, amendments, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 501,
+    "last": 524,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named as banned. Pit bulls and dogs with vicious propensities, by breed or temperament, must be kept in a secure pen, restrained by rope or chain and collar, and muzzled when needed.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 90.02",
+      "file": "90-horses-ponies-and-pit-bulls.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may be kept for egg laying, not breeding, under an annual permit from the Zoning Inspector. Male fowl and poultry over six months old are prohibited.",
+    "sections": [
+     283,
+     284
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "§ 90.30",
+      "file": "90-horses-ponies-and-pit-bulls.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 90.31",
+      "file": "90-horses-ponies-and-pit-bulls.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or plants over ten inches tall, and listed noxious weeds, are a nuisance on any village lot. Trees, bushes, flowers and ornamental plants are exempt.",
+    "sections": [
+     289
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 91.01",
+      "file": "91-weeds-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front-yard fences: open type, six feet maximum. Side and rear: open or solid, seven feet maximum. Barbed wire is prohibited. Keep 25 feet clear at intersections.",
+    "sections": [
+     507
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "§ 155.34",
+      "file": "155-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk or inoperable cars on streets or alleys may be towed at owner's cost. Elsewhere, after notice, remove them or keep them in an enclosed garage or building within three days.",
+    "sections": [
+     325,
+     323
+    ],
+    "cites": [
+     {
+      "n": 325,
+      "name": "§ 93.32",
+      "file": "93-loud-sound-amplification.md"
+     },
+     {
+      "n": 323,
+      "name": "§ 93.30",
+      "file": "93-loud-sound-amplification.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts need a Police inspection before use on streets, and proof of insurance while driving. ATVs and snowmobiles are barred on streets and private land unless § 71.29 allows.",
+    "sections": [
+     245,
+     242,
+     252
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 71.06",
+      "file": "71-bicycle-and-small-vehicle-rules.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 71.03",
+      "file": "71-bicycle-and-small-vehicle-rules.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 71.27",
+      "file": "71-bicycle-and-small-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicle sound systems audible 50 or more feet away are barred on streets and highways. Emergency and utility vehicles, parades, and calls for help or road warnings are defenses.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 93.15",
+      "file": "93-loud-sound-amplification.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Single and two-family homes must use bags, containers or the village contractor's toter, placed visible and easy to reach. Loose items not in containers may be skipped after notice.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 50.17",
+      "file": "50-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not remain in public places, or on others' private property, from 11 p.m. to 6 a.m., or midnight to 6 a.m. Friday and Saturday. Accompaniment by a parent, or a signed parental errand, exempts them.",
+    "sections": [
+     393
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 130.03",
+      "file": "130-curfew-and-loitering.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Campers, RVs and tents used as a home for more than ten days in any six months are barred. Camping in Reservoir Park needs a village police permit.",
+    "sections": [
+     425,
+     342
+    ],
+    "cites": [
+     {
+      "n": 425,
+      "name": "§ 150.080",
+      "file": "150-building-inspections-and-demolition.md"
+     },
+     {
+      "n": 342,
+      "name": "§ 96.30",
+      "file": "96.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, vaping, and marijuana or THC use are barred in all village parks.",
+    "sections": [
+     338
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 96.16",
+      "file": "96.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks displays are banned in village parks unless a written permit is issued by the Recreation Director or Village Administrator.",
+    "sections": [
+     336
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 96.02",
+      "file": "96.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In flood hazard areas, a shed or detached garage of 576 square feet or less may be granted an exemption from elevation rules if not lived in and firmly anchored.",
+    "sections": [
+     462
+    ],
+    "cites": [
+     {
+      "n": 462,
+      "name": "§ 153.66",
+      "file": "153-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Privacy fences around pools or patios on residential rear lots may be up to eight feet, but not on any property line.",
+    "sections": [
+     507
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "§ 155.34",
+      "file": "155-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Connecting to or altering a village sewer needs a written permit from the Superintendent. Downtown exterior work paid with grant funds needs a certificate from the Board first.",
+    "sections": [
+     213,
+     357
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 52.26",
+      "file": "52-sewer-service-and-fees.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 98.05",
+      "file": "98-watercraft-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Village Chief of Police may inspect a building with probable cause to believe it is unsafe or unhealthful, at reasonable hours. Identification is needed when occupied.",
+    "sections": [
+     414
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 150.046",
+      "file": "150-building-inspections-and-demolition.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Going onto private residential property to solicit or sell without the occupant's invitation is prohibited.",
+    "sections": [
+     361
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 110.01",
+      "file": "110-door-to-door-solicitation.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $500, up to six months in jail, or both. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed in village parks. Pets are barred from Lela McGuire Jeffery Park, except service dogs and police dogs.",
+    "sections": [
+     336,
+     340
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 96.02",
+      "file": "96.md"
+     },
+     {
+      "n": 340,
+      "name": "§ 96.18",
+      "file": "96.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The International Property Maintenance Code (IPMC), covering property upkeep and unsafe buildings, is adopted by reference in § 150.001.",
+   "The Flood Insurance Study for Paulding Village, which maps the flood hazard areas, is adopted by reference in § 153.31."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 9,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 12,
+   "traffic": 39,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 18,
+   "zoning": 63,
+   "housing-and-rentals": 19,
+   "nuisances": 25,
+   "business-licenses": 30,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 1,
+   "signs": 10,
+   "utilities": 63,
+   "taxes-and-fees": 90,
+   "parks-and-public-property": 25,
+   "public-offenses": 15,
+   "health": 12,
+   "emergencies": 29,
+   "enforcement": 54,
+   "government": 86
+  }
+ }
+}

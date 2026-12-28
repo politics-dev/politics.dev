@@ -1,0 +1,520 @@
+{
+ "us-nc-jackson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 489,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Animal control, dog quarantine, noise, junked vehicles, building codes, smoke detectors",
+    "part": 1,
+    "parts": 2,
+    "first": 22,
+    "last": 147,
+    "sections": 87
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Historic districts, solid waste transport, road names, civil penalties, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 151,
+    "last": 297,
+    "sections": 80
+   },
+   {
+    "key": "5",
+    "file": "05-voluntary-agricultural-districts.md",
+    "label": "Title 5. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Advisory board creation, membership, regions, tenure, vacancies, removal, funding",
+    "first": 298,
+    "last": 309,
+    "sections": 12
+   },
+   {
+    "key": "6",
+    "file": "06-voluntary-agricultural-districts.md",
+    "label": "Title 6. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "District establishment, education, enrollment criteria",
+    "first": 310,
+    "last": 312,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-voluntary-agricultural-districts.md",
+    "label": "Title 8. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Farm applications, conservation agreements, approval process, appeals",
+    "first": 313,
+    "last": 316,
+    "sections": 4
+   },
+   {
+    "key": "9",
+    "file": "09-voluntary-agricultural-districts.md",
+    "label": "Title 9. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Revocation, enforcement, voluntary and enhanced programs, utility assessment waivers",
+    "first": 317,
+    "last": 320,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-voluntary-agricultural-districts.md",
+    "label": "Title 10. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "No-connection rule, abeyance, statute of limitations, water and sewer conflicts",
+    "first": 321,
+    "last": 327,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "11-voluntary-agricultural-districts.md",
+    "label": "Title 11. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Non-farm product sales, agricultural cost share, priority, utility assessment waiver",
+    "first": 328,
+    "last": 331,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-voluntary-agricultural-districts.md",
+    "label": "Title 12. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Advisory board hearings on condemnation of qualifying farmland",
+    "first": 332,
+    "last": 334,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-voluntary-agricultural-districts.md",
+    "label": "Title 13. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Notice of proximity to enrolled farms, signage, maps, land use review",
+    "first": 335,
+    "last": 338,
+    "sections": 4
+   },
+   {
+    "key": "15",
+    "file": "15-voluntary-agricultural-districts.md",
+    "label": "Title 15. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Advisory board duties, posting notices, growth corridors, state agency notification",
+    "first": 339,
+    "last": 343,
+    "sections": 5
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Title 18",
+    "name": "",
+    "about": "Severability, conflicts with other laws, amendments, enactment",
+    "first": 344,
+    "last": 347,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-zoning-ordinance-basics.md",
+    "label": "Title 1. Zoning ordinance basics",
+    "name": "Zoning ordinance basics",
+    "about": "Authority, purpose, jurisdiction, zoning maps, enforcement, fees, vested rights",
+    "first": 357,
+    "last": 371,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-administration.md",
+    "label": "Title 2. Zoning administration",
+    "name": "Zoning administration",
+    "about": "Planning director, permit director, planning board, watershed review board, conflicts of interest",
+    "first": 372,
+    "last": 391,
+    "sections": 17
+   },
+   {
+    "key": "3",
+    "file": "03-zoning-permits-and-procedures.md",
+    "label": "Title 3. Zoning permits and procedures",
+    "name": "Zoning permits and procedures",
+    "about": "Rezoning, special use permits, variances, subdivision plats, sign and floodplain permits",
+    "first": 392,
+    "last": 432,
+    "sections": 40
+   },
+   {
+    "key": "4",
+    "file": "04-subdivision-regulations.md",
+    "label": "Title 4. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision classes, lots, open space, street standards, stormwater, utilities, easements, variances",
+    "first": 433,
+    "last": 454,
+    "sections": 21
+   },
+   {
+    "key": "b5",
+    "file": "b05-water-quality-and-stormwater-1.md",
+    "label": "Title 5 (second numbering). Water quality and stormwater (part 1 of 2)",
+    "name": "Water quality and stormwater",
+    "about": "Riparian buffers, impervious surface limits, stormwater outlets, vegetation preservation",
+    "part": 1,
+    "parts": 2,
+    "first": 456,
+    "last": 490,
+    "sections": 32
+   },
+   {
+    "key": "b5",
+    "file": "b05-water-quality-and-stormwater-2.md",
+    "label": "Title 5 (second numbering). Water quality and stormwater (part 2 of 2)",
+    "name": "Water quality and stormwater",
+    "about": "Road and driveway requirements, building construction, fire protection, best management practices",
+    "part": 2,
+    "parts": 2,
+    "first": 492,
+    "last": 499,
+    "sections": 7
+   },
+   {
+    "key": "b6",
+    "file": "b06-lighting-and-development-standards-1.md",
+    "label": "Title 6 (second numbering). Lighting and development standards (part 1 of 2)",
+    "name": "Lighting and development standards",
+    "about": "Outdoor lighting, wireless towers, industrial performance, traffic studies, sign standards",
+    "part": 1,
+    "parts": 2,
+    "first": 500,
+    "last": 539,
+    "sections": 37
+   },
+   {
+    "key": "b6",
+    "file": "b06-lighting-and-development-standards-2.md",
+    "label": "Title 6 (second numbering). Lighting and development standards (part 2 of 2)",
+    "name": "Lighting and development standards",
+    "about": "Multifamily density, setbacks, landscaping, parking, stormwater, architecture, campgrounds",
+    "part": 2,
+    "parts": 2,
+    "first": 541,
+    "last": 554,
+    "sections": 14
+   },
+   {
+    "key": "b7",
+    "file": "b07-billboards-and-signs.md",
+    "label": "Title 7 (second numbering). Billboards and signs",
+    "name": "Billboards and signs",
+    "about": "Off-premise sign computations, billboards, sign height, sight triangles, nonconforming signs, revocations",
+    "first": 555,
+    "last": 564,
+    "sections": 9
+   },
+   {
+    "key": "b8",
+    "file": "b08-nonconforming-uses-and-lots.md",
+    "label": "Title 8 (second numbering). Nonconforming uses and lots",
+    "name": "Nonconforming uses and lots",
+    "about": "Nonconforming lots, structures, uses, signs, manufactured home parks, airport zoning, expansions",
+    "first": 565,
+    "last": 577,
+    "sections": 11
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-districts-and-standards-1.md",
+    "label": "Title 9 (second numbering). Zoning districts and standards (part 1 of 5)",
+    "name": "Zoning districts and standards",
+    "about": "Airport hazard district, district regulations, parking, landscaping, lighting, stormwater",
+    "part": 1,
+    "parts": 5,
+    "first": 578,
+    "last": 593,
+    "sections": 15
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-districts-and-standards-2.md",
+    "label": "Title 9 (second numbering). Zoning districts and standards (part 2 of 5)",
+    "name": "Zoning districts and standards",
+    "about": "Sign regulations, special use standards, nonconformities, violations, cashiers planting list",
+    "part": 2,
+    "parts": 5,
+    "first": 594,
+    "last": 604,
+    "sections": 9
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-districts-and-standards-3.md",
+    "label": "Title 9 (second numbering). Zoning districts and standards (part 3 of 5)",
+    "name": "Zoning districts and standards",
+    "about": "General standards, parking, stormwater, design, signs, plant lists",
+    "part": 3,
+    "parts": 5,
+    "first": 605,
+    "last": 617,
+    "sections": 11
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-districts-and-standards-4.md",
+    "label": "Title 9 (second numbering). Zoning districts and standards (part 4 of 5)",
+    "name": "Zoning districts and standards",
+    "about": "Character areas, permitted uses table, site development, building architecture, signage, viewshed",
+    "part": 4,
+    "parts": 5,
+    "first": 620,
+    "last": 631,
+    "sections": 12
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-districts-and-standards-5.md",
+    "label": "Title 9 (second numbering). Zoning districts and standards (part 5 of 5)",
+    "name": "Zoning districts and standards",
+    "about": "Parking, US 441 access management, nonconformities, enforcement, gateway tree guide",
+    "part": 5,
+    "parts": 5,
+    "first": 632,
+    "last": 636,
+    "sections": 5
+   },
+   {
+    "key": "b10",
+    "file": "b10-zoning-enforcement.md",
+    "label": "Title 10 (second numbering). Zoning enforcement",
+    "name": "Zoning enforcement",
+    "about": "Enforcement authority, liability, violation types, notices of violation, appeals, penalties",
+    "first": 637,
+    "last": 645,
+    "sections": 9
+   },
+   {
+    "key": "b11",
+    "file": "b11.md",
+    "label": "Title 11 (second numbering)",
+    "name": "",
+    "about": "Purpose, definitions, normal operating hours, exceptions, security plan, screening",
+    "first": 646,
+    "last": 654,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation is a misdemeanor: a fine up to $500, up to six months in jail, or both. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     41
+    ],
+    "cites": [
+     {
+      "n": 41,
+      "name": "§ 1-11",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Waste must go in a designated container, or to a permitted facility or hauler; dumping on roads or property is unlawful. Residential and business waste fees are billed with property taxes.",
+    "sections": [
+     221,
+     231
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 24-71",
+      "file": "00-front-matter-2.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 24-151",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning solid waste is banned, except vegetative yard waste and LCID waste burned with a state permit. Fire department training burns are allowed.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 24-71",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving an abandoned junk vehicle on your property is unlawful once the health officer finds a health hazard and orders removal. Junk means inoperable, damaged, five years or older, and worth under $250.",
+    "sections": [
+     122,
+     121
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 10-183",
+      "file": "00-front-matter-1.md"
+     },
+     {
+      "n": 121,
+      "name": "§ 10-182",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs must be leashed at all times on county-owned property, such as public parks, campgrounds and picnic areas. Owners must pick up and dispose of the waste.",
+    "sections": [
+     68
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 6-14",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breeds are named. A dangerous dog killed or severely injured someone unprovoked, or is trained for dog fighting. Keep it penned or leashed under adult control.",
+    "sections": [
+     71,
+     51
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "§ 6-17",
+      "file": "00-front-matter-1.md"
+     },
+     {
+      "n": 51,
+      "name": "§ 6-1",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Willful loud, raucous or disturbing noise is unlawful on public streets and in parks. Engines and blowers must be muffled so they don't disturb neighbors from 11:30 p.m. to 6 a.m.",
+    "sections": [
+     116
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 10-127",
+      "file": "00-front-matter-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and e-cigarettes are banned inside county-owned buildings and near their entrances. Smoking and tobacco are banned on county park grounds and in park buildings.",
+    "sections": [
+     185,
+     178
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 18-132",
+      "file": "00-front-matter-2.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 18-93",
+      "file": "00-front-matter-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "North Carolina Fire Prevention Code, the county's fire rules: adopted by reference in § 12-5.",
+   "North Carolina State Building Code, the county's building rules: adopted by reference in § 1.6."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 11,
+   "fences": 4,
+   "noise": 5,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 12,
+   "traffic": 4,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 36,
+   "zoning": 237,
+   "housing-and-rentals": 13,
+   "nuisances": 7,
+   "home-business": 1,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 17,
+   "signs": 23,
+   "utilities": 47,
+   "taxes-and-fees": 19,
+   "parks-and-public-property": 20,
+   "public-offenses": 10,
+   "health": 13,
+   "emergencies": 11,
+   "enforcement": 52,
+   "government": 127
+  }
+ }
+}

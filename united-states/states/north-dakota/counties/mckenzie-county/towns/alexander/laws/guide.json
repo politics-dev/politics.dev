@@ -1,0 +1,629 @@
+{
+ "us-nd-alexander/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 656,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-city-government-and-elections.md",
+    "label": "Chapter 1. City government and elections",
+    "name": "City government and elections",
+    "about": "Council, mayor, elections, city officers, property sales, purchasing",
+    "first": 18,
+    "last": 86,
+    "sections": 68
+   },
+   {
+    "key": "2",
+    "file": "02-code-rules-and-penalties.md",
+    "label": "Chapter 2. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, ordinance passage, repeals, fines, prosecutions, publication, effective dates",
+    "first": 89,
+    "last": 115,
+    "sections": 27
+   },
+   {
+    "key": "3",
+    "file": "03-streets-sidewalks-and-nuisances.md",
+    "label": "Chapter 3. Streets, sidewalks and nuisances",
+    "name": "Streets, sidewalks and nuisances",
+    "about": "Sidewalk snow removal, excavation permits, street space, abandoned property, nuisances, tree planting",
+    "first": 122,
+    "last": 182,
+    "sections": 61
+   },
+   {
+    "key": "4",
+    "file": "04-fire-safety-and-fireworks.md",
+    "label": "Chapter 4. Fire safety and fireworks",
+    "name": "Fire safety and fireworks",
+    "about": "Smoking, open burning, fireworks, flammable liquids, firearms for minors, fire codes",
+    "first": 188,
+    "last": 209,
+    "sections": 22
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-1.md",
+    "label": "Chapter 6. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning districts, mobile home parks, parking, yards, height, traffic regulations",
+    "part": 1,
+    "parts": 2,
+    "first": 238,
+    "last": 326,
+    "sections": 83
+   },
+   {
+    "key": "6",
+    "file": "06-zoning-2.md",
+    "label": "Chapter 6. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Billboards, signs, storage containers, demolition, variances, board of appeals, plats, pets",
+    "part": 2,
+    "parts": 2,
+    "first": 327,
+    "last": 401,
+    "sections": 75
+   },
+   {
+    "key": "7",
+    "file": "07-water-and-sewer-service.md",
+    "label": "Chapter 7. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer department, service charges, connections, meters, sewer use, plumbing code",
+    "first": 408,
+    "last": 458,
+    "sections": 51
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses.md",
+    "label": "Chapter 8. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, classes, bonds, transfers, gambling, minors, special events, toilets",
+    "first": 468,
+    "last": 529,
+    "sections": 60
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-and-parking.md",
+    "label": "Chapter 9. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, speed limits, parking areas, truck size and load limits",
+    "first": 538,
+    "last": 566,
+    "sections": 29
+   },
+   {
+    "key": "10",
+    "file": "10-garbage-and-dangerous-buildings.md",
+    "label": "Chapter 10. Garbage and dangerous buildings",
+    "name": "Garbage and dangerous buildings",
+    "about": "Refuse collection and fees, burning, nuisances, dangerous building standards, demolition, appeals",
+    "first": 569,
+    "last": 591,
+    "sections": 23
+   },
+   {
+    "key": "11",
+    "file": "11-animals-and-pets.md",
+    "label": "Chapter 11. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dangerous animals, licenses, dog and cat limits, pet waste, impoundment",
+    "first": 595,
+    "last": 632,
+    "sections": 38
+   },
+   {
+    "key": "12",
+    "file": "12-property-nuisances.md",
+    "label": "Chapter 12. Property nuisances",
+    "name": "Property nuisances",
+    "about": "Sewer hookups, smoke, noise, recreational vehicles, lot cleanup, abandoned vehicles",
+    "first": 642,
+    "last": 686,
+    "sections": 45
+   },
+   {
+    "key": "13",
+    "file": "13-water-wells-and-permits.md",
+    "label": "Chapter 13. Water wells and permits",
+    "name": "Water wells and permits",
+    "about": "Water well regulations, conditional use permits, inspections, penalties",
+    "first": 689,
+    "last": 696,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-construction-standards.md",
+    "label": "Chapter 14. Construction standards",
+    "name": "Construction standards",
+    "about": "City standard details and specifications manual, adopted by reference",
+    "first": 698,
+    "last": 698,
+    "sections": 1
+   },
+   {
+    "key": "15",
+    "file": "15-utility-franchises.md",
+    "label": "Chapter 15. Utility franchises",
+    "name": "Utility franchises",
+    "about": "Franchise terms, fees, insurance, indemnity, street use, trees and shrubs",
+    "first": 703,
+    "last": 735,
+    "sections": 31
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, building standards, variances, penalties",
+    "first": 742,
+    "last": 765,
+    "sections": 23
+   },
+   {
+    "key": "18",
+    "file": "18-sales-and-use-tax.md",
+    "label": "Chapter 18. Sales and use tax",
+    "name": "Sales and use tax",
+    "about": "Sales tax, use tax, farm machinery exemptions, tax commissioner contract, tax proceeds",
+    "first": 768,
+    "last": 778,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six hens on a single-dwelling residential lot, with a permit; no roosters; coop in rear or side yard. Section 11.0107 otherwise bans keeping chickens.",
+    "sections": [
+     621,
+     601
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 11.0304",
+      "file": "11-animals-and-pets.md"
+     },
+     {
+      "n": 601,
+      "name": "§ 11.0107",
+      "file": "11-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need an annual license: $5 if spayed or neutered, $10 if not. They may not run at large unless leashed or on their owner's premises.",
+    "sections": [
+     607,
+     611
+    ],
+    "cites": [
+     {
+      "n": 607,
+      "name": "§ 11.0203",
+      "file": "11-animals-and-pets.md"
+     },
+     {
+      "n": 611,
+      "name": "§ 11.0207",
+      "file": "11-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or occupants must clear snow and ice from the adjoining sidewalk within 24 hours. If not, the city may clear it and charge the lot.",
+    "sections": [
+     141,
+     142
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 3.0210",
+      "file": "03-streets-sidewalks-and-nuisances.md"
+     },
+     {
+      "n": 142,
+      "name": "§ 3.0211",
+      "file": "03-streets-sidewalks-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "One 96-gallon container per home, plus one more for a fee. Set out after 6 p.m. the day before pickup, by 8 a.m. on pickup day; remove by 6 p.m..",
+    "sections": [
+     571
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 10.0103",
+      "file": "10-garbage-and-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks: only June 27 to July 7 and Dec 31 to Jan 1, within set hours; council may allow other dates. Mayor may ban them in dry weather.",
+    "sections": [
+     206,
+     204
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 4.0306",
+      "file": "04-fire-safety-and-fireworks.md"
+     },
+     {
+      "n": 204,
+      "name": "§ 4.0304",
+      "file": "04-fire-safety-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds mostly over 8 inches are a public nuisance and must be cut between April 1 and November 1, including adjoining rights-of-way. Gardens and landscaping are exempt.",
+    "sections": [
+     667
+    ],
+    "cites": [
+     {
+      "n": 667,
+      "name": "§ 12.0503",
+      "file": "12-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Six feet maximum, except on school, park and playground fences. The Board of Zoning Appeals can allow taller by special permit. New fences need a land use permit.",
+    "sections": [
+     331,
+     371
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 6.1701",
+      "file": "06-zoning-2.md"
+     },
+     {
+      "n": 371,
+      "name": "§ 6.2402",
+      "file": "06-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permit: new structures, and alterations or additions of 120 square feet or more. Land use permit: new fences, foundation or load-bearing wall changes and all concrete work.",
+    "sections": [
+     371
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 6.2402",
+      "file": "06-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Under 120 square feet: land use permit only. Accessory buildings max 18 feet tall. 120 to 1,000 square feet: floating slab or footing foundation, no galvanized metal.",
+    "sections": [
+     268,
+     270
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 6.0802",
+      "file": "06-zoning-1.md"
+     },
+     {
+      "n": 270,
+      "name": "§ 6.0805",
+      "file": "06-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Defined by behavior, not breed: an animal that has bitten or attacked, is trained to fight, or is declared dangerous. It may not run loose or be kept.",
+    "sections": [
+     596,
+     597
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 11.0102",
+      "file": "11-animals-and-pets.md"
+     },
+     {
+      "n": 597,
+      "name": "§ 11.0103",
+      "file": "11-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnatural or disturbing noise is unlawful. Sound from a radio or device plainly audible 50 feet away is evidence of a violation. A habitually noisy animal is barred.",
+    "sections": [
+     652,
+     603
+    ],
+    "cites": [
+     {
+      "n": 652,
+      "name": "§ 12.0302",
+      "file": "12-property-nuisances.md"
+     },
+     {
+      "n": 603,
+      "name": "§ 11.0109",
+      "file": "11-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves, paper or rubbish on streets, sidewalks or alleys is unlawful. Burning refuse is barred where state law or a proclamation forbids it.",
+    "sections": [
+     138,
+     193
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 3.0207",
+      "file": "03-streets-sidewalks-and-nuisances.md"
+     },
+     {
+      "n": 193,
+      "name": "§ 4.0105",
+      "file": "04-fire-safety-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk or abandoned cars must be in an enclosed building, or the city may remove them after 48 hours' notice. Collectors may store cars outdoors if screened.",
+    "sections": [
+     677,
+     679,
+     686
+    ],
+    "cites": [
+     {
+      "n": 677,
+      "name": "§ 12.0703",
+      "file": "12-property-nuisances.md"
+     },
+     {
+      "n": 679,
+      "name": "§ 12.0705",
+      "file": "12-property-nuisances.md"
+     },
+     {
+      "n": 686,
+      "name": "§ 12.0712",
+      "file": "12-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building inspector can declare a building dangerous if it endangers life, health, property or safety. The notice orders repairs within 30 days or less.",
+    "sections": [
+     581,
+     584
+    ],
+    "cites": [
+     {
+      "n": 581,
+      "name": "§ 10.0201",
+      "file": "10-garbage-and-dangerous-buildings.md"
+     },
+     {
+      "n": 584,
+      "name": "§ 10.0204",
+      "file": "10-garbage-and-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are conditional uses in some districts, so they need approval first. Business licenses need a sworn application.",
+    "sections": [
+     268,
+     281,
+     483
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 6.0802",
+      "file": "06-zoning-1.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 6.1003",
+      "file": "06-zoning-1.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 8.0304",
+      "file": "08-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Transient merchants need a license: a sworn application and a per-day fee set by resolution.",
+    "sections": [
+     482,
+     483
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 8.0303",
+      "file": "08-business-licenses.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 8.0304",
+      "file": "08-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles, including RVs, may not park on sidewalks, in front of driveways, within 10 feet of hydrants, or where signs bar it. Boats are not named.",
+    "sections": [
+     555,
+     654
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "§ 9.0603",
+      "file": "09-traffic-and-parking.md"
+     },
+     {
+      "n": 654,
+      "name": "§ 12.0401",
+      "file": "12-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "The city traffic engineer can close streets to ATVs, off-highway vehicles and snowmobiles by posting signs; ignoring those signs is unlawful. Golf carts are not named.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 9.0704",
+      "file": "09-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can bring a fine up to $500, up to 30 days in jail, or both. Each day it continues is a separate offense.",
+    "sections": [
+     98,
+     21
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "§ 2.0110",
+      "file": "02-code-rules-and-penalties.md"
+     },
+     {
+      "n": 21,
+      "name": "§ 1.0104",
+      "file": "01-city-government-and-elections.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be unsupervised on streets, alleys, parks or public places from 11:00 p.m. to 6:00 a.m..",
+    "sections": [
+     671
+    ],
+    "cites": [
+     {
+      "n": 671,
+      "name": "§ 12.0601",
+      "file": "12-property-nuisances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "North Dakota Century Code 39-10-49, state parking rules, adopted by reference in § 9.0603.",
+   "North Dakota Century Code chapter 23-15, state fireworks law, applied to city fireworks rules by § 4.0306.",
+   "North Dakota Century Code 40-05-06, limits on city fines, adopted by reference in § 1.0104."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 19,
+   "fences": 3,
+   "noise": 4,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 43,
+   "traffic": 27,
+   "streets-and-sidewalks": 62,
+   "building-and-permits": 43,
+   "zoning": 140,
+   "housing-and-rentals": 30,
+   "nuisances": 51,
+   "home-business": 1,
+   "business-licenses": 44,
+   "alcohol-and-tobacco": 38,
+   "fire-and-fireworks": 19,
+   "signs": 10,
+   "utilities": 93,
+   "taxes-and-fees": 47,
+   "parks-and-public-property": 6,
+   "public-offenses": 20,
+   "health": 27,
+   "emergencies": 26,
+   "enforcement": 59,
+   "government": 133
+  }
+ }
+}

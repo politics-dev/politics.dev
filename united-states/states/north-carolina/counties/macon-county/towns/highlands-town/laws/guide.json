@@ -1,0 +1,554 @@
+{
+ "us-nc-highlands-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 678,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, adopting ordinance, incorporation, mayor and board, elections, tree regulation",
+    "first": 32,
+    "last": 83,
+    "sections": 36
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, supplements, penalties, severability",
+    "first": 86,
+    "last": 97,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-town-government.md",
+    "label": "Chapter 2. Town government",
+    "name": "Town government",
+    "about": "Official records, meetings, committees, officers, planning board, background checks, smoking rules",
+    "first": 110,
+    "last": 137,
+    "sections": 24
+   },
+   {
+    "key": "3",
+    "file": "03-dogs-and-bears.md",
+    "label": "Chapter 3. Dogs and bears",
+    "name": "Dogs and bears",
+    "about": "Dog control, bears, immediate destruction, enforcement",
+    "first": 138,
+    "last": 142,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-building-codes-and-cemeteries.md",
+    "label": "Chapter 4. Building codes and cemeteries",
+    "name": "Building codes and cemeteries",
+    "about": "Building and plumbing codes, inspections, cemetery plots, interments, headstones, trash",
+    "first": 145,
+    "last": 209,
+    "sections": 60
+   },
+   {
+    "key": "5",
+    "file": "05-fire-department.md",
+    "label": "Chapter 5. Fire department",
+    "name": "Fire department",
+    "about": "Fire limits, fire prevention code, officers, membership, equipment, open burning",
+    "first": 212,
+    "last": 229,
+    "sections": 18
+   },
+   {
+    "key": "6",
+    "file": "06-licenses-and-cable-franchise-1.md",
+    "label": "Chapter 6. Licenses and cable franchise (part 1 of 2)",
+    "name": "Licenses and cable franchise",
+    "about": "License taxes, solicitation rules, certificates, convenience standards, franchise terms",
+    "part": 1,
+    "parts": 2,
+    "first": 236,
+    "last": 294,
+    "sections": 54
+   },
+   {
+    "key": "6",
+    "file": "06-licenses-and-cable-franchise-2.md",
+    "label": "Chapter 6. Licenses and cable franchise (part 2 of 2)",
+    "name": "Licenses and cable franchise",
+    "about": "Cable rates, construction standards, customer service, records, boat docks",
+    "part": 2,
+    "parts": 2,
+    "first": 295,
+    "last": 341,
+    "sections": 41
+   },
+   {
+    "key": "7",
+    "file": "07-traffic-and-parking.md",
+    "label": "Chapter 7. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signals, lanes, turns, stop signs, parking near curbs, pedestrians, bicycles",
+    "first": 353,
+    "last": 445,
+    "sections": 93
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-junked-vehicles.md",
+    "label": "Chapter 8. Nuisances and junked vehicles",
+    "name": "Nuisances and junked vehicles",
+    "about": "Weeds, refuse, animal pens, noise, junked vehicles, removal, liens",
+    "first": 451,
+    "last": 489,
+    "sections": 36
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-weapons.md",
+    "label": "Chapter 9. Public conduct and weapons",
+    "name": "Public conduct and weapons",
+    "about": "Alcohol hours, public drinking, posting bills, firearms, concealed handguns, bird sanctuary",
+    "first": 494,
+    "last": 512,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-police-department.md",
+    "label": "Chapter 10. Police department",
+    "name": "Police department",
+    "about": "Police organization, chief duties, uniforms, police cars, firearms, mutual assistance",
+    "first": 515,
+    "last": 536,
+    "sections": 18
+   },
+   {
+    "key": "11",
+    "file": "11-erosion-and-sediment-control.md",
+    "label": "Chapter 11. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Land-disturbing permits, erosion plans, design standards, fees, inspections, penalties",
+    "first": 540,
+    "last": 562,
+    "sections": 23
+   },
+   {
+    "key": "12",
+    "file": "12-garbage-and-trash.md",
+    "label": "Chapter 12. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Containers, collection practices, commercial collection, vacant lots, littering, penalties",
+    "first": 567,
+    "last": 580,
+    "sections": 14
+   },
+   {
+    "key": "13",
+    "file": "13-streets-and-sidewalks.md",
+    "label": "Chapter 13. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Excavation permits, refilling, paving standards, sidewalk permits, moving buildings, encroachments",
+    "first": 583,
+    "last": 602,
+    "sections": 20
+   },
+   {
+    "key": "15",
+    "file": "15-water-and-utility-service-1.md",
+    "label": "Chapter 15. Water and utility service (part 1 of 2)",
+    "name": "Water and utility service",
+    "about": "Water permits, meters, shortage stages and rationing, deposits, pretreatment approvals",
+    "part": 1,
+    "parts": 2,
+    "first": 626,
+    "last": 729,
+    "sections": 101
+   },
+   {
+    "key": "15",
+    "file": "15-water-and-utility-service-2.md",
+    "label": "Chapter 15. Water and utility service (part 2 of 2)",
+    "name": "Water and utility service",
+    "about": "Fat, oil and grease control, pole attachments, utility permits, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 730,
+    "last": 837,
+    "sections": 104
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put trash out only on collection day, in a secured container at the street or sidewalk edge. Take containers back the same day. No dumpsters in the street right-of-way.",
+    "sections": [
+     571,
+     572,
+     568
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 12-5",
+      "file": "12-garbage-and-trash.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 12-6",
+      "file": "12-garbage-and-trash.md"
+     },
+     {
+      "n": 568,
+      "name": "§ 12-2",
+      "file": "12-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that disturbs others is unlawful, measured at the property line. Examples include amplified sound, overnight power tools and loud vehicles. Lawful fireworks and construction in working hours are exempt.",
+    "sections": [
+     465,
+     467,
+     468
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 8-14",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 467,
+      "name": "§ 8-15",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 8-16",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass over 24 inches on a vacant lot or other parcel in town limits is a public nuisance when it threatens public health or safety.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 8-1",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An unplated car that is wrecked, can't move, or is over five years old and appears worth under $100 is junked. Only one is allowed per property, hidden from view.",
+    "sections": [
+     474,
+     478
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "§ 8-32",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 478,
+      "name": "§ 8-35",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles, such as campers, motor homes and trailers, may not park on public streets or property from 10 p.m. to 6 a.m. Violators may be removed and impounded.",
+    "sections": [
+     409
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 7-102",
+      "file": "07-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales need a clerk's permit; each home gets two per calendar year. Signs can't exceed 4 square feet per face or be up over 48 hours.",
+    "sections": [
+     253
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 6-38",
+      "file": "06-licenses-and-cable-franchise-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves, branches and yard trimmings from your own property may be burned 8 a.m. to 6 p.m. the same day, if attended. Not allowed inside the town fire district.",
+    "sections": [
+     229
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 5-18",
+      "file": "05-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs in the leash zone (see the town map) must stay on their owner's property, or on another's with permission.",
+    "sections": [
+     139
+    ],
+    "cites": [
+     {
+      "n": 139,
+      "name": "§ 3-3",
+      "file": "03-dogs-and-bears.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The sections shown name no banned breeds. A dog that damages property, shows aggression or barks habitually is a nuisance. Police may destroy a vicious dog that can't be restrained.",
+    "sections": [
+     137,
+     138
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "Definition",
+      "file": "02-town-government.md"
+     },
+     {
+      "n": 138,
+      "name": "§ 3-2",
+      "file": "03-dogs-and-bears.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Nonresidential plans go to the town engineer for approval before a building permit issues. No new building or addition may be occupied without a certificate of occupancy.",
+    "sections": [
+     145,
+     156
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 4-1",
+      "file": "04-building-codes-and-cemeteries.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 4-50",
+      "file": "04-building-codes-and-cemeteries.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping, sleeping and temporary shelters such as tents or tarps are banned on town-owned property, including parks, streets, sidewalks and rights-of-way. The rule covers only town property.",
+    "sections": [
+     510,
+     509
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "§ 9-57",
+      "file": "09-public-conduct-and-weapons.md"
+     },
+     {
+      "n": 509,
+      "name": "§ 9-56",
+      "file": "09-public-conduct-and-weapons.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in town buildings and facilities, except in designated smoking areas. The rule covers burning tobacco products; vaping isn't named.",
+    "sections": [
+     131,
+     130
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 2-102",
+      "file": "02-town-government.md"
+     },
+     {
+      "n": 130,
+      "name": "§ 2-101",
+      "file": "02-town-government.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation is a misdemeanor: fine up to $50 or up to 30 days in jail, unless a section sets its own penalty. Each day counts as a separate offense.",
+    "sections": [
+     92,
+     36
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 1-5",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 36,
+      "name": "Adopting ordinance",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "The town can restrict water use anytime, including filling swimming pools. During declared shortages, ornamental fountains and pools are also barred from town water.",
+    "sections": [
+     648,
+     658
+    ],
+    "cites": [
+     {
+      "n": 648,
+      "name": "§ 15-38",
+      "file": "15-water-and-utility-service-1.md"
+     },
+     {
+      "n": 658,
+      "name": "§ 15-60",
+      "file": "15-water-and-utility-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Business operations pay a privilege license tax, and the license must be displayed at the place licensed.",
+    "sections": [
+     242,
+     247
+    ],
+    "cites": [
+     {
+      "n": 242,
+      "name": "§ 6-27",
+      "file": "06-licenses-and-cable-franchise-1.md"
+     },
+     {
+      "n": 247,
+      "name": "§ 6-32",
+      "file": "06-licenses-and-cable-franchise-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The town can seek a court order to close, demolish, or remove buildings that break its property rules.",
+    "sections": [
+     92,
+     458
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 1-5",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 8-8",
+      "file": "08-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "North Carolina State Building Code (1978 edition, Volume I, with amendments), which sets construction rules: adopted by § 4-26.",
+   "North Carolina Plumbing Code, which sets plumbing rules: adopted by § 4-28.",
+   "Fire Prevention Code (NFPA 1, 1987 edition): adopted by § 5-2.",
+   "Zoning ordinance (setbacks, sheds, home businesses, signs), which the code refers to: § 6-38."
+  ],
+  "topics": {
+   "pets-and-animals": 14,
+   "yards-and-weeds": 6,
+   "fences": 2,
+   "noise": 10,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 43,
+   "traffic": 80,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 47,
+   "zoning": 13,
+   "housing-and-rentals": 1,
+   "nuisances": 29,
+   "home-business": 2,
+   "business-licenses": 45,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 18,
+   "signs": 4,
+   "utilities": 275,
+   "taxes-and-fees": 54,
+   "parks-and-public-property": 67,
+   "public-offenses": 28,
+   "health": 15,
+   "emergencies": 21,
+   "enforcement": 49,
+   "government": 120
+  }
+ }
+}

@@ -1,0 +1,704 @@
+{
+ "us-nm-los-alamos-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1150,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "County charter, home rule, county manager, budget, initiative, elections, vacancies",
+    "first": 9,
+    "last": 99,
+    "sections": 65
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, amendments, general penalty, license denial hearings, severability",
+    "first": 103,
+    "last": 112,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Council and officials, budget, travel expenses, road renaming, project agreements, joint projects",
+    "first": 141,
+    "last": 181,
+    "sections": 32
+   },
+   {
+    "key": "4",
+    "file": "04-airport.md",
+    "label": "Chapter 4. Airport",
+    "name": "Airport",
+    "about": "Airport manager, operations plan, fees, enterprise fund, restrictions, emergency suspensions",
+    "first": 189,
+    "last": 208,
+    "sections": 16
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, dog noise, bites, impoundment, cruelty, rabies vaccinations, exotic animals",
+    "first": 215,
+    "last": 248,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-advisory-boards.md",
+    "label": "Chapter 8. Advisory boards",
+    "name": "Advisory boards",
+    "about": "Board terms, appointments, quorum, minutes, public statements, valuation protests board",
+    "first": 271,
+    "last": 319,
+    "sections": 48
+   },
+   {
+    "key": "10",
+    "file": "10-building-permits.md",
+    "label": "Chapter 10. Building permits",
+    "name": "Building permits",
+    "about": "Permit applications, construction standards, stop orders, occupancy certificates, appeals, fees",
+    "first": 327,
+    "last": 348,
+    "sections": 20
+   },
+   {
+    "key": "12",
+    "file": "12-business-licenses.md",
+    "label": "Chapter 12. Business licenses",
+    "name": "Business licenses",
+    "about": "Registration fees, license liens, county liquor license, dispenser permits, delinquency charges",
+    "first": 354,
+    "last": 372,
+    "sections": 19
+   },
+   {
+    "key": "14",
+    "file": "14-cemetery-and-public-land.md",
+    "label": "Chapter 14. Cemetery and public land",
+    "name": "Cemetery and public land",
+    "about": "Cemetery spaces and burials, surplus land sales, trails, parks, housing discrimination",
+    "first": 386,
+    "last": 469,
+    "sections": 53
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-1.md",
+    "label": "Chapter 16. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Zone districts, dimensional standards, historic and airport overlays, permitted uses",
+    "part": 1,
+    "parts": 5,
+    "first": 470,
+    "last": 507,
+    "sections": 37
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-2.md",
+    "label": "Chapter 16. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Setbacks, off-street parking, landscaping, screening, lighting, fences and walls",
+    "part": 2,
+    "parts": 5,
+    "first": 508,
+    "last": 565,
+    "sections": 55
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-3.md",
+    "label": "Chapter 16. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Sign rules, building height, neighborhood meetings, permit procedures, special events",
+    "part": 3,
+    "parts": 5,
+    "first": 566,
+    "last": 588,
+    "sections": 22
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-4.md",
+    "label": "Chapter 16. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Conditional use permits, development plans, zone amendments, nonconforming uses, escrow",
+    "part": 4,
+    "parts": 5,
+    "first": 589,
+    "last": 609,
+    "sections": 21
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-5.md",
+    "label": "Chapter 16. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Zoning enforcement procedures, review of compliance, construction standards, penalties, defined terms",
+    "part": 5,
+    "parts": 5,
+    "first": 610,
+    "last": 625,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-property-maintenance.md",
+    "label": "Chapter 18. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Obstructive vegetation, outdoor storage, pools, exterior surfaces, notices, vending machines",
+    "first": 631,
+    "last": 681,
+    "sections": 49
+   },
+   {
+    "key": "20",
+    "file": "20-county-finances.md",
+    "label": "Chapter 20. County finances",
+    "name": "County finances",
+    "about": "Late fees, capital projects fund, public art, gift funds, investment policy",
+    "first": 687,
+    "last": 702,
+    "sections": 13
+   },
+   {
+    "key": "22",
+    "file": "22-fire-code.md",
+    "label": "Chapter 22. Fire code",
+    "name": "Fire code",
+    "about": "Fire code adoption, permit fees, fireworks, wildland urban interface, penalties",
+    "first": 711,
+    "last": 726,
+    "sections": 13
+   },
+   {
+    "key": "24",
+    "file": "24-flood-damage-prevention.md",
+    "label": "Chapter 24. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, variances, flood hazard areas, development standards, penalties",
+    "first": 736,
+    "last": 756,
+    "sections": 21
+   },
+   {
+    "key": "26",
+    "file": "26-magistrate-court.md",
+    "label": "Chapter 26. Magistrate court",
+    "name": "Magistrate court",
+    "about": "Court jurisdiction, probation, procedure, fees, judge election, vacancies, reports",
+    "first": 760,
+    "last": 773,
+    "sections": 14
+   },
+   {
+    "key": "28",
+    "file": "28-criminal-offenses.md",
+    "label": "Chapter 28. Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "Assault, harassment, disorderly conduct, false alarms, trespass, larceny, minors and alcohol, firearms",
+    "first": 787,
+    "last": 834,
+    "sections": 47
+   },
+   {
+    "key": "30",
+    "file": "30-county-employees.md",
+    "label": "Chapter 30. County employees",
+    "name": "County employees",
+    "about": "Employee rights, bargaining, classification, reductions in force, discrimination, absence without leave",
+    "first": 841,
+    "last": 902,
+    "sections": 61
+   },
+   {
+    "key": "31",
+    "file": "31-purchasing-and-contracts.md",
+    "label": "Chapter 31. Purchasing and contracts",
+    "name": "Purchasing and contracts",
+    "about": "Bids and proposals, emergency buys, contract types, debarment, bid protests, green purchasing",
+    "first": 917,
+    "last": 997,
+    "sections": 80
+   },
+   {
+    "key": "32",
+    "file": "32-solid-waste-and-recycling.md",
+    "label": "Chapter 32. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Trash collection, recycling, service fees, unlawful dumping, scavenging, dead animals",
+    "first": 1000,
+    "last": 1016,
+    "sections": 17
+   },
+   {
+    "key": "34",
+    "file": "34-street-excavation-permits.md",
+    "label": "Chapter 34. Street excavation permits",
+    "name": "Street excavation permits",
+    "about": "Excavation permits, backfilling, traffic routing, trench work, deposits, road naming",
+    "first": 1024,
+    "last": 1062,
+    "sections": 39
+   },
+   {
+    "key": "36",
+    "file": "36-low-income-tax-rebate.md",
+    "label": "Chapter 36. Low-income tax rebate",
+    "name": "Low-income tax rebate",
+    "about": "Rebate table, eligibility, exemptions, vendor duties, tax liens, penalties, disputes",
+    "first": 1069,
+    "last": 1098,
+    "sections": 29
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-vehicles-1.md",
+    "label": "Chapter 38. Traffic and vehicles (part 1 of 4)",
+    "name": "Traffic and vehicles",
+    "about": "Traffic chapter duties, police, citations, crashes, traffic signs, pedestrian signals",
+    "part": 1,
+    "parts": 4,
+    "first": 1131,
+    "last": 1191,
+    "sections": 56
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-vehicles-2.md",
+    "label": "Chapter 38. Traffic and vehicles (part 2 of 4)",
+    "name": "Traffic and vehicles",
+    "about": "Speed, passing, turns, stop signs, intersections, careless and intoxicated driving",
+    "part": 2,
+    "parts": 4,
+    "first": 1192,
+    "last": 1257,
+    "sections": 66
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-vehicles-3.md",
+    "label": "Chapter 38. Traffic and vehicles (part 3 of 4)",
+    "name": "Traffic and vehicles",
+    "about": "Racing, parking limits, loading zones, child seats, accessible parking, casual car sales",
+    "part": 3,
+    "parts": 4,
+    "first": 1258,
+    "last": 1324,
+    "sections": 67
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-vehicles-4.md",
+    "label": "Chapter 38. Traffic and vehicles (part 4 of 4)",
+    "name": "Traffic and vehicles",
+    "about": "Off-highway vehicles, bicycles, vehicle lights, mufflers, camping permits",
+    "part": 4,
+    "parts": 4,
+    "first": 1325,
+    "last": 1417,
+    "sections": 91
+   },
+   {
+    "key": "40",
+    "file": "40-public-utilities.md",
+    "label": "Chapter 40. Public utilities",
+    "name": "Public utilities",
+    "about": "Utility board, electric and gas rates, budgets, funds, private sewage, sewer connections",
+    "first": 1433,
+    "last": 1491,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed or restrained off their keeper's property, except under voice and sight control in designated areas or dog parks, or when working. Leashed within 100 yards of trailheads.",
+    "sections": [
+     217,
+     218
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 6-3",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 218,
+      "name": "§ 6-4",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Roll-carts go out no earlier than 5 p.m. the day before collection and must be stowed by the end of collection day. Dumping on others' property without permission is banned.",
+    "sections": [
+     1006,
+     635
+    ],
+    "cites": [
+     {
+      "n": 1006,
+      "name": "§ 32-7",
+      "file": "32-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 635,
+      "name": "§ 18-42",
+      "file": "18-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Gatherings of five or more people making unreasonably loud noise are unlawful for hosts and participants. Yelling on public streets 9 p.m. to 7 a.m. that disturbs neighbors is banned.",
+    "sections": [
+     816,
+     658
+    ],
+    "cites": [
+     {
+      "n": 816,
+      "name": "§ 28-119",
+      "file": "28-criminal-offenses.md"
+     },
+     {
+      "n": 658,
+      "name": "§ 18-74",
+      "file": "18-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before building, altering, repairing, removing or demolishing any building or structure. Fees follow the valuation table.",
+    "sections": [
+     334,
+     348
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 10-73",
+      "file": "10-building-permits.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 10-111",
+      "file": "10-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Rear and side yard fences: up to 7 feet in RA, RE, SFR, RM, MHC; 8 in MFR, MU, WRTC, DTLA; 10 in GC, PO, IND. Corner sight triangles: 3 feet.",
+    "sections": [
+     562
+    ],
+    "cites": [
+     {
+      "n": 562,
+      "name": "§ 16-59",
+      "file": "16-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Residential lots (except R-A in Pajarito Acres and La Senda) may keep up to ten chickens for non-commercial use. No roosters. Fencing and night shelter required.",
+    "sections": [
+     216
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 6-2",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vehicle left unattended on a street 72 hours without police sticker is abandoned and can be towed. Stickers allow street storage for 15 days, up to four per owner.",
+    "sections": [
+     1168
+    ],
+    "cites": [
+     {
+      "n": 1168,
+      "name": "§ 38-110",
+      "file": "38-traffic-and-vehicles-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles may not sit in the public right-of-way or front yard, except one under an opaque cover. Up to three in side or rear yards, fenced or covered.",
+    "sections": [
+     641
+    ],
+    "cites": [
+     {
+      "n": 641,
+      "name": "§ 18-48",
+      "file": "18-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer 1.4G fireworks may be used if they follow state law and the fire code. Banned: Roman candles, shells, rockets, spinners, helicopters, mines, firecrackers and chasers.",
+    "sections": [
+     724,
+     713
+    ],
+    "cites": [
+     {
+      "n": 724,
+      "name": "§ 22-111",
+      "file": "22-fire-code.md"
+     },
+     {
+      "n": 713,
+      "name": "§ 22-31",
+      "file": "22-fire-code.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are barred near doors, windows and vents of smoke-free places, and 25 feet from county building doors. Private homes and listed venues may allow smoking.",
+    "sections": [
+     668,
+     669
+    ],
+    "cites": [
+     {
+      "n": 668,
+      "name": "§ 18-133",
+      "file": "18-property-maintenance.md"
+     },
+     {
+      "n": 669,
+      "name": "§ 18-134",
+      "file": "18-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations without a set penalty carry a fine up to $500, up to 90 days in jail, or both. Each day counts as a separate offense.",
+    "sections": [
+     110
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 1-8",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses that owe state gross receipts tax register with the county for 35 dollars a year. Food service businesses need a county business license instead.",
+    "sections": [
+     357,
+     356
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 12-34",
+      "file": "12-business-licenses.md"
+     },
+     {
+      "n": 356,
+      "name": "§ 12-33",
+      "file": "12-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In RA zones, up to five accessory structures, including garages and carports, per lot, each up to 20 feet tall, and lot coverage capped at 10 percent.",
+    "sections": [
+     482,
+     496
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 16-5",
+      "file": "16-zoning-1.md"
+     },
+     {
+      "n": 496,
+      "name": "§ 16-18",
+      "file": "16-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must stay clean and sanitary, and be fenced and secured as the building code requires. Hot tubs with a latched or locked hard cover are exempt from fencing.",
+    "sections": [
+     642
+    ],
+    "cites": [
+     {
+      "n": 642,
+      "name": "§ 18-49",
+      "file": "18-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Solid waste may not be burned or buried on your property unless a county permit covers an incinerator. Normal fireplace use is exempt.",
+    "sections": [
+     1008
+    ],
+    "cites": [
+     {
+      "n": 1008,
+      "name": "§ 32-9",
+      "file": "32-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal, without justification, injures or kills a person or domestic animal, or poses an unjustified imminent threat of serious harm. Breed is not the sole consideration.",
+    "sections": [
+     215
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, vendors and hawkers who sell goods door to door need a county license at 50 dollars a year. Certain civic-sponsored art shows and fiestas are exempt, with conditions.",
+    "sections": [
+     358
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 12-35",
+      "file": "12-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Conditions that make a building unsafe are prohibited, including rot and weak anchorage. Roofs, walls, foundations and drainage must be kept sound and in repair.",
+    "sections": [
+     645
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 18-52",
+      "file": "18-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on county-owned or leased land is unlawful except in designated campgrounds. This covers county land only, not private property.",
+    "sections": [
+     1410
+    ],
+    "cites": [
+     {
+      "n": 1410,
+      "name": "§ 38-752",
+      "file": "38-traffic-and-vehicles-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew"
+  ],
+  "missing": [
+   "The New Mexico Building Code and the wildland-urban interface code, adopted by reference (§ 10-71).",
+   "The 2021 International Fire Code with county amendments, adopted by reference (§ 22-31)."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 6,
+   "fences": 10,
+   "noise": 15,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 64,
+   "traffic": 237,
+   "streets-and-sidewalks": 84,
+   "building-and-permits": 47,
+   "zoning": 132,
+   "housing-and-rentals": 19,
+   "nuisances": 25,
+   "home-business": 1,
+   "business-licenses": 37,
+   "alcohol-and-tobacco": 34,
+   "fire-and-fireworks": 15,
+   "signs": 13,
+   "utilities": 68,
+   "taxes-and-fees": 93,
+   "parks-and-public-property": 62,
+   "public-offenses": 57,
+   "health": 13,
+   "emergencies": 29,
+   "enforcement": 115,
+   "government": 382
+  }
+ }
+}

@@ -1,0 +1,141 @@
+---
+code: us-ny-new-york/code
+place: us-ny-new-york
+chapter: "Title 310 (numbering 8). Residential occupancies"
+sections: "9206-9210"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_4179c6ef20abba07e52b3a1c"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Title 310 (numbering 8). Residential occupancies
+
+[United States](../../../../../../README.md) › [New York](../../../../README.md) › [New York, NY](../../README.md) › [All chapters](README.md) › **Title 310 (numbering 8). Residential occupancies**
+
+Residential groups R-1, R-2 and R-3, definitions
+
+5 sections. The law starts [below the list](#9206): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 310.1 Residential Group R](#9206) | Residential Group R covers homes and sleeping uses; 3 or more units follow the state Multiple Dwelling Law. |
+| [§ 310.2 Definitions](#9207) | Defines terms for residential occupancies, including apartment, boarder, dwelling unit, family, group home, rooming house and transient. |
+| [§ 310.3 Residential Group R-1](#9208) | Group R-1 covers transient stays under 30 days, such as hotels, motels, rooming houses and timeshares. |
+| [§ 310.4 Residential Group R-2](#9209) | Group R-2 covers permanent-home buildings with more than two units or sleeping units, subject to the state Multiple Dwelling Law. |
+| [§ 310.5 Residential Group R-3](#9210) | Group R-3 covers homes of no more than 2 units occupied a month or more, and group homes. |
+
+<!-- section us-ny-new-york/code/9206 -->
+<a name="9206"></a>
+
+## 310.1 Residential Group R.
+
+<sub>[us-ny-new-york/code/9206](#9206)</sub>
+
+Residential Group R includes, among others, the use of a building or structure, or a portion thereof, for dwelling or sleeping purposes when not classified as an Institutional Group I. Buildings containing 3 or more dwelling units shall be subject to the New York State Multiple Dwelling Law. Residential occupancies shall be classified as Groups R-1, R-2, or R-3.
+
+<!-- section us-ny-new-york/code/9207 -->
+<a name="9207"></a>
+
+## 310.2 Definitions.
+
+<sub>[us-ny-new-york/code/9207](#9207)</sub>
+
+The following terms are defined in Chapter 2:
+
+- APARTMENT.
+- APARTMENT, STUDENT.
+- BOARDER (ROOMER, LODGER).
+- CONGREGATE LIVING UNIT.
+- CUSTODIAL CARE FACILITY.
+- DWELLING.
+- DWELLING, MULTIPLE.
+- DWELLING, ONE-FAMILY.
+- DWELLING, TWO-FAMILY.
+- DWELLING UNIT.
+- FAMILY.
+- GROUP HOME.
+- PERSONAL CARE SERVICE.
+- RESIDENTIAL CARE/ASSISTED LIVING FACILITIES.
+- ROOMING HOUSE.
+- SLEEPING UNIT.
+- TRANSIENT.
+
+<!-- section us-ny-new-york/code/9208 -->
+<a name="9208"></a>
+
+## 310.3 Residential Group R-1.
+
+<sub>[us-ny-new-york/code/9208](#9208)</sub>
+
+Residential Group R-1 occupancies shall include:
+
+1. Residential buildings or spaces occupied, as a rule, transiently, for a period less than 30 days, as the more or less temporary abode of individuals or families who are lodged with or without meals, including, but not limited to, the following:
+- Class B multiple dwellings as defined in Section 27-2004 of the New York City Housing Maintenance Code and Section 4 of the New York State Multiple Dwelling Law, where not classified in Group I-1.
+- Club houses
+- Hotels (transient)
+- Motels (transient)
+- Rooming houses (boarding houses – transient)
+- Settlement houses
+- Vacation timeshares
+
+2. College or school student dormitories, except for student apartments classified as an R-2 occupancy
+
+3. Congregate living units owned and operated by a government agency or not-for-profit organization, where the number of occupants in the dwelling unit exceeds the limitations of a family as defined, including, but not limited to, the following:
+- Adult homes or enriched housing with 16 or fewer occupants requiring supervised care within the same building on a 24-hour basis
+- Fraternity and sorority houses
+- Homeless shelters
+
+(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)
+
+**Editor’s note:** For related unconsolidated provisions, see Appendix A at L.L. 2023/077.
+
+<!-- section us-ny-new-york/code/9209 -->
+<a name="9209"></a>
+
+## 310.4 Residential Group R-2.
+
+<sub>[us-ny-new-york/code/9209](#9209)</sub>
+
+Residential Group R-2 occupancies shall include buildings or portions thereof containing sleeping units or more than two dwelling units that are occupied for permanent residence purposes as defined in subparagraph (a) of paragraph 8 of subdivision a of Section 27-2004 of the New York City Housing Maintenance Code. Such occupancy shall be subject to the New York State Multiple Dwelling Law. This group shall include, but not be limited to, the following:
+
+- Adult homes or enriched housing with 16 or fewer occupants requiring supervised care on a 24-hour basis in the same building, provided that the number of occupants per dwelling unit does not exceed the definition of a family
+- Apartment houses
+- Apartment hotels (nontransient)
+
+Class A multiple dwellings as defined in Section 27-2004 of the New York City Housing Maintenance Code and Section 4 of the New York State Multiple Dwelling Law, where not classified in Group I, including the following:
+
+1. Dwelling units where the resident of the unit provides custodial care to no more than four persons on less than a 24-hour basis and not overnight, where not classified in Group I.
+
+2. Dwelling units where the resident of the unit provides child custodial care as a family day care home registered with the New York City Department of Health and Mental Hygiene in accordance with the New York State Social Services Law, with no more than six children between the ages of 2 and 13, or with no more than five children if any are under the age of 2, receiving supervised care on less than a 24-hour basis and not overnight, where not classified in Group I.
+
+- Convents and monasteries with more than 20 occupants in the building
+- Student apartments
+
+(Am. L.L. 2023/077, 6/11/2023, eff. 6/11/2023)
+
+**Editor’s note:** For related unconsolidated provisions, see Appendix A at L.L. 2023/077.
+
+<!-- section us-ny-new-york/code/9210 -->
+<a name="9210"></a>
+
+## 310.5 Residential Group R-3.
+
+<sub>[us-ny-new-york/code/9210](#9210)</sub>
+
+Residential Group R-3 occupancies shall include buildings or portions thereof containing no more than 2 dwelling units, occupied, as a rule, for shelter and sleeping accommodation on a long-term basis for a month or more at a time, and are not classified in Group R-1, R-2 or I. This group shall include, but not be limited to, the following:
+
+- Convents and monasteries with 20 or fewer occupants in the building
+- Group homes
+
+One-and two-family dwellings, including the following:
+
+1. Dwelling units where the resident of the unit provides custodial care to no more than four persons on less than a 24-hour basis and not overnight.
+
+2. Dwelling units where the resident of the unit provides child custodial care as a family day care home registered with the New York City Department of Health and Mental Hygiene in accordance with the New York State Social Services Law for three to six children for more than three hours per day per child but less than 24 hours per day. A family day care provider may, however, care for seven or eight children at any one time if no more than six of the children are less than school age and such children receive services only during the periods set forth in the New York State Social Services Law.
+
+3. Dwelling units where the resident of the unit provides child custodial care as a group family day care home registered with the New York City Department of Health and Mental Hygiene in accordance with the New York State Social Services Law for seven to 12 children of all ages for more than three hours a day per child but less than 24 hours per day. There may be an additional four children if such children are of school age and such children receive services only during the periods set forth in the New York State Social Services Law.
+
+---

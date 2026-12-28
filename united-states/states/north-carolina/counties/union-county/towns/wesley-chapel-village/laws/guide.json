@@ -1,0 +1,574 @@
+{
+ "us-nc-wesley-chapel-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 471,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-incorporation-and-powers.md",
+    "label": "Chapter 1. Incorporation and powers",
+    "name": "Incorporation and powers",
+    "about": "Village incorporation and corporate powers",
+    "first": 16,
+    "last": 16,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "002-village-boundaries.md",
+    "label": "Chapter 2. Village boundaries",
+    "name": "Village boundaries",
+    "about": "Village boundary description, charter tract",
+    "first": 17,
+    "last": 21,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "003-governing-body-and-elections.md",
+    "label": "Chapter 3. Governing body and elections",
+    "name": "Governing body and elections",
+    "about": "Council size, temporary officers, election and terms of council and mayor",
+    "first": 22,
+    "last": 25,
+    "sections": 4
+   },
+   {
+    "key": "4",
+    "file": "004-village-elections.md",
+    "label": "Chapter 4. Village elections",
+    "name": "Village elections",
+    "about": "Nonpartisan elections, plurality results, election conduct",
+    "first": 26,
+    "last": 26,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "005-form-of-government.md",
+    "label": "Chapter 5. Form of government",
+    "name": "Form of government",
+    "about": "Mayor-council plan, village boundary appendix",
+    "first": 27,
+    "last": 28,
+    "sections": 2
+   },
+   {
+    "key": "10",
+    "file": "010-code-rules-and-penalties.md",
+    "label": "Chapter 10. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code title, interpretation, severability, repealed ordinances, general penalty",
+    "first": 30,
+    "last": 49,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "030-village-administration.md",
+    "label": "Chapter 30. Village administration",
+    "name": "Village administration",
+    "about": "Emergency chain of command, retirement, absentee voting, claims, youth council",
+    "first": 55,
+    "last": 61,
+    "sections": 7
+   },
+   {
+    "key": "31",
+    "file": "031-investments-and-bank-deposits.md",
+    "label": "Chapter 31. Investments and bank deposits",
+    "name": "Investments and bank deposits",
+    "about": "Investments, bank signatories, depositories, administration",
+    "first": 63,
+    "last": 66,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "032-smoking-and-village-policies.md",
+    "label": "Chapter 32. Smoking and village policies",
+    "name": "Smoking and village policies",
+    "about": "Tobacco-free areas, signage, hazard mitigation plan, minutes, outreach",
+    "first": 67,
+    "last": 74,
+    "sections": 8
+   },
+   {
+    "key": "71",
+    "file": "071-engine-compression-brakes.md",
+    "label": "Chapter 71. Engine compression brakes",
+    "name": "Engine compression brakes",
+    "about": "Unmuffled engine compression brakes, definitions, penalty",
+    "first": 81,
+    "last": 82,
+    "sections": 2
+   },
+   {
+    "key": "90",
+    "file": "090-abandoned-and-junked-vehicles.md",
+    "label": "Chapter 90. Abandoned and junked vehicles",
+    "name": "Abandoned and junked vehicles",
+    "about": "Abandoned, nuisance and junked vehicle removal, notices, sales",
+    "first": 85,
+    "last": 101,
+    "sections": 17
+   },
+   {
+    "key": "91",
+    "file": "091-public-nuisances.md",
+    "label": "Chapter 91. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Nuisance declaration, complaints, abatement, county nuisance ordinance",
+    "first": 102,
+    "last": 107,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses-and-taxes.md",
+    "label": "Chapter 110. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Business license requirement, retail and wholesale taxes, Sunday sales",
+    "first": 111,
+    "last": 118,
+    "sections": 7
+   },
+   {
+    "key": "111",
+    "file": "111-door-to-door-solicitation.md",
+    "label": "Chapter 111. Door-to-door solicitation",
+    "name": "Door-to-door solicitation",
+    "about": "Uninvited commercial solicitation on residential property, prohibited acts, penalty",
+    "first": 119,
+    "last": 122,
+    "sections": 4
+   },
+   {
+    "key": "112",
+    "file": "112.md",
+    "label": "Chapter 112",
+    "name": "",
+    "about": "Adopted state statutes, photographs or videos, electronic records, penalty",
+    "first": 123,
+    "last": 130,
+    "sections": 8
+   },
+   {
+    "key": "130",
+    "file": "130.md",
+    "label": "Chapter 130",
+    "name": "",
+    "about": "Prohibitions, required signage at official meetings and polling places, penalty",
+    "first": 133,
+    "last": 139,
+    "sections": 6
+   },
+   {
+    "key": "131",
+    "file": "131-firearm-discharge.md",
+    "label": "Chapter 131. Firearm discharge",
+    "name": "Firearm discharge",
+    "about": "Discharge limits, property lines, road rights-of-way, hunting, penalty",
+    "first": 140,
+    "last": 148,
+    "sections": 9
+   },
+   {
+    "key": "150",
+    "file": "150-swimming-pool-barriers.md",
+    "label": "Chapter 150. Swimming pool barriers",
+    "name": "Swimming pool barriers",
+    "about": "County pool barrier ordinance enforcement, council support resolution",
+    "first": 168,
+    "last": 168,
+    "sections": 1
+   },
+   {
+    "key": "151",
+    "file": "151-housing-inspections.md",
+    "label": "Chapter 151. Housing inspections",
+    "name": "Housing inspections",
+    "about": "Housing inspector duties, hearings, orders, appeals, violations",
+    "first": 170,
+    "last": 189,
+    "sections": 20
+   },
+   {
+    "key": "152",
+    "file": "152-unsafe-buildings.md",
+    "label": "Chapter 152. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Unsafe building repair, demolition, liens, owner duties, appeals",
+    "first": 190,
+    "last": 213,
+    "sections": 24
+   },
+   {
+    "key": "153",
+    "file": "153-land-use-plan.md",
+    "label": "Chapter 153. Land use plan",
+    "name": "Land use plan",
+    "about": "2015 land use plan adopted by reference",
+    "first": 214,
+    "last": 214,
+    "sections": 1
+   },
+   {
+    "key": "154",
+    "file": "154-flood-damage-prevention.md",
+    "label": "Chapter 154. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, floodplain permits, variances, floodway standards",
+    "first": 215,
+    "last": 252,
+    "sections": 38
+   },
+   {
+    "key": "155",
+    "file": "155-subdivisions-and-plats-1.md",
+    "label": "Chapter 155. Subdivisions and plats (part 1 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval steps, minor and major subdivision procedures, amendments",
+    "part": 1,
+    "parts": 2,
+    "first": 254,
+    "last": 297,
+    "sections": 43
+   },
+   {
+    "key": "155",
+    "file": "155-subdivisions-and-plats-2.md",
+    "label": "Chapter 155. Subdivisions and plats (part 2 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Final plat review, lot and street design, easements, utilities, land dedication",
+    "part": 2,
+    "parts": 2,
+    "first": 298,
+    "last": 350,
+    "sections": 52
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-1.md",
+    "label": "Chapter 156. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Zoning purposes, definitions, building height, manufactured homes, permits",
+    "part": 1,
+    "parts": 5,
+    "first": 351,
+    "last": 363,
+    "sections": 13
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-2.md",
+    "label": "Chapter 156. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Zoning districts, yard setbacks, zoning map, airport zones, enforcement",
+    "part": 2,
+    "parts": 5,
+    "first": 364,
+    "last": 399,
+    "sections": 35
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-3.md",
+    "label": "Chapter 156. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Business districts, special uses, nonconforming uses, screening, visibility",
+    "part": 3,
+    "parts": 5,
+    "first": 400,
+    "last": 448,
+    "sections": 47
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-4.md",
+    "label": "Chapter 156. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Outdoor lighting, noise, signs, towers, plantings, storm water management",
+    "part": 4,
+    "parts": 5,
+    "first": 449,
+    "last": 504,
+    "sections": 55
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-5.md",
+    "label": "Chapter 156. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Wetlands, zoning enforcement, variances, appeals, board of adjustment",
+    "part": 5,
+    "parts": 5,
+    "first": 505,
+    "last": 541,
+    "sections": 33
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Up to 8 feet in required side and rear yards, and 5 feet in required front yards, in residential and business districts. Subdivision entry walls need Planning Board approval.",
+    "sections": [
+     442
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "§ 156.127",
+      "file": "156-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Regularly recurring noise from any use of land must not be disturbing or loud, or a nuisance to a person of ordinary sensitivities, measured at the property line.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 156.136",
+      "file": "156-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses may use up to 25% of the house, run 8 a.m. to 9 p.m., employ up to two non-residents, and show no products or outside noise or odor.",
+    "sections": [
+     438
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "(A) Customary home occupations",
+      "file": "156-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Only one junked motor vehicle may be kept on private property, and it must meet the location and concealment rules.",
+    "sections": [
+     90
+    ],
+    "cites": [
+     {
+      "n": 90,
+      "name": "§ 90.05",
+      "file": "090-abandoned-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or other vegetation more than 18 inches above the surrounding ground are a declared public nuisance. Some exceptions apply; the excerpt is cut off there.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "§ 91.02",
+      "file": "091-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Zoning permits cover construction, additions, remodeling and other alterations. Building in a special flood hazard area needs a floodplain development permit first.",
+    "sections": [
+     510,
+     237
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "(B) Zoning Permitting Standards for…",
+      "file": "156-zoning-5.md"
+     },
+     {
+      "n": 237,
+      "name": "§ 154.26",
+      "file": "154-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds go in side or rear yards on residential lots, and usually can't be taller than the main building or exceed half its floor area. Farm buildings have exceptions.",
+    "sections": [
+     448
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 156.133",
+      "file": "156-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools go in residential rear yards, or a side yard if the house sits 200+ feet from the side line and the pool is within 100 feet of the house.",
+    "sections": [
+     448,
+     168
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 156.133",
+      "file": "156-zoning-3.md"
+     },
+     {
+      "n": 168,
+      "name": "§ 150.01",
+      "file": "150-swimming-pool-barriers.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs may be parked in platted subdivisions with over 15% impervious cover, under conditions the excerpt cuts off. Operable boats and unregistered trailers are outside this chapter.",
+    "sections": [
+     477
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 156.175",
+      "file": "156-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and tobacco use are banned in village-owned buildings, vehicles and grounds. Someone who keeps smoking after notice commits an infraction, fined up to $50.",
+    "sections": [
+     69,
+     74
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "(B) Areas in which smoking and tobacco use is…",
+      "file": "032-smoking-and-village-policies.md"
+     },
+     {
+      "n": 74,
+      "name": "§ 32.99",
+      "file": "032-smoking-and-village-policies.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owning an unsafe, especially dangerous building is unlawful; owners must repair or demolish it. After two years vacant and closed, council can order non-residential buildings repaired or demolished.",
+    "sections": [
+     200,
+     210
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "(A) Prohibited",
+      "file": "152-unsafe-buildings.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 152.18",
+      "file": "152-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Subdivision violations carry a $50 daily civil penalty. Certain violations are Class 3 misdemeanors, fined up to $500, and each day after sheriff notice counts as a separate offense.",
+    "sections": [
+     350,
+     130
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 155.999",
+      "file": "155-subdivisions-and-plats-2.md"
+     },
+     {
+      "n": 130,
+      "name": "§ 112.99",
+      "file": "112.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "The zoning map, which sets the districts and their setbacks and uses, is adopted by reference (§ 156.024).",
+   "The flood hazard maps and flood study that define special flood hazard areas are adopted by reference (§ 154.07).",
+   "The Charlotte-Mecklenburg Storm Water Design Manual for stormwater design is adopted by reference (§ 156.219)."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 9,
+   "fences": 3,
+   "noise": 3,
+   "parking-and-vehicles": 19,
+   "traffic": 2,
+   "streets-and-sidewalks": 24,
+   "building-and-permits": 28,
+   "zoning": 241,
+   "housing-and-rentals": 25,
+   "nuisances": 39,
+   "home-business": 2,
+   "business-licenses": 15,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 2,
+   "signs": 16,
+   "utilities": 36,
+   "taxes-and-fees": 11,
+   "parks-and-public-property": 17,
+   "public-offenses": 14,
+   "health": 10,
+   "emergencies": 35,
+   "enforcement": 49,
+   "government": 96
+  }
+ }
+}

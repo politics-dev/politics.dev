@@ -1,0 +1,632 @@
+{
+ "us-nc-rowan-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1087,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, ordinance adoption, certificate of adoption",
+    "first": 56,
+    "last": 62,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code compliance, definitions, catchlines, severability, repeal, general penalty, supplements",
+    "first": 71,
+    "last": 84,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-personnel-and-board-rules.md",
+    "label": "Chapter 2. Personnel and board rules",
+    "name": "Personnel and board rules",
+    "about": "Personnel administration, probation, vacation, military leave, reduction in force, retirement, board procedures, voting",
+    "first": 104,
+    "last": 236,
+    "sections": 120
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales.md",
+    "label": "Chapter 3. Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcohol sales authorization, Sunday malt beverage sales, possession on county property",
+    "first": 239,
+    "last": 242,
+    "sections": 4
+   },
+   {
+    "key": "4",
+    "file": "04-ambulance-franchises.md",
+    "label": "Chapter 4. Ambulance franchises",
+    "name": "Ambulance franchises",
+    "about": "Ambulance franchises, standards, insurance, records, rates, enforcement, territory",
+    "first": 246,
+    "last": 260,
+    "sections": 15
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Animal control authority, stray animals, vaccinations, rabies, impounding, redemption and adoption",
+    "first": 269,
+    "last": 321,
+    "sections": 51
+   },
+   {
+    "key": "6",
+    "file": "06-airport-zoning.md",
+    "label": "Chapter 6. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Runway entry, airport height limits, use restrictions, permits, nonconforming structures, variances, penalties",
+    "first": 335,
+    "last": 362,
+    "sections": 25
+   },
+   {
+    "key": "7",
+    "file": "07-building-and-housing-codes.md",
+    "label": "Chapter 7. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Electrical code, construction permits, certificates of occupancy, housing enforcement, bonds, vacating dwellings",
+    "first": 388,
+    "last": 498,
+    "sections": 105
+   },
+   {
+    "key": "8",
+    "file": "08-cable-tv-and-emergencies-1.md",
+    "label": "Chapter 8. Cable TV and emergencies (part 1 of 2)",
+    "name": "Cable TV and emergencies",
+    "about": "Franchise renewal, system design, technical standards, programming, right-of-way, security fund, bonds",
+    "part": 1,
+    "parts": 2,
+    "first": 516,
+    "last": 578,
+    "sections": 62
+   },
+   {
+    "key": "8",
+    "file": "08-cable-tv-and-emergencies-2.md",
+    "label": "Chapter 8. Cable TV and emergencies (part 2 of 2)",
+    "name": "Cable TV and emergencies",
+    "about": "Franchise foreclosure and purchase, emergency curfews, dangerous weapons, billing, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 580,
+    "last": 649,
+    "sections": 54
+   },
+   {
+    "key": "106",
+    "file": "106-farmland-protection.md",
+    "label": "Chapter 106. Farmland protection",
+    "name": "Farmland protection",
+    "about": "Agricultural conservation agreements, farmland notice to property records, public information, revocation",
+    "first": 650,
+    "last": 662,
+    "sections": 13
+   },
+   {
+    "key": "9",
+    "file": "09-flood-and-landmark-rules.md",
+    "label": "Chapter 9. Flood and landmark rules",
+    "name": "Flood and landmark rules",
+    "about": "Floodplain permits, flood standards, floodways, landmark designations, appropriateness certificates, demolition delay",
+    "first": 667,
+    "last": 717,
+    "sections": 46
+   },
+   {
+    "key": "10",
+    "file": "10-business-license-tax.md",
+    "label": "Chapter 10. Business license tax",
+    "name": "Business license tax",
+    "about": "Privilege license tax, license periods, proration, refunds, revocation, deficiency conferences",
+    "first": 724,
+    "last": 753,
+    "sections": 29
+   },
+   {
+    "key": "11",
+    "file": "11-massage-business-licenses.md",
+    "label": "Chapter 11. Massage business licenses",
+    "name": "Massage business licenses",
+    "about": "Massage licensing, minimum age, hours, fingerprinting, inspections, supervision, revocation",
+    "first": 756,
+    "last": 772,
+    "sections": 17
+   },
+   {
+    "key": "12",
+    "file": "12-large-outdoor-events.md",
+    "label": "Chapter 12. Large outdoor events",
+    "name": "Large outdoor events",
+    "about": "Event permits, distance from dwellings, crowd and medical plans, noise, lighting, food",
+    "first": 777,
+    "last": 811,
+    "sections": 35
+   },
+   {
+    "key": "14",
+    "file": "14-noise-and-nuisances.md",
+    "label": "Chapter 14. Noise and nuisances",
+    "name": "Noise and nuisances",
+    "about": "Noise limits, exceptions, nuisance abatement, notices, civil penalties, appeals",
+    "first": 820,
+    "last": 859,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-weapons-drugs-and-loitering.md",
+    "label": "Chapter 15. Weapons, drugs and loitering",
+    "name": "Weapons, drugs and loitering",
+    "about": "Weapons on county property, sex offender park ban, drug possession, minors",
+    "first": 865,
+    "last": 873,
+    "sections": 9
+   },
+   {
+    "key": "16",
+    "file": "16-parks-and-recreation.md",
+    "label": "Chapter 16. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park permits, boating, camping, hunting, fishing, bathing, closing hours",
+    "first": 877,
+    "last": 905,
+    "sections": 28
+   },
+   {
+    "key": "17",
+    "file": "17-planning-board.md",
+    "label": "Chapter 17. Planning board",
+    "name": "Planning board",
+    "about": "Planning board membership, terms, powers, duties, grants",
+    "first": 909,
+    "last": 912,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "18-erosion-and-sediment-control.md",
+    "label": "Chapter 18. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Land-disturbing permits, erosion plans, stormwater standards, inspections, penalties, fees",
+    "first": 920,
+    "last": 947,
+    "sections": 23
+   },
+   {
+    "key": "19",
+    "file": "19-solid-waste-and-road-names-1.md",
+    "label": "Chapter 19. Solid waste and road names (part 1 of 2)",
+    "name": "Solid waste and road names",
+    "about": "Waste storage, disposal, waste imports, demolition debris, bonds, penalties, filing fee",
+    "part": 1,
+    "parts": 2,
+    "first": 971,
+    "last": 1006,
+    "sections": 35
+   },
+   {
+    "key": "19",
+    "file": "19-solid-waste-and-road-names-2.md",
+    "label": "Chapter 19. Solid waste and road names (part 2 of 2)",
+    "name": "Solid waste and road names",
+    "about": "Land application of waste, reporting, enforcement, road names and addresses",
+    "part": 2,
+    "parts": 2,
+    "first": 1007,
+    "last": 1039,
+    "sections": 28
+   },
+   {
+    "key": "20",
+    "file": "20-sewer-use-and-wastewater-discharge.md",
+    "label": "Chapter 20. Sewer use and wastewater discharge",
+    "name": "Sewer use and wastewater discharge",
+    "about": "Wastewater discharge permits, discharge limits, sewer use, water extensions",
+    "first": 1045,
+    "last": 1097,
+    "sections": 53
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-1.md",
+    "label": "Chapter 21. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Zoning purpose, authority, bona fide farm exemption, enforcement, penalties",
+    "part": 1,
+    "parts": 5,
+    "first": 1124,
+    "last": 1159,
+    "sections": 36
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-2.md",
+    "label": "Chapter 21. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Zoning districts, overlay districts, use groups, site plans, review procedures",
+    "part": 2,
+    "parts": 5,
+    "first": 1160,
+    "last": 1204,
+    "sections": 41
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-3.md",
+    "label": "Chapter 21. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Use table, dimensional requirements, conditional districts, use-specific criteria",
+    "part": 3,
+    "parts": 5,
+    "first": 1205,
+    "last": 1257,
+    "sections": 52
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-4.md",
+    "label": "Chapter 21. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Nonconforming uses, parking, buffers, junked cars, antennae, manufactured home parks",
+    "part": 4,
+    "parts": 5,
+    "first": 1258,
+    "last": 1340,
+    "sections": 76
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-5.md",
+    "label": "Chapter 21. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Variances, appeals, rezoning, text amendments, density permits, notice rules",
+    "part": 5,
+    "parts": 5,
+    "first": 1341,
+    "last": 1356,
+    "sections": 14
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-of-land-1.md",
+    "label": "Chapter 22. Subdivision of land (part 1 of 2)",
+    "name": "Subdivision of land",
+    "about": "Subdivision definitions, plat approval, design, road disclosures, appeals and variances",
+    "part": 1,
+    "parts": 2,
+    "first": 1368,
+    "last": 1410,
+    "sections": 42
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-of-land-2.md",
+    "label": "Chapter 22. Subdivision of land (part 2 of 2)",
+    "name": "Subdivision of land",
+    "about": "Utilities and easements, sewer, water, stormwater, fees, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1411,
+    "last": 1468,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, altering, moving or demolishing a structure needs a written permit, except work costing $100 or less that doesn't change its structure or exits.",
+    "sections": [
+     419
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 7-108",
+      "file": "07-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages can't exceed 10% of the lot's size in RA, RR, RS, MHP and MFR districts. Side and rear setbacks run 10 to 80 feet by building size.",
+    "sections": [
+     1331
+    ],
+    "cites": [
+     {
+      "n": 1331,
+      "name": "§ 21-285",
+      "file": "21-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be restrained. Leashes max 6 feet on sidewalks and in parks. Hunting, sporting and working dogs are exempt from these restraint rules. This answers leashing only.",
+    "sections": [
+     282,
+     886
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "Animals",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 886,
+      "name": "§ 16-35",
+      "file": "16-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In unincorporated Rowan County, from 10 p.m. to 7 a.m., unreasonably loud amplified sound that may annoy others is unlawful. Disruptive parties are covered too.",
+    "sections": [
+     824,
+     825
+    ],
+    "cites": [
+     {
+      "n": 824,
+      "name": "§ 14-10",
+      "file": "14-noise-and-nuisances.md"
+     },
+     {
+      "n": 825,
+      "name": "Noise",
+      "file": "14-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Store garbage in durable, rust-resistant, nonabsorbent containers and remove waste regularly. County greenbox sites take only residential waste, and fees apply.",
+    "sections": [
+     973,
+     974
+    ],
+    "cites": [
+     {
+      "n": 973,
+      "name": "§ 19-28",
+      "file": "19-solid-waste-and-road-names-1.md"
+     },
+     {
+      "n": 974,
+      "name": "§ 19-29",
+      "file": "19-solid-waste-and-road-names-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked: no current plate, wrecked or dismantled, not self-propelled. On non-business land in RA, RR and RS, junked vehicles stay 30 feet off lot lines, 80 feet off road centerlines.",
+    "sections": [
+     1133,
+     1303
+    ],
+    "cites": [
+     {
+      "n": 1133,
+      "name": "Zoning",
+      "file": "21-zoning-1.md"
+     },
+     {
+      "n": 1303,
+      "name": "§ 21-244",
+      "file": "21-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of solid waste is prohibited. Open burning means a fire whose smoke goes straight into the air, not through a stack or incinerator.",
+    "sections": [
+     973,
+     971
+    ],
+    "cites": [
+     {
+      "n": 973,
+      "name": "§ 19-28",
+      "file": "19-solid-waste-and-road-names-1.md"
+     },
+     {
+      "n": 971,
+      "name": "§ 19-26",
+      "file": "19-solid-waste-and-road-names-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks, pyrotechnics or binary explosives is prohibited. Selling fireworks and outdoor public displays need permits.",
+    "sections": [
+     825,
+     402
+    ],
+    "cites": [
+     {
+      "n": 825,
+      "name": "Noise",
+      "file": "14-noise-and-nuisances.md"
+     },
+     {
+      "n": 402,
+      "name": "Buildings",
+      "file": "07-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation must be run by a resident, be secondary to the home, and not hurt the lot's character. Rural home occupations need zoning site plan approval.",
+    "sections": [
+     1133,
+     1191
+    ],
+    "cites": [
+     {
+      "n": 1133,
+      "name": "Zoning",
+      "file": "21-zoning-1.md"
+     },
+     {
+      "n": 1191,
+      "name": "§ 21-53",
+      "file": "21-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set, a violation carries a fine up to $50, up to 30 days in jail, or both. Each day counts separately unless stated otherwise.",
+    "sections": [
+     77
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "In county parks, smoking is barred wherever the parks commission has prohibited it, including parts deemed a fire hazard. Vaping isn't addressed.",
+    "sections": [
+     893
+    ],
+    "cites": [
+     {
+      "n": 893,
+      "name": "§ 16-42",
+      "file": "16-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only when the chairman issues a proclamation naming the areas, daily hours and exempt groups.",
+    "sections": [
+     605
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 8.25-44",
+      "file": "08-cable-tv-and-emergencies-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The codes enforcement supervisor must condemn an unsafe building that is especially dangerous to life, such as from fire risk or bad walls, and post a notice on it.",
+    "sections": [
+     434
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 7-136",
+      "file": "07-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs include any that without provocation killed or severely injured a person. Owners get written reasons and may appeal.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 5-39",
+      "file": "05-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "NC State Building Code, its residential code, and its plumbing, heating and electrical volumes: adopted by reference in § 7-52 to § 7-56.",
+   "Flood insurance study and DFIRM maps for special flood hazard areas: adopted by reference in § 9-7."
+  ],
+  "topics": {
+   "pets-and-animals": 52,
+   "yards-and-weeds": 5,
+   "fences": 6,
+   "noise": 19,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 22,
+   "traffic": 13,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 88,
+   "zoning": 281,
+   "housing-and-rentals": 73,
+   "nuisances": 33,
+   "home-business": 6,
+   "business-licenses": 45,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 9,
+   "signs": 10,
+   "utilities": 155,
+   "taxes-and-fees": 41,
+   "parks-and-public-property": 40,
+   "public-offenses": 35,
+   "health": 65,
+   "emergencies": 75,
+   "enforcement": 109,
+   "government": 258
+  }
+ }
+}

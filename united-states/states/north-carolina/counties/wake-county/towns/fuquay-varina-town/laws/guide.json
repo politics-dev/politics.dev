@@ -1,0 +1,769 @@
+{
+ "us-nc-fuquay-varina-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1091,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, code citation",
+    "first": 12,
+    "last": 12,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-incorporation-and-boundaries.md",
+    "label": "Chapter 1. Incorporation and boundaries",
+    "name": "Incorporation and boundaries",
+    "about": "Incorporation, corporate powers, town limits, area description, violation penalties",
+    "first": 36,
+    "last": 42,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02-mayor-and-commissioners.md",
+    "label": "Chapter 2. Mayor and commissioners",
+    "name": "Mayor and commissioners",
+    "about": "Commissioner terms and elections, oaths, meetings, legislative powers, registration",
+    "first": 43,
+    "last": 49,
+    "sections": 7
+   },
+   {
+    "key": "3",
+    "file": "03-property-tax-listing.md",
+    "label": "Chapter 3. Property tax listing",
+    "name": "Property tax listing",
+    "about": "Annual tax listing, tax rate limit, property assessment, notice",
+    "first": 50,
+    "last": 52,
+    "sections": 3
+   },
+   {
+    "key": "4",
+    "file": "04-town-powers.md",
+    "label": "Chapter 4. Town powers",
+    "name": "Town powers",
+    "about": "Street powers, condemnation, nuisance abatement, cemeteries, utilities, zoning limits",
+    "first": 54,
+    "last": 74,
+    "sections": 20
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-provisions.md",
+    "label": "Chapter 1 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, repeal effects, severability, amendments, supplementation",
+    "first": 78,
+    "last": 89,
+    "sections": 12
+   },
+   {
+    "key": "b2",
+    "file": "b02-council-meetings-and-officers.md",
+    "label": "Chapter 2 (second numbering). Council meetings and officers",
+    "name": "Council meetings and officers",
+    "about": "Mayor duties, committees, meetings, clerk, attorney, planning board, parks board, purchasing",
+    "first": 99,
+    "last": 134,
+    "sections": 31
+   },
+   {
+    "key": "b3",
+    "file": "b03-police-and-fire-departments.md",
+    "label": "Chapter 3 (second numbering). Police and fire departments",
+    "name": "Police and fire departments",
+    "about": "Police chief duties, fire prevention, open burning, lock boxes, emergency plan",
+    "first": 143,
+    "last": 190,
+    "sections": 42
+   },
+   {
+    "key": "b4",
+    "file": "b04-streets-sidewalks-and-trash.md",
+    "label": "Chapter 4 (second numbering). Streets, sidewalks and trash",
+    "name": "Streets, sidewalks and trash",
+    "about": "Street permits, sidewalks, utility lines, house moving, trash and debris collection",
+    "first": 195,
+    "last": 243,
+    "sections": 46
+   },
+   {
+    "key": "b5",
+    "file": "b05-water-and-sewer-1.md",
+    "label": "Chapter 5 (second numbering). Water and sewer (part 1 of 2)",
+    "name": "Water and sewer",
+    "about": "Water connections, meters, rates, conservation, cross-connection control",
+    "part": 1,
+    "parts": 2,
+    "first": 251,
+    "last": 326,
+    "sections": 72
+   },
+   {
+    "key": "b5",
+    "file": "b05-water-and-sewer-2.md",
+    "label": "Chapter 5 (second numbering). Water and sewer (part 2 of 2)",
+    "name": "Water and sewer",
+    "about": "Sewer discharge limits, industrial permits, grease interceptors, sewer extensions, annexation",
+    "part": 2,
+    "parts": 2,
+    "first": 327,
+    "last": 391,
+    "sections": 60
+   },
+   {
+    "key": "b6",
+    "file": "b06-business-and-taxi-permits.md",
+    "label": "Chapter 6 (second numbering). Business and taxi permits",
+    "name": "Business and taxi permits",
+    "about": "Taxicab permits and fares, itinerant merchants, alcohol sales, sidewalk merchandise, employee checks",
+    "first": 403,
+    "last": 493,
+    "sections": 83
+   },
+   {
+    "key": "b7",
+    "file": "b07-traffic-and-parking.md",
+    "label": "Chapter 7 (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Police powers, one-way streets, bicycle riding, parking rules, time limits",
+    "first": 499,
+    "last": 604,
+    "sections": 97
+   },
+   {
+    "key": "b8",
+    "file": "b08-nuisances-and-disorder.md",
+    "label": "Chapter 8 (second numbering). Nuisances and disorder",
+    "name": "Nuisances and disorder",
+    "about": "Disorderly conduct, trespass on town property, abatement liens, tree care, trash, signs",
+    "first": 618,
+    "last": 718,
+    "sections": 97
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-1.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 1 of 17)",
+    "name": "Zoning and development",
+    "about": "Building code enforcement, minimum housing, abandoned structures, nonresidential maintenance",
+    "part": 1,
+    "parts": 17,
+    "first": 731,
+    "last": 748,
+    "sections": 17
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-2.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 2 of 17)",
+    "name": "Zoning and development",
+    "about": "Zoning map, zoning districts, overlay districts, use standards, group homes, shelters",
+    "part": 2,
+    "parts": 17,
+    "first": 750,
+    "last": 792,
+    "sections": 39
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-3.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 3 of 17)",
+    "name": "Zoning and development",
+    "about": "Open space developments, homeowner associations, setbacks, heights, drive-throughs, assisted living",
+    "part": 3,
+    "parts": 17,
+    "first": 793,
+    "last": 843,
+    "sections": 51
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-4.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 4 of 17)",
+    "name": "Zoning and development",
+    "about": "Greenways, cemeteries, storage facilities, used vehicle sales, fencing, lighting, landscaping",
+    "part": 4,
+    "parts": 17,
+    "first": 844,
+    "last": 869,
+    "sections": 25
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-5.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 5 of 17)",
+    "name": "Zoning and development",
+    "about": "Yard encroachments, fences, substandard lots, architectural design, accessory units, flood permits",
+    "part": 5,
+    "parts": 17,
+    "first": 870,
+    "last": 901,
+    "sections": 30
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-6.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 6 of 17)",
+    "name": "Zoning and development",
+    "about": "Flood-hazard soils, watershed protection, riparian buffers, stormwater, illegal connections",
+    "part": 6,
+    "parts": 17,
+    "first": 902,
+    "last": 926,
+    "sections": 25
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-7.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 7 of 17)",
+    "name": "Zoning and development",
+    "about": "Tree clearing and heritage trees, subdivision plats, lot frontage, blocks, guarantees, signs",
+    "part": 7,
+    "parts": 17,
+    "first": 927,
+    "last": 962,
+    "sections": 35
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-8.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 8 of 17)",
+    "name": "Zoning and development",
+    "about": "Nonconforming uses and buildings, sign standards, digital sign ban, temporary signs",
+    "part": 8,
+    "parts": 17,
+    "first": 964,
+    "last": 1008,
+    "sections": 44
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-9.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 9 of 17)",
+    "name": "Zoning and development",
+    "about": "Streets, sidewalks, traffic signals, parking standards, vehicle stacking, loading areas",
+    "part": 9,
+    "parts": 17,
+    "first": 1010,
+    "last": 1053,
+    "sections": 43
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-10.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 10 of 17)",
+    "name": "Zoning and development",
+    "about": "Landscaping, buffers, screening, soil conditions, stormwater, administrative officials",
+    "part": 10,
+    "parts": 17,
+    "first": 1055,
+    "last": 1082,
+    "sections": 27
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-11.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 11 of 17)",
+    "name": "Zoning and development",
+    "about": "Review procedures, public hearings, rezonings, conditional zoning, landscaping delays",
+    "part": 11,
+    "parts": 17,
+    "first": 1084,
+    "last": 1105,
+    "sections": 22
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-12.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 12 of 17)",
+    "name": "Zoning and development",
+    "about": "Code violations, inspections, penalties, appeals, sign enforcement, emergency enforcement",
+    "part": 12,
+    "parts": 17,
+    "first": 1106,
+    "last": 1123,
+    "sections": 17
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-13.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 13 of 17)",
+    "name": "Zoning and development",
+    "about": "Definitions of terms like facade, family, family care home",
+    "part": 13,
+    "parts": 17,
+    "first": 1125,
+    "last": 1129,
+    "sections": 5
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-14.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 14 of 17)",
+    "name": "Zoning and development",
+    "about": "Definitions, including family care home and transitional housing facilities",
+    "part": 14,
+    "parts": 17,
+    "first": 1130,
+    "last": 1131,
+    "sections": 2
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-15.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 15 of 17)",
+    "name": "Zoning and development",
+    "about": "Downtown DC-1 and DC-2 districts, purpose, parking setbacks, building setbacks",
+    "part": 15,
+    "parts": 17,
+    "first": 1132,
+    "last": 1143,
+    "sections": 10
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-16.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 16 of 17)",
+    "name": "Zoning and development",
+    "about": "Form-based districts, permitted uses, building form, fencing, public realm, easements",
+    "part": 16,
+    "parts": 17,
+    "first": 1144,
+    "last": 1236,
+    "sections": 80
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-development-17.md",
+    "label": "Chapter 9 (second numbering). Zoning and development (part 17 of 17)",
+    "name": "Zoning and development",
+    "about": "Plat rules, plat certifications, recombination plats, plat notes, annexation appendix",
+    "part": 17,
+    "parts": 17,
+    "first": 1238,
+    "last": 1411,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, on single-family lots in residential zones: up to five hens in town (ten in the ETJ), with a coop and pen permit. No roosters, no sales, rear yard only.",
+    "sections": [
+     780
+    ],
+    "cites": [
+     {
+      "n": 780,
+      "name": "§ 9-1255",
+      "file": "b09-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential lots: front yard fences max 4 feet, no opaque ones; side and rear max 6 feet in town (no limit in ETJ). Electric and barbed-wire fences banned in town.",
+    "sections": [
+     871
+    ],
+    "cites": [
+     {
+      "n": 871,
+      "name": "§ 9-1303",
+      "file": "b09-zoning-and-development-5.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, a dog must be leashed or under your control. Unleashed only on another owner's land, with that owner's consent. No registration rule appears in these sections.",
+    "sections": [
+     704
+    ],
+    "cites": [
+     {
+      "n": 704,
+      "name": "§ 8-11003",
+      "file": "b08-nuisances-and-disorder.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass over 8 inches tall within 100 feet of a street or neighboring house, or over 12 inches within 50 feet of a home, are a nuisance.",
+    "sections": [
+     649,
+     654
+    ],
+    "cites": [
+     {
+      "n": 649,
+      "name": "Offenses",
+      "file": "b08-nuisances-and-disorder.md"
+     },
+     {
+      "n": 654,
+      "name": "§ 8-4007",
+      "file": "b08-nuisances-and-disorder.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Single-family homes put trash in Town carts within five feet of the curb on pickup days. Leaves go behind the curb from Oct 15 to Feb 15.",
+    "sections": [
+     230,
+     238
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 4-2006",
+      "file": "b04-streets-sidewalks-and-trash.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 4-4004",
+      "file": "b04-streets-sidewalks-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing noise is unlawful in town. Examples include loud amplified sound, horns used when not in motion, and loud exhaust. No set hours appear here.",
+    "sections": [
+     672,
+     673
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 8-7001",
+      "file": "b08-nuisances-and-disorder.md"
+     },
+     {
+      "n": 673,
+      "name": "§ 8-7002",
+      "file": "b08-nuisances-and-disorder.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned unless a section allows it. Burning trees, brush, leaves, or grass clippings is prohibited. Patio wood-burning units are allowed on noncombustible surfaces 20 feet from homes.",
+    "sections": [
+     168
+    ],
+    "cites": [
+     {
+      "n": 168,
+      "name": "§ 3-2012",
+      "file": "b03-police-and-fire-departments.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging firecrackers, rockets or other explosives on town streets, alleys, sidewalks or public places is unlawful. Town-sponsored displays are exempt.",
+    "sections": [
+     680
+    ],
+    "cites": [
+     {
+      "n": 680,
+      "name": "§ 8-7008",
+      "file": "b08-nuisances-and-disorder.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Oversized vehicles (80 inches wide, 30 feet long, or over two axles) and unattached trailers may not park on public streets, except loading, emergency repairs, or construction sites.",
+    "sections": [
+     604
+    ],
+    "cites": [
+     {
+      "n": 604,
+      "name": "§ 7-1163",
+      "file": "b07-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A town permit is required. Limits: two sales a year per household, 72 hours each, daylight only. No consignment goods. Signs come down daily.",
+    "sections": [
+     457
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 6-1082",
+      "file": "b06-business-and-taxi-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for every accessory structure, regardless of size, to check ground anchoring and zoning compliance.",
+    "sections": [
+     838
+    ],
+    "cites": [
+     {
+      "n": 838,
+      "name": "i. Permit required",
+      "file": "b09-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds are permitted accessory structures. Every accessory structure, regardless of size, needs a building permit to check anchoring and zoning.",
+    "sections": [
+     838,
+     843
+    ],
+    "cites": [
+     {
+      "n": 838,
+      "name": "i. Permit required",
+      "file": "b09-zoning-and-development-3.md"
+     },
+     {
+      "n": 843,
+      "name": "vi. Special use permit",
+      "file": "b09-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Swimming pools, in-ground or above ground, and hot tubs are listed as permitted accessory uses.",
+    "sections": [
+     843
+    ],
+    "cites": [
+     {
+      "n": 843,
+      "name": "vi. Special use permit",
+      "file": "b09-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Running a home business requires a home occupation permit from the Planning Department. The permit cannot be transferred or used at another address, and the business cannot be a nuisance.",
+    "sections": [
+     1099
+    ],
+    "cites": [
+     {
+      "n": 1099,
+      "name": "ii. Conditional zoning",
+      "file": "b09-zoning-and-development-11.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and itinerant merchants need a Town permit or license. Applicants may be fingerprinted and checked, and convictions for certain crimes can lead to denial.",
+    "sections": [
+     435,
+     462
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 6-1041",
+      "file": "b06-business-and-taxi-permits.md"
+     },
+     {
+      "n": 462,
+      "name": "§ 6-1092",
+      "file": "b06-business-and-taxi-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that attacks or seriously injures a person without provocation, or kills or injures a pet, is dangerous. Dogs provoked or defending young are excepted. No breeds listed here.",
+    "sections": [
+     701,
+     702
+    ],
+    "cites": [
+     {
+      "n": 701,
+      "name": "§ 8-11002",
+      "file": "b08-nuisances-and-disorder.md"
+     },
+     {
+      "n": 702,
+      "name": "Offenses",
+      "file": "b08-nuisances-and-disorder.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Building Inspector can locate hazardous abandoned structures and order their repair, closing or demolition. Unfit homes and nonresidential buildings follow similar rules.",
+    "sections": [
+     747,
+     748
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 9-1054",
+      "file": "b09-zoning-and-development-1.md"
+     },
+     {
+      "n": 748,
+      "name": "§ 9-1055",
+      "file": "b09-zoning-and-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vapor products are banned in Town buildings, vehicles and grounds, except designated smoking areas.",
+    "sections": [
+     717
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 8-12003",
+      "file": "b08-nuisances-and-disorder.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are misdemeanors: a fine up to $50 or up to 30 days in jail. The Town may also seek a court order to stop unlawful property use.",
+    "sections": [
+     84,
+     182
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 1-1005",
+      "file": "b01-code-general-provisions.md"
+     },
+     {
+      "n": 182,
+      "name": "§ 3-3003",
+      "file": "b03-police-and-fire-departments.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "The code defines an abandoned motor vehicle as unlicensed, in disrepair and unable to move under its own power.",
+    "sections": [
+     642,
+     1126
+    ],
+    "cites": [
+     {
+      "n": 642,
+      "name": "§ 8-3008",
+      "file": "b08-nuisances-and-disorder.md"
+     },
+     {
+      "n": 1126,
+      "name": "§ 9-1901",
+      "file": "b09-zoning-and-development-13.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews come only from a declared state of emergency: the Mayor may set a curfew for an area and hours. No standing curfew for minors appears in these sections.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 3-3001",
+      "file": "b03-police-and-fire-departments.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "North Carolina Fire Code (fire safety rules): adopted by reference in § 3-2021.",
+   "North Carolina State Building Code (construction and permit rules): adopted by reference in § 9-1051.",
+   "Official zoning map (district boundaries): adopted by reference in § 9-1101."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 31,
+   "fences": 7,
+   "noise": 9,
+   "trash-and-burning": 29,
+   "parking-and-vehicles": 105,
+   "traffic": 91,
+   "streets-and-sidewalks": 117,
+   "building-and-permits": 53,
+   "zoning": 342,
+   "housing-and-rentals": 50,
+   "nuisances": 40,
+   "home-business": 4,
+   "business-licenses": 69,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 33,
+   "signs": 31,
+   "utilities": 183,
+   "taxes-and-fees": 25,
+   "parks-and-public-property": 40,
+   "public-offenses": 59,
+   "health": 29,
+   "emergencies": 29,
+   "enforcement": 83,
+   "government": 123
+  }
+ }
+}

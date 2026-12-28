@@ -1,0 +1,746 @@
+{
+ "us-nc-murphy-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 764,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting the town code, repeal of old ordinances, annual revision, penalties",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-town-boundaries-and-powers.md",
+    "label": "Chapter 1. Town boundaries and powers",
+    "name": "Town boundaries and powers",
+    "about": "Incorporation, town powers, corporate limits",
+    "first": 10,
+    "last": 12,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-town-board-and-mayor.md",
+    "label": "Chapter 2. Town board and mayor",
+    "name": "Town board and mayor",
+    "about": "Mayor selection and duties, commissioner terms, mayor pro tempore",
+    "first": 13,
+    "last": 16,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "03-elections-and-electric-board.md",
+    "label": "Chapter 3. Elections and electric board",
+    "name": "Elections and electric board",
+    "about": "Regular municipal elections, election conduct, electric power board organization",
+    "first": 17,
+    "last": 19,
+    "sections": 3
+   },
+   {
+    "key": "5",
+    "file": "05-electric-power-board.md",
+    "label": "Chapter 5. Electric power board",
+    "name": "Electric power board",
+    "about": "Board chairman, secretary, powers and duties, board purpose",
+    "first": 20,
+    "last": 23,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-how-the-code-works.md",
+    "label": "Chapter 10. How the code works",
+    "name": "How the code works",
+    "about": "Code interpretation, definitions, severability, repealed ordinances, public records, general penalty",
+    "first": 28,
+    "last": 47,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-board-meetings-and-procedure.md",
+    "label": "Chapter 30. Board meetings and procedure",
+    "name": "Board meetings and procedure",
+    "about": "Mayor duties, meeting times, procedure, public comment, ordinance adoption and amendments, conflicts",
+    "first": 50,
+    "last": 65,
+    "sections": 16
+   },
+   {
+    "key": "31",
+    "file": "31-town-manager-and-clerk.md",
+    "label": "Chapter 31. Town manager and clerk",
+    "name": "Town manager and clerk",
+    "about": "Town manager office, town attorney, town clerk, conflicts of interest",
+    "first": 67,
+    "last": 70,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-planning-board-and-police.md",
+    "label": "Chapter 32. Planning board and police",
+    "name": "Planning board and police",
+    "about": "Planning board duties, comprehensive plans, zoning amendments, police chief, resisting police",
+    "first": 73,
+    "last": 88,
+    "sections": 16
+   },
+   {
+    "key": "33",
+    "file": "33-purchasing-and-town-funds.md",
+    "label": "Chapter 33. Purchasing and town funds",
+    "name": "Purchasing and town funds",
+    "about": "Disbursement of funds, purchasing agent, equipment purchases, surplus personal property sales",
+    "first": 92,
+    "last": 95,
+    "sections": 4
+   },
+   {
+    "key": "34",
+    "file": "34-emergency-declarations.md",
+    "label": "Chapter 34. Emergency declarations",
+    "name": "Emergency declarations",
+    "about": "Emergency declarations, prohibitions, mutual aid agreements, emergency coordinator, civil preparedness plans, penalties",
+    "first": 99,
+    "last": 122,
+    "sections": 22
+   },
+   {
+    "key": "35",
+    "file": "35-form-of-government.md",
+    "label": "Chapter 35. Form of government",
+    "name": "Form of government",
+    "about": "Council-manager government, method of election",
+    "first": 124,
+    "last": 125,
+    "sections": 2
+   },
+   {
+    "key": "36",
+    "file": "36-personnel-rules.md",
+    "label": "Chapter 36. Personnel rules",
+    "name": "Personnel rules",
+    "about": "Town personnel regulations adopted by reference",
+    "first": 127,
+    "last": 127,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-water-system.md",
+    "label": "Chapter 50. Water system",
+    "name": "Water system",
+    "about": "Water connection permits, rates, nonpayment shutoffs, meter adjustments, fire hydrants, water shortages",
+    "first": 130,
+    "last": 145,
+    "sections": 16
+   },
+   {
+    "key": "51",
+    "file": "51-sewer-system.md",
+    "label": "Chapter 51. Sewer system",
+    "name": "Sewer system",
+    "about": "Sewer service charges, surcharges, delinquent bills, private septic, building sewers, inspections, interceptors",
+    "first": 147,
+    "last": 188,
+    "sections": 42
+   },
+   {
+    "key": "52",
+    "file": "52-system-development-fees.md",
+    "label": "Chapter 52. System development fees",
+    "name": "System development fees",
+    "about": "System development fee schedule, meter size increases, capacity allocation, fee waivers",
+    "first": 190,
+    "last": 197,
+    "sections": 8
+   },
+   {
+    "key": "53",
+    "file": "53-utility-connections.md",
+    "label": "Chapter 53. Utility connections",
+    "name": "Utility connections",
+    "about": "Connection permits and charges, piggyback connections, subdivision connections, deposits, rates, greasetraps",
+    "first": 199,
+    "last": 207,
+    "sections": 9
+   },
+   {
+    "key": "54",
+    "file": "54-sewer-use-rules.md",
+    "label": "Chapter 54. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Public sewer use, industrial discharge permits, sewer charges, monitoring, violations, legal action",
+    "first": 213,
+    "last": 243,
+    "sections": 29
+   },
+   {
+    "key": "55",
+    "file": "55-garbage-and-trash-collection.md",
+    "label": "Chapter 55. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Town-owned receptacles, collection procedures, prohibited waste, illegal dumping, littering, penalties",
+    "first": 245,
+    "last": 251,
+    "sections": 7
+   },
+   {
+    "key": "56",
+    "file": "56-water-backflow-prevention.md",
+    "label": "Chapter 56. Water backflow prevention",
+    "name": "Water backflow prevention",
+    "about": "Backflow devices, cross-connection hazards, device testing, inspections, installation time limits, penalties",
+    "first": 255,
+    "last": 279,
+    "sections": 24
+   },
+   {
+    "key": "57",
+    "file": "57-industrial-waste-pretreatment.md",
+    "label": "Chapter 57. Industrial waste pretreatment",
+    "name": "Industrial waste pretreatment",
+    "about": "Prohibited discharges, local limits, user charges, surcharges, reports, sample collection, penalties",
+    "first": 286,
+    "last": 332,
+    "sections": 47
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-and-parking.md",
+    "label": "Chapter 70. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signals, stop and yield signs, one-way streets, pedestrians, unattended vehicles",
+    "first": 341,
+    "last": 441,
+    "sections": 97
+   },
+   {
+    "key": "90",
+    "file": "90-streets-and-sidewalks.md",
+    "label": "Chapter 90. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street digging permits, sidewalk work, driveways, house moving, vacant lots",
+    "first": 450,
+    "last": 495,
+    "sections": 45
+   },
+   {
+    "key": "91",
+    "file": "91-noise-and-nuisances.md",
+    "label": "Chapter 91. Noise and nuisances",
+    "name": "Noise and nuisances",
+    "about": "Unnecessary noise, fire bombs, abandoned airtight containers, watershed protection, wells",
+    "first": 500,
+    "last": 509,
+    "sections": 10
+   },
+   {
+    "key": "92",
+    "file": "92-fire-code.md",
+    "label": "Chapter 92. Fire code",
+    "name": "Fire code",
+    "about": "Fire code adoption, fire limits, open burning, rescue mitigation charges, penalties",
+    "first": 514,
+    "last": 518,
+    "sections": 5
+   },
+   {
+    "key": "93",
+    "file": "93-signs-and-billboards.md",
+    "label": "Chapter 93. Signs and billboards",
+    "name": "Signs and billboards",
+    "about": "Temporary signs, billboards, bulletin boards, penalties",
+    "first": 520,
+    "last": 521,
+    "sections": 2
+   },
+   {
+    "key": "94",
+    "file": "94-livestock-and-dogs.md",
+    "label": "Chapter 94. Livestock and dogs",
+    "name": "Livestock and dogs",
+    "about": "Livestock rules, dog restraint, domestic animals in cemetery, penalties",
+    "first": 523,
+    "last": 527,
+    "sections": 4
+   },
+   {
+    "key": "95",
+    "file": "95-abandoned-vehicles.md",
+    "label": "Chapter 95. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned and junked vehicle definitions, removal procedure, vehicle disposal",
+    "first": 529,
+    "last": 535,
+    "sections": 7
+   },
+   {
+    "key": "96",
+    "file": "96-park-rules.md",
+    "label": "Chapter 96. Park rules",
+    "name": "Park rules",
+    "about": "Park vehicles, firearms, alcohol, gambling, fires, animals, dumping, peddling, facility permits",
+    "first": 537,
+    "last": 552,
+    "sections": 16
+   },
+   {
+    "key": "97",
+    "file": "97-weeds-and-vegetation.md",
+    "label": "Chapter 97. Weeds and vegetation",
+    "name": "Weeds and vegetation",
+    "about": "Weed and grass cutting near streets, violation notices, town removal, cost assessments",
+    "first": 554,
+    "last": 558,
+    "sections": 5
+   },
+   {
+    "key": "110",
+    "file": "110-peddling-and-soliciting.md",
+    "label": "Chapter 110. Peddling and soliciting",
+    "name": "Peddling and soliciting",
+    "about": "Solicitation from vehicles, solicitor licenses, state law adoption, peddling rules, penalties",
+    "first": 563,
+    "last": 570,
+    "sections": 8
+   },
+   {
+    "key": "111",
+    "file": "111-cable-television-franchise.md",
+    "label": "Chapter 111. Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Franchise grant, franchise fees, liquidated damages, performance bond, pole use, subscriber privacy",
+    "first": 575,
+    "last": 618,
+    "sections": 42
+   },
+   {
+    "key": "112",
+    "file": "112-alcohol-sales-and-possession.md",
+    "label": "Chapter 112. Alcohol sales and possession",
+    "name": "Alcohol sales and possession",
+    "about": "Beer and wine possession, Sunday alcohol sales hours, penalties",
+    "first": 620,
+    "last": 622,
+    "sections": 3
+   },
+   {
+    "key": "113",
+    "file": "113-pool-and-billiard-tables.md",
+    "label": "Chapter 113. Pool and billiard tables",
+    "name": "Pool and billiard tables",
+    "about": "Pool and billiard table charges, exceptions, enforcement, penalties",
+    "first": 624,
+    "last": 627,
+    "sections": 4
+   },
+   {
+    "key": "115",
+    "file": "115.md",
+    "label": "Chapter 115",
+    "name": "",
+    "about": "Purpose and intent, definitions, regulation of location, enforcement, penalty",
+    "first": 630,
+    "last": 634,
+    "sections": 5
+   },
+   {
+    "key": "130",
+    "file": "130-alcohol-firearms-and-camping.md",
+    "label": "Chapter 130. Alcohol, firearms and camping",
+    "name": "Alcohol, firearms and camping",
+    "about": "Alcohol possession and consumption, firearm discharge, camping, shooting bows and arrows",
+    "first": 636,
+    "last": 639,
+    "sections": 4
+   },
+   {
+    "key": "150",
+    "file": "150-flood-damage-prevention.md",
+    "label": "Chapter 150. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, construction standards, variances, floodways",
+    "first": 641,
+    "last": 667,
+    "sections": 26
+   },
+   {
+    "key": "151",
+    "file": "151-building-inspections.md",
+    "label": "Chapter 151. Building inspections",
+    "name": "Building inspections",
+    "about": "Building, plumbing, heating and electrical codes, residential code, inspections, appeals, civil remedies",
+    "first": 670,
+    "last": 693,
+    "sections": 24
+   },
+   {
+    "key": "152",
+    "file": "152-subdivisions-and-plats.md",
+    "label": "Chapter 152. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, street acceptance, minor subdivisions, variances, moratoria, easements, utilities",
+    "first": 699,
+    "last": 742,
+    "sections": 42
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-ordinance-1.md",
+    "label": "Chapter 153. Zoning ordinance (part 1 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Zoning districts, sign rules, cryptocurrency mining ban, RV parks, special use permits",
+    "part": 1,
+    "parts": 2,
+    "first": 746,
+    "last": 797,
+    "sections": 51
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-ordinance-2.md",
+    "label": "Chapter 153. Zoning ordinance (part 2 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Zoning certificates, application fees, enforcement remedies, amendments, public hearings, protests, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 798,
+    "last": 822,
+    "sections": 25
+   },
+   {
+    "key": "154",
+    "file": "154-wireless-tower-rules.md",
+    "label": "Chapter 154. Wireless tower rules",
+    "name": "Wireless tower rules",
+    "about": "Tower special use permits, height limits, shared use, setbacks, removal, insurance, indemnification",
+    "first": 825,
+    "last": 856,
+    "sections": 32
+   },
+   {
+    "key": "155",
+    "file": "155-housing-code.md",
+    "label": "Chapter 155. Housing code",
+    "name": "Housing code",
+    "about": "Minimum housing standards, enforcement procedure, placarding, liens, structural conditions, sanitation, penalties",
+    "first": 862,
+    "last": 887,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No, not inside Murphy's corporate limits. The town bans keeping any livestock there, and its list names chickens.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 94.01",
+      "file": "94-livestock-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put the town's receptacle at the curb no earlier than 6 p.m. the day before pickup and remove it by 11 p.m. on pickup day. Bag all trash and keep the lid closed.",
+    "sections": [
+     247,
+     246
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 55.03",
+      "file": "55-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 246,
+      "name": "§ 55.02",
+      "file": "55-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Inside town limits, a dog off its owner's property must be leashed or chained, or under positive voice control, with a capable handler. Dogs in parks must be under voice control.",
+    "sections": [
+     524,
+     550
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 94.02",
+      "file": "94-livestock-and-dogs.md"
+     },
+     {
+      "n": 550,
+      "name": "§ 96.14",
+      "file": "96-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or rank growth on any town lot or land may not exceed 12 inches, and owners must cut it as needed. Poison ivy and ragweed may not overhang streets or sidewalks.",
+    "sections": [
+     554,
+     555
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 97.01",
+      "file": "97-weeds-and-vegetation.md"
+     },
+     {
+      "n": 555,
+      "name": "§ 97.02",
+      "file": "97-weeds-and-vegetation.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory structures such as sheds must be in the rear yard, at least 5 feet from the rear lot line. In R-1 and R-2 districts, only garages and noncommercial workshops or greenhouses are allowed.",
+    "sections": [
+     762
+    ],
+    "cites": [
+     {
+      "n": 762,
+      "name": "§ 153.029",
+      "file": "153-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1 zones, residents may run a home business inside the home, using up to 25% of its floor space, with no outside display or change and at most two outside employees.",
+    "sections": [
+     754
+    ],
+    "cites": [
+     {
+      "n": 754,
+      "name": "§ 153.021",
+      "file": "153-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing noise is unlawful, judged by time, place and nearby homes. Examples include unneeded horn honking and truck loudspeakers used for advertising.",
+    "sections": [
+     500,
+     501
+    ],
+    "cites": [
+     {
+      "n": 500,
+      "name": "§ 91.02",
+      "file": "91-noise-and-nuisances.md"
+     },
+     {
+      "n": 501,
+      "name": "§ 91.03",
+      "file": "91-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of leaves, trash or tires is banned only during Fire Chief burn bans for forest fire or air pollution. Charcoal or propane in grills or fire pits is exempt.",
+    "sections": [
+     516
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 92.40",
+      "file": "92-fire-code.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, a peddler or solicitor permit from the Police Department, unless residents invited you. Door-to-door sales are allowed 9 a.m. to 6 p.m. in daylight time, 9 a.m. to 5 p.m. in standard time.",
+    "sections": [
+     569
+    ],
+    "cites": [
+     {
+      "n": 569,
+      "name": "§ 110.30",
+      "file": "110-peddling-and-soliciting.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on town, public or town right-of-way property is unlawful unless the Mayor issues a Special Event Camping Permit. Sleeping in a vehicle there counts as camping.",
+    "sections": [
+     638
+    ],
+    "cites": [
+     {
+      "n": 638,
+      "name": "§ 130.03",
+      "file": "130-alcohol-firearms-and-camping.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I set off fireworks?",
+    "a": "Setting off crackers, squibs, gunpowder or other combustibles in streets or elsewhere to make noise is banned unless the Board grants a permit.",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 91.03",
+      "file": "91-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only as part of an emergency declaration: while an emergency is declared under this subchapter, the town may impose a curfew.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "§ 34.05",
+      "file": "34-emergency-declarations.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Lighted cigarettes, cigars, pipes and other lighted tobacco products are banned on Fain Alley between Valley River Avenue and Bulletin Street. The fine is up to $50.",
+    "sections": [
+     508
+    ],
+    "cites": [
+     {
+      "n": 508,
+      "name": "§ 91.30",
+      "file": "91-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A public officer may declare an abandoned structure a hazard for fire risk, poor ventilation or dilapidation. Vacant lots must stay free of trash and abandoned car bodies.",
+    "sections": [
+     674,
+     485
+    ],
+    "cites": [
+     {
+      "n": 674,
+      "name": "§ 151.05",
+      "file": "151-building-inspections.md"
+     },
+     {
+      "n": 485,
+      "name": "§ 90.065",
+      "file": "90-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set, violating a town rule is a Class 3 misdemeanor: a fine up to $50 or up to 30 days in jail. Each day of violation is a separate offense.",
+    "sections": [
+     47
+    ],
+    "cites": [
+     {
+      "n": 47,
+      "name": "§ 10.99",
+      "file": "10-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "North Carolina State Building Code (building, plumbing, heating, electrical, residential), adopted by reference: § 151.21.",
+   "Fire Code recommended by the International Code Council, adopted by reference: § 92.01."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 7,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 36,
+   "traffic": 85,
+   "streets-and-sidewalks": 67,
+   "building-and-permits": 55,
+   "zoning": 144,
+   "housing-and-rentals": 34,
+   "nuisances": 18,
+   "home-business": 3,
+   "business-licenses": 39,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 7,
+   "signs": 21,
+   "utilities": 251,
+   "taxes-and-fees": 35,
+   "parks-and-public-property": 23,
+   "public-offenses": 47,
+   "health": 32,
+   "emergencies": 54,
+   "enforcement": 92,
+   "government": 157
+  }
+ }
+}

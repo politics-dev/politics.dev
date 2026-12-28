@@ -1,0 +1,712 @@
+{
+ "us-ny-webb-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 566,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-code-adoption-and-general-rules.md",
+    "label": "Chapter 1. Code adoption and general rules",
+    "name": "Code adoption and general rules",
+    "about": "Code adoption, repealed laws, severability, amendments, copies, tampering penalties",
+    "first": 3,
+    "last": 15,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "010-assessment-review-hearings.md",
+    "label": "Chapter 10. Assessment review hearings",
+    "name": "Assessment review hearings",
+    "about": "Hearing date for the Board of Assessment Review, complaint hearings",
+    "first": 20,
+    "last": 21,
+    "sections": 2
+   },
+   {
+    "key": "37",
+    "file": "037-defense-and-indemnification.md",
+    "label": "Chapter 37. Defense and indemnification",
+    "name": "Defense and indemnification",
+    "about": "Extension of benefits, Town Board approval, legal defense, indemnification from judgments",
+    "first": 24,
+    "last": 28,
+    "sections": 4
+   },
+   {
+    "key": "46",
+    "file": "046-ethics-code.md",
+    "label": "Chapter 46. Ethics code",
+    "name": "Ethics code",
+    "about": "Conflicts of interest, ethics standards, ethics board, advisory opinions, penalties",
+    "first": 31,
+    "last": 42,
+    "sections": 12
+   },
+   {
+    "key": "60",
+    "file": "060-investing-public-funds.md",
+    "label": "Chapter 60. Investing public funds",
+    "name": "Investing public funds",
+    "about": "Permitted investments, depositories, collateral, repurchase agreements, dealers, controls",
+    "first": 45,
+    "last": 58,
+    "sections": 14
+   },
+   {
+    "key": "90",
+    "file": "090-video-meetings.md",
+    "label": "Chapter 90. Video meetings",
+    "name": "Video meetings",
+    "about": "Videoconferencing for public meetings, statutory authority, effective date",
+    "first": 61,
+    "last": 64,
+    "sections": 4
+   },
+   {
+    "key": "100",
+    "file": "100-peace-officers.md",
+    "label": "Chapter 100. Peace officers",
+    "name": "Peace officers",
+    "about": "Designated peace officers, powers, qualifications, training, residency requirement",
+    "first": 68,
+    "last": 78,
+    "sections": 10
+   },
+   {
+    "key": "108",
+    "file": "108.md",
+    "label": "Chapter 108",
+    "name": "",
+    "about": "Findings, definitions, appointments, terms of office, conformance with state law",
+    "first": 82,
+    "last": 86,
+    "sections": 5
+   },
+   {
+    "key": "111",
+    "file": "111-purchasing-rules.md",
+    "label": "Chapter 111. Purchasing rules",
+    "name": "Purchasing rules",
+    "about": "Purchase evaluation, bidding requirements, purchasing procedure, exceptions, documentation, annual review",
+    "first": 89,
+    "last": 96,
+    "sections": 8
+   },
+   {
+    "key": "140",
+    "file": "140-public-records-access.md",
+    "label": "Chapter 140. Public records access",
+    "name": "Public records access",
+    "about": "Records requests, access officer, copying fees, appeals, records management, disposal",
+    "first": 99,
+    "last": 117,
+    "sections": 18
+   },
+   {
+    "key": "155",
+    "file": "155-alarm-systems.md",
+    "label": "Chapter 155. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm permits, installation, false alarm charges, police and fire connections, penalties",
+    "first": 119,
+    "last": 134,
+    "sections": 16
+   },
+   {
+    "key": "158",
+    "file": "158.md",
+    "label": "Chapter 158",
+    "name": "",
+    "about": "Prohibited acts, presumptions, possession in vehicles, exceptions, penalties",
+    "first": 137,
+    "last": 143,
+    "sections": 7
+   },
+   {
+    "key": "164",
+    "file": "164-dog-and-animal-control.md",
+    "label": "Chapter 164. Dog and animal control",
+    "name": "Dog and animal control",
+    "about": "Dog licenses, rabies vaccination proof, license fees, complaints, backyard bird feeding, penalties",
+    "first": 146,
+    "last": 175,
+    "sections": 28
+   },
+   {
+    "key": "181",
+    "file": "181-bingo-games.md",
+    "label": "Chapter 181. Bingo games",
+    "name": "Bingo games",
+    "about": "Bingo conducted by authorized organizations, Sunday games",
+    "first": 179,
+    "last": 180,
+    "sections": 2
+   },
+   {
+    "key": "190",
+    "file": "190-waterways-and-boating.md",
+    "label": "Chapter 190. Waterways and boating",
+    "name": "Waterways and boating",
+    "about": "Personal watercraft zones, sewage discharge ban, towing rules, water body access",
+    "first": 184,
+    "last": 221,
+    "sections": 33
+   },
+   {
+    "key": "203",
+    "file": "203-circuses-and-parades.md",
+    "label": "Chapter 203. Circuses and parades",
+    "name": "Circuses and parades",
+    "about": "Circus, carnival and parade permits, insurance, site requirements, fees, revocation",
+    "first": 223,
+    "last": 233,
+    "sections": 11
+   },
+   {
+    "key": "209",
+    "file": "209-communication-tower-access.md",
+    "label": "Chapter 209. Communication tower access",
+    "name": "Communication tower access",
+    "about": "Access fees for the McCauley Mountain communication tower easement area",
+    "first": 237,
+    "last": 241,
+    "sections": 5
+   },
+   {
+    "key": "212",
+    "file": "212-building-code-enforcement.md",
+    "label": "Chapter 212. Building code enforcement",
+    "name": "Building code enforcement",
+    "about": "Building permits, inspections, occupancy certificates, unsafe buildings, fire safety inspections, fees",
+    "first": 245,
+    "last": 265,
+    "sections": 21
+   },
+   {
+    "key": "233",
+    "file": "233-disorderly-conduct.md",
+    "label": "Chapter 233. Disorderly conduct",
+    "name": "Disorderly conduct",
+    "about": "Disorderly conduct acts, prohibited acts, rules for minors, penalties",
+    "first": 267,
+    "last": 272,
+    "sections": 6
+   },
+   {
+    "key": "248",
+    "file": "248-dye-testing.md",
+    "label": "Chapter 248. Dye testing",
+    "name": "Dye testing",
+    "about": "Dye test requests, fees and enforcement officer duties",
+    "first": 276,
+    "last": 276,
+    "sections": 1
+   },
+   {
+    "key": "257",
+    "file": "257.md",
+    "label": "Chapter 257",
+    "name": "",
+    "about": "Findings, definitions, administration, construction standards, variance procedures",
+    "first": 278,
+    "last": 283,
+    "sections": 6
+   },
+   {
+    "key": "269",
+    "file": "269-games-of-chance.md",
+    "label": "Chapter 269. Games of chance",
+    "name": "Games of chance",
+    "about": "Games of chance authorization, restrictions, Sunday games, statutory authority",
+    "first": 285,
+    "last": 288,
+    "sections": 4
+   },
+   {
+    "key": "295",
+    "file": "295-junk-and-junkyards.md",
+    "label": "Chapter 295. Junk and junkyards",
+    "name": "Junk and junkyards",
+    "about": "Junk vehicles, junkyards, junk storage, dumpsters, waivers, enforcement, penalties",
+    "first": 291,
+    "last": 309,
+    "sections": 19
+   },
+   {
+    "key": "316",
+    "file": "316.md",
+    "label": "Chapter 316",
+    "name": "",
+    "about": "Prohibited acts, signs and notice of regulations, exceptions, penalties",
+    "first": 312,
+    "last": 321,
+    "sections": 9
+   },
+   {
+    "key": "320",
+    "file": "320-litter-control.md",
+    "label": "Chapter 320. Litter control",
+    "name": "Litter control",
+    "about": "Littering bans, trash receptacles, sidewalk sweeping, parks and water bodies, penalties",
+    "first": 324,
+    "last": 331,
+    "sections": 8
+   },
+   {
+    "key": "331",
+    "file": "331-notice-of-claims.md",
+    "label": "Chapter 331. Notice of claims",
+    "name": "Notice of claims",
+    "about": "Notice required before civil actions, transmittal of notices to Clerk, records",
+    "first": 333,
+    "last": 336,
+    "sections": 4
+   },
+   {
+    "key": "382",
+    "file": "382-sewer-system-1.md",
+    "label": "Chapter 382. Sewer system (part 1 of 2)",
+    "name": "Sewer system",
+    "about": "Sewer connections, lateral pipes, construction permits, septage removal, inflow rules, pipe design",
+    "part": 1,
+    "parts": 2,
+    "first": 341,
+    "last": 408,
+    "sections": 68
+   },
+   {
+    "key": "382",
+    "file": "382-sewer-system-2.md",
+    "label": "Chapter 382. Sewer system (part 2 of 2)",
+    "name": "Sewer system",
+    "about": "Wastewater discharge permits, monitoring, enforcement, sewer service charges, liens, rates",
+    "part": 2,
+    "parts": 2,
+    "first": 409,
+    "last": 460,
+    "sections": 51
+   },
+   {
+    "key": "387",
+    "file": "387-short-term-rentals.md",
+    "label": "Chapter 387. Short-term rentals",
+    "name": "Short-term rentals",
+    "about": "Short-term rental permits, inspections, posting, annual fees, exempt properties, enforcement",
+    "first": 462,
+    "last": 475,
+    "sections": 13
+   },
+   {
+    "key": "393",
+    "file": "393-snowmobile-rules.md",
+    "label": "Chapter 393. Snowmobile rules",
+    "name": "Snowmobile rules",
+    "about": "Trail permits, trail stickers, access areas, designated highways, helmets, equipment, penalties",
+    "first": 477,
+    "last": 494,
+    "sections": 17
+   },
+   {
+    "key": "400",
+    "file": "400-trash-and-recycling.md",
+    "label": "Chapter 400. Trash and recycling",
+    "name": "Trash and recycling",
+    "about": "Collection schedule, dumpsters, prohibited acts, transfer station, recycling center, penalties",
+    "first": 496,
+    "last": 506,
+    "sections": 11
+   },
+   {
+    "key": "407",
+    "file": "407-driveway-and-road-permits.md",
+    "label": "Chapter 407. Driveway and road permits",
+    "name": "Driveway and road permits",
+    "about": "Driveway entrance permits, highway work permits, maintenance responsibility, penalties",
+    "first": 510,
+    "last": 514,
+    "sections": 5
+   },
+   {
+    "key": "410",
+    "file": "410-development-review.md",
+    "label": "Chapter 410. Development review",
+    "name": "Development review",
+    "about": "Procedures, regional projects, design standards, plan documents, fees, conflicts",
+    "first": 516,
+    "last": 523,
+    "sections": 8
+   },
+   {
+    "key": "419",
+    "file": "419-volunteer-tax-exemptions.md",
+    "label": "Chapter 419. Volunteer tax exemptions",
+    "name": "Volunteer tax exemptions",
+    "about": "Real property tax exemption for volunteers, spouse benefits, income limits, application process",
+    "first": 526,
+    "last": 549,
+    "sections": 20
+   },
+   {
+    "key": "435",
+    "file": "435-traffic-and-parking-rules.md",
+    "label": "Chapter 435. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, stop intersections, parking prohibitions, time-restricted parking, penalties",
+    "first": 553,
+    "last": 574,
+    "sections": 17
+   },
+   {
+    "key": "448",
+    "file": "448-water-service.md",
+    "label": "Chapter 448. Water service",
+    "name": "Water service",
+    "about": "Water connections, meters, permits, pressure, water rates, shutoffs, tampering penalties",
+    "first": 578,
+    "last": 617,
+    "sections": 38
+   },
+   {
+    "key": "480",
+    "file": "480-zoning-1.md",
+    "label": "Chapter 480. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning districts and maps, standard uses, accessory buildings, adult uses, bed-and-breakfasts",
+    "part": 1,
+    "parts": 2,
+    "first": 621,
+    "last": 642,
+    "sections": 20
+   },
+   {
+    "key": "480",
+    "file": "480-zoning-2.md",
+    "label": "Chapter 480. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Off-street parking, signs, shoreline, telecommunications, wind power, home occupations, permits",
+    "part": 2,
+    "parts": 2,
+    "first": 643,
+    "last": 670,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and recyclables go curbside once a week on the Superintendent's schedule, not before 6 a.m. on pickup day. Bags max 40 pounds or 40 gallons.",
+    "sections": [
+     501,
+     500
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 400-6",
+      "file": "400-trash-and-recycling.md"
+     },
+     {
+      "n": 500,
+      "name": "§ 400-5",
+      "file": "400-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog?",
+    "a": "Dogs four months or older must be licensed and identified with the Town Clerk. Owners of purebred dogs may buy one yearly purebred license instead.",
+    "sections": [
+     160,
+     167
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 164-14",
+      "file": "164-dog-and-animal-control.md"
+     },
+     {
+      "n": 167,
+      "name": "§ 164-21",
+      "file": "164-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits cover building, enlarging, altering, relocating or demolishing structures, and solid-fuel heaters or chimneys. Some work is exempt. Exterior expansions also need a permit from the enforcement officer.",
+    "sections": [
+     248,
+     663
+    ],
+    "cites": [
+     {
+      "n": 248,
+      "name": "§ 212-4",
+      "file": "212-building-code-enforcement.md"
+     },
+     {
+      "n": 663,
+      "name": "§ 480-39",
+      "file": "480-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Where can I park or store an RV or boat?",
+    "a": "Boats and RVs may not sit in a front yard or within 10 feet of a lot line. Named streets ban parking year-round or Oct. 15 to Apr. 15.",
+    "sections": [
+     650,
+     572
+    ],
+    "cites": [
+     {
+      "n": 650,
+      "name": "§ 480-28",
+      "file": "480-zoning-2.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 435-15",
+      "file": "435-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car is junk only if it meets all four tests: unlicensed, wrecked or stored, not road-legal, and costlier to repair than its value. Antique and classic cars are exempt.",
+    "sections": [
+     295
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "Junk motor vehicle",
+      "file": "295-junk-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a conditional use permit and must stay within a home or garage, using at most 20% of floor space. Auto repair, restaurants and clinics are excluded.",
+    "sections": [
+     646
+    ],
+    "cites": [
+     {
+      "n": 646,
+      "name": "§ 480-24",
+      "file": "480-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals need a town rental permit. The application includes bedroom counts, an egress plan and the owner's safety certification. Where they may operate is not set out here.",
+    "sections": [
+     465,
+     468
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 387-3",
+      "file": "387-short-term-rentals.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 387-6",
+      "file": "387-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings get a notice and hearing. If the owner doesn't fix or remove them in 60 days, the Town may act and assess costs on the land.",
+    "sections": [
+     253,
+     256
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 212-9",
+      "file": "212-building-code-enforcement.md"
+     },
+     {
+      "n": 256,
+      "name": "C. Contents of notice",
+      "file": "212-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a permit before construction. Accessory buildings must sit at least 10 feet from the main building or other accessory buildings.",
+    "sections": [
+     633
+    ],
+    "cites": [
+     {
+      "n": 633,
+      "name": "§ 480-13",
+      "file": "480-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Buildings housing livestock, other than household pets, are barred on lots under three acres, and must sit 100 feet from lot lines. Chickens are not named.",
+    "sections": [
+     633
+    ],
+    "cites": [
+     {
+      "n": 633,
+      "name": "§ 480-13",
+      "file": "480-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, trash, papers or other solid waste inside Town limits needs written permission from public authorities. Leaves are not named.",
+    "sections": [
+     503
+    ],
+    "cites": [
+     {
+      "n": 503,
+      "name": "§ 400-8",
+      "file": "400-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "These sections give only a dog-noise rule: an owner may not let a dog habitually howl, bark or whine so as to unreasonably and habitually annoy anyone.",
+    "sections": [
+     150
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "§ 164-5",
+      "file": "164-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dangerous dogs follow New York's Agriculture and Markets Law definition. A licensed dog out of its owner's control may be seized on probable cause it is dangerous.",
+    "sections": [
+     159,
+     165
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 164-13",
+      "file": "164-dog-and-animal-control.md"
+     },
+     {
+      "n": 165,
+      "name": "§ 164-19",
+      "file": "164-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I live in an RV or sleep in a car?",
+    "a": "RVs may not be used as a residence for more than 30 days in a calendar year, and only by the lot owner.",
+    "sections": [
+     652
+    ],
+    "cites": [
+     {
+      "n": 652,
+      "name": "§ 480-30",
+      "file": "480-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties depend on the chapter. Zoning violations: first offense fine up to $350 or up to six months, or both. Repeat offenses within five years cost more.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 480-44",
+      "file": "480-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "NYS Uniform Fire Prevention and Building Code, the state building and fire code: adopted in § 387-10.",
+   "NYS Department of Health Appendix 75-A, standards for on-site wastewater systems: adopted in § 387-10.",
+   "New York Agriculture and Markets Law, the state dog law: adopted in § 164-13."
+  ],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 3,
+   "noise": 2,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 24,
+   "traffic": 32,
+   "streets-and-sidewalks": 24,
+   "building-and-permits": 71,
+   "zoning": 67,
+   "housing-and-rentals": 20,
+   "nuisances": 28,
+   "home-business": 3,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 6,
+   "signs": 7,
+   "utilities": 155,
+   "taxes-and-fees": 58,
+   "parks-and-public-property": 59,
+   "public-offenses": 30,
+   "health": 23,
+   "emergencies": 22,
+   "enforcement": 73,
+   "government": 150
+  }
+ }
+}

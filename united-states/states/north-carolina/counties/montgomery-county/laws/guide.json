@@ -1,0 +1,585 @@
+{
+ "us-nc-montgomery-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 654,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, repeal of old ordinances, penalties, amending the code",
+    "first": 11,
+    "last": 11,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, general penalty, severability, amendments, supplementation",
+    "first": 16,
+    "last": 24,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-farmland-and-agricultural-districts.md",
+    "label": "Chapter 4. Farmland and agricultural districts",
+    "name": "Farmland and agricultural districts",
+    "about": "Voluntary farm districts, farmland certification, agreements, public hearings",
+    "first": 29,
+    "last": 53,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06-game-room-licensing.md",
+    "label": "Chapter 6. Game room licensing",
+    "name": "Game room licensing",
+    "about": "Game room licenses, restrictions, prohibited conduct, operating rules",
+    "first": 57,
+    "last": 62,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "08-animals-and-dangerous-dogs.md",
+    "label": "Chapter 8. Animals and dangerous dogs",
+    "name": "Animals and dangerous dogs",
+    "about": "Animal impoundment, breeding, dangerous dog determinations, containment, appeals",
+    "first": 68,
+    "last": 91,
+    "sections": 22
+   },
+   {
+    "key": "10",
+    "file": "10-aviation-zoning.md",
+    "label": "Chapter 10. Aviation zoning",
+    "name": "Aviation zoning",
+    "about": "Aviation zoning districts, use rules, nonconforming uses, building permits, penalties",
+    "first": 95,
+    "last": 108,
+    "sections": 14
+   },
+   {
+    "key": "12",
+    "file": "12-housing-code.md",
+    "label": "Chapter 12. Housing code",
+    "name": "Housing code",
+    "about": "Dwelling fitness standards, housing inspector, repair orders, liens, penalties",
+    "first": 115,
+    "last": 138,
+    "sections": 22
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "Site requirements, utilities and services, penalties, injunctive relief, abatement",
+    "first": 143,
+    "last": 155,
+    "sections": 13
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-management.md",
+    "label": "Chapter 16. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency plans, evacuation, curfews, dangerous substances, hazardous materials, emergency charges",
+    "first": 162,
+    "last": 198,
+    "sections": 34
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "Franchise applications, fees, areas served, round-the-clock coverage, insurance, penalties",
+    "first": 202,
+    "last": 213,
+    "sections": 12
+   },
+   {
+    "key": "20",
+    "file": "20-noise-and-abandoned-vehicles.md",
+    "label": "Chapter 20. Noise and abandoned vehicles",
+    "name": "Noise and abandoned vehicles",
+    "about": "Noise limits, sound levels, abandoned vehicle removal, towing notices, vehicle sales",
+    "first": 218,
+    "last": 248,
+    "sections": 31
+   },
+   {
+    "key": "22",
+    "file": "22-flood-damage-prevention.md",
+    "label": "Chapter 22. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, construction standards, variances, certificates",
+    "first": 253,
+    "last": 281,
+    "sections": 28
+   },
+   {
+    "key": "24",
+    "file": "24.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Requirements and specifications, utilities and services, penalties and enforcement",
+    "first": 285,
+    "last": 288,
+    "sections": 4
+   },
+   {
+    "key": "26",
+    "file": "26-mobile-home-parks.md",
+    "label": "Chapter 26. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park registration, construction permits, mobile home spaces, utilities, occupant registration, variances",
+    "first": 297,
+    "last": 331,
+    "sections": 33
+   },
+   {
+    "key": "28",
+    "file": "28-hunting-and-fishing-permission.md",
+    "label": "Chapter 28. Hunting and fishing permission",
+    "name": "Hunting and fishing permission",
+    "about": "Written landowner permission to hunt or fish on private land",
+    "first": 333,
+    "last": 333,
+    "sections": 1
+   },
+   {
+    "key": "30",
+    "file": "30-solid-waste-disposal.md",
+    "label": "Chapter 30. Solid waste disposal",
+    "name": "Solid waste disposal",
+    "about": "Convenience centers, waste tires, scrap metal, batteries, used oil, dead animals, permits",
+    "first": 338,
+    "last": 382,
+    "sections": 40
+   },
+   {
+    "key": "31",
+    "file": "31-event-permits.md",
+    "label": "Chapter 31. Event permits",
+    "name": "Event permits",
+    "about": "Event permit applications, fees, site plans, hours, limits, denials, penalties",
+    "first": 387,
+    "last": 403,
+    "sections": 16
+   },
+   {
+    "key": "32",
+    "file": "32-signs-and-addressing.md",
+    "label": "Chapter 32. Signs and addressing",
+    "name": "Signs and addressing",
+    "about": "Concealed handgun signs, courthouse postings, road addresses, road sign upkeep, tobacco rules",
+    "first": 407,
+    "last": 420,
+    "sections": 14
+   },
+   {
+    "key": "34",
+    "file": "34-subdivisions-and-plats.md",
+    "label": "Chapter 34. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, minor subdivisions, dedications, street construction, road names, sewer",
+    "first": 429,
+    "last": 499,
+    "sections": 65
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-and-development-1.md",
+    "label": "Chapter 40. Zoning and development (part 1 of 4)",
+    "name": "Zoning and development",
+    "about": "Water conservation rules, zoning districts, nonconforming uses, mobile homes, parking spaces",
+    "part": 1,
+    "parts": 4,
+    "first": 508,
+    "last": 607,
+    "sections": 86
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-and-development-2.md",
+    "label": "Chapter 40. Zoning and development (part 2 of 4)",
+    "name": "Zoning and development",
+    "about": "Zoning permits, public hearings, zoning administrator, buffers, billboards, amendments, boards of adjustment",
+    "part": 2,
+    "parts": 4,
+    "first": 608,
+    "last": 716,
+    "sections": 105
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-and-development-3.md",
+    "label": "Chapter 40. Zoning and development (part 3 of 4)",
+    "name": "Zoning and development",
+    "about": "Subdivision design, open space, cluster developments, campgrounds, street standards, permanent occupancy rules",
+    "part": 3,
+    "parts": 4,
+    "first": 717,
+    "last": 773,
+    "sections": 57
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-and-development-4.md",
+    "label": "Chapter 40. Zoning and development (part 4 of 4)",
+    "name": "Zoning and development",
+    "about": "Fences, buffers, landscaping, major facility approvals, decommissioning, final site plans",
+    "part": 4,
+    "parts": 4,
+    "first": 774,
+    "last": 788,
+    "sections": 14
+   },
+   {
+    "key": "153A",
+    "file": "153a-room-occupancy-tax.md",
+    "label": "Chapter 153A. Room occupancy tax",
+    "name": "Room occupancy tax",
+    "about": "Uniform room occupancy tax provisions, state statute amendment",
+    "first": 789,
+    "last": 790,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners must store garbage in a durable, rodent-proof container with a tight cover, and remove waste regularly. It must go through a permitted hauler or a county convenience center.",
+    "sections": [
+     340
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 30-3",
+      "file": "30-solid-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Only a dog deemed potentially dangerous must be on a leash or harness off its owner's property, with an adult 18 or older in control.",
+    "sections": [
+     87,
+     88
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "§ 8-64",
+      "file": "08-animals-and-dangerous-dogs.md"
+     },
+     {
+      "n": 88,
+      "name": "§ 8-65",
+      "file": "08-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked car (no current plate, plus wrecked, unable to move, or over five years old and worth under $100) can be ordered removed. Inspectors weigh the owner's loss against public benefit.",
+    "sections": [
+     230,
+     233
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 20-50",
+      "file": "20-noise-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 20-52",
+      "file": "20-noise-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise above the limits in sections 20-21 to 20-25 is unlawful. In Ether, amplified outdoor sound near the post office is barred 8 p.m. to 8 a.m.",
+    "sections": [
+     219,
+     785
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 20-20",
+      "file": "20-noise-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 785,
+      "name": "Chapter 16",
+      "file": "40-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "These sections set fence heights only for campsites (6 feet max, none in front yard), major solar farms (6 feet required) and wireless facilities (at least 8 feet, opaque).",
+    "sections": [
+     286,
+     774,
+     762
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 24-20",
+      "file": "24.md"
+     },
+     {
+      "n": 774,
+      "name": "§ 4.4",
+      "file": "40-zoning-and-development-4.md"
+     },
+     {
+      "n": 762,
+      "name": "§ 6",
+      "file": "40-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous if the animal control supervisor finds it killed or seriously injured a person, or was harbored for dog fighting.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 8-60",
+      "file": "08-animals-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of solid waste is banned countywide. These sections don't say whether leaves count as solid waste.",
+    "sections": [
+     340
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 30-3",
+      "file": "30-solid-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A housing inspector can order an unfit dwelling repaired or closed after a complaint or a petition from five adult residents. If the owner doesn't comply, the county may do the work.",
+    "sections": [
+     129,
+     136
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "§ 12-72",
+      "file": "12-housing-code.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 12-79",
+      "file": "12-housing-code.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Where residential districts list it, a home occupation may use up to 25% of the home's floor area, with no products or displays visible from the street.",
+    "sections": [
+     622
+    ],
+    "cites": [
+     {
+      "n": 622,
+      "name": "§ 1.3",
+      "file": "40-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In a special flood hazard area, sheds and detached garages can't be used for living or be temperature-controlled, and must be firmly anchored.",
+    "sections": [
+     274
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 22-73",
+      "file": "22-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In a campground, accessory buildings and RV units must meet setbacks to get a building permit, and a surveyed plat must show their placement.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 24-20",
+      "file": "24.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only when the chairperson declares one: a curfew for set areas and hours bars anyone outside an exempt class, not just minors.",
+    "sections": [
+     173
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 16-59",
+      "file": "16-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco use is barred in the buildings and vehicles on the county's list, which these sections don't show. 'Grounds' means the area within 50 feet of a health or social services building.",
+    "sections": [
+     418,
+     416
+    ],
+    "cites": [
+     {
+      "n": 418,
+      "name": "§ 32-49",
+      "file": "32-signs-and-addressing.md"
+     },
+     {
+      "n": 416,
+      "name": "§ 32-47",
+      "file": "32-signs-and-addressing.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Only major solar energy facilities are limited here: grass and ground cover must stay at 36 inches or less, except pollinator-friendly plantings.",
+    "sections": [
+     779
+    ],
+    "cites": [
+     {
+      "n": 779,
+      "name": "§ 5.1",
+      "file": "40-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "The county defines a yard or garage sale as selling miscellaneous used household items, not mainly one product.",
+    "sections": [
+     389
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 31-3",
+      "file": "31-event-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section says otherwise, a violation first gets a warning citation, then a civil penalty. Each day it continues is a separate offense.",
+    "sections": [
+     21
+    ],
+    "cites": [
+     {
+      "n": 21,
+      "name": "§ 1-6",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "Flood insurance study and maps for the special flood hazard areas, adopted by reference in § 22-6."
+  ],
+  "topics": {
+   "pets-and-animals": 26,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 13,
+   "trash-and-burning": 41,
+   "parking-and-vehicles": 29,
+   "traffic": 4,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 30,
+   "zoning": 325,
+   "housing-and-rentals": 66,
+   "nuisances": 20,
+   "home-business": 2,
+   "business-licenses": 39,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 2,
+   "signs": 12,
+   "utilities": 81,
+   "taxes-and-fees": 23,
+   "parks-and-public-property": 15,
+   "public-offenses": 8,
+   "health": 25,
+   "emergencies": 70,
+   "enforcement": 98,
+   "government": 104
+  }
+ }
+}

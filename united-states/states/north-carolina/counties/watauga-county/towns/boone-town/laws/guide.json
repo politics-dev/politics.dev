@@ -1,0 +1,755 @@
+{
+ "us-nc-boone-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 583,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, definitions, severability, repealed ordinances, appeals, general penalty",
+    "first": 4,
+    "last": 23,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-town-council-meetings.md",
+    "label": "Chapter 30. Town council meetings",
+    "name": "Town council meetings",
+    "about": "Regular and special meetings, agenda, quorum, voting, public hearings, minutes, ethics code",
+    "first": 29,
+    "last": 57,
+    "sections": 27
+   },
+   {
+    "key": "31",
+    "file": "31-town-officers-and-staff.md",
+    "label": "Chapter 31. Town officers and staff",
+    "name": "Town officers and staff",
+    "about": "Oaths and bonds for manager, clerk, attorney, finance officer, tax collector",
+    "first": 59,
+    "last": 66,
+    "sections": 8
+   },
+   {
+    "key": "32",
+    "file": "32-police-and-fire-departments.md",
+    "label": "Chapter 32. Police and fire departments",
+    "name": "Police and fire departments",
+    "about": "Police department and fire department organization and duties",
+    "first": 68,
+    "last": 69,
+    "sections": 2
+   },
+   {
+    "key": "33",
+    "file": "33-town-departments.md",
+    "label": "Chapter 33. Town departments",
+    "name": "Town departments",
+    "about": "Planning and inspections, public utilities, public works departments",
+    "first": 71,
+    "last": 73,
+    "sections": 3
+   },
+   {
+    "key": "35",
+    "file": "35.md",
+    "label": "Chapter 35",
+    "name": "",
+    "about": "Grant of authority, creation procedure, powers, meetings, resignation, duration",
+    "first": 76,
+    "last": 81,
+    "sections": 6
+   },
+   {
+    "key": "36",
+    "file": "36-town-logo-and-seal.md",
+    "label": "Chapter 36. Town logo and seal",
+    "name": "Town logo and seal",
+    "about": "Use of town logo and seal, penalty",
+    "first": 83,
+    "last": 85,
+    "sections": 3
+   },
+   {
+    "key": "37",
+    "file": "37-contracts-and-intellectual-property.md",
+    "label": "Chapter 37. Contracts and intellectual property",
+    "name": "Contracts and intellectual property",
+    "about": "Contracts where a party keeps intellectual property rights",
+    "first": 87,
+    "last": 87,
+    "sections": 1
+   },
+   {
+    "key": "38",
+    "file": "38-nondiscrimination-policy.md",
+    "label": "Chapter 38. Nondiscrimination policy",
+    "name": "Nondiscrimination policy",
+    "about": "Public accommodations, employment and contracting nondiscrimination, conciliation, penalties",
+    "first": 89,
+    "last": 97,
+    "sections": 9
+   },
+   {
+    "key": "39",
+    "file": "39-human-resources-commission.md",
+    "label": "Chapter 39. Human resources commission",
+    "name": "Human resources commission",
+    "about": "Commission establishment, powers and duties, membership terms, officers",
+    "first": 99,
+    "last": 103,
+    "sections": 5
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service-1.md",
+    "label": "Chapter 50. Water and sewer service (part 1 of 5)",
+    "name": "Water and sewer service",
+    "about": "Water system construction standards, pipe, valves, meters, backflow preventers",
+    "part": 1,
+    "parts": 5,
+    "first": 114,
+    "last": 169,
+    "sections": 56
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service-2.md",
+    "label": "Chapter 50. Water and sewer service (part 2 of 5)",
+    "name": "Water and sewer service",
+    "about": "Service applications, deposits, meter billing, service termination, sewer connections",
+    "part": 2,
+    "parts": 5,
+    "first": 170,
+    "last": 233,
+    "sections": 59
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service-3.md",
+    "label": "Chapter 50. Water and sewer service (part 3 of 5)",
+    "name": "Water and sewer service",
+    "about": "User charges, pipe laying, water shortage stages, local limits, accidental discharge plans",
+    "part": 3,
+    "parts": 5,
+    "first": 234,
+    "last": 297,
+    "sections": 61
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service-4.md",
+    "label": "Chapter 50. Water and sewer service (part 4 of 5)",
+    "name": "Water and sewer service",
+    "about": "Industrial wastewater permits, monitoring reports, inspections, consent orders, enforcement hearings",
+    "part": 4,
+    "parts": 5,
+    "first": 298,
+    "last": 330,
+    "sections": 33
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service-5.md",
+    "label": "Chapter 50. Water and sewer service (part 5 of 5)",
+    "name": "Water and sewer service",
+    "about": "Backflow and cross-connection rules, grease interceptors, fees, enforcement response, penalty",
+    "part": 5,
+    "parts": 5,
+    "first": 331,
+    "last": 354,
+    "sections": 23
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-enforcement.md",
+    "label": "Chapter 70. Traffic enforcement",
+    "name": "Traffic enforcement",
+    "about": "Traffic administration, accident investigation, citations, towing or booting for unpaid tickets, appeals",
+    "first": 357,
+    "last": 366,
+    "sections": 9
+   },
+   {
+    "key": "71",
+    "file": "71-bicycles-and-wheeled-vehicles.md",
+    "label": "Chapter 71. Bicycles and wheeled vehicles",
+    "name": "Bicycles and wheeled vehicles",
+    "about": "Bicycle equipment, operating rules, penalties",
+    "first": 368,
+    "last": 370,
+    "sections": 3
+   },
+   {
+    "key": "72",
+    "file": "72-parking-rules.md",
+    "label": "Chapter 72. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking bans, loading zones, snow emergency zones, park parking, meter tampering",
+    "first": 372,
+    "last": 381,
+    "sections": 10
+   },
+   {
+    "key": "73",
+    "file": "73-towing-and-booting.md",
+    "label": "Chapter 73. Towing and booting",
+    "name": "Towing and booting",
+    "about": "Trespass towing and booting notices, fees, receipts, complaints, civil penalties",
+    "first": 383,
+    "last": 393,
+    "sections": 11
+   },
+   {
+    "key": "74",
+    "file": "74-stop-signs-and-lights.md",
+    "label": "Chapter 74. Stop signs and lights",
+    "name": "Stop signs and lights",
+    "about": "Stop intersections with stop lights, flashing red or yellow lights",
+    "first": 395,
+    "last": 397,
+    "sections": 3
+   },
+   {
+    "key": "80",
+    "file": "80-nuisance-abatement.md",
+    "label": "Chapter 80. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance determinations, abatement notices, liens for abatement costs, chronic violators, fees",
+    "first": 400,
+    "last": 414,
+    "sections": 15
+   },
+   {
+    "key": "81",
+    "file": "81-abandoned-vehicles.md",
+    "label": "Chapter 81. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned and nuisance vehicle removal, notices, probable cause hearings, redemption, sale",
+    "first": 416,
+    "last": 431,
+    "sections": 15
+   },
+   {
+    "key": "82",
+    "file": "82-noise-rules.md",
+    "label": "Chapter 82. Noise rules",
+    "name": "Noise rules",
+    "about": "Prohibited noises, exemptions, responsible parties, enforcement penalties",
+    "first": 433,
+    "last": 439,
+    "sections": 7
+   },
+   {
+    "key": "83",
+    "file": "83-smoking-and-vaping.md",
+    "label": "Chapter 83. Smoking and vaping",
+    "name": "Smoking and vaping",
+    "about": "Smoking and vaping bans in public places, town buildings, littering refuse, penalties",
+    "first": 441,
+    "last": 446,
+    "sections": 6
+   },
+   {
+    "key": "84",
+    "file": "84-animal-control.md",
+    "label": "Chapter 84. Animal control",
+    "name": "Animal control",
+    "about": "County animal ordinance adopted, dogs at large, confining animals in vehicles, penalty",
+    "first": 448,
+    "last": 451,
+    "sections": 4
+   },
+   {
+    "key": "85",
+    "file": "85-urination-and-panhandling.md",
+    "label": "Chapter 85. Urination and panhandling",
+    "name": "Urination and panhandling",
+    "about": "Public urination, urination near protected waterways, aggressive begging, penalties",
+    "first": 453,
+    "last": 457,
+    "sections": 5
+   },
+   {
+    "key": "89",
+    "file": "89-litter-and-public-conduct.md",
+    "label": "Chapter 89. Litter and public conduct",
+    "name": "Litter and public conduct",
+    "about": "Premises cleanliness, littering, burning and dumping, firearms, public alcohol consumption, open containers",
+    "first": 461,
+    "last": 473,
+    "sections": 13
+   },
+   {
+    "key": "90",
+    "file": "90-alarm-systems.md",
+    "label": "Chapter 90. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm user duties, penalties, enforcement, appeals, revenue allocation",
+    "first": 476,
+    "last": 480,
+    "sections": 5
+   },
+   {
+    "key": "91",
+    "file": "91-trash-and-recycling-containers.md",
+    "label": "Chapter 91. Trash and recycling containers",
+    "name": "Trash and recycling containers",
+    "about": "Container size and number, cubic yard containers, special collections, payment, penalties",
+    "first": 482,
+    "last": 491,
+    "sections": 10
+   },
+   {
+    "key": "92",
+    "file": "92-fire-department.md",
+    "label": "Chapter 92. Fire department",
+    "name": "Fire department",
+    "about": "Fire code, fire lanes, address displays, open burning, annual inspections, fire permits",
+    "first": 495,
+    "last": 516,
+    "sections": 21
+   },
+   {
+    "key": "94",
+    "file": "94-special-event-permits.md",
+    "label": "Chapter 94. Special event permits",
+    "name": "Special event permits",
+    "about": "Event permit requirements, insurance, fees, street closings, sponsor cleanup",
+    "first": 519,
+    "last": 527,
+    "sections": 9
+   },
+   {
+    "key": "96",
+    "file": "96-public-right-of-way.md",
+    "label": "Chapter 96. Public right-of-way",
+    "name": "Public right-of-way",
+    "about": "Obstructions, overhanging trees, sight distances, driveways, encroachment permits, street acceptance",
+    "first": 530,
+    "last": 558,
+    "sections": 28
+   },
+   {
+    "key": "97",
+    "file": "97-public-trees.md",
+    "label": "Chapter 97. Public trees",
+    "name": "Public trees",
+    "about": "Tree damage permits, public tree removal, appeals, penalties",
+    "first": 560,
+    "last": 565,
+    "sections": 6
+   },
+   {
+    "key": "98",
+    "file": "98-bird-sanctuary.md",
+    "label": "Chapter 98. Bird sanctuary",
+    "name": "Bird sanctuary",
+    "about": "Town-wide bird sanctuary, prohibited taking of protected birds",
+    "first": 567,
+    "last": 567,
+    "sections": 1
+   },
+   {
+    "key": "100",
+    "file": "100-town-parks.md",
+    "label": "Chapter 100. Town parks",
+    "name": "Town parks",
+    "about": "Park use rules, hazardous recreation, concealed handgun ban, penalty",
+    "first": 570,
+    "last": 573,
+    "sections": 4
+   },
+   {
+    "key": "101",
+    "file": "101-state-of-emergency.md",
+    "label": "Chapter 101. State of emergency",
+    "name": "State of emergency",
+    "about": "Mayor's emergency declarations, restrictions, termination, penalties",
+    "first": 575,
+    "last": 578,
+    "sections": 4
+   },
+   {
+    "key": "110",
+    "file": "110-taxi-and-for-hire-permits.md",
+    "label": "Chapter 110. Taxi and for-hire permits",
+    "name": "Taxi and for-hire permits",
+    "about": "Vehicle-for-hire permits, inspections, fare schedules, driver photos, renewals, revocation",
+    "first": 581,
+    "last": 590,
+    "sections": 10
+   },
+   {
+    "key": "111",
+    "file": "111-street-vending.md",
+    "label": "Chapter 111. Street vending",
+    "name": "Street vending",
+    "about": "Vending locations, vendor permits, prohibited merchandise, visible permits, enforcement",
+    "first": 592,
+    "last": 600,
+    "sections": 9
+   },
+   {
+    "key": "150",
+    "file": "150-house-numbers.md",
+    "label": "Chapter 150. House numbers",
+    "name": "House numbers",
+    "about": "Posting and maintaining house numbers after written notice",
+    "first": 605,
+    "last": 606,
+    "sections": 2
+   },
+   {
+    "key": "151",
+    "file": "151-housing-standards.md",
+    "label": "Chapter 151. Housing standards",
+    "name": "Housing standards",
+    "about": "Unfit dwellings, minimum standards, cooking, sanitation, electrical, heating, rooming houses, liens",
+    "first": 608,
+    "last": 640,
+    "sections": 33
+   },
+   {
+    "key": "152",
+    "file": "152-rental-housing-safety.md",
+    "label": "Chapter 152. Rental housing safety",
+    "name": "Rental housing safety",
+    "about": "Smoke detectors in rental dwellings, owner duties, permits, flood notices, tenant notification",
+    "first": 643,
+    "last": 654,
+    "sections": 12
+   },
+   {
+    "key": "153",
+    "file": "153-unified-development-ordinance.md",
+    "label": "Chapter 153. Unified development ordinance",
+    "name": "Unified development ordinance",
+    "about": "Adoption by reference, copies kept in clerk's office",
+    "first": 656,
+    "last": 656,
+    "sections": 1
+   },
+   {
+    "key": "154",
+    "file": "154-blighted-properties.md",
+    "label": "Chapter 154. Blighted properties",
+    "name": "Blighted properties",
+    "about": "Blight prohibition, prohibited lease provisions, enforcement, penalties",
+    "first": 658,
+    "last": 663,
+    "sections": 6
+   },
+   {
+    "key": "155",
+    "file": "155-building-permits.md",
+    "label": "Chapter 155. Building permits",
+    "name": "Building permits",
+    "about": "Permit applications, time limits, permit fees, permit validity",
+    "first": 665,
+    "last": 669,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Lawn grass or weeds over eight inches are a nuisance June 1 to September 30. Growth over eight inches onto sidewalks or curbs is a nuisance anytime.",
+    "sections": [
+     404
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "§ 80.05",
+      "file": "80-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that annoys a reasonable person is banned at all times. From 10 p.m. to 6 a.m., outdoor music and audible noise in a neighbor's home are banned.",
+    "sections": [
+     435,
+     436
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 82.03",
+      "file": "82-noise-rules.md"
+     },
+     {
+      "n": 436,
+      "name": "§ 82.04",
+      "file": "82-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Where cubic yard containers aren't used, set trash out on collection day or after dark the day before. Move containers into an enclosure by 9 a.m. the next day.",
+    "sections": [
+     486
+    ],
+    "cites": [
+     {
+      "n": 486,
+      "name": "§ 91.05",
+      "file": "91-trash-and-recycling-containers.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning debris such as leaves or garbage is banned in town. Leisure fire pits, grills and chimineas need no permit, unless a burn ban applies. Bonfires need a Fire Department permit.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 92.35",
+      "file": "92-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Within town limits a dog may not be at large. Off its owner's property, a dog must be on a leash or under physical restraint.",
+    "sections": [
+     449
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 84.02",
+      "file": "84-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned inside public places and town buildings, within 15 feet of public entrances, and within 15 feet of children on town grounds.",
+    "sections": [
+     444
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 83.04",
+      "file": "83-smoking-and-vaping.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A written building permit from the building inspector is required before building, altering, repairing, moving or demolishing a structure, with exceptions in state law.",
+    "sections": [
+     665
+    ],
+    "cites": [
+     {
+      "n": 665,
+      "name": "§ 155.01",
+      "file": "155-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking on a public street mainly to store a vehicle is banned. So is parking on sidewalks or in travel lanes.",
+    "sections": [
+     372,
+     373
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 72.01",
+      "file": "72-parking-rules.md"
+     },
+     {
+      "n": 373,
+      "name": "§ 72.02",
+      "file": "72-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A wrecked or immobile vehicle, or one without a current plate, counts as junked. Leaving a vehicle declared a nuisance on your property is unlawful.",
+    "sections": [
+     416,
+     420
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 81.01",
+      "file": "81-abandoned-vehicles.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 81.04",
+      "file": "81-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "For occupied or rented dwellings, garages, storage buildings and other accessory structures must be kept in good repair and sound structural condition.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 151.17",
+      "file": "151-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "During a Stage II water shortage, filling a swimming pool, hot tub or spa is banned. Swimming pools are listed as facilities needing a backflow prevention device.",
+    "sections": [
+     282,
+     336
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 50.309",
+      "file": "50-water-and-sewer-service-3.md"
+     },
+     {
+      "n": 336,
+      "name": "§ 50.423",
+      "file": "50-water-and-sewer-service-5.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fire chapter violations carry a $100 civil penalty, or $500 for an imminent threat to life or property. Smoking violations draw a $50 fine after a warning.",
+    "sections": [
+     516,
+     446
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 92.99",
+      "file": "92-fire-department.md"
+     },
+     {
+      "n": 446,
+      "name": "§ 83.99",
+      "file": "83-smoking-and-vaping.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks for a public display need a Fire Department special use permit, issued after an inspection.",
+    "sections": [
+     512
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 92.36",
+      "file": "92-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit dwellings and unsafe abandoned structures, such as those drawing rodents or creating fire hazards, must be repaired, removed, renovated or demolished.",
+    "sections": [
+     614,
+     608
+    ],
+    "cites": [
+     {
+      "n": 614,
+      "name": "§ 151.16",
+      "file": "151-housing-standards.md"
+     },
+     {
+      "n": 608,
+      "name": "§ 151.01",
+      "file": "151-housing-standards.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Unified Development Ordinance (zoning and development rules): adopted by reference at § 153.01.",
+   "NC Fire Prevention Code (fire safety rules): adopted by reference at § 92.15.",
+   "County Animal Control Ordinance (animal control rules): adopted by reference at § 84.01."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 13,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 41,
+   "traffic": 23,
+   "streets-and-sidewalks": 51,
+   "building-and-permits": 38,
+   "zoning": 1,
+   "housing-and-rentals": 50,
+   "nuisances": 35,
+   "home-business": 1,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 34,
+   "signs": 1,
+   "utilities": 241,
+   "taxes-and-fees": 27,
+   "parks-and-public-property": 14,
+   "public-offenses": 24,
+   "health": 37,
+   "emergencies": 19,
+   "enforcement": 80,
+   "government": 107
+  }
+ }
+}

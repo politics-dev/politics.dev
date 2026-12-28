@@ -1,0 +1,608 @@
+{
+ "us-nc-topsail-beach-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 628,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, board meetings, mayor, ordinances, purchasing, bonds, surfing, police jurisdiction",
+    "first": 10,
+    "last": 66,
+    "sections": 32
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-rules.md",
+    "label": "Chapter 1. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code designation, definitions, civil charge and penalty tables, severability, amendments",
+    "first": 68,
+    "last": 83,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-town-meetings-and-administration.md",
+    "label": "Chapter 2. Town meetings and administration",
+    "name": "Town meetings and administration",
+    "about": "Town hall hours, board meetings, open meetings, appointments, claim payments, board removals",
+    "first": 93,
+    "last": 116,
+    "sections": 21
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-livestock.md",
+    "label": "Chapter 4. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Livestock ban, animal definitions, enforcement, permits, records, penalties",
+    "first": 121,
+    "last": 133,
+    "sections": 10
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-permits.md",
+    "label": "Chapter 6. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Heating code, building permits, inspections, pier rules, outdoor lighting glare, penalties",
+    "first": 147,
+    "last": 245,
+    "sections": 92
+   },
+   {
+    "key": "8",
+    "file": "08-evacuation-and-emergency-rules.md",
+    "label": "Chapter 8. Evacuation and emergency rules",
+    "name": "Evacuation and emergency rules",
+    "about": "Evacuation plan, emergency restrictions, proclamations, storm reconstruction, building moratoriums, penalties",
+    "first": 250,
+    "last": 263,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-nuisances-and-junked-vehicles.md",
+    "label": "Chapter 10. Nuisances and junked vehicles",
+    "name": "Nuisances and junked vehicles",
+    "about": "Nuisance permits, abatement notices, abandoned and junked vehicles, towing fees",
+    "first": 272,
+    "last": 308,
+    "sections": 36
+   },
+   {
+    "key": "12",
+    "file": "12-fire-department.md",
+    "label": "Chapter 12. Fire department",
+    "name": "Fire department",
+    "about": "Fire limits, apparatus right-of-way, burning rules, hazmat spill costs, department duties",
+    "first": 313,
+    "last": 333,
+    "sections": 21
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Chapter 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, administrator duties, flood standards, coastal high hazard zones, floodways, penalties",
+    "first": 338,
+    "last": 372,
+    "sections": 35
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-and-development-1.md",
+    "label": "Chapter 16. Zoning and development (part 1 of 4)",
+    "name": "Zoning and development",
+    "about": "Zoning authority, zoning map, fees, height rules, definitions, planning and adjustment boards",
+    "part": 1,
+    "parts": 4,
+    "first": 384,
+    "last": 415,
+    "sections": 32
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-and-development-2.md",
+    "label": "Chapter 16. Zoning and development (part 2 of 4)",
+    "name": "Zoning and development",
+    "about": "Review procedures, site plans, subdivisions, amendments, vested rights, public notice",
+    "part": 2,
+    "parts": 4,
+    "first": 416,
+    "last": 437,
+    "sections": 22
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-and-development-3.md",
+    "label": "Chapter 16. Zoning and development (part 3 of 4)",
+    "name": "Zoning and development",
+    "about": "Zoning districts, permitted uses, accessory dwellings, parking, buffers, tree preservation, signs",
+    "part": 3,
+    "parts": 4,
+    "first": 438,
+    "last": 470,
+    "sections": 31
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-and-development-4.md",
+    "label": "Chapter 16. Zoning and development (part 4 of 4)",
+    "name": "Zoning and development",
+    "about": "Wireless telecommunications facilities, small facilities, setbacks, signage, revocation, removal",
+    "part": 4,
+    "parts": 4,
+    "first": 471,
+    "last": 513,
+    "sections": 43
+   },
+   {
+    "key": "18",
+    "file": "18-business-licenses-and-events.md",
+    "label": "Chapter 18. Business licenses and events",
+    "name": "Business licenses and events",
+    "about": "Business license tax, itinerant merchants, special event permits, weapons, appeals, penalties",
+    "first": 519,
+    "last": 562,
+    "sections": 42
+   },
+   {
+    "key": "20",
+    "file": "20-housing-code.md",
+    "label": "Chapter 20. Housing code",
+    "name": "Housing code",
+    "about": "Housing inspector duties, inspections, appeals, liens, plumbing, heating, electrical, pest control",
+    "first": 566,
+    "last": 593,
+    "sections": 28
+   },
+   {
+    "key": "22",
+    "file": "22-traffic-and-beach-driving.md",
+    "label": "Chapter 22. Traffic and beach driving",
+    "name": "Traffic and beach driving",
+    "about": "Speed limits, beach driving permits, parking charges, stop signs, bicycles, skateboards",
+    "first": 604,
+    "last": 645,
+    "sections": 37
+   },
+   {
+    "key": "24",
+    "file": "24-beach-and-public-conduct.md",
+    "label": "Chapter 24. Beach and public conduct",
+    "name": "Beach and public conduct",
+    "about": "Trespassing, camping, alcohol, firearms, glass, balloons, beach obstructions, sleeping in vehicles",
+    "first": 650,
+    "last": 675,
+    "sections": 26
+   },
+   {
+    "key": "26",
+    "file": "26-police-department.md",
+    "label": "Chapter 26. Police department",
+    "name": "Police department",
+    "about": "Chief's authority, officer duties, uniforms, assistance from other towns, qualifications, pay",
+    "first": 679,
+    "last": 688,
+    "sections": 9
+   },
+   {
+    "key": "28",
+    "file": "28-garbage-and-refuse.md",
+    "label": "Chapter 28. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Refuse containers, bulk collections, recycle center, accepted items, charges, dead animals",
+    "first": 693,
+    "last": 710,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-littering-and-public-areas.md",
+    "label": "Chapter 30. Littering and public areas",
+    "name": "Littering and public areas",
+    "about": "Littering prohibited, public area maintenance, receptacles, builder cleanup, abatement notices, civil charges",
+    "first": 714,
+    "last": 723,
+    "sections": 9
+   },
+   {
+    "key": "32",
+    "file": "32-water-service.md",
+    "label": "Chapter 32. Water service",
+    "name": "Water service",
+    "about": "Water connections, separate meters, tampering, service applications, rate schedules, conservation stages",
+    "first": 730,
+    "last": 788,
+    "sections": 58
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Leashes are required off owner's land May 15 to Sept 30, and April 1 to Sept 30 in CBRS Unit L07, where voice control doesn't count.",
+    "sections": [
+     128
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 4-24",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Noxious weeds or grass over 24 inches on vacant or other land is a public nuisance. Sea oats and oceanfront growth seaward of the house or CAMA setback are excluded.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 10-54",
+      "file": "10-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls max 4 feet in front yards, 8 feet in side or rear yards, unless a chapter rule requires more. No barbed wire or fences across rights-of-way.",
+    "sections": [
+     454
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 16-91",
+      "file": "16-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise crossing property lines is banned, including construction near homes 8 p.m. to 7 a.m. and loading 10:30 p.m. to 7 a.m. Mowers 7 a.m. to 9 p.m. are exempt.",
+    "sections": [
+     277,
+     282
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "Environment",
+      "file": "10-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 282,
+      "name": "§ 10-24",
+      "file": "10-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Drain and wrap garbage before putting it in the container; ashes must be cold. Collection is only on set days, and limbs over four feet, large rocks and stumps aren't taken.",
+    "sections": [
+     700,
+     703
+    ],
+    "cites": [
+     {
+      "n": 700,
+      "name": "§ 28-28",
+      "file": "28-garbage-and-refuse.md"
+     },
+     {
+      "n": 703,
+      "name": "§ 28-31",
+      "file": "28-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning needs a permit valid only that day. Burning is allowed Monday to Saturday, 7:30 a.m. to 6 p.m., and no permits issue during burn bans. Grill fires are exempt.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 12-8",
+      "file": "12-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in town without a fire chief permit, applied for 30 days ahead with $1,000,000 liability insurance. Those discharging must be 21 or older and licensed.",
+    "sections": [
+     332,
+     333
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "§ 12-73",
+      "file": "12-fire-department.md"
+     },
+     {
+      "n": 333,
+      "name": "§ 12-73",
+      "file": "12-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Street rights-of-way can't hold boats, trailers or cars. RVs and campers may park in a designated space on your property, not for overnight living anywhere in town.",
+    "sections": [
+     465,
+     462
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "Table 16.4.4: Minimum Off-Street Parking…",
+      "file": "16-zoning-and-development-3.md"
+     },
+     {
+      "n": 462,
+      "name": "(3) Recreational vehicles",
+      "file": "16-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked cars left over two hours on private property without owner permission may be removed. A car found a health or safety hazard must go within 15 days of notice.",
+    "sections": [
+     303,
+     304
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 10-88",
+      "file": "10-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 304,
+      "name": "Enviroment",
+      "file": "10-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are needed to build, alter, repair or demolish, except repairs under $1,000. At single-family homes, work of $5,000 or less is exempt unless it affects structure, plumbing, HVAC, electrical or roofing.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 6-54",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Each residence may have one accessory or utility building plus one detached garage. Keep them 5 feet from lot lines; oceanfront and waterfront lots must also meet any CAMA setback.",
+    "sections": [
+     446,
+     369
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "(b) Accessory uses and structures",
+      "file": "16-zoning-and-development-3.md"
+     },
+     {
+      "n": 369,
+      "name": "(8) Accessory structures",
+      "file": "14-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools 3 feet deep or more need a 4-foot locked-gate fence around sides not bounded by a building. Equipment stays 5 feet from property lines. No pools on oceanfront lots.",
+    "sections": [
+     446,
+     447
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "(b) Accessory uses and structures",
+      "file": "16-zoning-and-development-3.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 16-88",
+      "file": "16-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must stay inside the dwelling, use at most 25 percent of floor area, and have no outside or window display. No merchandise sales on site; only residents may work there.",
+    "sections": [
+     400
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 16-33",
+      "file": "16-zoning-and-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is banned on the beach, public parking areas and public access areas. Sleeping in a vehicle is banned on town property, public streets or public access areas.",
+    "sections": [
+     651,
+     664
+    ],
+    "cites": [
+     {
+      "n": 651,
+      "name": "§ 24-2",
+      "file": "24-beach-and-public-conduct.md"
+     },
+     {
+      "n": 664,
+      "name": "§ 24-14",
+      "file": "24-beach-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only the mayor can impose a curfew, by written proclamation during an emergency, naming areas, hours and exempt groups. It takes effect when posted at town hall.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 8-23",
+      "file": "08-evacuation-and-emergency-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "If the code sets no fine, the state maximum applies, stated in the code as $50. Each day of a violation is a separate offense. Civil remedies also apply.",
+    "sections": [
+     77,
+     345
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "§ 1-8",
+      "file": "01-code-citation-and-rules.md"
+     },
+     {
+      "n": 345,
+      "name": "§ 14-6",
+      "file": "14-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Fierce, dangerous or vicious dogs must be muzzled and leashed at all times. Nuisance dogs chase or attack people or animals, or bark over 15 minutes.",
+    "sections": [
+     128,
+     124
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 4-24",
+      "file": "04-animals-and-livestock.md"
+     },
+     {
+      "n": 124,
+      "name": "§ 4-21",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dwellings must stay weathertight and rodentproof, with sound walls, roofs, windows, stairs and porches. Rubbish or junk that threatens harm is a public nuisance.",
+    "sections": [
+     591,
+     285
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "§ 20-41",
+      "file": "20-housing-code.md"
+     },
+     {
+      "n": 285,
+      "name": "§ 10-54",
+      "file": "10-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "North Carolina State Building Code, with its plumbing, heating, electrical and residential volumes, adopted by reference in § 6-2.",
+   "FEMA flood insurance study and maps for Pender County, which set the special flood hazard areas, adopted by reference in § 14-8."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 10,
+   "fences": 1,
+   "noise": 14,
+   "trash-and-burning": 25,
+   "parking-and-vehicles": 34,
+   "traffic": 37,
+   "streets-and-sidewalks": 19,
+   "building-and-permits": 105,
+   "zoning": 102,
+   "housing-and-rentals": 37,
+   "nuisances": 33,
+   "home-business": 1,
+   "business-licenses": 29,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 23,
+   "signs": 6,
+   "utilities": 82,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 55,
+   "public-offenses": 35,
+   "health": 12,
+   "emergencies": 66,
+   "enforcement": 76,
+   "government": 133
+  }
+ }
+}

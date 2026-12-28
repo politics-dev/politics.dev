@@ -1,0 +1,602 @@
+{
+ "us-nc-bladen-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1082,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code construction, definitions, catchlines, severability, general penalty, amendments, supplements",
+    "first": 26,
+    "last": 35,
+    "sections": 10
+   },
+   {
+    "key": "3",
+    "file": "03-courthouse-security.md",
+    "label": "Chapter 3. Courthouse security",
+    "name": "Courthouse security",
+    "about": "Deadly weapons ban, security plan, screening, operating hours",
+    "first": 40,
+    "last": 45,
+    "sections": 6
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Rabies vaccination, dogs at large, nuisance animals, dangerous dogs, impoundment, enclosures",
+    "first": 51,
+    "last": 112,
+    "sections": 57
+   },
+   {
+    "key": "8",
+    "file": "08-airport-zoning.md",
+    "label": "Chapter 8. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport zone height limits, use restrictions, nonconforming uses, permits, appeals, penalties",
+    "first": 117,
+    "last": 143,
+    "sections": 26
+   },
+   {
+    "key": "11",
+    "file": "11-building-codes-and-permits.md",
+    "label": "Chapter 11. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building, mechanical and residential codes, contractor registration, permits, unsafe buildings",
+    "first": 155,
+    "last": 195,
+    "sections": 40
+   },
+   {
+    "key": "14",
+    "file": "14-business-license-taxes.md",
+    "label": "Chapter 14. Business license taxes",
+    "name": "Business license taxes",
+    "about": "Tax levy, refunds, license refusal and revocation, deficiency notices, conferences",
+    "first": 201,
+    "last": 235,
+    "sections": 32
+   },
+   {
+    "key": "17",
+    "file": "17-emergency-management.md",
+    "label": "Chapter 17. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator duties, emergency plans, no municipal or private liability",
+    "first": 239,
+    "last": 249,
+    "sections": 11
+   },
+   {
+    "key": "20",
+    "file": "20-subdivisions-and-watershed-1.md",
+    "label": "Chapter 20. Subdivisions and watershed (part 1 of 2)",
+    "name": "Subdivisions and watershed",
+    "about": "Subdivision approvals, watershed density and buffers, watershed permits, appeals, variances",
+    "part": 1,
+    "parts": 2,
+    "first": 268,
+    "last": 333,
+    "sections": 64
+   },
+   {
+    "key": "20",
+    "file": "20-subdivisions-and-watershed-2.md",
+    "label": "Chapter 20. Subdivisions and watershed (part 2 of 2)",
+    "name": "Subdivisions and watershed",
+    "about": "Civil penalties, agricultural advisory board, farmland certification, water shortage plans, backflow prevention",
+    "part": 2,
+    "parts": 2,
+    "first": 334,
+    "last": 406,
+    "sections": 69
+   },
+   {
+    "key": "23",
+    "file": "23-fireworks.md",
+    "label": "Chapter 23. Fireworks",
+    "name": "Fireworks",
+    "about": "Pyrotechnics, possession, sales to minors, use locations",
+    "first": 407,
+    "last": 412,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-flood-damage-prevention.md",
+    "label": "Chapter 26. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain administration, flood hazard areas, variances, penalties, standards for streams",
+    "first": 417,
+    "last": 451,
+    "sections": 35
+   },
+   {
+    "key": "27",
+    "file": "27-flood-damage-prevention.md",
+    "label": "Chapter 27. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, administrator duties, corrective procedures, variances, manufactured homes, floodways",
+    "first": 458,
+    "last": 485,
+    "sections": 27
+   },
+   {
+    "key": "32",
+    "file": "32-county-recreation-facilities.md",
+    "label": "Chapter 32. County recreation facilities",
+    "name": "County recreation facilities",
+    "about": "Prohibited conduct, park closures, offender removal, facility fees, sports fairness",
+    "first": 490,
+    "last": 499,
+    "sections": 9
+   },
+   {
+    "key": "35",
+    "file": "35-employment-at-will.md",
+    "label": "Chapter 35. Employment at will",
+    "name": "Employment at will",
+    "about": "County employees are at-will, no contrary handbooks or policies",
+    "first": 502,
+    "last": 502,
+    "sections": 1
+   },
+   {
+    "key": "38",
+    "file": "38-county-roads-and-addresses.md",
+    "label": "Chapter 38. County roads and addresses",
+    "name": "County roads and addresses",
+    "about": "Parking on county roads, picketing rules, road naming, address numbering",
+    "first": 528,
+    "last": 597,
+    "sections": 62
+   },
+   {
+    "key": "44",
+    "file": "44-solid-waste-disposal.md",
+    "label": "Chapter 44. Solid waste disposal",
+    "name": "Solid waste disposal",
+    "about": "Scrap tires, hazardous waste, disposal fees, recycling mandate, illegal dumping",
+    "first": 609,
+    "last": 680,
+    "sections": 69
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-1.md",
+    "label": "Chapter 50. Planning and zoning (part 1 of 11)",
+    "name": "Planning and zoning",
+    "about": "Comprehensive plan, zoning authority, word definitions, fee refunds, conflicts",
+    "part": 1,
+    "parts": 11,
+    "first": 683,
+    "last": 766,
+    "sections": 51
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-2.md",
+    "label": "Chapter 50. Planning and zoning (part 2 of 11)",
+    "name": "Planning and zoning",
+    "about": "Definitions, including abandoned vessels, used in zoning code",
+    "part": 2,
+    "parts": 11,
+    "first": 767,
+    "last": 767,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-3.md",
+    "label": "Chapter 50. Planning and zoning (part 3 of 11)",
+    "name": "Planning and zoning",
+    "about": "Zoning map, lot and yard rules, flood boundaries, administrative staff, financial support",
+    "part": 3,
+    "parts": 11,
+    "first": 768,
+    "last": 815,
+    "sections": 48
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-4.md",
+    "label": "Chapter 50. Planning and zoning (part 4 of 11)",
+    "name": "Planning and zoning",
+    "about": "Planning board, sign permits, stop work orders, violations, revocations, appeals",
+    "part": 4,
+    "parts": 11,
+    "first": 816,
+    "last": 903,
+    "sections": 84
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-5.md",
+    "label": "Chapter 50. Planning and zoning (part 5 of 11)",
+    "name": "Planning and zoning",
+    "about": "Judicial review, zoning amendments, map changes, mailed notices, floodplain overlay",
+    "part": 5,
+    "parts": 11,
+    "first": 904,
+    "last": 953,
+    "sections": 50
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-6.md",
+    "label": "Chapter 50. Planning and zoning (part 6 of 11)",
+    "name": "Planning and zoning",
+    "about": "Subdivision standards, permitted uses table, setbacks, parking, off-street loading, signs",
+    "part": 6,
+    "parts": 11,
+    "first": 954,
+    "last": 1008,
+    "sections": 54
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-7.md",
+    "label": "Chapter 50. Planning and zoning (part 7 of 11)",
+    "name": "Planning and zoning",
+    "about": "Conditional uses: junkyards, home occupations, day care homes, outdoor storage, marinas, airstrips",
+    "part": 7,
+    "parts": 11,
+    "first": 1009,
+    "last": 1101,
+    "sections": 84
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-8.md",
+    "label": "Chapter 50. Planning and zoning (part 8 of 11)",
+    "name": "Planning and zoning",
+    "about": "Schools, truck stops, towers, manufactured home parks, solar farms, granny pods",
+    "part": 8,
+    "parts": 11,
+    "first": 1102,
+    "last": 1153,
+    "sections": 51
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-9.md",
+    "label": "Chapter 50. Planning and zoning (part 9 of 11)",
+    "name": "Planning and zoning",
+    "about": "Tower permits, shared facilities, abandoned structure removal, revocation, civil penalties",
+    "part": 9,
+    "parts": 11,
+    "first": 1154,
+    "last": 1189,
+    "sections": 33
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-10.md",
+    "label": "Chapter 50. Planning and zoning (part 10 of 11)",
+    "name": "Planning and zoning",
+    "about": "Subdivision plat rules, stormwater, zoning permits, development agreements, plat vacation",
+    "part": 10,
+    "parts": 11,
+    "first": 1190,
+    "last": 1238,
+    "sections": 48
+   },
+   {
+    "key": "50",
+    "file": "50-planning-and-zoning-11.md",
+    "label": "Chapter 50. Planning and zoning (part 11 of 11)",
+    "name": "Planning and zoning",
+    "about": "Site plans, vested rights, nonconforming structures, temporary structure permits, map amendments",
+    "part": 11,
+    "parts": 11,
+    "first": 1239,
+    "last": 1294,
+    "sections": 54
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for construction, alteration, repair, removal or demolition, unless the work costs $1,000 or less and changes no stairs, elevators, fire escapes or exits. Plumbing and heating have separate permits.",
+    "sections": [
+     176
+    ],
+    "cites": [
+     {
+      "n": 176,
+      "name": "§ 11-82",
+      "file": "11-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front-yard fences in residential districts top out at 4 feet, or 6 feet by variance next to thoroughfares. Side and rear yard fences may reach 8 feet.",
+    "sections": [
+     1005
+    ],
+    "cites": [
+     {
+      "n": 1005,
+      "name": "§ 10.16.1",
+      "file": "50-planning-and-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Residential zones: inoperable or unlicensed vehicles may sit 14 days. Residential agricultural zones: one in side or rear yard, three if concealed; four or more need a special use permit.",
+    "sections": [
+     973
+    ],
+    "cites": [
+     {
+      "n": 973,
+      "name": "§ 10.1.7",
+      "file": "50-planning-and-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is prohibited countywide. Examples include loud stereos that disturb people in homes, and vehicle repairs from 10 p.m. to 7 a.m. in residential areas.",
+    "sections": [
+     337,
+     338
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 20-122",
+      "file": "20-subdivisions-and-watershed-2.md"
+     },
+     {
+      "n": 338,
+      "name": "Environment",
+      "file": "20-subdivisions-and-watershed-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, in residential, agricultural and commercial districts with conditions: up to 25% of the home's floor area, no outside or window display or storage, and at most one non-resident employee.",
+    "sections": [
+     1073
+    ],
+    "cites": [
+     {
+      "n": 1073,
+      "name": "§ 11.52",
+      "file": "50-planning-and-zoning-7.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard, garage, auction and estate sales need a county Temporary Use permit in residential and commercial districts. Daylight only, two per year, and 72 hours a week at most.",
+    "sections": [
+     1109
+    ],
+    "cites": [
+     {
+      "n": 1109,
+      "name": "(6) Granny Pods / Temporary Health Care…",
+      "file": "50-planning-and-zoning-8.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at large, meaning off the owner's property and not under a competent person's restraint.",
+    "sections": [
+     63,
+     55
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "§ 5-9",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 55,
+      "name": "§ 5-4",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners of dangerous dogs must confine them, or leash and muzzle them off property. An attack causing medical treatment over $100 is a class 1 misdemeanor.",
+    "sections": [
+     91,
+     92
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 5-53",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 92,
+      "name": "§ 5-54",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Lots under 20,000 sq ft get one accessory building, plus one per extra 30,000 sq ft. Side and rear setbacks are 10 feet; height limit 20 feet.",
+    "sections": [
+     967
+    ],
+    "cites": [
+     {
+      "n": 967,
+      "name": "§ 9.2.6",
+      "file": "50-planning-and-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in county buildings, county vehicles, and on county grounds and parks, except areas over 200 feet from a county building not in a park.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 20-313",
+      "file": "20-subdivisions-and-watershed-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks can't be used in schools, theaters, malls, churches, public buildings or assemblies. Giving them to anyone under 16 without parental permission is unlawful. These sections set no date limits.",
+    "sections": [
+     411,
+     412
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "§ 23-19",
+      "file": "23-fireworks.md"
+     },
+     {
+      "n": 412,
+      "name": "§ 23-20",
+      "file": "23-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Any water-filled enclosure over 18 inches deep, or above-ground pool over 30 inches deep, is a swimming pool. Accessory home pools are allowed with conditions in several districts.",
+    "sections": [
+     771,
+     1104
+    ],
+    "cites": [
+     {
+      "n": 771,
+      "name": "Support Structure",
+      "file": "50-planning-and-zoning-3.md"
+     },
+     {
+      "n": 1104,
+      "name": "§ 11.82",
+      "file": "50-planning-and-zoning-8.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry civil or criminal penalties. Each day of a continuing violation is a separate offense. One article allows fines up to $50 or 30 days in jail.",
+    "sections": [
+     32,
+     498
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 498,
+      "name": "§ 32-7",
+      "file": "32-county-recreation-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An inspector who finds a building especially dangerous, from fire risk, bad walls or floors, decay or unsafe wiring, posts a notice of the danger on its outside wall.",
+    "sections": [
+     189
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "§ 11-109",
+      "file": "11-building-codes-and-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "The North Carolina State Building Code (2002 edition, as amended) is adopted by reference: § 11-35.",
+   "The North Carolina Plumbing Code is adopted by reference: § 11-36.",
+   "The North Carolina Electrical Code is adopted by reference: § 11-38.",
+   "The North Carolina Residential Code for one- and two-family homes is adopted by reference: § 11-39."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "yards-and-weeds": 3,
+   "fences": 7,
+   "noise": 19,
+   "trash-and-burning": 68,
+   "parking-and-vehicles": 17,
+   "traffic": 5,
+   "streets-and-sidewalks": 64,
+   "building-and-permits": 120,
+   "zoning": 521,
+   "housing-and-rentals": 53,
+   "nuisances": 27,
+   "home-business": 7,
+   "business-licenses": 44,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 12,
+   "signs": 28,
+   "utilities": 83,
+   "taxes-and-fees": 53,
+   "parks-and-public-property": 41,
+   "public-offenses": 24,
+   "health": 28,
+   "emergencies": 95,
+   "enforcement": 155,
+   "government": 227
+  }
+ }
+}

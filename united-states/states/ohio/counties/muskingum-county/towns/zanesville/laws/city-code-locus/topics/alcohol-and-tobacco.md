@@ -1,0 +1,82 @@
+# Alcohol and tobacco: Zanesville, OH
+
+[United States](../../../../../../../../../README.md) › [Ohio](../../../../../../../README.md) › [Muskingum County, OH](../../../../../README.md) › [Zanesville, OH](../../../README.md) › [All chapters](../README.md) › **Alcohol and tobacco**
+
+27 sections about alcohol, bars, cereal malt beverage, tobacco, drugs. AI-written guide, not the law: open a section for its exact words. If a rule isn't here, it may still exist: under another topic, in a rule book the town adopts by reference, or in county, state or federal law.
+
+## Zanesville, OH
+
+### [Chapter 335. Driver's licenses](../335-drivers-licenses.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 335.071 Driving under ovi suspension](../335-drivers-licenses.md#480) | Driving during an OVI-related suspension is a crime, punishable by house arrest and fines from $250 to $2,500. |
+
+### [Chapter 341. Commercial vehicle rules](../341-commercial-vehicle-rules.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 341.05 Criminal offenses](../341-commercial-vehicle-rules.md#545) | Commercial license holders may not drive a commercial vehicle with any alcohol or controlled substance in their system. |
+
+### [Chapter 513. Drug offenses](../513-drug-offenses.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 513.01 Definitions](../513-drug-offenses.md#685) | Defines drug terms used in the drug chapter, mostly by reference to Ohio law, such as administer and bulk amount. |
+| [§ 513.04 Possessing drug abuse instruments](../513-drug-offenses.md#688) | Making or possessing a syringe or similar tool used to unlawfully take a dangerous drug is prohibited. |
+| [§ 513.05 Permitting drug abuse](../513-drug-offenses.md#689) | Owners who knowingly let a vehicle or property be used for a felony drug offense commit a misdemeanor. |
+| [§ 513.06 Illegal cultivation of marihuana](../513-drug-offenses.md#690) | Growing marijuana is illegal, a minor misdemeanor normally, or a fourth-degree misdemeanor near a school. |
+| [§ 513.07 Possessing or using harmful intoxicants](../513-drug-offenses.md#691) | Getting or using a harmful intoxicant to get high is a misdemeanor, or a felony after a prior drug conviction. |
+| [§ 513.08 Illegally dispensing drug samples](../513-drug-offenses.md#692) | Knowingly giving someone a sample drug is prohibited, except for manufacturers, pharmacists and licensed prescribers. |
+| [§ 513.09 Controlled substance or prescription labels](../513-drug-offenses.md#693) | Labels on controlled substance packages must show the vendor and contents, and may not be altered or removed. |
+| [§ 513.10 Hypodermic possession, display and dispensing](../513-drug-offenses.md#694) | Lets manufacturers, distributors and people authorized to inject possess hypodermics for business, and requires guarding them against theft. |
+| [§ 513.11 Harmful intoxicants; possessing nitrous oxide in motor vehicle](../513-drug-offenses.md#695) | Possessing an open nitrous oxide cartridge in a vehicle on a public road is banned, whether moving or stopped. |
+| [§ 513.13 Counterfeit controlled substances](../513-drug-offenses.md#697) | Knowingly possessing a counterfeit controlled substance is a first-degree misdemeanor, with possible license suspension up to five years. |
+| [§ 513.15 Offender may be required to pay for controlled substance tests](../513-drug-offenses.md#699) | A court may make a drug offender repay the costs of controlled-substance lab tests the government paid for. |
+
+### [Chapter 529. Alcohol sales and permits](../529-alcohol-sales-and-permits.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 529.01 Definitions](../529-alcohol-sales-and-permits.md#771) | Defines alcohol and beer, including beverages with 0.5% alcohol or more, and retail sales terms. |
+| [§ 529.02 Sales to and use by underage persons; securing public accommodations](../529-alcohol-sales-and-permits.md#772) | Giving or selling beer or liquor to minors is banned, and owners can't let minors drink on their premises. |
+| [§ 529.021 Purchase by minor; misrepresentation](../529-alcohol-sales-and-permits.md#773) | Buying beer or liquor under twenty-one is banned, with $25 to $100 fines; lying about age to help is banned. |
+| [§ 529.03 Sales to intoxicated persons](../529-alcohol-sales-and-permits.md#774) | Permit holders and staff may not sell or give beer or liquor to an intoxicated person; violations are misdemeanors. |
+| [§ 529.04 Liquor consumption in motor vehicle](../529-alcohol-sales-and-permits.md#775) | Drinking beer or liquor in a car is banned; offenders under eighteen face six-month to one-year license suspensions. |
+| [§ 529.05 Permit required](../529-alcohol-sales-and-permits.md#776) | Selling, making, or bringing in beer or liquor without a state permit is banned; violations are minor misdemeanors. |
+| [§ 529.06 Low-alcohol beverages: sale to and purchase by underage persons prohibited](../529-alcohol-sales-and-permits.md#777) | Anyone under eighteen may not buy low-alcohol beverages, with fines of $25.00 to $100.00. |
+| [§ 529.07 Open container prohibited](../529-alcohol-sales-and-permits.md#778) | Possessing an opened container of beer or liquor in a public place, in a vehicle, or on a permit holder's premises is prohibited. |
+| [§ 529.08 Hours of sale or consumption](../529-alcohol-sales-and-permits.md#779) | Alcohol sales are barred from one to five thirty a.m. Monday through Saturday, and Sunday from one a.m. to midnight. |
+| [§ 529.09 Keeping a place where intoxicating liquor or beer is sold in violation of law](../529-alcohol-sales-and-permits.md#780) | Bars knowingly letting property be used for illegal liquor or beer sales; mandatory penalties start at $500 fines. |
+
+### [Chapter 537. Assault and domestic violence](../537-assault-and-domestic-violence.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 537.16 Illegal distribution of cigarettes, other tobacco products, or alternate nicotine products; transaction scans](../537-assault-and-domestic-violence.md#820) | Limits vending machine sales of cigarettes, other tobacco and nicotine products, and requires age checks for online sales. |
+
+### [Chapter 549. Weapons and firearms](../549-weapons-and-firearms.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 549.03 Using weapons while intoxicated](../549-weapons-and-firearms.md#869) | Carrying or using a gun or dangerous ordnance while under the influence of alcohol or drugs is a first-degree misdemeanor. |
+
+### [Chapter 749. Taxicabs](../749-taxicabs.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 749.23 Tobacco smoke free taxicabs](../749-taxicabs.md#1016) | All city-licensed taxicabs must be tobacco smoke free. |
+
+### [Chapter 1129. Special zoning uses](../1129-special-zoning-uses.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 1129.07 Medical marijuana](../1129-special-zoning-uses.md#1360) | Bars medical marijuana businesses and home occupations on certain city property, citing home rule power. |
+
+## Above this town
+
+- **Muskingum County, OH:** none in this repo
+- **Ohio:** [Ohio Revised Code](../../../../../../../laws/statutes/README.md)
+- **United States:** no pointer on this topic yet; see [all federal law](../../../../../../../../../README.md)
+
+The same topic in other places: [Alcohol and tobacco across Ohio](../../../../../../../topics/alcohol-and-tobacco.md).

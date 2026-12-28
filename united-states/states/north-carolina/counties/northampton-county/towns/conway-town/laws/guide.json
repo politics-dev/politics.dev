@@ -1,0 +1,639 @@
+{
+ "us-nc-conway-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 310,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-of-ordinances.md",
+    "label": "Chapter 10. Code of ordinances",
+    "name": "Code of ordinances",
+    "about": "Code title, interpretation, severability, repeals, public records, general penalty",
+    "first": 4,
+    "last": 23,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-criminal-history-checks.md",
+    "label": "Chapter 30. Criminal history checks",
+    "name": "Criminal history checks",
+    "about": "Criminal background checks for final job applicants, SBI and DCI records",
+    "first": 26,
+    "last": 26,
+    "sections": 1
+   },
+   {
+    "key": "31",
+    "file": "31-emergency-powers.md",
+    "label": "Chapter 31. Emergency powers",
+    "name": "Emergency powers",
+    "about": "Emergency proclamations, evacuations, curfews, alcohol and weapons limits, access restrictions, penalties",
+    "first": 28,
+    "last": 41,
+    "sections": 14
+   },
+   {
+    "key": "32",
+    "file": "32-town-board-and-meetings.md",
+    "label": "Chapter 32. Town board and meetings",
+    "name": "Town board and meetings",
+    "about": "Mayor duties, board committees, meeting times and rules, open meetings, minutes, pay",
+    "first": 45,
+    "last": 57,
+    "sections": 13
+   },
+   {
+    "key": "33",
+    "file": "33-town-administrator-and-staff.md",
+    "label": "Chapter 33. Town administrator and staff",
+    "name": "Town administrator and staff",
+    "about": "Town administrator inspection powers and duties, clerk, town attorney",
+    "first": 59,
+    "last": 61,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "34-town-money-and-purchasing.md",
+    "label": "Chapter 34. Town money and purchasing",
+    "name": "Town money and purchasing",
+    "about": "Disbursements, purchasing, conflicts of personal interest, official depository, surplus funds",
+    "first": 65,
+    "last": 69,
+    "sections": 5
+   },
+   {
+    "key": "50",
+    "file": "50-yard-waste-and-bulk-pickup.md",
+    "label": "Chapter 50. Yard waste and bulk pickup",
+    "name": "Yard waste and bulk pickup",
+    "about": "Tree limb and brush pickup rules, roadside piles, contractor responsibility",
+    "first": 72,
+    "last": 73,
+    "sections": 2
+   },
+   {
+    "key": "51",
+    "file": "51-water-and-sewer-service.md",
+    "label": "Chapter 51. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water connections, deposits, monthly bills, disconnection, tampering, mandatory connection, late payments",
+    "first": 75,
+    "last": 85,
+    "sections": 11
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-use-rules.md",
+    "label": "Chapter 52. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Required sewer use, private disposal, permit applications, sampling, enforcement, penalties",
+    "first": 87,
+    "last": 99,
+    "sections": 12
+   },
+   {
+    "key": "53",
+    "file": "53-water-and-sewer-fees.md",
+    "label": "Chapter 53. Water and sewer fees",
+    "name": "Water and sewer fees",
+    "about": "Tap and connection fees, user fees, late payment civil remedies",
+    "first": 101,
+    "last": 103,
+    "sections": 3
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-and-speed-limits.md",
+    "label": "Chapter 70. Traffic and speed limits",
+    "name": "Traffic and speed limits",
+    "about": "Speed limits, no-parking locations, traffic signs and signals, police authority, truck restrictions",
+    "first": 106,
+    "last": 119,
+    "sections": 14
+   },
+   {
+    "key": "71",
+    "file": "71-no-parking-zones.md",
+    "label": "Chapter 71. No parking zones",
+    "name": "No parking zones",
+    "about": "No-parking streets, wrong-side parking, fire hydrants, fire station entrances, penalties",
+    "first": 121,
+    "last": 129,
+    "sections": 7
+   },
+   {
+    "key": "90",
+    "file": "90-streets-and-right-of-way.md",
+    "label": "Chapter 90. Streets and right-of-way",
+    "name": "Streets and right-of-way",
+    "about": "Trash on streets, street games, street trees, truck traffic, cul-de-sacs",
+    "first": 131,
+    "last": 136,
+    "sections": 6
+   },
+   {
+    "key": "91",
+    "file": "91-nuisances-and-open-burning.md",
+    "label": "Chapter 91. Nuisances and open burning",
+    "name": "Nuisances and open burning",
+    "about": "Stagnant water, wells, hog pens, livestock, open burning, outdoor athletic events, penalties",
+    "first": 138,
+    "last": 147,
+    "sections": 10
+   },
+   {
+    "key": "92",
+    "file": "92-animal-control.md",
+    "label": "Chapter 92. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, dogs at large, rabies vaccination, dangerous dogs, pet limits, chickens",
+    "first": 149,
+    "last": 160,
+    "sections": 12
+   },
+   {
+    "key": "93",
+    "file": "93-halloween-street-event-permits.md",
+    "label": "Chapter 93. Halloween street event permits",
+    "name": "Halloween street event permits",
+    "about": "Trick-or-treat permits, public hearings, insurance, fees, street closings, cleanup, penalties",
+    "first": 164,
+    "last": 177,
+    "sections": 14
+   },
+   {
+    "key": "94",
+    "file": "94-cemetery-rules.md",
+    "label": "Chapter 94. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Lot purchases and transfers, interments, grave specifications, markers, prices, cemetery conduct",
+    "first": 179,
+    "last": 196,
+    "sections": 18
+   },
+   {
+    "key": "95",
+    "file": "95-abandoned-and-junked-vehicles.md",
+    "label": "Chapter 95. Abandoned and junked vehicles",
+    "name": "Abandoned and junked vehicles",
+    "about": "Vehicle removal, towing notices, appeal hearings, redemption, sales, penalties",
+    "first": 198,
+    "last": 213,
+    "sections": 16
+   },
+   {
+    "key": "96",
+    "file": "96-loud-noise.md",
+    "label": "Chapter 96. Loud noise",
+    "name": "Loud noise",
+    "about": "Unreasonably loud sounds, prohibited noisy activities, exceptions, penalties",
+    "first": 215,
+    "last": 218,
+    "sections": 4
+   },
+   {
+    "key": "97",
+    "file": "97-juvenile-curfew.md",
+    "label": "Chapter 97. Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Curfew for minors, definitions, enforcement",
+    "first": 220,
+    "last": 222,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-business-license-taxes.md",
+    "label": "Chapter 110. Business license taxes",
+    "name": "Business license taxes",
+    "about": "Circus, peddler, dry cleaner, fish, beer and wine license taxes, music machines",
+    "first": 224,
+    "last": 231,
+    "sections": 8
+   },
+   {
+    "key": "111",
+    "file": "111-adult-business-licenses.md",
+    "label": "Chapter 111. Adult business licenses",
+    "name": "Adult business licenses",
+    "about": "Adult business licenses, location limits, nude modeling, explicit films, signage, hours, inspections",
+    "first": 233,
+    "last": 259,
+    "sections": 27
+   },
+   {
+    "key": "130",
+    "file": "130-public-peace-and-order.md",
+    "label": "Chapter 130. Public peace and order",
+    "name": "Public peace and order",
+    "about": "Breaches of the peace, hindering firefighters, false alarms, indecent conduct",
+    "first": 262,
+    "last": 268,
+    "sections": 7
+   },
+   {
+    "key": "131",
+    "file": "131-defacing-property-and-signs.md",
+    "label": "Chapter 131. Defacing property and signs",
+    "name": "Defacing property and signs",
+    "about": "Injuring signs and lamps, defacing buildings, decorations, church grounds",
+    "first": 270,
+    "last": 274,
+    "sections": 5
+   },
+   {
+    "key": "132",
+    "file": "132-fireworks-and-firearms.md",
+    "label": "Chapter 132. Fireworks and firearms",
+    "name": "Fireworks and firearms",
+    "about": "Fireworks signs and locations, weapons on town property, firearm discharge, penalties",
+    "first": 276,
+    "last": 285,
+    "sections": 9
+   },
+   {
+    "key": "133",
+    "file": "133-open-containers-in-public.md",
+    "label": "Chapter 133. Open containers in public",
+    "name": "Open containers in public",
+    "about": "Alcohol consumption on streets and town property, open containers, special events, penalties",
+    "first": 287,
+    "last": 291,
+    "sections": 5
+   },
+   {
+    "key": "134",
+    "file": "134-loitering-and-disturbances.md",
+    "label": "Chapter 134. Loitering and disturbances",
+    "name": "Loitering and disturbances",
+    "about": "Disturbing public meetings or exhibitions, loitering for drug activity, penalties",
+    "first": 295,
+    "last": 297,
+    "sections": 3
+   },
+   {
+    "key": "150",
+    "file": "150-housing-code.md",
+    "label": "Chapter 150. Housing code",
+    "name": "Housing code",
+    "about": "Owner and occupant duties, structural conditions, sanitation, pests, enforcement, liens",
+    "first": 300,
+    "last": 325,
+    "sections": 22
+   },
+   {
+    "key": "151",
+    "file": "151-house-numbering.md",
+    "label": "Chapter 151. House numbering",
+    "name": "House numbering",
+    "about": "Numbering map and system, required display, future buildings, defacing numbers, penalties",
+    "first": 327,
+    "last": 332,
+    "sections": 6
+   },
+   {
+    "key": "152",
+    "file": "152-flood-damage-prevention.md",
+    "label": "Chapter 152. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard area maps, construction standards, floodways, variances, penalties",
+    "first": 337,
+    "last": 361,
+    "sections": 24
+   },
+   {
+    "key": "153",
+    "file": "153-road-naming.md",
+    "label": "Chapter 153. Road naming",
+    "name": "Road naming",
+    "about": "Public and private road names, new road names, similar-name rules",
+    "first": 363,
+    "last": 368,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes. Up to ten hens per tract of land, with a $35 non-refundable town permit. No roosters or breeding for sale. Pens go behind the house, at least five feet from neighbors unless they consent.",
+    "sections": [
+     159
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 92.11",
+      "file": "92-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "A dog is at large when off its owner's property and not leashed, corded, chained or restrained. Dogs may not run on another's land without permission.",
+    "sections": [
+     154,
+     150
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 92.06",
+      "file": "92-animal-control.md"
+     },
+     {
+      "n": 150,
+      "name": "§ 92.02",
+      "file": "92-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous if it bit, attacked or injured a person, dog or cat, or killed one. Keep it locked in a pen, or muzzled and leashed.",
+    "sections": [
+     150,
+     156
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "§ 92.02",
+      "file": "92-animal-control.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 92.08",
+      "file": "92-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass over 24 inches that threaten public health or safety are a public nuisance on any vacant lot or parcel in town. Violations carry $50 per day.",
+    "sections": [
+     142,
+     147
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 91.05",
+      "file": "91-nuisances-and-open-burning.md"
+     },
+     {
+      "n": 147,
+      "name": "§ 91.99",
+      "file": "91-nuisances-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is unlawful. Music plainly audible ten feet from a car or pedestrian counts. Building work in residential or business areas is limited to 7 a.m. to 9 p.m., except emergencies.",
+    "sections": [
+     215,
+     216
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 96.01",
+      "file": "96-loud-noise.md"
+     },
+     {
+      "n": 216,
+      "name": "§ 96.02",
+      "file": "96-loud-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car with no current plate is junked if also wrecked, immobile, or over five years old and worth under $100. Once declared junked, it must be removed.",
+    "sections": [
+     199,
+     202
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 95.02",
+      "file": "95-abandoned-and-junked-vehicles.md"
+     },
+     {
+      "n": 202,
+      "name": "§ 95.05",
+      "file": "95-abandoned-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Minors may not be in public places from midnight to 5 a.m., except with a parent or adult guardian, or traveling to work, church or school.",
+    "sections": [
+     222
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 97.03",
+      "file": "97-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Campers, boats, trailers and other vehicles may park parallel to a street only on the right-hand side, facing the direction of travel.",
+    "sections": [
+     122,
+     199
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 71.02",
+      "file": "71-no-parking-zones.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 95.02",
+      "file": "95-abandoned-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be fired off any town street, and cannon crackers are banned in town. Public exhibitions under the Mayor's or Constable's control are allowed.",
+    "sections": [
+     276,
+     285
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 132.01",
+      "file": "132-fireworks-and-firearms.md"
+     },
+     {
+      "n": 285,
+      "name": "§ 132.99",
+      "file": "132-fireworks-and-firearms.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned in town whenever the state prohibits it for the county. Violators commit a Class 3 misdemeanor.",
+    "sections": [
+     146
+    ],
+    "cites": [
+     {
+      "n": 146,
+      "name": "§ 91.09",
+      "file": "91-nuisances-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Town bulk pickup excludes stumps, large rocks, appliances, construction waste, and lot-clearing debris. Storm limbs must be cut to six-foot lengths, six inches thick or less.",
+    "sections": [
+     72
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "§ 50.01",
+      "file": "50-yard-waste-and-bulk-pickup.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A $25 yearly privilege license is required for house-to-house peddlers of fruit, vegetables, household goods or dry goods. The rule covers only those goods.",
+    "sections": [
+     225
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 110.02",
+      "file": "110-business-license-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The inspector can order an unfit dwelling repaired, vacated or demolished within up to 90 days, after notice and a hearing. Five residents can file a complaint.",
+    "sections": [
+     313,
+     300
+    ],
+    "cites": [
+     {
+      "n": 313,
+      "name": "§ 150.37",
+      "file": "150-housing-code.md"
+     },
+     {
+      "n": 300,
+      "name": "§ 150.01",
+      "file": "150-housing-code.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In special flood hazard areas, sheds and detached garages may not be used for living or be temperature-controlled, and must be placed to resist flood flow.",
+    "sections": [
+     353
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "§ 152.36",
+      "file": "152-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty is a Class 3 misdemeanor, with a fine up to $50 or up to 30 days in jail. Each day of a continuing violation counts separately.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "§ 10.99",
+      "file": "10-code-of-ordinances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The State Building Code and its amendments, which set building and permit standards: adopted by reference (§ 91.04).",
+   "The county flood insurance study and rate maps, which set the special flood hazard areas: adopted by reference (§ 152.05)."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 24,
+   "traffic": 19,
+   "streets-and-sidewalks": 30,
+   "building-and-permits": 14,
+   "zoning": 15,
+   "housing-and-rentals": 24,
+   "nuisances": 15,
+   "business-licenses": 34,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 6,
+   "signs": 7,
+   "utilities": 28,
+   "taxes-and-fees": 17,
+   "parks-and-public-property": 25,
+   "public-offenses": 42,
+   "health": 9,
+   "emergencies": 36,
+   "enforcement": 41,
+   "government": 66
+  }
+ }
+}

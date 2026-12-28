@@ -1,0 +1,586 @@
+{
+ "us-nc-gastonia/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 907,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, incorporation, council, city manager, city attorney, charter, alcohol",
+    "first": 47,
+    "last": 112,
+    "sections": 36
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Definitions, how code is cited, penalties, severability, computation of time",
+    "first": 115,
+    "last": 127,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-council-meetings-and-voting.md",
+    "label": "Chapter 2. Council meetings and voting",
+    "name": "Council meetings and voting",
+    "about": "Official, special and closed meetings, agendas, voting, public hearings, motions, minutes",
+    "first": 132,
+    "last": 156,
+    "sections": 24
+   },
+   {
+    "key": "3",
+    "file": "03-city-departments-and-staff.md",
+    "label": "Chapter 3. City departments and staff",
+    "name": "City departments and staff",
+    "about": "City manager, clerk, finance, police, fire, planning, public works, utilities, recreation",
+    "first": 171,
+    "last": 215,
+    "sections": 39
+   },
+   {
+    "key": "4",
+    "file": "04-employee-benefits.md",
+    "label": "Chapter 4. Employee benefits",
+    "name": "Employee benefits",
+    "about": "Employee insurance, post-retirement insurance benefits, retirement benefits",
+    "first": 225,
+    "last": 228,
+    "sections": 4
+   },
+   {
+    "key": "5",
+    "file": "05-noise-and-public-conduct.md",
+    "label": "Chapter 5. Noise and public conduct",
+    "name": "Noise and public conduct",
+    "about": "Noise limits, weapons, solicitation, graffiti, skateboards, smoking, loitering",
+    "first": 240,
+    "last": 267,
+    "sections": 28
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-and-parking.md",
+    "label": "Chapter 6. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking zones, handicapped parking, speed limit, towing, bus stops, traffic signs",
+    "first": 285,
+    "last": 388,
+    "sections": 81
+   },
+   {
+    "key": "7",
+    "file": "07-streets-and-rights-of-way.md",
+    "label": "Chapter 7. Streets and rights-of-way",
+    "name": "Streets and rights-of-way",
+    "about": "Encroachments, driveways, sidewalk sales, street closings, open fires, wheeled vehicles",
+    "first": 405,
+    "last": 459,
+    "sections": 53
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-and-vendors-1.md",
+    "label": "Chapter 8. Business licenses and vendors (part 1 of 2)",
+    "name": "Business licenses and vendors",
+    "about": "Beer and wine licenses, pool halls, sexually oriented businesses, towing",
+    "part": 1,
+    "parts": 2,
+    "first": 476,
+    "last": 539,
+    "sections": 56
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-and-vendors-2.md",
+    "label": "Chapter 8. Business licenses and vendors (part 2 of 2)",
+    "name": "Business licenses and vendors",
+    "about": "Street vendor permits, vendor tax levy, collection, records, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 540,
+    "last": 567,
+    "sections": 24
+   },
+   {
+    "key": "9",
+    "file": "09-emergency-declarations.md",
+    "label": "Chapter 9. Emergency declarations",
+    "name": "Emergency declarations",
+    "about": "Mayor's declarations, contents, publication, effect, termination",
+    "first": 570,
+    "last": 575,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Animal control ordinance, wild animal permits, downtown dog rules, bird sanctuary",
+    "first": 583,
+    "last": 595,
+    "sections": 12
+   },
+   {
+    "key": "11",
+    "file": "11-trash-and-dumping.md",
+    "label": "Chapter 11. Trash and dumping",
+    "name": "Trash and dumping",
+    "about": "Illegal dumping, scrap piles, used tires, trash collection, bulky items, nuisance vehicles",
+    "first": 609,
+    "last": 681,
+    "sections": 69
+   },
+   {
+    "key": "12",
+    "file": "12-fire-prevention.md",
+    "label": "Chapter 12. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire code adoption, open burning ban, fire flow, hazardous emissions, penalties",
+    "first": 687,
+    "last": 703,
+    "sections": 15
+   },
+   {
+    "key": "13",
+    "file": "13-cemeteries.md",
+    "label": "Chapter 13. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Burial rules, cemetery hours, burial rights, monuments, markers, disinterment, records",
+    "first": 711,
+    "last": 738,
+    "sections": 25
+   },
+   {
+    "key": "13A",
+    "file": "13a-graves-and-vaults.md",
+    "label": "Chapter 13A. Graves and vaults",
+    "name": "Graves and vaults",
+    "about": "Graveliners or vaults, grave depth, grave openings and excavations",
+    "first": 739,
+    "last": 741,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-stormwater-1.md",
+    "label": "Chapter 14. Water, sewer and stormwater (part 1 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Water and sewer connections, rates, meter testing, service termination, fire hydrants",
+    "part": 1,
+    "parts": 4,
+    "first": 769,
+    "last": 863,
+    "sections": 71
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-stormwater-2.md",
+    "label": "Chapter 14. Water, sewer and stormwater (part 2 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Industrial sewer discharge permits, pretreatment reports, inspections, enforcement appeals",
+    "part": 2,
+    "parts": 4,
+    "first": 864,
+    "last": 943,
+    "sections": 75
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-stormwater-3.md",
+    "label": "Chapter 14. Water, sewer and stormwater (part 3 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Private sewer maintenance, stormwater fees and credits, stormwater commission, permits",
+    "part": 3,
+    "parts": 4,
+    "first": 944,
+    "last": 993,
+    "sections": 49
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-stormwater-4.md",
+    "label": "Chapter 14. Water, sewer and stormwater (part 4 of 4)",
+    "name": "Water, sewer and stormwater",
+    "about": "Water shortage declarations, conservation stages, rationing, cross-connections, penalties",
+    "part": 4,
+    "parts": 4,
+    "first": 994,
+    "last": 1029,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-airport-and-aviation.md",
+    "label": "Chapter 15. Airport and aviation",
+    "name": "Airport and aviation",
+    "about": "Dangerous flying, runway rules, airport zone height limits, permits, penalties",
+    "first": 1034,
+    "last": 1062,
+    "sections": 27
+   },
+   {
+    "key": "16",
+    "file": "16-building-inspections-1.md",
+    "label": "Chapter 16. Building inspections (part 1 of 2)",
+    "name": "Building inspections",
+    "about": "Inspections division, building, heating, electrical and mobile home codes, moving permits",
+    "part": 1,
+    "parts": 2,
+    "first": 1077,
+    "last": 1123,
+    "sections": 45
+   },
+   {
+    "key": "16",
+    "file": "16-building-inspections-2.md",
+    "label": "Chapter 16. Building inspections (part 2 of 2)",
+    "name": "Building inspections",
+    "about": "Enforcement procedure, unsafe building condemnation, electrical inspections, commercial maintenance code",
+    "part": 2,
+    "parts": 2,
+    "first": 1124,
+    "last": 1171,
+    "sections": 46
+   },
+   {
+    "key": "19",
+    "file": "19-fair-housing.md",
+    "label": "Chapter 19. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination ban, real estate practices, complaints, hearings, fair housing task force",
+    "first": 1177,
+    "last": 1198,
+    "sections": 22
+   },
+   {
+    "key": "20",
+    "file": "20-tree-protection.md",
+    "label": "Chapter 20. Tree protection",
+    "name": "Tree protection",
+    "about": "Tree advisory commission, public and private trees, preservation areas, permits, emergencies",
+    "first": 1204,
+    "last": 1236,
+    "sections": 32
+   },
+   {
+    "key": "21",
+    "file": "21-shared-device-permits.md",
+    "label": "Chapter 21. Shared device permits",
+    "name": "Shared device permits",
+    "about": "Shared devices permits, equipment, parking and removal, insurance, revocation, penalties",
+    "first": 1238,
+    "last": 1255,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens, ducks, turkeys and other fowl need a city permit under section 10-18. Fowl are capped at 20 per acre, with no discount for chicks, and coops must be cleaned daily.",
+    "sections": [
+     588
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 10-18",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "In city parks and on greenways, dogs must be on a leash of eight feet or less, and owners must remove any feces. The leash rule covers only those places.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 7-48",
+      "file": "07-streets-and-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not reach 12 inches or more within 100 feet of any structure on property you control, including curbs and the grass strip by the sidewalk.",
+    "sections": [
+     618
+    ],
+    "cites": [
+     {
+      "n": 618,
+      "name": "§ 11-24",
+      "file": "11-trash-and-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise from your property that is unreasonably loud or disturbing is unlawful. Amplified sound or activities over that standard need a noise permit from police, obtained in advance.",
+    "sections": [
+     241,
+     245
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "§ 5-2",
+      "file": "05-noise-and-public-conduct.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 5-6",
+      "file": "05-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning any material outside a building inside city limits is banned. Exceptions: small cooking or entertainment fires in a grill or pit, and bonfires with a permit from the city fire official.",
+    "sections": [
+     690
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 12-4",
+      "file": "12-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A city building permit is required before building any new building, addition or alteration. No permit is issued for a street the city has not accepted for maintenance.",
+    "sections": [
+     1095,
+     1097
+    ],
+    "cites": [
+     {
+      "n": 1095,
+      "name": "§ 16-61",
+      "file": "16-building-inspections-1.md"
+     },
+     {
+      "n": 1097,
+      "name": "§ 16-63",
+      "file": "16-building-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door requests for charitable, patriotic, educational or philanthropic money fall under the city's solicitation rules. Exempt: government, schools, hospitals, noncommercial broadcasters, and solicitors who raise under $10,000 a year and pay no one.",
+    "sections": [
+     487,
+     488
+    ],
+    "cites": [
+     {
+      "n": 487,
+      "name": "§ 8-261",
+      "file": "08-business-licenses-and-vendors-1.md"
+     },
+     {
+      "n": 488,
+      "name": "§ 8-262",
+      "file": "08-business-licenses-and-vendors-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The mayor may declare a curfew for all persons in an area during a declared state of emergency. This applies to everyone in that area during the emergency.",
+    "sections": [
+     574
+    ],
+    "cites": [
+     {
+      "n": 574,
+      "name": "§ 9-5",
+      "file": "09-emergency-declarations.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An abandoned structure that is a health or safety hazard must be repaired, closed or demolished. If the owner does not act, the city can do the work, and the cost becomes a lien on the property.",
+    "sections": [
+     1129,
+     1166
+    ],
+    "cites": [
+     {
+      "n": 1129,
+      "name": "§ 16-137",
+      "file": "16-building-inspections-2.md"
+     },
+     {
+      "n": 1166,
+      "name": "§ 16-242",
+      "file": "16-building-inspections-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside trash goes in city rollout containers, set out no earlier than the day before pickup and removed by midnight on collection day. Containers may not be stored in front of a home.",
+    "sections": [
+     628,
+     631
+    ],
+    "cites": [
+     {
+      "n": 628,
+      "name": "§ 11-57",
+      "file": "11-trash-and-dumping.md"
+     },
+     {
+      "n": 631,
+      "name": "§ 11-60",
+      "file": "11-trash-and-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Moving a building without a permit carries a $2,500 civil penalty. Some listed violations are misdemeanors or carry civil penalties of $25 to $500.",
+    "sections": [
+     1108,
+     445
+    ],
+    "cites": [
+     {
+      "n": 1108,
+      "name": "§ 16-74",
+      "file": "16-building-inspections-1.md"
+     },
+     {
+      "n": 445,
+      "name": "§ 7-65",
+      "file": "07-streets-and-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping, tents, shelters, bedding and campfires are banned on city property, including sidewalks and rights-of-way, unless the city manager gives written permission. Violators may be told to leave.",
+    "sections": [
+     451,
+     452
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 7-201",
+      "file": "07-streets-and-rights-of-way.md"
+     },
+     {
+      "n": 452,
+      "name": "§ 7-202",
+      "file": "07-streets-and-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, or carrying a burning tobacco product, is banned in city-owned buildings and vehicles. The rule covers burning tobacco only and does not mention vaping.",
+    "sections": [
+     260
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 5-21",
+      "file": "05-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "One junked vehicle may stay in a rear yard only if fully hidden by a covering other than a tarp. Others must be kept in a garage or building.",
+    "sections": [
+     661
+    ],
+    "cites": [
+     {
+      "n": 661,
+      "name": "§ 11-155",
+      "file": "11-trash-and-dumping.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The North Carolina State Building Code, which governs construction, is adopted by reference in section 16-27.",
+   "The North Carolina Uniform Residential Building Code, which covers houses, is adopted by reference in section 16-31.",
+   "The fire prevention code, which sets fire safety rules, is adopted by reference in section 12-1."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 43,
+   "fences": 1,
+   "noise": 9,
+   "trash-and-burning": 50,
+   "parking-and-vehicles": 57,
+   "traffic": 70,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 76,
+   "zoning": 44,
+   "housing-and-rentals": 60,
+   "nuisances": 63,
+   "business-licenses": 93,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 25,
+   "signs": 2,
+   "utilities": 251,
+   "taxes-and-fees": 55,
+   "parks-and-public-property": 67,
+   "public-offenses": 48,
+   "health": 35,
+   "emergencies": 23,
+   "enforcement": 133,
+   "government": 180
+  }
+ }
+}

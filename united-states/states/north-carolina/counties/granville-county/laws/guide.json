@@ -1,0 +1,557 @@
+{
+ "us-nc-granville-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 772,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, adopting ordinance",
+    "first": 30,
+    "last": 36,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code designation, definitions, severability, general penalty, amendments, supplementation",
+    "first": 47,
+    "last": 60,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-clean-community-commission.md",
+    "label": "Chapter 2. Clean community commission",
+    "name": "Clean community commission",
+    "about": "Clean community commission, bailiffs in superior and district court",
+    "first": 62,
+    "last": 63,
+    "sections": 2
+   },
+   {
+    "key": "5",
+    "file": "05-sunday-alcohol-sales.md",
+    "label": "Chapter 5. Sunday alcohol sales",
+    "name": "Sunday alcohol sales",
+    "about": "Malt beverage and wine sales hours on Sundays, misdemeanor penalty",
+    "first": 65,
+    "last": 65,
+    "sections": 1
+   },
+   {
+    "key": "8",
+    "file": "08-massage-parlor-licenses.md",
+    "label": "Chapter 8. Massage parlor licenses",
+    "name": "Massage parlor licenses",
+    "about": "Masseur, massage parlor, and health salon license fees",
+    "first": 71,
+    "last": 72,
+    "sections": 2
+   },
+   {
+    "key": "11",
+    "file": "11-animal-control.md",
+    "label": "Chapter 11. Animal control",
+    "name": "Animal control",
+    "about": "Animal seizure and impoundment, adoption contracts, fees, tethering, rabies control, dangerous animals",
+    "first": 77,
+    "last": 107,
+    "sections": 31
+   },
+   {
+    "key": "14",
+    "file": "14-building-code-and-permits.md",
+    "label": "Chapter 14. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building, plumbing, mechanical, electrical codes, contractor registration, permits, fees",
+    "first": 111,
+    "last": 135,
+    "sections": 25
+   },
+   {
+    "key": "17",
+    "file": "17-franchise-agreements.md",
+    "label": "Chapter 17. Franchise agreements",
+    "name": "Franchise agreements",
+    "about": "Franchise application, term, streets, construction timetable, franchise fee, complaints, reports",
+    "first": 138,
+    "last": 160,
+    "sections": 22
+   },
+   {
+    "key": "20",
+    "file": "20-emergency-declarations.md",
+    "label": "Chapter 20. Emergency declarations",
+    "name": "Emergency declarations",
+    "about": "Emergency restrictions, evacuation, curfew, alcohol and weapons limits, penalties",
+    "first": 164,
+    "last": 181,
+    "sections": 18
+   },
+   {
+    "key": "23",
+    "file": "23-ambulance-franchise.md",
+    "label": "Chapter 23. Ambulance franchise",
+    "name": "Ambulance franchise",
+    "about": "Ambulance franchise terms, required personnel, vehicle and driver standards, insurance, rates, violations",
+    "first": 185,
+    "last": 210,
+    "sections": 21
+   },
+   {
+    "key": "26",
+    "file": "26-noise-and-junkyards.md",
+    "label": "Chapter 26. Noise and junkyards",
+    "name": "Noise and junkyards",
+    "about": "Unnecessary noise limits, junkyard locations, screening, junkyard permits, illegal junk removal",
+    "first": 217,
+    "last": 225,
+    "sections": 9
+   },
+   {
+    "key": "29",
+    "file": "29-fire-prevention-code.md",
+    "label": "Chapter 29. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Adopted fire codes by reference, creation of office, duties, permit fees",
+    "first": 232,
+    "last": 234,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-waste-facility-permits.md",
+    "label": "Chapter 30. Waste facility permits",
+    "name": "Waste facility permits",
+    "about": "Permit application and conditions, certificate of need, cleanup fund tax, site criteria, charges",
+    "first": 245,
+    "last": 349,
+    "sections": 37
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-1.md",
+    "label": "Chapter 32. Zoning and development (part 1 of 7)",
+    "name": "Zoning and development",
+    "about": "Zoning districts, use table, cottage industries, home occupations, planned developments",
+    "part": 1,
+    "parts": 7,
+    "first": 350,
+    "last": 414,
+    "sections": 61
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-2.md",
+    "label": "Chapter 32. Zoning and development (part 2 of 7)",
+    "name": "Zoning and development",
+    "about": "Batch plants, special events, group developments, floodplain permits, dog agility",
+    "part": 2,
+    "parts": 7,
+    "first": 415,
+    "last": 461,
+    "sections": 45
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-3.md",
+    "label": "Chapter 32. Zoning and development (part 3 of 7)",
+    "name": "Zoning and development",
+    "about": "Floodway rules, shoreline buffers, noise, glare, radiation, nutrient rules, variances",
+    "part": 3,
+    "parts": 7,
+    "first": 462,
+    "last": 526,
+    "sections": 64
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-4.md",
+    "label": "Chapter 32. Zoning and development (part 4 of 7)",
+    "name": "Zoning and development",
+    "about": "Nonconforming uses, sign standards, airport height zones, wireless towers, enforcement, appeals",
+    "part": 4,
+    "parts": 7,
+    "first": 527,
+    "last": 575,
+    "sections": 47
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-5.md",
+    "label": "Chapter 32. Zoning and development (part 5 of 7)",
+    "name": "Zoning and development",
+    "about": "Wireless facility permits, major subdivisions, private roads, street design, parking design",
+    "part": 5,
+    "parts": 7,
+    "first": 576,
+    "last": 645,
+    "sections": 62
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-6.md",
+    "label": "Chapter 32. Zoning and development (part 6 of 7)",
+    "name": "Zoning and development",
+    "about": "Administrator, subdivision review, preliminary plats, owners' associations, variances, hearings",
+    "part": 6,
+    "parts": 7,
+    "first": 646,
+    "last": 695,
+    "sections": 46
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-7.md",
+    "label": "Chapter 32. Zoning and development (part 7 of 7)",
+    "name": "Zoning and development",
+    "about": "Purpose, implementation, definitions, abbreviations, use types, cluster subdivisions, density, floor area ratio",
+    "part": 7,
+    "parts": 7,
+    "first": 697,
+    "last": 725,
+    "sections": 24
+   },
+   {
+    "key": "33",
+    "file": "33.md",
+    "label": "Chapter 33",
+    "name": "",
+    "about": "Membership, regions, applications, appeals, sewer connection requirements, enforcement, signage",
+    "first": 743,
+    "last": 789,
+    "sections": 43
+   },
+   {
+    "key": "35",
+    "file": "35-smoking-in-county-buildings.md",
+    "label": "Chapter 35. Smoking in county buildings",
+    "name": "Smoking in county buildings",
+    "about": "Nonsmoking areas in courthouse, smoking banned in county jail, misdemeanor fines",
+    "first": 796,
+    "last": 797,
+    "sections": 2
+   },
+   {
+    "key": "36",
+    "file": "36-door-to-door-sales.md",
+    "label": "Chapter 36. Door-to-door sales",
+    "name": "Door-to-door sales",
+    "about": "Itinerant merchants, peddlers, door-to-door selling, solicitation limits, penalties",
+    "first": 799,
+    "last": 801,
+    "sections": 3
+   },
+   {
+    "key": "37",
+    "file": "37-school-impact-fees.md",
+    "label": "Chapter 37. School impact fees",
+    "name": "School impact fees",
+    "about": "Impact fee study, calculation, affected areas, offsets, collection, appeals, refunds",
+    "first": 806,
+    "last": 825,
+    "sections": 19
+   },
+   {
+    "key": "38",
+    "file": "38-solid-waste-and-litter.md",
+    "label": "Chapter 38. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Dumping, garbage containers, littering, collection and tipping fees, landfill, exclusive franchise",
+    "first": 833,
+    "last": 858,
+    "sections": 22
+   },
+   {
+    "key": "41",
+    "file": "41-address-numbers-and-solicitation.md",
+    "label": "Chapter 41. Address numbers and solicitation",
+    "name": "Address numbers and solicitation",
+    "about": "House number display, number permits, begging and solicitation limits, penalties",
+    "first": 863,
+    "last": 885,
+    "sections": 21
+   },
+   {
+    "key": "44",
+    "file": "44-water-and-sewer.md",
+    "label": "Chapter 44. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Connection rules, rate schedules, assessment fees, billing, meter testing, industrial waste, sludge",
+    "first": 901,
+    "last": 985,
+    "sections": 81
+   },
+   {
+    "key": "111",
+    "file": "111.md",
+    "label": "Chapter 111",
+    "name": "",
+    "about": "Ambulance franchises, enforcement, subdivision plan checklists, accessible parking, curb ramps, loading zones",
+    "first": 987,
+    "last": 1143,
+    "sections": 48
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats four months and older need a rabies vaccination and must wear a collar with ID and rabies tags off the owner's property. Dogs must stay under direct control.",
+    "sections": [
+     98,
+     80
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "§ 11-42",
+      "file": "11-animal-control.md"
+     },
+     {
+      "n": 80,
+      "name": "§ 11-4",
+      "file": "11-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dogs may be declared dangerous after two or more chases, snaps or attacks, or one skin-breaking bite. Declared dogs must be leashed (six feet max) and muzzled off premises.",
+    "sections": [
+     105,
+     106
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 11-81",
+      "file": "11-animal-control.md"
+     },
+     {
+      "n": 106,
+      "name": "Animals",
+      "file": "11-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "On residential lots, fences may not exceed eight feet unless another section requires or allows more. Walls over three feet cannot go in a front yard.",
+    "sections": [
+     380
+    ],
+    "cites": [
+     {
+      "n": 380,
+      "name": "§ 32-162",
+      "file": "32-zoning-and-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings belong in the side or rear yard, may not exceed 35 feet or the house's height, and in AR-80, AR-40 and R-25 only on lots without a dwelling.",
+    "sections": [
+     380
+    ],
+    "cites": [
+     {
+      "n": 380,
+      "name": "§ 32-162",
+      "file": "32-zoning-and-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A written building permit is required before building, altering, repairing or demolishing a structure, unless the work costs $5,000 or less and does not change structural parts or exits.",
+    "sections": [
+     127
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 14-49",
+      "file": "14-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "On lots of at least one acre: office or service work only, no retail sales or outdoor storage, up to four outside workers, and at most 800 square feet.",
+    "sections": [
+     391,
+     711
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 32-198",
+      "file": "32-zoning-and-development-1.md"
+     },
+     {
+      "n": 711,
+      "name": "§ 32-1304",
+      "file": "32-zoning-and-development-7.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers must file a letter of intent with the county manager, with driver's licenses, renewed every 60 days. No solicitation 5 p.m. to 9 a.m. without the resident's permission.",
+    "sections": [
+     799
+    ],
+    "cites": [
+     {
+      "n": 799,
+      "name": "§ 36-1",
+      "file": "36-door-to-door-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is banned. Examples include car horns while not moving, and from 11 p.m. to 7 a.m., jukeboxes and noisy garage operations in residential districts.",
+    "sections": [
+     217
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 26-31",
+      "file": "26-noise-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and trash containers must be watertight, have a tight lid and sturdy handles, and be large enough for the waste between collections. Except within municipalities, the county franchise governs collection.",
+    "sections": [
+     836,
+     853
+    ],
+    "cites": [
+     {
+      "n": 836,
+      "name": "§ 38-34",
+      "file": "38-solid-waste-and-litter.md"
+     },
+     {
+      "n": 853,
+      "name": "§ 38-105",
+      "file": "38-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only when the chairperson issues a declaration setting the areas and hours. It covers everyone outside an exempt class and lasts until the chairperson removes it.",
+    "sections": [
+     167
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 20-4",
+      "file": "20-emergency-declarations.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most county code violations carry a civil penalty, recovered as a debt, unless a section says criminal. Each day of a continuing violation counts as a separate offense.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 1-6",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in the Granville County Jail, and carrying tobacco products onto its premises for inmates is a class 3 misdemeanor.",
+    "sections": [
+     797
+    ],
+    "cites": [
+     {
+      "n": 797,
+      "name": "§ 35-32",
+      "file": "35-smoking-in-county-buildings.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The North Carolina State Building Code (general, plumbing, mechanical, electrical and residential volumes), adopted by reference: § 14-2.",
+   "The Standard Fire Prevention Code, adopted by reference: § 29-31."
+  ],
+  "topics": {
+   "pets-and-animals": 36,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 32,
+   "traffic": 8,
+   "streets-and-sidewalks": 31,
+   "building-and-permits": 73,
+   "zoning": 304,
+   "housing-and-rentals": 15,
+   "nuisances": 21,
+   "home-business": 6,
+   "business-licenses": 55,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 4,
+   "signs": 15,
+   "utilities": 159,
+   "taxes-and-fees": 56,
+   "parks-and-public-property": 18,
+   "public-offenses": 19,
+   "health": 81,
+   "emergencies": 65,
+   "enforcement": 79,
+   "government": 114
+  }
+ }
+}

@@ -1,0 +1,834 @@
+{
+ "us-nc-gates-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1803,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-general-provisions.md",
+    "label": "Chapter 10. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code title, interpretation, definitions, repealed ordinances, severability, supplementation",
+    "first": 17,
+    "last": 53,
+    "sections": 36
+   },
+   {
+    "key": "30",
+    "file": "30-smoking-and-vaping-rules.md",
+    "label": "Chapter 30. Smoking and vaping rules",
+    "name": "Smoking and vaping rules",
+    "about": "Smoking and vaping ban in county buildings, signs, complaints, appeals, penalties",
+    "first": 59,
+    "last": 80,
+    "sections": 22
+   },
+   {
+    "key": "31",
+    "file": "31.md",
+    "label": "Chapter 31",
+    "name": "",
+    "about": "Annual fee, fee distribution, annual billing, fee schedule, billed with property taxes",
+    "first": 82,
+    "last": 89,
+    "sections": 8
+   },
+   {
+    "key": "32",
+    "file": "32-boards-and-commissions.md",
+    "label": "Chapter 32. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Board membership, voting, special use permits, variances, appeals, public hearings",
+    "first": 92,
+    "last": 133,
+    "sections": 42
+   },
+   {
+    "key": "33",
+    "file": "33-emergency-management.md",
+    "label": "Chapter 33. Emergency management",
+    "name": "Emergency management",
+    "about": "State of emergency declarations, emergency director, emergency plan, liability, penalties",
+    "first": 135,
+    "last": 146,
+    "sections": 12
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-and-landfill.md",
+    "label": "Chapter 50. Solid waste and landfill",
+    "name": "Solid waste and landfill",
+    "about": "Convenience centers, recycling, landfill and tipping fees, weekly collection, billing",
+    "first": 150,
+    "last": 168,
+    "sections": 19
+   },
+   {
+    "key": "51",
+    "file": "51-water-conservation-and-rationing.md",
+    "label": "Chapter 51. Water conservation and rationing",
+    "name": "Water conservation and rationing",
+    "about": "Voluntary and mandatory conservation, water shortage emergency, rationing, enforcement, penalty",
+    "first": 170,
+    "last": 187,
+    "sections": 18
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat vaccination, rabies quarantine, animal cruelty, dangerous animals, adoption",
+    "first": 193,
+    "last": 232,
+    "sections": 40
+   },
+   {
+    "key": "91",
+    "file": "91-junkyards.md",
+    "label": "Chapter 91. Junkyards",
+    "name": "Junkyards",
+    "about": "Junkyard definitions, registration, design standards, existing yards, nuisances, penalties",
+    "first": 236,
+    "last": 255,
+    "sections": 20
+   },
+   {
+    "key": "92",
+    "file": "92-abandoned-vehicles.md",
+    "label": "Chapter 92. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Junked and abandoned vehicles, removal orders, notice and probable cause hearing, disposal",
+    "first": 260,
+    "last": 280,
+    "sections": 21
+   },
+   {
+    "key": "93",
+    "file": "93-nuisances-and-loud-noise.md",
+    "label": "Chapter 93. Nuisances and loud noise",
+    "name": "Nuisances and loud noise",
+    "about": "Nuisance list, abatement orders, county abatement liens, loud noise limits, fines",
+    "first": 285,
+    "last": 306,
+    "sections": 22
+   },
+   {
+    "key": "94",
+    "file": "94-wildfire-and-fire-access.md",
+    "label": "Chapter 94. Wildfire and fire access",
+    "name": "Wildfire and fire access",
+    "about": "Wildfire protection, roads, driveways, bridges, gates, signs, water supply, hydrants",
+    "first": 310,
+    "last": 325,
+    "sections": 16
+   },
+   {
+    "key": "95",
+    "file": "95-park-use-rules.md",
+    "label": "Chapter 95. Park use rules",
+    "name": "Park use rules",
+    "about": "Park use, assumption of risk, user responsibilities, liability, posted rules, enforcement",
+    "first": 327,
+    "last": 333,
+    "sections": 7
+   },
+   {
+    "key": "110",
+    "file": "110-ambulance-service-permits.md",
+    "label": "Chapter 110. Ambulance service permits",
+    "name": "Ambulance service permits",
+    "about": "Ambulance permits, driver and vehicle standards, insurance, records, rates, appeals",
+    "first": 337,
+    "last": 375,
+    "sections": 38
+   },
+   {
+    "key": "150",
+    "file": "150-flood-damage-prevention.md",
+    "label": "Chapter 150. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard maps, floodplain administrator, variances, standards, floodways, permits",
+    "first": 381,
+    "last": 421,
+    "sections": 41
+   },
+   {
+    "key": "152",
+    "file": "152-subdivision-regulations-1.md",
+    "label": "Chapter 152. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Title, exemptions, expedited subdivisions, variances, plat requirements, application rules",
+    "part": 1,
+    "parts": 2,
+    "first": 429,
+    "last": 492,
+    "sections": 63
+   },
+   {
+    "key": "152",
+    "file": "152-subdivision-regulations-2.md",
+    "label": "Chapter 152. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plat certificates, lot design, monuments, open space, streets, utilities, enforcement",
+    "part": 2,
+    "parts": 2,
+    "first": 493,
+    "last": 551,
+    "sections": 56
+   },
+   {
+    "key": "153",
+    "file": "153-building-code-and-permits.md",
+    "label": "Chapter 153. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building, plumbing, electrical, gas codes, permit fees, condemnation, orders to remedy",
+    "first": 556,
+    "last": 604,
+    "sections": 49
+   },
+   {
+    "key": "154",
+    "file": "154-voluntary-agricultural-districts.md",
+    "label": "Chapter 154. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Agricultural advisory board, farmland certification, enhanced districts, appeals, utility waivers, hearings",
+    "first": 607,
+    "last": 631,
+    "sections": 25
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-1.md",
+    "label": "Chapter 155. Zoning rules (part 1 of 5)",
+    "name": "Zoning rules",
+    "about": "Zoning map, district boundaries, commercial and residential districts, parking, permits",
+    "part": 1,
+    "parts": 5,
+    "first": 641,
+    "last": 723,
+    "sections": 80
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-2.md",
+    "label": "Chapter 155. Zoning rules (part 2 of 5)",
+    "name": "Zoning rules",
+    "about": "Wireless facilities, wind energy systems, accessory uses, home occupations, driveways",
+    "part": 2,
+    "parts": 5,
+    "first": 724,
+    "last": 783,
+    "sections": 60
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-3.md",
+    "label": "Chapter 155. Zoning rules (part 3 of 5)",
+    "name": "Zoning rules",
+    "about": "Landscaping, buffers, easements, signage, nonconforming lots, summary procedures",
+    "part": 3,
+    "parts": 5,
+    "first": 784,
+    "last": 865,
+    "sections": 77
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-4.md",
+    "label": "Chapter 155. Zoning rules (part 4 of 5)",
+    "name": "Zoning rules",
+    "about": "Building permits, site plan approval, enforcement responsibilities, abatement orders, plan amendments",
+    "part": 4,
+    "parts": 5,
+    "first": 866,
+    "last": 958,
+    "sections": 93
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-5.md",
+    "label": "Chapter 155. Zoning rules (part 5 of 5)",
+    "name": "Zoning rules",
+    "about": "Vested rights, board members, zoning definitions, lot terms, wind energy, adult uses",
+    "part": 5,
+    "parts": 5,
+    "first": 959,
+    "last": 1049,
+    "sections": 89
+   },
+   {
+    "key": "1",
+    "file": "01-zoning-ordinance.md",
+    "label": "Chapter 1. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Title and enactment, preamble, zoning district establishment",
+    "first": 1149,
+    "last": 1150,
+    "sections": 2
+   },
+   {
+    "key": "3",
+    "file": "03-farm-operations-exempt.md",
+    "label": "Chapter 3. Farm operations exempt",
+    "name": "Farm operations exempt",
+    "about": "Bona fide farm operations exempt from zoning, farm uses, non-farm use rules",
+    "first": 1151,
+    "last": 1151,
+    "sections": 1
+   },
+   {
+    "key": "4",
+    "file": "04-ordinance-definitions.md",
+    "label": "Chapter 4. Ordinance definitions",
+    "name": "Ordinance definitions",
+    "about": "Definitions of words and terms, standard dictionary meanings, interpretation rules",
+    "first": 1152,
+    "last": 1153,
+    "sections": 2
+   },
+   {
+    "key": "5",
+    "file": "05-zoning-districts.md",
+    "label": "Chapter 5. Zoning districts",
+    "name": "Zoning districts",
+    "about": "Residential, manufactured home, commercial, industrial, agricultural, office, multi-family districts",
+    "first": 1154,
+    "last": 1161,
+    "sections": 8
+   },
+   {
+    "key": "6",
+    "file": "06-lot-use-and-yards.md",
+    "label": "Chapter 6. Lot use and yards",
+    "name": "Lot use and yards",
+    "about": "One principal building per lot, minimum yards, lot subdivision, occupancy certificates",
+    "first": 1162,
+    "last": 1166,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-permitted-uses-table.md",
+    "label": "Chapter 7. Permitted uses table",
+    "name": "Permitted uses table",
+    "about": "Table of permitted uses, accessory buildings, flammables storage, home occupations, screening, decommissioning",
+    "first": 1167,
+    "last": 1182,
+    "sections": 16
+   },
+   {
+    "key": "9",
+    "file": "09-special-use-permits.md",
+    "label": "Chapter 9. Special use permits",
+    "name": "Special use permits",
+    "about": "Special use permit objectives, requirements, rules for bars, junkyards, mining",
+    "first": 1183,
+    "last": 1197,
+    "sections": 15
+   },
+   {
+    "key": "b10",
+    "file": "b10-parking-requirements.md",
+    "label": "Chapter 10 (second numbering). Parking requirements",
+    "name": "Parking requirements",
+    "about": "Minimum off-street parking ratios, enlarged uses, converted uses, general regulations",
+    "first": 1198,
+    "last": 1199,
+    "sections": 2
+   },
+   {
+    "key": "b11",
+    "file": "b11-nonconforming-uses-and-lots.md",
+    "label": "Chapter 11 (second numbering). Nonconforming uses and lots",
+    "name": "Nonconforming uses and lots",
+    "about": "Nonconforming situations, nonconforming lots, expansions, abandonment, termination",
+    "first": 1200,
+    "last": 1207,
+    "sections": 8
+   },
+   {
+    "key": "b12",
+    "file": "b12-zoning-administration.md",
+    "label": "Chapter 12 (second numbering). Zoning administration",
+    "name": "Zoning administration",
+    "about": "Technical review committee, site plan approval, zoning certificates, building permits, occupancy certificates",
+    "first": 1208,
+    "last": 1213,
+    "sections": 6
+   },
+   {
+    "key": "b13",
+    "file": "b13-board-of-adjustment.md",
+    "label": "Chapter 13 (second numbering). Board of adjustment",
+    "name": "Board of adjustment",
+    "about": "Board of adjustment rules, variances, special use permits, appeals, text amendments",
+    "first": 1214,
+    "last": 1237,
+    "sections": 24
+   },
+   {
+    "key": "b14",
+    "file": "b14-zoning-amendments.md",
+    "label": "Chapter 14 (second numbering). Zoning amendments",
+    "name": "Zoning amendments",
+    "about": "Purpose and scope, planning board review, initiating amendments, public hearings, notice",
+    "first": 1238,
+    "last": 1243,
+    "sections": 5
+   },
+   {
+    "key": "b15",
+    "file": "b15-general-provisions.md",
+    "label": "Chapter 15 (second numbering). General provisions",
+    "name": "General provisions",
+    "about": "Severability, solar farms, definitions, planning board membership, amendments, enactment",
+    "first": 1244,
+    "last": 1284,
+    "sections": 37
+   },
+   {
+    "key": "b152",
+    "file": "b152-subdivision-regulations-1.md",
+    "label": "Chapter 152 (second numbering). Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Title, exemptions, adopted policy, expedited subdivisions, variances, plat applications",
+    "part": 1,
+    "parts": 2,
+    "first": 1310,
+    "last": 1444,
+    "sections": 110
+   },
+   {
+    "key": "b152",
+    "file": "b152-subdivision-regulations-2.md",
+    "label": "Chapter 152 (second numbering). Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plat certificates, site design, open space, wetlands, fire hydrants, civil penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1446,
+    "last": 1551,
+    "sections": 87
+   },
+   {
+    "key": "b154",
+    "file": "b154-voluntary-agricultural-districts.md",
+    "label": "Chapter 154 (second numbering). Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Agricultural advisory board, farmland certification, enhanced districts, conservation agreements, growth corridors",
+    "first": 1556,
+    "last": 1590,
+    "sections": 32
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-rules-1.md",
+    "label": "Chapter 155 (second numbering). Zoning rules (part 1 of 6)",
+    "name": "Zoning rules",
+    "about": "Official zoning map, zoning districts, summary use table, screening, site plan review",
+    "part": 1,
+    "parts": 6,
+    "first": 1592,
+    "last": 1711,
+    "sections": 101
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-rules-2.md",
+    "label": "Chapter 155 (second numbering). Zoning rules (part 2 of 6)",
+    "name": "Zoning rules",
+    "about": "Sight distance, signage, abandonment, liability insurance, bed and breakfasts, mining",
+    "part": 2,
+    "parts": 6,
+    "first": 1712,
+    "last": 1809,
+    "sections": 86
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-rules-3.md",
+    "label": "Chapter 155 (second numbering). Zoning rules (part 3 of 6)",
+    "name": "Zoning rules",
+    "about": "Prohibited uses, loading spaces, pre-existing development, nonconforming lots, political signs",
+    "part": 3,
+    "parts": 6,
+    "first": 1811,
+    "last": 1902,
+    "sections": 81
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-rules-4.md",
+    "label": "Chapter 155 (second numbering). Zoning rules (part 4 of 6)",
+    "name": "Zoning rules",
+    "about": "Procedures table, application rules, staff reports, review criteria, appeals, expiration",
+    "part": 4,
+    "parts": 6,
+    "first": 1904,
+    "last": 1990,
+    "sections": 78
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-rules-5.md",
+    "label": "Chapter 155 (second numbering). Zoning rules (part 5 of 6)",
+    "name": "Zoning rules",
+    "about": "Site plans, text amendments, compliance and inspections, vesting plans, conflict with other laws",
+    "part": 5,
+    "parts": 6,
+    "first": 1991,
+    "last": 2091,
+    "sections": 90
+   },
+   {
+    "key": "b155",
+    "file": "b155-zoning-rules-6.md",
+    "label": "Chapter 155 (second numbering). Zoning rules (part 6 of 6)",
+    "name": "Zoning rules",
+    "about": "Language construction rules, zoning definitions, R-1 residential district, water rate amendments",
+    "part": 6,
+    "parts": 6,
+    "first": 2093,
+    "last": 2107,
+    "sections": 11
+   },
+   {
+    "key": "b90",
+    "file": "b90-animal-control.md",
+    "label": "Chapter 90 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Animal authority and administration, cruelty, dangerous animals, impoundments, adoption, rabies, outdoor standards",
+    "first": 2115,
+    "last": 2170,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds 12 inches or taller within 100 feet of any residential or nonresidential structure are a public nuisance in unincorporated areas, except bona fide farms. Civil penalty starts at $50.",
+    "sections": [
+     287,
+     305
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 93.03",
+      "file": "93-nuisances-and-loud-noise.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 93.99",
+      "file": "93-nuisances-and-loud-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners must remove solid waste from their property at least once a week and store it in a tightly closed, durable container. Containers must be kept clean, with no odor.",
+    "sections": [
+     153,
+     157
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 50.03",
+      "file": "50-solid-waste-and-landfill.md"
+     },
+     {
+      "n": 157,
+      "name": "§ 50.07",
+      "file": "50-solid-waste-and-landfill.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing noise is prohibited in the county. Examples include shouting, unreasonably loud horns, loud radios or instruments that disturb others, and noisy animals or vehicles.",
+    "sections": [
+     301,
+     302
+    ],
+    "cites": [
+     {
+      "n": 301,
+      "name": "§ 93.40",
+      "file": "93-nuisances-and-loud-noise.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 93.41",
+      "file": "93-nuisances-and-loud-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Maximum heights: residential zones 4 feet in front yards, 6 feet at sides and rear; C-1 and I-1 zones 10 feet. No fences in rights-of-way or drainage or utility easements.",
+    "sections": [
+     1181
+    ],
+    "cites": [
+     {
+      "n": 1181,
+      "name": "c. Fences and Walls and Plantings",
+      "file": "07-permitted-uses-table.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Most work needs a permit. Exempt: residential sheds 12 linear feet or less without power or water, patios, walkways, fences 6 feet or less. Denied while property taxes are delinquent.",
+    "sections": [
+     866,
+     582
+    ],
+    "cites": [
+     {
+      "n": 866,
+      "name": "§ 155.054",
+      "file": "155-zoning-rules-4.md"
+     },
+     {
+      "n": 582,
+      "name": "§ 153.049",
+      "file": "153-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Mobile homes cannot be accessory buildings, and R-1, RMH-1 and A-1 districts bar living in one. Sheds 12 linear feet or less, with no power or water, need no building permit.",
+    "sections": [
+     1168,
+     866
+    ],
+    "cites": [
+     {
+      "n": 1168,
+      "name": "NOTE 1. Accessory Buildings or Uses",
+      "file": "07-permitted-uses-table.md"
+     },
+     {
+      "n": 866,
+      "name": "§ 155.054",
+      "file": "155-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Permanent pools, in-ground or above ground, need a building permit; small storage pools do not. In R-1, RMH-1 and A-1 districts, pools need a fence at least 5 feet high.",
+    "sections": [
+     594,
+     1168
+    ],
+    "cites": [
+     {
+      "n": 594,
+      "name": "§ 153.060",
+      "file": "153-building-code-and-permits.md"
+     },
+     {
+      "n": 1168,
+      "name": "NOTE 1. Accessory Buildings or Uses",
+      "file": "07-permitted-uses-table.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Only incidental home businesses: professional offices, household workshops, single-operator beauty or barber shops, bakeries. Greater of 25% of floor area or 500 sq ft; no product display.",
+    "sections": [
+     762,
+     1170
+    ],
+    "cites": [
+     {
+      "n": 762,
+      "name": "(8) Home occupation",
+      "file": "155-zoning-rules-2.md"
+     },
+     {
+      "n": 1170,
+      "name": "NOTE 3. Home Occupation",
+      "file": "07-permitted-uses-table.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of solid waste is prohibited. The sections shown do not say whether leaves or yard debris count as solid waste.",
+    "sections": [
+     153
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 50.03",
+      "file": "50-solid-waste-and-landfill.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog is one that, without provocation, killed or severely injured someone, was found potentially dangerous by the county board, or was kept or trained for dog fighting.",
+    "sections": [
+     197
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 90.04",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Vicious or dangerous dogs must be confined, or muzzled and leashed by an adult, when off the owner's property. Dogs may not run at large on public school grounds.",
+    "sections": [
+     202,
+     226
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 90.18",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 90.64",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car can be declared a nuisance if it breeds pests, sits in weeds over 12 inches, holds flammables, risks tipping, or traps children. Regularly driven cars cannot be ordered removed.",
+    "sections": [
+     269,
+     274
+    ],
+    "cites": [
+     {
+      "n": 269,
+      "name": "Nuisance motor vehicle",
+      "file": "92-abandoned-vehicles.md"
+     },
+     {
+      "n": 274,
+      "name": "§ 92.30",
+      "file": "92-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in county-owned or leased buildings, county vehicles, public transit vehicles the county owns or leases, and county grounds and parks.",
+    "sections": [
+     66,
+     64
+    ],
+    "cites": [
+     {
+      "n": 66,
+      "name": "§ 30.03",
+      "file": "30-smoking-and-vaping-rules.md"
+     },
+     {
+      "n": 64,
+      "name": "Tobacco products",
+      "file": "30-smoking-and-vaping-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: Class 3 misdemeanor, up to $50 fine or 30 days jail, each day separate. Nuisance violations: civil penalty $50, then $100.",
+    "sections": [
+     53,
+     305
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 10.99",
+      "file": "10-code-general-provisions.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 93.99",
+      "file": "93-nuisances-and-loud-noise.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "State Building Code (building, electrical, plumbing, mechanical, fire, gas and residential volumes): adopted by reference in § 153.015 through § 153.023.",
+   "Special flood hazard area maps, which set flood rules for structures: adopted by reference in § 150.07."
+  ],
+  "topics": {
+   "pets-and-animals": 74,
+   "yards-and-weeds": 39,
+   "fences": 33,
+   "noise": 14,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 60,
+   "traffic": 6,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 140,
+   "zoning": 1083,
+   "housing-and-rentals": 115,
+   "nuisances": 67,
+   "home-business": 5,
+   "business-licenses": 60,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 20,
+   "signs": 22,
+   "utilities": 135,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 14,
+   "public-offenses": 12,
+   "health": 73,
+   "emergencies": 92,
+   "enforcement": 205,
+   "government": 375
+  }
+ }
+}

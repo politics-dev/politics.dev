@@ -1,0 +1,614 @@
+{
+ "us-nc-taylorsville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 476,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter amendment ordinances, public works resolution, private laws history",
+    "first": 2,
+    "last": 11,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, rules of interpretation, severability, repeals, effective dates, general penalty",
+    "first": 14,
+    "last": 33,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-emergency-management.md",
+    "label": "Chapter 30. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator, emergency plan, mayor proclamations, curfews, liability",
+    "first": 36,
+    "last": 44,
+    "sections": 9
+   },
+   {
+    "key": "31",
+    "file": "31-employee-political-activity.md",
+    "label": "Chapter 31. Employee political activity",
+    "name": "Employee political activity",
+    "about": "Political activity limits for employees and police officers, personnel policy",
+    "first": 46,
+    "last": 47,
+    "sections": 2
+   },
+   {
+    "key": "50",
+    "file": "50-garbage-and-solid-waste.md",
+    "label": "Chapter 50. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Collection routes, containers, dumpsters, illegal dumping, yard waste, burning, penalties",
+    "first": 50,
+    "last": 67,
+    "sections": 18
+   },
+   {
+    "key": "51",
+    "file": "51-water-and-sewer-service.md",
+    "label": "Chapter 51. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer taps, connection permits, meters, leak adjustments, hydrants, shutoffs, penalties",
+    "first": 69,
+    "last": 94,
+    "sections": 24
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-discharge-rules.md",
+    "label": "Chapter 52. Sewer discharge rules",
+    "name": "Sewer discharge rules",
+    "about": "Prohibited discharges, local limits, pretreatment, surcharges, industrial reports, monitoring, remedies",
+    "first": 96,
+    "last": 146,
+    "sections": 47
+   },
+   {
+    "key": "53",
+    "file": "53-water-conservation-and-rationing.md",
+    "label": "Chapter 53. Water conservation and rationing",
+    "name": "Water conservation and rationing",
+    "about": "Voluntary and mandatory conservation stages, emergency restrictions, rationing, enforcement, penalty",
+    "first": 148,
+    "last": 154,
+    "sections": 7
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-rules.md",
+    "label": "Chapter 70. Traffic rules",
+    "name": "Traffic rules",
+    "about": "State traffic laws adopted, signals, turns, horns, pedestrian crossings, skateboards, penalties",
+    "first": 157,
+    "last": 167,
+    "sections": 11
+   },
+   {
+    "key": "71",
+    "file": "71-parking-rules.md",
+    "label": "Chapter 71. Parking rules",
+    "name": "Parking rules",
+    "about": "No-parking zones, fire lanes, handicapped spaces, parking signs, speed limits, enforcement, penalties",
+    "first": 172,
+    "last": 188,
+    "sections": 15
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Dog vaccinations, rabies quarantine, dangerous animals, strays, cruelty, animal nuisances",
+    "first": 193,
+    "last": 219,
+    "sections": 26
+   },
+   {
+    "key": "91",
+    "file": "91-trash-burning-rules.md",
+    "label": "Chapter 91. Trash burning rules",
+    "name": "Trash burning rules",
+    "about": "Trash burning limits, no burning in streets or sidewalks, penalties",
+    "first": 221,
+    "last": 223,
+    "sections": 3
+   },
+   {
+    "key": "92",
+    "file": "92-property-nuisances.md",
+    "label": "Chapter 92. Property nuisances",
+    "name": "Property nuisances",
+    "about": "Weed removal, standing water, unnecessary noise, penalties",
+    "first": 226,
+    "last": 229,
+    "sections": 4
+   },
+   {
+    "key": "93",
+    "file": "93-parades-and-processions.md",
+    "label": "Chapter 93. Parades and processions",
+    "name": "Parades and processions",
+    "about": "Parade permits, application fees, police escorts, organized event deposits, cleanup checklist, penalties",
+    "first": 231,
+    "last": 257,
+    "sections": 25
+   },
+   {
+    "key": "94",
+    "file": "94-streets-and-sidewalks.md",
+    "label": "Chapter 94. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Skateboard limits, sidewalk snow removal, obstructions, house numbers, driveway connections, digging",
+    "first": 259,
+    "last": 265,
+    "sections": 7
+   },
+   {
+    "key": "95",
+    "file": "95-street-trees.md",
+    "label": "Chapter 95. Street trees",
+    "name": "Street trees",
+    "about": "Tree board, arborist licenses, planting rules, public tree care, pruning, stump removal",
+    "first": 269,
+    "last": 284,
+    "sections": 16
+   },
+   {
+    "key": "96",
+    "file": "96-cemetery-lots-and-burials.md",
+    "label": "Chapter 96. Cemetery lots and burials",
+    "name": "Cemetery lots and burials",
+    "about": "Lot transfers, monument sections, cremation section, heirship, disinterment, burials, floral rules",
+    "first": 286,
+    "last": 294,
+    "sections": 9
+   },
+   {
+    "key": "97",
+    "file": "97-cable-tv-rates.md",
+    "label": "Chapter 97. Cable TV rates",
+    "name": "Cable TV rates",
+    "about": "Basic cable service tier rates, related equipment, installation",
+    "first": 296,
+    "last": 296,
+    "sections": 1
+   },
+   {
+    "key": "98",
+    "file": "98-park-board-and-fees.md",
+    "label": "Chapter 98. Park board and fees",
+    "name": "Park board and fees",
+    "about": "Nine-member park board appointment, board terms, park fees",
+    "first": 298,
+    "last": 299,
+    "sections": 2
+   },
+   {
+    "key": "110",
+    "file": "110-alcoholic-beverage-sales.md",
+    "label": "Chapter 110. Alcoholic beverage sales",
+    "name": "Alcoholic beverage sales",
+    "about": "Sales hours, public drinking, minors' alcohol possession, sales to minors, penalties",
+    "first": 302,
+    "last": 309,
+    "sections": 7
+   },
+   {
+    "key": "111",
+    "file": "111-adult-businesses.md",
+    "label": "Chapter 111. Adult businesses",
+    "name": "Adult businesses",
+    "about": "Adult business licenses, escort agencies, adult theaters, massage parlors, fees, penalties",
+    "first": 311,
+    "last": 332,
+    "sections": 22
+   },
+   {
+    "key": "112",
+    "file": "112-taxicabs.md",
+    "label": "Chapter 112. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxi rates, certificates, driver licenses, vehicle requirements, stands, solicitation",
+    "first": 334,
+    "last": 358,
+    "sections": 25
+   },
+   {
+    "key": "113",
+    "file": "113-pool-rooms.md",
+    "label": "Chapter 113. Pool rooms",
+    "name": "Pool rooms",
+    "about": "Pool room operating conditions, no drinking, penalty",
+    "first": 360,
+    "last": 361,
+    "sections": 2
+   },
+   {
+    "key": "114",
+    "file": "114-business-license-tax.md",
+    "label": "Chapter 114. Business license tax",
+    "name": "Business license tax",
+    "about": "License tax levy, due dates, applications, tax exemptions, unpaid tax collection, street solicitation",
+    "first": 363,
+    "last": 373,
+    "sections": 11
+   },
+   {
+    "key": "115",
+    "file": "115-solicitation-of-memberships.md",
+    "label": "Chapter 115. Solicitation of memberships",
+    "name": "Solicitation of memberships",
+    "about": "Soliciting memberships for clubs and unions, penalty",
+    "first": 375,
+    "last": 376,
+    "sections": 2
+   },
+   {
+    "key": "116",
+    "file": "116-massage-businesses.md",
+    "label": "Chapter 116. Massage businesses",
+    "name": "Massage businesses",
+    "about": "Massage business and worker licenses, hours, minors, fees, criminal penalties",
+    "first": 378,
+    "last": 394,
+    "sections": 17
+   },
+   {
+    "key": "117",
+    "file": "117-business-license-fees.md",
+    "label": "Chapter 117. Business license fees",
+    "name": "Business license fees",
+    "about": "Business license schedule by type, term, transfers, revocation, penalties",
+    "first": 396,
+    "last": 430,
+    "sections": 34
+   },
+   {
+    "key": "130",
+    "file": "130-loitering.md",
+    "label": "Chapter 130. Loitering",
+    "name": "Loitering",
+    "about": "Loitering in general, loitering at private businesses, penalty",
+    "first": 433,
+    "last": 435,
+    "sections": 3
+   },
+   {
+    "key": "131",
+    "file": "131-weapons-and-fire-bombs.md",
+    "label": "Chapter 131. Weapons and fire bombs",
+    "name": "Weapons and fire bombs",
+    "about": "Air rifles killing birds, firearm discharge, combustible materials, fire bombs, penalty",
+    "first": 437,
+    "last": 440,
+    "sections": 4
+   },
+   {
+    "key": "150",
+    "file": "150-subdivisions.md",
+    "label": "Chapter 150. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision plat approval, minor and major subdivisions, street standards, easements, utilities, monuments",
+    "first": 454,
+    "last": 522,
+    "sections": 65
+   },
+   {
+    "key": "151",
+    "file": "151-zoning-and-development.md",
+    "label": "Chapter 151. Zoning and development",
+    "name": "Zoning and development",
+    "about": "Zoning ordinance adopted by reference, on file with town clerk",
+    "first": 524,
+    "last": 524,
+    "sections": 1
+   },
+   {
+    "key": "152",
+    "file": "152-housing-code.md",
+    "label": "Chapter 152. Housing code",
+    "name": "Housing code",
+    "about": "Housing code adopted by reference, copies on file with town clerk",
+    "first": 526,
+    "last": 526,
+    "sections": 1
+   },
+   {
+    "key": "153",
+    "file": "153-flood-damage-prevention.md",
+    "label": "Chapter 153. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, floodplain administrator, variances, flood elevation standards, floodways, shallow flooding, penalties",
+    "first": 528,
+    "last": 557,
+    "sections": 27
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog four months or older must have current rabies shots from a licensed veterinarian. Revaccination timing depends on the vaccine type. These sections do not cover registration or leashing.",
+    "sections": [
+     204
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 90.36",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, disturbing or unnecessary noise is prohibited in town. Examples include car horns, loud radios and pets whose frequent noise disturbs neighbors.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 92.15",
+      "file": "92-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential homes get a 96-gallon rollout cart. Carts go at the curb from 8 p.m. the night before pickup until 6 a.m. on pickup day, and must be removed by 9 p.m. that day.",
+    "sections": [
+     52,
+     53
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "§ 50.03",
+      "file": "50-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 53,
+      "name": "§ 50.04",
+      "file": "50-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants, or owners if there is no tenant, of businesses, churches, nonresidential buildings and lots on a street with a sidewalk must clear snow or sleet within 24 hours after it stops falling.",
+    "sections": [
+     262
+    ],
+    "cites": [
+     {
+      "n": 262,
+      "name": "§ 94.04",
+      "file": "94-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves and papers may be burned. Other trash may not be burned in town unless town authorities supervise it. Burning anything in streets or sidewalks is banned.",
+    "sections": [
+     221,
+     222
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 91.01",
+      "file": "91-trash-burning-rules.md"
+     },
+     {
+      "n": 222,
+      "name": "§ 91.02",
+      "file": "91-trash-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks or other combustible material within town limits is unlawful without proper authority. These sections do not give dates or a permit process.",
+    "sections": [
+     438
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "§ 131.02",
+      "file": "131-weapons-and-fire-bombs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and occupants must keep the street right of way, from the road edge to their property line, reasonably safe. That means removing tall grass and weeds. No height number appears in these sections.",
+    "sections": [
+     55
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "§ 50.06",
+      "file": "50-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners may keep a vicious, fierce or dangerous animal only in a secure building or enclosure, or muzzled and held under restraint by a competent person.",
+    "sections": [
+     199
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 90.22",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not park on sidewalks or double-park, and must stay within marked spaces. On Main Street, trucks, trailers and oversized vehicles may not extend into the traffic lane.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 71.01",
+      "file": "71-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In special flood hazard areas only, sheds and detached garages may not be used for living or work space, may not be temperature-controlled, and must be built to resist flood damage.",
+    "sections": [
+     547
+    ],
+    "cites": [
+     {
+      "n": 547,
+      "name": "§ 153.31",
+      "file": "153-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Development in a special flood hazard area needs a floodplain development permit, applied for before work starts, with a scaled plot plan.",
+    "sections": [
+     542
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 153.21",
+      "file": "153-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term home rentals are not addressed directly. A hotel, motel or similar place advertising for transient guests pays a $1 per room tax, with a $25 minimum.",
+    "sections": [
+     430
+    ],
+    "cites": [
+     {
+      "n": 430,
+      "name": "Hotels and Motels - $1.00 per room, with a…",
+      "file": "117-business-license-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The mayor may declare a state of emergency during a public crisis and set restrictions for specific hours. No standing youth curfew appears in these sections.",
+    "sections": [
+     43
+    ],
+    "cites": [
+     {
+      "n": 43,
+      "name": "§ 30.08",
+      "file": "30-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the general code carry a $100 civil penalty per offense if unpaid five days after notice. Animal control violations carry fines up to $500 per violation.",
+    "sections": [
+     435,
+     219
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 130.99",
+      "file": "130-loitering.md"
+     },
+     {
+      "n": 219,
+      "name": "§ 90.99",
+      "file": "90-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "golf-carts",
+   "junk-cars",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The zoning ordinance, which sets district rules such as setbacks and fences (§ 151.01).",
+   "The housing code, adopted by reference (§ 152.01)."
+  ],
+  "topics": {
+   "pets-and-animals": 27,
+   "yards-and-weeds": 17,
+   "noise": 4,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 15,
+   "traffic": 29,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 15,
+   "zoning": 58,
+   "housing-and-rentals": 6,
+   "nuisances": 6,
+   "business-licenses": 120,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 7,
+   "signs": 1,
+   "utilities": 83,
+   "taxes-and-fees": 44,
+   "parks-and-public-property": 37,
+   "public-offenses": 27,
+   "health": 19,
+   "emergencies": 44,
+   "enforcement": 57,
+   "government": 52
+  }
+ }
+}

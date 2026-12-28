@@ -1,0 +1,737 @@
+{
+ "us-oh-amsterdam-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 879,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code short titles, definitions, severability, amendments, public records, general penalty",
+    "first": 5,
+    "last": 24,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-officer-bonds-and-oaths.md",
+    "label": "Chapter 30. Officer bonds and oaths",
+    "name": "Officer bonds and oaths",
+    "about": "Officer bonds, oaths, vacancies, public records, open meetings, residency rules",
+    "first": 26,
+    "last": 37,
+    "sections": 12
+   },
+   {
+    "key": "31",
+    "file": "31-mayor-clerk-and-treasurer.md",
+    "label": "Chapter 31. Mayor, clerk and treasurer",
+    "name": "Mayor, clerk and treasurer",
+    "about": "Mayor's duties, clerk and treasurer duties, accounts, fund handling, legal counsel, administrator",
+    "first": 40,
+    "last": 69,
+    "sections": 30
+   },
+   {
+    "key": "32",
+    "file": "32-council-rules-and-ordinances.md",
+    "label": "Chapter 32. Council rules and ordinances",
+    "name": "Council rules and ordinances",
+    "about": "Council members, meetings, bids and contracts, ordinance publication, referendum petitions",
+    "first": 74,
+    "last": 117,
+    "sections": 44
+   },
+   {
+    "key": "33",
+    "file": "33-mayors-court.md",
+    "label": "Chapter 33. Mayor's court",
+    "name": "Mayor's court",
+    "about": "Traffic and ordinance cases, contempt, bail, license suspension, fees, judgments",
+    "first": 123,
+    "last": 139,
+    "sections": 16
+   },
+   {
+    "key": "34",
+    "file": "34-police-department.md",
+    "label": "Chapter 34. Police department",
+    "name": "Police department",
+    "about": "Marshal appointments, auxiliary police, removal rules, unclaimed property, police contracts",
+    "first": 141,
+    "last": 156,
+    "sections": 15
+   },
+   {
+    "key": "35",
+    "file": "35-fire-department.md",
+    "label": "Chapter 35. Fire department",
+    "name": "Fire department",
+    "about": "Fire chief, firefighter training, equipment, fire investigations, fire limits, fire board",
+    "first": 159,
+    "last": 180,
+    "sections": 21
+   },
+   {
+    "key": "36",
+    "file": "36-municipal-liability.md",
+    "label": "Chapter 36. Municipal liability",
+    "name": "Municipal liability",
+    "about": "Municipal lawsuits, damages, employee defense, liability insurance, trial procedures",
+    "first": 182,
+    "last": 196,
+    "sections": 15
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-signals-and-signs.md",
+    "label": "Chapter 70. Traffic signals and signs",
+    "name": "Traffic signals and signs",
+    "about": "Traffic signal rules, unauthorized signs, freeway limits, vehicle removal after accidents",
+    "first": 200,
+    "last": 227,
+    "sections": 27
+   },
+   {
+    "key": "71",
+    "file": "71-vehicle-registration-and-licenses.md",
+    "label": "Chapter 71. Vehicle registration and licenses",
+    "name": "Vehicle registration and licenses",
+    "about": "License plates, titles, driver license suspensions, commercial drivers, prohibited acts",
+    "first": 231,
+    "last": 260,
+    "sections": 30
+   },
+   {
+    "key": "72",
+    "file": "72-traffic-rules-and-right-of-way-1.md",
+    "label": "Chapter 72. Traffic rules and right-of-way (part 1 of 2)",
+    "name": "Traffic rules and right-of-way",
+    "about": "Lanes, passing, turns, signals, pedestrian right-of-way, scooters, school buses",
+    "part": 1,
+    "parts": 2,
+    "first": 268,
+    "last": 319,
+    "sections": 51
+   },
+   {
+    "key": "72",
+    "file": "72-traffic-rules-and-right-of-way-2.md",
+    "label": "Chapter 72. Traffic rules and right-of-way (part 2 of 2)",
+    "name": "Traffic rules and right-of-way",
+    "about": "Obstructed view, child restraints, seat belts, engine brakes, texting, loud exhaust",
+    "part": 2,
+    "parts": 2,
+    "first": 320,
+    "last": 337,
+    "sections": 18
+   },
+   {
+    "key": "73",
+    "file": "73-drunk-and-reckless-driving.md",
+    "label": "Chapter 73. Drunk and reckless driving",
+    "name": "Drunk and reckless driving",
+    "about": "Impaired driving, implied consent, street racing, speed limits, accident stops, reports",
+    "first": 341,
+    "last": 360,
+    "sections": 20
+   },
+   {
+    "key": "74",
+    "file": "74-vehicle-safety-equipment.md",
+    "label": "Chapter 74. Vehicle safety equipment",
+    "name": "Vehicle safety equipment",
+    "about": "Lights, brakes, mufflers, windshields, safety glass, seat belts, air bags, weight limits",
+    "first": 364,
+    "last": 414,
+    "sections": 51
+   },
+   {
+    "key": "75",
+    "file": "75-bicycles-and-e-bikes.md",
+    "label": "Chapter 75. Bicycles and e-bikes",
+    "name": "Bicycles and e-bikes",
+    "about": "Bicycle and electric bike rules, equipment, licenses, accident reports, impounding, registration",
+    "first": 419,
+    "last": 436,
+    "sections": 18
+   },
+   {
+    "key": "76",
+    "file": "76-parking-rules.md",
+    "label": "Chapter 76. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking bans, disabled spaces, loading zones, bus stops, alley parking, vehicle removal",
+    "first": 438,
+    "last": 452,
+    "sections": 14
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, dog tags, rabies quarantine, cruelty, dangerous dogs, dog sales",
+    "first": 453,
+    "last": 478,
+    "sections": 25
+   },
+   {
+    "key": "91",
+    "file": "91-fireworks-and-fire-safety.md",
+    "label": "Chapter 91. Fireworks and fire safety",
+    "name": "Fireworks and fire safety",
+    "about": "Fireworks permits, sales, explosives storage, open burning, fire suppression, unvented heaters",
+    "first": 483,
+    "last": 511,
+    "sections": 29
+   },
+   {
+    "key": "92",
+    "file": "92-alcohol-sales-and-possession.md",
+    "label": "Chapter 92. Alcohol sales and possession",
+    "name": "Alcohol sales and possession",
+    "about": "Liquor permits, sale hours, open containers, minors, identification, vehicle consumption",
+    "first": 513,
+    "last": 542,
+    "sections": 30
+   },
+   {
+    "key": "93",
+    "file": "93-nuisances-and-weeds.md",
+    "label": "Chapter 93. Nuisances and weeds",
+    "name": "Nuisances and weeds",
+    "about": "Nuisance abatement, weeds, litter, dumping, unsanitary premises, vacation orders, liens",
+    "first": 549,
+    "last": 576,
+    "sections": 26
+   },
+   {
+    "key": "94",
+    "file": "94-streets-and-sidewalks.md",
+    "label": "Chapter 94. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street permits, sidewalk repairs, snow and ice duties, obstructions, assessments, street vacations",
+    "first": 581,
+    "last": 611,
+    "sections": 27
+   },
+   {
+    "key": "95",
+    "file": "95-vehicle-impounds-and-junk-cars.md",
+    "label": "Chapter 95. Vehicle impounds and junk cars",
+    "name": "Vehicle impounds and junk cars",
+    "about": "Impounding vehicles, abandoned junk cars, covering or removing junk vehicles",
+    "first": 614,
+    "last": 619,
+    "sections": 6
+   },
+   {
+    "key": "96",
+    "file": "96-boating-rules-1.md",
+    "label": "Chapter 96. Boating rules (part 1 of 2)",
+    "name": "Boating rules",
+    "about": "Boating under influence, water skiing, reckless operation, child operators, special events",
+    "part": 1,
+    "parts": 2,
+    "first": 621,
+    "last": 642,
+    "sections": 22
+   },
+   {
+    "key": "96",
+    "file": "96-boating-rules-2.md",
+    "label": "Chapter 96. Boating rules (part 2 of 2)",
+    "name": "Boating rules",
+    "about": "Life jackets, fire extinguishers, boat registration, titles, personal watercraft, accident reports",
+    "part": 2,
+    "parts": 2,
+    "first": 643,
+    "last": 671,
+    "sections": 28
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications, issuance, duration, display, revocation, appeals, penalties",
+    "first": 674,
+    "last": 682,
+    "sections": 9
+   },
+   {
+    "key": "111",
+    "file": "111-taxicabs.md",
+    "label": "Chapter 111. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxicab certificates, driver licenses, meters, fares, vehicle equipment, passenger rules",
+    "first": 684,
+    "last": 716,
+    "sections": 32
+   },
+   {
+    "key": "112",
+    "file": "112-door-to-door-solicitors.md",
+    "label": "Chapter 112. Door-to-door solicitors",
+    "name": "Door-to-door solicitors",
+    "about": "Solicitor licenses, identification, no-soliciting notices, uninvited soliciting, time limits",
+    "first": 718,
+    "last": 730,
+    "sections": 13
+   },
+   {
+    "key": "113",
+    "file": "113-entertainment-licenses.md",
+    "label": "Chapter 113. Entertainment licenses",
+    "name": "Entertainment licenses",
+    "about": "Bowling and billiards, circuses, shows, entertainment license fees and deposits",
+    "first": 733,
+    "last": 740,
+    "sections": 5
+   },
+   {
+    "key": "114",
+    "file": "114.md",
+    "label": "Chapter 114",
+    "name": "",
+    "about": "Licenses, inspections, consent for persons under 18, training, records, sanitation, equipment",
+    "first": 742,
+    "last": 751,
+    "sections": 10
+   },
+   {
+    "key": "130",
+    "file": "130-criminal-law-general-rules.md",
+    "label": "Chapter 130. Criminal law general rules",
+    "name": "Criminal law general rules",
+    "about": "Criminal liability, mental states, attempt, complicity, sentencing, self-defense, property custody",
+    "first": 753,
+    "last": 776,
+    "sections": 23
+   },
+   {
+    "key": "131",
+    "file": "131-theft-and-property-crimes.md",
+    "label": "Chapter 131. Theft and property crimes",
+    "name": "Theft and property crimes",
+    "about": "Arson, criminal damage, criminal trespass, theft, bad checks, credit cards, counterfeiting",
+    "first": 778,
+    "last": 814,
+    "sections": 36
+   },
+   {
+    "key": "132",
+    "file": "132-riots-and-disorderly-conduct.md",
+    "label": "Chapter 132. Riots and disorderly conduct",
+    "name": "Riots and disorderly conduct",
+    "about": "Riots, failure to disperse, disorderly conduct, false alarms, inciting violence, crowd safety",
+    "first": 816,
+    "last": 830,
+    "sections": 15
+   },
+   {
+    "key": "133",
+    "file": "133-sexual-offenses-and-adult-businesses.md",
+    "label": "Chapter 133. Sexual offenses and adult businesses",
+    "name": "Sexual offenses and adult businesses",
+    "about": "Sexual offenses, prostitution, adult businesses, harmful matter for juveniles, grooming, massage advertising",
+    "first": 832,
+    "last": 866,
+    "sections": 35
+   },
+   {
+    "key": "134",
+    "file": "134-gambling-and-bingo.md",
+    "label": "Chapter 134. Gambling and bingo",
+    "name": "Gambling and bingo",
+    "about": "Gambling bans, public gaming, cheating, bingo rules, raffles, skill-based amusement machines",
+    "first": 868,
+    "last": 882,
+    "sections": 15
+   },
+   {
+    "key": "135",
+    "file": "135-offenses-against-persons.md",
+    "label": "Chapter 135. Offenses against persons",
+    "name": "Offenses against persons",
+    "about": "Assault, homicide by vehicle, stalking, coercion, child endangerment, hazing, patient abuse, protection orders",
+    "first": 884,
+    "last": 915,
+    "sections": 30
+   },
+   {
+    "key": "136",
+    "file": "136-obstruction-and-false-reports.md",
+    "label": "Chapter 136. Obstruction and false reports",
+    "name": "Obstruction and false reports",
+    "about": "Resisting arrest, obstruction, false reports, 911 misuse, witness intimidation, contraband",
+    "first": 917,
+    "last": 937,
+    "sections": 21
+   },
+   {
+    "key": "137",
+    "file": "137-weapons.md",
+    "label": "Chapter 137. Weapons",
+    "name": "Weapons",
+    "about": "Concealed weapons, firearms in vehicles, underage purchases, dangerous ordnance licenses, defaced firearms",
+    "first": 941,
+    "last": 957,
+    "sections": 15
+   },
+   {
+    "key": "138",
+    "file": "138-drug-offenses.md",
+    "label": "Chapter 138. Drug offenses",
+    "name": "Drug offenses",
+    "about": "Drug possession, paraphernalia, cannabis, nitrous oxide, pseudoephedrine, prescription labels",
+    "first": 959,
+    "last": 985,
+    "sections": 23
+   },
+   {
+    "key": "150",
+    "file": "150-planning-and-zoning-boards.md",
+    "label": "Chapter 150. Planning and zoning boards",
+    "name": "Planning and zoning boards",
+    "about": "Planning commission membership, board of zoning appeals",
+    "first": 986,
+    "last": 987,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be confined on property by leash, tether, fence or enclosure, or kept under a person's reasonable control. Females in heat must be leashed off property.",
+    "sections": [
+     452
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "(B) Dogs running at large; dangerous dogs;…",
+      "file": "76-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry may not run loose on public roads or unenclosed land, and keepers must supply food, water and shelter. These sections don't say whether a permit or flock limit applies.",
+    "sections": [
+     451,
+     462
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "(A) Animals running at large",
+      "file": "76-parking-rules.md"
+     },
+     {
+      "n": 462,
+      "name": "§ 90.23",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Dog barking for 15 straight minutes disturbs the peace; a first complaint brings a warning, a repeat within 30 days a charge. Loud, cracking exhaust and peeling out are barred.",
+    "sections": [
+     465,
+     334
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 90.26",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 334,
+      "name": "§ 72.129",
+      "file": "72-traffic-rules-and-right-of-way-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may be set off on private property with owner permission, on listed days such as Jan 1 and July 4. The town may restrict dates or ban them.",
+    "sections": [
+     485
+    ],
+    "cites": [
+     {
+      "n": 485,
+      "name": "§ 91.02",
+      "file": "91-fireworks-and-fire-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is barred in restricted areas except clean firewood campfires or bonfires not for waste, up to 3 feet across, 2 feet high. Other burns need Ohio EPA permission.",
+    "sections": [
+     509,
+     510
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 91.57",
+      "file": "91-fireworks-and-fire-safety.md"
+     },
+     {
+      "n": 510,
+      "name": "§ 91.58",
+      "file": "91-fireworks-and-fire-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds and grass over 12 inches are barred, except trees, bushes, flowers and ornamentals. Owners must cut lots twice, June 1 to July 1 and August 1 to September 1.",
+    "sections": [
+     566
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 93.40",
+      "file": "93-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Cars three years or older, badly damaged, inoperable and worth $1,500 or less are junk. Junk left uncovered on private property over 72 hours can be ordered covered.",
+    "sections": [
+     617,
+     619
+    ],
+    "cites": [
+     {
+      "n": 617,
+      "name": "§ 95.04",
+      "file": "95-vehicle-impounds-and-junk-cars.md"
+     },
+     {
+      "n": 619,
+      "name": "§ 95.06",
+      "file": "95-vehicle-impounds-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants of lots next to a sidewalk, curb or gutter must clear snow and ice from it within a reasonable time, usually 12 hours after a storm.",
+    "sections": [
+     594
+    ],
+    "cites": [
+     {
+      "n": 594,
+      "name": "§ 94.11",
+      "file": "94-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations can bring a fine up to $500, jail up to six months, or both, unless a section sets its own penalty. Each day counts as a separate offense.",
+    "sections": [
+     24,
+     776
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     },
+     {
+      "n": 776,
+      "name": "§ 130.99",
+      "file": "130-criminal-law-general-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous means a dog that, without provocation, injures a person short of serious injury, kills another dog, or has a third violation of state dog law. No breed is named.",
+    "sections": [
+     467,
+     452
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 90.28",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 452,
+      "name": "(B) Dogs running at large; dangerous dogs;…",
+      "file": "76-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles parked by a curb must sit within 12 inches of it. A motor vehicle left on a public street 48 hours without notifying police may be ordered into storage.",
+    "sections": [
+     442,
+     615
+    ],
+    "cites": [
+     {
+      "n": 442,
+      "name": "§ 76.05",
+      "file": "76-parking-rules.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 95.02",
+      "file": "95-vehicle-impounds-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Low-speed vehicles may not use roads posted over 35 mph. Under-speed and utility vehicles need city permission, inspection and registration, limited to roads 35 mph or less.",
+    "sections": [
+     356
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 73.16",
+      "file": "73-drunk-and-reckless-driving.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and itinerant merchants need a license before working, valid 90 days and not transferable. Soliciting at doors before 9 a.m. or after 9 p.m. is a nuisance.",
+    "sections": [
+     719,
+     730
+    ],
+    "cites": [
+     {
+      "n": 719,
+      "name": "§ 112.02",
+      "file": "112-door-to-door-solicitors.md"
+     },
+     {
+      "n": 730,
+      "name": "§ 112.13",
+      "file": "112-door-to-door-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Every place of public assembly, such as enclosed theaters and public buildings, must set aside a no-smoking area. Places licensed to sell drinks for on-site consumption are excluded.",
+    "sections": [
+     913
+    ],
+    "cites": [
+     {
+      "n": 913,
+      "name": "§ 135.26",
+      "file": "135-offenses-against-persons.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The town may repair, secure or remove unsafe or vacant abandoned buildings and put the cost on the land's tax list. Some transferred land is exempt from that charge.",
+    "sections": [
+     555
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "§ 93.05",
+      "file": "93-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Litter may not be dropped on public property or others' land. Put it in a receptacle so it cannot blow away. These sections cover littering, not collection schedules.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 93.27",
+      "file": "93-nuisances-and-weeds.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 7,
+   "noise": 8,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 45,
+   "traffic": 235,
+   "streets-and-sidewalks": 46,
+   "building-and-permits": 6,
+   "zoning": 7,
+   "housing-and-rentals": 7,
+   "nuisances": 22,
+   "home-business": 1,
+   "business-licenses": 109,
+   "alcohol-and-tobacco": 46,
+   "fire-and-fireworks": 48,
+   "utilities": 8,
+   "taxes-and-fees": 14,
+   "parks-and-public-property": 65,
+   "public-offenses": 245,
+   "health": 36,
+   "emergencies": 7,
+   "enforcement": 101,
+   "government": 169
+  }
+ }
+}

@@ -1,0 +1,690 @@
+{
+ "us-nm-hobbs/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1446,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, charter, elections, council terms, vacancies, recall",
+    "first": 14,
+    "last": 97,
+    "sections": 31
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption.md",
+    "label": "Title 1. Code adoption",
+    "name": "Code adoption",
+    "about": "Code citation, definitions, severability, citations, detoxification, conviction fees",
+    "first": 105,
+    "last": 146,
+    "sections": 40
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-employees-1.md",
+    "label": "Title 2. City government and employees (part 1 of 3)",
+    "name": "City government and employees",
+    "about": "Commission meetings, gifts and ethics, salaries, city attorney, boards, bail, appeals",
+    "part": 1,
+    "parts": 3,
+    "first": 160,
+    "last": 256,
+    "sections": 95
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-employees-2.md",
+    "label": "Title 2. City government and employees (part 2 of 3)",
+    "name": "City government and employees",
+    "about": "Job classification, pay, hours, hiring, probation, discipline, demotion, holidays",
+    "part": 2,
+    "parts": 3,
+    "first": 258,
+    "last": 351,
+    "sections": 92
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-employees-3.md",
+    "label": "Title 2. City government and employees (part 3 of 3)",
+    "name": "City government and employees",
+    "about": "Paid time off, family leave, insurance, grievances, drug use, union bargaining",
+    "part": 3,
+    "parts": 3,
+    "first": 352,
+    "last": 423,
+    "sections": 72
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-purchasing-and-housing-1.md",
+    "label": "Title 3. Taxes, purchasing and housing (part 1 of 2)",
+    "name": "Taxes, purchasing and housing",
+    "about": "Lodgers tax, refunds, allocation of proceeds, economic development goals, joint powers",
+    "part": 1,
+    "parts": 2,
+    "first": 431,
+    "last": 479,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-purchasing-and-housing-2.md",
+    "label": "Title 3. Taxes, purchasing and housing (part 2 of 2)",
+    "name": "Taxes, purchasing and housing",
+    "about": "Affordable housing plan, purchasing and bids, inventory, fixed assets, social service funding",
+    "part": 2,
+    "parts": 2,
+    "first": 480,
+    "last": 519,
+    "sections": 38
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-rules-1.md",
+    "label": "Title 5. Business licenses and rules (part 1 of 2)",
+    "name": "Business licenses and rules",
+    "about": "Mobile business fees, cannabis businesses, sexually oriented stores, signs, license appeals, records",
+    "part": 1,
+    "parts": 2,
+    "first": 527,
+    "last": 610,
+    "sections": 84
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-rules-2.md",
+    "label": "Title 5. Business licenses and rules (part 2 of 2)",
+    "name": "Business licenses and rules",
+    "about": "Junk yards, license fees, inspections, suspensions, licensed premises hours, violation penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 611,
+    "last": 723,
+    "sections": 113
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal permits, dogs at large, livestock, fowl, animal sales, seizures, hybrids",
+    "first": 729,
+    "last": 822,
+    "sections": 92
+   },
+   {
+    "key": "8",
+    "file": "08-trash-and-nuisances.md",
+    "label": "Title 8. Trash and nuisances",
+    "name": "Trash and nuisances",
+    "about": "Alarm permits, fireworks, trash collection, building debris removal, smoking",
+    "first": 831,
+    "last": 917,
+    "sections": 84
+   },
+   {
+    "key": "105",
+    "file": "105-fire-code.md",
+    "label": "Title 105. Fire code",
+    "name": "Fire code",
+    "about": "Fire code amendments, emergency planning, fire protection features, flammable liquids",
+    "first": 918,
+    "last": 923,
+    "sections": 6
+   },
+   {
+    "key": "b8",
+    "file": "b08-oil-wells-and-nuisances.md",
+    "label": "Title 8 (second numbering). Oil wells and nuisances",
+    "name": "Oil wells and nuisances",
+    "about": "Well permits, drilling notice, surface equipment, refuse disposal, weeds, public nuisances",
+    "first": 924,
+    "last": 996,
+    "sections": 71
+   },
+   {
+    "key": "b9",
+    "file": "b09-criminal-offenses-1.md",
+    "label": "Title 9 (second numbering). Criminal offenses (part 1 of 2)",
+    "name": "Criminal offenses",
+    "about": "Assault, resisting officers, disorderly conduct, curfew, larceny, shoplifting, worthless checks, criminal damage",
+    "part": 1,
+    "parts": 2,
+    "first": 1005,
+    "last": 1096,
+    "sections": 90
+   },
+   {
+    "key": "b9",
+    "file": "b09-criminal-offenses-2.md",
+    "label": "Title 9 (second numbering). Criminal offenses (part 2 of 2)",
+    "name": "Criminal offenses",
+    "about": "Drug paraphernalia, synthetic drugs, BB guns, deadly weapons, switchblades, intimidation",
+    "part": 2,
+    "parts": 2,
+    "first": 1097,
+    "last": 1129,
+    "sections": 31
+   },
+   {
+    "key": "b10",
+    "file": "b10-parking-enforcement.md",
+    "label": "Title 10 (second numbering). Parking enforcement",
+    "name": "Parking enforcement",
+    "about": "Parking heavy trucks, penalty assessments, citations, vehicle removal, fees",
+    "first": 1132,
+    "last": 1149,
+    "sections": 15
+   },
+   {
+    "key": "b12",
+    "file": "b12-streets-parks-and-zoning-1.md",
+    "label": "Title 12 (second numbering). Streets, parks and zoning (part 1 of 2)",
+    "name": "Streets, parks and zoning",
+    "about": "Utility permits, sidewalk obstructions, driveways, ditches, parade conduct, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 1159,
+    "last": 1228,
+    "sections": 70
+   },
+   {
+    "key": "b12",
+    "file": "b12-streets-parks-and-zoning-2.md",
+    "label": "Title 12 (second numbering). Streets, parks and zoning (part 2 of 2)",
+    "name": "Streets, parks and zoning",
+    "about": "Park rules, community centers, golf course, cemetery lots, zoning map, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 1229,
+    "last": 1268,
+    "sections": 39
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer.md",
+    "label": "Title 13 (second numbering). Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water charges, meters, sewer laterals, wastewater discharge permits, water waste",
+    "first": 1272,
+    "last": 1347,
+    "sections": 68
+   },
+   {
+    "key": "b15",
+    "file": "b15-building-codes-and-signs.md",
+    "label": "Title 15 (second numbering). Building codes and signs",
+    "name": "Building codes and signs",
+    "about": "Building permits, house numbers, signs, manufactured homes, flood rules, landscape plans",
+    "first": 1360,
+    "last": 1445,
+    "sections": 77
+   },
+   {
+    "key": "b16",
+    "file": "b16-subdivisions.md",
+    "label": "Title 16 (second numbering). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plats, lots, blocks, streets, alleys, easements, variances, application fees",
+    "first": 1450,
+    "last": 1477,
+    "sections": 28
+   },
+   {
+    "key": "b18",
+    "file": "b18-zoning-towers-and-franchises-1.md",
+    "label": "Title 18 (second numbering). Zoning, towers and franchises (part 1 of 3)",
+    "name": "Zoning, towers and franchises",
+    "about": "Mobile homes, planning board hearings, site plans, rural livestock and poultry permits",
+    "part": 1,
+    "parts": 3,
+    "first": 1483,
+    "last": 1520,
+    "sections": 36
+   },
+   {
+    "key": "b18",
+    "file": "b18-zoning-towers-and-franchises-2.md",
+    "label": "Title 18 (second numbering). Zoning, towers and franchises (part 2 of 3)",
+    "name": "Zoning, towers and franchises",
+    "about": "Tower permits, structures, landscaping, abandonment and removal, tree trimming",
+    "part": 2,
+    "parts": 3,
+    "first": 1521,
+    "last": 1591,
+    "sections": 67
+   },
+   {
+    "key": "b18",
+    "file": "b18-zoning-towers-and-franchises-3.md",
+    "label": "Title 18 (second numbering). Zoning, towers and franchises (part 3 of 3)",
+    "name": "Zoning, towers and franchises",
+    "about": "Cable and gas franchise agreements, subscriber charges, service standards, indemnification",
+    "part": 3,
+    "parts": 3,
+    "first": 1596,
+    "last": 1659,
+    "sections": 58
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use containers, such as 90-gallon polycarts. On designated curbside areas, set carts out no earlier than 6 p.m. the day before. Trash can't be dumped on streets, alleys or sidewalks.",
+    "sections": [
+     866,
+     865
+    ],
+    "cites": [
+     {
+      "n": 866,
+      "name": "§ 8.16.060",
+      "file": "08-trash-and-nuisances.md"
+     },
+     {
+      "n": 865,
+      "name": "§ 8.16.050",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound from a radio, speaker or similar device that disturbs the peace of others is a violation. From 9 p.m. to 7 a.m., audible 50 feet away also violates.",
+    "sections": [
+     888
+    ],
+    "cites": [
+     {
+      "n": 888,
+      "name": "§ 8.20.030",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds may not exceed 12 inches on any occupied or vacant lot, including curbs and sidewalks. After notice and ten days, the City may cut them and bill the owner.",
+    "sections": [
+     947,
+     951
+    ],
+    "cites": [
+     {
+      "n": 947,
+      "name": "§ 8.40.040",
+      "file": "b08-oil-wells-and-nuisances.md"
+     },
+     {
+      "n": 951,
+      "name": "§ 8.40.080",
+      "file": "b08-oil-wells-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run loose on streets, alleys, sidewalks, vacant lots or private property without permission. Keep dogs in a secure yard or trolley. Registration here covers dangerous dogs only.",
+    "sections": [
+     774,
+     764,
+     806
+    ],
+    "cites": [
+     {
+      "n": 774,
+      "name": "§ 6.04.320",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 764,
+      "name": "§ 6.04.240",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 806,
+      "name": "§ 6.05.050",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a vicious animal is unlawful. A dog deemed dangerous, by owner admission or court ruling, needs a dangerous dog permit.",
+    "sections": [
+     797,
+     806
+    ],
+    "cites": [
+     {
+      "n": 797,
+      "name": "§ 6.04.490",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 806,
+      "name": "§ 6.05.050",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens are livestock here, needing a permit and a Rural and Open Space district lot of at least 0.5 acre. Free-range: up to 40 per 10,000 sq ft of yard.",
+    "sections": [
+     1513,
+     1516
+    ],
+    "cites": [
+     {
+      "n": 1513,
+      "name": "§ 2",
+      "file": "b18-zoning-towers-and-franchises-1.md"
+     },
+     {
+      "n": 1516,
+      "name": "Minimum Land Density-Poultry and Rabbits",
+      "file": "b18-zoning-towers-and-franchises-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only New Mexico consumer fireworks are permissible, except ground-audible and aerial devices. Setting them off in parks is unlawful without an approved program.",
+    "sections": [
+     855,
+     1244
+    ],
+    "cites": [
+     {
+      "n": 855,
+      "name": "§ 8.12.050",
+      "file": "08-trash-and-nuisances.md"
+     },
+     {
+      "n": 1244,
+      "name": "§ 12.28.150",
+      "file": "b12-streets-parks-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public 11 p.m.–6 a.m. Sunday through Thursday, 12:01–6 a.m. on weekends, or 8:30 a.m.–3 p.m. school days without school permission.",
+    "sections": [
+     1061,
+     1064
+    ],
+    "cites": [
+     {
+      "n": 1061,
+      "name": "Curfew Hours",
+      "file": "b09-criminal-offenses-1.md"
+     },
+     {
+      "n": 1064,
+      "name": "§ 9.20.040",
+      "file": "b09-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking or vaping is banned inside City buildings and within 20 feet of their entrances, windows and vents.",
+    "sections": [
+     906,
+     905
+    ],
+    "cites": [
+     {
+      "n": 906,
+      "name": "B. Smoking Prohibited",
+      "file": "08-trash-and-nuisances.md"
+     },
+     {
+      "n": 905,
+      "name": "§ 8.28.040",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Public nuisance violations carry up to $500 or 90 days in jail, each day counting separately. Fire code violations carry up to $500 or 90 days. Noise first offenses: $75.",
+    "sections": [
+     985,
+     924,
+     891
+    ],
+    "cites": [
+     {
+      "n": 985,
+      "name": "§ 8.48.040",
+      "file": "b08-oil-wells-and-nuisances.md"
+     },
+     {
+      "n": 924,
+      "name": "§ 8.32.080",
+      "file": "b08-oil-wells-and-nuisances.md"
+     },
+     {
+      "n": 891,
+      "name": "§ 8.20.060",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are required before building, altering, roofing, moving or demolishing any building, sign or structure, and for mechanical, plumbing or electrical work, within city limits and the extraterritorial zone.",
+    "sections": [
+     1363
+    ],
+    "cites": [
+     {
+      "n": 1363,
+      "name": "§ 15.04.030",
+      "file": "b15-building-codes-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers, hitched or unhitched, may not be parked on public streets. Heavy trucks may not either, except temporarily for loading, deliveries or services.",
+    "sections": [
+     1146
+    ],
+    "cites": [
+     {
+      "n": 1146,
+      "name": "§ 10.05.040",
+      "file": "b10-parking-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sales or charity requests need a city solicitor's license, issued for the calendar year and carried while soliciting. Soliciting at a premises with a No Soliciting sign is unlawful.",
+    "sections": [
+     666,
+     668,
+     671
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 5.36.010",
+      "file": "05-business-licenses-and-rules-2.md"
+     },
+     {
+      "n": 668,
+      "name": "§ 5.36.030",
+      "file": "05-business-licenses-and-rules-2.md"
+     },
+     {
+      "n": 671,
+      "name": "§ 5.36.060",
+      "file": "05-business-licenses-and-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Each place of business in the City pays a $25 yearly registration fee, not prorated.",
+    "sections": [
+     529
+    ],
+    "cites": [
+     {
+      "n": 529,
+      "name": "§ 5.04.030",
+      "file": "05-business-licenses-and-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a City resolution, owners must start work or file a written objection within 10 days, and finish removal within 30 days. Extensions can reach 90 days total.",
+    "sections": [
+     895
+    ],
+    "cites": [
+     {
+      "n": 895,
+      "name": "§ 8.24.030",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of vegetative material needs Fire Chief approval and must be 300 feet from occupied dwellings.",
+    "sections": [
+     937
+    ],
+    "cites": [
+     {
+      "n": 937,
+      "name": "C. With approval of City Fire Chief or…",
+      "file": "b08-oil-wells-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Building a shed or garage, like any building or structure, needs a City permit first.",
+    "sections": [
+     1363
+    ],
+    "cites": [
+     {
+      "n": 1363,
+      "name": "§ 15.04.030",
+      "file": "b15-building-codes-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Mobile home parks need opaque walls or fences at least 6 feet tall. Commercial construction sites need a 6-foot fence during work.",
+    "sections": [
+     1490,
+     1381
+    ],
+    "cites": [
+     {
+      "n": 1490,
+      "name": "§ 1",
+      "file": "b18-zoning-towers-and-franchises-1.md"
+     },
+     {
+      "n": 1381,
+      "name": "§ 15.20.010",
+      "file": "b15-building-codes-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Rules for the two city-run pools are set by the Parks Director, and fees need a Commission resolution.",
+    "sections": [
+     1231
+    ],
+    "cites": [
+     {
+      "n": 1231,
+      "name": "§ 12.28.030",
+      "file": "b12-streets-parks-and-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The New Mexico Building Code and related building codes: adopted by § 15.04.010.",
+   "The Fire Code, as adopted and amended in the fire chapter: adopted in § 8.32.",
+   "The New Mexico Uniform Traffic Ordinance, 2010 Compilation: adopted by § 10.04.010."
+  ],
+  "topics": {
+   "pets-and-animals": 97,
+   "yards-and-weeds": 19,
+   "fences": 6,
+   "noise": 10,
+   "trash-and-burning": 39,
+   "parking-and-vehicles": 12,
+   "traffic": 23,
+   "streets-and-sidewalks": 111,
+   "building-and-permits": 63,
+   "zoning": 143,
+   "housing-and-rentals": 52,
+   "nuisances": 60,
+   "business-licenses": 224,
+   "alcohol-and-tobacco": 53,
+   "fire-and-fireworks": 35,
+   "signs": 24,
+   "utilities": 187,
+   "taxes-and-fees": 105,
+   "parks-and-public-property": 50,
+   "public-offenses": 161,
+   "health": 65,
+   "emergencies": 32,
+   "enforcement": 189,
+   "government": 452
+  }
+ }
+}

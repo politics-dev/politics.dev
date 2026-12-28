@@ -1,0 +1,692 @@
+{
+ "us-nc-edenton-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 551,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-town-incorporation.md",
+    "label": "Chapter 1. Town incorporation",
+    "name": "Town incorporation",
+    "about": "Incorporation, municipal powers, corporate limits",
+    "first": 10,
+    "last": 12,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-mayor-and-council.md",
+    "label": "Chapter 2. Mayor and council",
+    "name": "Mayor and council",
+    "about": "Council size and terms, mayor's duties, meetings, ordinances, voting, compensation",
+    "first": 13,
+    "last": 20,
+    "sections": 8
+   },
+   {
+    "key": "3",
+    "file": "03-town-elections.md",
+    "label": "Chapter 3. Town elections",
+    "name": "Town elections",
+    "about": "Ward revisions, council and mayor elections, special elections, referendums",
+    "first": 21,
+    "last": 25,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-town-government-structure.md",
+    "label": "Chapter 4. Town government structure",
+    "name": "Town government structure",
+    "about": "Town manager, clerk, tax collector, town attorney, other administrative officers",
+    "first": 26,
+    "last": 31,
+    "sections": 6
+   },
+   {
+    "key": "5",
+    "file": "05-street-and-sidewalk-assessments.md",
+    "label": "Chapter 5. Street and sidewalk assessments",
+    "name": "Street and sidewalk assessments",
+    "about": "Assessing owners for street and sidewalk improvements, assessment procedure, corner lots, subdivisions",
+    "first": 32,
+    "last": 40,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-how-the-code-works.md",
+    "label": "Chapter 10. How the code works",
+    "name": "How the code works",
+    "about": "Code title, interpretation, definitions, severability, repealed ordinances, general penalty",
+    "first": 43,
+    "last": 60,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-town-boards-and-officers.md",
+    "label": "Chapter 30. Town boards and officers",
+    "name": "Town boards and officers",
+    "about": "Board attendance, finance officer, auxiliary police, commission membership, budget, powers",
+    "first": 65,
+    "last": 71,
+    "sections": 7
+   },
+   {
+    "key": "31",
+    "file": "31-emergency-powers.md",
+    "label": "Chapter 31. Emergency powers",
+    "name": "Emergency powers",
+    "about": "Emergency proclamations, curfews, liquor and weapons limits, area access, penalty",
+    "first": 76,
+    "last": 95,
+    "sections": 19
+   },
+   {
+    "key": "50",
+    "file": "50-public-works-director.md",
+    "label": "Chapter 50. Public works director",
+    "name": "Public works director",
+    "about": "Public works director powers, supervision of water and sewer, right of entry",
+    "first": 98,
+    "last": 99,
+    "sections": 2
+   },
+   {
+    "key": "51",
+    "file": "51-water-and-sewer-service.md",
+    "label": "Chapter 51. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Sewer connections, meters, billing, service shutoffs, conservation plan, grease interceptors",
+    "first": 105,
+    "last": 158,
+    "sections": 53
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-rules.md",
+    "label": "Chapter 70. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic signals and signs, golf cart operation and registration, liability, violations",
+    "first": 164,
+    "last": 182,
+    "sections": 19
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-rules.md",
+    "label": "Chapter 71. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Sidewalk driving, bicycles and skates, intersections, truck routes, turns, backing, speed limits",
+    "first": 184,
+    "last": 203,
+    "sections": 20
+   },
+   {
+    "key": "72",
+    "file": "72-parking-rules.md",
+    "label": "Chapter 72. Parking rules",
+    "name": "Parking rules",
+    "about": "Parking places, stopping rules, curb parking, trailers, bus and taxi stands",
+    "first": 205,
+    "last": 215,
+    "sections": 11
+   },
+   {
+    "key": "73",
+    "file": "73-bicycle-registration.md",
+    "label": "Chapter 73. Bicycle registration",
+    "name": "Bicycle registration",
+    "about": "Bicycle registration, licenses, operation, impoundment",
+    "first": 217,
+    "last": 219,
+    "sections": 3
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Bird sanctuary, fowl and hogs, running at large, dog licenses, rabies vaccination, vicious dogs",
+    "first": 221,
+    "last": 241,
+    "sections": 20
+   },
+   {
+    "key": "91",
+    "file": "91.md",
+    "label": "Chapter 91",
+    "name": "",
+    "about": "Participant conduct, permits, applications, restrictions, revocation, appeals, interference",
+    "first": 246,
+    "last": 261,
+    "sections": 16
+   },
+   {
+    "key": "92",
+    "file": "92-fire-prevention.md",
+    "label": "Chapter 92. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire code, explosives, open burning, false alarms, smoke detectors, permits",
+    "first": 268,
+    "last": 297,
+    "sections": 30
+   },
+   {
+    "key": "93",
+    "file": "93-cemetery-rules.md",
+    "label": "Chapter 93. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Burial rights, interments, sextons, visiting hours, conduct, lot use, litter",
+    "first": 299,
+    "last": 312,
+    "sections": 14
+   },
+   {
+    "key": "94",
+    "file": "94-solid-waste-and-junk-cars.md",
+    "label": "Chapter 94. Solid waste and junk cars",
+    "name": "Solid waste and junk cars",
+    "about": "Garbage receptacles, dumpsters, burning waste, nuisance vehicle removal, junk car notices, abatement",
+    "first": 319,
+    "last": 358,
+    "sections": 40
+   },
+   {
+    "key": "95",
+    "file": "95-town-docks.md",
+    "label": "Chapter 95. Town docks",
+    "name": "Town docks",
+    "about": "Waterfront boat docks, public docking policy, operation, penalty",
+    "first": 360,
+    "last": 363,
+    "sections": 4
+   },
+   {
+    "key": "96",
+    "file": "96-streets-and-sidewalks.md",
+    "label": "Chapter 96. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street naming, snow removal, street addresses, sheds and awnings, excavations, plantings, permits",
+    "first": 368,
+    "last": 385,
+    "sections": 18
+   },
+   {
+    "key": "97",
+    "file": "97-town-trees.md",
+    "label": "Chapter 97. Town trees",
+    "name": "Town trees",
+    "about": "Tree committee, street tree species and spacing, protection, topping, stump removal, licenses",
+    "first": 387,
+    "last": 400,
+    "sections": 14
+   },
+   {
+    "key": "98",
+    "file": "98-parks-and-recreation.md",
+    "label": "Chapter 98. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, vehicles, advertising, firearms, animals, alcohol, fires, dumping, reservations",
+    "first": 404,
+    "last": 426,
+    "sections": 22
+   },
+   {
+    "key": "99",
+    "file": "99.md",
+    "label": "Chapter 99",
+    "name": "",
+    "about": "Permits, general requirements, location requirements, penalties and enforcement",
+    "first": 428,
+    "last": 433,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-business-registration.md",
+    "label": "Chapter 110. Business registration",
+    "name": "Business registration",
+    "about": "Registration fee, periods, separate businesses, refusal or revocation, appeals, penalty",
+    "first": 437,
+    "last": 460,
+    "sections": 24
+   },
+   {
+    "key": "111",
+    "file": "111-business-licenses.md",
+    "label": "Chapter 111. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications, grounds for denial, display, revocation, conduct on licensed premises",
+    "first": 463,
+    "last": 469,
+    "sections": 7
+   },
+   {
+    "key": "112",
+    "file": "112-posting-and-handbills.md",
+    "label": "Chapter 112. Posting and handbills",
+    "name": "Posting and handbills",
+    "about": "Posting on public property, handbill scattering, permits, appeals, revocation",
+    "first": 473,
+    "last": 481,
+    "sections": 9
+   },
+   {
+    "key": "113",
+    "file": "113-door-to-door-sales.md",
+    "label": "Chapter 113. Door-to-door sales",
+    "name": "Door-to-door sales",
+    "about": "Periodical solicitors, peddlers, transient vendors at homes, exemptions",
+    "first": 483,
+    "last": 484,
+    "sections": 2
+   },
+   {
+    "key": "114",
+    "file": "114-taxis-and-for-hire-cars.md",
+    "label": "Chapter 114. Taxis and for-hire cars",
+    "name": "Taxis and for-hire cars",
+    "about": "Gross receipts tax, certificates of convenience, driver permits, vehicle substitution, revocation",
+    "first": 488,
+    "last": 509,
+    "sections": 22
+   },
+   {
+    "key": "130",
+    "file": "130-public-conduct-and-events.md",
+    "label": "Chapter 130. Public conduct and events",
+    "name": "Public conduct and events",
+    "about": "Alcohol in public, loitering, graffiti, weeds, swimming, special event permits, penalties",
+    "first": 513,
+    "last": 556,
+    "sections": 44
+   },
+   {
+    "key": "150",
+    "file": "150-building-and-housing-codes.md",
+    "label": "Chapter 150. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Contractor registration, building and electrical codes, unsafe buildings, housing standards, appeals",
+    "first": 564,
+    "last": 632,
+    "sections": 68
+   },
+   {
+    "key": "151",
+    "file": "151-zoning-rules.md",
+    "label": "Chapter 151. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Purpose, authority, jurisdiction, permitted structures, amendments, administration, penalty",
+    "first": 634,
+    "last": 641,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months must be licensed yearly by February 15, with the tag on a collar. Outside an enclosed area, dogs must be leashed to four feet or less.",
+    "sections": [
+     231,
+     237
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "§ 90.36",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 237,
+      "name": "§ 90.42",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Residents here 7+ days may not keep unregistered pit bulls, Rottweilers, Chow Chows or similar breeds, or dogs that severely bite without provocation. Registered breed dogs need leash, pen and sign rules.",
+    "sections": [
+     238
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "§ 90.43",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Owners may not let chickens, ducks or other fowl run at large in town.",
+    "sections": [
+     225
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 90.05",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is banned. Examples: electronic sound clearly audible 30 feet away without a town amplified permit, and animals making frequent long noise.",
+    "sections": [
+     522
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 130.10",
+      "file": "130-public-conduct-and-events.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be cut to within four inches once they reach ten inches. If not, the town may cut them at $250 plus costs.",
+    "sections": [
+     527
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "§ 130.15",
+      "file": "130-public-conduct-and-events.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Without dumpsters, put trash at the curb on collection day or after dark the day before. Between pickups, don't store it within 45 feet of the street's centerline unless enclosed.",
+    "sections": [
+     328
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 94.042",
+      "file": "94-solid-waste-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Cars without current plates that are wrecked, immobile, or over five years old and worth under $100 may be ordered removed. Cars in regular use are exempt.",
+    "sections": [
+     336,
+     333
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 94.064",
+      "file": "94-solid-waste-and-junk-cars.md"
+     },
+     {
+      "n": 333,
+      "name": "§ 94.061",
+      "file": "94-solid-waste-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning household trash, paper, litter, vegetation or wood outdoors in town is barred where it conflicts with the state fire code. Screened fire pits are allowed 25 feet from structures.",
+    "sections": [
+     282
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 92.15",
+      "file": "92-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging any fireworks within the city is unlawful.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 130.11",
+      "file": "130-public-conduct-and-events.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of a store building with a stone, brick, asphalt or cement sidewalk must clear snow and ice as soon as the weather permits.",
+    "sections": [
+     369
+    ],
+    "cites": [
+     {
+      "n": 369,
+      "name": "§ 96.02",
+      "file": "96-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, altering, repairing or demolishing a structure needs a written permit unless the work costs $100 or less without structural change. Plumbing, heating and electrical work need permits too.",
+    "sections": [
+     583
+    ],
+    "cites": [
+     {
+      "n": 583,
+      "name": "§ 150.060",
+      "file": "150-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Under the housing standards, sheds, detached garages, barns and fences must be kept sound and in good repair. Building one needs a permit unless the work costs $100 or less.",
+    "sections": [
+     617,
+     583
+    ],
+    "cites": [
+     {
+      "n": 617,
+      "name": "§ 150.127",
+      "file": "150-building-and-housing-codes.md"
+     },
+     {
+      "n": 583,
+      "name": "§ 150.060",
+      "file": "150-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Swimming from town property, including streets, parks and piers, is unlawful. In a water shortage, filling pools serving fewer than 25 dwellings is a non-essential use.",
+    "sections": [
+     528,
+     148
+    ],
+    "cites": [
+     {
+      "n": 528,
+      "name": "§ 130.16",
+      "file": "130-public-conduct-and-events.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 51.103",
+      "file": "51-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts on town streets need police registration, except on consenting private property or golf courses. ATVs and utility vehicles may not use town roads unless registered as motor vehicles.",
+    "sections": [
+     177,
+     179
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 70.51",
+      "file": "70-traffic-rules.md"
+     },
+     {
+      "n": 179,
+      "name": "§ 70.53",
+      "file": "70-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking a trailer or van on a street after its towing vehicle is disconnected, for storage, is prohibited. Where signs limit parking time, the posted limit applies.",
+    "sections": [
+     206,
+     211
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 72.02",
+      "file": "72-parking-rules.md"
+     },
+     {
+      "n": 211,
+      "name": "§ 72.07",
+      "file": "72-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only when the Mayor issues an emergency proclamation setting its area, hours and exempt classes.",
+    "sections": [
+     82,
+     87
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 31.24",
+      "file": "31-emergency-powers.md"
+     },
+     {
+      "n": 87,
+      "name": "Proclamation",
+      "file": "31-emergency-powers.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Building Inspector can declare a dilapidated building unsafe, an order of condemnation. Vacant lots with rubbish, junk or abandoned appliances may be declared nuisances.",
+    "sections": [
+     591,
+     347
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "§ 150.080",
+      "file": "150-building-and-housing-codes.md"
+     },
+     {
+      "n": 347,
+      "name": "§ 94.080",
+      "file": "94-solid-waste-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code is a misdemeanor, fined up to $50 or jailed up to 30 days, and each day counts separately. Some sections set their own penalties.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "§ 10.99",
+      "file": "10-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "State Building Code, Volume I, general construction, which sets building standards: adopted by reference in § 150.020.",
+   "State Residential Building Code, for houses: adopted by reference in § 150.021.",
+   "State Electrical Code, based on the National Electrical Code: adopted by reference in § 150.024."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 19,
+   "fences": 1,
+   "noise": 10,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 36,
+   "traffic": 57,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 41,
+   "zoning": 10,
+   "housing-and-rentals": 29,
+   "nuisances": 43,
+   "business-licenses": 79,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 32,
+   "signs": 4,
+   "utilities": 62,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 59,
+   "public-offenses": 66,
+   "health": 16,
+   "emergencies": 27,
+   "enforcement": 69,
+   "government": 80
+  }
+ }
+}

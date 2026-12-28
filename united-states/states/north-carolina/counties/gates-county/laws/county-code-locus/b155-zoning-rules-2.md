@@ -1,0 +1,2137 @@
+---
+code: us-nc-gates-county/code
+place: us-nc-gates-county
+chapter: "Chapter 155 (second numbering). Zoning rules (part 2 of 6)"
+sections: "1712-1809"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_96cabcbe69b197e5a89e259b"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 155 (second numbering). Zoning rules (part 2 of 6)
+
+[United States](../../../../../../README.md) › [North Carolina](../../../../README.md) › [Gates County, NC](../../README.md) › [All chapters](README.md) › **Chapter 155 (second numbering). Zoning rules (part 2 of 6)**
+
+Sight distance, signage, abandonment, liability insurance, bed and breakfasts, mining
+
+86 sections. The law starts [below the list](#1712): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [Chapter 155: zoning](#1712) | Wireless facilities must meet federal FAA and FCC standards plus North Carolina rules in General Statutes 160D-930 to 934. |
+| [§ 3 Interference](#1713) | Wireless facilities may not disturb public safety radio, television, or other wireless signals. |
+| [§ 4 Structurally sound](#1714) | Wireless towers and their equipment must prove to the county they are structurally sound enough to carry added gear. |
+| [§ 5 Sight distance at intersections](#1715) | Wireless facilities must stay out of sight triangles at intersections so they never block drivers' views. |
+| [§ 6 Accessory equipment](#1716) | Equipment buildings at a wireless site may hold only wireless gear, and no unrelated materials may be stored there. |
+| [§ 7 Obstruction lighting](#1717) | Tower lights are limited to FAA minimums, and nighttime strobing or flashing lights are banned unless the FAA requires them. |
+| [§ 8 Signage](#1718) | Signs at wireless facilities are limited to safety and ID signs the Zoning Administrator approves. |
+| [§ 9 Unauthorized access prohibited](#1719) | Wireless towers 30 feet or taller need a six-foot fence or anti-climbing devices to keep people from climbing them. |
+| [§ 10 Nonconforming wireless telecommunications facilities](#1721) | Wireless facilities in place before June 16, 2021 may stay, but a removed nonconforming tower cannot be rebuilt. |
+| [§ 11 Cessation](#1722) | A wireless facility is considered ceased after 30 consecutive days with no signal or on provider notice. |
+| [§ 12 Abandonment](#1723) | A wireless facility counts as abandoned after 180 consecutive days without signal, from the filed date of cessation. |
+| [§ 13 Removal](#1724) | Owners must remove an abandoned wireless tower within 30 days, or the county may remove it and bill the costs. |
+| [Chapter 155: zoning](#1725) | Unremoved abandoned towers can be taken down by the county, with the owner paying costs and legal fees. |
+| [§ 14 Liability insurance](#1726) | Tower permit holders must carry $1,000,000 per occurrence and $2,000,000 aggregate insurance until removal. |
+| [§ 1 Collocation of antennae](#1727) | Adding antennas to an existing site is classed as major or minor collocation under the county definitions. |
+| [Chapter 155: zoning](#1728) | A major collocation puts antennas on a roof, wall, water tank, or tower that needs a substantial modification. |
+| [§ 2 Substantial modification](#1729) | Raising an existing tower by 20 feet or more than ten percent is a substantial modification requiring review. |
+| [Chapter 155: zoning](#1730) | Antennas must be fastened safely, with a North Carolina engineer's certification; towers can't exceed 200 feet including antennas. |
+| [Chapter 155: zoning](#1731) | Towers must hold two providers at 50-80 feet, three at 81-130 feet, and four at 131 feet or more. |
+| [Chapter 155: zoning](#1732) | Minor towers stay under 50 feet, and added equipment cannot raise one more than 10 feet above its approved height. |
+| [Chapter 155: zoning](#1733) | Small wireless antennas max six cubic feet; other equipment max 28 cubic feet; new poles max 50 feet. |
+| [Chapter 155: zoning](#1734) | Small wireless facilities may be concealed to match their structure, and power must go underground where service is buried. |
+| [Chapter 155: zoning](#1735) | Large wind facilities need an environmental assessment and a decommissioning guarantee of at least $50,000. |
+| [(E) noise and shadow flicker](#1738) | Large wind farms may not exceed 55 dBA at non-participating homes, nor shadow flicker over 30 hours a year. |
+| [(F) installation and design](#1739) | Wind energy systems must meet industry and building codes, with on-site power lines placed underground where possible. |
+| [Chapter 155: zoning](#1740) | Wind turbines must be white or gray, unlit except as FAA requires, and decommissioned after 12 months without power. |
+| [(1) automobile/boat repair](#1742) | Auto and boat repair needs one acre and a Type B buffer within 100 feet of residential uses. |
+| [(3) bed and breakfast inn](#1744) | A bed and breakfast must be owner-occupied or managed, have six or fewer guest rooms, and a six-square-foot sign. |
+| [(4) camping, travel trailer parks](#1745) | Travel trailer parks follow manufactured home park rules and need one acre of total land per trailer space. |
+| [(6) convenience store](#1747) | Convenience stores with gas must sit on one acre or less, be under 3,000 square feet, and skip auto repair. |
+| [Chapter 155: zoning](#1748) | Gas pumps must be 30 feet from street rights-of-way and 40 feet from side or rear lot lines. |
+| [(7) event venue](#1749) | Event venues may hold no outdoor activities from midnight to 7:00 AM, and cannot use stadium-style pole lights. |
+| [(8) outdoor advertising](#1750) | Outdoor advertising must follow North Carolina General Statutes section 160D-912. |
+| [(9) outdoor shooting range, public](#1751) | Public shooting ranges need ten acres, 100 feet from property lines, and 1,000 feet from homes and schools. |
+| [Chapter 155: zoning](#1752) | Shooting ranges need twenty-foot backstops, eight-foot side berms, a six-foot fence, and no-trespassing signs every 150 feet. |
+| [Chapter 155: zoning](#1753) | Restaurants need paved drives and 25-foot side and rear setbacks; sexually oriented businesses must be 2,500 feet from homes. |
+| [Chapter 155: zoning](#1754) | Sexually oriented businesses may open only 11:00 a.m. to 2:00 a.m. Monday through Saturday, and need a special use permit. |
+| [(1) cabinet and woodworking shop](#1756) | Cabinet and woodworking shops are capped at two acres, 25% lot coverage and ten employees. |
+| [(2) junkyards, scrap processing](#1757) | Junkyards and scrap processors are allowed only in listed districts and must follow the county's separate junkyard ordinance. |
+| [(3) manufacturing, heavy](#1758) | Heavy manufacturing must be at least 1,000 feet from residential districts and have a 25-foot-deep Type B buffer. |
+| [(4) manufacturing, light](#1759) | Light manufacturers can't park in side or rear buffers and can show products on only 40 percent of street-side land. |
+| [(5) mining and quarrying](#1760) | Mines over one acre need a special use permit; smaller ones need a zoning permit and a $1,000 reclamation bond. |
+| [Chapter 155: zoning](#1761) | Quarry permits last ten years; excavation covers at most 30 percent of the site. |
+| [Chapter 155: zoning](#1762) | Quarries must post no-trespassing signs every 250 feet and keep refuse 100 feet from property lines. |
+| [Chapter 155: zoning](#1763) | Septage disposal must follow state Department of Environmental Quality rules and county health department standards. |
+| [(A) purpose and intent](#1765) | Accessory uses and structures must stay incidental and subordinate to the main use, and follow the chapter's standards. |
+| [(B) procedure for establishment](#1766) | Accessory uses or structures cannot be approved or built before the main use they serve is approved. |
+| [(1) permitted accessory uses and structures](#1767) | Accessory uses must be clearly incidental and subordinate to the main use, and cannot be set up before it. |
+| [(A) within required landscaping buffers](#1768) | Accessory structures cannot sit inside required landscape buffers, except fences or walls that serve as screening. |
+| [(B) within a required setback](#1769) | Accessory uses and structures may not sit in required setbacks unless the code's exception in section 155.116(F) allows. |
+| [(C) within other areas on a site](#1770) | Lists site areas where accessory uses and structures are barred, such as fire lanes and sight triangles. |
+| [Chapter 155: zoning](#1771) | On a corner lot, accessory structures in easements stay at least half the front setback from the street-side property line. |
+| [Common accessory use table](#1773) | A table shows which accessory uses, such as accessory dwelling units and detached garages, are allowed in each district. |
+| [(E) specific standards for selected accessory uses](#1774) | Sets standards for selected accessory uses, which apply in any district unless the chapter says otherwise. |
+| [Chapter 155: zoning](#1775) | Detached accessory dwelling units: one per lot, and no more than 35 percent of the main home's finished floor area. |
+| [Chapter 155: zoning](#1776) | Drive-through speakers must sit at least 100 feet from residential-zoned lots, and ATMs cannot block walkways. |
+| [Chapter 155: zoning](#1777) | A temporary caregiver unit for an impaired relative must be removed within 60 days after care ends. |
+| [Chapter 155: zoning](#1778) | Home occupations may use 25 percent of the home or 500 square feet, whichever is greater, with no product display. |
+| [Chapter 155: zoning](#1779) | Outdoor storage areas must be shown on a site plan and cannot sit between the main building and the street. |
+| [Chapter 155: zoning](#1780) | Pools need self-latching gates, and wind systems idle for 180 days get a restoration order. |
+| [(A) purpose](#1782) | Allows temporary uses of limited duration that build no permanent structure and must end when their set time expires. |
+| [(B) applicability](#1783) | Temporary uses on any site in the county need a zoning compliance permit for the activities this section lists. |
+| [(C) general standards for all temporary uses and structures](#1784) | Lists the general standards every temporary use or structure must meet unless the ordinance says otherwise. |
+| [(1) general standards](#1785) | Temporary uses need landowner permission and permits, and must stop outdoor activity within 500 feet of homes by 10:00 PM. |
+| [(2) general conditions](#1786) | The zoning administrator may attach conditions to temporary use permits, such as parking, noise, hours, sanitation, and a removal guarantee. |
+| [Chapter 155: zoning](#1787) | Lets the administrator require trash pickup, security, operating hour limits, and a performance guarantee to restore the lot. |
+| [(B) operational regulations](#1789) | Food trucks need a zoning compliance permit, except private events not open to the public on single-family lots. |
+| [(C) standards](#1790) | Introduces the standards every food truck must meet, covering where it may park, sell, and operate. |
+| [Chapter 155: zoning](#1791) | Food trucks can't sell from streets or residential zones, and need commercial private property without seating. |
+| [Chapter 155: zoning](#1792) | Itinerant merchants must file an indemnification form, sell 8:00 AM to 11:00 PM, and stay up to 45 days. |
+| [(3) outdoor seasonal sales](#1793) | Seasonal sales of Christmas trees, pumpkins and plants are allowed in nonresidential districts, 8:00 AM to 11:00 PM. |
+| [(4) portable storage container](#1794) | Portable storage containers may be used temporarily at single-family, townhouse, and duplex homes under set standards. |
+| [(A) types distinguished](#1795) | Portable storage containers come in three types: household storage, roll-off debris boxes, and enclosed semi-trailers. |
+| [(B) permit required](#1796) | Portable storage containers need a zoning compliance permit under section 155.515, but no building permit. |
+| [Chapter 155: zoning](#1798) | Containers max 8 by 8 by 20 feet, two per lot, and up to 90 days a year. |
+| [Chapter 155: zoning](#1799) | Defines special events such as festivals, concerts, and fairs, and allows temporary dwellings for them that must be removed afterward. |
+| [(6) temporary dwelling](#1800) | Allows a temporary dwelling on a lot under set standards, including construction housing and emergency shelter. |
+| [(A) general standards](#1801) | Temporary dwellings must meet the building code or be an RV; nonprofits may use them after disasters. |
+| [(B) temporary construction dwelling](#1802) | Construction dwellings must be removed within 30 days after the certificate of occupancy issues. |
+| [(C) duration](#1803) | Temporary dwellings are limited to six months, renewable for good cause. |
+| [(7) temporary field office/storage unit](#1804) | Field office trailers are allowed in subdivisions of ten or more lots, one per ten lots. |
+| [Chapter 155: zoning](#1805) | Field offices may stay six months, with extensions in six-month steps, and must be anchored and inspected. |
+| [(8) temporary real estate office](#1806) | Sales offices in new developments last 12 months, and trailer offices must go within 30 days after 95 percent sell. |
+| [(E) temporary relocation housing](#1807) | Disaster relocation housing is allowed in a declared disaster area for up to 12 months. |
+| [Chapter 155: zoning](#1808) | Disaster housing units need a setback of 20 feet from streets and lot lines, and must meet flood insurance standards. |
+| [Chapter 155: zoning](#1809) | Disaster repair housing units must be removed within 30 days after rehabilitation, and sit 20 feet from lot lines. |
+
+<!-- section us-nc-gates-county/code/1712 -->
+<a name="1712"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1712](#1712)</sub>
+
+All wireless telecommunication facilities shall comply with or exceed current standards and regulations of the Federal Aviation Administration (FAA), the Federal Communications Commission (FCC), and any other agency of the federal government that regulates telecommunications facilities. In addition to federal requirements, all wireless telecommunication facilities shall comply with or exceed current standards and regulations of the State of North Carolina pertaining to wireless telecommunications facilities in G.S. §160D-930 through §160D-934.
+
+<!-- section us-nc-gates-county/code/1713 -->
+<a name="1713"></a>
+
+## 3. INTERFERENCE
+
+<sub>[us-nc-gates-county/code/1713](#1713)</sub>
+
+No wireless communication facility shall disturb, diminish, or interfere with public safety, radio, television, or other wireless telecommunications signals in accordance with FCC requirements.
+
+<!-- section us-nc-gates-county/code/1714 -->
+<a name="1714"></a>
+
+## 4. STRUCTURALLY SOUND
+
+<sub>[us-nc-gates-county/code/1714](#1714)</sub>
+
+All elements of a wireless telecommunication facility shall demonstrate, to the satisfaction of the County, that the equipment and the structure supporting the equipment is structurally sound and can accommodate the proposed equipment and appurtenances.
+
+<!-- section us-nc-gates-county/code/1715 -->
+<a name="1715"></a>
+
+## 5. SIGHT DISTANCE AT INTERSECTIONS
+
+<sub>[us-nc-gates-county/code/1715](#1715)</sub>
+
+All elements of a wireless telecommunication facility shall be located outside of, and shall in no way obstruct, required sight distance triangles. This requirement shall apply to existing streets as well as to future street intersections that have been designed or where right-of-way is currently being protected by the County or the State.
+
+<!-- section us-nc-gates-county/code/1716 -->
+<a name="1716"></a>
+
+## 6. ACCESSORY EQUIPMENT
+
+<sub>[us-nc-gates-county/code/1716](#1716)</sub>
+
+Accessory equipment, including any buildings, cabinets, or shelters, shall be used only for the purposes of housing wireless telecommunications equipment and other supplies in direct support of the operation of the wireless telecommunications facility. Any equipment or materials not used in direct support of such operation shall not be stored on the site.
+
+<!-- section us-nc-gates-county/code/1717 -->
+<a name="1717"></a>
+
+## 7. OBSTRUCTION LIGHTING
+
+<sub>[us-nc-gates-county/code/1717](#1717)</sub>
+
+Lighting of a wireless telecommunications facility shall be limited to that required for compliance with FAA minimum standards. Any lighting required by the FAA must be of the minimum intensity and number of flashes per minute (i.e., the longest duration between flashes) allowable by the FAA. Nighttime strobing or flashing lights are prohibited, unless required by the FAA.
+
+<!-- section us-nc-gates-county/code/1718 -->
+<a name="1718"></a>
+
+## 8. SIGNAGE
+
+<sub>[us-nc-gates-county/code/1718](#1718)</sub>
+
+Signage shall be limited to safety or informational signage identifying the party responsible for the operation and maintenance of the facility and any additional security or safety signs, as necessary, in the opinion of the Zoning Administrator.
+
+<!-- section us-nc-gates-county/code/1719 -->
+<a name="1719"></a>
+
+## 9. UNAUTHORIZED ACCESS PROHIBITED
+
+<sub>[us-nc-gates-county/code/1719](#1719)</sub>
+
+Telecommunications towers and vertical projections with wireless telecommunications equipment with a height of 30 feet above grade or more shall be designed or configured to prevent unauthorized persons from climbing on the wireless telecommunication facility whether through use of walls or fencing with a minimum height of six feet above adjacent grade, or anti-climbing devices.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1721 -->
+<a name="1721"></a>
+
+## 10. NONCONFORMING WIRELESS TELECOMMUNICATIONS FACILITIES
+
+<sub>[us-nc-gates-county/code/1721](#1721)</sub>
+
+a. Lawfully established wireless telecommunications facilities in operation prior to June 16, 2021, that do not comply with these standards may remain and operate as nonconforming uses.
+
+b. In the event of conflict between these standards and the standards for nonconforming situations in Article 155.4, the standards in this section shall control with respect to wireless communications facilities.
+
+c. Ordinary and routine maintenance may be performed on a nonconforming wireless telecommunications facility.
+
+d. Minor collocation of antennae, antenna-support structures, and related wireless telecommunications equipment is allowed, provided that the overall height of the existing nonconforming wireless telecommunications facility remains unchanged or is reduced.
+
+e. In no instance shall a collocation resulting in an increased overall height or a requiring substantial modification, as defined in this section and G.S. §160D-932, be permitted on a nonconforming wireless telecommunications facility.
+
+f. In the event a nonconforming telecommunications tower is removed, it shall not be replaced with another nonconforming wireless telecommunications tower.
+
+<!-- section us-nc-gates-county/code/1722 -->
+<a name="1722"></a>
+
+## 11. CESSATION
+
+<sub>[us-nc-gates-county/code/1722](#1722)</sub>
+
+a. A wireless telecommunication facility shall be considered to have ceased operation if the County receives written notice from a wireless services provider that it intends to cease operations at a particular wireless telecommunication facility, or a wireless telecommunications facility ceases to transmit a wireless telecommunications signal for a period of 30 consecutive days or longer.
+
+b. Upon receipt of a written notice from a wireless services provider or upon determination that a wireless communication facility has ceased operation, the County shall forward written documentation of the cessation to the wireless services provider, or the owner of the land, if different.
+
+<!-- section us-nc-gates-county/code/1723 -->
+<a name="1723"></a>
+
+## 12. ABANDONMENT
+
+<sub>[us-nc-gates-county/code/1723](#1723)</sub>
+
+a. The wireless telecommunications facility shall be deemed abandoned if wireless telecommunications signals do not resume for a period of 180 consecutive days or longer from the date the written documentation of cessation is filed.
+
+b. Upon making a determination that a wireless telecommunications facility has been abandoned, the County shall forward written documentation of the abandonment to the wireless services provider, or the owner of the land, if different.
+
+<!-- section us-nc-gates-county/code/1724 -->
+<a name="1724"></a>
+
+## 13. REMOVAL
+
+<sub>[us-nc-gates-county/code/1724](#1724)</sub>
+
+a. The County may require the wireless services provider or the owner of the land, if different, to remove an abandoned wireless telecommunications facility within 30 days of the date it is deemed abandoned.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1725 -->
+<a name="1725"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1725](#1725)</sub>
+
+b. Should the wireless services provider, or the owner of the land, if different, fail to remove the abandoned telecommunications facility within 30 days of the date that notice of abandonment is filed, the County may cause the wireless telecommunications facility to be removed and may recover the actual cost of such removal, including legal fees, if any, from the wireless services provider, or the owner of the land, if different.
+
+<!-- section us-nc-gates-county/code/1726 -->
+<a name="1726"></a>
+
+## 14. LIABILITY INSURANCE
+
+<sub>[us-nc-gates-county/code/1726](#1726)</sub>
+
+a. The permit holder for wireless telecommunications facilities shall secure and at all times maintain public liability insurance for personal injuries, death, and property damage, and umbrella insurance coverage, until the tower is removed from the site, in amounts as set forth below:
+
+i. Commercial general liability covering personal injuries, death, and property damage: $1,000,000 per occurrence/$2,000,000 aggregate;
+
+ii. Automobile coverage: $1,000,000 per occurrence/$2,000,000 aggregate; and
+
+iii. Worker’s compensation and disability: statutory amounts.
+
+b. The commercial general liability insurance policy shall specifically include the County and consultants as an additional named insured.
+
+c. The insurance policies shall be issued by an agent or representative of an insurance company licensed to do business in the state and with a Best’s rating of at least A.
+
+d. The insurance policies shall contain an endorsement obligating the insurance company to furnish the county with at least 30 days’ prior written notice in advance of the cancellation of the insurance.
+
+e. Renewal or replacement policies or certificates shall be delivered to the County at least 15 days before the expiration of the insurance that such policies are to renew or replace.
+
+f. Before construction of a permitted wireless telecommunications facility is initiated, but in no case later than 15 days after issuance of the zoning compliance permit, the permit holder shall deliver to the County a copy of each of the policies or certificates representing the insurance in the required amounts.
+
+<!-- section us-nc-gates-county/code/1727 -->
+<a name="1727"></a>
+
+## 1. COLLOCATION OF ANTENNAE
+
+<sub>[us-nc-gates-county/code/1727](#1727)</sub>
+
+a. COLLOCATIONS DISTINGUISHED
+
+All collocations shall be classified as either a major collocation or a minor collocation in accordance with Section 10.3: Definitions, and the following:
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1728 -->
+<a name="1728"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1728](#1728)</sub>
+
+i. A major collocation includes placement of antennas, antenna-support structures, and related wireless telecommunications equipment on any of the following: a building’s roof; a building’s wall; a vertical projection such as a water tank, electric transmission tower, or similar vertical projection not constructed for the sole purpose of providing wireless telecommunications services; or an existing or replacement telecommunications tower where the collocation requires a substantial modification, as defined in these standards and G.S. § 160D-931.
+
+ii. A minor collocation includes placement of antennas, antenna-support structures, and related wireless telecommunications equipment on an existing or replacement telecommunications tower, provided no substantial modification, as defined in these standards and G.S. § 160D-931, is required. A minor collocation may also be referred to as an “eligible facility,” as defined in these standards and G.S. § 160D-931.
+
+iii. In addition to the placement of antennas and antenna-support structures, collocations may also include the placement of wireless telecommunications equipment on a telecommunications tower, on a vertical projection, on the ground in close proximity to a telecommunications tower or vertical project, within an equipment compound, within an equipment cabinet, within a building, or on a building’s roof. Nothing shall prohibit the replacement of an existing telecommunications tower or activities that increase the overall height of an existing telecommunications tower in order to accommodate a proposed collocation.
+
+<!-- section us-nc-gates-county/code/1729 -->
+<a name="1729"></a>
+
+## 2. SUBSTANTIAL MODIFICATION
+
+<sub>[us-nc-gates-county/code/1729](#1729)</sub>
+
+Collocations on an existing or replacement telecommunications tower that require or result in any of the following shall be considered a substantial modification:
+
+a. Increasing the existing overall height of the telecommunications tower by the greater of: 20 feet or more than ten percent; or
+
+b. Adding an appurtenance (excluding cabling supports) to the body of an existing telecommunications tower that protrudes horizontally from the edge of the tower by the greater of: more than the width of the telecommunications tower at the height of the appurtenance; or more than 20 feet from the edge of the tower; or
+
+c. Increasing the square footage of an existing equipment compound by more than 2,500 square feet.
+
+d. Substantial modifications that require an increase in the overall height of an existing telecommunications tower or require a replacement tower that exceeds the height of the existing telecommunications tower by more than 40 feet shall require review as a new telecommunication tower.
+
+e. **MAXIMUM HEIGHT**
+
+Antennae, antenna-support structures, or other wireless telecommunications equipment, associated with a major collocation on a building wall or roof shall not project more than ten feet above the highest point of the building’s roof or parapet wall.
+
+f. **METHOD OF ATTACHMENT**
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1730 -->
+<a name="1730"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1730](#1730)</sub>
+
+Antennae, antenna-support structures, or other wireless telecommunications equipment, associated with a collocation shall be mechanically fastened to the building, roof, vertical projection, or telecommunications tower in a manner that minimizes the potential for structural failure or endangerment of the public from falling wireless telecommunications equipment. The Zoning Administrator shall require an applicant for a collocation to furnish evidence from a professional engineer licensed in the State of North Carolina that the proposed collocation meets the applicable State and local building and fire code requirements.
+
+g. **APPEARANCE WHEN CONCEALED**
+
+When a collocation is proposed on a concealed telecommunications tower, the collocation shall be configured in the manner necessary to ensure the tower’s concealment is not compromised or negatively impacted.
+
+h. **SETBACKS**
+
+In cases where an existing telecommunications tower’s height is increased or where an existing telecommunications tower is replaced in order to accommodate a collocation, the existing or replacement tower shall be set back at least one foot from the front, side, and rear lot lines for each foot of overall wireless telecommunications facility height, to the maximum extent practicable. Accessory structures, including equipment cabinets, guy wire anchors, and other ground-based equipment shall conform with the applicable dimensional requirements for the zoning district where located.
+
+3. **TELECOMMUNICATIONS TOWER, MAJOR**
+
+a. **TOWERS DISTINGUISHED**
+
+A new or replacement telecommunications tower with a height of 50 feet or more above grade is a major telecommunications tower subject to these standards. A new or replacement telecommunications tower with a height less than 50 feet above grade shall be considered a minor telecommunications tower.
+
+b. **SETBACKS**
+
+Towers and their associated antennas shall be set back at least one foot from the front, side, and rear lot lines for each foot of overall wireless telecommunications facility height. In cases where an existing telecommunications tower’s height is increased or where an existing telecommunications tower is replaced in order to accommodate a major or minor collocation, the existing or replacement tower shall comply with the setback requirements, to the maximum extent practicable.
+
+c. **MAXIMUM HEIGHT**
+
+The maximum height (including antenna and other appurtenances) for any new, replaced, or collocated wireless telecommunications tower is 200 feet, as measured from the adjacent pre-construction grade to the top of the highest appurtenance on the tower. In no instance shall the collocation of an eligible facility or a collocation that constitutes a substantial modification result in a telecommunications tower with a height that exceeds 200 feet above the adjacent pre-construction grade. In cases where a telecommunications tower is mounted to or on top of a building, the overall height of the building and the
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1731 -->
+<a name="1731"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1731](#1731)</sub>
+
+attached tower shall not exceed 200 feet from the adjacent preconstruction grade. The adjacent pre-construction grade shall be the grade at the base of the building closest to the tower.
+
+d. **COLLOCATION REQUIRED**
+
+Telecommunications towers shall be designed to accommodate the present and future needs of the owner and as well as the collocation of additional equipment, in accordance with the following standards:
+
+i. Towers of 50 to 80 feet in height shall be configured to accommodate the collocation of at least two wireless telecommunications service provider’s equipment.
+
+ii. Towers of 81 to 130 feet in height shall be configured to accommodate the collocation of at least three wireless telecommunications service provider’s equipment.
+
+iii. Towers of 131 feet in height or higher shall be configured to accommodate the collocation of at least four wireless telecommunications service provider’s equipment.
+
+4. **TELECOMMUNICATIONS TOWER, MINOR**
+
+a. **TOWERS DISTINGUISHED**
+
+A concealed telecommunications tower is a telecommunications tower and associated equipment that is designed to appear as something other than a traditional wireless communications facility. A minor wireless telecommunications tower is a use that is designed to appear as a traditional wireless communications facility except that the maximum height of the tower portion of the facility is less than 30 feet above grade.
+
+b. **APPEARANCE OF A CONCEALED TELECOMMUNICATIONS TOWER**
+
+A concealed telecommunications tower shall be configured to conceal the presence of the tower, antennas, antenna-support structures, and related wireless telecommunications equipment in order to obscure its purpose as a wireless telecommunications facility, to the maximum extent practicable. Allowable configurations include, but are not limited to: bell towers, clock towers, water towers, silos, chimneys, steeples, light poles, flag poles, or evergreen trees. Antennae, antenna support structures, cabling, and related appurtenances shall be enclosed, camouflaged, screened, or otherwise obscured so that they are not readily identifiable as wireless telecommunications equipment to the casual observer.
+
+c. **SETBACKS**
+
+Concealed and minor telecommunications towers and associated accessory structures, including equipment cabinets, shall comply with the applicable dimensional requirements for non-residential uses in the zoning district where located. In no instance shall a concealed or minor telecommunications tower be exempted from the minimum applicable setback requirements for non-residential uses. In cases where an existing concealed telecommunications tower’s height is increased or where an existing concealed telecommunications tower is replaced in order to accommodate a major or minor collocation, the existing or replacement concealed telecommunications
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1732 -->
+<a name="1732"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1732](#1732)</sub>
+
+tower shall comply with the setback requirements above, to the maximum extent practicable.
+
+d. **MAXIMUM HEIGHT**
+
+The maximum height for any concealed wireless telecommunication tower is 200 feet, as measured from the adjacent pre-construction grade to the top of the highest appurtenance on the tower. In no instance shall a collocation of an eligible facility or work associated with a substantial modification result in a concealed telecommunication tower with a height that exceeds 200 feet above the adjacent pre-construction grade. The maximum height for a minor telecommunications tower is less than 50 feet from the adjacent pre-construction grade to the top of the highest appurtenance on the tower.
+
+e. **COLLOCATION**
+
+Concealed and minor telecommunications towers are encouraged (but not required) to accommodate the collocation of other antennae. Collocations of equipment on a minor telecommunications tower (whether a major or minor collocation) shall not increase the overall height of the tower by more than 10 feet beyond the initially approved height of the minor telecommunications tower. Actions that result in an increase in tower height by more than 10 feet shall require the minor telecommunications tower to undergo review as a major telecommunications tower. Any collocated equipment on a concealed telecommunications tower must maintain the appearance of the facility as a concealed telecommunications tower. In no instance shall a concealed telecommunications tower be replaced with a telecommunications tower that is not concealed in order to accommodate a collocation.
+
+5. **WIRELESS COMMUNICATIONS FACILITIES, SMALL**
+
+a. **CONSOLIDATED APPLICATION**
+
+An applicant may file a single consolidated application for up to 25 separate small wireless facilities at one time, but the County may choose to issue separate decisions on one or more of the facilities included within a consolidated application.
+
+b. **LOCATED WITHIN PUBLIC RIGHT-OF-WAY**
+
+In cases where a small wireless facility is proposed within a public right-of-way, the small wireless facility shall comply with all standards applicable to the right-of-way.
+
+c. **TIMEFRAME FOR REVIEW**
+
+Applications for establishment of a small wireless facility shall be processed and decided within 45 days from the date the application is determined to be complete. Nothing shall prohibit the County and the applicant from mutually agreeing to a longer review period.
+
+d. **TIMING FOR OPERATION**
+
+Construction of a small wireless facility shall commence within six months of its approval and the small wireless facility shall be activated for use within one year from the permit issuance date, unless delayed by a lack of commercial power at the site.
+
+e. **MAXIMUM EQUIPMENT SIZE**
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1733 -->
+<a name="1733"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1733](#1733)</sub>
+
+In no instance shall a small wireless facility exceed the following maximum size limitations; a small wireless facility that exceeds these maximum size limitations shall be reviewed in accordance with the standards for a collocation.
+
+i. Each antenna, and any exposed elements, shall be capable of fitting within an enclosure of six cubic feet, or less.
+
+ii. All other wireless equipment associated with the small wireless facility shall maintain a maximum cumulative volume of 28 cubic feet, or less. The following types of ancillary equipment are not included in the calculation of equipment volume: electric meters, concealment elements, telecommunications demarcation boxes, grounding equipment, power transfer switches, cut-off switches, vertical cable runs for the connection of power and other services, or the support structure.
+
+f. **MAXIMUM HEIGHT**
+
+No new structure intended to support a small wireless facility shall be taller than 50 feet above the adjacent pre-construction grade. An existing structure (such as a utility pole, light standard, sign, etc.) may be replaced in order to accommodate a small wireless facility, but the replacement structure shall not exceed the height of the original structure being replaced. In no instance shall the antennae or equipment associated with a small wireless facility project more than ten feet above the height of the structure the small wireless facility is mounted on. In cases where a new structure installed to serve a small wireless facility exceeds 50 feet in height, the structure shall be reviewed and decided in accordance with the standards for a telecommunications tower. In cases where a replacement structure intended to serve a small wireless exceeds the height of the original structure, the replacement structure shall be reviewed and decided in accordance with the standards for a collocation.
+
+g. **PLACEMENT**
+
+A small wireless facility, including the support structure and all other equipment, shall not obstruct the safe passage of vehicles, pedestrians, or bicycles.
+
+h. **METHOD OF ATTACHMENT**
+
+Antennae, antenna-support structures, or other wireless communications equipment, associated with a small wireless facility shall be mechanically fastened to the supporting structure in a manner that minimizes the potential for structural failure or endangerment of the public from falling wireless telecommunications equipment. The Zoning Administrator shall require an applicant for a small wireless facility to furnish evidence from a professional engineer licensed in the State of North Carolina that the proposed wireless telecommunications facility meets the applicable State and local building and fire code requirements.
+
+i. **APPEARANCE**
+
+The portion of a small wireless facility attached to the support structure shall match the color of the support structure, to the maximum extent practicable. In cases where an applicant proposes inclusion of a small wireless facility on a decorative support structure, sign, or other existing structure not constructed
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1734 -->
+<a name="1734"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1734](#1734)</sub>
+
+solely for the purposes of providing wireless telecommunications services, the County may require the small wireless facility to be configured or concealed to ensure compatibility with the structure.
+
+j. ELECTRICAL SERVICE
+In cases where a small wireless facility is proposed in areas where electrical service is underground, all electrical service to the small wireless facility shall also be underground.
+
+(18) WIND ENERGY CONVERSION SYSTEM
+
+(a) PURPOSE AND INTENT
+The purpose of these standards is to provide for the regulation of the construction and operation of wind energy conversion systems in the County, subject to reasonable conditions that will protect the environment, public health, safety, and welfare.
+
+(b) PERMIT REQUIREMENT
+No new establishment or expansion of an existing wind energy conversion system shall be allowed until a permit has been issued to the owner or operator approving construction of the system. Consideration of what constitutes an expansion shall be based on the total rated capacity, including existing facility but excluding like-kind replacements.
+
+1. Any physical modification to an existing and permitted system that materially alters the size and/or type of wind turbines or other equipment shall require a permit, but like-kind replacements shall not require an additional permit.
+
+2. Throughout the permitting process, the applicant shall promptly notify the County of any proposed changes to the information contained in the permit application that would alter the impact of the project.
+
+(c) APPLICATION
+The application for a wind energy conversion system shall contain all the following:
+
+1. A narrative describing the proposed wind energy facility, including an overview of the project;
+
+2. The proposed total rated capacity of the system;
+
+3. The proposed number, representative types and height or range of heights of wind turbines to be constructed; including their generating capacity, dimensions and respective manufacturers, and a description of ancillary facilities;
+
+4. Identification and location of the properties on which the proposed facility will be located;
+
+5. A site plan showing the planned location of all wind turbines, property lines, setback lines, access roads and turnout locations, substation(s), electrical cabling from the wind energy facility to the substation(s), ancillary equipment, building(s), transmission and distribution lines. The site plan must also include the location of all structures and properties, demonstrating compliance of the setbacks;
+
+6. Certification of compliance with applicable local, State, and federal regulations, such as FAA and FCC regulations;
+
+---
+
+TITLE XV: LAND USAGE
+
+<!-- section us-nc-gates-county/code/1735 -->
+<a name="1735"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1735](#1735)</sub>
+
+7. An Environmental Assessment for Large Wind Energy Facilities, which shall be provided for review by the applicant to the agency point of contact and to the State clearinghouse for distribution. The applicant must also present a certification of distribution of the Environmental Assessment;
+
+8. Other relevant information as may be reasonably requested by the County to ensure compliance with the requirements of this section;
+
+9. Decommissioning plans that describe the anticipated life of the system, the estimated decommissioning costs in current dollars, the method for ensuring that funds will be available for decommissioning and restoration that meets or exceeds this section, the anticipated manner in which the system will be decommissioned and the site restored;
+
+10. A performance guarantee for the potential decommissioning of a wind energy conversion system shall be provided to the County by an applicant in accordance with the following standards:
+
+a. The guarantee shall be posted with the County prior to establishment of the facility;
+
+b. The performance guarantee shall renew automatically and shall include a minimum 60-day notice to the County prior to cancellation;
+
+c. The guarantee shall be provided by a company on the U.S. Department of Treasury’s Listing of Certified Companies;
+
+d. A guarantee consisting of a bond certificate shall be submitted to the Zoning Administrator each year verifying the bond has been properly renewed;
+
+e. The amount of the guarantee shall be one and a quarter times the estimated decommissioning cost, or $50,000, whichever is greater, and shall not be reduced by the salvage value;
+
+f. Cost estimates for decommissioning shall be determined by a North Carolina licensed engineer or a licensed contractor and shall be provided by the applicant;
+
+g. Compliance with these requirements shall be fulfilled upon deposit of a certified check deposited with the County Finance Director;
+
+h. Funds deposited with the Finance Director will only be returned when the facility is decommissioned, and any necessary site restoration is completed;
+
+i. The full amount of the bond or certified check shall remain in full effect until the facility is decommissioned and any necessary site restoration is complete;
+
+j. Documentation of agreement between participating landowner(s) and the facility owner/operator of the wind energy facility; and
+
+k. Signature of the applicant.
+
+(d) SETBACK REQUIREMENTS
+
+Wind energy conversion systems shall comply with the setbacks for the zoning district where located as well as the setbacks in the wind energy conversion system setbacks table listed below.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1738 -->
+<a name="1738"></a>
+
+## (e) NOISE AND SHADOW FLICKER
+
+<sub>[us-nc-gates-county/code/1738](#1738)</sub>
+
+Noise and shadow flicker issues for small and medium wind energy facilities are addressed by setbacks or will be addressed by the existing noise ordinance.
+
+1. Audible sound from a large wind energy facility shall not exceed 55 dBA, as measured at any occupied building of a non-participating landowner.
+
+2. Shadow flicker at any occupied building on a non-participating landowner's property caused by a large wind energy facility located within 2,500 feet of the occupied building shall not exceed 30 hours per year.
+
+3. Noise and/or shadow flicker provisions may be waived if the following conditions are met:
+
+a. Property owners may waive the noise and/or shadow flicker provisions of this division by signing a waiver of their rights.
+
+b. The written waiver shall notify applicable property owner(s) of the noise and/or flicker limits required by this division, describe how the wind energy facility is not in compliance, and state that consent is granted for the wind energy facility to waive noise and/or flicker limits as required by this division.
+
+c. Any such waiver shall be signed by the applicant and the non-participating landowner(s) and recorded in the deeds office where the property is located.
+
+<!-- section us-nc-gates-county/code/1739 -->
+<a name="1739"></a>
+
+## (f) INSTALLATION AND DESIGN
+
+<sub>[us-nc-gates-county/code/1739](#1739)</sub>
+
+The installation and design of the wind energy conversion system shall conform to applicable industry standards, including those of the American National Standards Institute, and take into consideration local conditions.
+
+1. All structural, electrical, and mechanical components of the wind energy conversion system shall conform to relevant and applicable local, State and national codes.
+
+2. Any on-site electricity collector system shall, to the maximum extent possible, be placed underground.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1740 -->
+<a name="1740"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1740](#1740)</sub>
+
+3. The visual appearance of a wind turbines shall:
+a. Be a non-obtrusive color such as white, off-white, or gray;
+b. Not be artificially lighted, except to the extent required by the Federal Aviation Administration or other applicable authority that regulates air safety; and
+c. Not display advertising (including flags, streamers or decorative items), except for identification of the turbine manufacturer, facility owner and operator.
+
+(g) DECOMMISSIONING
+
+1. The system owner shall have six months to complete decommissioning of the facility if no electricity is generated for a continuous period of 12 months.
+2. Decommissioning shall include removal of wind turbines, buildings, cabling, electrical components, roads, and any other associated facilities down to 36 inches below grade.
+3. Disturbed earth shall be graded and re-seeded, unless the landowner requests in writing that the access roads or other land surface areas not be restored.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1742 -->
+<a name="1742"></a>
+
+## (1) AUTOMOBILE/BOAT REPAIR
+
+<sub>[us-nc-gates-county/code/1742](#1742)</sub>
+
+Automobile/boat repair uses shall comply with the following standards:
+
+(a) All new sites shall be no less than one acre in size;
+
+(b) Structures shall have minimum side and rear yards of 30 feet and a minimum front yard of 50 feet; and
+
+(c) Proposed automobile/boat repair uses located within 100 feet of a parcel used for residential purposes as its principal use or located within 100 feet of an adjacent residential zoning district shall provide a Type B landscaping buffer to screen the commercial activity from the residential use.
+
+<!-- section us-nc-gates-county/code/1744 -->
+<a name="1744"></a>
+
+## (3) BED AND BREAKFAST INN
+
+<sub>[us-nc-gates-county/code/1744](#1744)</sub>
+
+A bed and breakfast shall comply with the following standards:
+
+(a) Be owner-occupied or have a manager who resides on the premises;
+
+(b) Have no more than six sleeping rooms;
+
+(c) Have only one kitchen;
+
+(d) Limit meals served on the premises to overnight guests only; and
+
+(e) Limit any signage to ground signage with a maximum sign face area of six square feet.
+
+<!-- section us-nc-gates-county/code/1745 -->
+<a name="1745"></a>
+
+## (4) CAMPING, TRAVEL TRAILER PARKS
+
+<sub>[us-nc-gates-county/code/1745](#1745)</sub>
+
+A travel trailer park shall comply with the provisions for manufactured home parks in § 155.204(A)(5) except that individual travel trailer spaces may be smaller than one acre each provided the total area of the use includes one acre of land area for each travel trailer space.
+
+<!-- section us-nc-gates-county/code/1747 -->
+<a name="1747"></a>
+
+## (6) CONVENIENCE STORE
+
+<sub>[us-nc-gates-county/code/1747](#1747)</sub>
+
+A convenience store shall comply with the following standards:
+
+(a) The total amount of land devoted to such use shall not exceed one acre;
+
+(b) The gross square footage of the structure shall not exceed 3,000 square feet;
+
+(c) The use shall be limited to providing convenience food sales and gasoline sales to the surrounding residential area, provided that vehicular services such as, but not limited to, auto repair, sale of auto accessories, washing, and the like shall not be permitted;
+
+(d) A convenience food store shall not be permitted within the interior of a residential subdivision;
+
+(e) Specifications for a proposed principal use sign shall be submitted with the application for the special use permit;
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1748 -->
+<a name="1748"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1748](#1748)</sub>
+
+(f) Fuel sales may be approved provided each pump island is located a minimum distance of 30 feet from any street right-of-way and 40 feet from any side or rear lot line; and
+
+(g) Where the rear lot lines or side lot line of commercial property abuts a residential district, a minimum side yard and rear yard of 75 feet shall be required.
+
+<!-- section us-nc-gates-county/code/1749 -->
+<a name="1749"></a>
+
+## (7) EVENT VENUE
+
+<sub>[us-nc-gates-county/code/1749](#1749)</sub>
+
+Event venues shall be operated in accordance with the following standards:
+
+(a) Outdoor activity areas shall be set back from lot lines shared with a residential use by an amount at least twice the minimum rear setback for the district where the use is located.
+
+(b) The maximum number of guests shall be in accordance with the maximum occupancy of the principal structure as determined by the fire marshal or fire chief.
+
+(c) Outdoor activities shall not take place between the hours of midnight and 7:00 AM.
+
+(d) Exterior lighting shall not project into adjoining residential lots. Use of stadium-style or other pole-mounted lighting is prohibited. Lighting of accessible paths may be provided, if necessary.
+
+(e) The event venue must comply with all applicable noise restrictions in the County Code of Ordinances.
+
+(f) In cases where off-site parking is employed, the event venue shall maintain an agreement with the owner of land where vehicles are parked.
+
+(g) In no instance shall vehicles be parked along streets in ways that block driveways, sight triangles, or emergency access.
+
+(h) The event venue shall provide sufficient on-site trash receptacles and shall ensure that windblown trash or other debris does not accumulate anywhere on the site.
+
+(i) Event venue uses shall demarcate the boundaries of the event venue site for guests and shall include fences, walls, or other techniques such as landscaping to ensure guests to do not inadvertently trespass on adjacent lots.
+
+(j) Event venues shall ensure adequate ingress and egress from all buildings and structures to accommodate emergencies.
+
+<!-- section us-nc-gates-county/code/1750 -->
+<a name="1750"></a>
+
+## (8) OUTDOOR ADVERTISING
+
+<sub>[us-nc-gates-county/code/1750](#1750)</sub>
+
+Outdoor advertising shall comply with the applicable requirements in G.S. § 160D-912.
+
+<!-- section us-nc-gates-county/code/1751 -->
+<a name="1751"></a>
+
+## (9) OUTDOOR SHOOTING RANGE, PUBLIC
+
+<sub>[us-nc-gates-county/code/1751](#1751)</sub>
+
+Outdoor shooting ranges may be permitted in districts designated in the Table of Permitted Uses, subject to the requirements of the district and provided that:
+
+(a) MINIMUM AREA
+Outdoor shooting ranges shall be located on a site or parcel with an area of at least ten acres.
+
+(b) SEPARATION
+No part of a shooting range shall be located within 100 feet of any property line and less than 1,000 feet from any residential dwelling or school, as measured from the firing line in the direction of the line of fire.
+
+(c) CONFIGURATION
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1752 -->
+<a name="1752"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1752](#1752)</sub>
+
+Shooting range facilities shall be constructed, at a minimum to include the following protective barriers:
+
+1. Backstops with a minimum height of twenty feet;
+2. Side berms or walls with a minimum height of eight feet; and
+3. Firing line covers of overhead safety baffles for rifle fire only.
+4. The range shall be enclosed by a six-foot chain link fence with a lockable gate at the entrance.
+5. No trespassing – Danger – Shooting Range signs shall be posted along range fence lines every 150 feet.
+
+**(d) OPERATION**
+
+Weapon types are restricted to pistol, rifle, or shotgun.
+
+1. The use of explosives or any target that detonates is prohibited.
+2. At least one qualified individual in the sponsoring club or organization shall be certified for shooting range supervision. Each facility shall adopt safety rules and regulations as determined by the sponsoring club or organization
+3. Law Enforcement Firing Range- shall be utilized by duly sworn law enforcement personnel only, except as provided in standard (5) below.
+4. No individuals under the age of 18 are permitted on the range during any practice or qualification of firearms unless such individual is participating in an organized, Gates County-approved function, properly supervised onsite by Gates County law enforcement personnel. All activities shall adhere to the Sheriffs Policy and Procedure Manual for the site.
+5. The operators of the shooting range shall provide proof of accident and liability insurance coverage. A minimum coverage of $1,000,000 per individual and $2,000,000 in the aggregate shall be maintained.
+
+**(10) OUTDOOR STORAGE (AS A PRINCIPAL USE)**
+
+The following standards shall apply to all outdoor storage areas:
+
+(a) The extent of the outdoor storage area shall be clearly delineated on an application for establishment of the use;
+
+(b) Outdoor storage areas shall comply with the minimum setback standards applicable in the zoning district where the outdoor storage area is located;
+
+(c) Outdoor storage areas are prohibited between the development’s principal structure(s) and an arterial or collector street;
+
+(d) Outdoor storage of materials and equipment shall be fully screened from view by adjacent residential lots;
+
+(e) No outdoor storage area shall be located within a required landscaping buffer;
+
+(f) Flammable liquids or gas shall only be stored in accordance with applicable Fire Code requirements;
+
+(g) No materials shall be stored in areas intended for vehicular or pedestrian circulation; and
+
+(h) No materials shall be stored on any potable or non-potable water easement, stormwater easement, or sanitary sewer easement.
+
+**(11) RESTAURANT/CATERING**
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1753 -->
+<a name="1753"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1753](#1753)</sub>
+
+Restaurant/catering uses shall comply with the following standards:
+
+(a) A paved driveway, with ingress and egress directly onto a public street, is constructed in such manner as to provide entrance to and exit from the property without backing onto the street right-of-way;
+
+(b) There shall be no structure or parking within 25 feet of side or rear lot boundary lines;
+
+(c) The illumination from exterior lighting shall be contained on the site and shall not exceed one footcandle at any lot line; and
+
+(d) Proposed restaurant/catering structures located within 100 feet of a parcel used for residential purposes as its principal use or located within 100 feet of an adjacent residential zoning district shall provide a Type B landscaping buffer to screen the commercial activity from the residential use.
+
+(12) SEXUALLY-ORIENTED BUSINESS
+
+A sexually-oriented business may be permitted on parcels accessed by Highways 13, 158, 37, 32, and 137 (either by direct access, frontage road, or minor street) provided that:
+
+(a) SEPARATION
+
+Structures in which sexually-oriented businesses are located shall not be:
+
+1. Located within 2,500 feet of any building that occupies an existing sensitive use such as churches or other religious uses, educational facilities, child or adult day care facilities, health care facilities, library, and recreational facilities. This is not intended to be an all-inclusive list;
+
+2. Located within 2,500 feet of a residential zoning district;
+
+3. Located within 2,500 feet of an existing structure used for residential purposes;
+
+4. Located within 2,500 feet of an existing structure in which a sexually-oriented business is located; or
+
+5. Located within 2,500 feet of an existing structure in which a restaurant is the principal business.
+
+(b) MEASUREMENTS
+
+Measurements shall be made along the street right-of-way beginning at a point perpendicular to the nearest portion of the building or structure where a sexually-oriented business is conducted or is proposed to be conducted to a point that is perpendicular to the nearest portion of an existing building or structure identified in the section on separation above or to a residential zoning district;
+
+(c) SIGNS
+
+One sign is permitted per sexually-oriented business establishment provided the sign shall conform to the following:
+
+1. Maximum size shall be four feet by four feet;
+
+2. Shall depict name of business and business hours only;
+
+3. No photographs, silhouettes, drawings, or pictorial representations; and
+
+4. No neon, flashing, or obtrusive lights.
+
+(d) SLEEPING QUARTERS
+
+No sexually-oriented business shall have sleeping quarters.
+
+(e) PROHIBITION AGAINST YOUTH
+
+No person under the age of 18 years shall be permitted on the premises.
+
+---
+
+TITLE XV: LAND USAGE
+
+<!-- section us-nc-gates-county/code/1754 -->
+<a name="1754"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1754](#1754)</sub>
+
+(f) HOURS OF OPERATION
+Except for adult motels, sexually-oriented businesses shall be permitted to operate daily only between the hours of 11:00 a.m. through 2:00 a.m. Monday through Saturday.
+
+(g) SETBACK REQUIREMENTS
+There shall be no structure or parking located within 25 feet of side yard lot boundary lines and within 30 feet of rear yard lot boundary lines.
+
+(h) ILLUMINATION
+All parking areas and exterior entrance/exits shall be fully illuminated with night lighting to deter criminal activities. Lighting shall be shielded so as not interfere with adjoining property owners or traffic traveling the public highways.
+
+(i) APPLICATION
+It shall be unlawful for any person to operate a sexually-oriented business without a special use permit.
+
+1. Application for a special use permit shall be submitted to the Zoning Administrator.
+
+2. Specific information to be submitted with the application shall include:
+
+a. A map certified by a registered land surveyor in the State indicating sufficient information to verify that the proposed location for the sexually-oriented business meets minimum separation requirements above;
+
+b. A site plan accurately drawn to a scale no larger than one inch equals 100 feet for the proposed location for the sexually-oriented business shall be submitted to indicate that minimum building setbacks and parking requirements;
+
+c. A scaled drawing of the sign that will be used for identifying the sexually-oriented business; and
+
+d. A statement defining the type of sexually-oriented business for which the special use permit application is submitted. The statement shall include a description of the product and/or services to be provided.
+
+(13) SHOPPING CENTER
+To the maximum extent practicable a shopping center shall be configured to connect its off-street parking and vehicular circulation systems with adjacent commercial and multi-family uses.
+
+(14) VETERINARIES/PET GROOMING/KENNELS
+If the rear lot lines or side lot lines of a kennel operation, which is permitted in the C-1, Commercial District, directly abuts a R-1, Residential District or a lot used for residential purposes, then such operation shall be completely enclosed within a building except for outside runs. Animals shall not be stored outside overnight.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1756 -->
+<a name="1756"></a>
+
+## (1) CABINET AND WOODWORKING SHOP
+
+<sub>[us-nc-gates-county/code/1756](#1756)</sub>
+
+A cabinet and woodworking shop shall comply with the following requirements:
+
+(a) No other principal use exists on the property;
+
+(b) The use shall have a maximum lot size of two acres;
+
+(c) The lot shall have no more than 25% lot coverage, including structure and impervious surfaces;
+
+(d) The use must be screened from adjacent residential uses by a vegetative buffer ten feet in width and which reaches a minimum of six feet in height within a three-year time period; and
+
+(e) The use shall be limited to a maximum of ten employees.
+
+<!-- section us-nc-gates-county/code/1757 -->
+<a name="1757"></a>
+
+## (2) JUNKYARDS, SCRAP PROCESSING
+
+<sub>[us-nc-gates-county/code/1757](#1757)</sub>
+
+A junkyard or scrap processor may be permitted in districts designated in the Table of Permitted Uses, subject both to the requirements of that district and to the requirements of the “Ordinance to Regulate Junkyards and Junked or Abandoned Motor Vehicles in Gates County” (July 10, 2003, and any subsequent amendments), the latter having certain restrictions regarding fencing and proximity to residential areas.
+
+<!-- section us-nc-gates-county/code/1758 -->
+<a name="1758"></a>
+
+## (3) MANUFACTURING, HEAVY
+
+<sub>[us-nc-gates-county/code/1758](#1758)</sub>
+
+Heavy manufacturing uses shall comply with the following standards:
+
+(a) Heavy manufacturing uses shall be located at least 1,000 feet from any residential district; and
+
+(b) A Type B landscaping buffer of at least 25 feet in depth shall be provided along any boundary with another property not zoned for heavy industry.
+
+<!-- section us-nc-gates-county/code/1759 -->
+<a name="1759"></a>
+
+## (4) MANUFACTURING, LIGHT
+
+<sub>[us-nc-gates-county/code/1759](#1759)</sub>
+
+All light manufacturing uses shall comply with the following standards:
+
+(a) Buffer and setback areas in the side and rear may not be used for parking; and
+
+(b) Finished products for display and sale shall not occupy more than 40 percent of the land area between the principal building and all adjacent streets.
+
+<!-- section us-nc-gates-county/code/1760 -->
+<a name="1760"></a>
+
+## (5) MINING AND QUARRYING
+
+<sub>[us-nc-gates-county/code/1760](#1760)</sub>
+
+Mining and quarrying uses shall comply with the State mining permit and the following specific standards:
+
+(a) Any mine or quarry activity affecting more than one acre (including excavation, area where overburden is placed, area used for processing or treatment and settling ponds, access roads, and the like) shall be subject to these regulations and require a special use permit. In the event that one acre or less is disturbed, excluding haul roads, such use shall be permitted by right with a zoning permit in all zoning districts subject to a minimum 100-foot excavation area setback from all property lines, a maximum three to one slope above the water, a maximum two to one slope in the water, an average minimum depth of four feet, and a $1,000 bond posted with the County Planning and Development Services Department to ensure proper reclamation of the mine.
+
+(b) If at any time a State agency suspends or revokes any permits it has issued for the mining and quarrying operation, the revocation or suspension shall cause the special use permit to become void.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1761 -->
+<a name="1761"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1761](#1761)</sub>
+
+(c) No more than 30% of the total site shall be excavated.
+
+(d) All State permits and applications for state permits associated with the mining and quarrying activity, including permit modifications, shall be filed within ten working days of issuance or submittal in the County Planning and Development Services Department by the applicant.
+
+(e) The special use permit shall be valid for a period of ten years from the date it is granted. In the event the property owner desires to continue the mining and quarrying operation thereafter, they shall apply for a new special use permit.
+
+(f) The hours of operation of all mining and quarrying related facilities and activities on the mining or quarrying site shall be established in the special use permit approval to minimize:
+
+1. Traffic delays and interruptions on public roads; and
+
+2. Noise levels and sound disturbances to adjoining property owners and the community at large.
+
+(g) Appropriate buffers and screens for mining and quarrying activities shall be determined during review of the special use permit in order to minimize the negative impacts on adjoining properties and street rights-of-way. The use of earth berms for visual screening shall be encouraged where appropriate.
+
+(h) No activities associated with the mine or quarry, including, but not limited to, excavation activities, vehicular access (except for driveways providing access to the site), and detention ponds, shall be located within 100 feet of any property line and 1,500 feet of any school, church, hospital; within 500 feet of any residence, commercial or industrial building, public road, or cemetery. Setbacks will be reduced by 50% when there is a visual screen of at least six feet in height between the mining or quarrying activity and the adjoining use.
+
+(i) The review authority may reduce non-modified setbacks by 50% when the mining or quarrying activity adjoins a vacant parcel or farmland. Where mining or quarrying activities remove four feet or less of soil and maintain at least one foot above the seasonal high-water table, the mining or quarrying activity setback shall not be less than 25 feet from any property line or use.
+
+(j) When shared with other uses, roads entering mining or quarrying areas shall be properly graded and drained in order to minimize potholes and standing water.
+
+(k) Where two or more accesses to the mining or quarrying operation exist, traffic shall be routed to the access having the least negative impact on adjoining properties.
+
+(l) All trucks hauling mined or quarried materials (i.e., sand, clay, and topsoil) shall be covered with a tarpaulin when materials extend above the raised board of the truck.
+
+(m) Overburden to be used for future reclamation shall be placed where it will not be disturbed by normal mining or quarrying activities and shall be stabilized to reduce wind and water erosion. Use of overburden for earth berms is encouraged to reduce the impact of the mining or quarrying operation on adjoining properties.
+
+(n) No bulk waste, hazardous waste, commercial waste, garbage, construction, or demolition waste shall be placed on-site.
+
+(o) Discharging of water from the mine or quarry site shall be permitted subject to obtaining a State permit. The County may take random samples and have the results tested for settable solids, turbidity, and pH at the operator’s expense. Such testing
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1762 -->
+<a name="1762"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1762](#1762)</sub>
+
+shall not exceed six tests per year. Discharging without proper State permits will result in initiating procedures to revoke the special use permit.
+
+(p) No trespassing signs shall be posted around the site being mined or quarried at a maximum distance of 250 feet apart indicating that a mining or quarrying operation is being conducted on the property.
+
+(q) Reclamation shall be conducted simultaneously with mining and quarrying operations. Annual reclamation reports shall be submitted to the Planning and Development Services Department within ten days of being filed with the State;
+
+(r) Drainage patterns shall not be altered so as to cause flooding off-site while the permit is valid and after reclamation.
+
+(s) All provisions of State and local permits issued for the operation shall be met.
+
+(t) In addition to all other application submittal requirements established in this section, the applicant shall provide the following:
+
+1. Name of mine/quarry;
+2. Mine/quarry manager, address, and phone number;
+3. Mining/quarrying methods;
+4. Steps taken to maintain haul roads when appropriate;
+5. Description of day-to-day operations;
+6. Statement of timing of reclamation;
+7. Description of project stages at beginning, halfway through, and reclamation (size, timing, status of site);
+8. Description of sedimentation control measures and drainage patterns;
+9. All State permits issued and all materials turned in to obtain such permits;
+10. Proposed use after mining/quarrying along with site plans and a description of how sewage will be handled;
+11. Boundaries of pit(s);
+12. Location of haul roads; and
+13. Buffers, existing vegetation on site, and berms.
+
+**(6) RESEARCH AND DESIGN FACILITIES**
+
+(a) No outdoor storage of raw materials will be permitted. Raw materials shall be contained and covered (e.g., silos, receiving hopper, and the like).
+
+(b) Outdoor storage of finished test products prior to shipment is permitted on a temporary basis provided it is in an enclosed fenced area.
+
+(c) All equipment shall be stored internally.
+
+(d) Finished products may be located outside for the purpose of testing (e.g., exposure and ultraviolet light impact). Product shall be located in an area enclosed by fence.
+
+(e) No product emissions will be permitted.
+
+**(7) SANITARY LANDFILL**
+
+A sanitary landfill shall comply with the following standards:
+
+(a) No refuse shall be deposited within 100 feet of the nearest property line; and
+
+(b) The operation of said fill shall be carried out in accordance with the requirements of the Department of Environmental Quality.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1763 -->
+<a name="1763"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1763](#1763)</sub>
+
+(8) SEPTAGE DISPOSAL
+
+Septage disposal shall be carried out in accordance with all standards and rules prescribed by the state’s Department of Environmental Quality and the County Health Department.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1765 -->
+<a name="1765"></a>
+
+## (A) PURPOSE AND INTENT
+
+<sub>[us-nc-gates-county/code/1765](#1765)</sub>
+
+This section authorizes the establishment of accessory uses and structures that are incidental and subordinate to principal uses. The purpose of this section is to allow a broad range of accessory uses and structures, provided they comply with the standards set forth in this section in order to reduce potentially adverse impacts on surrounding lands.
+
+<!-- section us-nc-gates-county/code/1766 -->
+<a name="1766"></a>
+
+## (B) PROCEDURE FOR ESTABLISHMENT
+
+<sub>[us-nc-gates-county/code/1766](#1766)</sub>
+
+(1) Accessory uses or structures may be approved in conjunction with the approval of the principal use or subsequently following the establishment of the principal use. No accessory use or structure shall be approved, established, or constructed before a principal use is approved in accordance with this Chapter.
+
+(2) Applications to establish a planned development shall be supplemented by a site plan showing proposed accessory uses or by a written list of proposed accessory uses which shall be attached to the application approval along with other conditions of approval.
+
+(3) The Common Accessory Use Table may not be inclusive of all possible accessory uses, and in the event an accessory use is proposed that is not listed in the table, the Zoning Administrator shall consult the Summary Use Table to determine if the proposed accessory use corresponds to a listed principal use. Any permitted principal use in a zoning district is also permitted as an accessory use. In no instance shall an accessory use be permitted in a zoning district where it is prohibited as a principal use.
+
+(4) In the event a proposed accessory use is not listed in the Common Accessory Use Table, and there is no corresponding principal use, the Zoning Administrator shall determine how to treat the accessory use in accordance with §155.201(D).
+
+<!-- section us-nc-gates-county/code/1767 -->
+<a name="1767"></a>
+
+## (1) PERMITTED ACCESSORY USES AND STRUCTURES
+
+<sub>[us-nc-gates-county/code/1767](#1767)</sub>
+
+Permitted accessory uses and structures shall comply with the following:
+
+(a) Are clearly incidental to an allowed principal use or structure;
+
+(b) Are subordinate to and serve an allowed principal use or structure;
+
+(c) Are subordinate in area, extent, and purpose to the principal use or structure; and
+
+(d) Contribute to the comfort, convenience, or needs of occupants associated with the principal use or structure.
+
+(e) In no instance shall an accessory use or structure be established on a lot or site prior to the principal use it serves.
+
+<!-- section us-nc-gates-county/code/1768 -->
+<a name="1768"></a>
+
+## (a) WITHIN REQUIRED LANDSCAPING BUFFERS
+
+<sub>[us-nc-gates-county/code/1768](#1768)</sub>
+
+Except for fences and walls contributing to the screening function of a landscaping buffer, no accessory structure shall be located within a required landscaping buffer except in accordance with §155.302.
+
+<!-- section us-nc-gates-county/code/1769 -->
+<a name="1769"></a>
+
+## (b) WITHIN A REQUIRED SETBACK
+
+<sub>[us-nc-gates-county/code/1769](#1769)</sub>
+
+No accessory use or structure may be located in a required setback except as permitted by §155.116(F).
+
+<!-- section us-nc-gates-county/code/1770 -->
+<a name="1770"></a>
+
+## (c) WITHIN OTHER AREAS ON A SITE
+
+<sub>[us-nc-gates-county/code/1770](#1770)</sub>
+
+No accessory use or structure shall:
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1771 -->
+<a name="1771"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1771](#1771)</sub>
+
+1. Be within 20 feet of a lot line, except as authorized by §155.116(F);
+2. Be located within a designated fire lane;
+3. Obstruct required sight distance triangles;
+4. Impede ingress or egress to a lot, site, or principal structure;
+5. Be located above or beneath public utilities (except for fences or walls);
+6. Interfere with drainage or stormwater control measures;
+7. Be closer than ten feet from a residential dwelling unit, except for detached garages or carports and swimming pools; or
+8. Be within an emergency access route designated on an approved site plan.
+
+**(d) WITHIN AN EASEMENT**
+
+Except for authorized stormwater control measures within a drainage easement, no accessory use or structure shall be located within any platted or recorded drainage or utility easement.
+
+**(e) ON A CORNER LOT**
+
+If on a corner lot, it shall not be located closer to the street side yard property line than one-half of the required front yard setback.
+
+**(3) STRUCTURE HEIGHT**
+
+Accessory structures shall comply with the height requirements for the zoning district where located.
+
+**(4) LIMITATIONS ON MOBILE AND MANUFACTURED HOME STRUCTURES**
+
+In no instance shall a mobile home or manufactured home be used as an accessory use or structure.
+
+**(D) COMMON ACCESSORY USE TABLE**
+
+The Common Accessory Use Table is established as a guide to identify the appropriateness of the more common accessory uses in each zoning district.
+
+(1) If a specific accessory use is allowed by-right, the cell underneath the zoning district is marked with a “P”.
+
+(2) If a specific accessory use is allowed subject to a special use permit, the cell underneath the zoning district is marked with a “S”.
+
+(3) If the accessory use or structure is not allowed in a zoning district, the cell is marked with an “•”.
+
+(4) In the case of planned development districts, if an accessory use is allowable, it is marked with an “A”, and the accessory use must be set out in the approved master plan or terms and conditions document.
+
+(5) If there is a reference contained in the column entitled "Acc. Use-Specific Standards," refer to the cited section(s) for additional standards that apply to the specific accessory use.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1773 -->
+<a name="1773"></a>
+
+## COMMON ACCESSORY USE TABLE
+
+<sub>[us-nc-gates-county/code/1773](#1773)</sub>
+
+“P” = Permitted, subject to any applicable use-specific standards
+“S” = Permitted subject to §155.512, and any applicable use-specific standards
+“A” = If included in a PD master plan or terms and conditions document
+“•” = Prohibited
+
+USE TYPE |
+ZONING DISTRICTS |
+ACC. USE-SPECIFIC STANDARDS § 155.205 (E) |
+
+R-1 |
+RMH-1 |
+C-1 |
+I-1 |
+A-1 |
+O&I |
+RMF |
+PD |
+
+Accessory Dwelling Unit | S | • | P | • | S | S | • | A | 1 |
+
+Amateur Communications Equipment | P | P | P | P | P | • | • | A | 2 |
+
+Automated Teller Machine | • | • | P | • | • | P | • | A | 3 |
+
+Childcare, Incidental | P | P | • | • | P | P | P | A | 4 |
+
+Detached Garage or Carport | P | P | P | P | P | P | P | A | |
+
+Drive-Through | • | • | P | • | • | S | • | A | 5 |
+
+Family Health Care Structure | P | P | • | • | P | P | • | A | 6 |
+
+Fence or Wall | P | P | P | P | P | P | P | A | 7 |
+
+Greenhouse | P | P | • | • | P | • | S | A | |
+
+Guard House or Gatehouse | • | P | P | P | P | • | P | A | |
+
+Home Occupation | P | P | • | • | P | • | P | A | 8 |
+
+Outdoor Dining or Seating | • | • | P | • | • | S | • | A | 9 |
+
+Outdoor Display or Sales | • | • | P | P | P | S | • | A | 10 |
+
+Outdoor Storage | • | • | P | P | P | • | • | A | 11 |
+
+Pier, Private | P | P | • | • | P | • | P | A | |
+
+Produce Stand | P | P | P | • | P | • | P | A | |
+
+Retail Associated with an Industrial Use | • | • | P | P | • | • | • | A | 12 |
+
+Solar Energy System (small-scale) | P | P | P | P | P | P | P | A | 13 |
+
+Swimming Pool or Hot Tub (non-commercial) | P | P | • | • | P | P | P | A | 14 |
+
+Tool or Storage Shed | P | P | P | P | P | P | P | A | |
+
+Underground Storage Tank | • | • | S | S | S | • | • | A | |
+
+Wind Energy Conversion System, Small | S | • | S | • | S | S | • | A | 15 |
+
+<!-- section us-nc-gates-county/code/1774 -->
+<a name="1774"></a>
+
+## (E) SPECIFIC STANDARDS FOR SELECTED ACCESSORY USES
+
+<sub>[us-nc-gates-county/code/1774](#1774)</sub>
+
+Standards for a specific accessory use or structure shall apply to the particular individual accessory use or structure regardless of the zoning district in which it is located or the review procedure by which it is approved, unless otherwise specified in this Chapter. This section sets forth and consolidates the standards for all accessory uses and structures for which a reference to this section is provided in the “Acc. Use-Specific Standards” column of the Common Accessory Use Table. These standards may be modified by other applicable standards or requirements in this Ordinance.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1775 -->
+<a name="1775"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1775](#1775)</sub>
+
+(1) ACCESSORY DWELLING UNIT
+
+(a) ACCESSORY DWELLING UNIT, DETACHED
+
+A detached accessory dwelling unit (DADU) is permitted as accessory to a single-family detached dwelling only in accordance with the following standards:
+
+1. No more than one DADU shall be located on a lot with a single-family detached dwelling;
+
+2. A DADU shall not exceed 35 percent of the total amount of finished floor area in the principal structure;
+
+3. A DADU shall not exceed one story, but nothing shall limit an DADU from being located on a second or third story of a structure provided the structure complies with the applicable maximum height limitations in the district where located;
+
+4. A DADU and the principal dwelling shall have the same street address and mailbox;
+
+5. A DADU shall not be subdivided or otherwise separated in ownership from the principal dwelling unit;
+
+6. A DADU and the principal dwelling shall utilize the same driveway, unless the DADU is accessed from a right-of-way not used by the principal dwelling (e.g., a rear alley or separate street access on a corner or through lot); and
+
+7. A DADU may be served by separate or shared water, sanitary sewer, gas, and electrical utilities.
+
+(b) ACCESSORY DWELLING UNIT, INTERNAL
+
+An internal accessory dwelling unit (IADU) is permitted as accessory to a residential or non-residential use only in accordance with the following standards:
+
+1. No more than one IADU shall be located on a lot or development;
+
+2. The IADU shall be fully enclosed within the outer extents of the principal structure walls and roof, and shall not be located in a detached structure of any kind;
+
+3. An IADU shall not exceed the greater of: 35 percent of the total amount of finished floor area in the principal structure or 1,500 square feet;
+
+4. An IADU and the principal structure shall have the same street address and mailbox;
+
+5. An IADU and the principal structure shall utilize the same driveway; and
+
+6. An IADU may be served by separate or shared water, sanitary sewer, gas, and electrical utilities.
+
+(2) AMATEUR COMMUNICATIONS EQUIPMENT
+
+Amateur radio antennas shall comply with Section 160D-905 of the North Carolina General Statutes and the following:
+
+(a) Towers associated with an amateur ham radio operator or private television antenna shall not exceed 100 feet above grade;
+
+(b) Towers or antennas attached to a principal structure shall be located on a side or rear elevation; and
+
+(c) Freestanding towers or antennas shall be located behind the principal structure.
+
+(3) AUTOMATED TELLER MACHINE (ATM)
+
+---
+
+TITLE XV: LAND USAGE
+
+<!-- section us-nc-gates-county/code/1776 -->
+<a name="1776"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1776](#1776)</sub>
+
+(a) An ATM designed for walk-up use and located in the exterior wall of a building or a parking area shall be designed to avoid obstructions to pedestrian movement along sidewalks, through public use areas, or between parking areas and building entrances, or vehicular movement in front of buildings or through parking areas.
+
+(b) If an ATM is designed for use by customers in their vehicles, it shall comply with the accessory use standards (including districts where permitted) in §155.205(E)(5).
+
+(c) The overall character of an automated teller machine in terms of materials, colors, and architectural character shall be compatible with that of the principal structure.
+
+(4) CHILDCARE, INCIDENTAL
+
+An incidental childcare or home day care for three or more children is permitted as an accessory use to an occupied residential dwelling unit if it complies with Article 7 of Chapter 110 of the North Carolina General Statutes, and the Summary of North Carolina Child Care Laws and Rules pamphlet prepared by the NC Department of Health and Human Services.
+
+(5) DRIVE-THROUGH
+
+Drive-through facilities shall comply with the following standards:
+
+(a) Outdoor speakers associated with a drive-through shall be at least 100 feet from any lot with a residential zoning district designation;
+
+(b) Drive-through windows, menus, or order boxes shall not be located in a street setback or on the front façade of the building they serve;
+
+(c) Drive-through facilities shall be designed so as not to obstruct the movement of pedestrians along sidewalks, through areas intended for public use, or between the building entrance and customer parking spaces; and
+
+(d) Canopies or other features installed over a drive through window shall maintain common roof lines and materials with the principal structure.
+
+(6) FAMILY HEALTH CARE STRUCTURE
+
+One family health care structure is permitted on a lot with a single-family detached dwelling, in accordance with the standards in G.S. 160D-915, and the following standards:
+
+(a) STRUCTURE
+
+A family health care structure is one that:
+
+1. Is transportable and primarily assembled at a location other than the site of installation;
+
+2. Is located on a lot with an existing single-family detached dwelling;
+
+3. Is limited to one occupant who is a mentally or physically impaired person related to the caregiver;
+
+4. Is used by a caregiver or legal guardian in providing care for one mentally or physically impaired person on property owned or occupied as the caregiver’s or guardian’s residence;
+
+5. Has no more than 300 square feet of gross floor area;
+
+6. Is connected with water, wastewater, and electricity electrical systems by branching service from the single-family detached dwelling;
+
+7. Has the same street address and mailbox as the existing single-family detached dwelling;
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1777 -->
+<a name="1777"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1777](#1777)</sub>
+
+8. Uses the same driveway as the existing single-family dwelling, unless the structure is accessed from a right-of-way not used by the dwelling (e.g., a rear alley or separate street access on a corner or through lot);
+
+9. Meets the dimensional standards of the zoning district for a single-family detached dwelling; and
+
+10. Meets the applicable provisions in the North Carolina Building Code; however, is not located on a permanent foundation.
+
+**(b) NEED AND RELATIONSHIP**
+
+1. The occupant of the structure must be a mentally or physically impaired person that is a resident of the State who requires assistance with two or more activities of daily living (bathing, dressing, personal hygiene, ambulation or locomotion, transferring, toileting, and eating) as certified in writing by a physician licensed to practice in North Carolina.
+
+2. The caregiver must be an individual 18 years of age or older who provides care for the mentally or physically impaired person and is a first or second degree relative of the impaired person. A first- or second-degree relative is a spouse, lineal ascendant, lineal descendant, sibling, uncle, aunt, nephew or niece, including half, step, and in-law relationships.
+
+**(c) PERMIT CONDITIONS**
+
+1. Once the applicant provides sufficient proof that the family health care structure meets all standards, then the structure shall be permitted for a period of 12 months.
+
+2. The applicant may renew the zoning compliance permit prior approval for a 12-month period and continue to renew it provided the applicant provides evidence of continued need and compliance with these standards.
+
+3. The County may make permit renewal and periodic inspections of the temporary family health care structure at reasonable times convenient to the applicant.
+
+4. No signage shall be permitted on the exterior of the structure or on the lot that identifies or promotes the existence of the structure.
+
+5. The structure shall not be subdivided or otherwise separated in ownership from the single-family detached dwelling.
+
+6. The structure shall be removed within 60 days if the impaired occupant is no longer receiving or in need of assistance.
+
+7. The zoning compliance permit may be revoked, or other enforcement actions taken if these standards are violated.
+
+**(7) FENCE OR WALL**
+
+Fences and walls shall be configured in accordance with the standards in §155.303.
+
+**(8) HOME OCCUPATION**
+
+Home occupations are permitted only as an incidental use and are limited to the following:
+
+(a) The office or studio of a physician, artist (not inclusive of a studio of a commercial photographer), general or trades contractor, musician, insurance agent, lawyer, real estate broker, teacher, or other like professional person residing on the premises,
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1778 -->
+<a name="1778"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1778](#1778)</sub>
+
+provide no chattels or goods, wares, or merchandise are commercially created, displayed, exchanged, or sold;
+
+(b) Workshops that do not employ individuals outside the immediate household;
+
+(c) Customary home occupations such as millinery, dressmaking, laundering or pressing, and tailoring conducted by a person residing on the premises;
+
+(d) Single operator beauty shop or barber shop;
+
+(e) Bakeries; and
+
+(f) The home occupation shall only be permitted subject to the following limitations:
+
+1. The area devoted to the home occupation shall not exceed 25% of the total floor area of the residence or 500 square feet, whichever is greater;
+
+2. There shall be no display of products;
+
+3. No mechanical equipment shall be installed or used except such that is normally used for domestic or professional purposes and which does not cause noises or interference in radio and television reception;
+
+4. Signage shall be limited to one stand-alone sign identifying the business, not to exceed three feet by three feet (printed area), may be located on the site. Lighting for such signs shall be shielded so as not interfere with adjoining property owners or traffic traveling the public highways.
+
+5. Only residents of the dwelling may be engaged in the home occupation, except any physician, dentist, or other professional licensed by the State of North Carolina. Those persons shall be allowed to have one nurse or assistant who is not a resident of the dwelling.
+
+(9) OUTDOOR DINING OR SEATING
+
+Restaurant and similar entertainment uses may provide outdoor dining and seating only in accordance with the following standards:
+
+(a) Outdoor seating and dining shall be located to the front or side of the principal use served;
+
+(b) Outdoor dining and seating shall be located outside the public right-of-way, and shall not obstruct pedestrian or vehicular access;
+
+(c) All State requirements must be obtained prior to serving alcohol; and
+
+(d) The outdoor dining or seating area must be at least 100 feet from any residential zoning district boundary.
+
+(10) OUTDOOR DISPLAY OR SALES
+
+The outdoor display and sale of goods shall be limited to a commercial or industrial development and shall comply with the following standards:
+
+(a) Outdoor display/sales areas shall not encroach into any required setback;
+
+(b) Outdoor display/sales areas shall not be located any closer than five feet from any lot line;
+
+(c) Outdoor display/sales areas shall not be located within any local or State site easement; and
+
+(d) Outdoor display areas shall maintain at least five feet of space along the side of the display free of obstruction to allow for pedestrian and handicap movement, such that pedestrians do not have to step off the sidewalk or enter the drive aisle to see the merchandise.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1779 -->
+<a name="1779"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1779](#1779)</sub>
+
+(11) **OUTDOOR STORAGE**
+
+The following standards shall apply to all outdoor storage areas other than uses where outdoor storage is the principal use of land:
+
+(a) The extent of the outdoor storage area shall be clearly delineated on a site plan;
+
+(b) Outdoor storage areas shall comply with the minimum setback standards applicable in the zoning district where the outdoor storage area is located;
+
+(c) Outdoor storage areas are prohibited between the development’s principal structure(s) and an adjacent street;
+
+(d) Outdoor storage areas shall be fully screened with an opaque fence, wall, landscaping, or a combination in a manner that obstructs view of the material or products being stored from all off-site views;
+
+(e) No outdoor storage area shall be located within a required landscaping or off-street parking area;
+
+(f) Stored goods, materials, and equipment shall be limited to those goods, materials, and equipment associated with the principal use or uses of the lot;
+
+(g) No materials shall be stored in areas intended for vehicular or pedestrian circulation; and
+
+(h) No materials shall be stored on any potable or non-potable water easement, stormwater easement, or sanitary sewer easement.
+
+(i) Use of a shipping container for purposes of outdoor storage is permitted in the C-1 and I-1 districts provided the storage container is located to the side or rear of the building, does not exceed more than one container for every 5,000 square feet of building floor area, and provided the container is anchored to the ground to prevent movement or shifting.
+
+(12) **RETAIL ASSOCIATED WITH AN INDUSTRIAL USE**
+
+Limited retail sales may be developed in conjunction with an industrial use whereby products sold are limited to those produced on the premises. Retail space shall be limited to a maximum of 25% of the gross floor space of the principal structure.
+
+(13) **SOLAR ENERGY SYSTEM (SMALL-SCALE)**
+
+A small-scale solar energy system (SES) shall comply with the following requirements:
+
+(a) A SES may be roof-mounted, attached to a principle or accessory structure, be ground-mounted, or placed over a parking or other hard-surface area;
+
+(b) The footprint of a ground-mounted SES shall not exceed 35 percent of the floorplate of the principal structure, or one acre, whichever is less;
+
+(c) An SES shall comply with the dimensional requirements for the district where located;
+
+(d) An SES shall not obscure required sight distance triangles; and
+
+(e) Ground-mounted SES facilities shall not exceed 20 feet in height above adjacent pre-construction grade.
+
+(14) **SWIMMING POOL/HOT TUB**
+
+(a) Swimming pools or hot tubs provided as accessory uses shall be completely isolated from adjacent lands and streets by a fence or other structure having a minimum height of five feet and configured to prevent small children from gaining unsupervised access to the pool or hot tub.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1780 -->
+<a name="1780"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1780](#1780)</sub>
+
+(b) Gates or doors opening into the area around the swimming pool from outside the dwelling shall have self-closing and self-latching devises for keeping the gate or door closed at all times when not in use.
+
+(c) These standards shall apply to any built structure placed or constructed for the purpose of bathing or swimming with a depth of two feet or more.
+
+(d) Access to a pool or hot tub serving a non-residential use shall limit access to the pool or hot tub by members of the general public.
+
+(e) Swimming pools and hot tubs included as an accessory use to a single-family subdivision shall include one off-street parking space for every four persons of design capacity.
+
+(15) **WIND ENERGY CONVERSION SYSTEM, SMALL**
+
+A small wind energy conversion (WEC) system is permitted as accessory use if it complies with the following standards.
+
+(a) There shall be no more than one WEC on a lot.
+
+(b) The maximum height of a WEC shall be the maximum height allowed in the zoning district plus 35 feet.
+
+(c) The tower shall be set back from all lot lines a distance greater than or equal to the height of the WEC.
+
+(d) Sound produced by the WEC shall not exceed 55 decibels as measured at the lot line. The maximum sound level may be exceeded during short term events that occur, that are beyond the landowner’s control, such as utility outages or windstorms.
+
+(e) The blade tip or vane of any WEC shall have a minimum ground clearance of 15 feet, as measured at the lowest point of the arc of the blades. No blade shall extend over parking areas, public right of ways, driveways, or sidewalks.
+
+(f) No illumination of the turbine or tower shall be allowed, unless required by the FAA.
+
+(g) The tower shall be designed to prevent unauthorized climbing.
+
+(h) A WEC shall not include signage visible from a public street.
+
+(i) On determining that a WEC is inoperable for 180 days or more, the Zoning Administrator shall send the owner a notice and order requiring restoration of the system. Failure of the owner to restore the system to operating condition shall constitute a violation of this Ordinance.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1782 -->
+<a name="1782"></a>
+
+## (A) PURPOSE
+
+<sub>[us-nc-gates-county/code/1782](#1782)</sub>
+
+This section allows for the establishment of specific temporary uses of limited duration, provided that such uses do not negatively affect adjacent land, and provided that such temporary uses are discontinued upon the expiration of a set time period. Temporary uses shall not involve the construction or alteration of any permanent building or structure.
+
+<!-- section us-nc-gates-county/code/1783 -->
+<a name="1783"></a>
+
+## (B) APPLICABILITY
+
+<sub>[us-nc-gates-county/code/1783](#1783)</sub>
+
+The standards in this section apply to non-permanent uses that take place on a temporary basis whether on the same site or in different locations in the County. The activities listed in this section require the issuance of a zoning compliance permit.
+
+<!-- section us-nc-gates-county/code/1784 -->
+<a name="1784"></a>
+
+## (C) GENERAL STANDARDS FOR ALL TEMPORARY USES AND STRUCTURES
+
+<sub>[us-nc-gates-county/code/1784](#1784)</sub>
+
+All temporary uses and structures shall comply with the following general standards, unless otherwise specified in this Ordinance:
+
+<!-- section us-nc-gates-county/code/1785 -->
+<a name="1785"></a>
+
+## (1) GENERAL STANDARDS
+
+<sub>[us-nc-gates-county/code/1785](#1785)</sub>
+
+An applicant proposing a temporary use or structure shall:
+
+(a) Secure written permission from the landowner;
+
+(b) Obtain the appropriate permits and licenses from the County and other agencies;
+
+(c) Comply with the applicable requirements in §155.304, if signage is proposed;
+
+(d) Meet public utility and County requirements for proper connection to water, sewer, electrical and other utility service connections, as applicable;
+
+(e) Not violate the applicable conditions of approval that apply to a site or use on the site;
+
+(f) Not result in a situation where the principal use, if present, fails to comply with the standards of this Chapter;
+
+(g) Ensure the site of a temporary use or structure contains sufficient land area for the temporary use and for the parking and traffic movement associated with the temporary use, without impacting environmentally sensitive lands;
+
+(h) Ensure temporary uses remain in place no longer than 90 days if located within a special flood hazard area;
+
+(i) Provide adequate on-site restroom facilities (as appropriate); and
+
+(j) Cease all outdoor activities within 500 feet of a residential use by 10:00 PM.
+
+<!-- section us-nc-gates-county/code/1786 -->
+<a name="1786"></a>
+
+## (2) GENERAL CONDITIONS
+
+<sub>[us-nc-gates-county/code/1786](#1786)</sub>
+
+In approving a temporary use permit, the Zoning Administrator is authorized to impose any of the following requirements as may be necessary to reduce or minimize any potential adverse impacts upon other property in the area, as long as the condition relates to a situation created or aggravated by the proposed temporary use. The Zoning Administrator is authorized, where appropriate, to require:
+
+(a) Provision of temporary parking facilities, including vehicular access and egress;
+
+(b) Control of nuisance factors, such as but not limited to, the prevention of glare or direct illumination of adjacent properties, noise, vibrations, smoke, dust, dirt, odors, gases, and heat;
+
+(c) Prohibition of the storage or use of hazardous materials;
+
+(d) Regulation of placement, height, size, and location of equipment;
+
+(e) Provision of sanitary and medical facilities;
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1787 -->
+<a name="1787"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1787](#1787)</sub>
+
+(f) Provision of solid waste collection and disposal;
+
+(g) Provision of security and safety measures;
+
+(h) Use of an alternate location or date;
+
+(i) Modification or elimination of certain proposed activities;
+
+(j) Regulation of operating hours and days, including limitation of the duration to a shorter time period than requested or specified in this subsection; and
+
+(k) Submission of a performance guarantee to ensure that any temporary use will be removed from the lot or site within a reasonable time and the lot or site will be restored to its former condition.
+
+<!-- section us-nc-gates-county/code/1789 -->
+<a name="1789"></a>
+
+## (b) OPERATIONAL REGULATIONS
+
+<sub>[us-nc-gates-county/code/1789](#1789)</sub>
+
+1. A zoning compliance permit shall be required for a food truck as provided for herein.
+
+2. Noncommercial private events held on single-family detached and duplex lots shall not be required to obtain a zoning compliance permit, provided that all required permits are obtained, if applicable, and that the food truck vendor:
+
+a. Is not open to the public, such as at outdoor weddings and employee parties;
+
+b. Is located on a site with a single user and/or tenant; and,
+
+c. Will not make, cause, or allow the making of any noise or sound which exceeds the limits set forth in the County’s noise ordinance, and will not generate adverse traffic, or other nuisance impacts on adjacent properties.
+
+3. Permits shall be valid for no longer than one year expiring at the end of the calendar year.
+
+4. Permit certificates shall be attached to the food truck where they are readily visible and shall include the name, mailing address, and valid phone number of the vendor and shall list the addresses and parcel identification numbers where the permit is valid.
+
+5. Routine inspections may be conducted by local inspectors on each food truck at any time and at any frequency deemed appropriate by the County.
+
+6. Any food truck that has a suspended or revoked permit by the State of North Carolina, and on a subsequent inspection, an inspector determines that the food truck vendor has not corrected the violation(s), shall have its zoning compliance permit revoked and food service shall cease in the County.
+
+7. A permit issued under this section is not transferable.
+
+<!-- section us-nc-gates-county/code/1790 -->
+<a name="1790"></a>
+
+## (c) STANDARDS
+
+<sub>[us-nc-gates-county/code/1790](#1790)</sub>
+
+The following standards shall apply to all food trucks:
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1791 -->
+<a name="1791"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1791](#1791)</sub>
+
+1. No products shall be sold from any food truck which is stopped, standing, or parked in any public street, right-of-way, or easement. Nor shall the food truck vendor impede the flow of traffic or pedestrians on the sidewalk.
+
+2. Food trucks are prohibited on all parcels in a residential zoning district.
+
+3. Food trucks are permitted on private property zoned for commercial, industrial, or nonresidential purposes, subject to the following conditions:
+
+a. Food trucks shall not provide customer seating.
+
+b. No display areas, merchandise, or stored items in association with the vendor or those associated with the principal use on the property, which are displaced due to the vending activity, shall encroach onto any public street, right-of-way, or easement, or onto any adjacent private property without express permission from the property owner.
+
+c. The food truck vendor shall set up and locate the vehicle, wares, and/or any associated displays in accordance with the principal structure setback requirements of the district where located.
+
+d. The food truck sales area shall not exceed more than two parking spaces or six hundred square feet in area, whichever is greater. However, at no time may the required number of parking spaces for the principal use of the property be rendered nonconforming due to food truck use.
+
+e. The food truck shall not interfere with required parking, loading, and unloading spaces or the vehicular access to those spaces for the principal use.
+
+f. The food truck shall not block, damage, or interfere with required landscaping, buffers, or stormwater drainage systems on the subject property.
+
+g. During periods of nonuse, food truck vendor equipment must remain locked and secured, unless otherwise required by the State.
+
+h. The food truck vendor shall be prohibited from selling or distributing any type of glass container with the exception of sealed prepackaged nonalcoholic beverages such as sodas or juices.
+
+i. Amplified music or other sounds from any food truck for the purposes of vending products is prohibited.
+
+j. Food truck vendors shall be prohibited from discharging fat, oil, grease, or wastewater into the sanitary sewer system. Waste shall be properly stored and disposed of at a properly designated location.
+
+k. Each food truck shall be equipped with adequate trash receptacles and shall be responsible for the proper disposal of solid waste from the site daily without using public waste receptacles. All disturbed areas must be cleaned following each stop at a minimum of 20 feet of the sales location.
+
+l. Each food truck shall be equipped with at least one fire extinguisher with a minimum of a 2A-10-BC rating.
+
+(2) ITINERANT MERCHANT SALES
+
+Itinerant merchant sales, not including food truck vendors, are permitted subject to the following standards:
+
+(a) The sale of merchandise, products, or material must be a permitted principal use in the zoning district where the sales are temporarily located;
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1792 -->
+<a name="1792"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1792](#1792)</sub>
+
+(b) Itinerant merchants shall file an indemnification form with the County when engaged in open air sales;
+
+(c) Itinerant merchant sales shall be located outside of street rights-of way, required sight distance triangles, required landscape areas, vehicular circulation areas, or and areas where pedestrian access is needed to ensure safe movement through or across a site;
+
+(d) All merchandise and related materials shall be removed from the site following the sale;
+
+(e) The maximum period of operation of itinerant merchant sales shall be from 8:00 AM to 11:00 PM; and
+
+(f) Permitted itinerant merchant sales shall be limited in duration to a maximum of 45 continuous days from the date the temporary use permit is issued.
+
+<!-- section us-nc-gates-county/code/1793 -->
+<a name="1793"></a>
+
+## (3) OUTDOOR SEASONAL SALES
+
+<sub>[us-nc-gates-county/code/1793](#1793)</sub>
+
+Outdoor seasonal sales are permitted on a lot in all non-residential zoning districts, subject to the following standards:
+
+(a) Seasonal sales shall be limited to seasonal agricultural products such as Christmas trees, pumpkins, and living plants;
+
+(b) The maximum hours of operation of an outdoor seasonal sales use shall be from 8:00 AM to 11:00 PM, except when abutting a residential district, then the seasonal sales use shall cease by 9:00 PM;
+
+(c) One recreational vehicle or similar structure is allowed as a temporary dwelling for security purposes in association with the seasonal sales use, provided it meets the general standards of §155.206(D)(6), and is removed at the end of the sale;
+
+(d) The on-site accessory sales of seasonal products by an agricultural use or retail sales use is not considered outdoor seasonal sales and is not subject to these standards; and
+
+(e) Outdoor seasonal sales shall be limited in duration to a maximum of 45 continuous days from the date the temporary use permit is issued.
+
+<!-- section us-nc-gates-county/code/1794 -->
+<a name="1794"></a>
+
+## (4) PORTABLE STORAGE CONTAINER
+
+<sub>[us-nc-gates-county/code/1794](#1794)</sub>
+
+Portable storage containers may be permitted as a temporary use accessory to a single-family detached, townhouse, or duplex unit, subject to the following standards.
+
+<!-- section us-nc-gates-county/code/1795 -->
+<a name="1795"></a>
+
+## (a) TYPES DISTINGUISHED
+
+<sub>[us-nc-gates-county/code/1795](#1795)</sub>
+
+Portable storage containers shall take one of the following three forms:
+
+1. A container used for the purposes of storage of personal property such as household items being temporarily stored or relocated;
+
+2. A roll-off box, bin, or construction dumpster used for the collection and hauling of waste or debris; or
+
+3. A fully enclosed, non-motorized, trailer (commonly known as a semi-trailer) with wheels intended to be towed to a site for the purpose of storage or transport of goods, materials, or equipment.
+
+<!-- section us-nc-gates-county/code/1796 -->
+<a name="1796"></a>
+
+## (b) PERMIT REQUIRED
+
+<sub>[us-nc-gates-county/code/1796](#1796)</sub>
+
+A building permit shall not be required for a portable storage container, but a zoning compliance permit issued in accordance with §155.515, is required.
+
+<!-- section us-nc-gates-county/code/1798 -->
+<a name="1798"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1798](#1798)</sub>
+
+The standards in this section shall not apply to portable storage containers used as temporary construction trailers, construction dumpsters, or construction materials recycling facilities, provided construction on the site is on-going.
+
+**(d) MAXIMUM SIZE**
+
+Containers shall be no larger in dimension than eight feet in height, eight feet in width, or 20 feet in length.
+
+**(e) MAXIMUM NUMBER**
+
+1. No more than two portable storage containers shall be located on a single lot or parcel of land.
+2. No other type of container or shipping container shall be located on the same lot or parcel of land when one or two portable shipping containers are in place.
+
+**(f) HAZARDOUS SUBSTANCES**
+
+Portable storage containers shall not be used to store or transport non-residential materials and substances, including but not limited to the following: solid waste, hazardous materials, explosives, and or unlawful substances and materials.
+
+**(g) LOCATION**
+
+1. A portable storage container may be located in a driveway, a designated parking area, or behind a dwelling.
+2. If site conditions make placement of the portable storage container behind a dwelling, on a driveway, or in a designated parking area impossible, then the portable storage container may be located immediately adjacent to the driveway or designated parking area.
+3. A portable storage container shall not be located between the front of a dwelling and the street it faces unless any other placement is impossible due to site conditions.
+4. In no instance shall a portable storage container be located within a Town street, public street right-of-way, or in a location that poses a threat to public health or safety.
+
+**(h) DURATION**
+
+1. Portable storage containers may be located on a site for a maximum of up to 90 days per calendar year.
+2. In no instance shall these standards be construed to allow placement of one or more portable storage containers on a single site for more than 90 days in any single calendar year.
+
+**(5) SPECIAL EVENTS**
+
+**(a) EXEMPT EVENTS**
+
+A special event is not subject to the requirements in this section if:
+
+1. The event lasts two or fewer days within a 180-day period on a lot with an established principal use; or
+2. The event is sponsored by a Town, the County, or the State.
+
+**(b) SUBJECT TO THIS ORDINANCE**
+
+A special event not otherwise exempted from the standards in this section is permitted on a lot in a non-residential district, subject to the following standards:
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1799 -->
+<a name="1799"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1799](#1799)</sub>
+
+1. A special event includes, but is not limited to arts and crafts shows, cultural events, musical events, concerts and stage shows, celebrations, festivals, fairs, carnivals, circuses, or outdoor religious events;
+
+2. Circuses, carnivals and similar amusements may be subject to the applicable provisions of the County Code of Ordinances; and
+
+3. Temporary dwelling(s) are allowed in association with the special event provided they meet the general standards of §155.206(D)(6), and are removed at the end of the event.
+
+<!-- section us-nc-gates-county/code/1800 -->
+<a name="1800"></a>
+
+## (6) TEMPORARY DWELLING
+
+<sub>[us-nc-gates-county/code/1800](#1800)</sub>
+
+A temporary dwelling is permitted on a lot subject to the following standards:
+
+<!-- section us-nc-gates-county/code/1801 -->
+<a name="1801"></a>
+
+## (a) GENERAL STANDARDS
+
+<sub>[us-nc-gates-county/code/1801](#1801)</sub>
+
+1. A temporary dwelling may be either a dwelling that meets all applicable North Carolina Building Code requirements for a dwelling or a recreational vehicle.
+
+2. The temporary dwelling shall be located on a lot and meet the dimensional standards of the zoning district, to the maximum extent practicable.
+
+3. Temporary emergency dwellings operated by a religious institution, governmental agency, or nonprofit organization may be located to provide emergency shelter where fire, flood, or other natural disaster has displaced persons.
+
+<!-- section us-nc-gates-county/code/1802 -->
+<a name="1802"></a>
+
+## (b) TEMPORARY CONSTRUCTION DWELLING
+
+<sub>[us-nc-gates-county/code/1802](#1802)</sub>
+
+1. One temporary dwelling may be used to house occupants of the principal dwelling under construction or subject to repair or casualty damage.
+
+2. Temporary dwellings may be used on a construction site and occupied by persons having construction or security responsibilities over such construction site.
+
+3. Temporary dwellings shall be located on the same lot as the principal dwelling under construction.
+
+4. The temporary use permit shall not be issued until a site plan approved or a building permit is issued for a principal structure.
+
+5. A temporary dwelling shall be removed within 30 days of issuance of a certificate of occupancy for the structure or removed immediately if the building permit expires or is revoked.
+
+<!-- section us-nc-gates-county/code/1803 -->
+<a name="1803"></a>
+
+## (c) DURATION
+
+<sub>[us-nc-gates-county/code/1803](#1803)</sub>
+
+A temporary dwelling shall be limited in duration to a maximum of six months, except that the temporary use permit may be renewed for good cause shown.
+
+<!-- section us-nc-gates-county/code/1804 -->
+<a name="1804"></a>
+
+## (7) TEMPORARY FIELD OFFICE/STORAGE UNIT
+
+<sub>[us-nc-gates-county/code/1804](#1804)</sub>
+
+A temporary field office/storage unit may be permitted in any district except the A-1 district in accordance with the following standards:
+
+(a) It may only be established as part of a residential subdivision ten or more lots;
+
+(b) No more than one unit per ten lots will be permitted;
+
+(c) Location for each unit(s) shall be located within the subdivision so that it is aesthetically pleasing for both the development and all lots within the subdivision and the adjoining properties;
+
+(d) Temporary units shall not be located on residential lots that adjoin a state maintained road;
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1805 -->
+<a name="1805"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1805](#1805)</sub>
+
+(e) A temporary field office may remain in place for a maximum term of six months. The applicant may reapply for the special use permit to be extended in increments of no more than six months. Applications for extensions must be submitted prior to expiration date of the special use permit; and
+
+(f) Unit(s) must be anchored in accordance with the manufacturer’s specifications and inspected by the County Building Inspector.
+
+<!-- section us-nc-gates-county/code/1806 -->
+<a name="1806"></a>
+
+## (8) TEMPORARY REAL ESTATE OFFICE
+
+<sub>[us-nc-gates-county/code/1806](#1806)</sub>
+
+A temporary real estate office is permitted on a lot, subject to the following standards:
+
+(a) The office is located on a lot that is part of the real estate development being sold or leased;
+
+(b) The permit for a temporary sales office shall be valid for 12 months and may be renewed for additional 12-month increments providing the building and grounds are being maintained and used in conformity with this section;
+
+(c) The office complies with the dimensional standards of the zoning district in which it is located;
+
+(d) The structure shall not be used for residential purposes and no sleeping quarters shall be provided;
+
+(e) Lighting shall be shielded so as not interfere with adjoining property owners or traffic traveling the public highways;
+
+(f) Signs identifying the business may be attached to the structure. In addition, one standalone sign not to exceed three feet by three feet (printed area) may be located on the site;
+
+(g) A landscape plan shall be submitted in conjunction with the building permit application and landscaping shall be established prior to a certificate of occupancy/compliance being issued;
+
+(h) The temporary office is converted into a dwelling or removed upon the sale and transfer of 95% of the lots within the development; and
+
+(i) In the event a temporary real estate office is a trailer, it shall be removed within 30 days after 95% of the units are sold or leased.
+
+<!-- section us-nc-gates-county/code/1807 -->
+<a name="1807"></a>
+
+## (E) TEMPORARY RELOCATION HOUSING
+
+<sub>[us-nc-gates-county/code/1807](#1807)</sub>
+
+Temporary housing utilizing nonpermanent facilities for the displaced as a result of a natural or other disaster in a neighborhood or area shall be allowed, provided they meet the following requirements:
+
+(1) The proposed location shall be within a disaster area with specifically defined boundaries and under specific conditions as determined by a federal Disaster Declaration where public or individual assistance is made available, or as determined by the County Manager.
+
+(2) Temporary accommodations for the displaced as permitted by this section shall not be installed for more than 12 months from the date of the declaration or determination, except as authorized by the Board of County Commissioners.
+
+(3) Temporary housing units shall be removed from the site within 30 calendar days after completion of the rehabilitation work if work on replacement housing occurs prior to the 12-month expiration or approved authorization term.
+
+(4) All applicants for temporary housing units shall register with the Planning Department.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1808 -->
+<a name="1808"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1808](#1808)</sub>
+
+(5) Temporary housing units may be subject to additional agency approvals which may include, but not be limited to, water supply, wastewater disposal, solid waste management and disposal, building permits, storm water permits, or other utilities through the applicable regulatory office. Additional code requirements which may include, but not be limited to, building code and fire code shall be adhered to.
+
+(6) Temporary housing units shall comply with both the minimum National Flood Insurance Program standards as well as Chapter 150 of this Ordinance.
+
+(7) Each housing unit shall have a minimum setback of 20 feet from any street right-of-way or property line.
+
+(8) For temporary housing units in a community or group setting, the following shall apply:
+
+(a) All units shall be setback a minimum of 20 feet from the perimeter of the site;
+
+(b) A sketch plan showing the general location and estimated number of units, parking, access points and traffic circulation, and provisions for utilities including power, water supply, wastewater disposal, storm water management, and solid waste management shall be submitted to the Planning Department.
+
+(9) TEMPORARY WIRELESS TELECOMMUNICATIONS FACILITY
+
+A temporary wireless telecommunications facility shall comply with the following standards:
+
+(a) A temporary wireless communications facility may be allowed on a lot after a disaster or other emergency for a period not to exceed 30 days, except that the temporary use permit may be renewed for good cause shown;
+
+(b) A temporary wireless telecommunications facility may be allowed on a lot to evaluate the technical feasibility of a site for a period not to exceed 14 days, except that the temporary use permit may be renewed for good cause shown;
+
+(c) A temporary wireless telecommunications facility may be allowed on a lot in association with an event where the anticipated demand cannot be handled by existing facilities for a period not to exceed 14 days;
+
+(d) A temporary wireless telecommunications facility may be allowed on a lot with an existing permanent wireless telecommunications facility where the permanent structure is undergoing reconstruction or maintenance and the temporary facility is needed to maintain sufficient levels of service. The temporary facility shall be removed after reconstruction or maintenance is complete and service restored on the permanent structure; and
+
+(e) All temporary wireless telecommunications facilities, including all supporting cables and anchors, shall be contained on the lot.
+
+(F) TEMPORARY RELOCATION HOUSING
+
+Temporary housing utilizing nonpermanent facilities for the displaced as a result of a natural or other disaster in a neighborhood or area shall be allowed provided, they meet the following requirements:
+
+(1) The proposed location shall be within a disaster area with specifically defined boundaries and under specific conditions as determined by a federal Disaster Declaration where public or individual assistance is made available, or as determined by the County Manager.
+
+---
+
+**TITLE XV: LAND USAGE**
+
+<!-- section us-nc-gates-county/code/1809 -->
+<a name="1809"></a>
+
+## CHAPTER 155: ZONING
+
+<sub>[us-nc-gates-county/code/1809](#1809)</sub>
+
+(2) Temporary accommodations for the displaced as permitted by this section shall not be installed for more than 12 months from the date of the declaration or determination, except as authorized by the Board of Commissioners.
+
+(3) Temporary housing units shall be removed from the site within thirty (30) calendar days after completion of the rehabilitation work which may include, but not be limited to, issuance of a Certificate of Occupancy, Certificate of Completion, or final inspection if this occurs prior to the 12-month expiration or Board authorization term.
+
+(4) All applicants for temporary housing units shall register with the Planning Department.
+
+(5) Temporary housing units may be subject to additional agency approvals which may include, but not be limited to, water supply, wastewater disposal, solid waste management and disposal, building permits, storm water permits, or other utilities through the applicable regulatory office. Additional code requirements which may include, but not be limited to, building code and fire code shall be adhered to.
+
+(6) Temporary housing units shall comply with both the minimum National Flood Insurance Program standards as well as Gates County Flood Damage Prevention Ordinance.
+
+(7) Each housing unit shall have a minimum setback of 20 feet from any street right-of-way or property line.
+
+(8) For temporary housing units in a community or group setting, the following shall apply:
+
+(a) All units shall be setback a minimum of 20 feet from the perimeter of the site; and
+
+(b) A sketch plan showing the general location and estimated number of units, parking, access points and traffic circulation, and provisions for utilities including power, water supply, wastewater disposal, storm water management, and solid waste management shall be submitted to the Planning Department.
+
+---
+
+**TITLE XV: LAND USAGE**

@@ -1,0 +1,629 @@
+{
+ "us-nc-brunswick-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1833,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code republication note, adopting ordinance, source history notes",
+    "first": 25,
+    "last": 32,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-1.md",
+    "label": "Title 1 (part 1 of 20)",
+    "name": "",
+    "about": "Code citation, county board meetings, advisory committees, vehicle commuting, zoning amendments",
+    "part": 1,
+    "parts": 20,
+    "first": 43,
+    "last": 149,
+    "sections": 88
+   },
+   {
+    "key": "1",
+    "file": "01-2.md",
+    "label": "Title 1 (part 2 of 20)",
+    "name": "",
+    "about": "Voting rules, identity theft red flags, dog and cat nuisances, dangerous dogs",
+    "part": 2,
+    "parts": 20,
+    "first": 150,
+    "last": 253,
+    "sections": 81
+   },
+   {
+    "key": "1",
+    "file": "01-3.md",
+    "label": "Title 1 (part 3 of 20)",
+    "name": "",
+    "about": "Exotic animal permits, impoundment fees, building code, rooming houses, library board",
+    "part": 3,
+    "parts": 20,
+    "first": 254,
+    "last": 338,
+    "sections": 73
+   },
+   {
+    "key": "1",
+    "file": "01-4.md",
+    "label": "Title 1 (part 4 of 20)",
+    "name": "",
+    "about": "Peddler licenses and age rules, business taxes, franchises, bond reductions, violation penalties",
+    "part": 4,
+    "parts": 20,
+    "first": 348,
+    "last": 436,
+    "sections": 80
+   },
+   {
+    "key": "1",
+    "file": "01-5.md",
+    "label": "Title 1 (part 5 of 20)",
+    "name": "",
+    "about": "Abandoned and junked vehicles, beach driving, tow payments, ambulance franchises, vehicle licenses",
+    "part": 5,
+    "parts": 20,
+    "first": 446,
+    "last": 545,
+    "sections": 69
+   },
+   {
+    "key": "1",
+    "file": "01-6.md",
+    "label": "Title 1 (part 6 of 20)",
+    "name": "",
+    "about": "Emergency powers, fire code and inspection fees, hydrants, anchoring, abandoned vessels",
+    "part": 6,
+    "parts": 20,
+    "first": 546,
+    "last": 663,
+    "sections": 70
+   },
+   {
+    "key": "1",
+    "file": "01-7.md",
+    "label": "Title 1 (part 7 of 20)",
+    "name": "",
+    "about": "Littering, solid waste receptacles, property neglect, abatement, assessments, reclaimed water",
+    "part": 7,
+    "parts": 20,
+    "first": 669,
+    "last": 779,
+    "sections": 57
+   },
+   {
+    "key": "1",
+    "file": "01-8.md",
+    "label": "Title 1 (part 8 of 20)",
+    "name": "",
+    "about": "Stormwater pollution rules, illicit discharges, wastewater pretreatment, permits, surcharges",
+    "part": 8,
+    "parts": 20,
+    "first": 780,
+    "last": 836,
+    "sections": 56
+   },
+   {
+    "key": "1",
+    "file": "01-9.md",
+    "label": "Title 1 (part 9 of 20)",
+    "name": "",
+    "about": "Industrial pretreatment reports, sewer connections, septic tank ban, backflow devices, unapproved connections",
+    "part": 9,
+    "parts": 20,
+    "first": 837,
+    "last": 896,
+    "sections": 56
+   },
+   {
+    "key": "1",
+    "file": "01-10.md",
+    "label": "Title 1 (part 10 of 20)",
+    "name": "",
+    "about": "Sewer system acceptance, sewer charges, pretreatment fees, sewer rates, franchise terms",
+    "part": 10,
+    "parts": 20,
+    "first": 897,
+    "last": 1004,
+    "sections": 96
+   },
+   {
+    "key": "1",
+    "file": "01-11.md",
+    "label": "Title 1 (part 11 of 20)",
+    "name": "",
+    "about": "Cable television franchise rules, access channels, programming guide, fees, complaints",
+    "part": 11,
+    "parts": 20,
+    "first": 1005,
+    "last": 1158,
+    "sections": 134
+   },
+   {
+    "key": "1",
+    "file": "01-12.md",
+    "label": "Title 1 (part 12 of 20)",
+    "name": "",
+    "about": "Site plans, preliminary plats, development agreements, special use permits, neighborhood meetings",
+    "part": 12,
+    "parts": 20,
+    "first": 1159,
+    "last": 1268,
+    "sections": 109
+   },
+   {
+    "key": "1",
+    "file": "01-13.md",
+    "label": "Title 1 (part 13 of 20)",
+    "name": "",
+    "about": "Zoning district standards, planned development, stormwater permits, development standards, agricultural districts",
+    "part": 13,
+    "parts": 20,
+    "first": 1269,
+    "last": 1399,
+    "sections": 127
+   },
+   {
+    "key": "1",
+    "file": "01-14.md",
+    "label": "Title 1 (part 14 of 20)",
+    "name": "",
+    "about": "Zoning map, use table, lot measurements, flag lots, density transfers, use interpretations",
+    "part": 14,
+    "parts": 20,
+    "first": 1400,
+    "last": 1476,
+    "sections": 77
+   },
+   {
+    "key": "1",
+    "file": "01-15.md",
+    "label": "Title 1 (part 15 of 20)",
+    "name": "",
+    "about": "Mobile homes, day cares, cemeteries, adult businesses, restaurants, vehicle sales, fencing",
+    "part": 15,
+    "parts": 20,
+    "first": 1477,
+    "last": 1544,
+    "sections": 67
+   },
+   {
+    "key": "1",
+    "file": "01-16.md",
+    "label": "Title 1 (part 16 of 20)",
+    "name": "",
+    "about": "Campgrounds, pools, solar collectors, tree preservation, buffers, walls, temporary mining",
+    "part": 16,
+    "parts": 20,
+    "first": 1545,
+    "last": 1634,
+    "sections": 86
+   },
+   {
+    "key": "1",
+    "file": "01-17.md",
+    "label": "Title 1 (part 17 of 20)",
+    "name": "",
+    "about": "Street connectivity, turning lanes, street lighting, parking spaces, driveways, cross-access",
+    "part": 17,
+    "parts": 20,
+    "first": 1635,
+    "last": 1742,
+    "sections": 106
+   },
+   {
+    "key": "1",
+    "file": "01-18.md",
+    "label": "Title 1 (part 18 of 20)",
+    "name": "",
+    "about": "Road and utility improvements, easements, screening, outdoor display, flood hazard permits",
+    "part": 18,
+    "parts": 20,
+    "first": 1743,
+    "last": 1806,
+    "sections": 63
+   },
+   {
+    "key": "1",
+    "file": "01-19.md",
+    "label": "Title 1 (part 19 of 20)",
+    "name": "",
+    "about": "Sign rules, portable signs, large event permits, violations, civil penalties, time limits",
+    "part": 19,
+    "parts": 20,
+    "first": 1807,
+    "last": 1959,
+    "sections": 148
+   },
+   {
+    "key": "1",
+    "file": "01-20.md",
+    "label": "Title 1 (part 20 of 20)",
+    "name": "",
+    "about": "Nonconforming uses, damaged buildings, permit requirements, survey and road certificates, improvement guarantees",
+    "part": 20,
+    "parts": 20,
+    "first": 1960,
+    "last": 2025,
+    "sections": 61
+   },
+   {
+    "key": "2",
+    "file": "02-1.md",
+    "label": "Title 2 (part 1 of 2)",
+    "name": "",
+    "about": "Commissioner elections and terms, board organization, sheriff pay, trapping rules, hospital ownership",
+    "part": 1,
+    "parts": 2,
+    "first": 2034,
+    "last": 2132,
+    "sections": 81
+   },
+   {
+    "key": "2",
+    "file": "02-2.md",
+    "label": "Title 2 (part 2 of 2)",
+    "name": "",
+    "about": "Tax lists, in rem foreclosures, voter registration, occupancy taxes, tourism authority",
+    "part": 2,
+    "parts": 2,
+    "first": 2139,
+    "last": 2188,
+    "sections": 46
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Bag residential trash and put it in the approved, covered receptacle. Garbage can't go in recycling bins. Medical waste can't go in trash containers.",
+    "sections": [
+     681,
+     704
+    ],
+    "cites": [
+     {
+      "n": 681,
+      "name": "§ 1-11-23",
+      "file": "01-7.md"
+     },
+     {
+      "n": 704,
+      "name": "§ 1-11-88",
+      "file": "01-7.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Garbage, trash and synthetic materials may never be burned. Leaves and yard waste from your property may be burned on it if no public pickup exists and no nuisance results.",
+    "sections": [
+     690
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 1-11-47",
+      "file": "01-7.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to vaccinate my dog and keep it leashed?",
+    "a": "Dogs and cats need rabies shots at 4 and 16 months, then every 1 to 3 years, and must wear the tag. Dogs off their owner's land must be restrained.",
+    "sections": [
+     219,
+     228
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 1-3-52",
+      "file": "01-2.md"
+     },
+     {
+      "n": 228,
+      "name": "§ 1-3-152",
+      "file": "01-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Registered golf carts may use unincorporated county roads if the driver is 16 or older with a valid license. Max 25 mph; daytime only unless equipped with headlight and taillights.",
+    "sections": [
+     469,
+     470,
+     472
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 1-7-152",
+      "file": "01-5.md"
+     },
+     {
+      "n": 470,
+      "name": "§ 1-7-153",
+      "file": "01-5.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 1-7-155",
+      "file": "01-5.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: 6 ft in RR and R-7500 zones, 4 ft in R-6000 front yards and 6 ft elsewhere. The Planning Director may approve up to 8 ft.",
+    "sections": [
+     1668
+    ],
+    "cites": [
+     {
+      "n": 1668,
+      "name": "§ 6.10.1",
+      "file": "01-17.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What rules apply to a dangerous dog?",
+    "a": "Dangerous dogs stay in a secure enclosure or on a leash, muzzled off the owner's land. Microchip them within 10 business days and post a DANGEROUS DOG sign.",
+    "sections": [
+     249
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "§ 1-3-354",
+      "file": "01-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that annoys a person of ordinary sensibilities is prohibited. From 11 p.m. to 7 a.m., instruments, loudspeakers, and yelling can't be plainly audible in a neighbor's home.",
+    "sections": [
+     599,
+     598
+    ],
+    "cites": [
+     {
+      "n": 599,
+      "name": "§ 1-9-563",
+      "file": "01-6.md"
+     },
+     {
+      "n": 598,
+      "name": "§ 1-9-562",
+      "file": "01-6.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages must sit behind the house's front wall in residential zones except RR. Side and rear setbacks are 5 ft, with height capped at 35 ft.",
+    "sections": [
+     1563
+    ],
+    "cites": [
+     {
+      "n": 1563,
+      "name": "§ 5.4.1",
+      "file": "01-16.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Outdoor pools need a fence at least 4 ft high. On single-family, duplex and triplex lots, pools can't sit in front yards or within 5 ft of a property line.",
+    "sections": [
+     1571
+    ],
+    "cites": [
+     {
+      "n": 1571,
+      "name": "A. All Pools",
+      "file": "01-16.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping, including e-cigarettes, are banned indoors in county-owned or leased buildings, restrooms, hallways and county vehicles. Only designated outdoor areas are allowed.",
+    "sections": [
+     164,
+     165
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 1-2-122",
+      "file": "01-2.md"
+     },
+     {
+      "n": 165,
+      "name": "§ 1-2-123",
+      "file": "01-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set: fine up to $50 or up to 30 days in jail, and each day counts as a separate offense. Other laws set their own.",
+    "sections": [
+     53,
+     806
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 1-1-11",
+      "file": "01-1.md"
+     },
+     {
+      "n": 806,
+      "name": "§ 1-13-373",
+      "file": "01-8.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permitted work is inspected at each stage. No permit issues until the site plan is approved and county rules are met. Fire permits exempt one- and two-family homes.",
+    "sections": [
+     486,
+     1185,
+     582
+    ],
+    "cites": [
+     {
+      "n": 486,
+      "name": "§ 1-8.5-36",
+      "file": "01-5.md"
+     },
+     {
+      "n": 1185,
+      "name": "§ 3.1.3",
+      "file": "01-12.md"
+     },
+     {
+      "n": 582,
+      "name": "§ 1-9-376",
+      "file": "01-6.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I leave a car that doesn't run on my land?",
+    "a": "Wrecked cars, or ones that can't move under their own power, are junked vehicles. Abandoning one in unincorporated areas is unlawful, even on private property, unless in a permitted junkyard.",
+    "sections": [
+     452,
+     459
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 1-7-120",
+      "file": "01-5.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 1-7-127",
+      "file": "01-5.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed as accessory use if nothing is visible, one sign, up to 50% of the home, not in detached garages, max two non-resident workers, and only handmade goods sold.",
+    "sections": [
+     1566
+    ],
+    "cites": [
+     {
+      "n": 1566,
+      "name": "§ 5.4.4",
+      "file": "01-16.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Signs only: one on-site and three off-site yard sale signs per sale, up to 4 sq ft, off the street right-of-way, removed within 24 hours after the sale.",
+    "sections": [
+     1853
+    ],
+    "cites": [
+     {
+      "n": 1853,
+      "name": "§ 8.7.16",
+      "file": "01-19.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can the county do about an abandoned manufactured home?",
+    "a": "The county asks the owner to dispose of an abandoned manufactured home within 90 days. If not, the county may remove it and bill the owner, who may face liens.",
+    "sections": [
+     436
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 1-6-52",
+      "file": "01-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "North Carolina State Building Code, which the county adopts as its building code: § 1-4-5."
+  ],
+  "topics": {
+   "pets-and-animals": 68,
+   "yards-and-weeds": 25,
+   "fences": 19,
+   "noise": 10,
+   "trash-and-burning": 38,
+   "parking-and-vehicles": 54,
+   "traffic": 43,
+   "streets-and-sidewalks": 82,
+   "building-and-permits": 120,
+   "zoning": 709,
+   "housing-and-rentals": 86,
+   "nuisances": 48,
+   "home-business": 9,
+   "business-licenses": 193,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 37,
+   "signs": 86,
+   "utilities": 242,
+   "taxes-and-fees": 150,
+   "parks-and-public-property": 41,
+   "public-offenses": 20,
+   "health": 45,
+   "emergencies": 77,
+   "enforcement": 174,
+   "government": 391
+  }
+ }
+}

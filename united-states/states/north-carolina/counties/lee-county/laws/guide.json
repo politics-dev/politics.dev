@@ -1,0 +1,551 @@
+{
+ "us-nc-lee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 865,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system explained",
+    "first": 16,
+    "last": 16,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Chapter 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code citation, definitions, general penalty, severability, amendments, supplementation",
+    "first": 29,
+    "last": 38,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-property-rules.md",
+    "label": "Chapter 2. County property rules",
+    "name": "County property rules",
+    "about": "Firearms and deadly weapons ban, smoking ban, signs, penalties",
+    "first": 41,
+    "last": 51,
+    "sections": 8
+   },
+   {
+    "key": "3",
+    "file": "03-farmland-protection.md",
+    "label": "Chapter 3. Farmland protection",
+    "name": "Farmland protection",
+    "about": "Voluntary agricultural districts, farmland certification, conservation easements, advisory board, condemnation hearings",
+    "first": 55,
+    "last": 71,
+    "sections": 17
+   },
+   {
+    "key": "4",
+    "file": "04-animal-services-and-control.md",
+    "label": "Chapter 4. Animal services and control",
+    "name": "Animal services and control",
+    "about": "Animal abuse, strays, dangerous animals, impoundment, redemption, rabid animals, fees",
+    "first": 81,
+    "last": 114,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-housing-codes.md",
+    "label": "Chapter 6. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Building, mechanical, fuel gas, energy, plumbing, electrical codes, property maintenance",
+    "first": 125,
+    "last": 166,
+    "sections": 40
+   },
+   {
+    "key": "8",
+    "file": "08-massage-businesses.md",
+    "label": "Chapter 8. Massage businesses",
+    "name": "Massage businesses",
+    "about": "Massage permits, fingerprinting, inspections, ineligible persons, revocation, solicitation",
+    "first": 173,
+    "last": 192,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-services-and-proclamations.md",
+    "label": "Chapter 10. Emergency services and proclamations",
+    "name": "Emergency services and proclamations",
+    "about": "Emergency medical services permits, vehicle standards, mutual aid, proclamations, evacuation",
+    "first": 207,
+    "last": 246,
+    "sections": 36
+   },
+   {
+    "key": "12",
+    "file": "12-noise-and-illegal-discharges.md",
+    "label": "Chapter 12. Noise and illegal discharges",
+    "name": "Noise and illegal discharges",
+    "about": "Prohibited noise, public disturbance, illegal discharges, inspections, removal costs, civil penalties",
+    "first": 256,
+    "last": 287,
+    "sections": 28
+   },
+   {
+    "key": "14",
+    "file": "14-county-library-system.md",
+    "label": "Chapter 14. County library system",
+    "name": "County library system",
+    "about": "Library board appointments, meetings, funds, facilities, gifts, reports",
+    "first": 292,
+    "last": 302,
+    "sections": 10
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Owner registration duties, January 1 deadline, registration evidence, display",
+    "first": 311,
+    "last": 320,
+    "sections": 10
+   },
+   {
+    "key": "17",
+    "file": "17-graffiti-and-related-rules.md",
+    "label": "Chapter 17. Graffiti and related rules",
+    "name": "Graffiti and related rules",
+    "about": "Graffiti nuisances, removal, appeals, enforcement, tobacco for inmates, surplus property",
+    "first": 325,
+    "last": 335,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-county-parks.md",
+    "label": "Chapter 18. County parks",
+    "name": "County parks",
+    "about": "Park hours, recreation facilities, park signs, lost and found, lights, traffic, park rules",
+    "first": 342,
+    "last": 359,
+    "sections": 18
+   },
+   {
+    "key": "22",
+    "file": "22-trash-and-garbage.md",
+    "label": "Chapter 22. Trash and garbage",
+    "name": "Trash and garbage",
+    "about": "Refuse storage, collection franchises, disposal sites, open burning, recycling",
+    "first": 374,
+    "last": 442,
+    "sections": 58
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-1.md",
+    "label": "Chapter 26. Zoning and development (part 1 of 10)",
+    "name": "Zoning and development",
+    "about": "Zoning procedures, rezoning, conditional districts, notice rules, approval scope",
+    "part": 1,
+    "parts": 10,
+    "first": 446,
+    "last": 566,
+    "sections": 101
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-2.md",
+    "label": "Chapter 26. Zoning and development (part 2 of 10)",
+    "name": "Zoning and development",
+    "about": "Zoning districts, use chart, density, planned developments, lot rules, manufactured homes",
+    "part": 2,
+    "parts": 10,
+    "first": 567,
+    "last": 642,
+    "sections": 74
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-3.md",
+    "label": "Chapter 26. Zoning and development (part 3 of 10)",
+    "name": "Zoning and development",
+    "about": "Watershed overlay districts, nonconforming uses, fences, setbacks, adult establishments, car washes",
+    "part": 3,
+    "parts": 10,
+    "first": 643,
+    "last": 711,
+    "sections": 68
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-4.md",
+    "label": "Chapter 26. Zoning and development (part 4 of 10)",
+    "name": "Zoning and development",
+    "about": "Home occupations, riding academies, car dealers, lot area minimums, special events",
+    "part": 4,
+    "parts": 10,
+    "first": 712,
+    "last": 811,
+    "sections": 96
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-5.md",
+    "label": "Chapter 26. Zoning and development (part 5 of 10)",
+    "name": "Zoning and development",
+    "about": "Sketch plats, buffer yards, plant materials, parking counts, site design",
+    "part": 5,
+    "parts": 10,
+    "first": 812,
+    "last": 919,
+    "sections": 103
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-6.md",
+    "label": "Chapter 26. Zoning and development (part 6 of 10)",
+    "name": "Zoning and development",
+    "about": "Accessory dwellings, signs and banners, site-specific plans, approval time limits, administrator duties",
+    "part": 6,
+    "parts": 10,
+    "first": 921,
+    "last": 1023,
+    "sections": 97
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-7.md",
+    "label": "Chapter 26. Zoning and development (part 7 of 10)",
+    "name": "Zoning and development",
+    "about": "Flood hazard standards, floodways, streams without flood elevations, defined terms",
+    "part": 7,
+    "parts": 10,
+    "first": 1024,
+    "last": 1037,
+    "sections": 14
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-8.md",
+    "label": "Chapter 26. Zoning and development (part 8 of 10)",
+    "name": "Zoning and development",
+    "about": "Word usage and interpretation rules for the ordinance",
+    "part": 8,
+    "parts": 10,
+    "first": 1038,
+    "last": 1038,
+    "sections": 1
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-9.md",
+    "label": "Chapter 26. Zoning and development (part 9 of 10)",
+    "name": "Zoning and development",
+    "about": "Defined terms used in the zoning ordinance",
+    "part": 9,
+    "parts": 10,
+    "first": 1039,
+    "last": 1039,
+    "sections": 1
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-development-10.md",
+    "label": "Chapter 26. Zoning and development (part 10 of 10)",
+    "name": "Zoning and development",
+    "about": "Zoning compliance certificates, landscaping, grading and stormwater plans, plant species lists",
+    "part": 10,
+    "parts": 10,
+    "first": 1040,
+    "last": 1052,
+    "sections": 12
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes: a zoning clearance and a building permit are needed to build any structure or change a use.",
+    "sections": [
+     538
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 3.2.3",
+      "file": "26-zoning-and-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise crossing property lines is unlawful in unincorporated areas. Playing sound devices audible 30 feet away on public property or streets is banned. Residential loudspeakers need a permit.",
+    "sections": [
+     258,
+     259
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 12-33",
+      "file": "12-noise-and-illegal-discharges.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 12-34",
+      "file": "12-noise-and-illegal-discharges.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a permit unless exempt. Limits: one non-resident employee, six clients a day, visits 8 a.m. to 8 p.m., and 25% of the home's floor area.",
+    "sections": [
+     723,
+     724
+    ],
+    "cites": [
+     {
+      "n": 723,
+      "name": "§ 5.16",
+      "file": "26-zoning-and-development-4.md"
+     },
+     {
+      "n": 724,
+      "name": "Table 5.16-2: home occupation performance…",
+      "file": "26-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A new shed or garage needs a zoning clearance and a building permit. Accessory buildings in a principal structure setback yard may be no more than 15 feet tall.",
+    "sections": [
+     538,
+     687
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 3.2.3",
+      "file": "26-zoning-and-development-1.md"
+     },
+     {
+      "n": 687,
+      "name": "§ 5.1.4",
+      "file": "26-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a rule says otherwise, a violation carries a civil penalty up to $500. Solid waste chapter violations are misdemeanors: fine up to $500 or 30 days, each day separate.",
+    "sections": [
+     35,
+     431
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 1-7",
+      "file": "01-code-rules-and-definitions.md"
+     },
+     {
+      "n": 431,
+      "name": "§ 22-169",
+      "file": "22-trash-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog in a park?",
+    "a": "Dogs in parks must be leashed unless in a designated dog park, and leashes may not exceed six feet. Animals may not run at large.",
+    "sections": [
+     89,
+     348
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "§ 4-41",
+      "file": "04-animal-services-and-control.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 18-37",
+      "file": "18-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I set off fireworks in a county park?",
+    "a": "No. Fireworks may not be set off, discharged or brought into parks, and San-Lee park bans them too. Emergency distress signals are permitted.",
+    "sections": [
+     348,
+     353
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "§ 18-37",
+      "file": "18-county-parks.md"
+     },
+     {
+      "n": 353,
+      "name": "§ 18-63",
+      "file": "18-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn trash or recyclables outdoors?",
+    "a": "Open burning of solid waste or recyclable materials is prohibited.",
+    "sections": [
+     407
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 22-82",
+      "file": "22-trash-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In county parks, sleeping in a car or in the open is barred unless an emergency exists. One camping unit per site; quiet hours 11 p.m. to 7 a.m.",
+    "sections": [
+     346
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 18-35",
+      "file": "18-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, yard and rummage sales held with a home use are excluded from the flea market definition, as are church or charity sales on their own property.",
+    "sections": [
+     720
+    ],
+    "cites": [
+     {
+      "n": 720,
+      "name": "§ 5.13.5",
+      "file": "26-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Who is exempt from the door-to-door sales rules?",
+    "a": "Some sellers are exempt: those selling only their own crafts, household goods or farm and nursery products, nonprofit groups, and some veterans and widows who apply.",
+    "sections": [
+     191
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "§ 8-95",
+      "file": "08-massage-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew?",
+    "a": "Curfews come only from an evacuation proclamation. The chair may bar public presence in set areas and hours, and names the exempt classes.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 10-134",
+      "file": "10-emergency-services-and-proclamations.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where do smoking and vaping rules apply?",
+    "a": "The county tobacco article covers smoking and vaping in county buildings, on county grounds including parks, and in county vehicles.",
+    "sections": [
+     46
+    ],
+    "cites": [
+     {
+      "n": 46,
+      "name": "§ 2-51",
+      "file": "02-county-property-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "N.C. State Building Code, adopted for construction and inspections (§ 6-52).",
+   "National Electrical Code for wiring (§ 6-55).",
+   "N.C. Fire Prevention Code (§ 6-60)."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 23,
+   "fences": 14,
+   "noise": 15,
+   "trash-and-burning": 66,
+   "parking-and-vehicles": 25,
+   "traffic": 12,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 54,
+   "zoning": 426,
+   "housing-and-rentals": 72,
+   "nuisances": 30,
+   "home-business": 7,
+   "business-licenses": 63,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 4,
+   "signs": 49,
+   "utilities": 27,
+   "taxes-and-fees": 13,
+   "parks-and-public-property": 54,
+   "public-offenses": 22,
+   "health": 33,
+   "emergencies": 57,
+   "enforcement": 67,
+   "government": 125
+  }
+ }
+}

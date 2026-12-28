@@ -1,0 +1,599 @@
+{
+ "us-nc-wadesboro-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 586,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, council and mayor, town officers, alcohol store elections, manager powers",
+    "first": 8,
+    "last": 60,
+    "sections": 34
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-rules.md",
+    "label": "Chapter 1. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code designation, definitions, severability, general penalty, amendments, supplementation",
+    "first": 65,
+    "last": 73,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-council-rules-and-administration.md",
+    "label": "Chapter 2. Council rules and administration",
+    "name": "Council rules and administration",
+    "about": "Meeting rules, personnel and pay plan, officer pay, planning board, purchasing authority",
+    "first": 84,
+    "last": 129,
+    "sections": 39
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, vicious dogs, barking, cruelty, tethering, rabies vaccination, impounding",
+    "first": 134,
+    "last": 160,
+    "sections": 26
+   },
+   {
+    "key": "6",
+    "file": "06-housing-standards.md",
+    "label": "Chapter 6. Housing standards",
+    "name": "Housing standards",
+    "about": "Dwelling minimum standards, plumbing, heating, ventilation, pests, inspector powers, appeals",
+    "first": 170,
+    "last": 214,
+    "sections": 40
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-and-vendors.md",
+    "label": "Chapter 8. Business licenses and vendors",
+    "name": "Business licenses and vendors",
+    "about": "Solicitors, vendor permits, food trucks, pool rooms, Sunday beer sales, license fees",
+    "first": 219,
+    "last": 244,
+    "sections": 25
+   },
+   {
+    "key": "10",
+    "file": "10-cemetery-rules.md",
+    "label": "Chapter 10. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Burial lot use consent, funeral disturbances, property damage, dumping filth",
+    "first": 248,
+    "last": 251,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-state-of-emergency.md",
+    "label": "Chapter 12. State of emergency",
+    "name": "State of emergency",
+    "about": "Emergency proclamations, restrictions, state police and military requests, penalties",
+    "first": 257,
+    "last": 267,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14-noise-and-nuisance-vehicles.md",
+    "label": "Chapter 14. Noise and nuisance vehicles",
+    "name": "Noise and nuisance vehicles",
+    "about": "Smoking in town buildings, loud noise, nuisance vehicles, towing, unclaimed vehicle sales",
+    "first": 273,
+    "last": 294,
+    "sections": 20
+   },
+   {
+    "key": "16",
+    "file": "16-outdoor-burning.md",
+    "label": "Chapter 16. Outdoor burning",
+    "name": "Outdoor burning",
+    "about": "Open burning limits, fire pits, patio burners, recreational fires, campfires, extinguishing",
+    "first": 298,
+    "last": 312,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-police-department.md",
+    "label": "Chapter 18. Police department",
+    "name": "Police department",
+    "about": "Chief's authority, officer duties, firearms use, arrest powers, out-of-town driving limits",
+    "first": 319,
+    "last": 331,
+    "sections": 13
+   },
+   {
+    "key": "20",
+    "file": "20-public-order-offenses.md",
+    "label": "Chapter 20. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Property damage, interfering with police, public intoxication, electric fences, firearm discharge",
+    "first": 342,
+    "last": 353,
+    "sections": 12
+   },
+   {
+    "key": "22",
+    "file": "22-town-lake-and-fishing.md",
+    "label": "Chapter 22. Town lake and fishing",
+    "name": "Town lake and fishing",
+    "about": "Lake warden duties, watershed inspectors, fishing licenses, posted rules, dock use",
+    "first": 360,
+    "last": 366,
+    "sections": 7
+   },
+   {
+    "key": "24",
+    "file": "24-subdivisions-and-zoning.md",
+    "label": "Chapter 24. Subdivisions and zoning",
+    "name": "Subdivisions and zoning",
+    "about": "Subdivision and zoning ordinances adopted by reference, zoning enforcement, extraterritorial jurisdiction",
+    "first": 370,
+    "last": 373,
+    "sections": 4
+   },
+   {
+    "key": "26",
+    "file": "26-garbage-and-solid-waste.md",
+    "label": "Chapter 26. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Mandatory collection, bulk waste, containers, collection frequency, service rates, littering, penalties",
+    "first": 378,
+    "last": 397,
+    "sections": 20
+   },
+   {
+    "key": "28",
+    "file": "28-streets-and-sidewalks.md",
+    "label": "Chapter 28. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street cuts, sidewalk displays, encroachments, awnings, parades, road address numbers",
+    "first": 409,
+    "last": 467,
+    "sections": 56
+   },
+   {
+    "key": "30",
+    "file": "30-tax-levy-and-collection.md",
+    "label": "Chapter 30. Tax levy and collection",
+    "name": "Tax levy and collection",
+    "about": "Tax levy, collection, reports and payments, taxpayer records, tax forms, situs, penalties",
+    "first": 473,
+    "last": 482,
+    "sections": 10
+   },
+   {
+    "key": "32",
+    "file": "32-cable-tv-rates.md",
+    "label": "Chapter 32. Cable TV rates",
+    "name": "Cable TV rates",
+    "about": "Basic service rates, charges, interested party views, certification forms and filings",
+    "first": 486,
+    "last": 488,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "34-traffic-rules.md",
+    "label": "Chapter 34. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic signals, parking limits, bus and taxi stops, passenger seating, train crossings",
+    "first": 502,
+    "last": 580,
+    "sections": 79
+   },
+   {
+    "key": "36",
+    "file": "36-water-and-sewer-service-1.md",
+    "label": "Chapter 36. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water and sewer connections, flat rates, sewer slope, holding tank waste",
+    "part": 1,
+    "parts": 2,
+    "first": 593,
+    "last": 677,
+    "sections": 82
+   },
+   {
+    "key": "36",
+    "file": "36-water-and-sewer-service-2.md",
+    "label": "Chapter 36. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water shortage declarations, conservation, criminal fines, backflow devices, irrigation systems",
+    "part": 2,
+    "parts": 2,
+    "first": 678,
+    "last": 715,
+    "sections": 35
+   },
+   {
+    "key": "38",
+    "file": "38-taxicabs.md",
+    "label": "Chapter 38. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxi certificates, vehicle inspections, driver examinations, rate cards, solicitation limits",
+    "first": 726,
+    "last": 770,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog kept in town must be licensed yearly, for a nontransferable fee. Dogs off their owner's property must be leashed and under control.",
+    "sections": [
+     148,
+     145
+    ],
+    "cites": [
+     {
+      "n": 148,
+      "name": "§ 4-32",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 145,
+      "name": "Animals",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or vegetation over 18 inches tall are a public nuisance. Exempt: trees, ornamental shrubs, flowers, vegetable and cultured plants, and undeveloped natural growth not threatening neighborhood character.",
+    "sections": [
+     274
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 14-31",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Rollouts go curbside no earlier than the day before pickup, by 7 a.m. on pickup day, and are taken in by day's end. Glass, sharps and yard debris are banned.",
+    "sections": [
+     386,
+     388
+    ],
+    "cites": [
+     {
+      "n": 386,
+      "name": "§ 26-32",
+      "file": "26-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 388,
+      "name": "§ 26-34",
+      "file": "26-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is unlawful. A radio or speaker on public property, or in a vehicle on a public street, is banned if audible 30 feet away.",
+    "sections": [
+     278,
+     283
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 14-61",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     },
+     {
+      "n": 283,
+      "name": "§ 14-65",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned unless permitted. Burning leaves, brush or yard waste needs written approval from the fire chief and town manager. Burning to discard yard waste is not allowed.",
+    "sections": [
+     302,
+     304
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 16-5",
+      "file": "16-outdoor-burning.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 16-7",
+      "file": "16-outdoor-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in town-owned, leased or run buildings and vehicles, except designated smoking areas. Violations carry $50 civil penalty.",
+    "sections": [
+     273
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 14-1",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked car has no current plate and is wrecked, can't self-propel, or is over five years old and worth under $100. Once declared a nuisance, it must be removed.",
+    "sections": [
+     285,
+     286
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 14-91",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     },
+     {
+      "n": 286,
+      "name": "§ 14-92",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned structures that threaten health or safety can be repaired, closed or demolished. If the owner ignores orders, the council can authorize the town to repair or demolish it.",
+    "sections": [
+     177,
+     180
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 6-34",
+      "file": "06-housing-standards.md"
+     },
+     {
+      "n": 180,
+      "name": "§ 6-37",
+      "file": "06-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit to build, alter or repair a structure is issued only if plans follow the zoning ordinance, or after a zoning permit. The building inspector checks work matches the permit.",
+    "sections": [
+     372,
+     113
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 24-3",
+      "file": "24-subdivisions-and-zoning.md"
+     },
+     {
+      "n": 113,
+      "name": "§ 2-134",
+      "file": "02-council-rules-and-administration.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Residential pools need a fence or wall at least 48 inches high, gaps of two inches or less, and self-closing, self-latching gates. Above-ground pool walls can serve as the barrier.",
+    "sections": [
+     214
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 6-131",
+      "file": "06-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts under 20 mph need a town registration, proof of insurance, a liability waiver kept in the cart, and a driver's license on public roads.",
+    "sections": [
+     580
+    ],
+    "cites": [
+     {
+      "n": 580,
+      "name": "§ 34-201",
+      "file": "34-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Storing a detached trailer or van on a street is banned once its towing vehicle is unhitched. Listed streets with posted signs bar parking.",
+    "sections": [
+     555,
+     564
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "§ 34-118",
+      "file": "34-traffic-rules.md"
+     },
+     {
+      "n": 564,
+      "name": "§ 34-127",
+      "file": "34-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off crackers, squibs or gunpowder to make noise or a disturbance is banned unless the town council permits it. Fireworks displays need a permit with a $100 fee.",
+    "sections": [
+     281,
+     210
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "Environment",
+      "file": "14-noise-and-nuisance-vehicles.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 6-113",
+      "file": "06-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous if it killed or severely injured someone unprovoked, is kept for dogfighting, or is found so by the town's designee after listed behaviors.",
+    "sections": [
+     134,
+     138
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 4-1",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 138,
+      "name": "§ 4-4",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Going uninvited onto private homes to sell goods or services is a nuisance and a misdemeanor.",
+    "sections": [
+     222
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 8-4",
+      "file": "08-business-licenses-and-vendors.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfew hours can be set only during a proclaimed state of emergency, by the mayor's proclamation. Applies to all residents, not just minors.",
+    "sections": [
+     260
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 12-34",
+      "file": "12-state-of-emergency.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are misdemeanors unless a rule sets its own penalty. Each day of violation is a separate offense. Default maximum is a $500 fine or 30 days in jail.",
+    "sections": [
+     70,
+     13
+    ],
+    "cites": [
+     {
+      "n": 70,
+      "name": "§ 1-6",
+      "file": "01-code-citation-and-rules.md"
+     },
+     {
+      "n": 13,
+      "name": "Adopting ordinance",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The 1995 zoning ordinance, which sets districts and setbacks, is adopted by reference in § 24-2.",
+   "The North Carolina State Building Code, which sets construction standards, is adopted by reference in § 6-3."
+  ],
+  "topics": {
+   "pets-and-animals": 27,
+   "yards-and-weeds": 6,
+   "fences": 3,
+   "noise": 8,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 45,
+   "traffic": 76,
+   "streets-and-sidewalks": 45,
+   "building-and-permits": 26,
+   "zoning": 17,
+   "housing-and-rentals": 24,
+   "nuisances": 26,
+   "business-licenses": 66,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 18,
+   "signs": 3,
+   "utilities": 130,
+   "taxes-and-fees": 40,
+   "parks-and-public-property": 21,
+   "public-offenses": 47,
+   "health": 22,
+   "emergencies": 17,
+   "enforcement": 45,
+   "government": 102
+  }
+ }
+}

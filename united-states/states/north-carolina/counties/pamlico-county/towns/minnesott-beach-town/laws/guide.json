@@ -1,0 +1,704 @@
+{
+ "us-nc-minnesott-beach-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 357,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town act, initial officers, effective date",
+    "first": 3,
+    "last": 6,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, rules of interpretation, definitions, severability, repeals, public records, general penalty",
+    "first": 8,
+    "last": 27,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-town-council-meetings.md",
+    "label": "Chapter 30. Town council meetings",
+    "name": "Town council meetings",
+    "about": "Governing body, meetings, quorum, minutes, presiding official, committees",
+    "first": 30,
+    "last": 35,
+    "sections": 6
+   },
+   {
+    "key": "31",
+    "file": "31-ordinances-and-effective-dates.md",
+    "label": "Chapter 31. Ordinances and effective dates",
+    "name": "Ordinances and effective dates",
+    "about": "Effective date, one-subject ordinances, official copy",
+    "first": 37,
+    "last": 39,
+    "sections": 3
+   },
+   {
+    "key": "32",
+    "file": "32-town-officers.md",
+    "label": "Chapter 32. Town officers",
+    "name": "Town officers",
+    "about": "Mayor duties, town manager, town clerk, town attorney, employee bonds, other officers",
+    "first": 41,
+    "last": 47,
+    "sections": 7
+   },
+   {
+    "key": "33",
+    "file": "33-town-money-management.md",
+    "label": "Chapter 33. Town money management",
+    "name": "Town money management",
+    "about": "Investments, inventory, cash management, disbursements, payroll, transaction authority",
+    "first": 49,
+    "last": 55,
+    "sections": 7
+   },
+   {
+    "key": "34",
+    "file": "34-law-enforcement.md",
+    "label": "Chapter 34. Law enforcement",
+    "name": "Law enforcement",
+    "about": "Sheriff provides law enforcement until town creates a police department",
+    "first": 57,
+    "last": 57,
+    "sections": 1
+   },
+   {
+    "key": "35",
+    "file": "35-fire-and-burning-rules.md",
+    "label": "Chapter 35. Fire and burning rules",
+    "name": "Fire and burning rules",
+    "about": "Trash burning ban, burn bans, fire hazards, bonfire permits, exit rules",
+    "first": 61,
+    "last": 69,
+    "sections": 9
+   },
+   {
+    "key": "36",
+    "file": "36-emergency-proclamations.md",
+    "label": "Chapter 36. Emergency proclamations",
+    "name": "Emergency proclamations",
+    "about": "Mayor's emergency proclamations, allowed restrictions, other laws",
+    "first": 71,
+    "last": 73,
+    "sections": 3
+   },
+   {
+    "key": "70",
+    "file": "70-vehicle-riding-rules.md",
+    "label": "Chapter 70. Vehicle riding rules",
+    "name": "Vehicle riding rules",
+    "about": "Riding on vehicles, passenger limits, front seat limits, vehicle noise limits, penalties",
+    "first": 79,
+    "last": 84,
+    "sections": 6
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-rules.md",
+    "label": "Chapter 71. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Obeying police and traffic rules, emergency vehicle exemptions, bicycles, push carts",
+    "first": 86,
+    "last": 91,
+    "sections": 6
+   },
+   {
+    "key": "72",
+    "file": "72-traffic-rules.md",
+    "label": "Chapter 72. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Official traffic signs, no-turn signs, no-parking zone markers",
+    "first": 93,
+    "last": 95,
+    "sections": 3
+   },
+   {
+    "key": "73",
+    "file": "73-parking-rules.md",
+    "label": "Chapter 73. Parking rules",
+    "name": "Parking rules",
+    "about": "Street stopping, no-parking areas, curb parking, truck parking, junked equipment",
+    "first": 97,
+    "last": 105,
+    "sections": 9
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-rules.md",
+    "label": "Chapter 74. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Clinging to moving vehicles, speed limit, driving over fire hoses",
+    "first": 107,
+    "last": 109,
+    "sections": 3
+   },
+   {
+    "key": "75",
+    "file": "75-motorcycles-and-bicycles.md",
+    "label": "Chapter 75. Motorcycles and bicycles",
+    "name": "Motorcycles and bicycles",
+    "about": "Riding on motorcycle handlebars, parking bicycles",
+    "first": 111,
+    "last": 112,
+    "sections": 2
+   },
+   {
+    "key": "76",
+    "file": "76-abandoned-and-junked-vehicles.md",
+    "label": "Chapter 76. Abandoned and junked vehicles",
+    "name": "Abandoned and junked vehicles",
+    "about": "Nuisance and junked vehicles, towing notices, hearings, unclaimed vehicle sales, penalties",
+    "first": 114,
+    "last": 130,
+    "sections": 17
+   },
+   {
+    "key": "90",
+    "file": "90-streets-and-sidewalks.md",
+    "label": "Chapter 90. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street digging permits, sidewalks, damage, assemblies, littering, tree trimmings",
+    "first": 136,
+    "last": 152,
+    "sections": 17
+   },
+   {
+    "key": "91",
+    "file": "91-health-and-sanitation.md",
+    "label": "Chapter 91. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Health officer, cleanliness, human waste, stagnant water, septic tanks, unfit dwellings",
+    "first": 156,
+    "last": 167,
+    "sections": 11
+   },
+   {
+    "key": "92",
+    "file": "92-garbage-collection.md",
+    "label": "Chapter 92. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage removal, garbage cans, wet garbage, public dumping, private hauling, placement hours",
+    "first": 169,
+    "last": 175,
+    "sections": 7
+   },
+   {
+    "key": "93",
+    "file": "93-nuisances-and-noise.md",
+    "label": "Chapter 93. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Prohibited noises, posting bills, nuisance conditions, notices to abate, abatement liens",
+    "first": 182,
+    "last": 193,
+    "sections": 12
+   },
+   {
+    "key": "94",
+    "file": "94-animal-control.md",
+    "label": "Chapter 94. Animal control",
+    "name": "Animal control",
+    "about": "Bird sanctuary, dangerous animals, dogs, hog pens, fowl, hunting, penalties",
+    "first": 195,
+    "last": 203,
+    "sections": 9
+   },
+   {
+    "key": "110",
+    "file": "110-peddlers-and-solicitors.md",
+    "label": "Chapter 110. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler and itinerant salesperson ban, no-solicitation notices, solicitor duties, prohibited solicitation",
+    "first": 206,
+    "last": 211,
+    "sections": 6
+   },
+   {
+    "key": "112",
+    "file": "112-yard-sales.md",
+    "label": "Chapter 112. Yard sales",
+    "name": "Yard sales",
+    "about": "Garage and yard sales, definitions of a yard sale",
+    "first": 214,
+    "last": 214,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130-indecency-and-disorderly-conduct.md",
+    "label": "Chapter 130. Indecency and disorderly conduct",
+    "name": "Indecency and disorderly conduct",
+    "about": "Indecent conduct, vagrancy, profanity, public drinking, narcotics",
+    "first": 217,
+    "last": 222,
+    "sections": 6
+   },
+   {
+    "key": "131",
+    "file": "131-firearms.md",
+    "label": "Chapter 131. Firearms",
+    "name": "Firearms",
+    "about": "Firearm use and discharge limits within town limits, exemptions",
+    "first": 224,
+    "last": 225,
+    "sections": 2
+   },
+   {
+    "key": "150",
+    "file": "150-building-code.md",
+    "label": "Chapter 150. Building code",
+    "name": "Building code",
+    "about": "Adoption of the state building code, building inspector duties",
+    "first": 227,
+    "last": 228,
+    "sections": 2
+   },
+   {
+    "key": "151",
+    "file": "151-zoning-and-subdivisions-1.md",
+    "label": "Chapter 151. Zoning and subdivisions (part 1 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Zoning permits, planning board, zoning administrator, enforcement remedies",
+    "part": 1,
+    "parts": 3,
+    "first": 239,
+    "last": 291,
+    "sections": 51
+   },
+   {
+    "key": "151",
+    "file": "151-zoning-and-subdivisions-2.md",
+    "label": "Chapter 151. Zoning and subdivisions (part 2 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Zoning districts, signs, home occupations, planned developments, amendments",
+    "part": 2,
+    "parts": 3,
+    "first": 292,
+    "last": 355,
+    "sections": 61
+   },
+   {
+    "key": "151",
+    "file": "151-zoning-and-subdivisions-3.md",
+    "label": "Chapter 151. Zoning and subdivisions (part 3 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Plat approval, subdivision design, variances, streets, parking, buffers",
+    "part": 3,
+    "parts": 3,
+    "first": 356,
+    "last": 396,
+    "sections": 39
+   },
+   {
+    "key": "152",
+    "file": "152-flood-damage-prevention.md",
+    "label": "Chapter 152. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, building standards, variances, administrator",
+    "first": 398,
+    "last": 427,
+    "sections": 29
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. The town code says no person may keep or maintain fowls.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 94.06",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches is a nuisance. Cut to four inches by June 1, August 1 and October 1. Heavily wooded lots are excepted.",
+    "sections": [
+     186,
+     157
+    ],
+    "cites": [
+     {
+      "n": 186,
+      "name": "§ 93.31",
+      "file": "93-nuisances-and-noise.md"
+     },
+     {
+      "n": 157,
+      "name": "§ 91.02",
+      "file": "91-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, front-yard fences max 4 feet, or 3 if solid; other yards 6 feet. Non-residential yards 8 feet. Zoning permit required.",
+    "sections": [
+     316
+    ],
+    "cites": [
+     {
+      "n": 316,
+      "name": "§ 151.210",
+      "file": "151-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large, meaning off their owner's property and not under control. Dogs need current rabies shots. Dangerous dogs must be confined or leashed.",
+    "sections": [
+     198,
+     195
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 94.04",
+      "file": "94-animal-control.md"
+     },
+     {
+      "n": 195,
+      "name": "§ 94.01",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog killed or severely injured a person unprovoked, was found potentially dangerous by the county committee, or was kept for dog fighting. No breed rule shown.",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 94.01",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is unlawful. Examples include unmuffled engines, unnecessary horn blasts, and animals making frequent noise.",
+    "sections": [
+     182,
+     183
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "§ 93.01",
+      "file": "93-nuisances-and-noise.md"
+     },
+     {
+      "n": 183,
+      "name": "§ 93.02",
+      "file": "93-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Cans may go out no earlier than 24 hours before pickup and by 7 a.m. on pickup day. Emptied cans must be returned to a safe place that day.",
+    "sections": [
+     175
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 92.07",
+      "file": "92-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves and vegetation on your lot may be burned unless a state burning ban is in effect. Burning trash, garbage or construction material in town is prohibited.",
+    "sections": [
+     66,
+     63
+    ],
+    "cites": [
+     {
+      "n": 66,
+      "name": "§ 35.18",
+      "file": "35-fire-and-burning-rules.md"
+     },
+     {
+      "n": 63,
+      "name": "§ 35.15",
+      "file": "35-fire-and-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential districts, lots under 20,000 sq ft allow one accessory building, 20,000 sq ft to two acres allow two, and over two acres allow three.",
+    "sections": [
+     311
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 151.181",
+      "file": "151-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In residential districts a swimming pool counts as an accessory structure and must meet setbacks. In R-M multi-family districts, it is a special use.",
+    "sections": [
+     311,
+     305
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 151.181",
+      "file": "151-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 151.164",
+      "file": "151-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "No more than four yard sales a year at one location, each up to two consecutive days, daytime only. Signs must come down within 24 hours.",
+    "sections": [
+     214
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 112.01",
+      "file": "112-yard-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residential districts, home businesses need Zoning Administrator approval, are for single-family homes only, may use up to 25% of heated floor space, plus one 6-by-14-inch sign.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 151.180",
+      "file": "151-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit from the Zoning Administrator is needed before building, moving, enlarging or structurally altering a structure. Floodplain work needs its own permit.",
+    "sections": [
+     287,
+     411
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 151.093",
+      "file": "151-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 411,
+      "name": "§ 152.21",
+      "file": "152-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping a junked motor vehicle on any property or street is unlawful, and the town may order it removed.",
+    "sections": [
+     118,
+     126
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 76.05",
+      "file": "76-abandoned-and-junked-vehicles.md"
+     },
+     {
+      "n": 126,
+      "name": "§ 76.13",
+      "file": "76-abandoned-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vehicle may not be parked on a street mainly to sell or advertise it, repair it, store it, or leave a detached trailer or van.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "§ 73.07",
+      "file": "73-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, including e-cigarettes, is banned in town-owned buildings, facilities and vehicles. It covers town property only.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 91.08",
+      "file": "91-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors must check for a 'No Solicitors' or 'No Soliciting' sign and leave when asked.",
+    "sections": [
+     210,
+     206
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 110.05",
+      "file": "110-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 206,
+      "name": "§ 110.01",
+      "file": "110-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation is a misdemeanor with a $500 civil penalty. Each continuing day is a separate offense. Zoning violations may start with a written notice.",
+    "sections": [
+     27,
+     396
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     },
+     {
+      "n": 396,
+      "name": "§ 151.999",
+      "file": "151-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit dwellings may be repaired, closed or demolished by town order. If repairs cost over 50% of the dwelling's value, the owner must demolish it within 90 days.",
+    "sections": [
+     162,
+     163
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "(a) The existence and occupation of dwellings…",
+      "file": "91-health-and-sanitation.md"
+     },
+     {
+      "n": 163,
+      "name": "(1) For the purpose of this section, the…",
+      "file": "91-health-and-sanitation.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The official zoning map, which sets each district's boundaries: adopted by reference (§ 151.125).",
+   "The special flood hazard maps (FEMA study dated June 19, 2020, and DFIRM panels): adopted by reference (§ 152.11)."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 3,
+   "fences": 3,
+   "noise": 3,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 30,
+   "traffic": 28,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 31,
+   "zoning": 130,
+   "housing-and-rentals": 5,
+   "nuisances": 28,
+   "home-business": 2,
+   "business-licenses": 11,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 11,
+   "signs": 14,
+   "utilities": 8,
+   "taxes-and-fees": 5,
+   "parks-and-public-property": 5,
+   "public-offenses": 14,
+   "health": 10,
+   "emergencies": 35,
+   "enforcement": 35,
+   "government": 88
+  }
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "us-nm-cloudcroft-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 291,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, ordinance 293, supplements through ordinance 404",
+    "first": 2,
+    "last": 6,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Repeal of ordinances, severability, village seal, officers, attorney, labor relations",
+    "first": 9,
+    "last": 58,
+    "sections": 44
+   },
+   {
+    "key": "2",
+    "file": "02-village-boards.md",
+    "label": "Title 2. Village boards",
+    "name": "Village boards",
+    "about": "Board funds handling, member removal, board creation, terms of office, duties",
+    "first": 59,
+    "last": 66,
+    "sections": 7
+   },
+   {
+    "key": "3",
+    "file": "03-licenses-and-taxes.md",
+    "label": "Title 3. Licenses and taxes",
+    "name": "Licenses and taxes",
+    "about": "Peddler bonds, liquor control, garage sales, cannabis permits, tax collection",
+    "first": 68,
+    "last": 125,
+    "sections": 53
+   },
+   {
+    "key": "4",
+    "file": "04-garbage-collection.md",
+    "label": "Title 4. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage receptacles, collection, rates, nuisance rules, open burning, chimneys",
+    "first": 126,
+    "last": 139,
+    "sections": 14
+   },
+   {
+    "key": "5",
+    "file": "05-offenses-animals-and-housing-1.md",
+    "label": "Title 5. Offenses, animals and housing (part 1 of 2)",
+    "name": "Offenses, animals and housing",
+    "about": "Dog and cat licenses, rabies, impoundment, weapons, noise, littering, tobacco",
+    "part": 1,
+    "parts": 2,
+    "first": 141,
+    "last": 175,
+    "sections": 35
+   },
+   {
+    "key": "5",
+    "file": "05-offenses-animals-and-housing-2.md",
+    "label": "Title 5. Offenses, animals and housing (part 2 of 2)",
+    "name": "Offenses, animals and housing",
+    "about": "Fair housing rules, residential real estate transactions, brokerage services, intimidation",
+    "part": 2,
+    "parts": 2,
+    "first": 176,
+    "last": 185,
+    "sections": 10
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-and-vehicles.md",
+    "label": "Title 6. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Penalty assessment misdemeanors, traffic control devices, authority, unlawful acts",
+    "first": 186,
+    "last": 190,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-water-and-sewer.md",
+    "label": "Title 7. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer connections, service lines, rates, sewer discharges, grease interceptors",
+    "first": 193,
+    "last": 229,
+    "sections": 35
+   },
+   {
+    "key": "8",
+    "file": "08-building-code.md",
+    "label": "Title 8. Building code",
+    "name": "Building code",
+    "about": "Plumbing, mechanical and electrical codes, business construction, light pollution, flood rules",
+    "first": 231,
+    "last": 247,
+    "sections": 16
+   },
+   {
+    "key": "9",
+    "file": "09-zoning.md",
+    "label": "Title 9. Zoning",
+    "name": "Zoning",
+    "about": "Residential, commercial and industrial zones, parking, signs, setbacks, height limits",
+    "first": 250,
+    "last": 291,
+    "sections": 35
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions.md",
+    "label": "Title 10. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Preliminary plat data, final plats, water rights, subdivision contracts",
+    "first": 293,
+    "last": 302,
+    "sections": 9
+   },
+   {
+    "key": "11",
+    "file": "11-utility-franchise.md",
+    "label": "Title 11. Utility franchise",
+    "name": "Utility franchise",
+    "about": "Franchise grant, tree trimming, house moving, payments in lieu of taxes, term",
+    "first": 305,
+    "last": 330,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog or cat three months or older needs an annual village license: $5 if neutered, $25 if not. Pets may not run at large; a leash up to six feet keeps them controlled.",
+    "sections": [
+     143,
+     147,
+     141
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 5-1-3",
+      "file": "05-offenses-animals-and-housing-1.md"
+     },
+     {
+      "n": 147,
+      "name": "§ 5-1-9",
+      "file": "05-offenses-animals-and-housing-1.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 5-1-1",
+      "file": "05-offenses-animals-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In most zones, a front-yard fence may be 4 feet tall and other fences 6 feet. No solid fence within 15 feet of a street corner. Fences need a village permit.",
+    "sections": [
+     282,
+     255
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "Chapter 8",
+      "file": "09-zoning.md"
+     },
+     {
+      "n": 255,
+      "name": "§ 9-2-3",
+      "file": "09-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, to build, alter, move or demolish any structure, set a trailer, erect a nonexempt sign or build a fence. A permit expires if the work is not finished within one year.",
+    "sections": [
+     255,
+     289
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 9-2-3",
+      "file": "09-zoning.md"
+     },
+     {
+      "n": 289,
+      "name": "§ 9-10-2",
+      "file": "09-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds go on the main building's lot, meet zone setbacks, cover no more than 40% of the area behind the main building, and stay one story and 20 feet high at most. A permit is required.",
+    "sections": [
+     282,
+     255
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "Chapter 8",
+      "file": "09-zoning.md"
+     },
+     {
+      "n": 255,
+      "name": "§ 9-2-3",
+      "file": "09-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Village garbage pickup is billed monthly by property class, $10.24 to $124.26. Appliances, construction debris, unflattened cardboard, and items over 35 pounds or 4.7 cubic feet are not collected.",
+    "sections": [
+     126,
+     130
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 4-1-1",
+      "file": "04-garbage-collection.md"
+     },
+     {
+      "n": 130,
+      "name": "§ 4-1-5",
+      "file": "04-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Children under 18 may not be in public places without supervision: weekdays 11 p.m. to 6 a.m., weekends midnight to 6 a.m. Errands, work, school or church events, and adult escorts are exceptions.",
+    "sections": [
+     170
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "Article a. minors",
+      "file": "05-offenses-animals-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is banned. Vehicle repair or testing heard across a residential boundary is barred 10 p.m. to 6 a.m. weekdays and 10 p.m. to 8 a.m. weekends.",
+    "sections": [
+     167
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 5-2-34",
+      "file": "05-offenses-animals-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of any materials inside village limits is banned unless state and village rules allow it. Any burn needs a Fire Department permit setting the time and place.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 4-2-5",
+      "file": "04-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yes, on residential lots zoned R-1, R-2, R-3 or T-1, with no license. Hours are 8 a.m. to 8 p.m., up to three days, four sales per home a year. No signs in the right of way.",
+    "sections": [
+     120
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 3-6-2",
+      "file": "03-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Firecrackers, roman candles, skyrockets and similar fireworks may not be owned, possessed or set off unless declared not dangerous. Toy caps are allowed. No set-off dates appear here.",
+    "sections": [
+     153
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 5-2-9",
+      "file": "05-offenses-animals-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers and peddlers must post a $1,000 bond with the village clerk, in addition to the license fee in this chapter. The bond must last at least six months.",
+    "sections": [
+     72,
+     69
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "§ 3-1-5",
+      "file": "03-licenses-and-taxes.md"
+     },
+     {
+      "n": 69,
+      "name": "§ 3-1-2",
+      "file": "03-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Only during a level three water emergency declared by the governing body: pools and hot tubs may not be drained and refilled, and outdoor fountains may not run.",
+    "sections": [
+     207
+    ],
+    "cites": [
+     {
+      "n": 207,
+      "name": "§ 7-1A-9",
+      "file": "07-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No overnight parking or camping in the G-1 greenbelt zone. In the G-2 zone, overnight parking or camping needs a special use permit.",
+    "sections": [
+     281
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "Chapter 7",
+      "file": "09-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations go before the municipal judge. Where a section sets no penalty, the general penalty chapter applies, and officers are not personally liable under section 1-4-3.",
+    "sections": [
+     16
+    ],
+    "cites": [
+     {
+      "n": 16,
+      "name": "Chapter 4",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "home-business",
+   "short-term-rentals",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The International Building Code, which the RV park zone applies to retaining walls: adopted by reference in § 9-6B-1.",
+   "The New Mexico Uniform Traffic Ordinance, amended in the traffic title: adopted by reference in § 12-1-2.1."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 3,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 2,
+   "traffic": 3,
+   "streets-and-sidewalks": 12,
+   "building-and-permits": 18,
+   "zoning": 45,
+   "housing-and-rentals": 12,
+   "nuisances": 14,
+   "home-business": 1,
+   "business-licenses": 41,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 13,
+   "signs": 8,
+   "utilities": 44,
+   "taxes-and-fees": 59,
+   "parks-and-public-property": 5,
+   "public-offenses": 25,
+   "health": 7,
+   "emergencies": 11,
+   "enforcement": 30,
+   "government": 75
+  }
+ }
+}

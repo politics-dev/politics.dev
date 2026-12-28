@@ -1,0 +1,657 @@
+{
+ "us-nc-davie-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 791,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "010-how-the-code-works.md",
+    "label": "Chapter 10. How the code works",
+    "name": "How the code works",
+    "about": "Code title, definitions, severability, repealed ordinances, general penalty",
+    "first": 4,
+    "last": 25,
+    "sections": 22
+   },
+   {
+    "key": "30",
+    "file": "030-county-personnel-policy.md",
+    "label": "Chapter 30. County personnel policy",
+    "name": "County personnel policy",
+    "about": "Board and manager roles, merit hiring, equal employment, residency clause, appointments",
+    "first": 28,
+    "last": 36,
+    "sections": 9
+   },
+   {
+    "key": "31",
+    "file": "031-county-manager-government.md",
+    "label": "Chapter 31. County manager government",
+    "name": "County manager government",
+    "about": "Purpose of county manager plan, manager's role",
+    "first": 38,
+    "last": 40,
+    "sections": 3
+   },
+   {
+    "key": "50",
+    "file": "050-solid-waste-and-trash.md",
+    "label": "Chapter 50. Solid waste and trash",
+    "name": "Solid waste and trash",
+    "about": "Garbage collection permits, disposal rules, facility siting, illegal dumping, fees",
+    "first": 46,
+    "last": 66,
+    "sections": 21
+   },
+   {
+    "key": "51",
+    "file": "051-hazardous-waste-permits.md",
+    "label": "Chapter 51. Hazardous waste permits",
+    "name": "Hazardous waste permits",
+    "about": "Hazardous and low-level radioactive waste permits, fees, monitoring, cleanup fund, penalties",
+    "first": 73,
+    "last": 90,
+    "sections": 17
+   },
+   {
+    "key": "52",
+    "file": "052-water-and-sewer-service.md",
+    "label": "Chapter 52. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer connections, meters, billing, cutoffs, backflow prevention, liens",
+    "first": 93,
+    "last": 133,
+    "sections": 40
+   },
+   {
+    "key": "53",
+    "file": "053-sewer-discharge-and-pretreatment-1.md",
+    "label": "Chapter 53. Sewer discharge and pretreatment (part 1 of 2)",
+    "name": "Sewer discharge and pretreatment",
+    "about": "Prohibited discharges, pretreatment, user charges, reports, sampling",
+    "part": 1,
+    "parts": 2,
+    "first": 137,
+    "last": 173,
+    "sections": 37
+   },
+   {
+    "key": "53",
+    "file": "053-sewer-discharge-and-pretreatment-2.md",
+    "label": "Chapter 53. Sewer discharge and pretreatment (part 2 of 2)",
+    "name": "Sewer discharge and pretreatment",
+    "about": "Penalties, hearings, bypass, surcharges, grease control, sewer capacity fees",
+    "part": 2,
+    "parts": 2,
+    "first": 174,
+    "last": 193,
+    "sections": 20
+   },
+   {
+    "key": "70",
+    "file": "070-funeral-processions.md",
+    "label": "Chapter 70. Funeral processions",
+    "name": "Funeral processions",
+    "about": "Driving through funeral processions, penalty",
+    "first": 197,
+    "last": 198,
+    "sections": 2
+   },
+   {
+    "key": "90",
+    "file": "090-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Pet tags and fees, dangerous dogs, nuisance animals, impoundment, exotic animal permits",
+    "first": 202,
+    "last": 216,
+    "sections": 15
+   },
+   {
+    "key": "91",
+    "file": "091-fire-prevention.md",
+    "label": "Chapter 91. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire marshal duties, permits, fees, fire lanes, bonfires, fireworks, fire districts",
+    "first": 218,
+    "last": 242,
+    "sections": 24
+   },
+   {
+    "key": "92",
+    "file": "092.md",
+    "label": "Chapter 92",
+    "name": "",
+    "about": "Permits, bonds, insurance, revocation, right of entry, injunctions",
+    "first": 244,
+    "last": 253,
+    "sections": 10
+   },
+   {
+    "key": "93",
+    "file": "093-911-phone-charges.md",
+    "label": "Chapter 93. 911 phone charges",
+    "name": "911 phone charges",
+    "about": "Emergency telephone charges, collection, fund, payments, telephone records, liability",
+    "first": 255,
+    "last": 267,
+    "sections": 13
+   },
+   {
+    "key": "94",
+    "file": "094-road-names-and-numbers.md",
+    "label": "Chapter 94. Road names and numbers",
+    "name": "Road names and numbers",
+    "about": "Road naming criteria, numbering map, petitions, signs, deceptively similar names, amendments",
+    "first": 275,
+    "last": 332,
+    "sections": 58
+   },
+   {
+    "key": "95",
+    "file": "095-park-rules.md",
+    "label": "Chapter 95. Park rules",
+    "name": "Park rules",
+    "about": "Park board, permits, wildlife, parking, noise, alcohol, personal conduct, enforcement",
+    "first": 337,
+    "last": 385,
+    "sections": 48
+   },
+   {
+    "key": "110",
+    "file": "110-cable-television-franchise.md",
+    "label": "Chapter 110. Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Cable franchise, service standards, security fund, revocation, rate regulation",
+    "first": 393,
+    "last": 462,
+    "sections": 69
+   },
+   {
+    "key": "111",
+    "file": "111.md",
+    "label": "Chapter 111",
+    "name": "",
+    "about": "License applications, issuance, renewal, suspension, revocation, location changes, permit fees",
+    "first": 466,
+    "last": 474,
+    "sections": 9
+   },
+   {
+    "key": "112",
+    "file": "112-massage-businesses.md",
+    "label": "Chapter 112. Massage businesses",
+    "name": "Massage businesses",
+    "about": "Licensing of massage operators and massagists, hours, minors, privilege license, penalty",
+    "first": 476,
+    "last": 487,
+    "sections": 12
+   },
+   {
+    "key": "113",
+    "file": "113-occupancy-and-vehicle-rental-taxes.md",
+    "label": "Chapter 113. Occupancy and vehicle rental taxes",
+    "name": "Occupancy and vehicle rental taxes",
+    "about": "Occupancy tax, motor vehicle lease or rental, penalty",
+    "first": 489,
+    "last": 491,
+    "sections": 3
+   },
+   {
+    "key": "114",
+    "file": "114-ambulance-service-franchise.md",
+    "label": "Chapter 114. Ambulance service franchise",
+    "name": "Ambulance service franchise",
+    "about": "Ambulance franchises, applications, specifications, drivers, rates, service areas, penalty",
+    "first": 493,
+    "last": 508,
+    "sections": 15
+   },
+   {
+    "key": "115",
+    "file": "115-business-privilege-licenses.md",
+    "label": "Chapter 115. Business privilege licenses",
+    "name": "Business privilege licenses",
+    "about": "License taxes, named business schedules, peddler and panhandler licenses, enforcement, penalty",
+    "first": 510,
+    "last": 523,
+    "sections": 14
+   },
+   {
+    "key": "116",
+    "file": "116-alcohol-concessions.md",
+    "label": "Chapter 116. Alcohol concessions",
+    "name": "Alcohol concessions",
+    "about": "Alcohol concession sales, indemnification, insurance, service plan",
+    "first": 525,
+    "last": 532,
+    "sections": 8
+   },
+   {
+    "key": "130",
+    "file": "130-massage-and-county-seal.md",
+    "label": "Chapter 130. Massage and county seal",
+    "name": "Massage and county seal",
+    "about": "Ban on massage of certain body parts for hire, county seal",
+    "first": 535,
+    "last": 536,
+    "sections": 2
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building codes, inspectors, contractor registration, permit fees, zoning enforcement, insulation rules",
+    "first": 544,
+    "last": 576,
+    "sections": 32
+   },
+   {
+    "key": "151",
+    "file": "151-watershed-protection-districts.md",
+    "label": "Chapter 151. Watershed protection districts",
+    "name": "Watershed protection districts",
+    "about": "Watershed overlay districts, stream buffers, cluster development, administration",
+    "first": 579,
+    "last": 590,
+    "sections": 12
+   },
+   {
+    "key": "152",
+    "file": "152-land-farming-of-soil.md",
+    "label": "Chapter 152. Land farming of soil",
+    "name": "Land farming of soil",
+    "about": "Special use permits, soil transport rules, federal rules adopted, enforcement, penalty",
+    "first": 594,
+    "last": 603,
+    "sections": 10
+   },
+   {
+    "key": "153",
+    "file": "153-flood-damage-prevention.md",
+    "label": "Chapter 153. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, standards, floodways, variances, administrator duties",
+    "first": 609,
+    "last": 634,
+    "sections": 26
+   },
+   {
+    "key": "154",
+    "file": "154-subdivision-rules.md",
+    "label": "Chapter 154. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Preliminary plats, lot easements, stormwater, roads, variances, disclosure statements, penalty",
+    "first": 640,
+    "last": 678,
+    "sections": 39
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-1.md",
+    "label": "Chapter 155. Zoning rules (part 1 of 4)",
+    "name": "Zoning rules",
+    "about": "Definitions, lot rules, yard setbacks, manufactured homes, junked cars, communication towers, parking",
+    "part": 1,
+    "parts": 4,
+    "first": 691,
+    "last": 723,
+    "sections": 33
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-2.md",
+    "label": "Chapter 155. Zoning rules (part 2 of 4)",
+    "name": "Zoning rules",
+    "about": "Sign rules, zoning district list, permitted uses, loading spaces, enforcement",
+    "part": 2,
+    "parts": 4,
+    "first": 724,
+    "last": 754,
+    "sections": 31
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-3.md",
+    "label": "Chapter 155. Zoning rules (part 3 of 4)",
+    "name": "Zoning rules",
+    "about": "Overlay and special purpose districts, zoning procedures, appeals, recreation land",
+    "part": 3,
+    "parts": 4,
+    "first": 755,
+    "last": 800,
+    "sections": 43
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-4.md",
+    "label": "Chapter 155. Zoning rules (part 4 of 4)",
+    "name": "Zoning rules",
+    "about": "Planning and adjustment boards, special use permits, vested rights, enforcement, penalty",
+    "part": 4,
+    "parts": 4,
+    "first": 801,
+    "last": 843,
+    "sections": 43
+   },
+   {
+    "key": "156",
+    "file": "156-cell-tower-rules.md",
+    "label": "Chapter 156. Cell tower rules",
+    "name": "Cell tower rules",
+    "about": "Telecommunications tower height, shared use, setbacks, fees, insurance, removal",
+    "first": 845,
+    "last": 874,
+    "sections": 30
+   },
+   {
+    "key": "157",
+    "file": "157-farmland-districts.md",
+    "label": "Chapter 157. Farmland districts",
+    "name": "Farmland districts",
+    "about": "Farmland certification, district applications, advisory board, enhanced benefits, public hearings",
+    "first": 876,
+    "last": 896,
+    "sections": 21
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage containers must be durable, covered, rodent-proof and no more than 35 gallons. Licensed haulers collect residential roadside trash at least once a week, for a fee the Board approves.",
+    "sections": [
+     50,
+     48
+    ],
+    "cites": [
+     {
+      "n": 50,
+      "name": "§ 50.05",
+      "file": "050-solid-waste-and-trash.md"
+     },
+     {
+      "n": 48,
+      "name": "§ 50.03",
+      "file": "050-solid-waste-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed to build, alter, repair, remove or demolish a structure, unless the work costs $1,000 or less and changes no structural parts or exits.",
+    "sections": [
+     559,
+     560
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 150.041",
+      "file": "150-building-permits-and-inspections.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 150.042",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Under the county park rules, unreasonably loud, disturbing or unnecessary noise is prohibited, as is noise harmful to anyone's health.",
+    "sections": [
+     371
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 95.067",
+      "file": "095-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning outdoors takes a permit, and fires must stay more than 50 feet from any structure. Open burning of household trash, rubber, plastics, tires or paint is banned.",
+    "sections": [
+     232,
+     50
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "§ 91.27",
+      "file": "091-fire-prevention.md"
+     },
+     {
+      "n": 50,
+      "name": "§ 50.05",
+      "file": "050-solid-waste-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked or wrecked cars may be stored on a lot for one month at most, unless the Board of Adjustment extends it. After certified-mail notice, owners have one month to comply.",
+    "sections": [
+     712,
+     691
+    ],
+    "cites": [
+     {
+      "n": 712,
+      "name": "§ 155.031",
+      "file": "155-zoning-rules-1.md"
+     },
+     {
+      "n": 691,
+      "name": "§ 155.001",
+      "file": "155-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog is one that, unprovoked, severely injures a person, kills a pet or livestock off its owner's property, or bites after being declared potentially dangerous.",
+    "sections": [
+     204
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 90.03",
+      "file": "090-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty applies, a violation can bring a fine up to $500 or 30 days in jail. Each day of a continuing violation counts separately.",
+    "sections": [
+     25
+    ],
+    "cites": [
+     {
+      "n": 25,
+      "name": "§ 10.99",
+      "file": "010-how-the-code-works.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a privilege license from the Sheriff after a background check. The $100 annual tax does not apply to anyone selling only at a flea market or yard sale.",
+    "sections": [
+     520,
+     519
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 115.11",
+      "file": "115-business-privilege-licenses.md"
+     },
+     {
+      "n": 519,
+      "name": "§ 115.10",
+      "file": "115-business-privilege-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sellers who offer goods only at a yard sale are exempt from the $100 annual peddler license tax.",
+    "sections": [
+     519
+    ],
+    "cites": [
+     {
+      "n": 519,
+      "name": "§ 115.10",
+      "file": "115-business-privilege-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "In county parks, dogs must be leashed at eight feet or less, except in off-leash dog parks. Dogs declared dangerous by Animal Control need at least $100,000 of liability insurance.",
+    "sections": [
+     363,
+     206
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "§ 95.059",
+      "file": "095-park-rules.md"
+     },
+     {
+      "n": 206,
+      "name": "(B) Dangerous dogs and potentially dangerous…",
+      "file": "090-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In flood hazard areas, sheds and detached garages may not be lived in or temperature-controlled, and must be firmly anchored.",
+    "sections": [
+     622
+    ],
+    "cites": [
+     {
+      "n": 622,
+      "name": "§ 153.26",
+      "file": "153-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "In county parks, fireworks and explosives are banned unless covered by a special permit or a department-sponsored event.",
+    "sections": [
+     374
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "§ 95.070",
+      "file": "095-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "In county parks and other publicly owned property, ATVs, motorcycles and go-carts may use only streets and parking areas, and are barred from trails, sidewalks and greenways.",
+    "sections": [
+     370
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 95.066",
+      "file": "095-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned manufactured homes are unlawful, and the county may remove them. The nuisance rules also list junked cars and solid waste.",
+    "sections": [
+     712
+    ],
+    "cites": [
+     {
+      "n": 712,
+      "name": "§ 155.031",
+      "file": "155-zoning-rules-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The North Carolina State Building Code, covering buildings, plumbing, electrical and heating and cooling, is adopted by reference in § 150.002.",
+   "The North Carolina State Building Code: Fire Code is adopted by reference in § 91.31.",
+   "The FEMA flood insurance maps and study that set flood hazard areas are adopted by reference in § 153.07.",
+   "The Official Zoning Map is incorporated by reference in § 155.006."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 7,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 13,
+   "traffic": 10,
+   "streets-and-sidewalks": 73,
+   "building-and-permits": 58,
+   "zoning": 204,
+   "housing-and-rentals": 18,
+   "nuisances": 8,
+   "business-licenses": 99,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 25,
+   "signs": 18,
+   "utilities": 163,
+   "taxes-and-fees": 49,
+   "parks-and-public-property": 65,
+   "public-offenses": 15,
+   "health": 49,
+   "emergencies": 42,
+   "enforcement": 79,
+   "government": 168
+  }
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "us-nc-currituck-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 753,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, repeal of older ordinances, penalties, amendment method, effective date",
+    "first": 11,
+    "last": 11,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-of-ordinances.md",
+    "label": "Chapter 1. Code of ordinances",
+    "name": "Code of ordinances",
+    "about": "Code citation, definitions, supplements, public inspection copies, repeals, severability, general penalty",
+    "first": 21,
+    "last": 34,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-county-commissioners-and-boards-1.md",
+    "label": "Chapter 2. County commissioners and boards (part 1 of 2)",
+    "name": "County commissioners and boards",
+    "about": "Commissioner conduct, open meetings, procedures, permit rules, credit card payments, farmland board",
+    "part": 1,
+    "parts": 2,
+    "first": 41,
+    "last": 169,
+    "sections": 103
+   },
+   {
+    "key": "2",
+    "file": "02-county-commissioners-and-boards-2.md",
+    "label": "Chapter 2. County commissioners and boards (part 2 of 2)",
+    "name": "County commissioners and boards",
+    "about": "Historic landmark rules, certificates of appropriateness, demolition by neglect, board appointments, meetings",
+    "part": 2,
+    "parts": 2,
+    "first": 170,
+    "last": 263,
+    "sections": 91
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Chapter 3. Animal control",
+    "name": "Animal control",
+    "about": "Rabies tags, cruelty, vicious dogs, stray animals, impoundment, resale permits, beaver season",
+    "first": 265,
+    "last": 349,
+    "sections": 73
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-housing-inspections.md",
+    "label": "Chapter 4. Building and housing inspections",
+    "name": "Building and housing inspections",
+    "about": "Building permits, certificates of occupancy, unfit dwelling hearings, inspector powers, appeals, penalties",
+    "first": 365,
+    "last": 406,
+    "sections": 38
+   },
+   {
+    "key": "5",
+    "file": "05-cable-tv-franchise.md",
+    "label": "Chapter 5. Cable TV franchise",
+    "name": "Cable TV franchise",
+    "about": "Franchise applications, transfers, renewals, construction, rates, public access, annual reports",
+    "first": 410,
+    "last": 449,
+    "sections": 40
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-management.md",
+    "label": "Chapter 6. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency coordinator duties, plans, proclamations, curfews, evacuations, alcohol and weapons limits",
+    "first": 454,
+    "last": 472,
+    "sections": 19
+   },
+   {
+    "key": "7",
+    "file": "07-fire-prevention-code.md",
+    "label": "Chapter 7. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire marshal and inspectors, fire code enforcement, penalties, appeals, annual report",
+    "first": 477,
+    "last": 487,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses.md",
+    "label": "Chapter 8. Business licenses",
+    "name": "Business licenses",
+    "about": "Adult business rules, stolen goods records, outdoor tour vehicles, license fees, revocation",
+    "first": 502,
+    "last": 567,
+    "sections": 64
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-noise.md",
+    "label": "Chapter 9. Public conduct and noise",
+    "name": "Public conduct and noise",
+    "about": "Firearms and smoking bans, noise limits, abandoned vehicles, towing, abandoned vessels",
+    "first": 574,
+    "last": 630,
+    "sections": 57
+   },
+   {
+    "key": "10",
+    "file": "10-beaches-parks-and-watercraft.md",
+    "label": "Chapter 10. Beaches, parks and watercraft",
+    "name": "Beaches, parks and watercraft",
+    "about": "Watercraft registration, beach property, park hours, picnic shelters, commercial activity, fees",
+    "first": 632,
+    "last": 718,
+    "sections": 70
+   },
+   {
+    "key": "11",
+    "file": "11-solid-waste-and-recycling.md",
+    "label": "Chapter 11. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Garbage storage, collection frequency, recycling containers, prohibited wastes, solid waste licenses, fees",
+    "first": 726,
+    "last": 769,
+    "sections": 42
+   },
+   {
+    "key": "12",
+    "file": "12-street-addresses-and-parking.md",
+    "label": "Chapter 12. Street addresses and parking",
+    "name": "Street addresses and parking",
+    "about": "Building numbers, numbering map, parking bans, towing, golf carts on public streets",
+    "first": 777,
+    "last": 796,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service-1.md",
+    "label": "Chapter 13. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water and sewer rates, meters, connections, billing, discharge rules",
+    "part": 1,
+    "parts": 2,
+    "first": 805,
+    "last": 875,
+    "sections": 69
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service-2.md",
+    "label": "Chapter 13. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water shortage limits, backflow prevention, grease reduction, discharge enforcement, fines",
+    "part": 2,
+    "parts": 2,
+    "first": 876,
+    "last": 917,
+    "sections": 41
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Uncontrolled grass or weeds over 12 inches on a lot with a building, or over 18 inches on a vacant lot, are a declared nuisance. Farmland and woodlands are excluded.",
+    "sections": [
+     597
+    ],
+    "cites": [
+     {
+      "n": 597,
+      "name": "§ 9-71",
+      "file": "09-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in a durable, watertight container with a tight-fitting cover, sized for one week. Recycling goes curbside before 6:00 a.m. on collection day, or to county centers.",
+    "sections": [
+     734,
+     758
+    ],
+    "cites": [
+     {
+      "n": 734,
+      "name": "§ 11-23",
+      "file": "11-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 758,
+      "name": "§ 11-83",
+      "file": "11-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked vehicles lack a current plate and are wrecked, immobile, or over five years old and worth under $100. Once the county orders removal, the owner must remove it.",
+    "sections": [
+     602,
+     604
+    ],
+    "cites": [
+     {
+      "n": 602,
+      "name": "§ 9-76",
+      "file": "09-public-conduct-and-noise.md"
+     },
+     {
+      "n": 604,
+      "name": "§ 9-78",
+      "file": "09-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run at large off the owner's premises. Restraint means a leash or chain, a vehicle, or a secure enclosure. Hunting dogs are excused while hunting or training.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 3-201",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog, and what must owners do?",
+    "a": "Vicious or dangerous animals must be in a secure enclosure, or muzzled and leashed by a competent adult. Animal control rules on potentially dangerous dogs; a three-member panel hears appeals.",
+    "sections": [
+     300,
+     301
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 3-65",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 301,
+      "name": "§ 3-66",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound exceeding Table 1 limits 75 feet away is barred on public property, in public-street vehicles, and in businesses. Outdoor amplified sound needs a permit.",
+    "sections": [
+     589,
+     588
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "§ 9-34",
+      "file": "09-public-conduct-and-noise.md"
+     },
+     {
+      "n": 588,
+      "name": "§ 9-33",
+      "file": "09-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only people 16 or older may use fireworks, unless an adult 21 or older is present. Selling to under-16s is barred. No dates or hours are set.",
+    "sections": [
+     577
+    ],
+    "cites": [
+     {
+      "n": 577,
+      "name": "§ 9-4",
+      "file": "09-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of solid waste is prohibited. Solid waste must go to an approved landfill, a permitted incinerator, or a county receptacle.",
+    "sections": [
+     738
+    ],
+    "cites": [
+     {
+      "n": 738,
+      "name": "§ 11-27",
+      "file": "11-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use public streets posted 35 mph or less, except named highways. Drivers must be licensed and generally 16 or older. No one may stand while it moves.",
+    "sections": [
+     792,
+     793
+    ],
+    "cites": [
+     {
+      "n": 792,
+      "name": "§ 12-66",
+      "file": "12-street-addresses-and-parking.md"
+     },
+     {
+      "n": 793,
+      "name": "§ 12-67",
+      "file": "12-street-addresses-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required for construction, alteration, repair, or demolition, unless the work costs $100 or less and does not change structural parts. Landmarks also need a certificate.",
+    "sections": [
+     376,
+     213
+    ],
+    "cites": [
+     {
+      "n": 376,
+      "name": "§ 4-76",
+      "file": "04-building-and-housing-inspections.md"
+     },
+     {
+      "n": 213,
+      "name": "§ 2-271",
+      "file": "02-county-commissioners-and-boards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are barred in county-owned or leased buildings and grounds, and in county vehicles assigned to employees. A violation is an infraction.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 9-3",
+      "file": "09-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling door to door in the county needs a peddler or solicitor permit from the sheriff's department, unless invited. Carry and show it. Under-18s also need a state work permit.",
+    "sections": [
+     555
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "§ 8-111",
+      "file": "08-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only when the chairperson issues a proclamation setting its area, hours and exempt classes. It covers everyone not exempt, not only minors.",
+    "sections": [
+     470
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 6-61",
+      "file": "06-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Demolishing or removing a building requires a $500 bond. If the owner doesn't clear the site within 30 days of the inspector's notice, the bond is forfeited.",
+    "sections": [
+     376
+    ],
+    "cites": [
+     {
+      "n": 376,
+      "name": "§ 4-76",
+      "file": "04-building-and-housing-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "After the county manager issues a shortage notice, using county water for any purpose is unlawful. At the advisory stage, filling or topping off pools is a requested voluntary restriction.",
+    "sections": [
+     895,
+     896
+    ],
+    "cites": [
+     {
+      "n": 895,
+      "name": "§ 13-154",
+      "file": "13-water-and-sewer-service-2.md"
+     },
+     {
+      "n": 896,
+      "name": "§ 13-155",
+      "file": "13-water-and-sewer-service-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations with no set penalty are punishable by up to $500 or 30 days, but fines are capped at $50 unless an ordinance says more. Each day is separate.",
+    "sections": [
+     29
+    ],
+    "cites": [
+     {
+      "n": 29,
+      "name": "§ 1-8",
+      "file": "01-code-of-ordinances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Building and residential technical codes, adopted by reference: § 4-101.",
+   "The fire prevention code (North Carolina State Building Code, Volume V): § 7-46.",
+   "Zoning and the Unified Development Ordinance, which the code refers to for permits: § 8-75."
+  ],
+  "topics": {
+   "pets-and-animals": 82,
+   "yards-and-weeds": 1,
+   "fences": 1,
+   "noise": 12,
+   "trash-and-burning": 43,
+   "parking-and-vehicles": 25,
+   "traffic": 45,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 41,
+   "zoning": 58,
+   "housing-and-rentals": 20,
+   "nuisances": 28,
+   "business-licenses": 107,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 28,
+   "signs": 1,
+   "utilities": 119,
+   "taxes-and-fees": 27,
+   "parks-and-public-property": 69,
+   "public-offenses": 37,
+   "health": 40,
+   "emergencies": 30,
+   "enforcement": 80,
+   "government": 191
+  }
+ }
+}

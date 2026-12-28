@@ -1,0 +1,626 @@
+{
+ "us-nc-black-mountain-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 872,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, ordinance number",
+    "first": 21,
+    "last": 26,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, definitions, severability, repealed ordinances, general penalty",
+    "first": 35,
+    "last": 55,
+    "sections": 21
+   },
+   {
+    "key": "2",
+    "file": "02-town-government.md",
+    "label": "Chapter 2. Town government",
+    "name": "Town government",
+    "about": "Mayor and council powers, employment, governing terms, meetings, boards and commissions, reports",
+    "first": 72,
+    "last": 113,
+    "sections": 38
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-drinking.md",
+    "label": "Chapter 4. Alcohol sales and drinking",
+    "name": "Alcohol sales and drinking",
+    "about": "Sunday morning sales, public drinking, container disposal, ABC revenue",
+    "first": 116,
+    "last": 121,
+    "sections": 6
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal control, rabies, dog spaying and neutering, impoundment, civil penalties, appeals",
+    "first": 125,
+    "last": 152,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09-solicitation-permits.md",
+    "label": "Chapter 9. Solicitation permits",
+    "name": "Solicitation permits",
+    "about": "Registration certificates, hours, private residences, soliciting funds, begging, revocation",
+    "first": 161,
+    "last": 190,
+    "sections": 28
+   },
+   {
+    "key": "10",
+    "file": "10-cemeteries.md",
+    "label": "Chapter 10. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery lot sales, disturbing graves, disturbing peace and good order",
+    "first": 193,
+    "last": 195,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-state-of-emergency.md",
+    "label": "Chapter 13. State of emergency",
+    "name": "State of emergency",
+    "about": "Emergency proclamations, restrictions, exemptions, state police and military requests",
+    "first": 198,
+    "last": 208,
+    "sections": 11
+   },
+   {
+    "key": "20",
+    "file": "20-nuisances-lighting-and-vehicles-1.md",
+    "label": "Chapter 20. Nuisances, lighting and vehicles (part 1 of 2)",
+    "name": "Nuisances, lighting and vehicles",
+    "about": "Abandoned and junked vehicles, loud noise, rubbish, tree topping, stump removal",
+    "part": 1,
+    "parts": 2,
+    "first": 231,
+    "last": 305,
+    "sections": 70
+   },
+   {
+    "key": "20",
+    "file": "20-nuisances-lighting-and-vehicles-2.md",
+    "label": "Chapter 20. Nuisances, lighting and vehicles (part 2 of 2)",
+    "name": "Nuisances, lighting and vehicles",
+    "about": "Outdoor lighting limits, glare, boundary illumination, stream buffers, animal waste",
+    "part": 2,
+    "parts": 2,
+    "first": 306,
+    "last": 347,
+    "sections": 42
+   },
+   {
+    "key": "21",
+    "file": "21-fire-prevention.md",
+    "label": "Chapter 21. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire chief duties, fire investigations, permits, barricades, hazard categories, penalties",
+    "first": 352,
+    "last": 368,
+    "sections": 17
+   },
+   {
+    "key": "31",
+    "file": "31-public-conduct-and-curfew.md",
+    "label": "Chapter 31. Public conduct and curfew",
+    "name": "Public conduct and curfew",
+    "about": "Tobacco bans, weapons, firearms discharge, juvenile curfew, emergency curfew",
+    "first": 378,
+    "last": 403,
+    "sections": 23
+   },
+   {
+    "key": "33",
+    "file": "33-parks-and-public-lands.md",
+    "label": "Chapter 33. Parks and public lands",
+    "name": "Parks and public lands",
+    "about": "Park hours, animal bans, boating and swimming limits, park conduct",
+    "first": 410,
+    "last": 419,
+    "sections": 10
+   },
+   {
+    "key": "38",
+    "file": "38-adult-businesses.md",
+    "label": "Chapter 38. Adult businesses",
+    "name": "Adult businesses",
+    "about": "Adult business licenses, locations, escort agencies, nude model studios, signage, hours",
+    "first": 422,
+    "last": 445,
+    "sections": 24
+   },
+   {
+    "key": "40",
+    "file": "40-garbage-and-trash-collection.md",
+    "label": "Chapter 40. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Solid waste collection routes, curbside service, littering, dumping, medical waste",
+    "first": 449,
+    "last": 459,
+    "sections": 11
+   },
+   {
+    "key": "43",
+    "file": "43-streets-sidewalks-and-events.md",
+    "label": "Chapter 43. Streets, sidewalks and events",
+    "name": "Streets, sidewalks and events",
+    "about": "Obstructions, debris, sidewalk upkeep, special event and parade permits, construction permits",
+    "first": 466,
+    "last": 504,
+    "sections": 38
+   },
+   {
+    "key": "45",
+    "file": "45-property-tax-listing.md",
+    "label": "Chapter 45. Property tax listing",
+    "name": "Property tax listing",
+    "about": "Duty to list property, information filed, penalties, ad valorem tax levy, tax collection",
+    "first": 511,
+    "last": 515,
+    "sections": 5
+   },
+   {
+    "key": "47",
+    "file": "47-traffic-and-parking-rules.md",
+    "label": "Chapter 47. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Vehicle boarding, passengers, speed limits, parking near hydrants, stop intersections, skateboard parks",
+    "first": 532,
+    "last": 580,
+    "sections": 45
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-1.md",
+    "label": "Chapter 48. Zoning and development (part 1 of 8)",
+    "name": "Zoning and development",
+    "about": "Sewer connections, water shortage, system fees, flood ordinance authority, severability, appeals",
+    "part": 1,
+    "parts": 8,
+    "first": 608,
+    "last": 715,
+    "sections": 60
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-2.md",
+    "label": "Chapter 48. Zoning and development (part 2 of 8)",
+    "name": "Zoning and development",
+    "about": "Definitions, nonconforming uses, zoning map amendments, conditional zoning, appeals",
+    "part": 2,
+    "parts": 8,
+    "first": 716,
+    "last": 746,
+    "sections": 30
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-3.md",
+    "label": "Chapter 48. Zoning and development (part 3 of 8)",
+    "name": "Zoning and development",
+    "about": "Certificates of appropriateness, development agreements, code violations, inspections, flood penalties",
+    "part": 3,
+    "parts": 8,
+    "first": 747,
+    "last": 808,
+    "sections": 61
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-4.md",
+    "label": "Chapter 48. Zoning and development (part 4 of 8)",
+    "name": "Zoning and development",
+    "about": "Subdivision review, sketch and final plats, lots, open space, rights-of-way, accessory structures",
+    "part": 4,
+    "parts": 8,
+    "first": 809,
+    "last": 874,
+    "sections": 64
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-5.md",
+    "label": "Chapter 48. Zoning and development (part 5 of 8)",
+    "name": "Zoning and development",
+    "about": "Zoning districts, overlay districts, use regulations, design standards, dimensional requirements, parking",
+    "part": 5,
+    "parts": 8,
+    "first": 875,
+    "last": 926,
+    "sections": 51
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-6.md",
+    "label": "Chapter 48. Zoning and development (part 6 of 8)",
+    "name": "Zoning and development",
+    "about": "Flood and historic overlays, access rules, fueling stations, tattoo parlors, food courts",
+    "part": 6,
+    "parts": 8,
+    "first": 927,
+    "last": 995,
+    "sections": 66
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-7.md",
+    "label": "Chapter 48. Zoning and development (part 7 of 8)",
+    "name": "Zoning and development",
+    "about": "Manufactured home parks, wireless towers, campgrounds, RV sites, erosion and sedimentation control",
+    "part": 7,
+    "parts": 8,
+    "first": 996,
+    "last": 1058,
+    "sections": 61
+   },
+   {
+    "key": "48",
+    "file": "48-zoning-and-development-8.md",
+    "label": "Chapter 48. Zoning and development (part 8 of 8)",
+    "name": "Zoning and development",
+    "about": "Landscaping, screening, fences, signs, parking space sizes, parking reductions, enforcement",
+    "part": 8,
+    "parts": 8,
+    "first": 1059,
+    "last": 1118,
+    "sections": 58
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside garbage is collected weekly, recycling every two weeks. Yard waste and white goods are collected weekly on request, bulk items monthly on request. Extra pickups cost $25.00 per item.",
+    "sections": [
+     458,
+     449
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "§ 40-10",
+      "file": "40-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 40-1",
+      "file": "40-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public 11 p.m. to 5 a.m. Sunday through Thursday, or midnight to 5 a.m. Friday and Saturday. Exceptions include a parent's company.",
+    "sections": [
+     397
+    ],
+    "cites": [
+     {
+      "n": 397,
+      "name": "§ 31-166",
+      "file": "31-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is unlawful anywhere in town. Examples include loud radios or music that disturb neighbors, especially from 11 p.m. to 7 a.m., and frequent pet noise.",
+    "sections": [
+     273,
+     274
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 20-171",
+      "file": "20-nuisances-lighting-and-vehicles-1.md"
+     },
+     {
+      "n": 274,
+      "name": "§ 20-172",
+      "file": "20-nuisances-lighting-and-vehicles-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches are unlawful on vacant lots and premises, except gain, hay and fenced horse or cattle land. After notice, the town may cut and bill.",
+    "sections": [
+     280,
+     282
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 20-203",
+      "file": "20-nuisances-lighting-and-vehicles-1.md"
+     },
+     {
+      "n": 282,
+      "name": "§ 20-205",
+      "file": "20-nuisances-lighting-and-vehicles-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, occupants and tenants of abutting property must clear snow and sleet off the public sidewalk within 48 hours after it stops falling.",
+    "sections": [
+     470
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 43-5",
+      "file": "43-streets-sidewalks-and-events.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences can't stand in town or state right-of-way or block intersection views. Within corner sight triangles, nothing may exceed two feet above road grade.",
+    "sections": [
+     1075,
+     868
+    ],
+    "cites": [
+     {
+      "n": 1075,
+      "name": "§ 8.3.4",
+      "file": "48-zoning-and-development-8.md"
+     },
+     {
+      "n": 868,
+      "name": "§ 4.4.6",
+      "file": "48-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous animals include any that, without provocation, killed or severely injured a person or domestic animal, or was kept or trained for fighting.",
+    "sections": [
+     127,
+     128
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 6-2",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 128,
+      "name": "Animals",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty can draw a fine up to $50 or 30 days in jail, and each day counts as a separate offense.",
+    "sections": [
+     55
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "§ 1-21",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "The code bars more than one junked vehicle on a property. A single permitted one must sit in the rear yard, concealed from the street and neighbors.",
+    "sections": [
+     236
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 20-23",
+      "file": "20-nuisances-lighting-and-vehicles-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are allowed in all districts except HI-0 if incidental to the home. Only residents may work in them, capped at 25% of floor area and 500 square feet.",
+    "sections": [
+     950
+    ],
+    "cites": [
+     {
+      "n": 950,
+      "name": "§ 5.6.1",
+      "file": "48-zoning-and-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit is needed before a building, sign or structure is built, moved, enlarged, or structurally altered, or a property's use changes, unless the code provides otherwise.",
+    "sections": [
+     860
+    ],
+    "cites": [
+     {
+      "n": 860,
+      "name": "B. Zoning permit required",
+      "file": "48-zoning-and-development-4.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building inspector may inspect for unsafe conditions and condemn dangerous buildings. Owners get written notice by certified mail or personal service and must fix defects, hazards or code violations.",
+    "sections": [
+     781,
+     782
+    ],
+    "cites": [
+     {
+      "n": 781,
+      "name": "§ 2.1.9",
+      "file": "48-zoning-and-development-3.md"
+     },
+     {
+      "n": 782,
+      "name": "§ 2.1.10",
+      "file": "48-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks, firecrackers, rockets or guns anywhere in town is unlawful unless the mayor and board of aldermen allow it. Self-defense and lawful police directions are exceptions.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 31-112",
+      "file": "31-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco use, including vaping, is banned in town buildings and grounds such as Town Hall, the library, the pool, greenways, parks and the golf course.",
+    "sections": [
+     379,
+     378
+    ],
+    "cites": [
+     {
+      "n": 379,
+      "name": "§ 31-20",
+      "file": "31-public-conduct-and-curfew.md"
+     },
+     {
+      "n": 378,
+      "name": "§ 31-19",
+      "file": "31-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not park on sidewalks, in crosswalks, or within 30 feet of stop signs or signals. Parking on a street mainly to sell, repair, or store it is unlawful.",
+    "sections": [
+     555,
+     557
+    ],
+    "cites": [
+     {
+      "n": 555,
+      "name": "§ 47-121",
+      "file": "47-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 557,
+      "name": "§ 47-123",
+      "file": "47-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers may not enter homes posted No Solicitation; doing so is a misdemeanor nuisance. This covers the sign rule only, not licenses.",
+    "sections": [
+     185
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 9-180",
+      "file": "09-solicitation-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "burning",
+   "golf-carts",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Zoning: the Land Use Code, with district setbacks and yard rules, is adopted by reference (§ 1.1.1).",
+   "The North Carolina State Building Code, the basis for building inspections, is adopted by reference (§ 2.1.1).",
+   "International Fire Code chapter 27 and the hazard categories in Appendix E are adopted by reference (§ 21-35).",
+   "The Buncombe County Animal Control Ordinance, which livestock and poultry keeping must follow, is referenced (§ 5.2.1)."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 24,
+   "fences": 7,
+   "noise": 7,
+   "trash-and-burning": 38,
+   "parking-and-vehicles": 52,
+   "traffic": 50,
+   "streets-and-sidewalks": 55,
+   "building-and-permits": 66,
+   "zoning": 330,
+   "housing-and-rentals": 23,
+   "nuisances": 42,
+   "home-business": 1,
+   "business-licenses": 60,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 27,
+   "signs": 28,
+   "utilities": 111,
+   "taxes-and-fees": 36,
+   "parks-and-public-property": 43,
+   "public-offenses": 43,
+   "health": 13,
+   "emergencies": 53,
+   "enforcement": 96,
+   "government": 121
+  }
+ }
+}

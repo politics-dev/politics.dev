@@ -1,0 +1,585 @@
+{
+ "us-nc-concord/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 677,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Corporate limits, council and mayor terms, elections, districts, city manager, direct voting",
+    "first": 42,
+    "last": 86,
+    "sections": 25
+   },
+   {
+    "key": "1",
+    "file": "01-code-of-ordinances.md",
+    "label": "Chapter 1. Code of ordinances",
+    "name": "Code of ordinances",
+    "about": "Code definitions, continuation of ordinances, severability, general penalty, amendments, supplements",
+    "first": 91,
+    "last": 99,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Chapter 2. City administration",
+    "name": "City administration",
+    "about": "Surplus property, reserve fund, zoning fees, encroachment agreements, pool and billiards",
+    "first": 102,
+    "last": 109,
+    "sections": 6
+   },
+   {
+    "key": "6",
+    "file": "06-adult-and-massage-businesses.md",
+    "label": "Chapter 6. Adult and massage businesses",
+    "name": "Adult and massage businesses",
+    "about": "Adult establishment and massage licenses, hours, minors, posting, fees, penalties",
+    "first": 116,
+    "last": 132,
+    "sections": 17
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Keeping cattle, goats, fowl or swine, tethering dogs, animal control",
+    "first": 135,
+    "last": 137,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-housing-code.md",
+    "label": "Chapter 14. Housing code",
+    "name": "Housing code",
+    "about": "Minimum housing standards, inspections, unsafe building condemnation, vacated property, appeals, penalties",
+    "first": 145,
+    "last": 198,
+    "sections": 53
+   },
+   {
+    "key": "18",
+    "file": "18-business-permits-and-taxicabs.md",
+    "label": "Chapter 18. Business permits and taxicabs",
+    "name": "Business permits and taxicabs",
+    "about": "Sunday alcohol sales, specialty markets, pawnbroker records, taxicab permits, fares, taximeters, appeals",
+    "first": 214,
+    "last": 289,
+    "sections": 72
+   },
+   {
+    "key": "22",
+    "file": "22-cemetery-management.md",
+    "label": "Chapter 22. Cemetery management",
+    "name": "Cemetery management",
+    "about": "Cemetery superintendent duties, lot sales, interment applications, restrictions, regulations",
+    "first": 292,
+    "last": 302,
+    "sections": 11
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-management.md",
+    "label": "Chapter 26. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management division, state of emergency declarations, emergency operations plan, violations",
+    "first": 306,
+    "last": 315,
+    "sections": 10
+   },
+   {
+    "key": "30",
+    "file": "30-nuisances-vehicles-and-noise.md",
+    "label": "Chapter 30. Nuisances, vehicles and noise",
+    "name": "Nuisances, vehicles and noise",
+    "about": "Nuisances, boiler and ash emissions, abandoned vehicles, graffiti, littering, noise",
+    "first": 325,
+    "last": 368,
+    "sections": 40
+   },
+   {
+    "key": "34",
+    "file": "34-fire-and-hazardous-materials.md",
+    "label": "Chapter 34. Fire and hazardous materials",
+    "name": "Fire and hazardous materials",
+    "about": "Fireworks, hot ashes, fire inspections, hydrants, hazardous material response, fees, violations",
+    "first": 374,
+    "last": 411,
+    "sections": 37
+   },
+   {
+    "key": "36",
+    "file": "36-alarm-permits.md",
+    "label": "Chapter 36. Alarm permits",
+    "name": "Alarm permits",
+    "about": "Alarm permits, user and company duties, false alarm cancellation, appeals, revocation",
+    "first": 415,
+    "last": 426,
+    "sections": 12
+   },
+   {
+    "key": "38",
+    "file": "38-auxiliary-police.md",
+    "label": "Chapter 38. Auxiliary police",
+    "name": "Auxiliary police",
+    "about": "Auxiliary police appointments, duties, uniforms, rank, workers' compensation, mutual assistance",
+    "first": 430,
+    "last": 440,
+    "sections": 10
+   },
+   {
+    "key": "42",
+    "file": "42-public-property-and-parks.md",
+    "label": "Chapter 42. Public property and parks",
+    "name": "Public property and parks",
+    "about": "Firearms, begging, loitering, park rules, sex offender park bans, signs, penalties",
+    "first": 444,
+    "last": 468,
+    "sections": 24
+   },
+   {
+    "key": "46",
+    "file": "46-garbage-and-refuse-collection.md",
+    "label": "Chapter 46. Garbage and refuse collection",
+    "name": "Garbage and refuse collection",
+    "about": "Refuse collection schedules, container rules, prohibited materials, civil penalties, cart access, nuisance",
+    "first": 471,
+    "last": 483,
+    "sections": 13
+   },
+   {
+    "key": "50",
+    "file": "50-streets-parades-and-trees-1.md",
+    "label": "Chapter 50. Streets, parades and trees (part 1 of 2)",
+    "name": "Streets, parades and trees",
+    "about": "Sidewalk merchandise and furnishings, utility work permits, pavement cuts, fees, deposits",
+    "part": 1,
+    "parts": 2,
+    "first": 498,
+    "last": 558,
+    "sections": 58
+   },
+   {
+    "key": "50",
+    "file": "50-streets-parades-and-trees-2.md",
+    "label": "Chapter 50. Streets, parades and trees (part 2 of 2)",
+    "name": "Streets, parades and trees",
+    "about": "Parade and picket permits, tree standards, alcohol at public assemblies, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 560,
+    "last": 587,
+    "sections": 28
+   },
+   {
+    "key": "54",
+    "file": "54-telecom-franchise.md",
+    "label": "Chapter 54. Telecom franchise",
+    "name": "Telecom franchise",
+    "about": "Telecommunications franchise terms, bonds and insurance, construction, service rules, records",
+    "first": 591,
+    "last": 601,
+    "sections": 11
+   },
+   {
+    "key": "58",
+    "file": "58-traffic-rules-and-penalties.md",
+    "label": "Chapter 58. Traffic rules and penalties",
+    "name": "Traffic rules and penalties",
+    "about": "Crosswalks, yielding, one-way roads, bus stops, loading permits, civil penalties, license tax",
+    "first": 621,
+    "last": 712,
+    "sections": 91
+   },
+   {
+    "key": "59",
+    "file": "59-electric-service.md",
+    "label": "Chapter 59. Electric service",
+    "name": "Electric service",
+    "about": "Electric connections, interruptions, rate schedules, renewable energy rider, pole sharing",
+    "first": 721,
+    "last": 769,
+    "sections": 46
+   },
+   {
+    "key": "60",
+    "file": "60-stormwater-management-utility.md",
+    "label": "Chapter 60. Stormwater management utility",
+    "name": "Stormwater management utility",
+    "about": "Stormwater service charges, credits, NPDES compliance, construction inspections, as-built drawings, warranties",
+    "first": 775,
+    "last": 815,
+    "sections": 40
+   },
+   {
+    "key": "62",
+    "file": "62-water-and-sewer-service-1.md",
+    "label": "Chapter 62. Water and sewer service (part 1 of 3)",
+    "name": "Water and sewer service",
+    "about": "Water and sewer connections, service limits, plumbing permits, service maintenance, billing rules",
+    "part": 1,
+    "parts": 3,
+    "first": 827,
+    "last": 852,
+    "sections": 26
+   },
+   {
+    "key": "62",
+    "file": "62-water-and-sewer-service-2.md",
+    "label": "Chapter 62. Water and sewer service (part 2 of 3)",
+    "name": "Water and sewer service",
+    "about": "Utility extension standards, construction inspections, design criteria, payments, billing",
+    "part": 2,
+    "parts": 3,
+    "first": 853,
+    "last": 881,
+    "sections": 29
+   },
+   {
+    "key": "62",
+    "file": "62-water-and-sewer-service-3.md",
+    "label": "Chapter 62. Water and sewer service (part 3 of 3)",
+    "name": "Water and sewer service",
+    "about": "Fire protection, hydrant use, irrigation limits, water emergencies, pretreatment",
+    "part": 3,
+    "parts": 3,
+    "first": 882,
+    "last": 887,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and recycling go only in city-approved carts; bags or personal containers at the curb are not collected. Garbage and yard waste are picked up weekly; recycling and bulky waste every other week.",
+    "sections": [
+     479
+    ],
+    "cites": [
+     {
+      "n": 479,
+      "name": "§ 46-37",
+      "file": "46-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 8 inches on or within 50 feet of a dwelling are a nuisance and must be cut to 4 inches. Vacant lots over 12 inches are a nuisance, cut to 6 inches.",
+    "sections": [
+     350
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 30-161",
+      "file": "30-nuisances-vehicles-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry a civil penalty of $500 or the amount in the city fee schedule. Each day a violation continues is a separate offense.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 1-6",
+      "file": "01-code-of-ordinances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs neighbors is prohibited. Loudspeakers near homes, and yelling in residential areas from 10 p.m. to 7 a.m., are listed violations.",
+    "sections": [
+     360,
+     361
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 30-203",
+      "file": "30-nuisances-vehicles-and-noise.md"
+     },
+     {
+      "n": 361,
+      "name": "§ 30-204",
+      "file": "30-nuisances-vehicles-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Inside city limits, possessing, selling or discharging fireworks is unlawful, except fireworks state law exempts and permitted public displays.",
+    "sections": [
+     375
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "§ 34-2",
+      "file": "34-fire-and-hazardous-materials.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned inside city limits. Allowed: training fires, and cooking, heating, religious or ceremonial fires that burn no leaves or yard waste and create no smoke nuisance.",
+    "sections": [
+     377
+    ],
+    "cites": [
+     {
+      "n": 377,
+      "name": "§ 34-4",
+      "file": "34-fire-and-hazardous-materials.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Outdoor pools of 450 square feet, 36 inches deep, or with an electric filter need a fence at least 4 feet high with self-closing, self-latching gates. Commercial and monitored hotel pools are exempt.",
+    "sections": [
+     181
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 14-65",
+      "file": "14-housing-code.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "After a code officer orders a junked vehicle removed, it must go or be fully enclosed in a garage or accessory building, out of view. Regularly used vehicles are exempt.",
+    "sections": [
+     336
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 30-75",
+      "file": "30-nuisances-vehicles-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, trailers and trailered boats may not be parked on predominantly residential streets or unpaved front yards. Loading up to 3 hours, and special-event permits, are exceptions.",
+    "sections": [
+     678
+    ],
+    "cites": [
+     {
+      "n": 678,
+      "name": "§ 58-256",
+      "file": "58-traffic-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers must carry the license this section requires and show it on request. Sellers working from a vehicle should carry the property owner's written permission.",
+    "sections": [
+     216,
+     217
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 18-28",
+      "file": "18-business-permits-and-taxicabs.md"
+     },
+     {
+      "n": 217,
+      "name": "§ 18-29",
+      "file": "18-business-permits-and-taxicabs.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales may be held during daylight hours only. Goods from commercial businesses may not be consigned for a yard sale.",
+    "sections": [
+     465,
+     462
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 42-35",
+      "file": "42-public-property-and-parks.md"
+     },
+     {
+      "n": 462,
+      "name": "§ 42-32",
+      "file": "42-public-property-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A city permit is required before installing, altering or repairing a boiler, water heater, furnace or other heating apparatus, except minor repairs.",
+    "sections": [
+     331
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 30-35",
+      "file": "30-nuisances-vehicles-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dwellings unfit for habitation are a public nuisance to be repaired or demolished. Vacant, dilapidated nonresidential buildings in community target areas can be declared unsafe.",
+    "sections": [
+     148,
+     190
+    ],
+    "cites": [
+     {
+      "n": 148,
+      "name": "§ 14-32",
+      "file": "14-housing-code.md"
+     },
+     {
+      "n": 190,
+      "name": "§ 14-86",
+      "file": "14-housing-code.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or sleeping on city property, including sidewalks and rights-of-way, is a public nuisance. Officers can order campers to leave and remove their gear and shelters.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 42-13",
+      "file": "42-public-property-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and tobacco use are banned on city park grounds and inside park buildings, including buildings used for private events. Refusing to stop after being told risks a fine up to $50.",
+    "sections": [
+     459
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 42-21",
+      "file": "42-public-property-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Within city limits, keeping chickens or other domestic fowl, cattle, goats, sheep or swine is unlawful unless the zoning ordinance permits it.",
+    "sections": [
+     135
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "§ 10-1",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The only curfew shown is one the mayor may impose in a declared state of emergency. It restricts people in public places, not only minors.",
+    "sections": [
+     312
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 26-37",
+      "file": "26-emergency-management.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The North Carolina State Building Code, which sets construction, alteration and repair standards for buildings, is adopted in § 14-1.",
+   "The Cabarrus County animal control ordinance, adopted by reference in § 10-3, covers animal rules that this text does not include.",
+   "The zoning ordinance and the Concord Development Ordinance, referred to in § 10-1 and § 62-31, cover districts and home uses."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 12,
+   "fences": 2,
+   "noise": 12,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 59,
+   "traffic": 80,
+   "streets-and-sidewalks": 69,
+   "building-and-permits": 69,
+   "zoning": 8,
+   "housing-and-rentals": 34,
+   "nuisances": 47,
+   "home-business": 9,
+   "business-licenses": 114,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 34,
+   "signs": 4,
+   "utilities": 178,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 20,
+   "public-offenses": 64,
+   "health": 17,
+   "emergencies": 30,
+   "enforcement": 82,
+   "government": 113
+  }
+ }
+}

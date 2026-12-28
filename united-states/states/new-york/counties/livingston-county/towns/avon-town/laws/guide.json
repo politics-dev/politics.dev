@@ -1,0 +1,775 @@
+{
+ "us-ny-avon-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 563,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code definitions, penalties, legislative intent, severability, amendments, code book",
+    "first": 3,
+    "last": 19,
+    "sections": 16
+   },
+   {
+    "key": "3",
+    "file": "03-appearance-tickets.md",
+    "label": "Chapter 3. Appearance tickets",
+    "name": "Appearance tickets",
+    "about": "Authority to issue appearance tickets",
+    "first": 22,
+    "last": 22,
+    "sections": 1
+   },
+   {
+    "key": "9",
+    "file": "09-town-officers-and-employees.md",
+    "label": "Chapter 9. Town officers and employees",
+    "name": "Town officers and employees",
+    "about": "Town officers, employees, and construction of provisions",
+    "first": 26,
+    "last": 28,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-ethics-code.md",
+    "label": "Chapter 13. Ethics code",
+    "name": "Ethics code",
+    "about": "Standards of conduct, ethics code, actions against the town, distribution, penalties",
+    "first": 30,
+    "last": 36,
+    "sections": 7
+   },
+   {
+    "key": "25",
+    "file": "25.md",
+    "label": "Chapter 25",
+    "name": "",
+    "about": "Terms of office, appointments, articles",
+    "first": 40,
+    "last": 44,
+    "sections": 4
+   },
+   {
+    "key": "29",
+    "file": "29-zoning-amendments.md",
+    "label": "Chapter 29. Zoning amendments",
+    "name": "Zoning amendments",
+    "about": "Ordinance effective dates, proof of ordinances, zoning amendment procedure, protests",
+    "first": 46,
+    "last": 53,
+    "sections": 8
+   },
+   {
+    "key": "31",
+    "file": "31.md",
+    "label": "Chapter 31",
+    "name": "",
+    "about": "Purpose, inconsistent provisions, membership increase, terms, quorum",
+    "first": 55,
+    "last": 60,
+    "sections": 6
+   },
+   {
+    "key": "32",
+    "file": "32-purchasing-and-bidding.md",
+    "label": "Chapter 32. Purchasing and bidding",
+    "name": "Purchasing and bidding",
+    "about": "Competitive bidding exemptions, lowest-price purchases, documentation, procurement policy",
+    "first": 62,
+    "last": 71,
+    "sections": 10
+   },
+   {
+    "key": "34",
+    "file": "34-best-value-purchasing.md",
+    "label": "Chapter 34. Best value purchasing",
+    "name": "Best value purchasing",
+    "about": "Best value awards for purchase and service contracts, labor law exclusions",
+    "first": 75,
+    "last": 77,
+    "sections": 3
+   },
+   {
+    "key": "37",
+    "file": "37-adult-uses.md",
+    "label": "Chapter 37. Adult uses",
+    "name": "Adult uses",
+    "about": "Adult use definitions, purposes, restricted locations",
+    "first": 80,
+    "last": 83,
+    "sections": 4
+   },
+   {
+    "key": "39",
+    "file": "39-building-and-property-code.md",
+    "label": "Chapter 39. Building and property code",
+    "name": "Building and property code",
+    "about": "Building permits, inspections, certificates of occupancy, unsafe buildings, fire safety inspections, fees",
+    "first": 85,
+    "last": 109,
+    "sections": 25
+   },
+   {
+    "key": "40",
+    "file": "40-house-numbers.md",
+    "label": "Chapter 40. House numbers",
+    "name": "House numbers",
+    "about": "Display of assigned house numbers, size and placement",
+    "first": 112,
+    "last": 113,
+    "sections": 2
+   },
+   {
+    "key": "41",
+    "file": "41-unsafe-buildings.md",
+    "label": "Chapter 41. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Inspections, notices, hearings, town removal, costs as liens, penalties",
+    "first": 115,
+    "last": 123,
+    "sections": 9
+   },
+   {
+    "key": "45",
+    "file": "45-cemetery-lots.md",
+    "label": "Chapter 45. Cemetery lots",
+    "name": "Cemetery lots",
+    "about": "Cemetery lot costs, interment responsibility, surveys, hearings, design standards",
+    "first": 127,
+    "last": 136,
+    "sections": 9
+   },
+   {
+    "key": "48A",
+    "file": "48a-electrical-code.md",
+    "label": "Chapter 48A. Electrical code",
+    "name": "Electrical code",
+    "about": "Electrical standards, electrical inspectors, exceptions, penalties",
+    "first": 138,
+    "last": 144,
+    "sections": 7
+   },
+   {
+    "key": "49",
+    "file": "49-outdoor-lighting.md",
+    "label": "Chapter 49. Outdoor lighting",
+    "name": "Outdoor lighting",
+    "about": "Exterior lighting standards, luminaire heights, lamp types, lighting plans, violations",
+    "first": 146,
+    "last": 157,
+    "sections": 12
+   },
+   {
+    "key": "51",
+    "file": "51-dog-licenses.md",
+    "label": "Chapter 51. Dog licenses",
+    "name": "Dog licenses",
+    "about": "Dog licenses, rabies vaccination proof, fees, dangerous dogs, running at large, penalties",
+    "first": 160,
+    "last": 182,
+    "sections": 22
+   },
+   {
+    "key": "55",
+    "file": "55-farm-practices.md",
+    "label": "Chapter 55. Farm practices",
+    "name": "Farm practices",
+    "about": "Agricultural practices, buyer notices, plat notices, dispute resolution",
+    "first": 185,
+    "last": 193,
+    "sections": 9
+   },
+   {
+    "key": "57",
+    "file": "57-fireworks-permits.md",
+    "label": "Chapter 57. Fireworks permits",
+    "name": "Fireworks permits",
+    "about": "Supervisor as permit authority for public fireworks displays",
+    "first": 196,
+    "last": 196,
+    "sections": 1
+   },
+   {
+    "key": "61",
+    "file": "61-flood-damage-prevention.md",
+    "label": "Chapter 61. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, construction standards, floodways, variances",
+    "first": 198,
+    "last": 217,
+    "sections": 20
+   },
+   {
+    "key": "65",
+    "file": "65-games-of-chance.md",
+    "label": "Chapter 65. Games of chance",
+    "name": "Games of chance",
+    "about": "Games of chance licenses, licensing procedure, definitions",
+    "first": 219,
+    "last": 222,
+    "sections": 4
+   },
+   {
+    "key": "79",
+    "file": "79-littering.md",
+    "label": "Chapter 79. Littering",
+    "name": "Littering",
+    "about": "Littering, snow and debris in highways, vehicle littering, penalties",
+    "first": 224,
+    "last": 228,
+    "sections": 5
+   },
+   {
+    "key": "91",
+    "file": "91-door-to-door-solicitors.md",
+    "label": "Chapter 91. Door-to-door solicitors",
+    "name": "Door-to-door solicitors",
+    "about": "Solicitor licenses, bonds, fees, revocation, unlawful acts, records",
+    "first": 231,
+    "last": 247,
+    "sections": 17
+   },
+   {
+    "key": "97",
+    "file": "97-public-records.md",
+    "label": "Chapter 97. Public records",
+    "name": "Public records",
+    "about": "Records access officer, inspection hours, requests, subject matter list, denials, fees",
+    "first": 249,
+    "last": 257,
+    "sections": 9
+   },
+   {
+    "key": "99",
+    "file": "99-subdivision-regulations-1.md",
+    "label": "Chapter 99. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plans, streets, blocks, utilities, erosion control, roads, lighting, parking, open space",
+    "part": 1,
+    "parts": 2,
+    "first": 260,
+    "last": 329,
+    "sections": 64
+   },
+   {
+    "key": "99",
+    "file": "99-subdivision-regulations-2.md",
+    "label": "Chapter 99. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Sewage systems, storm drains, water mains, roads and sidewalks, grading, monuments, maintenance bonds",
+    "part": 2,
+    "parts": 2,
+    "first": 330,
+    "last": 372,
+    "sections": 42
+   },
+   {
+    "key": "101",
+    "file": "101-snowmobiles.md",
+    "label": "Chapter 101. Snowmobiles",
+    "name": "Snowmobiles",
+    "about": "Snowmobile highway designations, operating restrictions, penalties",
+    "first": 374,
+    "last": 378,
+    "sections": 5
+   },
+   {
+    "key": "103",
+    "file": "103-recycling-and-waste-haulers.md",
+    "label": "Chapter 103. Recycling and waste haulers",
+    "name": "Recycling and waste haulers",
+    "about": "Recyclables preparation, waste hauler rules, administration, penalties",
+    "first": 382,
+    "last": 389,
+    "sections": 8
+   },
+   {
+    "key": "104",
+    "file": "104-sewer-use-rules.md",
+    "label": "Chapter 104. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Sewer use rules, county sewer authority, general and specific purposes",
+    "first": 391,
+    "last": 395,
+    "sections": 5
+   },
+   {
+    "key": "105",
+    "file": "105-outdoor-storage.md",
+    "label": "Chapter 105. Outdoor storage",
+    "name": "Outdoor storage",
+    "about": "Outdoor storage on public and private property, enforcement, exceptions, penalties",
+    "first": 397,
+    "last": 404,
+    "sections": 8
+   },
+   {
+    "key": "109",
+    "file": "109-work-in-town-highways.md",
+    "label": "Chapter 109. Work in town highways",
+    "name": "Work in town highways",
+    "about": "Prior written notice for highway work, highway superintendent authority, violations",
+    "first": 407,
+    "last": 416,
+    "sections": 9
+   },
+   {
+    "key": "113",
+    "file": "113-subdivisions.md",
+    "label": "Chapter 113. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plat approval, conceptual review, final plats, design standards, improvements, variances, waivers",
+    "first": 419,
+    "last": 448,
+    "sections": 30
+   },
+   {
+    "key": "117",
+    "file": "117-swimming-pools.md",
+    "label": "Chapter 117. Swimming pools",
+    "name": "Swimming pools",
+    "about": "Pool permits, location, enclosures, water supply, electrical work, maintenance, penalties",
+    "first": 450,
+    "last": 462,
+    "sections": 13
+   },
+   {
+    "key": "121",
+    "file": "121-property-tax-exemptions.md",
+    "label": "Chapter 121. Property tax exemptions",
+    "name": "Property tax exemptions",
+    "about": "County exemption schedule, Gold Star Parents exemption, eligibility, applications, hearings",
+    "first": 465,
+    "last": 494,
+    "sections": 24
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-1.md",
+    "label": "Chapter 130. Zoning (part 1 of 7)",
+    "name": "Zoning",
+    "about": "Zoning districts, zoning map, lot and bulk schedule, residential and business districts",
+    "part": 1,
+    "parts": 7,
+    "first": 500,
+    "last": 523,
+    "sections": 24
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-2.md",
+    "label": "Chapter 130. Zoning (part 2 of 7)",
+    "name": "Zoning",
+    "about": "Signs, animals, home businesses, buffers, special use permits, parking, nonconforming uses",
+    "part": 2,
+    "parts": 7,
+    "first": 524,
+    "last": 562,
+    "sections": 36
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-3.md",
+    "label": "Chapter 130. Zoning (part 3 of 7)",
+    "name": "Zoning",
+    "about": "Wind energy systems, lot standards, security, removal, review fees and deposits",
+    "part": 3,
+    "parts": 7,
+    "first": 563,
+    "last": 591,
+    "sections": 26
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-4.md",
+    "label": "Chapter 130. Zoning (part 4 of 7)",
+    "name": "Zoning",
+    "about": "Definitions for solar energy systems, including abandonment terms",
+    "part": 4,
+    "parts": 7,
+    "first": 592,
+    "last": 592,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-5.md",
+    "label": "Chapter 130. Zoning (part 5 of 7)",
+    "name": "Zoning",
+    "about": "Where solar energy systems are allowed by zoning district, and requirements",
+    "part": 5,
+    "parts": 7,
+    "first": 593,
+    "last": 593,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-6.md",
+    "label": "Chapter 130. Zoning (part 6 of 7)",
+    "name": "Zoning",
+    "about": "Abandonment, decommissioning, revocation, battery storage systems, excavation overlay zone",
+    "part": 6,
+    "parts": 7,
+    "first": 594,
+    "last": 615,
+    "sections": 19
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-7.md",
+    "label": "Chapter 130. Zoning (part 7 of 7)",
+    "name": "Zoning",
+    "about": "Short-term rental permits and standards, revocation, enforcement, penalties",
+    "part": 7,
+    "parts": 7,
+    "first": 618,
+    "last": 658,
+    "sections": 35
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs 4 months or older need a license. No dog may run at large. On public streets or property it needs a handler and restraint device.",
+    "sections": [
+     165,
+     178
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "§ 51-5",
+      "file": "51-dog-licenses.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 51-18",
+      "file": "51-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as farm animals, allowed only on commercial or noncommercial farms. Household animals are dogs, cats, tropical birds and rodents.",
+    "sections": [
+     504,
+     528
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 130-5",
+      "file": "130-zoning-1.md"
+     },
+     {
+      "n": 528,
+      "name": "§ 130-26",
+      "file": "130-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences need a building permit. Up to 4 feet high within 25 feet of a street line, up to 8 feet beyond 25 feet. Barbed wire and spikes are barred.",
+    "sections": [
+     526
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 130-24",
+      "file": "130-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before constructing, enlarging, altering, relocating or demolishing a building, or installing a solid-fuel heater or chimney in a home. Pools need one too.",
+    "sections": [
+     88,
+     453
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "§ 39-4",
+      "file": "39-building-and-property-code.md"
+     },
+     {
+      "n": 453,
+      "name": "§ 117-4",
+      "file": "117-swimming-pools.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Allowed in agricultural, residential and hamlet mixed-use districts with a County Registry number and Town permit. Other districts need a special use permit. Not in single-room occupancy units.",
+    "sections": [
+     621,
+     624
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 130-102",
+      "file": "130-zoning-7.md"
+     },
+     {
+      "n": 624,
+      "name": "§ 130-105",
+      "file": "130-zoning-7.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a Zoning Board of Appeals permit. The only sign allowed is one nonilluminated nameplate up to 1 by 2 feet. Hamlet mixed-use districts have their own rules.",
+    "sections": [
+     534,
+     523
+    ],
+    "cites": [
+     {
+      "n": 534,
+      "name": "§ 130-29",
+      "file": "130-zoning-2.md"
+     },
+     {
+      "n": 523,
+      "name": "§ 130-21.1",
+      "file": "130-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Public fireworks displays need a permit from the Supervisor. Using, selling or storing fireworks needs an operating permit, except outdoor sparkling devices.",
+    "sections": [
+     196,
+     96
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 57-1",
+      "file": "57-fireworks-permits.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 39-10",
+      "file": "39-building-and-property-code.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs an operating permit. Recreational fires and portable outdoor fireplaces are excluded from that item.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 39-10",
+      "file": "39-building-and-property-code.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A building permit is required before a pool is placed, erected or excavated. A pool is over 24 inches deep or has over 100 square feet of water.",
+    "sections": [
+     453,
+     451
+    ],
+    "cites": [
+     {
+      "n": 453,
+      "name": "§ 117-4",
+      "file": "117-swimming-pools.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 117-2",
+      "file": "117-swimming-pools.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk motor vehicles may not be stored outdoors on property you own. Unrestored antique cars must stay out of front and side yards and public view.",
+    "sections": [
+     400,
+     504
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 105-4",
+      "file": "105-outdoor-storage.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 130-5",
+      "file": "130-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that attacks a person or domestic animal is handled under state Agriculture and Markets Law § 123. The sections shown name no breeds.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 51-20",
+      "file": "51-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone acting as a hawker, peddler or solicitor within the Town's corporate limits needs a license. Fees are set by the Town Board.",
+    "sections": [
+     233,
+     242
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 91-3",
+      "file": "91-door-to-door-solicitors.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 91-12",
+      "file": "91-door-to-door-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are handled under Chapter 41. The owner gets an order to secure or remove the building, starting within 30 days and finishing 60 days later.",
+    "sections": [
+     95,
+     118
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "§ 39-9",
+      "file": "39-building-and-property-code.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 41-4",
+      "file": "41-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations carry a fine up to $250, up to 15 days in jail, or both, and each day is a separate offense. Building code violations carry up to $500 a day.",
+    "sections": [
+     5,
+     104
+    ],
+    "cites": [
+     {
+      "n": 5,
+      "name": "§ 1-3",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 104,
+      "name": "§ 39-17",
+      "file": "39-building-and-property-code.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached accessory buildings such as sheds and garages must sit behind the front building line and meet the yard rules.",
+    "sections": [
+     526
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 130-24",
+      "file": "130-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "noise",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "New York State Uniform Fire Prevention and Building Code, which sets building and fire rules, as adopted by the Town in Chapter 39 (§ 39-4).",
+   "Design Criteria and Construction Specifications for land development (street, water and utility standards for subdivisions), adopted by reference (§ 113-15)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 3,
+   "fences": 4,
+   "noise": 2,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 17,
+   "traffic": 7,
+   "streets-and-sidewalks": 55,
+   "building-and-permits": 91,
+   "zoning": 161,
+   "housing-and-rentals": 15,
+   "nuisances": 33,
+   "home-business": 2,
+   "business-licenses": 22,
+   "fire-and-fireworks": 3,
+   "signs": 5,
+   "utilities": 50,
+   "taxes-and-fees": 47,
+   "parks-and-public-property": 13,
+   "public-offenses": 5,
+   "health": 9,
+   "emergencies": 22,
+   "enforcement": 46,
+   "government": 126
+  }
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "us-nc-north-wilkesboro-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 440,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town incorporation, powers, corporate limits, governing body, elections, town manager",
+    "first": 13,
+    "last": 51,
+    "sections": 20
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, severability, general penalty, extraterritorial jurisdiction",
+    "first": 54,
+    "last": 69,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-council-rules-and-officers.md",
+    "label": "Chapter 2. Council rules and officers",
+    "name": "Council rules and officers",
+    "about": "Meeting order, motions, conflicts of interest, town officers, planning board",
+    "first": 70,
+    "last": 103,
+    "sections": 31
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-and-possession.md",
+    "label": "Chapter 3. Alcohol sales and possession",
+    "name": "Alcohol sales and possession",
+    "about": "Alcohol sales requirements, possession and consumption, exceptions, revoking permits",
+    "first": 104,
+    "last": 119,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-pets.md",
+    "label": "Chapter 4. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog tags, rabies vaccination, impoundment, dangerous dogs, animal nuisances, bird sanctuary",
+    "first": 120,
+    "last": 163,
+    "sections": 37
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-cable-tv-1.md",
+    "label": "Chapter 5. Building codes and cable TV (part 1 of 3)",
+    "name": "Building codes and cable TV",
+    "about": "Building permits, contractor bonds, plumbing and electrical codes, minimum housing",
+    "part": 1,
+    "parts": 3,
+    "first": 164,
+    "last": 220,
+    "sections": 55
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-cable-tv-2.md",
+    "label": "Chapter 5. Building codes and cable TV (part 2 of 3)",
+    "name": "Building codes and cable TV",
+    "about": "Unsafe buildings, demolition liens, cable franchise terms, drops, competition review",
+    "part": 2,
+    "parts": 3,
+    "first": 221,
+    "last": 283,
+    "sections": 49
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-cable-tv-3.md",
+    "label": "Chapter 5. Building codes and cable TV (part 3 of 3)",
+    "name": "Building codes and cable TV",
+    "about": "Cable technical standards, franchise fees, bonds, revocation, subscriber privacy, rates",
+    "part": 3,
+    "parts": 3,
+    "first": 284,
+    "last": 318,
+    "sections": 33
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-proclamations.md",
+    "label": "Chapter 6. Emergency proclamations",
+    "name": "Emergency proclamations",
+    "about": "Emergency declaration by mayor, allowed restrictions, exemptions, extension and repeal",
+    "first": 320,
+    "last": 323,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "07-fair-housing-and-permits.md",
+    "label": "Chapter 7. Fair housing and permits",
+    "name": "Fair housing and permits",
+    "about": "Housing permits, unlawful housing practices, complaint filing, exemptions, fire prevention",
+    "first": 325,
+    "last": 349,
+    "sections": 14
+   },
+   {
+    "key": "9",
+    "file": "09-trash-and-solid-waste.md",
+    "label": "Chapter 9. Trash and solid waste",
+    "name": "Trash and solid waste",
+    "about": "Trash receptacles, debris removal, bulky items, recycling, weeds, nuisance abatement",
+    "first": 350,
+    "last": 375,
+    "sections": 26
+   },
+   {
+    "key": "10",
+    "file": "10-street-sales-and-gambling.md",
+    "label": "Chapter 10. Street sales and gambling",
+    "name": "Street sales and gambling",
+    "about": "Street selling, games of chance, gambling devices, sweepstakes, permits",
+    "first": 377,
+    "last": 402,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-parking-and-towing.md",
+    "label": "Chapter 11. Traffic, parking and towing",
+    "name": "Traffic, parking and towing",
+    "about": "Vehicle license tax, traffic signs, snow parking ban, towing, truck routes",
+    "first": 403,
+    "last": 438,
+    "sections": 30
+   },
+   {
+    "key": "12",
+    "file": "12-noise-and-public-conduct.md",
+    "label": "Chapter 12. Noise and public conduct",
+    "name": "Noise and public conduct",
+    "about": "Sound trucks, public music, loitering, interfering with officers, auxiliary police",
+    "first": 439,
+    "last": 474,
+    "sections": 28
+   },
+   {
+    "key": "15",
+    "file": "15-streets-sidewalks-and-driveways.md",
+    "label": "Chapter 15. Streets, sidewalks and driveways",
+    "name": "Streets, sidewalks and driveways",
+    "about": "Construction in streets, obstructions, driveway standards, sidewalk skating, permits, bonds",
+    "first": 475,
+    "last": 497,
+    "sections": 15
+   },
+   {
+    "key": "16",
+    "file": "16-subdivision-and-plat-rules.md",
+    "label": "Chapter 16. Subdivision and plat rules",
+    "name": "Subdivision and plat rules",
+    "about": "Plat approval, minor subdivisions, performance guarantees, lot standards, streets, buffers, fire hydrants",
+    "first": 498,
+    "last": 533,
+    "sections": 36
+   },
+   {
+    "key": "17",
+    "file": "17-taxicab-service.md",
+    "label": "Chapter 17. Taxicab service",
+    "name": "Taxicab service",
+    "about": "Taxi permits, driver permits, rates, hours, insurance, stands, suspensions",
+    "first": 535,
+    "last": 553,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-sewer-and-water-service.md",
+    "label": "Chapter 18. Sewer and water service",
+    "name": "Sewer and water service",
+    "about": "Sewer and water taps, meters, deposits, rates, septic tanks, grease traps",
+    "first": 554,
+    "last": 603,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to three fowl, chickens included, on a lot under one acre; six on one acre or more. Keep fowl 100 feet from homes, businesses, schools and churches.",
+    "sections": [
+     132
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 4-18",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs off their owner's property must be restrained. Dogs four months or older must wear the current town license tag on a collar; untagged dogs loose are impounded.",
+    "sections": [
+     121,
+     123
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "§ 4-7",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 123,
+      "name": "§ 4-9",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that without provocation kills or severely injures a person is impounded and destroyed. Potentially dangerous dogs are held pending proceedings.",
+    "sections": [
+     144,
+     145
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "§ 4-29",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 145,
+      "name": "§ 4-30",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches are a nuisance within 100 feet of a street or neighbor's building, or 50 feet of a home.",
+    "sections": [
+     370,
+     371
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "Noxious Weeds and Grass and Similar Nuisances",
+      "file": "09-trash-and-solid-waste.md"
+     },
+     {
+      "n": 371,
+      "name": "§ 9-38",
+      "file": "09-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or disturbing noise that disturbs citizens' peace is unlawful. Cafes and dance halls may not run music machines 10:30 p.m. to 7 a.m., except Saturdays until midnight.",
+    "sections": [
+     438,
+     439
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "Article I",
+      "file": "11-traffic-parking-and-towing.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 12-22",
+      "file": "12-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling firecrackers, fireworks or explosive crackers in town is unlawful. The sections shown don't say when fireworks can be set off.",
+    "sections": [
+     340
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "Article I. In General",
+      "file": "07-fair-housing-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles over 22 feet, trailers included, may park on streets no longer than one hour, day or night. Parking barred where posted or curbs are yellow.",
+    "sections": [
+     415
+    ],
+    "cites": [
+     {
+      "n": 415,
+      "name": "Generally",
+      "file": "11-traffic-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "One junked car may stay in the rear yard if fully hidden from the street and neighbors. Others must be inside a garage or enclosed building.",
+    "sections": [
+     424,
+     425
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 11-72",
+      "file": "11-traffic-parking-and-towing.md"
+     },
+     {
+      "n": 425,
+      "name": "§ 11-77.2",
+      "file": "11-traffic-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Generally yes: a written permit from the building inspector is needed to build, alter, repair, move or demolish a structure, or to do plumbing or heating and cooling work.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 5-2",
+      "file": "05-building-codes-and-cable-tv-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage is a structure, so a written building permit from the building inspector is needed.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 5-2",
+      "file": "05-building-codes-and-cable-tv-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Up to three home sales a year, each needing a free permit from the codes officer. Goods bought to resell can't be sold this way.",
+    "sections": [
+     455
+    ],
+    "cites": [
+     {
+      "n": 455,
+      "name": "§ 12-49",
+      "file": "12-noise-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Juveniles under 16 are under a youth curfew. In a declared emergency, the mayor may set a curfew.",
+    "sections": [
+     456,
+     321
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 12-51",
+      "file": "12-noise-and-public-conduct.md"
+     },
+     {
+      "n": 321,
+      "name": "§ 6-2",
+      "file": "06-emergency-proclamations.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings must be repaired or demolished, and can be condemned. Buildings closed two years under an order may be ordered repaired or demolished.",
+    "sections": [
+     226,
+     242
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 5-84",
+      "file": "05-building-codes-and-cable-tv-2.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 5-94",
+      "file": "05-building-codes-and-cable-tv-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Carts out after 7 p.m. the night before, clear of sidewalks and mailboxes. Household garbage only, max two hundred pounds. Recycling is collected every two weeks.",
+    "sections": [
+     356,
+     363
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 9-18",
+      "file": "09-trash-and-solid-waste.md"
+     },
+     {
+      "n": 363,
+      "name": "§ 9-28",
+      "file": "09-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Each day a violation continues is a separate offense. Parking tickets are due within 48 hours; unpaid fines grow after ten days.",
+    "sections": [
+     59,
+     419
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 11-57",
+      "file": "11-traffic-parking-and-towing.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The town zoning ordinance, which sets setbacks and zoning districts; § 16-46 refers to it and it is not in these laws.",
+   "The North Carolina State Building Code, adopted by reference (§ 5-19); not in these laws.",
+   "The Fire Prevention Code, adopted by reference (§ 5-27); not in these laws."
+  ],
+  "topics": {
+   "pets-and-animals": 36,
+   "yards-and-weeds": 8,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 18,
+   "traffic": 28,
+   "streets-and-sidewalks": 46,
+   "building-and-permits": 49,
+   "zoning": 41,
+   "housing-and-rentals": 32,
+   "nuisances": 38,
+   "home-business": 1,
+   "business-licenses": 65,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 5,
+   "signs": 2,
+   "utilities": 58,
+   "taxes-and-fees": 24,
+   "parks-and-public-property": 8,
+   "public-offenses": 29,
+   "health": 22,
+   "emergencies": 8,
+   "enforcement": 54,
+   "government": 88
+  }
+ }
+}

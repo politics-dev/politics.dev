@@ -1,0 +1,72 @@
+---
+code: us-oh-gallipolis-village/code
+place: us-oh-gallipolis-village
+chapter: "Chapter 1183. Home occupations"
+sections: "907-909"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_96b21ba9c3378f688f79d3bb"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 1183. Home occupations
+
+[United States](../../../../../../../../README.md) › [Ohio](../../../../../../README.md) › [Gallia County, OH](../../../../README.md) › [Gallipolis Village, OH](../../README.md) › [All chapters](README.md) › **Chapter 1183. Home occupations**
+
+Home businesses, permit required, performance standards
+
+3 sections. The law starts [below the list](#907): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 1183.01 Purpose](#907) | Home occupations are allowed as accessory uses only if clearly secondary, so neighbors would not notice them beyond outside signs. |
+| [§ 1183.02 Permit required](#908) | Home occupations need a permit from the enforcement officer, which lasts up to two years and can be revoked. |
+| [§ 1183.03 Performance standards](#909) | Home businesses may employ only family, use up to twenty-five percent of the home, and allow eight trips a day. |
+
+<!-- section us-oh-gallipolis-village/code/907 -->
+<a name="907"></a>
+
+## 1183.01 PURPOSE.
+
+<sub>[us-oh-gallipolis-village/code/907](#907)</sub>
+
+The purpose of this chapter is to permit certain home occupations as accessory uses in dwelling units as long as they are clearly incidental and secondary to the use of the dwelling and do not change the character or adversely affect the uses permitted in the residential district of which it is a part. In general, home occupation is an accessory use located and conducted so that the average neighbor, under normal circumstances, would not be aware of its existence other than for some form of outside identification.
+
+(Ord. 2001-35. Passed 7-17-01.)
+
+<!-- section us-oh-gallipolis-village/code/908 -->
+<a name="908"></a>
+
+## 1183.02 PERMIT REQUIRED.
+
+<sub>[us-oh-gallipolis-village/code/908](#908)</sub>
+
+All persons wishing to conduct a home occupation shall apply for a permit from the Code Enforcement Officer, submitting all information necessary to show that the provisions of this Section are met. Following inspection of the property, the Code Enforcement Officer may issue a temporary accessory home occupation permit for a period of not more than two (2) years. On expiration of this permit, the Code Enforcement Officer may issue a new permit if all conditions of this chapter continue to be complied with. Said permit may be revoked at any time should the Code Enforcement Officer determine that the conditions of this chapter are not being met.
+
+(Ord. 2001-35. Passed 7-17-01.)
+
+<!-- section us-oh-gallipolis-village/code/909 -->
+<a name="909"></a>
+
+## 1183.03 PERFORMANCE STANDARDS.
+
+<sub>[us-oh-gallipolis-village/code/909](#909)</sub>
+
+(a) Employees: No person other than members of the family residing on the premises shall be employed in the home occupation.
+
+(b) Incidental and Subordinate: The home occupation shall be clearly incidental and subordinate to the home’s use for residential purposes and on an average not more than twenty-five percent (25%) of the total floor area of the dwelling unit shall be used in conducting the home occupation. Larger areas of the home may be used to carry on the home occupation as long as the use is clearly incidental, subordinate to the primary residential use and these larger areas of the home are used for conducting a home occupation only on an infrequent basis (e.g., meetings or group sessions).
+
+(c) Use of Accessory Building: Except as outlined below or for outdoor play space for child care, all home occupations shall be conducted entirely within a principal structure. No home occupation shall be permitted in any accessory building. The Planning Commission may permit the storage of sample sales materials in garages by manufacturers, sales representatives, or the use of a garage for pottery, minor woodworking activities, or other arts and crafts materials. Machine tool-type operations and any form of vehicle or equipment repair in an accessory structure within a residential structure is prohibited.
+
+(d) Exterior Evidence of Business: There shall be no exterior evidence of conduct of a home occupation other than the presence of a non-illuminated sign permitted in Section 1189.04 (a).
+
+(e) Traffic:
+
+(1) All parking for the home occupation shall be located off-street and shall not be located in any front yard except within the driveway.
+
+(2) The conduct of a home occupation shall not reduce or render unusable areas provided for required off-street parking.
+(3) Traffic generated by home occupation shall not exceed the volume normally expected for residents in a residential neighborhood which for the purpose of this Zoning Ordinance means up to eight (8) trips per day.
+
+(Ord. 2001-35. Passed 7-17-01.)

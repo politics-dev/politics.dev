@@ -1,0 +1,998 @@
+{
+ "us-oh-cadiz-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 462,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, codified ordinances, repeal of conflicting ordinances, publication",
+    "first": 5,
+    "last": 5,
+    "sections": 1
+   },
+   {
+    "key": "101",
+    "file": "101-code-rules-and-definitions.md",
+    "label": "Chapter 101. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code name, definitions, construction rules, severability, repeal effects, general penalty",
+    "first": 17,
+    "last": 25,
+    "sections": 9
+   },
+   {
+    "key": "105",
+    "file": "105-public-meeting-notice.md",
+    "label": "Chapter 105. Public meeting notice",
+    "name": "Public meeting notice",
+    "about": "Notice for regular, special and emergency meetings, notice contents, advance requests",
+    "first": 28,
+    "last": 32,
+    "sections": 5
+   },
+   {
+    "key": "121",
+    "file": "121-council-meetings.md",
+    "label": "Chapter 121. Council meetings",
+    "name": "Council meetings",
+    "about": "Regular meeting schedule, council pay, public participation",
+    "first": 35,
+    "last": 37,
+    "sections": 3
+   },
+   {
+    "key": "133",
+    "file": "133-village-offices-and-fees.md",
+    "label": "Chapter 133. Village offices and fees",
+    "name": "Village offices and fees",
+    "about": "Merged offices, assistant positions, returned check charge, copy costs, fund balance policy",
+    "first": 42,
+    "last": 46,
+    "sections": 5
+   },
+   {
+    "key": "135",
+    "file": "135-village-administrator.md",
+    "label": "Chapter 135. Village administrator",
+    "name": "Village administrator",
+    "about": "Village administrator position, powers and duties, salary set by ordinance",
+    "first": 48,
+    "last": 50,
+    "sections": 3
+   },
+   {
+    "key": "137",
+    "file": "137-village-contract-terms.md",
+    "label": "Chapter 137. Village contract terms",
+    "name": "Village contract terms",
+    "about": "Indemnification, subrogation and guaranty clauses in village contracts",
+    "first": 52,
+    "last": 52,
+    "sections": 1
+   },
+   {
+    "key": "139",
+    "file": "139-police-department.md",
+    "label": "Chapter 139. Police department",
+    "name": "Police department",
+    "about": "Appointments, residency, false alarm fees, outside police protection, contraband seizure, auxiliary police",
+    "first": 55,
+    "last": 64,
+    "sections": 8
+   },
+   {
+    "key": "142",
+    "file": "142-street-and-park-department.md",
+    "label": "Chapter 142. Street and park department",
+    "name": "Street and park department",
+    "about": "Combined Street Department and Sally Buffalo Park Department",
+    "first": 65,
+    "last": 65,
+    "sections": 1
+   },
+   {
+    "key": "143",
+    "file": "143.md",
+    "label": "Chapter 143",
+    "name": "",
+    "about": "Establishment and powers, members, compensation, related chapters",
+    "first": 68,
+    "last": 72,
+    "sections": 5
+   },
+   {
+    "key": "181",
+    "file": "181-income-tax.md",
+    "label": "Chapter 181. Income tax",
+    "name": "Income tax",
+    "about": "Tax definitions, imposition of tax, adjusted federal taxable income",
+    "first": 74,
+    "last": 76,
+    "sections": 3
+   },
+   {
+    "key": "182",
+    "file": "182-income-tax-1.md",
+    "label": "Chapter 182. Income tax (part 1 of 2)",
+    "name": "Income tax",
+    "about": "Withholding, casino and VLT taxes, net profit tax, filings, refunds, penalties, audits",
+    "part": 1,
+    "parts": 2,
+    "first": 77,
+    "last": 89,
+    "sections": 13
+   },
+   {
+    "key": "182",
+    "file": "182-income-tax-2.md",
+    "label": "Chapter 182. Income tax (part 2 of 2)",
+    "name": "Income tax",
+    "about": "Tax administrator powers, confidentiality, fraud, opinions, related chapters",
+    "part": 2,
+    "parts": 2,
+    "first": 90,
+    "last": 98,
+    "sections": 8
+   },
+   {
+    "key": "301",
+    "file": "301-traffic-definitions.md",
+    "label": "Chapter 301. Traffic definitions",
+    "name": "Traffic definitions",
+    "about": "Definitions for vehicles, crosswalks, emergency vehicles, parking, school buses, traffic devices",
+    "first": 99,
+    "last": 152,
+    "sections": 53
+   },
+   {
+    "key": "313",
+    "file": "313-traffic-signals-and-signs.md",
+    "label": "Chapter 313. Traffic signals and signs",
+    "name": "Traffic signals and signs",
+    "about": "Obeying traffic devices, stop and yield signs, signal colors, lane-use signals",
+    "first": 154,
+    "last": 166,
+    "sections": 13
+   },
+   {
+    "key": "331",
+    "file": "331-driving-rules-and-right-of-way.md",
+    "label": "Chapter 331. Driving rules and right of way",
+    "name": "Driving rules and right of way",
+    "about": "Passing zones, following distance, turns, U-turns, signals, stop signs, school buses, earplugs",
+    "first": 167,
+    "last": 191,
+    "sections": 25
+   },
+   {
+    "key": "333",
+    "file": "333-speeding-and-reckless-driving.md",
+    "label": "Chapter 333. Speeding and reckless driving",
+    "name": "Speeding and reckless driving",
+    "about": "Stopped emergency vehicles, slow speed, bridge speeds, street racing, reckless driving, texting",
+    "first": 192,
+    "last": 201,
+    "sections": 10
+   },
+   {
+    "key": "335",
+    "file": "335-licenses-and-vehicle-registration.md",
+    "label": "Chapter 335. Licenses and vehicle registration",
+    "name": "Licenses and vehicle registration",
+    "about": "Suspensions, certificates of title, plates, registration deadline, accident stops",
+    "first": 202,
+    "last": 213,
+    "sections": 12
+   },
+   {
+    "key": "337",
+    "file": "337-window-tint-and-bumpers.md",
+    "label": "Chapter 337. Window tint and bumpers",
+    "name": "Window tint and bumpers",
+    "about": "Sunscreening and tint materials, reflectorized materials, bumper heights",
+    "first": 214,
+    "last": 216,
+    "sections": 3
+   },
+   {
+    "key": "339",
+    "file": "339-oversize-and-heavy-loads.md",
+    "label": "Chapter 339. Oversize and heavy loads",
+    "name": "Oversize and heavy loads",
+    "about": "Route and load information, wheel protectors, explosives, towing, dropping loads, studded tires",
+    "first": 217,
+    "last": 224,
+    "sections": 8
+   },
+   {
+    "key": "341",
+    "file": "341-commercial-drivers.md",
+    "label": "Chapter 341. Commercial drivers",
+    "name": "Commercial drivers",
+    "about": "Commercial vehicle prerequisites, prohibitions, offenses, employer rules, engine brakes",
+    "first": 227,
+    "last": 233,
+    "sections": 6
+   },
+   {
+    "key": "351",
+    "file": "351-parking-rules.md",
+    "label": "Chapter 351. Parking rules",
+    "name": "Parking rules",
+    "about": "Prohibited parking, parking fines, curb and angle parking, unattended vehicles, owner liability",
+    "first": 236,
+    "last": 243,
+    "sections": 8
+   },
+   {
+    "key": "371",
+    "file": "371-pedestrian-rules.md",
+    "label": "Chapter 371. Pedestrian rules",
+    "name": "Pedestrian rules",
+    "about": "Crosswalk right of way, crossings, walking on highways, soliciting, micromobility devices",
+    "first": 245,
+    "last": 251,
+    "sections": 7
+   },
+   {
+    "key": "373",
+    "file": "373-bicycle-rules.md",
+    "label": "Chapter 373. Bicycle rules",
+    "name": "Bicycle rules",
+    "about": "Bicycle code application, riding on seats and handlebars, helmets and glasses",
+    "first": 254,
+    "last": 255,
+    "sections": 2
+   },
+   {
+    "key": "375",
+    "file": "375-vehicle-registration-and-titles.md",
+    "label": "Chapter 375. Vehicle registration and titles",
+    "name": "Vehicle registration and titles",
+    "about": "Equipment, permitted operation, operator licensing, vehicle registration, accident reports, titles",
+    "first": 258,
+    "last": 265,
+    "sections": 8
+   },
+   {
+    "key": "501",
+    "file": "501-criminal-law-basics.md",
+    "label": "Chapter 501. Criminal law basics",
+    "name": "Criminal law basics",
+    "about": "Offense classes, criminal liability, mental states, attempts, complicity, conspiracy, costs of confinement",
+    "first": 269,
+    "last": 283,
+    "sections": 15
+   },
+   {
+    "key": "505",
+    "file": "505-animal-control.md",
+    "label": "Chapter 505. Animal control",
+    "name": "Animal control",
+    "about": "Definitions, dogs and other animals running at large",
+    "first": 286,
+    "last": 289,
+    "sections": 4
+   },
+   {
+    "key": "513",
+    "file": "513-drug-offenses.md",
+    "label": "Chapter 513. Drug offenses",
+    "name": "Drug offenses",
+    "about": "Marihuana gifts and cultivation, drug possession, paraphernalia, harmful intoxicants, hypodermics",
+    "first": 290,
+    "last": 301,
+    "sections": 12
+   },
+   {
+    "key": "521",
+    "file": "521-smoke-free-buildings.md",
+    "label": "Chapter 521. Smoke-free buildings",
+    "name": "Smoke-free buildings",
+    "about": "Smoke-free areas in municipal buildings and other designated areas",
+    "first": 304,
+    "last": 306,
+    "sections": 3
+   },
+   {
+    "key": "525",
+    "file": "525-offenses-against-officials.md",
+    "label": "Chapter 525. Offenses against officials",
+    "name": "Offenses against officials",
+    "about": "Falsification, impersonating officers, failure to report, dereliction, police emblems",
+    "first": 307,
+    "last": 316,
+    "sections": 10
+   },
+   {
+    "key": "529",
+    "file": "529-alcohol-sales-and-open-containers.md",
+    "label": "Chapter 529. Alcohol sales and open containers",
+    "name": "Alcohol sales and open containers",
+    "about": "Liquor in vehicles, liquor permits, low-alcohol sales to minors, open containers",
+    "first": 317,
+    "last": 322,
+    "sections": 6
+   },
+   {
+    "key": "533",
+    "file": "533-sex-offenses-and-prostitution.md",
+    "label": "Chapter 533. Sex offenses and prostitution",
+    "name": "Sex offenses and prostitution",
+    "about": "Voyeurism, public indecency, prostitution, soliciting, harmful matter to juveniles",
+    "first": 324,
+    "last": 331,
+    "sections": 8
+   },
+   {
+    "key": "537",
+    "file": "537-assault-and-personal-offenses.md",
+    "label": "Chapter 537. Assault and personal offenses",
+    "name": "Assault and personal offenses",
+    "about": "Menacing, child endangering, coercion, harassment, domestic violence, protection orders, tobacco sales",
+    "first": 332,
+    "last": 343,
+    "sections": 11
+   },
+   {
+    "key": "541",
+    "file": "541-vandalism-and-trespassing.md",
+    "label": "Chapter 541. Vandalism and trespassing",
+    "name": "Vandalism and trespassing",
+    "about": "Criminal mischief, trespass, destruction of shrubs and trees, desecration, posting signs, vandalism",
+    "first": 344,
+    "last": 351,
+    "sections": 7
+   },
+   {
+    "key": "545",
+    "file": "545-theft-and-fraud-offenses.md",
+    "label": "Chapter 545. Theft and fraud offenses",
+    "name": "Theft and fraud offenses",
+    "about": "Theft valuation, felony property thresholds, passing bad checks, credit card misuse",
+    "first": 355,
+    "last": 359,
+    "sections": 5
+   },
+   {
+    "key": "549",
+    "file": "549-weapons-offenses.md",
+    "label": "Chapter 549. Weapons offenses",
+    "name": "Weapons offenses",
+    "about": "Concealed carry, underage firearm purchases, discharging firearms, defaced firearms, replica firearms",
+    "first": 361,
+    "last": 373,
+    "sections": 12
+   },
+   {
+    "key": "716",
+    "file": "716.md",
+    "label": "Chapter 716",
+    "name": "",
+    "about": "Definitions, permit requirements and procedures, locations, permit revocation, hours, appeals",
+    "first": 376,
+    "last": 383,
+    "sections": 8
+   },
+   {
+    "key": "717",
+    "file": "717.md",
+    "label": "Chapter 717",
+    "name": "",
+    "about": "Definitions, permit requirements and procedures, locations",
+    "first": 386,
+    "last": 390,
+    "sections": 5
+   },
+   {
+    "key": "725",
+    "file": "725.md",
+    "label": "Chapter 725",
+    "name": "",
+    "about": "Permit inspections and investigations, action on applications, expiration, display, revocation",
+    "first": 391,
+    "last": 403,
+    "sections": 13
+   },
+   {
+    "key": "1101",
+    "file": "1101-zoning-code.md",
+    "label": "Chapter 1101. Zoning code",
+    "name": "Zoning code",
+    "about": "Severability clause and allowed uses",
+    "first": 404,
+    "last": 405,
+    "sections": 2
+   },
+   {
+    "key": "1105",
+    "file": "1105-zoning-code.md",
+    "label": "Chapter 1105. Zoning code",
+    "name": "Zoning code",
+    "about": "Zoning interpretations and definitions, chapters 1109 and 1113",
+    "first": 407,
+    "last": 411,
+    "sections": 5
+   },
+   {
+    "key": "1113",
+    "file": "1113-zoning-code.md",
+    "label": "Chapter 1113. Zoning code",
+    "name": "Zoning code",
+    "about": "Residential districts R-1a, R-2, R-3, general commercial C-1, highway retail planned development",
+    "first": 412,
+    "last": 420,
+    "sections": 9
+   },
+   {
+    "key": "1114",
+    "file": "1114-zoning-code.md",
+    "label": "Chapter 1114. Zoning code",
+    "name": "Zoning code",
+    "about": "Planning commission review, approvals, reapplication, violations and penalties",
+    "first": 421,
+    "last": 424,
+    "sections": 4
+   },
+   {
+    "key": "1115",
+    "file": "1115-signs.md",
+    "label": "Chapter 1115. Signs",
+    "name": "Signs",
+    "about": "Sign permits, sign area, political signs, temporary signs, violations",
+    "first": 426,
+    "last": 437,
+    "sections": 12
+   },
+   {
+    "key": "1117",
+    "file": "1117-lot-and-yard-rules.md",
+    "label": "Chapter 1117. Lot and yard rules",
+    "name": "Lot and yard rules",
+    "about": "Height, yards, lot coverage, accessory structures, landscaping",
+    "first": 439,
+    "last": 447,
+    "sections": 9
+   },
+   {
+    "key": "1123",
+    "file": "1123-zoning-board-of-appeals.md",
+    "label": "Chapter 1123. Zoning board of appeals",
+    "name": "Zoning board of appeals",
+    "about": "Board members, quorum, meetings, hearings, minutes, appeals standards",
+    "first": 448,
+    "last": 457,
+    "sections": 10
+   },
+   {
+    "key": "1127",
+    "file": "1127-zoning-permits-and-fees.md",
+    "label": "Chapter 1127. Zoning permits and fees",
+    "name": "Zoning permits and fees",
+    "about": "Zoning permits, fees, site plan review, complaints, enforcement, penalties",
+    "first": 458,
+    "last": 469,
+    "sections": 9
+   },
+   {
+    "key": "1138",
+    "file": "1138-zoning-amendments.md",
+    "label": "Chapter 1138. Zoning amendments",
+    "name": "Zoning amendments",
+    "about": "Planning commission review, council hearings, official zoning map changes, publication",
+    "first": 471,
+    "last": 477,
+    "sections": 7
+   },
+   {
+    "key": "1301",
+    "file": "1301-demolition-permits.md",
+    "label": "Chapter 1301. Demolition permits",
+    "name": "Demolition permits",
+    "about": "Razing permits, demolition rules, permit fee, inspections, stop orders",
+    "first": 480,
+    "last": 483,
+    "sections": 4
+   },
+   {
+    "key": "1305",
+    "file": "1305-flood-hazard-rules.md",
+    "label": "Chapter 1305. Flood hazard rules",
+    "name": "Flood hazard rules",
+    "about": "Flood hazard standards, floodplain permits, variances, appeals, enforcement",
+    "first": 485,
+    "last": 492,
+    "sections": 7
+   },
+   {
+    "key": "1313",
+    "file": "1313-unsafe-housing-and-demolition.md",
+    "label": "Chapter 1313. Unsafe housing and demolition",
+    "name": "Unsafe housing and demolition",
+    "about": "Emergency demolition, dwelling inspections, vacate orders, housing appeals board, penalties",
+    "first": 493,
+    "last": 501,
+    "sections": 9
+   },
+   {
+    "key": "1317",
+    "file": "1317-housing-code.md",
+    "label": "Chapter 1317. Housing code",
+    "name": "Housing code",
+    "about": "Housing inspector, construction certificates, appeals board, enforcement, definitions",
+    "first": 503,
+    "last": 515,
+    "sections": 13
+   },
+   {
+    "key": "108",
+    "file": "108-unsafe-equipment.md",
+    "label": "Chapter 108. Unsafe equipment",
+    "name": "Unsafe equipment",
+    "about": "Unsafe equipment repeal, appeal wording, deleted sections 111.1 to 112.2.5",
+    "first": 516,
+    "last": 516,
+    "sections": 1
+   },
+   {
+    "key": "1501",
+    "file": "1501-fire-prevention.md",
+    "label": "Chapter 1501. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire safety inspections, arson posting, open fires, equipment installers, penalties",
+    "first": 519,
+    "last": 529,
+    "sections": 11
+   },
+   {
+    "key": "1511",
+    "file": "1511-open-burning.md",
+    "label": "Chapter 1511. Open burning",
+    "name": "Open burning",
+    "about": "Open burning rules, restricted areas, recreational fires, outdoor fireplaces",
+    "first": 532,
+    "last": 538,
+    "sections": 7
+   },
+   {
+    "key": "1519",
+    "file": "1519-fireworks.md",
+    "label": "Chapter 1519. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks sales, possession rules, exhibitor conduct, showroom safety",
+    "first": 539,
+    "last": 542,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds of rank growth over nine inches are banned on land you own or occupy. Inspections run March 15 to November 15.",
+    "sections": [
+     491
+    ],
+    "cites": [
+     {
+      "n": 491,
+      "name": "Cross references",
+      "file": "1305-flood-hazard-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In R-1 zones, chickens need half an acre, up to 10 per acre, and a Planning Commission conditional use permit. Chickens may not run loose.",
+    "sections": [
+     411,
+     287
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "Chapter 1113",
+      "file": "1105-zoning-code.md"
+     },
+     {
+      "n": 287,
+      "name": "§ 505.01",
+      "file": "505-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to keep my dog leashed or confined?",
+    "a": "Owners must keep dogs confined on their premises or under reasonable control. A female in heat must be leashed when off her owner's premises.",
+    "sections": [
+     287
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 505.01",
+      "file": "505-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for yard waste and litter?",
+    "a": "Grass, leaves, brush and litter must go in a proper container, or be removed within seven days by a licensed hauler.",
+    "sections": [
+     491
+    ],
+    "cites": [
+     {
+      "n": 491,
+      "name": "Cross references",
+      "file": "1305-flood-hazard-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is banned. Noncommercial loudspeakers may not disturb neighbors 9 p.m. to 8 a.m., and overnight construction is limited.",
+    "sections": [
+     288
+    ],
+    "cites": [
+     {
+      "n": 288,
+      "name": "Chapter 509",
+      "file": "505-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "A zoning permit must be applied for before building a fence. Electric fences are banned, and barbed wire may not run along a street or sidewalk.",
+    "sections": [
+     457,
+     304
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "Chapter 1127",
+      "file": "1123-zoning-board-of-appeals.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 521.10.1",
+      "file": "521-smoke-free-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 zones, one storage building per lot, in the rear yard, up to 12 feet high. Stay 10 feet from side and rear lot lines.",
+    "sections": [
+     411,
+     443
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "Chapter 1113",
+      "file": "1105-zoning-code.md"
+     },
+     {
+      "n": 443,
+      "name": "§ 1117.05",
+      "file": "1117-lot-and-yard-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit must be applied for before building, altering or replacing a fence, sign, shed or other structure, and any building of 120 sq ft or more.",
+    "sections": [
+     457
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "Chapter 1127",
+      "file": "1123-zoning-board-of-appeals.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools 300 sq ft or more and 2 ft deep need a zoning permit. In-ground pools need a 5 to 6 foot fence with self-closing gates.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "Chapter 1119",
+      "file": "1117-lot-and-yard-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle left uncovered outside on private land for more than 72 hours can draw a notice. It must then be covered or removed within 10 days.",
+    "sections": [
+     150
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "Chapter 303",
+      "file": "301-traffic-definitions.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or occupants of land along a sidewalk must keep it clear of snow and ice, and owners must keep it in good repair.",
+    "sections": [
+     304,
+     398
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 521.10.1",
+      "file": "521-smoke-free-buildings.md"
+     },
+     {
+      "n": 398,
+      "name": "Chapter 901",
+      "file": "725.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Bonfires in restricted areas: clean seasoned firewood, max 3 ft across and 2 ft high, no waste. Fire-code permit, 50 feet from buildings.",
+    "sections": [
+     534,
+     536
+    ],
+    "cites": [
+     {
+      "n": 534,
+      "name": "§ 1511.03",
+      "file": "1511-open-burning.md"
+     },
+     {
+      "n": 536,
+      "name": "§ 1511.05",
+      "file": "1511-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be set off in the Village, except by a licensed exhibitor under a state exhibition permit.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 1519.04",
+      "file": "1519-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts, ATVs and off-road motorcycles may not drive on streets except in emergencies or where the authority allows, nor on private land without permission.",
+    "sections": [
+     260,
+     258
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 375.03",
+      "file": "375-vehicle-registration-and-titles.md"
+     },
+     {
+      "n": 258,
+      "name": "§ 375.01",
+      "file": "375-vehicle-registration-and-titles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In R-1 zones, vehicles outside a garage must be on a driveway. Street parking may not be on sidewalks, curbs or lawns, or near hydrants.",
+    "sections": [
+     411,
+     238
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "Chapter 1113",
+      "file": "1105-zoning-code.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 351.03",
+      "file": "351-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations run by residents inside the home are allowed if no goods show from the street and any sign is unlit and 2 sq ft or less.",
+    "sections": [
+     408
+    ],
+    "cites": [
+     {
+      "n": 408,
+      "name": "§ 1105.02",
+      "file": "1105-zoning-code.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddling, vending and soliciting need a Village license, 9 a.m. to 6 p.m. only. Homes on the do-not-solicit list are off-limits.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "Chapter 715",
+      "file": "549-weapons-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not loiter in public from 10 or 11 p.m. until 6:30 a.m., depending on night and season; under 16 is earlier. Adult company is an exception.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "Chapter 531",
+      "file": "529-alcohol-sales-and-open-containers.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in Village-owned buildings and at Sally Buffalo Park's ball fields, bleachers and playgrounds.",
+    "sections": [
+     305
+    ],
+    "cites": [
+     {
+      "n": 305,
+      "name": "§ 521.10.1",
+      "file": "521-smoke-free-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous or unsafe buildings can be ordered vacated, repaired or demolished. Village repair or demolition costs become a lien on the land.",
+    "sections": [
+     492,
+     494
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "Chapter 1313",
+      "file": "1305-flood-hazard-rules.md"
+     },
+     {
+      "n": 494,
+      "name": "§ 1313.07",
+      "file": "1313-unsafe-housing-and-demolition.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Conduct, not breed, decides: a dog is dangerous if, unprovoked, it injures a person short of serious injury, kills a dog, or has a third confinement violation.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 505.001",
+      "file": "505-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations carry up to $500 or six months in jail, and each day counts as a separate offense. Misdemeanors carry fines and court costs.",
+    "sections": [
+     469,
+     283
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 1127.99",
+      "file": "1127-zoning-permits-and-fees.md"
+     },
+     {
+      "n": 283,
+      "name": "§ 501.99",
+      "file": "501-criminal-law-basics.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "International Property Maintenance Code, 2013 edition, adopted by reference in § 1321.01 (property upkeep and repairs).",
+   "Ohio Building Code, which the zoning chapter applies to foundations and construction (§ 1113.02).",
+   "Ohio Fire Code, which sets fire permit rules for open burning (§ 1511.05)."
+  ],
+  "topics": {
+   "pets-and-animals": 4,
+   "yards-and-weeds": 4,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 21,
+   "traffic": 141,
+   "streets-and-sidewalks": 13,
+   "building-and-permits": 16,
+   "zoning": 58,
+   "housing-and-rentals": 14,
+   "nuisances": 11,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 20,
+   "signs": 14,
+   "utilities": 4,
+   "taxes-and-fees": 36,
+   "parks-and-public-property": 4,
+   "public-offenses": 72,
+   "health": 6,
+   "emergencies": 7,
+   "enforcement": 33,
+   "government": 62
+  }
+ }
+}

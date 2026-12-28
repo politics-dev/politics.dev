@@ -1,0 +1,654 @@
+{
+ "us-ny-poughkeepsie/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 543,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 3)",
+    "name": "Front matter",
+    "about": "Charter articles on officers, salaries, finance, Human Resources, City Engineer, police",
+    "part": 1,
+    "parts": 3,
+    "first": 17,
+    "last": 63,
+    "sections": 45
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 3)",
+    "name": "Front matter",
+    "about": "Land conveyances, budget adoption, tax payments and exemptions, utility taxes, water bills",
+    "part": 2,
+    "parts": 3,
+    "first": 64,
+    "last": 111,
+    "sections": 43
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter (part 3 of 3)",
+    "name": "Front matter",
+    "about": "Local assessments, historic exemption, ethics board, residency, continuity of government, recreation",
+    "part": 3,
+    "parts": 3,
+    "first": 112,
+    "last": 142,
+    "sections": 31
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, rules of construction, repeal effect, severability, amendments, general penalty",
+    "first": 145,
+    "last": 159,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-city-wards.md",
+    "label": "Chapter 2. City wards",
+    "name": "City wards",
+    "about": "Eight ward descriptions and amendments to Third and Fourth Ward boundaries",
+    "first": 161,
+    "last": 181,
+    "sections": 16
+   },
+   {
+    "key": "3",
+    "file": "03-carnivals-and-games.md",
+    "label": "Chapter 3. Carnivals and games",
+    "name": "Carnivals and games",
+    "about": "Prize awards, license receipts and records, inspections, carnival licenses, restrictions, appeals",
+    "first": 182,
+    "last": 199,
+    "sections": 12
+   },
+   {
+    "key": "5",
+    "file": "05-sale-permits.md",
+    "label": "Chapter 5. Sale permits",
+    "name": "Sale permits",
+    "about": "Sale permits, fees, verified inventories, investigations, duration, intervals between sales, records",
+    "first": 200,
+    "last": 225,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-water-meters-and-backflow.md",
+    "label": "Chapter 6. Water meters and backflow",
+    "name": "Water meters and backflow",
+    "about": "Water meter replacement, access to property, backflow preventers, testing, penalties",
+    "first": 226,
+    "last": 236,
+    "sections": 10
+   },
+   {
+    "key": "7",
+    "file": "07-1.md",
+    "label": "Chapter 7 (part 1 of 2)",
+    "name": "",
+    "about": "Vacation and sick leave, holidays, grievances, jury duty, affirmative action",
+    "part": 1,
+    "parts": 2,
+    "first": 245,
+    "last": 312,
+    "sections": 59
+   },
+   {
+    "key": "7",
+    "file": "07-2.md",
+    "label": "Chapter 7 (part 2 of 2)",
+    "name": "",
+    "about": "Officers identifying themselves, permit contents, conflicts, articles i to xiii",
+    "part": 2,
+    "parts": 2,
+    "first": 313,
+    "last": 339,
+    "sections": 19
+   },
+   {
+    "key": "8",
+    "file": "08-fire-safety-rules.md",
+    "label": "Chapter 8. Fire safety rules",
+    "name": "Fire safety rules",
+    "about": "Smoke detectors, fire access to property, needless response fees, overcrowding, fire insurance claims",
+    "first": 340,
+    "last": 353,
+    "sections": 9
+   },
+   {
+    "key": "9",
+    "file": "09-garbage-and-recycling.md",
+    "label": "Chapter 9. Garbage and recycling",
+    "name": "Garbage and recycling",
+    "about": "Container rules, electronics recycling, pickup limits, solid waste fees, service shutoffs, penalties",
+    "first": 354,
+    "last": 404,
+    "sections": 28
+   },
+   {
+    "key": "12",
+    "file": "12-civil-penalties.md",
+    "label": "Chapter 12. Civil penalties",
+    "name": "Civil penalties",
+    "about": "Conflicts between permits and licenses, existing remedies, civil penalties, collection, definitions",
+    "first": 405,
+    "last": 449,
+    "sections": 26
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-parking-and-noise-1.md",
+    "label": "Chapter 13. Traffic, parking and noise (part 1 of 5)",
+    "name": "Traffic, parking and noise",
+    "about": "Vehicle idling, Vassar Hospital, Mount Carmel, Historic, Northside and South Side districts",
+    "part": 1,
+    "parts": 5,
+    "first": 450,
+    "last": 459,
+    "sections": 9
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-parking-and-noise-2.md",
+    "label": "Chapter 13. Traffic, parking and noise (part 2 of 5)",
+    "name": "Traffic, parking and noise",
+    "about": "Parking meter authorization and operation",
+    "part": 2,
+    "parts": 5,
+    "first": 460,
+    "last": 460,
+    "sections": 1
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-parking-and-noise-3.md",
+    "label": "Chapter 13. Traffic, parking and noise (part 3 of 5)",
+    "name": "Traffic, parking and noise",
+    "about": "Traffic schedules, one-way streets designated, and other traffic designations",
+    "part": 3,
+    "parts": 5,
+    "first": 461,
+    "last": 461,
+    "sections": 1
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-parking-and-noise-4.md",
+    "label": "Chapter 13. Traffic, parking and noise (part 4 of 5)",
+    "name": "Traffic, parking and noise",
+    "about": "Traffic articles eleven through twenty-one and chapter 13 1/4",
+    "part": 4,
+    "parts": 5,
+    "first": 462,
+    "last": 473,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-parking-and-noise-5.md",
+    "label": "Chapter 13. Traffic, parking and noise (part 5 of 5)",
+    "name": "Traffic, parking and noise",
+    "about": "Municipal ID card appeals and services, unreasonable and prohibited noise rules",
+    "part": 5,
+    "parts": 5,
+    "first": 474,
+    "last": 495,
+    "sections": 13
+   },
+   {
+    "key": "14",
+    "file": "14-sewer-and-stormwater-rules-1.md",
+    "label": "Chapter 14. Sewer and stormwater rules (part 1 of 2)",
+    "name": "Sewer and stormwater rules",
+    "about": "Pay phones, retail security, sewer discharge limits, grease interceptors, notices",
+    "part": 1,
+    "parts": 2,
+    "first": 496,
+    "last": 535,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-sewer-and-stormwater-rules-2.md",
+    "label": "Chapter 14. Sewer and stormwater rules (part 2 of 2)",
+    "name": "Sewer and stormwater rules",
+    "about": "Sewer monitoring and sampling, stormwater discharges, spill notices, appeals, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 536,
+    "last": 587,
+    "sections": 43
+   },
+   {
+    "key": "15",
+    "file": "15-sidewalk-cafes.md",
+    "label": "Chapter 15. Sidewalk cafes",
+    "name": "Sidewalk cafes",
+    "about": "Sidewalk cafe permits, personal watercraft zone, enforcement, signage",
+    "first": 588,
+    "last": 597,
+    "sections": 9
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Planning Board authority, greenway connections, subdivision maps, Energize NY financing, tree protection",
+    "first": 600,
+    "last": 617,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-taxicabs-and-for-hire-vehicles.md",
+    "label": "Chapter 18. Taxicabs and for-hire vehicles",
+    "name": "Taxicabs and for-hire vehicles",
+    "about": "Taxicab and for-hire vehicle licenses, driver requirements, inspections, suspensions, taxicab stands",
+    "first": 618,
+    "last": 654,
+    "sections": 33
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-1.md",
+    "label": "Chapter 19. Zoning and land use (part 1 of 8)",
+    "name": "Zoning and land use",
+    "about": "Zoning purposes, interpretation, definitions, boundaries, greenway connections",
+    "part": 1,
+    "parts": 8,
+    "first": 669,
+    "last": 677,
+    "sections": 8
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-2.md",
+    "label": "Chapter 19. Zoning and land use (part 2 of 8)",
+    "name": "Zoning and land use",
+    "about": "Schedule of permitted uses, lot sizes, building coverage, heights",
+    "part": 2,
+    "parts": 8,
+    "first": 678,
+    "last": 678,
+    "sections": 1
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-3.md",
+    "label": "Chapter 19. Zoning and land use (part 3 of 8)",
+    "name": "Zoning and land use",
+    "about": "Applicability of district regulations to existing parcels and buildings",
+    "part": 3,
+    "parts": 8,
+    "first": 679,
+    "last": 679,
+    "sections": 1
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-4.md",
+    "label": "Chapter 19. Zoning and land use (part 4 of 8)",
+    "name": "Zoning and land use",
+    "about": "Table of uses by subdistrict, building placement, and frontage types",
+    "part": 4,
+    "parts": 8,
+    "first": 680,
+    "last": 691,
+    "sections": 12
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-5.md",
+    "label": "Chapter 19. Zoning and land use (part 5 of 8)",
+    "name": "Zoning and land use",
+    "about": "Frontage types such as terrace and factory",
+    "part": 5,
+    "parts": 8,
+    "first": 692,
+    "last": 693,
+    "sections": 2
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-6.md",
+    "label": "Chapter 19. Zoning and land use (part 6 of 8)",
+    "name": "Zoning and land use",
+    "about": "Home occupations, professional offices in residences, off-street parking, loading",
+    "part": 6,
+    "parts": 8,
+    "first": 695,
+    "last": 697,
+    "sections": 3
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-7.md",
+    "label": "Chapter 19. Zoning and land use (part 7 of 8)",
+    "name": "Zoning and land use",
+    "about": "Off-street storage of recreation and commercial vehicles, historic commission, exceptions",
+    "part": 7,
+    "parts": 8,
+    "first": 698,
+    "last": 700,
+    "sections": 3
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-and-land-use-8.md",
+    "label": "Chapter 19. Zoning and land use (part 8 of 8)",
+    "name": "Zoning and land use",
+    "about": "Design uniformity, cluster development, Fallkill Creek setbacks, nonconforming uses, violations",
+    "part": 8,
+    "parts": 8,
+    "first": 701,
+    "last": 720,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Animals may not run loose in streets or public places. Each must be tied or held by a proper person.",
+    "sections": [
+     194
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "State law references",
+      "file": "03-carnivals-and-games.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and occupants may not let grass or weeds on any lot average over 12 inches, or let dead weeds or brush pile up.",
+    "sections": [
+     352
+    ],
+    "cites": [
+     {
+      "n": 352,
+      "name": "Article i",
+      "file": "08-fire-safety-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner, and anyone in charge of an unoccupied lot, must clear the entire sidewalk out front within 12 hours after snowfall.",
+    "sections": [
+     587
+    ],
+    "cites": [
+     {
+      "n": 587,
+      "name": "Article i",
+      "file": "14-sewer-and-stormwater-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Recycling, yard waste and bulky waste can't be mixed with garbage. Containers max 32 gallons and 75 pounds, dumpsters excepted. Electronics can't go curbside.",
+    "sections": [
+     356,
+     354,
+     357
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 9-23",
+      "file": "09-garbage-and-recycling.md"
+     },
+     {
+      "n": 354,
+      "name": "§ 9-22",
+      "file": "09-garbage-and-recycling.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 9-28.1",
+      "file": "09-garbage-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise is judged unreasonable by factors including night hours (10 p.m. to 7 a.m.) and residential areas (§ 13 1/2-3). Drums are barred 11 p.m. to 7 a.m. (§ 13 1/2-6).",
+    "sections": [
+     478,
+     481
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 13",
+      "file": "13-traffic-parking-and-noise-5.md"
+     },
+     {
+      "n": 481,
+      "name": "§ 13",
+      "file": "13-traffic-parking-and-noise-5.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and carrying lit tobacco are banned in city parks, except on golf courses within the city.",
+    "sections": [
+     589
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "Article ii",
+      "file": "15-sidewalk-cafes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales need a permit from the City Chamberlain. A residential property gets two sales in any three-hundred-sixty-five-day period, each up to 48 consecutive hours.",
+    "sections": [
+     211
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "Article iii",
+      "file": "05-sale-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "No building may be erected, altered or used in any district without a building permit from the Zoning Administrator. No fee if the premises are tax-exempt.",
+    "sections": [
+     714
+    ],
+    "cites": [
+     {
+      "n": 714,
+      "name": "§ 19-7.2",
+      "file": "19-zoning-and-land-use-8.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A pool deeper than 2½ feet needs a fence or barrier at least four feet tall, with no gaps over six inches apart, other than doors or gates (§ 17-1 to 17-3).",
+    "sections": [
+     608
+    ],
+    "cites": [
+     {
+      "n": 608,
+      "name": "Chapter 17",
+      "file": "16.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Family living there may run a home business with up to two nonresident workers, in at most 25% of floor area. Kennels, barbershops and restaurants are not home occupations.",
+    "sections": [
+     695
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 19-4.1",
+      "file": "19-zoning-and-land-use-6.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations are disorderly conduct: fine up to $150, up to 15 days in jail, or civil penalty up to $1,000. Each day counts as a separate offense.",
+    "sections": [
+     151
+    ],
+    "cites": [
+     {
+      "n": 151,
+      "name": "§ 1-8",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "More than two dismantled or unregistered, inoperative vehicles left on a property over one day counts as a junkyard. Garage premises get 30 days.",
+    "sections": [
+     675
+    ],
+    "cites": [
+     {
+      "n": 675,
+      "name": "§ 19-2.2",
+      "file": "19-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "A fireworks or pyrotechnic display needs a permit from the Fire Chief (§ 8-3 list).",
+    "sections": [
+     339
+    ],
+    "cites": [
+     {
+      "n": 339,
+      "name": "Article i",
+      "file": "07-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building vacant over six months without a vacant property registration can lose its certificate of occupancy. Residential buildings vacant over 60 days must paint boarded windows to match.",
+    "sections": [
+     220,
+     416
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "Division 2",
+      "file": "05-sale-permits.md"
+     },
+     {
+      "n": 416,
+      "name": "Division 4",
+      "file": "12-civil-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a city license from the City Chamberlain, which lists the goods or services offered (Ch. 10, Art. I).",
+    "sections": [
+     380
+    ],
+    "cites": [
+     {
+      "n": 380,
+      "name": "Article i",
+      "file": "09-garbage-and-recycling.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "sheds",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The New York State Uniform Fire Prevention and Building Code, including its Fire Code and Property Maintenance Code, which the city applies to buildings: adopted by § 6-17."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 4,
+   "fences": 1,
+   "noise": 8,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 20,
+   "traffic": 42,
+   "streets-and-sidewalks": 20,
+   "building-and-permits": 39,
+   "zoning": 60,
+   "housing-and-rentals": 25,
+   "nuisances": 14,
+   "home-business": 3,
+   "business-licenses": 73,
+   "fire-and-fireworks": 8,
+   "signs": 1,
+   "utilities": 79,
+   "taxes-and-fees": 62,
+   "parks-and-public-property": 35,
+   "public-offenses": 34,
+   "health": 11,
+   "emergencies": 11,
+   "enforcement": 49,
+   "government": 172
+  }
+ }
+}

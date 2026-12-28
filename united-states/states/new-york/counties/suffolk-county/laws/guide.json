@@ -1,0 +1,5211 @@
+{
+ "us-ny-suffolk-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 4819,
+  "filter": false,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter-1.md",
+    "label": "Front matter (part 1 of 16)",
+    "name": "Front matter",
+    "about": "Legislature quorum and clerk, local laws, budget review, supplemental appropriations",
+    "part": 1,
+    "parts": 16,
+    "first": 12,
+    "last": 22,
+    "sections": 11
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-2.md",
+    "label": "Front matter (part 2 of 16)",
+    "name": "Front matter",
+    "about": "Contingent funds, special funds, transfers between departments",
+    "part": 2,
+    "parts": 16,
+    "first": 23,
+    "last": 34,
+    "sections": 11
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-3.md",
+    "label": "Front matter (part 3 of 16)",
+    "name": "Front matter",
+    "about": "Water quality fund, police property, removal of officials, referendum petitions, hospitals",
+    "part": 3,
+    "parts": 16,
+    "first": 35,
+    "last": 69,
+    "sections": 32
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-4.md",
+    "label": "Front matter (part 4 of 16)",
+    "name": "Front matter",
+    "about": "Board of Trustees powers, labor licensing, transportation, traffic prosecutor, legislative approvals",
+    "part": 4,
+    "parts": 16,
+    "first": 70,
+    "last": 108,
+    "sections": 29
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-5.md",
+    "label": "Front matter (part 5 of 16)",
+    "name": "Front matter",
+    "about": "Legislative intent, public hearings on county budget, effective date",
+    "part": 5,
+    "parts": 16,
+    "first": 109,
+    "last": 126,
+    "sections": 18
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-6.md",
+    "label": "Front matter (part 6 of 16)",
+    "name": "Front matter",
+    "about": "Applicability and effective date, fiscal year 2002 actions",
+    "part": 6,
+    "parts": 16,
+    "first": 127,
+    "last": 128,
+    "sections": 2
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-7.md",
+    "label": "Front matter (part 7 of 16)",
+    "name": "Front matter",
+    "about": "Sales tax referendum, applicability, legislative intent, form of proposition",
+    "part": 7,
+    "parts": 16,
+    "first": 129,
+    "last": 131,
+    "sections": 3
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-8.md",
+    "label": "Front matter (part 8 of 16)",
+    "name": "Front matter",
+    "about": "Applicability, legislative intent, effective date, form of proposition, conflicting referenda",
+    "part": 8,
+    "parts": 16,
+    "first": 132,
+    "last": 141,
+    "sections": 10
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-9.md",
+    "label": "Front matter (part 9 of 16)",
+    "name": "Front matter",
+    "about": "Applicability, transfer of personnel and records, conflicting referenda, effective date",
+    "part": 9,
+    "parts": 16,
+    "first": 142,
+    "last": 156,
+    "sections": 12
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-10.md",
+    "label": "Front matter (part 10 of 16)",
+    "name": "Front matter",
+    "about": "Fire insurance claims, department proceeds, child protection registry, advisory board",
+    "part": 10,
+    "parts": 16,
+    "first": 157,
+    "last": 165,
+    "sections": 9
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-11.md",
+    "label": "Front matter (part 11 of 16)",
+    "name": "Front matter",
+    "about": "Extent of liability, safety rules, inmate work program at correctional facilities",
+    "part": 11,
+    "parts": 16,
+    "first": 166,
+    "last": 186,
+    "sections": 11
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-12.md",
+    "label": "Front matter (part 12 of 16)",
+    "name": "Front matter",
+    "about": "Medical examiner, forensic sciences, airport leases, property leases, training",
+    "part": 12,
+    "parts": 16,
+    "first": 189,
+    "last": 208,
+    "sections": 13
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-13.md",
+    "label": "Front matter (part 13 of 16)",
+    "name": "Front matter",
+    "about": "Property redemption procedure, uncodified provisions, definitions, effective date",
+    "part": 13,
+    "parts": 16,
+    "first": 209,
+    "last": 230,
+    "sections": 19
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-14.md",
+    "label": "Front matter (part 14 of 16)",
+    "name": "Front matter",
+    "about": "Police exam cheating proceedings, penalties, legislative intent, applicability",
+    "part": 14,
+    "parts": 16,
+    "first": 231,
+    "last": 242,
+    "sections": 12
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-15.md",
+    "label": "Front matter (part 15 of 16)",
+    "name": "Front matter",
+    "about": "Environmentally sensitive lands, real property acquisition and disposition",
+    "part": 15,
+    "parts": 16,
+    "first": 243,
+    "last": 245,
+    "sections": 2
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-16.md",
+    "label": "Front matter (part 16 of 16)",
+    "name": "Front matter",
+    "about": "Public Works central purchasing, transition provisions, legislative intent",
+    "part": 16,
+    "parts": 16,
+    "first": 246,
+    "last": 251,
+    "sections": 6
+   },
+   {
+    "key": "183",
+    "file": "183-vacant-county-land.md",
+    "label": "Chapter 183. Vacant county land",
+    "name": "Vacant county land",
+    "about": "Notice to neighbors before changing vacant county land, legislative findings, applicability",
+    "first": 256,
+    "last": 258,
+    "sections": 3
+   },
+   {
+    "key": "189",
+    "file": "189-county-purchasing.md",
+    "label": "Chapter 189. County purchasing",
+    "name": "County purchasing",
+    "about": "Disclosure requirements, bulk purchasing, cleaning supplies, prompt payment, waivers, enforcement",
+    "first": 262,
+    "last": 351,
+    "sections": 75
+   },
+   {
+    "key": "189A",
+    "file": "189a-county-purchasing.md",
+    "label": "Chapter 189A. County purchasing",
+    "name": "County purchasing",
+    "about": "Uncodified purchasing local law provisions, amendments from 1999 to 2025",
+    "first": 354,
+    "last": 371,
+    "sections": 18
+   },
+   {
+    "key": "194",
+    "file": "194-county-leases.md",
+    "label": "Chapter 194. County leases",
+    "name": "County leases",
+    "about": "Leasing over certain periods, legislative findings, landlord indemnification of county",
+    "first": 375,
+    "last": 378,
+    "sections": 3
+   },
+   {
+    "key": "199",
+    "file": "199-legislator-inquiries.md",
+    "label": "Chapter 199. Legislator inquiries",
+    "name": "Legislator inquiries",
+    "about": "Response deadlines for legislator inquiries, truth in government policy, executive status reports",
+    "first": 380,
+    "last": 384,
+    "sections": 5
+   },
+   {
+    "key": "205",
+    "file": "205-compensation-limits.md",
+    "label": "Chapter 205. Compensation limits",
+    "name": "Compensation limits",
+    "about": "Limit on salaries, compensation prohibitions, exemptions, applicability, definitions",
+    "first": 388,
+    "last": 397,
+    "sections": 8
+   },
+   {
+    "key": "210",
+    "file": "210.md",
+    "label": "Chapter 210",
+    "name": "",
+    "about": "Board creation, membership, organization, operation, powers and duties",
+    "first": 400,
+    "last": 402,
+    "sections": 3
+   },
+   {
+    "key": "215",
+    "file": "215-property-tax-reductions.md",
+    "label": "Chapter 215. Property tax reductions",
+    "name": "Property tax reductions",
+    "about": "Reductions based on town property assessments, applicability, legislative intent, definitions",
+    "first": 406,
+    "last": 409,
+    "sections": 4
+   },
+   {
+    "key": "221",
+    "file": "221.md",
+    "label": "Chapter 221",
+    "name": "",
+    "about": "Actions to collect payment, transfer notifications, landlord reports, inspections, penalties",
+    "first": 412,
+    "last": 427,
+    "sections": 14
+   },
+   {
+    "key": "221A",
+    "file": "221a.md",
+    "label": "Chapter 221A",
+    "name": "",
+    "about": "Uncodified provisions of local laws from 1992 to 2025",
+    "first": 430,
+    "last": 435,
+    "sections": 5
+   },
+   {
+    "key": "226",
+    "file": "226.md",
+    "label": "Chapter 226",
+    "name": "",
+    "about": "Division established, functions, applicability, legislative intent",
+    "first": 438,
+    "last": 440,
+    "sections": 3
+   },
+   {
+    "key": "232",
+    "file": "232-charitable-gifts-tax-credit.md",
+    "label": "Chapter 232. Charitable gifts tax credit",
+    "name": "Charitable gifts tax credit",
+    "about": "Notice of tax amount, explanation of tax, reserve fund credits, penalties",
+    "first": 444,
+    "last": 461,
+    "sections": 14
+   },
+   {
+    "key": "238",
+    "file": "238.md",
+    "label": "Chapter 238",
+    "name": "",
+    "about": "Applicability of state law to county, legislative intent",
+    "first": 465,
+    "last": 467,
+    "sections": 3
+   },
+   {
+    "key": "245",
+    "file": "245.md",
+    "label": "Chapter 245",
+    "name": "",
+    "about": "Review body, procedure, required public hearing, applicability",
+    "first": 471,
+    "last": 475,
+    "sections": 5
+   },
+   {
+    "key": "250",
+    "file": "250-vanderbilt-museum.md",
+    "label": "Chapter 250. Vanderbilt Museum",
+    "name": "Vanderbilt Museum",
+    "about": "Museum operating agency, budgets, staff, commission, property ownership, museum name, self-insurance, enterprise fund",
+    "first": 477,
+    "last": 489,
+    "sections": 13
+   },
+   {
+    "key": "255",
+    "file": "255-county-vehicles.md",
+    "label": "Chapter 255. County vehicles",
+    "name": "County vehicles",
+    "about": "Vehicle assignment reports, county vehicle standards, applicability, legislative intent",
+    "first": 492,
+    "last": 495,
+    "sections": 4
+   },
+   {
+    "key": "261",
+    "file": "261.md",
+    "label": "Chapter 261",
+    "name": "",
+    "about": "Board establishment, membership, terms, meetings, quorum, annual report, outside consultants",
+    "first": 497,
+    "last": 509,
+    "sections": 12
+   },
+   {
+    "key": "1",
+    "file": "001-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code adoption, repeal of prior laws, amendments, keeping code current",
+    "first": 512,
+    "last": 517,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "008-farmland-preservation.md",
+    "label": "Chapter 8. Farmland preservation",
+    "name": "Farmland preservation",
+    "about": "Farmland committee, development rights, permits, agritourism, farm stands, alternative energy systems",
+    "first": 521,
+    "last": 538,
+    "sections": 18
+   },
+   {
+    "key": "12",
+    "file": "012-refrigerant-conservation.md",
+    "label": "Chapter 12. Refrigerant conservation",
+    "name": "Refrigerant conservation",
+    "about": "Refrigerant conservation devices required, applicability, legislative intent",
+    "first": 540,
+    "last": 542,
+    "sections": 3
+   },
+   {
+    "key": "17",
+    "file": "017-employee-discipline-standards.md",
+    "label": "Chapter 17. Employee discipline standards",
+    "name": "Employee discipline standards",
+    "about": "Disciplinary and discharge proceedings, definitions, applicability, legislative intent",
+    "first": 545,
+    "last": 548,
+    "sections": 4
+   },
+   {
+    "key": "22",
+    "file": "022.md",
+    "label": "Chapter 22",
+    "name": "",
+    "about": "Team established, meetings, access to records, reports, immunity",
+    "first": 551,
+    "last": 557,
+    "sections": 7
+   },
+   {
+    "key": "25",
+    "file": "025-conservation-easements.md",
+    "label": "Chapter 25. Conservation easements",
+    "name": "Conservation easements",
+    "about": "Procedures to obtain easements, standards, modifying or extinguishing easements",
+    "first": 559,
+    "last": 564,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "026-waterfront-easements.md",
+    "label": "Chapter 26. Waterfront easements",
+    "name": "Waterfront easements",
+    "about": "Waterfront conservation easements, standards, working waterfront committee, enforcement",
+    "first": 566,
+    "last": 573,
+    "sections": 8
+   },
+   {
+    "key": "29",
+    "file": "029.md",
+    "label": "Chapter 29",
+    "name": "",
+    "about": "Surcharge imposition and collection, exemptions, use of surcharge, legislative approval, public hearing",
+    "first": 578,
+    "last": 591,
+    "sections": 12
+   },
+   {
+    "key": "33",
+    "file": "033.md",
+    "label": "Chapter 33",
+    "name": "",
+    "about": "Designation of facility, services without charge, third-party reimbursement, conviction expenses, waivers, enforcement",
+    "first": 594,
+    "last": 606,
+    "sections": 11
+   },
+   {
+    "key": "36",
+    "file": "036-rain-sensing-devices.md",
+    "label": "Chapter 36. Rain-sensing devices",
+    "name": "Rain-sensing devices",
+    "about": "Rain-sensing devices required, contract requirements, exemptions, enforcement",
+    "first": 610,
+    "last": 617,
+    "sections": 7
+   },
+   {
+    "key": "38",
+    "file": "038-day-care.md",
+    "label": "Chapter 38. Day care",
+    "name": "Day care",
+    "about": "Day-care facilities program, personnel screening, funding, fees, collective bargaining",
+    "first": 619,
+    "last": 630,
+    "sections": 12
+   },
+   {
+    "key": "42",
+    "file": "042-defense-and-indemnification-of-officials.md",
+    "label": "Chapter 42. Defense and indemnification of officials",
+    "name": "Defense and indemnification of officials",
+    "about": "Obligations of county and officials, benefits, insurance, duty to indemnify and cooperate",
+    "first": 633,
+    "last": 670,
+    "sections": 34
+   },
+   {
+    "key": "46",
+    "file": "046-detention-services.md",
+    "label": "Chapter 46. Detention services",
+    "name": "Detention services",
+    "about": "Division of Detention Services, secure and nonsecure detention facilities, programs",
+    "first": 672,
+    "last": 672,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "050.md",
+    "label": "Chapter 50",
+    "name": "",
+    "about": "Board establishment, membership, compensation, organization, functions, legislative findings",
+    "first": 675,
+    "last": 678,
+    "sections": 4
+   },
+   {
+    "key": "53",
+    "file": "053-hiring-disclosure.md",
+    "label": "Chapter 53. Hiring disclosure",
+    "name": "Hiring disclosure",
+    "about": "Truth-in-hiring, disclosure for employees collecting disability pensions, applicability",
+    "first": 681,
+    "last": 683,
+    "sections": 3
+   },
+   {
+    "key": "59",
+    "file": "059-electric-power-agency.md",
+    "label": "Chapter 59. Electric power agency",
+    "name": "Electric power agency",
+    "about": "Electrical agency, power purchases, electric distribution contracts, power sales, costs to taxpayers",
+    "first": 685,
+    "last": 693,
+    "sections": 9
+   },
+   {
+    "key": "64",
+    "file": "064-empire-zone-exemptions.md",
+    "label": "Chapter 64. Empire Zone exemptions",
+    "name": "Empire Zone exemptions",
+    "about": "Empire Zone exemptions, certification officer, administrative board, applicability",
+    "first": 695,
+    "last": 700,
+    "sections": 6
+   },
+   {
+    "key": "68",
+    "file": "068-public-employee-unions.md",
+    "label": "Chapter 68. Public employee unions",
+    "name": "Public employee unions",
+    "about": "Right to form employee organizations, representation, certification, negotiation disputes, prohibited acts",
+    "first": 702,
+    "last": 713,
+    "sections": 12
+   },
+   {
+    "key": "71",
+    "file": "071-whistleblower-protections.md",
+    "label": "Chapter 71. Whistleblower protections",
+    "name": "Whistleblower protections",
+    "about": "Improper government action complaints, investigations, employee protections, work situation reports",
+    "first": 715,
+    "last": 721,
+    "sections": 7
+   },
+   {
+    "key": "73",
+    "file": "073-military-sick-leave.md",
+    "label": "Chapter 73. Military sick leave",
+    "name": "Military sick leave",
+    "about": "Sick leave for military-related health services, applicability, effective date",
+    "first": 725,
+    "last": 729,
+    "sections": 5
+   },
+   {
+    "key": "77",
+    "file": "077-ethics-and-financial-disclosure.md",
+    "label": "Chapter 77. Ethics and financial disclosure",
+    "name": "Ethics and financial disclosure",
+    "about": "Prohibited interests and conduct, dual office-holding, recusal, post-employment limits, disclosure statements, penalties",
+    "first": 733,
+    "last": 752,
+    "sections": 19
+   },
+   {
+    "key": "82",
+    "file": "082.md",
+    "label": "Chapter 82",
+    "name": "",
+    "about": "Board creation, chair, membership, appointments, terms, quorum, voting, functions",
+    "first": 754,
+    "last": 765,
+    "sections": 12
+   },
+   {
+    "key": "86",
+    "file": "086-mortgage-tax-distribution.md",
+    "label": "Chapter 86. Mortgage tax distribution",
+    "name": "Mortgage tax distribution",
+    "about": "Recipient agency powers, legislative review, tuition and travel, committee procedures",
+    "first": 768,
+    "last": 776,
+    "sections": 8
+   },
+   {
+    "key": "94",
+    "file": "094.md",
+    "label": "Chapter 94",
+    "name": "",
+    "about": "Legislative findings, enforcement of state standards, procedure",
+    "first": 779,
+    "last": 780,
+    "sections": 2
+   },
+   {
+    "key": "98",
+    "file": "098.md",
+    "label": "Chapter 98",
+    "name": "",
+    "about": "Prohibited conduct, penalties, exemptions, preemption",
+    "first": 783,
+    "last": 785,
+    "sections": 3
+   },
+   {
+    "key": "101",
+    "file": "101.md",
+    "label": "Chapter 101",
+    "name": "",
+    "about": "Board purpose and duties, membership, term of office, meetings, budget, hearings, annual report",
+    "first": 787,
+    "last": 796,
+    "sections": 10
+   },
+   {
+    "key": "101A",
+    "file": "101a.md",
+    "label": "Chapter 101A",
+    "name": "",
+    "about": "Uncodified local law provisions for Chapter 101, local laws 2013, 2015 and 2023",
+    "first": 798,
+    "last": 801,
+    "sections": 4
+   },
+   {
+    "key": "103",
+    "file": "103.md",
+    "label": "Chapter 103",
+    "name": "",
+    "about": "Definitions, purposes, citizens' advisory board, program director",
+    "first": 804,
+    "last": 807,
+    "sections": 4
+   },
+   {
+    "key": "110",
+    "file": "110.md",
+    "label": "Chapter 110",
+    "name": "",
+    "about": "Health and Safety Board, grievances, inspections, employee rights, standards, enforcement",
+    "first": 811,
+    "last": 834,
+    "sections": 21
+   },
+   {
+    "key": "110A",
+    "file": "110a.md",
+    "label": "Chapter 110A",
+    "name": "",
+    "about": "Uncodified local law provisions from 1990 and 2024",
+    "first": 837,
+    "last": 838,
+    "sections": 2
+   },
+   {
+    "key": "114",
+    "file": "114.md",
+    "label": "Chapter 114",
+    "name": "",
+    "about": "Board creation, membership, terms, compensation, meetings, quorum, annual report",
+    "first": 840,
+    "last": 849,
+    "sections": 8
+   },
+   {
+    "key": "119",
+    "file": "119.md",
+    "label": "Chapter 119",
+    "name": "",
+    "about": "Commission creation, powers and duties, membership, executive director, expenses",
+    "first": 852,
+    "last": 856,
+    "sections": 5
+   },
+   {
+    "key": "125",
+    "file": "125.md",
+    "label": "Chapter 125",
+    "name": "",
+    "about": "Rules of procedure, minutes, applicability, legislative intent",
+    "first": 859,
+    "last": 861,
+    "sections": 3
+   },
+   {
+    "key": "125A",
+    "file": "125a-industrial-development-agency.md",
+    "label": "Chapter 125A. Industrial development agency",
+    "name": "Industrial development agency",
+    "about": "Suffolk County Industrial Development Agency, public benefit corporation, General Municipal Law 911-a",
+    "first": 863,
+    "last": 863,
+    "sections": 1
+   },
+   {
+    "key": "141",
+    "file": "141-sensitive-land-acquisition.md",
+    "label": "Chapter 141. Sensitive land acquisition",
+    "name": "Sensitive land acquisition",
+    "about": "Review process for acquiring sensitive lands, appraisals, land acquisition, legislative intent",
+    "first": 866,
+    "last": 869,
+    "sections": 4
+   },
+   {
+    "key": "143",
+    "file": "143-language-access.md",
+    "label": "Chapter 143. Language access",
+    "name": "Language access",
+    "about": "Language access requirements, sign language interpreters at emergency press conferences, definitions",
+    "first": 873,
+    "last": 885,
+    "sections": 12
+   },
+   {
+    "key": "145",
+    "file": "145-claims-and-judgments.md",
+    "label": "Chapter 145. Claims and judgments",
+    "name": "Claims and judgments",
+    "about": "Reserve fund, independent claims management agent, settling claims, paying judgments, reports",
+    "first": 888,
+    "last": 895,
+    "sections": 7
+   },
+   {
+    "key": "149",
+    "file": "149.md",
+    "label": "Chapter 149",
+    "name": "",
+    "about": "Definitions, requirements, exemptions, effective date",
+    "first": 897,
+    "last": 901,
+    "sections": 5
+   },
+   {
+    "key": "155",
+    "file": "155-land-bank-corporation.md",
+    "label": "Chapter 155. Land bank corporation",
+    "name": "Land bank corporation",
+    "about": "Corporation creation, powers, directors, property sales and leases, tobacco asset sale",
+    "first": 904,
+    "last": 936,
+    "sections": 30
+   },
+   {
+    "key": "160",
+    "file": "160-bus-service.md",
+    "label": "Chapter 160. Bus service",
+    "name": "Bus service",
+    "about": "County bus service contracts, Metropolitan Suburban Bus Authority routes, county powers",
+    "first": 939,
+    "last": 940,
+    "sections": 2
+   },
+   {
+    "key": "168",
+    "file": "168.md",
+    "label": "Chapter 168",
+    "name": "",
+    "about": "Approval as participating municipality, election to join corporation",
+    "first": 943,
+    "last": 945,
+    "sections": 2
+   },
+   {
+    "key": "172",
+    "file": "172.md",
+    "label": "Chapter 172",
+    "name": "",
+    "about": "Definitions, applicability, authorization for use under extraordinary circumstances",
+    "first": 948,
+    "last": 953,
+    "sections": 5
+   },
+   {
+    "key": "178",
+    "file": "178-criminal-history-checks.md",
+    "label": "Chapter 178. Criminal history checks",
+    "name": "Criminal history checks",
+    "about": "Fingerprinting and criminal history review as a job condition, fees, forwarding records",
+    "first": 956,
+    "last": 961,
+    "sections": 6
+   },
+   {
+    "key": "b189",
+    "file": "b189-county-purchasing.md",
+    "label": "Chapter 189 (second numbering). County purchasing",
+    "name": "County purchasing",
+    "about": "Nonresponsible bidders, disclosure, bulk purchasing, minority and women business certification, target commodities",
+    "first": 974,
+    "last": 1063,
+    "sections": 29
+   },
+   {
+    "key": "b189A",
+    "file": "b189a-county-purchasing.md",
+    "label": "Chapter 189A (second numbering). County purchasing",
+    "name": "County purchasing",
+    "about": "Uncodified purchasing local law provisions, local laws 2004 to 2016",
+    "first": 1067,
+    "last": 1077,
+    "sections": 5
+   },
+   {
+    "key": "b194",
+    "file": "b194-county-leases.md",
+    "label": "Chapter 194 (second numbering). County leases",
+    "name": "County leases",
+    "about": "Landlord indemnification of county for leased premises",
+    "first": 1089,
+    "last": 1089,
+    "sections": 1
+   },
+   {
+    "key": "b199",
+    "file": "b199-legislator-inquiries.md",
+    "label": "Chapter 199 (second numbering). Legislator inquiries",
+    "name": "Legislator inquiries",
+    "about": "Time frame for responses to legislator inquiries and requests from county departments",
+    "first": 1092,
+    "last": 1092,
+    "sections": 1
+   },
+   {
+    "key": "b205",
+    "file": "b205-compensation-limits.md",
+    "label": "Chapter 205 (second numbering). Compensation limits",
+    "name": "Compensation limits",
+    "about": "Legislative findings, exemption, compensation prohibited",
+    "first": 1098,
+    "last": 1107,
+    "sections": 3
+   },
+   {
+    "key": "b210",
+    "file": "b210.md",
+    "label": "Chapter 210 (second numbering)",
+    "name": "",
+    "about": "Purpose, board creation, membership, organization and operation",
+    "first": 1110,
+    "last": 1111,
+    "sections": 2
+   },
+   {
+    "key": "b215",
+    "file": "b215.md",
+    "label": "Chapter 215 (second numbering)",
+    "name": "",
+    "about": "Applicability to grievance proceedings from 1991, sewer districts",
+    "first": 1119,
+    "last": 1119,
+    "sections": 1
+   },
+   {
+    "key": "b221",
+    "file": "b221.md",
+    "label": "Chapter 221 (second numbering)",
+    "name": "",
+    "about": "Actions to collect payment, legislative intent, inspections, rules, enforcement, penalties",
+    "first": 1124,
+    "last": 1138,
+    "sections": 6
+   },
+   {
+    "key": "b221A",
+    "file": "b221a.md",
+    "label": "Chapter 221A (second numbering)",
+    "name": "",
+    "about": "Uncodified local law provisions, rules and regulations, applicability, legislative intent",
+    "first": 1140,
+    "last": 1150,
+    "sections": 7
+   },
+   {
+    "key": "b226",
+    "file": "b226-special-traffic-options.md",
+    "label": "Chapter 226 (second numbering). Special traffic options",
+    "name": "Special traffic options",
+    "about": "Special traffic options program, division functions, applicability",
+    "first": 1152,
+    "last": 1155,
+    "sections": 3
+   },
+   {
+    "key": "b232",
+    "file": "b232-charitable-gifts-tax-credit.md",
+    "label": "Chapter 232 (second numbering). Charitable gifts tax credit",
+    "name": "Charitable gifts tax credit",
+    "about": "Explanation of tax, penalties, charitable gifts reserve fund tax credits, legislative intent",
+    "first": 1165,
+    "last": 1177,
+    "sections": 5
+   },
+   {
+    "key": "b238",
+    "file": "b238.md",
+    "label": "Chapter 238 (second numbering)",
+    "name": "",
+    "about": "Applicability of chapter to transactions after effective date",
+    "first": 1183,
+    "last": 1183,
+    "sections": 1
+   },
+   {
+    "key": "b245",
+    "file": "b245-utility-easements.md",
+    "label": "Chapter 245 (second numbering). Utility easements",
+    "name": "Utility easements",
+    "about": "Applicability to county utility easements granted after effective date",
+    "first": 1191,
+    "last": 1191,
+    "sections": 1
+   },
+   {
+    "key": "b250",
+    "file": "b250-vanderbilt-museum.md",
+    "label": "Chapter 250 (second numbering). Vanderbilt Museum",
+    "name": "Vanderbilt Museum",
+    "about": "Jurisdiction of county legislature and trustees, Vanderbilt Museum commission",
+    "first": 1194,
+    "last": 1198,
+    "sections": 2
+   },
+   {
+    "key": "b255",
+    "file": "b255-county-vehicles.md",
+    "label": "Chapter 255 (second numbering). County vehicles",
+    "name": "County vehicles",
+    "about": "Vehicle assignment reports twice yearly, applicability",
+    "first": 1209,
+    "last": 1211,
+    "sections": 2
+   },
+   {
+    "key": "b261",
+    "file": "b261-women-veterans-advisory-board.md",
+    "label": "Chapter 261 (second numbering). Women veterans advisory board",
+    "name": "Women veterans advisory board",
+    "about": "Board establishment, meetings, quorum, women veterans advisory board, applicability",
+    "first": 1214,
+    "last": 1225,
+    "sections": 4
+   },
+   {
+    "key": "b391",
+    "file": "b391.md",
+    "label": "Chapter 391 (second numbering)",
+    "name": "",
+    "about": "Standardized forms, action on applications, definitions, reverse preemption",
+    "first": 1228,
+    "last": 1231,
+    "sections": 4
+   },
+   {
+    "key": "b396",
+    "file": "b396-day-care-and-home-care.md",
+    "label": "Chapter 396 (second numbering). Day care and home care",
+    "name": "Day care and home care",
+    "about": "Day-care facilities, home-care services, reverse preemption, implementation",
+    "first": 1233,
+    "last": 1239,
+    "sections": 6
+   },
+   {
+    "key": "b400",
+    "file": "b400-defibrillators.md",
+    "label": "Chapter 400 (second numbering). Defibrillators",
+    "name": "Defibrillators",
+    "about": "AED requirements, staff training, posting requirements, enforcement, awareness education",
+    "first": 1243,
+    "last": 1282,
+    "sections": 34
+   },
+   {
+    "key": "b404",
+    "file": "b404.md",
+    "label": "Chapter 404 (second numbering)",
+    "name": "",
+    "about": "Prohibited conduct, penalties, applicability, legislative intent",
+    "first": 1285,
+    "last": 1289,
+    "sections": 5
+   },
+   {
+    "key": "b410",
+    "file": "b410-partnership-registration.md",
+    "label": "Chapter 410 (second numbering). Partnership registration",
+    "name": "Partnership registration",
+    "about": "Partnership registration, termination, confidentiality, registration fee, scope of benefits, penalties",
+    "first": 1291,
+    "last": 1299,
+    "sections": 9
+   },
+   {
+    "key": "b415",
+    "file": "b415.md",
+    "label": "Chapter 415 (second numbering)",
+    "name": "",
+    "about": "Required identification and display, exceptions, impoundment and redemption, rules, penalties",
+    "first": 1301,
+    "last": 1310,
+    "sections": 9
+   },
+   {
+    "key": "b420",
+    "file": "b420-vehicle-seizure-and-forfeiture.md",
+    "label": "Chapter 420 (second numbering). Vehicle seizure and forfeiture",
+    "name": "Vehicle seizure and forfeiture",
+    "about": "Civil penalties, warrantless seizures, disposition of forfeited assets, vehicle owner and driver liability",
+    "first": 1314,
+    "last": 1330,
+    "sections": 15
+   },
+   {
+    "key": "b423",
+    "file": "b423.md",
+    "label": "Chapter 423 (second numbering)",
+    "name": "",
+    "about": "Prohibited sales and manufacture, sales or distribution to minors, rules, penalties",
+    "first": 1336,
+    "last": 1389,
+    "sections": 43
+   },
+   {
+    "key": "b427",
+    "file": "b427.md",
+    "label": "Chapter 427 (second numbering)",
+    "name": "",
+    "about": "License required, price posting, disposition of unclaimed items, enforcement, penalties",
+    "first": 1395,
+    "last": 1423,
+    "sections": 25
+   },
+   {
+    "key": "b433",
+    "file": "b433-waste-deposits.md",
+    "label": "Chapter 433 (second numbering). Waste deposits",
+    "name": "Waste deposits",
+    "about": "Prohibited deposit of waste materials, penalties, applicability, definitions",
+    "first": 1427,
+    "last": 1435,
+    "sections": 8
+   },
+   {
+    "key": "b433A",
+    "file": "b433a-waste-deposits.md",
+    "label": "Chapter 433A (second numbering). Waste deposits",
+    "name": "Waste deposits",
+    "about": "Uncodified provisions of Chapter 433 local laws from 1990 and 1995",
+    "first": 1438,
+    "last": 1444,
+    "sections": 6
+   },
+   {
+    "key": "b436",
+    "file": "b436-911-connections.md",
+    "label": "Chapter 436 (second numbering). 911 connections",
+    "name": "911 connections",
+    "about": "Direct connection to 911 required, exemptions, enforcement, penalties, applicability",
+    "first": 1448,
+    "last": 1455,
+    "sections": 8
+   },
+   {
+    "key": "b438",
+    "file": "b438.md",
+    "label": "Chapter 438 (second numbering)",
+    "name": "",
+    "about": "Siting procedure, certification, fingerprinting and criminal record reviews, screening, penalties",
+    "first": 1459,
+    "last": 1484,
+    "sections": 24
+   },
+   {
+    "key": "b441",
+    "file": "b441-911-surcharge.md",
+    "label": "Chapter 441 (second numbering). 911 surcharge",
+    "name": "911 surcharge",
+    "about": "911 system surcharge, collection, liability, public safety answering points, penalties",
+    "first": 1486,
+    "last": 1498,
+    "sections": 11
+   },
+   {
+    "key": "b444",
+    "file": "b444-energy-financing-program.md",
+    "label": "Chapter 444 (second numbering). Energy financing program",
+    "name": "Energy financing program",
+    "about": "Energize NY financing program, energy audits, eligibility, repayment terms, annual installments",
+    "first": 1502,
+    "last": 1522,
+    "sections": 19
+   },
+   {
+    "key": "b446",
+    "file": "b446.md",
+    "label": "Chapter 446 (second numbering)",
+    "name": "",
+    "about": "Prohibitions, sale or distribution bans, exemptions, environmental projects, enforcement, penalties",
+    "first": 1527,
+    "last": 1571,
+    "sections": 36
+   },
+   {
+    "key": "b450",
+    "file": "b450-environmental-quality-review.md",
+    "label": "Chapter 450 (second numbering). Environmental quality review",
+    "name": "Environmental quality review",
+    "about": "Environmental review procedures, lead agency review, classification of actions, assessment form",
+    "first": 1573,
+    "last": 1583,
+    "sections": 11
+   },
+   {
+    "key": "b455",
+    "file": "b455.md",
+    "label": "Chapter 455 (second numbering)",
+    "name": "",
+    "about": "License and franchise requirements, application procedure, rate determination, public hearing, penalties",
+    "first": 1585,
+    "last": 1592,
+    "sections": 8
+   },
+   {
+    "key": "b459",
+    "file": "b459-fertilizer-use.md",
+    "label": "Chapter 459 (second numbering). Fertilizer use",
+    "name": "Fertilizer use",
+    "about": "Fertilizer prohibitions, sales signs, education and reporting, annual reports, waivers",
+    "first": 1596,
+    "last": 1616,
+    "sections": 19
+   },
+   {
+    "key": "b463",
+    "file": "b463-film-permits.md",
+    "label": "Chapter 463 (second numbering). Film permits",
+    "name": "Film permits",
+    "about": "Film permits, fees, insurance and security deposits, penalties, municipal coordination",
+    "first": 1618,
+    "last": 1628,
+    "sections": 11
+   },
+   {
+    "key": "b467",
+    "file": "b467.md",
+    "label": "Chapter 467 (second numbering)",
+    "name": "",
+    "about": "Registry creation, registration requirements, firearms and weapons, verification, information sharing, penalties",
+    "first": 1633,
+    "last": 1644,
+    "sections": 12
+   },
+   {
+    "key": "b471",
+    "file": "b471.md",
+    "label": "Chapter 471 (second numbering)",
+    "name": "",
+    "about": "Vehicle identification and approval, backflow prevention, servicing facility licensing, renewal, suspension, penalties",
+    "first": 1648,
+    "last": 1680,
+    "sections": 31
+   },
+   {
+    "key": "b473",
+    "file": "b473-first-responder-safety-zones.md",
+    "label": "Chapter 473 (second numbering). First responder safety zones",
+    "name": "First responder safety zones",
+    "about": "Buffer zones around first responders, interference, harassment and threats, definitions",
+    "first": 1683,
+    "last": 1686,
+    "sections": 3
+   },
+   {
+    "key": "b473A",
+    "file": "b473a.md",
+    "label": "Chapter 473A (second numbering)",
+    "name": "",
+    "about": "Uncodified provisions of Local Law 10-2026, applicability to actions after effective date",
+    "first": 1688,
+    "last": 1688,
+    "sections": 1
+   },
+   {
+    "key": "b475",
+    "file": "b475-aquaculture-leases.md",
+    "label": "Chapter 475 (second numbering). Aquaculture leases",
+    "name": "Aquaculture leases",
+    "about": "Shellfish and seaweed leases, cultivation zones, lease fees, monitoring, seaweed pilot program",
+    "first": 1692,
+    "last": 1725,
+    "sections": 31
+   },
+   {
+    "key": "b475A",
+    "file": "b475a-aquaculture-leases.md",
+    "label": "Chapter 475A (second numbering). Aquaculture leases",
+    "name": "Aquaculture leases",
+    "about": "Uncodified provisions of local laws for aquaculture, 2013 to 2026",
+    "first": 1728,
+    "last": 1732,
+    "sections": 5
+   },
+   {
+    "key": "b480",
+    "file": "b480.md",
+    "label": "Chapter 480 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, screening of family members, rules and regulations",
+    "first": 1735,
+    "last": 1738,
+    "sections": 4
+   },
+   {
+    "key": "b485",
+    "file": "b485.md",
+    "label": "Chapter 485 (second numbering)",
+    "name": "",
+    "about": "Display of required information, requirements and prohibitions, commissioner powers, enforcement, penalties",
+    "first": 1742,
+    "last": 1754,
+    "sections": 12
+   },
+   {
+    "key": "b490",
+    "file": "b490.md",
+    "label": "Chapter 490 (second numbering)",
+    "name": "",
+    "about": "Prohibitions, requirements before and after January 1, 2010, effect of other rules, penalties",
+    "first": 1756,
+    "last": 1765,
+    "sections": 10
+   },
+   {
+    "key": "b494",
+    "file": "b494-weights-and-measures.md",
+    "label": "Chapter 494 (second numbering). Weights and measures",
+    "name": "Weights and measures",
+    "about": "Metric system ban, water content measurement, prohibited sales, registration, disclosure requirements, penalties",
+    "first": 1769,
+    "last": 1809,
+    "sections": 36
+   },
+   {
+    "key": "b497",
+    "file": "b497-lease-operating-hours.md",
+    "label": "Chapter 497 (second numbering). Lease operating hours",
+    "name": "Lease operating hours",
+    "about": "Leases requiring twenty-four-hour operation unenforceable, rules, penalties",
+    "first": 1813,
+    "last": 1816,
+    "sections": 4
+   },
+   {
+    "key": "b502",
+    "file": "b502-graffiti-and-spray-paint.md",
+    "label": "Chapter 502 (second numbering). Graffiti and spray paint",
+    "name": "Graffiti and spray paint",
+    "about": "Defacing property prohibited, spray paint sales restricted, signs, display of spray paint, penalties",
+    "first": 1818,
+    "last": 1822,
+    "sections": 5
+   },
+   {
+    "key": "b512",
+    "file": "b512-seized-property.md",
+    "label": "Chapter 512 (second numbering). Seized property",
+    "name": "Seized property",
+    "about": "Legislative findings, seizure of conveyances, disposal of seized property, definitions, purpose",
+    "first": 1826,
+    "last": 1830,
+    "sections": 5
+   },
+   {
+    "key": "b517",
+    "file": "b517-home-improvement-contractors.md",
+    "label": "Chapter 517 (second numbering). Home improvement contractors",
+    "name": "Home improvement contractors",
+    "about": "Contractor registration, restitution fund, salesmen identification, prohibited acts, online registry, penalties",
+    "first": 1834,
+    "last": 1863,
+    "sections": 27
+   },
+   {
+    "key": "b517A",
+    "file": "b517a-home-improvement-contractors.md",
+    "label": "Chapter 517A (second numbering). Home improvement contractors",
+    "name": "Home improvement contractors",
+    "about": "Uncodified provisions of local laws from 1990 and 1999, applicability, legislative intent",
+    "first": 1865,
+    "last": 1875,
+    "sections": 6
+   },
+   {
+    "key": "b519",
+    "file": "b519-homemaking-worker-screening.md",
+    "label": "Chapter 519 (second numbering). Homemaking worker screening",
+    "name": "Homemaking worker screening",
+    "about": "Legislative intent, definitions, screening for homemaking personnel",
+    "first": 1880,
+    "last": 1882,
+    "sections": 3
+   },
+   {
+    "key": "b523",
+    "file": "b523-tourism-tax.md",
+    "label": "Chapter 523 (second numbering). Tourism tax",
+    "name": "Tourism tax",
+    "about": "Tax imposition and exemptions, tax reviews, tourism promotion agency, infrastructure fund",
+    "first": 1886,
+    "last": 1908,
+    "sections": 21
+   },
+   {
+    "key": "b523A",
+    "file": "b523a-tourism-tax.md",
+    "label": "Chapter 523A (second numbering). Tourism tax",
+    "name": "Tourism tax",
+    "about": "Local laws amending tourism tax, legislative intent, applicability, uncodified provisions",
+    "first": 1910,
+    "last": 1936,
+    "sections": 23
+   },
+   {
+    "key": "b528",
+    "file": "b528-discrimination-and-bias.md",
+    "label": "Chapter 528 (second numbering). Discrimination and bias",
+    "name": "Discrimination and bias",
+    "about": "Bias activities, discrimination in jobs, housing, credit, public accommodations, employment screening",
+    "first": 1940,
+    "last": 1964,
+    "sections": 23
+   },
+   {
+    "key": "b528A",
+    "file": "b528a.md",
+    "label": "Chapter 528A (second numbering)",
+    "name": "",
+    "about": "Amending local laws, legislative intent, applicability, effective date",
+    "first": 1965,
+    "last": 1982,
+    "sections": 16
+   },
+   {
+    "key": "b538",
+    "file": "b538-bullying-prohibition.md",
+    "label": "Chapter 538 (second numbering). Bullying prohibition",
+    "name": "Bullying prohibition",
+    "about": "Legislative intent, bullying definitions, prohibitions, technology bullying, reverse preemption",
+    "first": 1986,
+    "last": 1998,
+    "sections": 8
+   },
+   {
+    "key": "b542",
+    "file": "b542-item-pricing-accuracy.md",
+    "label": "Chapter 542 (second numbering). Item pricing accuracy",
+    "name": "Item pricing accuracy",
+    "about": "Item pricing rules, exemptions, scanner inspections, stop-removal orders, fees",
+    "first": 2002,
+    "last": 2021,
+    "sections": 19
+   },
+   {
+    "key": "b551",
+    "file": "b551-land-sales-disclosure.md",
+    "label": "Chapter 551 (second numbering). Land sales disclosure",
+    "name": "Land sales disclosure",
+    "about": "Full disclosure statements, filing deadlines, land acquisition disclosure, county liability",
+    "first": 2024,
+    "last": 2031,
+    "sections": 8
+   },
+   {
+    "key": "b555",
+    "file": "b555.md",
+    "label": "Chapter 555 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibitions, point-of-sale signs, penalties",
+    "first": 2033,
+    "last": 2038,
+    "sections": 6
+   },
+   {
+    "key": "b558",
+    "file": "b558.md",
+    "label": "Chapter 558 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, restrictions, posting of signs, enforcement, penalties",
+    "first": 2040,
+    "last": 2049,
+    "sections": 10
+   },
+   {
+    "key": "b563",
+    "file": "b563-business-licenses-1.md",
+    "label": "Chapter 563 (second numbering). Business licenses (part 1 of 3)",
+    "name": "Business licenses",
+    "about": "License requirements, exemptions, duplicate licenses, fees, identification cards, review of determinations",
+    "part": 1,
+    "parts": 3,
+    "first": 2052,
+    "last": 2086,
+    "sections": 33
+   },
+   {
+    "key": "b563",
+    "file": "b563-business-licenses-2.md",
+    "label": "Chapter 563 (second numbering). Business licenses (part 2 of 3)",
+    "name": "Business licenses",
+    "about": "Prohibited acts, inspection of records, required reports, licensing board, fines, license revocation",
+    "part": 2,
+    "parts": 3,
+    "first": 2087,
+    "last": 2140,
+    "sections": 50
+   },
+   {
+    "key": "b563",
+    "file": "b563-business-licenses-3.md",
+    "label": "Chapter 563 (second numbering). Business licenses (part 3 of 3)",
+    "name": "Business licenses",
+    "about": "Director powers, unlicensed activities, escrow requirement, licensing board, fees, fines",
+    "part": 3,
+    "parts": 3,
+    "first": 2141,
+    "last": 2184,
+    "sections": 41
+   },
+   {
+    "key": "b563A",
+    "file": "b563a-business-licenses.md",
+    "label": "Chapter 563A (second numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "Local laws amending business license rules, legislative intent, applicability",
+    "first": 2186,
+    "last": 2251,
+    "sections": 59
+   },
+   {
+    "key": "b564",
+    "file": "b564.md",
+    "label": "Chapter 564 (second numbering)",
+    "name": "",
+    "about": "Registry established, registration requirements, definitions, penalties, applicability",
+    "first": 2256,
+    "last": 2262,
+    "sections": 7
+   },
+   {
+    "key": "b564A",
+    "file": "b564a.md",
+    "label": "Chapter 564A (second numbering)",
+    "name": "",
+    "about": "Local laws amending the registry, uncodified provisions, amendment history",
+    "first": 2265,
+    "last": 2266,
+    "sections": 2
+   },
+   {
+    "key": "b567",
+    "file": "b567.md",
+    "label": "Chapter 567 (second numbering)",
+    "name": "",
+    "about": "Definitions and prohibited acts for liquefied natural gas projects",
+    "first": 2271,
+    "last": 2272,
+    "sections": 2
+   },
+   {
+    "key": "b571",
+    "file": "b571-for-hire-vehicles.md",
+    "label": "Chapter 571 (second numbering). For-hire vehicles",
+    "name": "For-hire vehicles",
+    "about": "Vehicle registration, driver licenses, operating standards, reciprocity, fees, enforcement, penalties",
+    "first": 2275,
+    "last": 2290,
+    "sections": 16
+   },
+   {
+    "key": "b575",
+    "file": "b575-living-wage-contracts.md",
+    "label": "Chapter 575 (second numbering). Living wage contracts",
+    "name": "Living wage contracts",
+    "about": "Recordkeeping, noncompliance appeals, contract language, retaliation bar, monitoring, complaints",
+    "first": 2292,
+    "last": 2303,
+    "sections": 12
+   },
+   {
+    "key": "b580",
+    "file": "b580-lobbyist-registration.md",
+    "label": "Chapter 580 (second numbering). Lobbyist registration",
+    "name": "Lobbyist registration",
+    "about": "Registration statements, monthly docket, termination notices, periodic and annual reports, penalties",
+    "first": 2305,
+    "last": 2314,
+    "sections": 10
+   },
+   {
+    "key": "b586",
+    "file": "b586.md",
+    "label": "Chapter 586 (second numbering)",
+    "name": "",
+    "about": "Program establishment, applicability, notification requirements, definitions, penalties, rules",
+    "first": 2318,
+    "last": 2327,
+    "sections": 9
+   },
+   {
+    "key": "b590",
+    "file": "b590.md",
+    "label": "Chapter 590 (second numbering)",
+    "name": "",
+    "about": "Safeguards, securing containers, contract requirements, applicability, enforcement, penalties",
+    "first": 2331,
+    "last": 2341,
+    "sections": 10
+   },
+   {
+    "key": "b595",
+    "file": "b595-mortgage-transfer-notice.md",
+    "label": "Chapter 595 (second numbering). Mortgage transfer notice",
+    "name": "Mortgage transfer notice",
+    "about": "Notice to mortgagors, failure to comply, legislative intent",
+    "first": 2344,
+    "last": 2346,
+    "sections": 3
+   },
+   {
+    "key": "b599",
+    "file": "b599.md",
+    "label": "Chapter 599 (second numbering)",
+    "name": "",
+    "about": "Registration required, certificates and fees, enforcement, fines, suspension, condemnation",
+    "first": 2348,
+    "last": 2354,
+    "sections": 7
+   },
+   {
+    "key": "b603",
+    "file": "b603-use-fee.md",
+    "label": "Chapter 603 (second numbering). Use fee",
+    "name": "Use fee",
+    "about": "Use fee imposition, exemptions, collection, judicial review, fee recovery, dedicated funds",
+    "first": 2356,
+    "last": 2362,
+    "sections": 7
+   },
+   {
+    "key": "b607",
+    "file": "b607-moving-and-storage.md",
+    "label": "Chapter 607 (second numbering). Moving and storage",
+    "name": "Moving and storage",
+    "about": "Permits, disclosure requirements, estimates, mandatory delivery, storage procedures, preemption",
+    "first": 2364,
+    "last": 2373,
+    "sections": 10
+   },
+   {
+    "key": "b612",
+    "file": "b612.md",
+    "label": "Chapter 612 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibitions, rules, applicability, penalties",
+    "first": 2376,
+    "last": 2381,
+    "sections": 6
+   },
+   {
+    "key": "b618",
+    "file": "b618-noise-control.md",
+    "label": "Chapter 618 (second numbering). Noise control",
+    "name": "Noise control",
+    "about": "Sound pressure limits by receiving property, definitions, restrictions, penalties",
+    "first": 2383,
+    "last": 2389,
+    "sections": 7
+   },
+   {
+    "key": "b623",
+    "file": "b623-nuisance-property-closures.md",
+    "label": "Chapter 623 (second numbering). Nuisance property closures",
+    "name": "Nuisance property closures",
+    "about": "Permanent and temporary injunctions, closing orders, receivers, ejectment and eviction",
+    "first": 2392,
+    "last": 2406,
+    "sections": 15
+   },
+   {
+    "key": "b627",
+    "file": "b627.md",
+    "label": "Chapter 627 (second numbering)",
+    "name": "",
+    "about": "Screening requirements, notification, disposal plans, filing requirements, compliance, penalties",
+    "first": 2410,
+    "last": 2430,
+    "sections": 18
+   },
+   {
+    "key": "b633",
+    "file": "b633-open-space-preservation.md",
+    "label": "Chapter 633 (second numbering). Open space preservation",
+    "name": "Open space preservation",
+    "about": "Open space acquisition map, procedures, applicability, county department cooperation",
+    "first": 2432,
+    "last": 2437,
+    "sections": 6
+   },
+   {
+    "key": "b639",
+    "file": "b639-traffic-and-parking.md",
+    "label": "Chapter 639 (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, handicapped parking, signs, vehicle storage, veteran parking, penalties",
+    "first": 2443,
+    "last": 2492,
+    "sections": 43
+   },
+   {
+    "key": "b639A",
+    "file": "b639a-traffic-and-parking.md",
+    "label": "Chapter 639A (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Local laws amending traffic and parking rules, uncodified provisions",
+    "first": 2495,
+    "last": 2503,
+    "sections": 9
+   },
+   {
+    "key": "b643",
+    "file": "b643-county-parks.md",
+    "label": "Chapter 643 (second numbering). County parks",
+    "name": "County parks",
+    "about": "Prohibited acts, buses, operating policies, traffic and parking, park residence, penalties",
+    "first": 2507,
+    "last": 2550,
+    "sections": 39
+   },
+   {
+    "key": "b643A",
+    "file": "b643a-county-parks.md",
+    "label": "Chapter 643A (second numbering). County parks",
+    "name": "County parks",
+    "about": "Local laws amending park rules, uncodified provisions, amendment history",
+    "first": 2553,
+    "last": 2563,
+    "sections": 11
+   },
+   {
+    "key": "b646",
+    "file": "b646-protective-equipment-disposal.md",
+    "label": "Chapter 646 (second numbering). Protective equipment disposal",
+    "name": "Protective equipment disposal",
+    "about": "Disposal requirements, enforcement, penalties, applicability, legislative intent",
+    "first": 2566,
+    "last": 2571,
+    "sections": 6
+   },
+   {
+    "key": "b647",
+    "file": "b647-pesticide-use.md",
+    "label": "Chapter 647 (second numbering). Pesticide use",
+    "name": "Pesticide use",
+    "about": "Pesticide prohibitions, exemptions, mosquito spraying notices, signs, markers, penalties",
+    "first": 2575,
+    "last": 2589,
+    "sections": 14
+   },
+   {
+    "key": "b649",
+    "file": "b649.md",
+    "label": "Chapter 649 (second numbering)",
+    "name": "",
+    "about": "Signage display requirements, signage language, website, rules, penalties",
+    "first": 2592,
+    "last": 2600,
+    "sections": 8
+   },
+   {
+    "key": "b651",
+    "file": "b651-sales-to-minors.md",
+    "label": "Chapter 651 (second numbering). Sales to minors",
+    "name": "Sales to minors",
+    "about": "Minors barred from buying, sellers barred from selling, signs, penalties",
+    "first": 2602,
+    "last": 2606,
+    "sections": 4
+   },
+   {
+    "key": "b656",
+    "file": "b656-mobile-home-communities.md",
+    "label": "Chapter 656 (second numbering). Mobile home communities",
+    "name": "Mobile home communities",
+    "about": "Leases, community rules, fees, home sales, right of entry, eviction grounds",
+    "first": 2611,
+    "last": 2633,
+    "sections": 22
+   },
+   {
+    "key": "b664",
+    "file": "b664-political-contributions.md",
+    "label": "Chapter 664 (second numbering). Political contributions",
+    "name": "Political contributions",
+    "about": "Prohibited acts, contract clauses, exempt contributions, penalties",
+    "first": 2635,
+    "last": 2639,
+    "sections": 5
+   },
+   {
+    "key": "b668",
+    "file": "b668-examination-rules.md",
+    "label": "Chapter 668 (second numbering). Examination rules",
+    "name": "Examination rules",
+    "about": "Legislative intent, definitions, prohibited examination conduct, exemptions, penalties, rules",
+    "first": 2643,
+    "last": 2648,
+    "sections": 6
+   },
+   {
+    "key": "b672",
+    "file": "b672-adult-material-displays.md",
+    "label": "Chapter 672 (second numbering). Adult material displays",
+    "name": "Adult material displays",
+    "about": "Prohibited displays, definitions, enforcement procedure, rules, penalties, applicability",
+    "first": 2652,
+    "last": 2663,
+    "sections": 10
+   },
+   {
+    "key": "b675",
+    "file": "b675-intimate-image-disclosure.md",
+    "label": "Chapter 675 (second numbering). Intimate image disclosure",
+    "name": "Intimate image disclosure",
+    "about": "Disclosure prohibitions, exemptions, penalties, private civil lawsuits, exceptions",
+    "first": 2666,
+    "last": 2677,
+    "sections": 11
+   },
+   {
+    "key": "b677",
+    "file": "b677-fee-schedule.md",
+    "label": "Chapter 677 (second numbering). Fee schedule",
+    "name": "Fee schedule",
+    "about": "Fees charged, general references, uncodified amendments, detention services",
+    "first": 2680,
+    "last": 2680,
+    "sections": 1
+   },
+   {
+    "key": "b681",
+    "file": "b681-ambulance-companies.md",
+    "label": "Chapter 681 (second numbering). Ambulance companies",
+    "name": "Ambulance companies",
+    "about": "Prohibited acts, proprietary ambulance companies, alarm monitoring, penalties, applicability",
+    "first": 2683,
+    "last": 2687,
+    "sections": 5
+   },
+   {
+    "key": "b688",
+    "file": "b688-recording-fees.md",
+    "label": "Chapter 688 (second numbering). Recording fees",
+    "name": "Recording fees",
+    "about": "Fees for recording instruments, redacting social security numbers, applicability",
+    "first": 2691,
+    "last": 2694,
+    "sections": 4
+   },
+   {
+    "key": "b690",
+    "file": "b690.md",
+    "label": "Chapter 690 (second numbering)",
+    "name": "",
+    "about": "Reporting requirements, definitions, penalties, effective date, legislative intent",
+    "first": 2697,
+    "last": 2702,
+    "sections": 5
+   },
+   {
+    "key": "b692",
+    "file": "b692-plastic-carryout-bags.md",
+    "label": "Chapter 692 (second numbering). Plastic carryout bags",
+    "name": "Plastic carryout bags",
+    "about": "Definitions, program establishment, requirements, penalties, applicability, reverse preemption",
+    "first": 2706,
+    "last": 2713,
+    "sections": 8
+   },
+   {
+    "key": "b696",
+    "file": "b696-foreclosure-notices.md",
+    "label": "Chapter 696 (second numbering). Foreclosure notices",
+    "name": "Foreclosure notices",
+    "about": "Lease term requirements, foreclosure action notices, disclosure requirements, proof of interest",
+    "first": 2717,
+    "last": 2731,
+    "sections": 13
+   },
+   {
+    "key": "b700",
+    "file": "b700-restaurant-menu-rules.md",
+    "label": "Chapter 700 (second numbering). Restaurant menu rules",
+    "name": "Restaurant menu rules",
+    "about": "Price notices, menu and menu board notices, food allergy designations, restrictions, penalties",
+    "first": 2736,
+    "last": 2757,
+    "sections": 17
+   },
+   {
+    "key": "b704",
+    "file": "b704.md",
+    "label": "Chapter 704 (second numbering)",
+    "name": "",
+    "about": "Sales to minors, toxic content restrictions, requirements, prohibited conduct, penalties",
+    "first": 2769,
+    "last": 2860,
+    "sections": 75
+   },
+   {
+    "key": "b713",
+    "file": "b713.md",
+    "label": "Chapter 713 (second numbering)",
+    "name": "",
+    "about": "Notice of prohibited conduct, repeated violations, hearings, remedies, civil penalties, preemption",
+    "first": 2864,
+    "last": 2881,
+    "sections": 16
+   },
+   {
+    "key": "b717",
+    "file": "b717-scaffold-safety-training.md",
+    "label": "Chapter 717 (second numbering). Scaffold safety training",
+    "name": "Scaffold safety training",
+    "about": "Certificates of completion, training requirements, exemptions, penalties, injunctive relief",
+    "first": 2883,
+    "last": 2892,
+    "sections": 10
+   },
+   {
+    "key": "b719",
+    "file": "b719.md",
+    "label": "Chapter 719 (second numbering)",
+    "name": "",
+    "about": "Demonstration program, data use, owner liability notices, adjudication, revenues",
+    "first": 2895,
+    "last": 2910,
+    "sections": 15
+   },
+   {
+    "key": "b719A",
+    "file": "b719a.md",
+    "label": "Chapter 719A (second numbering)",
+    "name": "",
+    "about": "Local laws amending the demonstration program, uncodified provisions",
+    "first": 2913,
+    "last": 2915,
+    "sections": 3
+   },
+   {
+    "key": "b721",
+    "file": "b721-scrap-metal-dealers.md",
+    "label": "Chapter 721 (second numbering). Scrap metal dealers",
+    "name": "Scrap metal dealers",
+    "about": "Recordkeeping, transaction receipts, inspection of records, orders to hold property, penalties",
+    "first": 2918,
+    "last": 2927,
+    "sections": 10
+   },
+   {
+    "key": "b726",
+    "file": "b726.md",
+    "label": "Chapter 726 (second numbering)",
+    "name": "",
+    "about": "Penalties for offenses and applicability",
+    "first": 2928,
+    "last": 2929,
+    "sections": 2
+   },
+   {
+    "key": "b730",
+    "file": "b730-weapons-possession.md",
+    "label": "Chapter 730 (second numbering). Weapons possession",
+    "name": "Weapons possession",
+    "about": "Weapons possession bans, exemptions, sales to minors, display limits, school premises, contracts",
+    "first": 2933,
+    "last": 2950,
+    "sections": 16
+   },
+   {
+    "key": "b735",
+    "file": "b735.md",
+    "label": "Chapter 735 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, protections established, applicability, penalties",
+    "first": 2955,
+    "last": 2958,
+    "sections": 4
+   },
+   {
+    "key": "b740",
+    "file": "b740-sewer-system-rules.md",
+    "label": "Chapter 740 (second numbering). Sewer system rules",
+    "name": "Sewer system rules",
+    "about": "Connection permits, construction specifications, septic discontinuation, surcharges, appeals",
+    "first": 2961,
+    "last": 3008,
+    "sections": 48
+   },
+   {
+    "key": "b740A",
+    "file": "b740a-sewer-system-rules.md",
+    "label": "Chapter 740A (second numbering). Sewer system rules",
+    "name": "Sewer system rules",
+    "about": "Local laws amending sewer rules, uncodified provisions, amendment history",
+    "first": 3010,
+    "last": 3023,
+    "sections": 13
+   },
+   {
+    "key": "b745",
+    "file": "b745-sex-offender-residency.md",
+    "label": "Chapter 745 (second numbering). Sex offender residency",
+    "name": "Sex offender residency",
+    "about": "Residence limits, disclosure requirements, shelter removal, monitoring, housing rules, penalties",
+    "first": 3027,
+    "last": 3069,
+    "sections": 36
+   },
+   {
+    "key": "b751",
+    "file": "b751.md",
+    "label": "Chapter 751 (second numbering)",
+    "name": "",
+    "about": "Penalties, definitions, sale and use prohibitions, enforcement",
+    "first": 3073,
+    "last": 3083,
+    "sections": 10
+   },
+   {
+    "key": "b754",
+    "file": "b754.md",
+    "label": "Chapter 754 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, limits, office workplace policies, signs, penalties, enforcement",
+    "first": 3087,
+    "last": 3095,
+    "sections": 9
+   },
+   {
+    "key": "b759",
+    "file": "b759-illicit-discharges.md",
+    "label": "Chapter 759 (second numbering). Illicit discharges",
+    "name": "Illicit discharges",
+    "about": "Discharge prohibitions, remediation requirements, exemptions, rules, penalties, enforcement",
+    "first": 3099,
+    "last": 3107,
+    "sections": 9
+   },
+   {
+    "key": "b763",
+    "file": "b763-water-recharge-areas.md",
+    "label": "Chapter 763 (second numbering). Water recharge areas",
+    "name": "Water recharge areas",
+    "about": "Recharge protection area designations, signs, dumping prohibitions, penalties",
+    "first": 3111,
+    "last": 3116,
+    "sections": 6
+   },
+   {
+    "key": "b765",
+    "file": "b765.md",
+    "label": "Chapter 765 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, sale and use prohibitions, exemptions, penalties",
+    "first": 3120,
+    "last": 3128,
+    "sections": 8
+   },
+   {
+    "key": "b767",
+    "file": "b767-convenience-fees.md",
+    "label": "Chapter 767 (second numbering). Convenience fees",
+    "name": "Convenience fees",
+    "about": "Establishing convenience fees, ratifying other fees, collection, disposition",
+    "first": 3132,
+    "last": 3140,
+    "sections": 8
+   },
+   {
+    "key": "b769",
+    "file": "b769.md",
+    "label": "Chapter 769 (second numbering)",
+    "name": "",
+    "about": "Registration qualifications, terms, renewal, fees, fines, suspension, penalties",
+    "first": 3144,
+    "last": 3151,
+    "sections": 7
+   },
+   {
+    "key": "b772",
+    "file": "b772.md",
+    "label": "Chapter 772 (second numbering)",
+    "name": "",
+    "about": "Use restrictions, prohibitions, facility requirements, penalties, rules, reverse preemption",
+    "first": 3153,
+    "last": 3160,
+    "sections": 7
+   },
+   {
+    "key": "b775",
+    "file": "b775-tax-exemptions.md",
+    "label": "Chapter 775 (second numbering). Tax exemptions",
+    "name": "Tax exemptions",
+    "about": "Eligibility, applications, proof of disability, cooperative apartments, relief granted, penalties",
+    "first": 3165,
+    "last": 3234,
+    "sections": 56
+   },
+   {
+    "key": "b775A",
+    "file": "b775a-tax-exemptions.md",
+    "label": "Chapter 775A (second numbering). Tax exemptions",
+    "name": "Tax exemptions",
+    "about": "Local laws amending tax exemptions, filing rules, effective date, applicability",
+    "first": 3237,
+    "last": 3287,
+    "sections": 48
+   },
+   {
+    "key": "b779",
+    "file": "b779-license-requirements.md",
+    "label": "Chapter 779 (second numbering). License requirements",
+    "name": "License requirements",
+    "about": "Prohibited activities, contract terms, applications, fees, renewals, fines, revocation",
+    "first": 3289,
+    "last": 3299,
+    "sections": 11
+   },
+   {
+    "key": "b783",
+    "file": "b783.md",
+    "label": "Chapter 783 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibitions, requirements, rules, penalties",
+    "first": 3303,
+    "last": 3310,
+    "sections": 8
+   },
+   {
+    "key": "b787",
+    "file": "b787.md",
+    "label": "Chapter 787 (second numbering)",
+    "name": "",
+    "about": "Prohibitions, enforcement, penalties, hearings, applicability, reverse preemption",
+    "first": 3312,
+    "last": 3319,
+    "sections": 8
+   },
+   {
+    "key": "b792",
+    "file": "b792-tobacco-and-vape-sales.md",
+    "label": "Chapter 792 (second numbering). Tobacco and vape sales",
+    "name": "Tobacco and vape sales",
+    "about": "Sales bans, proof of age, storage limits, signs, penalties, carbon monoxide detectors",
+    "first": 3323,
+    "last": 3363,
+    "sections": 34
+   },
+   {
+    "key": "b792A",
+    "file": "b792a-tobacco-and-vape-sales.md",
+    "label": "Chapter 792A (second numbering). Tobacco and vape sales",
+    "name": "Tobacco and vape sales",
+    "about": "Local laws amending tobacco rules, carbon monoxide detector requirements, uncodified provisions",
+    "first": 3365,
+    "last": 3372,
+    "sections": 8
+   },
+   {
+    "key": "b796",
+    "file": "b796-towing-rules.md",
+    "label": "Chapter 796 (second numbering). Towing rules",
+    "name": "Towing rules",
+    "about": "Tow company duties, owner notice, disputed seizures, fees and charges, debris cleanup, penalties",
+    "first": 3376,
+    "last": 3391,
+    "sections": 15
+   },
+   {
+    "key": "b803",
+    "file": "b803.md",
+    "label": "Chapter 803 (second numbering)",
+    "name": "",
+    "about": "Prohibitions, accounting, implementation, applicability, enforcement, penalties",
+    "first": 3395,
+    "last": 3403,
+    "sections": 9
+   },
+   {
+    "key": "b808",
+    "file": "b808-utility-pole-removal.md",
+    "label": "Chapter 808 (second numbering). Utility pole removal",
+    "name": "Utility pole removal",
+    "about": "Department notice, removal deadlines, permits, pole owner notice, rest requirements, penalties",
+    "first": 3407,
+    "last": 3420,
+    "sections": 13
+   },
+   {
+    "key": "b814",
+    "file": "b814-sales-to-minors.md",
+    "label": "Chapter 814 (second numbering). Sales to minors",
+    "name": "Sales to minors",
+    "about": "Minors' sales ban, operator's license requirement, recordkeeping, fine disposition, penalties",
+    "first": 3425,
+    "last": 3435,
+    "sections": 10
+   },
+   {
+    "key": "b818",
+    "file": "b818-vehicle-booting-and-seizures-1.md",
+    "label": "Chapter 818 (second numbering). Vehicle booting and seizures (part 1 of 2)",
+    "name": "Vehicle booting and seizures",
+    "about": "Booting process, prohibitions, exemptions, warrantless seizures, civil authority, forfeited assets",
+    "part": 1,
+    "parts": 2,
+    "first": 3441,
+    "last": 3484,
+    "sections": 35
+   },
+   {
+    "key": "b818",
+    "file": "b818-vehicle-booting-and-seizures-2.md",
+    "label": "Chapter 818 (second numbering). Vehicle booting and seizures (part 2 of 2)",
+    "name": "Vehicle booting and seizures",
+    "about": "Demonstration program, notice of liability, removal, fee schedule, unauthorized use, bicycle passing rules",
+    "part": 2,
+    "parts": 2,
+    "first": 3485,
+    "last": 3541,
+    "sections": 45
+   },
+   {
+    "key": "b818A",
+    "file": "b818a-vehicle-booting-and-seizures.md",
+    "label": "Chapter 818A (second numbering). Vehicle booting and seizures",
+    "name": "Vehicle booting and seizures",
+    "about": "Local laws amending booting and seizure rules, uncodified provisions, amendment history",
+    "first": 3544,
+    "last": 3555,
+    "sections": 11
+   },
+   {
+    "key": "b822",
+    "file": "b822-vehicle-impoundment-and-use-limits.md",
+    "label": "Chapter 822 (second numbering). Vehicle impoundment and use limits",
+    "name": "Vehicle impoundment and use limits",
+    "about": "Use limits, minors' use, sale restrictions, notices, impoundment, forfeiture, redemption, penalties",
+    "first": 3559,
+    "last": 3574,
+    "sections": 15
+   },
+   {
+    "key": "b822A",
+    "file": "b822a-vehicle-impoundment-and-use-limits.md",
+    "label": "Chapter 822A (second numbering). Vehicle impoundment and use limits",
+    "name": "Vehicle impoundment and use limits",
+    "about": "Local laws amending impoundment rules, discretionary action, uncodified provisions",
+    "first": 3578,
+    "last": 3586,
+    "sections": 7
+   },
+   {
+    "key": "b826",
+    "file": "b826-vehicle-operating-rules.md",
+    "label": "Chapter 826 (second numbering). Vehicle operating rules",
+    "name": "Vehicle operating rules",
+    "about": "Stopping requirements, safety equipment, operating limits, riders, driver certification, penalties",
+    "first": 3588,
+    "last": 3596,
+    "sections": 9
+   },
+   {
+    "key": "b828",
+    "file": "b828.md",
+    "label": "Chapter 828 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibited conduct, penalties",
+    "first": 3600,
+    "last": 3603,
+    "sections": 4
+   },
+   {
+    "key": "b830",
+    "file": "b830-crime-victims-rights.md",
+    "label": "Chapter 830 (second numbering). Crime victims' rights",
+    "name": "Crime victims' rights",
+    "about": "Right to a secure area, victim notice forms, financial and social service information",
+    "first": 3608,
+    "last": 3610,
+    "sections": 3
+   },
+   {
+    "key": "b834",
+    "file": "b834.md",
+    "label": "Chapter 834 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibitions, enforcement, applicability",
+    "first": 3613,
+    "last": 3617,
+    "sections": 5
+   },
+   {
+    "key": "b839",
+    "file": "b839-residential-grant-program.md",
+    "label": "Chapter 839 (second numbering). Residential grant program",
+    "name": "Residential grant program",
+    "about": "Program establishment, grant eligibility, applications, loan referrals, intermunicipal agreements, reporting",
+    "first": 3620,
+    "last": 3629,
+    "sections": 10
+   },
+   {
+    "key": "b839A",
+    "file": "b839a-residential-grant-program.md",
+    "label": "Chapter 839A (second numbering). Residential grant program",
+    "name": "Residential grant program",
+    "about": "Local laws amending grant program, uncodified provisions, amendment history",
+    "first": 3631,
+    "last": 3637,
+    "sections": 7
+   },
+   {
+    "key": "b840",
+    "file": "b840-water-quality-and-sewage-reports.md",
+    "label": "Chapter 840 (second numbering). Water quality and sewage reports",
+    "name": "Water quality and sewage reports",
+    "about": "Water quality certification, pipe specifications, sewage discharge reports, public notice, penalties",
+    "first": 3641,
+    "last": 3657,
+    "sections": 14
+   },
+   {
+    "key": "b843",
+    "file": "b843-wireless-surcharge.md",
+    "label": "Chapter 843 (second numbering). Wireless surcharge",
+    "name": "Wireless surcharge",
+    "about": "Findings, intent, and use of wireless communications surcharge proceeds",
+    "first": 3659,
+    "last": 3663,
+    "sections": 3
+   },
+   {
+    "key": "b270",
+    "file": "b270-advertising-rules.md",
+    "label": "Chapter 270 (second numbering). Advertising rules",
+    "name": "Advertising rules",
+    "about": "Advertising prohibitions, authorized advertising, rates, ad review, purchase timelines, exemptions",
+    "first": 3667,
+    "last": 3690,
+    "sections": 22
+   },
+   {
+    "key": "b274",
+    "file": "b274-farm-nuisance-protections.md",
+    "label": "Chapter 274 (second numbering). Farm nuisance protections",
+    "name": "Farm nuisance protections",
+    "about": "Findings, policy, nuisance actions against farms, definitions, reserved rights",
+    "first": 3693,
+    "last": 3697,
+    "sections": 5
+   },
+   {
+    "key": "b278",
+    "file": "b278-blood-testing-rules.md",
+    "label": "Chapter 278 (second numbering). Blood testing rules",
+    "name": "Blood testing rules",
+    "about": "County health center blood tests, disclosure of results, protection of medical workers, penalties",
+    "first": 3700,
+    "last": 3707,
+    "sections": 8
+   },
+   {
+    "key": "b281",
+    "file": "b281-community-work-program.md",
+    "label": "Chapter 281 (second numbering). Community work program",
+    "name": "Community work program",
+    "about": "Work requirements, work experience program, program coordination, exemptions, reporting",
+    "first": 3709,
+    "last": 3718,
+    "sections": 10
+   },
+   {
+    "key": "b285",
+    "file": "b285.md",
+    "label": "Chapter 285 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibited conduct, exemptions, penalties",
+    "first": 3721,
+    "last": 3726,
+    "sections": 6
+   },
+   {
+    "key": "b290",
+    "file": "b290-alarm-system-permits.md",
+    "label": "Chapter 290 (second numbering). Alarm system permits",
+    "name": "Alarm system permits",
+    "about": "Alarm permits, registration fees, false alarm fees, appeals, record confidentiality, penalties",
+    "first": 3730,
+    "last": 3747,
+    "sections": 17
+   },
+   {
+    "key": "b294",
+    "file": "b294-alcohol-and-minors.md",
+    "label": "Chapter 294 (second numbering). Alcohol and minors",
+    "name": "Alcohol and minors",
+    "about": "Notification requirements, minors drinking at homes, sale bans, penalties, enforcement",
+    "first": 3751,
+    "last": 3771,
+    "sections": 18
+   },
+   {
+    "key": "b299",
+    "file": "b299-animal-control.md",
+    "label": "Chapter 299 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Rabies program, feral cats, animal destruction, restraints, registration, pet grooming, penalties",
+    "first": 3780,
+    "last": 3877,
+    "sections": 85
+   },
+   {
+    "key": "b299A",
+    "file": "b299a-animal-control.md",
+    "label": "Chapter 299A (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Local laws amending animal control rules, amendment history, uncodified provisions",
+    "first": 3882,
+    "last": 3893,
+    "sections": 12
+   },
+   {
+    "key": "b302",
+    "file": "b302-dog-permits-and-dangerous-dogs.md",
+    "label": "Chapter 302 (second numbering). Dog permits and dangerous dogs",
+    "name": "Dog permits and dangerous dogs",
+    "about": "Dangerous dog permits, fines, hearings, permit fees, vaccination proof, advisory board, penalties",
+    "first": 3897,
+    "last": 3925,
+    "sections": 26
+   },
+   {
+    "key": "b302A",
+    "file": "b302a-dog-permits-and-dangerous-dogs.md",
+    "label": "Chapter 302A (second numbering). Dog permits and dangerous dogs",
+    "name": "Dog permits and dangerous dogs",
+    "about": "Amendments to dog rules, legislative intent, effective date, uncodified provisions",
+    "first": 3927,
+    "last": 3938,
+    "sections": 8
+   },
+   {
+    "key": "b310",
+    "file": "b310.md",
+    "label": "Chapter 310 (second numbering)",
+    "name": "",
+    "about": "Release prohibitions, notification of restrictions, enforcement, penalties, rules, applicability",
+    "first": 3940,
+    "last": 3948,
+    "sections": 8
+   },
+   {
+    "key": "b314",
+    "file": "b314-county-bank-deposits.md",
+    "label": "Chapter 314 (second numbering). County bank deposits",
+    "name": "County bank deposits",
+    "about": "Ranking of depositaries, applicability, definitions, legislative intent",
+    "first": 3950,
+    "last": 3954,
+    "sections": 5
+   },
+   {
+    "key": "b319",
+    "file": "b319-electric-assisted-device-rules.md",
+    "label": "Chapter 319 (second numbering). Electric assisted device rules",
+    "name": "Electric assisted device rules",
+    "about": "Helmet requirements, minors' use, parent summons, operation under influence, disclosure, penalties",
+    "first": 3959,
+    "last": 4021,
+    "sections": 52
+   },
+   {
+    "key": "b319A",
+    "file": "b319a-electric-assisted-device-rules.md",
+    "label": "Chapter 319A (second numbering). Electric assisted device rules",
+    "name": "Electric assisted device rules",
+    "about": "Local laws amending device rules, uncodified provisions, effective dates",
+    "first": 4024,
+    "last": 4030,
+    "sections": 7
+   },
+   {
+    "key": "b325",
+    "file": "b325-boating-rules.md",
+    "label": "Chapter 325 (second numbering). Boating rules",
+    "name": "Boating rules",
+    "about": "Serial number removal bans, boating safety certificates, propeller guards, exemptions, penalties",
+    "first": 4034,
+    "last": 4052,
+    "sections": 16
+   },
+   {
+    "key": "b330",
+    "file": "b330.md",
+    "label": "Chapter 330 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibitions, exception, restrictions, applicability, penalties",
+    "first": 4055,
+    "last": 4065,
+    "sections": 10
+   },
+   {
+    "key": "b334",
+    "file": "b334.md",
+    "label": "Chapter 334 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, prohibition, penalties, applicability",
+    "first": 4070,
+    "last": 4074,
+    "sections": 5
+   },
+   {
+    "key": "b344",
+    "file": "b344-building-permits-and-inspections.md",
+    "label": "Chapter 344 (second numbering). Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building permits, occupancy certificates, inspections, records, device tester registration, fees",
+    "first": 4078,
+    "last": 4093,
+    "sections": 13
+   },
+   {
+    "key": "b349",
+    "file": "b349-armor-piercing-bullets.md",
+    "label": "Chapter 349 (second numbering). Armor-piercing bullets",
+    "name": "Armor-piercing bullets",
+    "about": "Legislative purpose, definitions, prohibited acts, penalties for offenses",
+    "first": 4096,
+    "last": 4099,
+    "sections": 4
+   },
+   {
+    "key": "b353",
+    "file": "b353-police-affiliated-organizations.md",
+    "label": "Chapter 353 (second numbering). Police-affiliated organizations",
+    "name": "Police-affiliated organizations",
+    "about": "Registration of organizations, prohibited activities, affirmative defense, confidentiality, penalties",
+    "first": 4103,
+    "last": 4139,
+    "sections": 34
+   },
+   {
+    "key": "b355",
+    "file": "b355-cannabis-business-inspections.md",
+    "label": "Chapter 355 (second numbering). Cannabis business inspections",
+    "name": "Cannabis business inspections",
+    "about": "Regulatory inspections, OCM liaison, complaints, violations, judgments, records, penalties",
+    "first": 4142,
+    "last": 4152,
+    "sections": 11
+   },
+   {
+    "key": "b355A",
+    "file": "b355a-unlicensed-cannabis-activity.md",
+    "label": "Chapter 355A (second numbering). Unlicensed cannabis activity",
+    "name": "Unlicensed cannabis activity",
+    "about": "Legislative intent, enforcement of unlicensed cannabis activity, Local Law 2-2025 amendments",
+    "first": 4154,
+    "last": 4154,
+    "sections": 1
+   },
+   {
+    "key": "b357",
+    "file": "b357-generating-unit-requirements.md",
+    "label": "Chapter 357 (second numbering). Generating unit requirements",
+    "name": "Generating unit requirements",
+    "about": "Scope, generating unit requirements, definitions, penalties, applicability, reverse preemption",
+    "first": 4156,
+    "last": 4161,
+    "sections": 6
+   },
+   {
+    "key": "b360",
+    "file": "b360.md",
+    "label": "Chapter 360 (second numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, requirements, penalties, enforcement, applicability",
+    "first": 4163,
+    "last": 4168,
+    "sections": 6
+   },
+   {
+    "key": "b365",
+    "file": "b365-caterer-contracts.md",
+    "label": "Chapter 365 (second numbering). Caterer contracts",
+    "name": "Caterer contracts",
+    "about": "Cancellation fees, prompt refunds, contract forms, subcontracting, penalties, enforcement",
+    "first": 4170,
+    "last": 4177,
+    "sections": 8
+   },
+   {
+    "key": "b365A",
+    "file": "b365a-caterer-contracts.md",
+    "label": "Chapter 365A (second numbering). Caterer contracts",
+    "name": "Caterer contracts",
+    "about": "Local laws amending caterer rules, legislative intent, uncodified provisions",
+    "first": 4179,
+    "last": 4179,
+    "sections": 1
+   },
+   {
+    "key": "b370",
+    "file": "b370-operating-licenses.md",
+    "label": "Chapter 370 (second numbering). Operating licenses",
+    "name": "Operating licenses",
+    "about": "Licensing requirements, operating restrictions, prohibited activities, initial licenses, preemption",
+    "first": 4183,
+    "last": 4191,
+    "sections": 9
+   },
+   {
+    "key": "b374",
+    "file": "b374-chemical-sales-restrictions.md",
+    "label": "Chapter 374 (second numbering). Chemical sales restrictions",
+    "name": "Chemical sales restrictions",
+    "about": "Chemical sale prohibitions, prior approval, civil penalties, enforcement, rules",
+    "first": 4196,
+    "last": 4211,
+    "sections": 14
+   },
+   {
+    "key": "b378",
+    "file": "b378-personnel-background-screening.md",
+    "label": "Chapter 378 (second numbering). Personnel background screening",
+    "name": "Personnel background screening",
+    "about": "Personnel screening, written records, sex offender status disclosure, contract requirements, penalties",
+    "first": 4215,
+    "last": 4254,
+    "sections": 31
+   },
+   {
+    "key": "b383",
+    "file": "b383-county-property-use.md",
+    "label": "Chapter 383 (second numbering). County property use",
+    "name": "County property use",
+    "about": "Facility use agreements, peddling and sales, littering, advertising and handbills, penalties",
+    "first": 4256,
+    "last": 4262,
+    "sections": 7
+   },
+   {
+    "key": "b387",
+    "file": "b387-unfair-trade-practices.md",
+    "label": "Chapter 387 (second numbering). Unfair trade practices",
+    "name": "Unfair trade practices",
+    "about": "Unfair trade practice bans, definitions, rules, injunctions, settlements, exclusions, penalties",
+    "first": 4266,
+    "last": 4271,
+    "sections": 6
+   },
+   {
+    "key": "c391",
+    "file": "c391.md",
+    "label": "Chapter 391 (third numbering)",
+    "name": "",
+    "about": "Reverse preemption, ending the article when state or federal rules take over",
+    "first": 4278,
+    "last": 4278,
+    "sections": 1
+   },
+   {
+    "key": "c396",
+    "file": "c396-day-care-facilities.md",
+    "label": "Chapter 396 (third numbering). Day care facilities",
+    "name": "Day care facilities",
+    "about": "Day-care and home-care services, fingerprinting committee, legislative intent, definitions",
+    "first": 4281,
+    "last": 4284,
+    "sections": 4
+   },
+   {
+    "key": "c400",
+    "file": "c400-defibrillators-and-naloxone.md",
+    "label": "Chapter 400 (third numbering). Defibrillators and naloxone",
+    "name": "Defibrillators and naloxone",
+    "about": "Automatic external defibrillators, required staff, naloxone, penalties, applicability",
+    "first": 4291,
+    "last": 4328,
+    "sections": 10
+   },
+   {
+    "key": "c404",
+    "file": "c404.md",
+    "label": "Chapter 404 (third numbering)",
+    "name": "",
+    "about": "Prohibited conduct, applicability, and 2011 amendments",
+    "first": 4333,
+    "last": 4335,
+    "sections": 2
+   },
+   {
+    "key": "c410",
+    "file": "c410-domestic-partnership-registry.md",
+    "label": "Chapter 410 (third numbering). Domestic partnership registry",
+    "name": "Domestic partnership registry",
+    "about": "Registration, legislative intent, definitions, domestic partnership rules",
+    "first": 4337,
+    "last": 4341,
+    "sections": 4
+   },
+   {
+    "key": "c415",
+    "file": "c415.md",
+    "label": "Chapter 415 (third numbering)",
+    "name": "",
+    "about": "Required identification, display requirements, violation notices, impoundment and redemption",
+    "first": 4349,
+    "last": 4355,
+    "sections": 5
+   },
+   {
+    "key": "c420",
+    "file": "c420-vehicle-seizures-and-penalties.md",
+    "label": "Chapter 420 (third numbering). Vehicle seizures and penalties",
+    "name": "Vehicle seizures and penalties",
+    "about": "Civil penalties, warrantless seizures, forfeited assets, owner and driver liability, applicability",
+    "first": 4363,
+    "last": 4378,
+    "sections": 8
+   },
+   {
+    "key": "c423",
+    "file": "c423-sales-to-minors.md",
+    "label": "Chapter 423 (third numbering). Sales to minors",
+    "name": "Sales to minors",
+    "about": "Sale or distribution to minors prohibited, exceptions, definitions, penalties",
+    "first": 4387,
+    "last": 4434,
+    "sections": 14
+   },
+   {
+    "key": "c427",
+    "file": "c427-license-and-price-posting.md",
+    "label": "Chapter 427 (third numbering). License and price posting",
+    "name": "License and price posting",
+    "about": "License requirement, price posting, unclaimed items disposal, categorization system, penalties",
+    "first": 4443,
+    "last": 4465,
+    "sections": 9
+   },
+   {
+    "key": "c433",
+    "file": "c433.md",
+    "label": "Chapter 433 (third numbering)",
+    "name": "",
+    "about": "Penalties, definitions, applicability, legislative intent",
+    "first": 4474,
+    "last": 4489,
+    "sections": 5
+   },
+   {
+    "key": "c436",
+    "file": "c436-hotel-911-phone-access.md",
+    "label": "Chapter 436 (third numbering). Hotel 911 phone access",
+    "name": "Hotel 911 phone access",
+    "about": "Hotel and motel phone systems, direct 911 calls, no access code",
+    "first": 4495,
+    "last": 4500,
+    "sections": 2
+   },
+   {
+    "key": "c438",
+    "file": "c438.md",
+    "label": "Chapter 438 (third numbering)",
+    "name": "",
+    "about": "Siting procedure, certification, zoning compliance, posting signs, fingerprinting, criminal record review, penalties",
+    "first": 4506,
+    "last": 4529,
+    "sections": 10
+   },
+   {
+    "key": "c441",
+    "file": "c441-surcharge-and-system-funding.md",
+    "label": "Chapter 441 (third numbering). Surcharge and system funding",
+    "name": "Surcharge and system funding",
+    "about": "Surcharge, system revenues, system operation and funding, penalties",
+    "first": 4532,
+    "last": 4543,
+    "sections": 5
+   },
+   {
+    "key": "c444",
+    "file": "c444.md",
+    "label": "Chapter 444 (third numbering)",
+    "name": "",
+    "about": "Application criteria and definitions, amended 2017 and 2018",
+    "first": 4551,
+    "last": 4560,
+    "sections": 2
+   },
+   {
+    "key": "c446",
+    "file": "c446-invasive-species.md",
+    "label": "Chapter 446 (third numbering). Invasive species",
+    "name": "Invasive species",
+    "about": "Invasives advisory board, sale and distribution bans, exemptions, rules, penalties",
+    "first": 4575,
+    "last": 4616,
+    "sections": 13
+   },
+   {
+    "key": "c450",
+    "file": "c450-environmental-review.md",
+    "label": "Chapter 450 (third numbering). Environmental review",
+    "name": "Environmental review",
+    "about": "Compliance, county lead agency review, final actions, environmental assessment forms, non-county actions",
+    "first": 4619,
+    "last": 4627,
+    "sections": 5
+   },
+   {
+    "key": "c455",
+    "file": "c455-ferry-and-water-taxi-rules.md",
+    "label": "Chapter 455 (third numbering). Ferry and water taxi rules",
+    "name": "Ferry and water taxi rules",
+    "about": "Definitions for ferries, water taxis, water limos, and operators",
+    "first": 4630,
+    "last": 4630,
+    "sections": 1
+   },
+   {
+    "key": "c459",
+    "file": "c459-fertilizer-rules.md",
+    "label": "Chapter 459 (third numbering). Fertilizer rules",
+    "name": "Fertilizer rules",
+    "about": "Application restrictions, risk education, annual reports, program evaluation, waivers, effective date",
+    "first": 4640,
+    "last": 4660,
+    "sections": 9
+   },
+   {
+    "key": "c463",
+    "file": "c463-film-permits.md",
+    "label": "Chapter 463 (third numbering). Film permits",
+    "name": "Film permits",
+    "about": "Permit requirements, applications, fees, legislative intent, definitions, penalties",
+    "first": 4662,
+    "last": 4671,
+    "sections": 6
+   },
+   {
+    "key": "c467",
+    "file": "c467-firearm-registration.md",
+    "label": "Chapter 467 (third numbering). Firearm registration",
+    "name": "Firearm registration",
+    "about": "Legislative findings on gun violence, registration requirements, definitions, intent",
+    "first": 4677,
+    "last": 4680,
+    "sections": 3
+   },
+   {
+    "key": "c471",
+    "file": "c471-backflow-prevention.md",
+    "label": "Chapter 471 (third numbering). Backflow prevention",
+    "name": "Backflow prevention",
+    "about": "Backflow-prevention systems, vehicle identification, licenses, registered facilities, servicing standards, penalties",
+    "first": 4693,
+    "last": 4726,
+    "sections": 20
+   },
+   {
+    "key": "c473",
+    "file": "c473-approaching-first-responders.md",
+    "label": "Chapter 473 (third numbering). Approaching first responders",
+    "name": "Approaching first responders",
+    "about": "Limits on approaching first responders during lawful duties, definitions, penalties",
+    "first": 4727,
+    "last": 4728,
+    "sections": 2
+   },
+   {
+    "key": "c475",
+    "file": "c475-aquaculture-leases.md",
+    "label": "Chapter 475 (third numbering). Aquaculture leases",
+    "name": "Aquaculture leases",
+    "about": "Lease board, shellfish cultivation zones, lease fees and rent, seaweed pilot, penalties",
+    "first": 4740,
+    "last": 4767,
+    "sections": 10
+   },
+   {
+    "key": "c475A",
+    "file": "c475a-aquaculture-leases.md",
+    "label": "Chapter 475A (third numbering). Aquaculture leases",
+    "name": "Aquaculture leases",
+    "about": "Local laws amending aquaculture rules, uncodified provisions, amendment history",
+    "first": 4770,
+    "last": 4774,
+    "sections": 4
+   },
+   {
+    "key": "c480",
+    "file": "c480-family-member-screening.md",
+    "label": "Chapter 480 (third numbering). Family member screening",
+    "name": "Family member screening",
+    "about": "Fingerprinting, criminal record review, child abuse register checks, department duties",
+    "first": 4779,
+    "last": 4779,
+    "sections": 1
+   },
+   {
+    "key": "c485",
+    "file": "c485-fuel-delivery-metering.md",
+    "label": "Chapter 485 (third numbering). Fuel delivery metering",
+    "name": "Fuel delivery metering",
+    "about": "Fuel oil and propane delivery meters, printed delivery tickets, requirements, penalties",
+    "first": 4792,
+    "last": 4796,
+    "sections": 2
+   },
+   {
+    "key": "c490",
+    "file": "c490-disaster-furnace-rules.md",
+    "label": "Chapter 490 (third numbering). Disaster furnace rules",
+    "name": "Disaster furnace rules",
+    "about": "Natural disaster and out-of-service furnace definitions, other regulations, effective date",
+    "first": 4799,
+    "last": 4807,
+    "sections": 3
+   },
+   {
+    "key": "c494",
+    "file": "c494-water-content-measurement.md",
+    "label": "Chapter 494 (third numbering). Water content measurement",
+    "name": "Water content measurement",
+    "about": "Operator duties, inspections, registration, fees, prohibitions, penalties, enforcement",
+    "first": 4819,
+    "last": 4850,
+    "sections": 11
+   },
+   {
+    "key": "c497",
+    "file": "c497.md",
+    "label": "Chapter 497 (third numbering)",
+    "name": "",
+    "about": "Penalties for unlawful lease provisions, coercion, fines",
+    "first": 4857,
+    "last": 4857,
+    "sections": 1
+   },
+   {
+    "key": "c502",
+    "file": "c502-graffiti-and-spray-paint.md",
+    "label": "Chapter 502 (third numbering). Graffiti and spray paint",
+    "name": "Graffiti and spray paint",
+    "about": "Defacement of property ban, spray paint sale limits, penalties",
+    "first": 4860,
+    "last": 4860,
+    "sections": 1
+   },
+   {
+    "key": "c512",
+    "file": "c512-hazardous-waste-disposal.md",
+    "label": "Chapter 512 (third numbering). Hazardous waste disposal",
+    "name": "Hazardous waste disposal",
+    "about": "Hazardous waste definitions, disposal, seized property",
+    "first": 4869,
+    "last": 4871,
+    "sections": 2
+   },
+   {
+    "key": "c517",
+    "file": "c517-home-improvement-contractors.md",
+    "label": "Chapter 517 (third numbering). Home improvement contractors",
+    "name": "Home improvement contractors",
+    "about": "Contractor registration, fees, audits, seizure of vehicles, claims fund, requirements",
+    "first": 4877,
+    "last": 4916,
+    "sections": 11
+   },
+   {
+    "key": "c519",
+    "file": "c519-homemaking-worker-screening.md",
+    "label": "Chapter 519 (third numbering). Homemaking worker screening",
+    "name": "Homemaking worker screening",
+    "about": "Legislative intent, screening requirements for homemaking services personnel",
+    "first": 4918,
+    "last": 4923,
+    "sections": 2
+   },
+   {
+    "key": "c523",
+    "file": "c523-tourism-tax.md",
+    "label": "Chapter 523 (third numbering). Tourism tax",
+    "name": "Tourism tax",
+    "about": "Tax definitions, imposition and exemptions, tourism promotion agency, penalties",
+    "first": 4936,
+    "last": 4949,
+    "sections": 4
+   },
+   {
+    "key": "c523A",
+    "file": "c523a-tourism-tax.md",
+    "label": "Chapter 523A (third numbering). Tourism tax",
+    "name": "Tourism tax",
+    "about": "Local laws amending tourism tax, legislative intent, applicability, uncodified provisions",
+    "first": 4953,
+    "last": 4974,
+    "sections": 12
+   },
+   {
+    "key": "c528",
+    "file": "c528-discrimination-and-bias.md",
+    "label": "Chapter 528 (third numbering). Discrimination and bias",
+    "name": "Discrimination and bias",
+    "about": "Bias-related activities, policy, definitions, jurisdiction, enforcement, penalties",
+    "first": 4981,
+    "last": 5003,
+    "sections": 7
+   },
+   {
+    "key": "c528A",
+    "file": "c528a.md",
+    "label": "Chapter 528A (third numbering)",
+    "name": "",
+    "about": "Amending local law, effective date",
+    "first": 5005,
+    "last": 5011,
+    "sections": 2
+   },
+   {
+    "key": "c538",
+    "file": "c538-bullying-prohibition.md",
+    "label": "Chapter 538 (third numbering). Bullying prohibition",
+    "name": "Bullying prohibition",
+    "about": "Reverse preemption, bullying rules, ending when state or federal law takes over",
+    "first": 5036,
+    "last": 5036,
+    "sections": 1
+   },
+   {
+    "key": "c542",
+    "file": "c542-item-pricing-accuracy.md",
+    "label": "Chapter 542 (third numbering). Item pricing accuracy",
+    "name": "Item pricing accuracy",
+    "about": "Item pricing definitions, exemptions, waivers, fees, rules",
+    "first": 5040,
+    "last": 5059,
+    "sections": 5
+   },
+   {
+    "key": "c551",
+    "file": "c551-land-sales-disclosure.md",
+    "label": "Chapter 551 (third numbering). Land sales disclosure",
+    "name": "Land sales disclosure",
+    "about": "Full disclosure statements, information required, land acquisition disclosure, county liability",
+    "first": 5062,
+    "last": 5068,
+    "sections": 5
+   },
+   {
+    "key": "c555",
+    "file": "c555-laser-pointer-sales.md",
+    "label": "Chapter 555 (third numbering). Laser pointer sales",
+    "name": "Laser pointer sales",
+    "about": "Ban on minors buying laser pointers, sale limits, prohibitions, applicability",
+    "first": 5072,
+    "last": 5075,
+    "sections": 2
+   },
+   {
+    "key": "c558",
+    "file": "c558-latex-warning-signs.md",
+    "label": "Chapter 558 (third numbering). Latex warning signs",
+    "name": "Latex warning signs",
+    "about": "Latex restrictions, sign posting, definitions, legislative intent, enforcement",
+    "first": 5077,
+    "last": 5080,
+    "sections": 3
+   },
+   {
+    "key": "c563",
+    "file": "c563-business-licenses.md",
+    "label": "Chapter 563 (third numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "License requirements, exempt operations, prohibited acts, seized vehicles, licensing boards, fees",
+    "first": 5094,
+    "last": 5225,
+    "sections": 38
+   },
+   {
+    "key": "c563A",
+    "file": "c563a-business-licenses.md",
+    "label": "Chapter 563A (third numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "Local laws amending business license rules, applicability, legislative intent",
+    "first": 5230,
+    "last": 5284,
+    "sections": 31
+   },
+   {
+    "key": "c564",
+    "file": "c564.md",
+    "label": "Chapter 564 (third numbering)",
+    "name": "",
+    "about": "Registration requirements, applicability, amendments to registration rules",
+    "first": 5299,
+    "last": 5302,
+    "sections": 2
+   },
+   {
+    "key": "c564A",
+    "file": "c564a.md",
+    "label": "Chapter 564A (third numbering)",
+    "name": "",
+    "about": "Local laws amending the registry, uncodified chapter provisions",
+    "first": 5305,
+    "last": 5306,
+    "sections": 2
+   },
+   {
+    "key": "c571",
+    "file": "c571-for-hire-vehicles.md",
+    "label": "Chapter 571 (third numbering). For-hire vehicles",
+    "name": "For-hire vehicles",
+    "about": "Vehicle membership, registration, operating standards, driver licenses, reciprocity, fees, penalties",
+    "first": 5315,
+    "last": 5330,
+    "sections": 9
+   },
+   {
+    "key": "c575",
+    "file": "c575-living-wage-contracts.md",
+    "label": "Chapter 575 (third numbering). Living wage contracts",
+    "name": "Living wage contracts",
+    "about": "Legislative intent, definitions, contract language, complaints, duration, transitional aid",
+    "first": 5332,
+    "last": 5343,
+    "sections": 6
+   },
+   {
+    "key": "c580",
+    "file": "c580-lobbyist-registration.md",
+    "label": "Chapter 580 (third numbering). Lobbyist registration",
+    "name": "Lobbyist registration",
+    "about": "Registration statements, termination notices, periodic reports, annual reports, rules",
+    "first": 5346,
+    "last": 5354,
+    "sections": 6
+   },
+   {
+    "key": "c586",
+    "file": "c586.md",
+    "label": "Chapter 586 (third numbering)",
+    "name": "",
+    "about": "Program established, applicability, notification requirements, rules",
+    "first": 5359,
+    "last": 5367,
+    "sections": 4
+   },
+   {
+    "key": "c590",
+    "file": "c590.md",
+    "label": "Chapter 590 (third numbering)",
+    "name": "",
+    "about": "Applicability to contracts entered on or after the effective date",
+    "first": 5382,
+    "last": 5382,
+    "sections": 1
+   },
+   {
+    "key": "c595",
+    "file": "c595-mortgage-transfer-notice.md",
+    "label": "Chapter 595 (third numbering). Mortgage transfer notice",
+    "name": "Mortgage transfer notice",
+    "about": "Failure to comply as defense in foreclosure, notice to mortgagors",
+    "first": 5387,
+    "last": 5387,
+    "sections": 1
+   },
+   {
+    "key": "c599",
+    "file": "c599-motor-fuel-facilities.md",
+    "label": "Chapter 599 (third numbering). Motor fuel facilities",
+    "name": "Motor fuel facilities",
+    "about": "Registration fines, suspension, condemnation, legislative intent, rules, definitions",
+    "first": 5389,
+    "last": 5395,
+    "sections": 4
+   },
+   {
+    "key": "c603",
+    "file": "c603-use-fee.md",
+    "label": "Chapter 603 (third numbering). Use fee",
+    "name": "Use fee",
+    "about": "Use fee imposition, recovery, dedicated funds",
+    "first": 5398,
+    "last": 5403,
+    "sections": 3
+   },
+   {
+    "key": "c607",
+    "file": "c607-moving-and-storage.md",
+    "label": "Chapter 607 (third numbering). Moving and storage",
+    "name": "Moving and storage",
+    "about": "Permit requirements, storage procedures, enforcement, penalties, rules",
+    "first": 5407,
+    "last": 5413,
+    "sections": 4
+   },
+   {
+    "key": "c612",
+    "file": "c612-concert-band-names.md",
+    "label": "Chapter 612 (third numbering). Concert band names",
+    "name": "Concert band names",
+    "about": "Legislative findings, definitions, applicability, use of famous group names",
+    "first": 5417,
+    "last": 5422,
+    "sections": 3
+   },
+   {
+    "key": "c618",
+    "file": "c618-noise-control.md",
+    "label": "Chapter 618 (third numbering). Noise control",
+    "name": "Noise control",
+    "about": "Sound limits, restrictions, definitions, applicability, penalties",
+    "first": 5425,
+    "last": 5429,
+    "sections": 3
+   },
+   {
+    "key": "c623",
+    "file": "c623-nuisance-property-closures.md",
+    "label": "Chapter 623 (third numbering). Nuisance property closures",
+    "name": "Nuisance property closures",
+    "about": "Temporary closing orders, temporary restraining orders, legislative intent",
+    "first": 5432,
+    "last": 5439,
+    "sections": 3
+   },
+   {
+    "key": "c627",
+    "file": "c627.md",
+    "label": "Chapter 627 (third numbering)",
+    "name": "",
+    "about": "Screening requirements, disposal plans, applicability, compliance",
+    "first": 5453,
+    "last": 5469,
+    "sections": 4
+   },
+   {
+    "key": "c633",
+    "file": "c633-open-space-preservation.md",
+    "label": "Chapter 633 (third numbering). Open space preservation",
+    "name": "Open space preservation",
+    "about": "Open space preservation, definitions, approving authority, procedures",
+    "first": 5474,
+    "last": 5477,
+    "sections": 3
+   },
+   {
+    "key": "c639",
+    "file": "c639-traffic-and-parking.md",
+    "label": "Chapter 639 (third numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, parking restrictions, handicapped and veteran spaces, vehicle removal, penalties",
+    "first": 5485,
+    "last": 5534,
+    "sections": 14
+   },
+   {
+    "key": "c639A",
+    "file": "c639a-traffic-and-parking.md",
+    "label": "Chapter 639A (third numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Local laws amending traffic and parking rules, uncodified provisions",
+    "first": 5538,
+    "last": 5545,
+    "sections": 4
+   },
+   {
+    "key": "c643",
+    "file": "c643-county-parks.md",
+    "label": "Chapter 643 (third numbering). County parks",
+    "name": "County parks",
+    "about": "Persons allowed in parks, prohibited acts, operating policies, rentals, permits, penalties",
+    "first": 5550,
+    "last": 5592,
+    "sections": 9
+   },
+   {
+    "key": "c643A",
+    "file": "c643a-county-parks.md",
+    "label": "Chapter 643A (third numbering). County parks",
+    "name": "County parks",
+    "about": "Local laws amending park rules, uncodified provisions, effective dates",
+    "first": 5595,
+    "last": 5604,
+    "sections": 7
+   },
+   {
+    "key": "c646",
+    "file": "c646-protective-equipment-disposal.md",
+    "label": "Chapter 646 (third numbering). Protective equipment disposal",
+    "name": "Protective equipment disposal",
+    "about": "Improper disposal bans, fines per offense, applicability, penalties",
+    "first": 5611,
+    "last": 5613,
+    "sections": 2
+   },
+   {
+    "key": "c647",
+    "file": "c647-pesticide-use.md",
+    "label": "Chapter 647 (third numbering). Pesticide use",
+    "name": "Pesticide use",
+    "about": "Antimicrobial pesticide definitions, exemptions, signs, notice requirements",
+    "first": 5617,
+    "last": 5626,
+    "sections": 3
+   },
+   {
+    "key": "c649",
+    "file": "c649.md",
+    "label": "Chapter 649 (third numbering)",
+    "name": "",
+    "about": "Signage display requirements, penalties, applicability, effective after 90 days",
+    "first": 5634,
+    "last": 5642,
+    "sections": 5
+   },
+   {
+    "key": "c651",
+    "file": "c651-sales-to-minors.md",
+    "label": "Chapter 651 (third numbering). Sales to minors",
+    "name": "Sales to minors",
+    "about": "Minors buying steel and PVC pipes and caps, seller duties, penalties",
+    "first": 5646,
+    "last": 5646,
+    "sections": 1
+   },
+   {
+    "key": "c656",
+    "file": "c656-mobile-home-communities.md",
+    "label": "Chapter 656 (third numbering). Mobile home communities",
+    "name": "Mobile home communities",
+    "about": "Leases, fees, home sales, right of entry, retaliation, eviction, community rules",
+    "first": 5655,
+    "last": 5675,
+    "sections": 14
+   },
+   {
+    "key": "c664",
+    "file": "c664-political-contributions.md",
+    "label": "Chapter 664 (third numbering). Political contributions",
+    "name": "Political contributions",
+    "about": "Gratuities to party officials to win county agreements, penalties",
+    "first": 5679,
+    "last": 5681,
+    "sections": 2
+   },
+   {
+    "key": "c668",
+    "file": "c668-examination-rules.md",
+    "label": "Chapter 668 (third numbering). Examination rules",
+    "name": "Examination rules",
+    "about": "Legislative intent, definitions, exemptions",
+    "first": 5686,
+    "last": 5691,
+    "sections": 3
+   },
+   {
+    "key": "c672",
+    "file": "c672-adult-material-displays.md",
+    "label": "Chapter 672 (third numbering). Adult material displays",
+    "name": "Adult material displays",
+    "about": "Definitions, Department procedures, discretionary action, commissioner powers",
+    "first": 5696,
+    "last": 5704,
+    "sections": 3
+   },
+   {
+    "key": "c675",
+    "file": "c675-intimate-image-disclosure.md",
+    "label": "Chapter 675 (third numbering). Intimate image disclosure",
+    "name": "Intimate image disclosure",
+    "about": "Private civil lawsuits for harm, severability, penalties, prohibited disclosure",
+    "first": 5714,
+    "last": 5722,
+    "sections": 2
+   },
+   {
+    "key": "c677",
+    "file": "c677-fee-schedule.md",
+    "label": "Chapter 677 (third numbering). Fee schedule",
+    "name": "Fee schedule",
+    "about": "Fee schedule, general references, uncodified amendments, detention fees",
+    "first": 5723,
+    "last": 5723,
+    "sections": 1
+   },
+   {
+    "key": "c681",
+    "file": "c681-ambulance-companies.md",
+    "label": "Chapter 681 (third numbering). Ambulance companies",
+    "name": "Ambulance companies",
+    "about": "Legislative intent, prohibited acts, alarm transmission monitoring, penalties",
+    "first": 5726,
+    "last": 5727,
+    "sections": 2
+   },
+   {
+    "key": "c688",
+    "file": "c688-recording-fees.md",
+    "label": "Chapter 688 (third numbering). Recording fees",
+    "name": "Recording fees",
+    "about": "Recording fee rules, applicability to filings after effective date, records",
+    "first": 5736,
+    "last": 5736,
+    "sections": 1
+   },
+   {
+    "key": "c690",
+    "file": "c690.md",
+    "label": "Chapter 690 (third numbering)",
+    "name": "",
+    "about": "Effective date, 90 days after filing with the Secretary of State",
+    "first": 5744,
+    "last": 5744,
+    "sections": 1
+   },
+   {
+    "key": "c692",
+    "file": "c692-plastic-carryout-bags.md",
+    "label": "Chapter 692 (third numbering). Plastic carryout bags",
+    "name": "Plastic carryout bags",
+    "about": "Store operator duties, plastic carryout bag definitions, reverse preemption",
+    "first": 5749,
+    "last": 5755,
+    "sections": 2
+   },
+   {
+    "key": "c696",
+    "file": "c696-foreclosure-notices.md",
+    "label": "Chapter 696 (third numbering). Foreclosure notices",
+    "name": "Foreclosure notices",
+    "about": "Lease term requirements, foreclosure notices, disclosure requirements, proof of interest",
+    "first": 5762,
+    "last": 5766,
+    "sections": 3
+   },
+   {
+    "key": "c700",
+    "file": "c700.md",
+    "label": "Chapter 700 (third numbering)",
+    "name": "",
+    "about": "Enforcement, rules and regulations, penalties, hearings, definitions",
+    "first": 5781,
+    "last": 5796,
+    "sections": 5
+   },
+   {
+    "key": "c704",
+    "file": "c704-paper-carryout-bag-fees.md",
+    "label": "Chapter 704 (third numbering). Paper carryout bag fees",
+    "name": "Paper carryout bag fees",
+    "about": "Paper carryout bag reduction fee, sale prohibitions, requirements, enforcement, applicability",
+    "first": 5828,
+    "last": 5901,
+    "sections": 15
+   },
+   {
+    "key": "c713",
+    "file": "c713.md",
+    "label": "Chapter 713 (third numbering)",
+    "name": "",
+    "about": "Notice of prohibited conduct, repeated violations, hearings, remedies, civil penalties",
+    "first": 5907,
+    "last": 5922,
+    "sections": 4
+   },
+   {
+    "key": "c717",
+    "file": "c717-scaffold-safety-training.md",
+    "label": "Chapter 717 (third numbering). Scaffold safety training",
+    "name": "Scaffold safety training",
+    "about": "Supported scaffolds, training requirements, applicability, penalties",
+    "first": 5925,
+    "last": 5929,
+    "sections": 3
+   },
+   {
+    "key": "c719",
+    "file": "c719.md",
+    "label": "Chapter 719 (third numbering)",
+    "name": "",
+    "about": "Demonstration program, data use, owner liability notices, revenues",
+    "first": 5939,
+    "last": 5952,
+    "sections": 4
+   },
+   {
+    "key": "c719A",
+    "file": "c719a.md",
+    "label": "Chapter 719A (third numbering)",
+    "name": "",
+    "about": "Local laws amending the demonstration program, uncodified provisions",
+    "first": 5954,
+    "last": 5957,
+    "sections": 3
+   },
+   {
+    "key": "c721",
+    "file": "c721-scrap-metal-dealers.md",
+    "label": "Chapter 721 (third numbering). Scrap metal dealers",
+    "name": "Scrap metal dealers",
+    "about": "Core buyer definitions, order to hold property, applicability",
+    "first": 5960,
+    "last": 5968,
+    "sections": 3
+   },
+   {
+    "key": "c726",
+    "file": "c726-county-seal-use.md",
+    "label": "Chapter 726 (third numbering). County seal use",
+    "name": "County seal use",
+    "about": "Regulations for use of the County Seal, legislative intent, penalties",
+    "first": 5971,
+    "last": 5972,
+    "sections": 2
+   },
+   {
+    "key": "c730",
+    "file": "c730-youth-sports-safety.md",
+    "label": "Chapter 730 (third numbering). Youth sports safety",
+    "name": "Youth sports safety",
+    "about": "Contract requirements, concussion plans for youth sports agencies, funding recipients",
+    "first": 5995,
+    "last": 5995,
+    "sections": 1
+   },
+   {
+    "key": "c735",
+    "file": "c735.md",
+    "label": "Chapter 735 (third numbering)",
+    "name": "",
+    "about": "Legislative intent, protections established, applicability, penalties",
+    "first": 5999,
+    "last": 6002,
+    "sections": 3
+   },
+   {
+    "key": "c740",
+    "file": "c740-sewer-system-rules.md",
+    "label": "Chapter 740 (third numbering). Sewer system rules",
+    "name": "Sewer system rules",
+    "about": "Insurance, construction specifications, septic discontinuation, fees, permits, surcharges, billing",
+    "first": 6006,
+    "last": 6053,
+    "sections": 18
+   },
+   {
+    "key": "c740A",
+    "file": "c740a-sewer-system-rules.md",
+    "label": "Chapter 740A (third numbering). Sewer system rules",
+    "name": "Sewer system rules",
+    "about": "Local laws amending sewer rules, uncodified provisions, effective dates",
+    "first": 6057,
+    "last": 6065,
+    "sections": 6
+   },
+   {
+    "key": "c745",
+    "file": "c745-sex-offender-residency.md",
+    "label": "Chapter 745 (third numbering). Sex offender residency",
+    "name": "Sex offender residency",
+    "about": "Disclosure requirements, enforcement, monitoring and verification, penalties",
+    "first": 6074,
+    "last": 6115,
+    "sections": 7
+   },
+   {
+    "key": "c751",
+    "file": "c751.md",
+    "label": "Chapter 751 (third numbering)",
+    "name": "",
+    "about": "Penalties, definitions, sale and use prohibitions, recommended court orders",
+    "first": 6123,
+    "last": 6129,
+    "sections": 4
+   },
+   {
+    "key": "c754",
+    "file": "c754.md",
+    "label": "Chapter 754 (third numbering)",
+    "name": "",
+    "about": "Legislative intent, definitions, limits, office workplace policies, signs, penalties, enforcement",
+    "first": 6132,
+    "last": 6140,
+    "sections": 8
+   },
+   {
+    "key": "c759",
+    "file": "c759-illicit-discharges.md",
+    "label": "Chapter 759 (third numbering). Illicit discharges",
+    "name": "Illicit discharges",
+    "about": "Definitions, remediation requirements, applicability",
+    "first": 6145,
+    "last": 6152,
+    "sections": 3
+   },
+   {
+    "key": "c763",
+    "file": "c763-anti-litter-rules.md",
+    "label": "Chapter 763 (third numbering). Anti-litter rules",
+    "name": "Anti-litter rules",
+    "about": "Applicability, town anti-litter ordinances on public property, prior enactments",
+    "first": 6161,
+    "last": 6161,
+    "sections": 1
+   },
+   {
+    "key": "c767",
+    "file": "c767-convenience-fees.md",
+    "label": "Chapter 767 (third numbering). Convenience fees",
+    "name": "Convenience fees",
+    "about": "Establishing convenience fees, fee establishment, applicability",
+    "first": 6177,
+    "last": 6182,
+    "sections": 2
+   },
+   {
+    "key": "c772",
+    "file": "c772.md",
+    "label": "Chapter 772 (third numbering)",
+    "name": "",
+    "about": "Facility requirements, penalties, rules and regulations, applicability",
+    "first": 6200,
+    "last": 6203,
+    "sections": 4
+   },
+   {
+    "key": "c775",
+    "file": "c775-tax-exemptions.md",
+    "label": "Chapter 775 (third numbering). Tax exemptions",
+    "name": "Tax exemptions",
+    "about": "Tax Act collection, exemption criteria, computation, applicability",
+    "first": 6217,
+    "last": 6319,
+    "sections": 7
+   },
+   {
+    "key": "c775A",
+    "file": "c775a-tax-exemptions.md",
+    "label": "Chapter 775A (third numbering). Tax exemptions",
+    "name": "Tax exemptions",
+    "about": "Local laws amending exemptions, filing, effective date, legislative intent",
+    "first": 6326,
+    "last": 6333,
+    "sections": 8
+   },
+   {
+    "key": "c779",
+    "file": "c779-license-requirements.md",
+    "label": "Chapter 779 (third numbering). License requirements",
+    "name": "License requirements",
+    "about": "Application procedure, license qualifications, issuance, penalties",
+    "first": 6344,
+    "last": 6349,
+    "sections": 2
+   },
+   {
+    "key": "c792",
+    "file": "c792-tobacco-and-vape-sales.md",
+    "label": "Chapter 792 (third numbering). Tobacco and vape sales",
+    "name": "Tobacco and vape sales",
+    "about": "E-cigarette signage, definitions, liquid nicotine sales, legislative intent",
+    "first": 6397,
+    "last": 6408,
+    "sections": 3
+   },
+   {
+    "key": "c803",
+    "file": "c803-union-organizing-funds.md",
+    "label": "Chapter 803 (third numbering). Union organizing funds",
+    "name": "Union organizing funds",
+    "about": "Legislative intent, definitions, county funds not used for union organizing",
+    "first": 6446,
+    "last": 6447,
+    "sections": 2
+   },
+   {
+    "key": "c818",
+    "file": "c818.md",
+    "label": "Chapter 818 (third numbering)",
+    "name": "",
+    "about": "Definitions, reverse preemption, warrantless seizures, legislative intent, demonstration program",
+    "first": 6516,
+    "last": 6545,
+    "sections": 6
+   },
+   {
+    "key": "c822",
+    "file": "c822.md",
+    "label": "Chapter 822 (third numbering)",
+    "name": "",
+    "about": "Notification requirements, discretionary action, penalties, minors, impoundment and forfeiture",
+    "first": 6610,
+    "last": 6623,
+    "sections": 6
+   },
+   {
+    "key": "c826",
+    "file": "c826.md",
+    "label": "Chapter 826 (third numbering)",
+    "name": "",
+    "about": "Rules and regulations, amendments since 1980",
+    "first": 6647,
+    "last": 6647,
+    "sections": 1
+   },
+   {
+    "key": "c839",
+    "file": "c839.md",
+    "label": "Chapter 839 (third numbering)",
+    "name": "",
+    "about": "Annual program review, annual report, March 15 deadline",
+    "first": 6680,
+    "last": 6680,
+    "sections": 1
+   },
+   {
+    "key": "c839A",
+    "file": "c839a-septic-system-upgrade-grants.md",
+    "label": "Chapter 839A (third numbering). Septic system upgrade grants",
+    "name": "Septic system upgrade grants",
+    "about": "Enhanced septic system costs, grant program, nonprofit funding referral",
+    "first": 6683,
+    "last": 6683,
+    "sections": 1
+   },
+   {
+    "key": "c840",
+    "file": "c840-pipe-rules-for-apartment-buildings.md",
+    "label": "Chapter 840 (third numbering). Pipe rules for apartment buildings",
+    "name": "Pipe rules for apartment buildings",
+    "about": "Pipe specifications, multiple dwellings, amendments since 2008",
+    "first": 6699,
+    "last": 6699,
+    "sections": 1
+   },
+   {
+    "key": "c843",
+    "file": "c843-wireless-communications-surcharge.md",
+    "label": "Chapter 843 (third numbering). Wireless communications surcharge",
+    "name": "Wireless communications surcharge",
+    "about": "Findings, applicability, state-administered wireless surcharge, county authority",
+    "first": 6713,
+    "last": 6715,
+    "sections": 2
+   },
+   {
+    "key": "c935",
+    "file": "c935-employee-benefits-and-leave.md",
+    "label": "Chapter 935 (third numbering). Employee benefits and leave",
+    "name": "Employee benefits and leave",
+    "about": "Exempt employee benefits, accrued leave, salary amendments, bone marrow donations, reemployment",
+    "first": 6719,
+    "last": 6791,
+    "sections": 59
+   },
+   {
+    "key": "c936",
+    "file": "c936.md",
+    "label": "Chapter 936 (third numbering)",
+    "name": "",
+    "about": "Establishment, membership, meetings, quorum, duties, report",
+    "first": 6794,
+    "last": 6804,
+    "sections": 11
+   },
+   {
+    "key": "c939",
+    "file": "c939-energy-saving-public-projects.md",
+    "label": "Chapter 939 (third numbering). Energy-saving public projects",
+    "name": "Energy-saving public projects",
+    "about": "Energy-saving measures in bid specifications, project checklist, ranking, waivers",
+    "first": 6808,
+    "last": 6817,
+    "sections": 9
+   },
+   {
+    "key": "c943",
+    "file": "c943-electronics-recycling-and-surplus-goods.md",
+    "label": "Chapter 943 (third numbering). Electronics recycling and surplus goods",
+    "name": "Electronics recycling and surplus goods",
+    "about": "Electronic product recycling, surplus equipment donations, take-back agreements, greenhouse gas activities",
+    "first": 6821,
+    "last": 6830,
+    "sections": 8
+   },
+   {
+    "key": "c945",
+    "file": "c945.md",
+    "label": "Chapter 945 (third numbering)",
+    "name": "",
+    "about": "Poster development, distribution, annual review, visible posting required",
+    "first": 6833,
+    "last": 6836,
+    "sections": 4
+   },
+   {
+    "key": "c948",
+    "file": "c948-fees-and-fee-waivers.md",
+    "label": "Chapter 948 (third numbering). Fees and fee waivers",
+    "name": "Fees and fee waivers",
+    "about": "Map sale prices, tax map orders, fingerprinting, veterans and unemployed waivers",
+    "first": 6840,
+    "last": 6900,
+    "sections": 46
+   },
+   {
+    "key": "c948A",
+    "file": "c948a-clerk-land-records.md",
+    "label": "Chapter 948A (third numbering). Clerk land records",
+    "name": "Clerk land records",
+    "about": "Land records, legislative intent, title searches",
+    "first": 6902,
+    "last": 6902,
+    "sections": 1
+   },
+   {
+    "key": "c952",
+    "file": "c952-budget-transfers-and-audit-controls.md",
+    "label": "Chapter 952 (third numbering). Budget transfers and audit controls",
+    "name": "Budget transfers and audit controls",
+    "about": "Budget transactions, audit department duties, auditor policy reviews, penalties",
+    "first": 6906,
+    "last": 6914,
+    "sections": 7
+   },
+   {
+    "key": "c954",
+    "file": "c954.md",
+    "label": "Chapter 954 (third numbering)",
+    "name": "",
+    "about": "Registry checks, notifications, outside agency reporting, license status",
+    "first": 6917,
+    "last": 6921,
+    "sections": 5
+   },
+   {
+    "key": "c957",
+    "file": "c957-community-advisory-board.md",
+    "label": "Chapter 957 (third numbering). Community advisory board",
+    "name": "Community advisory board",
+    "about": "Gabreski advisory board establishment, membership, charge, report approval",
+    "first": 6923,
+    "last": 6932,
+    "sections": 10
+   },
+   {
+    "key": "c959",
+    "file": "c959-library-copies-and-access.md",
+    "label": "Chapter 959 (third numbering). Library copies and access",
+    "name": "Library copies and access",
+    "about": "Copies or electronic access for libraries, exceptions",
+    "first": 6935,
+    "last": 6935,
+    "sections": 1
+   },
+   {
+    "key": "c963",
+    "file": "c963-sexual-harassment-discipline.md",
+    "label": "Chapter 963 (third numbering). Sexual harassment discipline",
+    "name": "Sexual harassment discipline",
+    "about": "Progressive discipline schedule for sexual harassment findings",
+    "first": 6940,
+    "last": 6940,
+    "sections": 1
+   },
+   {
+    "key": "c964",
+    "file": "c964.md",
+    "label": "Chapter 964 (third numbering)",
+    "name": "",
+    "about": "Creation, membership, meetings, records sharing, public hearings, annual report, consultants",
+    "first": 6942,
+    "last": 6951,
+    "sections": 10
+   },
+   {
+    "key": "c966",
+    "file": "c966.md",
+    "label": "Chapter 966 (third numbering)",
+    "name": "",
+    "about": "Program establishment, eligibility, required documents, disbursement of funds, effective date",
+    "first": 6953,
+    "last": 6957,
+    "sections": 5
+   },
+   {
+    "key": "c971",
+    "file": "c971-home-address-privacy.md",
+    "label": "Chapter 971 (third numbering). Home address privacy",
+    "name": "Home address privacy",
+    "about": "Home address release ban, audit of procedures, FOI requests, information use limits",
+    "first": 6961,
+    "last": 6967,
+    "sections": 6
+   },
+   {
+    "key": "c977",
+    "file": "c977.md",
+    "label": "Chapter 977 (third numbering)",
+    "name": "",
+    "about": "Reimbursement authorization and amount, implementing rules and regulations",
+    "first": 6973,
+    "last": 6974,
+    "sections": 2
+   },
+   {
+    "key": "c981",
+    "file": "c981-investment-policy.md",
+    "label": "Chapter 981 (third numbering). Investment policy",
+    "name": "Investment policy",
+    "about": "Permitted investments, deposit collateral, approved dealers, repurchase agreements, internal controls",
+    "first": 6977,
+    "last": 6989,
+    "sections": 13
+   },
+   {
+    "key": "c981A",
+    "file": "c981a-investment-policy.md",
+    "label": "Chapter 981A (third numbering). Investment policy",
+    "name": "Investment policy",
+    "about": "Comptroller investment authority, cash flow needs, permitted investments",
+    "first": 6991,
+    "last": 6991,
+    "sections": 1
+   },
+   {
+    "key": "c1001",
+    "file": "c1001-housing-and-mixed-use-development.md",
+    "label": "Chapter 1001 (third numbering). Housing and mixed-use development",
+    "name": "Housing and mixed-use development",
+    "about": "Adaptive reuse, mixed-use development, affordable housing, DEC approval, county resources",
+    "first": 6995,
+    "last": 7005,
+    "sections": 10
+   },
+   {
+    "key": "c1005",
+    "file": "c1005-land-preservation-and-acquisition.md",
+    "label": "Chapter 1005 (third numbering). Land preservation and acquisition",
+    "name": "Land preservation and acquisition",
+    "about": "Property acquisition criteria, appraisals, categories of use, management, municipal agreements",
+    "first": 7009,
+    "last": 7019,
+    "sections": 10
+   },
+   {
+    "key": "c1005A",
+    "file": "c1005a-land-preservation-partnership.md",
+    "label": "Chapter 1005A (third numbering). Land preservation partnership",
+    "name": "Land preservation partnership",
+    "about": "Land Preservation Partnership Program, legislative intent, natural and historical protection",
+    "first": 7021,
+    "last": 7021,
+    "sections": 1
+   },
+   {
+    "key": "c1006",
+    "file": "c1006.md",
+    "label": "Chapter 1006 (third numbering)",
+    "name": "",
+    "about": "Creation, membership, meetings, quorum, annual public hearing, annual report, recommendations",
+    "first": 7023,
+    "last": 7034,
+    "sections": 12
+   },
+   {
+    "key": "c1008",
+    "file": "c1008-aquifer-and-groundwater-management.md",
+    "label": "Chapter 1008 (third numbering). Aquifer and groundwater management",
+    "name": "Aquifer and groundwater management",
+    "about": "Aquifer report, groundwater management plan, funding, membership, subcommittees",
+    "first": 7036,
+    "last": 7052,
+    "sections": 17
+   },
+   {
+    "key": "c1009",
+    "file": "c1009.md",
+    "label": "Chapter 1009 (third numbering)",
+    "name": "",
+    "about": "Working group membership, steering committee, meetings, resolutions, annual report",
+    "first": 7054,
+    "last": 7070,
+    "sections": 17
+   },
+   {
+    "key": "c1012",
+    "file": "c1012-marina-pump-out-facilities.md",
+    "label": "Chapter 1012 (third numbering). Marina pump-out facilities",
+    "name": "Marina pump-out facilities",
+    "about": "Pump-out facilities at county marinas, existing and future marinas",
+    "first": 7076,
+    "last": 7077,
+    "sections": 2
+   },
+   {
+    "key": "c1013",
+    "file": "c1013-marine-industry-revitalization.md",
+    "label": "Chapter 1013 (third numbering). Marine industry revitalization",
+    "name": "Marine industry revitalization",
+    "about": "Marine industry advisory membership, technical assistance, organization, annual report",
+    "first": 7079,
+    "last": 7085,
+    "sections": 7
+   },
+   {
+    "key": "c1016",
+    "file": "c1016-naming-parks-roads-and-facilities.md",
+    "label": "Chapter 1016 (third numbering). Naming parks, roads and facilities",
+    "name": "Naming parks, roads and facilities",
+    "about": "Naming rules, corporate sponsorship, veteran honors, review committee, Parks board approval",
+    "first": 7087,
+    "last": 7096,
+    "sections": 9
+   },
+   {
+    "key": "c1021",
+    "file": "c1021.md",
+    "label": "Chapter 1021 (third numbering)",
+    "name": "",
+    "about": "Applicability, regulations, motels doing business with a department, penalties",
+    "first": 7099,
+    "last": 7102,
+    "sections": 4
+   },
+   {
+    "key": "c1027",
+    "file": "c1027-native-american-affairs-board.md",
+    "label": "Chapter 1027 (third numbering). Native American affairs board",
+    "name": "Native American affairs board",
+    "about": "Advisory board membership, meetings, budget, staff, subcommittee, annual report",
+    "first": 7104,
+    "last": 7116,
+    "sections": 12
+   },
+   {
+    "key": "c1032",
+    "file": "c1032.md",
+    "label": "Chapter 1032 (third numbering)",
+    "name": "",
+    "about": "Membership, terms and age limits, oversight, compensation, meetings, annual report, chair duties",
+    "first": 7120,
+    "last": 7138,
+    "sections": 18
+   },
+   {
+    "key": "c1035",
+    "file": "c1035-open-data-policy.md",
+    "label": "Chapter 1035 (third numbering). Open data policy",
+    "name": "Open data policy",
+    "about": "Open data policy, web access to county data, publication, evaluation report",
+    "first": 7140,
+    "last": 7148,
+    "sections": 9
+   },
+   {
+    "key": "c1038",
+    "file": "c1038-park-land-and-officer-hiring.md",
+    "label": "Chapter 1038 (third numbering). Park land and officer hiring",
+    "name": "Park land and officer hiring",
+    "about": "Officer hiring deadline tied to new park and open space acreage",
+    "first": 7150,
+    "last": 7150,
+    "sections": 1
+   },
+   {
+    "key": "c1043",
+    "file": "c1043-teen-poet-laureate.md",
+    "label": "Chapter 1043 (third numbering). Teen poet laureate",
+    "name": "Teen poet laureate",
+    "about": "Biennial designation, selection panel, written report",
+    "first": 7152,
+    "last": 7155,
+    "sections": 4
+   },
+   {
+    "key": "c1047",
+    "file": "c1047.md",
+    "label": "Chapter 1047 (third numbering)",
+    "name": "",
+    "about": "Program creation at fire facilities, minors with written consent, officer training fees, release from liability",
+    "first": 7159,
+    "last": 7174,
+    "sections": 12
+   },
+   {
+    "key": "c1052",
+    "file": "c1052.md",
+    "label": "Chapter 1052 (third numbering)",
+    "name": "",
+    "about": "Training time frames, status reports, status determinations, Sheriff's Office cooperation",
+    "first": 7178,
+    "last": 7188,
+    "sections": 10
+   },
+   {
+    "key": "c1056",
+    "file": "c1056-fixed-asset-control.md",
+    "label": "Chapter 1056 (third numbering). Fixed asset control",
+    "name": "Fixed asset control",
+    "about": "Comptroller as property control manager, fixed asset responsibility, accuracy of records",
+    "first": 7190,
+    "last": 7190,
+    "sections": 1
+   },
+   {
+    "key": "c1060",
+    "file": "c1060-transfers-of-county-land.md",
+    "label": "Chapter 1060 (third numbering). Transfers of county land",
+    "name": "Transfers of county land",
+    "about": "Land transfers to municipalities, no charge-back covenant, deed covenant, deed violations",
+    "first": 7195,
+    "last": 7197,
+    "sections": 3
+   },
+   {
+    "key": "c1065",
+    "file": "c1065-purchasing-and-bidding-rules.md",
+    "label": "Chapter 1065 (third numbering). Purchasing and bidding rules",
+    "name": "Purchasing and bidding rules",
+    "about": "Bids, awards, professional services, cooperative purchasing, concession and fleet procurement",
+    "first": 7200,
+    "last": 7255,
+    "sections": 54
+   },
+   {
+    "key": "c1070",
+    "file": "c1070-property-appraisals-and-auctions.md",
+    "label": "Chapter 1070 (third numbering). Property appraisals and auctions",
+    "name": "Property appraisals and auctions",
+    "about": "Appraiser certification, appraisal standards, auctions, negotiations, conflicts of interest, time limits",
+    "first": 7260,
+    "last": 7283,
+    "sections": 23
+   },
+   {
+    "key": "c1075",
+    "file": "c1075-honoring-volunteers-and-veterans.md",
+    "label": "Chapter 1075 (third numbering). Honoring volunteers and veterans",
+    "name": "Honoring volunteers and veterans",
+    "about": "Volunteer recognition, veteran honors, annual meeting pronouncement, Legislature resolutions",
+    "first": 7287,
+    "last": 7297,
+    "sections": 9
+   },
+   {
+    "key": "c1079",
+    "file": "c1079-records-retention-and-disposal.md",
+    "label": "Chapter 1079 (third numbering). Records retention and disposal",
+    "name": "Records retention and disposal",
+    "about": "Retention schedule CO-2, disposal of county records, adoption of schedule",
+    "first": 7303,
+    "last": 7304,
+    "sections": 2
+   },
+   {
+    "key": "c1083",
+    "file": "c1083-planning-council.md",
+    "label": "Chapter 1083 (third numbering). Planning council",
+    "name": "Planning council",
+    "about": "Council membership, business plan, planning focus, ethics, outside planning services",
+    "first": 7306,
+    "last": 7329,
+    "sections": 24
+   },
+   {
+    "key": "c1087",
+    "file": "c1087-textile-and-apparel-purchases.md",
+    "label": "Chapter 1087 (third numbering). Textile and apparel purchases",
+    "name": "Textile and apparel purchases",
+    "about": "Textile and apparel purchase policy, subcontractor standards, certificates, records, noncompliance",
+    "first": 7333,
+    "last": 7345,
+    "sections": 10
+   },
+   {
+    "key": "c1091",
+    "file": "c1091-capital-reserve-fund.md",
+    "label": "Chapter 1091 (third numbering). Capital reserve fund",
+    "name": "Capital reserve fund",
+    "about": "Fund establishment, expenditures, capital reserve transfers, bank deposits, prior balances",
+    "first": 7349,
+    "last": 7355,
+    "sections": 6
+   },
+   {
+    "key": "c1095",
+    "file": "c1095-standard-workweek-and-workday.md",
+    "label": "Chapter 1095 (third numbering). Standard workweek and workday",
+    "name": "Standard workweek and workday",
+    "about": "Standard workweek, standard workday, filing of copies",
+    "first": 7359,
+    "last": 7361,
+    "sections": 3
+   },
+   {
+    "key": "c1099",
+    "file": "c1099-reward-offers-and-rebates.md",
+    "label": "Chapter 1099 (third numbering). Reward offers and rebates",
+    "name": "Reward offers and rebates",
+    "about": "Reward amounts, limits, rebate policy, written proof, verification forms",
+    "first": 7365,
+    "last": 7375,
+    "sections": 9
+   },
+   {
+    "key": "c1105",
+    "file": "c1105-dennison-building-plaza-use.md",
+    "label": "Chapter 1105 (third numbering). Dennison Building plaza use",
+    "name": "Dennison Building plaza use",
+    "about": "Prohibited use of steps, plaza and parking lot, roller-blading, skateboarding",
+    "first": 7379,
+    "last": 7380,
+    "sections": 2
+   },
+   {
+    "key": "c1110",
+    "file": "c1110.md",
+    "label": "Chapter 1110 (third numbering)",
+    "name": "",
+    "about": "Program authorization, management committee, contracts, Empire Plan repeal",
+    "first": 7382,
+    "last": 7387,
+    "sections": 5
+   },
+   {
+    "key": "c1114",
+    "file": "c1114-boat-slip-use.md",
+    "label": "Chapter 1114 (third numbering). Boat slip use",
+    "name": "Boat slip use",
+    "about": "Boat slip authorization, reimbursement schedule, user insurance requirement",
+    "first": 7393,
+    "last": 7394,
+    "sections": 2
+   },
+   {
+    "key": "c1118",
+    "file": "c1118.md",
+    "label": "Chapter 1118 (third numbering)",
+    "name": "",
+    "about": "Agency creation, statutory authority, powers and duties, rules, personnel appointments",
+    "first": 7396,
+    "last": 7399,
+    "sections": 4
+   },
+   {
+    "key": "c1122",
+    "file": "c1122-sex-offender-placement-rules.md",
+    "label": "Chapter 1122 (third numbering). Sex offender placement rules",
+    "name": "Sex offender placement rules",
+    "about": "Placement restrictions, registry checks, risk determinations, probation conditions, tracking devices",
+    "first": 7403,
+    "last": 7429,
+    "sections": 21
+   },
+   {
+    "key": "c1126",
+    "file": "c1126-sober-home-oversight.md",
+    "label": "Chapter 1126 (third numbering). Sober home oversight",
+    "name": "Sober home oversight",
+    "about": "Board membership, meetings, terms, compensation, annual report",
+    "first": 7431,
+    "last": 7435,
+    "sections": 5
+   },
+   {
+    "key": "c1127",
+    "file": "c1127-public-assistance-placement-reports.md",
+    "label": "Chapter 1127 (third numbering). Public assistance placement reports",
+    "name": "Public assistance placement reports",
+    "about": "Quarterly reports of public assistance and housing recipients by town",
+    "first": 7440,
+    "last": 7440,
+    "sections": 1
+   },
+   {
+    "key": "c1133",
+    "file": "c1133.md",
+    "label": "Chapter 1133 (third numbering)",
+    "name": "",
+    "about": "Alternate disposal methods, required contents of project and appropriation resolutions",
+    "first": 7444,
+    "last": 7446,
+    "sections": 3
+   },
+   {
+    "key": "c1138",
+    "file": "c1138-pool-safety-campaign.md",
+    "label": "Chapter 1138 (third numbering). Pool safety campaign",
+    "name": "Pool safety campaign",
+    "about": "Annual campaign, poster selection, pool safety pamphlet",
+    "first": 7449,
+    "last": 7451,
+    "sections": 3
+   },
+   {
+    "key": "c1143",
+    "file": "c1143-installment-payment-plans.md",
+    "label": "Chapter 1143 (third numbering). Installment payment plans",
+    "name": "Installment payment plans",
+    "about": "Mailed notices, installment terms, lien and penalty effects, state board filing",
+    "first": 7455,
+    "last": 7466,
+    "sections": 10
+   },
+   {
+    "key": "c1145",
+    "file": "c1145.md",
+    "label": "Chapter 1145 (third numbering)",
+    "name": "",
+    "about": "Purpose, membership, chairperson, meetings, quorum, expenses, annual summit, annual report",
+    "first": 7468,
+    "last": 7480,
+    "sections": 12
+   },
+   {
+    "key": "c1146",
+    "file": "c1146.md",
+    "label": "Chapter 1146 (third numbering)",
+    "name": "",
+    "about": "Establishment, membership, meetings, compensation, term of service, quorum, clerical services",
+    "first": 7483,
+    "last": 7487,
+    "sections": 5
+   },
+   {
+    "key": "c1147",
+    "file": "c1147-clerks-office-space-allocation.md",
+    "label": "Chapter 1147 (third numbering). Clerk's office space allocation",
+    "name": "Clerk's office space allocation",
+    "about": "Random selection of space proposals, County Clerk facility slots, waiting list, licenses",
+    "first": 7491,
+    "last": 7496,
+    "sections": 6
+   },
+   {
+    "key": "c1151",
+    "file": "c1151-workforce-housing-development-rights.md",
+    "label": "Chapter 1151 (third numbering). Workforce housing development rights",
+    "name": "Workforce housing development rights",
+    "about": "Development rights, housing density, open space, affordable ownership, rating system, covenants",
+    "first": 7498,
+    "last": 7511,
+    "sections": 13
+   },
+   {
+    "key": "c1155",
+    "file": "c1155.md",
+    "label": "Chapter 1155 (third numbering)",
+    "name": "",
+    "about": "Committee creation, members, terms, chairperson, meetings, public hearings, county staff assistance",
+    "first": 7513,
+    "last": 7525,
+    "sections": 13
+   },
+   {
+    "key": "c1160",
+    "file": "c1160.md",
+    "label": "Chapter 1160 (third numbering)",
+    "name": "",
+    "about": "Committee members, purpose, liaison to Board of Trustees, duties",
+    "first": 7527,
+    "last": 7531,
+    "sections": 5
+   },
+   {
+    "key": "c1162",
+    "file": "c1162-no-spray-list-and-alerts.md",
+    "label": "Chapter 1162 (third numbering). No-spray list and alerts",
+    "name": "No-spray list and alerts",
+    "about": "No-spray registration list, CodeRED alerts, health emergency exceptions, message content",
+    "first": 7535,
+    "last": 7545,
+    "sections": 10
+   },
+   {
+    "key": "c1164",
+    "file": "c1164-native-plantings-policy.md",
+    "label": "Chapter 1164 (third numbering). Native plantings policy",
+    "name": "Native plantings policy",
+    "about": "Policy, plans, native plant species requirement for county planting",
+    "first": 7548,
+    "last": 7550,
+    "sections": 3
+   },
+   {
+    "key": "c1166",
+    "file": "c1166-refund-procedure-postings.md",
+    "label": "Chapter 1166 (third numbering). Refund procedure postings",
+    "name": "Refund procedure postings",
+    "about": "Posting refund procedures, contract provisions",
+    "first": 7556,
+    "last": 7557,
+    "sections": 2
+   },
+   {
+    "key": "c1168",
+    "file": "c1168.md",
+    "label": "Chapter 1168 (third numbering)",
+    "name": "",
+    "about": "Establishment, registration, privacy, membership, meetings, aid application criteria, reports",
+    "first": 7560,
+    "last": 7587,
+    "sections": 25
+   },
+   {
+    "key": "c1173",
+    "file": "c1173-prevailing-wage-rules.md",
+    "label": "Chapter 1173 (third numbering). Prevailing wage rules",
+    "name": "Prevailing wage rules",
+    "about": "Payroll transcripts, records retention, contractor and landlord notice, prevailing wage agreements",
+    "first": 7591,
+    "last": 7594,
+    "sections": 4
+   },
+   {
+    "key": "c1177",
+    "file": "c1177-posting-votes-and-minutes.md",
+    "label": "Chapter 1177 (third numbering). Posting votes and minutes",
+    "name": "Posting votes and minutes",
+    "about": "Posting votes and minutes, publication, compliance deadlines, updates",
+    "first": 7598,
+    "last": 7603,
+    "sections": 5
+   },
+   {
+    "key": "c1180",
+    "file": "c1180-public-assistance-housing-standards.md",
+    "label": "Chapter 1180 (third numbering). Public assistance housing standards",
+    "name": "Public assistance housing standards",
+    "about": "Substandard housing notices, alternate housing, required certificates, meetings, reports",
+    "first": 7607,
+    "last": 7631,
+    "sections": 22
+   },
+   {
+    "key": "c1184",
+    "file": "c1184.md",
+    "label": "Chapter 1184 (third numbering)",
+    "name": "",
+    "about": "Environmental review, technical assistance, property inventory, facility sites, license agreements",
+    "first": 7635,
+    "last": 7642,
+    "sections": 8
+   },
+   {
+    "key": "c1187",
+    "file": "c1187.md",
+    "label": "Chapter 1187 (third numbering)",
+    "name": "",
+    "about": "Establishment, membership, meetings, duties, chair, member compensation",
+    "first": 7645,
+    "last": 7647,
+    "sections": 3
+   },
+   {
+    "key": "c860",
+    "file": "c860.md",
+    "label": "Chapter 860 (third numbering)",
+    "name": "",
+    "about": "Purpose, duties, quorum, expenses, legislative liaison subcommittee, annual report",
+    "first": 7649,
+    "last": 7657,
+    "sections": 6
+   },
+   {
+    "key": "c865",
+    "file": "c865-animal-control.md",
+    "label": "Chapter 865 (third numbering). Animal control",
+    "name": "Animal control",
+    "about": "SPCA agreement, animal bite registry, rating program and board, annual report",
+    "first": 7662,
+    "last": 7683,
+    "sections": 18
+   },
+   {
+    "key": "c867",
+    "file": "c867-anti-graffiti-task-force.md",
+    "label": "Chapter 867 (third numbering). Anti-graffiti task force",
+    "name": "Anti-graffiti task force",
+    "about": "Task force establishment, chair, meetings, quorum",
+    "first": 7685,
+    "last": 7689,
+    "sections": 4
+   },
+   {
+    "key": "c869",
+    "file": "c869-apprenticeship-requirements.md",
+    "label": "Chapter 869 (third numbering). Apprenticeship requirements",
+    "name": "Apprenticeship requirements",
+    "about": "Policy, definitions, apprenticeship requirements, rules, applicability",
+    "first": 7692,
+    "last": 7696,
+    "sections": 5
+   },
+   {
+    "key": "c871",
+    "file": "c871-auction-advertising.md",
+    "label": "Chapter 871 (third numbering). Auction advertising",
+    "name": "Auction advertising",
+    "about": "Auction notices in newspapers 14 days ahead, website advertising",
+    "first": 7699,
+    "last": 7700,
+    "sections": 2
+   },
+   {
+    "key": "c874",
+    "file": "c874-county-road-system.md",
+    "label": "Chapter 874 (third numbering). County road system",
+    "name": "County road system",
+    "about": "Annual reports, removing highways from county road system, cost apportionment, judicial review",
+    "first": 7704,
+    "last": 7711,
+    "sections": 7
+   },
+   {
+    "key": "c880",
+    "file": "c880-mercury-in-vaccines.md",
+    "label": "Chapter 880 (third numbering). Mercury in vaccines",
+    "name": "Mercury in vaccines",
+    "about": "Mercury vaccine certification, penalties, emergency use, reporting, east end coordination",
+    "first": 7715,
+    "last": 7735,
+    "sections": 17
+   },
+   {
+    "key": "c884",
+    "file": "c884.md",
+    "label": "Chapter 884 (third numbering)",
+    "name": "",
+    "about": "Creation, purpose, membership, terms, compensation, meetings, annual report",
+    "first": 7737,
+    "last": 7741,
+    "sections": 5
+   },
+   {
+    "key": "c888",
+    "file": "c888-job-classification-and-pay.md",
+    "label": "Chapter 888 (third numbering). Job classification and pay",
+    "name": "Job classification and pay",
+    "about": "Classification plan, salary plan, appeals board, definitions",
+    "first": 7743,
+    "last": 7747,
+    "sections": 5
+   },
+   {
+    "key": "c891",
+    "file": "c891-contractor-information-disclosure.md",
+    "label": "Chapter 891 (third numbering). Contractor information disclosure",
+    "name": "Contractor information disclosure",
+    "about": "Contractor information requests, hearing record fees, request limits, online availability",
+    "first": 7750,
+    "last": 7754,
+    "sections": 5
+   },
+   {
+    "key": "c893",
+    "file": "c893.md",
+    "label": "Chapter 893 (third numbering)",
+    "name": "",
+    "about": "Execution authority, civil action funding limits, religious holiday observance, financial reports",
+    "first": 7758,
+    "last": 7768,
+    "sections": 7
+   },
+   {
+    "key": "c895",
+    "file": "c895-defibrillators-and-narcan-kits.md",
+    "label": "Chapter 895 (third numbering). Defibrillators and Narcan kits",
+    "name": "Defibrillators and Narcan kits",
+    "about": "AED installation and maintenance, Narcan kits near AEDs, posting of signs",
+    "first": 7773,
+    "last": 7774,
+    "sections": 2
+   },
+   {
+    "key": "c896",
+    "file": "c896-service-agency-database.md",
+    "label": "Chapter 896 (third numbering). Service agency database",
+    "name": "Service agency database",
+    "about": "Service agency database, data distribution, membership, meetings, staffing",
+    "first": 7776,
+    "last": 7788,
+    "sections": 12
+   },
+   {
+    "key": "c899",
+    "file": "c899-payments-before-audit.md",
+    "label": "Chapter 899 (third numbering). Payments before audit",
+    "name": "Payments before audit",
+    "about": "Advance payments before audit, authorization",
+    "first": 7790,
+    "last": 7792,
+    "sections": 2
+   },
+   {
+    "key": "c901",
+    "file": "c901-annual-training-requirements.md",
+    "label": "Chapter 901 (third numbering). Annual training requirements",
+    "name": "Annual training requirements",
+    "about": "Annual training, training administration, content development, compliance tracking",
+    "first": 7795,
+    "last": 7798,
+    "sections": 4
+   },
+   {
+    "key": "c904",
+    "file": "c904-written-receipts-for-documents.md",
+    "label": "Chapter 904 (third numbering). Written receipts for documents",
+    "name": "Written receipts for documents",
+    "about": "Written receipts for documents delivered in person to county offices",
+    "first": 7800,
+    "last": 7800,
+    "sections": 1
+   },
+   {
+    "key": "c908",
+    "file": "c908-confidential-address-requests.md",
+    "label": "Chapter 908 (third numbering). Confidential address requests",
+    "name": "Confidential address requests",
+    "about": "Identification letters, confidentiality requests, post office box addresses on records",
+    "first": 7804,
+    "last": 7806,
+    "sections": 3
+   },
+   {
+    "key": "c913",
+    "file": "c913-sheriff-asset-transfers.md",
+    "label": "Chapter 913 (third numbering). Sheriff asset transfers",
+    "name": "Sheriff asset transfers",
+    "about": "Asset transfers to Sheriff, appropriation, record examinations, annual report, membership",
+    "first": 7811,
+    "last": 7827,
+    "sections": 14
+   },
+   {
+    "key": "c920",
+    "file": "c920-library-copies-and-spanish-notices.md",
+    "label": "Chapter 920 (third numbering). Library copies and Spanish notices",
+    "name": "Library copies and Spanish notices",
+    "about": "Copies delivered to libraries, notices published in Spanish, effective date",
+    "first": 7830,
+    "last": 7833,
+    "sections": 3
+   },
+   {
+    "key": "c924",
+    "file": "c924-electrician-and-plumber-licensing.md",
+    "label": "Chapter 924 (third numbering). Electrician and plumber licensing",
+    "name": "Electrician and plumber licensing",
+    "about": "Business standards, invoice rules, misleading practices, complaints, qualifying exams, license revocation",
+    "first": 7835,
+    "last": 7848,
+    "sections": 14
+   },
+   {
+    "key": "c928",
+    "file": "c928-emergency-call-information.md",
+    "label": "Chapter 928 (third numbering). Emergency call information",
+    "name": "Emergency call information",
+    "about": "Information for emergency answering points, fire, rescue, EMS, local numbers, liability insurance",
+    "first": 7850,
+    "last": 7856,
+    "sections": 7
+   },
+   {
+    "key": "c931",
+    "file": "c931.md",
+    "label": "Chapter 931 (third numbering)",
+    "name": "",
+    "about": "Plan adoption, system implementation, creation, membership, meetings, annual reports",
+    "first": 7860,
+    "last": 7871,
+    "sections": 10
+   },
+   {
+    "key": "d935",
+    "file": "d935-employee-benefits-and-leave.md",
+    "label": "Chapter 935 (numbering 4). Employee benefits and leave",
+    "name": "Employee benefits and leave",
+    "about": "Exempt employee designations, benefits, accruals, sick leave payouts, benefit transfers, formulas",
+    "first": 7875,
+    "last": 7940,
+    "sections": 18
+   },
+   {
+    "key": "d939",
+    "file": "d939-energy-saving-public-projects.md",
+    "label": "Chapter 939 (numbering 4). Energy-saving public projects",
+    "name": "Energy-saving public projects",
+    "about": "Energy-saving bid specifications, project checklist, ranking system, waivers",
+    "first": 7965,
+    "last": 7971,
+    "sections": 4
+   },
+   {
+    "key": "d943",
+    "file": "d943-greenhouse-gas-reduction.md",
+    "label": "Chapter 943 (numbering 4). Greenhouse gas reduction",
+    "name": "Greenhouse gas reduction",
+    "about": "Activities to reduce greenhouse gas emissions, standing committee",
+    "first": 7985,
+    "last": 7986,
+    "sections": 2
+   },
+   {
+    "key": "d948",
+    "file": "d948-fees-and-fee-waivers.md",
+    "label": "Chapter 948 (numbering 4). Fees and fee waivers",
+    "name": "Fees and fee waivers",
+    "about": "Advertisement charges, fee schedule, tax map prices, fingerprinting, annual fee",
+    "first": 8004,
+    "last": 8056,
+    "sections": 10
+   },
+   {
+    "key": "d948A",
+    "file": "d948a-clerk-land-records.md",
+    "label": "Chapter 948A (numbering 4). Clerk land records",
+    "name": "Clerk land records",
+    "about": "Land records, legislative intent, title searches",
+    "first": 8058,
+    "last": 8058,
+    "sections": 1
+   },
+   {
+    "key": "d952",
+    "file": "d952-debt-policy.md",
+    "label": "Chapter 952 (numbering 4). Debt policy",
+    "name": "Debt policy",
+    "about": "Adoption of county debt policy, implementation",
+    "first": 8069,
+    "last": 8070,
+    "sections": 2
+   },
+   {
+    "key": "d957",
+    "file": "d957-community-advisory-board.md",
+    "label": "Chapter 957 (numbering 4). Community advisory board",
+    "name": "Community advisory board",
+    "about": "Hearing conduct, report presentation, approval for continuation",
+    "first": 8086,
+    "last": 8088,
+    "sections": 2
+   },
+   {
+    "key": "d964",
+    "file": "d964.md",
+    "label": "Chapter 964 (numbering 4)",
+    "name": "",
+    "about": "Records sharing, public hearings, annual written report",
+    "first": 8105,
+    "last": 8107,
+    "sections": 3
+   },
+   {
+    "key": "d966",
+    "file": "d966.md",
+    "label": "Chapter 966 (numbering 4)",
+    "name": "",
+    "about": "Program establishment, eligibility determinations, effective date",
+    "first": 8110,
+    "last": 8114,
+    "sections": 3
+   },
+   {
+    "key": "d981",
+    "file": "d981-investment-policy.md",
+    "label": "Chapter 981 (numbering 4). Investment policy",
+    "name": "Investment policy",
+    "about": "Investment scope, objectives, deposit collateral, permitted investments",
+    "first": 8134,
+    "last": 8143,
+    "sections": 4
+   },
+   {
+    "key": "d1001",
+    "file": "d1001-housing-and-mixed-use-development.md",
+    "label": "Chapter 1001 (numbering 4). Housing and mixed-use development",
+    "name": "Housing and mixed-use development",
+    "about": "Adaptive reuse, mixed-use development, application reviews by economic development department",
+    "first": 8152,
+    "last": 8155,
+    "sections": 3
+   },
+   {
+    "key": "d1005",
+    "file": "d1005-land-preservation-and-acquisition.md",
+    "label": "Chapter 1005 (numbering 4). Land preservation and acquisition",
+    "name": "Land preservation and acquisition",
+    "about": "Acquisition eligibility, funding, terms of acquisition",
+    "first": 8168,
+    "last": 8173,
+    "sections": 2
+   },
+   {
+    "key": "d1008",
+    "file": "d1008-aquifer-and-groundwater-management.md",
+    "label": "Chapter 1008 (numbering 4). Aquifer and groundwater management",
+    "name": "Aquifer and groundwater management",
+    "about": "LICAP membership of 11, groundwater management plan",
+    "first": 8194,
+    "last": 8204,
+    "sections": 2
+   },
+   {
+    "key": "d1016",
+    "file": "d1016-naming-parks-roads-and-facilities.md",
+    "label": "Chapter 1016 (numbering 4). Naming parks, roads and facilities",
+    "name": "Naming parks, roads and facilities",
+    "about": "Review committee established, naming and renaming rules",
+    "first": 8242,
+    "last": 8242,
+    "sections": 1
+   },
+   {
+    "key": "d1027",
+    "file": "d1027-native-american-affairs-board.md",
+    "label": "Chapter 1027 (numbering 4). Native American affairs board",
+    "name": "Native American affairs board",
+    "about": "Limits on outside consultants, resolution approval required",
+    "first": 8271,
+    "last": 8271,
+    "sections": 1
+   },
+   {
+    "key": "d1035",
+    "file": "d1035-open-data-policy.md",
+    "label": "Chapter 1035 (numbering 4). Open data policy",
+    "name": "Open data policy",
+    "about": "Membership and meetings, amended 2017",
+    "first": 8296,
+    "last": 8299,
+    "sections": 2
+   },
+   {
+    "key": "d1052",
+    "file": "d1052.md",
+    "label": "Chapter 1052 (numbering 4)",
+    "name": "",
+    "about": "Legislative intent, status determinations, policies, Sheriff's Office cooperation",
+    "first": 8339,
+    "last": 8342,
+    "sections": 4
+   },
+   {
+    "key": "d1060",
+    "file": "d1060-transfers-of-county-land.md",
+    "label": "Chapter 1060 (numbering 4). Transfers of county land",
+    "name": "Transfers of county land",
+    "about": "Deed covenant reciting county land transfer policy",
+    "first": 8352,
+    "last": 8352,
+    "sections": 1
+   },
+   {
+    "key": "d1065",
+    "file": "d1065-purchasing-and-bidding-rules.md",
+    "label": "Chapter 1065 (numbering 4). Purchasing and bidding rules",
+    "name": "Purchasing and bidding rules",
+    "about": "Definitions, public notice, RFEI and RFI use, evaluation committee, client services, fleet vehicles",
+    "first": 8357,
+    "last": 8406,
+    "sections": 10
+   },
+   {
+    "key": "d1070",
+    "file": "d1070-property-appraisals-and-auctions.md",
+    "label": "Chapter 1070 (numbering 4). Property appraisals and auctions",
+    "name": "Property appraisals and auctions",
+    "about": "Joint property acquisitions, appraised value limits, director discretion",
+    "first": 8430,
+    "last": 8430,
+    "sections": 1
+   },
+   {
+    "key": "d1075",
+    "file": "d1075-honoring-volunteers-and-veterans.md",
+    "label": "Chapter 1075 (numbering 4). Honoring volunteers and veterans",
+    "name": "Honoring volunteers and veterans",
+    "about": "Veteran honors, commissioner recommendations, community connection, Legislature resolutions",
+    "first": 8448,
+    "last": 8451,
+    "sections": 4
+   },
+   {
+    "key": "d1083",
+    "file": "d1083-planning-council.md",
+    "label": "Chapter 1083 (numbering 4). Planning council",
+    "name": "Planning council",
+    "about": "Council business plan, operating expenses, staffing and compensation",
+    "first": 8469,
+    "last": 8469,
+    "sections": 1
+   },
+   {
+    "key": "d1087",
+    "file": "d1087-engineering-services-certificates.md",
+    "label": "Chapter 1087 (numbering 4). Engineering services certificates",
+    "name": "Engineering services certificates",
+    "about": "Engineering services RFP certificates, subcontractor filing requirements",
+    "first": 8498,
+    "last": 8499,
+    "sections": 2
+   },
+   {
+    "key": "d1091",
+    "file": "d1091-county-fund-deposits.md",
+    "label": "Chapter 1091 (numbering 4). County fund deposits",
+    "name": "County fund deposits",
+    "about": "Bank account deposits of funds, amended 2014",
+    "first": 8507,
+    "last": 8507,
+    "sections": 1
+   },
+   {
+    "key": "d1118",
+    "file": "d1118.md",
+    "label": "Chapter 1118 (numbering 4)",
+    "name": "",
+    "about": "Agency powers and duties, appointment of personnel",
+    "first": 8552,
+    "last": 8554,
+    "sections": 2
+   },
+   {
+    "key": "d1122",
+    "file": "d1122-sex-offender-placement-rules.md",
+    "label": "Chapter 1122 (numbering 4). Sex offender placement rules",
+    "name": "Sex offender placement rules",
+    "about": "Police and sheriff duties, placement checks, legislative intent, tracking devices",
+    "first": 8570,
+    "last": 8584,
+    "sections": 5
+   },
+   {
+    "key": "d1143",
+    "file": "d1143-installment-payment-plans.md",
+    "label": "Chapter 1143 (numbering 4). Installment payment plans",
+    "name": "Installment payment plans",
+    "about": "Notice mailing authorization, applicability, effective date",
+    "first": 8610,
+    "last": 8620,
+    "sections": 3
+   },
+   {
+    "key": "d1145",
+    "file": "d1145.md",
+    "label": "Chapter 1145 (numbering 4)",
+    "name": "",
+    "about": "Expenses, informal meetings and hearings, annual report",
+    "first": 8631,
+    "last": 8635,
+    "sections": 3
+   },
+   {
+    "key": "d1147",
+    "file": "d1147-clerks-office-space-allocation.md",
+    "label": "Chapter 1147 (numbering 4). Clerk's office space allocation",
+    "name": "Clerk's office space allocation",
+    "about": "Random selection of space proposals, County Clerk facility slots, cubicles",
+    "first": 8648,
+    "last": 8648,
+    "sections": 1
+   },
+   {
+    "key": "d1151",
+    "file": "d1151-workforce-housing-development-rights.md",
+    "label": "Chapter 1151 (numbering 4). Workforce housing development rights",
+    "name": "Workforce housing development rights",
+    "about": "Utilization analysis, rating system, evaluation criteria, property use covenant",
+    "first": 8664,
+    "last": 8666,
+    "sections": 3
+   },
+   {
+    "key": "d1155",
+    "file": "d1155.md",
+    "label": "Chapter 1155 (numbering 4)",
+    "name": "",
+    "about": "Terms of office, public hearings, county personnel assistance",
+    "first": 8671,
+    "last": 8680,
+    "sections": 3
+   },
+   {
+    "key": "d1162",
+    "file": "d1162-no-spray-list-and-alerts.md",
+    "label": "Chapter 1162 (numbering 4). No-spray list and alerts",
+    "name": "No-spray list and alerts",
+    "about": "No-spray list exception during health emergencies",
+    "first": 8695,
+    "last": 8695,
+    "sections": 1
+   },
+   {
+    "key": "d1164",
+    "file": "d1164-native-plantings-policy.md",
+    "label": "Chapter 1164 (numbering 4). Native plantings policy",
+    "name": "Native plantings policy",
+    "about": "Policy statement, development of plans, native species requirement",
+    "first": 8703,
+    "last": 8704,
+    "sections": 2
+   },
+   {
+    "key": "d1173",
+    "file": "d1173-prevailing-wage-rules.md",
+    "label": "Chapter 1173 (numbering 4). Prevailing wage rules",
+    "name": "Prevailing wage rules",
+    "about": "Payroll transcript filing, records retention, contractor and landlord notice",
+    "first": 8744,
+    "last": 8746,
+    "sections": 3
+   },
+   {
+    "key": "d1184",
+    "file": "d1184.md",
+    "label": "Chapter 1184 (numbering 4)",
+    "name": "",
+    "about": "Environmental review, administrator, inventory, facility assessments, license agreements",
+    "first": 8788,
+    "last": 8792,
+    "sections": 5
+   },
+   {
+    "key": "d1187",
+    "file": "d1187-property-tax-rolls-and-sales.md",
+    "label": "Chapter 1187 (numbering 4). Property tax rolls and sales",
+    "name": "Property tax rolls and sales",
+    "about": "Assessment rolls, tax sales, delinquent tax installments, tax liens",
+    "first": 8799,
+    "last": 8908,
+    "sections": 70
+   },
+   {
+    "key": "d1200",
+    "file": "d1200-civil-service-rules.md",
+    "label": "Chapter 1200 (numbering 4). Civil service rules",
+    "name": "Civil service rules",
+    "about": "Recruitment, examinations, promotions, eligible lists, probation, layoffs, transfers",
+    "first": 8913,
+    "last": 8935,
+    "sections": 23
+   }
+  ],
+  "answers": [
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned indoors in many public places, including restaurants, bars, theaters, public restrooms, and buses that stay within the County. Outdoor restaurant seating is exempt.",
+    "sections": [
+     3089
+    ],
+    "cites": [
+     {
+      "n": 3089,
+      "name": "§ 754-3",
+      "file": "b754.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, yard and estate sales are exempt from dealer rules on noncommercial property, if 72 hours or less, with no items bought for resale, and two per 12 months.",
+    "sections": [
+     2091
+    ],
+    "cites": [
+     {
+      "n": 2091,
+      "name": "§ 563-49",
+      "file": "b563-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "In County parks, dogs must be on a leash unless in an authorized fenced or otherwise separated dog run. Dogs or cats may use County parkland on a leash in designated areas.",
+    "sections": [
+     2510,
+     2555
+    ],
+    "cites": [
+     {
+      "n": 2510,
+      "name": "§ 643-4",
+      "file": "b643-county-parks.md"
+     },
+     {
+      "n": 2555,
+      "name": "§ 643A-3",
+      "file": "b643a-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners of dogs determined dangerous in Suffolk must carry $100,000 liability insurance for injury or death from an attack, and show proof before a permit issues.",
+    "sections": [
+     3899
+    ],
+    "cites": [
+     {
+      "n": 3899,
+      "name": "§ 302-3",
+      "file": "b302-dog-permits-and-dangerous-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Sparklers and other sparkling devices may not be sold or used anywhere in Suffolk County.",
+    "sections": [
+     3080
+    ],
+    "cites": [
+     {
+      "n": 3080,
+      "name": "§ 751-7",
+      "file": "b751.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs, UTVs and side-by-sides may use public roads or property only as state law allows, and private land only with written owner consent.",
+    "sections": [
+     3560
+    ],
+    "cites": [
+     {
+      "n": 3560,
+      "name": "§ 822-3",
+      "file": "b822-vehicle-impoundment-and-use-limits.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits under § 344-2 apply to County-owned buildings. Exceptions include repairs, and alterations under $10,000 without structural, fire-safety or electrical work.",
+    "sections": [
+     4079
+    ],
+    "cites": [
+     {
+      "n": 4079,
+      "name": "§ 344-2",
+      "file": "b344-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Internet platforms and other remarketers that advertise or take reservations or payments for short-term rentals must post and collect the County hotel-motel tax.",
+    "sections": [
+     1935
+    ],
+    "cites": [
+     {
+      "n": 1935,
+      "name": "§ 523A-20",
+      "file": "b523a-tourism-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "On agricultural land, the owner may camp for personal, noncommercial use if it doesn't damage the land and is subordinate to farming.",
+    "sections": [
+     536
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 8-16",
+      "file": "008-farmland-preservation.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "At County outer beaches, an RV use permit costs $100 a year for residents.",
+    "sections": [
+     6874
+    ],
+    "cites": [
+     {
+      "n": 6874,
+      "name": "§ 948-26",
+      "file": "c948-fees-and-fee-waivers.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by law. For ATV and UTV violations: $250 to $500 for a first conviction, $750 to $1,500 for a second within five years, and up to $5,000 or a year after that.",
+    "sections": [
+     3571
+    ],
+    "cites": [
+     {
+      "n": 3571,
+      "name": "§ 822-12",
+      "file": "b822-vehicle-impoundment-and-use-limits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "home-business",
+   "door-to-door",
+   "curfew",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "The NY State Uniform Fire Prevention and Building Code (the Uniform Code), which County-owned buildings must conform to under § 344-2; the code text is not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 138,
+   "yards-and-weeds": 25,
+   "noise": 12,
+   "trash-and-burning": 77,
+   "parking-and-vehicles": 95,
+   "traffic": 263,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 79,
+   "zoning": 90,
+   "housing-and-rentals": 227,
+   "nuisances": 58,
+   "business-licenses": 730,
+   "alcohol-and-tobacco": 162,
+   "fire-and-fireworks": 70,
+   "signs": 26,
+   "utilities": 336,
+   "taxes-and-fees": 498,
+   "parks-and-public-property": 319,
+   "public-offenses": 421,
+   "health": 550,
+   "emergencies": 110,
+   "enforcement": 651,
+   "government": 2167
+  }
+ }
+}

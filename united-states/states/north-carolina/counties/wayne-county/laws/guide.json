@@ -1,0 +1,558 @@
+{
+ "us-nc-wayne-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 772,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering systems, county code adoption certificate",
+    "first": 14,
+    "last": 17,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-rules.md",
+    "label": "Chapter 1. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code designation, rules of construction, catchlines, severability, general penalty, amendments",
+    "first": 25,
+    "last": 33,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02.md",
+    "label": "Chapter 2",
+    "name": "",
+    "about": "Council membership and officers, county health and social services directors, appointed members",
+    "first": 43,
+    "last": 43,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "06-voluntary-agricultural-districts.md",
+    "label": "Chapter 6. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Farmland certification, agricultural advisory board, preservation agreements, subdivision review, water assessment waivers",
+    "first": 49,
+    "last": 69,
+    "sections": 21
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Vaccinations, dangerous dogs, rabies quarantine, lost animals, redemption, cruelty, nuisance animals",
+    "first": 74,
+    "last": 115,
+    "sections": 42
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-housing-codes.md",
+    "label": "Chapter 14. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Plumbing and electrical codes, permits, inspections, dwelling standards, housing appeals, liens",
+    "first": 128,
+    "last": 187,
+    "sections": 56
+   },
+   {
+    "key": "18",
+    "file": "18-business-licenses-and-junkyards.md",
+    "label": "Chapter 18. Business licenses and junkyards",
+    "name": "Business licenses and junkyards",
+    "about": "Massage and business licenses, applicant checks, suspension, penalties, junkyard site plans, appeals",
+    "first": 197,
+    "last": 290,
+    "sections": 90
+   },
+   {
+    "key": "22",
+    "file": "22-emergency-management.md",
+    "label": "Chapter 22. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency powers, coordinator duties, emergency plans, municipal liability",
+    "first": 293,
+    "last": 300,
+    "sections": 8
+   },
+   {
+    "key": "23",
+    "file": "23-state-of-emergency.md",
+    "label": "Chapter 23. State of emergency",
+    "name": "State of emergency",
+    "about": "Emergency proclamations, evacuations, curfews, restrictions, violations, chairperson absence",
+    "first": 302,
+    "last": 324,
+    "sections": 22
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-response-fees.md",
+    "label": "Chapter 26. Emergency response fees",
+    "name": "Emergency response fees",
+    "about": "Recoverable event definitions, authorized agencies, response fees, billing and collection",
+    "first": 330,
+    "last": 339,
+    "sections": 9
+   },
+   {
+    "key": "27",
+    "file": "27-emergency-medical-services.md",
+    "label": "Chapter 27. Emergency medical services",
+    "name": "Emergency medical services",
+    "about": "Ambulance franchises, driver and vehicle standards, communications, insurance, records, rates",
+    "first": 342,
+    "last": 353,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30.md",
+    "label": "Chapter 30",
+    "name": "",
+    "about": "Junked motor vehicles, development permits, maintenance and upkeep, performance bonds, complaints, variances",
+    "first": 367,
+    "last": 439,
+    "sections": 72
+   },
+   {
+    "key": "34",
+    "file": "34-flammable-liquid-storage.md",
+    "label": "Chapter 34. Flammable liquid storage",
+    "name": "Flammable liquid storage",
+    "about": "Storage limits near schools, aboveground tanks, prohibitions, violations",
+    "first": 445,
+    "last": 447,
+    "sections": 3
+   },
+   {
+    "key": "38",
+    "file": "38-flood-damage-prevention.md",
+    "label": "Chapter 38. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, administrator duties, variances, flood standards, floodways, shallow flood zones",
+    "first": 453,
+    "last": 478,
+    "sections": 25
+   },
+   {
+    "key": "42",
+    "file": "42-subdivisions-and-mobile-home-parks.md",
+    "label": "Chapter 42. Subdivisions and mobile home parks",
+    "name": "Subdivisions and mobile home parks",
+    "about": "Plat approval, landscaping, water supply, recreation areas, occupant registration, towing notices",
+    "first": 494,
+    "last": 533,
+    "sections": 39
+   },
+   {
+    "key": "46",
+    "file": "46-alarm-systems.md",
+    "label": "Chapter 46. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm user permits, dial alarm systems, false alarms, penalties",
+    "first": 540,
+    "last": 547,
+    "sections": 8
+   },
+   {
+    "key": "47",
+    "file": "47-special-events-permits.md",
+    "label": "Chapter 47. Special events permits",
+    "name": "Special events permits",
+    "about": "Event permits, film and television events, permit fees, revocation, appeals, penalty",
+    "first": 549,
+    "last": 558,
+    "sections": 10
+   },
+   {
+    "key": "50",
+    "file": "50-planning-board.md",
+    "label": "Chapter 50. Planning board",
+    "name": "Planning board",
+    "about": "Planning board membership, comprehensive plan, zoning ordinance, subdivision regulations, public facilities",
+    "first": 563,
+    "last": 577,
+    "sections": 15
+   },
+   {
+    "key": "54",
+    "file": "54-adult-businesses.md",
+    "label": "Chapter 54. Adult businesses",
+    "name": "Adult businesses",
+    "about": "Adult and sexually oriented business locations, nonconforming businesses, penalties",
+    "first": 582,
+    "last": 587,
+    "sections": 6
+   },
+   {
+    "key": "58",
+    "file": "58-signs.md",
+    "label": "Chapter 58. Signs",
+    "name": "Signs",
+    "about": "Sign standards, sign maintenance, nonconforming signs, variances, appeals, penalties",
+    "first": 593,
+    "last": 607,
+    "sections": 15
+   },
+   {
+    "key": "66",
+    "file": "66-road-names-and-addresses.md",
+    "label": "Chapter 66. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming, address numbers, road signs, courthouse parking, county building weapons",
+    "first": 623,
+    "last": 651,
+    "sections": 25
+   },
+   {
+    "key": "70",
+    "file": "70-subdivisions.md",
+    "label": "Chapter 70. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plat recording, subdivision approval procedure, dimensional requirements, utilities, buffering, definitions",
+    "first": 657,
+    "last": 720,
+    "sections": 62
+   },
+   {
+    "key": "74",
+    "file": "74-deed-recording-rules.md",
+    "label": "Chapter 74. Deed recording rules",
+    "name": "Deed recording rules",
+    "about": "Register of deeds limits, tax administrator forms, required deed forms, definitions",
+    "first": 729,
+    "last": 737,
+    "sections": 2
+   },
+   {
+    "key": "78",
+    "file": "78-zoning-and-development-1.md",
+    "label": "Chapter 78. Zoning and development (part 1 of 3)",
+    "name": "Zoning and development",
+    "about": "Stormwater controls, runoff volume, design manual, inspector powers, nuisances, zoning definitions, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 739,
+    "last": 811,
+    "sections": 61
+   },
+   {
+    "key": "78",
+    "file": "78-zoning-and-development-2.md",
+    "label": "Chapter 78. Zoning and development (part 2 of 3)",
+    "name": "Zoning and development",
+    "about": "Permitted uses, parking, special uses, height limits, dimensional requirements, home occupations, signs",
+    "part": 2,
+    "parts": 3,
+    "first": 812,
+    "last": 904,
+    "sections": 84
+   },
+   {
+    "key": "78",
+    "file": "78-zoning-and-development-3.md",
+    "label": "Chapter 78. Zoning and development (part 3 of 3)",
+    "name": "Zoning and development",
+    "about": "General standards, signs in right-of-way, administrative review, zoning amendments, penalties, appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 905,
+    "last": 985,
+    "sections": 71
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Disturbing noise is unlawful: loud shouting, horns over 10 seconds, or music that disturbs others nearby. Farm work, yard work 6 a.m. to 9 p.m., and permitted fireworks are exempt.",
+    "sections": [
+     414,
+     416
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 30-148",
+      "file": "30.md"
+     },
+     {
+      "n": 416,
+      "name": "§ 30-149",
+      "file": "30.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breeds. A dog that bites or seriously injures a person without provocation can be declared dangerous by Animal Services.",
+    "sections": [
+     74,
+     82
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ 10-1",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 10-8",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked motor vehicles may not be kept on any property. After two written complaints, the county may order removal, but not for cars hidden in a building or fenced enclosure without owner consent.",
+    "sections": [
+     428,
+     429
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 30-185",
+      "file": "30.md"
+     },
+     {
+      "n": 429,
+      "name": "§ 30-186",
+      "file": "30.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residential districts, a home business may have one non-resident worker, customers 6 a.m. to 10 p.m., one unlit sign up to three square feet, and no outside storage.",
+    "sections": [
+     883
+    ],
+    "cites": [
+     {
+      "n": 883,
+      "name": "§ 53",
+      "file": "78-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A written building permit is needed to build, alter or repair any building, unless the work costs $1,000 or less and changes no structural parts, stairs or exits.",
+    "sections": [
+     147
+    ],
+    "cites": [
+     {
+      "n": 147,
+      "name": "§ 14-92",
+      "file": "14-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In zoning districts, sheds and other accessory structures must sit in side or rear yards, and cover no more than 30 percent of the required rear yard.",
+    "sections": [
+     887
+    ],
+    "cites": [
+     {
+      "n": 887,
+      "name": "Article vi. application of district regulations",
+      "file": "78-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Animal rules: $100, $200, then $500, with each day separate. Noise: after a warning, $50, $100, $250, then $500.",
+    "sections": [
+     113,
+     420
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "§ 10-35",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 30-153",
+      "file": "30.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The chairperson may proclaim a curfew for set areas and hours, covering anyone not in an exempt class, until lifted. These sections name no minors' curfew.",
+    "sections": [
+     307
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 23-6",
+      "file": "23-state-of-emergency.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dangerous dogs must be kept confined or restrained, in a secure enclosure with a warning sign after written notice.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 10-8",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "In the mobile home article, excessive vegetation means sparse grass or weeds over 12 inches, or denser growth over six inches.",
+    "sections": [
+     502
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 42-90",
+      "file": "42-subdivisions-and-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sale signs: unlit, four square feet at most, three per sale, up no more than three days in any 30-day period, removed when the sale ends.",
+    "sections": [
+     902
+    ],
+    "cites": [
+     {
+      "n": 902,
+      "name": "Zoning",
+      "file": "78-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Special events of 500 or more people that use fireworks are covered and need county approval on application.",
+    "sections": [
+     550,
+     553
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "§ 47-2",
+      "file": "47-special-events-permits.md"
+     },
+     {
+      "n": 553,
+      "name": "§ 47-5",
+      "file": "47-special-events-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned mobile homes, disconnected from power, water or sewer for 120 days, may be ordered removed by the county after written findings.",
+    "sections": [
+     524,
+     525
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 42-223",
+      "file": "42-subdivisions-and-mobile-home-parks.md"
+     },
+     {
+      "n": 525,
+      "name": "§ 42-224",
+      "file": "42-subdivisions-and-mobile-home-parks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "North Carolina State Building Code, which sets construction standards (§ 14-21).",
+   "North Carolina Plumbing Code (§ 14-22).",
+   "North Carolina Electrical Code, 2005 edition (§ 14-24).",
+   "FEMA flood insurance study and maps for special flood hazard areas (§ 38-7)."
+  ],
+  "topics": {
+   "pets-and-animals": 44,
+   "yards-and-weeds": 4,
+   "fences": 2,
+   "noise": 16,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 44,
+   "traffic": 5,
+   "streets-and-sidewalks": 38,
+   "building-and-permits": 74,
+   "zoning": 295,
+   "housing-and-rentals": 63,
+   "nuisances": 22,
+   "home-business": 2,
+   "business-licenses": 71,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 5,
+   "signs": 29,
+   "utilities": 87,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 66,
+   "public-offenses": 42,
+   "health": 23,
+   "emergencies": 63,
+   "enforcement": 117,
+   "government": 180
+  }
+ }
+}

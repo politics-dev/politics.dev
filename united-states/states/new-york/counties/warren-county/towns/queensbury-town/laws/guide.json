@@ -1,0 +1,1143 @@
+{
+ "us-ny-queensbury-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1026,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code adoption by Town Board, enacting clause",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code establishment, continuing provisions, severability, amendments, penalties for tampering",
+    "first": 3,
+    "last": 15,
+    "sections": 13
+   },
+   {
+    "key": "3",
+    "file": "03-advisory-boards.md",
+    "label": "Chapter 3. Advisory boards",
+    "name": "Advisory boards",
+    "about": "Purpose, statutory authority, procedures, appropriations, removal, abolishment of advisory boards",
+    "first": 18,
+    "last": 24,
+    "sections": 7
+   },
+   {
+    "key": "6",
+    "file": "06-appearance-tickets.md",
+    "label": "Chapter 6. Appearance tickets",
+    "name": "Appearance tickets",
+    "about": "Enforcement by appearance ticket in local criminal court, definitions, authorized officials",
+    "first": 28,
+    "last": 30,
+    "sections": 3
+   },
+   {
+    "key": "6A",
+    "file": "06a-check-countersignature.md",
+    "label": "Chapter 6A. Check countersignature",
+    "name": "Check countersignature",
+    "about": "Required countersignature on Town checks signed by the Supervisor",
+    "first": 35,
+    "last": 36,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-civil-code-enforcement.md",
+    "label": "Chapter 7. Civil code enforcement",
+    "name": "Civil code enforcement",
+    "about": "Civil penalties in Town Court small claims, definitions, exemptions",
+    "first": 39,
+    "last": 42,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-employee-legal-defense.md",
+    "label": "Chapter 8. Employee legal defense",
+    "name": "Employee legal defense",
+    "about": "Defense, indemnification, employee benefits, attorney representation, settlements and damages",
+    "first": 45,
+    "last": 55,
+    "sections": 11
+   },
+   {
+    "key": "9",
+    "file": "09-court-clerk-positions.md",
+    "label": "Chapter 9. Court clerk positions",
+    "name": "Court clerk positions",
+    "about": "Creating Court Clerk, Deputy Court Clerk and judicial officer clerk positions",
+    "first": 58,
+    "last": 61,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-economic-development-zone.md",
+    "label": "Chapter 10. Economic development zone",
+    "name": "Economic development zone",
+    "about": "Development zone authority, benefits, applications, Economic Development Director, administrative board",
+    "first": 63,
+    "last": 70,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "14-code-of-ethics.md",
+    "label": "Chapter 14. Code of ethics",
+    "name": "Code of ethics",
+    "about": "Standards of conduct, Ethics Board, claims against Town, distribution, penalties",
+    "first": 73,
+    "last": 81,
+    "sections": 9
+   },
+   {
+    "key": "20",
+    "file": "20-local-development-corporations.md",
+    "label": "Chapter 20. Local development corporations",
+    "name": "Local development corporations",
+    "about": "Contributions or contracts with local development corporations, publication of ordinances",
+    "first": 84,
+    "last": 87,
+    "sections": 4
+   },
+   {
+    "key": "27",
+    "file": "27.md",
+    "label": "Chapter 27",
+    "name": "",
+    "about": "Summary publication authorized, state law amended, police department",
+    "first": 89,
+    "last": 91,
+    "sections": 3
+   },
+   {
+    "key": "32",
+    "file": "32-police-department-abolished.md",
+    "label": "Chapter 32. Police department abolished",
+    "name": "Police department abolished",
+    "about": "Abolition of Town police department as of 1982, positions abolished",
+    "first": 93,
+    "last": 94,
+    "sections": 2
+   },
+   {
+    "key": "34",
+    "file": "34-competitive-bidding.md",
+    "label": "Chapter 34. Competitive bidding",
+    "name": "Competitive bidding",
+    "about": "Best value procurement, lowest-bidder contracts, Town Board determinations, salaries",
+    "first": 97,
+    "last": 104,
+    "sections": 8
+   },
+   {
+    "key": "36A",
+    "file": "36a-terms-of-office.md",
+    "label": "Chapter 36A. Terms of office",
+    "name": "Terms of office",
+    "about": "Increase of terms of office, policy and authority, supersession of state law, term limits",
+    "first": 108,
+    "last": 113,
+    "sections": 5
+   },
+   {
+    "key": "37",
+    "file": "37-budget-officer-residency.md",
+    "label": "Chapter 37. Budget officer residency",
+    "name": "Budget officer residency",
+    "about": "Residency requirement for Town Budget Officer in Warren, Washington or Saratoga counties",
+    "first": 115,
+    "last": 115,
+    "sections": 1
+   },
+   {
+    "key": "43",
+    "file": "43.md",
+    "label": "Chapter 43",
+    "name": "",
+    "about": "Applicability, purpose and definitions of the chapter",
+    "first": 117,
+    "last": 121,
+    "sections": 4
+   },
+   {
+    "key": "44",
+    "file": "44-hotel-and-motel-licenses.md",
+    "label": "Chapter 44. Hotel and motel licenses",
+    "name": "Hotel and motel licenses",
+    "about": "Licenses, registered sex offender rules, fees, inspections, occupancy points, suspensions",
+    "first": 123,
+    "last": 143,
+    "sections": 21
+   },
+   {
+    "key": "46",
+    "file": "46-open-containers.md",
+    "label": "Chapter 46. Open containers",
+    "name": "Open containers",
+    "about": "Possession of open containers restricted, presumptive evidence, penalties",
+    "first": 145,
+    "last": 147,
+    "sections": 3
+   },
+   {
+    "key": "50",
+    "file": "50-electric-bicycles.md",
+    "label": "Chapter 50. Electric bicycles",
+    "name": "Electric bicycles",
+    "about": "Bicycles with electric assist permitted, statutory authority, repealer, severability",
+    "first": 150,
+    "last": 155,
+    "sections": 6
+   },
+   {
+    "key": "52",
+    "file": "52-games-on-sunday.md",
+    "label": "Chapter 52. Games on Sunday",
+    "name": "Games on Sunday",
+    "about": "Authorized games, Sunday games, applicability of statute, restrictions, penalties",
+    "first": 158,
+    "last": 167,
+    "sections": 9
+   },
+   {
+    "key": "55",
+    "file": "55-lake-george-boating.md",
+    "label": "Chapter 55. Lake George boating",
+    "name": "Lake George boating",
+    "about": "Speed regulation, anchorage rules, Lake George speed limits, penalties",
+    "first": 171,
+    "last": 178,
+    "sections": 7
+   },
+   {
+    "key": "58",
+    "file": "58-housing-elevator-requirement.md",
+    "label": "Chapter 58. Housing elevator requirement",
+    "name": "Housing elevator requirement",
+    "about": "Elevators in elderly or handicapped housing with 10 or more upper units",
+    "first": 182,
+    "last": 185,
+    "sections": 4
+   },
+   {
+    "key": "59",
+    "file": "59-street-address-numbers.md",
+    "label": "Chapter 59. Street address numbers",
+    "name": "Street address numbers",
+    "about": "Official street address display, enforcement, penalties, compliance timeframe",
+    "first": 187,
+    "last": 191,
+    "sections": 5
+   },
+   {
+    "key": "60",
+    "file": "60-unsafe-structures.md",
+    "label": "Chapter 60. Unsafe structures",
+    "name": "Unsafe structures",
+    "about": "Investigations, repair or removal orders, notices, Town work, cost assessment, penalties",
+    "first": 194,
+    "last": 205,
+    "sections": 12
+   },
+   {
+    "key": "61",
+    "file": "61.md",
+    "label": "Chapter 61",
+    "name": "",
+    "about": "Legislative intent, definitions, penalties for offenses",
+    "first": 208,
+    "last": 210,
+    "sections": 3
+   },
+   {
+    "key": "65",
+    "file": "65-cemeteries.md",
+    "label": "Chapter 65. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Restrictions on establishing cemeteries, preexisting grave sites, penalties",
+    "first": 213,
+    "last": 216,
+    "sections": 4
+   },
+   {
+    "key": "68",
+    "file": "68.md",
+    "label": "Chapter 68",
+    "name": "",
+    "about": "Title and authority, legislative intent, definitions, prohibition, enforcement",
+    "first": 220,
+    "last": 224,
+    "sections": 5
+   },
+   {
+    "key": "70",
+    "file": "70.md",
+    "label": "Chapter 70",
+    "name": "",
+    "about": "Statutory authority, purpose, definitions, authorization required, exemptions, penalties",
+    "first": 227,
+    "last": 232,
+    "sections": 6
+   },
+   {
+    "key": "73",
+    "file": "73-dog-control.md",
+    "label": "Chapter 73. Dog control",
+    "name": "Dog control",
+    "about": "Dog licenses, rabies vaccination, identification tags, seizures, impoundment, adoption",
+    "first": 234,
+    "last": 243,
+    "sections": 10
+   },
+   {
+    "key": "77",
+    "file": "77.md",
+    "label": "Chapter 77",
+    "name": "",
+    "about": "Legislative findings, evidence, sale and display prohibited, penalties",
+    "first": 245,
+    "last": 249,
+    "sections": 5
+   },
+   {
+    "key": "80",
+    "file": "80-electrical-inspections.md",
+    "label": "Chapter 80. Electrical inspections",
+    "name": "Electrical inspections",
+    "about": "Electrical standards, inspector certificates, complaints, license fees, inspector duties, exemptions",
+    "first": 252,
+    "last": 266,
+    "sections": 14
+   },
+   {
+    "key": "85",
+    "file": "85.md",
+    "label": "Chapter 85",
+    "name": "",
+    "about": "Legislative intent, definitions, authorized use, unlawful use, penalties",
+    "first": 268,
+    "last": 272,
+    "sections": 5
+   },
+   {
+    "key": "88A",
+    "file": "88a-building-code-enforcement.md",
+    "label": "Chapter 88A. Building code enforcement",
+    "name": "Building code enforcement",
+    "about": "Department of Building and Code Enforcement, Fire Marshal, Zoning Administrator, enforcement personnel",
+    "first": 275,
+    "last": 285,
+    "sections": 11
+   },
+   {
+    "key": "88B",
+    "file": "88b-building-code-enforcement.md",
+    "label": "Chapter 88B. Building code enforcement",
+    "name": "Building code enforcement",
+    "about": "Building permits, inspections, stop-work orders, occupancy certificates, operating permits, parking garage assessments",
+    "first": 287,
+    "last": 310,
+    "sections": 24
+   },
+   {
+    "key": "91",
+    "file": "91-flood-damage-prevention.md",
+    "label": "Chapter 91. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, construction standards, variances, appeals board, penalties",
+    "first": 313,
+    "last": 332,
+    "sections": 20
+   },
+   {
+    "key": "94",
+    "file": "94.md",
+    "label": "Chapter 94",
+    "name": "",
+    "about": "Permits, public notice, standards, conditions, bonds, suspension, appeals, Adirondack Park",
+    "first": 334,
+    "last": 352,
+    "sections": 19
+   },
+   {
+    "key": "96",
+    "file": "96-garbage-hauling-and-dumping.md",
+    "label": "Chapter 96. Garbage hauling and dumping",
+    "name": "Garbage hauling and dumping",
+    "about": "Dumping bans, garbage hauler permits, cesspool cleaning permits, landfill use, hauler licenses",
+    "first": 356,
+    "last": 390,
+    "sections": 30
+   },
+   {
+    "key": "97",
+    "file": "97-composting.md",
+    "label": "Chapter 97. Composting",
+    "name": "Composting",
+    "about": "Composting requirements, definitions, enforcement, penalties",
+    "first": 393,
+    "last": 399,
+    "sections": 7
+   },
+   {
+    "key": "100",
+    "file": "100.md",
+    "label": "Chapter 100",
+    "name": "",
+    "about": "Statutory authority under Municipal Home Rule Law, purpose, procedure",
+    "first": 403,
+    "last": 405,
+    "sections": 3
+   },
+   {
+    "key": "102",
+    "file": "102-junkyard-licenses.md",
+    "label": "Chapter 102. Junkyard licenses",
+    "name": "Junkyard licenses",
+    "about": "Junkyard licenses, fencing and setbacks, prohibited locations, fees, inspections, penalties",
+    "first": 407,
+    "last": 417,
+    "sections": 11
+   },
+   {
+    "key": "107",
+    "file": "107-lawn-fertilizer-and-pesticides.md",
+    "label": "Chapter 107. Lawn fertilizer and pesticides",
+    "name": "Lawn fertilizer and pesticides",
+    "about": "Fertilizer and pesticide use rules, exemptions, enforcement, penalties",
+    "first": 421,
+    "last": 428,
+    "sections": 8
+   },
+   {
+    "key": "109",
+    "file": "109-littering.md",
+    "label": "Chapter 109. Littering",
+    "name": "Littering",
+    "about": "Littering in public places, penalties for offenses",
+    "first": 432,
+    "last": 433,
+    "sections": 2
+   },
+   {
+    "key": "113",
+    "file": "113-manufactured-home-parks.md",
+    "label": "Chapter 113. Manufactured home parks",
+    "name": "Manufactured home parks",
+    "about": "Park standards, site plan review, operation and maintenance, waivers, enforcement, penalties",
+    "first": 435,
+    "last": 447,
+    "sections": 13
+   },
+   {
+    "key": "115",
+    "file": "115-short-term-rentals.md",
+    "label": "Chapter 115. Short-term rentals",
+    "name": "Short-term rentals",
+    "about": "Short-term rental standards, limits, contact person, enforcement, penalties",
+    "first": 449,
+    "last": 456,
+    "sections": 7
+   },
+   {
+    "key": "118",
+    "file": "118.md",
+    "label": "Chapter 118",
+    "name": "",
+    "about": "Display restrictions, definitions, penalties for offenses",
+    "first": 459,
+    "last": 461,
+    "sections": 3
+   },
+   {
+    "key": "119",
+    "file": "119-outdoor-furnaces.md",
+    "label": "Chapter 119. Outdoor furnaces",
+    "name": "Outdoor furnaces",
+    "about": "Outdoor furnace permits, existing furnaces, specific requirements, suspensions, waivers, penalties",
+    "first": 463,
+    "last": 472,
+    "sections": 10
+   },
+   {
+    "key": "124",
+    "file": "124.md",
+    "label": "Chapter 124",
+    "name": "",
+    "about": "Conditions for site plans and subdivision plats, land reservation, weapons prohibitions, penalties",
+    "first": 476,
+    "last": 492,
+    "sections": 16
+   },
+   {
+    "key": "125",
+    "file": "125-glen-lake-boat-launch.md",
+    "label": "Chapter 125. Glen Lake boat launch",
+    "name": "Glen Lake boat launch",
+    "about": "Glen Lake boat launch site land, findings, purpose, regulations, penalties",
+    "first": 495,
+    "last": 498,
+    "sections": 3
+   },
+   {
+    "key": "128",
+    "file": "128-town-park-hours.md",
+    "label": "Chapter 128. Town park hours",
+    "name": "Town park hours",
+    "about": "Applicability, town park hours, enforcement, penalties",
+    "first": 502,
+    "last": 504,
+    "sections": 3
+   },
+   {
+    "key": "130",
+    "file": "130-public-records-access.md",
+    "label": "Chapter 130. Public records access",
+    "name": "Public records access",
+    "about": "Records access procedure, list of records, fees, privacy protection, denials, appeals",
+    "first": 506,
+    "last": 514,
+    "sections": 9
+   },
+   {
+    "key": "133",
+    "file": "133-recycling-rules.md",
+    "label": "Chapter 133. Recycling rules",
+    "name": "Recycling rules",
+    "about": "Disposal of recyclables, rules and public education, enforcement, penalties",
+    "first": 517,
+    "last": 525,
+    "sections": 9
+   },
+   {
+    "key": "136",
+    "file": "136-sewer-use-rules-1.md",
+    "label": "Chapter 136. Sewer use rules (part 1 of 2)",
+    "name": "Sewer use rules",
+    "about": "Sewer connections, building sewer standards, backwater valves, sampling, inspections, use certificates",
+    "part": 1,
+    "parts": 2,
+    "first": 529,
+    "last": 631,
+    "sections": 100
+   },
+   {
+    "key": "136",
+    "file": "136-sewer-use-rules-2.md",
+    "label": "Chapter 136. Sewer use rules (part 2 of 2)",
+    "name": "Sewer use rules",
+    "about": "Industrial discharge permits, pretreatment, dilution limits, monitoring, permit suspension, sewer charges",
+    "part": 2,
+    "parts": 2,
+    "first": 632,
+    "last": 683,
+    "sections": 50
+   },
+   {
+    "key": "137",
+    "file": "137-septic-systems.md",
+    "label": "Chapter 137. Septic systems",
+    "name": "Septic systems",
+    "about": "Onsite wastewater systems, inspections, mandatory pump-outs, repairs, exemptions, penalties",
+    "first": 687,
+    "last": 705,
+    "sections": 18
+   },
+   {
+    "key": "140",
+    "file": "140-signs.md",
+    "label": "Chapter 140. Signs",
+    "name": "Signs",
+    "about": "Sign permits, temporary signs, district standards, Lake George and Adirondack Park signs, variances",
+    "first": 707,
+    "last": 724,
+    "sections": 18
+   },
+   {
+    "key": "146",
+    "file": "146-stormwater-discharges.md",
+    "label": "Chapter 146. Stormwater discharges",
+    "name": "Stormwater discharges",
+    "about": "Illicit discharges, MS4 access suspension, industrial discharges, spill notices, violations, penalties",
+    "first": 726,
+    "last": 753,
+    "sections": 28
+   },
+   {
+    "key": "147",
+    "file": "147-stormwater-and-erosion-control.md",
+    "label": "Chapter 147. Stormwater and erosion control",
+    "name": "Stormwater and erosion control",
+    "about": "Stormwater plans, erosion control, performance criteria, inspections, performance guarantees, fees",
+    "first": 756,
+    "last": 772,
+    "sections": 17
+   },
+   {
+    "key": "149",
+    "file": "149-sidewalk-maintenance.md",
+    "label": "Chapter 149. Sidewalk maintenance",
+    "name": "Sidewalk maintenance",
+    "about": "Prior notice of sidewalk defects, snow and ice removal, construction, repairs, owner noncompliance",
+    "first": 776,
+    "last": 789,
+    "sections": 12
+   },
+   {
+    "key": "150",
+    "file": "150.md",
+    "label": "Chapter 150",
+    "name": "",
+    "about": "Permits, approval standards, permit duration, cleanup, road blocking, permit limits",
+    "first": 791,
+    "last": 798,
+    "sections": 8
+   },
+   {
+    "key": "152",
+    "file": "152-sunday-activities-licenses.md",
+    "label": "Chapter 152. Sunday activities licenses",
+    "name": "Sunday activities licenses",
+    "about": "Licenses or permits for Sunday activities, term and fee, safety precautions, application, penalties",
+    "first": 802,
+    "last": 807,
+    "sections": 6
+   },
+   {
+    "key": "155",
+    "file": "155-property-tax-exemptions.md",
+    "label": "Chapter 155. Property tax exemptions",
+    "name": "Property tax exemptions",
+    "about": "Income-based exemptions, graduated income schedule, Cold War veteran exemptions",
+    "first": 810,
+    "last": 824,
+    "sections": 12
+   },
+   {
+    "key": "160",
+    "file": "160-peddlers-and-solicitors.md",
+    "label": "Chapter 160. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler and solicitor licenses, transient merchant licenses, convention center exemption, appeals, revocation",
+    "first": 826,
+    "last": 840,
+    "sections": 14
+   },
+   {
+    "key": "161",
+    "file": "161-garage-and-special-sales.md",
+    "label": "Chapter 161. Garage and special sales",
+    "name": "Garage and special sales",
+    "about": "Special sales events and garage sales, general requirements, application and fee, appeals, penalties",
+    "first": 842,
+    "last": 854,
+    "sections": 13
+   },
+   {
+    "key": "168",
+    "file": "168-vehicle-operation-on-trails.md",
+    "label": "Chapter 168. Vehicle operation on trails",
+    "name": "Vehicle operation on trails",
+    "about": "Operation on highways, trails and municipal property, equipment, operator age, penalties",
+    "first": 860,
+    "last": 877,
+    "sections": 17
+   },
+   {
+    "key": "173",
+    "file": "173-water-emergencies-and-service.md",
+    "label": "Chapter 173. Water emergencies and service",
+    "name": "Water emergencies and service",
+    "about": "Emergency declarations, required connections, water meters, resale ban, fees, authorized users",
+    "first": 881,
+    "last": 920,
+    "sections": 37
+   },
+   {
+    "key": "178",
+    "file": "178-two-lot-subdivisions.md",
+    "label": "Chapter 178. Two-lot subdivisions",
+    "name": "Two-lot subdivisions",
+    "about": "Two-lot residential subdivision review, mapping, zoning subdivision review, required filings",
+    "first": 922,
+    "last": 931,
+    "sections": 10
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-1.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 1 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Purpose, compliance, Adirondack Park Agency authority, exemptions, definitions",
+    "part": 1,
+    "parts": 7,
+    "first": 936,
+    "last": 942,
+    "sections": 7
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-2.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 2 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Zoning map, district boundaries, overlay districts, planned unit developments, setbacks, parking",
+    "part": 2,
+    "parts": 7,
+    "first": 944,
+    "last": 965,
+    "sections": 19
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-3.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 3 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Accessory structures, fences, home occupations, docks, wireless facilities, renewable energy, lighting",
+    "part": 3,
+    "parts": 7,
+    "first": 967,
+    "last": 1000,
+    "sections": 32
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-4.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 4 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Design standards, landscaping, tree protection, buffers, parking lot landscaping, site plan review",
+    "part": 4,
+    "parts": 7,
+    "first": 1001,
+    "last": 1040,
+    "sections": 40
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-5.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 5 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Planning Board authority, preexisting uses, fees, specific standards, expiration, enforcement, amendments",
+    "part": 5,
+    "parts": 7,
+    "first": 1041,
+    "last": 1084,
+    "sections": 43
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-6.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 6 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Zoning Board of Appeals, variances, nonconforming lots, zoning permits, site inspections, enforcement",
+    "part": 6,
+    "parts": 7,
+    "first": 1085,
+    "last": 1149,
+    "sections": 62
+   },
+   {
+    "key": "179",
+    "file": "179-zoning-and-adirondack-park-7.md",
+    "label": "Chapter 179. Zoning and Adirondack Park (part 7 of 7)",
+    "name": "Zoning and Adirondack Park",
+    "about": "Regional project review, Class A and B projects, driveways, road classification, appendices",
+    "part": 7,
+    "parts": 7,
+    "first": 1150,
+    "last": 1164,
+    "sections": 13
+   },
+   {
+    "key": "181A",
+    "file": "181a-subdivision-and-plat-approval-1.md",
+    "label": "Chapter 181A. Subdivision and plat approval (part 1 of 2)",
+    "name": "Subdivision and plat approval",
+    "about": "Plat approval authority, plan and plat requirements, purpose, comprehensive land use plan",
+    "part": 1,
+    "parts": 2,
+    "first": 1168,
+    "last": 1198,
+    "sections": 22
+   },
+   {
+    "key": "181A",
+    "file": "181a-subdivision-and-plat-approval-2.md",
+    "label": "Chapter 181A. Subdivision and plat approval (part 2 of 2)",
+    "name": "Subdivision and plat approval",
+    "about": "Surveying, mapping, lot maximums, regional subdivision procedures, special reviews",
+    "part": 2,
+    "parts": 2,
+    "first": 1199,
+    "last": 1211,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs four months old or older must be licensed through the Town Clerk, with a rabies vaccination certificate. Dogs may not run at large unless under the owner's full control.",
+    "sections": [
+     239,
+     241
+    ],
+    "cites": [
+     {
+      "n": 239,
+      "name": "§ 73-6",
+      "file": "73-dog-control.md"
+     },
+     {
+      "n": 241,
+      "name": "§ 73-8",
+      "file": "73-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry is barred in listed districts such as MDR, NR, NC and WR. Elsewhere, poultry may be kept on lots of at least five acres, housed 50 feet from property lines.",
+    "sections": [
+     970
+    ],
+    "cites": [
+     {
+      "n": 970,
+      "name": "§ 179-5-040",
+      "file": "179-zoning-and-adirondack-park-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Up to 6 feet in side and rear yards. Up to 4 feet in the architectural front yard, along street-side corner yards, and within 50 feet of the shoreline. Height is measured from lowest natural grade.",
+    "sections": [
+     973,
+     974
+    ],
+    "cites": [
+     {
+      "n": 973,
+      "name": "§ 179-5-070",
+      "file": "179-zoning-and-adirondack-park-3.md"
+     },
+     {
+      "n": 974,
+      "name": "§ 179-5-070",
+      "file": "179-zoning-and-adirondack-park-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "On residential lots up to 3 acres, two accessory structures totaling 500 sq ft are allowed; over 3 acres, three totaling 750 sq ft. Over 120 sq ft needs a building permit and main-house setbacks.",
+    "sections": [
+     967
+    ],
+    "cites": [
+     {
+      "n": 967,
+      "name": "§ 179-5-020",
+      "file": "179-zoning-and-adirondack-park-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work covered by the Uniform Code or Energy Code needs a permit, including building, altering, moving or demolishing structures and installing solid-fuel heaters or chimneys. Some minor work is exempt.",
+    "sections": [
+     292
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "§ 88B-6",
+      "file": "88b-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "From May 15 to September 15, rentals must be at least four nights, and total rental days are capped at 120 a year. Some principal residences, or adjacent ones, are exempt from these limits.",
+    "sections": [
+     453
+    ],
+    "cites": [
+     {
+      "n": 453,
+      "name": "§ 115-4",
+      "file": "115-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed as an accessory use if it uses no more than the lesser of 30% of floor area or 500 sq ft. No signs, no on-site retail sales, and no outdoor storage or selling.",
+    "sections": [
+     975
+    ],
+    "cites": [
+     {
+      "n": 975,
+      "name": "§ 179-5-080",
+      "file": "179-zoning-and-adirondack-park-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise from garbage trucks is controlled, including pickup hours. Indoor firing ranges may exceed ambient noise by no more than 5 decibels by day or 3 at night.",
+    "sections": [
+     384,
+     1049
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 96-22",
+      "file": "96-garbage-hauling-and-dumping.md"
+     },
+     {
+      "n": 1049,
+      "name": "§ 179-10-070",
+      "file": "179-zoning-and-adirondack-park-5.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of brush, leaves, garbage, or trash is barred, as are trash barrels and pits. Cooking fires and grills using propane, charcoal or untreated wood are allowed.",
+    "sections": [
+     318,
+     302
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 91-6",
+      "file": "91-flood-damage-prevention.md"
+     },
+     {
+      "n": 302,
+      "name": "D. OFPC inspections",
+      "file": "88b-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners must clear snow and ice from sidewalks on Town roads, or the Town clears it and charges them. On county or state roads, the Town clears it if its board authorizes.",
+    "sections": [
+     788
+    ],
+    "cites": [
+     {
+      "n": 788,
+      "name": "§ 149-11",
+      "file": "149-sidewalk-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Recyclables must be kept separate from other trash and prepared as the Town Board's rules direct, such as removing caps and rinsing containers. Mixed containers are a violation.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "A. Generally",
+      "file": "133-recycling-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Septic violations carry a fine up to $950 or up to 15 days in jail. Short-term rental violations carry a civil penalty up to $950 each.",
+    "sections": [
+     692,
+     455
+    ],
+    "cites": [
+     {
+      "n": 692,
+      "name": "§ 137-6",
+      "file": "137-septic-systems.md"
+     },
+     {
+      "n": 455,
+      "name": "§ 115-6",
+      "file": "115-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a Town Clerk license: $15 per week, up to 32 weeks a year, with a $5,000 bond or letter of credit. Some are exempt under section 160-6.",
+    "sections": [
+     832
+    ],
+    "cites": [
+     {
+      "n": 832,
+      "name": "§ 160-7",
+      "file": "160-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are handled under Chapter 60. The owner or anyone with an interest gets a notice, served personally or by registered mail, ordering it made safe or removed.",
+    "sections": [
+     297,
+     200
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 88B-11",
+      "file": "88b-building-code-enforcement.md"
+     },
+     {
+      "n": 200,
+      "name": "§ 60-7",
+      "file": "60-unsafe-structures.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks needs an operating permit under the adopted fire code, except outdoor sparkling devices.",
+    "sections": [
+     298
+    ],
+    "cites": [
+     {
+      "n": 298,
+      "name": "§ 88B-12",
+      "file": "88b-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may not be run on Town highways or municipal property except where designated. This covers ATVs only, not golf carts.",
+    "sections": [
+     874
+    ],
+    "cites": [
+     {
+      "n": 874,
+      "name": "§ 168-14",
+      "file": "168-vehicle-operation-on-trails.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "A resident may use a motor home or camper on their improved land up to 30 days, or store one there if unused and unhooked from utilities.",
+    "sections": [
+     444
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 113-9",
+      "file": "113-manufactured-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Covers private land, not street parking. A motor home or camper may be stored on improved land if unused and unhooked from utilities; temporary use there is capped at 30 days.",
+    "sections": [
+     444
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 113-9",
+      "file": "113-manufactured-home-parks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "junk-cars",
+   "pools",
+   "garage-sales",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Fire Code of New York State, the source of the fire permit rules, adopted by section 88B-12 (§ 88B-12).",
+   "Uniform Code and Energy Code for building work, adopted by section 88B-6 (§ 88B-6).",
+   "Zoning map, kept in the Town offices and not in these sections, which sets each lot's district (§ 179-7-070)."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 18,
+   "fences": 5,
+   "noise": 5,
+   "trash-and-burning": 47,
+   "parking-and-vehicles": 20,
+   "traffic": 37,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 108,
+   "zoning": 293,
+   "housing-and-rentals": 53,
+   "nuisances": 36,
+   "home-business": 7,
+   "business-licenses": 60,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 20,
+   "signs": 19,
+   "utilities": 241,
+   "taxes-and-fees": 50,
+   "parks-and-public-property": 61,
+   "public-offenses": 36,
+   "health": 57,
+   "emergencies": 45,
+   "enforcement": 139,
+   "government": 229
+  }
+ }
+}

@@ -1,0 +1,536 @@
+{
+ "us-nc-bryson-city-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 329,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, definitions, severability, repealed ordinances, public records, general penalty",
+    "first": 4,
+    "last": 23,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-town-board-and-mayor.md",
+    "label": "Chapter 30. Town board and mayor",
+    "name": "Town board and mayor",
+    "about": "Board of aldermen, mayor, mayor pro tem, meeting rules",
+    "first": 26,
+    "last": 29,
+    "sections": 4
+   },
+   {
+    "key": "31",
+    "file": "31-town-officers-and-staff.md",
+    "label": "Chapter 31. Town officers and staff",
+    "name": "Town officers and staff",
+    "about": "Town manager, clerk, attorney, tax collector, other officers, criminal history checks",
+    "first": 31,
+    "last": 36,
+    "sections": 6
+   },
+   {
+    "key": "32",
+    "file": "32-town-departments.md",
+    "label": "Chapter 32. Town departments",
+    "name": "Town departments",
+    "about": "Administration, public works, taxation, wastewater, fire, water plant, streets and buildings departments",
+    "first": 41,
+    "last": 55,
+    "sections": 15
+   },
+   {
+    "key": "33",
+    "file": "33-state-of-emergency.md",
+    "label": "Chapter 33. State of emergency",
+    "name": "State of emergency",
+    "about": "Emergency proclamations, evacuations, curfews, alcohol and weapons restrictions, penalties",
+    "first": 57,
+    "last": 67,
+    "sections": 11
+   },
+   {
+    "key": "34",
+    "file": "34-paying-town-bills.md",
+    "label": "Chapter 34. Paying town bills",
+    "name": "Paying town bills",
+    "about": "Bill approval before payment under state budget law",
+    "first": 69,
+    "last": 69,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-utility-extensions.md",
+    "label": "Chapter 50. Utility extensions",
+    "name": "Utility extensions",
+    "about": "Extension applications, owner cost shares, subdivision improvements, specifications, ownership",
+    "first": 74,
+    "last": 91,
+    "sections": 18
+   },
+   {
+    "key": "51",
+    "file": "51-garbage-collection.md",
+    "label": "Chapter 51. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Containers, collection schedules, bulk pickups, burning garbage, collection fees",
+    "first": 94,
+    "last": 103,
+    "sections": 10
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-discharge-rules.md",
+    "label": "Chapter 52. Sewer discharge rules",
+    "name": "Sewer discharge rules",
+    "about": "Industrial waste discharge limits, wastewater permits, inspections, pretreatment, enforcement",
+    "first": 107,
+    "last": 144,
+    "sections": 37
+   },
+   {
+    "key": "53",
+    "file": "53-water-service.md",
+    "label": "Chapter 53. Water service",
+    "name": "Water service",
+    "about": "Water connections, meters and billing, leaks, delinquent accounts, water shortage stages",
+    "first": 146,
+    "last": 182,
+    "sections": 36
+   },
+   {
+    "key": "54",
+    "file": "54-cross-connection-control.md",
+    "label": "Chapter 54. Cross-connection control",
+    "name": "Cross-connection control",
+    "about": "Backflow protection, cross-connection hazards, assembly testing, fire protection systems, penalty",
+    "first": 184,
+    "last": 195,
+    "sections": 12
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-code.md",
+    "label": "Chapter 70. Traffic code",
+    "name": "Traffic code",
+    "about": "Traffic enforcement, traffic signs and devices, accident reports, penalties",
+    "first": 199,
+    "last": 209,
+    "sections": 11
+   },
+   {
+    "key": "71",
+    "file": "71-parking-and-vehicle-loads.md",
+    "label": "Chapter 71. Parking and vehicle loads",
+    "name": "Parking and vehicle loads",
+    "about": "Spilled loads, speed limits, parking near emergency divisions, loading zones, impounded vehicles",
+    "first": 211,
+    "last": 219,
+    "sections": 9
+   },
+   {
+    "key": "90",
+    "file": "90-junked-and-abandoned-vehicles.md",
+    "label": "Chapter 90. Junked and abandoned vehicles",
+    "name": "Junked and abandoned vehicles",
+    "about": "Junked and abandoned vehicle removal, notices to owners, impoundment, legal protection",
+    "first": 222,
+    "last": 229,
+    "sections": 8
+   },
+   {
+    "key": "91",
+    "file": "91-animal-control.md",
+    "label": "Chapter 91. Animal control",
+    "name": "Animal control",
+    "about": "Town adopts county animal control rules by reference, penalty",
+    "first": 231,
+    "last": 232,
+    "sections": 2
+   },
+   {
+    "key": "92",
+    "file": "92-fire-prevention.md",
+    "label": "Chapter 92. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire permits, open burning, fire lanes, periodic inspections, unsafe buildings, false alarms",
+    "first": 234,
+    "last": 250,
+    "sections": 17
+   },
+   {
+    "key": "93",
+    "file": "93-nuisance-abatement.md",
+    "label": "Chapter 93. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance conditions and abatement by county health officer",
+    "first": 252,
+    "last": 254,
+    "sections": 3
+   },
+   {
+    "key": "94",
+    "file": "94-streets-and-sidewalks.md",
+    "label": "Chapter 94. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Awnings, sidewalk bicycle rules, excavation permits, street damage, demonstration permits",
+    "first": 258,
+    "last": 276,
+    "sections": 19
+   },
+   {
+    "key": "95",
+    "file": "95-street-trees.md",
+    "label": "Chapter 95. Street trees",
+    "name": "Street trees",
+    "about": "Street tree species, spacing, tree topping, stump removal, tree care license",
+    "first": 281,
+    "last": 292,
+    "sections": 12
+   },
+   {
+    "key": "110",
+    "file": "110-business-license-taxes.md",
+    "label": "Chapter 110. Business license taxes",
+    "name": "Business license taxes",
+    "about": "License taxes schedule, including cyber-gambling establishments",
+    "first": 295,
+    "last": 295,
+    "sections": 1
+   },
+   {
+    "key": "111",
+    "file": "111-alcohol-rules.md",
+    "label": "Chapter 111. Alcohol rules",
+    "name": "Alcohol rules",
+    "about": "State alcohol law adoption, public possession and drinking, town liquor store",
+    "first": 297,
+    "last": 300,
+    "sections": 4
+   },
+   {
+    "key": "112",
+    "file": "112.md",
+    "label": "Chapter 112",
+    "name": "",
+    "about": "Permits, route system, animal health, working conditions, stables, drivers, insurance",
+    "first": 302,
+    "last": 315,
+    "sections": 14
+   },
+   {
+    "key": "113",
+    "file": "113-peddler-registration.md",
+    "label": "Chapter 113. Peddler registration",
+    "name": "Peddler registration",
+    "about": "Peddler definitions, registration requirements",
+    "first": 318,
+    "last": 319,
+    "sections": 2
+   },
+   {
+    "key": "130",
+    "file": "130-public-order-offenses.md",
+    "label": "Chapter 130. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Weapons, injuring town property, littering, unnecessary noise, begging, obstruction of public ways",
+    "first": 322,
+    "last": 333,
+    "sections": 12
+   },
+   {
+    "key": "150",
+    "file": "150-building-code.md",
+    "label": "Chapter 150. Building code",
+    "name": "Building code",
+    "about": "Swain County building code applied, maximum structure height",
+    "first": 336,
+    "last": 338,
+    "sections": 3
+   },
+   {
+    "key": "151",
+    "file": "151-flood-damage-prevention.md",
+    "label": "Chapter 151. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Swain County flood damage prevention ordinance applied",
+    "first": 340,
+    "last": 341,
+    "sections": 2
+   },
+   {
+    "key": "152",
+    "file": "152-manufactured-home-parks.md",
+    "label": "Chapter 152. Manufactured home parks",
+    "name": "Manufactured home parks",
+    "about": "Park classes, construction and occupancy permits, buffer screens, variances, appeals, penalties",
+    "first": 346,
+    "last": 363,
+    "sections": 18
+   },
+   {
+    "key": "153",
+    "file": "153-sign-rules.md",
+    "label": "Chapter 153. Sign rules",
+    "name": "Sign rules",
+    "about": "Sign permits, exempt signs, prohibited signs, sign area and height, amortization, penalties",
+    "first": 365,
+    "last": 388,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage containers can't exceed 30 gallons, 22 inches across or 30 inches high, and need tight covers. The town does not collect bulk trash or tree trimmings.",
+    "sections": [
+     98,
+     102
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "§ 51.05",
+      "file": "51-garbage-collection.md"
+     },
+     {
+      "n": 102,
+      "name": "§ 51.09",
+      "file": "51-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, garbage or synthetic materials is illegal. Other open fires need approval, stay 50 feet from structures (15 feet in approved containers), and the Fire Chief can ban them.",
+    "sections": [
+     240,
+     96
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 92.07",
+      "file": "92-fire-prevention.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 51.03",
+      "file": "51-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass that grow to an unsightly or unsanitary height on any premises or vacant lot are a nuisance. This section sets no fixed height.",
+    "sections": [
+     252
+    ],
+    "cites": [
+     {
+      "n": 252,
+      "name": "§ 93.01",
+      "file": "93-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked, abandoned or discarded vehicles may not stay on property you control. The Town Manager may order a junked vehicle on private land removed.",
+    "sections": [
+     225,
+     226
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 90.04",
+      "file": "90-junked-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 90.05",
+      "file": "90-junked-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Streets may not be used to park vehicles mainly for sale, repair or storage by others, or to leave a detached trailer. Parking must leave 10 feet of roadway open.",
+    "sections": [
+     216,
+     217
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 71.18",
+      "file": "71-parking-and-vehicle-loads.md"
+     },
+     {
+      "n": 217,
+      "name": "§ 71.19",
+      "file": "71-parking-and-vehicle-loads.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is unlawful, such as horns, loud amplifiers, and animals whose noise disturbs neighbors.",
+    "sections": [
+     327
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 130.06",
+      "file": "130-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sale signs need no permit if up no more than 48 hours before and down within 48 hours after, with landowner permission. Regular sales need a permanent sign permit.",
+    "sections": [
+     375
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "(A) Temporary regulated signs allowed without a…",
+      "file": "153-sign-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and transient vendors must file a registration statement with the Clerk, listing their name, goods, business period and vehicle.",
+    "sections": [
+     319,
+     318
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 113.02",
+      "file": "113-peddler-registration.md"
+     },
+     {
+      "n": 318,
+      "name": "§ 113.01",
+      "file": "113-peddler-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies to anyone outside an exempt class, only when the Mayor issues a proclamation naming areas and hours. It lasts until the Mayor lifts it.",
+    "sections": [
+     60
+    ],
+    "cites": [
+     {
+      "n": 60,
+      "name": "§ 33.04",
+      "file": "33-state-of-emergency.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A vacant structure not secured against entry counts as unsafe. The Fire Code Official can order repairs and refer the building to County Building Inspections for demolition.",
+    "sections": [
+     248
+    ],
+    "cites": [
+     {
+      "n": 248,
+      "name": "§ 92.15",
+      "file": "92-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "First citation is $25, second for the same offense is $100, and third or later $200. A warning may be given, with ten days to fix. Each day counts separately.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The North Carolina State Building Code: the code refers to it (§ 153.14), so construction and building permit rules aren't here.",
+   "The North Carolina Fire Prevention Code: the code refers to it (§ 92.05), so fire safety rules beyond these sections aren't here.",
+   "County animal control regulations: the town adopts them by reference (§ 91.01), so dog and chicken rules aren't here."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 14,
+   "noise": 2,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 18,
+   "traffic": 23,
+   "streets-and-sidewalks": 27,
+   "building-and-permits": 19,
+   "zoning": 18,
+   "housing-and-rentals": 19,
+   "nuisances": 15,
+   "home-business": 2,
+   "business-licenses": 8,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 19,
+   "signs": 21,
+   "utilities": 106,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 2,
+   "public-offenses": 36,
+   "health": 13,
+   "emergencies": 22,
+   "enforcement": 33,
+   "government": 64
+  }
+ }
+}

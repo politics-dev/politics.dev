@@ -1,0 +1,570 @@
+{
+ "us-nd-devils-lake/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 925,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter articles on incorporation, powers, budgets, initiative, referendum, amendments",
+    "first": 34,
+    "last": 77,
+    "sections": 20
+   },
+   {
+    "key": "1",
+    "file": "01-purchasing-and-other-city-rules.md",
+    "label": "Title 1. Purchasing and other city rules",
+    "name": "Purchasing and other city rules",
+    "about": "Competitive bids, property sales, arrests, misdemeanor penalties, victim fees, referendum",
+    "first": 79,
+    "last": 109,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-city-boards-and-services.md",
+    "label": "Title 2. City boards and services",
+    "name": "City boards and services",
+    "about": "Commission terms, library and airport rules, preservation and tree committees, burial vaults",
+    "first": 112,
+    "last": 226,
+    "sections": 93
+   },
+   {
+    "key": "3",
+    "file": "03-utility-rates-and-taxes.md",
+    "label": "Title 3. Utility rates and taxes",
+    "name": "Utility rates and taxes",
+    "about": "Utility rates, use tax, visitors fund, vehicle rental tax, revenue bonds",
+    "first": 229,
+    "last": 297,
+    "sections": 53
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-1.md",
+    "label": "Title 5. Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "Liquor license classes, fees, minors, gambling devices, delivery, special permits",
+    "part": 1,
+    "parts": 2,
+    "first": 299,
+    "last": 357,
+    "sections": 53
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-2.md",
+    "label": "Title 5. Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Taxi rules, pawnshop records, street stands, license fees, transactions with minors",
+    "part": 2,
+    "parts": 2,
+    "first": 359,
+    "last": 387,
+    "sections": 28
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Title 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal control office, licenses, tags, impoundment, dangerous animals, rabies, pit bulls",
+    "first": 390,
+    "last": 436,
+    "sections": 35
+   },
+   {
+    "key": "8",
+    "file": "08-auto-dismantling-dances-and-blight.md",
+    "label": "Title 8. Auto dismantling, dances and blight",
+    "name": "Auto dismantling, dances and blight",
+    "about": "Auto dismantling, service fees, fireworks sales, public dance permits, blighted structures",
+    "first": 440,
+    "last": 517,
+    "sections": 65
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-offenses.md",
+    "label": "Title 9. Public safety offenses",
+    "name": "Public safety offenses",
+    "about": "Resisting officers, trespass, stolen property, disorderly conduct, firearms, littering, vape sales",
+    "first": 525,
+    "last": 611,
+    "sections": 58
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-driving-rules-1.md",
+    "label": "Title 10. Traffic and driving rules (part 1 of 3)",
+    "name": "Traffic and driving rules",
+    "about": "Speed limits, traffic signals, right-side driving, school buses, phone use, vehicle control",
+    "part": 1,
+    "parts": 3,
+    "first": 621,
+    "last": 692,
+    "sections": 58
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-driving-rules-2.md",
+    "label": "Title 10. Traffic and driving rules (part 2 of 3)",
+    "name": "Traffic and driving rules",
+    "about": "Parking rules, handicapped parking, pedestrians, headlamps, windshields, child car seats, toy vehicles",
+    "part": 2,
+    "parts": 3,
+    "first": 694,
+    "last": 767,
+    "sections": 57
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-driving-rules-3.md",
+    "label": "Title 10. Traffic and driving rules (part 3 of 3)",
+    "name": "Traffic and driving rules",
+    "about": "Impaired and reckless driving, license suspension, traffic violation fees, railroad speed limits",
+    "part": 3,
+    "parts": 3,
+    "first": 769,
+    "last": 785,
+    "sections": 15
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-sidewalks.md",
+    "label": "Title 12. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Concrete work permits, curb and gutter, sidewalk snow removal, tree pruning",
+    "first": 789,
+    "last": 827,
+    "sections": 31
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-and-franchises-1.md",
+    "label": "Title 13. Utilities and franchises (part 1 of 2)",
+    "name": "Utilities and franchises",
+    "about": "Water and sewer facilities, curb cocks, wastewater disposal, sewer use, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 831,
+    "last": 900,
+    "sections": 49
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-and-franchises-2.md",
+    "label": "Title 13. Utilities and franchises (part 2 of 2)",
+    "name": "Utilities and franchises",
+    "about": "Cable and telecom franchise, rights-of-way, indemnity, franchise fees, service rates, standards",
+    "part": 2,
+    "parts": 2,
+    "first": 902,
+    "last": 941,
+    "sections": 37
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-fire-codes.md",
+    "label": "Title 15. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "State building code adoption, fire hazard abatement, smoke detectors, hotel alarms, certificates",
+    "first": 945,
+    "last": 1007,
+    "sections": 53
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-plats.md",
+    "label": "Title 16. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Preliminary and final plats, street design, utility easements, grading, drainage, fees, penalties",
+    "first": 1010,
+    "last": 1033,
+    "sections": 17
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-1.md",
+    "label": "Title 17. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "District map, lot coverage, building height, permitted uses, yards, conditional uses",
+    "part": 1,
+    "parts": 2,
+    "first": 1034,
+    "last": 1159,
+    "sections": 94
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-2.md",
+    "label": "Title 17. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Development plans, lot size, signs, parking, suburban animals, moving permits",
+    "part": 2,
+    "parts": 2,
+    "first": 1161,
+    "last": 1261,
+    "sections": 85
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Section 6.16.020 bans fowl within city limits. Suburban residential lots may keep hens: five small animals for the first two acres, plus one per extra acre, if owner-occupied and fenced.",
+    "sections": [
+     409,
+     1237
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 6.16.020",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 1237,
+      "name": "§ 17.76.120",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months need a license, with a rabies vaccination proof. On streets, public places or others' property, dogs need a leash of six feet or less.",
+    "sections": [
+     395,
+     397
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 6.08.020",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 397,
+      "name": "§ 6.08.040",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls and look-alike mixes are banned in city limits. Dogs registered by October 19, 1987 may stay under standards. An animal that attacks unprovoked counts as dangerous.",
+    "sections": [
+     420,
+     421,
+     403
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 6.32.020",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 421,
+      "name": "§ 6.32.030",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 403,
+      "name": "§ 6.08.100",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass over eight inches and all weeds are nuisances in Devils Lake. After notice, if owners don't cut, the city does it and assesses the cost to the property.",
+    "sections": [
+     444
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 8.04.040",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences may be up to six and one-half feet tall. Fences near sidewalks sit at least two feet back, and corner sight triangles limit fences to 24 inches.",
+    "sections": [
+     1235
+    ],
+    "cites": [
+     {
+      "n": 1235,
+      "name": "§ 17.76.100",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loudspeakers that unduly disturb the city's peace are unlawful, and advertising vehicles need a permit. Animals whose loud barking annoys anyone are a nuisance.",
+    "sections": [
+     576,
+     398
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "Advertising vehicles and loudspeakers",
+      "file": "09-public-safety-offenses.md"
+     },
+     {
+      "n": 398,
+      "name": "§ 6.08.050",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off 8 a.m. to 11 p.m. only, on dates the chapter lists. Sellers must apply by May 1 yearly.",
+    "sections": [
+     473,
+     453
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 8.20.030",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     },
+     {
+      "n": 453,
+      "name": "§ 8.08.060",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk or abandoned cars on private property must be in a closed building or at a licensed junk dealer. Police may remove them after 48 hours' written notice.",
+    "sections": [
+     450,
+     454
+    ],
+    "cites": [
+     {
+      "n": 450,
+      "name": "§ 8.08.030",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     },
+     {
+      "n": 454,
+      "name": "§ 8.08.070",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners must clear snow and ice from the sidewalk within 24 hours. Otherwise the city clears it and assesses the cost to the property.",
+    "sections": [
+     815,
+     816
+    ],
+    "cites": [
+     {
+      "n": 815,
+      "name": "§ 12.14.010",
+      "file": "12-streets-and-sidewalks.md"
+     },
+     {
+      "n": 816,
+      "name": "§ 12.14.020",
+      "file": "12-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages on lots under 20,000 sq ft total up to 12% of the lot, and no larger than one thousand two hundred square feet. Storage sheds stay 5 ft from side and rear lines.",
+    "sections": [
+     1229
+    ],
+    "cites": [
+     {
+      "n": 1229,
+      "name": "§ 17.76.040",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In mobile home districts, a home occupation is a permitted use, as is a home day care for eighteen or fewer children.",
+    "sections": [
+     1101
+    ],
+    "cites": [
+     {
+      "n": 1101,
+      "name": "§ 17.32.020",
+      "file": "17-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I sell door to door?",
+    "a": "Going onto private property uninvited to sell goods or solicit orders, subscriptions or photos is unlawful. Police must suppress such visits.",
+    "sections": [
+     594
+    ],
+    "cites": [
+     {
+      "n": 594,
+      "name": "§ 9.64.020",
+      "file": "09-public-safety-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in indoor public workplaces, bars, and rented private functions. Outside shelters must have openings of at least 25% on three walls.",
+    "sections": [
+     502
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 8.30.010",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building is substandard if damaged by fire or wind to be dangerous, or unfit for habitation. The nuisance officer orders repair, vacating, or demolition.",
+    "sections": [
+     509,
+     510
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 8.32.020",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     },
+     {
+      "n": 510,
+      "name": "§ 8.32.030",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential trash is collected at least weekly. It must go in watertight containers of 32 gallons or less, and only the city's service may collect it.",
+    "sections": [
+     459,
+     460
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 8.12.020",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     },
+     {
+      "n": 460,
+      "name": "§ 8.12.030",
+      "file": "08-auto-dismantling-dances-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Flood rule violations are misdemeanors: fines up to five hundred dollars, up to 30 days in jail, and each day is a separate offense.",
+    "sections": [
+     993,
+     989
+    ],
+    "cites": [
+     {
+      "n": 993,
+      "name": "§ 15.32.060",
+      "file": "15-building-and-fire-codes.md"
+     },
+     {
+      "n": 989,
+      "name": "§ 15.28.050",
+      "file": "15-building-and-fire-codes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "State smoking law, N.D.C.C. 23-12-09 to 23-12-11, adopted by reference in § 8.30.010.",
+   "State vehicle code, N.D.C.C. Title 39, adopted by reference in parts of chapter 10, such as § 10.08.010."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 13,
+   "fences": 1,
+   "noise": 6,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 50,
+   "traffic": 129,
+   "streets-and-sidewalks": 80,
+   "building-and-permits": 42,
+   "zoning": 186,
+   "housing-and-rentals": 44,
+   "nuisances": 34,
+   "home-business": 3,
+   "business-licenses": 97,
+   "alcohol-and-tobacco": 52,
+   "fire-and-fireworks": 36,
+   "signs": 15,
+   "utilities": 99,
+   "taxes-and-fees": 77,
+   "parks-and-public-property": 41,
+   "public-offenses": 72,
+   "health": 12,
+   "emergencies": 26,
+   "enforcement": 102,
+   "government": 175
+  }
+ }
+}

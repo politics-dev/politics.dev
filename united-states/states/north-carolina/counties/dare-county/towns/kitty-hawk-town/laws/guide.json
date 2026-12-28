@@ -1,0 +1,822 @@
+{
+ "us-nc-kitty-hawk-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1063,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, ordinance adoption",
+    "first": 15,
+    "last": 19,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-incorporation-and-powers.md",
+    "label": "Chapter 1. Incorporation and powers",
+    "name": "Incorporation and powers",
+    "about": "Town incorporation and corporate powers",
+    "first": 34,
+    "last": 34,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "02-town-boundaries.md",
+    "label": "Chapter 2. Town boundaries",
+    "name": "Town boundaries",
+    "about": "Description of the town boundaries and limits",
+    "first": 35,
+    "last": 35,
+    "sections": 1
+   },
+   {
+    "key": "3",
+    "file": "03-town-council-and-mayor.md",
+    "label": "Chapter 3. Town council and mayor",
+    "name": "Town council and mayor",
+    "about": "Council election method, council terms, mayor election, initial appointments",
+    "first": 36,
+    "last": 40,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-town-elections.md",
+    "label": "Chapter 4. Town elections",
+    "name": "Town elections",
+    "about": "Conduct of town elections and election rules",
+    "first": 41,
+    "last": 41,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "05-council-manager-government.md",
+    "label": "Chapter 5. Council-manager government",
+    "name": "Council-manager government",
+    "about": "Council-manager plan, town manager office, conflicting ordinances repealed",
+    "first": 42,
+    "last": 47,
+    "sections": 5
+   },
+   {
+    "key": "6",
+    "file": "06-extraterritorial-jurisdiction.md",
+    "label": "Chapter 6. Extraterritorial jurisdiction",
+    "name": "Extraterritorial jurisdiction",
+    "about": "Powers beyond town limits, extraterritorial area",
+    "first": 48,
+    "last": 48,
+    "sections": 1
+   },
+   {
+    "key": "7",
+    "file": "07-sidewalk-assessments.md",
+    "label": "Chapter 7. Sidewalk assessments",
+    "name": "Sidewalk assessments",
+    "about": "Sidewalk repair assessments, owner notice, maintenance duties, payment",
+    "first": 49,
+    "last": 57,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-1980-81-budget-and-taxes.md",
+    "label": "Chapter 8. 1980-81 budget and taxes",
+    "name": "1980-81 budget and taxes",
+    "about": "Fiscal 1980-81 budget, property taxes, House bills, related state laws",
+    "first": 58,
+    "last": 78,
+    "sections": 13
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-rules-and-definitions.md",
+    "label": "Chapter 1 (second numbering). Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code citation, definitions, general penalty, severability, amendments, supplementation",
+    "first": 80,
+    "last": 91,
+    "sections": 12
+   },
+   {
+    "key": "b2",
+    "file": "b02-purchasing-and-surplus-property.md",
+    "label": "Chapter 2 (second numbering). Purchasing and surplus property",
+    "name": "Purchasing and surplus property",
+    "about": "Purchasing policies and procedures, disposal of surplus town property",
+    "first": 97,
+    "last": 100,
+    "sections": 4
+   },
+   {
+    "key": "b4",
+    "file": "b04-animals-and-pets.md",
+    "label": "Chapter 4 (second numbering). Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog registration, dangerous dogs, feral cat colonies, cat owner duties",
+    "first": 106,
+    "last": 146,
+    "sections": 37
+   },
+   {
+    "key": "b6",
+    "file": "b06-beaches-and-watercraft.md",
+    "label": "Chapter 6 (second numbering). Beaches and watercraft",
+    "name": "Beaches and watercraft",
+    "about": "Beach vehicles, fires, swimming, sand digging, erosion control, watercraft",
+    "first": 147,
+    "last": 155,
+    "sections": 9
+   },
+   {
+    "key": "b8",
+    "file": "b08-building-code-and-permits.md",
+    "label": "Chapter 8 (second numbering). Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building permits, inspections, demolition, occupancy certificates, site plans, hazardous materials",
+    "first": 163,
+    "last": 190,
+    "sections": 25
+   },
+   {
+    "key": "b10",
+    "file": "b10-emergency-restrictions.md",
+    "label": "Chapter 10 (second numbering). Emergency restrictions",
+    "name": "Emergency restrictions",
+    "about": "Emergency declarations, evacuation orders, curfews, alcohol and weapons limits",
+    "first": 195,
+    "last": 205,
+    "sections": 10
+   },
+   {
+    "key": "b12",
+    "file": "b12-environment-and-stormwater.md",
+    "label": "Chapter 12 (second numbering). Environment and stormwater",
+    "name": "Environment and stormwater",
+    "about": "Sand dune protection, land disturbance, stormwater, drainage, building moratorium, permits",
+    "first": 215,
+    "last": 265,
+    "sections": 48
+   },
+   {
+    "key": "b13",
+    "file": "b13-fire-department.md",
+    "label": "Chapter 13 (second numbering). Fire department",
+    "name": "Fire department",
+    "about": "Fire department organization, training, duties, uniforms, vehicles, mutual aid",
+    "first": 271,
+    "last": 285,
+    "sections": 14
+   },
+   {
+    "key": "b14",
+    "file": "b14-flood-damage-prevention.md",
+    "label": "Chapter 14 (second numbering). Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, building standards, penalties",
+    "first": 295,
+    "last": 324,
+    "sections": 30
+   },
+   {
+    "key": "b16",
+    "file": "b16-selling-on-public-property.md",
+    "label": "Chapter 16 (second numbering). Selling on public property",
+    "name": "Selling on public property",
+    "about": "Selling goods on public property, yard sales",
+    "first": 328,
+    "last": 330,
+    "sections": 3
+   },
+   {
+    "key": "b18",
+    "file": "b18-public-conduct-and-property.md",
+    "label": "Chapter 18 (second numbering). Public conduct and property",
+    "name": "Public conduct and property",
+    "about": "Noise, glass containers, aircraft, obstructions, outdoor events, sky lanterns, balloons",
+    "first": 333,
+    "last": 367,
+    "sections": 35
+   },
+   {
+    "key": "b20",
+    "file": "b20-traffic-and-parking.md",
+    "label": "Chapter 20 (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, stop signs, one-way streets, parking, ATVs, skateboards, vehicle tickets",
+    "first": 372,
+    "last": 396,
+    "sections": 23
+   },
+   {
+    "key": "b22",
+    "file": "b22-nuisance-abatement.md",
+    "label": "Chapter 22 (second numbering). Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance findings, notices, town removal, abatement costs, liens, warrants, towing",
+    "first": 403,
+    "last": 426,
+    "sections": 23
+   },
+   {
+    "key": "b24",
+    "file": "b24-parks-and-recreation-board.md",
+    "label": "Chapter 24 (second numbering). Parks and recreation board",
+    "name": "Parks and recreation board",
+    "about": "Parks board membership, officers, meetings, named town parks",
+    "first": 432,
+    "last": 442,
+    "sections": 11
+   },
+   {
+    "key": "b26",
+    "file": "b26.md",
+    "label": "Chapter 26 (second numbering)",
+    "name": "",
+    "about": "Board membership, officers and staff, meetings, jurisdiction, powers",
+    "first": 447,
+    "last": 454,
+    "sections": 8
+   },
+   {
+    "key": "b28",
+    "file": "b28-police-department.md",
+    "label": "Chapter 28 (second numbering). Police department",
+    "name": "Police department",
+    "about": "Department organization, training, uniforms, off-duty work, weapons, rewards, agreements",
+    "first": 462,
+    "last": 490,
+    "sections": 28
+   },
+   {
+    "key": "b30",
+    "file": "b30-business-licenses-and-conduct.md",
+    "label": "Chapter 30 (second numbering). Business licenses and conduct",
+    "name": "Business licenses and conduct",
+    "about": "License terms, fees, hours, minors, distance limits, exterior displays, prohibited conduct",
+    "first": 497,
+    "last": 518,
+    "sections": 19
+   },
+   {
+    "key": "b32",
+    "file": "b32-erosion-and-sediment-control.md",
+    "label": "Chapter 32 (second numbering). Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion control plans, land disturbing rules, inspections, fees, penalties",
+    "first": 523,
+    "last": 546,
+    "sections": 23
+   },
+   {
+    "key": "b34",
+    "file": "b34-litter-and-trash.md",
+    "label": "Chapter 34 (second numbering). Litter and trash",
+    "name": "Litter and trash",
+    "about": "Littering, solid waste placement, nuisance abatement, trash receptacles",
+    "first": 550,
+    "last": 553,
+    "sections": 3
+   },
+   {
+    "key": "b36",
+    "file": "b36-street-addresses-and-parades.md",
+    "label": "Chapter 36 (second numbering). Street addresses and parades",
+    "name": "Street addresses and parades",
+    "about": "Street addressing, house numbers, right-of-way encroachments, parade permits, duplicate names",
+    "first": 559,
+    "last": 586,
+    "sections": 26
+   },
+   {
+    "key": "b38",
+    "file": "b38-subdivision-regulations.md",
+    "label": "Chapter 38 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision plats, road standards, drainage, easements, driveways, pavement design, variances",
+    "first": 598,
+    "last": 679,
+    "sections": 79
+   },
+   {
+    "key": "b40",
+    "file": "b40-telecommunications-and-cable.md",
+    "label": "Chapter 40 (second numbering). Telecommunications and cable",
+    "name": "Telecommunications and cable",
+    "about": "Cable franchise rules, wireless tower standards, permitted districts, approvals, signage",
+    "first": 686,
+    "last": 718,
+    "sections": 26
+   },
+   {
+    "key": "b41",
+    "file": "b41-cable-television-franchise-1.md",
+    "label": "Chapter 41 (second numbering). Cable television franchise (part 1 of 2)",
+    "name": "Cable television franchise",
+    "about": "Cable franchise agreement, licenses, access channels, franchise termination, indemnity",
+    "part": 1,
+    "parts": 2,
+    "first": 738,
+    "last": 804,
+    "sections": 64
+   },
+   {
+    "key": "b41",
+    "file": "b41-cable-television-franchise-2.md",
+    "label": "Chapter 41 (second numbering). Cable television franchise (part 2 of 2)",
+    "name": "Cable television franchise",
+    "about": "Cable standards, parental controls, service area, street work, insurance, security fund",
+    "part": 2,
+    "parts": 2,
+    "first": 805,
+    "last": 876,
+    "sections": 71
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-1.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 1 of 7)",
+    "name": "Zoning rules",
+    "about": "Zoning definitions, board of adjustment, appeals, variances, fees, violations",
+    "part": 1,
+    "parts": 7,
+    "first": 904,
+    "last": 954,
+    "sections": 48
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-2.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 2 of 7)",
+    "name": "Zoning rules",
+    "about": "Site plans, special uses, nonconforming uses, zoning map, beach districts, wetlands",
+    "part": 2,
+    "parts": 7,
+    "first": 955,
+    "last": 1017,
+    "sections": 60
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-3.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 3 of 7)",
+    "name": "Zoning rules",
+    "about": "Beach residential and commercial districts, multifamily dwellings, screens, trees",
+    "part": 3,
+    "parts": 7,
+    "first": 1018,
+    "last": 1065,
+    "sections": 47
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-4.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 4 of 7)",
+    "name": "Zoning rules",
+    "about": "Beach hotel and village residential districts, lot sizes, permit revocation",
+    "part": 4,
+    "parts": 7,
+    "first": 1066,
+    "last": 1102,
+    "sections": 37
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-5.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 5 of 7)",
+    "name": "Zoning rules",
+    "about": "Village commercial districts, sound waters and marine habitat districts, development plan review",
+    "part": 5,
+    "parts": 7,
+    "first": 1103,
+    "last": 1162,
+    "sections": 57
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-6.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 6 of 7)",
+    "name": "Zoning rules",
+    "about": "Fences, utility wires, highway access, wind energy, temporary uses",
+    "part": 6,
+    "parts": 7,
+    "first": 1163,
+    "last": 1243,
+    "sections": 76
+   },
+   {
+    "key": "b42",
+    "file": "b42-zoning-rules-7.md",
+    "label": "Chapter 42 (second numbering). Zoning rules (part 7 of 7)",
+    "name": "Zoning rules",
+    "about": "Accessory dwellings, signs and banners, off-street loading, manufactured home parks, buffers",
+    "part": 7,
+    "parts": 7,
+    "first": 1244,
+    "last": 1314,
+    "sections": 69
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs in town over four months must register with the county within 30 days. In public they need county and rabies tags and a leash of 12 feet or less.",
+    "sections": [
+     106,
+     107,
+     109
+    ],
+    "cites": [
+     {
+      "n": 106,
+      "name": "§ 4-1",
+      "file": "b04-animals-and-pets.md"
+     },
+     {
+      "n": 107,
+      "name": "§ 4-2",
+      "file": "b04-animals-and-pets.md"
+     },
+     {
+      "n": 109,
+      "name": "§ 4-3",
+      "file": "b04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A building permit from the building inspector is required before a building or structure is erected, moved or altered. It expires six months after issue if work hasn't begun.",
+    "sections": [
+     174,
+     606
+    ],
+    "cites": [
+     {
+      "n": 174,
+      "name": "§ 8-55",
+      "file": "b08-building-code-and-permits.md"
+     },
+     {
+      "n": 606,
+      "name": "§ 38-7",
+      "file": "b38-subdivision-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls in residential districts, and along residential-commercial lines, may be up to six feet. Tennis court fences may reach 12 feet. Commercial districts allow 10 feet.",
+    "sections": [
+     1207
+    ],
+    "cites": [
+     {
+      "n": 1207,
+      "name": "§ 42-508",
+      "file": "b42-zoning-rules-6.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Carts stay within two feet of pavement in the right-of-way on collection days; beach-zone carts move back by sunset. Bulky items go out no more than eight days early.",
+    "sections": [
+     553,
+     552
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 34-3",
+      "file": "b34-litter-and-trash.md"
+     },
+     {
+      "n": 552,
+      "name": "§ 34-2",
+      "file": "b34-litter-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is barred. Loudspeakers may not disturb across property lines, or be used on public ways from 10 p.m. to 7 a.m. Persistent barking across residential lines counts.",
+    "sections": [
+     334,
+     342
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 18-2",
+      "file": "b18-public-conduct-and-property.md"
+     },
+     {
+      "n": 342,
+      "name": "a",
+      "file": "b18-public-conduct-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Level I home businesses are allowed where zoning permits: services only, no goods made or sold on site, no more than 25 percent of floor area, no outside employees.",
+    "sections": [
+     1233,
+     1234
+    ],
+    "cites": [
+     {
+      "n": 1233,
+      "name": "§ 42-522",
+      "file": "b42-zoning-rules-6.md"
+     },
+     {
+      "n": 1234,
+      "name": "Zoning",
+      "file": "b42-zoning-rules-6.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Up to five residential yard sales per property each calendar year. Yard-sale signs need no permit: one per site, six square feet, removed within seven days.",
+    "sections": [
+     329,
+     1260
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 16-2",
+      "file": "b16-selling-on-public-property.md"
+     },
+     {
+      "n": 1260,
+      "name": "Zoning",
+      "file": "b42-zoning-rules-7.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools need a fence or wall high enough to keep small children out, with a latched gate that stays closed. In VE coastal flood zones, pools face extra design rules.",
+    "sections": [
+     1207,
+     317
+    ],
+    "cites": [
+     {
+      "n": 1207,
+      "name": "§ 42-508",
+      "file": "b42-zoning-rules-6.md"
+     },
+     {
+      "n": 317,
+      "name": "§ 14-83",
+      "file": "b14-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping outdoors or in a car is unlawful, except owners or lessees of improved property and their immediate family, who may camp if a bathroom with running water is available.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 18-20",
+      "file": "b18-public-conduct-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Residential sheds up to 144 sq ft and 15 ft tall may sit 5 ft from side and rear lines, but must meet front setbacks. Larger sheds meet house setbacks.",
+    "sections": [
+     1203
+    ],
+    "cites": [
+     {
+      "n": 1203,
+      "name": "§ 42-504",
+      "file": "b42-zoning-rules-6.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, boats and trailers parked on residential property can't be used for sleeping or living. Trailers can't park on eight listed parallel-parking streets without town manager approval.",
+    "sections": [
+     1231,
+     390
+    ],
+    "cites": [
+     {
+      "n": 1231,
+      "name": "§ 42-520",
+      "file": "b42-zoning-rules-6.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 20-54",
+      "file": "b20-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, unlicensed cars may stay on private land if screened from view and not a health hazard. Otherwise, junked cars on your land count as a nuisance.",
+    "sections": [
+     408,
+     405
+    ],
+    "cites": [
+     {
+      "n": 408,
+      "name": "§ 22-22",
+      "file": "b22-nuisance-abatement.md"
+     },
+     {
+      "n": 405,
+      "name": "§ 22-20",
+      "file": "b22-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews come only from a mayor's emergency declaration. It names areas and hours, and can exempt classes of people; anyone not exempt is covered. It does not single out minors.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 10-23",
+      "file": "b10-emergency-restrictions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Itinerant salesmen, peddlers and hawkers are barred within town limits, except as 18-11 and 42-502 allow. No license can authorize that.",
+    "sections": [
+     328,
+     354
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 16-1",
+      "file": "b16-selling-on-public-property.md"
+     },
+     {
+      "n": 354,
+      "name": "§ 18-11",
+      "file": "b18-public-conduct-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations can bring fines or up to 30 days' imprisonment. Each day of a continuing violation is a separate offense. Civil penalties up to $50 a day may apply.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 1-5",
+      "file": "b01-code-rules-and-definitions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building condemned as unfit for habitation by the building inspector is a public nuisance. So is open storage of wrecked or junked cars.",
+    "sections": [
+     419
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 22-117",
+      "file": "b22-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The sections shown name no banned breed. The county health director decides whether a dog is dangerous or potentially dangerous, with appeal to a county board.",
+    "sections": [
+     121,
+     137
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "§ 4-10",
+      "file": "b04-animals-and-pets.md"
+     },
+     {
+      "n": 137,
+      "name": "§ 4-22",
+      "file": "b04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners must keep the sidewalks and driveways abutting their property in good repair and safe condition. The sections shown do not mention snow.",
+    "sections": [
+     54,
+     50
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "§ 7-6",
+      "file": "07-sidewalk-assessments.md"
+     },
+     {
+      "n": 50,
+      "name": "§ 7-2",
+      "file": "07-sidewalk-assessments.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The State building code and its amendments, which the town adopts by reference (§ 8-1).",
+   "The official zoning map, which sets the town's zoning districts (§ 42-191).",
+   "State Department of Transportation road design standards for subdivision streets (§ 38-121).",
+   "FEMA flood insurance maps for the special flood hazard areas (§ 14-42)."
+  ],
+  "topics": {
+   "pets-and-animals": 35,
+   "yards-and-weeds": 8,
+   "fences": 16,
+   "noise": 17,
+   "trash-and-burning": 29,
+   "parking-and-vehicles": 42,
+   "traffic": 29,
+   "streets-and-sidewalks": 112,
+   "building-and-permits": 90,
+   "zoning": 427,
+   "housing-and-rentals": 33,
+   "nuisances": 30,
+   "home-business": 10,
+   "business-licenses": 121,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 20,
+   "signs": 47,
+   "utilities": 144,
+   "taxes-and-fees": 28,
+   "parks-and-public-property": 84,
+   "public-offenses": 45,
+   "health": 7,
+   "emergencies": 62,
+   "enforcement": 90,
+   "government": 157
+  }
+ }
+}

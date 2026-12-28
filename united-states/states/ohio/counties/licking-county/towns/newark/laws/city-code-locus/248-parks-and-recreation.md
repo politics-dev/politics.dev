@@ -1,0 +1,96 @@
+---
+code: us-oh-newark/code
+place: us-oh-newark
+chapter: "Chapter 248. Parks and recreation"
+sections: "274-279"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_ea22ecbdc3bc9b2edcce3af3"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 248. Parks and recreation
+
+[United States](../../../../../../../../README.md) › [Ohio](../../../../../../README.md) › [Licking County, OH](../../../../README.md) › [Newark, OH](../../README.md) › [All chapters](README.md) › **Chapter 248. Parks and recreation**
+
+Parks and recreation program, building maintenance, veterans park monument sales
+
+6 sections. The law starts [below the list](#274): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 248.001 Combination of divisions](#274) | Parks and Recreation and Building Maintenance are combined for staffing counts, for greater economy. |
+| [§ 248.01 Authority to manage paris and recreation program](#275) | Parks and Recreation supervises parks, playgrounds, play fields, gyms, pools and recreation centers. |
+| [§ 248.02 Duties generally](#276) | Subject to Council funding, the parks division carries out duties required by Ohio law, Chapter 755, and city ordinances. |
+| [§ 248.03 Duties of superintendent of parks/building maintenance](#277) | The Superintendent runs the parks and building maintenance division, reports to the Public Service Director, and advises council's parks committee. |
+| [§ 248.04 Proceeds from sale of monuments in veteran’s park](#278) | Monument sale money for Veteran's Park pays engraving costs, and its interest pays park upkeep. |
+| [§ 248.05 Clerk-typist](#279) | Creates one full-time Clerk-Typist position in the Division of Parks and Recreation. |
+
+<!-- section us-oh-newark/code/274 -->
+<a name="274"></a>
+
+## 248.001 COMBINATION OF DIVISIONS.
+
+<sub>[us-oh-newark/code/274](#274)</sub>
+
+For the purpose of effecting greater economy in the Department of Public Service, the Division of Building Maintenance and the Division of Parks and Recreation, insofar as personnel assignments therein may be concerned, are hereby combined and shall be known, for personnel strength authorization, as the Division of Parks and Recreation/Building Maintenance.
+
+(Ord. 81-100. Passed 12-21-81.)
+
+<!-- section us-oh-newark/code/275 -->
+<a name="275"></a>
+
+## 248.01 AUTHORITY TO MANAGE PARIS AND RECREATION PROGRAM.
+
+<sub>[us-oh-newark/code/275](#275)</sub>
+
+The authority to supervise and maintain parks, playgrounds, play fields, gymnasiums, public baths, swimming pools, recreation centers and other matters falling within the Parks and Recreation Program of the City shall be vested in the Division of Parks and Recreation/Building Maintenance within the Department of Public Service.
+
+(Ord. 80-102. Passed 11-3-80; Ord. 81-100. Passed 12-21-81.)
+
+<!-- section us-oh-newark/code/276 -->
+<a name="276"></a>
+
+## 248.02 DUTIES GENERALLY.
+
+<sub>[us-oh-newark/code/276](#276)</sub>
+
+Subject to the appropriation of funds by Council, the Division of Parks and Recreation/Building Maintenance shall perform such duties and assignments as are necessary to discharge those responsibilities and requirements imposed upon the Division by Ohio R.C. Chapter 755 and other appropriate statutes and ordinances of the State and the City, respectively.
+(Ord. 80-102. Passed 11-3-80; Ord. 81-100. Passed 12-21-81.)
+
+<!-- section us-oh-newark/code/277 -->
+<a name="277"></a>
+
+## 248.03 DUTIES OF SUPERINTENDENT OF PARKS/BUILDING MAINTENANCE.
+
+<sub>[us-oh-newark/code/277](#277)</sub>
+
+The Superintendent of Parks/Building Maintenance shall administer the Division of Parks and Recreation/Building Maintenance and shall be directly responsible to the Director of Public Service. In addition to those duties directly or indirectly assigned to the Superintendent, he shall be an ex-officio member of the Parks and Recreation Committee of Council and shall advise such Committee and the Citizens’ Advisory Council on. Recreation on matters pertaining to the City’s Parks and Recreation Program, at their request.
+
+(Ord. 80-102, Passed 11-3-80; Ord. 81-100. Passed 12-21-81.)
+
+<!-- section us-oh-newark/code/278 -->
+<a name="278"></a>
+
+## 248.04 PROCEEDS FROM SALE OF MONUMENTS IN VETERAN’S PARK.
+
+<sub>[us-oh-newark/code/278](#278)</sub>
+
+(a) There is hereby established within the Division of Parks and Recreation an account to collect the proceeds from the sale of monuments within Veteran’s Park. The principal of this account shall only be used to pay the cost of engraving of monuments within the Park. Interest shall be disbursed as set forth in subsection (b) hereof.
+
+(b) The interest generated by the account established in subsection (a) hereof shall be deposited in a separate account established for that purpose within the Division of Parks and Recreation. The funds from this account shall be used only for the maintenance and general operation of Veteran’s Park.
+
+(Res. 96-103. Passed 12-16-96.)
+
+<!-- section us-oh-newark/code/279 -->
+<a name="279"></a>
+
+## 248.05 CLERK-TYPIST.
+
+<sub>[us-oh-newark/code/279](#279)</sub>
+
+There is hereby created one full-time position of Clerk-Typist in the Division of Parks and Recreation.
+
+(Ord. 97-40. Passed 6-16-97.)

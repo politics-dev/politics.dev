@@ -1,0 +1,544 @@
+{
+ "us-nc-warren-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 617,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "010-code-citation-and-rules.md",
+    "label": "Chapter 10. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code designation, definitions, severability, amendments, supplementation, general penalty",
+    "first": 4,
+    "last": 25,
+    "sections": 22
+   },
+   {
+    "key": "30",
+    "file": "030-state-of-emergency.md",
+    "label": "Chapter 30. State of emergency",
+    "name": "State of emergency",
+    "about": "Sunday alcohol sales, weapons in county buildings, curfews, emergency restrictions, penalties",
+    "first": 27,
+    "last": 45,
+    "sections": 19
+   },
+   {
+    "key": "31",
+    "file": "031-emergency-management.md",
+    "label": "Chapter 31. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency commission, membership, staff, annual report, emergency plans, violations",
+    "first": 50,
+    "last": 64,
+    "sections": 15
+   },
+   {
+    "key": "50",
+    "file": "050-garbage-and-solid-waste.md",
+    "label": "Chapter 50. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Weekly removal, containers, bulk waste, hauler licenses, convenience centers, user fees",
+    "first": 70,
+    "last": 109,
+    "sections": 39
+   },
+   {
+    "key": "51",
+    "file": "051-water-conservation-and-rationing.md",
+    "label": "Chapter 51. Water conservation and rationing",
+    "name": "Water conservation and rationing",
+    "about": "Voluntary and mandatory conservation, shortage declarations, residential rationing, lawn rules, shortage rates",
+    "first": 111,
+    "last": 127,
+    "sections": 17
+   },
+   {
+    "key": "52",
+    "file": "052-well-drilling-and-permits.md",
+    "label": "Chapter 52. Well drilling and permits",
+    "name": "Well drilling and permits",
+    "about": "Driller registration, drilling permits, casing and grouting, well abandonment, disinfection, well tests",
+    "first": 129,
+    "last": 165,
+    "sections": 35
+   },
+   {
+    "key": "90",
+    "file": "090-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, rabies vaccinations, dangerous dogs, impoundment, exotic animals",
+    "first": 174,
+    "last": 203,
+    "sections": 30
+   },
+   {
+    "key": "91",
+    "file": "091-noise-and-fireworks.md",
+    "label": "Chapter 91. Noise and fireworks",
+    "name": "Noise and fireworks",
+    "about": "Decibel limits, noise complaints, noise variances, fireworks possession, age limits",
+    "first": 206,
+    "last": 235,
+    "sections": 30
+   },
+   {
+    "key": "92",
+    "file": "092-parks-and-recreation.md",
+    "label": "Chapter 92. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, park supervision, park rules, signage, penalty",
+    "first": 237,
+    "last": 248,
+    "sections": 12
+   },
+   {
+    "key": "110",
+    "file": "110.md",
+    "label": "Chapter 110",
+    "name": "",
+    "about": "Hours of operation, posting of licenses and permits, inspection, coverage, penalty",
+    "first": 250,
+    "last": 256,
+    "sections": 7
+   },
+   {
+    "key": "111",
+    "file": "111-emergency-medical-services.md",
+    "label": "Chapter 111. Emergency medical services",
+    "name": "Emergency medical services",
+    "about": "Ambulance franchises, franchise districts, driver and vehicle standards, insurance, rates, inspections",
+    "first": 258,
+    "last": 282,
+    "sections": 25
+   },
+   {
+    "key": "112",
+    "file": "112-grease-and-sewer-discharges.md",
+    "label": "Chapter 112. Grease and sewer discharges",
+    "name": "Grease and sewer discharges",
+    "about": "Grease interceptors, sewer discharge limits, liability for sewer expenses, inspections, construction standards",
+    "first": 284,
+    "last": 296,
+    "sections": 13
+   },
+   {
+    "key": "150",
+    "file": "150-flood-damage-prevention.md",
+    "label": "Chapter 150. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, floodplain administrator, flood standards, manufactured homes, floodways, recreational vehicles",
+    "first": 302,
+    "last": 338,
+    "sections": 37
+   },
+   {
+    "key": "151",
+    "file": "151-road-names-and-addresses.md",
+    "label": "Chapter 151. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road names, building address numbers, numbering method, variances, private roads, road signs",
+    "first": 340,
+    "last": 403,
+    "sections": 61
+   },
+   {
+    "key": "152",
+    "file": "152-manufactured-home-parks.md",
+    "label": "Chapter 152. Manufactured home parks",
+    "name": "Manufactured home parks",
+    "about": "Park construction approvals, space and dwelling requirements, utilities, occupant registration, inspections, variances",
+    "first": 410,
+    "last": 430,
+    "sections": 19
+   },
+   {
+    "key": "153",
+    "file": "153-abandoned-manufactured-homes.md",
+    "label": "Chapter 153. Abandoned manufactured homes",
+    "name": "Abandoned manufactured homes",
+    "about": "Removal of abandoned homes, notices, hearings, demolition, lot condition, liability",
+    "first": 435,
+    "last": 463,
+    "sections": 28
+   },
+   {
+    "key": "154",
+    "file": "154-historic-preservation.md",
+    "label": "Chapter 154. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic commission, landmark designations, delay in demolition, review guidelines, appeals",
+    "first": 469,
+    "last": 516,
+    "sections": 48
+   },
+   {
+    "key": "155",
+    "file": "155-voluntary-agricultural-districts.md",
+    "label": "Chapter 155. Voluntary agricultural districts",
+    "name": "Voluntary agricultural districts",
+    "about": "Farmland certification, agricultural advisory board, application review, appeals, utility assessment waivers, renewal",
+    "first": 518,
+    "last": 536,
+    "sections": 19
+   },
+   {
+    "key": "156",
+    "file": "156-solar-farms.md",
+    "label": "Chapter 156. Solar farms",
+    "name": "Solar farms",
+    "about": "Solar farm setbacks, security, height, buffers, decommissioning, approval procedure, variances",
+    "first": 541,
+    "last": 556,
+    "sections": 16
+   },
+   {
+    "key": "157",
+    "file": "157-zoning-and-development-1.md",
+    "label": "Chapter 157. Zoning and development (part 1 of 2)",
+    "name": "Zoning and development",
+    "about": "Zoning districts, dimensional tables, permitted uses, buffers, height, impervious surfaces",
+    "part": 1,
+    "parts": 2,
+    "first": 560,
+    "last": 584,
+    "sections": 25
+   },
+   {
+    "key": "157",
+    "file": "157-zoning-and-development-2.md",
+    "label": "Chapter 157. Zoning and development (part 2 of 2)",
+    "name": "Zoning and development",
+    "about": "Specific use rules, signs, nonconforming uses, zoning permits, board of adjustment, penalty",
+    "part": 2,
+    "parts": 2,
+    "first": 585,
+    "last": 629,
+    "sections": 42
+   },
+   {
+    "key": "158",
+    "file": "158-subdivisions-1.md",
+    "label": "Chapter 158. Subdivisions (part 1 of 2)",
+    "name": "Subdivisions",
+    "about": "Plat approval, major subdivision procedure, final plats, streets, utilities, monuments",
+    "part": 1,
+    "parts": 2,
+    "first": 636,
+    "last": 685,
+    "sections": 50
+   },
+   {
+    "key": "158",
+    "file": "158-subdivisions-2.md",
+    "label": "Chapter 158. Subdivisions (part 2 of 2)",
+    "name": "Subdivisions",
+    "about": "Plat procedures, dedications, variances, amendments, abandonment, penalty",
+    "part": 2,
+    "parts": 2,
+    "first": 686,
+    "last": 693,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is banned. Residential limits: 55 dB(A) by day, 45 at night. Night starts 11:01 p.m. Sunday through Thursday, 12:01 a.m. Friday and Saturday, and ends 6:59 a.m.",
+    "sections": [
+     212,
+     210,
+     208
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 91.07",
+      "file": "091-noise-and-fireworks.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 91.05",
+      "file": "091-noise-and-fireworks.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 91.03",
+      "file": "091-noise-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Owners pay an annual license tax: $2 per unspayed female, $1 per male or spayed female, due September 1 to December 31. Temporary visitors' dogs are exempt.",
+    "sections": [
+     182
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "§ 90.009",
+      "file": "090-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Erecting or repairing any building, sign or structure needs a zoning permit from the Zoning Administrator, with a scaled plat. The county fee schedule sets the fee.",
+    "sections": [
+     616
+    ],
+    "cites": [
+     {
+      "n": 616,
+      "name": "§ 157.131",
+      "file": "157-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in a durable, watertight container with a close-fitting, fly-tight cover, holding no more than 32 gallons. Containers must hold one week's garbage.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ 50.17",
+      "file": "050-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of solid waste is banned. The County Fire Marshal can ban outdoor burning within 100 feet of a structure during hazardous conditions.",
+    "sections": [
+     84,
+     227
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 50.27",
+      "file": "050-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 227,
+      "name": "§ 91.45",
+      "file": "091-noise-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed only in AR, RL and R districts, using no more than 25% of the dwelling's floor area. Parking: one space per employee, plus patron spaces.",
+    "sections": [
+     578,
+     569,
+     608
+    ],
+    "cites": [
+     {
+      "n": 578,
+      "name": "§ 157.033",
+      "file": "157-zoning-and-development-1.md"
+     },
+     {
+      "n": 569,
+      "name": "§ 157.010",
+      "file": "157-zoning-and-development-1.md"
+     },
+     {
+      "n": 608,
+      "name": "§ 157.085",
+      "file": "157-zoning-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds need a zoning permit. In flood hazard areas, sheds must be anchored, not used for living, and those under 150 square feet need no elevation certificate.",
+    "sections": [
+     616,
+     330
+    ],
+    "cites": [
+     {
+      "n": 616,
+      "name": "§ 157.131",
+      "file": "157-zoning-and-development-2.md"
+     },
+     {
+      "n": 330,
+      "name": "§ 150.49",
+      "file": "150-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned except listed novelties (snakes, smoke devices, sparklers, party poppers) for residents over 16. Also banned at schools, theaters, malls, churches and public buildings.",
+    "sections": [
+     231,
+     234
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "§ 91.61",
+      "file": "091-noise-and-fireworks.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 91.64",
+      "file": "091-noise-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs that without provocation killed or severely injured a person can be declared dangerous. Declared dogs must be confined and muzzled and leashed (9 feet max) outdoors. Breeds not named.",
+    "sections": [
+     174,
+     199
+    ],
+    "cites": [
+     {
+      "n": 174,
+      "name": "§ 90.001",
+      "file": "090-animal-control.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 90.069",
+      "file": "090-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A rule with no set penalty is a Class 3 misdemeanor: fine up to $500, and each day is a separate offense.",
+    "sections": [
+     25
+    ],
+    "cites": [
+     {
+      "n": 25,
+      "name": "§ 10.99",
+      "file": "010-code-citation-and-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews are set only by proclamation: the Chairperson may set one for certain areas and hours, covering anyone not in an exempt class.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 30.32",
+      "file": "030-state-of-emergency.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Filling a recreational pool serving fewer than 25 dwellings is a Class 3, non-essential water use.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "§ 51.02",
+      "file": "051-water-conservation-and-rationing.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must periodically inspect buildings meant for people. The county uses the state's standardized housing-code process to find abandonment of intent to repair and need for demolition.",
+    "sections": [
+     447,
+     692
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 153.25",
+      "file": "153-abandoned-manufactured-homes.md"
+     },
+     {
+      "n": 692,
+      "name": "§ 158.106",
+      "file": "158-subdivisions-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning map: the district boundaries, adopted by reference in § 157.030.",
+   "FEMA flood hazard maps and special flood hazard areas, adopted by reference in § 150.07."
+  ],
+  "topics": {
+   "pets-and-animals": 30,
+   "yards-and-weeds": 4,
+   "noise": 16,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 3,
+   "traffic": 2,
+   "streets-and-sidewalks": 63,
+   "building-and-permits": 48,
+   "zoning": 188,
+   "housing-and-rentals": 45,
+   "nuisances": 36,
+   "business-licenses": 53,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 7,
+   "signs": 10,
+   "utilities": 53,
+   "taxes-and-fees": 19,
+   "parks-and-public-property": 19,
+   "public-offenses": 13,
+   "health": 60,
+   "emergencies": 76,
+   "enforcement": 65,
+   "government": 123
+  }
+ }
+}
