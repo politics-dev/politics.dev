@@ -1,0 +1,69 @@
+---
+code: us-tn/statutes/3
+place: us-tn
+title: "Title 3. Legislature"
+chapter: "Chapter 5. Tennessee Civil Rights Crimes Information, Reconciliation, and Research Center"
+sections: 2
+words: 784
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 5. Tennessee Civil Rights Crimes Information, Reconciliation, and Research Center
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 3. Legislature](README.md) › **Chapter 5. Tennessee Civil Rights Crimes Information, Reconciliation, and Research Center**
+
+2 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 3-5-101. Creation — Purpose — Staff — Duties.](#3-5-101)
+- [Tenn. Code § 3-5-102. Website and toll-free telephone line for receipt of information related to unsolved civil right crimes and cold cases.](#3-5-102)
+
+<!-- section us-tn/statutes/3/3-5-101 -->
+<a name="3-5-101"></a>
+
+## Tenn. Code § 3-5-101. Creation — Purpose — Staff — Duties.
+
+<sub>[us-tn/statutes/3/3-5-101](#3-5-101)</sub>
+
+(a) On May 15, 2018, there is created the “Tennessee civil rights crimes information, reconciliation, and research center” within the office of minority affairs created by Senate Joint Resolution No. 61 of the Public Acts of 1981.
+
+(b) The Tennessee civil rights crimes information, reconciliation, and research center shall serve as a civil rights crimes remembrance and reconciliation repository, function as an informational clearinghouse on unsolved civil rights crimes and cold cases in this state, and coordinate volunteer activities throughout the state pertinent to the mission and duties of the center.
+
+(c) The staff of the office of minority affairs shall also serve as staff for the Tennessee civil rights crimes information, reconciliation, and research center. The duties of the center shall include:
+
+(1)
+
+(A) Conducting a statewide survey of civil rights crimes in Tennessee, both solved and unsolved, by utilizing available volunteer resources. In designating volunteers and volunteer coordinators to conduct the survey, the director shall utilize the services of public and private sector institutions, including, but not limited to, the various Tennessee schools of law, universities and colleges, including the historically black universities and colleges such as Lemoyne-Owen, Lane, Fisk, Meharry, and Tennessee State, as well as private sector groups such as Tennesseans for Historical Justice;
+
+(B) The director shall have the authority to design and distribute the survey to the volunteer coordinators to ensure to the extent possible that the results will be uniform from county to county, designate volunteers and volunteer coordinators in participating geographic areas, act as a central coordinator to prevent duplicative and inconsistent results, catalogue and compile the results of the survey, and transmit the results of the survey in the report required by subdivision (c)(9);
+
+(2) Determining if any information submitted in the survey described in subdivision (c)(1), or by any other method the director acquires information, may still be subject to possible criminal prosecution and transferring any such information to the appropriate state and local law enforcement agencies, district attorneys general, and federal United States attorneys general with jurisdiction for the locations involved;
+
+(3) Communicating, discussing, and meeting with the department of justice as suggested by Congress in the Emmett Till Unsolved Civil Rights Crimes Reauthorization Act of 2016 to coordinate activities surrounding unsolved civil rights crimes and cold cases believed to have occurred in this state;
+
+(4) Collecting and maintaining, within the center, pertinent information on pending conferences, workshops, public hearings, remembrance and reconciliation events, information on the ten (10) Tennessee stops on the new Civil Rights Trail, information on the activities surrounding the fiftieth anniversary of the Dr. Martin Luther King assassination, and other meetings concerning unsolved civil rights crimes and cold cases occurring in this state;
+
+(5) Coordinating with the state archivist to determine if any material, information, report, or other document received by the Tennessee civil rights crimes information, reconciliation, and research center is of historical significance and possesses the indicia of authenticity necessary to consider its transfer to the state library and archives for permanent display and storage;
+
+(6) Assisting the public and federal, state, and local government entities with inquiries regarding information on unsolved civil rights crimes and cold cases in this state;
+
+(7) Initiating and participating in any reconciliation actions, meetings, ceremonies, services, and other similar activities on behalf of the state of Tennessee;
+
+(8) Researching, seeking, and applying for any available funding or grants from the federal government or the private sector awarded for any of the purposes of the Tennessee civil rights crimes information, reconciliation, and research center; and
+
+(9) Submitting a report by January 30, 2019, and each January 30th thereafter, to the speaker of the senate and the speaker of the house of representatives, the senate judiciary committee, and the house of representatives judiciary committee of the general assembly detailing the activities of the Tennessee civil rights crimes information, reconciliation, and research center since May 15, 2018.
+
+*History:* Acts 2018, ch. 966, § 1; 2019, ch. 345, § 5.
+
+<!-- section us-tn/statutes/3/3-5-102 -->
+<a name="3-5-102"></a>
+
+## Tenn. Code § 3-5-102. Website and toll-free telephone line for receipt of information related to unsolved civil right crimes and cold cases.
+
+<sub>[us-tn/statutes/3/3-5-102](#3-5-102)</sub>
+
+(a) The Tennessee civil rights crimes information, reconciliation, and research center shall obtain and operate a website and a toll-free telephone line for the express purpose of receiving information related to unsolved civil right crimes and cold cases in this state.
+
+(b) The center shall regularly undertake appropriate activities to inform and remind the citizens of this state of the services provided by the center and of the availability of the website and toll-free telephone line. Such promotional activities shall regularly include, but not necessarily be limited to, press releases, posters, speeches, and public service announcements on radio and television. The center shall undertake special activities to improve public awareness of the center within those counties and areas of the state with the highest numbers of unsolved civil rights crimes and cold cases based upon available information.
+
+*History:* Acts 2018, ch. 966, § 1.

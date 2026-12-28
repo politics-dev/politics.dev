@@ -1,0 +1,95 @@
+---
+code: us-tn/statutes/66
+place: us-tn
+title: "Title 66. Property"
+chapter: "Chapter 37. Prohibition of Covenants Providing for Transfer Fees Act of 2011"
+sections: 4
+words: 712
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 37. Prohibition of Covenants Providing for Transfer Fees Act of 2011
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 66. Property](README.md) › **Chapter 37. Prohibition of Covenants Providing for Transfer Fees Act of 2011**
+
+4 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 66-37-101. Short title.](#66-37-101)
+- [Tenn. Code § 66-37-102. Chapter definitions.](#66-37-102)
+- [Tenn. Code § 66-37-103. Legislative findings.](#66-37-103)
+- [Tenn. Code § 66-37-104. Transfer covenant fees.](#66-37-104)
+
+<!-- section us-tn/statutes/66/66-37-101 -->
+<a name="66-37-101"></a>
+
+## Tenn. Code § 66-37-101. Short title.
+
+<sub>[us-tn/statutes/66/66-37-101](#66-37-101)</sub>
+
+This chapter shall be known and may be cited as the “Prohibition of Covenants Providing for Transfer Fees Act of 2011.”
+
+*History:* Acts 2011, ch. 462, § 2.
+
+<!-- section us-tn/statutes/66/66-37-102 -->
+<a name="66-37-102"></a>
+
+## Tenn. Code § 66-37-102. Chapter definitions.
+
+<sub>[us-tn/statutes/66/66-37-102](#66-37-102)</sub>
+
+As used in this chapter:
+
+(1) “Association” means a nonprofit, mandatory membership organization comprised of owners of homes, condominiums, cooperatives, manufactured homes, or any interest in real property, created pursuant to a declaration, covenant, or other applicable law;
+
+(2) “Transfer” means the sale, gift, grant, conveyance, assignment, inheritance, or other transfer of an interest in real property located in this state;
+
+(3) “Transfer fee” means a fee or charge imposed by a transfer fee covenant, but does not include any tax, assessment, fee or charge imposed by a governmental authority pursuant to applicable laws, ordinances, or regulations; and
+
+(4) “Transfer fee covenant” means a provision in a document, whether recorded or not and however denominated, that purports to run with the land or bind current owners or successors in title to specified real property located in this state, and that obligates a transferee or transferor of all or part of the property to pay a fee or charge to a third person upon transfer of an interest in all or part of the property, or in consideration for permitting any such transfer. “Transfer fee covenant” does not include:
+
+(A) Any provision of a purchase contract, option, mortgage, security agreement, real property listing agreement, or other agreement that obligates one party to the agreement to pay the other, as full or partial consideration for the agreement or for a waiver of rights under the agreement, an amount determined by the agreement, if that amount:
+
+(i) Is payable on a one-time basis only upon the next transfer of an interest in the specified real property and, once paid, shall not bind successors in title to the property;
+
+(ii) Constitutes a loan assumption or similar fee charged by a lender holding a lien on the property; or
+
+(iii) Constitutes a fee or commission paid to a licensed real estate broker for brokerage services rendered in connection with the transfer of the property for which the fee or commission is paid;
+
+(iv) Any fee charged by an association or an agent of an association to a transferor or transferee for a service rendered contemporaneously with the imposition of the fee, provided the fee is not to be passed through to a third party other than an agent of the association.
+
+(B) Any provision in a deed, memorandum, or other document recorded for the purpose of providing record notice of an agreement described in subdivision (4)(A);
+
+(C) Any provision of a document requiring payment of a fee or charge to an association or its managing agent to be used exclusively for purposes authorized in the document, as long as no portion of the fee is required to be passed through to a third party designated or identifiable by description in the document or another document referenced therein; or
+
+(D) Any provision of a document requiring payment of a fee or charge to an organization described in § 501(c)(3) or § 501(c)(4) of the Internal Revenue Code (26 U.S.C. § 501(c)(3), § 501(c)(4)), to be used exclusively to support cultural, educational, charitable, recreational, environmental, conservation, or other similar activities benefiting the real property affected by the provision or the community of which the property is a part.
+
+*History:* Acts 2011, ch. 462, § 3.
+
+<!-- section us-tn/statutes/66/66-37-103 -->
+<a name="66-37-103"></a>
+
+## Tenn. Code § 66-37-103. Legislative findings.
+
+<sub>[us-tn/statutes/66/66-37-103](#66-37-103)</sub>
+
+The general assembly makes the following findings:
+
+(1) The public policy of this state favors the transferability of interests in real property free from unreasonable restraints on alienation and covenants or servitudes that do not touch and concern the property; and
+
+(2) A transfer fee covenant violates this public policy by impairing the marketability of title to the affected real property and constitutes an unreasonable restraint on alienation, regardless of the duration of the covenant or the amount of the transfer fee set forth in the covenant.
+
+*History:* Acts 2011, ch. 462, § 3.
+
+<!-- section us-tn/statutes/66/66-37-104 -->
+<a name="66-37-104"></a>
+
+## Tenn. Code § 66-37-104. Transfer covenant fees.
+
+<sub>[us-tn/statutes/66/66-37-104](#66-37-104)</sub>
+
+(a) A transfer fee covenant recorded after June 10, 2011, or any lien to the extent that it purports to secure the payment of a transfer fee, is not binding on or enforceable against the affected real property or any subsequent owner, purchaser, or mortgagee of any interest in the property.
+
+(b) Nothing in this chapter shall imply that a transfer fee covenant recorded prior to June 10, 2011 is valid or enforceable.
+
+*History:* Acts 2011, ch. 462, § 3.

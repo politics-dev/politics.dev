@@ -1,0 +1,169 @@
+---
+code: us-tn/statutes/29
+place: us-tn
+title: "Title 29. Remedies and Special Proceedings"
+chapter: "Chapter 28. Products Liability Actions"
+sections: 8
+words: 1341
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 28. Products Liability Actions
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 29. Remedies and Special Proceedings](README.md) › **Chapter 28. Products Liability Actions**
+
+8 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 29-28-101. Short title.](#29-28-101)
+- [Tenn. Code § 29-28-102. Chapter definitions.](#29-28-102)
+- [Tenn. Code § 29-28-103. Limitation of actions — Exception.](#29-28-103)
+- [Tenn. Code § 29-28-104. Compliance with government standards — Rebuttable presumption.](#29-28-104)
+- [Tenn. Code § 29-28-105. Determination of defective or dangerous condition.](#29-28-105)
+- [Tenn. Code § 29-28-106. Seller's liability.](#29-28-106)
+- [Tenn. Code § 29-28-107. Complaint — Statement of damages.](#29-28-107)
+- [Tenn. Code § 29-28-108. Product altered or abnormally used.](#29-28-108)
+
+<!-- section us-tn/statutes/29/29-28-101 -->
+<a name="29-28-101"></a>
+
+## Tenn. Code § 29-28-101. Short title.
+
+<sub>[us-tn/statutes/29/29-28-101](#29-28-101)</sub>
+
+This chapter shall be known and may be cited as the “Tennessee Products Liability Act of 1978.”
+
+*History:* Acts 1978, ch. 703, § 1; T.C.A., § 23-3701.
+
+<!-- section us-tn/statutes/29/29-28-102 -->
+<a name="29-28-102"></a>
+
+## Tenn. Code § 29-28-102. Chapter definitions.
+
+<sub>[us-tn/statutes/29/29-28-102](#29-28-102)</sub>
+
+As used in this chapter unless the context otherwise requires:
+
+(1) “Anticipated life.” The anticipated life of a product shall be determined by the expiration date placed on the product by the manufacturer when required by law but shall not commence until the date the product was first purchased for use or consumption;
+
+(2) “Defective condition” means a condition of a product that renders it unsafe for normal or anticipatable handling and consumption;
+
+(3) “Employer” means any person exercising legal supervisory control or guidance of users or consumers of products;
+
+(4) “Manufacturer” means the designer, fabricator, producer, compounder, processor or assembler of any product or its component parts;
+
+(5) “Product” means any tangible object or goods produced;
+
+(6) “Product liability action” for purposes of this chapter includes all actions brought for or on account of personal injury, death or property damage caused by or resulting from the manufacture, construction, design, formula, preparation, assembly, testing, service, warning, instruction, marketing, packaging or labeling of any product. “Product liability action” includes, but is not limited to, all actions based upon the following theories: strict liability in tort; negligence; breach of warranty, express or implied; breach of or failure to discharge a duty to warn or instruct, whether negligent, or innocent; misrepresentation, concealment, or nondisclosure, whether negligent, or innocent; or under any other substantive legal theory in tort or contract whatsoever;
+
+(7) “Seller” includes a retailer, wholesaler, or distributor, and means any individual or entity engaged in the business of selling a product, whether such sale is for resale, or for use or consumption. “Seller” also includes a lessor or bailor engaged in the business of leasing or bailment of a product; and
+
+(8) “Unreasonably dangerous” means that a product is dangerous to an extent beyond that which would be contemplated by the ordinary consumer who purchases it, with the ordinary knowledge common to the community as to its characteristics, or that the product because of its dangerous condition would not be put on the market by a reasonably prudent manufacturer or seller, assuming that the manufacturer or seller knew of its dangerous condition.
+
+*History:* Acts 1978, ch. 703, § 2; T.C.A., § 23-3702; modified.
+
+<!-- section us-tn/statutes/29/29-28-103 -->
+<a name="29-28-103"></a>
+
+## Tenn. Code § 29-28-103. Limitation of actions — Exception.
+
+<sub>[us-tn/statutes/29/29-28-103](#29-28-103)</sub>
+
+(a) Any action against a manufacturer or seller of a product for injury to person or property caused by its defective or unreasonably dangerous condition must be brought within the period fixed by §§ 28-3-104, 28-3-105, 28-3-202 and 47-2-725, but notwithstanding any exceptions to these provisions, it must be brought within six (6) years of the date of injury, in any event, the action must be brought within ten (10) years from the date on which the product was first purchased for use or consumption, or within one (1) year after the expiration of the anticipated life of the product, whichever is the shorter, except in the case of injury to minors whose action must be brought within a period of one (1) year after attaining the age of majority, whichever occurs sooner.
+
+(b) The foregoing limitation of actions shall not apply to any action resulting from exposure to asbestos or to the human implantation of silicone gel breast implants.
+
+(c)
+
+(1) Any action against a manufacturer or seller for injury to a person caused by a silicone gel breast implant must be brought within a period not to exceed twenty-five (25) years from the date such product was implanted; provided, that such action must be brought within four (4) years from the date the plaintiff knew or should have known of the injury.
+
+(2) For purposes of this subsection (c) only, “seller” does not include a hospital or other medical facility where the procedure took place, nor does “seller” include the physician or other medical personnel involved in the procedure.
+
+(3) This subsection (c) only applies to causes of action not pending or decided on or before May 26, 1993. For the purposes of this subsection (c), a “pending case” is defined as a case actually filed by a silicone gel-filled breast implant recipient.
+
+*History:* Acts 1978, ch. 703, § 3; 1979, ch. 162, § 1; T.C.A., § 23-3703; Acts 1993, ch. 457, §§ 1, 2.
+
+<!-- section us-tn/statutes/29/29-28-104 -->
+<a name="29-28-104"></a>
+
+## Tenn. Code § 29-28-104. Compliance with government standards — Rebuttable presumption.
+
+<sub>[us-tn/statutes/29/29-28-104](#29-28-104)</sub>
+
+(a) Compliance by a manufacturer or seller with any federal or state statute or administrative regulation existing at the time a product was manufactured and prescribing standards for design, inspection, testing, manufacture, labeling, warning or instructions for use of a product, shall raise a rebuttable presumption that the product is not in an unreasonably dangerous condition in regard to matters covered by these standards.
+
+(b) A manufacturer or seller, other than a manufacturer of a drug or device, shall not be liable for exemplary or punitive damages if:
+
+(1) The product alleged to have caused the harm was designed, manufactured, packaged, labeled, sold, or represented in relevant and material respects in accordance with the terms of approval, license or similar determination of a government agency; or
+
+(2) The product was in compliance with a statute of the state or the United States, or a standard, rule, regulation, order, or other action of a government agency pursuant to statutory authority, when such statute or agency action is relevant to the event or risk allegedly causing the harm and the product was in compliance at the time the product left the control of the manufacturer or seller.
+
+(c) Subsection (b) shall not apply if the claimant establishes that the manufacturer or seller:
+
+(1) At any time before the event that allegedly caused the harm, sold the product after the effective date of an order of a government agency that ordered the removal of the product from the market or withdrew the agency's approval of the product; or
+
+(2) In violation of applicable regulations, withheld or misrepresented to the government agency information material to the approval and such information is relevant to the harm which the claimant allegedly suffered.
+
+(d) The award of punitive or exemplary damages against a manufacturer of a drug or device shall be governed by § 29-39-104.
+
+*History:* Acts 1978, ch. 703, § 4; T.C.A., § 23-3704; Acts 2011, ch. 510, § 11.
+
+<!-- section us-tn/statutes/29/29-28-105 -->
+<a name="29-28-105"></a>
+
+## Tenn. Code § 29-28-105. Determination of defective or dangerous condition.
+
+<sub>[us-tn/statutes/29/29-28-105](#29-28-105)</sub>
+
+(a) A manufacturer or seller of a product shall not be liable for any injury to a person or property caused by the product unless the product is determined to be in a defective condition or unreasonably dangerous at the time it left the control of the manufacturer or seller.
+
+(b) In making this determination, the state of scientific and technological knowledge available to the manufacturer or seller at the time the product was placed on the market, rather than at the time of injury, is applicable. Consideration is given also to the customary designs, methods, standards and techniques of manufacturing, inspecting and testing by other manufacturers or sellers of similar products.
+
+(c) This section does not apply to an action based on express warranty or misrepresentation regarding the chattel.
+
+(d) A product is not unreasonably dangerous because of a failure to adequately warn of a danger or hazard that is apparent to the ordinary user.
+
+*History:* Acts 1978, ch. 703, §§ 5, 8; T.C.A, § 23-3705.
+
+<!-- section us-tn/statutes/29/29-28-106 -->
+<a name="29-28-106"></a>
+
+## Tenn. Code § 29-28-106. Seller's liability.
+
+<sub>[us-tn/statutes/29/29-28-106](#29-28-106)</sub>
+
+No product liability action, as defined in § 29-28-102, shall be commenced or maintained against any seller, other than the manufacturer, unless:
+
+(1) The seller exercised substantial control over that aspect of the design, testing, manufacture, packaging or labeling of the product that caused the alleged harm for which recovery of damages is sought;
+
+(2) Altered or modified the product, and the alteration or modification was a substantial factor in causing the harm for which recovery of damages is sought;
+
+(3) The seller gave an express warranty as defined by title 47, chapter 2;
+
+(4) The manufacturer or distributor of the product or part in question is not subject to service of process in this state and the long-arm statutes of Tennessee do not serve as the basis for obtaining service of process; or
+
+(5) The manufacturer has been judicially declared insolvent.
+
+*History:* Acts 1978, ch. 703, § 6; T.C.A., § 23-3706; Acts 1983, ch. 286, § 1; 2011, ch. 510, § 12.
+
+<!-- section us-tn/statutes/29/29-28-107 -->
+<a name="29-28-107"></a>
+
+## Tenn. Code § 29-28-107. Complaint — Statement of damages.
+
+<sub>[us-tn/statutes/29/29-28-107](#29-28-107)</sub>
+
+Any complaint filed in a products liability action shall state an amount of such suit sought to be recovered from any defendant.
+
+*History:* Acts 1978, ch. 703, § 7; T.C.A., § 23-3707.
+
+<!-- section us-tn/statutes/29/29-28-108 -->
+<a name="29-28-108"></a>
+
+## Tenn. Code § 29-28-108. Product altered or abnormally used.
+
+<sub>[us-tn/statutes/29/29-28-108](#29-28-108)</sub>
+
+If a product is not unreasonably dangerous at the time it leaves the control of the manufacturer or seller but was made unreasonably dangerous by subsequent unforeseeable alteration, change, improper maintenance or abnormal use, the manufacturer or seller is not liable.
+
+*History:* Acts 1978, ch. 703, § 9; T.C.A., § 23-3708.

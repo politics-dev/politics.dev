@@ -1,0 +1,149 @@
+---
+code: us-tn/statutes/44
+place: us-tn
+title: "Title 44. Animals And Animal Husbandry"
+chapter: "Chapter 20. Equine Activities — Liability"
+sections: 5
+words: 1191
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 20. Equine Activities — Liability
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 44. Animals And Animal Husbandry](README.md) › **Chapter 20. Equine Activities — Liability**
+
+5 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 44-20-101. Legislative findings and intent.](#44-20-101)
+- [Tenn. Code § 44-20-102. Chapter definitions.](#44-20-102)
+- [Tenn. Code § 44-20-103. Limitation on liability for injury or death of participant.](#44-20-103)
+- [Tenn. Code § 44-20-104. Applicability — Where liability not prevented or limited.](#44-20-104)
+- [Tenn. Code § 44-20-105. Warning signs and notice.](#44-20-105)
+
+<!-- section us-tn/statutes/44/44-20-101 -->
+<a name="44-20-101"></a>
+
+## Tenn. Code § 44-20-101. Legislative findings and intent.
+
+<sub>[us-tn/statutes/44/44-20-101](#44-20-101)</sub>
+
+The general assembly recognizes that persons who participate in equine activities may incur injuries as a result of the risks involved in such activities. The general assembly also finds that the state and its citizens derive numerous economic and personal benefits from these activities. It is, therefore, the intent of the general assembly to encourage equine activities by limiting the civil liability of those involved in such activities.
+
+*History:* Acts 1992, ch. 974, § 2.
+
+<!-- section us-tn/statutes/44/44-20-102 -->
+<a name="44-20-102"></a>
+
+## Tenn. Code § 44-20-102. Chapter definitions.
+
+<sub>[us-tn/statutes/44/44-20-102](#44-20-102)</sub>
+
+As used in this chapter, unless the context otherwise requires:
+
+(1)
+
+(A) “Engages in an equine activity” means riding, training, assisting in medical treatment of, driving, or being a passenger upon an equine, whether mounted or unmounted or any person assisting a participant or show management.
+
+(B) “Engages in an equine activity” does not include being a spectator at an equine activity, except in cases where the spectator places the spectator's person in an unauthorized area and in immediate proximity to the equine activity;
+
+(2) “Equine” means a horse, pony, mule, donkey, or hinny;
+
+(3) “Equine activity” means:
+
+(A) Equine shows, fairs, competitions, performances, or parades that involve any or all breeds of equines and any of the equine disciplines, including, but not limited to, dressage, hunter and jumper horse shows, grand prix jumping, three-day events, combined training, rodeos, driving, pulling, cutting, polo, steeplechasing, English and western performance riding, endurance trail riding and western games, and hunting;
+
+(B) Equine training or teaching activities, or both;
+
+(C) Boarding equines;
+
+(D) Riding, inspecting, or evaluating an equine belonging to another, whether or not the owner has received some monetary consideration or other thing of value for the use of the equine or is permitting a prospective purchaser of the equine to ride, inspect, or evaluate the equine;
+
+(E) Rides, trips, hunts, or other equine activities of any type, however informal or impromptu, that are sponsored by an equine activity sponsor; and
+
+(F) Placing or replacing horseshoes on an equine;
+
+(4) “Equine activity sponsor” means an individual, group, club, partnership, or corporation, whether or not the sponsor is operating for profit or nonprofit, that sponsors, organizes, or provides the facilities for an equine activity, including, but not limited to, pony clubs, 4-H clubs, hunt clubs, riding clubs, school and college-sponsored classes, programs and activities, therapeutic riding programs, and operators, instructors, and promoters of equine facilities, including, but not limited to, stables, clubhouses, ponyride strings, fairs, and arenas at which the activity is held;
+
+(5) “Equine professional” means a person engaged for compensation:
+
+(A) In instructing a participant or renting to a participant an equine for the purpose of riding, driving, or being a passenger upon the equine; or
+
+(B) In renting equipment or tack to a participant;
+
+(6) “Inherent risks of equine activities” means those dangers or conditions that are an integral part of equine activities, including, but not limited to:
+
+(A) The propensity of an equine to behave in ways that may result in injury, harm, or death to persons on or around them;
+
+(B) The unpredictability of an equine's reaction to such things as sounds, sudden movements, and unfamiliar objects, persons, or other animals;
+
+(C) Certain hazards such as surface and subsurface conditions;
+
+(D) Collisions with other equines or objects; and
+
+(E) The potential of a participant to act in a negligent manner that may contribute to injury to the participant or others, such as failing to maintain control over the animal or not acting within the participant's ability; and
+
+(7) “Participant” means any person, whether amateur or professional, who engages in an equine activity, whether or not a fee is paid to participate in the equine activity.
+
+*History:* Acts 1992, ch. 974, § 3.
+
+<!-- section us-tn/statutes/44/44-20-103 -->
+<a name="44-20-103"></a>
+
+## Tenn. Code § 44-20-103. Limitation on liability for injury or death of participant.
+
+<sub>[us-tn/statutes/44/44-20-103](#44-20-103)</sub>
+
+Except as provided in § 44-20-104, an equine activity sponsor, an equine professional, or any other person, which shall include a corporation or partnership, shall not be liable for an injury to or the death of a participant resulting from the inherent risks of equine activities. Except as provided in § 44-20-104, no participant or participant's representative shall make any claim against, maintain an action against, or recover from an equine activity sponsor, an equine professional, or any other person for injury, loss, damage, or death of the participant resulting from any of the inherent risks of equine activities.
+
+*History:* Acts 1992, ch. 974, § 4.
+
+<!-- section us-tn/statutes/44/44-20-104 -->
+<a name="44-20-104"></a>
+
+## Tenn. Code § 44-20-104. Applicability — Where liability not prevented or limited.
+
+<sub>[us-tn/statutes/44/44-20-104](#44-20-104)</sub>
+
+(a) This chapter shall not apply to the horse racing industry as regulated in title 4, chapter 36.
+
+(b) Nothing in § 44-20-103 shall prevent or limit the liability of an equine activity sponsor, an equine professional, or any other person if the equine activity sponsor, equine professional, or person:
+
+(1)
+
+(A) Provided the equipment or tack, and knew or should have known that the equipment or tack was faulty, and the equipment or tack was faulty to the extent that it did cause the injury; or
+
+(B) Provided the equine and failed to make reasonable and prudent efforts to determine the ability of the participant to engage safely in the equine activity and determine the ability of the participant to safely manage the particular equine based on the participant's representations of the participant's ability;
+
+(2) Owns, leases, rents, or otherwise is in lawful possession and control of the land or facilities upon which the participant sustained injuries because of a dangerous latent condition that was known to the equine activity sponsor, equine professional, or person and for which warning signs have not been conspicuously posted;
+
+(3) Commits an act or omission that constitutes willful or wanton disregard for the safety of the participant, and that act or omission caused the injury; or
+
+(4) Intentionally injures the participant.
+
+(c) Nothing in § 44-20-103 shall prevent or limit the liability of an equine activity sponsor or an equine professional:
+
+(1) Under product liability provisions in title 29, chapter 28; or
+
+(2) Under trespass provisions in chapter 8 of this title.
+
+(d) Title 70, chapter 7 does not apply to an equine activity sponsor or an equine professional. It is the legislative intent that equine activity sponsors and equine professionals be held to a higher standard of care.
+
+*History:* Acts 1992, ch. 974, § 5.
+
+<!-- section us-tn/statutes/44/44-20-105 -->
+<a name="44-20-105"></a>
+
+## Tenn. Code § 44-20-105. Warning signs and notice.
+
+<sub>[us-tn/statutes/44/44-20-105](#44-20-105)</sub>
+
+(a) Every equine professional shall post and maintain signs that contain the warning notice specified in subsection (b). The signs shall be placed in clearly visible locations on or near stables, corrals, or arenas where the equine professional conducts equine activities if the stables, corrals, or arenas are owned, managed, or controlled by the equine professional. The warning notice specified in subsection (b) shall appear on the sign in black letters, with each letter to be a minimum of one inch (1") in height. Every written contract entered into by an equine professional for the providing of professional services, instruction, or the rental of equipment or tack or an equine to a participant, whether or not the contract involves equine activities on or off the location or site of the equine professional's business, shall contain in clearly readable print the warning notice specified in subsection (b).
+
+(b) The signs and contracts described in subsection (a) shall contain the following warning notice:
+
+WARNING
+
+Under Tennessee Law, an equine professional is not liable for an injury to or the death of a participant in equine activities resulting from the inherent risks of equine activities, pursuant to Tennessee Code Annotated, title 44, chapter 20.
+
+*History:* Acts 1992, ch. 974, § 6.

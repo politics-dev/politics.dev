@@ -1,0 +1,1703 @@
+---
+code: us-va/statutes/50
+place: us-va
+title: "Title 50"
+chapter: "Chapter 2.2 (part 1 of 2)"
+sections: 70
+words: 19243
+as_of: "From the September 2026 release of Open US Law"
+source: "https://law.lis.virginia.gov/vacode/"
+---
+
+# Chapter 2.2 (part 1 of 2)
+
+[United States](../../../../../README.md) › [Virginia](../../../README.md) › [Code of Virginia](../README.md) › [Title 50](README.md) › **Chapter 2.2 (part 1 of 2)**
+
+70 sections, word for word from the Virginia Code Commission, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Va. Code § 50-73.79. Definitions](#50-73.79)
+- [Va. Code § 50-73.80. Knowledge and notice](#50-73.80)
+- [Va. Code § 50-73.81. Effect of partnership agreement; nonwaivable provisions](#50-73.81)
+- [Va. Code § 50-73.82. Supplemental principles of law](#50-73.82)
+- [Va. Code § 50-73.83. Execution, filing, and recording of statements; effective time and date; refunds; penalty](#50-73.83)
+- [Va. Code § 50-73.84. Law governing internal relations](#50-73.84)
+- [Va. Code § 50-73.85. Transactions between partner and partnership](#50-73.85)
+- [Va. Code § 50-73.86. Partnership subject to amendment or repeal of chapter](#50-73.86)
+- [Va. Code § 50-73.87. Partnership as entity](#50-73.87)
+- [Va. Code § 50-73.88. Formation of partnership](#50-73.88)
+- [Va. Code § 50-73.89. Partnership property](#50-73.89)
+- [Va. Code § 50-73.90. When property is partnership property](#50-73.90)
+- [Va. Code § 50-73.91. Partner agent of partnership](#50-73.91)
+- [Va. Code § 50-73.92. Transfer of partnership property](#50-73.92)
+- [Va. Code § 50-73.93. Statement of partnership authority](#50-73.93)
+- [Va. Code § 50-73.94. Statement of denial](#50-73.94)
+- [Va. Code § 50-73.95. Partnership liable for partner's actionable conduct](#50-73.95)
+- [Va. Code § 50-73.96. Partner's liability](#50-73.96)
+- [Va. Code § 50-73.97. Actions by and against partnership and partners](#50-73.97)
+- [Va. Code § 50-73.98. Liability of purported partner](#50-73.98)
+- [Va. Code § 50-73.99. Partner's rights and duties](#50-73.99)
+- [Va. Code § 50-73.100. Distributions in kind](#50-73.100)
+- [Va. Code § 50-73.101. Partner's rights and duties with respect to information](#50-73.101)
+- [Va. Code § 50-73.102. General standards of partner's conduct](#50-73.102)
+- [Va. Code § 50-73.103. Actions by partnership and partners](#50-73.103)
+- [Va. Code § 50-73.104. Continuation of partnership beyond definite term or particular undertaking](#50-73.104)
+- [Va. Code § 50-73.105. Partner not co-owner of partnership property](#50-73.105)
+- [Va. Code § 50-73.106. Partner's transferable interest in partnership](#50-73.106)
+- [Va. Code § 50-73.107. Transfer of partner's transferable interest](#50-73.107)
+- [Va. Code § 50-73.108. Partner's transferable interest subject to charging order](#50-73.108)
+- [Va. Code § 50-73.109. Events causing partner's dissociation](#50-73.109)
+- [Va. Code § 50-73.110. Partner's power to dissociate; wrongful dissociation](#50-73.110)
+- [Va. Code § 50-73.111. Effect of partner's dissociation](#50-73.111)
+- [Va. Code § 50-73.112. Purchase of dissociated partner's interest](#50-73.112)
+- [Va. Code § 50-73.113. Dissociated partner's power to bind partnership](#50-73.113)
+- [Va. Code § 50-73.114. Dissociated partner's liability to other persons](#50-73.114)
+- [Va. Code § 50-73.115. Statement of dissociation](#50-73.115)
+- [Va. Code § 50-73.116. Continued use of partnership name](#50-73.116)
+- [Va. Code § 50-73.117. Events causing dissolution and winding up of partnership business](#50-73.117)
+- [Va. Code § 50-73.118. Partnership continues after dissolution](#50-73.118)
+- [Va. Code § 50-73.119. Right to wind up partnership business](#50-73.119)
+- [Va. Code § 50-73.120. Partner's power to bind partnership after dissolution](#50-73.120)
+- [Va. Code § 50-73.121. Statement of dissolution](#50-73.121)
+- [Va. Code § 50-73.122. Partner's liability to other partners after dissolution](#50-73.122)
+- [Va. Code § 50-73.123. Settlement of accounts and contributions among partners](#50-73.123)
+- [Va. Code § 50-73.124. Definitions](#50-73.124)
+- [Va. Code § 50-73.125. Repealed](#50-73.125)
+- [Va. Code § 50-73.126. Conversion of limited partnership to partnership](#50-73.126)
+- [Va. Code § 50-73.127. Effect of conversion; entity unchanged](#50-73.127)
+- [Va. Code § 50-73.128. Merger of partnerships](#50-73.128)
+- [Va. Code § 50-73.129. Effect of merger](#50-73.129)
+- [Va. Code § 50-73.130. Repealed](#50-73.130)
+- [Va. Code § 50-73.131. Statement of merger](#50-73.131)
+- [Va. Code § 50-73.132. Registered limited liability partnerships](#50-73.132)
+- [Va. Code § 50-73.133. Name of registered limited liability partnership](#50-73.133)
+- [Va. Code § 50-73.134. Registered limited liability partnership annual continuation reports; automatic cancellation of registration; restoration of status](#50-73.134)
+- [Va. Code § 50-73.135. Registered office and registered agent](#50-73.135)
+- [Va. Code § 50-73.136. Amendment of statement of registration; effect of statement of registration](#50-73.136)
+- [Va. Code § 50-73.137. Cancellation of a registered limited liability partnership](#50-73.137)
+- [Va. Code § 50-73.137:1. Effect of cancellation of limited partnership certificate or registration](#50-73.137:1)
+- [Va. Code § 50-73.137:2. Known claims against dissolved registered limited liability partnership](#50-73.137:2)
+- [Va. Code § 50-73.137:3. Other claims against dissolved registered limited liability partnership](#50-73.137:3)
+- [Va. Code § 50-73.137:4. Court proceedings](#50-73.137:4)
+- [Va. Code § 50-73.138. Registration of foreign registered limited liability partnerships](#50-73.138)
+- [Va. Code § 50-73.139. Withdrawal of a foreign registered limited liability partnership](#50-73.139)
+- [Va. Code § 50-73.140. Effect of failure of foreign registered limited liability partnership to register](#50-73.140)
+- [Va. Code § 50-73.141. Applicability of chapter to foreign and interstate commerce](#50-73.141)
+- [Va. Code § 50-73.142. Limited partnerships as registered limited liability partnerships](#50-73.142)
+- [Va. Code § 50-73.143. Registration certificate required for registered limited liability partnership engaged in practice of law](#50-73.143)
+- [Va. Code § 50-73.144. Application and construction](#50-73.144)
+
+<!-- section us-va/statutes/50/50-73.79 -->
+<a name="50-73.79"></a>
+
+## Va. Code § 50-73.79. Definitions
+
+<sub>[us-va/statutes/50/50-73.79](#50-73.79) · [official page](https://law.lis.virginia.gov/vacode/50-73.79/)</sub>
+
+In this chapter:
+
+"Business" includes every trade, occupation, and profession.
+
+"Commission" means the State Corporation Commission of Virginia.
+
+"Debtor in bankruptcy" means a person who is the subject of:
+
+(i) an order for relief under Title 11 of the United States Code or a comparable order under a successor statute of general application; or
+
+(ii) a comparable order under federal, state, or foreign law governing insolvency.
+
+"Distribution" means a transfer of money or other property from a partnership to a partner in the partner's capacity as a partner or to the partner's transferee.
+
+"Foreign registered limited liability partnership" means a limited liability partnership or registered limited liability partnership, or the functional equivalent thereof, formed pursuant to an agreement governed by the laws of any state or jurisdiction other than this Commonwealth and registered as a limited liability partnership under the laws of that state or jurisdiction.
+
+"Partnership" means an association of two or more persons to carry on as co-owners a business for profit formed under § 50-73.88 , predecessor law, or comparable law of another jurisdiction, and includes, for all purposes of the laws of this Commonwealth, a registered limited liability partnership.
+
+"Partnership agreement" means the agreement, whether written, oral, or implied, among the partners concerning the partnership, including amendments to the partnership agreement.
+
+"Partnership at will" means a partnership in which the partners have not agreed to remain partners until the expiration of a definite term or the completion of a particular undertaking.
+
+"Partnership interest" or "partner's interest in the partnership" means all of a partner's interests in the partnership, including the partner's transferable interest and all management and other rights.
+
+"Person" means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, government, governmental subdivision, agency, or instrumentality, or any other legal or commercial entity.
+
+"Principal office" means the office, in or out of the Commonwealth, where the chief executive offices of a domestic or foreign partnership or registered limited liability partnership are located.
+
+"Property" means all property, real, personal, or mixed, tangible or intangible, or any interest therein.
+
+"Registered limited liability partnership" means a partnership formed pursuant to an agreement governed by the laws of this Commonwealth and registered under § 50-73.132 .
+
+"State" means a state of the United States, the District of Columbia, the Commonwealth of Puerto Rico, or any territory or insular possession subject to the jurisdiction of the United States.
+
+"Statement" means a statement of partnership authority under § 50-73.93 , a statement of denial under § 50-73.94 , a statement of dissociation under § 50-73.115 , a statement of dissolution under § 50-73.121 , a statement of merger under § 50-73.131 , a statement of registration as a registered limited liability partnership under § 50-73.132 , a statement of registration as a foreign registered limited liability partnership under § 50-73.138 , an amendment or cancellation of any of the foregoing or a renewal of a statement of partnership authority.
+
+"Transfer" includes an assignment, conveyance, lease, mortgage, deed, and encumbrance.
+
+1996, c. 292 ; 2003, c. 567 ; 2006, c. 912 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.80 -->
+<a name="50-73.80"></a>
+
+## Va. Code § 50-73.80. Knowledge and notice
+
+<sub>[us-va/statutes/50/50-73.80](#50-73.80) · [official page](https://law.lis.virginia.gov/vacode/50-73.80/)</sub>
+
+A. A person knows a fact if the person has actual knowledge of it.
+
+B. A person has notice of a fact if the person:
+
+1. Knows of it;
+
+2. Has received a notification of it; or
+
+3. Has reason to know it exists from all of the facts known to the person at the time in question.
+
+C. A person notifies or gives a notification to another by taking steps reasonably calculated to inform the other person in ordinary course, whether or not the other person learns of it.
+
+D. A person receives a notification when the notification:
+
+1. Comes to the person's attention; or
+
+2. Is duly delivered at the person's place of business or at any other place held out by the person as a place for receiving communications.
+
+E. Except as otherwise provided in subsection F, a person other than an individual knows, has notice, or receives a notification of a fact for purposes of a particular transaction when the individual conducting the transaction knows, has notice, or receives a notification of the fact, or in any event when the fact would have been brought to the individual's attention if the person had exercised reasonable diligence. The person exercises reasonable diligence if it maintains reasonable routines for communicating significant information to the individual conducting the transaction and there is reasonable compliance with the routines. Reasonable diligence does not require an individual acting for the person to communicate information unless the communication is part of the individual's regular duties or the individual has reason to know of the transaction and that the transaction would be materially affected by the information.
+
+F. A partner's knowledge, notice, or receipt of a notification of a fact relating to the partnership is effective immediately as knowledge by, notice to, or receipt of a notification by the partnership, except in the case of a fraud on the partnership committed by or with the consent of that partner.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.81 -->
+<a name="50-73.81"></a>
+
+## Va. Code § 50-73.81. Effect of partnership agreement; nonwaivable provisions
+
+<sub>[us-va/statutes/50/50-73.81](#50-73.81) · [official page](https://law.lis.virginia.gov/vacode/50-73.81/)</sub>
+
+A. Except as otherwise provided in subsection B, relations among the partners and between the partners and the partnership are governed by the partnership agreement. To the extent the partnership agreement does not otherwise provide, this chapter governs relations among the partners and between the partners and the partnership.
+
+B. The partnership agreement may not:
+
+1. Vary the rights and duties in § 50-73.83 except to eliminate the duty to provide copies of statements to all of the partners;
+
+2. Unreasonably restrict the right of access to books and records in subsection B of § 50-73.101 ;
+
+3. Eliminate the obligation of good faith and fair dealing in subsection D of § 50-73.102 , but the partnership agreement may prescribe the standards by which the performance of the obligation is to be measured, if the standards are not manifestly unreasonable;
+
+4. Vary the power to dissociate as a partner in subsection A of § 50-73.110 , except to require the notice in subdivision 1 of § 50-73.109 to be in writing;
+
+5. Vary the right of a court to expel a partner in the events specified in subdivision 5 of § 50-73.109 ;
+
+6. Vary the requirement to wind up the partnership business in cases specified in subdivisions 4, 5 or 6 of § 50-73.117 ;
+
+7. Restrict rights of third parties under this chapter without the consent of those third parties; or
+
+8. Vary the law applicable to registered limited liability partnerships as set forth in subsection B of § 50-73.84 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.82 -->
+<a name="50-73.82"></a>
+
+## Va. Code § 50-73.82. Supplemental principles of law
+
+<sub>[us-va/statutes/50/50-73.82](#50-73.82) · [official page](https://law.lis.virginia.gov/vacode/50-73.82/)</sub>
+
+A. Unless displaced by particular provisions of this chapter, the principles of law and equity supplement this chapter.
+
+B. If an obligation to pay interest arises under this chapter and the rate is not specified, the rate is that specified in § 6.2-302 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.83 -->
+<a name="50-73.83"></a>
+
+## Va. Code § 50-73.83. Execution, filing, and recording of statements; effective time and date; refunds; penalty
+
+<sub>[us-va/statutes/50/50-73.83](#50-73.83) · [official page](https://law.lis.virginia.gov/vacode/50-73.83/)</sub>
+
+A. A statement may be filed with the Commission. A duly authenticated copy of a statement that is filed in an office in another state may be filed with the Commission. Either filing has the effect provided in this chapter with respect to partnership property located in or transactions that occur in the Commonwealth.
+
+B. A duly authenticated copy of a statement that has been filed with the Commission and recorded in the office for recording transfers of real property has the effect provided for recorded statements in this chapter. A recorded statement that is not a duly authenticated copy of a statement filed with the Commission does not have the effect provided for recorded statements in this chapter.
+
+C. A statement filed by a partnership shall be executed by at least two partners. Other statements shall be executed by a partner or other person authorized by this chapter. The person executing a statement shall sign it and state beneath or opposite his signature his name and the capacity in which he executes the document. Any person may execute a statement by an attorney-in-fact. It shall be unlawful for any person to sign a document he knows is false in any material respect with intent that the document be delivered to the Commission for filing, and any person who violates this provision shall be guilty of a Class 1 misdemeanor.
+
+D. A person authorized by this chapter to file a statement may:
+
+1. Amend or cancel the statement by filing an amendment or cancellation that states the name of the partnership as it is set forth on the records of the Commission, states the identification number issued by the Commission to the partnership, identifies the statement, and states the substance of the amendment or cancellation; and
+
+2. Renew a statement of partnership authority by filing during the 90-day period preceding the date of the statement's cancellation by operation of law, a renewal of a statement of partnership authority that names the partnership, states the identification number issued by the Commission to the partnership, states the partnership's desire to renew the statement of partnership authority, and states that all of the information set forth in the statement of partnership authority is true and correct as of the execution date of the renewal.
+
+E. A person who files a statement pursuant to this section shall promptly send a copy of the statement to every nonfiling partner and to any other person named as a partner in the statement. Failure to send a copy of a statement to a partner or other person does not limit the effectiveness of the statement as to a person not a partner.
+
+F. The fees paid into the state treasury under this section shall be set aside and paid into the special fund created under § 13.1-775.1 , subject to that section. The Commission shall have the authority to certify to the Comptroller directing refund of any overpayment of a fee or of any fee collected for a document that is not accepted for filing, at any time within one year from the date of its payment. The Commission shall charge and collect the following fees:
+
+1. The fee shall be $100 for filing any one of the following:
+
+a. A statement of registration as a registered limited liability partnership; or
+
+b. A statement of registration as a foreign registered limited liability partnership.
+
+2. The fee shall be $50 for filing an annual continuation report pursuant to § 50-73.134.
+
+3. The fee shall be $25 for filing any one of the following:
+
+a. An amendment to a statement of registration as a registered limited liability partnership;
+
+b. An amendment to a statement of registration as a foreign registered limited liability partnership; or
+
+c. A statement of partnership authority or any other statement or an amendment thereto or cancellation thereof, or a renewal of a statement of partnership authority.
+
+4. For issuing a certificate pursuant to § 50-73.150 , the fee shall be $6.
+
+The court responsible for recording transfers of real property may collect a fee for recording a statement.
+
+G. The Commission may provide forms for statements and reports.
+
+H. Any statement filed with the Commission under this chapter shall be typewritten or printed. The typewritten or printed portion shall be in black. Photocopies, or other reproduced copies, of typewritten or printed statements may be filed. In every case, information in the statement shall be legible and the document shall be capable of being reformatted and reproduced in copies of archival quality. The statement shall be in the English language. A partnership name need not be in English if written in English letters or Arabic or Roman numerals. Any signature on a statement may be a facsimile.
+
+I. The Commission may accept the electronic filing of any information required or permitted to be filed under this chapter and may prescribe the methods of execution, recording, reproduction and certification of electronically filed information pursuant to § 59.1-496 .
+
+J. 1. A statement shall be effective at the time of the filing of the statement with the Commission unless the statement is filed on behalf of a partnership formed under § 50-73.88 or predecessor law and states that it shall become effective at a later time or date specified in the statement. In that event, the statement shall become effective at the earlier of the time and date so specified or 11:59 p.m. on the fifteenth day after the date on which the statement is filed with the Commission. If a delayed effective date is specified, but no time is specified, the effective time shall be 12:01 a.m. on the date specified.
+
+2. Notwithstanding the terms of subdivision 1, any statement that has a delayed effective time or date shall not become effective if, prior to the effective time and date, a notice of cancellation signed by each party to the statement is delivered to the Commission for filing. If the Commission finds that the notice of cancellation complies with the requirements of the law, it shall file the notice and the statement shall be deemed canceled and shall not become effective.
+
+3. A notice of cancellation shall contain:
+
+a. The name of the partnership;
+
+b. The name of the statement and the date on which the statement was filed with the Commission;
+
+c. The time and date on which the statement becomes effective; and
+
+d. A statement that the statement is being canceled in accordance with this section.
+
+4. For statements with a delayed effective date and time, the effective date and times shall be Eastern Time.
+
+1996, c. 292 ; 1997, c. 188 ; 2000, cc. 5 , 995 ; 2002, c. 441 ; 2003, c. 567 ; 2004, cc. 316 , 601 ; 2007, cc. 631 , 771 ; 2009, c. 716 ; 2010, c. 675 ; 2021, Sp. Sess. I, c. 487 .
+
+<!-- section us-va/statutes/50/50-73.84 -->
+<a name="50-73.84"></a>
+
+## Va. Code § 50-73.84. Law governing internal relations
+
+<sub>[us-va/statutes/50/50-73.84](#50-73.84) · [official page](https://law.lis.virginia.gov/vacode/50-73.84/)</sub>
+
+A. Except as provided in subsection B, the law of the jurisdiction in which a partnership has its principal office governs relations among the partners and between the partners and the partnership.
+
+B. The law of this Commonwealth shall govern relations among the partners and between the partners and the partnership, and the liability of partners for debts, obligations and liabilities chargeable to the partnership, in a partnership that has filed a statement of registration as a registered limited liability partnership in this Commonwealth.
+
+C. Sections 9-406 and 9-408 of the Uniform Commercial Code, including §§ 8.9A-406 and 8.9A-408 , do not apply to any interest in a partnership, including all rights, powers, and interests arising under the partnership agreement of a partnership, Chapter 2.1 (§ 50-73.1 et seq.) of this title, or this chapter. This provision prevails over §§ 8.9A-406 and 8.9A-408 , and is expressly intended to permit the enforcement as a fundamental matter of contract among the partners of a partnership of any provision of a partnership agreement that would otherwise be ineffective under § 9-406 or § 9-408 of the Uniform Commercial Code.
+
+1996, c. 292 ; 2003, c. 340 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.85 -->
+<a name="50-73.85"></a>
+
+## Va. Code § 50-73.85. Transactions between partner and partnership
+
+<sub>[us-va/statutes/50/50-73.85](#50-73.85) · [official page](https://law.lis.virginia.gov/vacode/50-73.85/)</sub>
+
+A partner may lend money to and transact other business with the partnership, and as to each loan or transaction, the rights and obligations of the partner are the same as those of a person who is not a partner, subject to other applicable law.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.86 -->
+<a name="50-73.86"></a>
+
+## Va. Code § 50-73.86. Partnership subject to amendment or repeal of chapter
+
+<sub>[us-va/statutes/50/50-73.86](#50-73.86) · [official page](https://law.lis.virginia.gov/vacode/50-73.86/)</sub>
+
+A partnership governed by this chapter is subject to any amendment to or repeal of this chapter.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.87 -->
+<a name="50-73.87"></a>
+
+## Va. Code § 50-73.87. Partnership as entity
+
+<sub>[us-va/statutes/50/50-73.87](#50-73.87) · [official page](https://law.lis.virginia.gov/vacode/50-73.87/)</sub>
+
+A partnership is an entity distinct from its partners.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.88 -->
+<a name="50-73.88"></a>
+
+## Va. Code § 50-73.88. Formation of partnership
+
+<sub>[us-va/statutes/50/50-73.88](#50-73.88) · [official page](https://law.lis.virginia.gov/vacode/50-73.88/)</sub>
+
+A. Except as otherwise provided in subsection B, the association of two or more persons to carry on as co-owners a business for profit forms a partnership, whether or not the persons intend to form a partnership.
+
+B. An association formed under a statute other than this chapter, a predecessor statute, or a comparable statute of another jurisdiction is not a partnership under this chapter.
+
+C. In determining whether a partnership is formed, the following rules apply:
+
+1. Joint tenancy, tenancy in common, tenancy by the entireties, joint property, common property, or part ownership does not by itself establish a partnership, even if the co-owners share profits made by the use of the property.
+
+2. The sharing of gross returns does not by itself establish a partnership, even if the persons sharing them have a joint or common right or interest in property from which the returns are derived.
+
+3. A person who receives a share of the profits of a business is presumed to be a partner in the business, unless the profits were received in payment:
+
+a. Of a debt by installments or otherwise;
+
+b. For services as an independent contractor or of wages or other compensation to an employee;
+
+c. Of rent;
+
+d. Of an annuity or other retirement benefit to a beneficiary, representative, or designee of a deceased or retired partner;
+
+e. Of interest or other charge on a loan, even if the amount of payment varies with the profits of the business, including a direct or indirect present or future ownership of the collateral, or rights to income, proceeds, or increase in value derived from the collateral; or
+
+f. For the sale of the goodwill of a business or other property by installments or otherwise.
+
+D. Each person to be admitted as a partner to a partnership formed under subsection A may be admitted as a partner and may receive a partnership interest in the partnership without making a contribution or being obligated to make a contribution to the partnership. Each person to be admitted as a partner to a partnership formed under subsection A may be admitted as a partner without acquiring a transferable interest in the partnership. Nothing contained in this subsection shall affect a partner's liability under § 50-73.96 .
+
+1996, c. 292 ; 2015, c. 616 .
+
+<!-- section us-va/statutes/50/50-73.89 -->
+<a name="50-73.89"></a>
+
+## Va. Code § 50-73.89. Partnership property
+
+<sub>[us-va/statutes/50/50-73.89](#50-73.89) · [official page](https://law.lis.virginia.gov/vacode/50-73.89/)</sub>
+
+Property acquired by a partnership is property of the partnership and not of the partners individually.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.90 -->
+<a name="50-73.90"></a>
+
+## Va. Code § 50-73.90. When property is partnership property
+
+<sub>[us-va/statutes/50/50-73.90](#50-73.90) · [official page](https://law.lis.virginia.gov/vacode/50-73.90/)</sub>
+
+A. Property is partnership property if acquired in the name of:
+
+1. The partnership; or
+
+2. One or more partners with an indication in the instrument transferring title to the property of the person's capacity as a partner or of the existence of a partnership but without an indication of the name of the partnership.
+
+B. Property is acquired in the name of the partnership by a transfer to:
+
+1. The partnership in its name; or
+
+2. One or more partners in their capacity as partners in the partnership, if the name of the partnership is indicated in the instrument transferring title to the property.
+
+C. Property is presumed to be partnership property if purchased with partnership assets, even if not acquired in the name of the partnership or of one or more partners with an indication in the instrument transferring title to the property of the person's capacity as a partner or of the existence of a partnership.
+
+D. Property acquired in the name of one or more of the partners, without an indication in the instrument transferring title to the property of the person's capacity as a partner or of the existence of a partnership and without use of partnership assets, is presumed to be separate property, even if used for partnership purposes.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.91 -->
+<a name="50-73.91"></a>
+
+## Va. Code § 50-73.91. Partner agent of partnership
+
+<sub>[us-va/statutes/50/50-73.91](#50-73.91) · [official page](https://law.lis.virginia.gov/vacode/50-73.91/)</sub>
+
+Subject to the effect of a statement of partnership authority under § 50-73.93 :
+
+1. Each partner is an agent of the partnership for the purpose of its business. An act of a partner, including the execution of an instrument in the partnership name, for apparently carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership binds the partnership, unless the partner had no authority to act for the partnership in the particular matter and the person with whom the partner was dealing knew or had received a notification that the partner lacked authority.
+
+2. An act of a partner which is not apparently for carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership binds the partnership only if the act was authorized by the other partners.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.92 -->
+<a name="50-73.92"></a>
+
+## Va. Code § 50-73.92. Transfer of partnership property
+
+<sub>[us-va/statutes/50/50-73.92](#50-73.92) · [official page](https://law.lis.virginia.gov/vacode/50-73.92/)</sub>
+
+A. Partnership property may be transferred as follows:
+
+1. Subject to the effect of a statement of partnership authority under § 50-73.93 , partnership property held in the name of the partnership may be transferred by an instrument of transfer executed by a partner in the partnership name.
+
+2. Partnership property held in the name of one or more partners with an indication in the instrument transferring the property to them of their capacity as partners or of the existence of a partnership, but without an indication of the name of the partnership, may be transferred by an instrument of transfer executed by the persons in whose name the property is held.
+
+3. Partnership property held in the name of one or more persons other than the partnership, without an indication in the instrument transferring the property to them of their capacity as partners or of the existence of a partnership, may be transferred by an instrument of transfer executed by the persons in whose name the property is held.
+
+B. A partnership may recover partnership property from a transferee only if it proves that execution of the instrument of initial transfer did not bind the partnership under § 50-73.91 and:
+
+1. As to a subsequent transferee who gave value for property transferred under subdivisions A 1 or A 2, proves that the subsequent transferee knew or had received a notification that the person who executed the instrument of initial transfer lacked authority to bind the partnership; or
+
+2. As to a transferee who gave value for property transferred under subdivision A 3, proves that the transferee knew or had received a notification that the property was partnership property and that the person who executed the instrument of initial transfer lacked authority to bind the partnership.
+
+C. A partnership may not recover partnership property from a subsequent transferee if the partnership would not have been entitled to recover the property, under subsection B, from any earlier transferee of the property.
+
+D. If a person holds all of the partners' interests in the partnership, all of the partnership property vests in that person. The person may execute a document in the name of the partnership to evidence vesting of the property in that person and may file or record the document.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.93 -->
+<a name="50-73.93"></a>
+
+## Va. Code § 50-73.93. Statement of partnership authority
+
+<sub>[us-va/statutes/50/50-73.93](#50-73.93) · [official page](https://law.lis.virginia.gov/vacode/50-73.93/)</sub>
+
+A. A partnership may file a statement of partnership authority, which:
+
+1. Shall include:
+
+a. The name of the partnership;
+
+b. The name of the state or other jurisdiction under whose law it is formed, and if the partnership was previously authorized or registered to transact business in the Commonwealth as a foreign corporation, limited liability company, business trust, limited partnership, or registered limited liability partnership, with respect to every such prior authorization or registration, (i) the name of the entity; (ii) the entity type; (iii) the state or other jurisdiction of incorporation, organization, or formation; and (iv) the entity identification number issued to it by the Commission;
+
+c. The street address of its principal office and of one office in the Commonwealth, if there is one;
+
+d. The names and mailing addresses of all of the partners or of an agent appointed and maintained by the partnership for the purpose of subsection B; and
+
+e. The names of the partners authorized to execute an instrument transferring real property held in the name of the partnership; and
+
+2. May state the authority, or limitations on the authority, of some or all of the partners to enter into other transactions on behalf of the partnership and any other matter.
+
+B. If a statement of partnership authority names an agent, the agent shall maintain a list of the names and mailing addresses of all of the partners and make it available to any person on request for good cause shown.
+
+C. If a filed statement of partnership authority is executed pursuant to subsection C of § 50-73.83 and states the name of the partnership but does not contain all of the other information required by subsection A, the statement nevertheless operates with respect to a person not a partner as provided in subsections D and E.
+
+D. Except as otherwise provided in subsection G, a filed statement of partnership authority supplements the authority of a partner to enter into transactions on behalf of the partnership as follows:
+
+1. Except for transfers of real property, a grant of authority contained in a filed statement of partnership authority is conclusive in favor of a person who gives value without knowledge to the contrary, so long as and to the extent that a limitation on that authority is not then contained in another filed statement. A filed cancellation of a limitation on authority revives the previous grant of authority.
+
+2. A grant of authority to transfer real property held in the name of the partnership contained in a filed statement of partnership authority is conclusive in favor of a person who gives value without knowledge to the contrary, so long as and to the extent that a limitation on that authority is not then of record with the Commission. The filing of a cancellation of a limitation on authority revives the previous grant of authority.
+
+E. A person not a partner is deemed to know of a limitation on the authority of a partner to transfer real property held in the name of the partnership if a filed statement containing the limitation on authority is of record with the Commission.
+
+F. Except as otherwise provided in subsections D and E and §§ 50-73.115 and 50-73.121 , a person not a partner is not deemed to know of a limitation on the authority of a partner merely because the limitation is contained in a filed statement.
+
+G. Unless earlier canceled, a filed statement of partnership authority is canceled by operation of law five years after the date on which the statement, the most recent renewal, or the most recent amendment, was filed with the Commission.
+
+H. A partnership that changes its name shall promptly amend its statement of partnership authority to reflect its new name unless its statement of partnership authority has been canceled.
+
+1996, c. 292 ; 2002, c. 441 ; 2003, c. 567 ; 2004, c. 274 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.94 -->
+<a name="50-73.94"></a>
+
+## Va. Code § 50-73.94. Statement of denial
+
+<sub>[us-va/statutes/50/50-73.94](#50-73.94) · [official page](https://law.lis.virginia.gov/vacode/50-73.94/)</sub>
+
+A partner or other person named as a partner in a filed statement of partnership authority or in a list maintained by an agent pursuant to subsection B of § 50-73.93 may file a statement of denial stating the name of the partnership and the fact that is being denied, which may include denial of a person's authority or status as a partner. A statement of denial is a limitation on authority as provided in subsections D and E of § 50-73.93 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.95 -->
+<a name="50-73.95"></a>
+
+## Va. Code § 50-73.95. Partnership liable for partner's actionable conduct
+
+<sub>[us-va/statutes/50/50-73.95](#50-73.95) · [official page](https://law.lis.virginia.gov/vacode/50-73.95/)</sub>
+
+A. A partnership is liable for loss or injury caused to a person, or for a penalty incurred, as a result of a wrongful act or omission, or other actionable conduct, of a partner acting in the ordinary course of business of the partnership or with authority of the partnership.
+
+B. If, in the course of the partnership's business or while acting with authority of the partnership, a partner receives or causes the partnership to receive money or property of a person not a partner, and the money or property is misapplied by a partner, the partnership is liable for the loss.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.96 -->
+<a name="50-73.96"></a>
+
+## Va. Code § 50-73.96. Partner's liability
+
+<sub>[us-va/statutes/50/50-73.96](#50-73.96) · [official page](https://law.lis.virginia.gov/vacode/50-73.96/)</sub>
+
+A. Except as otherwise provided in subsection B or subsection C, all partners are liable jointly and severally for all obligations of the partnership unless otherwise agreed by the claimant or provided by law.
+
+B. A person admitted as a partner into an existing partnership is not personally liable for any partnership obligation incurred before the person's admission as a partner.
+
+C. A person is not, solely by reason of being a partner, liable, directly or indirectly, including by way of indemnification, contribution, assessment or otherwise, for debts, obligations or liabilities of, or chargeable to, the partnership, whether sounding in tort, contract or otherwise, that are incurred, created or assumed by the partnership while the partnership is a registered limited liability partnership.
+
+D. A person is not, solely by reason of being a partner, a proper party to a proceeding by or against a registered limited liability partnership, the object of which is to recover damages, collect the debts or liabilities or enforce the obligations of the partnership with respect to which the partner is not liable under subsection C.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.97 -->
+<a name="50-73.97"></a>
+
+## Va. Code § 50-73.97. Actions by and against partnership and partners
+
+<sub>[us-va/statutes/50/50-73.97](#50-73.97) · [official page](https://law.lis.virginia.gov/vacode/50-73.97/)</sub>
+
+A. A partnership may sue and be sued in the name of the partnership.
+
+B. An action may be brought against the partnership and, except as provided in § 50-73.96 , against any or all of the partners in the same action or in separate actions.
+
+C. A judgment against a partnership is not by itself a judgment against a partner. A judgment against a partnership may not be satisfied from a partner's assets unless there is also a judgment against the partner.
+
+D. A judgment creditor of a partner may not levy execution against the assets of the partner to satisfy a judgment based on a claim against the partnership unless:
+
+1. The claim is for a debt, obligation or liability for which the partner is liable as provided in § 50-73.96 and either:
+
+a. A judgment based on the same claim has been obtained against the partnership and a writ of execution on the judgment has been returned unsatisfied in whole or in part;
+
+b. The partnership is a debtor in bankruptcy;
+
+c. The partner has agreed that the creditor need not exhaust partnership assets; or
+
+d. A court grants permission to the judgment creditor to levy execution against the assets of a partner based on a finding that partnership assets subject to execution are clearly insufficient to satisfy the judgment, that exhaustion of partnership assets is excessively burdensome, or that the grant of permission is an appropriate exercise of the court's equitable powers; or
+
+2. Liability is imposed on the partner by law or contract independent of the existence of the partnership.
+
+E. This section applies to any partnership liability or obligation resulting from a representation by a partner or purported partner under § 50-73.98 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.98 -->
+<a name="50-73.98"></a>
+
+## Va. Code § 50-73.98. Liability of purported partner
+
+<sub>[us-va/statutes/50/50-73.98](#50-73.98) · [official page](https://law.lis.virginia.gov/vacode/50-73.98/)</sub>
+
+A. If a person, by words or conduct, purports to be a partner, or consents to being represented by another as a partner, in a partnership or with one or more persons not partners, the purported partner is liable to a person to whom the representation is made, if that person, relying on the representation, enters into a transaction with the actual or purported partnership. If the representation, either by the purported partner or by a person with the purported partner's consent, is made in a public manner, the purported partner is liable to a person who relies upon the purported partnership even if the purported partner is not aware of being held out as a partner to the claimant. If partnership liability results, the purported partner is liable with respect to that liability as if the purported partner were a partner. If no partnership liability results, the purported partner is liable with respect to that liability jointly and severally with any other person consenting to the representation.
+
+B. If a person is thus represented to be a partner in an existing partnership, or with one or more persons not partners, the purported partner is an agent of persons consenting to the representation to bind them to the same extent and in the same manner as if the purported partner were a partner, with respect to persons who enter into transactions in reliance upon the representation. If all of the partners of the existing partnership consent to the representation, a partnership act or obligation results. If fewer than all of the partners of the existing partnership consent to the representation, the person acting and the partners consenting to the representation are jointly and severally liable.
+
+C. A person is not liable as a partner merely because the person is named by another in a statement of partnership authority.
+
+D. A person does not continue to be liable as a partner merely because of a failure to file a statement of dissociation or to amend a statement of partnership authority to indicate the partner's dissociation from the partnership.
+
+E. Except as otherwise provided in subsections A and B, persons who are not partners as to each other are not liable as partners to other persons.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.99 -->
+<a name="50-73.99"></a>
+
+## Va. Code § 50-73.99. Partner's rights and duties
+
+<sub>[us-va/statutes/50/50-73.99](#50-73.99) · [official page](https://law.lis.virginia.gov/vacode/50-73.99/)</sub>
+
+A. Each partner is deemed to have an account that is:
+
+1. Credited with an amount equal to the money plus the value of any other property, net of the amount of any liabilities, the partner contributes to the partnership and the partner's share of the partnership profits; and
+
+2. Charged with an amount equal to the money plus the value of any other property, net of the amount of any liabilities, distributed by the partnership to the partner and the partner's share of the partnership losses.
+
+B. Each partner is entitled to an equal share of the partnership profits and is chargeable with a share of the partnership losses in proportion to the partner's share of the profits.
+
+C. A partnership shall reimburse a partner for payments made and indemnify a partner for liabilities incurred by the partner in the ordinary course of the business of the partnership or for the preservation of its business or property; however, no person shall be required as a consequence of the indemnification to make any payment to the extent that the payment would be inconsistent with subsections B and C of § 50-73.96 .
+
+D. A partnership shall reimburse a partner for an advance to the partnership beyond the amount of capital the partner agreed to contribute.
+
+E. A payment or advance made by a partner which gives rise to a partnership obligation under subsections C or D constitutes a loan to the partnership which accrues interest from the date of the payment or advance.
+
+F. Each partner has equal rights in the management and conduct of the partnership business.
+
+G. A partner may use or possess partnership property only on behalf of the partnership.
+
+H. A partner is not entitled to remuneration for services performed for the partnership, except for reasonable compensation for services rendered in winding up the business of the partnership.
+
+I. A person may become a partner only with the consent of all of the partners.
+
+J. A difference arising as to a matter in the ordinary course of business of a partnership may be decided by a majority of the partners. An act outside the ordinary course of business of a partnership and an amendment to the partnership agreement may be undertaken only with the consent of all of the partners.
+
+K. This section does not affect the obligations of a partnership to other persons under § 50-73.91 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.100 -->
+<a name="50-73.100"></a>
+
+## Va. Code § 50-73.100. Distributions in kind
+
+<sub>[us-va/statutes/50/50-73.100](#50-73.100) · [official page](https://law.lis.virginia.gov/vacode/50-73.100/)</sub>
+
+A partner has no right to receive, and may not be required to accept, a distribution in kind.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.101 -->
+<a name="50-73.101"></a>
+
+## Va. Code § 50-73.101. Partner's rights and duties with respect to information
+
+<sub>[us-va/statutes/50/50-73.101](#50-73.101) · [official page](https://law.lis.virginia.gov/vacode/50-73.101/)</sub>
+
+A. A partnership shall keep its books and records, if any, at its principal office.
+
+B. A partnership shall provide partners and their agents and attorneys access to its books and records. It shall provide former partners and their agents and attorneys access to books and records pertaining to the period during which they were partners. The right of access provides the opportunity to inspect and copy books and records during ordinary business hours. A partnership may impose a reasonable charge, covering the costs of labor and material, for copies of documents furnished.
+
+C. Each partner and the partnership shall furnish to a partner, and to the legal representative of a deceased partner or partner under legal disability:
+
+1. Without demand, any information concerning the partnership's business and affairs reasonably required for the proper exercise of the partner's rights and duties under the partnership agreement or this chapter; and
+
+2. On demand, any other information concerning the partnership's business and affairs, except to the extent the demand or the information demanded is unreasonable or otherwise improper under the circumstances.
+
+1996, c. 292 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.102 -->
+<a name="50-73.102"></a>
+
+## Va. Code § 50-73.102. General standards of partner's conduct
+
+<sub>[us-va/statutes/50/50-73.102](#50-73.102) · [official page](https://law.lis.virginia.gov/vacode/50-73.102/)</sub>
+
+A. The only fiduciary duties a partner owes to the partnership and the other partners are the duty of loyalty and the duty of care set forth in subsections B and C.
+
+B. A partner's duty of loyalty to the partnership and the other partners is limited to the following:
+
+1. To account to the partnership and hold as trustee for it any property, profit, or benefit derived by the partner in the conduct and winding up of the partnership business or derived from a use by the partner of partnership property, including the appropriation of a partnership opportunity;
+
+2. To refrain from dealing with the partnership in the conduct or winding up of the partnership business as or on behalf of a party having an interest adverse to the partnership; and
+
+3. To refrain from competing with the partnership in the conduct of the partnership business before the dissolution of the partnership.
+
+C. A partner's duty of care to the partnership and the other partners in the conduct and winding up of the partnership business is limited to refraining from engaging in grossly negligent or reckless conduct, intentional misconduct, or a knowing violation of law.
+
+D. A partner shall discharge the duties to the partnership and the other partners under this chapter or under the partnership agreement and exercise any rights consistently with the obligation of good faith and fair dealing.
+
+E. A partner does not violate a duty or obligation under this chapter or under the partnership agreement merely because the partner's conduct furthers the partner's own interest.
+
+F. This section applies to a person winding up the partnership business as the personal or legal representative of the last surviving partner as if the person were a partner.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.103 -->
+<a name="50-73.103"></a>
+
+## Va. Code § 50-73.103. Actions by partnership and partners
+
+<sub>[us-va/statutes/50/50-73.103](#50-73.103) · [official page](https://law.lis.virginia.gov/vacode/50-73.103/)</sub>
+
+A. A partnership may maintain an action against a partner for a breach of the partnership agreement, or for the violation of a duty to the partnership, causing harm to the partnership.
+
+B. A partner may maintain an action against the partnership or another partner for legal or equitable relief, with or without an accounting as to partnership business, to:
+
+1. Enforce that partner's rights under the partnership agreement;
+
+2. Enforce that partner's rights under this chapter, including:
+
+a. That partner's rights under §§ 50-73.99 , 50-73.101 , or § 50-73.102 ;
+
+b. That partner's right on dissociation to have the partner's interest in the partnership purchased pursuant to § 50-73.112 or enforce any other right under Article 6 or Article 7; or
+
+c. That partner's right to compel a dissolution and winding up of the partnership business under § 50-73.117 or enforce any other right under Article 8; or
+
+3. Enforce the rights and otherwise protect the interests of that partner, including rights and interests arising independently of the partnership relationship.
+
+C. The accrual of, and any time limitation on, a right of action for a remedy under this section is governed by other law. A right to an accounting upon a dissolution and winding up does not revive a claim barred by law.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.104 -->
+<a name="50-73.104"></a>
+
+## Va. Code § 50-73.104. Continuation of partnership beyond definite term or particular undertaking
+
+<sub>[us-va/statutes/50/50-73.104](#50-73.104) · [official page](https://law.lis.virginia.gov/vacode/50-73.104/)</sub>
+
+A. If a partnership for a definite term or particular undertaking is continued, without an express agreement, after the expiration of the term or completion of the undertaking, the rights and duties of the partners remain the same as they were at the expiration or completion, so far as is consistent with a partnership at will.
+
+B. If the partners, or those of them who habitually acted in the business during the term or undertaking, continue the business without any settlement or liquidation of the partnership, they are presumed to have agreed that the partnership will continue.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.105 -->
+<a name="50-73.105"></a>
+
+## Va. Code § 50-73.105. Partner not co-owner of partnership property
+
+<sub>[us-va/statutes/50/50-73.105](#50-73.105) · [official page](https://law.lis.virginia.gov/vacode/50-73.105/)</sub>
+
+A partner is not a co-owner of partnership property and has no interest in partnership property which can be transferred, either voluntarily or involuntarily.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.106 -->
+<a name="50-73.106"></a>
+
+## Va. Code § 50-73.106. Partner's transferable interest in partnership
+
+<sub>[us-va/statutes/50/50-73.106](#50-73.106) · [official page](https://law.lis.virginia.gov/vacode/50-73.106/)</sub>
+
+The only transferable interest of a partner in the partnership is the partner's share of the profits and losses of the partnership and the partner's right to receive distributions. The interest is personal property.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.107 -->
+<a name="50-73.107"></a>
+
+## Va. Code § 50-73.107. Transfer of partner's transferable interest
+
+<sub>[us-va/statutes/50/50-73.107](#50-73.107) · [official page](https://law.lis.virginia.gov/vacode/50-73.107/)</sub>
+
+A. A transfer, in whole or in part, of a partner's transferable interest in the partnership:
+
+1. Is permissible;
+
+2. Does not by itself cause the partner's dissociation or a dissolution and winding up of the partnership business; and
+
+3. Does not, as against the other partners or the partnership, entitle the transferee, during the continuance of the partnership, to participate in the management or conduct of the partnership business, to require access to information concerning partnership transactions, or to inspect or copy the partnership books or records.
+
+B. A transferee of a partner's transferable interest in the partnership has a right:
+
+1. To receive, in accordance with the transfer, distributions to which the transferor would otherwise be entitled;
+
+2. To receive upon the dissolution and winding up of the partnership business, in accordance with the transfer, the net amount otherwise distributable to the transferor; and
+
+3. To seek under subdivision 6 of § 50-73.117 a judicial determination that it is equitable to wind up the partnership business.
+
+C. In a dissolution and winding up, a transferee is entitled to an account of partnership transactions only from the date of the latest account agreed to by all of the partners.
+
+D. Upon transfer, the transferor retains the rights and duties of a partner other than the interest in distributions transferred.
+
+E. A partnership need not give effect to a transferee's rights under this section until it has notice of the transfer.
+
+F. A transfer of a partner's transferable interest in the partnership in violation of a restriction or prohibition on transfer contained in the partnership agreement is ineffective as to a person having notice of the restriction at the time of transfer.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.108 -->
+<a name="50-73.108"></a>
+
+## Va. Code § 50-73.108. Partner's transferable interest subject to charging order
+
+<sub>[us-va/statutes/50/50-73.108](#50-73.108) · [official page](https://law.lis.virginia.gov/vacode/50-73.108/)</sub>
+
+A. On application by a judgment creditor of a partner or of a partner's transferee, a court having jurisdiction may charge the transferable interest of the judgment debtor to satisfy the judgment. To the extent so charged, the judgment creditor has only the right to receive any distribution or distributions to which the judgment debtor would otherwise have been entitled in respect of the interest.
+
+B. A charging order constitutes a lien on the judgment debtor's transferable interest in the partnership.
+
+C. This chapter does not deprive a partner or a partner's assignee of a right under exemption laws with respect to the judgment debtor's interest in the partnership.
+
+D. The entry of a charging order is the exclusive remedy by which a judgment creditor of a partner or of a partner's transferee may satisfy a judgment out of the judgment debtor's transferable interest in the partnership.
+
+E. No creditor of a partner or of a partner's assignee shall have any right to obtain possession of, or otherwise exercise legal or equitable remedies with respect to, the property of the partnership.
+
+1996, c. 292 ; 2006, c. 912 .
+
+<!-- section us-va/statutes/50/50-73.109 -->
+<a name="50-73.109"></a>
+
+## Va. Code § 50-73.109. Events causing partner's dissociation
+
+<sub>[us-va/statutes/50/50-73.109](#50-73.109) · [official page](https://law.lis.virginia.gov/vacode/50-73.109/)</sub>
+
+A partner is dissociated from a partnership upon the occurrence of any of the following events:
+
+1. The partnership's having notice of the partner's express will to withdraw as a partner on a later date specified by the partner in the notice or, if no later date is specified, the date of notice;
+
+2. An event agreed to in the partnership agreement as causing the partner's dissociation;
+
+3. The partner's expulsion pursuant to the partnership agreement;
+
+4. The partner's expulsion by the unanimous vote of the other partners if:
+
+a. It is unlawful to carry on the partnership business with that partner; or
+
+b. There has been a transfer of all or substantially all of that partner's transferable interest in the partnership, other than a transfer for security purposes or a court order charging the partner's interest which, in either case has not been foreclosed.
+
+5. On application by the partnership or another partner, the partner's expulsion by judicial determination because:
+
+a. The partner engaged in wrongful conduct that adversely and materially affected the partnership business;
+
+b. The partner willfully or persistently committed a material breach of the partnership agreement or of a duty owed to the partnership or the other partners under § 50-73.102 ; or
+
+c. The partner engaged in conduct relating to the partnership business which makes it not reasonably practicable to carry on the business in partnership with the partner;
+
+6. The partner's:
+
+a. Becoming a debtor in bankruptcy;
+
+b. Executing an assignment for the benefit of creditors;
+
+c. Seeking, consenting to, or acquiescing in the appointment of a trustee, receiver, or liquidator of that partner or of all or substantially all of that partner's property; or
+
+d. Failing, within ninety days after the appointment, to have vacated or stayed the appointment of a trustee, receiver, or liquidator of the partner or of all or substantially all of the partner's property obtained without the partner's consent or acquiescence, or failing within ninety days after the expiration of a stay to have the appointment vacated;
+
+7. In the case of a partner who is an individual:
+
+a. The partner's death;
+
+b. The appointment of a guardian, committee or conservator for the partner; or
+
+c. A judicial determination that the partner has otherwise become incapable of performing the partner's duties under the partnership agreement;
+
+8. In the case of a partner that is a trust or is acting as a partner by virtue of being a trustee of a trust, distribution of the trust's entire transferable interest in the partnership, but not merely by reason of the substitution of a successor trustee;
+
+9. In the case of a partner that is an estate or is acting as a partner by virtue of being a personal representative of an estate, distribution of the estate's entire transferable interest in the partnership, but not merely by reason of the substitution of a successor personal representative;
+
+10. Termination of a partner who is not an individual, partnership, corporation, limited liability company, trust, or estate;
+
+11. The expiration of ninety days after the partnership notifies a corporate partner that it will be expelled because it has filed articles of dissolution or the equivalent, its existence has been terminated or its charter has been revoked, or its right to conduct business has been suspended by the jurisdiction of its incorporation, if there is no revocation of the certificate of dissolution or no reinstatement of its existence, its charter or its right to conduct business; or
+
+12. A partnership or limited liability company that is a partner has been dissolved and its business is being wound up.
+
+1996, c. 292 ; 1997, c. 801 .
+
+<!-- section us-va/statutes/50/50-73.110 -->
+<a name="50-73.110"></a>
+
+## Va. Code § 50-73.110. Partner's power to dissociate; wrongful dissociation
+
+<sub>[us-va/statutes/50/50-73.110](#50-73.110) · [official page](https://law.lis.virginia.gov/vacode/50-73.110/)</sub>
+
+A. A partner has the power to dissociate at any time, rightfully or wrongfully, by express will pursuant to subdivision 1 of § 50-73.109 .
+
+B. A partner's dissociation is wrongful only if:
+
+1. It is in breach of an express provision of the partnership agreement; or
+
+2. In the case of a partnership for a definite term or particular undertaking, before the expiration of the term or the completion of the undertaking:
+
+a. The partner withdraws by express will, unless the withdrawal follows within 90 days after another partner's dissociation by death or otherwise under subdivisions 6 through 10 and 12 of § 50-73.109 or wrongful dissociation under this subsection;
+
+b. The partner is expelled by judicial determination under subdivision 5 of § 50-73.109 ;
+
+c. The partner is dissociated under subdivision 6 of § 50-73.109 ; or
+
+d. In the case of a partner who is not an individual, trust other than a business trust, or estate, the partner is expelled or otherwise dissociated because it willfully dissolved or terminated.
+
+C. A partner who wrongfully dissociates is liable to the partnership and to the other partners for damages caused by the dissociation. The liability is in addition to any other obligation of the partner to the partnership or to the other partners.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.111 -->
+<a name="50-73.111"></a>
+
+## Va. Code § 50-73.111. Effect of partner's dissociation
+
+<sub>[us-va/statutes/50/50-73.111](#50-73.111) · [official page](https://law.lis.virginia.gov/vacode/50-73.111/)</sub>
+
+A. If a partner's dissociation results in a dissolution and winding up of the partnership business, Article 8 applies; otherwise, Article 7 applies.
+
+B. Upon a partner's dissociation:
+
+1. The partner's right to participate in the management and conduct of the partnership business terminates, except as otherwise provided in § 50-73.119 ;
+
+2. The partner's duty of loyalty under subdivision B 3 of § 50-73.102 terminates; and
+
+3. The partner's duty of loyalty under subdivisions B 1 and B 2 of § 50-73.102 and duty of care under subsection C of § 50-73.102 continue only with regard to matters arising and events occurring before the partner's dissociation, unless the partner participates in winding up the partnership's business pursuant to § 50-73.119 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.112 -->
+<a name="50-73.112"></a>
+
+## Va. Code § 50-73.112. Purchase of dissociated partner's interest
+
+<sub>[us-va/statutes/50/50-73.112](#50-73.112) · [official page](https://law.lis.virginia.gov/vacode/50-73.112/)</sub>
+
+A. If a partner is dissociated from a partnership without resulting in a dissolution and winding up of the partnership business under § 50-73.117 , the partnership shall cause the dissociated partner's interest in the partnership to be purchased for a buyout price determined pursuant to subsection B.
+
+B. The buyout price of a dissociated partner's interest is the amount that would have been distributable to the dissociating partner under subsection B of § 50-73.123 if, on the date of dissociation, the assets of the partnership were sold at a price equal to the greater of the liquidation value or the value based on a sale of the entire business as a going concern without the dissociated partner and the partnership were wound up as of that date. Interest shall be paid from the date of dissociation to the date of payment.
+
+C. Damages for wrongful dissociation under subsection B of § 50-73.110 , and all other amounts owing, whether or not presently due, from the dissociated partner to the partnership, shall be offset against the buyout price. Interest shall be paid from the date the amount owed becomes due to the date of payment.
+
+D. A partnership shall indemnify a dissociated partner whose interest is being purchased against all partnership liabilities, whether incurred before or after the dissociation, except liabilities incurred by an act of the dissociated partner under § 50-73.113 .
+
+E. If no agreement for the purchase of a dissociated partner's interest is reached within 120 days after a written demand for payment, the partnership shall pay, or cause to be paid, in cash to the dissociated partner the amount the partnership estimates to be the buyout price and accrued interest, reduced by any offsets and accrued interest under subsection C.
+
+F. If a deferred payment is authorized under subsection H, the partnership may tender a written offer to pay the amount it estimates to be the buyout price and accrued interest, reduced by any offsets under subsection C, stating the time of payment, the amount and type of security for payment, and the other terms and conditions of the obligation.
+
+G. The payment or tender required by subsection E or subsection F shall be accompanied by the following:
+
+1. A statement of partnership assets and liabilities as of the date of dissociation;
+
+2. The latest available partnership balance sheet and income statement, if any;
+
+3. An explanation of how the estimated amount of the payment was calculated; and
+
+4. Written notice that the payment is in full satisfaction of the obligation to purchase unless, within 120 days after the written notice, the dissociated partner commences an action to determine the buyout price, any offsets under subsection C, or other terms of the obligation to purchase.
+
+H. A partner who wrongfully dissociates before the expiration of a definite term or the completion of a particular undertaking is not entitled to payment of any portion of the buyout price until the expiration of the term or completion of the undertaking, unless the partner establishes to the satisfaction of the court that earlier payment will not cause undue hardship to the business of the partnership. A deferred payment shall bear interest and, to the extent it would not cause undue hardship to the partnership, be adequately secured.
+
+I. A dissociated partner may maintain an action against the partnership, pursuant to subdivision B 2 a of § 50-73.103 , to determine the buyout price of that partner's interest, any offsets under subsection C, or other terms of the obligation to purchase. The action shall be commenced within 120 days after the partnership has tendered payment or an offer to pay or within one year after written demand for payment if no payment or offer to pay is tendered. The court shall determine the buyout price of the dissociated partner's interest, any offset due under subsection C, and accrued interest, and enter judgment for any additional payment or refund. If deferred payment is authorized under subsection H, the court shall also determine the security for payment and other terms of the obligation to purchase. The court may assess reasonable attorney's fees and the fees and expenses of appraisers or other experts for a party to the action, in amounts the court finds equitable, against a party that the court finds acted arbitrarily, vexatiously, or not in good faith. The finding may be based on the partnership's failure to tender payment or an offer to pay or to comply with subsection G.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.113 -->
+<a name="50-73.113"></a>
+
+## Va. Code § 50-73.113. Dissociated partner's power to bind partnership
+
+<sub>[us-va/statutes/50/50-73.113](#50-73.113) · [official page](https://law.lis.virginia.gov/vacode/50-73.113/)</sub>
+
+A. For one year after a partner dissociates without resulting in a dissolution and winding up of the partnership business, the partnership, including a surviving partnership under Article 9, is bound by an act of the dissociated partner which would have bound the partnership under § 50-73.91 before dissociation only if at the time of entering into the transaction the other party:
+
+1. Reasonably believed that the dissociated partner was then a partner;
+
+2. Did not have notice of the partner's dissociation; and
+
+3. Is not deemed to have had knowledge under subsection E of § 50-73.93 or notice under subsection C of § 50-73.115 .
+
+B. A dissociated partner is liable to the partnership for any damage caused to the partnership arising from an obligation incurred by the dissociated partner after dissociation for which the partnership is liable under subsection A.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.114 -->
+<a name="50-73.114"></a>
+
+## Va. Code § 50-73.114. Dissociated partner's liability to other persons
+
+<sub>[us-va/statutes/50/50-73.114](#50-73.114) · [official page](https://law.lis.virginia.gov/vacode/50-73.114/)</sub>
+
+A. A partner's dissociation does not of itself discharge the partner's liability for a partnership obligation incurred before dissociation. A dissociated partner is not liable for a partnership obligation incurred after dissociation, except as otherwise provided in subsection B.
+
+B. A partner who dissociates without resulting in a dissolution and winding up of the partnership business is liable as a partner to the other party in a transaction entered into by the partnership, or a surviving partnership under Article 9, within one year after the partner's dissociation, only if the obligation is one for which he would be liable under § 50-73.96 if he were a partner and at the time of entering into the transaction the other party:
+
+1. Reasonably believed that the dissociated partner was then a partner;
+
+2. Did not have notice of the partner's dissociation; and
+
+3. Is not deemed to have had knowledge under subsection E of § 50-73.93 or notice under subsection C of § 50-73.115 .
+
+C. By agreement with the partnership creditor and the partners continuing the business, a dissociated partner may be released from liability for a partnership obligation.
+
+D. A dissociated partner is released from liability for a partnership obligation if a partnership creditor, with notice of the partner's dissociation but without the partner's consent, agrees to a material alteration in the nature or time of payment of a partnership obligation.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.115 -->
+<a name="50-73.115"></a>
+
+## Va. Code § 50-73.115. Statement of dissociation
+
+<sub>[us-va/statutes/50/50-73.115](#50-73.115) · [official page](https://law.lis.virginia.gov/vacode/50-73.115/)</sub>
+
+A. A dissociated partner named as a partner in a filed statement of partnership authority or in a list maintained by an agent pursuant to subsection B of § 50-73.93 or a partnership that has filed a statement of partnership authority that has not been canceled may file a statement of dissociation stating the name of the partnership, the identification number issued by the Commission to the partnership, and that the partner is dissociated from the partnership.
+
+B. A statement of dissociation is a limitation on the authority of a dissociated partner for the purposes of subsections D and E of § 50-73.93 .
+
+C. For the purposes of subdivision A 3 of § 50-73.113 and subdivision B 3 of § 50-73.114 , a person not a partner is deemed to have notice of the dissociation 90 days after the statement of dissociation is filed.
+
+1996, c. 292 ; 2003, c. 567 .
+
+<!-- section us-va/statutes/50/50-73.116 -->
+<a name="50-73.116"></a>
+
+## Va. Code § 50-73.116. Continued use of partnership name
+
+<sub>[us-va/statutes/50/50-73.116](#50-73.116) · [official page](https://law.lis.virginia.gov/vacode/50-73.116/)</sub>
+
+Continued use of a partnership name, or a dissociated partner's name as part thereof, by partners continuing the business does not of itself make the dissociated partner liable for an obligation of the partners or the partnership continuing the business.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.117 -->
+<a name="50-73.117"></a>
+
+## Va. Code § 50-73.117. Events causing dissolution and winding up of partnership business
+
+<sub>[us-va/statutes/50/50-73.117](#50-73.117) · [official page](https://law.lis.virginia.gov/vacode/50-73.117/)</sub>
+
+A partnership is dissolved, and its business shall be wound up, only upon the occurrence of any of the following events:
+
+1. In a partnership at will, the partnership's having notice from a partner, other than a partner who is dissociated under subdivisions 2 through 12 of § 50-73.109 , of that partner's express will to withdraw as a partner, on a later date specified by the partner in the notice or, if no later date is specified, the date of notice;
+
+2. In a partnership for a definite term or particular undertaking:
+
+a. Within 90 days after a partner's dissociation by death or otherwise under subdivisions 6 through 12 of § 50-73.109 or wrongful dissociation under subsection B of § 50-73.110 , the express will of at least one half of the remaining partners to wind up the partnership's business, for which purpose a partner's rightful dissociation pursuant to subdivision B 2 a of § 50-73.110 constitutes the expression of that partner's will to wind up the partnership business;
+
+b. The express will of all of the partners to wind up the partnership business; or
+
+c. The expiration of the term or the completion of the undertaking;
+
+3. An event agreed to in the partnership agreement resulting in the winding up of the partnership business;
+
+4. An event that makes it unlawful for all or substantially all of the business of the partnership to be continued, but a cure of illegality within 90 days after notice to the partnership of the event is effective retroactively to the date of the event for purposes of this section;
+
+5. On application by a partner, a judicial determination that:
+
+a. The economic purpose of the partnership is likely to be unreasonably frustrated;
+
+b. Another partner has engaged in conduct relating to the partnership business which makes it not reasonably practicable to carry on the business in partnership with that partner; or
+
+c. It is not otherwise reasonably practicable to carry on the partnership business in conformity with the partnership agreement; or
+
+6. On application by a transferee of a partner's transferable interest, a judicial determination that it is equitable to wind up the partnership business:
+
+a. After the expiration of the term or completion of the undertaking, if the partnership was for a definite term or particular undertaking at the time of the transfer or entry of the charging order that gave rise to the transfer; or
+
+b. At any time, if the partnership was a partnership at will at the time of the transfer or entry of the charging order that gave rise to the transfer.
+
+1996, c. 292 ; 2006, c. 912 .
+
+<!-- section us-va/statutes/50/50-73.118 -->
+<a name="50-73.118"></a>
+
+## Va. Code § 50-73.118. Partnership continues after dissolution
+
+<sub>[us-va/statutes/50/50-73.118](#50-73.118) · [official page](https://law.lis.virginia.gov/vacode/50-73.118/)</sub>
+
+A. Subject to subsection B, a partnership continues after dissolution only for the purpose of winding up its business. The partnership is terminated when the winding up of its business is completed.
+
+B. At any time after the dissolution of a partnership and before the winding up of its business is completed, all of the partners, including any dissociating partner other than a wrongfully dissociating partner, may waive the right to have the partnership's business wound up and the partnership terminated. In that event:
+
+1. The partnership resumes carrying on its business as if dissolution had never occurred, and any liability incurred by the partnership or a partner after the dissolution and before the waiver is determined as if dissolution had never occurred; and
+
+2. The rights of a third party accruing under subdivision 1 of § 50-73.120 or arising out of conduct in reliance on the dissolution before the third party knew or received a notification of the waiver may not be adversely affected.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.119 -->
+<a name="50-73.119"></a>
+
+## Va. Code § 50-73.119. Right to wind up partnership business
+
+<sub>[us-va/statutes/50/50-73.119](#50-73.119) · [official page](https://law.lis.virginia.gov/vacode/50-73.119/)</sub>
+
+A. After dissolution, a partner who has not wrongfully dissociated may participate in winding up the partnership's business, but on application of any partner, partner's legal representative, or transferee, the circuit court, for good cause shown, may order judicial supervision of the winding up.
+
+B. The legal representative of the last surviving partner may wind up a partnership's business.
+
+C. A person winding up a partnership's business may preserve the partnership business or property as a going concern for a reasonable time, prosecute and defend actions and proceedings, whether civil, criminal, or administrative, settle and close the partnership's business, dispose of and transfer the partnership's property, discharge the partnership's liabilities, distribute the assets of the partnership pursuant to § 50-73.123 , settle disputes by mediation or arbitration, and perform other necessary acts.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.120 -->
+<a name="50-73.120"></a>
+
+## Va. Code § 50-73.120. Partner's power to bind partnership after dissolution
+
+<sub>[us-va/statutes/50/50-73.120](#50-73.120) · [official page](https://law.lis.virginia.gov/vacode/50-73.120/)</sub>
+
+Subject to § 50-73.121 , a partnership is bound by a partner's act after dissolution that:
+
+1. Is appropriate for winding up the partnership business; or
+
+2. Would have bound the partnership under § 50-73.91 before dissolution, if the other party to the transaction did not have notice of the dissolution.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.121 -->
+<a name="50-73.121"></a>
+
+## Va. Code § 50-73.121. Statement of dissolution
+
+<sub>[us-va/statutes/50/50-73.121](#50-73.121) · [official page](https://law.lis.virginia.gov/vacode/50-73.121/)</sub>
+
+A. After dissolution, a partner who has not wrongfully dissociated may file a statement of dissolution for a partnership that has filed a statement of partnership authority that has not been canceled stating the name of the partnership, the identification number issued by the Commission to the partnership, and that the partnership has dissolved and is winding up its business.
+
+B. A statement of dissolution cancels a filed statement of partnership authority for the purposes of subsection D of § 50-73.93 and is a limitation on authority for the purposes of subsection E of § 50-73.93 .
+
+C. For the purposes of §§ 50-73.91 and 50-73.120 , a person not a partner is deemed to have notice of the dissolution and the limitation on the partners' authority as a result of the statement of dissolution 90 days after it is filed.
+
+D. After filing and, if appropriate, recording a statement of dissolution, a dissolved partnership may file and, if appropriate, record a statement of partnership authority which will operate with respect to a person not a partner as provided in subsections D and E of § 50-73.93 in any transaction, whether or not the transaction is appropriate for winding up the partnership business.
+
+1996, c. 292 ; 2003, c. 567 .
+
+<!-- section us-va/statutes/50/50-73.122 -->
+<a name="50-73.122"></a>
+
+## Va. Code § 50-73.122. Partner's liability to other partners after dissolution
+
+<sub>[us-va/statutes/50/50-73.122](#50-73.122) · [official page](https://law.lis.virginia.gov/vacode/50-73.122/)</sub>
+
+A. Except as otherwise provided in subsection B of this section or in subsection C of § 50-73.96 , after dissolution a partner is liable to the other partners for the partner's share of any partnership liability incurred under § 50-73.120 .
+
+B. A partner who, with knowledge of the dissolution, causes the partnership to incur a liability under subdivision 2 of § 50-73.120 by an act that is not appropriate for winding up the partnership business is liable to the partnership for any damage caused to the partnership arising from the liability.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.123 -->
+<a name="50-73.123"></a>
+
+## Va. Code § 50-73.123. Settlement of accounts and contributions among partners
+
+<sub>[us-va/statutes/50/50-73.123](#50-73.123) · [official page](https://law.lis.virginia.gov/vacode/50-73.123/)</sub>
+
+A. In winding up a partnership's business, the assets of the partnership, including the contributions of the partners required by this section, shall be applied to discharge its obligations to creditors, including, to the extent permitted by law, partners who are creditors. Any surplus shall be applied to pay in cash the net amount distributable to partners in accordance with their right to distributions under subsection B.
+
+B. Each partner is entitled to a settlement of all partnership accounts upon winding up the partnership business. In settling accounts among the partners, the profits and losses that result from the liquidation of the partnership assets shall be credited and charged to the partners' accounts. The partnership shall make a distribution to a partner in an amount equal to any excess of the credits over the charges in the partner's account. A partner shall contribute to the partnership an amount equal to any excess of the charges over the credits in the partner's account that is attributable to an obligation for which the partner is liable under § 50-73.96 .
+
+C. If a partner fails or is not obligated to contribute, each other partner shall contribute, in the proportion in which that partner shares partnership losses, the additional amount necessary to satisfy any partnership obligations for which the partner is liable under § 50-73.96 .
+
+D. A partner or partner's legal representative may recover from the other partners any contributions on account of obligations for which the other partners are liable under § 50-73.96 that the partner or legal representative makes to the extent the amount contributed exceeds that partner's share of the partnership obligations for which the partner or legal representative is personally liable under § 50-73.96 .
+
+E. After the settlement of accounts, each partner shall contribute, in the proportion in which the partner shares partnership losses, the amount necessary to satisfy partnership obligations for which the partner is liable under § 50-73.96 and that were not known at the time of the settlement.
+
+F. The estate of a deceased partner is liable for the partner's obligation to contribute to the partnership.
+
+G. An assignee for the benefit of creditors of a partnership or a partner, or a person appointed by a court to represent creditors of a partnership or a partner, may enforce a partner's obligation to contribute to the partnership.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.124 -->
+<a name="50-73.124"></a>
+
+## Va. Code § 50-73.124. Definitions
+
+<sub>[us-va/statutes/50/50-73.124](#50-73.124) · [official page](https://law.lis.virginia.gov/vacode/50-73.124/)</sub>
+
+In this article:
+
+"General partner" means a partner in a partnership and a general partner in a limited partnership.
+
+"Limited partner" means a limited partner in a limited partnership.
+
+"Limited partnership" means a limited partnership created under the Virginia Revised Uniform Limited Partnership Act, predecessor law, or comparable law of another jurisdiction.
+
+"Partner" includes both a general partner and a limited partner.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.125 -->
+<a name="50-73.125"></a>
+
+## Va. Code § 50-73.125. Repealed
+
+<sub>[us-va/statutes/50/50-73.125](#50-73.125) · [official page](https://law.lis.virginia.gov/vacode/50-73.125/)</sub>
+
+Repealed by Acts 2007, c. 631 , cl. 4.
+
+<!-- section us-va/statutes/50/50-73.126 -->
+<a name="50-73.126"></a>
+
+## Va. Code § 50-73.126. Conversion of limited partnership to partnership
+
+<sub>[us-va/statutes/50/50-73.126](#50-73.126) · [official page](https://law.lis.virginia.gov/vacode/50-73.126/)</sub>
+
+A. A limited partnership may be converted to a partnership pursuant to this section.
+
+B. Notwithstanding a provision to the contrary in a limited partnership agreement, the terms and conditions of a conversion of a limited partnership to a partnership shall be approved by all of the partners.
+
+C. After the conversion is approved by the partners, the limited partnership shall cancel its certificate of limited partnership.
+
+D. The conversion takes effect when the certificate of limited partnership is canceled.
+
+E. A limited partner who becomes a general partner as a result of the conversion remains liable only as a limited partner for an obligation incurred by the limited partnership before the conversion takes effect. Subject to § 50-73.96 , the partner is liable as a general partner for an obligation of the partnership incurred after the conversion takes effect.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.127 -->
+<a name="50-73.127"></a>
+
+## Va. Code § 50-73.127. Effect of conversion; entity unchanged
+
+<sub>[us-va/statutes/50/50-73.127](#50-73.127) · [official page](https://law.lis.virginia.gov/vacode/50-73.127/)</sub>
+
+A. A limited partnership that has been converted pursuant to this article is for all purposes the same entity that existed before the conversion.
+
+B. When a conversion takes effect:
+
+1. All property owned by the converting limited partnership remains vested in the resulting partnership;
+
+2. All obligations of the converting limited partnership continue as obligations of the resulting partnership; and
+
+3. An action or proceeding pending against the converting limited partnership may be continued as if the conversion had not occurred.
+
+1996, c. 292 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.128 -->
+<a name="50-73.128"></a>
+
+## Va. Code § 50-73.128. Merger of partnerships
+
+<sub>[us-va/statutes/50/50-73.128](#50-73.128) · [official page](https://law.lis.virginia.gov/vacode/50-73.128/)</sub>
+
+A. Pursuant to a written plan of merger approved as provided in subsection C, a partnership may be merged with one or more domestic or foreign partnerships, limited partnerships, limited liability companies, business trusts, or corporations if:
+
+1. The merger is not prohibited by the partnership agreement of any domestic partnership that is a party to the merger, and each domestic partnership party to the merger approves the plan of merger in accordance with subsection C and complies with the terms of its partnership agreement;
+
+2. Each domestic limited partnership that is a party to the merger complies with the applicable provisions of Article 7.1 (§ 50-73.48:1 et seq.) of Chapter 2.1 of this title;
+
+3. Each domestic limited liability company that is a party to the merger complies with the applicable provisions of Article 13 (§ 13.1-1069.1 et seq.) of Chapter 12 of Title 13.1;
+
+4. Each domestic business trust that is a party to the merger complies with the applicable provisions of Article 11 (§ 13.1-1257 et seq.) of Chapter 14 of Title 13.1;
+
+5. Each domestic corporation that is a party to the merger complies with the applicable provisions of Article 12 (§ 13.1-715.1 et seq.) of Chapter 9 or Article 11 (§ 13.1-893.1 et seq.) of Chapter 10 of Title 13.1; and
+
+6. The merger is permitted by the laws under which each foreign limited liability company, foreign partnership, foreign limited partnership, foreign business trust, and foreign corporation party to the merger is organized, formed or incorporated, and each such foreign limited liability company, partnership, limited partnership, business trust, or corporation complies with those laws in effecting the merger.
+
+B. The plan of merger shall set forth:
+
+1. The name of each partnership, limited partnership, limited liability company, business trust, or corporation that is a party to the merger;
+
+2. The name of the surviving entity into which the other partnerships, limited partnerships, limited liability companies, business trusts, or corporations will merge;
+
+3. Whether the surviving entity is a partnership, a limited partnership, a limited liability company, a business trust, or a corporation and the status of each partner;
+
+4. The terms and conditions of the merger;
+
+5. The manner and basis of converting the interests of each party to the merger into interests or obligations of the surviving entity, or into money or other property in whole or part; and
+
+6. The street address of the surviving entity's principal office.
+
+C. The plan of merger shall be approved:
+
+1. In the case of a partnership that is a party to the merger, by all of the partners, or a number or percentage specified for merger in the partnership agreement; and
+
+2. In the case of a limited partnership that is a party to the merger, by the vote required for approval of a merger by the law of the state or foreign jurisdiction in which the limited partnership is organized and, in the absence of such a specifically applicable law, by all of the partners, notwithstanding a provision to the contrary in the partnership agreement.
+
+D. After a plan of merger is approved and before the merger takes effect, the plan may be amended or abandoned as provided in the plan.
+
+E. The merger takes effect on the later of:
+
+1. The approval of the plan of merger by all parties to the merger, as provided in subsection C;
+
+2. The filing of all documents required by law to be filed as a condition to the effectiveness of the merger; or
+
+3. Any later effective date stated pursuant to subsection J of § 50-73.83 in a statement of merger filed pursuant to § 50-73.131 or, if no statement of merger is filed, any effective date specified in the plan of merger.
+
+1996, c. 292 ; 2000, c. 58 ; 2003, c. 340 ; 2005, c. 765 ; 2007, c. 631 ; 2016, c. 288 .
+
+<!-- section us-va/statutes/50/50-73.129 -->
+<a name="50-73.129"></a>
+
+## Va. Code § 50-73.129. Effect of merger
+
+<sub>[us-va/statutes/50/50-73.129](#50-73.129) · [official page](https://law.lis.virginia.gov/vacode/50-73.129/)</sub>
+
+A. When a merger takes effect:
+
+1. The separate existence of every partnership or limited partnership that is a party to the merger, other than the surviving entity, ceases;
+
+2. All property owned by each of the merged partnerships or limited partnerships vests in the surviving entity;
+
+3. All obligations of every partnership or limited partnership that is a party to the merger become the obligations of the surviving entity; and
+
+4. An action or proceeding pending against a partnership or limited partnership that is a party to the merger may be continued as if the merger had not occurred, or the surviving entity may be substituted as a party to the action or proceeding.
+
+B. The clerk of the Commission is the agent for service of process in an action or proceeding against a surviving foreign partnership, limited partnership, limited liability company or corporation to enforce an obligation of a domestic partnership or limited partnership that is a party to a merger. The surviving entity shall promptly file with the Commission the mailing address of its principal office and of any change of address. Service on the surviving foreign partnership or limited partnership shall be made on the clerk of the Commission in accordance with § 12.1-19.1 .
+
+C. Subject to § 50-73.96 , a partner of the surviving partnership or limited partnership is liable for:
+
+1. All obligations of a party to the merger for which the partner was personally liable before the merger;
+
+2. All other obligations of the surviving entity incurred before the merger by a party to the merger, but those obligations may be satisfied only out of property of the entity; and
+
+3. All obligations of the surviving entity incurred after the merger takes effect, but those obligations may be satisfied only out of property of the entity if the partner is a limited partner.
+
+D. If the obligations incurred before the merger by a party to the merger are not satisfied out of the property of the surviving partnership or limited partnership, the general partners of that party immediately before the effective date of the merger shall contribute the amount necessary to satisfy that party's obligations to the surviving entity, as provided in § 50-73.123 or in the limited partnership act of the jurisdiction in which the party was formed, as the case may be, as if the merged party were dissolved.
+
+E. A partner of a party to a merger who does not become a partner of the surviving partnership or limited partnership is dissociated from the entity, of which that partner was a partner, as of the date the merger takes effect. The surviving entity shall cause the partner's interest in the entity to be purchased under § 50-73.112 or another statute specifically applicable to that partner's interest with respect to a merger. The surviving entity is bound under § 50-73.113 by an act of a general partner dissociated under this subsection, and the partner is liable under § 50-73.114 for transactions entered into by the surviving entity after the merger takes effect.
+
+1996, c. 292 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.130 -->
+<a name="50-73.130"></a>
+
+## Va. Code § 50-73.130. Repealed
+
+<sub>[us-va/statutes/50/50-73.130](#50-73.130) · [official page](https://law.lis.virginia.gov/vacode/50-73.130/)</sub>
+
+Repealed by Acts 2007, c. 771 , cl. 2.
+
+<!-- section us-va/statutes/50/50-73.131 -->
+<a name="50-73.131"></a>
+
+## Va. Code § 50-73.131. Statement of merger
+
+<sub>[us-va/statutes/50/50-73.131](#50-73.131) · [official page](https://law.lis.virginia.gov/vacode/50-73.131/)</sub>
+
+A. After a plan of merger is approved, the surviving partnership or limited partnership shall file with the Commission a statement of merger on behalf of the partnerships that have filed either a statement of partnership authority or a statement of registration as a registered limited liability partnership that is not canceled.
+
+B. A statement of merger executed by each party to the merger shall contain:
+
+1. The name of each partnership or limited partnership that is a party to the merger;
+
+2. The name of the surviving entity into which the other partnerships or limited partnership were merged;
+
+3. The identification number issued by the Commission to each partnership that has filed a statement of partnership authority that has not been canceled;
+
+4. The street address of the surviving entity's principal office and of an office in this Commonwealth, if any; and
+
+5. Whether the surviving entity is a partnership or a limited partnership.
+
+C. Except as otherwise provided in subsection D, for the purposes of § 50-73.92 , property of the surviving partnership or limited partnership which before the merger was held in the name of another party to the merger is property held in the name of the surviving entity upon filing a statement of merger.
+
+D. For the purposes of § 50-73.92 , real property of the surviving partnership or limited partnership which before the merger was held in the name of another party to the merger is property held in the name of the surviving entity upon recording a certified copy of the statement of merger in the office for recording transfers of that real property.
+
+E. A filed and, if appropriate, recorded statement of merger, executed and declared to be accurate pursuant to subsection C of § 50-73.83 , stating the name of a partnership or limited partnership that is a party to the merger in whose name property was held before the merger and the name of the surviving entity, but not containing all of the other information required by subsection B, operates with respect to the partnerships or limited partnerships named to the extent provided in subsections C and D.
+
+1996, c. 292 ; 2000, c. 58 ; 2003, c. 567 ; 2007, c. 631 ; 2013, c. 18 .
+
+<!-- section us-va/statutes/50/50-73.132 -->
+<a name="50-73.132"></a>
+
+## Va. Code § 50-73.132. Registered limited liability partnerships
+
+<sub>[us-va/statutes/50/50-73.132](#50-73.132) · [official page](https://law.lis.virginia.gov/vacode/50-73.132/)</sub>
+
+A. To become a registered limited liability partnership, a partnership formed under the laws of the Commonwealth shall file with the Commission a statement of registration as a registered limited liability partnership stating:
+
+1. The name of the partnership that satisfies the requirements of § 50-73.133 ;
+
+2. If the partnership is of record with the Commission, the identification number issued by the Commission to the partnership;
+
+3. The address, including the street and number, if any, of its principal office (which may, but need not be, located within the Commonwealth);
+
+4. The post office address, including the street and number, if any, of its initial registered office, which in the case of a limited partnership formed pursuant to Chapter 2.1 (§ 50-73.1 et seq.) shall be identical to the limited partnership's registered office address on record with the Commission;
+
+5. The name of the city or county in which the registered office is located;
+
+6. The name of its initial registered agent at that office, which in the case of a limited partnership formed pursuant to Chapter 2.1 (§ 50-73.1 et seq.) shall be identical to the limited partnership's registered agent on record with the Commission, and that the agent is either (i) an individual who is a resident of Virginia and is either a general partner of the registered limited liability partnership, an officer or director of a corporate general partner of the registered limited liability partnership, a general partner of a partnership or limited partnership that is a general partner of the registered limited liability partnership, a member or manager of a limited liability company that is a general partner of the registered limited liability partnership, a trustee of a trust that is a general partner of the registered limited liability partnership, or a member of the Virginia State Bar or (ii) a domestic or foreign stock or nonstock corporation, limited liability company, or registered limited liability partnership authorized to transact business in this Commonwealth;
+
+7. Any other matters that the partnership determines to include; and
+
+8. The manner in which the registration was approved by the partners.
+
+A partnership becomes a registered limited liability partnership at the time of the filing of the initial statement of registration with the Commission or at any later date or time specified in the statement of registration as provided in subsection J of § 50-73.83 .
+
+B. The Commission shall register as a registered limited liability partnership any partnership that submits a completed statement of registration with the required fee.
+
+C. The registration of a partnership as a registered limited liability partnership shall be approved by the partners in the manner provided in the partnership's partnership agreement for amendments to the partnership agreement or, if no provision is made in the partnership agreement, by all of the partners.
+
+D. A partnership that has registered shall continue to be a registered limited liability partnership until its registration is canceled pursuant to subsection C of § 50-73.134 , subsection F of § 50-73.135 , § 50-73.137 , or 50-73.137:1 .
+
+E. A partnership that has been registered as a registered limited liability partnership under this chapter is, for all purposes, the same entity that existed before it registered.
+
+1996, c. 292 ; 2000, c. 162 ; 2001, cc. 517 , 541 ; 2002, c. 441 ; 2003, c. 378 ; 2004, c. 601 ; 2007, c. 631 ; 2009, c. 716 ; 2013, c. 18 .
+
+<!-- section us-va/statutes/50/50-73.133 -->
+<a name="50-73.133"></a>
+
+## Va. Code § 50-73.133. Name of registered limited liability partnership
+
+<sub>[us-va/statutes/50/50-73.133](#50-73.133) · [official page](https://law.lis.virginia.gov/vacode/50-73.133/)</sub>
+
+A. The name of a partnership that is also a registered limited liability partnership shall contain the words "Registered Limited Liability Partnership" or "Limited Liability Partnership" or the abbreviation "R.L.L.P." or "L.L.P." or the designation "RLLP" or "LLP."
+
+B. The name of a limited partnership that is also a registered limited liability partnership shall comply with the requirements of subdivision A 2 of § 50-73.78 .
+
+1996, c. 292 ; 1998, c. 163 ; 2007, c. 631 .
+
+<!-- section us-va/statutes/50/50-73.134 -->
+<a name="50-73.134"></a>
+
+## Va. Code § 50-73.134. Registered limited liability partnership annual continuation reports; automatic cancellation of registration; restoration of status
+
+<sub>[us-va/statutes/50/50-73.134](#50-73.134) · [official page](https://law.lis.virginia.gov/vacode/50-73.134/)</sub>
+
+A. On or before July 1 of each year after the calendar year in which it became registered under § 50-73.132 , each registered limited liability partnership and each foreign registered limited liability partnership authorized to transact business in this Commonwealth shall file an annual continuation report with the Commission setting forth the name of the partnership, the partnership's current principal office address and, if a foreign registered limited liability partnership, the jurisdiction in which it is registered as a registered limited liability partnership. If the report appears to be incomplete or inaccurate, the Commission shall return it for correction or explanation. Otherwise, it shall be deemed filed in the office of the clerk of the Commission. The report shall be made on forms furnished by the Commission and shall be forwarded by the clerk of the Commission, before June 1, to each registered limited liability partnership.
+
+B. The information required shall be given as of the date of the execution of the report, and it shall be executed by a partner in the registered limited liability partnership or foreign registered limited liability partnership or, if a receiver or trustee has been appointed for the partnership, by the receiver or trustee on behalf of the registered limited liability partnership or foreign registered limited liability partnership. The report shall be accompanied by the fee prescribed in subdivision F 2 of § 50-73.83 .
+
+C. If any registered limited liability partnership or foreign registered limited liability partnership fails to pay the fee or file any report required by this section on or before September 1 of the year due, the Commission shall mail notice to the partnership of the impending cancellation of its registration. Whether or not such notice is mailed, if the partnership fails to file the report or pay the fee on or before November 1 of the year it is due, the registration of the partnership shall be automatically canceled and the partnership shall automatically cease to be a registered limited liability partnership or foreign registered limited liability partnership as of November 1, but shall continue to be a partnership or limited partnership, as the case may be, under this title.
+
+D. Any partnership formed under the laws of the Commonwealth that has ceased to be a registered limited liability partnership under subsection C shall not be considered to have dissolved as a result of ceasing to be a registered limited liability partnership.
+
+E. A registered limited liability partnership or foreign registered limited liability partnership that has ceased to be a registered limited liability partnership or a foreign registered limited liability partnership under subsection C, subsection F of § 50-73.135 , § 50-73.137 , 50-73.137:1 , or 50-73.139 , as the case may be, may apply to the Commission to have its status as a registered limited liability partnership or foreign registered limited liability partnership restored within five years of the date on which its status was canceled. To have its status restored, a registered limited liability partnership or foreign registered limited liability partnership shall provide the Commission with the following:
+
+1. An application for restoration signed by a partner of a partnership or a general partner of a limited partnership, as the case may be;
+
+2. A restoration fee of $100;
+
+3. An annual continuation report and payment of the fee due upon filing the annual continuation report for the year in which restoration is sought, unless the report previously was filed;
+
+4. All fees that were due before its status as a registered limited liability partnership or foreign registered limited liability partnership was canceled and that would have become due thereafter for the filing of its annual continuation reports if its status had not been canceled;
+
+5. Any amendment to its statement of registration with the Commission as required by subsection D of § 50-73.136 ; and
+
+6. If the registered limited liability partnership's or foreign registered limited liability partnership's registered agent has filed a certificate of resignation and a new registered agent has not been appointed, a certificate of change pursuant to § 50-73.135 .
+
+F. The automatic cancellation of a foreign registered limited liability partnership's registration constitutes the appointment of the clerk of the Commission as the foreign registered limited liability partnership's agent for service of process in any proceeding based on a cause of action arising during the time the foreign registered limited liability partnership was registered to transact business in the Commonwealth. Service of process on the clerk of the Commission under this subsection is service on the foreign registered limited liability partnership and shall be made on the clerk in accordance with § 12.1-19.1 .
+
+G. Cancellation of a foreign registered limited liability partnership's registration does not terminate the authority of the registered agent of the foreign registered limited liability partnership.
+
+H. A registered limited liability partnership or foreign registered limited liability partnership that has ceased to be a registered limited liability partnership or foreign registered limited liability partnership under this section, subsection F of § 50-73.135 , § 50-73.137 , 50-73.137:1 , or 50-73.139 that restores its status as a registered limited liability partnership or foreign registered limited liability partnership shall be deemed not to have lost its status as a registered limited liability partnership or foreign registered limited liability partnership under this article.
+
+I. The Commission shall not file with respect to any domestic or foreign registered limited liability partnership any statement referred to in this chapter until all annual continuation reports required to be filed with the Commission under this article have been filed.
+
+1996, c. 292 ; 2000, c. 5 ; 2002, c. 441 ; 2004, c. 601 ; 2007, c. 631 ; 2009, c. 716 ; 2013, c. 18 .
+
+<!-- section us-va/statutes/50/50-73.135 -->
+<a name="50-73.135"></a>
+
+## Va. Code § 50-73.135. Registered office and registered agent
+
+<sub>[us-va/statutes/50/50-73.135](#50-73.135) · [official page](https://law.lis.virginia.gov/vacode/50-73.135/)</sub>
+
+A. Each registered limited liability partnership and each foreign registered limited liability partnership registered pursuant to this article shall continuously maintain in this Commonwealth:
+
+1. A registered office that may be the same as any of its places of business; and
+
+2. A registered agent who shall be either:
+
+a. An individual who is a resident of this Commonwealth and is either (i) a general partner of the registered limited liability partnership, (ii) an officer or director of a corporate general partner of the registered limited liability partnership, (iii) a general partner of a partnership or limited partnership that is a general partner of the registered limited liability partnership, (iv) a member or manager of a limited liability company that is a general partner of the registered limited liability partnership, (v) a trustee of a trust that is a general partner of the registered limited liability partnership, or (vi) a member of the Virginia State Bar, and whose business office is identical with the registered office; or
+
+b. A domestic or foreign stock or nonstock corporation, limited liability company or registered limited liability partnership authorized to transact business in this Commonwealth, the business office of which is identical with the registered office, provided that such a registered agent (i) shall not be its own registered agent and (ii) shall designate by instrument in writing, acknowledged before a notary public, one or more natural persons at the office of the registered agent upon whom any process, notice or demand may be served and shall continuously maintain at least one such person at that office. Whenever any such person accepts service, a photographic copy of such instrument shall be attached to the return.
+
+B. The registered agent of a registered limited liability partnership or foreign registered limited liability partnership is the partnership's agent for service of process, notice, or demand required or permitted by law to be served on the partnership. The sole duty of the registered agent is to forward to the registered limited liability partnership or foreign registered limited liability partnership at its last known address any process, notice, or demand that is served on the registered agent.
+
+C. A registered limited liability partnership or a foreign registered limited liability partnership that is registered to transact business in the Commonwealth may change its registered office or registered agent, or both, upon filing with the Commission a certificate of change on a form prescribed and furnished by the Commission that sets forth:
+
+1. The name of the registered limited liability partnership or foreign registered limited liability partnership;
+
+2. The address of its current registered office;
+
+3. If the current address of its registered office is to be changed, the post-office address, including the street and number, if any, of the new registered office, and the name of the city or county in which it is located;
+
+4. The name of its current registered agent;
+
+5. If the current registered agent is to be changed, the name of the new registered agent; and
+
+6. That after the change or changes are made, the registered limited liability partnership or foreign registered limited liability partnership will be in compliance with the requirements of this section.
+
+D. A certificate of change shall forthwith be filed with the Commission by a registered limited liability partnership or foreign registered limited liability partnership whenever its registered agent dies, resigns, or ceases to satisfy the requirements of subsection A.
+
+E. A registered limited liability partnership's or foreign registered limited liability partnership's registered agent may sign a certificate as required above if (i) the business address of the registered agent changes to another post office address within the Commonwealth or (ii) the name of the registered agent has been legally changed. A registered limited liability partnership's or foreign registered limited liability partnership's new registered agent may sign and submit for filing a certificate as required above if (a) the former registered agent is a business entity that has been merged into the new registered agent, (b) the instrument of merger is on record in the office of the clerk of the Commission, and (c) the new registered agent is an entity that is qualified to serve as a registered agent pursuant to subsection A. In either instance, the registered agent or surviving entity shall forthwith file a certificate of change as required in subsection D, which shall recite that a copy of the certificate shall be mailed to the principal office of the registered limited liability partnership or foreign registered limited liability partnership on or before the business day following the day on which the certificate is filed.
+
+F. A registered agent may resign as agent for the registered limited liability partnership or foreign registered limited liability partnership by signing and filing with the Commission a certificate of resignation stating (i) the name of the domestic or foreign registered limited liability partnership, (ii) the name of the agent, and (iii) that the agent resigns from serving as registered agent for the domestic or foreign registered limited liability partnership. The certificate of resignation shall be accompanied by a certification that the registered agent will have a copy of the certificate mailed to the principal office of the registered limited liability partnership or foreign registered limited liability partnership by certified mail on or before the business day following the day on which the certificate is filed. When the certificate of resignation takes effect, the registered office is also discontinued. A certificate of resignation takes effect on the earlier of (a) 12:01 a.m. on the thirty-first day after the date on which the certificate was filed with the Commission or (b) the date on which a certificate of change in accordance with subsection C to appoint a registered agent is filed with the Commission. If any registered limited liability partnership or foreign registered limited liability partnership whose registered agent has filed with the Commission a certificate of resignation fails to file a certificate of change pursuant to subsection C within 31 days after the date on which the certificate of resignation was filed, the Commission shall mail notice to the registered limited liability partnership or foreign registered limited liability partnership of the impending cancellation of its status as a registered limited liability partnership. If the registered limited liability partnership or foreign registered limited liability partnership fails to file a certificate of change on or before the last day of the second month immediately following the month in which the impending cancellation notice was mailed, the registered limited liability partnership's or foreign registered limited liability partnership's status as a registered limited liability partnership shall be automatically canceled as of that day.
+
+G. Whenever a registered limited liability partnership or a foreign registered limited liability partnership fails to appoint or maintain a registered agent in this Commonwealth or whenever its registered agent cannot with reasonable diligence be found at his address, the clerk of the Commission shall be the agent of the partnership upon whom service may be made in accordance with § 12.1-19.1 .
+
+H. This section does not prescribe the only means, or necessarily the required means, of serving a registered limited liability partnership or a foreign registered limited liability partnership.
+
+1996, c. 292 ; 2000, c. 537 ; 2001, cc. 517 , 541 ; 2003, c. 597 ; 2009, c. 716 ; 2010, c. 434 ; 2013, c. 18 ; 2021, Sp. Sess. I, c. 487 .
+
+<!-- section us-va/statutes/50/50-73.136 -->
+<a name="50-73.136"></a>
+
+## Va. Code § 50-73.136. Amendment of statement of registration; effect of statement of registration
+
+<sub>[us-va/statutes/50/50-73.136](#50-73.136) · [official page](https://law.lis.virginia.gov/vacode/50-73.136/)</sub>
+
+A. Notwithstanding the provisions of subsection D or any other provision of this chapter, the status of a partnership as a registered limited liability partnership or a foreign registered limited liability partnership, and the liability of the partners thereof, shall not be affected by (i) errors in the information stated in the statement of registration, if the statement was filed in good faith, or (ii) changes after the filing of a statement of registration in the information stated in the statement.
+
+B. A statement of registration or any amendment thereto may also serve as a statement of partnership authority under § 50-73.93 , a statement of denial under § 50-73.94 , a statement of dissociation under § 50-73.115 , or a statement of dissolution under § 50-73.121 if (i) the title of the statement indicates each purpose for which it is filed and (ii) if the statement of registration otherwise meets the requirements of the particular other statement and, to the extent that it serves as such an other statement, it may be amended, canceled or limited, in accordance with §§ 50-73.93 , 50-73.94 , 50-73.115 and 50-73.121 , but any amendment, cancellation or limitation shall not affect the validity of the statement of registration of the partnership as a registered limited liability partnership, which may be amended only as provided in § 50-73.136 or canceled in accordance with § 50-73.137 or 50-73.139 .
+
+C. The filing of a statement of registration shall be conclusive as to third parties, and it shall be incontestable by third parties that all conditions precedent to registration as a registered limited liability partnership or foreign registered limited liability partnership have been met.
+
+D. A statement of registration for a registered limited liability partnership or foreign limited liability partnership is amended by filing an amendment thereto with the Commission. The amendment shall set forth: the name of the registered limited liability partnership or foreign registered limited liability partnership, the date of filing of the initial statement of registration; in the case of a foreign registered limited liability partnership, the jurisdiction in which it is registered as a limited liability partnership; and the amendment to the statement of registration. An amendment to the statement of registration shall be filed by a registered limited liability partnership or foreign registered limited liability partnership not later than thirty days after (i) a change in the name of the partnership or (ii) the partnership has knowledge that a material statement in the statement of registration was false or inaccurate when made or that any facts described therein have changed, making the statement of registration inaccurate in any material respect. An amendment to the statement of registration may be filed for any other proper purpose. Unless otherwise provided in this chapter or in the amendment to the statement of registration, an amendment to a statement of registration shall be effective at the time of its filing with the Commission.
+
+E. Whenever a limited partnership that is registered as a registered limited liability partnership files a certificate of amendment to its certificate of limited partnership to change its name or the address of its principal office, or whenever a foreign limited partnership that is registered as a registered limited liability partnership files an amended application pursuant to subsection B of § 50-73.57 to amend its name or the address of its principal office in its application for registration as a foreign limited partnership, the domestic or foreign limited partnership's statement of registration as a registered limited liability partnership shall be deemed likewise amended.
+
+1996, c. 292 ; 2000, c. 58 ; 2009, c. 716 ; 2013, c. 18 .
+
+<!-- section us-va/statutes/50/50-73.137 -->
+<a name="50-73.137"></a>
+
+## Va. Code § 50-73.137. Cancellation of a registered limited liability partnership
+
+<sub>[us-va/statutes/50/50-73.137](#50-73.137) · [official page](https://law.lis.virginia.gov/vacode/50-73.137/)</sub>
+
+A. A registered limited liability partnership registered under this chapter may cancel its registration by filing with the Commission a statement of cancellation of registration as a registered limited liability partnership, which shall set forth:
+
+1. The name of the registered limited liability partnership;
+
+2. The date of filing of the initial statement of registration;
+
+3. The effective date (which shall be a date certain) of cancellation of registration if it is not to be effective on the filing of the statement of cancellation, but any effective date other than the date of filing of the statement of cancellation shall be a date subsequent to the filing; and
+
+4. Any other information the partners determine to include therein.
+
+B. The filing of a statement of cancellation of registration by or on behalf of a partnership pursuant to this section shall be effective only to cancel the partnership's registration as a limited liability partnership, and shall not, unless it specifically so provides, indicate the dissolution of the partnership.
+
+C. Cancellation of the registration of a partnership as a registered limited liability partnership shall require the consent of all of the partners in the partnership at the time the statement of cancellation of registration is filed.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.137:1 -->
+<a name="50-73.137:1"></a>
+
+## Va. Code § 50-73.137:1. Effect of cancellation of limited partnership certificate or registration
+
+<sub>[us-va/statutes/50/50-73.137:1](#50-73.137:1) · [official page](https://law.lis.virginia.gov/vacode/50-73.137:1/)</sub>
+
+A. Whenever the certificate of limited partnership of a domestic limited partnership that is registered as a registered limited liability partnership is canceled, the limited partnership's registration as a registered limited liability partnership shall thereupon be automatically canceled unless the certificate of limited partnership was canceled pursuant to a conversion to a partnership under § 50-73.126 .
+
+B. Whenever the certificate of registration to transact business in this Commonwealth of a foreign limited partnership that is registered as a foreign registered limited liability partnership is canceled, the foreign limited partnership's registration as a foreign registered limited liability partnership shall thereupon be automatically canceled.
+
+C. A registered limited liability partnership or foreign registered limited liability partnership that has ceased to be a registered limited liability partnership or a foreign registered limited liability partnership under subsection A or B may restore its status as such by complying with the requirements of subsection E of § 50-73.134 .
+
+2003, c. 378 ; 2004, c. 601 ; 2009, c. 716 .
+
+<!-- section us-va/statutes/50/50-73.137:2 -->
+<a name="50-73.137:2"></a>
+
+## Va. Code § 50-73.137:2. Known claims against dissolved registered limited liability partnership
+
+<sub>[us-va/statutes/50/50-73.137:2](#50-73.137:2) · [official page](https://law.lis.virginia.gov/vacode/50-73.137:2/)</sub>
+
+A. A partnership that is dissolved pursuant to § 50-73.117 that is a registered limited liability partnership at the time of its dissolution may dispose of the known claims against it by following the procedure described in this section.
+
+B. The dissolved registered limited liability partnership shall deliver to each of its known claimants written notice of the dissolution at any time after its effective date. The written notice shall:
+
+1. Provide a reasonable description of the claim that the claimant may be entitled to assert;
+
+2. State whether the claim is admitted, or not admitted, and if admitted (i) the amount that is admitted, which may be as of a given date, and (ii) any interest obligation if fixed by an instrument of indebtedness;
+
+3. Provide a mailing address where a claim may be sent;
+
+4. State a deadline, which may not be fewer than 120 days from the effective date of the written notice, by which confirmation of the claim shall be delivered to the dissolved registered limited liability partnership; and
+
+5. State that, except to the extent that any claim is admitted, the claim will be barred if written confirmation of the claim is not delivered by the deadline.
+
+C. A claim against the dissolved registered limited liability partnership is barred to the extent that it is not admitted:
+
+1. If the dissolved registered limited liability partnership delivered written notice to the claimant in accordance with subsection B of this section and the claimant does not deliver written confirmation of the claim to the dissolved registered limited liability partnership by the deadline; or
+
+2. If the dissolved registered limited liability partnership delivered written notice to the claimant that its claim is not admitted, in whole or in part, and the claimant does not commence a proceeding to enforce the claim within 90 days from the delivery of written confirmation of the claim to the dissolved registered limited liability partnership.
+
+D. For purposes of this section, "claim" does not include (i) a contingent liability or a claim based on an event occurring after the effective date of dissolution or (ii) a liability or claim the ultimate maturity of which is more than 60 days after the delivery of written notice to the claimant pursuant to subsection B of this section.
+
+E. If a liability exists but the full extent of any damages is or may not be ascertainable, and a proceeding to enforce the claim is commenced pursuant to subdivision C 2 of this section, the claimant may amend the pleadings after filing to include any damages that occurred or are alleged to have occurred after filing, and the court having jurisdiction of such claim may continue such proceeding during its pendency if it appears that further damages are or still may be occurring.
+
+2004, c. 601 .
+
+<!-- section us-va/statutes/50/50-73.137:3 -->
+<a name="50-73.137:3"></a>
+
+## Va. Code § 50-73.137:3. Other claims against dissolved registered limited liability partnership
+
+<sub>[us-va/statutes/50/50-73.137:3](#50-73.137:3) · [official page](https://law.lis.virginia.gov/vacode/50-73.137:3/)</sub>
+
+A. A dissolved partnership that is a registered limited liability partnership at the time of its dissolution may also publish notice of its dissolution and request that persons with claims against the dissolved partnership present them in accordance with the notice.
+
+B. The notice shall:
+
+1. Be published one time in a newspaper of general circulation in the city or county where the dissolved partnership's principal office, or, if none in the Commonwealth, its registered office, is or was last located;
+
+2. Describe the information that must be included in a claim and provide a mailing address where the claim may be sent; and
+
+3. State that a claim against the dissolved partnership will be barred unless a proceeding to enforce the claim is commenced prior to the earlier of the expiration of any applicable statute of limitations or three years after the date of publication of the notice.
+
+C. If the dissolved partnership publishes a newspaper notice in accordance with subsection B, the claim of each of the following claimants is barred unless the claimant commences a proceeding to enforce the claim against the dissolved partnership prior to the earlier of the expiration of any applicable statute of limitations or three years after the publication date of the newspaper notice:
+
+1. A claimant who was not given written notice under § 50-73.137:2 ;
+
+2. A claimant whose claim was timely sent to the dissolved partnership but not acted on; and
+
+3. A claimant whose claim does not meet the definition of a claim in subsection D of § 50-73.137:2 .
+
+D. A claim that is not barred by subsection C of § 50-73.137:2 or subsection C of § 50-73.137:3 may be enforced:
+
+1. Against the dissolved partnership, to the extent of its undistributed assets; or
+
+2. Except as provided in subsection D of § 50-73.137:4 , if the assets have been distributed in liquidation, against a partner of the dissolved partnership to the extent of the partner's pro rata share of the claim or the partnership assets distributed to the partner in liquidation, whichever is less, but a partner's total liability for all claims under this section may not exceed the total amount of assets distributed to the partner.
+
+2006, c. 912 .
+
+<!-- section us-va/statutes/50/50-73.137:4 -->
+<a name="50-73.137:4"></a>
+
+## Va. Code § 50-73.137:4. Court proceedings
+
+<sub>[us-va/statutes/50/50-73.137:4](#50-73.137:4) · [official page](https://law.lis.virginia.gov/vacode/50-73.137:4/)</sub>
+
+A. A dissolved limited liability partnership that has published a notice under § 50-73.137:3 may file an application with the circuit court of the city or county where the dissolved partnership's principal office, or, if none in the Commonwealth, its registered office, is or was last located for a determination of the amount and form of security to be provided for payment of claims that are contingent or have not been made known to the dissolved partnership or that are based on an event occurring after the effective date of dissolution but that, based on the facts known to the dissolved partnership, are reasonably estimated to arise after the effective date of dissolution. Provision need not be made for any claim that is or is reasonably anticipated to be barred under subsection C of § 50-73.137:3 .
+
+B. Within 10 days after the filing of the application, notice of the proceeding shall be given by the dissolved partnership to each claimant holding a contingent claim whose contingent claim is shown on the records of the dissolved partnership.
+
+C. The court may appoint a guardian ad litem to represent all claimants whose identities are unknown in any proceeding brought under this section. The reasonable fees and expenses of such guardian, including all reasonable expert witness fees, shall be paid by the dissolved partnership.
+
+D. Provision by the dissolved partnership for security in the amount and the form ordered by the court under subsection A shall satisfy the dissolved partnership's obligations with respect to claims that do not meet the definition of a claim in subsection D of § 50-73.137:2 , and such claims may not be enforced against a partner who received assets in liquidation.
+
+2006, c. 912 .
+
+<!-- section us-va/statutes/50/50-73.138 -->
+<a name="50-73.138"></a>
+
+## Va. Code § 50-73.138. Registration of foreign registered limited liability partnerships
+
+<sub>[us-va/statutes/50/50-73.138](#50-73.138) · [official page](https://law.lis.virginia.gov/vacode/50-73.138/)</sub>
+
+A. Before transacting business in the Commonwealth, a foreign registered limited liability partnership shall register with the Commission. An applicant for registration as a foreign registered limited liability partnership shall file with the Commission a certificate of status from the filing office in the jurisdiction in which the foreign registered limited liability partnership is registered and a statement of registration as a foreign limited liability partnership setting forth the information described in subsection B.
+
+B. A statement of registration as a foreign registered limited liability partnership shall set forth the following:
+
+1. The name of the foreign registered limited liability partnership and, if the name of the foreign registered limited liability partnership does not comply with § 50-73.133 , a designated name for use in the Commonwealth that satisfies the requirements of § 50-73.133 ;
+
+2. The name of the state or other jurisdiction under whose law it is formed and registered as a limited liability partnership, and if the registered limited liability partnership was previously authorized or registered to transact business in the Commonwealth as a foreign corporation, limited liability company, business trust, limited partnership, or registered limited liability partnership, with respect to every such prior authorization or registration, (i) the name of the entity; (ii) the entity type; (iii) the state or other jurisdiction of incorporation, organization or formation; and (iv) the entity identification number issued to it by the Commission;
+
+3. If the partnership is of record with the Commission, the identification number issued by the Commission to the partnership;
+
+4. The address, including the street and number, if any, of its principal office;
+
+5. The post office address, including the street and number, if any, of its initial registered office, which in the case of a foreign limited partnership registered pursuant to Chapter 2.1 (§ 50-73.1 et seq.) of this title shall be identical to the foreign limited partnership's registered office address on record with the Commission;
+
+6. The name of the city or county in which the registered office is located;
+
+7. The name of its initial registered agent at that office, which in the case of a foreign limited partnership registered pursuant to Chapter 2.1 (§ 50-73.1 et seq.) of this title shall be identical to the foreign limited partnership's registered agent on record with the Commission, and that the agent is either (i) an individual who is a resident of Virginia and is either a general partner of the registered limited liability partnership, an officer or director of a corporate general partner of the registered limited liability partnership, a general partner of a general partner of the registered limited liability partnership, a member or manager of a limited liability company that is a general partner of the registered limited liability partnership, a trustee of a trust that is a general partner of the registered limited liability partnership, or a member of the Virginia State Bar or (ii) a domestic or foreign stock or nonstock corporation, limited liability company, or registered limited liability partnership authorized to transact business in the Commonwealth; and
+
+8. That the partnership thereby applies for status as a foreign registered limited liability partnership.
+
+C. The Commission shall register as a foreign registered limited liability partnership any partnership that submits a completed statement of registration with the required fee.
+
+D. The registration of a foreign registered limited liability partnership shall continue until its registration is canceled pursuant to subsection C of § 50-73.134 , subsection F of § 50-73.135 , § 50-73.137:1 , or 50-73.139 .
+
+1996, c. 292 ; 2002, c. 441 ; 2003, c. 378 ; 2004, c. 274 ; 2009, c. 716 .
+
+<!-- section us-va/statutes/50/50-73.139 -->
+<a name="50-73.139"></a>
+
+## Va. Code § 50-73.139. Withdrawal of a foreign registered limited liability partnership
+
+<sub>[us-va/statutes/50/50-73.139](#50-73.139) · [official page](https://law.lis.virginia.gov/vacode/50-73.139/)</sub>
+
+A foreign registered limited liability partnership authorized to transact business in this Commonwealth may withdraw from this Commonwealth by filing with the Commission a statement of cancellation of registration as a foreign registered limited liability partnership that shall set forth:
+
+1. The name of the foreign registered limited liability partnership and the state or other jurisdiction under whose jurisdiction it was registered as a limited liability partnership and the laws of which govern the agreement pursuant to which it was formed;
+
+2. That the foreign registered limited liability partnership is not transacting business in this Commonwealth and that it surrenders its registration to transact business in this Commonwealth;
+
+3. That the foreign registered limited liability partnership revokes the authority of its registered agent in this Commonwealth to accept service of process and appoints the clerk of the Commission as its agent for service of process in any action, suit, or proceeding based upon any cause of action arising during the time the foreign registered limited liability partnership was authorized to transact business in this Commonwealth; and
+
+4. A mailing address to which the clerk of the Commission may mail a copy of any process served on him under subdivision 3.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.140 -->
+<a name="50-73.140"></a>
+
+## Va. Code § 50-73.140. Effect of failure of foreign registered limited liability partnership to register
+
+<sub>[us-va/statutes/50/50-73.140](#50-73.140) · [official page](https://law.lis.virginia.gov/vacode/50-73.140/)</sub>
+
+The failure of a foreign registered limited liability partnership to file a statement of registration or to maintain that registration or to appoint and maintain a registered agent in this Commonwealth as required in § 50-73.135 shall not impair the validity of any contract or act of the foreign registered limited liability partnership and shall neither prevent the foreign registered limited liability partnership from defending any action or proceeding in any court of this Commonwealth nor affect the application of the laws of the jurisdiction governing the agreement under which it was formed as provided in subsection E of § 50-73.141 , but the foreign registered limited liability partnership may not maintain any action or proceeding in any court of this Commonwealth until it has filed an application for registration. A foreign registered limited liability partnership, by transacting business in this Commonwealth without registration, appoints the clerk of the Commission as its agent for service of process with respect to causes of action arising out of the transaction of business in this Commonwealth. Service on that foreign registered limited liability partnership shall be made on the clerk of the Commission in accordance with § 12.1-19.1 .
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.141 -->
+<a name="50-73.141"></a>
+
+## Va. Code § 50-73.141. Applicability of chapter to foreign and interstate commerce
+
+<sub>[us-va/statutes/50/50-73.141](#50-73.141) · [official page](https://law.lis.virginia.gov/vacode/50-73.141/)</sub>
+
+A. A registered limited liability partnership may conduct its business, carry on its operations, and have and exercise the powers granted by this chapter in any state, territory, district, or possession of the United States or in any foreign country.
+
+B. It is the policy of this Commonwealth that registered limited liability partnerships formed pursuant to agreements governed by the laws of this Commonwealth be recognized outside this Commonwealth and that the laws of this Commonwealth governing registered limited liability partnerships transacting business outside this Commonwealth be granted the protection of full faith and credit under the Constitution of the United States.
+
+C. It is the policy of this Commonwealth that in the case of a registered limited liability partnership the relations among the partners and between the partners and the partnership, and the liability of partners for debts, obligations and liabilities chargeable to the partnership, shall be subject to and governed by the laws of this Commonwealth.
+
+D. Subject to any statutes for the regulation and control of specific types of business, foreign registered limited liability partnerships may do business in this Commonwealth.
+
+E. It is the policy of this Commonwealth that in the case of a foreign registered limited liability partnership (whether or not registered under § 50-73.140 ) the relations among the partners and between the partners and the partnership, and the liability of partners for debts, obligations and liabilities chargeable to the partnership, shall be subject to and governed by the laws of the jurisdiction that govern the agreement under which it was formed.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.142 -->
+<a name="50-73.142"></a>
+
+## Va. Code § 50-73.142. Limited partnerships as registered limited liability partnerships
+
+<sub>[us-va/statutes/50/50-73.142](#50-73.142) · [official page](https://law.lis.virginia.gov/vacode/50-73.142/)</sub>
+
+A domestic limited partnership may become a registered limited liability limited partnership by complying with the applicable provisions of the Virginia Revised Uniform Limited Partnership Act.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.143 -->
+<a name="50-73.143"></a>
+
+## Va. Code § 50-73.143. Registration certificate required for registered limited liability partnership engaged in practice of law
+
+<sub>[us-va/statutes/50/50-73.143](#50-73.143) · [official page](https://law.lis.virginia.gov/vacode/50-73.143/)</sub>
+
+Before any registered limited liability partnership may engage in the practice of law in this Commonwealth, it shall first obtain and maintain a registration certificate required for that registered limited liability partnership by Chapter 39 (§ 54.1-3900 et seq.) of Title 54.1.
+
+1996, c. 292 .
+
+<!-- section us-va/statutes/50/50-73.144 -->
+<a name="50-73.144"></a>
+
+## Va. Code § 50-73.144. Application and construction
+
+<sub>[us-va/statutes/50/50-73.144](#50-73.144) · [official page](https://law.lis.virginia.gov/vacode/50-73.144/)</sub>
+
+A. This chapter shall be applied and construed to effectuate its general purpose to make uniform the law with respect to the subject of this chapter among States enacting it.
+
+B. This chapter shall be construed in furtherance of the policies of giving maximum effect to the principle of freedom of contract and of enforcing partnership agreements.
+
+1996, c. 292 ; 2003, c. 340 .

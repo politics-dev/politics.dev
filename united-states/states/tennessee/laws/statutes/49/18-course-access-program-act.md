@@ -1,0 +1,315 @@
+---
+code: us-tn/statutes/49
+place: us-tn
+title: "Title 49. Education"
+chapter: "Chapter 18. Course Access Program Act"
+sections: 11
+words: 2161
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 18. Course Access Program Act
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 49. Education](README.md) › **Chapter 18. Course Access Program Act**
+
+11 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 49-18-101. Short title.](#49-18-101)
+- [Tenn. Code § 49-18-102. Chapter definitions.](#49-18-102)
+- [Tenn. Code § 49-18-103. Enrollment in course access program courses.](#49-18-103)
+- [Tenn. Code § 49-18-104. Approval process for course providers.](#49-18-104)
+- [Tenn. Code § 49-18-105. Requirements of course providers.](#49-18-105)
+- [Tenn. Code § 49-18-106. Course review and approval process.](#49-18-106)
+- [Tenn. Code § 49-18-107. Reports.](#49-18-107)
+- [Tenn. Code § 49-18-108. \[Repealed.\]](#49-18-108)
+- [Tenn. Code § 49-18-109. Link to course access catalog on department’s website — Report.](#49-18-109)
+- [Tenn. Code § 49-18-110. Notice given by home LEA — Credits — Rules and regulations.](#49-18-110)
+- [Tenn. Code § 49-18-111. \[Repealed.\]](#49-18-111)
+
+<!-- section us-tn/statutes/49/49-18-101 -->
+<a name="49-18-101"></a>
+
+## Tenn. Code § 49-18-101. Short title.
+
+<sub>[us-tn/statutes/49/49-18-101](#49-18-101)</sub>
+
+This chapter shall be known and may be cited as the “Course Access Program Act.”
+
+*History:* Acts 2016, ch. 889, § 2.
+
+<!-- section us-tn/statutes/49/49-18-102 -->
+<a name="49-18-102"></a>
+
+## Tenn. Code § 49-18-102. Chapter definitions.
+
+<sub>[us-tn/statutes/49/49-18-102](#49-18-102)</sub>
+
+As used in this chapter:
+
+(1) “Blended learning” means the combination of virtual learning with the integration of in-person teaching practices. Blended learning occurs in a school building and can be teacher led or involve the purchase or use of a technology;
+
+(2) “Charter management organization” or “CMO” means a nonprofit entity that operates multiple charter schools at least one (1) of which is in Tennessee;
+
+(3) “Charter school” means a Tennessee public charter school authorized to operate under chapter 13 of this title;
+
+(4) “Course access catalog” means a listing of providers that have been approved by the state board of education and a listing of courses offered by approved providers, which are available to participating students;
+
+(5) “Course access program” means the program created by this chapter;
+
+(6) “Course provider” or “provider” means a nonprofit entity, LEA, charter school or charter management organization, institution of higher education, or state agency, that has been approved by the state board to offer individual courses in person or online and that has been included in the listing of providers in the course access catalog;
+
+(7) “Department” means the department of education;
+
+(8) “Eligible student” means any student who is enrolled in a Tennessee public school, including a charter school, in grades seven through twelve (7-12);
+
+(9) “Governing body of a home LEA” means the local board of education, if the home LEA is an LEA, or the governing body of a charter school, if the home LEA is a charter school;
+
+(10) “Home LEA” means the LEA or the charter school in which the student is enrolled full-time;
+
+(11) “Host LEA” means an LEA or a charter school offering course access program courses through an approved course provider to eligible students;
+
+(12) “Participating student” means any eligible student enrolled in a course access program course through a host LEA;
+
+(13) “State board” means the state board of education; and
+
+(14) “Virtual learning course” means a course in which a significant portion of instruction is delivered to students through the effective use of technology.
+
+*History:* Acts 2016, ch. 889, § 3; 2018, ch. 784, §§ 1-5.
+
+<!-- section us-tn/statutes/49/49-18-103 -->
+<a name="49-18-103"></a>
+
+## Tenn. Code § 49-18-103. Enrollment in course access program courses.
+
+<sub>[us-tn/statutes/49/49-18-103](#49-18-103)</sub>
+
+(a) Beginning in the 2018-2019 school year, an eligible student may enroll in course access program courses.
+
+(b)
+
+(1) A participating student may enroll in no more than two (2) course access program courses per school year, unless the student's home LEA approves the student to take additional courses. A home LEA may reject a student's course enrollment request if the course enrollment for the student does not comply with the requirements of this chapter.
+
+(2) The student's home LEA shall pay the host LEA the tuition and fees required for the first two (2) course access program courses in which a participating student enrolls per school year.
+
+(c) If the student's home LEA approves a student to take more than two (2) course access program courses in a school year, then:
+
+(1) The student shall pay the host LEA any tuition and fees required for all additional courses; and
+
+(2) The home LEA shall award credit to the student upon successful completion of the additional courses.
+
+(d)
+
+(1) Home LEAs shall inform students and their parents or legal guardians of their right to appeal, in writing, to the governing body of the home LEA from any denial of course enrollment.
+
+(2) The governing body of a home LEA shall develop a policy for hearing appeals from denials of course enrollments.
+
+(3)
+
+(A) The Tennessee school boards association (TSBA) is encouraged to develop a model policy for adoption by local boards of education. If TSBA does not develop a model policy or the local board of education does not adopt the TSBA's model policy, then the local board of education shall submit its policy to the commissioner for approval.
+
+(B) The governing body of a charter school that is a home LEA may adopt the TSBA model policy, if TSBA develops a model policy, or develop its own policy. If the governing body develops its own policy, it shall submit the policy to its chartering authority for approval.
+
+(e) An eligible student may enroll in courses provided through the course access program only if the student meets all prerequisites for the course and the student is unable to enroll in a comparable course at the student's school because either a comparable course is not offered or a legitimate situation exists that prevents the student from enrolling in a comparable course. The state board may approve and adopt additional enrollment requirements.
+
+*History:* Acts 2016, ch. 889, § 4; 2018, ch. 784, § 6; 2019, ch. 146, §§ 1, 2.
+
+<!-- section us-tn/statutes/49/49-18-104 -->
+<a name="49-18-104"></a>
+
+## Tenn. Code § 49-18-104. Approval process for course providers.
+
+<sub>[us-tn/statutes/49/49-18-104](#49-18-104)</sub>
+
+(a) The department shall establish guidelines and procedures for course providers to seek approval from the state board. All approved providers shall be included in the listing of providers in the course access catalog.
+
+(b) The department shall post all approval guidelines and procedures and all approved providers on its website.
+
+(c) Upon approval and inclusion in the listing of providers in the course access catalog, course providers may offer course access program courses for review and selection by a host LEA under the host LEA's local course review and approval process developed according to § 49-18-106. Courses that meet all requirements under § 49-18-106, as determined by the host LEA, may be submitted to the department for recommendation to the state board for its approval and inclusion in the course access course catalog.
+
+(d) Host LEAs may partner with approved course providers to offer course access program courses included in the course access catalog pursuant to § 49-18-106.
+
+*History:* Acts 2016, ch. 889, § 5; 2018, ch. 784, § 7.
+
+<!-- section us-tn/statutes/49/49-18-105 -->
+<a name="49-18-105"></a>
+
+## Tenn. Code § 49-18-105. Requirements of course providers.
+
+<sub>[us-tn/statutes/49/49-18-105](#49-18-105)</sub>
+
+(a) To be approved as a course provider pursuant to this chapter, a provider shall:
+
+(1) Follow the approval process of the department as established under § 49-18-104(a). No provider applicant shall act as a course provider until approved by the state board. All decisions of the state board concerning approval of provider applicants shall be final and not subject to appeal; however, a provider applicant that has been denied approval may submit a new application according to the department's approval process for the school year following the school year for which the application was denied;
+
+(2) Be subject to all federal and state laws and constitutional provisions prohibiting discrimination on the basis of disability, race, sex, creed, color, national origin, religion, ancestry, or need for special education services;
+
+(3) Comply with all applicable state and federal student data privacy provisions, including, but not limited to, the Data Accessibility Transparency and Accountability Act, compiled in chapter 1, part 7 of this title; § 10-7-504; and the Family Educational Rights and Privacy Act (FERPA) (20 U.S.C. § 1232g);
+
+(4) Provide an assurance that all online information and resources for online or blended learning courses are fully accessible for students of all abilities, including that:
+
+(A) All courses submitted for approval are reviewed to ensure the courses meet legal accessibility standards;
+
+(B) The provider has created and promulgated an accessibility online learning policy;
+
+(C) The provider has an Americans with Disabilities Act (ADA) Section 504 coordinator, a grievance policy, and annual notifications;
+
+(D) The provider has policies and activities to ensure its organizational and course websites meet accessibility requirements; and
+
+(E) The provider has no examination or test where a specific score is required to participate in course access program courses beyond completion of prerequisite coursework or demonstrated mastery of prerequisite material;
+
+(5) Demonstrate financial viability;
+
+(6) Provide an assurance that the provider will electronically provide, in compliance with guidelines set by the department, a detailed student record of enrollment, performance, course completion, and course grading information to the participating student's home LEA;
+
+(7) Comply with applicable virtual learning requirements established in chapter 16 of this title, if offering virtual learning courses;
+
+(8) Comply with class size requirements established in § 49-1-104 and instructional and planning time requirements established by the state board; and
+
+(9) Ensure each teacher of a course access program course is licensed to teach in this state and meets the qualifications to teach in compliance with the rules of the state board.
+
+(b) The state board or department may exclude a course provider at any time if the state board or department finds that a provider has failed to comply with this chapter, the rules of the state board, or the procedures of the department.
+
+*History:* Acts 2016, ch. 889, § 6; 2018, ch. 784, § 8.
+
+<!-- section us-tn/statutes/49/49-18-106 -->
+<a name="49-18-106"></a>
+
+## Tenn. Code § 49-18-106. Course review and approval process.
+
+<sub>[us-tn/statutes/49/49-18-106](#49-18-106)</sub>
+
+(a) The department shall establish guidelines for the design and implementation of course access program courses.
+
+(b) Host LEAs seeking to offer a course access program course shall establish a local course review and approval process.
+
+(c) Host LEAs shall ensure each course approved:
+
+(1) Is offered by an approved course provider included in the listing of providers in the course access catalog;
+
+(2) Meets the instructional and academic rigor of a course that is provided in a traditional classroom setting;
+
+(3) Is aligned to the applicable state academic standards of the state board;
+
+(4) Is designed and implemented consistently with guidelines established by the department; and
+
+(5) Is taught by a teacher who is properly licensed and endorsed in accordance with the rules of the state board.
+
+(d) Host LEAs shall submit locally approved courses to the department with an assurance that the course has been reviewed in compliance with this section and with guidelines established by the department. The department shall submit locally approved courses to the state board for approval and inclusion in the course access catalog.
+
+(e) A course included in the course access catalog shall be available to eligible students in any home LEA. The approving host LEA is responsible for establishing a partnership with the approved provider in order to offer the course to students.
+
+(f)
+
+(1) The state board may exclude a course from the course access catalog at any time if a home LEA, the host LEA, or the department:
+
+(A) Submits evidence to the state board that:
+
+(i) The course is no longer adequately aligned with the approved state academic standards;
+
+(ii) The course fails to meet the minimum requirements of the state board; or
+
+(iii) The course no longer complies with the requirements of subdivisions (c)(1)-(5); and
+
+(B) Requests, in writing, that the state board exclude the course.
+
+(2) Before excluding a course under subdivision (f)(1), the state board shall make a finding that at least one (1) of subdivisions (f)(1)(A)(i)-(iii) has been met.
+
+(3) The state board shall exclude a course from the course access catalog at any time that the course provider is excluded from the course access catalog under § 49-18-105(b).
+
+(4) The state board may establish additional reasons and requirements for the exclusion of courses from the course access catalog.
+
+*History:* Acts 2016, ch. 889, § 7; 2018, ch. 784, § 9.
+
+<!-- section us-tn/statutes/49/49-18-107 -->
+<a name="49-18-107"></a>
+
+## Tenn. Code § 49-18-107. Reports.
+
+<sub>[us-tn/statutes/49/49-18-107](#49-18-107)</sub>
+
+(a) Approved providers shall annually report to the department, in the manner directed by the department, the following information:
+
+(1) Detailed student records of enrollment;
+
+(2) Student performance, course completion rates, and course grading information for each subject area and grade level; and
+
+(3) Additional information the department deems necessary.
+
+(b) On an annual basis, a home LEA shall review the academic performance of the students enrolled in courses offered by a course provider to ensure that participating students are receiving instruction and curriculum that are aligned with the state standards, as determined by the state board, and that meet the requirements for graduation.
+
+*History:* Acts 2016, ch. 889, § 8; 2018, ch. 784, § 10.
+
+<!-- section us-tn/statutes/49/49-18-108 -->
+<a name="49-18-108"></a>
+
+## Tenn. Code § 49-18-108. [Repealed.]
+
+<sub>[us-tn/statutes/49/49-18-108](#49-18-108)</sub>
+
+[No text in source]
+
+*History:* Acts 2016, ch. 889, § 9; repealed by Acts 2018, ch. 784, § 11, effective April 20, 2018.
+
+<!-- section us-tn/statutes/49/49-18-109 -->
+<a name="49-18-109"></a>
+
+## Tenn. Code § 49-18-109. Link to course access catalog on department’s website — Report.
+
+<sub>[us-tn/statutes/49/49-18-109](#49-18-109)</sub>
+
+(a) The department shall publish a link to the course access catalog in a prominent location on the department's website that includes:
+
+(1) A list of approved course providers;
+
+(2) A list of courses offered by approved providers available through the course access program;
+
+(3) A detailed description of the courses; and
+
+(4) All available student course completion and outcome data in a manner that protects student privacy in compliance with chapter 1, part 7 of this title, § 10-7-504, and the Family Educational Rights and Privacy Act (FERPA) (20 U.S.C. § 1232g).
+
+(b) The department shall make publicly available each year the following information concerning the course access program:
+
+(1) The number of students participating in the course access program and the total number of courses in which students are enrolled;
+
+(2) The number of approved course providers;
+
+(3) The number of approved courses and the number of students enrolled in each course;
+
+(4) The number of courses available by subject and grade level;
+
+(5) The number of students enrolled in courses by subject and grade level; and
+
+(6) Student outcome data, including course completion rates and other approved measures.
+
+*History:* Acts 2016, ch. 889, § 10; 2018, ch. 784, §§ 12-15.
+
+<!-- section us-tn/statutes/49/49-18-110 -->
+<a name="49-18-110"></a>
+
+## Tenn. Code § 49-18-110. Notice given by home LEA — Credits — Rules and regulations.
+
+<sub>[us-tn/statutes/49/49-18-110](#49-18-110)</sub>
+
+(a) Home LEAs shall:
+
+(1) Provide written notice to students and parents on the availability of courses and the timeline for students to enroll; and
+
+(2) Publish information and eligibility guidelines on the home LEA's website.
+
+(b) Each home LEA shall establish policies and procedures to ensure that credits earned through the course provider shall appear on the participating student's official transcript and shall count towards the requirements of any approval of a high school diploma awarded by a home LEA.
+
+(c) Nothing in this chapter shall prevent an LEA from establishing its own online program or supplemental course offerings or require an LEA to revise an existing program.
+
+*History:* Acts 2016, ch. 889, § 11; 2018, ch. 784, §§ 16-20.
+
+<!-- section us-tn/statutes/49/49-18-111 -->
+<a name="49-18-111"></a>
+
+## Tenn. Code § 49-18-111. [Repealed.]
+
+<sub>[us-tn/statutes/49/49-18-111](#49-18-111)</sub>
+
+[No text in source]
+
+*History:* Acts 2016, ch. 889, § 12; repealed by Acts 2018, ch. 784, § 21, effective April 20, 2018.

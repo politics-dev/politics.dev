@@ -1,0 +1,345 @@
+---
+code: us-tn/statutes/63
+place: us-tn
+title: "Title 63. Professions Of The Healing Arts"
+chapter: "Chapter 29. Midwifery"
+sections: 16
+words: 2302
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 29. Midwifery
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 63. Professions Of The Healing Arts](README.md) › **Chapter 29. Midwifery**
+
+16 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 63-29-101. Findings of general assembly.](#63-29-101)
+- [Tenn. Code § 63-29-102. Chapter definitions.](#63-29-102)
+- [Tenn. Code § 63-29-103. Council established.](#63-29-103)
+- [Tenn. Code § 63-29-104. Members — Terms of office.](#63-29-104)
+- [Tenn. Code § 63-29-105. Removal of council member for absenteeism.](#63-29-105)
+- [Tenn. Code § 63-29-106. Election of chair and vice chair — Quorum — Meetings — Notice — Records.](#63-29-106)
+- [Tenn. Code § 63-29-107. Responsibilities of council.](#63-29-107)
+- [Tenn. Code § 63-29-108. Certification.](#63-29-108)
+- [Tenn. Code § 63-29-109. Title — Term of initial certificate — Renewal — Denial of applications — Third party payment.](#63-29-109)
+- [Tenn. Code § 63-29-110. Status.](#63-29-110)
+- [Tenn. Code § 63-29-111. Reapplication after expiration of certificate.](#63-29-111)
+- [Tenn. Code § 63-29-112. Fees.](#63-29-112)
+- [Tenn. Code § 63-29-113. Display of certificate.](#63-29-113)
+- [Tenn. Code § 63-29-114. Revocation or suspension of license — Appeals.](#63-29-114)
+- [Tenn. Code § 63-29-115. Responsibilities of midwife.](#63-29-115)
+- [Tenn. Code § 63-29-116. Rules and regulations.](#63-29-116)
+
+<!-- section us-tn/statutes/63/63-29-101 -->
+<a name="63-29-101"></a>
+
+## Tenn. Code § 63-29-101. Findings of general assembly.
+
+<sub>[us-tn/statutes/63/63-29-101](#63-29-101)</sub>
+
+The general assembly recognizes the need for a person to have the freedom to choose the manner, cost, and setting for giving birth. The general assembly finds that access to prenatal care and delivery services is limited by the inadequate number of providers of such services and that the practice of midwifery may help to reduce this shortage. The general assembly also recognizes the need for the safe and effective delivery of newborn babies and the health, safety, and welfare of their mothers in the delivery process. The general assembly, in the interest of public health, promotes the regulation of the practice of midwifery in this state for the purpose of protecting the health and welfare of women and infants. The general assembly recognizes that midwifery is a profession in its own right and that it is not the practice of medicine.
+
+*History:* Acts 2000, ch. 576, § 2.
+
+<!-- section us-tn/statutes/63/63-29-102 -->
+<a name="63-29-102"></a>
+
+## Tenn. Code § 63-29-102. Chapter definitions.
+
+<sub>[us-tn/statutes/63/63-29-102](#63-29-102)</sub>
+
+As used in this chapter, unless the context requires otherwise:
+
+(1) “Antepartal” means occurring during pregnancy;
+
+(2) “Board” means the board of osteopathic examiners of the department of health to which the council of certified professional midwifery reports;
+
+(3) “Certified professional midwife (CPM)” means a person who has obtained national certification from the North American Registry of Midwives;
+
+(4) “Consultation” means exchange of information and advice regarding the client condition and indicated treatment with a physician;
+
+(5) “Council” means the council of certified professional midwifery;
+
+(6) “CPM-TN” means certified professional midwife in Tennessee. A “CPM-TN” must be certified to practice midwifery by the North American Registry of Midwives;
+
+(7) “Department” means the department of health;
+
+(8) “Intrapartal” means occurring during the process of giving birth;
+
+(9) “Midwife” means a person who is trained to give the necessary care and advice to women during pregnancy, labor, and the post-birth period, to conduct normal deliveries on the midwive's own responsibility and to care for the newly born infant. The midwife is able to recognize the warning signs of abnormal conditions requiring referral to and/or collaboration with a physician;
+
+(10) “Midwifery” means the practice of attending low-risk women during pregnancy, labor and the post-birth period with the informed consent of the mother. The scope of midwifery shall include comprehensive care of the pregnant woman during the antepartal phase, intrapartal phase, and postpartal phase, and application of emergency care when necessary;
+
+(11) “NARM” means the North American Registry of Midwives;
+
+(12) “Physician” means a person who is duly licensed in the state of Tennessee to practice medicine by the state board of medical examiners or to practice osteopathy by the board; and
+
+(13) “Postpartal” means occurring subsequent to birth.
+
+*History:* Acts 2000, ch. 576, § 3.
+
+<!-- section us-tn/statutes/63/63-29-103 -->
+<a name="63-29-103"></a>
+
+## Tenn. Code § 63-29-103. Council established.
+
+<sub>[us-tn/statutes/63/63-29-103](#63-29-103)</sub>
+
+(a) There is hereby established a council of certified professional midwifery, which shall serve as a subcommittee of and report to the board.
+
+(b) The council members shall be appointed by the commissioner of health. The council shall consist of six (6) members.
+
+(c) Members shall be residents of Tennessee.
+
+(d) Members shall consist of three (3) certified professional midwives, one (1) consumer who has no direct or indirect affiliation with the midwifery profession or industry, one (1) certified nurse midwife, and one (1) physician.
+
+(e)
+
+(1) Notwithstanding § 3-6-304 or any other law to the contrary, and in addition to all other requirements for membership on the council:
+
+(A) Any person registered as a lobbyist pursuant to the registration requirements of title 3, chapter 6 who is subsequently appointed or otherwise named as a member of the council shall terminate all employment and business association as a lobbyist with any entity whose business endeavors or professional activities are regulated by the council, prior to serving as a member of the council. This subdivision (e)(1)(A) shall apply to all persons appointed or otherwise named to the council after July 1, 2010;
+
+(B) No person who is a member of the council shall be permitted to register or otherwise serve as a lobbyist pursuant to title 3, chapter 6 for any entity whose business endeavors or professional activities are regulated by the council during such person's period of service as a member of the council. This subdivision (e)(1)(B) shall apply to all persons appointed or otherwise named to the council after July 1, 2010, and to all persons serving on the council on such date who are not registered as lobbyists; and
+
+(C) No person who serves as a member of the council shall be employed as a lobbyist by any entity whose business endeavors or professional activities are regulated by the council for one (1) year following the date such person's service on the council ends. This subdivision (e)(1)(C) shall apply to persons serving on the council as of July 1, 2010, and to persons appointed to the council subsequent to such date.
+
+(2) A person who violates this subsection (e) shall be subject to the penalties prescribed in title 3, chapter 6.
+
+(3) The bureau of ethics and campaign finance is authorized to promulgate rules and regulations to effectuate the purposes of this subsection (e). All such rules and regulations shall be promulgated in accordance with the Uniform Administrative Procedures Act, compiled in title 4, chapter 5, and in accordance with the procedure for initiating and proposing rules by the ethics commission to the bureau of ethics and campaign finance as prescribed in § 4-55-103.
+
+(f) Members of the council shall serve without pay. Members shall be entitled to reimbursement for per diem and travel expenses.
+
+*History:* Acts 2000, ch. 576, § 4; 2006, ch. 568, §§ 1, 2; 2010, ch. 1011, §§ 3, 4.
+
+<!-- section us-tn/statutes/63/63-29-104 -->
+<a name="63-29-104"></a>
+
+## Tenn. Code § 63-29-104. Members — Terms of office.
+
+<sub>[us-tn/statutes/63/63-29-104](#63-29-104)</sub>
+
+The terms of office of the members of the council shall be staggered four-year terms. In making the initial appointments, the commissioner shall appoint four (4) members to four-year terms, three (3) members to three-year terms and two (2) members to two-year terms. All subsequent terms shall be for a period of four (4) years. No member shall be appointed for more than two (2) consecutive terms.
+
+*History:* Acts 2000, ch. 576, § 5.
+
+<!-- section us-tn/statutes/63/63-29-105 -->
+<a name="63-29-105"></a>
+
+## Tenn. Code § 63-29-105. Removal of council member for absenteeism.
+
+<sub>[us-tn/statutes/63/63-29-105](#63-29-105)</sub>
+
+When a council member is absent from three (3) consecutive meetings without excuse, that member shall be removed from office, and a new member shall be appointed by the commissioner of health. An absence shall be deemed excused if caused by a health problem or condition verified in writing by a physician, or by an accident or similar unforeseeable tragedy or event prior to or at the time of the next council meeting.
+
+*History:* Acts 2000, ch. 576, § 6.
+
+<!-- section us-tn/statutes/63/63-29-106 -->
+<a name="63-29-106"></a>
+
+## Tenn. Code § 63-29-106. Election of chair and vice chair — Quorum — Meetings — Notice — Records.
+
+<sub>[us-tn/statutes/63/63-29-106](#63-29-106)</sub>
+
+(a) The council members shall elect annually from their membership a chair and vice chair.
+
+(b) A quorum shall consist of a majority of the members.
+
+(c) No final action shall be taken on any matter without a quorum and majority vote of the members present.
+
+(d) The council shall meet at least once each year.
+
+(e) Emergency meetings may be called by the chair with written notice to all members.
+
+(f) Public notice shall be given for all meetings.
+
+(g) All meetings are open to the public.
+
+(h) All records are available to the public. Persons wishing to obtain copies of such records may request the same in writing from the council.
+
+*History:* Acts 2000, ch. 576, § 7; 2006, ch. 568, § 3.
+
+<!-- section us-tn/statutes/63/63-29-107 -->
+<a name="63-29-107"></a>
+
+## Tenn. Code § 63-29-107. Responsibilities of council.
+
+<sub>[us-tn/statutes/63/63-29-107](#63-29-107)</sub>
+
+The council shall:
+
+(1) Assist and advise the board and the department in developing rules with guidance from the Midwives Alliance of North America's Core Competencies and not inconsistent with the law. The rules shall include, but not be limited to, the allowable scope of midwifery practice regarding use of equipment, procedures, and administration of medication as prescribed by a physician;
+
+(2) Make recommendations to the board and the department regarding:
+
+(A) Certified professional midwifery;
+
+(B) Applications and renewals;
+
+(C) Development of forms for reporting and receiving certified professional midwifery forms as set forth in this chapter;
+
+(D) Up-to-date files on all active CPM-TN in Tennessee including emergency plan guidelines; and
+
+(E) Compilation of annual statistics on CPM-TN deliveries; and
+
+(3) Educate the public and other providers of obstetrical care about the role of the CPM-TN.
+
+*History:* Acts 2000, ch. 576, § 8.
+
+<!-- section us-tn/statutes/63/63-29-108 -->
+<a name="63-29-108"></a>
+
+## Tenn. Code § 63-29-108. Certification.
+
+<sub>[us-tn/statutes/63/63-29-108](#63-29-108)</sub>
+
+(a) A midwife who has met the standards set forth in this chapter may apply to the board for Tennessee certification. An application for Tennessee certification shall provide information as required by this section and as may be required by the board. Except for the American College of Nurse Midwives certified midwives and certified nurse midwives, a certificate under this chapter is required to practice midwifery for monetary compensation in which service has been offered for a fee. A certificate under this chapter is not required for certified nurse midwives who maintain their licensure as registered nurses pursuant to chapter 7 of this title.
+
+(b) In order to receive certification as a CPM-TN, an applicant shall:
+
+(1) Obtain certification from NARM and currently hold the title of CPM;
+
+(2) Read, understand, and agree to practice under the guidelines set forth in this chapter and any rules promulgated pursuant to this chapter; and
+
+(3) Have proof of current CPR certification including infant or neonatal resuscitation.
+
+*History:* Acts 2000, ch. 576, § 9.
+
+<!-- section us-tn/statutes/63/63-29-109 -->
+<a name="63-29-109"></a>
+
+## Tenn. Code § 63-29-109. Title — Term of initial certificate — Renewal — Denial of applications — Third party payment.
+
+<sub>[us-tn/statutes/63/63-29-109](#63-29-109)</sub>
+
+(a) A midwife who is certified under the standard found in § 63-29-108 may use the initials “CPM-TN.”
+
+(b) An initial certificate is available for no more than a two-year period.
+
+(c) The certificate is renewable pursuant to the division of health related boards' biennial birthdates renewal system.
+
+(d) Renewal is available to the CPM who maintains current certification from NARM by complying with the continuing education requirement applicable to the CPM.
+
+(e) Renewal is available to the CPM-TN whose certification from NARM remains in good standing and who has current CPR certification.
+
+(f) The board may deny an application for certification only if the applicant is not in compliance with the standards in this chapter.
+
+(g) A CPM-TN may receive third party payment from private agencies that provide coverage for maternity and obstetrical care. No managed care organization or insurance company shall require a patient to be served by a CPM-TN instead of a medical doctor or a nurse practitioner.
+
+*History:* Acts 2000, ch. 576, § 10; 2006, ch. 568, § 4.
+
+<!-- section us-tn/statutes/63/63-29-110 -->
+<a name="63-29-110"></a>
+
+## Tenn. Code § 63-29-110. Status.
+
+<sub>[us-tn/statutes/63/63-29-110](#63-29-110)</sub>
+
+Any CPM who is not practicing midwifery in Tennessee may be placed in inactive status by requesting such status in writing and submitting it to the council. Active status may be renewable by requesting a change of status from inactive to active in writing to the council and by fulfilling the requirements for renewal set forth in this chapter.
+
+*History:* Acts 2000, ch. 576, § 11.
+
+<!-- section us-tn/statutes/63/63-29-111 -->
+<a name="63-29-111"></a>
+
+## Tenn. Code § 63-29-111. Reapplication after expiration of certificate.
+
+<sub>[us-tn/statutes/63/63-29-111](#63-29-111)</sub>
+
+Any CPM who does not seek inactive status and allows the certificate to expire after a sixty-day grace period must apply for a new certificate as prescribed in this chapter.
+
+*History:* Acts 2000, ch. 576, § 12.
+
+<!-- section us-tn/statutes/63/63-29-112 -->
+<a name="63-29-112"></a>
+
+## Tenn. Code § 63-29-112. Fees.
+
+<sub>[us-tn/statutes/63/63-29-112](#63-29-112)</sub>
+
+The application and renewal fees are to be set by the commissioner of health and shall not be less than that sum necessary to permit the council to recover its costs of operation.
+
+*History:* Acts 2000, ch. 576, § 13.
+
+<!-- section us-tn/statutes/63/63-29-113 -->
+<a name="63-29-113"></a>
+
+## Tenn. Code § 63-29-113. Display of certificate.
+
+<sub>[us-tn/statutes/63/63-29-113](#63-29-113)</sub>
+
+The certificate shall be displayed at all times in a conspicuous place where the CPM-TN is practicing, when applicable.
+
+*History:* Acts 2000, ch. 576, § 14.
+
+<!-- section us-tn/statutes/63/63-29-114 -->
+<a name="63-29-114"></a>
+
+## Tenn. Code § 63-29-114. Revocation or suspension of license — Appeals.
+
+<sub>[us-tn/statutes/63/63-29-114](#63-29-114)</sub>
+
+(a)
+
+(1) A CPM-TN's license may be revoked or suspended for any of the grounds set forth in subdivision (a)(2), or for failing to follow the standards set forth in this section. Such action may occur only after investigations by the department. Any action on the certification shall be made by the council, subject to approval by the board.
+
+(2) The board has the power to deny, revoke or suspend any certificate or to otherwise discipline a certificate holder upon proof that the person:
+
+(A) Is guilty of fraud or deceit in procuring or attempting to procure a certificate to practice midwifery;
+
+(B) Is guilty of a crime;
+
+(C) Is unfit or incompetent by reason of negligence, habits or other cause;
+
+(D) Is addicted to alcohol or drugs to the degree of interfering with midwifery duties;
+
+(E) Is mentally incompetent;
+
+(F) Is guilty of unprofessional conduct; or
+
+(G) Has violated or attempted to violate, directly or indirectly, or assisted in or abetted the violation of, or conspired to violate, any provision of this chapter or any lawful order of the board issued pursuant thereto.
+
+(b) Any contested case hearing held pursuant to this section shall be conducted in compliance with the Uniform Administrative Procedures Act, compiled in title 4, chapter 5.
+
+*History:* Acts 2000, ch. 576, § 15; 2006, ch. 568, § 5.
+
+<!-- section us-tn/statutes/63/63-29-115 -->
+<a name="63-29-115"></a>
+
+## Tenn. Code § 63-29-115. Responsibilities of midwife.
+
+<sub>[us-tn/statutes/63/63-29-115](#63-29-115)</sub>
+
+(a) The CPM-TN may provide care for the low-risk client who is expected to have a normal pregnancy, labor, birth and postpartal phase in the setting of the mother's choice. The CPM-TN shall form a collaborative care plan with a physician for all clients.
+
+(b) The CPM-TN shall ensure that the client has signed an informed consent form. This form shall include information to inform the client of the qualifications of the CPM-TN.
+
+(c) For screening purposes only, the CPM-TN may order routine antepartal and postpartal laboratory analysis to be performed by a licensed laboratory. Abnormal findings would require a consultation with a physician.
+
+(d) The CPM-TN shall develop an emergency plan that shall be signed by the client and placed in the client chart at the initial visit. The emergency plan shall include documentation of the initial consultation with the physician previously referenced in subsection (a). The documentation shall also include referral and transfer plans for the patient in the event of an emergency. A copy of the plan shall be sent to the named physicians.
+
+(e) The CPM-TN shall determine the progress of labor and, when birth is imminent, shall be available until delivery is accomplished.
+
+(f) The CPM-TN shall remain with the postpartal mother during the postpartal period until the conditions of the mother and newborn are stabilized.
+
+(g) The CPM-TN shall instruct the parents regarding the requirements of § 68-5-202.
+
+(h) The CPM-TN shall instruct the parents regarding the requirement of § 68-5-401.
+
+(i) The CPM-TN shall maintain a birth certificate for each birth in accordance with the requirements of title 68. A copy of the birth certificate shall be filed with the department.
+
+(j) The CPM-TN shall practice in compliance with the rules and regulations promulgated pursuant to this chapter.
+
+*History:* Acts 2000, ch. 576, § 16; 2001, ch. 287, § 1.
+
+<!-- section us-tn/statutes/63/63-29-116 -->
+<a name="63-29-116"></a>
+
+## Tenn. Code § 63-29-116. Rules and regulations.
+
+<sub>[us-tn/statutes/63/63-29-116](#63-29-116)</sub>
+
+The board and department, with assistance and advice from the council, are authorized to promulgate rules and regulations to effectuate the purposes of this chapter. All such rules and regulations shall be promulgated in accordance with the Uniform Administrative Procedures Act, compiled in title 4, chapter 5.
+
+*History:* Acts 2000, ch. 576, § 17.

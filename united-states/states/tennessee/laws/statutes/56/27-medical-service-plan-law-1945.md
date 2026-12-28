@@ -1,0 +1,505 @@
+---
+code: us-tn/statutes/56
+place: us-tn
+title: "Title 56. Insurance"
+chapter: "Chapter 27. Medical Service Plan Law, 1945"
+sections: 33
+words: 4879
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 27. Medical Service Plan Law, 1945
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 56. Insurance](README.md) › **Chapter 27. Medical Service Plan Law, 1945**
+
+33 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 56-27-101. Short title.](#56-27-101)
+- [Tenn. Code § 56-27-102. Chapter definitions.](#56-27-102)
+- [Tenn. Code § 56-27-103. Formation of nonprofit medical service plan corporation.](#56-27-103)
+- [Tenn. Code § 56-27-104. Articles of incorporation and amendments — Approval by commissioner.](#56-27-104)
+- [Tenn. Code § 56-27-105. Board of directors — Number — Qualifications — Nomination — Election — Compensation.](#56-27-105)
+- [Tenn. Code § 56-27-106. Right to establish or operate plan — Unlawful acts.](#56-27-106)
+- [Tenn. Code § 56-27-107. Scope and extent of medical service.](#56-27-107)
+- [Tenn. Code § 56-27-108. Right to become participating physician — Method of diagnosis and treatment unrestricted — Private physician-patient relationship.](#56-27-108)
+- [Tenn. Code § 56-27-109. Agreements with physicians.](#56-27-109)
+- [Tenn. Code § 56-27-110. License required.](#56-27-110)
+- [Tenn. Code § 56-27-111. Application for license — Form — Accompanying documents — Filing fee.](#56-27-111)
+- [Tenn. Code § 56-27-112. Prerequisites for issuance of license.](#56-27-112)
+- [Tenn. Code § 56-27-113. Investment of funds.](#56-27-113)
+- [Tenn. Code § 56-27-114. Administrative expenses.](#56-27-114)
+- [Tenn. Code § 56-27-115. Purchase of liability insurance authorized.](#56-27-115)
+- [Tenn. Code § 56-27-116. Records to be maintained.](#56-27-116)
+- [Tenn. Code § 56-27-117. Annual statement — Form — Filing fee.](#56-27-117)
+- [Tenn. Code § 56-27-118. Examination — Rehabilitation or liquidation.](#56-27-118)
+- [Tenn. Code § 56-27-119. Fees and taxes.](#56-27-119)
+- [Tenn. Code § 56-27-120. Renewals of licenses — Agents' certificates of authority.](#56-27-120)
+- [Tenn. Code § 56-27-121. Orders and regulations — Rates.](#56-27-121)
+- [Tenn. Code § 56-27-122. Suspension or cancellation of licenses — Withdrawal of approval of documents — Amendment of certificate of authority — Revocation and amendment of certificate, order, authority or consent.](#56-27-122)
+- [Tenn. Code § 56-27-123. Revocation of license for violation of this chapter.](#56-27-123)
+- [Tenn. Code § 56-27-124. Review of order of commissioner — Writ of certiorari.](#56-27-124)
+- [Tenn. Code § 56-27-125. Subscription contract — Duration — Renewal — Termination — Forfeiture of membership — Deferment of inception coverage.](#56-27-125)
+- [Tenn. Code § 56-27-126. Subscription contract and certificate — Requirements — Terms and conditions.](#56-27-126)
+- [Tenn. Code § 56-27-127. Printed portions of subscription certificate.](#56-27-127)
+- [Tenn. Code § 56-27-128. Subscriptions to provide medical care for needy — Governmental or private contributions authorized.](#56-27-128)
+- [Tenn. Code § 56-27-129. Settlement of dispute or controversy by commissioner — Review of decision.](#56-27-129)
+- [Tenn. Code § 56-27-130. Mailing list of physicians and surgeons to subscribers.](#56-27-130)
+- [Tenn. Code § 56-27-131. Construction of chapter.](#56-27-131)
+- [Tenn. Code § 56-27-132. Laws relating to practice of medicine and surgery or other insurance not affected.](#56-27-132)
+- [Tenn. Code § 56-27-133. Sterilization insurance provision.](#56-27-133)
+
+<!-- section us-tn/statutes/56/56-27-101 -->
+<a name="56-27-101"></a>
+
+## Tenn. Code § 56-27-101. Short title.
+
+<sub>[us-tn/statutes/56/56-27-101](#56-27-101)</sub>
+
+This chapter shall be known and may be cited as the “Medical Service Plan Law, 1945.”
+
+*History:* Acts 1945, ch. 113, § 28; C. Supp. 1950, § 4186.17 (Williams, § 4186.45); T.C.A. (orig. ed.), § 56-2901.
+
+<!-- section us-tn/statutes/56/56-27-102 -->
+<a name="56-27-102"></a>
+
+## Tenn. Code § 56-27-102. Chapter definitions.
+
+<sub>[us-tn/statutes/56/56-27-102](#56-27-102)</sub>
+
+As used in this chapter, unless the context otherwise requires:
+
+(1) “Beneficiary” means a person designated in the subscription certificate referred to in subdivision (9), as entitled to the medical services referred to in subdivision (9);
+
+(2) “Commissioner” means the commissioner of commerce and insurance;
+
+(3) “Covered dependent” is the spouse, an adult dependent or child of a subscriber who is named in the subscription certificate issued to the subscriber, and with respect to whom appropriate premium is specified in the certificate;
+
+(4) “Medical service plan” means a plan or arrangement under which medical services are or may be rendered to a subscriber, a covered dependent or other beneficiary by a licensed physician and surgeon at the expense of a medical service plan corporation or other person, in consideration of periodical prepayments made by the subscriber or another in the subscriber's behalf prior to the occurrence of the condition calling for the rendition of medical or surgical services;
+
+(5) “Medical service plan corporation” means a corporation organized without capital stock and not for profit, and incorporated in accordance with § 56-27-103, specifically for the purpose of establishing, maintaining and operating a nonprofit medical service plan;
+
+(6) “Medical services” means the general and usual services and care rendered and administered by doctors of medicine. “Medical services” does not include hospital services;
+
+(7) “Participating physician” means a doctor of medicine licensed to practice medicine and surgery in this state under title 63, chapter 6, who agrees in writing with a medical service plan corporation to perform the medical services specified in the subscription certificates issued by the corporation, and at the rates of compensation as shall be determined by the board of directors of the corporation, and who agrees to abide by the bylaws, rules and regulations of the corporation applicable to participating physicians;
+
+(8) “Person” includes a natural person, a copartnership, an association, a common-law trust or a corporation; and
+
+(9) “Subscriber” means a person to whom a subscription certificate is issued by a medical service plan corporation that sets forth the beneficiaries and the kinds and extent of the medical services for which the corporation is liable to make payment.
+
+*History:* Acts 1945, ch. 113, § 1; C. Supp. 1950, § 4186.18; impl. am. Acts 1971, ch. 137, § 2; T.C.A. (orig. ed.), § 56-2902.
+
+<!-- section us-tn/statutes/56/56-27-103 -->
+<a name="56-27-103"></a>
+
+## Tenn. Code § 56-27-103. Formation of nonprofit medical service plan corporation.
+
+<sub>[us-tn/statutes/56/56-27-103](#56-27-103)</sub>
+
+Nine (9) natural persons of full age and of either sex, all of whom are residents of this state and citizens of the United States, and at least a majority of whom are doctors of medicine licensed to practice medicine and surgery in this state, may form, under the laws of this state relating to benevolent corporations, so far as these laws are applicable and are not inconsistent with this chapter, a nonprofit medical service plan corporation for the purpose of establishing and operating a medical service plan or plans. The corporation shall be subject to regulation and supervision by the commissioner and is expressly made subject to the applicable insurance laws of this code.
+
+*History:* Acts 1945, ch. 113, § 3; C. Supp. 1950, § 4186.20; T.C.A. (orig. ed.), § 56-2903.
+
+<!-- section us-tn/statutes/56/56-27-104 -->
+<a name="56-27-104"></a>
+
+## Tenn. Code § 56-27-104. Articles of incorporation and amendments — Approval by commissioner.
+
+<sub>[us-tn/statutes/56/56-27-104](#56-27-104)</sub>
+
+The articles of incorporation of the corporation and amendments to the articles shall be submitted to the commissioner, and shall be subject to the commissioner's approval, which shall be endorsed on the articles or the amendments before they are filed with the secretary of state; provided, that if the articles of incorporation of the corporation have been filed with the secretary of state prior to February 27, 1945, the approval of the articles by the commissioner shall be evidenced by a separate instrument in writing filed with the secretary of state.
+
+*History:* Acts 1945, ch. 113, § 5; C. Supp. 1950, § 4186.22; T.C.A. (orig. ed.), § 56-2904.
+
+<!-- section us-tn/statutes/56/56-27-105 -->
+<a name="56-27-105"></a>
+
+## Tenn. Code § 56-27-105. Board of directors — Number — Qualifications — Nomination — Election — Compensation.
+
+<sub>[us-tn/statutes/56/56-27-105](#56-27-105)</sub>
+
+A medical service plan corporation shall consist of a board of directors and of members, grouped in reasonable classes as the bylaws of the corporation as approved by the commissioner shall provide. The business of the corporation shall be managed by a board of directors of nine (9) persons possessing the same general qualifications as the incorporators, and selected by the members in the manner set out in the bylaws, for three-year terms. Five (5) members of the board shall be licensed doctors of medicine, nominated by the medical societies having territorial jurisdiction in the county in which the corporation has authority to operate, and the other four (4) members shall be representatives of the subscribers in the areas involved, and shall be nominated by the members of the corporation, and all nine (9) members of the board shall be elected by the members of the corporation as provided in this section. Directors or board members shall serve without pay for their work in this capacity, but may receive payment for particular services actually rendered, such as legal counsel, medical or surgical service, accounting or other required services, upon specific approval of the board of directors, the approval being made a part of the minutes of the board of directors.
+
+*History:* Acts 1945, ch. 113, § 4; C. Supp. 1950, § 4186.21; T.C.A. (orig. ed.), § 56-2905.
+
+<!-- section us-tn/statutes/56/56-27-106 -->
+<a name="56-27-106"></a>
+
+## Tenn. Code § 56-27-106. Right to establish or operate plan — Unlawful acts.
+
+<sub>[us-tn/statutes/56/56-27-106](#56-27-106)</sub>
+
+It is unlawful for any person except a medical service plan corporation, incorporated in accordance with this chapter, and operating in accordance with this chapter, and operating in accordance with authority from the commissioner or an insurance company properly qualified in this state to write accident, health or disability insurance, to establish, maintain, or operate a medical service plan, or to solicit subscribers to or enter into contracts with respect to a medical service plan. This prohibition, however, shall not be construed as preventing a person from furnishing medical services for the prevention of diseases among the person's employees or from furnishing the medical services as are required under the Workers' Compensation Law, compiled in title 50, chapter 6, and related legislation when the employee is not charged for the services.
+
+*History:* Acts 1945, ch. 113, § 2; C. Supp. 1950, § 4186.19; T.C.A. (orig. ed.), § 56-2906.
+
+<!-- section us-tn/statutes/56/56-27-107 -->
+<a name="56-27-107"></a>
+
+## Tenn. Code § 56-27-107. Scope and extent of medical service.
+
+<sub>[us-tn/statutes/56/56-27-107](#56-27-107)</sub>
+
+A medical service plan corporation shall be authorized to provide either or both general and special medical and surgical care benefits, including service that may be necessarily incident to medical care. The extent and scope of a medical service plan shall be clearly shown in the subscription contract, and may be limited only as clearly shown in the contract, and as approved by the commissioner.
+
+*History:* Acts 1945, ch. 113, § 5; C. Supp. 1950, § 4186.22; T.C.A. (orig. ed.), § 56-2907.
+
+<!-- section us-tn/statutes/56/56-27-108 -->
+<a name="56-27-108"></a>
+
+## Tenn. Code § 56-27-108. Right to become participating physician — Method of diagnosis and treatment unrestricted — Private physician-patient relationship.
+
+<sub>[us-tn/statutes/56/56-27-108](#56-27-108)</sub>
+
+(a) Every doctor of medicine licensed to practice in this state under title 63, chapter 6, and who is reputable and in good standing, has the right to become a participating physician in the medical service plan corporation operating in the county in which the doctor resides or practices, for general or special medical care, as the case may be, under the terms and conditions that are imposed on other participating physicians under similar circumstances, or as prescribed in this chapter and approved by the commissioner. A medical service plan corporation shall impose no restrictions on the doctors of medicine who treat its subscribers as to methods of diagnosis or treatment. The private physician-patient relationship shall be maintained, and a subscriber shall at all times have free choice of any doctor of medicine who is a participating physician in the corporation and who agrees to accept a particular beneficiary as a patient.
+
+(b) It is the purpose of this section to make it clear that the creation of the relationship of patient and physician depends on the mutual assent of both parties. Contracts issued by the corporation to the subscribers shall not constitute individually or jointly obligations of the participating physician or physicians servicing the plan.
+
+*History:* Acts 1945, ch. 113, § 6; C. Supp. 1950, § 4186.23; T.C.A. (orig. ed.), § 56-2908.
+
+<!-- section us-tn/statutes/56/56-27-109 -->
+<a name="56-27-109"></a>
+
+## Tenn. Code § 56-27-109. Agreements with physicians.
+
+<sub>[us-tn/statutes/56/56-27-109](#56-27-109)</sub>
+
+A medical service plan corporation may enter into agreements with physicians qualified as set out in § 56-27-108, under which the physicians become participating physicians of a plan operated by the corporation, and may make to the physicians payments that have accrued to them by reason of services performed under the plan and on behalf of the corporation by them. Payment for medical services shall be made only to a participating physician unless otherwise provided for in this chapter, except that the corporation, in the case of emergency services rendered to a subscriber, may reimburse any doctor of medicine who would be eligible to become a participating physician except for residence or state by which licensed, in accordance with the rates adopted by the board of directors with respect to participating physicians. A medical service plan corporation may enter into contracts for the payment of medical services to the subscribers or members of similar medical service plan corporations of other states subject to the supervision of other states, and shall have the right to reimburse any other medical service plan corporation or physicians of another state or other counties of this state in which the corporation does not transact business for services rendered to its subscribers or beneficiaries named in the certificates issued to the subscribers at the same rate paid participating physicians under the certificate of the subscriber. The contracts between the medical service plan corporation and physicians shall be subject to the supervision of and the approval of the commissioner.
+
+*History:* Acts 1945, ch. 113, § 14; C. Supp. 1950, § 4186.30 (Williams, § 4186.31); T.C.A. (orig. ed.), § 56-2909.
+
+<!-- section us-tn/statutes/56/56-27-110 -->
+<a name="56-27-110"></a>
+
+## Tenn. Code § 56-27-110. License required.
+
+<sub>[us-tn/statutes/56/56-27-110](#56-27-110)</sub>
+
+A corporation subject to this chapter may issue contracts only when the commissioner has by formal license authorized it to do so.
+
+*History:* Acts 1945, ch. 113, § 7; C. Supp. 1950, § 4186.24; T.C.A. (orig. ed.), § 56-2910.
+
+<!-- section us-tn/statutes/56/56-27-111 -->
+<a name="56-27-111"></a>
+
+## Tenn. Code § 56-27-111. Application for license — Form — Accompanying documents — Filing fee.
+
+<sub>[us-tn/statutes/56/56-27-111](#56-27-111)</sub>
+
+Application for the license shall be made on forms approved by the commissioner, containing information the commissioner deems necessary. Every application for the license shall be accompanied by copies of the following documents:
+
+(1) A certified copy of its charter or certificate of incorporation;
+
+(2) A copy of its bylaws, certified by the lawful custodian of the original;
+
+(3) Proposed contract between the corporation and the participating physicians showing terms under which medical service is to be furnished to subscribers;
+
+(4) Subscription contracts to be issued to subscribers showing a table of the rates to be charged and the benefits to which they are entitled, showing benefits expressed in service rather than in dollars; however, with equitable arrangements to protect the interests of subscribers when it becomes impossible for the services to be provided. The contracts should make clear that the responsibility for service to subscribers rests with the corporation, and not with the participating physicians;
+
+(5) A statement of the county or counties in which it proposes to operate medical service plans;
+
+(6) A statement of its financial condition and business in such form and detail as the commissioner may require, including the amounts of contributions paid for working capital and the name or names of each contributor, and the terms of the contribution, signed and sworn to by its president and secretary, or other proper officers, and shall pay for the filing of the statement the sum of thirty dollars ($30.00). Contributions not paid, but agreed to be paid, may be reported as a separate item, but shall not be admitted as assets of the corporation;
+
+(7) A copy of its proposed prospectus and advertising material to be used in the solicitation of contracts; and
+
+(8) Proof satisfactory to the commissioner that in the county or counties in which the corporation proposes to operate, fifty-one percent (51%) or more of the resident doctors of medicine have agreed to render the medical services for which the corporation agrees to pay.
+
+*History:* Acts 1945, ch. 113, § 7; C. Supp. 1950, § 4186.24; T.C.A. (orig. ed.), § 56-2911.
+
+<!-- section us-tn/statutes/56/56-27-112 -->
+<a name="56-27-112"></a>
+
+## Tenn. Code § 56-27-112. Prerequisites for issuance of license.
+
+<sub>[us-tn/statutes/56/56-27-112](#56-27-112)</sub>
+
+The commissioner shall issue a license upon compliance with this chapter, and other proper requirements of the commissioner, and upon being satisfied that:
+
+(1) All items required to be filed are in proper form, as required by this chapter, and meet the approval of the commissioner;
+
+(2) The applicant is established as a bona fide medical service plan corporation, and the service rendered by the corporation is not an unnecessary duplication of similar services in the community served, and is desirable for public necessity and convenience, and a fair opportunity has been given to all practicing physicians of standing in the area to be served to become participating physicians;
+
+(3) The solicitations of contracts by the corporation and its conditions or methods of operation are fair and reasonable;
+
+(4) The rates charged are fair, reasonable, adequate and not unfairly discriminatory, and the benefits to be provided are fair, reasonable and not unfairly discriminatory. The rates may differ between subscribers in recognized groups and subscribers not in groups, all subject to the review and approval or disapproval of the commissioner as provided in §§ 56-26-102 and 56-26-202 and any rules promulgated under that section. Sections 56-26-102 and 56-26-202 and related rules shall apply to all medical service plans in the same manner as to accident and sickness policies subject to §§ 56-26-102 and 56-26-202;
+
+(5) The amount of money actually available for working capital is sufficient to carry all acquisition costs and operating expenses for a period of at least six (6) months from the date of the issuance of the certificate, or two thousand five hundred dollars ($2,500), whichever amount is larger;
+
+(6) The amount provided as working capital shall only be provided by individuals or groups who have no financial interest in the activities of the medical service corporations, or by the participating physicians. Interest charged for the capital, if any, shall not exceed six percent (6%), and payment of interest, if any, and repayment of the working capital, shall be permitted only after provision has been adequately made for operating expenses, payments to participating physicians and the establishment of legal reserves and other reserves as may be required by the commissioner;
+
+(7) The service corporation shall maintain at all times proper reserves, subject to the approval of the commissioner, for unearned subscription fees and unearned premiums, and for unpaid medical service bills, including provision for unreported and undischarged medical cases and other known liabilities. In addition, a contingency or epidemic reserve shall be accumulated annually at the rate of not less than two and one half percent (2.5%) of net premium income. When the contingency or epidemic reserves equal seventy-five thousand dollars ($75,000) or fifty-five percent (55%) of the annual premium income, whichever is higher, further accumulations may be discontinued for any length of time that they are not required to meet the requirements of this subdivision (7);
+
+(8) In the county or counties or areas in which a corporation proposes to operate, fifty-one percent (51%) or more of the resident doctors of medicine have agreed to render the medical services for which the corporation agrees to pay; and
+
+(9) A provision has been made in the subscription contract authorizing medical service other than participating physicians, in which case money benefits shall be provided as specified in the subscription contract, and approved as fair by the commissioner. The certificate of authority issued by the commissioner to operate a medical service plan or plans will be limited by the commissioner to the contracts and practices approved by the commissioner, and may be further limited to the county or counties or areas that the commissioner deems in the public interest.
+
+*History:* Acts 1945, ch. 113, § 7; C. Supp. 1950, § 4186.24; T.C.A. (orig. ed.), § 56-2912; Acts 2011, ch. 344, § 13.
+
+<!-- section us-tn/statutes/56/56-27-113 -->
+<a name="56-27-113"></a>
+
+## Tenn. Code § 56-27-113. Investment of funds.
+
+<sub>[us-tn/statutes/56/56-27-113](#56-27-113)</sub>
+
+The funds of the medical service corporations subject to this chapter shall be invested only in securities permitted by the laws of this state for the investment of assets of life insurance companies.
+
+*History:* Acts 1945, ch. 113, § 16; C. Supp. 1950, § 4186.32 (Williams, § 4186.33); T.C.A. (orig. ed.), § 56-2913.
+
+<!-- section us-tn/statutes/56/56-27-114 -->
+<a name="56-27-114"></a>
+
+## Tenn. Code § 56-27-114. Administrative expenses.
+
+<sub>[us-tn/statutes/56/56-27-114](#56-27-114)</sub>
+
+(a) All acquisition and administrative expenses incurred in connection with the medical service corporation shall at all times be limited after the second year of operation to not exceed twenty-five percent (25%) of the total net premium income of the corporation. The expenses, during the first year, shall be limited to thirty-five percent (35%), and during the second year, the expenses shall be limited to thirty percent (30%). All acquisition and administrative expenses incurred shall be subject to the approval of the commissioner.
+
+(b) “Administrative expenses,” as used in this section, includes all expenditures except payments for subscribers' claims.
+
+(c) Claim service expense shall be separately classified and included in administrative expense, unless otherwise ordered by the commissioner. No such corporation shall disburse as administrative expenses during any one (1) year a sum greater than the percentage limited by this section of payments received from subscribers during that calendar year.
+
+*History:* Acts 1945, ch. 113, § 15; C. Supp. 1950, § 4186.31 (Williams, § 4186.32); T.C.A. (orig. ed.), § 56-2914.
+
+<!-- section us-tn/statutes/56/56-27-115 -->
+<a name="56-27-115"></a>
+
+## Tenn. Code § 56-27-115. Purchase of liability insurance authorized.
+
+<sub>[us-tn/statutes/56/56-27-115](#56-27-115)</sub>
+
+A medical service plan corporation is authorized to purchase a contract of insurance protecting the corporation or any officer or employee of the corporation, or any physician from liability for injuries resulting from negligence, misfeasance, malfeasance, nonfeasance or health care liability on the part of any officer or employee of the corporation, or on the part of any physician in the course of rendering medical services to beneficiaries.
+
+*History:* Acts 1945, ch. 113, § 22; C. Supp. 1950, § 4186.38 (Williams, § 4186.39); T.C.A. (orig. ed.), § 56-2915; Acts 2012, ch. 798, § 23.
+
+<!-- section us-tn/statutes/56/56-27-116 -->
+<a name="56-27-116"></a>
+
+## Tenn. Code § 56-27-116. Records to be maintained.
+
+<sub>[us-tn/statutes/56/56-27-116](#56-27-116)</sub>
+
+The medical service corporation shall maintain adequate financial and statistical records in reasonable uniformity with accounting plans and statistical requirements of the annual statement blank required by the commissioner.
+
+*History:* Acts 1945, ch. 113, § 10; C. Supp. 1950, § 4186.26 (Williams, § 4186.27); T.C.A. (orig. ed.), § 56-2916.
+
+<!-- section us-tn/statutes/56/56-27-117 -->
+<a name="56-27-117"></a>
+
+## Tenn. Code § 56-27-117. Annual statement — Form — Filing fee.
+
+<sub>[us-tn/statutes/56/56-27-117](#56-27-117)</sub>
+
+The service corporation shall annually, on or before March 1, file in the office of the department a statement of its operations for the calendar year, and showing financial condition as of December 31, then next preceding, in the form and content the commissioner shall prescribe, signed and sworn to by its president and secretary, or other proper officers, and shall pay for the filing of the statement the sum of fifty dollars ($50.00).
+
+*History:* Acts 1945, ch. 113, § 17; C. Supp. 1950, § 4186.33 (Williams, § 4186.34); impl. am. Acts 1971, ch. 137, § 1; Acts 1979, ch. 298, § 6; T.C.A. (orig. ed.), § 56-2917.
+
+<!-- section us-tn/statutes/56/56-27-118 -->
+<a name="56-27-118"></a>
+
+## Tenn. Code § 56-27-118. Examination — Rehabilitation or liquidation.
+
+<sub>[us-tn/statutes/56/56-27-118](#56-27-118)</sub>
+
+The commissioner has the same authority to examine the service corporation as is granted to the commissioner for the examination of life, accident and health insurance companies, and has the same authority for the correction, rehabilitation or liquidation of the service corporation as is now provided by law for life, health and accident companies.
+
+*History:* Acts 1945, ch. 113, § 9; C. Supp. 1950, § 4186.25 (Williams, § 4186.26); T.C.A. (orig. ed.), § 56-2918.
+
+<!-- section us-tn/statutes/56/56-27-119 -->
+<a name="56-27-119"></a>
+
+## Tenn. Code § 56-27-119. Fees and taxes.
+
+<sub>[us-tn/statutes/56/56-27-119](#56-27-119)</sub>
+
+Every medical service corporation, or its agents, subject to this chapter, is subject to the fees and taxes as prescribed for life, health and accident insurance companies and agents of the companies doing business in this state. It is not the purpose of this chapter to discriminate in favor of the medical service corporations.
+
+*History:* Acts 1945, ch. 113, § 19; C. Supp. 1950, § 4186.35 (Williams, § 4186.36); T.C.A. (orig. ed.), § 56-2919.
+
+<!-- section us-tn/statutes/56/56-27-120 -->
+<a name="56-27-120"></a>
+
+## Tenn. Code § 56-27-120. Renewals of licenses — Agents' certificates of authority.
+
+<sub>[us-tn/statutes/56/56-27-120](#56-27-120)</sub>
+
+All licenses authorizing medical service plan corporations to transact business in this state shall be renewable on April 1 of each year, subject to the approval of the commissioner. Every medical service corporation licensed to do business in this state under this chapter shall obtain from the commissioner a certificate of authority for every agent writing or soliciting medical service plan contracts for the medical service corporation in this state, and the certificate shall be renewable January 1 of each year, subject to applicable sections of the insurance laws, including the revenue law of this state for ordinary life, health and accident insurance agents.
+
+*History:* Acts 1945, ch. 113, § 24; C. Supp. 1950, § 4186.40 (Williams, § 4186.41); T.C.A. (orig. ed.), § 56-2920.
+
+<!-- section us-tn/statutes/56/56-27-121 -->
+<a name="56-27-121"></a>
+
+## Tenn. Code § 56-27-121. Orders and regulations — Rates.
+
+<sub>[us-tn/statutes/56/56-27-121](#56-27-121)</sub>
+
+After the issuance of a certificate of authority, the commissioner shall have authority to issue orders or to publish regulations that may be necessary for the proper enforcement of this chapter, and as the commissioner deems are in the public interest. The published regulations of the commissioner will have the effect of statute, and shall include in particular powers of regulating the form of subscription contracts and required and prohibited provisions in the contracts, and all other matters needing further definition or clarification and coming within the requirements of this chapter. The commissioner has the authority to regulate rates as required by statute now in force or hereinafter adopted by the general assembly, as provided for by the regulation of casualty rates or as approved by the commissioner by proper legal regulation.
+
+*History:* Acts 1945, ch. 113, § 8; C. Supp. 1950, § 4186.25; T.C.A. (orig. ed.), § 56-2921.
+
+<!-- section us-tn/statutes/56/56-27-122 -->
+<a name="56-27-122"></a>
+
+## Tenn. Code § 56-27-122. Suspension or cancellation of licenses — Withdrawal of approval of documents — Amendment of certificate of authority — Revocation and amendment of certificate, order, authority or consent.
+
+<sub>[us-tn/statutes/56/56-27-122](#56-27-122)</sub>
+
+(a) The commissioner has the authority to suspend or cancel the license of any medical service corporation or any agent of the corporation for violation of this chapter or of the insurance laws that may apply that are not in conflict with this chapter, after proper legal notice and opportunity of hearing, and subject to judicial review. The commissioner has the authority, after the issuance of a certificate of authority, to withdraw approval that the commissioner may have previously granted of any document required to be filed with the department under any section of this chapter. Such authority includes the right to require a medical service plan corporation to solicit in a manner required by agents' licensing laws, and to fulfill contracts approved by the commissioner, to utilize soliciting methods provided by this chapter, or by other insurance laws, including the agents' licensing law applying to casualty companies, or to operate in a county or counties or area different from those on which the certificate of authority was based, and to comply with other orders and regulations of the commissioner or requirements of this chapter; provided, that the contracts and practices are in compliance with this chapter and are not violative of other laws of this state. The authorization shall be deemed to be an amendment to the original certificate of authority.
+
+(b) The commissioner has the power and authority to revoke and amend, after reasonable notice and hearing, any certificate, order, authority or consent made by the commissioner to a medical service plan corporation, and may also cancel or suspend the authority of the corporation to transact business in any particular county or counties or area if the commissioner finds that less than fifty-one percent (51%) of the eligible licensed doctors of medicine practicing in that county are participating physicians.
+
+*History:* Acts 1945, ch. 113, § 8; C. Supp. 1950, § 4186.25; T.C.A. (orig. ed.), § 56-2922.
+
+<!-- section us-tn/statutes/56/56-27-123 -->
+<a name="56-27-123"></a>
+
+## Tenn. Code § 56-27-123. Revocation of license for violation of this chapter.
+
+<sub>[us-tn/statutes/56/56-27-123](#56-27-123)</sub>
+
+(a) A medical service plan corporation that neglects to make and file its annual statement in the form and within the time provided by § 56-27-117, or neglects to reply in writing to the inquiries of the commissioner and within a reasonable time as may be specified by the commissioner, or who otherwise violates this chapter, shall be subject to revocation of license after proper notice and right of hearing.
+
+(b) Any agent or solicitor who violates this chapter or any written order or official regulation of the commissioner or any other insurance law, particularly the agents' licensing law set forth in chapter 6 of this title, shall be subject to revocation of the person's license after due notice and right of hearing.
+
+*History:* Acts 1945, ch. 113, § 18; C. Supp. 1950, § 4186.34 (Williams, § 4186.35); impl. am. Acts 1975, ch. 68, § 12; T.C.A. (orig. ed.), § 56-2923.
+
+<!-- section us-tn/statutes/56/56-27-124 -->
+<a name="56-27-124"></a>
+
+## Tenn. Code § 56-27-124. Review of order of commissioner — Writ of certiorari.
+
+<sub>[us-tn/statutes/56/56-27-124](#56-27-124)</sub>
+
+A review of any order made by the commissioner pursuant to this chapter may be had in the circuit court of Davidson County, upon a writ of certiorari. Application for the writ shall be made within thirty (30) days after the making of the order by the commissioner.
+
+*History:* Acts 1945, ch. 113, § 3; C. Supp. 1950, § 4186.20; T.C.A. (orig. ed.), § 56-2924.
+
+<!-- section us-tn/statutes/56/56-27-125 -->
+<a name="56-27-125"></a>
+
+## Tenn. Code § 56-27-125. Subscription contract — Duration — Renewal — Termination — Forfeiture of membership — Deferment of inception coverage.
+
+<sub>[us-tn/statutes/56/56-27-125](#56-27-125)</sub>
+
+Every subscription contract made by a medical service plan corporation shall provide for the payment of medical services for a period of twelve (12) months from the date of issue of the subscription certificate. The contract may provide that it shall be subject to renewal from year to year unless there has been one (1) month's prior written notice of termination by the medical service plan corporation. A subscriber shall forfeit membership upon failure to renew the subscriber's contract, or upon the subscriber's voluntary resignation. During the first contract year, the contract may provide that the inception coverage may be deferred for not more than two (2) months from date of issue of the contract, and may exclude treatment for illness existing at the inception of the contract.
+
+*History:* Acts 1945, ch. 113, § 11; C. Supp. 1950, § 4186.27 (Williams, § 4186.28); T.C.A. (orig. ed.), § 56-2925.
+
+<!-- section us-tn/statutes/56/56-27-126 -->
+<a name="56-27-126"></a>
+
+## Tenn. Code § 56-27-126. Subscription contract and certificate — Requirements — Terms and conditions.
+
+<sub>[us-tn/statutes/56/56-27-126](#56-27-126)</sub>
+
+Every contract entered into by a medical service plan corporation and a subscriber shall be in writing, and a certificate stating the terms and conditions of the contract shall be furnished the subscriber. No such subscription certificate shall be issued unless it contains the following provisions, and any other applicable provisions that may be required by this chapter or other applicable laws of this state:
+
+(1) A statement of the amounts payable to the corporation by the subscribers and the times at which and manner in which the amounts shall be paid;
+
+(2) A statement of the nature of the medical services to be paid for and the period during which the certificate is effective; and if there are any types of medical services to be excepted with the approval of the commissioner, a detailed statement of the exceptions printed as specified in this section;
+
+(3) A statement of the terms or conditions, if any, upon which the certificate may be cancelled or otherwise terminated at the option of either party;
+
+(4) A statement that the subscription and certificate constitute the contract between the corporation and the subscriber, and include the endorsements thereon and attached papers, if any, and contain the entire contract;
+
+(5) A statement that no statement by the subscriber in the subscriber's application for a certificate shall void the contract or be used in any legal proceeding under the contract, unless the application or an exact copy of the application is included in or attached to the certificate, and that no agent or representative of the corporation, other than an officer or officers designated in the certificate, is authorized to change the contract or waive any of its provisions;
+
+(6) A statement that if the subscriber defaults in making any payment under the certificate, the subsequent acceptance of a payment by the corporation or by one (1) of its duly authorized agents shall reinstate the certificate, but with respect to sickness and injury may cover only such sickness as may be first manifested more than a specified number of days, not exceeding ten (10) days, after the date of the acceptance;
+
+(7) A statement of the period of grace that will be allowed a subscriber for making any payment due under the contract. The period shall not be less than ten (10) days during the first contract year, and thereafter shall be one (1) month, not less than thirty (30) days;
+
+(8) A statement authorizing medical service by physicians other than participating physicians in cases of emergency or when consented to by the medical service corporation, or when the subscriber requires medical services outside the county or counties or area served by the medical service plan corporation, in which case money benefits shall be provided as optional and as specified in the subscriber's contract and approved as fair by the commissioner. Otherwise, a statement that indemnity in the form of cash will not be paid to any subscriber except in reimbursements paid by the subscriber to a physician and for which the corporation was liable at the time of the payment; and
+
+(9) Any other statements that may be required by published regulations of the commissioner.
+
+*History:* Acts 1945, ch. 113, § 12; C. Supp. 1950, § 4186.28 (Williams, § 4186.29); T.C.A. (orig. ed.), § 56-2926.
+
+<!-- section us-tn/statutes/56/56-27-127 -->
+<a name="56-27-127"></a>
+
+## Tenn. Code § 56-27-127. Printed portions of subscription certificate.
+
+<sub>[us-tn/statutes/56/56-27-127](#56-27-127)</sub>
+
+In the subscription certificate referred to in § 56-27-126:
+
+(1) All printed portions shall be plainly printed in type of which the face is not smaller than ten (10) point;
+
+(2) There shall be a brief description of the subscription certificate on its first page and on its filing back in type of which the face is not smaller than fourteen (14) point. The description shall not be broader than the coverage granted in the contract;
+
+(3) The exceptions of the contract shall appear with the same prominence in the certificate as the benefits to which they apply, and reference to the exceptions by a paragraph section shall be specifically made in the insuring clause;
+
+(4) If the contract contains any provisions purporting to make any portion of the articles of incorporation or of the bylaws of the corporation a part of the contract, the portion shall be set forth in full in the subscription certificate; and
+
+All in a manner and in compliance with published regulations of the commissioner.
+
+*History:* Acts 1945, ch. 113, § 13; C. Supp. 1950, § 4186.29 (Williams, § 4186.30); T.C.A. (orig. ed.), § 56-2927.
+
+<!-- section us-tn/statutes/56/56-27-128 -->
+<a name="56-27-128"></a>
+
+## Tenn. Code § 56-27-128. Subscriptions to provide medical care for needy — Governmental or private contributions authorized.
+
+<sub>[us-tn/statutes/56/56-27-128](#56-27-128)</sub>
+
+A medical service plan corporation may, in its discretion, receive and accept from governmental or private agencies or from other persons as defined in this chapter, payments covering all or part of the costs of subscriptions to provide medical care for needy and other individuals. However, all contracts for medical care shall be between the medical service plan corporation and the person to receive the care.
+
+*History:* Acts 1945, ch. 113, § 21; C. Supp. 1950, § 4186.37 (Williams, § 4186.38); T.C.A. (orig. ed.), § 56-2928.
+
+<!-- section us-tn/statutes/56/56-27-129 -->
+<a name="56-27-129"></a>
+
+## Tenn. Code § 56-27-129. Settlement of dispute or controversy by commissioner — Review of decision.
+
+<sub>[us-tn/statutes/56/56-27-129](#56-27-129)</sub>
+
+Any dispute or controversy arising between a medical service plan corporation and any participating physician or any physician desiring to become a participating physician, or any subscriber, or any other person whose subscription certificate has been cancelled, or to whom the corporation has refused to issue a certificate, may, within thirty (30) days after the dispute or controversy arises, be appealed by the person allegedly aggrieved to the commissioner, or a person or persons designated by the commissioner. After proper notice and hearing, the commissioner shall render a decision, which shall be binding on any medical service plan corporation or agent of the corporation, subject to judicial review.
+
+*History:* Acts 1945, ch. 113, § 26; C. Supp. 1950, § 4186.42 (Williams, § 4186.43); T.C.A. (orig. ed.), § 56-2929.
+
+<!-- section us-tn/statutes/56/56-27-130 -->
+<a name="56-27-130"></a>
+
+## Tenn. Code § 56-27-130. Mailing list of physicians and surgeons to subscribers.
+
+<sub>[us-tn/statutes/56/56-27-130](#56-27-130)</sub>
+
+Every medical service plan corporation shall mail annually to each subscriber a list of the names and addresses of all of the physicians and surgeons in the county of the subscriber's residence, who have agreements with the corporation to act as participating physicians.
+
+*History:* Acts 1945, ch. 113, § 20; C. Supp. 1950, § 4186.36 (Williams, § 4186.37); T.C.A. (orig. ed.), § 56-2930.
+
+<!-- section us-tn/statutes/56/56-27-131 -->
+<a name="56-27-131"></a>
+
+## Tenn. Code § 56-27-131. Construction of chapter.
+
+<sub>[us-tn/statutes/56/56-27-131](#56-27-131)</sub>
+
+This chapter is not to be construed as prohibiting any insurance company properly qualified in this state to write accident, health or disability insurance from making available any plan of medical service that may be approved by the commissioner under existing statutes or within the authority granted in this chapter, in the same manner and in the same means as granted to benevolent associations.
+
+*History:* Acts 1945, ch. 113, § 25; mod. C. Supp. 1950, § 4186.41 (Williams, § 4186.42); T.C.A. (orig. ed.), § 56-2931.
+
+<!-- section us-tn/statutes/56/56-27-132 -->
+<a name="56-27-132"></a>
+
+## Tenn. Code § 56-27-132. Laws relating to practice of medicine and surgery or other insurance not affected.
+
+<sub>[us-tn/statutes/56/56-27-132](#56-27-132)</sub>
+
+Nothing in this chapter shall be construed so as to modify, vary or repeal any law now in force relating to the practice of medicine and surgery, or the regulation of ordinary life, accident, and health or casualty insurance, except only as the law is inconsistent with this chapter.
+
+*History:* Acts 1945, ch. 113, § 23; C. Supp. 1950, § 4186.39 (Williams, § 4186.40); T.C.A. (orig. ed.), § 56-2932.
+
+<!-- section us-tn/statutes/56/56-27-133 -->
+<a name="56-27-133"></a>
+
+## Tenn. Code § 56-27-133. Sterilization insurance provision.
+
+<sub>[us-tn/statutes/56/56-27-133](#56-27-133)</sub>
+
+(a) Any law to the contrary notwithstanding, no contract of insurance that provides coverage for sterilization operations or procedures may be entered into or renewed on or after July 1, 1971, if the contract imposes any disclaimer, restriction on, or limitation of coverage with respect to the insured's reason for sterilization. All contracts entered into or renewed on or after July 1, 1971, shall be construed to be in compliance with this section, and any provision in any contract that is in conflict with this section shall be of no force or effect.
+
+(b) If any contract of insurance entered into prior to July 1, 1971, provides coverage for a sterilization operation or procedure, that part of the insurance contract covering the sterilization operation or procedure shall not be cancelled by the insurer unless the cancellation coincides with cancellation of the entire policy.
+
+*History:* Acts 1971, ch. 400, § 3; T.C.A., § 56-2933.

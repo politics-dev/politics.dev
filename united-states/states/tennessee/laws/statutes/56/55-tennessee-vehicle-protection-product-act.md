@@ -1,0 +1,357 @@
+---
+code: us-tn/statutes/56
+place: us-tn
+title: "Title 56. Insurance"
+chapter: "Chapter 55. Tennessee Vehicle Protection Product Act"
+sections: 15
+words: 2977
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 55. Tennessee Vehicle Protection Product Act
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 56. Insurance](README.md) › **Chapter 55. Tennessee Vehicle Protection Product Act**
+
+15 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 56-55-101. Short title.](#56-55-101)
+- [Tenn. Code § 56-55-102. Chapter definitions.](#56-55-102)
+- [Tenn. Code § 56-55-103. Prohibited sales — Restrictions.](#56-55-103)
+- [Tenn. Code § 56-55-104. Registration as a warrantor — Registration records — Fees — Revocation for failure to register.](#56-55-104)
+- [Tenn. Code § 56-55-105. Conditions of required warranty insurance policy by warrantor.](#56-55-105)
+- [Tenn. Code § 56-55-106. Conditions on sale of warranty reimbursement insurance policies.](#56-55-106)
+- [Tenn. Code § 56-55-107. Warranty requirements — Documentation of sale to be furnished purchaser.](#56-55-107)
+- [Tenn. Code § 56-55-108. Cancellation of sale and warranty.](#56-55-108)
+- [Tenn. Code § 56-55-109. Restrictions on use of deceptive language — False or misleading statements — Fraud.](#56-55-109)
+- [Tenn. Code § 56-55-110. Accounts, books, and records.](#56-55-110)
+- [Tenn. Code § 56-55-111. Examination of accounts, books, and records for compliance — Costs and fees of examination — Enforcement — Violations — Hearings — Penalties.](#56-55-111)
+- [Tenn. Code § 56-55-112. Commissioner or secretary of state as attorney for service of process.](#56-55-112)
+- [Tenn. Code § 56-55-113. Rules and regulations.](#56-55-113)
+- [Tenn. Code § 56-55-114. Application — Effective date.](#56-55-114)
+- [Tenn. Code § 56-55-115. Sale of warranties only authorized as part of vehicle protection product.](#56-55-115)
+
+<!-- section us-tn/statutes/56/56-55-101 -->
+<a name="56-55-101"></a>
+
+## Tenn. Code § 56-55-101. Short title.
+
+<sub>[us-tn/statutes/56/56-55-101](#56-55-101)</sub>
+
+This chapter shall be known and may be cited as the “Tennessee Vehicle Protection Product Act.”
+
+*History:* Acts 2005, ch. 244, § 2.
+
+<!-- section us-tn/statutes/56/56-55-102 -->
+<a name="56-55-102"></a>
+
+## Tenn. Code § 56-55-102. Chapter definitions.
+
+<sub>[us-tn/statutes/56/56-55-102](#56-55-102)</sub>
+
+As used in this chapter, unless the context otherwise requires:
+
+(1) “Administrator” means a third party, other than the warrantor, who is designated by the warrantor to be responsible for the administration of vehicle protection product warranties;
+
+(2) “Commissioner” means the commissioner of commerce and insurance;
+
+(3) “Incidental costs” means expenses specified in the warranty, incurred by the warranty holder, related to the failure of the vehicle protection product to perform as provided in the warranty. Incidental costs may include, but not be limited to, insurance policy deductibles, rental vehicle charges, the difference between the actual value of the stolen vehicle at the time of theft and the cost of a replacement vehicle, sales taxes, registration fees, transaction fees, and mechanical inspection fees;
+
+(4)
+
+(A) “Vehicle protection product” means a vehicle protection device, system, or service that:
+
+(i) Is installed on or applied to a vehicle;
+
+(ii) Is designed to prevent loss or damage to a vehicle from a specific cause; and
+
+(iii) Includes a written warranty;
+
+(B) “Vehicle protection product” includes, but is not limited to, alarm systems, body part marking products, steering locks, window etch products, pedal and ignition locks, fuel and ignition kill switches, and electronic, radio, and satellite tracking devices;
+
+(5) “Vehicle protection product warrantor” or “warrantor” means a person who is contractually obligated to the warranty holder under the terms of the vehicle protection product warranty agreement. “Warrantor” does not include an authorized insurer;
+
+(6) “Vehicle protection product warranty” or “warranty” means a written agreement by a warrantor that provides that, if the vehicle protection product fails to prevent loss or damage to a vehicle from a specific cause, then the warranty holder shall be paid specified incidental costs by the warrantor as a result of the failure of the vehicle protection product to perform pursuant to the terms of the warranty;
+
+(7) “Warranty holder” means the person who purchases a vehicle protection product or who is a permitted transferee; and
+
+(8) “Warranty reimbursement insurance policy” means a policy of insurance that is issued to the vehicle protection product warrantor to provide reimbursement to the warrantor, or to pay on behalf of the warrantor, all covered contractual obligations incurred by the warrantor under the terms and conditions of the insured vehicle protection product warranties sold by the warrantor.
+
+*History:* Acts 2005, ch. 244, § 3.
+
+<!-- section us-tn/statutes/56/56-55-103 -->
+<a name="56-55-103"></a>
+
+## Tenn. Code § 56-55-103. Prohibited sales — Restrictions.
+
+<sub>[us-tn/statutes/56/56-55-103](#56-55-103)</sub>
+
+(a) No vehicle protection product may be sold or offered for sale in this state unless the seller, warrantor, and administrator, if any, comply with this chapter.
+
+(b) A vehicle protection product warranty provided or sold in compliance with this chapter is not a contract of insurance.
+
+(c) Warranties, indemnity agreements, and guarantees that are not provided as a part of a vehicle protection product are not subject to this chapter.
+
+*History:* Acts 2005, ch. 244, § 4.
+
+<!-- section us-tn/statutes/56/56-55-104 -->
+<a name="56-55-104"></a>
+
+## Tenn. Code § 56-55-104. Registration as a warrantor — Registration records — Fees — Revocation for failure to register.
+
+<sub>[us-tn/statutes/56/56-55-104](#56-55-104)</sub>
+
+(a) A person may not operate as a warrantor, or represent to the public that the person is a warrantor, unless the person is registered with the department on a form prescribed by the commissioner.
+
+(b) Warrantor registration records shall be filed annually and shall be updated by the warrantor within thirty (30) days of any change. The registration records shall contain the following information:
+
+(1) The warrantor's name, any other names under which the warrantor does business in this state, principal office address, and telephone number;
+
+(2) The names of the warrantor's executive officer or officers directly responsible for the warrantor's vehicle protection product business;
+
+(3) The name, address, and telephone number of any administrators designated by the warrantor to be responsible for the administration of vehicle protection product warranties in this state;
+
+(4) A copy of the warranty reimbursement insurance policy or policies, or other financial information required by § 56-55-105;
+
+(5) A copy of each warranty the warrantor proposes to use in this state; and
+
+(6) A statement indicating under which provision of § 56-55-105 the warrantor qualifies to do business in this state as a warrantor.
+
+(c) The commissioner may charge each registrant a reasonable fee to offset the cost of processing the registration and maintaining the records. The fee shall be set by the commissioner in an amount not to exceed the amount necessary to defray the department's expenses in administering this chapter.
+
+(d) If a registrant fails to register by the renewal deadline, the commissioner shall give the registrant written notice of the failure, and the registrant shall have thirty (30) days to complete the renewal of the registration before the registration is revoked. Revocation for failure to renew a registration does not require any additional notice or a hearing.
+
+(e) An administrator or person who sells or solicits a sale of a vehicle protection product, but who is not a warrantor, shall not be required to register as a warrantor, or be licensed under the insurance laws of this state, to sell vehicle protection products.
+
+*History:* Acts 2005, ch. 244, § 5.
+
+<!-- section us-tn/statutes/56/56-55-105 -->
+<a name="56-55-105"></a>
+
+## Tenn. Code § 56-55-105. Conditions of required warranty insurance policy by warrantor.
+
+<sub>[us-tn/statutes/56/56-55-105](#56-55-105)</sub>
+
+No vehicle protection product shall be sold or offered for sale in this state unless the vehicle protection product warrantor is insured under a warranty insurance policy meeting the following conditions in order to ensure adequate performance under the warranty:
+
+(1) The warranty reimbursement insurance policy is issued by an insurer authorized to do business in this state and provides that the insurer will pay to, or on behalf of, the warrantor one hundred percent (100%) of all sums that the warrantor is legally obligated to pay according to the warrantor's contractual obligations under the warrantor's vehicle protection product warranty;
+
+(2) A true and correct copy of the warranty reimbursement insurance policy has been filed with the commissioner by the warrantor; and
+
+(3) The policy contains the provisions required by § 56-55-106.
+
+*History:* Acts 2005, ch. 244, § 6.
+
+<!-- section us-tn/statutes/56/56-55-106 -->
+<a name="56-55-106"></a>
+
+## Tenn. Code § 56-55-106. Conditions on sale of warranty reimbursement insurance policies.
+
+<sub>[us-tn/statutes/56/56-55-106](#56-55-106)</sub>
+
+No warranty reimbursement insurance policy shall be issued, sold, or offered for sale in this state unless the policy meets the following conditions:
+
+(1) The policy states that the issuer of the policy will reimburse, or pay on behalf of the vehicle protection product warrantor, all covered sums that the warrantor is legally obligated to pay, or will provide all service that the warrantor is legally obligated to perform, according to the warrantor's contractual obligations under the provisions of the insured warranties sold by the warrantor;
+
+(2) The policy states that, in the event that payment due under the terms of the warranty is not provided by the warrantor within sixty (60) days after proof of loss has been filed according to the terms of the warranty by the warranty holder, the warranty holder may file directly with the warranty reimbursement insurance company for reimbursement;
+
+(3) The policy provides that a warranty reimbursement insurance company that insures a warranty shall be deemed to have received payment of the premium, if the warranty holder paid for the vehicle protection product and the insurer's liability under the policy shall not be reduced or relieved by a failure of the warrantor, for any reason, to report the issuance of a warranty to the insurer; and
+
+(4) The policy has the following provisions regarding cancellation of the policy:
+
+(A) The issuer of a reimbursement insurance policy shall not cancel the policy until a notice of cancellation, in writing, has been mailed or delivered to the commissioner and each insured warrantor;
+
+(B) The cancellation of a reimbursement insurance policy shall not reduce the issuer's responsibility for vehicle protection products sold prior to the date of cancellation; and
+
+(C) In the event an insurer cancels a policy that a warrantor has filed with the commissioner, the warrantor will do either of the following:
+
+(i) File a copy of a new policy with the commissioner before the termination of the prior policy; provided, that there is no lapse in coverage following the termination of the prior policy; or
+
+(ii) Discontinue acting as a warrantor as of the termination date of the policy, until a new policy becomes effective and is accepted by the commissioner.
+
+*History:* Acts 2005, ch. 244, § 7.
+
+<!-- section us-tn/statutes/56/56-55-107 -->
+<a name="56-55-107"></a>
+
+## Tenn. Code § 56-55-107. Warranty requirements — Documentation of sale to be furnished purchaser.
+
+<sub>[us-tn/statutes/56/56-55-107](#56-55-107)</sub>
+
+(a) Every vehicle protection product warranty shall be written in clear, understandable language and shall be printed or typed in an easy-to-read point size and font and shall not be sold or offered for sale in the state unless the warranty:
+
+(1) Contains a disclosure that reads substantially as follows: “This agreement is a product warranty and is not insurance.”;
+
+(2) Identifies the warrantor, the administrator, if any, the seller, and the warranty holder;
+
+(3) Sets forth the procedure for making a claim, including a telephone number;
+
+(4) Sets forth the total purchase price and the terms under which it is to be paid; provided, however, that the purchase price is not required to be preprinted on the vehicle protection product warranty and may be negotiated with the consumer at the time of sale;
+
+(5) Sets forth any terms, restrictions, or conditions governing transferability of the warranty, if any;
+
+(6) Conspicuously sets forth all of the obligations and duties of the warranty holder, such as the duty to protect against any further damage to the vehicle, the obligation to notify the warrantor in advance of any repair, or other similar requirements, if any;
+
+(7) Conspicuously states the existence of a deductible amount, if any;
+
+(8) Specifies the payments or performance to be provided under the warranty, including payments for incidental costs, the manner of calculation or determination of payments or performance, and any limitations, exceptions, or exclusions;
+
+(9) Sets forth the conditions on which substitution will be allowed;
+
+(10) Conspicuously states that the obligations of the warrantor to the warranty holder are insured under a warranty reimbursement insurance policy;
+
+(11) Conspicuously states that, in the event a warranty holder must make a claim against a party other than the warranty reimbursement insurance policy issuer, the warranty holder is entitled to make a direct claim against the insurer upon the failure of the warrantor to pay any claim or meet any obligation under the terms of the warranty, within sixty (60) days after proof of loss has been filed with the warrantor; and
+
+(12) Conspicuously states the name and address of the issuer of the warranty reimbursement insurance policy. This information need not be preprinted on the warranty form, but may be stamped on the warranty.
+
+(b) At the time of sale, the seller or warrantor shall provide to the purchaser:
+
+(1) A copy of the vehicle protection product warranty; or
+
+(2) A receipt, or other written evidence of the purchase of the vehicle protection product, and a copy of the warranty, within thirty (30) days of the date of purchase.
+
+*History:* Acts 2005, ch. 244, § 8.
+
+<!-- section us-tn/statutes/56/56-55-108 -->
+<a name="56-55-108"></a>
+
+## Tenn. Code § 56-55-108. Cancellation of sale and warranty.
+
+<sub>[us-tn/statutes/56/56-55-108](#56-55-108)</sub>
+
+(a) No vehicle protection product may be sold or offered for sale in this state, unless the vehicle protection product warranty clearly states the terms and conditions governing the cancellation of the sale and warranty, if any.
+
+(b) The warrantor may only cancel the warranty if the warranty holder does any of the following:
+
+(1) Fails to pay for the vehicle protection product;
+
+(2) Makes a material misrepresentation to the seller or warrantor;
+
+(3) Commits fraud; or
+
+(4) Substantially breaches the warranty holder's duties under the warranty.
+
+(c) A warrantor canceling a warranty shall mail written notice of cancellation to the warranty holder at the last address of the warranty holder in the warrantor's records, at least thirty (30) days prior to the effective date of the cancellation. The notice shall state the effective date of the cancellation and the reason for the cancellation.
+
+*History:* Acts 2005, ch. 244, § 9.
+
+<!-- section us-tn/statutes/56/56-55-109 -->
+<a name="56-55-109"></a>
+
+## Tenn. Code § 56-55-109. Restrictions on use of deceptive language — False or misleading statements — Fraud.
+
+<sub>[us-tn/statutes/56/56-55-109](#56-55-109)</sub>
+
+(a) Unless licensed as an insurance company, a vehicle protection product warrantor shall not use in its name, contracts, or literature the words “insurance,” “casualty,” “surety,” “mutual,” or any other word that is descriptive of the insurance, casualty, or surety business or that is deceptively similar to the name or description of any insurance or surety corporation or any other vehicle protection product warrantor. A warrantor may use the term “guaranty” or a similar word in the warrantor's name.
+
+(b) A vehicle protection product warrantor shall not make, permit, or cause any false or misleading statements, either oral or written, in connection with the sale, offer to sell, or advertisement of a vehicle protection product.
+
+(c) A vehicle protection product warrantor shall not permit or cause the omission of any material statement in connection with the sale, offer to sell, or advertisement of a vehicle protection product, that, under the circumstances, should have been made, in order to make the statements that were made not misleading.
+
+(d) A vehicle protection product warrantor shall not make, permit, or cause any false or misleading statements, either oral or written, about the performance required or payments that may be available under the vehicle protection product warranty.
+
+(e) A vehicle protection product warrantor shall not make, permit, or cause any statement or practice that has the effect of creating or maintaining a fraud.
+
+(f) A vehicle protection product seller or warrantor may not require, as a condition of sale or financing, that a retail purchaser of a motor vehicle purchase a vehicle protection product that is not installed on the motor vehicle at the time of sale.
+
+*History:* Acts 2005, ch. 244, § 10.
+
+<!-- section us-tn/statutes/56/56-55-110 -->
+<a name="56-55-110"></a>
+
+## Tenn. Code § 56-55-110. Accounts, books, and records.
+
+<sub>[us-tn/statutes/56/56-55-110](#56-55-110)</sub>
+
+(a) All vehicle protection product warrantors shall keep accurate accounts, books, and records concerning transactions regulated under this chapter.
+
+(b) A vehicle protection product warrantor's accounts, books, and records shall include:
+
+(1) Copies of all vehicle protection product warranties;
+
+(2) The name and address of each warranty holder; and
+
+(3) The dates, amounts, and descriptions of all receipts, claims, and expenditures.
+
+(c) A vehicle protection product warrantor shall retain all required accounts, books, and records pertaining to each warranty holder for at least two (2) years after the specified period of coverage has expired. A warrantor discontinuing business in this state shall maintain the records until it furnishes the commissioner satisfactory proof that it has discharged all obligations to warranty holders in this state.
+
+(d) Vehicle protection product warrantors shall make all accounts, books, and records concerning transactions regulated under this chapter available to the commissioner for the purpose of examination.
+
+*History:* Acts 2005, ch. 244, § 11.
+
+<!-- section us-tn/statutes/56/56-55-111 -->
+<a name="56-55-111"></a>
+
+## Tenn. Code § 56-55-111. Examination of accounts, books, and records for compliance — Costs and fees of examination — Enforcement — Violations — Hearings — Penalties.
+
+<sub>[us-tn/statutes/56/56-55-111](#56-55-111)</sub>
+
+(a)
+
+(1) The commissioner may conduct examinations of warrantors, administrators, or other persons to enforce this chapter, and to protect warranty holders in this state. Upon request of the commissioner, a warrantor shall make available to the commissioner all accounts, books, and records concerning vehicle protection products sold by the warrantor that are necessary to enable the commissioner to reasonably determine compliance or noncompliance with this chapter.
+
+(2) Any person or entity examined shall pay any and all appropriate and reasonable costs incurred by the commissioner during the examination, including, but not limited to, the compensation of experts, actuaries, examiners, or other persons that may be contracted for by the commissioner or the commissioner's designated appointee for the purpose of assisting in the examination. The compensation shall be fixed at a reasonable amount, commensurate with usual compensation for like services, and shall be contracted for in accordance with applicable state contracting procedures, if applicable.
+
+(b) The commissioner may take action that is necessary or appropriate to enforce this chapter and the commissioner's rules and orders, and to protect warranty holders in this state. If a person or entity violates this chapter and the commissioner reasonably believes the violation threatens to cause irreparable loss or injury to the property or business of any person or company located in this state, the commissioner may:
+
+(1) Issue an order directed to the warrantor to cease and desist from engaging in further acts, practices, or transactions that are causing the conduct;
+
+(2) Issue an order prohibiting the warrantor from selling, or offering for sale, vehicle protection products in violation of this chapter;
+
+(3) Issue an order imposing a civil penalty on the warrantor; or
+
+(4) Issue any combination of subdivisions (b)(1)-(3), as applicable.
+
+(c) At any hearing under this chapter, the Uniform Administrative Procedures Act, compiled in title 4, chapter 5, shall apply.
+
+(d) The commissioner may bring an action in any court of competent jurisdiction, for an injunction or other appropriate relief, to enjoin threatened or existing violations of this chapter, or of the commissioner's orders or rules. An action filed under this section may also seek restitution on behalf of persons aggrieved by a violation of this chapter, or orders or rules of the commissioner.
+
+(e) A person or entity that is found to have violated this chapter or orders or rules of the commissioner may be ordered to pay to the commissioner a civil penalty in an amount determined by the commissioner, not to exceed five thousand dollars ($5,000) per violation.
+
+*History:* Acts 2005, ch. 244, § 12.
+
+<!-- section us-tn/statutes/56/56-55-112 -->
+<a name="56-55-112"></a>
+
+## Tenn. Code § 56-55-112. Commissioner or secretary of state as attorney for service of process.
+
+<sub>[us-tn/statutes/56/56-55-112](#56-55-112)</sub>
+
+(a) Any warrantor doing business in this state in accordance with this chapter shall be deemed to have appointed the commissioner its true and lawful attorney upon whom may be served all lawful process in any action or proceeding against it.
+
+(b) Any warrantor doing business in this state unauthorized by this chapter shall be deemed to have appointed the secretary of state to be its true and lawful attorney upon whom may be served all lawful process in any action or proceeding against it.
+
+*History:* Acts 2005, ch. 244, § 13.
+
+<!-- section us-tn/statutes/56/56-55-113 -->
+<a name="56-55-113"></a>
+
+## Tenn. Code § 56-55-113. Rules and regulations.
+
+<sub>[us-tn/statutes/56/56-55-113](#56-55-113)</sub>
+
+The commissioner may adopt administrative rules consistent with this chapter that are necessary to implement this chapter. The rules shall include disclosures for the benefit of the warranty holder, record keeping requirements, registration fees, penalties, and procedures for public complaints. The rules shall also include the conditions under which surplus lines insurers may be rejected for the purpose of underwriting vehicle protection product warranty agreements.
+
+*History:* Acts 2005, ch. 244, § 14.
+
+<!-- section us-tn/statutes/56/56-55-114 -->
+<a name="56-55-114"></a>
+
+## Tenn. Code § 56-55-114. Application — Effective date.
+
+<sub>[us-tn/statutes/56/56-55-114](#56-55-114)</sub>
+
+This chapter applies to all vehicle protection products sold or offered for sale on or after July 1, 2006. The failure of any person to comply with this chapter prior to July 1, 2006, shall not be admissible in any court proceeding, administrative proceeding, arbitration, or alternative dispute resolution proceeding and may not otherwise be used to prove that the action of any person or the affected vehicle protection product was unlawful or otherwise improper.
+
+*History:* Acts 2005, ch. 244, § 15.
+
+<!-- section us-tn/statutes/56/56-55-115 -->
+<a name="56-55-115"></a>
+
+## Tenn. Code § 56-55-115. Sale of warranties only authorized as part of vehicle protection product.
+
+<sub>[us-tn/statutes/56/56-55-115](#56-55-115)</sub>
+
+Nothing in this chapter shall authorize the sale of warranties, as defined in § 56-55-102, except as part of a vehicle protection product.
+
+*History:* Acts 2005, ch. 244, § 16.

@@ -1,0 +1,921 @@
+---
+code: us-tn/statutes/41
+place: us-tn
+title: "Title 41. Correctional Institutions and Inmates"
+chapter: "Chapter 2. County Workhouses"
+sections: 50
+words: 9427
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 2. County Workhouses
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 41. Correctional Institutions and Inmates](README.md) › **Chapter 2. County Workhouses**
+
+50 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 41-2-101. Workhouses authorized.](#41-2-101)
+- [Tenn. Code § 41-2-102. Jail as workhouse.](#41-2-102)
+- [Tenn. Code § 41-2-103. Sentence to county workhouse.](#41-2-103)
+- [Tenn. Code § 41-2-104. Board of workhouse commissioners — Alternative administration.](#41-2-104)
+- [Tenn. Code § 41-2-105. Labor prescribed for prisoners.](#41-2-105)
+- [Tenn. Code § 41-2-106. Quarterly audit.](#41-2-106)
+- [Tenn. Code § 41-2-107. Workhouse superintendents.](#41-2-107)
+- [Tenn. Code § 41-2-108. Sheriff as superintendent.](#41-2-108)
+- [Tenn. Code § 41-2-109. Care of prisoners.](#41-2-109)
+- [Tenn. Code § 41-2-110. Accounts and reports.](#41-2-110)
+- [Tenn. Code § 41-2-111. Sentence to hard labor — Good time credit — Disciplinary review board.](#41-2-111)
+- [Tenn. Code § 41-2-112. Fine accompanying sentence to workhouse.](#41-2-112)
+- [Tenn. Code § 41-2-113. Sentence to workhouse in lieu of jail.](#41-2-113)
+- [Tenn. Code § 41-2-114. , 41-2-115. \[Reserved.\]](#41-2-114)
+- [Tenn. Code § 41-2-116. Statement of sentence.](#41-2-116)
+- [Tenn. Code § 41-2-117. Workhouse sentence beginning after term in penitentiary.](#41-2-117)
+- [Tenn. Code § 41-2-118. Medical care of prisoners.](#41-2-118)
+- [Tenn. Code § 41-2-119. Board for state prisoners.](#41-2-119)
+- [Tenn. Code § 41-2-120. Refusal to work or disorderly conduct.](#41-2-120)
+- [Tenn. Code § 41-2-121. Transfer to department of correction.](#41-2-121)
+- [Tenn. Code § 41-2-122. Transfer to state psychiatric hospital.](#41-2-122)
+- [Tenn. Code § 41-2-123. Road work by prisoners — Credit for time worked — Grants for litter abatement — Governmental immunity.](#41-2-123)
+- [Tenn. Code § 41-2-124. Work contracts with other counties.](#41-2-124)
+- [Tenn. Code § 41-2-125. Contracts with department of transportation.](#41-2-125)
+- [Tenn. Code § 41-2-126. Contract to bail out prisoner — Surrender of prisoner by bailee — Action against delinquent bailee.](#41-2-126)
+- [Tenn. Code § 41-2-127. Release of prisoners for occupational, scholastic or medical purposes.](#41-2-127)
+- [Tenn. Code § 41-2-128. Prisoners who may apply for release — Procedure.](#41-2-128)
+- [Tenn. Code § 41-2-129. Wages or salary of employed prisoners — Liability of prisoner for prisoner’s board in the workhouse — Work release.](#41-2-129)
+- [Tenn. Code § 41-2-130. Employment of prisoners in another county.](#41-2-130)
+- [Tenn. Code § 41-2-131. Grounds for refusal to release prisoner.](#41-2-131)
+- [Tenn. Code § 41-2-132. Contracts with other governmental agencies for accepting work release prisoners.](#41-2-132)
+- [Tenn. Code § 41-2-133. Institution of work release programs by counties — Costs.](#41-2-133)
+- [Tenn. Code § 41-2-134. Commission created to authorize work release.](#41-2-134)
+- [Tenn. Code § 41-2-135. Petition to come under the work release program.](#41-2-135)
+- [Tenn. Code § 41-2-136. Grounds for removal from program.](#41-2-136)
+- [Tenn. Code § 41-2-137. Failure to return from work on time as evidence of intent to escape — Penalty.](#41-2-137)
+- [Tenn. Code § 41-2-138. Monthly report to sentencing judge.](#41-2-138)
+- [Tenn. Code § 41-2-139. Liability of participating prisoners for program costs.](#41-2-139)
+- [Tenn. Code § 41-2-140. Disbursement of wages — Duty of warden.](#41-2-140)
+- [Tenn. Code § 41-2-141. Rules and regulations governing work release program.](#41-2-141)
+- [Tenn. Code § 41-2-142. Furlough program.](#41-2-142)
+- [Tenn. Code § 41-2-143. Conditions for furlough — Procedure.](#41-2-143)
+- [Tenn. Code § 41-2-144. Inmate incentive program.](#41-2-144)
+- [Tenn. Code § 41-2-145. Program and rating system — Reduction of time to serve.](#41-2-145)
+- [Tenn. Code § 41-2-146. Workhouse or jail maintenance work — Reduction of sentence for inmate labor.](#41-2-146)
+- [Tenn. Code § 41-2-147. Certain prisoners in local jails or workhouses — Eligibility for work-related programs — Credits.](#41-2-147)
+- [Tenn. Code § 41-2-148. Inmate labor for private purposes — Travel restrictions.](#41-2-148)
+- [Tenn. Code § 41-2-149. Work release programs — Litter removal — Participation.](#41-2-149)
+- [Tenn. Code § 41-2-150. Work programs — Participation required — Exceptions.](#41-2-150)
+- [Tenn. Code § 41-2-151. Interlocal agreements for joint operation of workhouses.](#41-2-151)
+
+<!-- section us-tn/statutes/41/41-2-101 -->
+<a name="41-2-101"></a>
+
+## Tenn. Code § 41-2-101. Workhouses authorized.
+
+<sub>[us-tn/statutes/41/41-2-101](#41-2-101)</sub>
+
+(a) The counties, through their county legislative bodies, are authorized and empowered to establish, construct and maintain portable, movable or stationary workhouses, as the legislative bodies may, in their discretion and wisdom, deem advisable for the best interest of the county. Prisoners receiving workhouse sentences by the circuit or criminal court of the county shall be sentenced to the workhouse as may be provided by the county legislative body.
+
+(b) The county legislative body may provide the lands, buildings and articles of any kind as may be necessary for a workhouse for the county.
+
+(c) The counties shall have the authority under subsection (a), this subsection (c) and § 41-2-103 to establish, construct and maintain portable or moving workhouses for the convenience of working prisoners upon the public highways and in working out their sentences in any labor assigned them.
+
+*History:* Acts 1891, ch. 123, § 1; Acts 1907, ch. 445, §§ 1, 2; Shan., §§ 7398, 7399a1, 7399a2; Code 1932, §§ 12004, 12009, 12010; impl. am. Acts 1978, ch. 934, §§ 7, 36; T.C.A. (orig. ed.), §§ 41-1201, 41-1203, 41-1204.
+
+<!-- section us-tn/statutes/41/41-2-102 -->
+<a name="41-2-102"></a>
+
+## Tenn. Code § 41-2-102. Jail as workhouse.
+
+<sub>[us-tn/statutes/41/41-2-102](#41-2-102)</sub>
+
+Any county not having provided a separate workhouse may, through its county legislative body, declare its jail to be a workhouse, if the jail is, in the opinion of the members of the county legislative body, of sufficient capacity and suitable for the purpose. From and after the declaration the jail shall be known as, and shall be, the county workhouse, and the county shall have thereafter the benefit of all laws in the state applying to workhouses.
+
+*History:* Acts 1891, ch. 123, § 2; Shan., § 7399; Code 1932, § 12005; impl. am. Acts 1978, ch. 934, §§ 36, 37; impl. am. Acts 1979, ch. 69, § 1; T.C.A. (orig. ed.), § 41-1202.
+
+<!-- section us-tn/statutes/41/41-2-103 -->
+<a name="41-2-103"></a>
+
+## Tenn. Code § 41-2-103. Sentence to county workhouse.
+
+<sub>[us-tn/statutes/41/41-2-103](#41-2-103)</sub>
+
+It is the duty of the judges of the circuit or criminal courts, whenever prisoners are convicted of any offense for which they are confined in the workhouse, to sentence the prisoners to the workhouse of the county, portable, movable or stationary, as may be provided and established in the county.
+
+*History:* Acts 1907, ch. 445, § 3; Shan., § 7399a3; Code 1932, § 12011; T.C.A. (orig. ed.), § 41-1205.
+
+<!-- section us-tn/statutes/41/41-2-104 -->
+<a name="41-2-104"></a>
+
+## Tenn. Code § 41-2-104. Board of workhouse commissioners — Alternative administration.
+
+<sub>[us-tn/statutes/41/41-2-104](#41-2-104)</sub>
+
+(a) When any county has established a separate workhouse, or the jail in any county has been declared a workhouse, the county legislative body of the county shall elect four (4) competent persons, who, in conjunction with the county mayor, shall be known as the board of workhouse commissioners, of which the county mayor shall be, ex officio, chair of the board.
+
+(b) Two (2) of the commissioners shall serve for the term of one (1) year and two (2) for the term of two (2) years; and annually thereafter, on the first Monday in January, the county legislative body shall elect two (2) commissioners for the term of two (2) years, and all vacancies shall be filled by like election for the unexpired term of the commissioner whose place is to be supplied.
+
+(c) The workhouse commissioners shall take an oath faithfully to discharge and perform the duties of their office, which oath shall be filed with the county clerk, and a record of the oath made on the minutes of the county legislative body. They shall appoint one (1) of their number secretary.
+
+(d) Where a separate workhouse has been established, the commissioners shall have charge, supervision and control of the workhouse in all of its departments, the inmates, the appointment or selection of a superintendent of the workhouse, all necessary guards and other employees, the discharging thereof at any time, in the discretion of the commissioners, and generally to regulate and control that department of the county's business.
+
+(e) The board of commissioners shall:
+
+(1) Meet once each month, and more often if necessary, for the transaction of business, at the office of the county mayor;
+
+(2) Keep, in a well-bound book to be furnished by the county, full and complete minutes of their proceedings;
+
+(3) Examine all accounts submitted to them by the superintendent, approve the accounts if found correct, and enter them on their minutes, showing from whom supplies were furnished, and for what purpose, and the amount. The chair and secretary shall sign the accounts, and deliver them to the county mayor, who shall issue a warrant for their payment, and keep a record of the accounts, designating to whom issued, and for what purpose, and shall preserve the vouchers; and
+
+(4) Visit and inspect the workhouse prisoners, where at work, as often as necessary.
+
+(f) Three (3) members of the board shall constitute a quorum for the transaction of business.
+
+(g) The board of commissioners shall each receive such compensation as may be fixed by the county legislative body, to be paid quarterly upon warrant of the executive.
+
+(h)
+
+(1)
+
+(A) As an alternative to a board of workhouse commissioners, any county may, upon the recommendation of the county mayor and a resolution passed by a two-thirds (2/3) vote of the county legislative body, place the operation, supervision and control of the county workhouse under the administrative control of the county mayor. If a county chooses the alternative provided by this subdivision (h)(1)(A), the county mayor shall possess the same powers, duties and responsibilities as are provided by this section for the board of workhouse commissioners.
+
+(B) As a further alternative to a board of workhouse commissioners, any county may, upon recommendation by the county mayor, and by resolution of the county legislative body, place the operation, supervision and control of the county workhouse under the administrative control of the county sheriff. Administrative control of the workhouse shall be subject to such terms and conditions as the county legislative body and the sheriff may agree. Notwithstanding any law to the contrary, the agreement between the county legislative body and the sheriff may provide for the payment of additional compensation to the sheriff for the services. If a county chooses this further alternative as provided in this subdivision (h)(1)(B), the sheriff shall possess the same powers, duties and responsibilities as are provided by this section for the board of workhouse commissioners, unless otherwise provided by the agreement between the county legislative body and the sheriff.
+
+(2) Subdivision (h)(1) shall not apply in any county having a population of not less than three hundred nineteen thousand six hundred twenty-five (319,625) nor more than three hundred nineteen thousand seven hundred twenty-five (319,725), according to the 1980 federal census or any subsequent federal census.
+
+*History:* Acts 1891, ch. 123, §§ 3, 5, 6; Shan., §§ 7400-7402, 7404, 7406, 7408; Code 1932, §§ 12012-12015, 12017, 12019; impl. am. Acts 1978, ch. 934, §§ 7, 16, 22, 36; T.C.A. (orig. ed.), §§ 41-1206 — 41-1211; Acts 1984, ch. 855, § 1; 1988, ch. 861, § 1; 1997, ch. 100, § 1; 2003, ch. 90, § 2.
+
+<!-- section us-tn/statutes/41/41-2-105 -->
+<a name="41-2-105"></a>
+
+## Tenn. Code § 41-2-105. Labor prescribed for prisoners.
+
+<sub>[us-tn/statutes/41/41-2-105](#41-2-105)</sub>
+
+The board of workhouse commissioners shall prescribe the kind of labor at which the prisoners shall be put; provided, that when practicable, they shall be worked on the county roads in preference to all other kinds of labor.
+
+*History:* Acts 1891, ch. 123, § 5; Shan., § 7405; Code 1932, § 12016; T.C.A. (orig. ed.), § 41-1212.
+
+<!-- section us-tn/statutes/41/41-2-106 -->
+<a name="41-2-106"></a>
+
+## Tenn. Code § 41-2-106. Quarterly audit.
+
+<sub>[us-tn/statutes/41/41-2-106](#41-2-106)</sub>
+
+The board of workhouse commissioners shall, at the close of each quarter, at least two (2) days before the meeting of the county legislative body, submit the book kept by the superintendent and the minute book of the board to the county mayor, for settlement and comparison with the audited account kept in the county mayor's office; and, if found correct, the county mayor shall endorse on the books “examined and approved” and sign the books officially.
+
+*History:* Acts 1891, ch. 123, § 6; Shan., § 7407; Code 1932, § 12018; impl. am. Acts 1978, ch. 934, §§ 7, 16, 36; T.C.A. (orig. ed.), § 41-1213; Acts 2003, ch. 90, § 2.
+
+<!-- section us-tn/statutes/41/41-2-107 -->
+<a name="41-2-107"></a>
+
+## Tenn. Code § 41-2-107. Workhouse superintendents.
+
+<sub>[us-tn/statutes/41/41-2-107](#41-2-107)</sub>
+
+(a)
+
+(1) The board of commissioners shall appoint a superintendent of the workhouse.
+
+(2) The superintendent shall be appointed on the first Monday in January of every even-numbered year, and hold office for two (2) years, unless sooner suspended or removed, as provided in § 41-2-104(d).
+
+(b) The superintendent shall take an oath, and give bond for the faithful discharge of the superintendent's duty, with two (2) or more approved sureties, or an approved surety company, in the sum of one thousand dollars ($1,000), payable to the state for the use of the county, before the county mayor, which oath and bond shall be filed with the county clerk, and record of the oath and bond made on the minutes of the county legislative body.
+
+(c) The salary of the superintendent shall be fixed by the commissioners and shall be paid quarterly on the warrant of the county mayor.
+
+*History:* Acts 1891, ch. 123, § 7; Shan., §§ 7409, 7410; mod. Code 1932, §§ 12020, 12021; modified; impl. am. Acts 1978, ch. 934, §§ 7, 16, 22, 36; T.C.A. (orig. ed.), §§ 41-1214, 41-1216; Acts 2003, ch. 90, § 2.
+
+<!-- section us-tn/statutes/41/41-2-108 -->
+<a name="41-2-108"></a>
+
+## Tenn. Code § 41-2-108. Sheriff as superintendent.
+
+<sub>[us-tn/statutes/41/41-2-108](#41-2-108)</sub>
+
+Whenever the jail in any county has been declared a workhouse, as provided in § 41-2-102, the sheriff shall be ex officio the superintendent of the workhouse. All persons liable to imprisonment for safekeeping, whether charged with felonies or misdemeanors, shall be confined in the workhouse, securely kept and properly cared for.
+
+*History:* Acts 1891, ch. 123, §§ 10, 11; Shan., § 7415; mod. Code 1932, § 12024; T.C.A. (orig. ed.), § 41-1215.
+
+<!-- section us-tn/statutes/41/41-2-109 -->
+<a name="41-2-109"></a>
+
+## Tenn. Code § 41-2-109. Care of prisoners.
+
+<sub>[us-tn/statutes/41/41-2-109](#41-2-109)</sub>
+
+It is the duty of the superintendent to:
+
+(1) Discharge each prisoner as soon as the prisoner's time is out, or upon order of the board of commissioners;
+
+(2) See that the prisoners are properly guarded to prevent escape;
+
+(3) See that they are kindly and humanely treated, and properly provided with clothing, wholesome food properly cooked and prepared for eating three (3) times a day when at work;
+
+(4) See that they are warmly and comfortably housed at night and in bad weather;
+
+(5) See that when sick they have proper medicine and medical treatment, and, in case of death, are decently buried; and
+
+(6) Keep the males separate from the females.
+
+*History:* Acts 1891, ch. 123, § 8; Shan., § 7411; Code 1932, § 12022; T.C.A. (orig. ed.), § 41-1217.
+
+<!-- section us-tn/statutes/41/41-2-110 -->
+<a name="41-2-110"></a>
+
+## Tenn. Code § 41-2-110. Accounts and reports.
+
+<sub>[us-tn/statutes/41/41-2-110](#41-2-110)</sub>
+
+(a)
+
+(1) The superintendent shall keep or cause to be kept, in a well-bound book to be furnished by the county, an account of all supplies, implements and tools purchased for the workhouse, keeping the account for supplies separate from implements and tools.
+
+(2) The superintendent shall, when a purchase is made, obtain an itemized bill specifying from whom purchased, the kind and amount of the articles purchased and the date.
+
+(3) The superintendent shall approve the bill, enter it on the books and present it to the commissioners for their approval.
+
+(b) The superintendent shall make to the commissioners quarterly reports of the whole working system, the amount of the work done and its estimated value, the amount of current expenses for supplies and for tools and implements and any other matter deemed necessary by the superintendent or ordered by the commissioners or the county legislative body.
+
+*History:* Acts 1891, ch. 123, § 9; Shan., § 7412; Code 1932, § 12023; impl. am. Acts 1978, ch. 934, §§ 7, 36; T.C.A. (orig. ed.), § 41-1218.
+
+<!-- section us-tn/statutes/41/41-2-111 -->
+<a name="41-2-111"></a>
+
+## Tenn. Code § 41-2-111. Sentence to hard labor — Good time credit — Disciplinary review board.
+
+<sub>[us-tn/statutes/41/41-2-111](#41-2-111)</sub>
+
+(a) In all cases where a person is by law liable to be imprisoned in the county jail for punishment or for failure to pay a fine, that person shall be sentenced to be confined, and shall be confined, at hard labor in the county workhouse until the expiration of the sentence of imprisonment or, subject to the limitations imposed by § 40-24-104, until the fine has been worked out, paid or secured to be paid.
+
+(b) Each such prisoner who has been sentenced to the county jail or workhouse for any period of time less than one (1) year on either a misdemeanor or a felony, and who behaves uprightly, shall have deducted from the sentence imposed by the court time equal to one quarter (¼) of the sentence. In calculating the amount of good time credit earned, the one-quarter reduction shall apply to the entire sentence, including pretrial and post-trial confinement. Fractions of a day's credit for good time of one half (½) or more shall be considered a full day's credit. If any prisoner violates the rules and regulations of the jail or workhouse, or otherwise behaves improperly, the sheriff or superintendent of the institution may revoke all or any portion of the prisoner's good time credit; provided, that the prisoner is given a hearing in accordance with due process before a disciplinary review board and is found to have violated the rules and regulations of the institution.
+
+(c)
+
+(1) The disciplinary review board for each institution shall be composed of six (6) impartial members, one (1) or more of whom may be members of the jail or workhouse staff.
+
+(2) The members of the disciplinary review board, which is created by this section, shall be appointed by the sheriff or superintendent of the jail or workhouse where the institution is located, subject to approval by the county legislative body.
+
+(3) Members shall serve for a period of two (2) years, except that appointments made to fill unexpired terms shall be for the period of the unexpired terms.
+
+(4) No less than one (1) and no more than three (3) of the members of the disciplinary review board are required to transact the business authorized by this section.
+
+(5) The county legislative body is authorized to establish the rate of compensation for such board members. In any county having a population of more than seven hundred thousand (700,000) according to the 1980 federal census or any subsequent federal census, this subsection (c) shall not apply.
+
+(6) Members of the board, while acting in good faith, shall not be subject to civil liability relative to the performance of duties delegated to the board by this section.
+
+(d) The prisoner shall be given notice of the disciplinary hearing and shall have the right to call witnesses in the prisoner's behalf. The decisions of the disciplinary review board for workhouse inmates may be appealed to the sheriff or workhouse superintendent.
+
+*History:* Acts 1891, ch. 123, § 12; Shan., § 7417; Code 1932, § 12026; Acts 1967, ch. 103, § 1; impl. am. Acts 1978, ch. 934, §§ 16, 36; 1982, ch. 940, § 1; T.C.A. (orig. ed.), § 41-1219; Acts 1986, ch. 744, §§ 4-9; 1995, ch. 315, § 1; 2005, ch. 307, § 1.
+
+<!-- section us-tn/statutes/41/41-2-112 -->
+<a name="41-2-112"></a>
+
+## Tenn. Code § 41-2-112. Fine accompanying sentence to workhouse.
+
+<sub>[us-tn/statutes/41/41-2-112](#41-2-112)</sub>
+
+When any person is sentenced to the workhouse, the judge of the court trying the case shall fix the fine in each case against the prisoner at a sum equal to the state and county tax provided by law; provided, that a greater fine may be entered, in the discretion of the court.
+
+*History:* Acts 1891, ch. 123, § 13; Shan., § 7418; Code 1932, § 12027; impl. am. Acts 1979, ch. 68, § 3; T.C.A. (orig. ed.), § 41-1220.
+
+<!-- section us-tn/statutes/41/41-2-113 -->
+<a name="41-2-113"></a>
+
+## Tenn. Code § 41-2-113. Sentence to workhouse in lieu of jail.
+
+<sub>[us-tn/statutes/41/41-2-113](#41-2-113)</sub>
+
+In all cases where a person is by law liable to be imprisoned in the county jail for safekeeping or punishment, confinement in the workhouse, if one is provided, may, in the discretion of the court, be substituted.
+
+*History:* Code 1858, § 5413; Shan., § 7393; Code 1932, § 12006; impl. am. Acts 1979, ch. 68, § 3; T.C.A. (orig. ed.), § 41-1221.
+
+<!-- section us-tn/statutes/41/41-2-114 -->
+<a name="41-2-114"></a>
+
+## Tenn. Code § 41-2-114. , 41-2-115. [Reserved.]
+
+<sub>[us-tn/statutes/41/41-2-114](#41-2-114)</sub>
+
+(a) A certified statement of the sentence of each prisoner shall be made out on printed blanks provided for the purpose and delivered to the superintendent of the workhouse and to the county mayor by the clerk of the court trying the case and shall specify:
+
+(1) The name of the inmate;
+
+(2) Date of sentence;
+
+(3) Crime for which committed;
+
+(4) The term of imprisonment; and
+
+(5) Amount of fine and costs; and the superintendent and the county mayor shall enter the amount in a book provided by the county for that purpose.
+
+(b) The superintendent shall also keep a record of the age, sex, complexion, color of the hair and eyes and nationality of each inmate.
+
+*History:* Acts 1891, ch. 123, § 15; Shan., § 7420; Code 1932, § 12029; impl. am. Acts 1978, ch. 934, §§ 16, 36; impl. am. Acts 1979, ch. 68, § 3; T.C.A. (orig. ed.), § 41-1224; Acts 2003, ch. 90, § 2.
+
+<!-- section us-tn/statutes/41/41-2-116 -->
+<a name="41-2-116"></a>
+
+## Tenn. Code § 41-2-116. Statement of sentence.
+
+<sub>[us-tn/statutes/41/41-2-116](#41-2-116)</sub>
+
+[No text in source]
+
+<!-- section us-tn/statutes/41/41-2-117 -->
+<a name="41-2-117"></a>
+
+## Tenn. Code § 41-2-117. Workhouse sentence beginning after term in penitentiary.
+
+<sub>[us-tn/statutes/41/41-2-117](#41-2-117)</sub>
+
+When any inmate is sentenced by the courts to the workhouse, the inmate's time of sentence to begin after a term of imprisonment in the penitentiary has expired, the judge of the court shall, in the commitment to the penitentiary, cause this fact to appear and shall direct the warden of the penitentiary to notify the superintendent of the workhouse of the time when the inmate will be discharged. It is the warden's duty to deliver the inmate upon the order of the superintendent.
+
+*History:* Acts 1891, ch. 123, § 14; Shan., § 7419; Code 1932, § 12028; T.C.A. (orig. ed.), § 41-1225.
+
+<!-- section us-tn/statutes/41/41-2-118 -->
+<a name="41-2-118"></a>
+
+## Tenn. Code § 41-2-118. Medical care of prisoners.
+
+<sub>[us-tn/statutes/41/41-2-118](#41-2-118)</sub>
+
+(a) Where any county has a health officer and jail physician, the person shall attend on all workhouse prisoners while they remain in the jail building after sentence to the workhouse and give them medicine and medical treatment as may be necessary. The health officer and physician shall receive no additional compensation for the services other than the person's regular salary.
+
+(b) Where there is no health officer and jail physician, the county may contract for services with a private physician.
+
+*History:* Acts 1891, ch. 123, § 21; Shan., § 7427; Code 1932, § 12036; T.C.A. (orig. ed.), § 41-1226; Acts 1986, ch. 744, § 11.
+
+<!-- section us-tn/statutes/41/41-2-119 -->
+<a name="41-2-119"></a>
+
+## Tenn. Code § 41-2-119. Board for state prisoners.
+
+<sub>[us-tn/statutes/41/41-2-119](#41-2-119)</sub>
+
+(a) The state shall pay for the board of state prisoners in accordance with chapter 8 of this title.
+
+(b) Within the time requirements of § 41-8-106, the number of prisoners held and bills for the same shall be made out and sworn to by the sheriff or superintendent and certified by the clerk.
+
+*History:* Acts 1891, ch. 123, § 11; Shan., § 7416; Code 1932, § 12025; impl. am. Acts 1978, ch. 934, §§ 7, 16, 36; T.C.A. (orig. ed.), § 41-1227; Acts 1986, ch. 744, § 12.
+
+<!-- section us-tn/statutes/41/41-2-120 -->
+<a name="41-2-120"></a>
+
+## Tenn. Code § 41-2-120. Refusal to work or disorderly conduct.
+
+<sub>[us-tn/statutes/41/41-2-120](#41-2-120)</sub>
+
+(a) Any prisoner refusing to work or becoming disorderly may be confined in solitary confinement, or subjected to such other punishment, not inconsistent with humanity, as may be deemed necessary by the sheriff or superintendent for the control of the prisoners, including reducing sentence credits pursuant to the procedure established in § 41-2-111.
+
+(b) Prisoners refusing to work, or while in solitary confinement, shall receive no credit for the time so spent.
+
+*History:* Acts 1891, ch. 123, § 17; Shan., § 7422; Code 1932, § 12032; T.C.A. (orig. ed.), § 41-1228; Acts 1986, ch. 744, § 13.
+
+<!-- section us-tn/statutes/41/41-2-121 -->
+<a name="41-2-121"></a>
+
+## Tenn. Code § 41-2-121. Transfer to department of correction.
+
+<sub>[us-tn/statutes/41/41-2-121](#41-2-121)</sub>
+
+(a) Whenever the sheriff or superintendent in charge of the county workhouse or penal farm determines that a prisoner who is convicted and sentenced to the workhouse or penal farm under § 40-23-104, § 40-35-314 or former § 40-35-311 proves to be a troublemaker or does not adjust to the proper type of operation of the workhouse or penal farm and creates a problem, the sheriff or superintendent may then present to the court that ordered the prisoner confined in the county workhouse or penal farm for the term of such sentence a petition setting forth the reasons why, in the officer's opinion, an order should be entered transferring the prisoner from the county workhouse or penal farm to the department of correction.
+
+(b) A copy of the petition shall be served upon the prisoner by the sheriff and the prisoner then brought before the court to show cause why the prisoner should not be transferred from the county workhouse or penal farm to the department to serve out the term in the department in conformity with the allegations and prayer of the petition before the court. If the judge of the court that ordered the prisoner confined in the county workhouse or penal farm for the term of such sentence is not immediately available due to death, illness, recess or any other reason, the petition may be presented to and acted upon by any other judge of a court of equal or concurrent jurisdiction.
+
+*History:* Acts 1947, ch. 5, § 1; C. Supp. 1950, § 11793; modified; Acts 1967, ch. 272, § 1; T.C.A. (orig. ed.), § 41-1229; Acts 1986, ch. 744, §§ 14-16.
+
+<!-- section us-tn/statutes/41/41-2-122 -->
+<a name="41-2-122"></a>
+
+## Tenn. Code § 41-2-122. Transfer to state psychiatric hospital.
+
+<sub>[us-tn/statutes/41/41-2-122](#41-2-122)</sub>
+
+(a) Whenever the sheriff or superintendent or other official in charge of the county workhouse or penal farm determines that a prisoner convicted and sentenced to the workhouse or penal farm requires hospitalization for treatment of a mental illness, that official may seek the admission of the prisoner to a state psychiatric hospital under § 33-6-201, title 33, chapter 6, part 4 or title 33, chapter 6, part 5.
+
+(b) A prisoner from a workhouse or penal farm who is admitted to a state psychiatric hospital under § 33-6-201, title 33, chapter 6, part 4 or title 33, chapter 6, part 5 shall be returned to the workhouse or penal farm whenever the superintendent of the hospital determines that the prisoner no longer meets the standards under which the prisoner was admitted or when continued hospitalization is no longer advisable or beneficial.
+
+*History:* Acts 1947, ch. 5, § 1; C. Supp. 1950, § 11793; modified; Acts 1967, ch. 164, § 1; 1977, ch. 387, § 3; T.C.A. (orig. ed.), § 41-1230; Acts 1986, ch. 744, § 17; 2000, ch. 947, §§ 8A, 8C, 8E.
+
+<!-- section us-tn/statutes/41/41-2-123 -->
+<a name="41-2-123"></a>
+
+## Tenn. Code § 41-2-123. Road work by prisoners — Credit for time worked — Grants for litter abatement — Governmental immunity.
+
+<sub>[us-tn/statutes/41/41-2-123](#41-2-123)</sub>
+
+(a) All prisoners sentenced to the county workhouse under § 40-23-104 or former § 40-35-311 shall be worked on the county roads under the supervision of the chief administrative officer of the county highway department, when, in the opinion of the chief administrative officer, a sufficient number are available to pay the county for the necessary expense incurred for keeping and caring for them. The prisoners may be utilized by municipalities within the county by mutual agreement between the county sheriff or superintendent of the county workhouse and the chief executive officer of the municipality.
+
+(b)
+
+(1) When any prisoner has been sentenced to imprisonment in a county workhouse or county jail for a period not to exceed eleven (11) months and twenty-nine (29) days, the sheriff of the county or the superintendent of the county workhouse, or both, are authorized to permit the prisoner to work on the county roads or within municipalities within the county on roads, parks, public property, public easements or alongside public waterways up to a maximum of fifty feet (50') from the shoreline.
+
+(2) It is the duty of the prisoners to pick up and collect litter, trash and other miscellaneous items unsightly to the public that have accumulated on the county roads. All prisoners participating in this work program shall be under the supervision of the county sheriff or the sheriff's representative or the superintendent of the county workhouse or the superintendent's representative. Prisoners utilized by a municipality shall be supervised by representatives of the municipality. The prisoners may be utilized by the municipalities for such duties or manual labor as the municipality deems appropriate.
+
+(3) Work performed by the prisoner under this subsection (b) shall be credited toward reduction of the prisoner's sentence in the following manner: for each one (1) day worked on the road by the prisoner, the prisoner's sentence shall be reduced by two (2) days.
+
+(c) The commissioner of transportation is authorized to make grants to the several counties of the state, either through the office of sheriff or that of county mayor, or other appropriate official, for the purpose of funding programs for the collection of litter and trash along county, state and interstate roads and highways within the respective counties. The grants may provide for the use of labor of prisoners sentenced to the county workhouse and may fund expenses, including, but not limited to, salaries, administration and the purchase, maintenance and operation of equipment. Not more than ten percent (10%) of the funds awarded by a grant under this subsection (c) shall be expended for the purpose of advertising or promoting a litter and trash collection program, and no part of such funds shall be used to purchase supplies, materials or equipment displaying the name or likeness of the administrator of such program or of any other individual. Local county officials and other recipients may submit applications outlining a plan for litter abatement, which may include recycling programs, to the department of transportation. All applications shall be subject to prior review and approval by the governor or designated agent.
+
+(d)
+
+(1) Neither the state nor any municipality, county or political subdivision of the state, nor any employee or officer thereof, shall be liable to any person for the acts of any prisoner while on a work detail, while being transported to or from a work detail, while attempting an escape from a work detail or after escape from a work detail.
+
+(2) Except as provided in § 9-8-307, neither the state nor any municipality, county or political subdivision of the state, nor any employee or officer thereof, shall be liable to any prisoner or prisoner's family for death or injuries received while on a work detail, other than for medical treatment for the injury during the period of the prisoner's confinement.
+
+*History:* Acts 1915, ch. 107, § 2; Shan., § 7207a2; Code 1932, § 11794; modified; impl. am. Acts 1978, ch. 934, §§ 16, 36; Acts 1979, ch. 249, §§ 1, 2; 1981, ch. 93, §§ 1, 2; 1981, ch. 290, § 1; 1981, ch. 307, § 4; T.C.A. (orig. ed.), § 41-1231; Acts 1983, ch. 98, §§ 1-5; 1986, ch. 744, §§ 18, 19; 1989, ch. 511, § 2; 2003, ch. 90, § 2; 2004, ch. 907, § 1.
+
+<!-- section us-tn/statutes/41/41-2-124 -->
+<a name="41-2-124"></a>
+
+## Tenn. Code § 41-2-124. Work contracts with other counties.
+
+<sub>[us-tn/statutes/41/41-2-124](#41-2-124)</sub>
+
+Any county not desiring to work its workhouse prisoners may, through its county mayor, by direction of the county legislative body, contract with any other county for the custody and employment of such prisoners. The prisoners shall then be worked and guarded by the county contracting to take them and shall be subject to any rules that may be established by the workhouse commissioners of that county.
+
+*History:* Acts 1891, ch. 123, § 22; Shan., § 7428; Code 1932, § 12037; impl. am. Acts 1978, ch. 934, §§ 7, 16, 36; T.C.A. (orig. ed.), § 41-1232; Acts 2003, ch. 90, § 2.
+
+<!-- section us-tn/statutes/41/41-2-125 -->
+<a name="41-2-125"></a>
+
+## Tenn. Code § 41-2-125. Contracts with department of transportation.
+
+<sub>[us-tn/statutes/41/41-2-125](#41-2-125)</sub>
+
+The department of transportation is authorized to enter into and make such contracts as may be deemed advisable by the department, with county officials charged by law to work workhouse prisoners in the construction or reconstruction of roads and to compensate such counties by allowing credit to the county in cooperating in the construction or reconstruction of roads with the department, for the state or federal government, upon such terms as may be approved by the appropriate department of the government of the United States and the Tennessee department of transportation.
+
+*History:* Acts 1917, ch. 40, § 3; Shan., § 7581a22; impl. am. Acts 1923, ch. 7, §§ 1, 33; Code 1932, § 12204; modified; impl. am. Acts 1959, ch. 9, § 3; impl. am. Acts 1972, ch. 829, § 7; impl. am. Acts 1981, ch. 264, § 12; T.C.A. (orig. ed.), § 41-1233.
+
+<!-- section us-tn/statutes/41/41-2-126 -->
+<a name="41-2-126"></a>
+
+## Tenn. Code § 41-2-126. Contract to bail out prisoner — Surrender of prisoner by bailee — Action against delinquent bailee.
+
+<sub>[us-tn/statutes/41/41-2-126](#41-2-126)</sub>
+
+(a) Any person, after sentence of punishment by imprisonment of any prisoner has expired, may, by contract with the workhouse commissioners and with the consent of the prisoner, bail out any prisoner, under the following form and conditions:
+
+State of Tennessee,
+
+County of.
+
+I,, principal, and, sureties, do hereby agree to pay the State of Tennessee, for the use of county, the sum of dollars, in monthly installments of dollars, to be paid on the day of each month, until the whole is paid, this being the amount for which is confined in the county workhouse. agrees to be bailed out of the workhouse by above parties, and agrees to work out or pay the amount above specified as therein stated, at the office of the county mayor. Should fail to do so, then is liable to be arrested and delivered to the superintendent of the workhouse, to work out any balance unpaid and the costs of the arrest. In case of default and arrest, the bailee is only liable for the amount falling due prior to the arrest.
+
+This day of, 20.
+
+(b)
+
+(1) The prisoner, while so bailed, shall be in the hands of the bailee, who may, at any time, surrender and turn over the prisoner to the superintendent of the workhouse and shall be discharged from further liability on the contract; provided, that the bailee shall pay into the county treasury, on receivable warrant of the county mayor, the amount falling due by the terms of the contract prior to the surrender of the prisoner.
+
+(2) The bailee shall have the power to arrest the prisoner in person or through any sheriff or constable anywhere in the state; and the prisoner, when arrested, shall be delivered to the superintendent of the workhouse and shall be compelled to work out such part of the original fine and costs as have not been worked out or paid by the prisoner under the agreement and the costs of the arrest in addition.
+
+(c) If the bailee fails to pay the fine and costs, or costs only, according to the agreement, then the county mayor shall, in the name of the state, for the use of the county, proceed against the bailee and the sureties before any general sessions or circuit court.
+
+*History:* Acts 1891, ch. 123, §§ 19, 20; Shan., §§ 7424-7426; Code 1932, §§ 12033-12035; impl. am. Acts 1978, ch. 934, §§ 7, 16, 36; impl. am. Acts 1979, ch. 68, § 3; T.C.A. (orig. ed.), §§ 41-1234 — 41-1236; Acts 2003, ch. 90, § 2.
+
+<!-- section us-tn/statutes/41/41-2-127 -->
+<a name="41-2-127"></a>
+
+## Tenn. Code § 41-2-127. Release of prisoners for occupational, scholastic or medical purposes.
+
+<sub>[us-tn/statutes/41/41-2-127](#41-2-127)</sub>
+
+(a) Counties having a population of six hundred thousand (600,000) or more, according to the 1960 federal census or any subsequent federal census, shall permit certain prisoners to leave the workhouse or jail during reasonable and necessary hours for occupational, scholastic or medical purposes as provided in §§ 41-2-127 — 41-2-132.
+
+(b) All other counties of this state are authorized to permit certain prisoners to leave the workhouse or jail during reasonable and necessary hours for occupational, scholastic or medical purposes as provided in §§ 41-2-127 — 41-2-132.
+
+*History:* Acts 1967, ch. 259, § 1; 1972, ch. 626, § 1; T.C.A., § 41-1237.
+
+<!-- section us-tn/statutes/41/41-2-128 -->
+<a name="41-2-128"></a>
+
+## Tenn. Code § 41-2-128. Prisoners who may apply for release — Procedure.
+
+<sub>[us-tn/statutes/41/41-2-128](#41-2-128)</sub>
+
+(a) Whenever any person has been sentenced to undergo imprisonment in a county workhouse, referred to as the “workhouse” in this chapter, for the commission of a crime defined as a misdemeanor by the laws of the state of Tennessee, the county board of commissioners, if there is one, or, otherwise, the judge of the circuit court, criminal court or general sessions court having jurisdiction in the county where the person is imprisoned, upon application made therefore by the warden, superintendent, prison keeper or other administrative head of a workhouse, may, by order, direct the warden, superintendent, prison keeper or other administrative head of a workhouse to permit the prisoner to leave the workhouse during necessary and reasonable hours for the purpose of working at the prisoner's employment, conducting the prisoner's own business or other self-employed occupation, including, in the case of a woman, housekeeping and attending to the needs of the woman's family, seeking employment, attendance at an educational institution or securing medical treatment. Similarly, the judge of the circuit court, criminal court or general sessions court having jurisdiction in the county where the person is imprisoned may, upon application of the sheriff, enter a like order for the same purpose for jail prisoners. The order may be rescinded or modified at any time with or without notice to the prisoner.
+
+(b) Whenever any person has been sentenced to undergo imprisonment in a county workhouse due to the violation of a criminal statute that is a felony under the laws of the state of Tennessee, then the individual may be allowed to leave the county workhouse during necessary and reasonable hours for occupational, scholastic or medical purposes. Any individual serving a felony sentence based on a crime against person or property who has a previous sentence defined as a felony against person or property, as defined by the laws of the state of Tennessee or any other state of the United States or by the criminal statutes of the government of the United States, shall not be eligible to apply for release from the county workhouse during reasonable and necessary hours for occupational, scholastic or medical purposes as provided in §§ 41-2-127 — 41-2-132.
+
+(c)
+
+(1) Notwithstanding this section, § 55-10-402 or § 55-50-504(a)(2) to the contrary, the judge may sentence persons convicted of a second violation of § 55-10-401 or § 55-50-504(a)(2), to the work release program established pursuant to this section if, prior to doing so, the following conditions have been met:
+
+(A) An investigative report is completed and considered by the judge, with the report confirming the defendant's employment and the employer's willingness to participate in the work release program, including, but not limited to, reports to monitor the defendant's attendance, performance and response to treatment;
+
+(B) A plan acceptable to the judge is established to provide for the monitoring of the defendant's whereabouts while at or on the defendant's job; and
+
+(C) The defendant agrees to defray, to the best of the defendant's ability, the cost of incarceration and treatment.
+
+(2) No person convicted of a second violation of § 55-10-401 that results in personal injury to, or the death of, another shall be sentenced to the work release program.
+
+(3) As a condition to participation in the work release program, the defendant must agree to be screened, at least daily, for the purpose of determining whether the defendant has consumed alcohol or illegal drugs.
+
+(4) A defendant permitted to participate in a work release program pursuant to this section shall not be permitted to operate a motor vehicle while participating in the program and shall at all times, when not actually at the place of employment or while being transported to or from the place of employment, remain in actual incarceration as provided by law.
+
+(5)
+
+(A) The judge shall, at the time of sentencing, cause the sentencing order to reflect the defendant's cost of incarceration and treatment and shall affix to the order, taking into consideration the defendant's ability to pay, the time and manner in which the costs are to be paid. The court shall enter the necessary orders requiring that the costs of incarceration and treatment be paid or secured, including, but not limited to, orders of probation that include, as a condition thereof, the payment of costs covered by this subdivision (c)(5).
+
+(B) When a defendant alleges inability to pay pursuant to the terms set out by the order, the defendant may petition the court for modification as to the terms of payment. When it is determined that the defendant is unable to pay the entirety of the costs covered by this subdivision (c)(5) in the time and manner imposed by the court, any costs imposed against the defendant shall be pursuant to a schedule promulgated by the chief administrative officer of the county, or the officer's designee, with the schedule to be based upon the defendant's ability to pay the same.
+
+(C) In promulgating the schedule governing costs and the amount thereof to be paid by the defendant, the chief administrative officer of the county, or the officer's designee, shall consider the defendant's ability to pay and the disbursement schedule set forth in § 41-2-129 and shall incorporate payments ordered in this subsection (c) into the schedule.
+
+(D) In no event shall a person be denied access to this program or be denied discharge from incarceration as a result of that person's inability to pay.
+
+(6) A county that permits a person convicted of a second offense violation of § 55-10-401 to be sentenced to a work release program shall maintain records sufficient to allow an annual determination of whether participation in any way diminishes the effectiveness of § 55-10-402.
+
+(7)
+
+(A) On an annual basis, the county legislative body shall conduct a public hearing to examine, monitor and evaluate the work release program operating under the authority of this subsection (c) to ensure that all requirements of this subsection (c) are being complied with and that the program is being operated in accordance with this subsection (c). As part of the public hearing, the county legislative body shall discuss the program's effectiveness and compliance and hear the opinions of the public concerning the program. The county legislative body shall give notice of the public hearing at least thirty (30) days prior to the meeting.
+
+(B) If the county legislative body finds through its public hearing or any other information the body may obtain that the work release program is being operated in compliance with this subsection (c), it shall so certify the program. The certification shall be transmitted to all judges having jurisdiction over the offense of driving under the influence of an intoxicant in the county.
+
+(C) If the board finds that a work release program is not being operated in compliance with this subsection (c), it shall not certify the program. The failure of certification shall be transmitted to all judges having jurisdiction over the offense of driving under the influence of an intoxicant in the county.
+
+*History:* Acts 1967, ch. 259, § 2; 1972, ch. 626, § 2; impl. am. Acts 1978, ch. 934, § 36; 1980, ch. 692, §§ 1, 2; T.C.A., § 41-1238; Acts 1990, ch. 1065, § 1; 1991, ch. 269, § 1; 1991, ch. 472, §§ 1, 2; 1992, ch. 902, §§ 1-3; 1995, ch. 187, § 1; 2002, ch. 628, § 1; 2013, ch. 154, §§ 39, 40.
+
+<!-- section us-tn/statutes/41/41-2-129 -->
+<a name="41-2-129"></a>
+
+## Tenn. Code § 41-2-129. Wages or salary of employed prisoners — Liability of prisoner for prisoner’s board in the workhouse — Work release.
+
+<sub>[us-tn/statutes/41/41-2-129](#41-2-129)</sub>
+
+(a) When a prisoner is employed for wages or salary, the warden, superintendent or other person in charge of the workhouse shall collect the wages or salary or require the prisoner to turn over the prisoner's wages or salary when received; and the warden, superintendent or other person in charge of the workhouse shall deposit the wages or salary in a trust checking account and shall keep a ledger showing the status of the account of each prisoner. In the case of a jail prisoner, the sheriff shall collect the wages or salary of the prisoner or require the prisoner to turn over the wages or salary when received and shall perform the duties prescribed in this subsection (a) for the warden, superintendent or other person in the case of workhouse prisoners.
+
+(b)
+
+(1) Every prisoner gainfully employed shall be liable for the cost of that prisoner's board in the workhouse, as fixed by the county commissioners.
+
+(2) If necessarily absent from the workhouse at a meal time, a prisoner shall, at the prisoner's request, be furnished with an adequate nourishing lunch to carry to work.
+
+(3) The warden, superintendent or other person in charge of the workhouse shall charge the prisoner's account if the prisoner has one for such board.
+
+(4) If the prisoner is gainfully self-employed, the prisoner shall pay for such board, in default of which the prisoner's privilege under §§ 41-2-127 — 41-2-132 shall be automatically forfeited.
+
+(5) If the workhouse food is furnished directly by the county, the warden, superintendent or other person in charge of the workhouse shall account for and pay over such board payments to the county.
+
+(6) The same provisions shall apply in the case of jail prisoners, except that the county legislative body shall have and exercise the duties and authority prescribed for the county board of commissioners in the case of workhouse prisoners and the sheriff shall have and exercise the duties and authority prescribed for the warden, superintendent or other person in the case of workhouse prisoners.
+
+(c) By order of the county board of commissioners, or county legislative body if there is no county board of commissioners, or in the case of jail prisoners, the wages or salaries of employed prisoners shall be disbursed for the following purposes in the order stated:
+
+(1) The board of the prisoner;
+
+(2) Necessary travel expenses to and from work and other incidental expenses of the prisoner;
+
+(3) Support of the prisoner's dependents, if any, the amount to be determined by the local governing body of the county workhouse or by the county legislative body in the case of jail prisoners;
+
+(4) Payment of docket costs connected with the commitment of the person;
+
+(5) Payment, either in full or ratably, of the prisoner's obligations acknowledged by the prisoner in writing or that have been reduced to judgment;
+
+(6) After deductions are made in accordance with subdivisions (c)(1)-(5), two dollars ($2.00), if there is at least a balance of two dollars ($2.00) in the account, shall be deducted each month from a prisoner's trust account for any month the prisoner is gainfully employed, to be applied to the county-operated victim's assistance program, if such a program exists in the county; and
+
+(7) After deductions are made in accordance with subdivisions (c)(1)-(6), four dollars ($4.00), if there is at least a balance of four dollars ($4.00) in the account, shall be deducted each month from a prisoner's trust account for any month the prisoner is gainfully employed, to be directly applied to satisfy any judgments, against the prisoner, for restitution in favor of the victim.
+
+(d) As an alternative to the procedures described in subsections (a), (b) and (c), the sentencing court may place a prisoner on work release subject to the terms and conditions that the sheriff and the sentencing court may agree upon.
+
+*History:* Acts 1967, ch. 259, §§ 3, 4; 1972, ch. 626, §§ 3, 4; impl. am. Acts 1978, ch. 934, §§ 7, 36; T.C.A., §§ 41-1239, 41-1240; Acts 1991, ch. 383, § 1; 1998, ch. 746, § 1; 2000, ch. 655, § 1; 2011, ch. 261, § 1.
+
+<!-- section us-tn/statutes/41/41-2-130 -->
+<a name="41-2-130"></a>
+
+## Tenn. Code § 41-2-130. Employment of prisoners in another county.
+
+<sub>[us-tn/statutes/41/41-2-130](#41-2-130)</sub>
+
+(a) The county board of commissioners, or county legislative body if there is no county board of commissioners, may, by order, authorize the warden, superintendent or other person in charge of the workhouse to whom the prisoner is committed to arrange with another warden, superintendent or other person in charge of a workhouse for the employment of the prisoner in the other's county and, while so employed, to be in the other's custody but in other respects to be and continue subject to the commitment.
+
+(b) In like manner, the county legislative body may authorize the sheriff to so arrange with the sheriff of another county, in the case of jail prisoners, for employment of any such prisoner in the other's county, to be in that sheriff's custody while so employed but in all other respects to be and continue subject to the commitment.
+
+*History:* Acts 1967, ch. 259, § 5; 1972, ch. 626, § 5; impl. am. Acts 1978, ch. 934, §§ 7, 36; T.C.A., § 41-1241.
+
+<!-- section us-tn/statutes/41/41-2-131 -->
+<a name="41-2-131"></a>
+
+## Tenn. Code § 41-2-131. Grounds for refusal to release prisoner.
+
+<sub>[us-tn/statutes/41/41-2-131](#41-2-131)</sub>
+
+The warden, superintendent or other person in charge of a workhouse may refuse to permit the prisoner to exercise the privilege to leave the workhouse for any breach of discipline or other violation of workhouse regulations. Similarly, the sheriff may refuse to permit the prisoner to exercise the privilege to leave the jail for any breach of discipline or other violation of jail regulations.
+
+*History:* Acts 1967, ch. 259, § 6; 1972, ch. 626, § 6; T.C.A., § 41-1242.
+
+<!-- section us-tn/statutes/41/41-2-132 -->
+<a name="41-2-132"></a>
+
+## Tenn. Code § 41-2-132. Contracts with other governmental agencies for accepting work release prisoners.
+
+<sub>[us-tn/statutes/41/41-2-132](#41-2-132)</sub>
+
+The warden, superintendent, prison keeper or other administrative head of a workhouse shall be authorized, with the approval of the local governing body of the county workhouse, to jointly contract with any other governmental agency, whether federal, state, county or municipal, with regard to accepting prisoners in custody of such other governmental agency or agencies for purposes of participation in the work release program under §§ 41-2-127 — 41-2-132. Also, the sheriff may, with the approval of the county legislative body, contract with another unit of government with regard to accepting prisoners in the custody of that government for the purpose of participating in the work release program.
+
+*History:* Acts 1967, ch. 259, § 7; 1972, ch. 626, § 7; impl. am. Acts 1978, ch. 934, §§ 7, 36; T.C.A., § 41-1243.
+
+<!-- section us-tn/statutes/41/41-2-133 -->
+<a name="41-2-133"></a>
+
+## Tenn. Code § 41-2-133. Institution of work release programs by counties — Costs.
+
+<sub>[us-tn/statutes/41/41-2-133](#41-2-133)</sub>
+
+(a) All counties in the state, except as provided in subsection (b), may institute a work release program in accordance with this chapter.
+
+(b) This section shall not apply to any county having a population, according to the 1970 federal census or any subsequent federal census, of:
+
+not less than nor more than
+
+14,400 14,500
+
+19,500 19,600
+
+20,200 20,300
+
+28,000 28,100
+
+30,400 30,500
+
+(c) The state's share of the cost imposed on local governments by the work release program as instituted by this section shall be funded by the increase in state taxes apportioned by law to cities and counties that are not specifically earmarked for a particular purpose.
+
+*History:* Acts 1967, ch. 285, § 1; 1973, ch. 87, § 1; 1980, ch. 911, §§ 1, 4, 5; T.C.A., § 41-1244.
+
+<!-- section us-tn/statutes/41/41-2-134 -->
+<a name="41-2-134"></a>
+
+## Tenn. Code § 41-2-134. Commission created to authorize work release.
+
+<sub>[us-tn/statutes/41/41-2-134](#41-2-134)</sub>
+
+(a) There is created a commission to authorize prisoners to come under a work release program whenever any person has been committed to the workhouse or similar place of confinement and to approve educational programs established pursuant to § 41-2-145.
+
+(b) The commission, as authorized in this section, is authorized and empowered to permit the defendant to leave the workhouse during approved working hours to work at a place of employment and to earn a living to meet, in whole or in part, the cost of the prisoner's current financial obligations; provided, that the prisoner returns to the workhouse each day after work and that the prisoner is released only for related rehabilitative purposes as recommended by the correctional/rehabilitation work release coordinator.
+
+(c)
+
+(1) In any county having a population of not less than eight hundred twenty-five thousand (825,000) nor more than eight hundred thirty thousand (830,000), according to the 1990 federal census or any subsequent federal census, and in any county having a metropolitan form of government and a population of not less than one hundred thousand (100,000), according to the 1990 federal census or any subsequent federal census, the commission shall be composed of not more than twelve (12) members nor less than three (3) members, who shall meet as three-member panels for the purpose of reviewing and approving applications for work release.
+
+(2) In other counties, the commission shall be composed of three (3) members.
+
+(3) In all counties:
+
+(A) The sheriff or workhouse superintendent shall appoint the members of the commission, subject to the approval of the county legislative body;
+
+(B) Each member shall serve a four-year term; and
+
+(C) A person appointed to fill a vacancy shall serve for the remainder of the unexpired term.
+
+(d) The commission shall meet weekly or at the call of the sheriff at the sheriff's office.
+
+*History:* Acts 1967, ch. 285, § 2; 1973, ch. 87, § 1; 1977, ch. 395, § 1; 1980, ch. 911, § 2; T.C.A., § 41-1245; Acts 1986, ch. 744, §§ 20, 21; 1995, ch. 472, § 1; 1996, ch. 849, § 1.
+
+<!-- section us-tn/statutes/41/41-2-135 -->
+<a name="41-2-135"></a>
+
+## Tenn. Code § 41-2-135. Petition to come under the work release program.
+
+<sub>[us-tn/statutes/41/41-2-135](#41-2-135)</sub>
+
+A prisoner desiring to come under the work release program shall file a petition with the work release coordinator of the correctional/rehabilitation division. The petition must be joined in by the sheriff and concurred in by the warden of the workhouse and approved by the commission.
+
+*History:* Acts 1967, ch. 285, § 3; 1973, ch. 87, § 1; T.C.A., § 41-1246.
+
+<!-- section us-tn/statutes/41/41-2-136 -->
+<a name="41-2-136"></a>
+
+## Tenn. Code § 41-2-136. Grounds for removal from program.
+
+<sub>[us-tn/statutes/41/41-2-136](#41-2-136)</sub>
+
+Any prisoner placed under the work release program may be taken out of the program for just cause by the commission. In the event a prisoner is taken out of the work release program, the prisoner shall remain in the workhouse and complete the sentence.
+
+*History:* Acts 1967, ch. 285, § 4; 1973, ch. 87, § 1; T.C.A., § 41-1247.
+
+<!-- section us-tn/statutes/41/41-2-137 -->
+<a name="41-2-137"></a>
+
+## Tenn. Code § 41-2-137. Failure to return from work on time as evidence of intent to escape — Penalty.
+
+<sub>[us-tn/statutes/41/41-2-137](#41-2-137)</sub>
+
+In the event a prisoner placed under the work release program does not return to the workhouse at the time specified by the warden or the work release coordinator as a condition of being placed under the work release program, the failure to return shall constitute prima facie evidence of intent to escape and the prisoner shall thereby be subject to those penalties as are imposed or shall hereafter be imposed under the general law of this state for persons charged with the crime of escape.
+
+*History:* Acts 1967, ch. 285, § 5; 1973, ch. 87, § 1; T.C.A., § 41-1248.
+
+<!-- section us-tn/statutes/41/41-2-138 -->
+<a name="41-2-138"></a>
+
+## Tenn. Code § 41-2-138. Monthly report to sentencing judge.
+
+<sub>[us-tn/statutes/41/41-2-138](#41-2-138)</sub>
+
+The warden of the workhouse shall file a monthly report with respect to each prisoner placed under the work release program with the judge by whom the prisoner was sentenced advising the judge as to the conduct and financial achievement of the prisoner.
+
+*History:* Acts 1967, ch. 285, § 6; 1973, ch. 87, § 1; T.C.A., § 41-1249.
+
+<!-- section us-tn/statutes/41/41-2-139 -->
+<a name="41-2-139"></a>
+
+## Tenn. Code § 41-2-139. Liability of participating prisoners for program costs.
+
+<sub>[us-tn/statutes/41/41-2-139](#41-2-139)</sub>
+
+Any prisoner placed under the work release program who has been convicted of a misdemeanor shall pay to the workhouse, for housing, board and administration of the program, the sum of not less than six dollars ($6.00) nor more than twenty-eight dollars ($28.00) for each day the prisoner works at employment away from the workhouse, in addition to any fine imposed by the court. The amount to be paid shall be determined by the board of commissioners established by § 41-2-134 and in accordance with § 41-2-129(b)(1).
+
+*History:* Acts 1967, ch. 285, § 7; 1973, ch. 87, § 1; 1976, ch. 812, § 1; 1980, ch. 911, § 3; T.C.A., § 41-1250; Acts 1986, ch. 787, § 1.
+
+<!-- section us-tn/statutes/41/41-2-140 -->
+<a name="41-2-140"></a>
+
+## Tenn. Code § 41-2-140. Disbursement of wages — Duty of warden.
+
+<sub>[us-tn/statutes/41/41-2-140](#41-2-140)</sub>
+
+The warden of the workhouse shall be responsible for the receipt and disbursement of all wages earned by a participating prisoner, and the wages shall be received, disbursed and accounted for in the fashion directed by the finance director of a metropolitan government.
+
+*History:* Acts 1967, ch. 285, § 8; 1973, ch. 87, § 1; T.C.A., § 41-1251.
+
+<!-- section us-tn/statutes/41/41-2-141 -->
+<a name="41-2-141"></a>
+
+## Tenn. Code § 41-2-141. Rules and regulations governing work release program.
+
+<sub>[us-tn/statutes/41/41-2-141](#41-2-141)</sub>
+
+(a) The sheriff, the correctional/rehabilitation work release coordinator and the warden of the workhouse shall establish rules and regulations for the orderly operation of the work release program. The rules and regulations must be approved by the commission.
+
+(b) A violation of any rules and regulations so promulgated shall constitute cause for the removal of the prisoner from the program under the provisions of § 41-2-136.
+
+*History:* Acts 1967, ch. 285, § 9; 1973, ch. 87, § 1; T.C.A., § 41-1252.
+
+<!-- section us-tn/statutes/41/41-2-142 -->
+<a name="41-2-142"></a>
+
+## Tenn. Code § 41-2-142. Furlough program.
+
+<sub>[us-tn/statutes/41/41-2-142](#41-2-142)</sub>
+
+(a) All counties in the state having duly adopted a consolidated or metropolitan form of government pursuant to title 7, chapter 1 shall institute a furlough program for workhouse prisoners.
+
+(b) All counties having a population of six hundred thousand (600,000) or more, according to the 1970 federal census or any subsequent federal census, shall institute a furlough program for county jail or workhouse prisoners.
+
+*History:* Acts 1973, ch. 13, § 1; 1977, ch. 372, § 1; T.C.A., § 41-1253; Acts 1987, ch. 49, § 1.
+
+<!-- section us-tn/statutes/41/41-2-143 -->
+<a name="41-2-143"></a>
+
+## Tenn. Code § 41-2-143. Conditions for furlough — Procedure.
+
+<sub>[us-tn/statutes/41/41-2-143](#41-2-143)</sub>
+
+(a) Whenever any person has been committed to the county jail or county workhouse, any sheriff or workhouse superintendent of a county with a population of seven hundred thousand (700,000) or more, according to the 1980 federal census or any subsequent federal census, is authorized, in the official's sole discretion, to permit an inmate to leave the place of confinement on furlough under such rules and regulations as may be prescribed and promulgated by the sheriff or workhouse superintendent.
+
+(b) Whenever any person has been committed to the workhouse in a county having a metropolitan form of government, the metropolitan sheriff is authorized, in the sheriff's sole discretion, to permit an inmate to leave the place of confinement on furlough, under such rules and regulations as may be prescribed and promulgated by the sheriff.
+
+(c) All furloughs shall be made on an individual basis under reasonable conditions to inmates:
+
+(1) In the event of serious illness or death of a member of the inmate's immediate family;
+
+(2) Who is on the work release program; or
+
+(3) Who has remaining before the inmate's scheduled release date a certain maximum number of days, which maximum number of days shall be fixed by a schedule to be included in the rules and regulations prescribed and promulgated by the sheriff or workhouse superintendent.
+
+(d) Furlough will be for a maximum of three (3) days, unless a longer time is specifically authorized by the sheriff or workhouse superintendent, and shall be granted only to those with a record of behavior and conduct as to be worthy of the privilege.
+
+(e) Any inmate eligible to be granted a furlough by the sheriff, chief jail administrator or workhouse superintendent may make application to that superintendent or sheriff upon forms furnished by the workhouse or sheriff's department. The sheriff or the workhouse superintendent, after due consideration, may approve, reject or modify the request for furlough or may defer action on a request. The request shall be granted only upon notification of the furlough to the committing judge and to law enforcement authorities in the county of the prisoner's former residence.
+
+*History:* Acts 1973, ch. 13, § 2; 1977, ch. 372, § 2; T.C.A., § 41-1254; Acts 1987, ch. 49, § 2.
+
+<!-- section us-tn/statutes/41/41-2-144 -->
+<a name="41-2-144"></a>
+
+## Tenn. Code § 41-2-144. Inmate incentive program.
+
+<sub>[us-tn/statutes/41/41-2-144](#41-2-144)</sub>
+
+All counties in the state having duly adopted a consolidated or metropolitan form of government pursuant to title 7, chapter 1, and all counties of the state having a population of six hundred thousand (600,000) or more, according to the 1970 federal census or any subsequent federal census, shall institute an inmate incentive program for workhouse prisoners, as set out in § 41-2-145.
+
+*History:* Acts 1973, ch. 100, § 1; 1977, ch. 395, § 2; T.C.A., § 41-1255.
+
+<!-- section us-tn/statutes/41/41-2-145 -->
+<a name="41-2-145"></a>
+
+## Tenn. Code § 41-2-145. Program and rating system — Reduction of time to serve.
+
+<sub>[us-tn/statutes/41/41-2-145](#41-2-145)</sub>
+
+(a)
+
+(1) The sheriff of any county having a consolidated or metropolitan form of government and all counties of the state having a population of six hundred thousand (600,000) or more, according to the 1970 federal census or any subsequent federal census, shall develop an inmate incentive program for workhouse prisoners, whereby credit may be given toward the reduction of time that an inmate is required to serve for the inmate's participation in academic or vocational education classes sponsored by the consolidated or metropolitan government and all counties of the state having a population of six hundred thousand (600,000) or more, according to the 1970 federal census or any subsequent federal census, and for above average performance in the inmate's job placement, on the basis of a rating system devised by the sheriff.
+
+(2) In all other counties, the sheriff or superintendent may develop an inmate incentive program for workhouse prisoners whereby credit may be given toward the reduction of time that an inmate is required to serve for the inmate's participation in academic or vocational education classes on the basis of a rating system.
+
+(b) The program and rating system shall be approved by a three-member commission established pursuant to § 41-2-134. The commission shall be the same commission as set up to oversee the work release program.
+
+(c) All reductions in time to be served by the prisoners shall be approved by the commission. Those credits of time shall be in addition to any other credits toward sentence reduction to which workhouse inmates are entitled by provisions of any other law.
+
+(d) The sheriff is authorized to develop a schedule whereby an inmate is credited with a certain amount of time for active participation in an academic or vocational training program for a certain number of days and with a certain amount of time for maintaining a rating of above average job performance for a certain number of days.
+
+(e) Those credits on time shall be in addition to any other credits toward sentence reduction to which workhouse inmates are entitled by any other law.
+
+(f) Notwithstanding any law to the contrary, a county sheriff may create an inmate reentry education program. The successful completion of a reentry education program may allow an inmate to qualify for an educational sentence reduction credit of sixty (60) days if the inmate successfully receives a high school equivalency credential, high school diploma, vocational education diploma, or other postsecondary or industry-recognized certification. No credit will be given for any credential, diploma, degree, or certification unless the course of study, including the institution or entity through which the credential, diploma, degree, or certification is offered, has received the prior approval of the department of correction.
+
+*History:* Acts 1973, ch. 100, § 2; 1977, ch. 395, § 3; T.C.A., § 41-1256; Acts 1986, ch. 744, §§ 22, 23; 2019, ch. 346, § 1.
+
+<!-- section us-tn/statutes/41/41-2-146 -->
+<a name="41-2-146"></a>
+
+## Tenn. Code § 41-2-146. Workhouse or jail maintenance work — Reduction of sentence for inmate labor.
+
+<sub>[us-tn/statutes/41/41-2-146](#41-2-146)</sub>
+
+(a) When any prisoner has been sentenced to imprisonment in a county workhouse or jail or is serving time in the county jail or workhouse pursuant to an agreement with the department of correction, the sheriff or superintendent of the county shall be authorized to permit the prisoner to participate in work programs.
+
+(b) Work performed by the prisoner under this section shall be credited toward reduction of the prisoner's sentence in the following manner: for each one (1) day worked on such duties by the prisoner the sentence shall be reduced by two (2) days.
+
+*History:* Acts 1980, ch. 688, § 1; 1981, ch. 276, §§ 1-5; T.C.A., § 41-1257; Acts 1986, ch. 744, § 24.
+
+<!-- section us-tn/statutes/41/41-2-147 -->
+<a name="41-2-147"></a>
+
+## Tenn. Code § 41-2-147. Certain prisoners in local jails or workhouses — Eligibility for work-related programs — Credits.
+
+<sub>[us-tn/statutes/41/41-2-147](#41-2-147)</sub>
+
+(a) The sheriff or administrative authority having responsibility for the custody of any person sentenced to a local jail or workhouse pursuant to former § 40-35-302 [repealed], § 40-35-306 [repealed], § 40-35-307 [repealed] or § 40-35-311 [repealed] or present § 40-35-302, § 40-35-306, § 40-35-307 or § 40-35-314 shall, when a person has become eligible for work related programs pursuant to those sections, be authorized to permit the person to perform any of the duties set out in § 41-2-123 or § 41-2-146.
+
+(b) Work performed by a prisoner under this section shall be credited toward reduction of the prisoner's sentence in the following manner: for each one (1) day worked on such duties by the prisoner the sentence shall be reduced by two (2) days.
+
+(c) Any prisoner receiving sentence credits under this section shall not be eligible for the sentence reduction authorized by § 41-2-111.
+
+*History:* Acts 1984, ch. 841, § 1.
+
+<!-- section us-tn/statutes/41/41-2-148 -->
+<a name="41-2-148"></a>
+
+## Tenn. Code § 41-2-148. Inmate labor for private purposes — Travel restrictions.
+
+<sub>[us-tn/statutes/41/41-2-148](#41-2-148)</sub>
+
+(a) No sheriff, jailer or other person responsible for the care and custody of inmates housed in a county or municipal jail or workhouse may employ, require or otherwise use any inmate housed in the jail or workhouse to perform labor that will or may result directly or indirectly in the sheriff's, jailer's or other person's personal gain, profit or benefit or in gain, profit or benefit to a business partially or wholly owned by the sheriff, jailer or other person. This subsection (a) shall apply regardless of whether the inmate is or is not compensated for the labor.
+
+(b)
+
+(1) No sheriff, jailer or other person responsible for the care and custody of inmates housed in a county or municipal jail or workhouse may permit any inmate housed in the jail or workhouse to perform any labor for the gain, profit or benefit of a private citizen or for-profit corporation, partnership or other business, unless the labor is part of a court-approved work release program or unless the work release program operates under a commission established pursuant to § 41-2-134.
+
+(2) Inmates housed in a county or municipal jail or workhouse may perform any labor on behalf of a charitable organization or a nonprofit corporation.
+
+(3) Subject to the approval of the board of regents, inmates of a county or municipal jail or workhouse may perform any labor on behalf of a farm that is operated by any institution that is under the jurisdiction of the board of regents.
+
+(c) No sheriff, jailer or other person responsible for the care and custody of inmates housed in a county or municipal jail or workhouse may permit any inmate housed in the jail or workhouse to leave this state, unless such travel is approved by the sentencing court, unless the inmate is in need of emergency medical treatment available only in another state or there is a death or medical emergency in the inmate's immediate family.
+
+(d)
+
+(1) Any sheriff, jailer or other person responsible for the custody of an inmate housed in a local facility who violates this section, upon the person's first conviction for the violation, commits a misdemeanor and shall be punished by a fine equal to the value of the services received from the inmate or inmates and imprisonment for not less than thirty (30) days nor more than eleven (11) months and twenty-nine (29) days. Upon a second or subsequent conviction for a violation of this section, the sheriff, jailer or other person is guilty of a felony and shall be punished by a fine of not less than the value of the services received from the inmate or inmates nor more than five thousand dollars ($5,000) and imprisonment for not less than one (1) year nor more than five (5) years. If the person violating this section for the second or subsequent time is a public official, in addition to the punishment set out in this subdivision (d)(1), the person shall immediately forfeit the person's office and shall be forever barred from holding public office in this state.
+
+(2) Any private citizen, corporation, partnership or other business knowingly and willfully using inmate labor in violation of subsection (b) commits a Class A misdemeanor and, upon conviction, shall be punished by a fine of one thousand dollars ($1,000) and by imprisonment for not more than eleven (11) months and twenty-nine (29) days. Each day inmate labor is used in violation of subsection (b) constitutes a separate offense.
+
+*History:* Acts 1985, ch. 130, § 1; 1989, ch. 48, § 1; 1989, ch. 591, §§ 1, 6; 2011, ch. 224, § 1.
+
+<!-- section us-tn/statutes/41/41-2-149 -->
+<a name="41-2-149"></a>
+
+## Tenn. Code § 41-2-149. Work release programs — Litter removal — Participation.
+
+<sub>[us-tn/statutes/41/41-2-149](#41-2-149)</sub>
+
+(a) Except as provided in subsection (b), all persons sentenced to the county workhouse, either for a felony or misdemeanor conviction, in counties with an existing work release program whereby, among other things, prisoners remove litter and trash from public roads and other public areas, may be required to participate in the litter removal portion of that work release program during the period of the person's incarceration.
+
+(b)
+
+(1) The only exceptions to the requirements of subsection (a) shall be for those persons who, in the opinion of the sheriff or the superintendent of the jail, would present a security risk or a danger to the public if allowed to leave the confines of the jail or workhouse and those persons who, in the opinion of a licensed physician, should not perform the labor for medical reasons.
+
+(2) Nothing in this section shall be construed as making persons convicted of the offense of driving under the influence of an intoxicant as prohibited by § 55-10-401 eligible to participate in a work release program, a litter removal program or receive sentence reduction credits as authorized by this section, nor shall this section be construed as altering or decreasing the penalties established by law for that offense.
+
+(c) All persons participating in the work release program required by this section shall receive sentence reduction credits for the work at the same rate as is provided in § 41-2-123(b)(3).
+
+*History:* Acts 1989, ch. 511, §§ 1, 3.
+
+<!-- section us-tn/statutes/41/41-2-150 -->
+<a name="41-2-150"></a>
+
+## Tenn. Code § 41-2-150. Work programs — Participation required — Exceptions.
+
+<sub>[us-tn/statutes/41/41-2-150](#41-2-150)</sub>
+
+(a) Notwithstanding any other law to the contrary, except as provided in subsection (b), any person sentenced to the county workhouse or jail, either for a felony or misdemeanor conviction, in counties with programs whereby prisoners work either for pay or sentence reduction, or both, shall be required to participate in work programs during the period of the person's incarceration. Any prisoner who refuses to participate in those programs when work is available shall have any sentence reduction credits received pursuant to § 41-2-123 or § 41-2-146 reduced by two (2) days of credit for each one (1) day of refusal to work. Any prisoner who refuses to participate in the work programs who has not received any sentence reduction credits pursuant to § 41-2-123 or § 41-2-146 may be denied good time credit in accordance with § 41-2-111(b) and may also be denied any other privileges given to inmates in good standing for refusal to work.
+
+(b) The only exceptions to the requirements of subsection (a) shall be for those persons who, in the opinion of the sheriff or the superintendent of the jail, would present a security risk or a danger to the public if allowed to leave the confines of the jail or workhouse and those persons who, in the opinion of a licensed physician or licensed medical professional, should not perform the labor for medical reasons.
+
+*History:* Acts 1997, ch. 112, § 1.
+
+<!-- section us-tn/statutes/41/41-2-151 -->
+<a name="41-2-151"></a>
+
+## Tenn. Code § 41-2-151. Interlocal agreements for joint operation of workhouses.
+
+<sub>[us-tn/statutes/41/41-2-151](#41-2-151)</sub>
+
+Nothing in this chapter or any other provision of general law shall be construed to prevent two (2) or more counties from entering into an interlocal agreement for the joint operation of a workhouse to serve the counties so agreeing.
+
+*History:* Acts 1999, ch. 190, § 4.

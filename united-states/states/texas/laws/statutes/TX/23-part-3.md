@@ -1,0 +1,319 @@
+---
+code: us-tx/statutes/TX
+place: us-tx
+title: "Tax Code"
+chapter: "Chapter 23 (part 3 of 3)"
+sections: 10
+words: 4939
+as_of: "From the September 2026 release of Open US Law"
+source: "https://statutes.capitol.texas.gov/"
+---
+
+# Chapter 23 (part 3 of 3)
+
+[United States](../../../../../README.md) › [Texas](../../../README.md) › [Texas Statutes](../README.md) › [Tax Code](README.md) › **Chapter 23 (part 3 of 3)**
+
+10 sections, word for word from the Texas Legislative Council, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Tex. Tax Code § 23.1242. PREPAYMENT OF TAXES BY HEAVY EQUIPMENT DEALERS.](#23.1242)
+- [Tex. Tax Code § 23.1243. REFUND OF PREPAYMENT OF TAXES ON FLEET TRANSACTION.](#23.1243)
+- [Tex. Tax Code § 23.9801. DEFINITIONS.](#23.9801)
+- [Tex. Tax Code § 23.9802. QUALIFICATION FOR APPRAISAL AS RESTRICTED-USE TIMBER LAND.](#23.9802)
+- [Tex. Tax Code § 23.9803. APPRAISAL OF QUALIFIED RESTRICTED-USE TIMBER LAND.](#23.9803)
+- [Tex. Tax Code § 23.9804. APPLICATION.](#23.9804)
+- [Tex. Tax Code § 23.9805. ACTION ON APPLICATION.](#23.9805)
+- [Tex. Tax Code § 23.9806. APPLICATION DENIAL BASED ON ZONE LOCATION.](#23.9806)
+- [Tex. Tax Code § 23.9807. CHANGE OF USE OF LAND.](#23.9807)
+- [Tex. Tax Code § 23.9808. OIL AND GAS OPERATIONS ON LAND.](#23.9808)
+
+<!-- section us-tx/statutes/TX/23.1242 -->
+<a name="23.1242"></a>
+
+## Tex. Tax Code § 23.1242. PREPAYMENT OF TAXES BY HEAVY EQUIPMENT DEALERS.
+
+<sub>[us-tx/statutes/TX/23.1242](#23.1242) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.1242)</sub>
+
+(a) In this section:
+
+(1) "Aggregate tax rate" means the combined tax rates of all appropriate taxing units authorized by law to levy property taxes against a dealer's heavy equipment inventory.
+
+(2) "Dealer's heavy equipment inventory," "declaration," "dealer," "sales price," "subsequent sale," and "total annual sales" have the meanings assigned those terms by Section 23.1241.
+
+(3) "Statement" means the dealer's heavy equipment inventory tax statement filed on a form adopted by the comptroller under this section.
+
+(4) "Unit property tax factor" means a number equal to one-twelfth of the preceding year's aggregate ad valorem tax rate at the location where a dealer's heavy equipment inventory is located on January 1 of the current year.
+
+(b) Except for an item of heavy equipment sold to a dealer, an item of heavy equipment included in a fleet transaction, an item of heavy equipment that is the subject of a subsequent sale, or an item of heavy equipment that is subject to a lease or rental, an owner or a person who has agreed by contract to pay the owner's current year property taxes levied against the owner's heavy equipment inventory shall assign a unit property tax to each item of heavy equipment sold from a dealer's heavy equipment inventory. In the case of a lease or rental, the owner shall assign a unit property tax to each item of heavy equipment leased or rented. The unit property tax of each item of heavy equipment is determined by multiplying the sales price of the item or the monthly lease or rental payment received for the item, as applicable, by the unit property tax factor. If the transaction is a lease or rental, the owner shall collect the unit property tax from the lessee or renter at the time the lessee or renter submits payment for the lease or rental. The owner of the equipment shall state the amount of the unit property tax assigned as a separate line item on an invoice. On or before the 20th day of the month following each calendar quarter the owner shall, together with the statement filed by the owner as required by this section, deposit with the collector an amount equal to the total of unit property tax assigned to all items of heavy equipment sold, leased, or rented from the dealer's heavy equipment inventory in the preceding calendar quarter to which a unit property tax was assigned. The money shall be deposited by the collector to the credit of the owner's escrow account for prepayment of property taxes as provided by this section. An escrow account required by this section is used to pay property taxes levied against the dealer's heavy equipment inventory, and the owner shall fund the escrow account as provided by this subsection.
+
+(b-1) Not later than December 15 of each year, the collector shall provide written notice to each owner for whom the collector maintains an escrow account under Subsection (c) of the unit property tax factor for the following tax year for each location in which the owner's heavy equipment inventory is located.
+
+(c) The collector shall maintain the escrow account for each owner in the county depository. The collector is not required to maintain a separate account in the depository for each escrow account created as provided by this section but shall maintain separate records for each owner. The collector shall retain any interest generated by the escrow account to defray the cost of administration of the prepayment procedure established by this section. Interest generated by an escrow account created as provided by this section is the sole property of the collector and that interest may not be used by an entity other than the collector. Interest generated by an escrow account may not be used to reduce or otherwise affect the annual appropriation to the collector that would otherwise be made.
+
+(d) Except as provided by Section 23.1243, the owner may not withdraw funds in an escrow account created under this section.
+
+(e) The comptroller by rule shall adopt a dealer's heavy equipment inventory tax statement form. Each calendar quarter, a dealer shall complete the form regardless of whether an item of heavy equipment is sold, leased, or rented. A dealer may use no other form for that purpose. The statement may include the information the comptroller considers appropriate but shall include at least the following:
+
+(1) a description of each item of heavy equipment sold, leased, or rented including any unique identification or serial number affixed to the item by the manufacturer;
+
+(2) the aggregate amount received by the dealer attributable to the sales price of or lease or rental payments received for the items of heavy equipment described by Subdivision (1); and
+
+(3) the total amount of unit property tax assigned by the dealer to the items of heavy equipment described by Subdivision (1).
+
+(f) On or before the 20th day of the month following each calendar quarter, a dealer shall file with the collector the statement completed by the dealer covering the sale, lease, or rental of each item of heavy equipment sold, leased, or rented by the dealer in the preceding calendar quarter. On or before the 20th day of the month following a calendar quarter in which a dealer does not sell, lease, or rent an item of heavy equipment, the dealer must file the statement with the collector and indicate that no sales, leases, or rentals were made in the preceding calendar quarter.
+
+(f-1) A dealer shall retain complete and accurate records documenting the disposition of each item of heavy equipment sold, leased, or rented by the dealer for at least four years from the date of disposition of the item. A chief appraiser or collector may examine records held by a dealer as required by this subsection in the same manner, and subject to the same conditions, as provided by Section 23.1241(g).
+
+(g) Except as provided by this subsection, Subsection (f) applies to any dealer, regardless of whether a dealer owes heavy equipment inventory tax for the current year. A dealer who owes no heavy equipment inventory tax for the current year because the dealer was not in business on January 1:
+
+(1) shall file the statement required by this section showing the information required by this section for each calendar quarter that the dealer is in business; and
+
+(2) may not assign a unit property tax to an item of heavy equipment sold by the dealer or remit money with the statement except in compliance with the terms of a contract as provided by Subsection (k).
+
+(h) A taxing unit shall, on its tax bill prepared for the owner of a dealer's heavy equipment inventory, separately itemize the taxes levied against the dealer's heavy equipment inventory. When the tax bill is prepared for a dealer's heavy equipment inventory, the assessor for the taxing unit, or an entity, if any, other than the collector, that collects taxes on behalf of the taxing unit, shall provide the collector a true and correct copy of the tax bill sent to the owner, including taxes levied against the dealer's heavy equipment inventory. The collector shall apply the money in the owner's escrow account to the taxes imposed and deliver a tax receipt to the owner. The collector shall apply the amount to each appropriate taxing unit in proportion to the amount of taxes levied, and the assessor of each taxing unit shall apply the funds received from the collector to the taxes owed by the owner.
+
+(i) If the amount in the escrow account is not sufficient to pay the taxes in full, the collector shall apply the money to the taxes and deliver to the owner a tax receipt for the partial payment and a tax bill for the amount of the deficiency together with a statement that the owner must remit to the collector the balance of the total tax due.
+
+(j) The collector shall remit to each appropriate taxing unit the total amount collected by the collector in deficiency payments. The assessor of each taxing unit shall apply those funds to the taxes owed by the owner. Taxes that are due but not received by the collector on or before January 31 are delinquent. Not later than February 15, the collector shall distribute to each appropriate taxing unit in the manner provided by this section all funds collected under authority of this section and held in escrow by the collector under this section. This section does not impose a duty on a collector to collect delinquent taxes that the collector is not otherwise obligated by law or contract to collect.
+
+(k) A person who acquires the business or assets of an owner may, by contract, agree to pay the current year heavy equipment inventory taxes owed by the owner. The person who acquires the business or assets of the owner may use the same unit property tax factor that the owner who owes the current year tax would use when paying the current year tax. The owner who owes the current year tax and the person who acquires the business or assets of the owner shall jointly notify the chief appraiser and the collector of the terms of the agreement and of the fact that the other person has agreed to pay the current year heavy equipment inventory taxes owed by the dealer. The chief appraiser and the collector shall adjust their records accordingly. Notwithstanding Section 23.1241, a person who agrees to pay current year heavy equipment inventory taxes as provided by this subsection is not required to file a declaration until the year following the acquisition. This subsection does not relieve the selling owner of the tax liability.
+
+(l) Repealed by Acts 2011, 82nd Leg., R.S., Ch. 322, Sec. 8, eff. January 1, 2012.
+
+(m) In addition to other penalties provided by law, a dealer who fails to file or fails to timely file a statement as required by this section shall forfeit a penalty. A tax lien attaches to the dealer's business personal property to secure payment of the penalty. The appropriate district attorney, criminal district attorney, or county attorney may collect the penalty established by this section in the name of the collector. The chief appraiser may collect the penalty in the name of the chief appraiser. The chief appraiser or the appropriate district attorney, criminal district attorney, or county attorney may sue to enforce compliance with this section. Venue of an action brought under this subsection, including an action for injunctive relief, is in the county in which the violation occurred or in the county in which the owner maintains the owner's principal place of business or residence. The court may award attorney's fees to a chief appraiser, district attorney, criminal district attorney, or county attorney who prevails in a suit to collect a penalty or enforce compliance with this section. A penalty forfeited under this subsection is $500 for each month or part of a month in which a statement is not filed or timely filed after it is due.
+
+(n) An owner who fails to remit unit property taxes due as required by this section shall pay a penalty of five percent of the amount due. If the amount is not paid within 10 days after the due date, the owner shall pay an additional penalty of five percent of the amount due. Notwithstanding this section, unit property taxes paid on or before January 31 of the year following the date on which they are due are not delinquent. The collector, the collector's designated agent, or the county or district attorney shall enforce this subsection. A penalty under this subsection is in addition to any other penalty provided by law if the owner's taxes are delinquent.
+
+(o) A fine collected under this section shall be deposited in the county depository to the credit of the general fund. A penalty collected under this section is the sole property of the collector, may be used by no entity other than the collector, and may not be used to reduce or otherwise affect the annual appropriation to the collector that would otherwise be made.
+
+(p) Section 23.123 applies to a declaration or statement filed under this section in the same manner in which that section applies to a statement or declaration filed as required by Section 23.121 or 23.122.
+
+<!-- section us-tx/statutes/TX/23.1243 -->
+<a name="23.1243"></a>
+
+## Tex. Tax Code § 23.1243. REFUND OF PREPAYMENT OF TAXES ON FLEET TRANSACTION.
+
+<sub>[us-tx/statutes/TX/23.1243](#23.1243) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.1243)</sub>
+
+(a) In this section, "dealer" and "fleet transaction" have the meanings assigned those terms by Section 23.1241.
+
+(b) A dealer may apply to the chief appraiser for a refund of the unit property tax paid on a sale that is a fleet transaction.
+
+(c) The chief appraiser shall determine whether to approve or deny, wholly or partly, the refund requested in the application. The chief appraiser shall deliver a written notice of the chief appraiser's determination to the collector maintaining the escrow account described by Section 23.1242 and to the applicant that states the amount, if any, to be refunded.
+
+(d) A collector who receives a notice described by Subsection (c) stating an amount to be refunded shall pay the amount to the dealer not later than the 45th day after the date the collector receives the notice. The dealer shall use the dealer's best efforts to pay the refund to the customer who paid the tax that relates to the fleet transaction for which the refund is requested not later than the 30th day after the date the dealer receives the refund.
+
+<!-- section us-tx/statutes/TX/23.9801 -->
+<a name="23.9801"></a>
+
+## Tex. Tax Code § 23.9801. DEFINITIONS.
+
+<sub>[us-tx/statutes/TX/23.9801](#23.9801) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9801)</sub>
+
+In this subchapter:
+
+(1) "Aesthetic management zone" means timber land on which timber harvesting is restricted for aesthetic or conservation purposes, including:
+
+(A) maintaining standing timber adjacent to public rights-of-way, including highways and roads; and
+
+(B) preserving an area in a forest, as defined by Section 152.003, Natural Resources Code, that is designated by the director of the Texas Forest Service as special or unique because of the area's natural beauty, topography, or historical significance.
+
+(2) "Critical wildlife habitat zone" means timber land on which the timber harvesting is restricted so as to provide at least three of the following benefits for the protection of an animal or plant that is listed as endangered or threatened under the Endangered Species Act of 1973 (16 U.S.C. Section 1531 et seq.) and its subsequent amendments or as endangered under Section 68.002, Parks and Wildlife Code:
+
+(A) habitat control;
+
+(B) erosion control;
+
+(C) predator control;
+
+(D) providing supplemental supplies of water;
+
+(E) providing supplemental supplies of food;
+
+(F) providing shelters; and
+
+(G) making of census counts to determine population.
+
+(3) "Management plan" means a plan that uses forestry best management practices consistent with the agricultural and silvicultural nonpoint source pollution management program administered by the State Soil and Water Conservation Board under Section 201.026, Agriculture Code.
+
+(4) "Regenerate" means to replant or manage natural regeneration.
+
+(5) "Streamside management zone" means timber land on which timber harvesting is restricted in accordance with a management plan to:
+
+(A) protect water quality; or
+
+(B) preserve a waterway, including a lake, river, stream, or creek.
+
+(6) "Qualified restricted-use timber land" means land that qualifies for appraisal as provided by this subchapter.
+
+<!-- section us-tx/statutes/TX/23.9802 -->
+<a name="23.9802"></a>
+
+## Tex. Tax Code § 23.9802. QUALIFICATION FOR APPRAISAL AS RESTRICTED-USE TIMBER LAND.
+
+<sub>[us-tx/statutes/TX/23.9802](#23.9802) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9802)</sub>
+
+(a) Land qualifies for appraisal as provided by this subchapter if the land is in an aesthetic management zone, critical wildlife habitat zone, or streamside management zone.
+
+(b) Land qualifies for appraisal as provided by this subchapter if:
+
+(1) timber was harvested from the land in a year in which the land was appraised under Subchapter E; and
+
+(2) the land has been regenerated for timber production to the degree of intensity generally accepted in the area for commercial timber land and with intent to produce income.
+
+(c) Land ceases to qualify for appraisal under Subsection (b) on the 10th anniversary of the date the timber was harvested under Subsection (b)(1). This subsection does not disqualify the land from qualifying for appraisal under this section in a tax year following that anniversary based on the circumstances existing in that subsequent tax year.
+
+(d) In determining whether land qualifies for appraisal as provided by this subchapter, a chief appraiser may not consider the purpose for which a portion of a parcel of land is used if the portion is:
+
+(1) used for the production of timber or forest products, including a road, right-of-way, buffer area, or firebreak; or
+
+(2) subject to a right-of-way that was taken through the exercise of the power of eminent domain.
+
+(e) For the purpose of the appraisal of land under this subchapter, a portion of a parcel of land described by Subsection (d) is considered land that qualifies for appraisal under this subchapter if the remainder of the parcel of land qualifies for appraisal under this subchapter.
+
+<!-- section us-tx/statutes/TX/23.9803 -->
+<a name="23.9803"></a>
+
+## Tex. Tax Code § 23.9803. APPRAISAL OF QUALIFIED RESTRICTED-USE TIMBER LAND.
+
+<sub>[us-tx/statutes/TX/23.9803](#23.9803) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9803)</sub>
+
+(a) Except as provided by Subsection (b), the appraised value of qualified restricted-use timber land is one-half of the appraised value of the land as determined under Section 23.73(a).
+
+(b) The appraised value determined under Subsection (a) may not exceed the lesser of:
+
+(1) the market value of the land as determined by other appraisal methods; or
+
+(2) the appraised value of the land for the year preceding the first year of appraisal under this subchapter.
+
+(c) The chief appraiser shall determine the market value of qualified restricted-use timber land and shall record both the market value and the appraised value in the appraisal records.
+
+<!-- section us-tx/statutes/TX/23.9804 -->
+<a name="23.9804"></a>
+
+## Tex. Tax Code § 23.9804. APPLICATION.
+
+<sub>[us-tx/statutes/TX/23.9804](#23.9804) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9804)</sub>
+
+(a) A person claiming that the person's land is eligible for appraisal as provided by this subchapter must file a valid application with the chief appraiser.
+
+(b) To be valid, an application for appraisal under Section 23.9802(a) must:
+
+(1) be on a form provided by the appraisal office and prescribed by the comptroller;
+
+(2) provide evidence that the land qualifies for designation as an aesthetic management zone, critical wildlife habitat zone, or streamside management zone;
+
+(3) specify the location of the proposed zone and the quantity of land, in acres, in the proposed zone; and
+
+(4) contain other information necessary to determine the validity of the claim.
+
+(c) To be valid, an application for appraisal under Section 23.9802(b) must:
+
+(1) be on a form provided by the appraisal office and prescribed by the comptroller;
+
+(2) provide evidence that the land on which the timber was harvested was appraised under Subchapter E in the year in which the timber was harvested;
+
+(3) provide evidence that all of the land has been regenerated in compliance with Section 23.9802(b)(2); and
+
+(4) contain other information necessary to determine the validity of the claim.
+
+(d) The comptroller shall include on the form a notice of the penalties prescribed by Section 37.10, Penal Code, for making or filing an application containing a false statement. The comptroller, in prescribing the contents of the application form, shall require that the form permit a claimant who has previously been allowed appraisal under this subchapter to indicate that the previously reported information has not changed and to supply only the eligibility information not previously reported.
+
+(e) The form must be filed before May 1. However, for good cause shown, the chief appraiser may extend the filing deadline for not more than 15 days.
+
+(f) If a person fails to file a valid application on time, the land is ineligible for appraisal as provided by this subchapter for that year. Once an application is filed and appraisal under this subchapter is allowed, the land is eligible for appraisal under the applicable provision of this subchapter in subsequent years without a new application unless the ownership of the land changes, the standing timber is harvested, or the land's eligibility under this subchapter ends. However, if the chief appraiser has good cause to believe the land's eligibility under this subchapter has ended, the chief appraiser may require a person allowed appraisal under this subchapter in a previous year to file a new application to confirm that the land is currently eligible under this subchapter by delivering a written notice that a new application is required, accompanied by the application form, to the person who filed the application that was previously allowed.
+
+(g) The appraisal office shall make a sufficient number of printed application forms readily available at no charge.
+
+(h) Each year the chief appraiser for each appraisal district shall publicize, in a manner reasonably designed to notify all residents of the district, the requirements of this section and the availability of application forms.
+
+(i) A person whose land is allowed appraisal under this subchapter shall notify the appraisal office in writing before May 1 after eligibility of the land under this subchapter ends. If a person fails to notify the appraisal office as required by this subsection, a penalty is imposed on the property equal to 10 percent of the difference between the taxes imposed on the property in each year it is erroneously allowed appraisal under this subchapter and the taxes that would otherwise have been imposed.
+
+(j) The chief appraiser shall make an entry in the appraisal records for the property against which the penalty is imposed indicating liability for the penalty and shall deliver a written notice of imposition of the penalty to the person who owns the property. The notice shall include a brief explanation of the procedures for protesting the imposition of the penalty. The assessor for each taxing unit that imposed taxes on the property on the basis of appraisal under this subchapter shall add the amount of the penalty to the unit's tax bill for taxes on the property against which the penalty is imposed. The penalty shall be collected at the same time and in the same manner as the taxes on the property against which the penalty is imposed. The amount of the penalty constitutes a lien on the property against which the penalty is imposed and on delinquency accrues penalty and interest in the same manner as a delinquent tax.
+
+(k) If the chief appraiser discovers that appraisal under this subchapter has been erroneously allowed in any of the 10 preceding years because of failure of the person whose land was allowed appraisal under this subchapter to give notice that the land's eligibility had ended, the chief appraiser shall add the difference between the appraised value of the land under this subchapter and the market value of the land for any year in which the land was ineligible for appraisal under this subchapter to the appraisal records as provided by Section 25.21 for other property that escapes taxation.
+
+<!-- section us-tx/statutes/TX/23.9805 -->
+<a name="23.9805"></a>
+
+## Tex. Tax Code § 23.9805. ACTION ON APPLICATION.
+
+<sub>[us-tx/statutes/TX/23.9805](#23.9805) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9805)</sub>
+
+(a) The chief appraiser shall determine separately each applicant's right to have the applicant's land appraised under this subchapter. After considering the application and all relevant information, the chief appraiser shall, as soon as practicable but not later than the 90th day after the later of the date the applicant's land is first eligible for appraisal under this subchapter or the date the applicant provides to the chief appraiser the information necessary for the chief appraiser to determine the applicant's right to have the applicant's land appraised under this subchapter, based on the law and facts:
+
+(1) approve the application and allow appraisal under this subchapter;
+
+(2) disapprove the application and request additional information from the applicant in support of the claim; or
+
+(3) deny the application.
+
+(b) If the chief appraiser requires additional information from an applicant, the chief appraiser shall, as soon as practicable but not later than the 30th day after the date the application is filed with the chief appraiser, deliver a written notice to the applicant specifying the additional information the applicant must provide to the chief appraiser before the chief appraiser can determine the applicant's right to have the applicant's land appraised under this subchapter. The applicant must furnish the information not later than the 30th day after the date of the request or the chief appraiser shall deny the application. However, for good cause shown, the chief appraiser may extend the deadline for furnishing the information by written order for a single period not to exceed 15 days.
+
+(c) The chief appraiser shall determine the validity of each application for appraisal under this subchapter filed with the chief appraiser before the chief appraiser submits the appraisal records for review and determination of protests as provided by Chapter 41.
+
+(d) If the chief appraiser denies an application, the chief appraiser shall deliver a written notice of the denial to the applicant not later than the fifth day after the date the chief appraiser makes the determination. The notice must state and fully explain each reason the chief appraiser denied the application. The chief appraiser shall include with the notice a brief explanation of the procedures for protesting the denial.
+
+<!-- section us-tx/statutes/TX/23.9806 -->
+<a name="23.9806"></a>
+
+## Tex. Tax Code § 23.9806. APPLICATION DENIAL BASED ON ZONE LOCATION.
+
+<sub>[us-tx/statutes/TX/23.9806](#23.9806) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9806)</sub>
+
+(a) Before a chief appraiser may deny an application under Section 23.9805 on the ground that the land is not located in an aesthetic management zone, critical wildlife habitat zone, or streamside management zone, the chief appraiser must first request a determination letter from the director of the Texas Forest Service as to the type, location, and size of the zone, if any, in which the land is located.
+
+(b) The chief appraiser shall notify the landowner and each taxing unit in which the land is located that a determination letter has been requested.
+
+(c) The director's letter is conclusive as to the type, size, and location of the zone for purposes of appraisal of the land under this subchapter.
+
+(d) If the land is located in a zone described in the determination letter, the chief appraiser shall approve the application and allow appraisal under this subchapter if the applicant is otherwise entitled to have the applicant's land appraised under this subchapter.
+
+(e) The director of the Texas Forest Service by rule shall adopt procedures under this section. The procedures must allow the chief appraiser, the landowner, and a representative of each taxing unit in which the land is located to present information to the director before the director issues the determination letter.
+
+(f) Chapters 41 and 42 do not apply to a determination under this section by the director of the Texas Forest Service of the type, size, and location of a zone.
+
+<!-- section us-tx/statutes/TX/23.9807 -->
+<a name="23.9807"></a>
+
+## Tex. Tax Code § 23.9807. CHANGE OF USE OF LAND.
+
+<sub>[us-tx/statutes/TX/23.9807](#23.9807) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9807)</sub>
+
+(a) If the use of land that has been appraised as provided by this subchapter changes to a use that qualifies the land for appraisal under Subchapter E, an additional tax is imposed on the land equal to the difference between:
+
+(1) the taxes imposed on the land for each of the three years preceding the year in which the change of use occurs that the land was appraised as provided by this subchapter; and
+
+(2) the taxes that would have been imposed had the land been appraised under Subchapter E in each of those years.
+
+(b) If the use of land that has been appraised as provided by this subchapter changes to a use that does not qualify the land for appraisal under Subchapter E or under this subchapter, an additional tax is imposed on the land equal to the difference between:
+
+(1) the taxes imposed on the land for each of the three years preceding the year in which the change of use occurs that the land was appraised as provided by this subchapter; and
+
+(2) the taxes that would have been imposed had the land been taxed on the basis of market value in each of those years.
+
+(c) A tax lien attaches to the land on the date the change of use occurs to secure payment of the additional tax imposed by this section and any penalties and interest incurred if the tax becomes delinquent. The lien exists in favor of all taxing units for which the additional tax is imposed.
+
+(d) The additional tax imposed by this section does not apply to a year for which the tax has already been imposed.
+
+(e) If the change of use applies to only part of a parcel that has been appraised as provided by this subchapter, the additional tax applies only to that part of the parcel.
+
+(f) A determination that a change in use of the land has occurred is made by the chief appraiser. The chief appraiser shall deliver a notice of the determination to the owner of the land as soon as possible after making the determination and shall include in the notice an explanation of the owner's right to protest the determination. If the owner does not file a timely protest or if the final determination of the protest is that the additional taxes are due, the assessor for each taxing unit shall prepare and deliver a bill for the additional taxes as soon as practicable after the change of use occurs. The taxes are due and become delinquent and incur penalties and interest as provided by law for ad valorem taxes imposed by the taxing unit if not paid before the next February 1 that is at least 20 days after the date the bill is delivered to the owner of the land.
+
+(g) The harvesting of timber from the land before the expiration of the period provided by Section 23.9802(c) constitutes a change of use of the land for purposes of this section.
+
+(h) The sanction provided by Subsection (a) or (b) does not apply if the change of use occurs as a result of a:
+
+(1) sale for right-of-way;
+
+(2) condemnation; or
+
+(3) change in law.
+
+<!-- section us-tx/statutes/TX/23.9808 -->
+<a name="23.9808"></a>
+
+## Tex. Tax Code § 23.9808. OIL AND GAS OPERATIONS ON LAND.
+
+<sub>[us-tx/statutes/TX/23.9808](#23.9808) · [official page](https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm#23.9808)</sub>
+
+The eligibility of land for appraisal under this subchapter does not end because a lessee under an oil and gas lease begins conducting oil and gas operations over which the Railroad Commission of Texas has jurisdiction on the land if the portion of the land on which oil and gas operations are not being conducted otherwise continues to qualify for appraisal under this subchapter.

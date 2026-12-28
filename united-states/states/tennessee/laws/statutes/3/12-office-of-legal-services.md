@@ -1,0 +1,189 @@
+---
+code: us-tn/statutes/3
+place: us-tn
+title: "Title 3. Legislature"
+chapter: "Chapter 12. Office of Legal Services"
+sections: 9
+words: 1494
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 12. Office of Legal Services
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 3. Legislature](README.md) › **Chapter 12. Office of Legal Services**
+
+9 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 3-12-101. Creation — Duties.](#3-12-101)
+- [Tenn. Code § 3-12-102. Director — Staff.](#3-12-102)
+- [Tenn. Code § 3-12-103. Office space — Facilities.](#3-12-103)
+- [Tenn. Code § 3-12-104. Suggested revisions of laws.](#3-12-104)
+- [Tenn. Code § 3-12-105. Records are public — Exceptions.](#3-12-105)
+- [Tenn. Code § 3-12-106. Relationships with members of general assembly.](#3-12-106)
+- [Tenn. Code § 3-12-107. Legislative reference and law library.](#3-12-107)
+- [Tenn. Code § 3-12-108. Reviewing reports of civil litigation — Consultation concerning employment of and assistance of legal counsel for civil litigation having significant fiscal impact.](#3-12-108)
+- [Tenn. Code § 3-12-109. Revisor of statutes — Appointment — Experience — Duties — Online capability.](#3-12-109)
+
+<!-- section us-tn/statutes/3/3-12-101 -->
+<a name="3-12-101"></a>
+
+## Tenn. Code § 3-12-101. Creation — Duties.
+
+<sub>[us-tn/statutes/3/3-12-101](#3-12-101)</sub>
+
+There is created the office of legal services, which has the duty to:
+
+(1) Provide summaries and abstracts of proposed legislation;
+
+(2) Prepare and assist in the preparation of proposed legislation and amendments;
+
+(3) Give legal opinions upon request of members of the general assembly;
+
+(4) Inform the speaker of the senate, the speaker of the house of representatives, and appropriate committees of either house of developments which have affected or may affect state law or which may require legislative action, together with appropriate recommendations;
+
+(5) Review all proposed legislation as to form and style, prior to its introduction;
+
+(6) Conduct a continuing review of the Tennessee Code Annotated and uncodified public chapters and advise the general assembly as to legislation deemed necessary to remove defective or anachronistic laws in light of the common law and judicial decisions;
+
+(7) Advise the general assembly of proposals for the reform or betterment of the law recommended by the National Conference of Commissioners on Uniform State Laws, the National Conference of State Legislatures, the Council of State Governments, the American Law Institute, any bar association or other learned body;
+
+(8) Receive and consider suggestions from legislators, judges, public officials, lawyers, and the public as to defects and anachronisms in the law and, if deemed appropriate, prepare legislation to remove such defects or anachronisms;
+
+(9) Inform the general assembly of all provisions of the Tennessee Code Annotated which have been repealed by implication or which have been held unconstitutional by the Tennessee Supreme Court or by the United States Supreme Court; and
+
+(10) Provide other legal services requested by the committee, the speakers, or the general assembly.
+
+*History:* Acts 1977, ch. 89, § 7; T.C.A., § 3-1201.
+
+<!-- section us-tn/statutes/3/3-12-102 -->
+<a name="3-12-102"></a>
+
+## Tenn. Code § 3-12-102. Director — Staff.
+
+<sub>[us-tn/statutes/3/3-12-102](#3-12-102)</sub>
+
+The joint legislative services committee shall appoint, subject to the approval of the speaker of the senate and the speaker of the house of representatives, a director of legal services who shall be a graduate of an accredited law school, shall be licensed to practice law in the state of Tennessee, shall have five (5) or more years of experience in the field of legislative law, and shall have such training or practical experience in government as may be deemed necessary to perform the duties of the office. The director of legal services and other personnel shall be chosen without reference to party affiliation but solely on the basis of fitness to perform the duties of the office. The director shall serve at the pleasure of the committee. The committee shall determine the compensation of the director, while the compensation of other personnel shall be determined by the committee upon recommendation of the director. Personnel shall be employed on recommendation of the director with the approval of the speakers.
+
+*History:* Acts 1977, ch. 89, § 6; T.C.A., § 3-1202.
+
+<!-- section us-tn/statutes/3/3-12-103 -->
+<a name="3-12-103"></a>
+
+## Tenn. Code § 3-12-103. Office space — Facilities.
+
+<sub>[us-tn/statutes/3/3-12-103](#3-12-103)</sub>
+
+Suitable office space and facilities shall be provided in Nashville convenient to the general assembly.
+
+*History:* Acts 1977, ch. 89, § 6; T.C.A., § 3-1203.
+
+<!-- section us-tn/statutes/3/3-12-104 -->
+<a name="3-12-104"></a>
+
+## Tenn. Code § 3-12-104. Suggested revisions of laws.
+
+<sub>[us-tn/statutes/3/3-12-104](#3-12-104)</sub>
+
+(a) Suggested revisions to the Tennessee Code Annotated, to the uncodified public acts, and to other general laws of the state shall be prepared by the office of legal services. Such revisions may be initiated by the office of legal services, may be recommended by individual lawyers, legislators, judges, or other public officials, or may be directed by resolution of either or both houses of the general assembly.
+
+(b) Suggested revisions initiated by the office of legal services shall be transmitted with appropriate explanatory information to the standing committees by which such legislation would be reviewed.
+
+(c) Suggested revisions recommended by individual lawyers, legislators, judges, or other public officials shall be transmitted to the appropriate standing committees with a copy to the recommending party.
+
+(d) Suggested revisions directed by either house of the general assembly shall be conducted under the supervision of special committees composed of legislators and other persons knowledgeable in the particular field of inquiry. Such committees shall be appointed by the speaker of the senate or the speaker of the house of representatives, or both in the case of joint resolutions. The resolution shall specify the size of the special committee, the areas of representation desired, and a time for reporting. Upon completion of any suggested revision, the supervising committee shall transmit its report and recommendations to the house directing the suggested revision or to the general assembly; and that committee shall be disbanded. In preparing suggested revisions directed by resolution, the office of legal services shall have the authority to contract for assistance with any public or private agency or educational institution or to contract for any necessary assistance from individuals.
+
+*History:* Acts 1977, ch. 89, § 8; T.C.A., § 3-1204.
+
+<!-- section us-tn/statutes/3/3-12-105 -->
+<a name="3-12-105"></a>
+
+## Tenn. Code § 3-12-105. Records are public — Exceptions.
+
+<sub>[us-tn/statutes/3/3-12-105](#3-12-105)</sub>
+
+(a) All books, papers, records, and correspondence of the office of legal services pertaining to its work shall be kept in the office of legal services and all such materials are public records except:
+
+(1) Intraoffice memoranda made by the director of the office of legal services or the director's staff; and
+
+(2) Work papers and correspondence, including correspondence by electronic mail, with any person receiving service from the office of legal services.
+
+(b) Such papers and correspondence may become public records whenever the director of the office of legal services or the general assembly shall so order.
+
+*History:* Acts 1977, ch. 89, § 9; T.C.A., § 3-1205; Acts 1999, ch. 304, § 3.
+
+<!-- section us-tn/statutes/3/3-12-106 -->
+<a name="3-12-106"></a>
+
+## Tenn. Code § 3-12-106. Relationships with members of general assembly.
+
+<sub>[us-tn/statutes/3/3-12-106](#3-12-106)</sub>
+
+(a) The director of the office of legal services and the director's legal staff shall maintain the attorney-client relationship with each member of the general assembly with respect to communications between the member and the attorney, except as otherwise provided by the rules of either house of the general assembly.
+
+(b) All materials arising out of this relationship including, but not limited to, proposed bills and amendments, analyses, opinions, and memoranda prepared by an attorney are not public records nor subject to title 10, chapter 7, part 5, except as otherwise provided by the rules of either house of the general assembly or when released by the member for whom the material was prepared.
+
+*History:* Acts 1977, ch. 89, § 10; T.C.A., § 3-1206.
+
+<!-- section us-tn/statutes/3/3-12-107 -->
+<a name="3-12-107"></a>
+
+## Tenn. Code § 3-12-107. Legislative reference and law library.
+
+<sub>[us-tn/statutes/3/3-12-107](#3-12-107)</sub>
+
+(a) The office of legal services shall maintain a legislative reference and law library for the use and information of the general assembly.
+
+(b) The library shall be staffed by a librarian who is a graduate of an accredited school of library science.
+
+(c) The library shall be the official depository for all research and reference materials or reports transmitted to the general assembly by national associations, including the National Conference of State Legislatures and the Council of State Governments. In addition, copies of all acts, reports as described in § 3-1-123, and publications distributed to members of the general assembly shall also be supplied to the library. Copies of the acts, journals, or other legislative publications of other states may be acquired through exchange, transfer, loan, or purchase either from the issuing state or from libraries and agencies within the state government.
+
+(d) The library maintained by the legislative council committee shall be transferred to the office of legal services.
+
+*History:* Acts 1977, ch. 89, § 11; T.C.A., § 3-1207; Acts 2016, ch. 651, § 2.
+
+<!-- section us-tn/statutes/3/3-12-108 -->
+<a name="3-12-108"></a>
+
+## Tenn. Code § 3-12-108. Reviewing reports of civil litigation — Consultation concerning employment of and assistance of legal counsel for civil litigation having significant fiscal impact.
+
+<sub>[us-tn/statutes/3/3-12-108](#3-12-108)</sub>
+
+The director of the office of legal services or the director's designee shall review all reports submitted by the attorney general and reporter pursuant to § 8-6-109(d), inform the speakers of the senate and the house of representatives of such lawsuits for the purposes of § 8-6-109(e), assist any legal counsel employed pursuant to § 8-6-109(e), and upon request of the speakers, join with the attorney general and reporter in consultation with them on such matters. The director or designee shall consult with the speakers of the senate and the house of representatives on the employment of legal counsel pursuant to § 8-6-109(e).
+
+*History:* Acts 1986, ch. 728, § 4.
+
+<!-- section us-tn/statutes/3/3-12-109 -->
+<a name="3-12-109"></a>
+
+## Tenn. Code § 3-12-109. Revisor of statutes — Appointment — Experience — Duties — Online capability.
+
+<sub>[us-tn/statutes/3/3-12-109](#3-12-109)</sub>
+
+(a) The director of legal services may recommend the appointment, and the speakers may appoint, a revisor of statutes within the office of legal services.
+
+(b) The revisor shall be a graduate of an accredited law school, shall be licensed to practice law in the state of Tennessee, shall have five (5) or more years of experience in the field of legislative law, and shall have such training or practical experience in government as may be deemed necessary to perform the duties of the office.
+
+(c) The revisor shall:
+
+(1) Assist the director of legal services and perform duties as assigned by the director;
+
+(2) Perform all codification functions within the office; and
+
+(3) Serve as the executive secretary of the Tennessee code commission.
+
+(d)
+
+(1) In order to assist the chairs of the standing committees, and other members of the general assembly, it shall be the duty of the revisor, in consultation with the director of legal services, to:
+
+(A) Solicit and receive suggestions and supporting information from Tennessee citizens concerning state statutes or uncodified public acts that may be anachronistic, obsolete, defective, duplicative, contradictory, unnecessary, or incomprehensible;
+
+(B) Review and evaluate systematically such suggestions and supporting information;
+
+(C) Identify specific state statutes or uncodified public acts that may, in fact, be anachronistic, obsolete, defective, duplicative, contradictory, unnecessary, or incomprehensible and that may, therefore, be appropriate for legislative consideration of repeal, modification, or revision; and
+
+(D) Report findings and recommendations biennially, beginning in January 2017, to the speaker of the senate, the speaker of the house of representatives, and the chairs of the standing committees.
+
+(2) The revisor shall maintain an online capability to solicit and receive suggestions and supporting information pursuant to subdivision (d)(1)(A).
+
+*History:* Acts 2013, ch. 475, § 1; 2016, ch. 603, § 3.

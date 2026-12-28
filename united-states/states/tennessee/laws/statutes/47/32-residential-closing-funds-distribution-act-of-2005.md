@@ -1,0 +1,175 @@
+---
+code: us-tn/statutes/47
+place: us-tn
+title: "Title 47. Commercial Instruments And Transactions"
+chapter: "Chapter 32. Residential Closing Funds Distribution Act of 2005"
+sections: 7
+words: 1390
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 32. Residential Closing Funds Distribution Act of 2005
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 47. Commercial Instruments And Transactions](README.md) › **Chapter 32. Residential Closing Funds Distribution Act of 2005**
+
+7 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 47-32-101. Short title.](#47-32-101)
+- [Tenn. Code § 47-32-102. Chapter definitions.](#47-32-102)
+- [Tenn. Code § 47-32-103. Application.](#47-32-103)
+- [Tenn. Code § 47-32-104. Disbursement of loan funds to settlement agent.](#47-32-104)
+- [Tenn. Code § 47-32-105. Disbursement of funds by settlement agent from escrow or settlement account.](#47-32-105)
+- [Tenn. Code § 47-32-106. Noncompliance.](#47-32-106)
+- [Tenn. Code § 47-32-107. Violations — Liability — Penalties — Frivolous actions.](#47-32-107)
+
+<!-- section us-tn/statutes/47/47-32-101 -->
+<a name="47-32-101"></a>
+
+## Tenn. Code § 47-32-101. Short title.
+
+<sub>[us-tn/statutes/47/47-32-101](#47-32-101)</sub>
+
+This chapter shall be known and may be cited as the “Residential Closing Funds Distribution Act of 2005.”
+
+*History:* Acts 2005, ch. 273, § 2.
+
+<!-- section us-tn/statutes/47/47-32-102 -->
+<a name="47-32-102"></a>
+
+## Tenn. Code § 47-32-102. Chapter definitions.
+
+<sub>[us-tn/statutes/47/47-32-102](#47-32-102)</sub>
+
+As used in this chapter, unless the context otherwise requires:
+
+(1) “Agricultural land” means land used for agriculture, as defined in § 1-3-105;
+
+(2) “Commercial real estate,” for purposes of this chapter only, means any real estate used for any business purpose, including one (1) to four (4) residential units or parcels of unimproved, residential property sold to a person for the purpose of constructing, renovating or developing the property for resale or lease;
+
+(3) “Disbursement of loan funds” means the delivery of the loan funds by the mortgage lender to the settlement agent in one (1) or more of the following forms:
+
+(A) Cash;
+
+(B) Federal funds wire transfer including electronic payment, as defined in federal reserve regulation CC (12 CFR 229.2(p));
+
+(C) Checks issued by the state of Tennessee or a political subdivision of the state;
+
+(D) Cashier's check, as defined in 12 CFR 229.2(i);
+
+(E) Teller's check, as defined in 12 CFR 229.2(gg), that is issued by a financial institution and drawn or payable through a financial institution;
+
+(F) Checks issued by an instrumentality of the United States organized and existing under the Farm Credit Act of 1971, compiled in 12 U.S.C. § 2001 et seq.;
+
+(G) A direct deposit by a financial institution to the account of a settlement agent held in the same institution; or
+
+(H) Checks issued from the escrow or trust account of a real estate broker licensed pursuant to the Tennessee Real Estate Broker License Act of 1973, compiled in title 62, chapter 13, and drawn on or payable through a financial institution within the same federal reserve check processing region as the location of the settlement agent in an amount not to exceed the earnest money paid by the purchaser and collected in the escrow or trust account;
+
+(4) “Disbursement of settlement proceeds” means the payment of any proceeds of the transaction by the settlement agent to the persons entitled to the proceeds;
+
+(5) “Dwelling” means a residential structure or mobile home that contains one (1) to four (4) family housing units, or individual units of condominiums or cooperatives;
+
+(6) “Financial institution” means a bank, savings and loan association, or credit union, the accounts of which are insured by the federal deposit insurance corporation or the national credit union administration;
+
+(7) “Loan closing” means that time agreed upon by the borrower and lender, when the execution of the loan documents by the borrower occurs;
+
+(8) “Loan documents” means the note evidencing the debt due the lender, the deed of trust, or mortgage securing the debt due to the lender, and any other documents required by the lender to be executed by the borrower as a part of the transaction;
+
+(9) “Loan funds” means the gross or net proceeds of the loan to be disbursed by the lender, in one (1) of the forms identified in subdivision (3), at loan closing;
+
+(10) “Mortgage” means a “mortgage” or “deed of trust” as defined in and allowed pursuant to § 66-5-103;
+
+(11) “Mortgage lender” means any person who, in the regular course of business, lends money that is secured by a mortgage or deed of trust on real estate. “Mortgage lender” includes a “mortgage loan broker” and “mortgage loan servicer”;
+
+(12) “Mortgage loan” means any loan secured by a mortgage, intended for any purpose;
+
+(13) “Mortgage loan broker” means any person who, for compensation or other gain, paid directly or indirectly, or in expectation of compensation or other gain, solicits, processes, places, negotiates or originates mortgage loans for others, or offers to solicit, process, place, negotiate or originate mortgage loans for others, or who close mortgage loans that may be in the mortgage loan broker's own name with funds provided by others and which loans are thereafter assigned to the person providing the funding of such loans; regardless of whether the acts are done directly or indirectly, through contact by telephone, by electric means, by mail, or in person with the borrowers or potential borrowers;
+
+(14) “Mortgage loan servicer” means any person who, in the regular course of business, assumes responsibility for servicing and accepting payments for a mortgage loan;
+
+(15) “Settlement” means the time when the settlement agent has received the duly executed deed, loan funds, loan documents, and other documents and funds required to carry out the terms of the contract between the parties, and the settlement agent reasonably determines that prerecordation conditions of such contracts have been satisfied. “Parties,” as used in this subdivision (15), means the seller, purchaser, borrower, lender and the settlement agent; and
+
+(16) “Settlement agent” means the person, other than a mortgage lender, responsible for conducting the settlement and disbursement of the settlement proceeds, and includes any individual, corporation, partnership, or other entity conducting the settlement, collection and disbursement of loan proceeds.
+
+*History:* Acts 2005, ch. 273, § 3; 2006, ch. 632, §§ 1, 2; 2007, ch. 286, § 1.
+
+<!-- section us-tn/statutes/47/47-32-103 -->
+<a name="47-32-103"></a>
+
+## Tenn. Code § 47-32-103. Application.
+
+<sub>[us-tn/statutes/47/47-32-103](#47-32-103)</sub>
+
+(a) This chapter applies to transactions involving loans made by mortgage lenders utilizing settlement agents, which loans shall be secured by deeds of trust or mortgages on real estate, on the following:
+
+(1) Dwellings containing not more than four (4) residential units, regardless of the purpose of such dwellings;
+
+(2) Vacant lots zoned or designated for use as residential property; or
+
+(3) Agricultural land.
+
+(b) This chapter does not apply to transactions involving loans made by mortgage lenders on:
+
+(1) Commercial real estate; or
+
+(2) Industrial or other real estate not included in subsection (a).
+
+*History:* Acts 2005, ch. 273, § 4.
+
+<!-- section us-tn/statutes/47/47-32-104 -->
+<a name="47-32-104"></a>
+
+## Tenn. Code § 47-32-104. Disbursement of loan funds to settlement agent.
+
+<sub>[us-tn/statutes/47/47-32-104](#47-32-104)</sub>
+
+(a) A mortgage lender, mortgage loan broker, mortgage loan servicer, or other person shall, at or before loan closing, cause disbursement of loan funds, in one (1) of the forms identified in § 47-32-102(3), to the settlement agent.
+
+(b) In any transaction in which the borrower may exercise a right of rescission under the federal Truth-in-Lending Act, compiled in 15 U.S.C. § 1601 et seq., and applicable federal regulations and interpretations, a mortgage lender, mortgage loan broker, mortgage loan servicer, or other person, shall cause disbursement of loan funds to the settlement agent not later than the first business day after the expiration of the rescission period.
+
+*History:* Acts 2005, ch. 273, § 5.
+
+<!-- section us-tn/statutes/47/47-32-105 -->
+<a name="47-32-105"></a>
+
+## Tenn. Code § 47-32-105. Disbursement of funds by settlement agent from escrow or settlement account.
+
+<sub>[us-tn/statutes/47/47-32-105](#47-32-105)</sub>
+
+(a) No settlement agent shall disburse any funds from an escrow or settlement account in connection with a mortgage loan transaction identified in § 47-32-103(a), until:
+
+(1) Disbursement of loan funds, designated for said mortgage loan, has been received by the settlement agent;
+
+(2) Such additional funds necessary to be provided by the borrower or other third party to fully fund the transaction have been received. All additional funds required by this subdivision (a)(2) in excess of one thousand dollars ($1,000), shall be provided to the settlement agent in one (1) of the forms identified in § 47-32-102(3); and
+
+(3) All documents required to complete the transaction have been executed and are deemed suitable for recording.
+
+(b) In any transaction in which the borrower may exercise a right of rescission under the federal Truth-in-Lending Act, compiled in 15 U.S.C. § 1601 et seq., and the settlement agent has received loan funds prior to or on the first business day after the time the rescission right has expired, the settlement agent shall not disburse any settlement proceeds earlier than the first day after the expiration of the rescission period, and the settlement agent has determined that the borrower has not exercised the right of rescission.
+
+*History:* Acts 2005, ch. 273, § 6.
+
+<!-- section us-tn/statutes/47/47-32-106 -->
+<a name="47-32-106"></a>
+
+## Tenn. Code § 47-32-106. Noncompliance.
+
+<sub>[us-tn/statutes/47/47-32-106](#47-32-106)</sub>
+
+Failure to comply with this chapter shall not affect the validity or enforceability of any loan documents.
+
+*History:* Acts 2005, ch. 273, § 7.
+
+<!-- section us-tn/statutes/47/47-32-107 -->
+<a name="47-32-107"></a>
+
+## Tenn. Code § 47-32-107. Violations — Liability — Penalties — Frivolous actions.
+
+<sub>[us-tn/statutes/47/47-32-107](#47-32-107)</sub>
+
+(a) Any party violating this chapter is liable to any other party suffering a loss due to such violation, for any actual damages sustained, plus reasonable attorneys' fees. In addition, any party in violation of this chapter shall pay to the other party or parties suffering a loss an amount equal to one thousand dollars ($1,000), or double the amount of interest payable on the mortgage loan for the first sixty (60) days after the loan closing, whichever amount is greater.
+
+(b) Any party may bring an action in chancery court for declaratory or injunctive relief to prevent any violations of this chapter.
+
+(c) In any private action commenced under this chapter, upon finding that the action is frivolous, without legal or factual merit, or brought for the purpose of harassment, the court may require the person instituting the action to indemnify the defendant for any damages incurred, including reasonable attorneys' fees and costs.
+
+*History:* Acts 2005, ch. 273, § 8.

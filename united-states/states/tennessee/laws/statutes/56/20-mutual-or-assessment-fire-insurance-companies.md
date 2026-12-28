@@ -1,0 +1,227 @@
+---
+code: us-tn/statutes/56
+place: us-tn
+title: "Title 56. Insurance"
+chapter: "Chapter 20. Mutual or Assessment Fire Insurance Companies"
+sections: 17
+words: 1709
+as_of: "Release 76, May 2021"
+source: "https://www.capitol.tn.gov/"
+---
+
+# Chapter 20. Mutual or Assessment Fire Insurance Companies
+
+[United States](../../../../../README.md) › [Tennessee](../../../README.md) › [Tennessee Code](../README.md) › [Title 56. Insurance](README.md) › **Chapter 20. Mutual or Assessment Fire Insurance Companies**
+
+17 sections, word for word from the Tennessee Code Commission, by way of Public.Resource.Org and UniCourt. Release 76, May 2021.
+
+- [Tenn. Code § 56-20-101. Documents filed with commissioner.](#56-20-101)
+- [Tenn. Code § 56-20-102. Policy provisions.](#56-20-102)
+- [Tenn. Code § 56-20-103. Obligations of insured — Uniformity.](#56-20-103)
+- [Tenn. Code § 56-20-104. Payment of losses or damages — Borrowing or assessments — General assessments.](#56-20-104)
+- [Tenn. Code § 56-20-105. Limitation on and use of assessments.](#56-20-105)
+- [Tenn. Code § 56-20-106. Notice of assessments — Time of payment — Expense and cost of collection.](#56-20-106)
+- [Tenn. Code § 56-20-107. Collection of assessments by officers — Individual liability for neglect.](#56-20-107)
+- [Tenn. Code § 56-20-108. Actions to recover assessments — Penalty and interest.](#56-20-108)
+- [Tenn. Code § 56-20-109. Lien for assessments — Rights of subsequent purchaser, or junior lienholder.](#56-20-109)
+- [Tenn. Code § 56-20-110. Exclusion from membership — Policies cancelled or withdrawn — Effect.](#56-20-110)
+- [Tenn. Code § 56-20-111. Liability for assessments made before exclusion — Penalty — Limitation of actions.](#56-20-111)
+- [Tenn. Code § 56-20-112. Notice of exclusion and cancellation — Repayment of equitable portion of unearned premiums of cancelled policy.](#56-20-112)
+- [Tenn. Code § 56-20-113. Annual statement to commissioner.](#56-20-113)
+- [Tenn. Code § 56-20-114. Examination by commissioner — Payment of expenses — Prosecution of offending officers.](#56-20-114)
+- [Tenn. Code § 56-20-115. Fees of commissioner.](#56-20-115)
+- [Tenn. Code § 56-20-116. Extension of business operations.](#56-20-116)
+- [Tenn. Code § 56-20-117. Exemption from deposit and surplus requirements.](#56-20-117)
+
+<!-- section us-tn/statutes/56/56-20-101 -->
+<a name="56-20-101"></a>
+
+## Tenn. Code § 56-20-101. Documents filed with commissioner.
+
+<sub>[us-tn/statutes/56/56-20-101](#56-20-101)</sub>
+
+Every mutual or assessment fire insurance company shall file with the commissioner of commerce and insurance a properly certified copy of its charter or articles of incorporation, together with a sworn statement of three (3) of the incorporators that bona fide agreements have been entered into for the insurance of property of an amount not less than fifty thousand dollars ($50,000), and of the nature and class stated in this chapter.
+
+*History:* Acts 1895, ch. 220, § 2; Shan., § 3355; Code 1932, § 6237; impl. am. Acts 1971, ch. 137, § 2; T.C.A. (orig. ed.), § 56-1901.
+
+<!-- section us-tn/statutes/56/56-20-102 -->
+<a name="56-20-102"></a>
+
+## Tenn. Code § 56-20-102. Policy provisions.
+
+<sub>[us-tn/statutes/56/56-20-102](#56-20-102)</sub>
+
+The directors of every corporation subject to this chapter shall issue policies of insurance, signed by its president and secretary, agreeing in the name of the corporation to pay all damages, not exceeding the amount insured, which shall not be more than five thousand dollars ($5,000) on any one (1) risk, done to dwelling houses, barns and their contents, and other property not more hazardous and buildings not more hazardous, in cities or villages, and their contents, during the time mentioned in the policy. Every policy issued shall have attached to it a printed copy of the bylaws and regulations of the corporation.
+
+*History:* Acts 1895, ch. 220, § 3; Shan., § 3356; Code 1932, § 6238; T.C.A. (orig. ed.), § 56-1902.
+
+<!-- section us-tn/statutes/56/56-20-103 -->
+<a name="56-20-103"></a>
+
+## Tenn. Code § 56-20-103. Obligations of insured — Uniformity.
+
+<sub>[us-tn/statutes/56/56-20-103](#56-20-103)</sub>
+
+Every person insured in and by any corporation subject to this chapter shall give an undertaking in the form as the corporation may prescribe, which form shall be uniform between and by all the insured, to pay the person's pro rata share of all losses or damages sustained by any member from any cause specified in the policy of the corporation. The person shall also pay a reasonable sum for expenses as the bylaws may require.
+
+*History:* Acts 1895, ch. 220, § 4; Shan., § 3357; Code 1932, § 6239; T.C.A. (orig. ed.), § 56-1903.
+
+<!-- section us-tn/statutes/56/56-20-104 -->
+<a name="56-20-104"></a>
+
+## Tenn. Code § 56-20-104. Payment of losses or damages — Borrowing or assessments — General assessments.
+
+<sub>[us-tn/statutes/56/56-20-104](#56-20-104)</sub>
+
+(a) Should the amount of any loss or damage exceed the amount of money on hand, such of its officers as may be authorized by the bylaws to do so shall convene the directors or executive committee, who may borrow money on the credit of the corporation, sufficient to pay the loss, but no more, or make an assessment upon all the property insured pro rata according to its classification, and according to the amount insured, sufficient to pay what the cash in hand falls short of paying, or for the whole loss or damage, as the directors or executive committee may decide to be for the best interest of the corporation. If the directors or the executive committee deem it to be for the best interest of the corporation, they may, with the authority of a majority in value of the insurance held by members of the corporation, conferred by resolution, bylaw, or otherwise, previously given, make an estimate of the sums as, in their judgment, will be necessary to pay all losses, damages, and expenses for the current year, and supply any deficiency in the preceding year, and proceed to assess, levy, and collect the same of the members of the corporation at such times as, in their discretion, will be most advantageous to the corporation.
+
+(b) The assessment shall be made pro rata upon all property at the time insured, according to its classification or according to the amount insured, sufficient to pay the amount so estimated.
+
+(c) Not more than one (1) such general assessment shall be made in any one (1) year, nor shall any such assessment be made if more than ten percent (10%) of any previous assessment shall be in the treasury of the corporation, and not at the time required for losses actually suffered.
+
+(d) No assessment shall be invalid because made in whole or in part for the purpose of paying any money borrowed by the directors or executive committee, which has been used in the payment of any claim for the loss or damage against the corporation.
+
+*History:* Acts 1895, ch. 220, § 5; Shan., § 3358; Code 1932, § 6240; T.C.A. (orig. ed.), § 56-1904.
+
+<!-- section us-tn/statutes/56/56-20-105 -->
+<a name="56-20-105"></a>
+
+## Tenn. Code § 56-20-105. Limitation on and use of assessments.
+
+<sub>[us-tn/statutes/56/56-20-105](#56-20-105)</sub>
+
+The officers of the corporation shall not enter into any contract or agreement, or make any debt of any kind, except for payment of losses or damages as provided in § 56-20-104, that will require an assessment of more than fifty cents (50¢) on each one hundred dollars ($100) of insurance in force. Neither shall the officers of any such company use for current expenses any money assessed for losses or damages, and all money for the expenses raised by assessment must be so stated in the notices calling for the assessment.
+
+*History:* Acts 1895, ch. 220, § 6; Shan., § 3359; Code 1932, § 6241; T.C.A. (orig. ed.), § 56-1905.
+
+<!-- section us-tn/statutes/56/56-20-106 -->
+<a name="56-20-106"></a>
+
+## Tenn. Code § 56-20-106. Notice of assessments — Time of payment — Expense and cost of collection.
+
+<sub>[us-tn/statutes/56/56-20-106](#56-20-106)</sub>
+
+The secretary shall, within thirty (30) days after any assessment has been made, notify every member of the corporation, by written or printed notice, signed by the secretary, stating the amount due the corporation from the members, the time when and to whom it shall be paid, and the use to be made of the money collected. Such time shall not be less than thirty (30) days nor more than sixty (60) days from the service of the notice, which notice may be served personally or by mail. If by mail, service shall be deemed complete when deposited in the post office at the place where the principal office of the corporation is located, directed to each member at the member's place of residence or business, and postage prepaid. The expense and cost of collection of the assessment shall be regulated by the bylaws.
+
+*History:* Acts 1895, ch. 220, § 7; Shan., § 3360; Code 1932, § 6242; T.C.A. (orig. ed.), § 56-1906.
+
+<!-- section us-tn/statutes/56/56-20-107 -->
+<a name="56-20-107"></a>
+
+## Tenn. Code § 56-20-107. Collection of assessments by officers — Individual liability for neglect.
+
+<sub>[us-tn/statutes/56/56-20-107](#56-20-107)</sub>
+
+The officers of every corporation subject to this chapter may proceed to collect any assessment, when due and unpaid for thirty (30) days. Refusal and neglect on their part to endeavor to collect the assessments, or to perform any of the duties imposed by this chapter, shall render them liable, individually, for the amount lost by any person who loses by their neglect or refusal, and an action can be maintained against the officers for the losses.
+
+*History:* Acts 1895, ch. 220, § 8; Shan., § 3364; Code 1932, § 6246; T.C.A. (orig. ed.), § 56-1907.
+
+<!-- section us-tn/statutes/56/56-20-108 -->
+<a name="56-20-108"></a>
+
+## Tenn. Code § 56-20-108. Actions to recover assessments — Penalty and interest.
+
+<sub>[us-tn/statutes/56/56-20-108](#56-20-108)</sub>
+
+An action may be brought by the corporation against any member to recover all assessments that the member may neglect or refuse to pay, made upon the member under this chapter, or by the bylaws of the corporation. If the corporation is compelled to bring any such action in order to collect any such assessment, it may recover the amount so assessed, with fifty percent (50%) to be added to the amount, in addition to lawful interest, as a penalty for the neglect and refusal to pay within the time required.
+
+*History:* Acts 1895, ch. 220, § 8; Shan., § 3361; Code 1932, § 6243; T.C.A. (orig. ed.), § 56-1908.
+
+<!-- section us-tn/statutes/56/56-20-109 -->
+<a name="56-20-109"></a>
+
+## Tenn. Code § 56-20-109. Lien for assessments — Rights of subsequent purchaser, or junior lienholder.
+
+<sub>[us-tn/statutes/56/56-20-109](#56-20-109)</sub>
+
+The corporation shall have a lien upon the property insured to secure the payment of the assessments and calls as may be legally made under the contract of insurance, and, in case of loss, the subsequent purchaser, or junior lienholder, shall be entitled to the benefits of the insurance, and to the rights, benefits and privileges of the original insured, to the extent of the insured's interest in the property.
+
+*History:* Acts 1895, ch. 220, § 8; Shan., § 3366; Code 1932, § 6248; T.C.A. (orig. ed.), § 56-1909.
+
+<!-- section us-tn/statutes/56/56-20-110 -->
+<a name="56-20-110"></a>
+
+## Tenn. Code § 56-20-110. Exclusion from membership — Policies cancelled or withdrawn — Effect.
+
+<sub>[us-tn/statutes/56/56-20-110](#56-20-110)</sub>
+
+Any member who neglects or refuses to pay an assessment may for this reason, or for any other reason satisfactory to the directors or executive committee, be excluded by a majority of the directors or executive committee, or as the bylaws may prescribe, from the corporation; and when thus excluded, the secretary shall cancel or withdraw the person's policy or policies and notify the person of the fact, which shall prevent the person's recovering for any loss or damage sustained after the exclusion.
+
+*History:* Acts 1895, ch. 220, § 8; Shan., § 3362; Code 1932, § 6244; T.C.A. (orig. ed.), § 56-1910.
+
+<!-- section us-tn/statutes/56/56-20-111 -->
+<a name="56-20-111"></a>
+
+## Tenn. Code § 56-20-111. Liability for assessments made before exclusion — Penalty — Limitation of actions.
+
+<sub>[us-tn/statutes/56/56-20-111](#56-20-111)</sub>
+
+A member liable under § 56-20-110 shall remain liable for the payment of any assessment made prior to the member's exclusion, and for the penalty provided in § 56-20-108, in case action has been or shall be brought against the member therefor, within twelve (12) months after the time it was due.
+
+*History:* Acts 1895, ch. 220, § 8; Shan., § 3363; Code 1932, § 6245; T.C.A. (orig. ed.), § 56-1911.
+
+<!-- section us-tn/statutes/56/56-20-112 -->
+<a name="56-20-112"></a>
+
+## Tenn. Code § 56-20-112. Notice of exclusion and cancellation — Repayment of equitable portion of unearned premiums of cancelled policy.
+
+<sub>[us-tn/statutes/56/56-20-112](#56-20-112)</sub>
+
+If any member of the corporation is excluded therefrom as provided in § 56-20-110, and the policy issued to such member cancelled, the secretary shall at once enter the action, with date thereof, upon the records of the association, and, either in person or by mail, notify the member of the exclusion, and, if by mail, the postage shall be prepaid and the notice be addressed to the office given in the application or policy. From and after the personal notice, or five (5) days after mailing the notice, as required in this section, the policy shall be cancelled, and all liability on the policy shall cease, but the owner shall be entitled to receive from the corporation a repayment of an equitable portion of all unearned money to which the member has contributed, if any.
+
+*History:* Acts 1895, ch. 220, § 8; Shan., § 3365; Code 1932, § 6247; T.C.A. (orig. ed.), § 56-1912.
+
+<!-- section us-tn/statutes/56/56-20-113 -->
+<a name="56-20-113"></a>
+
+## Tenn. Code § 56-20-113. Annual statement to commissioner.
+
+<sub>[us-tn/statutes/56/56-20-113](#56-20-113)</sub>
+
+The president and secretary of every corporation doing business under this chapter shall make a statement, under oath, to the commissioner showing the condition of the corporation on December 31 in each year, which shall contain the amount and kind of property insured, the number of policies issued from the time of organization of the corporation up to the time of making the statement, the number insured during the year last past, the amount of insurance accepted and amount withdrawn, expired, and cancelled during the year, the whole amount of insurance in force on December 31, the amount of money received during the year by the corporation, the amount of disbursements, specifying the amount paid for fees, salaries, commissions, and all other matters of interest to the corporation or member that the commissioner may require on or before February 1 next following.
+
+*History:* Acts 1895, ch. 220, § 9; Shan., § 3367; Code 1932, § 6249; impl. am. Acts 1971, ch. 137, § 2; T.C.A. (orig. ed.), § 56-1913.
+
+<!-- section us-tn/statutes/56/56-20-114 -->
+<a name="56-20-114"></a>
+
+## Tenn. Code § 56-20-114. Examination by commissioner — Payment of expenses — Prosecution of offending officers.
+
+<sub>[us-tn/statutes/56/56-20-114](#56-20-114)</sub>
+
+It is the duty of the commissioner, upon the application of five (5) members of any company doing business under this chapter, or two (2) directors, or the president or secretary, to examine into the management of such company, and the company shall pay the necessary expenses of the examination. Should the commissioner find that any officer or any number of officers have been, or are, at the time, violating this chapter or the bylaws of the company, the commissioner shall cause the officer or officers to be prosecuted, as with other corporations that are guilty of like violations.
+
+*History:* Acts 1895, ch. 220, § 10; Shan., § 3368; Code 1932, § 6250; T.C.A. (orig. ed.), § 56-1914.
+
+<!-- section us-tn/statutes/56/56-20-115 -->
+<a name="56-20-115"></a>
+
+## Tenn. Code § 56-20-115. Fees of commissioner.
+
+<sub>[us-tn/statutes/56/56-20-115](#56-20-115)</sub>
+
+The commissioner shall collect and pay into the state treasury the fees prescribed by § 56-4-101 for issuing each new certificate of authority for filing the company's annual statement and for amendments to the company's certificate of authority.
+
+*History:* Acts 1895, ch. 220, § 11; Shan., § 3369; Code 1932, § 6251; Acts 1979, ch. 298, § 2; T.C.A. (orig. ed.), § 56-1915.
+
+<!-- section us-tn/statutes/56/56-20-116 -->
+<a name="56-20-116"></a>
+
+## Tenn. Code § 56-20-116. Extension of business operations.
+
+<sub>[us-tn/statutes/56/56-20-116](#56-20-116)</sub>
+
+Companies organized or incorporated under the laws of this state, and operated under and according to this chapter, are authorized and empowered to extend their business to and operate in contiguous counties.
+
+*History:* Acts 1897, ch. 130, § 1; Shan., § 3369a1; Code 1932, § 6252; T.C.A. (orig. ed.), § 56-1916.
+
+<!-- section us-tn/statutes/56/56-20-117 -->
+<a name="56-20-117"></a>
+
+## Tenn. Code § 56-20-117. Exemption from deposit and surplus requirements.
+
+<sub>[us-tn/statutes/56/56-20-117](#56-20-117)</sub>
+
+Sections 56-2-101 — 56-2-104, 56-2-113 — 56-2-115, 56-2-201, and 56-2-301 do not apply to or affect, nor should they be construed as in any way applying to or affecting, domestic, state and county mutual fire insurance companies, the organization of which was and is authorized by this chapter and chapters 21 and 22 of this title.
+
+*History:* Acts 1955, ch. 13, § 7; T.C.A., § 56-1917.

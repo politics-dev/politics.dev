@@ -1,0 +1,715 @@
+---
+code: us-wy/statutes/26
+place: us-wy
+title: "Title 26. Insurance Code"
+chapter: "Chapter 26-42. Wyoming Life and Health Insurance"
+sections: 18
+words: 11951
+as_of: "From the September 2026 release of Open US Law"
+source: "https://wyoleg.gov/stateStatutes"
+---
+
+# Chapter 26-42. Wyoming Life and Health Insurance
+
+[United States](../../../../../README.md) › [Wyoming](../../../README.md) › [Wyoming Statutes](../README.md) › [Title 26. Insurance Code](README.md) › **Chapter 26-42. Wyoming Life and Health Insurance**
+
+18 sections, word for word from the Wyoming Legislature, by way of Open US Law v2026.09.1 by Vaquill AI. From the September 2026 release of Open US Law.
+
+- [Wyo. Stat. § 26-42-101. Short title](#26-42-101)
+- [Wyo. Stat. § 26-42-102. Definitions](#26-42-102)
+- [Wyo. Stat. § 26-42-103. Coverage and limitations](#26-42-103)
+- [Wyo. Stat. § 26-42-104. Creation of the association](#26-42-104)
+- [Wyo. Stat. § 26-42-105. Board of directors](#26-42-105)
+- [Wyo. Stat. § 26-42-106. Powers and duties of the association](#26-42-106)
+- [Wyo. Stat. § 26-42-107. Assessments](#26-42-107)
+- [Wyo. Stat. § 26-42-108. Plan of operation](#26-42-108)
+- [Wyo. Stat. § 26-42-109. Duties and powers of the commissioner](#26-42-109)
+- [Wyo. Stat. § 26-42-110. Prevention of insolvencies](#26-42-110)
+- [Wyo. Stat. § 26-42-111. Credits for assessments paid; tax offsets](#26-42-111)
+- [Wyo. Stat. § 26-42-112. Assessment liability; records; assets; proceedings against impaired or insolvent insurer](#26-42-112)
+- [Wyo. Stat. § 26-42-113. Examination of the association; annual report](#26-42-113)
+- [Wyo. Stat. § 26-42-114. Tax exemptions](#26-42-114)
+- [Wyo. Stat. § 26-42-115. Stay of proceedings; reopening default judgments](#26-42-115)
+- [Wyo. Stat. § 26-42-116. Prohibited advertisement of association chapter in insurance sales; notice](#26-42-116)
+- [Wyo. Stat. § 26-42-117. Immunity](#26-42-117)
+- [Wyo. Stat. § 26-42-118. Prospective application](#26-42-118)
+
+<!-- section us-wy/statutes/26/26-42-101 -->
+<a name="26-42-101"></a>
+
+## Wyo. Stat. § 26-42-101. Short title
+
+<sub>[us-wy/statutes/26/26-42-101](#26-42-101) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+This chapter is known as the "Wyoming Life and Health Insurance Guaranty Association Act."
+
+<!-- section us-wy/statutes/26/26-42-102 -->
+<a name="26-42-102"></a>
+
+## Wyo. Stat. § 26-42-102. Definitions
+
+<sub>[us-wy/statutes/26/26-42-102](#26-42-102) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) As used in this act:
+
+(i) "Account" means any of the three (3) accounts created by W.S. 26-42-104(a);
+
+(ii) "Association" means the Wyoming life and health insurance guaranty association created by W.S. 26-42-104;
+
+(iii) "Authorized assessment" or the term "authorized" when used in the context of assessments means a resolution by the board of directors has been passed whereby an assessment will be called immediately or in the future from member insurers for a specified amount. An assessment is authorized when the resolution is passed;
+
+(iv) "Benefit plan" means a specific employee, union or association of natural persons benefit plan;
+
+(v) "Called assessment" or the term "called" when used in the context of assessments means that a notice has been issued by the association to member insurers requiring that an authorized assessment be paid within the time frame set forth within the notice. An authorized assessment becomes a called assessment when notice is mailed by the association to member insurers;
+
+(vi) "Contractual obligation" means any obligation under a policy or contract or certificate under a group policy or contract, or portion thereof for which coverage is provided under W.S. 26-42-103;
+
+(vii) "Covered policy" or "covered contract" means any policy or contract or portion of a policy or contract for which coverage is provided by W.S. 26-42-103;
+
+(viii) "Extra-contractual claims" shall include claims relating to bad faith in the payment of claims, punitive or exemplary damages or attorneys' fees and costs;
+
+(ix) "Impaired insurer" means a member insurer which is not an insolvent insurer and is placed under an order of rehabilitation or conservation by a court of competent jurisdiction;
+
+(x) "Insolvent insurer" means a member insurer which after the effective date of this act, is placed under an order of liquidation by a court of competent jurisdiction with a finding of insolvency;
+
+(xi) "Member insurer" means any insurer or health maintenance organization which is licensed or holds a certificate of authority to transact in this state any kind of insurance or health maintenance organization business for which coverage is provided by W.S. 26-42-103 and includes any insurer or health maintenance organization business whose license or certificate of authority in this state may have been suspended, revoked, not renewed or voluntarily withdrawn, but does not include:
+
+(A) Repealed By Laws 1997, ch. 125, § 1.
+
+(B) Repealed by Laws 1995, ch. 210, § 5.
+
+(C) A fraternal benefit society;
+
+(D) A mandatory state pooling plan;
+
+(E) A stipulated premium insurance company;
+
+(F) A local mutual burial association;
+
+(G) A mutual assessment company or any entity that operates on an assessment basis;
+
+(H) An insurance exchange; or
+
+(J) Any entity similar to any of the above.
+
+(xii) "Moody's Corporate Bond Yield Average" means the Monthly Average Corporates as published by Moody's Investors Service, Inc., or any successor thereto;
+
+(xiii) "Owner" of a policy or contract, "contract owner", "policyholder" and "policy owner" mean the person who is identified as the legal owner under the terms of the policy or contract or who is otherwise vested with legal title to the policy or contract through a valid assignment completed in accordance with the terms of the policy or contract and properly recorded as the owner on the books of the member insurer. The terms "owner", "contract owner", "policyholder" and "policy owner" do not include persons with a mere beneficial interest in a policy or contract;
+
+(xiv) "Plan sponsor" means:
+
+(A) The employer in the case of a benefit plan established or maintained by a single employer;
+
+(B) The employee organization in the case of a benefit plan established or maintained by an employee organization; or
+
+(C) In a case of a benefit plan established or maintained by two (2) or more employers or jointly by one (1) or more employers and one (1) or more employee organizations, the association, committee, joint board of trustees or other similar group of representatives of the parties who establish or maintain the benefit plan.
+
+(xv) "Premiums" means amounts received on covered policies or contracts less premiums, considerations and deposits returned thereon, and less dividends and experience credits thereon, but does not include any amounts received for any policies or contracts or for the portions of any policies or contracts for which coverage is not provided by W.S. 26-42- 103(b) except that assessable premium shall not be reduced due to W.S. 26-42-103(c)(iii) relating to interest limitations and W.S. 26-42-103(d)(ii) relating to limitations with respect to any one (1) individual, one (1) participant and one (1) policy owner or contract owner. "Premiums" shall not include:
+
+(A) Premiums on an unallocated annuity contract; or
+
+(B) With respect to multiple nongroup policies of life insurance owned by one (1) owner, whether the policy owner or contract owner is an individual, firm, corporation or other person, and whether the persons insured are officers, managers, employees or other persons, premiums in excess of five million dollars ($5,000,000.00) with respect to these policies or contracts, regardless of the number of policies or contracts held by the owner.
+
+(xvi) "Principal place of business" of:
+
+(A) A plan sponsor or a person other than a natural person means the single state in which the natural persons who establish policy for the direction, control and coordination of the operations of the entity as a whole primarily exercise that function, determined by the association in its reasonable judgment by considering the following factors:
+
+(I) The state in which the primary executive and administrative headquarters of the entity is located;
+
+(II) The state in which the principal office of the chief executive officer of the entity is located;
+
+(III) The state in which the board of directors, or similar governing person or persons, of the entity conducts the majority of its meetings;
+
+(IV) The state in which the executive or management committee of the board of directors, or similar governing person or persons, of the entity conducts the majority of its meetings;
+
+(V) The state from which the management of the overall operations of the entity is directed; and
+
+(VI) In the case of a benefit plan sponsored by affiliated companies comprising a consolidated corporation, the state in which the holding company or controlling affiliate has its principal place of business as determined using the above factors. However, in the case of a plan sponsor, if more than fifty percent (50%) of the participants in the benefit plan are employed in a single state, that state shall be deemed the principal place of business for the plan sponsor.
+
+(B) A plan sponsor of a benefit plan shall be deemed to be the principal place of business of the association, committee, joint board of trustees or other similar group of representatives of the parties who establish or maintain the benefit plan that, in lieu of a specific or clear designation of a principal place of business, shall be deemed to be the principal place of business or the employer or employee organization that has the largest investment in the benefit plan in question.
+
+(xvii) "Receivership court" means the court in the insolvent or impaired insurer's state having jurisdiction over the conservation, rehabilitation or liquidation of the member insurer;
+
+(xviii) "Resident" means a person to whom a contractual obligation is owed and who resides in this state on the date of entry of a court order that determines a member insurer to be an impaired insurer or a court order that determines a member insurer to be an insolvent insurer. A person may be a resident of only one (1) state, which in the case of a person other than a natural person is its principal place of business. Citizens of the United States who are either residents of foreign countries or residents of United States possessions, territories or protectorates that do not have an association similar to the association created by this act, shall be deemed residents of the state of domicile of the member insurer that issued the policies or contracts;
+
+(xix) "Structured settlement annuity" means an annuity purchased in order to fund periodic payments for a plaintiff or other claimant in payment for or with respect to personal injury suffered by the plaintiff or other claimant;
+
+(xx) "Supplemental contract" means a written agreement entered into for the distribution of proceeds under a life, health or annuity policy or life, health or annuity contract;
+
+(xxi) "Unallocated annuity contract" means an annuity contract or group annuity certificate which is not issued to and owned by an individual, except to the extent of any annuity benefits guaranteed to an individual by an insurer under the contract or certificate;
+
+(xxii) "Enrollee" means an individual who is enrolled in a health maintenance organization;
+
+(xxiii) "Health benefit plan" means any hospital or medical expense policy or certificate, or health maintenance organization subscriber contract or any other similar health contract. "Health benefit plan" does not include any of the following:
+
+(A) Accident only insurance;
+
+(B) Credit insurance;
+
+(C) Dental only insurance;
+
+(D) Vision only insurance;
+
+(E) Medicare supplement insurance;
+
+(F) Benefits for long term care, home health care, community based care or any combination thereof;
+
+(G) Disability income insurance;
+
+(H) Coverage for on-site medical clinics;
+
+(J) Specified disease, hospital confinement indemnity or limited benefit health issuance if the types of coverage do not provide coordination of benefits and are provided under separate policies or certificates.
+
+(xxiv) "This act" means W.S. 26-42-101 through 26-42- 118.
+
+<!-- section us-wy/statutes/26/26-42-103 -->
+<a name="26-42-103"></a>
+
+## Wyo. Stat. § 26-42-103. Coverage and limitations
+
+<sub>[us-wy/statutes/26/26-42-103](#26-42-103) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) This act shall provide coverage for the policies and contracts specified in subsection (b) of this section and provide coverage as follows:
+
+(i) To persons who are owners, certificate holders or enrollees under the policies or contracts other than structured settlement annuities and in each case who:
+
+(A) Are residents; or
+
+(B) Are not residents but only under all of the following conditions:
+
+(I) The member insurer that issued the policies or contracts is domiciled in this state;
+
+(II) The states in which the persons reside have associations similar to the association created by this act; and
+
+(III) The persons are not eligible for coverage by an association in any other state due to the fact that the insurer or health maintenance organization was not licensed in the state at the time specified in the state's guaranty association law.
+
+(ii) To persons who are the beneficiaries, assignees or payees of the persons described in paragraph (a)(i) of this section, including health care providers rendering services covered under health insurance policies or certificates, regardless of where they reside except for nonresident certificate holders under group policies or contracts;
+
+(iii) For structured settlement annuities specified in subsection (b) of this section, paragraphs (i) and (ii) of this subsection shall not apply, and this act shall, except as provided in paragraphs (iv) and (v) of this subsection, provide coverage to a person who is a payee under a structured settlement annuity or beneficiary of a payee if the payee is deceased, if the payee:
+
+(A) Is a resident, regardless of where the contract owner resides; or
+
+(B) Is not a resident, but only under both of the following conditions:
+
+(I) The contract owner of the structured settlement annuity is a resident, or the contract owner of the structured settlement annuity is not a resident, but the insurer that issued the structured settlement annuity is domiciled in this state and the state in which the contract owner resides has an association similar to the association created by this act; and
+
+(II) Neither the payee or beneficiary of the contract owner nor the contract owner is eligible for coverage by the association of the state in which the payee or contract owner resides.
+
+(iv) This act shall not provide coverage to:
+
+(A) A person who is a payee or beneficiary of a contract owner resident of this state, if the payee or beneficiary is afforded any coverage by the association of another state; or
+
+(B) A person who acquires rights to receive payments through a structured settlement factoring transaction as defined in 26 U.S.C. §5891(c)(3)(A), regardless if the transaction occurred before or after 26 U.S.C. § 5891(c)(3)(A) became effective.
+
+(v) This act is intended to provide coverage to a person who is a resident of this state and, in special circumstances, to a nonresident. In order to avoid duplicate coverage, if a person who would otherwise receive coverage under this act is provided coverage under the laws of any other state, the person shall not be provided coverage under this act. In determining the application of the provisions of this paragraph in situations where a person could be covered by the association of more than one (1) state, whether as an owner, payee, enrollee, beneficiary or assignee, this act shall be construed in conjunction with other state laws to result in coverage by only one (1) association.
+
+(b) This act shall provide coverage to persons specified in subsection (a) of this section for policies or contracts of direct, nongroup life insurance, health insurance including health maintenance organization subscriber contracts and certificates, annuities and supplemental contracts to any of these policies or contracts and for certificates under direct group policies and contracts issued by member insurers except as limited by this act. Annuity contracts and certificates under group annuity contracts include allocated funding agreements, structured settlement annuities and any immediate or deferred annuity contracts.
+
+(c) This act shall not provide coverage for:
+
+(i) Any portion of a policy or contract not guaranteed by the insurer or under which the risk is borne by the policyholder or contract holder;
+
+(ii) Any policy or contract of reinsurance unless assumption certificates have been issued pursuant to the reinsurance policy or contract;
+
+(iii) Excluding any portion of a policy or contract, including a rider, that provides long term care or other health insurance benefits, any portion of a policy or contract to the extent that the rate of interest on which it is based:
+
+(A) Averaged over the period of four (4) years prior to the date on which the member insurer becomes an impaired or insolvent insurer under this act, exceeds a rate of interest determined by subtracting two (2) percentage points from Moody's Corporate Bond Yield Average averaged for that same four (4) year period or for a lesser period if the policy or contract was issued less than four (4) years before the member insurer becomes an impaired or insolvent insurer under this act; and
+
+(B) On and after the date on which the member insurer becomes an impaired or insolvent insurer under this act, exceeds the rate of interest determined by subtracting three (3) percentage points from the most recent and available Moody's Corporate Bond Yield Average.
+
+(iv) Any portion of a policy or contract issued to a plan or program of an employer, association or other person to provide life, health or annuity benefits to its employees, members or others to the extent that the plan or program is self-funded or uninsured, including but not limited to benefits payable by an employer, association or similar entity under:
+
+(A) A multiple employer welfare arrangement as defined in Section 3(40) of the Employee Retirement Income Security Act of 1974, 29 U.S.C. § 1002(40);
+
+(B) A minimum premium group insurance plan;
+
+(C) A stop-loss group insurance plan; or
+
+(D) An administrative services only contract.
+
+(v) Any portion of a policy or contract to the extent it provides dividends or experience rating credits, voting rights or provides payment of any fees or allowances to any person, including the policyholder or contract holder, in connection with the service to or administration of the policy or contract;
+
+(vi) Any policy or contract issued in this state by a member insurer at a time when it was not licensed or did not have a certificate of authority to issue the policy or contract in this state;
+
+(vii) Any annuity contract or group annuity certificate which is not issued to and not owned by an individual, except to the extent of any annuity benefits guaranteed to an individual by an insurer under the contract or certificate;
+
+(viii) Any annuity contract or group annuity certificate which is issued by a nonprofit insurance company exclusively for the benefit of nonprofit educational institutions and their employees for the purpose of providing retirement benefits;
+
+(ix) A portion of a policy or contract to the extent that the assessments required by W.S. 26-42-107 with respect to the policy or contract are preempted or otherwise not permitted by federal or state law;
+
+(x) An obligation that does not arise under the express written terms of the policy or contract issued by the member insurer to the enrollee, certificate holder, contract owner or policy owner, including without limitation:
+
+(A) Claims based on marketing materials;
+
+(B) Claims based on side letters, riders or other documents that were issued by the member insurer without meeting applicable policy or contract form filing or approval requirements;
+
+(C) Misrepresentations of or regarding policy or contract benefits;
+
+(D) Extra-contractual claims; or
+
+(E) A claim for penalties or consequential or incidental damages.
+
+(xi) A contractual agreement that establishes the member insurer's obligations to provide a book value accounting guaranty for defined contribution benefit plan participants by reference to a portfolio of assets that is owned by the benefit plan or its trustee, which in each case is not an affiliate of the member insurer;
+
+(xii) An unallocated annuity contract;
+
+(xiii) A policy or contract providing any hospital, medical, prescription drug or other health care benefits pursuant to Part C or Part D of Subchapter XVIII, Chapter 7 of Title 42 of the United States Code (commonly known as Medicare Part C & D) or Subchapter XIX, Chapter 7 of Title 42 of the United States Code (commonly known as Medicaid) or any regulations issued pursuant thereto;
+
+(xiv) A portion of a policy or contract to the extent it provides for interest or other changes in value to be determined by the use of an index or other external reference stated in the policy or contract, but which have not been credited to the policy or contract, or as to which the policy or contract owner's rights are subject to forfeiture, as of the date the member insurer becomes an impaired or insolvent insurer under this act, whichever is earlier. If a policy's or contract's interest or changes in value are credited less frequently than annually, then for purposes of determining the values that have been credited and are not subject to forfeiture under this provision, the interest or change in value determined by using the procedures defined in the policy or contract will be credited as if the contractual date of crediting interest or changing values was the date of impairment or insolvency, whichever is earlier, and will not be subject to forfeiture;
+
+(xv) Structured settlement annuity benefits to which a payee or beneficiary has transferred his rights in a structured settlement factoring transaction as defined in 26 U.S.C. § 5891(c)(3)(A), regardless if the transaction occurred before or after 26 U.S.C. § 5891(c)(3)(A) became effective.
+
+(d) The benefits for which the association may be liable shall in no event exceed the lesser of:
+
+(i) The contractual obligations for which the member insurer is liable or would have been liable if it was not an impaired or insolvent insurer; or
+
+(ii) With respect to any one (1) life, regardless of the number of policies or contracts:
+
+(A) Three hundred thousand dollars ($300,000.00) in life insurance death benefits but not more than one hundred thousand dollars ($100,000.00) in net cash surrender and net cash withdrawal values for life insurance;
+
+(B) For health insurance benefits:
+
+(I) One hundred thousand dollars ($100,000.00) for coverages not defined as disability insurance, disability income insurance, health benefit plan or long term care insurance including any net cash surrender and net cash withdrawal values;
+
+(II) Three hundred thousand dollars ($300,000.00) for disability insurance, disability income insurance and long-term care insurance;
+
+(III) Three hundred thousand dollars ($300,000.00) for health benefit plans.
+
+(C) Two hundred fifty thousand dollars ($250,000.00) in the present value of annuity benefits including net cash surrender and net cash withdrawal values;
+
+(D) With respect to each payee of a structured settlement annuity or beneficiary or beneficiaries of the payee if deceased, two hundred fifty thousand dollars ($250,000.00) in present value annuity benefits, in the aggregate, including net cash surrender and net cash withdrawal values;
+
+(E) However, in no event shall the association be obligated to cover more than:
+
+(I) An aggregate of five hundred thousand dollars ($500,000.00) in benefits with respect to any one (1) life under paragraphs (A) through (D) of this subsection; or
+
+(II) With respect to one (1) owner of multiple nongroup policies of life insurance, whether the policy owner or contract owner is an individual, firm, corporation or other person, and whether the persons insured are officers, managers, employees or other persons, more than five million dollars ($5,000,000.00) in benefits, regardless of the number of policies and contracts held by the owner.
+
+(F) The limitations set forth in this subsection are limitations on the benefits for which the association is obligated before taking into account either its subrogation and assignment rights or the extent to which those benefits could be provided out of the assets of the impaired or insolvent insurer attributable to covered policies. The costs of the association's obligations under this act may be met by the use of assets attributable to covered policies or reimbursed to the association pursuant to its subrogation and assignment rights;
+
+(G) For purposes of this act, benefits provided by a long term care rider to a life insurance policy or annuity contract shall be considered the same type of benefits as the base life insurance policy or annuity contract to which it relates.
+
+(e) The liability of the association is strictly limited by the express terms of the covered policies and contracts and by the provisions of this act and is not affected by the contents of any brochures, illustrations, advertisements or oral statements by agents, brokers or others used or made in connection with their sale. The association is not liable for any extracontractual, exemplary or punitive damages, attorney's fees or interest other than as provided for by the terms of such policies or contracts, as limited by this act.
+
+(f) Repealed By Laws 2014, Ch. 21, § 2.
+
+(g) In performing its obligations to provide coverage under W.S. 26-42-106, the association shall not be required to guarantee, assume, reinsure, reissue or perform, or cause to be guaranteed, assumed, reinsured, reissued or performed, the contractual obligations of the insolvent or impaired insurer under a covered policy or contract that do not materially affect the economic values or economic benefits of the covered policy or contract.
+
+<!-- section us-wy/statutes/26/26-42-104 -->
+<a name="26-42-104"></a>
+
+## Wyo. Stat. § 26-42-104. Creation of the association
+
+<sub>[us-wy/statutes/26/26-42-104](#26-42-104) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) There is created a nonprofit legal entity to be known as the Wyoming life and health insurance guaranty association. All member insurers are members of the association as a condition of their authority to transact insurance or health maintenance organization business in this state. The association shall perform its functions under the plan of operation established and approved under W.S. 26-42-108 and shall exercise its powers through a board of directors provided by W.S. 26-42- 105. For purposes of administration and assessment the association shall maintain the three (3) following accounts:
+
+(i) The life insurance account;
+
+(ii) The health account; and
+
+(iii) The annuity account.
+
+(b) The association is under the supervision of the commissioner and is subject to the applicable provisions of the insurance laws of this state. Meetings or records of the association may be opened to the public upon majority vote of the board of directors of the association.
+
+<!-- section us-wy/statutes/26/26-42-105 -->
+<a name="26-42-105"></a>
+
+## Wyo. Stat. § 26-42-105. Board of directors
+
+<sub>[us-wy/statutes/26/26-42-105](#26-42-105) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) The board of directors of the association consists of not less than five (5) nor more than nine (9) member insurers serving terms as established in the plan of operation provided by W.S. 26-42-108. Membership on the board shall be subject to the following:
+
+(i) The members of the board shall be selected by member insurers subject to the approval of the commissioner;
+
+(ii) A majority of the members shall be domestic insurers. If there are not enough domestic insurers for a majority, then all domestic insurers shall be on the board. The domestic insurers shall hold the positions of chairman and at least one (1) other officer position on the board if possible;
+
+(iii) Each member insurer selected shall identify the individual representing the member insurer on the board and shall provide the individual's name, address, biographical information and position in an affidavit to the commissioner for review and approval;
+
+(iv) Vacancies on the board shall be filled for the remaining period of the term by a majority vote of the remaining board members subject to the approval of the commissioner.
+
+(b) In approving selections or in appointing members to the board, the commissioner shall consider, among other factors, whether all member insurers are fairly represented.
+
+(c) Members of the board shall be reimbursed from the assets of the association for expenses incurred by them as members of the board of directors. Members of the board shall not otherwise be compensated by the association for their services.
+
+<!-- section us-wy/statutes/26/26-42-106 -->
+<a name="26-42-106"></a>
+
+## Wyo. Stat. § 26-42-106. Powers and duties of the association
+
+<sub>[us-wy/statutes/26/26-42-106](#26-42-106) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) If a member insurer is an impaired insurer, the association may in its discretion and subject to any conditions imposed by the association that do not impair the contractual obligations of the impaired insurer, that are approved by the commissioner:
+
+(i) Guarantee, assume, reissue or reinsure or cause to be guaranteed, assumed, reissued or reinsured any or all of the policies or contracts of the impaired insurer;
+
+(ii) Provide monies, pledges, loans, notes, guarantees, or other means proper to effectuate this subsection and assure payment of the contractual obligations of the impaired insurer pending action taken as authorized by this subsection.
+
+(iii) Repealed By Laws 2014, Ch. 21, § 2.
+
+(b) Repealed By Laws 2014, Ch. 16, § 2.
+
+(c) Repealed By Laws 2014, Ch. 16, § 2.
+
+(d) If a member insurer is an insolvent insurer, the association shall, in its discretion, do one (1) of the following:
+
+(i) Guaranty, assume, reissue or reinsure or cause to be guaranteed, assumed, reissued or reinsured, the policies or contracts of the insolvent insurer and provide monies, pledges, guarantees or other means as reasonably necessary to discharge the duties;
+
+(ii) Assure payment of the contractual obligations of the insolvent insurer and provide monies, pledges, guarantees or other means as reasonably necessary to discharge the duties;
+
+(iii) With respect to life and health insurance policies and annuities, provide benefits and coverages in accordance with subsection (e) of this section; or
+
+(iv) With respect to health benefit plans that are subject to state or federal guaranteed issue requirements, terminate the policies no later than sixty (60) days after the entry of an order of liquidation with the approval of the commissioner.
+
+(e) With respect to policies and contracts and when proceeding under paragraph (d)(iii) of this section, the association:
+
+(i) Shall assure payment of benefits that would have been payable under the policies or contracts of the insolvent insurer for claims incurred:
+
+(ii) Shall make diligent efforts to provide all known insureds, enrollees or annuitants for nongroup policies and contracts, or group policy owners or contracts owners with respect to group policies and contracts, thirty (30) days notice of the termination of the benefits provided;
+
+(iii) For nongroup policies and contracts covered by the association, shall make available to each known insured, enrollee or annuitant, or owner if other than the insured or annuitant and with respect to an individual formerly an insured, enrollee or annuitant under a group policy or contract who is not eligible for replacement group coverage, make available substitute coverage on an individual basis in accordance with the provisions of paragraph (iv) of this subsection, if the insureds, enrollees or annuitants had a right under law or the terminated policy, contract or annuity to convert coverage to individual coverage or to continue an individual policy, contract or annuity in force until a specified age or for a specified time during which the insurer or health maintenance organization had no right unilaterally to make changes in any provisions of the policy, contract or annuity or had a right only to make changes in premium by class;
+
+(iv) In providing the substitute coverage required under paragraph (iii) of this subsection, may offer either to reissue the terminated coverage or to issue an alternative policy or contract at actuarially justified rates subject to the prior approval of the commissioner. Alternative or reissued policies or contracts shall be offered without requiring evidence of insurability and shall not provide for any waiting period or exclusion that would not have applied under the terminated policy or contract. The association may reinsure any alternative or reissued policy or contract;
+
+(v) May adopt alternative policies or contracts of various types for future issuance without regard to any particular impairment or insolvency. The alternative policies:
+
+(A) Are subject to the approval of the commissioner;
+
+(B) Shall contain at least the minimum statutory provisions required in this state and provide benefits that are not unreasonable in relation to the premium charged;
+
+(C) Shall have premiums set by the association in accordance with a table of rates which it adopts and which reflect the amount of insurance to be provided and the age and class of risk of each insured but do not reflect any changes in the health of the insured after the original policy or contract was last underwritten;
+
+(D) Shall provide coverage of a type similar to that of the policy or contract issued by the impaired or insolvent insurer, as determined by the association.
+
+(vi) If the association elects to reissue terminated coverage at a premium rate different from that charged under the terminated policy or contract, shall set the premium at actuarially justified rates and in accordance with the amount of insurance or coverage provided and the age and class of risk, subject to prior approval of the commissioner or a court of competent jurisdiction; and
+
+(vii) With respect to coverage under any policy or contract of the impaired or insolvent insurer or under any reissued or alternative policy or contract, shall have its obligations cease on the date coverage or the policy or contract is replaced by another similar policy or contract by the policy owner or contract owner, the insured, the enrollee or the association.
+
+(f) When proceeding under subsection (d) of this section with respect to any policy or contract carrying guaranteed minimum interest rates, the association shall assure the payment or crediting of a rate of interest consistent with W.S. 26-42-103(c)(iii).
+
+(g) Nonpayment of premiums within thirty-one (31) days after the date required under the terms of any guaranteed, assumed, alternative or reissued policy or contract or substitute coverage shall terminate the association's obligations under the policy, contract or coverage incurred pursuant to this act, except with respect to any claims incurred or any net cash surrender value which may be due in accordance with the provisions of this act.
+
+(h) Premiums due for coverage after entry of an order of liquidation of an insolvent insurer belongs to and is payable at the direction of the association, and the association is liable for unearned premiums due to policy or contract owners arising after the entry of the order.
+
+(j) The protection provided by this act shall not apply where any guaranty protection is provided to residents of this state by the laws of the domiciliary state or jurisdiction of the impaired or insolvent insurer other than this state.
+
+(k) In carrying out its duties under subsection (d) of this section the association may, subject to approval by a court of competent jurisdiction:
+
+(i) Impose permanent policy or contract liens in connection with any guarantee, assumption or reinsurance agreement, if the association finds that the amounts which may be assessed under this act are less than the amounts needed to assure full and prompt performance of the association's duties under this act or that the economic or financial conditions as they affect member insurers are sufficiently adverse that it is within the public interest to render the imposition of the permanent policy or contract liens;
+
+(ii) Impose temporary moratoriums or liens on payments of cash values and policy loans or any other right to withdraw funds held in conjunction with policies or contracts in addition to any contractual provisions for deferral of cash or policy loan value. In addition, in the event of a temporary moratorium or moratorium charge imposed by the receivership court on payment of cash values or policy loans, or on any other right to withdraw funds held in conjunction with policies or contracts, out of the assets of the impaired or insolvent insurer, the association may defer the payment of cash values, policy loans or other rights by the association for the period of the moratorium or moratorium charge imposed by the receivership court, except for claims covered by the association to be paid in accordance with a hardship procedure established by the liquidator or rehabilitator and approved by the receivership court.
+
+(m) A deposit in this state, held pursuant to law or required by the commissioner for the benefit of creditors, including policy owners or contract owners, not turned over to the domiciliary liquidator upon the entry of a final order of liquidation or order approving a rehabilitation plan of a member insurer domiciled in this state or in a reciprocal state shall be promptly paid to the association. The association shall be entitled to retain a portion of any amount so paid to it equal to the percentage determined by dividing the aggregate amount of policy owners' or contract owners' claims related to that insolvency for which the association has provided statutory benefits by the aggregate amount of all policy owners' or contract owners' claims in this state related to that insolvency and shall remit to the domiciliary receiver the amount so paid to the association less the amount retained pursuant to this subsection. Any amount so paid to the association and retained by it shall be treated as a distribution of estate assets pursuant to applicable state receivership law dealing with early access disbursements.
+
+(n) If the association fails to act within a reasonable period of time as provided in subsections (d) and (e) of this section, the commissioner shall have the powers and duties of the association under this act with respect to insolvent insurers.
+
+(o) The association may render assistance and advice to the commissioner upon his request concerning rehabilitation, payment of claims, continuance of coverage or the performance of other contractual obligations of any impaired or insolvent insurer.
+
+(p) The association shall have standing to appear before any court or agency in this state with jurisdiction over an impaired or insolvent insurer concerning which the association is or may become obligated under this act or with jurisdiction over any person or property against which the association may have rights through subrogation or otherwise. Standing shall extend to all matters germane to the powers and duties of the association, including but not limited to, proposals for reinsuring, reissuing, modifying or guaranteeing the policies or contracts of the impaired or insolvent insurer and the determination of the policies or contracts and contractual obligations. The association shall also have the right to appear or intervene before a court or agency in any state with jurisdiction over an impaired or insolvent insurer if the association is or may become obligated or with jurisdiction over any person or property against whom the association may have rights through subrogation or otherwise.
+
+(q) Any person receiving benefits under this act shall be deemed to have assigned the rights under and any causes of action against any person for losses arising under, resulting from or otherwise relating to the covered policy or contract to the association to the extent of the benefits received because of this act, whether the benefits are payments of or on account of contractual obligations, continuation of coverage or provision of substitute or alternative policies, contracts or coverages. The association may require an assignment to it of the rights and cause of action by any enrollee, payee, policy or contract owner, beneficiary, insured or annuitant as a condition precedent to the receipt of any right or benefits conferred by this act upon the person. The subrogation rights of the association under this subsection shall have the same priority against the assets of the impaired or insolvent insurer as that possessed by the person entitled to receive benefits under this act. In addition, the association shall have all common law rights of subrogation and any other equitable or legal remedy that would have been available to the impaired or insolvent insurer or owner, beneficiary, enrollee or payee of a policy or contract with respect to the policy or contracts and shall include, in the case of a structured settlement annuity, any rights of the owner, beneficiary or payee of the annuity, to the extent of benefits received pursuant to this act, against a person originally or by succession responsible for the losses arising from the personal injury relating to the annuity or payment therefor, excluding any person responsible solely by reason of serving as an assignee in respect to a qualified assignment under section 130 of the Internal Revenue Code. If the provisions of this subsection are invalid or ineffective with respect to any person or claim for any reason, the amount payable by the association with respect to the related covered obligations shall be reduced by the amount realized by any other person with respect to the person or claim that is attributable to the policies or portion thereof covered by the association. If the association has provided benefits with respect to a covered obligation and a person recovers amounts as to which the association has rights as described in this subsection, the person shall pay to the association the portion of the recovery attributable to the policies or portion thereof covered by the association.
+
+(r) The association may:
+
+(i) Enter into contracts as necessary or proper to carry out the provisions and purposes of this act;
+
+(ii) Sue or be sued including taking any legal actions necessary or proper to recover any unpaid assessments under W.S. 26-42-107 and to settle claims or potential claims against it;
+
+(iii) Borrow money to effect the purposes of this act. Any notes or other evidence of indebtedness of the association not in default are legal investments for domestic member insurers and may be carried as admitted assets;
+
+(iv) Employ or retain persons as necessary to handle the financial transactions of the association and to perform other functions as necessary or proper under this act;
+
+(v) Take legal action as necessary or appropriate to avoid or recover payment of improper claims;
+
+(vi) Exercise, for the purposes of this act and to the extent approved by the commissioner, the powers of a domestic life insurer, health maintenance organization or health insurer. The association shall not issue policies or contracts other than those issued to perform its obligations under this act;
+
+(vii) Organize itself as a corporation or in other legal form permitted by the laws of the state;
+
+(viii) Request information from a person seeking coverage from the association in order to aid the association in determining its obligations under this act with respect to the person, and the person shall promptly comply with the request;
+
+(ix) Unless prohibited by law, in accordance with the terms and conditions of the policy or contract, file for actuarially justified rate or premium increases for any policy or contract for which it provides coverage under this act;
+
+(x) Take other necessary or appropriate action to discharge its duties and obligations under this act or to exercise its powers under this act.
+
+(s) The association may join an organization of one (1) or more other state associations of similar purposes to further the purposes and administer the powers and duties of the association.
+
+(t) With respect to covered policies or contracts for which the association becomes obligated after an entry of an order of liquidation or rehabilitation, the association may elect to succeed to the rights of the insolvent insurer arising after the date of the order of liquidation or rehabilitation under any contract of reinsurance to which the insolvent insurer was a party, to the extent that the contract provides coverage for losses occurring after the date of the order of liquidation or rehabilitation. As a condition to making this election, the association shall pay all unpaid premiums due under the contract for coverage relating to periods before and after the date of the order of liquidation or rehabilitation.
+
+(u) The board of directors of the association shall have discretion and may exercise reasonable business judgment to determine the means by which the association is to provide the benefits of this act in an economical and efficient manner.
+
+(w) Where the association has arranged or offered to provide the benefits of this act to a covered person under a plan or arrangement that fulfills the association's obligations under this act, the person shall not be entitled to benefits from the association in addition to or other than those provided under the plan or arrangement.
+
+(y) The association shall not be required to give an appeal bond in an appeal that relates to a cause of action arising under this act.
+
+(z) In carrying out its duties in connection with guaranteeing, assuming, reissuing or reinsuring policies or contracts under subsection (a) or (d) of this section, the association may, subject to approval of the commissioner, issue substitute coverage for a policy or contract that provides an interest rate, crediting rate or similar factor determined by use of an index or other external reference stated in the policy or contract employed in calculating returns or changes in value by issuing an alternative policy or contract in accordance with the following provisions:
+
+(i) In lieu of the index or other external reference provided for in the original policy or contract, the alternative policy or contract provides for a fixed interest rate, payment of dividends with minimum guarantees or a different method for calculating interest or changes in value;
+
+(ii) There is no requirement for evidence of insurability, waiting period or other exclusion that would not have applied under the replaced policy or contract; and
+
+(iii) The alternative policy or contract is substantially similar to the replaced policy or contract in all other material terms.
+
+<!-- section us-wy/statutes/26/26-42-107 -->
+<a name="26-42-107"></a>
+
+## Wyo. Stat. § 26-42-107. Assessments
+
+<sub>[us-wy/statutes/26/26-42-107](#26-42-107) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) For the purpose of providing the funds necessary to carry out the powers and duties of the association, the board of directors shall assess the member insurers separately for each account and at a time and for amounts as the board finds necessary. Assessments are due not less than thirty (30) days after prior written notice to the member insurers and shall accrue interest at the rate set by 28 U.S.C. § 1961 on and after the due date.
+
+(b) There shall be two (2) assessments as follows:
+
+(i) Class A assessments shall be authorized and called to pay administrative and legal costs and other expenses and examinations conducted under the authority of W.S. 26-42-110(e). Class A assessments may be authorized and called whether or not related to a particular impaired or insolvent insurer;
+
+(ii) Class B assessments shall be authorized and called as necessary to carry out the powers and duties of the association under W.S. 26-42-106 with regard to an impaired or an insolvent insurer.
+
+(c) The amount of any Class A assessment shall be determined at the discretion of the board of directors and those assessments may be authorized and called on a non pro rata basis. The amount of any Class B assessment shall be allocated for assessment purposes among the accounts pursuant to an allocation formula which may be based on the premiums or reserves of the impaired or insolvent insurer or any other standard deemed by the board in its sole discretion as fair and reasonable under the circumstances.
+
+(d) Class B assessments against member insurers for each account shall be in the proportion that the premiums received on business in this state by each assessed member insurer or policies or contracts covered by each account for the three (3) most recent calendar years for which information is available preceding the year in which the insurer became insolvent, or in the case of an assessment with respect to an impaired insurer, the three (3) most recent calendar years for which information is available preceding the year in which the insurer became impaired, bears to the premiums received on business in this state for the calendar years by all assessed member insurers. The amount of the Class B assessment for long term care insurance written by the impaired or insolvent insurer shall be allocated according to a methodology included in the plan of operation and approved by the commissioner. The methodology shall provide for fifty percent (50%) of the assessment to be allocated to accident and health member insurers and fifty percent (50%) to be allocated to life and annuity member insurers.
+
+(e) Assessments for funds to meet the requirements of the association with respect to an impaired or insolvent insurer shall not be made until necessary to implement the purposes of this act. Classification of assessments under subsection (b) of this section and computation of assessments under subsections
+
+(c) and (d) of this section shall be made with a reasonable degree of accuracy, recognizing that exact determinations may not always be possible. The association shall notify each member insurer of its anticipated pro-rata share of an authorized assessment not yet called within one hundred eighty
+
+(180) days after the assessment is authorized.
+
+(f) The association may abate or defer, in whole or in part, the assessment of a member insurer if, in the opinion of the board, payment of the assessment would endanger the ability of the member insurer to fulfill its contractual obligations. In the event an assessment against a member insurer is abated or deferred in whole or in part, the amount by which the assessment is abated or deferred may be assessed against the other member insurers in a manner consistent with the basis for assessments set forth in this section. Once the conditions that caused a deferral have been removed or rectified, the member insurer shall pay all assessments that were deferred pursuant to a repayment plan approved by the association.
+
+(g) The total of all assessments imposed upon a member insurer for each account are subject to the following:
+
+(i) Subject to paragraph (ii) of this subsection, the total of all assessments authorized by the association with respect to a member insurer for each account shall not in any one (1) calendar year exceed two percent (2%) of the insurer's average premiums received in this state on the policies and contracts covered by the account during the three (3) calendar years preceding the year in which the member insurer became an impaired or insolvent insurer;
+
+(ii) If two (2) or more assessments are authorized in one (1) calendar year with respect to member insurers that become impaired or insolvent in different calendar years, the average annual premiums for purposes of the aggregate assessment percentage limitation referenced in paragraph (i) of this subsection shall be equal and limited to the higher of the three
+
+(3) year average annual premiums for the applicable subaccount or account as calculated pursuant to this subsection;
+
+(iii) If the maximum assessment including the other assets of the association in any account does not provide in any one (1) year in either account an amount sufficient to carry out the responsibilities of the association, the necessary additional funds shall be assessed as soon thereafter as permitted by this act;
+
+(iv) The board may provide in the plan of operation provided by W.S. 26-42-108 a method of allocating funds among claims, whether relating to one (1) or more impaired or insolvent insurers when the maximum assessment will be insufficient to cover anticipated claims.
+
+(h) The board may refund to member insurers the amount by which the assets of the account exceed the amount the board finds is necessary to carry out during the coming year the obligations of the association with regard to the account, including assets accruing from assignment, subrogation, net realized gains and income from investments. The board shall use an equitable method to make the refunds and the refunds shall be in proportion to the contribution of each member insurer to the account. A reasonable amount may be retained in any account to provide funds for the continuing expenses of the association and for future losses.
+
+(j) Any member insurer may, in determining its premium rates and policy owner dividends as to any kind of insurance or health maintenance organization business within the scope of this act, consider the amount reasonably necessary to meet its assessment obligations under this act.
+
+(k) The association shall issue to each member insurer paying an assessment under this act, other than a Class A assessment, a certificate of contribution in a form prescribed by the commissioner for the amount of the assessment paid. All outstanding certificates shall be of equal dignity and priority without reference to amounts or dates of issue. A certificate of contribution may be shown by the member insurer in its financial statement as an asset in a form and for an amount, if any, and a period of time as approved by the commissioner.
+
+(m) A member insurer that wishes to protest all or part of an assessment shall pay when due the full amount of the assessment as set forth in the notice provided by the association. The payment shall be available to meet association obligations during the pendency of the protest or any subsequent appeal. Payment shall be accompanied by a statement in writing that the payment is made under protest and setting forth a brief statement of the grounds for the protest. Within sixty (60) days following the payment of an assessment under protest by a member insurer, the association shall notify the member insurer in writing of its determination with respect to the protest unless the association notifies the member insurer that additional time is required to resolve the issues raised by the protest. Within thirty (30) days after a final decision has been made, the association shall notify the protesting member insurer in writing of that final decision. Within sixty (60) days of receipt of notice of the final decision, the protesting member insurer may appeal that final action to the commissioner. In the alternative to rendering a final decision with respect to a protest based on a question regarding the assessment base, the association may refer protests to the commissioner for a final decision, with or without a recommendation from the association. If the protest or appeal on the assessment is upheld, the amount paid in error or excess shall be returned to the member insurer. Interest on a refund due a protesting member insurer shall be paid at the rate actually earned by the association.
+
+(n) The association may request information of member insurers in order to aid in the exercise of its power under this section and member insurers shall promptly comply with a request.
+
+<!-- section us-wy/statutes/26/26-42-108 -->
+<a name="26-42-108"></a>
+
+## Wyo. Stat. § 26-42-108. Plan of operation
+
+<sub>[us-wy/statutes/26/26-42-108](#26-42-108) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) The association shall maintain a plan of operation to assure the fair, reasonable and equitable administration of the association. The plan of operation and any amendments to the plan of operation shall be submitted to the commissioner and are effective upon the commissioner's written approval or after thirty (30) days if he has not disapproved them.
+
+(b) If the association fails to submit a suitable plan of operation or suitable amendments to the plan, the commissioner shall after notice and hearing adopt and promulgate reasonable rules as necessary or advisable to implement the provisions of this act. The rules shall continue in force until modified by the commissioner or superseded by a plan submitted by the association and approved by the commissioner.
+
+(c) All member insurers shall comply with the plan of operation.
+
+(d) The plan of operation shall, in addition to requirements enumerated in other provisions of this act:
+
+(i) Establish procedures for handling the assets of the association;
+
+(ii) Establish the amount and method of reimbursing members of the board of directors under W.S. 26-42-105;
+
+(iii) Establish regular places and times for meetings including telephone conference calls of the board of directors;
+
+(iv) Establish procedures for records to be kept of all financial transactions of the association, the association's agents and the board of directors;
+
+(v) Establish the procedures for making selections for the board of directors and submitting them to the commissioner;
+
+(vi) Establish any additional procedures for assessments under W.S. 26-42-107;
+
+(vii) Contain additional provisions necessary or proper for the execution of the powers and duties of the association.
+
+(e) The plan of operation may provide that any or all powers and duties of the association, except those under W.S. 26-42-106(p) and 26-42-107, are delegated to a corporation, association or other organization which performs or will perform functions similar to those of the association or its equivalent in two (2) or more states. The corporation, association or organization shall be reimbursed for any payments made on behalf of the association and shall be paid for its performance of any function of the association. A delegation under this subsection shall take effect only with the approval of both the board of directors and the commissioner and may be made only to a corporation, association or organization which extends protection similar to that provided by this act.
+
+<!-- section us-wy/statutes/26/26-42-109 -->
+<a name="26-42-109"></a>
+
+## Wyo. Stat. § 26-42-109. Duties and powers of the commissioner
+
+<sub>[us-wy/statutes/26/26-42-109](#26-42-109) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) In addition to the duties and powers enumerated in other provisions of this act, the commissioner shall:
+
+(i) Upon request of the board of directors, provide the association with a statement of the premiums in this and any other appropriate state for each member insurer;
+
+(ii) When an impairment is declared and the amount of the impairment is determined, serve a demand upon the impaired insurer to eliminate the impairment within a reasonable time. Notice to the impaired insurer shall constitute notice to its shareholders, if any. The failure of the impaired insurer to promptly comply with the demand shall not excuse the association from the performance of its powers and duties under this act;
+
+(iii) In any liquidation or rehabilitation proceeding involving a domestic insurer, be appointed as the liquidator, rehabilitator or conservator.
+
+(b) The commissioner may suspend or revoke after notice and hearing the certificate of authority to transact business in this state of any member insurer which fails to pay an assessment when due or fails to comply with the plan of operation. As an alternative the commissioner may levy a forfeiture on any member insurer which fails to pay an assessment when due. Such forfeiture shall not exceed five percent (5%) of the unpaid assessment per month, but no forfeiture shall be less than one hundred dollars ($100.00) per month.
+
+(c) Any action of the board of directors or the association may be appealed to the commissioner by any member insurer if an appeal is taken within sixty (60) days of the final action being appealed. Any final action or order of the commissioner is subject to judicial review in a court of competent jurisdiction.
+
+(d) The liquidator, rehabilitator or conservator of any impaired insurer may notify all interested persons of the effect of this act.
+
+<!-- section us-wy/statutes/26/26-42-110 -->
+<a name="26-42-110"></a>
+
+## Wyo. Stat. § 26-42-110. Prevention of insolvencies
+
+<sub>[us-wy/statutes/26/26-42-110](#26-42-110) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) To aid in the detection and prevention of member insurer insolvencies or impairments, the commissioner shall:
+
+(i) Notify the commissioners of all the other states, territories of the United States and the District of Columbia by mail within thirty (30) days of any of the following actions taken against a member insurer:
+
+(A) Revocation of license;
+
+(B) Suspension of license; or
+
+(C) Issuance of any formal order requiring the member insurer to:
+
+(I) Restrict its premium writing;
+
+(II) Obtain additional contributions to surplus;
+
+(III) Withdraw from the state;
+
+(IV) Reinsure all or any part of its business; or
+
+(V) Increase capital, surplus or any other account for the security of policy owners, contract owners, certificate holders or creditors.
+
+(ii) Report to the board of directors when he has taken any actions provided by paragraph (i) of this subsection or has received a report from any other commissioner indicating that any action provided by paragraph (i) of this subsection has been taken in another state. The report to the board of directors shall contain all significant details of the action taken or the report received from another commissioner;
+
+(iii) Report to the board of directors when he has reasonable cause to believe from any completed or pending examination of any member company that the company may be an impaired or insolvent insurer;
+
+(iv) Furnish to the board of directors the national association of insurance commissioners insurance regulatory information system ratios and listings of companies not included in the ratios developed by the national association of insurance commissioners, and the board may use this information in carrying out its duties and responsibilities under this section. The report and its information shall be kept confidential by the board of directors until the commissioner or other lawful authority makes it a public record.
+
+(b) The commissioner may seek the advice and recommendations of the board of directors concerning any matter affecting his duties and responsibilities regarding the financial condition of member insurers and insurers or health maintenance organizations seeking admission to transact business in this state.
+
+(c) The board of directors may by majority vote make reports and recommendations to the commissioner upon any matter germane to the solvency, liquidation, rehabilitation or conservation of any member insurer or germane to the solvency of any insurers or health maintenance organizations seeking to do any business in this state. The reports and recommendations are confidential and shall not be considered public documents.
+
+(d) It is the duty of the board of directors by majority vote to notify the commissioner of any information indicating any member insurer may be an impaired or insolvent insurer.
+
+(e) The board of directors may by majority vote request that the commissioner order an examination of any member insurer which the board in good faith believes may be an impaired or insolvent insurer. Within thirty (30) days of the receipt of a request, the commissioner shall begin an examination. The examination may be conducted as a national association of insurance commissioners examination or may be conducted by persons designated by the commissioner. The cost of the examination shall be paid by the association and the examination report shall be treated the same as other examination reports. In no event shall the examination report be released to the board of directors prior to its release to the public, but this shall not preclude the commissioner from complying with subsection (a) of this section. The commissioner shall notify the board of directors when the examination is completed. The request for an examination shall be kept on file by the commissioner but it shall not be open to public inspection prior to the release of the examination report to the public.
+
+(f) The board of directors may by majority vote make recommendations to the commissioner for the detection and prevention of member insurer insolvencies.
+
+(g) The board of directors shall at the conclusion of any insurer insolvency in which the association was obligated to pay covered claims prepare a report to the commissioner containing information it has in its possession bearing on the history and causes of the insolvency. The board shall cooperate with the boards of directors of guaranty associations in other states in preparing a report on the history and causes of insolvency of a particular insurer and may adopt by reference any report prepared by other associations.
+
+<!-- section us-wy/statutes/26/26-42-111 -->
+<a name="26-42-111"></a>
+
+## Wyo. Stat. § 26-42-111. Credits for assessments paid; tax offsets
+
+<sub>[us-wy/statutes/26/26-42-111](#26-42-111) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) A member insurer may offset against its premium tax liability to this state an assessment described in W.S. 26-42-107(k) to the extent of ten percent (10%) of the amount of the assessment for each of the ten (10) calendar years following the year in which the assessment was paid. If a member insurer ceases doing business, all uncredited assessments may be credited against its premium tax liability for the year it ceases doing business.
+
+(b) Any sums which are acquired by refund pursuant to W.S. 26-42-107(h) from the association by member insurers and which have been offset against premium taxes as provided in subsection
+
+(a) of this section, shall be paid by the member insurers to this state as required by the commissioner. The association shall notify the commissioner that the refunds have been made.
+
+<!-- section us-wy/statutes/26/26-42-112 -->
+<a name="26-42-112"></a>
+
+## Wyo. Stat. § 26-42-112. Assessment liability; records; assets; proceedings against impaired or insolvent insurer
+
+<sub>[us-wy/statutes/26/26-42-112](#26-42-112) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) This act shall not be construed to reduce the liability for unpaid assessments of the insureds of an impaired or insolvent insurer operating under a plan with assessment liability.
+
+(b) Records shall be kept of all meetings in which the board of directors discuss the activities of the association in carrying out its powers and duties under W.S. 26-42-106. The records of the association with respect to an impaired or insolvent insurer shall not be disclosed prior to the termination of a liquidation, rehabilitation or conservation proceeding involving the impaired or insolvent insurer except upon the termination of the impairment or insolvency of the insurer or upon the order of a court of competent jurisdiction. Nothing in this subsection shall limit the duty of the association to render a report of its activities under W.S. 26-42-113.
+
+(c) For the purpose of carrying out its obligations under this act, the association is deemed to be a creditor of the impaired or insolvent insurer to the extent of assets attributable to covered policies or contracts reduced by any amounts to which the association is entitled as assignee or subrogee pursuant to W.S. 26-42-106(q). Assets of the impaired or insolvent insurer attributable to covered policies or contracts shall be used to continue all covered policies or contracts and pay all contractual obligations of the impaired or insolvent insurer as required by this act. As used in this subsection, "assets attributable to covered policies or contracts" means that proportion of the assets which the reserves that should have been established for such policies or contracts bear to the reserves that should have been established for all policies or contracts of insurance or health benefits plans written by the impaired or insolvent insurer.
+
+(d) Prior to the termination of any liquidation, rehabilitation or conservation proceeding the court may consider the contributions of the respective parties including the association, the shareholders, contract owners, certificate holders, enrollees and policy owners of the insolvent insurer, and any other party with a bona fide interest, in making an equitable distribution of the ownership rights of the insolvent insurer. In such a determination consideration shall be given to the welfare of the owners, contract owners, certificate holders and enrollees of the continuing or successor insurer. No distribution to stockholders, if any, of an impaired or insolvent insurer shall be made until and unless the total amount of valid claims and interest on the claims of the association for funds expended in carrying out its powers and duties under W.S. 26-42-106 with respect to the member insurer have been fully recovered by the association.
+
+(e) If an order for liquidation or rehabilitation of a member insurer domiciled in this state is entered, the receiver appointed under the order shall have a right to recover on behalf of the member insurer from any affiliate that controlled it, the amount of distributions other than stock dividends paid by the member insurer on its capital stock, made at any time during the five (5) years preceding the petition for liquidation or rehabilitation subject to the limitations of subsections (f),
+
+(g) and (h) of this section.
+
+(f) No distribution pursuant to subsection (e) of this section is recoverable if the member insurer shows that when paid the distribution was lawful and reasonable and that the member insurer did not know and could not reasonably have known the distribution might adversely affect the ability of the member insurer to fulfill its contractual obligations.
+
+(g) Any person who was an affiliate that controlled the member insurer at the time the distributions were paid is liable up to the amount of distributions he received. Any person who was an affiliate that controlled the member insurer at the time the distributions were declared is liable up to the amount of distributions he would have received if they had been paid immediately. If two (2) or more persons are liable with respect to the same distributions they are jointly and severally liable.
+
+(h) The maximum amount recoverable under subsections (e) through (g) of this section is the amount needed in excess of all other available assets of the insolvent insurer to pay the contractual obligations of the insolvent insurer.
+
+(j) If any person liable under subsection (g) of this section is insolvent, all its affiliates that controlled it at the time the distribution was paid are jointly and severally liable for any resulting deficiency in the amount recovered from the insolvent affiliate.
+
+(k) As a creditor of the impaired or insolvent insurer as established in subsection (c) of this section, the association and other similar associations shall be entitled to receive a disbursement of assets out of the marshaled assets, from time to time as the assets become available to reimburse it, as a credit against contractual obligations under this act. If the liquidator has not, within one hundred twenty (120) days of a final determination of insolvency of a member insurer by the receivership court, made an application to the court for the approval of a proposal to disburse assets out of marshaled assets to guaranty associations having obligations because of the insolvency, then the association shall be entitled to make application to the receivership court for approval of its own proposal to disburse these assets.
+
+<!-- section us-wy/statutes/26/26-42-113 -->
+<a name="26-42-113"></a>
+
+## Wyo. Stat. § 26-42-113. Examination of the association; annual report
+
+<sub>[us-wy/statutes/26/26-42-113](#26-42-113) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+The association is subject to examination and regulation by the commissioner. The board of directors shall submit to the commissioner each year not later than one hundred twenty (120) days after the association's fiscal year, a financial report in a form approved by the commissioner and a report of its activities during the preceding fiscal year.
+
+<!-- section us-wy/statutes/26/26-42-114 -->
+<a name="26-42-114"></a>
+
+## Wyo. Stat. § 26-42-114. Tax exemptions
+
+<sub>[us-wy/statutes/26/26-42-114](#26-42-114) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+The association is exempt from payment of all fees and all taxes levied by this state or any of its subdivisions except taxes levied on real property.
+
+<!-- section us-wy/statutes/26/26-42-115 -->
+<a name="26-42-115"></a>
+
+## Wyo. Stat. § 26-42-115. Stay of proceedings; reopening default judgments
+
+<sub>[us-wy/statutes/26/26-42-115](#26-42-115) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+All proceedings in which the insolvent insurer is a party in any court in this state shall be stayed one hundred eighty (180) days from the date an order of liquidation, rehabilitation or conservation is final to permit proper legal action by the association on any matters germane to its powers or duties. As to judgment under any decision, order, verdict or finding based on default the association may apply to have the judgment set aside by the same court that made the judgment and shall be permitted to defend against the suit on the merits.
+
+<!-- section us-wy/statutes/26/26-42-116 -->
+<a name="26-42-116"></a>
+
+## Wyo. Stat. § 26-42-116. Prohibited advertisement of association chapter in insurance sales; notice
+
+<sub>[us-wy/statutes/26/26-42-116](#26-42-116) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) No person including a member insurer, agent or affiliate of an insurer shall make, publish, disseminate, circulate or place before the public, or cause directly or indirectly to be made, published, disseminated, circulated or placed before the public in any newspaper, magazine or other publication, in the form of a notice, circular, pamphlet, letter or poster, over any radio station or television station, or in any other way, any advertisement, announcement or written or oral statement which uses the existence of the association of this state for the purpose of sales, solicitation or inducement to purchase any form of insurance or other coverage covered by this act. This subsection shall not apply to the association or any other entity which does not sell or solicit insurance or health maintenance organization coverage.
+
+(b) Within one hundred eighty (180) days of the effective date of this act, the association shall prepare a summary document describing the general purposes and current limitations of the act and complying with subsection (c) of this section and submit it to the commissioner for approval. Sixty (60) days after receiving approval, no member insurer may deliver a policy or contract described in W.S. 26-42-103(b) to a policy owner, contract owner, certificate holder or enrollee unless the document provided in subsections (b) and (c) of this section is delivered to the policy owner, contract owner, certificate holder or enrollee prior to or at the time of delivery of the policy or contract except if subsection (d) of this section applies. The document shall be available upon request by a policy owner, contract owner, certificate holder or enrollee. The distribution, delivery or contents or interpretation of the document shall not mean that either the policy or the contract or the policy owner, contract owner, certificate holder or enrollee would be covered in the event of impairment or insolvency of a member insurer. The description document shall be revised by the association as required by this act. Failure to receive the document does not give the policy owner, contract owner, certificate holder or enrollee any greater rights than those stated in this act.
+
+(c) The document prepared under subsection (b) of this section shall contain a clear and conspicuous disclaimer on its face. The commissioner shall promulgate a rule establishing the form and content of the disclaimer. The disclaimer shall:
+
+(i) State the name and address of the life and health insurance guaranty association and insurance department;
+
+(ii) Prominently warn the policy owner, contract owner, certificate holder or enrollee that the association may not cover the policy or contract or if coverage is available, it will be subject to substantial limitations and exclusions and conditioned on continued residence in the state;
+
+(iii) State that the member insurer and its agents are prohibited by law from using the existence of the association for the purpose of sales, solicitation or inducement to purchase any form of insurance or health maintenance organization coverage;
+
+(iv) Emphasize that the policy owner, contract owner, certificate holder or enrollee should not rely on coverage under the association when selecting an insurer or health maintenance organization;
+
+(v) Provide other information as directed by the commissioner.
+
+(d) Insurers and agents shall deliver the document and disclaimer described under subsections (b) and (c) of this section when a customer is solicited if a "free look" period is not provided in the policy.
+
+(e) Repealed By Laws 2014, Ch. 21, § 2.
+
+<!-- section us-wy/statutes/26/26-42-117 -->
+<a name="26-42-117"></a>
+
+## Wyo. Stat. § 26-42-117. Immunity
+
+<sub>[us-wy/statutes/26/26-42-117](#26-42-117) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+Except as provided by W.S. 26-42-106(r)(ii), 26-42-109(b) and 26-42-112, there shall be no liability on the part of and no cause of action of any nature shall arise against any member insurer or its agents or employees, the association or its agents or employees, members of the board of directors or the commissioner or his representatives, for any action or omission by them in the performance of their powers and duties under this act. Immunity shall extend to the participation in any organization of one (1) or more other state associations of similar purposes and to any such organization and its agents or employees.
+
+<!-- section us-wy/statutes/26/26-42-118 -->
+<a name="26-42-118"></a>
+
+## Wyo. Stat. § 26-42-118. Prospective application
+
+<sub>[us-wy/statutes/26/26-42-118](#26-42-118) · [official page](https://www.wyoleg.gov/statutes/compress/title26.pdf)</sub>
+
+(a) Except as provided in subsection (b) of this section, this act shall apply to any member insurer which is placed under an order of liquidation with a finding of insolvency on or after July 1, 2014.
+
+(b) The amendments provided in the 2014 amendments to W.S. 26-24-103(a) and (d) shall not apply to any member insurer placed under an order of liquidation with a finding of insolvency prior to July 1, 2014.
+
+(c) The amendments provided in the 2019 amendments to this act shall not apply to any member insurer placed under an order of liquidation with a finding of insolvency prior to July 1, 2019.
