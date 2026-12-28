@@ -1,0 +1,491 @@
+{
+ "us-tx-san-augustine/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 319,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-rules-and-emergency-management.md",
+    "label": "Title 1. Code rules and emergency management",
+    "name": "Code rules and emergency management",
+    "about": "Code adoption and penalties, hazard mitigation plan, emergency management, emergency powers, liability",
+    "first": 3,
+    "last": 23,
+    "sections": 20
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-and-records.md",
+    "label": "Title 2. City administration and records",
+    "name": "City administration and records",
+    "about": "Council meetings, city manager duties, retirement system, utility tax, municipal records",
+    "first": 26,
+    "last": 98,
+    "sections": 65
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-pets.md",
+    "label": "Title 3. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog licenses, rabies vaccination, dangerous dogs, livestock at large, impoundment",
+    "first": 101,
+    "last": 117,
+    "sections": 17
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-electrical-codes.md",
+    "label": "Title 4. Building and electrical codes",
+    "name": "Building and electrical codes",
+    "about": "Building permits, electrical code, flood standards, park standards, sewage disposal",
+    "first": 120,
+    "last": 213,
+    "sections": 86
+   },
+   {
+    "key": "5",
+    "file": "05-drilling-and-mining-licenses.md",
+    "label": "Title 5. Drilling and mining licenses",
+    "name": "Drilling and mining licenses",
+    "about": "Licenses, permits, locations, fences, renewals, fees, penalties",
+    "first": 215,
+    "last": 247,
+    "sections": 31
+   },
+   {
+    "key": "6",
+    "file": "06-fire-protection-and-fireworks.md",
+    "label": "Title 6. Fire protection and fireworks",
+    "name": "Fire protection and fireworks",
+    "about": "Fire investigations, fire hazard inspections, emergency service rates, penalties, fireworks",
+    "first": 250,
+    "last": 269,
+    "sections": 20
+   },
+   {
+    "key": "7",
+    "file": "07-litter-and-weeds.md",
+    "label": "Title 7. Litter and weeds",
+    "name": "Litter and weeds",
+    "about": "Litter and loose loads, dangerous weeds, abatement notices, hearings, liens, penalties",
+    "first": 271,
+    "last": 280,
+    "sections": 10
+   },
+   {
+    "key": "8",
+    "file": "08-alcohol-noise-and-vehicles.md",
+    "label": "Title 8. Alcohol, noise and vehicles",
+    "name": "Alcohol, noise and vehicles",
+    "about": "Public drinking, noise limits, loud vehicle music, abandoned and junked vehicles, auctions",
+    "first": 283,
+    "last": 311,
+    "sections": 24
+   },
+   {
+    "key": "9",
+    "file": "09-utilities-and-public-works.md",
+    "label": "Title 9. Utilities and public works",
+    "name": "Utilities and public works",
+    "about": "Waterworks, sewerage, paving and drainage, electrical service, general requirements",
+    "first": 314,
+    "last": 321,
+    "sections": 8
+   },
+   {
+    "key": "10",
+    "file": "10-public-library-and-parks.md",
+    "label": "Title 10. Public library and parks",
+    "name": "Public library and parks",
+    "about": "Library board, librarian, library rules and offenses, funding, park drilling ban",
+    "first": 325,
+    "last": 334,
+    "sections": 9
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Title 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, bicycles on sidewalks, residential speed limits, truck routes, parking",
+    "first": 336,
+    "last": 348,
+    "sections": 13
+   },
+   {
+    "key": "12",
+    "file": "12-utility-rates-and-sewers.md",
+    "label": "Title 12. Utility rates and sewers",
+    "name": "Utility rates and sewers",
+    "about": "Water, sewer and electric rates, tap fees, nonpayment shutoffs, sewer discharge rules",
+    "first": 351,
+    "last": 368,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, if the coop is 100 feet from neighbors' homes, 25 feet from streets (not alleys) and 100 feet from churches or schools. Keep it clean.",
+    "sections": [
+     107,
+     105
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 3.01.007",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 105,
+      "name": "§ 3.01.005",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog must be registered and tagged for life, with the tag worn on the collar. Dogs may not leave the owner's yard, even on a leash.",
+    "sections": [
+     112,
+     115
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "§ 3.02.002",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 3.02.005",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs are regulated under Texas Health and Safety Code chapter 822, subchapter D. Dangerous or vicious animals may not run loose in the city.",
+    "sections": [
+     115,
+     104
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 3.02.005",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 104,
+      "name": "§ 3.01.004",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches are unlawful on any lot in city limits. Weeds over 48 inches that endanger safety may be cut by the city.",
+    "sections": [
+     274,
+     278
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 7.03.001",
+      "file": "07-litter-and-weeds.md"
+     },
+     {
+      "n": 278,
+      "name": "§ 7.03.005",
+      "file": "07-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that disturbs neighbors is unlawful. Radios and TVs in residential zones are barred 10 p.m. to 7 a.m. if they disturb. Car audio heard past 50 feet is banned.",
+    "sections": [
+     292,
+     293,
+     294
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "(a) Special noise sources",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     },
+     {
+      "n": 293,
+      "name": "(b) Additional standards",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     },
+     {
+      "n": 294,
+      "name": "§ 8.03.003",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vacant RV may be stored at a home, and an occupied one parked up to 30 days in 12 months. Mobile homes may not park on a street over 24 hours.",
+    "sections": [
+     200,
+     205
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 4.06.006",
+      "file": "04-building-and-electrical-codes.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 4.06.043",
+      "file": "04-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building or structurally altering a building in city limits needs a permit from the city secretary, with a fee set by council.",
+    "sections": [
+     120
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 4.01.001",
+      "file": "04-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Buildings and structures in city limits may not exceed 35 feet tall. Building or structurally altering one requires a city permit.",
+    "sections": [
+     124,
+     120
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 4.01.005",
+      "file": "04-building-and-electrical-codes.md"
+     },
+     {
+      "n": 120,
+      "name": "§ 4.01.001",
+      "file": "04-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales on residential premises are exempt from the peddler license rules.",
+    "sections": [
+     236
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 5.03.039",
+      "file": "05-drilling-and-mining-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Peddlers, itinerant vendors and solicitors need a city license first, with a fee set by council. Farm produce sellers are exempt.",
+    "sections": [
+     230,
+     231,
+     236
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 5.03.033",
+      "file": "05-drilling-and-mining-licenses.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 5.03.034",
+      "file": "05-drilling-and-mining-licenses.md"
+     },
+     {
+      "n": 236,
+      "name": "§ 5.03.039",
+      "file": "05-drilling-and-mining-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Anyone 16 or younger may not be in a public place from 11 p.m. to 6 a.m.. Exceptions include being with a parent, on a parent's errand, or working.",
+    "sections": [
+     288,
+     289
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 8.02.031",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     },
+     {
+      "n": 289,
+      "name": "§ 8.02.032",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous structures are public nuisances, to be repaired, vacated or demolished. The council can order owners to act within 30 days after a hearing.",
+    "sections": [
+     171,
+     178
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 4.03.002",
+      "file": "04-building-and-electrical-codes.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 4.03.009",
+      "file": "04-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In mobile home parks, garbage goes to the curb on collection day and must come in within 8 hours. Citywide, littering public places is banned.",
+    "sections": [
+     211,
+     271
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "§ 4.06.048",
+      "file": "04-building-and-electrical-codes.md"
+     },
+     {
+      "n": 271,
+      "name": "§ 7.01.001",
+      "file": "07-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of general rules carry a fine up to $500. Fire, zoning and health violations can reach $2,000, and illegal refuse dumping $4,000.",
+    "sections": [
+     11
+    ],
+    "cites": [
+     {
+      "n": 11,
+      "name": "§ 1.01.009",
+      "file": "01-code-rules-and-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle with no current plates or inspection is a nuisance if seen from a public place. On private land, one inoperable over 30 days counts as junk.",
+    "sections": [
+     304,
+     305
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 8.04.061",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     },
+     {
+      "n": 305,
+      "name": "§ 8.04.062",
+      "file": "08-alcohol-noise-and-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Texas Health and Safety Code chapter 822 (dangerous dogs), adopted by reference in § 3.02.005.",
+   "National Electrical Code (electrical installations), adopted by reference in § 4.02.236.",
+   "State environmental quality rules for private septic systems, adopted by reference in § 12.03.033."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 7,
+   "fences": 1,
+   "noise": 6,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 15,
+   "traffic": 14,
+   "streets-and-sidewalks": 12,
+   "building-and-permits": 50,
+   "zoning": 26,
+   "housing-and-rentals": 19,
+   "nuisances": 30,
+   "business-licenses": 22,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 19,
+   "signs": 2,
+   "utilities": 32,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 16,
+   "public-offenses": 11,
+   "health": 8,
+   "emergencies": 23,
+   "enforcement": 39,
+   "government": 84
+  }
+ }
+}

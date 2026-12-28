@@ -1,0 +1,594 @@
+{
+ "us-va-gordonsville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 393,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter citation, corporate powers, town limits, council election, taxation powers",
+    "first": 6,
+    "last": 27,
+    "sections": 7
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, catchlines, prior ordinances, severability, general penalty, town seal",
+    "first": 30,
+    "last": 41,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-town-council-and-officers.md",
+    "label": "Chapter 2. Town council and officers",
+    "name": "Town council and officers",
+    "about": "Official bonds, salaries, town depository, council meetings, police, personnel, clerk and treasurer",
+    "first": 56,
+    "last": 103,
+    "sections": 43
+   },
+   {
+    "key": "3",
+    "file": "03-pool-halls-and-bowling.md",
+    "label": "Chapter 3. Pool halls and bowling",
+    "name": "Pool halls and bowling",
+    "about": "Operating hours, minors, permits, sanitation, fire safety, parking, violations",
+    "first": 112,
+    "last": 136,
+    "sections": 25
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-livestock.md",
+    "label": "Chapter 4. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "At-large livestock, pet waste, dogs at large, poultry, cruelty, animal carcasses",
+    "first": 139,
+    "last": 146,
+    "sections": 8
+   },
+   {
+    "key": "5",
+    "file": "05-building-code.md",
+    "label": "Chapter 5. Building code",
+    "name": "Building code",
+    "about": "Building code adoption, inspection fees, appeals board, building repairs, house numbering",
+    "first": 148,
+    "last": 156,
+    "sections": 9
+   },
+   {
+    "key": "6",
+    "file": "06-cemeteries.md",
+    "label": "Chapter 6. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Trespassing at night, cemetery injuries, trustees, lot sales, burial permits, monuments",
+    "first": 159,
+    "last": 167,
+    "sections": 8
+   },
+   {
+    "key": "7",
+    "file": "07-emergency-management.md",
+    "label": "Chapter 7. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency declarations by mayor, restrictions, emergency management coordinator, definitions",
+    "first": 170,
+    "last": 172,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-taxes-and-business-licenses-1.md",
+    "label": "Chapter 9. Taxes and business licenses (part 1 of 2)",
+    "name": "Taxes and business licenses",
+    "about": "Budget, tax levies, delinquent taxes, assessments, tax collection, dealer reports, stamps",
+    "part": 1,
+    "parts": 2,
+    "first": 190,
+    "last": 257,
+    "sections": 64
+   },
+   {
+    "key": "9",
+    "file": "09-taxes-and-business-licenses-2.md",
+    "label": "Chapter 9. Taxes and business licenses (part 2 of 2)",
+    "name": "Taxes and business licenses",
+    "about": "Business licenses, gross receipts, due dates, audits, identity theft red flags, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 258,
+    "last": 292,
+    "sections": 34
+   },
+   {
+    "key": "10",
+    "file": "10-fireworks-and-volunteer-fire.md",
+    "label": "Chapter 10. Fireworks and volunteer fire",
+    "name": "Fireworks and volunteer fire",
+    "about": "Fireworks permits and storage, spectators, volunteer fire company, junior firefighters, smoke detectors",
+    "first": 298,
+    "last": 314,
+    "sections": 17
+   },
+   {
+    "key": "11",
+    "file": "11-garbage-and-trash-collection.md",
+    "label": "Chapter 11. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Garbage disposal rules, containers, collection timing, health hazards, town trash removal",
+    "first": 317,
+    "last": 323,
+    "sections": 6
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-and-motor-vehicles.md",
+    "label": "Chapter 13. Traffic and motor vehicles",
+    "name": "Traffic and motor vehicles",
+    "about": "Speed limits, traffic signs, bicycle helmets, metered parking, snow emergencies, towing",
+    "first": 332,
+    "last": 371,
+    "sections": 40
+   },
+   {
+    "key": "14",
+    "file": "14-nuisances-and-noise.md",
+    "label": "Chapter 14. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Prohibited nuisances, trash and weed removal, sound levels, animal noise, penalties",
+    "first": 376,
+    "last": 387,
+    "sections": 12
+   },
+   {
+    "key": "15",
+    "file": "15-public-order-and-conduct.md",
+    "label": "Chapter 15. Public order and conduct",
+    "name": "Public order and conduct",
+    "about": "Curfew for under-18s, disorderly conduct, dumping, shooting in streets, trespass, yard sales",
+    "first": 390,
+    "last": 406,
+    "sections": 17
+   },
+   {
+    "key": "17",
+    "file": "17-pawnbrokers-and-dealers.md",
+    "label": "Chapter 17. Pawnbrokers and dealers",
+    "name": "Pawnbrokers and dealers",
+    "about": "Pawnshop permits, records, bonds, interest, daily reports, sale of pawned goods, penalties",
+    "first": 416,
+    "last": 454,
+    "sections": 37
+   },
+   {
+    "key": "21",
+    "file": "21-streets-and-sidewalks.md",
+    "label": "Chapter 21. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street obstructions, drainage, tree damage, skates and skateboards",
+    "first": 457,
+    "last": 460,
+    "sections": 4
+   },
+   {
+    "key": "23",
+    "file": "23-water-and-sewer-service.md",
+    "label": "Chapter 23. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water connections, water and sewer rates, billing, water conservation, backflow testing, penalties",
+    "first": 469,
+    "last": 509,
+    "sections": 37
+   },
+   {
+    "key": "24",
+    "file": "24-taxi-and-for-hire-vehicles.md",
+    "label": "Chapter 24. Taxi and for-hire vehicles",
+    "name": "Taxi and for-hire vehicles",
+    "about": "Certificates for public vehicles, applications, off-street parking, vehicle rules, revocation",
+    "first": 513,
+    "last": 523,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping poultry, fowl or livestock in town is unlawful except on land zoned agricultural. They must be housed or fenced, kept clean, and not cause objectionable odors.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 4-23",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large, meaning roam off the owner's property outside the owner's immediate control. County and state dog laws, including license fees, apply in town.",
+    "sections": [
+     141,
+     142
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 4-21",
+      "file": "04-animals-and-livestock.md"
+     },
+     {
+      "n": 142,
+      "name": "§ 4-22",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Residential zones: 55 dBA max from 10 p.m. to 6 a.m., 65 dBA by day, at the property line. Persistent animal noise that carries to neighbors is barred.",
+    "sections": [
+     385,
+     386
+    ],
+    "cites": [
+     {
+      "n": 385,
+      "name": "§ 14-46",
+      "file": "14-nuisances-and-noise.md"
+     },
+     {
+      "n": 386,
+      "name": "§ 14-47",
+      "file": "14-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales need a $2 town license from the clerk, max four a year per location, daylight only. Sales by religious, charitable or veterans groups on their property are exempt.",
+    "sections": [
+     406
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 15-15",
+      "file": "15-public-order-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Operators must register each property with the town by January 1 each year, paying $35. Real estate licensees, hotels, motels and licensed bed and breakfasts are exempt.",
+    "sections": [
+     452,
+     454
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 17-91",
+      "file": "17-pawnbrokers-and-dealers.md"
+     },
+     {
+      "n": 454,
+      "name": "§ 17-93",
+      "file": "17-pawnbrokers-and-dealers.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Running a business from home needs a town license. Your home is your place of business if you have no other. The license fee is $30 yearly.",
+    "sections": [
+     258,
+     265
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 9-291",
+      "file": "09-taxes-and-business-licenses-2.md"
+     },
+     {
+      "n": 265,
+      "name": "§ 9-298",
+      "file": "09-taxes-and-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must cut grass and weeds when the town prescribes, not to a set height. Active farmland is exempt. Town may cut after 15 days' written notice and bill owners.",
+    "sections": [
+     380,
+     381
+    ],
+    "cites": [
+     {
+      "n": 380,
+      "name": "§ 14-24",
+      "file": "14-nuisances-and-noise.md"
+     },
+     {
+      "n": 381,
+      "name": "Nuisances",
+      "file": "14-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put out trash by 6:30 a.m. on pickup day, no earlier than 4 p.m. the day before; remove bins by noon the day after. Containers total 64 gallons max.",
+    "sections": [
+     320,
+     322
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 11-22",
+      "file": "11-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 322,
+      "name": "§ 11-24",
+      "file": "11-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles must be enclosed or screened from view on residential, commercial or farm land, or removed within 14 days of town notice. Active restorers may keep screened vehicles.",
+    "sections": [
+     337
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 13-7",
+      "file": "13-traffic-and-motor-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits for construction are issued by the joint building department. Town work also needs a town zoning permit first. The adopted Virginia building code sets which jobs need one.",
+    "sections": [
+     149,
+     148
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 5-2",
+      "file": "05-building-code.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 5-1",
+      "file": "05-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "A fireworks display needs a town permit, and its fireworks must be set off within 30 days of approval. Fireworks on school or church grounds also need a permit.",
+    "sections": [
+     300,
+     306,
+     304
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 10-22",
+      "file": "10-fireworks-and-volunteer-fire.md"
+     },
+     {
+      "n": 306,
+      "name": "§ 10-28",
+      "file": "10-fireworks-and-volunteer-fire.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 10-26",
+      "file": "10-fireworks-and-volunteer-fire.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers and vehicles left unattended over 10 days on public property may be removed. Parking on sidewalks or in front of driveways is barred.",
+    "sections": [
+     351,
+     347
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 13-40",
+      "file": "13-traffic-and-motor-vehicles.md"
+     },
+     {
+      "n": 347,
+      "name": "§ 13-36",
+      "file": "13-traffic-and-motor-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The town may treat snow on sidewalks as a nuisance to be removed. If owners don't clear it within 30 days of written notice, the town clears it and bills them.",
+    "sections": [
+     379
+    ],
+    "cites": [
+     {
+      "n": 379,
+      "name": "§ 14-23",
+      "file": "14-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 17 and under may not be in public places or vehicles on streets from midnight to 5 a.m., unless with a parent or guardian or lawfully employed.",
+    "sections": [
+     391
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 15-2",
+      "file": "15-public-order-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Only during a declared water emergency may the town bar filling or refilling pools holding over five gallons. The exceptions are cut off in this copy.",
+    "sections": [
+     494
+    ],
+    "cites": [
+     {
+      "n": 494,
+      "name": "§ 23-76",
+      "file": "23-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must remove, repair or secure buildings that endanger public safety. If they don't, the town may act after notice, and unpaid charges over $200 become liens.",
+    "sections": [
+     152,
+     378,
+     379
+    ],
+    "cites": [
+     {
+      "n": 152,
+      "name": "§ 5-5",
+      "file": "05-building-code.md"
+     },
+     {
+      "n": 378,
+      "name": "§ 14-22",
+      "file": "14-nuisances-and-noise.md"
+     },
+     {
+      "n": 379,
+      "name": "§ 14-23",
+      "file": "14-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants need a town license, as do businesses with a place of business in town or residents with no other place. Fee: $30 yearly.",
+    "sections": [
+     258,
+     265
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 9-291",
+      "file": "09-taxes-and-business-licenses-2.md"
+     },
+     {
+      "n": 265,
+      "name": "§ 9-298",
+      "file": "09-taxes-and-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $2,500, up to 12 months in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     40
+    ],
+    "cites": [
+     {
+      "n": 40,
+      "name": "§ 1-11",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "sheds",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code, which sets the construction work that needs a permit: adopted by § 5-1.",
+   "Virginia motor vehicle law (Code of Virginia, title 46.2), which covers vehicles on the town's streets: adopted by § 13-1."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 3,
+   "noise": 12,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 16,
+   "traffic": 37,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 10,
+   "zoning": 7,
+   "housing-and-rentals": 14,
+   "nuisances": 16,
+   "home-business": 4,
+   "business-licenses": 86,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 20,
+   "utilities": 57,
+   "taxes-and-fees": 90,
+   "parks-and-public-property": 12,
+   "public-offenses": 53,
+   "health": 23,
+   "emergencies": 8,
+   "enforcement": 39,
+   "government": 92
+  }
+ }
+}

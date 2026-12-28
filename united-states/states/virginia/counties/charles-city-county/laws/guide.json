@@ -1,0 +1,450 @@
+{
+ "us-va-charles-city-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 318,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, adopting ordinance, certificate of adoption",
+    "first": 10,
+    "last": 17,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, amendments, general penalty, severability, search warrants, summons service",
+    "first": 25,
+    "last": 39,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-county-officers-and-boards.md",
+    "label": "Chapter 2. County officers and boards",
+    "name": "County officers and boards",
+    "about": "Officer bonds, pay, meetings, disorderly conduct, board appointments, county property use",
+    "first": 50,
+    "last": 66,
+    "sections": 15
+   },
+   {
+    "key": "5",
+    "file": "05-animals-and-dog-control.md",
+    "label": "Chapter 5. Animals and dog control",
+    "name": "Animals and dog control",
+    "about": "Lawful fences, animals at large, pound, dog licenses, rabies, dangerous dogs",
+    "first": 77,
+    "last": 137,
+    "sections": 59
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-and-addresses.md",
+    "label": "Chapter 8. Building code and addresses",
+    "name": "Building code and addresses",
+    "about": "Building inspector, permits, street names, house numbers, housing discrimination",
+    "first": 145,
+    "last": 192,
+    "sections": 46
+   },
+   {
+    "key": "11",
+    "file": "11-secondhand-goods-dealers.md",
+    "label": "Chapter 11. Secondhand goods dealers",
+    "name": "Secondhand goods dealers",
+    "about": "Dealer permits, records, prohibited purchases, holding periods, bonds, penalties",
+    "first": 197,
+    "last": 216,
+    "sections": 19
+   },
+   {
+    "key": "14",
+    "file": "14-election-districts-and-polling-places.md",
+    "label": "Chapter 14. Election districts and polling places",
+    "name": "Election districts and polling places",
+    "about": "Districts described, redistricting, polling places, central absentee precinct",
+    "first": 223,
+    "last": 229,
+    "sections": 7
+   },
+   {
+    "key": "17",
+    "file": "17-security-alarm-systems.md",
+    "label": "Chapter 17. Security alarm systems",
+    "name": "Security alarm systems",
+    "about": "Alarm user duties, false alarm penalties, response fees, reinstatement, payment",
+    "first": 234,
+    "last": 244,
+    "sections": 11
+   },
+   {
+    "key": "20",
+    "file": "20-nuisances-and-property-upkeep.md",
+    "label": "Chapter 20. Nuisances and property upkeep",
+    "name": "Nuisances and property upkeep",
+    "about": "Nuisance abatement, inoperable vehicles, littering, fire control plans, sound levels",
+    "first": 254,
+    "last": 291,
+    "sections": 37
+   },
+   {
+    "key": "23",
+    "file": "23-county-taxes-and-fees.md",
+    "label": "Chapter 23. County taxes and fees",
+    "name": "County taxes and fees",
+    "about": "Tax relief, exemptions, seller tax, bad checks, courthouse security fee",
+    "first": 302,
+    "last": 346,
+    "sections": 36
+   },
+   {
+    "key": "26",
+    "file": "26-fire-and-ems-authority.md",
+    "label": "Chapter 26. Fire and EMS authority",
+    "name": "Fire and EMS authority",
+    "about": "Fire and EMS official authority at emergency scenes, brush and woods burning",
+    "first": 349,
+    "last": 350,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-public-offenses-and-conduct.md",
+    "label": "Chapter 32. Public offenses and conduct",
+    "name": "Public offenses and conduct",
+    "about": "Assault, curfew, disorderly conduct, trespass, hunting rifles, no-wake zone",
+    "first": 354,
+    "last": 365,
+    "sections": 12
+   },
+   {
+    "key": "35",
+    "file": "35-parking-and-vehicles.md",
+    "label": "Chapter 35. Parking and vehicles",
+    "name": "Parking and vehicles",
+    "about": "Vehicle tampering, glass on highways, fire lanes, disabled parking, penalties",
+    "first": 368,
+    "last": 375,
+    "sections": 8
+   },
+   {
+    "key": "38",
+    "file": "38-landfill-and-trash-disposal.md",
+    "label": "Chapter 38. Landfill and trash disposal",
+    "name": "Landfill and trash disposal",
+    "about": "Landfill approval, transfer station limits, disposal stickers, violations and penalties",
+    "first": 378,
+    "last": 384,
+    "sections": 6
+   },
+   {
+    "key": "41",
+    "file": "41-water-and-sewer-service.md",
+    "label": "Chapter 41. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Connections, connection fees, water meters, backflow prevention, billing and rates",
+    "first": 399,
+    "last": 448,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Residents must license dogs with the treasurer, showing rabies proof. From March 1 to August 1, dogs may not roam off their owner's land unless under immediate control.",
+    "sections": [
+     122,
+     89
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 5-139",
+      "file": "05-animals-and-dog-control.md"
+     },
+     {
+      "n": 89,
+      "name": "§ 5-37",
+      "file": "05-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry and livestock must be confined or fenced so they don't stray onto other property or roads. The excerpt doesn't say whether keeping chickens is allowed.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "§ 5-2",
+      "file": "05-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "From February 15 to April 30, burning brush, grass or debris within 300 feet of woods or dry fields is allowed only 4 p.m. to midnight, with exceptions.",
+    "sections": [
+     350
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 26-2",
+      "file": "26-fire-and-ems-authority.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places from midnight to sunrise without a parent or adult in charge, with exceptions for work, worship and emergencies.",
+    "sections": [
+     363
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "§ 32-10",
+      "file": "32-public-offenses-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In residential zones, stereos, TVs and similar devices may not be plainly audible at 50 feet or the property line, whichever is greater. Parades and emergency vehicles are exempt.",
+    "sections": [
+     290,
+     287
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "§ 20-179",
+      "file": "20-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 287,
+      "name": "§ 20-176",
+      "file": "20-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is designated dangerous or vicious only through a court summons, with defenses such as provocation. Owners register a dangerous dog within 10 days for $50.",
+    "sections": [
+     113,
+     114
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "§ 5-106",
+      "file": "05-animals-and-dog-control.md"
+     },
+     {
+      "n": 114,
+      "name": "§ 5-107",
+      "file": "05-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Class 1 misdemeanors carry up to a $2,500 fine or 12 months in jail; class 4 up to $250. Each day a violation continues is a separate offense.",
+    "sections": [
+     37
+    ],
+    "cites": [
+     {
+      "n": 37,
+      "name": "§ 1-13",
+      "file": "01-code-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit must be issued before any wall structure is built, remodeled or demolished, or excavation starts. Starting first doubles the permit fee.",
+    "sections": [
+     149,
+     150
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 8-26",
+      "file": "08-building-code-and-addresses.md"
+     },
+     {
+      "n": 150,
+      "name": "§ 8-27",
+      "file": "08-building-code-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Any wall structure needs a building permit before construction starts. Fees follow the county schedule.",
+    "sections": [
+     149,
+     151
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 8-26",
+      "file": "08-building-code-and-addresses.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 8-28",
+      "file": "08-building-code-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Each inoperable vehicle stored in the county carries a $10 fee, due 30 days after placement. After notice, the county may remove vehicles not in an enclosed building and bill the owner.",
+    "sections": [
+     279,
+     281,
+     277
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 20-141",
+      "file": "20-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 20-143",
+      "file": "20-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 277,
+      "name": "§ 20-139",
+      "file": "20-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An operative vehicle or trailer left unattended on public property over 48 hours counts as abandoned.",
+    "sections": [
+     277
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 20-139",
+      "file": "20-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings kept unsafe, dangerous, unhealthy or annoying to the public are declared nuisances. The excerpt doesn't say who removes or repairs them.",
+    "sections": [
+     256
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "§ 20-21",
+      "file": "20-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Don't park in or block county trash container areas; violators may be towed. Transfer-station use is by county disposal sticker or letter authorization.",
+    "sections": [
+     373,
+     381
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 35-6",
+      "file": "35-parking-and-vehicles.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 38-29",
+      "file": "38-landfill-and-trash-disposal.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, which the building inspector enforces (§ 8-1).",
+   "State motor vehicle and traffic law, Code of Virginia title 46.2, adopted for county traffic rules (§ 35-1)."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "fences": 1,
+   "noise": 8,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 11,
+   "traffic": 10,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 33,
+   "zoning": 6,
+   "housing-and-rentals": 10,
+   "nuisances": 21,
+   "business-licenses": 22,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 5,
+   "signs": 4,
+   "utilities": 50,
+   "taxes-and-fees": 63,
+   "parks-and-public-property": 5,
+   "public-offenses": 35,
+   "health": 16,
+   "emergencies": 3,
+   "enforcement": 43,
+   "government": 50
+  }
+ }
+}

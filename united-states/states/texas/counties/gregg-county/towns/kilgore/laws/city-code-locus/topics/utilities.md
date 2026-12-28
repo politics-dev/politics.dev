@@ -1,0 +1,270 @@
+# Utilities: Kilgore, TX
+
+[United States](../../../../../../../../../README.md) › [Texas](../../../../../../../README.md) › [Gregg County, TX](../../../../../README.md) › [Kilgore, TX](../../../README.md) › [All chapters](../README.md) › **Utilities**
+
+200 sections about water, sewer, gas, electric, stormwater. AI-written guide, not the law: open a section for its exact words. If a rule isn't here, it may still exist: under another topic, in a rule book the town adopts by reference, or in county, state or federal law.
+
+## Kilgore, TX
+
+### [Front matter](../00-front-matter.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 7 Street control and improvements](../00-front-matter.md#11) | Gives the city exclusive control of public streets, and the right to regulate or block utility poles, pipes and wires. |
+| [§ 11 Water and sewerage systems](../00-front-matter.md#15) | Lets the city require sewer hookups, set water and sewer charges, and run the water supply system. |
+| [§ 12 Extending utilities outside city limits](../00-front-matter.md#16) | Lets the city extend water and sewer service outside city limits and sell it to people or firms under contract. |
+| [§ 2 Revenue bonds](../00-front-matter.md#86) | Requires voter approval for revenue bonds, which are paid only from the income of the project they fund. |
+| [§ 1 Powers of the city](../00-front-matter.md#109) | Gives the city power to buy, own, build and run utilities, including electricity and gas for the public. |
+| [§ 2 Franchises; maximum life; power of council](../00-front-matter.md#110) | Bars franchises or easements on city streets, parks and land unless a majority of the whole council passes an ordinance. |
+| [§ 3 Right of regulation](../00-front-matter.md#111) | Lets the city repeal a utility franchise by ordinance if work does not start on time, after notice and hearing. |
+| [§ 4 Consent of property owners](../00-front-matter.md#112) | Says nearby owners' consent is not needed for public utility work, but they keep the right to sue for damage. |
+| [§ 5 Extensions](../00-front-matter.md#113) | Says utility extensions inside city limits become part of the utility and follow the original grant's terms. |
+| [§ 6 Other conditions; existing franchises](../00-front-matter.md#114) | Recognizes existing utility franchises as contracts, while keeping the city's eminent domain and rate powers. |
+| [§ 7 Franchise records](../00-front-matter.md#115) | Requires utilities to file certified franchise copies with the city clerk within six months of the charter taking effect. |
+| [§ 8 Accounts of municipally owned utilities](../00-front-matter.md#116) | Requires separate accounts for each city-owned utility, showing assets, liabilities, revenues and true capital cost. |
+| [§ 9 Regulations of rates and service](../00-front-matter.md#117) | Lets the council set public utility rates and services in the city by ordinance, in line with state law. |
+
+### [Title 1. General provisions and cemetery (part 1 of 2)](../01-general-provisions-and-cemetery-1.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 1.06.031 Definitions](../01-general-provisions-and-cemetery-1.md#193) | Defines access line, E9-1-1 fee and telephone service provider for the city's 9-1-1 system. |
+| [§ 1.06.032 Fee](../01-general-provisions-and-cemetery-1.md#194) | Imposes the E9-1-1 fee on each phone line, set yearly by the city master fee schedule. |
+| [§ 1.06.033 Effective date](../01-general-provisions-and-cemetery-1.md#195) | Makes the 9-1-1 fee division effective on passage, with phone companies notified in time to update billing. |
+| [§ 1.06.034 Telephone service providers; authorization](../01-general-provisions-and-cemetery-1.md#196) | Lets phone providers collect the city fee by adding it to monthly customer bills. |
+
+### [Title 3. Building, flood and nuisance rules (part 1 of 2)](../03-building-flood-and-nuisance-rules-1.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 3.02.254 Approval of work required prior to furnishing current](../03-building-flood-and-nuisance-rules-1.md#356) | Power companies may not energize any temporary pole, new building, tent, structure or outdoor wiring without an electrical inspector's clearance. |
+| [§ 3.02.381 Adopted](../03-building-flood-and-nuisance-rules-1.md#372) | Adopts the 2021 International Fuel Gas Code as the city's rules for gas systems, with local amendments. |
+| [§ 3.02.441 Independent sewer connection required for each building](../03-building-flood-and-nuisance-rules-1.md#390) | Each building needs its own sewer connection; outbuildings on the same lot may tie into the main sewer. |
+| [§ 3.02.442 Use of septic tank when city sewer not available](../03-building-flood-and-nuisance-rules-1.md#391) | Where no city sewer exists, an approved septic tank may be used with health department approval. |
+| [§ 3.02.443 Connection of old house plumbing to city sewer](../03-building-flood-and-nuisance-rules-1.md#392) | Old house plumbing may join the city sewer only after the inspector finds it compliant with the code. |
+| [§ 3.02.444 Permit required for sewer connection; approval of work](../03-building-flood-and-nuisance-rules-1.md#393) | No one may tap into or connect to a public sanitary sewer without permits and plumbing inspector approval. |
+| [§ 3.02.445 Discharge of dangerous or detrimental substances into sewers](../03-building-flood-and-nuisance-rules-1.md#394) | Bans pouring gasoline, acids, oils, tar, or commercial vapors and wastes into city sewers or private sewers leading to them. |
+| [§ 3.02.446 Trap required for car-washing facilities](../03-building-flood-and-nuisance-rules-1.md#395) | Car-wash rack water must pass through an approved sand trap before entering the sanitary or storm sewer. |
+| [§ 3.02.447 Alignment and grade of house sewers](../03-building-flood-and-nuisance-rules-1.md#396) | House sewers slope at least one-eighth inch per foot and sit 12 inches below the street gutter. |
+| [§ 3.02.448 Use of acid-resisting pipe and fittings](../03-building-flood-and-nuisance-rules-1.md#397) | Durion pipe and other approved acid-resisting materials may be used where acids must be resisted. |
+| [§ 3.02.449 Materials for soil pipes and vent lines](../03-building-flood-and-nuisance-rules-1.md#398) | Drain and vent pipes must be cast iron, brass, copper, lead or PVC, with under-slab copper of type L. |
+| [§ 3.02.450 Pipe joints](../03-building-flood-and-nuisance-rules-1.md#399) | Cast-iron pipe joints must be packed and sealed with molten lead; drilling or tapping house drains is prohibited. |
+| [§ 3.02.451 Changes in direction of lines](../03-building-flood-and-nuisance-rules-1.md#400) | Sewer pipes must turn using wyes, long-sweep or eighth bends, with sanitary tees and crosses only in vertical lines. |
+| [§ 3.02.452 Tapped tees; arms](../03-building-flood-and-nuisance-rules-1.md#401) | Sink and lavatory drain arms must be L-weight copper, brass or lead and no longer than 30 inches. |
+| [§ 3.02.453 Grade and support of horizontal soil and waste pipes](../03-building-flood-and-nuisance-rules-1.md#402) | Horizontal drain pipes need uniform fall and support every five feet by piers or hangers. |
+| [§ 3.02.454 Soil pipe waste and vent stack for water closet](../03-building-flood-and-nuisance-rules-1.md#403) | Every building with a toilet needs a three-inch vent stack that rises 12 inches above the roof. |
+| [§ 3.02.455 Ferrules](../03-building-flood-and-nuisance-rules-1.md#404) | Brass ferrules must be at least 4-1/2 inches long and weigh 1 lb 4 oz to 2 lb 8 oz by size. |
+| [§ 3.02.456 Lead traps, bends and stubs](../03-building-flood-and-nuisance-rules-1.md#405) | Lead traps must weigh six pounds per square foot, with four inches of lead above the finished floor. |
+| [§ 3.02.457 Cleanout fittings](../03-building-flood-and-nuisance-rules-1.md#406) | Drain cleanouts sit two feet outside the building, flush with the ground and visible; no tapped tees. |
+| [§ 3.02.458 Revents for minor fixtures; washing machine connections](../03-building-flood-and-nuisance-rules-1.md#407) | Washing machines drain through a vented trap with a cleanout, and the drain line can't exceed 16 feet. |
+| [§ 3.02.459 Water-sealing trap from fixtures having waste pipe](../03-building-flood-and-nuisance-rules-1.md#408) | Each fixture needs its own trap within 36 inches; up to three laundry or lavatory drains may share one. |
+| [§ 3.02.460 Protection from siphonage of traps; relief vent for branches](../03-building-flood-and-nuisance-rules-1.md#409) | Traps must be protected from siphoning and vented if over 36 inches from a vent. |
+| [§ 3.02.461 Vent for additional closet](../03-building-flood-and-nuisance-rules-1.md#410) | An extra toilet on a four-inch branch 30 feet or less long may use a two-inch vent. |
+| [§ 3.02.462 Common waste and vent for similar fixtures](../03-building-flood-and-nuisance-rules-1.md#411) | Two same-type fixtures may share a waste and vent through a cross, each with its own trap. |
+| [§ 3.02.463 Crown venting; heel-inlet quarter bend; flat vents; horizontal vents](../03-building-flood-and-nuisance-rules-1.md#412) | Flat vents must run to the nearest wall and turn vertical; under-floor horizontal vents must be copper or cast iron. |
+| [§ 3.02.464 Termination of stacks and vents; vent pipes to be direct](../03-building-flood-and-nuisance-rules-1.md#413) | Vent stacks rise 12 inches above the roof, or five feet if the roof is used, and avoid cornices. |
+| [§ 3.02.466 Tub and shower traps](../03-building-flood-and-nuisance-rules-1.md#415) | Tub and shower traps may be cast-iron P-traps, and may be wet vented through a lavatory. |
+| [§ 3.02.467 Construction of drinking fountains](../03-building-flood-and-nuisance-rules-1.md#416) | Drinking fountains must be made of impervious, noncorrosive material, with the nozzle above the bowl edge and guarded. |
+| [§ 3.02.468 Lavatories](../03-building-flood-and-nuisance-rules-1.md#417) | Sinks need traps at least 1-1/4 inches wide, and water spigots must discharge three-fourths inch above the rim. |
+| [§ 3.02.469 Construction of water closets and urinals](../03-building-flood-and-nuisance-rules-1.md#418) | Toilets and urinals must be made of nonporous material with a flushing rim and a compression stop. |
+| [§ 3.02.470 Cross-connections between water and sewer system](../03-building-flood-and-nuisance-rules-1.md#419) | No device may connect building water supply to the sanitary sewer or create any other impure cross-connection. |
+| [§ 3.02.471 Slip joints in drainage piping](../03-building-flood-and-nuisance-rules-1.md#420) | Slip joints are banned in drain pipes, except required expansion joints and the trap-to-fixture waste pipe. |
+| [§ 3.02.472 Hopper closets](../03-building-flood-and-nuisance-rules-1.md#421) | Hopper closets may serve temporary construction toilets not connected to occupied buildings. |
+| [§ 3.02.473 Setting closet bowls](../03-building-flood-and-nuisance-rules-1.md#422) | Toilet bowls must sit on a brass flange screwed to the floor, with brass screws and gastight joints. |
+| [§ 3.02.474 Shower stall bases](../03-building-flood-and-nuisance-rules-1.md#423) | Wood-frame homes need a lead pan under showers, turned up six inches; factory-made showers are exempt. |
+| [§ 3.02.475 Grease traps](../03-building-flood-and-nuisance-rules-1.md#424) | Kitchen sinks at restaurants, hotels and hospitals must drain through a grease trap, emptied regularly. |
+| [§ 3.02.476 Drainage from refrigerators and other appliances](../03-building-flood-and-nuisance-rules-1.md#425) | Refrigerator drains must empty into an open fixture, and appliance waste pipes over 30 inches must be trapped. |
+| [§ 3.02.477 Sinks in bars, soda fountains, etc](../03-building-flood-and-nuisance-rules-1.md#426) | Bar and soda fountain sinks must drain to a common open fixture on the same floor. |
+| [§ 3.02.478 Floor drains](../03-building-flood-and-nuisance-rules-1.md#427) | Floor drains must be at least two inches across and drain through a catch basin into the sewer. |
+| [§ 3.02.479 Discharges from commercial laundries, poultry-dressing establishments and seafood](../03-building-flood-and-nuisance-rules-1.md#428) | Commercial laundry, poultry and seafood wastewater must drain through a trough into a covered catch basin. |
+| [§ 3.02.480 Discharges from steam boilers](../03-building-flood-and-nuisance-rules-1.md#429) | Steam boiler blow-off pipes can't connect to sewers and must first discharge into a tank or condenser. |
+| [§ 3.02.481 Soil and waste pipes placed for future use](../03-building-flood-and-nuisance-rules-1.md#430) | Pipes stubbed out for future use must be tested and have all openings plugged. |
+| [§ 3.02.482 Subhouse drains](../03-building-flood-and-nuisance-rules-1.md#431) | Drains that cannot flow by gravity to the sewer must drain to a sump and be pumped automatically. |
+| [§ 3.02.483 Water cut-off; specifications for water pipes](../03-building-flood-and-nuisance-rules-1.md#432) | A shutoff must be within six inches of the water meter; bathroom lines use three-quarter-inch pipe. |
+| [§ 3.02.484 Fittings in water supply system; used pipes and fittings prohibited](../03-building-flood-and-nuisance-rules-1.md#433) | Water fittings must be galvanized iron, brass or copper, and used pipes from other uses are banned. |
+| [§ 3.02.485 Reaming of water pipes](../03-building-flood-and-nuisance-rules-1.md#434) | Water pipes must be well reamed; if not, the inspector can require removal, at the installer's expense. |
+| [§ 3.02.486 Water service line sizes](../03-building-flood-and-nuisance-rules-1.md#435) | Water service lines for homes and apartments are sized by fixture count and run length, from three-quarter-inch to 1-1/4-inch pipe. |
+| [§ 3.02.487 Water line drains](../03-building-flood-and-nuisance-rules-1.md#436) | Hot water lines in homes need an outdoor drain cock; apartments with several meters need a shutoff and drain each. |
+| [§ 3.02.488 Water supply for flushing water closets and urinals](../03-building-flood-and-nuisance-rules-1.md#437) | Toilets need at least four gallons per flush and urinals one gallon, adjusted to avoid waste. |
+| [§ 3.02.489 Prevention of backsiphonage](../03-building-flood-and-nuisance-rules-1.md#438) | Faucets must sit at least three-quarters inch above fixture overflow; sprinklers need vacuum breakers six inches up. |
+| [§ 3.02.490 Connection of water pipes to drain or sewer](../03-building-flood-and-nuisance-rules-1.md#439) | Water piping may not connect directly to drains, sewers or traps, and no hose may be inserted into a drain. |
+| [§ 3.02.491 Water heaters](../03-building-flood-and-nuisance-rules-1.md#440) | Water heaters need an accessible shutoff, a relief valve piped outdoors, and may not sit in bedrooms, bathrooms or attics. |
+| [§ 3.02.492 Determinations regarding conditions not covered](../03-building-flood-and-nuisance-rules-1.md#441) | The plumbing inspector and city health department representative decide whether unusual conditions are insanitary, contaminated or a public hazard. |
+| [§ 3.02.541 Adopted](../03-building-flood-and-nuisance-rules-1.md#443) | Adopts the 2021 International Mechanical Code for mechanical systems, with local amendments and permit rules. |
+
+### [Title 3. Building, flood and nuisance rules (part 2 of 2)](../03-building-flood-and-nuisance-rules-2.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 3.04.003 Cutting and repairing wires](../03-building-flood-and-nuisance-rules-2.md#485) | House movers must pay utilities for wire work and may not cut live electric lines, fine up to $200. |
+| [§ 3.06.122 Permit required; application](../03-building-flood-and-nuisance-rules-2.md#530) | Digging a paved street or alley for pipes, cable or wire requires a written city permit. |
+
+### [Title 11. Taxes](../11-taxes.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 11.03.002 Tax on residential use of gas and electricity](../11-taxes.md#887) | The city collects a one and one-half percent sales tax on the gross receipts of residential gas and electricity within city boundaries. |
+| [§ 11.03.003 Tax on telecommunications services](../11-taxes.md#888) | A tax applies to telecommunications services sold in the city, based on where the call originates. |
+
+### [Title 13. Utilities and zoning (part 1 of 7)](../13-utilities-and-zoning-1.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 13.03.001 Article provisions imputed to customers](../13-utilities-and-zoning-1.md#1103) | Anyone who applies for and accepts city utility service is bound by the water and sewer rules. |
+| [§ 13.03.002 Providing water and wastewater service](../13-utilities-and-zoning-1.md#1104) | To start city water or sewer service, customers apply at city offices, pay the Appendix B charges, and renters must give the owner's contact details. |
+| [§ 13.03.003 Sewer connection required](../13-utilities-and-zoning-1.md#1105) | Owners and occupants with sewer lines available must connect toilets to the city sewer where suitable water service exists. |
+| [§ 13.03.004 Notice to make sewer connections; failure to make connection](../13-utilities-and-zoning-1.md#1106) | Owners who fail to connect a toilet to sewer within 10 days of notice commit a misdemeanor, and each later day is a separate offense. |
+| [§ 13.03.005 Private disposal facilities](../13-utilities-and-zoning-1.md#1107) | Outdoor toilets are banned, septic systems need permits and only in outlying areas, and none where sewer is available. |
+| [§ 13.03.006 Water connection; application; resale](../13-utilities-and-zoning-1.md#1108) | A new water tap requires an application at city offices and payment of connection fees, and reselling city water needs written city consent. |
+| [§ 13.03.007 Continuity and quality of service](../13-utilities-and-zoning-1.md#1109) | The city uses reasonable diligence for steady water but does not guarantee amounts or pressure, nor cover losses from outages. |
+| [§ 13.03.008 Liability and responsibility for damage or injury and disclaimer of warranties](../13-utilities-and-zoning-1.md#1110) | The city handles water and sewer lines up to the delivery point or right-of-way, and the customer handles all pipes beyond that. |
+| [§ 13.03.009 Customer complaints](../13-utilities-and-zoning-1.md#1111) | The city investigates customer complaints made in person, by letter or by phone, and reports the results when applicable. |
+| [§ 13.03.010 Location of point of delivery or collection](../13-utilities-and-zoning-1.md#1112) | The water delivery point is on the customer's side of the city meter, and moving the point can be charged to the customer. |
+| [§ 13.03.011 Responsibility of customer for water loss or wastewater blockage](../13-utilities-and-zoning-1.md#1113) | Customers pay for water lost to leaks on their side of the meter, and the city is not liable for sewer main backups. |
+| [§ 13.03.012 Space requirements and admittance](../13-utilities-and-zoning-1.md#1114) | Customers and developers must grant the city any needed easements at their cost and clear vegetation so new service lines can be installed. |
+| [§ 13.03.013 Protection of city’s facilities](../13-utilities-and-zoning-1.md#1115) | Customers must protect city equipment and repay damage from carelessness, and swimming pools over 24 inches deep are defined. |
+| [§ 13.03.014 Limitations and required use of services](../13-utilities-and-zoning-1.md#1116) | Customers may not tie other water sources into city lines or run service lines across streets without written consent. |
+| [§ 13.03.015 Tampering with city’s meters, equipment or other property](../13-utilities-and-zoning-1.md#1117) | No one may tamper with city meters, mains or equipment, and only city workers may turn water on or off at the stopcock. |
+| [§ 13.03.016 Unauthorized use of services](../13-utilities-and-zoning-1.md#1118) | Unauthorized use of city services can bring shutoff and charges, and travel trailers or motor homes may not connect to city utilities or serve as homes. |
+| [§ 13.03.017 Customer discontinues services](../13-utilities-and-zoning-1.md#1119) | Customers must tell the city the date they want service to end, and switching to another utility in a multi-certified area may bring a fee. |
+| [§ 13.03.018 City discontinues service](../13-utilities-and-zoning-1.md#1120) | The city may cut off water or sewer for nonpayment, false applications, unpaid required fees, or applying under a false name to dodge a bill. |
+| [§ 13.03.019 Water wells](../13-utilities-and-zoning-1.md#1121) | Private wells need written approval, may serve irrigation or livestock, and can serve household use only with council permission where city water is available. |
+| [§ 13.03.020 Water and sewer connections outside city](../13-utilities-and-zoning-1.md#1122) | Extending city water or sewer mains outside city limits, or new connections there, requires a contract approved by the city council. |
+| [§ 13.03.021 Construction of facilities by special utility districts, water supply corporations or similar entity](../13-utilities-and-zoning-1.md#1123) | Water supply corporations and similar entities need city approval of engineer-sealed plans before building facilities in the city or its extraterritorial area. |
+| [§ 13.03.022 Waiving sections of article](../13-utilities-and-zoning-1.md#1124) | The mayor and council may waive utility article requirements for good cause, and the waiver must be submitted in writing to the utility department. |
+| [§ 13.03.023 Violations](../13-utilities-and-zoning-1.md#1125) | Violating the utility article is a misdemeanor fined under the code's general penalty, and it does not block shutoffs or civil suits. |
+| [§ 13.03.051 Payment for services](../13-utilities-and-zoning-1.md#1127) | Water bills are due on issue, become delinquent after 30 days, and service ends if the account is not paid by the delinquent date. |
+| [§ 13.03.052 Security deposits](../13-utilities-and-zoning-1.md#1128) | Water taken from a fire hydrant in a tank, truck or other container requires a security deposit under the Appendix B fee schedule. |
+| [§ 13.03.053 Water rates](../13-utilities-and-zoning-1.md#1129) | Residential and commercial water rates are set in the Appendix B fee schedule. |
+| [§ 13.03.054 Sewer rates](../13-utilities-and-zoning-1.md#1130) | Sewer charges are based on metered water use and set by the Appendix B fee schedule. |
+| [§ 13.03.055 Multiple customers on single meter](../13-utilities-and-zoning-1.md#1131) | When one meter serves several users, each is a separate customer, and the higher user pays by metered use. |
+| [§ 13.03.056 Additional water and sewer charges](../13-utilities-and-zoning-1.md#1132) | Tap fees for water and sewer connections inside city limits follow the fee schedule, and areas without mains follow section 13.03.002(d). |
+| [§ 13.03.057 Liens for unpaid water and wastewater charges](../13-utilities-and-zoning-1.md#1133) | The city may place a lien on property for unpaid water and sewer bills, but not on homestead property protected by the Texas Constitution. |
+| [§ 13.03.058 Minimum utility credit refunds](../13-utilities-and-zoning-1.md#1134) | The city refunds utility credit balances above $5.00, keeps smaller ones as revenue, and refunds small ones on written request. |
+| [§ 13.03.101 Meters and taps](../13-utilities-and-zoning-1.md#1136) | The city furnishes, installs and owns water meters and taps, and developer-installed work carries a one-year guarantee. |
+| [§ 13.03.102 Location of meters](../13-utilities-and-zoning-1.md#1137) | Water meters go in public right-of-way or dedicated easements with clear working space, not in hazardous or 24-hour-inaccessible spots. |
+| [§ 13.03.103 Customer’s installation](../13-utilities-and-zoning-1.md#1138) | If the city must move its facilities, the customer pays to relocate or change the customer's own utility installations. |
+| [§ 13.03.104 Inspection and approval of customer’s installation](../13-utilities-and-zoning-1.md#1139) | The city won't provide service until the building inspection official approves the customer's installation, and may refuse unsafe installations. |
+| [§ 13.03.105 Removal, relocation or re-tapping city’s facilities](../13-utilities-and-zoning-1.md#1140) | The city removes or relocates its facilities at the customer's request if the customer pays, and only city staff may remove meters or re-tap mains. |
+| [§ 13.03.106 Fee required for meter re-read](../13-utilities-and-zoning-1.md#1141) | A customer may request a meter re-read, which costs a fee if the reading was correct, and one re-read per calendar year is free. |
+| [§ 13.03.107 Testing meter accuracy](../13-utilities-and-zoning-1.md#1142) | A residential customer may request in writing that a water meter under one and one-half inches be removed and tested for accuracy. |
+| [§ 13.03.108 Sewer main testing](../13-utilities-and-zoning-1.md#1143) | Owners get notice and 30 days to repair sewer infiltration or inflow found on their property. |
+| [§ 13.04.001 General policy](../13-utilities-and-zoning-1.md#1144) | The cross-connection article protects the city water supply by isolating pollutants that could flow back from a customer's private system. |
+| [§ 13.04.002 Definition](../13-utilities-and-zoning-1.md#1145) | Defines air gap as an open vertical space between a water outlet and a tank rim, at least twice the outlet's diameter and one inch. |
+| [§ 13.04.003 Requirements](../13-utilities-and-zoning-1.md#1146) | Divides the water system into the city's utility system, which runs up to the customer's point, and the customer's own system. |
+
+### [Title 13. Utilities and zoning (part 2 of 7)](../13-utilities-and-zoning-2.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 13.05.001 Purpose and policy](../13-utilities-and-zoning-2.md#1148) | Sets standard rules for wastewater system users to meet the federal Clean Water Act and pretreatment regulations. |
+| [§ 13.05.002 Administration](../13-utilities-and-zoning-2.md#1149) | The public works director enforces the wastewater article and may delegate duties to city employees. |
+| [§ 13.05.003 Abbreviations](../13-utilities-and-zoning-2.md#1150) | Defines abbreviations used in the wastewater article, such as BOD, TSS, CFR, POTW and TPDES. |
+| [§ 13.05.004 Definitions](../13-utilities-and-zoning-2.md#1151) | Defines wastewater terms such as the Clean Water Act, approval authority, pretreatment standards and prohibited discharges. |
+| [§ 13.05.031 Prohibited discharge standards](../13-utilities-and-zoning-2.md#1153) | No user may send pollutants into the city sewer that pass through the plant untreated or interfere with its operation. |
+| [§ 13.05.032 National categorical pretreatment standards](../13-utilities-and-zoning-2.md#1154) | Industrial users must meet federal categorical pretreatment standards in 40 CFR parts 405 to 471. |
+| [§ 13.05.033 State pretreatment standards](../13-utilities-and-zoning-2.md#1155) | Users must follow Texas Administrative Code title 30, chapter 315 on pretreatment standards. |
+| [§ 13.05.034 Local limits](../13-utilities-and-zoning-2.md#1156) | The city sets daily maximum amounts for metals and other pollutants in wastewater, such as 0.22 mg/l arsenic and 1000 mg/l BOD. |
+| [§ 13.05.035 City's right of revision](../13-utilities-and-zoning-2.md#1157) | The city may adopt stricter wastewater discharge standards by ordinance or in individual permits. |
+| [§ 13.05.036 Dilution](../13-utilities-and-zoning-2.md#1158) | Users may not add water to dilute a discharge in place of proper treatment, and the superintendent may impose mass limits. |
+| [§ 13.05.061 Pretreatment facilities](../13-utilities-and-zoning-2.md#1160) | Users must install and maintain pretreatment facilities at their own expense, with plans approved by public works before construction. |
+| [§ 13.05.062 Additional pretreatment measures](../13-utilities-and-zoning-2.md#1161) | The superintendent may require peak-flow limits, separate waste streams, or storage and flow-control tanks for dischargers. |
+| [§ 13.05.063 Accidental discharge; slug discharge control plans](../13-utilities-and-zoning-2.md#1162) | Significant industrial users may have to submit plans to control sudden large discharges, called slug discharges, with a list of chemicals and practices. |
+| [§ 13.05.064 Hauled wastewater](../13-utilities-and-zoning-2.md#1163) | Septic tank waste may enter the sewer only at designated places and times, and haulers may need individual discharge permits. |
+| [§ 13.05.091 Wastewater analysis](../13-utilities-and-zoning-2.md#1165) | Users must provide information on wastewater characteristics within fifteen calendar days after the superintendent asks. |
+| [§ 13.05.092 Required](../13-utilities-and-zoning-2.md#1166) | Significant industrial users must get an individual wastewater discharge permit before discharging, and others may be required to get one. |
+| [§ 13.05.093 Existing connections](../13-utilities-and-zoning-2.md#1167) | Existing permit-required users must apply within 90 days of the effective date and stop discharging after 180 days without a permit. |
+| [§ 13.05.094 New connections](../13-utilities-and-zoning-2.md#1168) | New industrial dischargers must get a wastewater permit before starting, with an application filed at least 90 days ahead. |
+| [§ 13.05.095 Application contents](../13-utilities-and-zoning-2.md#1169) | Permit applications may need the facility's name, owner, operator, contacts, environmental permits and operations descriptions. |
+| [§ 13.05.096 Application signatories and certifications](../13-utilities-and-zoning-2.md#1170) | Permit applications and reports must be signed by an authorized company representative, and a new signer must be designated when responsibility changes. |
+| [§ 13.05.097 Permit decisions](../13-utilities-and-zoning-2.md#1171) | The superintendent decides within 30 days of a complete permit application whether to issue an individual permit, and may deny it. |
+| [§ 13.05.121 Duration](../13-utilities-and-zoning-2.md#1173) | Individual wastewater permits last up to five years, each with an expiration date the superintendent sets. |
+| [§ 13.05.122 Contents](../13-utilities-and-zoning-2.md#1174) | Permits must include conditions to prevent pass through, protect worker safety and the receiving water, and show issue and expiration dates. |
+| [§ 13.05.123 Modification](../13-utilities-and-zoning-2.md#1175) | The superintendent may modify a discharge permit for good cause, such as new rules, changed operations or threats to the plant. |
+| [§ 13.05.124 Transfer](../13-utilities-and-zoning-2.md#1176) | A discharge permit transfers to a new owner only after at least 30 days' notice and superintendent approval, or it becomes void. |
+| [§ 13.05.125 Revocation](../13-utilities-and-zoning-2.md#1177) | The superintendent may revoke a discharge permit for failing to report changes, misrepresenting facts, falsifying reports or tampering with monitors. |
+| [§ 13.05.126 Reissuance](../13-utilities-and-zoning-2.md#1178) | An expiring permit must be renewed through a complete application filed at least 90 days before it expires. |
+| [§ 13.05.127 Regulation of waste received from other jurisdictions](../13-utilities-and-zoning-2.md#1179) | When another city's wastewater enters the plant, the superintendent must make an intermunicipal agreement after gathering quality and user information. |
+| [§ 13.05.141 Baseline monitoring reports](../13-utilities-and-zoning-2.md#1181) | Existing categorical industrial users must file a baseline monitoring report within 180 days after a categorical standard takes effect. |
+| [§ 13.05.142 Compliance schedule progress reports](../13-utilities-and-zoning-2.md#1182) | Compliance schedules must set dated milestones, with no step longer than nine months, toward building needed pretreatment. |
+| [§ 13.05.143 Reports on compliance with categorical pretreatment standard deadline](../13-utilities-and-zoning-2.md#1183) | Users must report compliance with categorical pretreatment standards within 90 days after the final compliance date. |
+| [§ 13.05.144 Periodic compliance reports](../13-utilities-and-zoning-2.md#1184) | Significant industrial users must file pollutant reports at least twice a year, in June and December, covering concentrations and flows. |
+| [§ 13.05.145 Reports of changed conditions](../13-utilities-and-zoning-2.md#1185) | Users must notify the superintendent at least 90 days before significant operation changes that could alter wastewater, and immediately about slug risks. |
+| [§ 13.05.146 Reports of potential problems](../13-utilities-and-zoning-2.md#1186) | Users must immediately phone the superintendent about any accidental or unusual discharge that could harm the sewer system. |
+| [§ 13.05.147 Reports from unpermitted users](../13-utilities-and-zoning-2.md#1187) | Users not needing an individual permit must file the reports the superintendent requires. |
+| [§ 13.05.148 Notice of violation/repeat sampling and reporting](../13-utilities-and-zoning-2.md#1188) | If a user's sampling shows a violation, it must notify the city within 24 hours and repeat sampling within 30 days, unless the city already sampled. |
+| [§ 13.05.149 Notification of the discharge of hazardous waste](../13-utilities-and-zoning-2.md#1189) | Users starting to discharge hazardous waste into the sewer must notify the city, the EPA regional director and state authorities in writing. |
+| [§ 13.05.150 Analytical requirements](../13-utilities-and-zoning-2.md#1190) | Pollutant tests for permits and reports must follow 40 CFR part 136 methods unless a categorical standard says otherwise. |
+| [§ 13.05.151 Sample collection](../13-utilities-and-zoning-2.md#1191) | Users must collect representative 24-hour flow-proportional composite samples unless the superintendent authorizes other methods in writing. |
+| [§ 13.05.152 Date of receipt of reports](../13-utilities-and-zoning-2.md#1192) | Mailed reports count as submitted on the postmark date, and reports not mailed count on the day the city receives them. |
+| [§ 13.05.153 Recordkeeping](../13-utilities-and-zoning-2.md#1193) | Users must keep and show monitoring records, including sampling dates, places, methods and the people who took samples. |
+| [§ 13.05.154 Certification statements](../13-utilities-and-zoning-2.md#1194) | Permit applications and user reports must include a signed statement certifying their accuracy by an authorized representative. |
+| [§ 13.05.171 Right of entry: inspection and sampling](../13-utilities-and-zoning-2.md#1196) | The superintendent may enter user premises to inspect and sample wastewater, and users must give ready access and clear obstructions. |
+| [§ 13.05.172 Search warrants](../13-utilities-and-zoning-2.md#1197) | If access is refused, the superintendent may seek a court warrant on probable cause or for a routine sampling program. |
+| [§ 13.05.191 Generally](../13-utilities-and-zoning-2.md#1198) | Wastewater reports, permit applications and monitoring data are public, except trade secrets a user proves are protected under state law. |
+| [§ 13.05.201 Generally](../13-utilities-and-zoning-2.md#1199) | Each year the superintendent publishes in a newspaper a list of users in significant noncompliance during the past 12 months. |
+| [§ 13.05.221 Notification of violation](../13-utilities-and-zoning-2.md#1200) | When a user violates sewer rules, the superintendent may send a written notice, and the user has 30 days to submit a correction plan. |
+| [§ 13.05.222 Consent orders](../13-utilities-and-zoning-2.md#1201) | The superintendent may sign consent orders with violators, setting corrective actions and deadlines that courts can enforce. |
+| [§ 13.05.223 Show cause hearing](../13-utilities-and-zoning-2.md#1202) | A violating user may be ordered to appear before the superintendent and explain why proposed enforcement should not be taken. |
+| [§ 13.05.224 Compliance orders](../13-utilities-and-zoning-2.md#1203) | Users ordered to comply by a deadline may have sewer service cut off if they miss it, unless adequate treatment is installed. |
+| [§ 13.05.224 Kilgore code § 13.05.227](../13-utilities-and-zoning-2.md#1204) | Compliance orders cannot extend a pretreatment deadline, and they do not excuse liability for continuing violations. |
+| [§ 13.05.225 Cease and desist orders](../13-utilities-and-zoning-2.md#1205) | The superintendent may order a violating user to stop immediately, halt operations or end the discharge, and take remedial steps. |
+| [§ 13.05.226 Administrative fines](../13-utilities-and-zoning-2.md#1206) | The superintendent may fine a user up to $6,000 per violation per day, with fines for each day of a long-term limit violation. |
+| [§ 13.05.227 Emergency suspensions](../13-utilities-and-zoning-2.md#1207) | The superintendent may suspend a discharge immediately after informal notice when it threatens health, the sewer plant or the environment. |
+| [§ 13.05.228 Termination of discharge](../13-utilities-and-zoning-2.md#1208) | Users who break permit terms, misreport wastewater, refuse access or violate pretreatment standards may have their discharge terminated. |
+| [§ 13.05.241 Injunctive relief](../13-utilities-and-zoning-2.md#1210) | The city may ask municipal court for an injunction requiring a user to comply with sewer rules, including environmental cleanup. |
+| [§ 13.05.242 Civil penalties](../13-utilities-and-zoning-2.md#1211) | A user who violates sewer rules owes the city up to $6,000 per violation per day, plus attorney fees and costs the city recovers. |
+| [§ 13.05.243 Criminal prosecution](../13-utilities-and-zoning-2.md#1212) | Willful or negligent sewer violations are misdemeanors fined up to $6,000 per violation per day, and $2,000 minimum for injury. |
+| [§ 13.05.244 Remedies nonexclusive](../13-utilities-and-zoning-2.md#1213) | The superintendent may use any combination of sewer enforcement actions against a violator, generally following the city's enforcement response plan. |
+| [§ 13.05.261 Act of God defense](../13-utilities-and-zoning-2.md#1214) | A user may claim a statutory defense that a sewer violation was caused solely by an act of God, war, strike, riot or catastrophe. |
+| [§ 13.05.262 Prohibited discharge standards](../13-utilities-and-zoning-2.md#1215) | A user may defend against a prohibited-discharge violation by proving it did not know the discharge would cause pass through or interference. |
+| [§ 13.05.263 Bypass](../13-utilities-and-zoning-2.md#1216) | Bypassing treatment is defined and generally prohibited, except for essential maintenance or severe property damage that does not violate standards. |
+| [§ 13.05.281 Surcharges](../13-utilities-and-zoning-2.md#1217) | Significant industrial users may pay surcharges for pollutant loading above typical household sewage strength under a sewer connection application. |
+| [§ 13.05.282 Billing](../13-utilities-and-zoning-2.md#1218) | Industrial waste surcharges appear as a separate line on the water and sewer bill, and water payment is not accepted without sewer charges. |
+| [§ 13.05.301 Pretreatment charges and fees](../13-utilities-and-zoning-2.md#1219) | The city may charge fees to cover pretreatment program costs, such as permit applications, monitoring, accidental discharge reviews and appeals. |
+
+### [Title 13. Utilities and zoning (part 3 of 7)](../13-utilities-and-zoning-3.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 13.06.001 Adopted](../13-utilities-and-zoning-3.md#1221) | The council adopts the revised water conservation and drought contingency plan attached to Ordinance 1905. |
+| [§ 13.07.001 Applicability and prohibitions](../13-utilities-and-zoning-3.md#1222) | Nondomestic food, auto and similar businesses must install and maintain grease traps or interceptors, but homes are exempt. |
+| [§ 13.07.002 Definitions](../13-utilities-and-zoning-3.md#1223) | Defines BOD, COD, EPA and other terms used in the grease and fats rules, using the Clean Water Act and standard methods. |
+| [§ 13.07.003 Installation and maintenance requirements](../13-utilities-and-zoning-3.md#1224) | New or expanded food and grease-generating facilities must install and maintain grease interceptors per plumbing codes before receiving an occupancy certificate. |
+| [§ 13.07.004 Schedule of penalties](../13-utilities-and-zoning-3.md#1225) | Generators causing sewer blockages face $500, $750 and $1,000 penalties for the first, second and third violations in two years. |
+| [§ 5](../13-utilities-and-zoning-3.md#1319) | Table entries for minor utility facilities, zoos, and industrial service, manufacturing and production in each zone. |
+| [§ 5](../13-utilities-and-zoning-3.md#1321) | Table entries for mining and oil and gas drilling and producing wells, which need a specific use permit in listed zones. |
+
+### [Title 13. Utilities and zoning (part 4 of 7)](../13-utilities-and-zoning-4.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 15 Sewer and Septic Systems](../13-utilities-and-zoning-4.md#1359) | Sewer and septic systems must meet city and state standards, and nearby lots must connect to public sewer. |
+| [§ 17](../13-utilities-and-zoning-4.md#1361) | Septic and sewer work must follow the city manual and state TCEQ rules; sewer hookups are required within 200 feet. |
+| [§ 15](../13-utilities-and-zoning-4.md#1415) | Parks need a frost-line shutoff valve at each home, no underground stop valves, and a sewer system meeting state law. |
+| [§ 15](../13-utilities-and-zoning-4.md#1417) | Park electrical lines must be buried 18 inches deep, and each home needs a disconnect and 50-amp service. |
+
+### [Title 13. Utilities and zoning (part 5 of 7)](../13-utilities-and-zoning-5.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 17](../13-utilities-and-zoning-5.md#1457) | Salt water injection wells are banned and drilling mud pit contents may not escape into streets or sewers. |
+| [§ 23 Satellite Transmission Antenna](../13-utilities-and-zoning-5.md#1472) | Satellite dishes over 3.28 feet in diameter cannot go in front or side yards or on easements. |
+| [§ 25](../13-utilities-and-zoning-5.md#1474) | Satellite antennas may not extend past property lines or have auxiliary lighting, except federally required lights. |
+| [§ 7 Utility Equipment Screening](../13-utilities-and-zoning-5.md#1553) | Ground-mounted utility and heating and cooling units must be screened on all sides from the public right-of-way. |
+
+### [Title 13. Utilities and zoning (part 6 of 7)](../13-utilities-and-zoning-6.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 3 Withholding Improvements Until Approved](../13-utilities-and-zoning-6.md#1607) | City services like water, sewer and street upkeep are withheld until a plat is approved. |
+| [§ 5](../13-utilities-and-zoning-6.md#1629) | Final plats must also include utility plans, traffic and drainage studies, flood studies and TxDOT access approval where applicable. |
+| [§ 5](../13-utilities-and-zoning-6.md#1634) | Developers must install curb and gutter, pavement and water mains with fire hydrants to city specifications, at their own expense. |
+
+## Above this town
+
+- **Gregg County, TX:** none in this repo
+- **Texas:** the state's statutes aren't in this repo yet
+- **United States:** no pointer on this topic yet; see [all federal law](../../../../../../../../../README.md)
+
+The same topic in other places: [Utilities across Texas](../../../../../../../topics/utilities.md).

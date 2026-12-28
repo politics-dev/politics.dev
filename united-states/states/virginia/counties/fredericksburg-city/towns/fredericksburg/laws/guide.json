@@ -1,0 +1,621 @@
+{
+ "us-va-fredericksburg/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1408,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter powers, eminent domain, city limits, council, mayor, license tax, authority",
+    "first": 7,
+    "last": 62,
+    "sections": 53
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, definitions, rules of construction, repeal, supplementation, severability, general penalty",
+    "first": 64,
+    "last": 77,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-contracts-1.md",
+    "label": "Chapter 2. City government and contracts (part 1 of 2)",
+    "name": "City government and contracts",
+    "about": "City seal, council meetings, officers, auxiliary police, alcohol sales, unclaimed weapons",
+    "part": 1,
+    "parts": 2,
+    "first": 86,
+    "last": 167,
+    "sections": 73
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-contracts-2.md",
+    "label": "Chapter 2. City government and contracts (part 2 of 2)",
+    "name": "City government and contracts",
+    "about": "Competitive bidding, contract bonds, purchasing rules, public records, property leases, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 168,
+    "last": 247,
+    "sections": 72
+   },
+   {
+    "key": "6",
+    "file": "06-advertising-in-public-places.md",
+    "label": "Chapter 6. Advertising in public places",
+    "name": "Advertising in public places",
+    "about": "Handbills, posting notices, street signs, banners, deceptive advertising, use of names",
+    "first": 249,
+    "last": 258,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-boards-and-authorities-1.md",
+    "label": "Chapter 10. Boards and authorities (part 1 of 2)",
+    "name": "Boards and authorities",
+    "about": "Creation, membership, purposes, powers, bylaws for city boards and authorities",
+    "part": 1,
+    "parts": 2,
+    "first": 263,
+    "last": 346,
+    "sections": 77
+   },
+   {
+    "key": "10",
+    "file": "10-boards-and-authorities-2.md",
+    "label": "Chapter 10. Boards and authorities (part 2 of 2)",
+    "name": "Boards and authorities",
+    "about": "Board membership, officers, meeting rules, Toll Road Authority, tax board",
+    "part": 2,
+    "parts": 2,
+    "first": 348,
+    "last": 420,
+    "sections": 58
+   },
+   {
+    "key": "14",
+    "file": "14-animals-and-pets.md",
+    "label": "Chapter 14. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Impoundment, leash law, cruelty, dangerous dogs, dog licenses, rabies, fowl",
+    "first": 422,
+    "last": 483,
+    "sections": 53
+   },
+   {
+    "key": "18",
+    "file": "18-building-and-rental-rules.md",
+    "label": "Chapter 18. Building and rental rules",
+    "name": "Building and rental rules",
+    "about": "Building permits, vacant property registration, rental inspections, condo conversions, penalties",
+    "first": 486,
+    "last": 522,
+    "sections": 33
+   },
+   {
+    "key": "22",
+    "file": "22-dealers-and-special-zones.md",
+    "label": "Chapter 22. Dealers and special zones",
+    "name": "Dealers and special zones",
+    "about": "Precious metal dealer records, permits, denials, tourism zone, technology zone, fee waivers",
+    "first": 526,
+    "last": 585,
+    "sections": 54
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-management.md",
+    "label": "Chapter 26. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency director, coordinator, emergency orders, liability exemption, local emergency declarations",
+    "first": 588,
+    "last": 594,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-voting-precincts-and-elections.md",
+    "label": "Chapter 30. Voting precincts and elections",
+    "name": "Voting precincts and elections",
+    "about": "Precincts, central absentee precinct, council and school board elections",
+    "first": 595,
+    "last": 598,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "34-alarm-systems.md",
+    "label": "Chapter 34. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm permits, fees, false alarms, user and company duties, suspension",
+    "first": 601,
+    "last": 616,
+    "sections": 15
+   },
+   {
+    "key": "38",
+    "file": "38-litter-and-stormwater.md",
+    "label": "Chapter 38. Litter and stormwater",
+    "name": "Litter and stormwater",
+    "about": "Litter rules, stormwater permits and plans, inspections, fees, clean energy financing",
+    "first": 620,
+    "last": 679,
+    "sections": 54
+   },
+   {
+    "key": "42",
+    "file": "42-fire-department.md",
+    "label": "Chapter 42. Fire department",
+    "name": "Fire department",
+    "about": "Fire hydrants, fire lanes, firefighter benefits, open burning, ambulance billing",
+    "first": 685,
+    "last": 735,
+    "sections": 45
+   },
+   {
+    "key": "46",
+    "file": "46-cable-and-utility-franchises.md",
+    "label": "Chapter 46. Cable and utility franchises",
+    "name": "Cable and utility franchises",
+    "about": "Franchise fees, letters of credit, transfers, access channels, service area, paving restoration",
+    "first": 738,
+    "last": 799,
+    "sections": 53
+   },
+   {
+    "key": "50",
+    "file": "50-health-and-sanitation.md",
+    "label": "Chapter 50. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Spitting, waste disposal, standing water, wells, swimming pool licenses and operation",
+    "first": 802,
+    "last": 824,
+    "sections": 21
+   },
+   {
+    "key": "54",
+    "file": "54-crimes-and-weapons.md",
+    "label": "Chapter 54. Crimes and weapons",
+    "name": "Crimes and weapons",
+    "about": "Firearms, hunting, fireworks, disorderly conduct, public drunkenness, assault, larceny, trespass",
+    "first": 826,
+    "last": 848,
+    "sections": 23
+   },
+   {
+    "key": "58",
+    "file": "58-vehicles-parking-and-taxis-1.md",
+    "label": "Chapter 58. Vehicles, parking and taxis (part 1 of 2)",
+    "name": "Vehicles, parking and taxis",
+    "about": "Street parking, residential parking permits, towing, vehicle removal, hearings, muffler rules",
+    "part": 1,
+    "parts": 2,
+    "first": 851,
+    "last": 944,
+    "sections": 82
+   },
+   {
+    "key": "58",
+    "file": "58-vehicles-parking-and-taxis-2.md",
+    "label": "Chapter 58. Vehicles, parking and taxis (part 2 of 2)",
+    "name": "Vehicles, parking and taxis",
+    "about": "Taxi permits, fares, private property towing, booting, overweight vehicle penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 946,
+    "last": 981,
+    "sections": 29
+   },
+   {
+    "key": "59",
+    "file": "59-property-nuisances-and-blight.md",
+    "label": "Chapter 59. Property nuisances and blight",
+    "name": "Property nuisances and blight",
+    "about": "Nuisance abatement, outdoor storage, criminal blight, graffiti removal, liens for costs",
+    "first": 983,
+    "last": 1008,
+    "sections": 21
+   },
+   {
+    "key": "62",
+    "file": "62-trash-and-recycling.md",
+    "label": "Chapter 62. Trash and recycling",
+    "name": "Trash and recycling",
+    "about": "City trash and recycling fees, containers, collection schedule, dead animals, violations",
+    "first": 1010,
+    "last": 1021,
+    "sections": 11
+   },
+   {
+    "key": "66",
+    "file": "66-streets-sidewalks-and-parks.md",
+    "label": "Chapter 66. Streets, sidewalks and parks",
+    "name": "Streets, sidewalks and parks",
+    "about": "Excavations, street closures, utility permits, tree planting, city parks, archaeological resources",
+    "first": 1028,
+    "last": 1131,
+    "sections": 93
+   },
+   {
+    "key": "70",
+    "file": "70-city-taxes-1.md",
+    "label": "Chapter 70. City taxes (part 1 of 3)",
+    "name": "City taxes",
+    "about": "Tax penalties, refunds, real estate reassessment, special districts, personal property tax returns",
+    "part": 1,
+    "parts": 3,
+    "first": 1140,
+    "last": 1191,
+    "sections": 47
+   },
+   {
+    "key": "70",
+    "file": "70-city-taxes-2.md",
+    "label": "Chapter 70. City taxes (part 2 of 3)",
+    "name": "City taxes",
+    "about": "Utility taxes, business license requirements, gross receipts, dealer and service license taxes",
+    "part": 2,
+    "parts": 3,
+    "first": 1193,
+    "last": 1254,
+    "sections": 58
+   },
+   {
+    "key": "70",
+    "file": "70-city-taxes-3.md",
+    "label": "Chapter 70. City taxes (part 3 of 3)",
+    "name": "City taxes",
+    "about": "Itinerant merchants, tax collection records, tips, penalties, seized property, registered agents",
+    "part": 3,
+    "parts": 3,
+    "first": 1255,
+    "last": 1337,
+    "sections": 73
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-1.md",
+    "label": "Chapter 72. Zoning (part 1 of 11)",
+    "name": "Zoning",
+    "about": "Zoning authority, procedures, planning commission, board of zoning appeals, permits, nonconformities",
+    "part": 1,
+    "parts": 11,
+    "first": 1338,
+    "last": 1372,
+    "sections": 33
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-2.md",
+    "label": "Chapter 72. Zoning (part 2 of 11)",
+    "name": "Zoning",
+    "about": "Site plans, performance guarantees, residential and commercial districts, planned development, bulk rules",
+    "part": 2,
+    "parts": 11,
+    "first": 1373,
+    "last": 1408,
+    "sections": 35
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-3.md",
+    "label": "Chapter 72. Zoning (part 3 of 11)",
+    "name": "Zoning",
+    "about": "Planned development procedure, site size, bulk rules, overlay districts, HFD district",
+    "part": 3,
+    "parts": 11,
+    "first": 1409,
+    "last": 1414,
+    "sections": 6
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-4.md",
+    "label": "Chapter 72. Zoning (part 4 of 11)",
+    "name": "Zoning",
+    "about": "Certificate of appropriateness required for development in the HFD overlay district",
+    "part": 4,
+    "parts": 11,
+    "first": 1415,
+    "last": 1415,
+    "sections": 1
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-5.md",
+    "label": "Chapter 72. Zoning (part 5 of 11)",
+    "name": "Zoning",
+    "about": "Wetlands overlay, purpose, exemptions, review procedure, tourism and events overlay, technology overlay",
+    "part": 5,
+    "parts": 11,
+    "first": 1416,
+    "last": 1424,
+    "sections": 9
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-6.md",
+    "label": "Chapter 72. Zoning (part 6 of 11)",
+    "name": "Zoning",
+    "about": "Use table, principal use standards, residential uses, accessory uses, temporary uses",
+    "part": 6,
+    "parts": 11,
+    "first": 1426,
+    "last": 1437,
+    "sections": 12
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-7.md",
+    "label": "Chapter 72. Zoning (part 7 of 11)",
+    "name": "Zoning",
+    "about": "Street naming and design, access, off-street parking, sewer, water, stormwater",
+    "part": 7,
+    "parts": 11,
+    "first": 1439,
+    "last": 1464,
+    "sections": 25
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-8.md",
+    "label": "Chapter 72. Zoning (part 8 of 11)",
+    "name": "Zoning",
+    "about": "Landscaping, buffers, fences and walls, exterior lighting, signs, nonconforming uses",
+    "part": 8,
+    "parts": 11,
+    "first": 1465,
+    "last": 1497,
+    "sections": 31
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-9.md",
+    "label": "Chapter 72. Zoning (part 9 of 11)",
+    "name": "Zoning",
+    "about": "Nonconforming uses and signs, zoning violation notices, rules of interpretation, measurements, heights",
+    "part": 9,
+    "parts": 11,
+    "first": 1498,
+    "last": 1539,
+    "sections": 39
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-10.md",
+    "label": "Chapter 72. Zoning (part 10 of 11)",
+    "name": "Zoning",
+    "about": "Household living, residential use categories, accessory uses",
+    "part": 10,
+    "parts": 11,
+    "first": 1540,
+    "last": 1540,
+    "sections": 1
+   },
+   {
+    "key": "72",
+    "file": "72-zoning-11.md",
+    "label": "Chapter 72. Zoning (part 11 of 11)",
+    "name": "Zoning",
+    "about": "Zoning definitions and amendment history",
+    "part": 11,
+    "parts": 11,
+    "first": 1541,
+    "last": 1541,
+    "sections": 1
+   },
+   {
+    "key": "74",
+    "file": "74-water-and-sewer-service.md",
+    "label": "Chapter 74. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water rates and billing, meters, conservation, pretreatment permits, industrial discharge rules, violations",
+    "first": 1545,
+    "last": 1638,
+    "sections": 83
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to four hens on an occupied residential lot. No roosters, egg sales or slaughter. Enclosure 25 ft from a home, 20 ft from a side line, 5 ft from a rear line.",
+    "sections": [
+     482
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 14-231",
+      "file": "14-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yards in residential or commercial zones: 48 inches. Other yards: 72 inches. Vacant residential lots: 48 inches. Sight triangles: 40 inches. No barbed or razor wire in residential zones.",
+    "sections": [
+     1469
+    ],
+    "cites": [
+     {
+      "n": 1469,
+      "name": "§ 72-56.2",
+      "file": "72-zoning-8.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, a dog must wear a current-year City license tag. Dogs must not run at large; they must stay under immediate control of the owner.",
+    "sections": [
+     467,
+     463
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 14-151",
+      "file": "14-animals-and-pets.md"
+     },
+     {
+      "n": 463,
+      "name": "§ 14-126",
+      "file": "14-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog can't be found dangerous only because of its breed. A court finding brings a $150 registration fee, $100,000 bite insurance and an $85 yearly renewal.",
+    "sections": [
+     440,
+     441
+    ],
+    "cites": [
+     {
+      "n": 440,
+      "name": "§ 14-62",
+      "file": "14-animals-and-pets.md"
+     },
+     {
+      "n": 441,
+      "name": "§ 14-63",
+      "file": "14-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, refuse, grass, rubbish or debris is unlawful on private land or streets within city limits. The Fire Chief may permit supervised burning of fields or lots.",
+    "sections": [
+     709,
+     710
+    ],
+    "cites": [
+     {
+      "n": 709,
+      "name": "§ 42-115",
+      "file": "42-fire-department.md"
+     },
+     {
+      "n": 710,
+      "name": "§ 42-115",
+      "file": "42-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks can't be sold, transported, stored or set off in the city, except at Fire Marshal-permitted public displays. Sparklers, fountains and pinwheels: private property with owner's consent.",
+    "sections": [
+     840
+    ],
+    "cites": [
+     {
+      "n": 840,
+      "name": "§ 54-11",
+      "file": "54-crimes-and-weapons.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Large boats, RVs and multi-axle trailers can't sit on the street (except to load) or in front or corner side yards. Rear yards need 10 ft from lot lines.",
+    "sections": [
+     1432
+    ],
+    "cites": [
+     {
+      "n": 1432,
+      "name": "§ 72-42.3",
+      "file": "72-zoning-6.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Under the nuisance chapter, weeds are grass or plants over 12 inches tall. Trees, shrubs, gardens, crops and undisturbed woods are excluded.",
+    "sections": [
+     983
+    ],
+    "cites": [
+     {
+      "n": 983,
+      "name": "§ 59-1",
+      "file": "59-property-nuisances-and-blight.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "noise",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash",
+   "penalties"
+  ],
+  "missing": [
+   "The Official Zoning Map, which sets each lot's zoning district and the fence and parking rules that follow, is adopted by reference (§ 72-30.2)."
+  ],
+  "topics": {
+   "pets-and-animals": 57,
+   "yards-and-weeds": 15,
+   "fences": 5,
+   "noise": 20,
+   "trash-and-burning": 35,
+   "parking-and-vehicles": 100,
+   "traffic": 54,
+   "streets-and-sidewalks": 102,
+   "building-and-permits": 73,
+   "zoning": 194,
+   "housing-and-rentals": 50,
+   "nuisances": 44,
+   "home-business": 1,
+   "business-licenses": 221,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 43,
+   "signs": 19,
+   "utilities": 171,
+   "taxes-and-fees": 260,
+   "parks-and-public-property": 53,
+   "public-offenses": 81,
+   "health": 47,
+   "emergencies": 20,
+   "enforcement": 160,
+   "government": 353
+  }
+ }
+}

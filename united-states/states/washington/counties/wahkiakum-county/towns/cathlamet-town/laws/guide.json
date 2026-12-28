@@ -1,0 +1,583 @@
+{
+ "us-wa-cathlamet-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 847,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, infractions, election filing, record index, fee schedule, data sharing",
+    "first": 3,
+    "last": 30,
+    "sections": 23
+   },
+   {
+    "key": "2",
+    "file": "02-town-government-and-staff-1.md",
+    "label": "Title 2. Town government and staff (part 1 of 2)",
+    "name": "Town government and staff",
+    "about": "Mayor duties, succession, council meetings, vacancies, library board, planning commission",
+    "part": 1,
+    "parts": 2,
+    "first": 33,
+    "last": 124,
+    "sections": 76
+   },
+   {
+    "key": "2",
+    "file": "02-town-government-and-staff-2.md",
+    "label": "Title 2. Town government and staff (part 2 of 2)",
+    "name": "Town government and staff",
+    "about": "Employee benefits, leave, vehicle use, substance abuse, whistleblower reports, pensions",
+    "part": 2,
+    "parts": 2,
+    "first": 125,
+    "last": 200,
+    "sections": 69
+   },
+   {
+    "key": "3",
+    "file": "03-town-taxes.md",
+    "label": "Title 3. Town taxes",
+    "name": "Town taxes",
+    "about": "Tax imposed, payment and penalties, capital improvements fund, public works, purchasing",
+    "first": 203,
+    "last": 359,
+    "sections": 117
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-dance-licenses.md",
+    "label": "Title 5. Business and dance licenses",
+    "name": "Business and dance licenses",
+    "about": "Malt liquor sales, dance studio licenses, dancer licenses, inspections, revocation, quarterly taxes",
+    "first": 364,
+    "last": 426,
+    "sections": 56
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Leash rules, dangerous dogs, dog registration, confiscation, impoundment, poultry, live snakes",
+    "first": 434,
+    "last": 469,
+    "sections": 22
+   },
+   {
+    "key": "8",
+    "file": "08-noise-and-burning.md",
+    "label": "Title 8. Noise and burning",
+    "name": "Noise and burning",
+    "about": "Nuisance noise, burning permits, burn bans, prohibited materials, infraction penalties",
+    "first": 475,
+    "last": 527,
+    "sections": 45
+   },
+   {
+    "key": "9",
+    "file": "09-weapons-and-misconduct.md",
+    "label": "Title 9. Weapons and misconduct",
+    "name": "Weapons and misconduct",
+    "about": "Weapon possession ban, violation penalties, court appearance, official misconduct, fines",
+    "first": 528,
+    "last": 544,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, parking bans, abandoned vehicles, EV charging fees, access permits",
+    "first": 547,
+    "last": 594,
+    "sections": 34
+   },
+   {
+    "key": "12",
+    "file": "12-street-names-and-parks.md",
+    "label": "Title 12. Street names and parks",
+    "name": "Street names and parks",
+    "about": "Street naming, right-of-way permits, street vacations, park hours, moorage, complete streets",
+    "first": 598,
+    "last": 650,
+    "sections": 43
+   },
+   {
+    "key": "503",
+    "file": "503-fire-access-and-traffic-calming.md",
+    "label": "Title 503. Fire access and traffic calming",
+    "name": "Fire access and traffic calming",
+    "about": "Fire apparatus turning radius, traffic calming device limits, exceptions",
+    "first": 651,
+    "last": 653,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-environmental-review-and-flood-1.md",
+    "label": "Title 14. Environmental review and flood (part 1 of 2)",
+    "name": "Environmental review and flood",
+    "about": "SEPA reviews, threshold decisions, critical areas, flood hazard permits, docks",
+    "part": 1,
+    "parts": 2,
+    "first": 658,
+    "last": 727,
+    "sections": 57
+   },
+   {
+    "key": "14",
+    "file": "14-environmental-review-and-flood-2.md",
+    "label": "Title 14. Environmental review and flood (part 2 of 2)",
+    "name": "Environmental review and flood",
+    "about": "Critical areas, flood rules, variances, wetlands, wildlife habitat, mineral lands",
+    "part": 2,
+    "parts": 2,
+    "first": 730,
+    "last": 756,
+    "sections": 26
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-mobile-home-parks.md",
+    "label": "Title 15. Buildings and mobile home parks",
+    "name": "Buildings and mobile home parks",
+    "about": "Dangerous buildings, building code amendments, mobile home park licenses, fire protection",
+    "first": 759,
+    "last": 817,
+    "sections": 50
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions.md",
+    "label": "Title 17. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Preliminary plats, drainage, water, buffers, improvement bonds, monuments, appeals",
+    "first": 822,
+    "last": 925,
+    "sections": 102
+   },
+   {
+    "key": "18",
+    "file": "18-zoning.md",
+    "label": "Title 18. Zoning",
+    "name": "Zoning",
+    "about": "Zoning amendments, definitions, height limits, setbacks, off-street parking, special exceptions",
+    "first": 928,
+    "last": 1061,
+    "sections": 115
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to five chickens within town limits, in an enclosed area of at least 5 square feet each, 10 feet from neighboring lines and homes. No roosters (CMC 6.25.010).",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 6.25.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed, or under a responsible adult's immediate command, whenever they leave the owner's premises (CMC 6.05.060). Only dangerous dogs need a registration certificate, $100 (CMC 6.15.020).",
+    "sections": [
+     434,
+     454
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 6.05.060",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 454,
+      "name": "§ 6.15.020",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog needs a certificate: enclosure, warning signs, $250,000 liability insurance or bond, and $100 fee. Unregistered or loose dogs are confiscated (CMC 6.15.030).",
+    "sections": [
+     454,
+     455
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 6.15.020",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 455,
+      "name": "§ 6.15.030",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches tall, or dead growth over that height, is a public nuisance (CMC 8.20.030).",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 8.20.030",
+      "file": "08-noise-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Side and rear yard fences: up to six feet. Corner lots: 36 inches within 15 feet of the street corner, 42 inches elsewhere in the front yard (CMC 18.20.020).",
+    "sections": [
+     990
+    ],
+    "cites": [
+     {
+      "n": 990,
+      "name": "§ 18.20.020",
+      "file": "18-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs neighbors is unlawful, including from sound devices, vehicles and fireworks (CMC 8.05.060). Emergency work and farm activity are exempt (CMC 8.05.070).",
+    "sections": [
+     480,
+     481
+    ],
+    "cites": [
+     {
+      "n": 480,
+      "name": "§ 8.05.060",
+      "file": "08-noise-and-burning.md"
+     },
+     {
+      "n": 481,
+      "name": "§ 8.05.070",
+      "file": "08-noise-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning needs a written permit, except recreational fires (CMC 8.30.020, 8.30.030). Free small-fire permits cover one pile up to 4 by 4 by 3 feet, 25 feet from structures.",
+    "sections": [
+     510,
+     511
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "§ 8.30.020",
+      "file": "08-noise-and-burning.md"
+     },
+     {
+      "n": 511,
+      "name": "§ 8.30.030",
+      "file": "08-noise-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in town parks (CMC 12.30.010). Fireworks noise falls under the nuisance noise rule. An annual $50 fireworks permit fee applies (CMC 3.75.020).",
+    "sections": [
+     641,
+     314,
+     480
+    ],
+    "cites": [
+     {
+      "n": 641,
+      "name": "§ 12.30.010",
+      "file": "12-street-names-and-parks.md"
+     },
+     {
+      "n": 314,
+      "name": "§ 3.75.020",
+      "file": "03-town-taxes.md"
+     },
+     {
+      "n": 480,
+      "name": "§ 8.05.060",
+      "file": "08-noise-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers and vehicles can't park on listed parts of Main, Butler, Broadway, Division or River streets (CMC 10.20.060). Vehicles unmoved over 10 days count as stored (CMC 10.15.090).",
+    "sections": [
+     579,
+     571
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 10.20.060",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 571,
+      "name": "§ 10.15.090",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Disabled or stored vehicles may not stay in public places after a removal notice (CMC 10.15.010). Inoperable vehicles that are a fire hazard or menace are a nuisance (CMC 8.20.030).",
+    "sections": [
+     563,
+     501,
+     571
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 10.15.010",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 501,
+      "name": "§ 8.20.030",
+      "file": "08-noise-and-burning.md"
+     },
+     {
+      "n": 571,
+      "name": "§ 10.15.090",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building work follows the state code adopted in CMC 15.10.010. Permits with set fees cover decks over 30 inches off the ground, fences over 6 feet, and attached garages.",
+    "sections": [
+     766,
+     707
+    ],
+    "cites": [
+     {
+      "n": 766,
+      "name": "§ 15.10.010",
+      "file": "15-buildings-and-mobile-home-parks.md"
+     },
+     {
+      "n": 707,
+      "name": "§ 14.10.120",
+      "file": "14-environmental-review-and-flood-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "One attached or freestanding private double garage or carport per dwelling unit, and other accessory buildings up to 300 square feet total (CMC 18.20.020).",
+    "sections": [
+     990
+    ],
+    "cites": [
+     {
+      "n": 990,
+      "name": "§ 18.20.020",
+      "file": "18-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales don't need a right-of-way use permit (CMC 12.20.020). Permits are required for special events or work that affect public streets, sidewalks or parks.",
+    "sections": [
+     619
+    ],
+    "cites": [
+     {
+      "n": 619,
+      "name": "§ 12.20.020",
+      "file": "12-street-names-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed in residential districts with a town permit (CMC 18.55.020). Only resident family may work there, the home must stay secondary, with one unlit sign up to two square feet.",
+    "sections": [
+     1034,
+     1018
+    ],
+    "cites": [
+     {
+      "n": 1034,
+      "name": "§ 18.55.020",
+      "file": "18-zoning.md"
+     },
+     {
+      "n": 1018,
+      "name": "§ 18.35.040",
+      "file": "18-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a town business license to sell in town?",
+    "a": "Doing business in town requires a town business license first (CMC 3.75.025). Out-of-town businesses with no local office pay $75 if local income passes the threshold (CMC 3.75.020).",
+    "sections": [
+     314,
+     315
+    ],
+    "cites": [
+     {
+      "n": 314,
+      "name": "§ 3.75.020",
+      "file": "03-town-taxes.md"
+     },
+     {
+      "n": 315,
+      "name": "§ 3.75.025",
+      "file": "03-town-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places 10 p.m. to 5 a.m. without a parent or adult in charge (CMC 9.10.010).",
+    "sections": [
+     527
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "Curfew",
+      "file": "08-noise-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dangerous building must be repaired to current code or demolished, at the owner's choice. If immediately dangerous, it can be ordered vacated and secured against entry (CMC 15.15.070).",
+    "sections": [
+     787,
+     786,
+     794
+    ],
+    "cites": [
+     {
+      "n": 787,
+      "name": "§ 15.15.070",
+      "file": "15-buildings-and-mobile-home-parks.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 15.15.060",
+      "file": "15-buildings-and-mobile-home-parks.md"
+     },
+     {
+      "n": 794,
+      "name": "§ 15.15.130",
+      "file": "15-buildings-and-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Noise infractions: $75 first, $150 second, $300 after (CMC 8.05.150). Dangerous-building violations are misdemeanors: fines up to $1,000 or 90 days jail, each day separate (CMC 15.15.050).",
+    "sections": [
+     489,
+     785
+    ],
+    "cites": [
+     {
+      "n": 489,
+      "name": "§ 8.05.150",
+      "file": "08-noise-and-burning.md"
+     },
+     {
+      "n": 785,
+      "name": "§ 15.15.050",
+      "file": "15-buildings-and-mobile-home-parks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The Washington State Building Code, 2018 editions with state amendments, adopted by reference: § 15.10.010.",
+   "The Washington Model Traffic Ordinance, ch. 308-330 WAC, adopted as the town traffic ordinance: § 10.25.010.",
+   "Section 503 of the 2015 International Fire Code, fire apparatus access roads, as amended: § 12.40.010."
+  ],
+  "topics": {
+   "pets-and-animals": 26,
+   "yards-and-weeds": 7,
+   "fences": 6,
+   "noise": 18,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 35,
+   "traffic": 13,
+   "streets-and-sidewalks": 61,
+   "building-and-permits": 32,
+   "zoning": 264,
+   "housing-and-rentals": 28,
+   "nuisances": 26,
+   "home-business": 4,
+   "business-licenses": 45,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 28,
+   "signs": 5,
+   "utilities": 13,
+   "taxes-and-fees": 89,
+   "parks-and-public-property": 27,
+   "public-offenses": 24,
+   "health": 5,
+   "emergencies": 48,
+   "enforcement": 82,
+   "government": 256
+  }
+ }
+}

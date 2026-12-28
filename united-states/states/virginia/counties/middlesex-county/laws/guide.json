@@ -1,0 +1,982 @@
+{
+ "us-va-middlesex-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 946,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface and section numbering system",
+    "first": 4,
+    "last": 5,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, catchlines, amendments, severability, general penalty",
+    "first": 15,
+    "last": 30,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-authority.md",
+    "label": "Chapter 2. County government and authority",
+    "name": "County government and authority",
+    "about": "County administrator, public meetings, procurement, officers' bonds, authority powers, equalization",
+    "first": 40,
+    "last": 73,
+    "sections": 29
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control-and-licenses.md",
+    "label": "Chapter 4. Animal control and licenses",
+    "name": "Animal control and licenses",
+    "about": "Animal rules, dog licenses, nuisance animals, rabies reporting, impounding dogs",
+    "first": 88,
+    "last": 162,
+    "sections": 71
+   },
+   {
+    "key": "6",
+    "file": "06.md",
+    "label": "Chapter 6",
+    "name": "",
+    "about": "Adoption, enforcement, general requirements, appeals, administrative practices",
+    "first": 168,
+    "last": 173,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-and-taxes-1.md",
+    "label": "Chapter 8. Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "License tax rates, penalties, audits, alcohol, contractors, taxicab drivers, telephone companies",
+    "part": 1,
+    "parts": 2,
+    "first": 200,
+    "last": 249,
+    "sections": 50
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-and-taxes-2.md",
+    "label": "Chapter 8. Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Gross receipts tax, machine permits and records, exemptions, sureties, violations",
+    "part": 2,
+    "parts": 2,
+    "first": 250,
+    "last": 318,
+    "sections": 63
+   },
+   {
+    "key": "10",
+    "file": "10-court-and-jail-fees.md",
+    "label": "Chapter 10. Court and jail fees",
+    "name": "Court and jail fees",
+    "about": "Jail process fees, courthouse security fee, electronic summons fee",
+    "first": 321,
+    "last": 323,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-voting-precincts.md",
+    "label": "Chapter 12. Voting precincts",
+    "name": "Voting precincts",
+    "about": "Election districts, precinct boundaries, polling place locations",
+    "first": 329,
+    "last": 332,
+    "sections": 4
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "Title, authority, definitions, fee schedule, administrative rules",
+    "first": 338,
+    "last": 342,
+    "sections": 5
+   },
+   {
+    "key": "16",
+    "file": "16-erosion-and-sediment-control.md",
+    "label": "Chapter 16. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion control program, plan submission, permits and fees, inspections, penalties, appeals",
+    "first": 346,
+    "last": 353,
+    "sections": 8
+   },
+   {
+    "key": "18",
+    "file": "18-burning-and-burn-bans.md",
+    "label": "Chapter 18. Burning and burn bans",
+    "name": "Burning and burn bans",
+    "about": "Unlawful burning, burn bans during drought, exceptions, penalties",
+    "first": 358,
+    "last": 363,
+    "sections": 5
+   },
+   {
+    "key": "20",
+    "file": "20-floodplain-regulations.md",
+    "label": "Chapter 20. Floodplain regulations",
+    "name": "Floodplain regulations",
+    "about": "Flood district maps, permits, construction standards, subdivisions, violations",
+    "first": 372,
+    "last": 397,
+    "sections": 26
+   },
+   {
+    "key": "22",
+    "file": "22-public-nuisances-and-noise.md",
+    "label": "Chapter 22. Public nuisances and noise",
+    "name": "Public nuisances and noise",
+    "about": "Meth lab cleanup costs, noise rules, nuisance alarms, firearm discharge",
+    "first": 407,
+    "last": 436,
+    "sections": 27
+   },
+   {
+    "key": "24",
+    "file": "24-parks-and-recreation.md",
+    "label": "Chapter 24. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, animals, fires, pollution, motor vehicles, commercial activity, sports",
+    "first": 443,
+    "last": 462,
+    "sections": 19
+   },
+   {
+    "key": "26",
+    "file": "26-parking-and-street-names.md",
+    "label": "Chapter 26. Parking and street names",
+    "name": "Parking and street names",
+    "about": "Parking hours, reserved parking, loitering, street naming, address numbers",
+    "first": 468,
+    "last": 495,
+    "sections": 28
+   },
+   {
+    "key": "28",
+    "file": "28-garbage-and-trash.md",
+    "label": "Chapter 28. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Garbage containers, trash transportation, accumulations, unlawful disposal, collectors",
+    "first": 499,
+    "last": 512,
+    "sections": 13
+   },
+   {
+    "key": "30",
+    "file": "30-local-taxes-1.md",
+    "label": "Chapter 30. Local taxes (part 1 of 2)",
+    "name": "Local taxes",
+    "about": "Retail sales tax, tax deferrals, audits, records, exemptions, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 539,
+    "last": 638,
+    "sections": 94
+   },
+   {
+    "key": "30",
+    "file": "30-local-taxes-2.md",
+    "label": "Chapter 30. Local taxes (part 2 of 2)",
+    "name": "Local taxes",
+    "about": "Cigarette tax levy, collection, dealer rules, jeopardy assessments, tax relief",
+    "part": 2,
+    "parts": 2,
+    "first": 639,
+    "last": 674,
+    "sections": 35
+   },
+   {
+    "key": "32",
+    "file": "32-traffic-and-vehicle-taxes.md",
+    "label": "Chapter 32. Traffic and vehicle taxes",
+    "name": "Traffic and vehicle taxes",
+    "about": "State traffic laws, handicapped parking, vehicle license tax, inoperable vehicles, emergency costs",
+    "first": 680,
+    "last": 695,
+    "sections": 15
+   },
+   {
+    "key": "34",
+    "file": "34-water-emergencies-and-conservation.md",
+    "label": "Chapter 34. Water emergencies and conservation",
+    "name": "Water emergencies and conservation",
+    "about": "Drought monitoring, conservation measures, water emergencies, utilities, penalties",
+    "first": 701,
+    "last": 716,
+    "sections": 15
+   },
+   {
+    "key": "36",
+    "file": "36-johnson-grass-control.md",
+    "label": "Chapter 36. Johnson grass control",
+    "name": "Johnson grass control",
+    "about": "Johnson grass control committee, landowner duties, unlawful transport, service charges",
+    "first": 722,
+    "last": 740,
+    "sections": 19
+   },
+   {
+    "key": "38",
+    "file": "38-county-docks.md",
+    "label": "Chapter 38. County docks",
+    "name": "County docks",
+    "about": "County dock use, mooring limits, cargo storage, channels, penalties",
+    "first": 748,
+    "last": 760,
+    "sections": 11
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-rules.md",
+    "label": "Chapter 1 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Purpose, minimum requirements, repeal of prior ordinance, separability, effective date",
+    "first": 769,
+    "last": 774,
+    "sections": 6
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivision-rules.md",
+    "label": "Chapter 2 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Subdivision agent designation, agent and commission duties, consultation",
+    "first": 775,
+    "last": 778,
+    "sections": 4
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-rules.md",
+    "label": "Chapter 3 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Land suitability, approval before sale, fees, family exemption, Chesapeake Bay compliance",
+    "first": 779,
+    "last": 786,
+    "sections": 8
+   },
+   {
+    "key": "b4",
+    "file": "b04-subdivision-rules.md",
+    "label": "Chapter 4 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Platting requirements, existing subdivisions, commercial and industrial subdivisions",
+    "first": 787,
+    "last": 793,
+    "sections": 7
+   },
+   {
+    "key": "b5",
+    "file": "b05-subdivision-rules.md",
+    "label": "Chapter 5 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Subdivision classes, preliminary and final plat review, inspections, improvements",
+    "first": 794,
+    "last": 804,
+    "sections": 11
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivision-rules.md",
+    "label": "Chapter 6 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Streets, water, sewer, easements, drainage, lots, open space, homeowners associations",
+    "first": 805,
+    "last": 816,
+    "sections": 12
+   },
+   {
+    "key": "b7",
+    "file": "b07-subdivision-rules.md",
+    "label": "Chapter 7 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Vacating boundary lines and plats after lot sales, clerk duties",
+    "first": 817,
+    "last": 819,
+    "sections": 3
+   },
+   {
+    "key": "b8",
+    "file": "b08-subdivision-rules.md",
+    "label": "Chapter 8 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Appeals of disapproved final plats, penalties",
+    "first": 821,
+    "last": 822,
+    "sections": 2
+   },
+   {
+    "key": "b9",
+    "file": "b09.md",
+    "label": "Chapter 9 (second numbering)",
+    "name": "",
+    "about": "Permit applications, public hearings, bonds, permit conditions, expiration, effective date",
+    "first": 823,
+    "last": 840,
+    "sections": 16
+   },
+   {
+    "key": "b22",
+    "file": "b22-zoning.md",
+    "label": "Chapter 22 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning districts, use of land, buildings, and structures",
+    "first": 863,
+    "last": 863,
+    "sections": 1
+   },
+   {
+    "key": "c1",
+    "file": "c01-zoning.md",
+    "label": "Chapter 1 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning intent, short title, minimum requirements, repeal of conflicting ordinances",
+    "first": 864,
+    "last": 870,
+    "sections": 6
+   },
+   {
+    "key": "c2",
+    "file": "c02-zoning.md",
+    "label": "Chapter 2 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Official zoning map, amendments, boundary interpretation, map replacement",
+    "first": 871,
+    "last": 875,
+    "sections": 5
+   },
+   {
+    "key": "c3",
+    "file": "c03-zoning.md",
+    "label": "Chapter 3 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning district list, district compliance, lawful uses",
+    "first": 876,
+    "last": 878,
+    "sections": 3
+   },
+   {
+    "key": "c4",
+    "file": "c04-zoning.md",
+    "label": "Chapter 4 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, special exceptions, lot coverage, lot size, yard setbacks",
+    "first": 879,
+    "last": 885,
+    "sections": 7
+   },
+   {
+    "key": "c4A",
+    "file": "c04a-zoning.md",
+    "label": "Chapter 4A (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Resource protection areas, buffers, stormwater plans, development standards, exemptions",
+    "first": 886,
+    "last": 907,
+    "sections": 22
+   },
+   {
+    "key": "c5",
+    "file": "c05-zoning.md",
+    "label": "Chapter 5 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Conservation district purpose and permitted uses",
+    "first": 908,
+    "last": 909,
+    "sections": 2
+   },
+   {
+    "key": "c6",
+    "file": "c06-zoning.md",
+    "label": "Chapter 6 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "District uses, special exceptions, minimum lot size, setbacks, building location",
+    "first": 910,
+    "last": 918,
+    "sections": 9
+   },
+   {
+    "key": "c7",
+    "file": "c07-zoning.md",
+    "label": "Chapter 7 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Lot sizes, setbacks, yards, building height, manufactured homes, rural home occupations",
+    "first": 919,
+    "last": 931,
+    "sections": 13
+   },
+   {
+    "key": "c7A",
+    "file": "c07a-zoning.md",
+    "label": "Chapter 7A (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, special exceptions, lot sizes, setbacks, access requirements",
+    "first": 932,
+    "last": 942,
+    "sections": 9
+   },
+   {
+    "key": "c8",
+    "file": "c08-zoning.md",
+    "label": "Chapter 8 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, special exceptions, lot coverage, density, setbacks, building height",
+    "first": 943,
+    "last": 950,
+    "sections": 8
+   },
+   {
+    "key": "c9",
+    "file": "c09-zoning.md",
+    "label": "Chapter 9 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, special exceptions, minimum lot size, setbacks, building height",
+    "first": 951,
+    "last": 959,
+    "sections": 9
+   },
+   {
+    "key": "c9A",
+    "file": "c09a-zoning.md",
+    "label": "Chapter 9A (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, development standards, cluster development zoning permits",
+    "first": 961,
+    "last": 964,
+    "sections": 4
+   },
+   {
+    "key": "c10",
+    "file": "c10-zoning.md",
+    "label": "Chapter 10 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, application procedure, yard minimums, height limits, development limits",
+    "first": 965,
+    "last": 970,
+    "sections": 6
+   },
+   {
+    "key": "c11",
+    "file": "c11-zoning.md",
+    "label": "Chapter 11 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, special exceptions, setbacks, horses and laying hens, forestry land",
+    "first": 971,
+    "last": 981,
+    "sections": 11
+   },
+   {
+    "key": "c12",
+    "file": "c12-zoning.md",
+    "label": "Chapter 12 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Permitted uses, special exceptions, minimum lot size, setbacks",
+    "first": 983,
+    "last": 989,
+    "sections": 7
+   },
+   {
+    "key": "c13",
+    "file": "c13-zoning.md",
+    "label": "Chapter 13 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "District size, density, open space, buffers, parking, water and sewage",
+    "first": 990,
+    "last": 1002,
+    "sections": 13
+   },
+   {
+    "key": "c14",
+    "file": "c14-zoning.md",
+    "label": "Chapter 14 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Airport zones, height limits, use restrictions, nonconforming uses, permits",
+    "first": 1003,
+    "last": 1008,
+    "sections": 6
+   },
+   {
+    "key": "c15",
+    "file": "c15-zoning.md",
+    "label": "Chapter 15 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Accessory uses and dwellings, campgrounds, manufactured homes, floodplains, shipping containers",
+    "first": 1009,
+    "last": 1039,
+    "sections": 31
+   },
+   {
+    "key": "c15B",
+    "file": "c15b-zoning.md",
+    "label": "Chapter 15B (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Density bonus criteria, major subdivision approval, density calculation",
+    "first": 1041,
+    "last": 1044,
+    "sections": 4
+   },
+   {
+    "key": "c15C",
+    "file": "c15c-zoning.md",
+    "label": "Chapter 15C (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Solar energy facilities, community meetings, setbacks, energy storage",
+    "first": 1045,
+    "last": 1052,
+    "sections": 8
+   },
+   {
+    "key": "c16",
+    "file": "c16-zoning.md",
+    "label": "Chapter 16 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Sign rules, illumination, setbacks, off-premises signs, permits",
+    "first": 1053,
+    "last": 1065,
+    "sections": 12
+   },
+   {
+    "key": "c17",
+    "file": "c17-zoning.md",
+    "label": "Chapter 17 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Off-street parking space sizes, design, location, joint use, handicapped spaces",
+    "first": 1066,
+    "last": 1076,
+    "sections": 11
+   },
+   {
+    "key": "c17A",
+    "file": "c17a-zoning.md",
+    "label": "Chapter 17A (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Site plan review, submission requirements, traffic and community impact statements, surety",
+    "first": 1077,
+    "last": 1098,
+    "sections": 22
+   },
+   {
+    "key": "c17B",
+    "file": "c17b-zoning.md",
+    "label": "Chapter 17B (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Landscaping plans, tree preservation, parking lot landscaping, buffers, maintenance",
+    "first": 1099,
+    "last": 1108,
+    "sections": 10
+   },
+   {
+    "key": "c17C",
+    "file": "c17c-zoning.md",
+    "label": "Chapter 17C (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Outdoor lighting standards, exemptions, dark skies protection",
+    "first": 1109,
+    "last": 1111,
+    "sections": 3
+   },
+   {
+    "key": "c17D",
+    "file": "c17d-zoning.md",
+    "label": "Chapter 17D (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Design standards for multifamily, condominium and townhouse developments",
+    "first": 1112,
+    "last": 1113,
+    "sections": 2
+   },
+   {
+    "key": "c18",
+    "file": "c18-zoning.md",
+    "label": "Chapter 18 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Nonconforming lots, structures, uses, signs, repairs, and manufactured homes",
+    "first": 1114,
+    "last": 1124,
+    "sections": 11
+   },
+   {
+    "key": "c19",
+    "file": "c19-zoning.md",
+    "label": "Chapter 19 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning administrator, planning commission, board of zoning appeals, duties",
+    "first": 1125,
+    "last": 1132,
+    "sections": 8
+   },
+   {
+    "key": "c20",
+    "file": "c20-zoning.md",
+    "label": "Chapter 20 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning amendments, conditional zoning proffers, variances, special exceptions, appeals",
+    "first": 1133,
+    "last": 1158,
+    "sections": 26
+   },
+   {
+    "key": "c21",
+    "file": "c21-zoning.md",
+    "label": "Chapter 21 (third numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning permits, exemptions, enforcement, violation penalties, delinquent-tax applications",
+    "first": 1159,
+    "last": 1171,
+    "sections": 12
+   },
+   {
+    "key": "c22",
+    "file": "c22.md",
+    "label": "Chapter 22 (third numbering)",
+    "name": "",
+    "about": "Definitions, permit applications, public hearings, approval conditions, permit formalities",
+    "first": 1172,
+    "last": 1188,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud music heard across a residential property line is a noise disturbance 11 p.m. to 8 a.m. Sunday through Thursday, and midnight to 8 a.m. Friday and Saturday.",
+    "sections": [
+     426,
+     427
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 22-115",
+      "file": "22-public-nuisances-and-noise.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 22-116",
+      "file": "22-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog running loose without a valid metal license tag can be impounded. Getting it back costs an impound fee plus a daily boarding fee, set by the county.",
+    "sections": [
+     127,
+     150
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 4-68",
+      "file": "04-animal-control-and-licenses.md"
+     },
+     {
+      "n": 150,
+      "name": "§ 4-148",
+      "file": "04-animal-control-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in a public place, vehicle or establishment from 12:01 to 5 a.m. Monday to Friday, or 1 to 5 a.m. Saturday and Sunday.",
+    "sections": [
+     415,
+     421,
+     419
+    ],
+    "cites": [
+     {
+      "n": 415,
+      "name": "§ 22-77",
+      "file": "22-public-nuisances-and-noise.md"
+     },
+     {
+      "n": 421,
+      "name": "§ 22-83",
+      "file": "22-public-nuisances-and-noise.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 22-81",
+      "file": "22-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In listed zones, inoperable vehicles must be enclosed or screened from view, and over ten must be fully enclosed. Inoperable means not running or lacking a valid plate or inspection decal.",
+    "sections": [
+     695,
+     694
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 32-89",
+      "file": "32-traffic-and-vehicle-taxes.md"
+     },
+     {
+      "n": 694,
+      "name": "§ 32-88",
+      "file": "32-traffic-and-vehicle-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning of leaves, brush or trash is unlawful during a county burn ban unless you have a permit from the county administrator.",
+    "sections": [
+     361,
+     362
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 18-45",
+      "file": "18-burning-and-burn-bans.md"
+     },
+     {
+      "n": 362,
+      "name": "§ 18-46",
+      "file": "18-burning-and-burn-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals need a zoning permit and county registration first. Workforce housing units are excluded, and two substantiated complaints in 12 months can lead to suspension or revocation.",
+    "sections": [
+     1039
+    ],
+    "cites": [
+     {
+      "n": 1039,
+      "name": "§ 15-29",
+      "file": "c15-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations need a zoning permit, must run at least 50 feet from adjoining properties, show no outside storage or display, and sell no stock except items made on site.",
+    "sections": [
+     1098,
+     931
+    ],
+    "cites": [
+     {
+      "n": 1098,
+      "name": "§ 17A-20",
+      "file": "c17a-zoning.md"
+     },
+     {
+      "n": 931,
+      "name": "§ 7-12",
+      "file": "c07-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "On lots recorded before Nov 19, 1997, accessory buildings must sit at least 10 feet from side and rear lines. Principal and accessory buildings max 35 feet or three stories.",
+    "sections": [
+     928,
+     929
+    ],
+    "cites": [
+     {
+      "n": 928,
+      "name": "§ 7-9",
+      "file": "c07-zoning.md"
+     },
+     {
+      "n": 929,
+      "name": "§ 7-10",
+      "file": "c07-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections don't name banned breeds. A vicious dog has killed or seriously injured someone, or kept up behavior a court found dangerous. Such cases go to state law.",
+    "sections": [
+     98,
+     129
+    ],
+    "cites": [
+     {
+      "n": 98,
+      "name": "Sanitize means",
+      "file": "04-animal-control-and-licenses.md"
+     },
+     {
+      "n": 129,
+      "name": "§ 4-70",
+      "file": "04-animal-control-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "On water systems hit by a declared water emergency, filling a pool over five gallons is restricted, except to two feet below normal.",
+    "sections": [
+     703
+    ],
+    "cites": [
+     {
+      "n": 703,
+      "name": "§ 34-21",
+      "file": "34-water-emergencies-and-conservation.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "At county trash containers, don't leave garbage beside a full container, or put in appliances, brush or tree limbs. Those go to the landfill.",
+    "sections": [
+     502
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 28-4",
+      "file": "28-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers must be licensed as retail merchants and pay the county license tax. Each license gets a vehicle tag and cannot be transferred or prorated.",
+    "sections": [
+     251,
+     253
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 8-115",
+      "file": "08-business-licenses-and-taxes-2.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 8-117",
+      "file": "08-business-licenses-and-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Outside campgrounds, camping units may not be occupied over 48 hours without sanitation, or over 30 days in 12 months without a building official extension.",
+    "sections": [
+     1023
+    ],
+    "cites": [
+     {
+      "n": 1023,
+      "name": "§ 15-14",
+      "file": "c15-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking the county code is a misdemeanor, punished under Virginia's Class 1 penalty unless another class is set. Zoning violations carry fines of $10 to $1,000.",
+    "sections": [
+     28,
+     377
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-13",
+      "file": "01-how-the-code-works.md"
+     },
+     {
+      "n": 377,
+      "name": "§ 20-6",
+      "file": "20-floodplain-regulations.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "garage-sales",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Virginia Industrialized Building Safety Law and state housing rules for manufactured homes, adopted by reference in § 15-12.",
+   "State traffic laws (Code of Virginia, tit. 46.2 and tit. 18.2, ch. 7), adopted by reference in § 32-1."
+  ],
+  "topics": {
+   "pets-and-animals": 80,
+   "yards-and-weeds": 24,
+   "fences": 6,
+   "noise": 5,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 32,
+   "traffic": 11,
+   "streets-and-sidewalks": 18,
+   "building-and-permits": 61,
+   "zoning": 358,
+   "housing-and-rentals": 39,
+   "nuisances": 26,
+   "home-business": 7,
+   "business-licenses": 98,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 7,
+   "signs": 17,
+   "utilities": 75,
+   "taxes-and-fees": 163,
+   "parks-and-public-property": 46,
+   "public-offenses": 60,
+   "health": 31,
+   "emergencies": 45,
+   "enforcement": 104,
+   "government": 145
+  }
+ }
+}

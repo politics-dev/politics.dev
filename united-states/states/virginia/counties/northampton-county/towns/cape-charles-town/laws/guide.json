@@ -1,0 +1,549 @@
+{
+ "us-va-cape-charles-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 547,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, boundaries, council, mayor, town manager, town clerk, treasurer, taxes",
+    "first": 4,
+    "last": 66,
+    "sections": 39
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, computation of time, supplements, penalties, electronic summons fee",
+    "first": 69,
+    "last": 82,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-council-meetings-and-purchasing.md",
+    "label": "Chapter 2. Council meetings and purchasing",
+    "name": "Council meetings and purchasing",
+    "about": "Council meeting day, industrial authority, bad check fee, purchasing rules",
+    "first": 88,
+    "last": 94,
+    "sections": 7
+   },
+   {
+    "key": "4",
+    "file": "04-handbills-and-street-signs.md",
+    "label": "Chapter 4. Handbills and street signs",
+    "name": "Handbills and street signs",
+    "about": "Handbills on parked cars, advertising stops, signs over streets",
+    "first": 97,
+    "last": 100,
+    "sections": 4
+   },
+   {
+    "key": "6",
+    "file": "06-beaches-docks-and-boats.md",
+    "label": "Chapter 6. Beaches, docks and boats",
+    "name": "Beaches, docks and boats",
+    "about": "Beach rules, mooring, dock fees, boat ramps, wake zones, abandoned boats",
+    "first": 107,
+    "last": 134,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-enforcement.md",
+    "label": "Chapter 8. Building code enforcement",
+    "name": "Building code enforcement",
+    "about": "Code official, rental certificates, inspections, penalties, appeals, fees, liens for costs",
+    "first": 140,
+    "last": 158,
+    "sections": 18
+   },
+   {
+    "key": "10",
+    "file": "10-town-elections.md",
+    "label": "Chapter 10. Town elections",
+    "name": "Town elections",
+    "about": "Mayor and council elections at November general election",
+    "first": 161,
+    "last": 161,
+    "sections": 1
+   },
+   {
+    "key": "12",
+    "file": "12-wells-waste-and-erosion.md",
+    "label": "Chapter 12. Wells, waste and erosion",
+    "name": "Wells, waste and erosion",
+    "about": "Shallow wells, waste disposal, erosion control permits, bonds, vegetated wetlands",
+    "first": 169,
+    "last": 204,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-fire-and-open-burning.md",
+    "label": "Chapter 14. Fire and open burning",
+    "name": "Fire and open burning",
+    "about": "Fire hydrants, fire marshal, fire extinguishers, open burning permits, explosives storage",
+    "first": 209,
+    "last": 236,
+    "sections": 27
+   },
+   {
+    "key": "16",
+    "file": "16-complaint-enforcement.md",
+    "label": "Chapter 16. Complaint enforcement",
+    "name": "Complaint enforcement",
+    "about": "Adopted state law, complaint investigations, town equipment use, court injunctions",
+    "first": 243,
+    "last": 246,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "18-business-and-rental-taxes-1.md",
+    "label": "Chapter 18. Business and rental taxes (part 1 of 2)",
+    "name": "Business and rental taxes",
+    "about": "Contractor, repair, coin machine, telephone, fortune teller license taxes",
+    "part": 1,
+    "parts": 2,
+    "first": 265,
+    "last": 326,
+    "sections": 60
+   },
+   {
+    "key": "18",
+    "file": "18-business-and-rental-taxes-2.md",
+    "label": "Chapter 18. Business and rental taxes (part 2 of 2)",
+    "name": "Business and rental taxes",
+    "about": "Admission and daily rental taxes, exemptions, penalties, economic stimulus grants",
+    "part": 2,
+    "parts": 2,
+    "first": 328,
+    "last": 418,
+    "sections": 84
+   },
+   {
+    "key": "20",
+    "file": "20-nuisances-and-noise.md",
+    "label": "Chapter 20. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Loud noise, nuisances, mufflers for industrial engines, removal notices, penalties",
+    "first": 423,
+    "last": 437,
+    "sections": 14
+   },
+   {
+    "key": "22",
+    "file": "22-public-offenses.md",
+    "label": "Chapter 22. Public offenses",
+    "name": "Public offenses",
+    "about": "Disturbing the peace, dumping trash, weapons, peeping, bad checks, tethering animals",
+    "first": 455,
+    "last": 551,
+    "sections": 94
+   },
+   {
+    "key": "24",
+    "file": "24-trash-and-garbage-collection.md",
+    "label": "Chapter 24. Trash and garbage collection",
+    "name": "Trash and garbage collection",
+    "about": "Trash collection schedule, containers, litter, collection charges, unacceptable wastes",
+    "first": 555,
+    "last": 579,
+    "sections": 24
+   },
+   {
+    "key": "26",
+    "file": "26-streets-and-sidewalks.md",
+    "label": "Chapter 26. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk upkeep, street permits, excavations, street obstructions, vehicle sales",
+    "first": 583,
+    "last": 597,
+    "sections": 15
+   },
+   {
+    "key": "28",
+    "file": "28-traffic-and-parking.md",
+    "label": "Chapter 28. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking rules, golf carts, local vehicle license, towing, inoperable vehicles",
+    "first": 609,
+    "last": 654,
+    "sections": 44
+   },
+   {
+    "key": "30",
+    "file": "30-water-and-sewer-use.md",
+    "label": "Chapter 30. Water and sewer use",
+    "name": "Water and sewer use",
+    "about": "Water conservation, shortage emergencies, wastewater discharges, sewer connections, permits",
+    "first": 660,
+    "last": 765,
+    "sections": 38
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go to the curb from 5 p.m. the day before until 7 a.m. collection day; move them out of view after pickup.",
+    "sections": [
+     570,
+     569
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 24-46",
+      "file": "24-trash-and-garbage-collection.md"
+     },
+     {
+      "n": 569,
+      "name": "§ 24-45",
+      "file": "24-trash-and-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is unlawful. Music or TV heard above normal conversation inside a home is a violation. From 10 p.m. to 8 a.m., it may not be noticeable inside homes.",
+    "sections": [
+     425,
+     427
+    ],
+    "cites": [
+     {
+      "n": 425,
+      "name": "§ 20-3",
+      "file": "20-nuisances-and-noise.md"
+     },
+     {
+      "n": 427,
+      "name": "Nuisances",
+      "file": "20-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run at large, or be off a leash on any public street, sidewalk, alley or plaza. Beach and fishing pier leash rules also apply by season. Service dogs are exempt.",
+    "sections": [
+     549
+    ],
+    "cites": [
+     {
+      "n": 549,
+      "name": "§ 22-321",
+      "file": "22-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places from 10:01 p.m. to 5 a.m. without a parent or guardian. Parents may not allow it. Errands, work trips, emergencies and school events are defenses.",
+    "sections": [
+     457,
+     458
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 22-3",
+      "file": "22-public-offenses.md"
+     },
+     {
+      "n": 458,
+      "name": "Cape Charles Town code",
+      "file": "22-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No set height. Owners must keep grass and weeds cut as needed to prevent pests and hazards, or the town may cut and bill them after 10 days' notice.",
+    "sections": [
+     433,
+     435
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 20-30",
+      "file": "20-nuisances-and-noise.md"
+     },
+     {
+      "n": 435,
+      "name": "§ 20-31",
+      "file": "20-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations with no set class are Class 1 misdemeanors: fine up to $2,500, up to 12 months in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     80,
+     149
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "§ 1-10",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 149,
+      "name": "§ 8-35",
+      "file": "08-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, travel trailers and boat trailers may not be parked on public streets over 48 hours or lived in there. In residential zones they are stored only as accessory uses.",
+    "sections": [
+     642
+    ],
+    "cites": [
+     {
+      "n": 642,
+      "name": "§ 28-131",
+      "file": "28-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts on town streets need a yearly town decal on the windshield, and operators must carry liability insurance. License year runs April 1 through April 15 of the next year.",
+    "sections": [
+     623,
+     629
+    ],
+    "cites": [
+     {
+      "n": 623,
+      "name": "§ 28-40",
+      "file": "28-traffic-and-parking.md"
+     },
+     {
+      "n": 629,
+      "name": "§ 28-74",
+      "file": "28-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rental operators must register with the treasurer by January 31 each year, or within 30 days of starting. Short-term rental homes in listed zones need annual inspection.",
+    "sections": [
+     394,
+     143,
+     145
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 18-350",
+      "file": "18-business-and-rental-taxes-2.md"
+     },
+     {
+      "n": 143,
+      "name": "§ 8-4",
+      "file": "08-building-code-enforcement.md"
+     },
+     {
+      "n": 145,
+      "name": "§ 8-6",
+      "file": "08-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Every business with a definite place of business in town needs a town business license, one per location. A town resident with no set place of business needs one too.",
+    "sections": [
+     281,
+     315
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 18-40",
+      "file": "18-business-and-rental-taxes-1.md"
+     },
+     {
+      "n": 315,
+      "name": "§ 18-85",
+      "file": "18-business-and-rental-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle left on public property over 48 hours is presumed abandoned and may be removed. Owners may redeem it by paying removal and storage costs before disposal.",
+    "sections": [
+     640,
+     653
+    ],
+    "cites": [
+     {
+      "n": 640,
+      "name": "§ 28-129",
+      "file": "28-traffic-and-parking.md"
+     },
+     {
+      "n": 653,
+      "name": "§ 28-190",
+      "file": "28-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings get a certified-mail notice to repair, vacate or demolish. The town takes no action for at least 30 days after the mail receipt or publication.",
+    "sections": [
+     154,
+     156
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 8-64",
+      "file": "08-building-code-enforcement.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 8-66",
+      "file": "08-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Contained, attended campfires and cooking fires are allowed, and land-clearing debris may be burned 500 feet from occupied buildings. Trash and leaves are not on the list of exceptions.",
+    "sections": [
+     230,
+     232
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 14-72",
+      "file": "14-fire-and-open-burning.md"
+     },
+     {
+      "n": 232,
+      "name": "§ 14-74",
+      "file": "14-fire-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping on public property from 8 p.m. to 8 a.m. is a Class 4 misdemeanor. Sleeping in a car or trailer in town instead of a hotel is also unlawful.",
+    "sections": [
+     461,
+     460
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 22-6",
+      "file": "22-public-offenses.md"
+     },
+     {
+      "n": 460,
+      "name": "§ 22-5",
+      "file": "22-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants who sell from place to place, without a set place of business, need a town business license.",
+    "sections": [
+     281,
+     313
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 18-40",
+      "file": "18-business-and-rental-taxes-1.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 18-83",
+      "file": "18-business-and-rental-taxes-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, which sets building and construction rules, adopted by § 8-33.",
+   "Virginia motor vehicle and traffic law, adopted by § 28-3."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 10,
+   "noise": 7,
+   "trash-and-burning": 40,
+   "parking-and-vehicles": 31,
+   "traffic": 31,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 36,
+   "zoning": 15,
+   "housing-and-rentals": 26,
+   "nuisances": 34,
+   "home-business": 2,
+   "business-licenses": 79,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 25,
+   "signs": 6,
+   "utilities": 74,
+   "taxes-and-fees": 119,
+   "parks-and-public-property": 39,
+   "public-offenses": 89,
+   "health": 17,
+   "emergencies": 5,
+   "enforcement": 62,
+   "government": 78
+  }
+ }
+}

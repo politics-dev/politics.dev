@@ -1,0 +1,761 @@
+{
+ "us-wv-marlinton-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 738,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, town charter, code enactment",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "10",
+    "file": "10-code-general-provisions.md",
+    "label": "Chapter 10. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, continued ordinances, severability, repeal, general penalty",
+    "first": 7,
+    "last": 13,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-town-council-meetings.md",
+    "label": "Chapter 30. Town council meetings",
+    "name": "Town council meetings",
+    "about": "Council meetings, order of business, rules of order, sunshine law, pay",
+    "first": 18,
+    "last": 26,
+    "sections": 8
+   },
+   {
+    "key": "31",
+    "file": "31-mayor-and-recorder.md",
+    "label": "Chapter 31. Mayor and recorder",
+    "name": "Mayor and recorder",
+    "about": "Mayor's contracts, duties, bonds, pay, recorder duties and authority",
+    "first": 28,
+    "last": 35,
+    "sections": 8
+   },
+   {
+    "key": "32",
+    "file": "32-police-department.md",
+    "label": "Chapter 32. Police department",
+    "name": "Police department",
+    "about": "Police chief, officers' duties, arrests, uniforms, records, written agreements",
+    "first": 39,
+    "last": 49,
+    "sections": 11
+   },
+   {
+    "key": "33",
+    "file": "33-town-commissions.md",
+    "label": "Chapter 33. Town commissions",
+    "name": "Town commissions",
+    "about": "Commission creation, membership, terms, powers, meetings, planning commission",
+    "first": 53,
+    "last": 66,
+    "sections": 13
+   },
+   {
+    "key": "34",
+    "file": "34-municipal-court.md",
+    "label": "Chapter 34. Municipal court",
+    "name": "Municipal court",
+    "about": "Municipal judge, dockets, warrants, summonses, trials, fines, appeals, bonds",
+    "first": 68,
+    "last": 81,
+    "sections": 14
+   },
+   {
+    "key": "35",
+    "file": "35-employee-benefits-and-conduct.md",
+    "label": "Chapter 35. Employee benefits and conduct",
+    "name": "Employee benefits and conduct",
+    "about": "Retirement coverage, leave, holidays, outside employment, gratuities, political activity",
+    "first": 85,
+    "last": 102,
+    "sections": 18
+   },
+   {
+    "key": "36",
+    "file": "36-town-elections.md",
+    "label": "Chapter 36. Town elections",
+    "name": "Town elections",
+    "about": "Officials elected, eligibility, filing fee, ballots, polling places, absentee ballots, vacancies",
+    "first": 104,
+    "last": 121,
+    "sections": 15
+   },
+   {
+    "key": "37",
+    "file": "37-finance-and-sales-tax.md",
+    "label": "Chapter 37. Finance and sales tax",
+    "name": "Finance and sales tax",
+    "about": "Fund balance policy, bidding exemptions, municipal sales and use tax, refunds, penalties",
+    "first": 123,
+    "last": 144,
+    "sections": 22
+   },
+   {
+    "key": "50",
+    "file": "50.md",
+    "label": "Chapter 50",
+    "name": "",
+    "about": "Creation, membership, appointments, terms, compensation, budget, annual report",
+    "first": 147,
+    "last": 156,
+    "sections": 10
+   },
+   {
+    "key": "51",
+    "file": "51-utility-rates-and-tax.md",
+    "label": "Chapter 51. Utility rates and tax",
+    "name": "Utility rates and tax",
+    "about": "Utility rates, leak policy, utility tax, delinquent accounts, payment plans",
+    "first": 161,
+    "last": 170,
+    "sections": 10
+   },
+   {
+    "key": "52",
+    "file": "52-grease-traps.md",
+    "label": "Chapter 52. Grease traps",
+    "name": "Grease traps",
+    "about": "When grease traps are required, conformance, penalty",
+    "first": 172,
+    "last": 176,
+    "sections": 5
+   },
+   {
+    "key": "53",
+    "file": "53-septic-and-sewer-connections.md",
+    "label": "Chapter 53. Septic and sewer connections",
+    "name": "Septic and sewer connections",
+    "about": "Sanitary sewage facilities, sewer connections, septic tanks, pit requirements, violations",
+    "first": 178,
+    "last": 187,
+    "sections": 10
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-and-driving.md",
+    "label": "Chapter 70. Traffic and driving",
+    "name": "Traffic and driving",
+    "about": "Police authority, emergency vehicles, fleeing police, penalties",
+    "first": 191,
+    "last": 198,
+    "sections": 8
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-signals-and-signs.md",
+    "label": "Chapter 71. Traffic signals and signs",
+    "name": "Traffic signals and signs",
+    "about": "Traffic signal colors, pedestrian signals, flashing signals, unauthorized signs, construction zones",
+    "first": 200,
+    "last": 213,
+    "sections": 14
+   },
+   {
+    "key": "72",
+    "file": "72-traffic-and-driving.md",
+    "label": "Chapter 72. Traffic and driving",
+    "name": "Traffic and driving",
+    "about": "Accident reports, reckless driving, speed, passing, turns, right-of-way, grade crossings",
+    "first": 220,
+    "last": 298,
+    "sections": 76
+   },
+   {
+    "key": "73",
+    "file": "73-vehicle-equipment-and-lights.md",
+    "label": "Chapter 73. Vehicle equipment and lights",
+    "name": "Vehicle equipment and lights",
+    "about": "Required lights, brakes, horns, mirrors, tires, child seats, inspections",
+    "first": 301,
+    "last": 344,
+    "sections": 42
+   },
+   {
+    "key": "74",
+    "file": "74-vehicle-registration-and-licenses.md",
+    "label": "Chapter 74. Vehicle registration and licenses",
+    "name": "Vehicle registration and licenses",
+    "about": "Registration, plates, licenses, suspensions, commercial licenses, alcohol limits",
+    "first": 347,
+    "last": 364,
+    "sections": 18
+   },
+   {
+    "key": "75",
+    "file": "75-bicycle-and-motorcycle-rules.md",
+    "label": "Chapter 75. Bicycle and motorcycle rules",
+    "name": "Bicycle and motorcycle rules",
+    "about": "Bicycle traffic rules, helmets for children, impounding, motorcycle noise, packs",
+    "first": 369,
+    "last": 386,
+    "sections": 17
+   },
+   {
+    "key": "76",
+    "file": "76-pedestrian-rules.md",
+    "label": "Chapter 76. Pedestrian rules",
+    "name": "Pedestrian rules",
+    "about": "Crosswalks, walking on roads, blind pedestrians, mobility devices, penalties",
+    "first": 388,
+    "last": 397,
+    "sections": 10
+   },
+   {
+    "key": "77",
+    "file": "77-parking.md",
+    "label": "Chapter 77. Parking",
+    "name": "Parking",
+    "about": "Illegal parking places, handicapped spots, abandoned vehicles, loading zones, overtime",
+    "first": 406,
+    "last": 440,
+    "sections": 34
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, tethering, nuisances, immunizations, dangerous dogs, dog tax",
+    "first": 446,
+    "last": 484,
+    "sections": 38
+   },
+   {
+    "key": "91",
+    "file": "91-fire-prevention.md",
+    "label": "Chapter 91. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire limits, fire prevention code, fire department, fire fee, gasoline trucks",
+    "first": 489,
+    "last": 502,
+    "sections": 14
+   },
+   {
+    "key": "92",
+    "file": "92-health-and-sanitation.md",
+    "label": "Chapter 92. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Health officer, garbage collection, weeds, junk vehicles, nuisances, garbage fees, dumpsters",
+    "first": 508,
+    "last": 548,
+    "sections": 41
+   },
+   {
+    "key": "93",
+    "file": "93-heliport.md",
+    "label": "Chapter 93. Heliport",
+    "name": "Heliport",
+    "about": "Heliport construction authorized within town limits, no town obligation",
+    "first": 550,
+    "last": 551,
+    "sections": 2
+   },
+   {
+    "key": "94",
+    "file": "94-tree-committee-and-planting.md",
+    "label": "Chapter 94. Tree committee and planting",
+    "name": "Tree committee and planting",
+    "about": "Tree committee duties, planting species, spacing, pruning, removal, tree licenses",
+    "first": 553,
+    "last": 578,
+    "sections": 26
+   },
+   {
+    "key": "95",
+    "file": "95.md",
+    "label": "Chapter 95",
+    "name": "",
+    "about": "Owner duties, notices, liens, service of notice, town repairs",
+    "first": 580,
+    "last": 585,
+    "sections": 6
+   },
+   {
+    "key": "96",
+    "file": "96-pioneer-days-street-control.md",
+    "label": "Chapter 96. Pioneer Days street control",
+    "name": "Pioneer Days street control",
+    "about": "Designated area, police patrol, general rules",
+    "first": 587,
+    "last": 590,
+    "sections": 4
+   },
+   {
+    "key": "97",
+    "file": "97-cemeteries.md",
+    "label": "Chapter 97. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Plot and crypt fees, burial rules, burials outside cemetery, interment",
+    "first": 592,
+    "last": 599,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "License conditions, applications, annual renewal, display, revocation, penalties",
+    "first": 600,
+    "last": 617,
+    "sections": 17
+   },
+   {
+    "key": "111",
+    "file": "111-business-license-taxes.md",
+    "label": "Chapter 111. Business license taxes",
+    "name": "Business license taxes",
+    "about": "Home solicitations, bowling, coin-operated machines, hawkers, laundromats, gasoline, game rooms",
+    "first": 619,
+    "last": 632,
+    "sections": 14
+   },
+   {
+    "key": "112",
+    "file": "112-liquor-licenses-and-taxes.md",
+    "label": "Chapter 112. Liquor licenses and taxes",
+    "name": "Liquor licenses and taxes",
+    "about": "Tax on liquor at state stores, license fees, public intoxication, penalties",
+    "first": 636,
+    "last": 641,
+    "sections": 5
+   },
+   {
+    "key": "113",
+    "file": "113-annual-license-tax.md",
+    "label": "Chapter 113. Annual license tax",
+    "name": "Annual license tax",
+    "about": "License required, exemptions, annual tax, renewal, expiration, general provisions",
+    "first": 643,
+    "last": 647,
+    "sections": 5
+   },
+   {
+    "key": "114",
+    "file": "114-outdoor-entertainment-permits.md",
+    "label": "Chapter 114. Outdoor entertainment permits",
+    "name": "Outdoor entertainment permits",
+    "about": "Entertainment permit applications, definitions, violations, penalty",
+    "first": 649,
+    "last": 653,
+    "sections": 5
+   },
+   {
+    "key": "130",
+    "file": "130-misdemeanors.md",
+    "label": "Chapter 130. Misdemeanors",
+    "name": "Misdemeanors",
+    "about": "Adoption of state misdemeanor code, exceptions, penalty",
+    "first": 655,
+    "last": 657,
+    "sections": 3
+   },
+   {
+    "key": "131",
+    "file": "131-disturbing-the-peace.md",
+    "label": "Chapter 131. Disturbing the peace",
+    "name": "Disturbing the peace",
+    "about": "Disturbances, false emergency alarms, loitering, penalty",
+    "first": 659,
+    "last": 662,
+    "sections": 4
+   },
+   {
+    "key": "132",
+    "file": "132-assault-and-disorderly-conduct.md",
+    "label": "Chapter 132. Assault and disorderly conduct",
+    "name": "Assault and disorderly conduct",
+    "about": "Assault, battery, abandoned refrigerators, curfew, disorderly conduct, noise",
+    "first": 664,
+    "last": 670,
+    "sections": 7
+   },
+   {
+    "key": "133",
+    "file": "133-public-morals-and-gambling.md",
+    "label": "Chapter 133. Public morals and gambling",
+    "name": "Public morals and gambling",
+    "about": "Disorderly houses, obscene literature, indecent dress, profanity, gambling, public intoxication",
+    "first": 672,
+    "last": 682,
+    "sections": 11
+   },
+   {
+    "key": "134",
+    "file": "134-resisting-arrest.md",
+    "label": "Chapter 134. Resisting arrest",
+    "name": "Resisting arrest",
+    "about": "Resisting arrest, interfering with officers, impersonating officials, penalty",
+    "first": 684,
+    "last": 686,
+    "sections": 3
+   },
+   {
+    "key": "135",
+    "file": "135-property-damage-and-trespass.md",
+    "label": "Chapter 135. Property damage and trespass",
+    "name": "Property damage and trespass",
+    "about": "Malicious mischief, trespassing, property destruction, littering, penalty",
+    "first": 688,
+    "last": 693,
+    "sections": 6
+   },
+   {
+    "key": "136",
+    "file": "136-weapons-and-firearms.md",
+    "label": "Chapter 136. Weapons and firearms",
+    "name": "Weapons and firearms",
+    "about": "Concealed weapons, weapon discharge, firearms ordinance, penalty",
+    "first": 695,
+    "last": 697,
+    "sections": 3
+   },
+   {
+    "key": "150",
+    "file": "150-building-code-and-permits.md",
+    "label": "Chapter 150. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building permits, inspections, demolition, unsafe structures, reinspection, violations",
+    "first": 705,
+    "last": 810,
+    "sections": 105
+   },
+   {
+    "key": "151",
+    "file": "151-comprehensive-plan.md",
+    "label": "Chapter 151. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Adoption of comprehensive plan after public hearing",
+    "first": 812,
+    "last": 812,
+    "sections": 1
+   },
+   {
+    "key": "152",
+    "file": "152-floodplain-rules.md",
+    "label": "Chapter 152. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Flood zones, floodway, permits, construction standards, certificates, appeals, penalty",
+    "first": 818,
+    "last": 861,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "On collection day, containers go within six feet of the alley line or behind the curb on streets, at the scheduled time. Owners must move them back promptly.",
+    "sections": [
+     520
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 92.023",
+      "file": "92-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large unless leashed, in a fence or structure with permission, or under an operating electronic collar. Only dogs declared dangerous must register.",
+    "sections": [
+     476,
+     469
+    ],
+    "cites": [
+     {
+      "n": 476,
+      "name": "§ 90.055",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 469,
+      "name": "§ 90.048",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud sound heard next door is prohibited. Power tools are prohibited 10 p.m. to 7 a.m. weekdays and 10 p.m. to 8 a.m. weekends and holidays.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 132.06",
+      "file": "132-assault-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must cut grass and weeds periodically. Once the Recorder or Police Chief orders cutting of growth over one foot, ignoring the order is unlawful.",
+    "sections": [
+     514
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "§ 92.007",
+      "file": "92-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves, brush, trash or other combustible material on public property in town is a violation. The section covers public property only.",
+    "sections": [
+     532
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 92.046",
+      "file": "92-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before you build, enlarge, alter or demolish a structure, change its use, or alter regulated equipment. Ordinary repairs are exempt.",
+    "sections": [
+     738,
+     729
+    ],
+    "cites": [
+     {
+      "n": 738,
+      "name": "§ 150.084",
+      "file": "150-building-code-and-permits.md"
+     },
+     {
+      "n": 729,
+      "name": "§ 150.075",
+      "file": "150-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Garages and storage buildings over 100 square feet need a 10-foot setback from property and street lines in residential districts, 5 feet in business districts.",
+    "sections": [
+     722
+    ],
+    "cites": [
+     {
+      "n": 722,
+      "name": "§ 150.042",
+      "file": "150-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperative car left outside an enclosed building or licensed salvage yard for over five days counts as abandoned. Removal from private property needs 30 days' notice by certified mail.",
+    "sections": [
+     412,
+     547
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 77.007",
+      "file": "77-parking.md"
+     },
+     {
+      "n": 547,
+      "name": "§ 92.085",
+      "file": "92-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places in town from 11 p.m. to 6 a.m. Exceptions include being with a parent or guardian, emergency errands, and lawful work.",
+    "sections": [
+     667
+    ],
+    "cites": [
+     {
+      "n": 667,
+      "name": "§ 132.04",
+      "file": "132-assault-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog is dangerous if it has a known tendency to attack, bites or attacks a person or domestic animal, approaches people threateningly, or is trained for dog fighting.",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "Dangerous dog",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV or house trailer in town?",
+    "a": "Parking a house trailer or portable building in town is unlawful unless a variance is granted. The fine is $25 per day the structure stays.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 92.004",
+      "file": "92-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in an RV or tent?",
+    "a": "Living, sleeping or housekeeping in an RV or tent is prohibited on any property in town unless a variance allows it. Stored RVs on private property must meet setbacks.",
+    "sections": [
+     809,
+     511
+    ],
+    "cites": [
+     {
+      "n": 809,
+      "name": "§ 150.255",
+      "file": "150-building-code-and-permits.md"
+     },
+     {
+      "n": 511,
+      "name": "§ 92.004",
+      "file": "92-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and hawkers who sell goods while traveling from place to place need an annual town license, fee set by Council. Charitable, religious and benevolent groups are exempt.",
+    "sections": [
+     623
+    ],
+    "cites": [
+     {
+      "n": 623,
+      "name": "§ 111.05",
+      "file": "111-business-license-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings get a hearing before the Building Maintenance Board, which can order repair, vacating or demolition. If the owner won't comply, the town acts and assesses costs.",
+    "sections": [
+     784,
+     786
+    ],
+    "cites": [
+     {
+      "n": 784,
+      "name": "§ 150.168",
+      "file": "150-building-code-and-permits.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 150.170",
+      "file": "150-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, the town judge may fine up to the state limit or jail up to 30 days. Each day a violation continues is a separate offense.",
+    "sections": [
+     13
+    ],
+    "cites": [
+     {
+      "n": 13,
+      "name": "§ 10.99",
+      "file": "10-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The 2022 State Building Code, which the town adopts for construction (§ 150.016).",
+   "The Fire Prevention Code, which the fire chief enforces (§ 91.16)."
+  ],
+  "topics": {
+   "pets-and-animals": 39,
+   "yards-and-weeds": 24,
+   "noise": 11,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 45,
+   "traffic": 198,
+   "streets-and-sidewalks": 30,
+   "building-and-permits": 87,
+   "zoning": 24,
+   "housing-and-rentals": 19,
+   "nuisances": 51,
+   "home-business": 2,
+   "business-licenses": 41,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 16,
+   "signs": 2,
+   "utilities": 33,
+   "taxes-and-fees": 60,
+   "parks-and-public-property": 16,
+   "public-offenses": 58,
+   "health": 24,
+   "emergencies": 38,
+   "enforcement": 95,
+   "government": 113
+  }
+ }
+}

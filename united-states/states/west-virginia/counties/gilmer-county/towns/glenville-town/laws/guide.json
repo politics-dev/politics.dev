@@ -1,0 +1,622 @@
+{
+ "us-wv-glenville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 601,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter act from 1871 incorporating the town",
+    "first": 2,
+    "last": 3,
+    "sections": 2
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-rules.md",
+    "label": "Chapter 10. General code rules",
+    "name": "General code rules",
+    "about": "Definitions, rules of construction, repeal effects, separability, ordinance procedure, general penalty",
+    "first": 6,
+    "last": 15,
+    "sections": 10
+   },
+   {
+    "key": "30",
+    "file": "30-elections-and-mayors-court.md",
+    "label": "Chapter 30. Elections and mayor's court",
+    "name": "Elections and mayor's court",
+    "about": "Voting precincts, elections, mayor's court, warrants, summons, fines, council meetings",
+    "first": 17,
+    "last": 34,
+    "sections": 16
+   },
+   {
+    "key": "31",
+    "file": "31-utility-commission.md",
+    "label": "Chapter 31. Utility commission",
+    "name": "Utility commission",
+    "about": "Creation of the Utility Commission board, its powers and members",
+    "first": 37,
+    "last": 40,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-liquor-taxes-and-fees.md",
+    "label": "Chapter 32. Liquor, taxes and fees",
+    "name": "Liquor, taxes and fees",
+    "about": "Liquor and wine, license tax, sales tax, dog head tax, street fee",
+    "first": 44,
+    "last": 50,
+    "sections": 6
+   },
+   {
+    "key": "33",
+    "file": "33-impounded-vehicle-inventories.md",
+    "label": "Chapter 33. Impounded vehicle inventories",
+    "name": "Impounded vehicle inventories",
+    "about": "Police inventory of impounded vehicles, including trunk and glove compartment",
+    "first": 54,
+    "last": 54,
+    "sections": 1
+   },
+   {
+    "key": "34",
+    "file": "34-state-folk-festival.md",
+    "label": "Chapter 34. State folk festival",
+    "name": "State folk festival",
+    "about": "Prohibited activities during the West Virginia State Folk Festival, penalty",
+    "first": 56,
+    "last": 57,
+    "sections": 2
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service.md",
+    "label": "Chapter 50. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water meters, connection fees, minimum charges, returned checks, late payments, leak adjustments",
+    "first": 62,
+    "last": 73,
+    "sections": 12
+   },
+   {
+    "key": "51",
+    "file": "51-storm-water-in-sewers.md",
+    "label": "Chapter 51. Storm water in sewers",
+    "name": "Storm water in sewers",
+    "about": "Ban on melted snow, rain and ice discharge into public sewers, penalty",
+    "first": 75,
+    "last": 76,
+    "sections": 2
+   },
+   {
+    "key": "52",
+    "file": "52-trash-dumping-and-containers.md",
+    "label": "Chapter 52. Trash dumping and containers",
+    "name": "Trash dumping and containers",
+    "about": "Dumping ban, trash containers, collection vehicles, disposal, penalty",
+    "first": 78,
+    "last": 82,
+    "sections": 5
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-rules-and-definitions.md",
+    "label": "Chapter 70. Traffic rules and definitions",
+    "name": "Traffic rules and definitions",
+    "about": "Definitions, police authority, obeying officers, fleeing, emergency vehicles, impounding, penalty",
+    "first": 87,
+    "last": 99,
+    "sections": 12
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-signs-and-signals.md",
+    "label": "Chapter 71. Traffic signs and signals",
+    "name": "Traffic signs and signals",
+    "about": "Injurious street materials, play streets, parades, traffic signals, signs, construction zones",
+    "first": 101,
+    "last": 113,
+    "sections": 13
+   },
+   {
+    "key": "72",
+    "file": "72-motor-vehicle-driving-rules-1.md",
+    "label": "Chapter 72. Motor vehicle driving rules (part 1 of 2)",
+    "name": "Motor vehicle driving rules",
+    "about": "Crashes, reckless driving, passing, turns, right-of-way, lights, brakes, windshields",
+    "part": 1,
+    "parts": 2,
+    "first": 116,
+    "last": 208,
+    "sections": 90
+   },
+   {
+    "key": "72",
+    "file": "72-motor-vehicle-driving-rules-2.md",
+    "label": "Chapter 72. Motor vehicle driving rules (part 2 of 2)",
+    "name": "Motor vehicle driving rules",
+    "about": "Motorcycle safety gear, child seats, sun screening, loads, backing, littering, licenses, texting",
+    "part": 2,
+    "parts": 2,
+    "first": 209,
+    "last": 273,
+    "sections": 63
+   },
+   {
+    "key": "73",
+    "file": "73-parking-on-streets.md",
+    "label": "Chapter 73. Parking on streets",
+    "name": "Parking on streets",
+    "about": "Parking bans, vehicle removal, accessible spaces, abandoned cars, truck zones, bus stops",
+    "first": 275,
+    "last": 287,
+    "sections": 13
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-and-pedestrian-rules.md",
+    "label": "Chapter 74. Traffic and pedestrian rules",
+    "name": "Traffic and pedestrian rules",
+    "about": "Crosswalks, bicycle helmets, speed limits, one-way streets, truck routes, local parking",
+    "first": 291,
+    "last": 320,
+    "sections": 28
+   },
+   {
+    "key": "90",
+    "file": "90-nuisances-and-sanitation.md",
+    "label": "Chapter 90. Nuisances and sanitation",
+    "name": "Nuisances and sanitation",
+    "about": "Smoke, stagnant water, weeds, dead animals, litter, trash burning, property conditions",
+    "first": 325,
+    "last": 336,
+    "sections": 12
+   },
+   {
+    "key": "91",
+    "file": "91-animals-and-dogs.md",
+    "label": "Chapter 91. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Swine, dog waste removal, dog regulation, dogs at large, penalty",
+    "first": 338,
+    "last": 342,
+    "sections": 5
+   },
+   {
+    "key": "92",
+    "file": "92-outdoor-fires-and-burning.md",
+    "label": "Chapter 92. Outdoor fires and burning",
+    "name": "Outdoor fires and burning",
+    "about": "Cooking and recreation fires, disposal fires, burn permits, fire safety, penalty",
+    "first": 344,
+    "last": 349,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses-and-fees.md",
+    "label": "Chapter 110. Business licenses and fees",
+    "name": "Business licenses and fees",
+    "about": "Application, annual minimum tax, display, revocation, collection by court, prosecution",
+    "first": 354,
+    "last": 365,
+    "sections": 12
+   },
+   {
+    "key": "111",
+    "file": "111-oil-and-gas-drilling.md",
+    "label": "Chapter 111. Oil and gas drilling",
+    "name": "Oil and gas drilling",
+    "about": "Drilling permits, well casing, gas venting, well plugging, salt water disposal",
+    "first": 367,
+    "last": 396,
+    "sections": 30
+   },
+   {
+    "key": "112",
+    "file": "112-yard-sales-and-flea-markets.md",
+    "label": "Chapter 112. Yard sales and flea markets",
+    "name": "Yard sales and flea markets",
+    "about": "Limits on yard and garage sales, flea market ban, penalty",
+    "first": 398,
+    "last": 401,
+    "sections": 4
+   },
+   {
+    "key": "113",
+    "file": "113-adult-businesses.md",
+    "label": "Chapter 113. Adult businesses",
+    "name": "Adult businesses",
+    "about": "Definitions and regulations for adult book and video stores",
+    "first": 403,
+    "last": 404,
+    "sections": 2
+   },
+   {
+    "key": "114",
+    "file": "114-license-tax.md",
+    "label": "Chapter 114. License tax",
+    "name": "License tax",
+    "about": "Definitions, license required, where obtainable, annual tax, half-year tax, renewal",
+    "first": 406,
+    "last": 410,
+    "sections": 5
+   },
+   {
+    "key": "130",
+    "file": "130-crimes-and-public-order-1.md",
+    "label": "Chapter 130. Crimes and public order (part 1 of 2)",
+    "name": "Crimes and public order",
+    "about": "False bomb reports, animal cruelty, masks, gambling, pool rooms, prostitution, liquor, wine",
+    "part": 1,
+    "parts": 2,
+    "first": 423,
+    "last": 477,
+    "sections": 54
+   },
+   {
+    "key": "130",
+    "file": "130-crimes-and-public-order-2.md",
+    "label": "Chapter 130. Crimes and public order (part 2 of 2)",
+    "name": "Crimes and public order",
+    "about": "Child delinquency, shoplifting, littering, dumpsters, weapons, fireworks, drug paraphernalia, minors",
+    "part": 2,
+    "parts": 2,
+    "first": 478,
+    "last": 530,
+    "sections": 49
+   },
+   {
+    "key": "150",
+    "file": "150-street-work-and-construction.md",
+    "label": "Chapter 150. Street work and construction",
+    "name": "Street work and construction",
+    "about": "Street and alley work, moving homes, nuisances, fire limits, registration, inspections",
+    "first": 532,
+    "last": 571,
+    "sections": 38
+   },
+   {
+    "key": "151",
+    "file": "151-flood-hazard-areas.md",
+    "label": "Chapter 151. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Floodway and floodplain maps, stream changes, basements, permits, municipal annexation",
+    "first": 577,
+    "last": 614,
+    "sections": 37
+   },
+   {
+    "key": "152",
+    "file": "152-zoning-and-land-use.md",
+    "label": "Chapter 152. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Zoning map, business district, parking, accessory buildings, satellite dishes, board of appeals",
+    "first": 618,
+    "last": 692,
+    "sections": 68
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months or older must register with county within ten days. Inside city, dogs can't roam off owner's land; on streets they must be tied to 8 feet or less.",
+    "sections": [
+     340,
+     341
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 91.16",
+      "file": "91-animals-and-dogs.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 91.17",
+      "file": "91-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard-waste fires are allowed 5 p.m. to 7 a.m. Thursday through Saturday nights unless a state ban applies; uncontained ones need a permit. Trash burning is banned unless in an approved container.",
+    "sections": [
+     345,
+     331,
+     347
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 92.02",
+      "file": "92-outdoor-fires-and-burning.md"
+     },
+     {
+      "n": 331,
+      "name": "§ 90.07",
+      "file": "90-nuisances-and-sanitation.md"
+     },
+     {
+      "n": 347,
+      "name": "§ 92.04",
+      "file": "92-outdoor-fires-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and tenants must cut weeds and grass periodically. After a Mayor, Recorder or Police Chief order to cut growth over one foot, not complying is unlawful.",
+    "sections": [
+     328
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 90.04",
+      "file": "90-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sales must be on property you own or rent. Limit four sales a year, each up to three consecutive days. Get a $5 permit from the Mayor's office before opening.",
+    "sections": [
+     399,
+     398
+    ],
+    "cites": [
+     {
+      "n": 399,
+      "name": "§ 112.02",
+      "file": "112-yard-sales-and-flea-markets.md"
+     },
+     {
+      "n": 398,
+      "name": "§ 112.01",
+      "file": "112-yard-sales-and-flea-markets.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before erecting, altering, repairing or dismantling any building or structure. Exceptions: emergency work and minor repairs in full compliance. Accessory buildings always need one.",
+    "sections": [
+     685,
+     631
+    ],
+    "cites": [
+     {
+      "n": 685,
+      "name": "§ 152.160",
+      "file": "152-zoning-and-land-use.md"
+     },
+     {
+      "n": 631,
+      "name": "§ 152.027",
+      "file": "152-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Allowed in all districts. Sheds and garages can't be closer to the street than the house, need a five-foot rear setback, and need a building permit.",
+    "sections": [
+     631
+    ],
+    "cites": [
+     {
+      "n": 631,
+      "name": "§ 152.027",
+      "file": "152-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Zoning defines a home occupation: run by a resident family member, no outside employees, no exterior sign or advertising, no goods sold on site. Professionals may only do infrequent consultations.",
+    "sections": [
+     619
+    ],
+    "cites": [
+     {
+      "n": 619,
+      "name": "§ 152.002",
+      "file": "152-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles left over five days on public land, or on private land without the owner's consent, count as abandoned, subject to narrow exceptions. Police may also impound junked vehicles.",
+    "sections": [
+     281,
+     97
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 73.07",
+      "file": "73-parking-on-streets.md"
+     },
+     {
+      "n": 97,
+      "name": "§ 70.21",
+      "file": "70-traffic-rules-and-definitions.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not park on sidewalks, in front of driveways, within 15 feet of a hydrant, on crosswalks, or where signs prohibit it.",
+    "sections": [
+     277
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 73.03",
+      "file": "73-parking-on-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs only: not on interstates or on roads with a centerline or over two lanes, except crossing. Shoulders up to 10 miles to trails, 25 mph or less.",
+    "sections": [
+     265,
+     264
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 72.296",
+      "file": "72-motor-vehicle-driving-rules-2.md"
+     },
+     {
+      "n": 264,
+      "name": "§ 72.295",
+      "file": "72-motor-vehicle-driving-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicles only: no unnecessary motor racing, and no starts or accelerations causing loud exhaust cracks or tire squeals, except in emergencies.",
+    "sections": [
+     233
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 72.226",
+      "file": "72-motor-vehicle-driving-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Adults 18+ may not smoke or hold a lit tobacco product in a vehicle with anyone 16 or younger inside.",
+    "sections": [
+     483,
+     482
+    ],
+    "cites": [
+     {
+      "n": 483,
+      "name": "§ 130.125",
+      "file": "130-crimes-and-public-order-2.md"
+     },
+     {
+      "n": 482,
+      "name": "§ 130.124",
+      "file": "130-crimes-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings unfit for habitation or unsafe, unsanitary or dangerous are declared public nuisances. Owners of uninspected vacant buildings must register them with the city and pay a fee.",
+    "sections": [
+     546,
+     559
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 150.060",
+      "file": "150-street-work-and-construction.md"
+     },
+     {
+      "n": 559,
+      "name": "§ 150.096",
+      "file": "150-street-work-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary. Violating sections 130.001 to 130.008 with no set penalty can bring a fine up to $500, 30 days in jail, or both.",
+    "sections": [
+     530
+    ],
+    "cites": [
+     {
+      "n": 530,
+      "name": "§ 130.999",
+      "file": "130-crimes-and-public-order-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "Construction code adopted by reference for buildings (§ 150.015).",
+   "State Fire Code adopted by reference (§ 150.030).",
+   "Zoning districts, district rules and the Official Zoning Map, adopted by reference (§ 152.046).",
+   "City head tax on dogs, adopted by reference (§ 32.04)."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 2,
+   "fences": 3,
+   "noise": 5,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 38,
+   "traffic": 193,
+   "streets-and-sidewalks": 32,
+   "building-and-permits": 62,
+   "zoning": 55,
+   "housing-and-rentals": 24,
+   "nuisances": 28,
+   "home-business": 4,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 35,
+   "fire-and-fireworks": 17,
+   "signs": 1,
+   "utilities": 24,
+   "taxes-and-fees": 23,
+   "parks-and-public-property": 5,
+   "public-offenses": 78,
+   "health": 9,
+   "emergencies": 26,
+   "enforcement": 61,
+   "government": 52
+  }
+ }
+}

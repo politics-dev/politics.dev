@@ -1,0 +1,874 @@
+{
+ "us-wi-adams-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 850,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Definitions, code adoption, amendments, general penalty, severability, when ordinances take effect",
+    "first": 3,
+    "last": 28,
+    "sections": 25
+   },
+   {
+    "key": "5",
+    "file": "005-aging-services.md",
+    "label": "Chapter 5. Aging services",
+    "name": "Aging services",
+    "about": "County aging unit, membership, advisory committee, powers and duties",
+    "first": 30,
+    "last": 36,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "014-child-support-fees.md",
+    "label": "Chapter 14. Child support fees",
+    "name": "Child support fees",
+    "about": "Child support agency fee schedule, account reconciliation and income withholding fees",
+    "first": 39,
+    "last": 40,
+    "sections": 2
+   },
+   {
+    "key": "17",
+    "file": "017-citation-enforcement.md",
+    "label": "Chapter 17. Citation enforcement",
+    "name": "Citation enforcement",
+    "about": "Citation method, cash deposit schedule, default procedure, penalties, who may issue citations",
+    "first": 43,
+    "last": 57,
+    "sections": 12
+   },
+   {
+    "key": "21",
+    "file": "021.md",
+    "label": "Chapter 21",
+    "name": "",
+    "about": "Daily charges, work rules, payment requirements, findings, authority",
+    "first": 60,
+    "last": 64,
+    "sections": 5
+   },
+   {
+    "key": "30",
+    "file": "030-emergency-management.md",
+    "label": "Chapter 30. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management office, director, committee, disaster declarations, NIMS, violations and penalties",
+    "first": 67,
+    "last": 82,
+    "sections": 15
+   },
+   {
+    "key": "32",
+    "file": "032-property-acquisition-review.md",
+    "label": "Chapter 32. Property acquisition review",
+    "name": "Property acquisition review",
+    "about": "Referral of proposed real property acquisitions, committee composition and procedure",
+    "first": 84,
+    "last": 87,
+    "sections": 4
+   },
+   {
+    "key": "34",
+    "file": "034-ethics-code.md",
+    "label": "Chapter 34. Ethics code",
+    "name": "Ethics code",
+    "about": "Conflicts of interest, public records, political activity, ethics board, complaints, penalties",
+    "first": 89,
+    "last": 107,
+    "sections": 18
+   },
+   {
+    "key": "40",
+    "file": "040.md",
+    "label": "Chapter 40",
+    "name": "",
+    "about": "Interest rates, penalties, fee overpayments, imposition of tax, filing of copy",
+    "first": 110,
+    "last": 124,
+    "sections": 11
+   },
+   {
+    "key": "51",
+    "file": "051.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Agency created, articles of incorporation and bylaws, funds, membership, audit",
+    "first": 126,
+    "last": 132,
+    "sections": 7
+   },
+   {
+    "key": "63",
+    "file": "063-library-services.md",
+    "label": "Chapter 63. Library services",
+    "name": "Library services",
+    "about": "Intent to provide county library services under state Chapter 43",
+    "first": 135,
+    "last": 136,
+    "sections": 2
+   },
+   {
+    "key": "81",
+    "file": "081-coroner-office.md",
+    "label": "Chapter 81. Coroner office",
+    "name": "Coroner office",
+    "about": "Coroner office abolished, compensation and fees, supervision, term of office",
+    "first": 139,
+    "last": 144,
+    "sections": 5
+   },
+   {
+    "key": "96",
+    "file": "096-records-retention.md",
+    "label": "Chapter 96. Records retention",
+    "name": "Records retention",
+    "about": "Records retention schedule, preservation standards, State Public Records Board",
+    "first": 148,
+    "last": 151,
+    "sections": 4
+   },
+   {
+    "key": "102",
+    "file": "102-self-organized-county-status.md",
+    "label": "Chapter 102. Self-organized county status",
+    "name": "Self-organized county status",
+    "about": "Self-organized county declaration, supervisor pay, committee meetings, vacancy procedure",
+    "first": 153,
+    "last": 155,
+    "sections": 3
+   },
+   {
+    "key": "130",
+    "file": "130-liquid-manure-licensing.md",
+    "label": "Chapter 130. Liquid manure licensing",
+    "name": "Liquid manure licensing",
+    "about": "Liquid manure license, permits, standards, hearings, highway deposits, liens",
+    "first": 159,
+    "last": 184,
+    "sections": 24
+   },
+   {
+    "key": "134",
+    "file": "134-airport-operations.md",
+    "label": "Chapter 134. Airport operations",
+    "name": "Airport operations",
+    "about": "Airport access, aeronautical activity standards, fees, vehicles on runways, violations",
+    "first": 188,
+    "last": 234,
+    "sections": 43
+   },
+   {
+    "key": "138",
+    "file": "138-alarm-systems.md",
+    "label": "Chapter 138. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Automatic dialing devices, false alarm penalties, testing, liability disclaimer",
+    "first": 236,
+    "last": 240,
+    "sections": 5
+   },
+   {
+    "key": "141",
+    "file": "141.md",
+    "label": "Chapter 141",
+    "name": "",
+    "about": "Purpose and findings, definitions, prohibited acts, exceptions, statutory adoption",
+    "first": 245,
+    "last": 253,
+    "sections": 8
+   },
+   {
+    "key": "145",
+    "file": "145-dangerous-animals.md",
+    "label": "Chapter 145. Dangerous animals",
+    "name": "Dangerous animals",
+    "about": "Dangerous and vicious animals, seizure, impoundment, liability, uncontrolled animals",
+    "first": 257,
+    "last": 271,
+    "sections": 14
+   },
+   {
+    "key": "151",
+    "file": "151.md",
+    "label": "Chapter 151",
+    "name": "",
+    "about": "License conditions, application, issuance, revocation, enforcement and penalties",
+    "first": 273,
+    "last": 279,
+    "sections": 7
+   },
+   {
+    "key": "166",
+    "file": "166-building-code.md",
+    "label": "Chapter 166. Building code",
+    "name": "Building code",
+    "about": "Adopted building codes, building inspector, permits, manufactured homes, moving and razing buildings",
+    "first": 282,
+    "last": 302,
+    "sections": 21
+   },
+   {
+    "key": "178",
+    "file": "178.md",
+    "label": "Chapter 178",
+    "name": "",
+    "about": "Jurisdiction, remedies for damages, water activities, other activities, posting, enforcement",
+    "first": 305,
+    "last": 312,
+    "sections": 8
+   },
+   {
+    "key": "200",
+    "file": "200.md",
+    "label": "Chapter 200",
+    "name": "",
+    "about": "Statute adoption, duty of officials and employees, complaints",
+    "first": 315,
+    "last": 317,
+    "sections": 3
+   },
+   {
+    "key": "206",
+    "file": "206-prohibited-acts-and-weapons.md",
+    "label": "Chapter 206. Prohibited acts and weapons",
+    "name": "Prohibited acts and weapons",
+    "about": "Prohibited acts, dangerous weapons, prohibitions, notice, penalties, state law relation",
+    "first": 321,
+    "last": 331,
+    "sections": 10
+   },
+   {
+    "key": "221",
+    "file": "221-hazardous-materials-response.md",
+    "label": "Chapter 221. Hazardous materials response",
+    "name": "Hazardous materials response",
+    "about": "Emergency response, cleanup, pecuniary responsibility, reimbursement, site access, civil liability",
+    "first": 333,
+    "last": 341,
+    "sections": 9
+   },
+   {
+    "key": "224",
+    "file": "224-food-establishment-licensing.md",
+    "label": "Chapter 224. Food establishment licensing",
+    "name": "Food establishment licensing",
+    "about": "Licensing, inspections, license suspension, Wisconsin food code, fees, enforcement",
+    "first": 345,
+    "last": 364,
+    "sections": 18
+   },
+   {
+    "key": "227",
+    "file": "227-driveway-and-highway-access.md",
+    "label": "Chapter 227. Driveway and highway access",
+    "name": "Driveway and highway access",
+    "about": "Driveway permits, highway rights-of-way, signs, residential and commercial access, violations",
+    "first": 368,
+    "last": 385,
+    "sections": 17
+   },
+   {
+    "key": "245",
+    "file": "245-nonmetallic-mining-reclamation.md",
+    "label": "Chapter 245. Nonmetallic mining reclamation",
+    "name": "Nonmetallic mining reclamation",
+    "about": "Reclamation permits, financial assurance, site reporting, inspections, permit penalties",
+    "first": 387,
+    "last": 428,
+    "sections": 42
+   },
+   {
+    "key": "248",
+    "file": "248-truancy.md",
+    "label": "Chapter 248. Truancy",
+    "name": "Truancy",
+    "about": "Truancy and habitual truancy definitions, dispositions, minors",
+    "first": 432,
+    "last": 437,
+    "sections": 6
+   },
+   {
+    "key": "256",
+    "file": "256-nuisances-and-loitering.md",
+    "label": "Chapter 256. Nuisances and loitering",
+    "name": "Nuisances and loitering",
+    "about": "Nuisance properties, trespass, loitering, enforcement, violations and penalties",
+    "first": 439,
+    "last": 444,
+    "sections": 6
+   },
+   {
+    "key": "267",
+    "file": "267-lake-use-rules.md",
+    "label": "Chapter 267. Lake use rules",
+    "name": "Lake use rules",
+    "about": "Castle Rock, Petenwell, Patrick and Camelot lakes, boating, beaches, camping, animals, vehicles",
+    "first": 448,
+    "last": 466,
+    "sections": 18
+   },
+   {
+    "key": "271",
+    "file": "271.md",
+    "label": "Chapter 271",
+    "name": "",
+    "about": "License application, investigation, issuance terms, regulations, revocation, penalties",
+    "first": 468,
+    "last": 475,
+    "sections": 8
+   },
+   {
+    "key": "275",
+    "file": "275.md",
+    "label": "Chapter 275",
+    "name": "",
+    "about": "State provisions adopted by reference, violations and penalties, enforcement, applicability",
+    "first": 478,
+    "last": 481,
+    "sections": 4
+   },
+   {
+    "key": "294",
+    "file": "294.md",
+    "label": "Chapter 294",
+    "name": "",
+    "about": "Permits and design plans, inspections, management and maintenance, groundwater observation pipe program",
+    "first": 485,
+    "last": 491,
+    "sections": 7
+   },
+   {
+    "key": "296",
+    "file": "296-sexually-oriented-businesses.md",
+    "label": "Chapter 296. Sexually oriented businesses",
+    "name": "Sexually oriented businesses",
+    "about": "Classification, locations, certificates of occupancy, background checks, hours, signs",
+    "first": 493,
+    "last": 503,
+    "sections": 11
+   },
+   {
+    "key": "302",
+    "file": "302-snowmobiles.md",
+    "label": "Chapter 302. Snowmobiles",
+    "name": "Snowmobiles",
+    "about": "Snowmobile definitions, trail restrictions, state law adoption, violations, special exceptions",
+    "first": 505,
+    "last": 511,
+    "sections": 6
+   },
+   {
+    "key": "306",
+    "file": "306-recycling-and-waste.md",
+    "label": "Chapter 306. Recycling and waste",
+    "name": "Recycling and waste",
+    "about": "Recyclables separation, batteries and tires, commercial hauling permits, landfill transport, fees",
+    "first": 515,
+    "last": 548,
+    "sections": 33
+   },
+   {
+    "key": "313",
+    "file": "313-stormwater-runoff-control.md",
+    "label": "Chapter 313. Stormwater runoff control",
+    "name": "Stormwater runoff control",
+    "about": "Stormwater permits, runoff control plans, maintenance agreements, appeals, violations",
+    "first": 552,
+    "last": 564,
+    "sections": 13
+   },
+   {
+    "key": "317",
+    "file": "317-addresses-and-street-names.md",
+    "label": "Chapter 317. Addresses and street names",
+    "name": "Addresses and street names",
+    "about": "Building numbers, street names, address grid, recorded plats, private roads, sign maintenance",
+    "first": 567,
+    "last": 577,
+    "sections": 11
+   },
+   {
+    "key": "325",
+    "file": "325.md",
+    "label": "Chapter 325",
+    "name": "",
+    "about": "Establishment and practitioner licenses, patrons, facilities, sterilization, temporary establishments",
+    "first": 579,
+    "last": 588,
+    "sections": 10
+   },
+   {
+    "key": "332",
+    "file": "332-smoking-and-tobacco.md",
+    "label": "Chapter 332. Smoking and tobacco",
+    "name": "Smoking and tobacco",
+    "about": "Smoking bans, tobacco and vaping limits, county property, exceptions, nuisance injunctions",
+    "first": 591,
+    "last": 603,
+    "sections": 12
+   },
+   {
+    "key": "335",
+    "file": "335-tourist-rooming-houses.md",
+    "label": "Chapter 335. Tourist rooming houses",
+    "name": "Tourist rooming houses",
+    "about": "Tourist rooming house licenses, inspections, resident agents, renewals, hardship, fees",
+    "first": 605,
+    "last": 621,
+    "sections": 17
+   },
+   {
+    "key": "343",
+    "file": "343-abandoned-vehicles.md",
+    "label": "Chapter 343. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Impounding abandoned vehicles, owner responsibility, disposition of impounded vehicles",
+    "first": 624,
+    "last": 626,
+    "sections": 3
+   },
+   {
+    "key": "347",
+    "file": "347-atv-and-utv-rules.md",
+    "label": "Chapter 347. ATV and UTV rules",
+    "name": "ATV and UTV rules",
+    "about": "ATV and UTV routes, trails, operation rules, enforcement and penalties",
+    "first": 628,
+    "last": 639,
+    "sections": 11
+   },
+   {
+    "key": "350",
+    "file": "350-county-highways-and-parking.md",
+    "label": "Chapter 350. County highways and parking",
+    "name": "County highways and parking",
+    "about": "County trunk highway designations, illegal parking, handicapped parking, impoundment, signs",
+    "first": 643,
+    "last": 701,
+    "sections": 54
+   },
+   {
+    "key": "365",
+    "file": "365-comprehensive-plan.md",
+    "label": "Chapter 365. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Public participation, steering committee, open house, recommendations, public hearing, plan adoption",
+    "first": 703,
+    "last": 710,
+    "sections": 8
+   },
+   {
+    "key": "370",
+    "file": "370-floodplain-zoning.md",
+    "label": "Chapter 370. Floodplain zoning",
+    "name": "Floodplain zoning",
+    "about": "Flood hydraulic analyses, watercourse alterations, floodway uses, nonconforming structures, permits, amendments",
+    "first": 714,
+    "last": 758,
+    "sections": 43
+   },
+   {
+    "key": "382",
+    "file": "382-land-division-and-plats.md",
+    "label": "Chapter 382. Land division and plats",
+    "name": "Land division and plats",
+    "about": "Plats, certified survey maps, dedications, street and water improvements, fees, appeals",
+    "first": 762,
+    "last": 801,
+    "sections": 39
+   },
+   {
+    "key": "386",
+    "file": "386-cell-towers.md",
+    "label": "Chapter 386. Cell towers",
+    "name": "Cell towers",
+    "about": "Mobile service towers, collocation classes, information reports, removal security, abandonment",
+    "first": 804,
+    "last": 821,
+    "sections": 17
+   },
+   {
+    "key": "391",
+    "file": "391-zoning-administration-and-appeals.md",
+    "label": "Chapter 391. Zoning administration and appeals",
+    "name": "Zoning administration and appeals",
+    "about": "Zoning administrator, board membership, appeals, variances, conditional uses, fees, violations",
+    "first": 824,
+    "last": 858,
+    "sections": 35
+   },
+   {
+    "key": "396",
+    "file": "396-shoreland-zoning.md",
+    "label": "Chapter 396. Shoreland zoning",
+    "name": "Shoreland zoning",
+    "about": "Setbacks, impervious surface limits, nonconforming structures, shoreland-wetland and recreational districts",
+    "first": 862,
+    "last": 910,
+    "sections": 49
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-ordinance-1.md",
+    "label": "Chapter 405. Zoning ordinance (part 1 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Definitions, height and area rules, permits, board of adjustment, district maps",
+    "part": 1,
+    "parts": 2,
+    "first": 915,
+    "last": 944,
+    "sections": 28
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-ordinance-2.md",
+    "label": "Chapter 405. Zoning ordinance (part 2 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Agricultural, residential and business districts, overlays, parking, signs, nonconforming uses",
+    "part": 2,
+    "parts": 2,
+    "first": 945,
+    "last": 989,
+    "sections": 45
+   },
+   {
+    "key": "415",
+    "file": "415-county-forest.md",
+    "label": "Chapter 415. County forest",
+    "name": "County forest",
+    "about": "Forest committee, forest finances, forest land use regulations, violations",
+    "first": 991,
+    "last": 997,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In county-zoned residential districts, fences may be up to six feet, with the good side facing out. Open security fences up to 10 feet are allowed in all county-zoned districts.",
+    "sections": [
+     926
+    ],
+    "cites": [
+     {
+      "n": 926,
+      "name": "§ 405-13",
+      "file": "405-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is needed before building, enlarging, altering or demolishing a building, unless exempt. Zoning permits are decided within 30 days.",
+    "sections": [
+     292,
+     933
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "§ 166-10",
+      "file": "166-building-code.md"
+     },
+     {
+      "n": 933,
+      "name": "§ 405-20",
+      "file": "405-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Buildings must be 75 feet or more from navigable water's high-water mark, unless shoreland or floodplain rules differ. In R-1 districts, detached accessory buildings need 10-foot rear and side setbacks.",
+    "sections": [
+     926,
+     948
+    ],
+    "cites": [
+     {
+      "n": 926,
+      "name": "§ 405-13",
+      "file": "405-zoning-ordinance-1.md"
+     },
+     {
+      "n": 948,
+      "name": "§ 405-34",
+      "file": "405-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "What does the county call a short-term rental?",
+    "a": "Renting a dwelling for 29 or fewer consecutive days is a short-term rental. Tourist rooming houses need a county license and a resident agent.",
+    "sections": [
+     608,
+     609
+    ],
+    "cites": [
+     {
+      "n": 608,
+      "name": "§ 335-4",
+      "file": "335-tourist-rooming-houses.md"
+     },
+     {
+      "n": 609,
+      "name": "§ 335-5",
+      "file": "335-tourist-rooming-houses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a home business in a single-family zone?",
+    "a": "In R-1 single-family districts, home occupations and professional home offices are listed as permitted uses.",
+    "sections": [
+     948
+    ],
+    "cites": [
+     {
+      "n": 948,
+      "name": "§ 405-34",
+      "file": "405-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed restaurants, taverns, retail stores, theaters, lodging, apartment common areas and workplaces. County policy bars tobacco and e-cigarette use on county property.",
+    "sections": [
+     596,
+     598
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 332-5",
+      "file": "332-smoking-and-tobacco.md"
+     },
+     {
+      "n": 598,
+      "name": "§ 332-7",
+      "file": "332-smoking-and-tobacco.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "When is a parked car considered abandoned?",
+    "a": "A vehicle left unattended 72 hours or more on a public road, or on private land without the owner's consent, is deemed abandoned and a public nuisance.",
+    "sections": [
+     624
+    ],
+    "cites": [
+     {
+      "n": 624,
+      "name": "§ 343-1",
+      "file": "343-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "How do I prepare recycling?",
+    "a": "Cans and glass must be rinsed and placed loosely in a designated bin; newspaper, magazines and cardboard go without bags or ties. Recyclables may not be landfilled or burned.",
+    "sections": [
+     527,
+     533
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "§ 306-13",
+      "file": "306-recycling-and-waste.md"
+     },
+     {
+      "n": 533,
+      "name": "§ 306-19",
+      "file": "306-recycling-and-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a vicious dog?",
+    "a": "Vicious means having attacked or bitten a person without provocation; police and security dogs are excepted when biting on duty. Owners may not keep one.",
+    "sections": [
+     262,
+     266
+    ],
+    "cites": [
+     {
+      "n": 262,
+      "name": "§ 145-5",
+      "file": "145-dangerous-animals.md"
+     },
+     {
+      "n": 266,
+      "name": "§ 145-9",
+      "file": "145-dangerous-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn trash?",
+    "a": "Burning garbage or trash is prohibited. Agricultural brush and tree burns on the property where generated are exempt if done safely.",
+    "sections": [
+     533
+    ],
+    "cites": [
+     {
+      "n": 533,
+      "name": "§ 306-19",
+      "file": "306-recycling-and-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What are the noise rules in county parks?",
+    "a": "In county parks, loudspeakers, motors and machines making undue noise need a written permit. Campers keep quiet hours from 11 p.m. to 7 a.m..",
+    "sections": [
+     458,
+     465
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "§ 267-10",
+      "file": "267-lake-use-rules.md"
+     },
+     {
+      "n": 465,
+      "name": "§ 267-17",
+      "file": "267-lake-use-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I set off fireworks in county parks?",
+    "a": "In county parks, fireworks are banned except permitted displays. Fires must be in designated rings and may not be started or kept 1 to 6 a.m.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 267-13",
+      "file": "267-lake-use-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Where can I camp or stay in an RV?",
+    "a": "County park campers keep quiet hours from 11 p.m. to 7 a.m.. Shoreland General Purpose parcels allow two self-contained RV camping units.",
+    "sections": [
+     465,
+     901
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 267-17",
+      "file": "267-lake-use-rules.md"
+     },
+     {
+      "n": 901,
+      "name": "§ 396-41",
+      "file": "396-shoreland-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "Do public swimming pools need a license?",
+    "a": "Public swimming pools and water attractions need an annual county license, issued before operating. State rules SPS 390 and ATCP 76 apply.",
+    "sections": [
+     363
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "§ 224-18",
+      "file": "224-food-establishment-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "An ordinance violation with no stated penalty costs $10 to $200 per offense. It is not a misdemeanor, and jail applies only if the fine goes unpaid.",
+    "sections": [
+     12
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 1-10",
+      "file": "001-general-code-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The State Uniform Dwelling Code and Commercial Building Code, covering construction, plumbing, electrical and HVAC work: § 166-10.",
+   "Wisconsin Administrative Code SPS 390 and ATCP 76 for public pool design and operation: § 224-18."
+  ],
+  "topics": {
+   "pets-and-animals": 38,
+   "yards-and-weeds": 6,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 30,
+   "traffic": 61,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 40,
+   "zoning": 251,
+   "housing-and-rentals": 33,
+   "nuisances": 8,
+   "home-business": 2,
+   "business-licenses": 34,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 1,
+   "signs": 18,
+   "utilities": 56,
+   "taxes-and-fees": 28,
+   "parks-and-public-property": 94,
+   "public-offenses": 35,
+   "health": 40,
+   "emergencies": 71,
+   "enforcement": 136,
+   "government": 167
+  }
+ }
+}

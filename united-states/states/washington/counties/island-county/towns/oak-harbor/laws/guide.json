@@ -1,0 +1,1157 @@
+{
+ "us-wa-oak-harbor/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 3063,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, emergency management, public records requests, copying fees, infraction appeals",
+    "first": 4,
+    "last": 93,
+    "sections": 75
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Boards and commissions, civil service, leave, prior service credit, discrimination",
+    "part": 1,
+    "parts": 2,
+    "first": 96,
+    "last": 210,
+    "sections": 89
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Police chief, marina master plan, planning commission, department creation, ADA coordinator",
+    "part": 2,
+    "parts": 2,
+    "first": 213,
+    "last": 303,
+    "sections": 68
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-city-finance-1.md",
+    "label": "Title 3. Taxes and city finance (part 1 of 3)",
+    "name": "Taxes and city finance",
+    "about": "Bank depositories, fund creation, delinquent penalties, revenue license power, tax collection",
+    "part": 1,
+    "parts": 3,
+    "first": 307,
+    "last": 519,
+    "sections": 156
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-city-finance-2.md",
+    "label": "Title 3. Taxes and city finance (part 2 of 3)",
+    "name": "Taxes and city finance",
+    "about": "Utility charges, police and permit fees, business licensing, utility turnoff hearings",
+    "part": 2,
+    "parts": 3,
+    "first": 521,
+    "last": 643,
+    "sections": 104
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-city-finance-3.md",
+    "label": "Title 3. Taxes and city finance (part 3 of 3)",
+    "name": "Taxes and city finance",
+    "about": "Business and utility tax, tax payments, appeals, penalties, collection agency, license suspension",
+    "part": 3,
+    "parts": 3,
+    "first": 646,
+    "last": 691,
+    "sections": 43
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-1.md",
+    "label": "Title 5. Business licenses and permits (part 1 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Regulatory licenses, adult entertainment licenses, managers, revocations, permit fees",
+    "part": 1,
+    "parts": 2,
+    "first": 696,
+    "last": 784,
+    "sections": 85
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-2.md",
+    "label": "Title 5. Business licenses and permits (part 2 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Rideshare licenses, fireworks sale permits, insurance, audits, license denials",
+    "part": 2,
+    "parts": 2,
+    "first": 786,
+    "last": 907,
+    "sections": 114
+   },
+   {
+    "key": "6",
+    "file": "06-crimes-parks-and-harbor-1.md",
+    "label": "Title 6. Crimes, parks and harbor (part 1 of 3)",
+    "name": "Crimes, parks and harbor",
+    "about": "State crimes adopted, harassment, fraud, gambling, minors, park closing hours, camping, littering",
+    "part": 1,
+    "parts": 3,
+    "first": 911,
+    "last": 1047,
+    "sections": 92
+   },
+   {
+    "key": "6",
+    "file": "06-crimes-parks-and-harbor-2.md",
+    "label": "Title 6. Crimes, parks and harbor (part 2 of 3)",
+    "name": "Crimes, parks and harbor",
+    "about": "Nuisances, curfew for minors, police procedures, vessel rules, moorage rates, liveaboards",
+    "part": 2,
+    "parts": 3,
+    "first": 1049,
+    "last": 1139,
+    "sections": 79
+   },
+   {
+    "key": "6",
+    "file": "06-crimes-parks-and-harbor-3.md",
+    "label": "Title 6. Crimes, parks and harbor (part 3 of 3)",
+    "name": "Crimes, parks and harbor",
+    "about": "Harbor interference, restricted areas, harbormaster authority, vaping and smoking, noise",
+    "part": 3,
+    "parts": 3,
+    "first": 1141,
+    "last": 1227,
+    "sections": 70
+   },
+   {
+    "key": "7",
+    "file": "07-animal-control.md",
+    "label": "Title 7. Animal control",
+    "name": "Animal control",
+    "about": "Animal tags, rabies certificates, restraint rules, dangerous dogs, cruelty, impoundment, fees",
+    "first": 1230,
+    "last": 1321,
+    "sections": 80
+   },
+   {
+    "key": "8",
+    "file": "08-fire-code.md",
+    "label": "Title 8. Fire code",
+    "name": "Fire code",
+    "about": "Fire access roads, fire flow, sprinklers, fire alarms, permits, false alarm penalties",
+    "first": 1324,
+    "last": 1380,
+    "sections": 49
+   },
+   {
+    "key": "9A",
+    "file": "09a-criminal-code.md",
+    "label": "Title 9A. Criminal code",
+    "name": "Criminal code",
+    "about": "State crimes adopted, defenses, harassment, trespass, fraud, public disturbance, false information",
+    "first": 1384,
+    "last": 1449,
+    "sections": 36
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, parking zones, impound notices, junk vehicles, all-terrain vehicle rules, skateboards",
+    "first": 1452,
+    "last": 1528,
+    "sections": 67
+   },
+   {
+    "key": "11",
+    "file": "11-streets-and-right-of-way-1.md",
+    "label": "Title 11. Streets and right-of-way (part 1 of 2)",
+    "name": "Streets and right-of-way",
+    "about": "Street addresses, small cell permits, work zone protection, surface restoration, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 1531,
+    "last": 1610,
+    "sections": 74
+   },
+   {
+    "key": "11",
+    "file": "11-streets-and-right-of-way-2.md",
+    "label": "Title 11. Streets and right-of-way (part 2 of 2)",
+    "name": "Streets and right-of-way",
+    "about": "Right-of-way use permits, sidewalk permits, insurance, street improvements, transportation concurrency, benefit district",
+    "part": 2,
+    "parts": 2,
+    "first": 1613,
+    "last": 1691,
+    "sections": 72
+   },
+   {
+    "key": "12",
+    "file": "12-stormwater-and-drainage-1.md",
+    "label": "Title 12. Stormwater and drainage (part 1 of 2)",
+    "name": "Stormwater and drainage",
+    "about": "Drainage system ownership, latecomer agreements, drainage easements, stormwater permits, low impact development",
+    "part": 1,
+    "parts": 2,
+    "first": 1694,
+    "last": 1739,
+    "sections": 40
+   },
+   {
+    "key": "12",
+    "file": "12-stormwater-and-drainage-2.md",
+    "label": "Title 12. Stormwater and drainage (part 2 of 2)",
+    "name": "Stormwater and drainage",
+    "about": "Stormwater fees, inspections, penalties, illicit connections, spill response, delinquent payments",
+    "part": 2,
+    "parts": 2,
+    "first": 1740,
+    "last": 1775,
+    "sections": 34
+   },
+   {
+    "key": "13",
+    "file": "13-water-utility.md",
+    "label": "Title 13. Water utility",
+    "name": "Water utility",
+    "about": "Water service rules, connections, cross-connections, rates, hydrant use, water fund",
+    "first": 1778,
+    "last": 1884,
+    "sections": 90
+   },
+   {
+    "key": "14",
+    "file": "14-sewer-utility-1.md",
+    "label": "Title 14. Sewer utility (part 1 of 2)",
+    "name": "Sewer utility",
+    "about": "Sewer connections, septic systems, private sewers, prohibited discharges, grease traps, testing",
+    "part": 1,
+    "parts": 2,
+    "first": 1888,
+    "last": 1973,
+    "sections": 75
+   },
+   {
+    "key": "14",
+    "file": "14-sewer-utility-2.md",
+    "label": "Title 14. Sewer utility (part 2 of 2)",
+    "name": "Sewer utility",
+    "about": "Enforcement, consent orders, fines, emergency suspensions, sewer trunk charges, payments",
+    "part": 2,
+    "parts": 2,
+    "first": 1975,
+    "last": 2020,
+    "sections": 36
+   },
+   {
+    "key": "15",
+    "file": "15-garbage-and-recycling.md",
+    "label": "Title 15. Garbage and recycling",
+    "name": "Garbage and recycling",
+    "about": "Garbage accounts, pickup schedules, roll carts, dumpster rentals, recycling, yard waste",
+    "first": 2023,
+    "last": 2051,
+    "sections": 27
+   },
+   {
+    "key": "16",
+    "file": "16-mobile-home-parks.md",
+    "label": "Title 16. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Mobile home lot rules, cabanas, awnings, fencing, sheds, pest control, licenses",
+    "first": 2055,
+    "last": 2131,
+    "sections": 63
+   },
+   {
+    "key": "17",
+    "file": "17-building-code-1.md",
+    "label": "Title 17. Building code (part 1 of 2)",
+    "name": "Building code",
+    "about": "Building official authority, mechanical, plumbing and energy codes, notices, penalties, liability",
+    "part": 1,
+    "parts": 2,
+    "first": 2134,
+    "last": 2226,
+    "sections": 81
+   },
+   {
+    "key": "17",
+    "file": "17-building-code-2.md",
+    "label": "Title 17. Building code (part 2 of 2)",
+    "name": "Building code",
+    "about": "Building variances, wetlands, drug houses, permit prerequisites, air leakage, windows, roofs, ventilation",
+    "part": 2,
+    "parts": 2,
+    "first": 2227,
+    "last": 2310,
+    "sections": 72
+   },
+   {
+    "key": "18",
+    "file": "18-planning-and-appeals-1.md",
+    "label": "Title 18. Planning and appeals (part 1 of 2)",
+    "name": "Planning and appeals",
+    "about": "Planning commission, plan amendments, capital improvements, shoreline program, public notice, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 2313,
+    "last": 2384,
+    "sections": 62
+   },
+   {
+    "key": "18",
+    "file": "18-planning-and-appeals-2.md",
+    "label": "Title 18. Planning and appeals (part 2 of 2)",
+    "name": "Planning and appeals",
+    "about": "Latecomer reimbursements, development charges, historic register, board of adjustment, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 2387,
+    "last": 2468,
+    "sections": 72
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-1.md",
+    "label": "Title 19. Zoning code (part 1 of 7)",
+    "name": "Zoning code",
+    "about": "Zoning definitions for dwellings, density, kennels, hospitals, brew pubs, lot width",
+    "part": 1,
+    "parts": 7,
+    "first": 2472,
+    "last": 2680,
+    "sections": 203
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-2.md",
+    "label": "Title 19. Zoning code (part 2 of 7)",
+    "name": "Zoning code",
+    "about": "Zoning use districts, accessory uses, density, subdivisions, site plans, landscaping",
+    "part": 2,
+    "parts": 7,
+    "first": 2681,
+    "last": 2859,
+    "sections": 154
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-3.md",
+    "label": "Title 19. Zoning code (part 3 of 7)",
+    "name": "Zoning code",
+    "about": "Permitted uses, mixed use standards, manufactured home developments, mini facilities, monopoles",
+    "part": 3,
+    "parts": 7,
+    "first": 2860,
+    "last": 2925,
+    "sections": 57
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-4.md",
+    "label": "Title 19. Zoning code (part 4 of 7)",
+    "name": "Zoning code",
+    "about": "Planned residential developments, open space, temporary use permits, modifications, judicial review",
+    "part": 4,
+    "parts": 7,
+    "first": 2927,
+    "last": 2983,
+    "sections": 51
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-5.md",
+    "label": "Title 19. Zoning code (part 5 of 7)",
+    "name": "Zoning code",
+    "about": "Sign rules, freestanding signs, temporary signs, prohibited signs, permits, nonconforming signs, enforcement",
+    "part": 5,
+    "parts": 7,
+    "first": 2985,
+    "last": 3016,
+    "sections": 28
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-6.md",
+    "label": "Title 19. Zoning code (part 6 of 7)",
+    "name": "Zoning code",
+    "about": "Parking standards, bicycle parking, loading areas, landscaping, native vegetation, tree removal",
+    "part": 6,
+    "parts": 7,
+    "first": 3018,
+    "last": 3056,
+    "sections": 37
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-code-7.md",
+    "label": "Title 19. Zoning code (part 7 of 7)",
+    "name": "Zoning code",
+    "about": "Site plan review, design guidelines, expiration, adult entertainment zones, penalties",
+    "part": 7,
+    "parts": 7,
+    "first": 3058,
+    "last": 3163,
+    "sections": 82
+   },
+   {
+    "key": "20",
+    "file": "20-critical-areas-and-sepa-1.md",
+    "label": "Title 20. Critical areas and SEPA (part 1 of 2)",
+    "name": "Critical areas and SEPA",
+    "about": "Environmental checklists, impact statements, critical areas, mitigation, reasonable use, signs and fencing",
+    "part": 1,
+    "parts": 2,
+    "first": 3167,
+    "last": 3224,
+    "sections": 45
+   },
+   {
+    "key": "20",
+    "file": "20-critical-areas-and-sepa-2.md",
+    "label": "Title 20. Critical areas and SEPA (part 2 of 2)",
+    "name": "Critical areas and SEPA",
+    "about": "Wetlands, habitat areas, aquifer recharge, critical area reports, mitigation, performance bonds",
+    "part": 2,
+    "parts": 2,
+    "first": 3226,
+    "last": 3291,
+    "sections": 53
+   },
+   {
+    "key": "21",
+    "file": "21-subdivision-rules-1.md",
+    "label": "Title 21. Subdivision rules (part 1 of 2)",
+    "name": "Subdivision rules",
+    "about": "Plat applications, dedications, streets, alleys, blocks, local street limits, access easements",
+    "part": 1,
+    "parts": 2,
+    "first": 3295,
+    "last": 3349,
+    "sections": 48
+   },
+   {
+    "key": "21",
+    "file": "21-subdivision-rules-2.md",
+    "label": "Title 21. Subdivision rules (part 2 of 2)",
+    "name": "Subdivision rules",
+    "about": "Street trees, landscape buffers, stormwater ponds, boundary adjustments, binding site plans",
+    "part": 2,
+    "parts": 2,
+    "first": 3350,
+    "last": 3462,
+    "sections": 60
+   },
+   {
+    "key": "b6",
+    "file": "b06-union-labor-contract.md",
+    "label": "Title 6 (second numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Entry-level and lateral hires, probation, seniority, employee roster, termination, work hours",
+    "first": 3463,
+    "last": 3470,
+    "sections": 8
+   },
+   {
+    "key": "b7",
+    "file": "b07-union-labor-contract.md",
+    "label": "Title 7 (second numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Twelve-hour shift rotation, immediate call during breaks",
+    "first": 3471,
+    "last": 3472,
+    "sections": 2
+   },
+   {
+    "key": "b8",
+    "file": "b08-union-labor-contract.md",
+    "label": "Title 8 (second numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Overtime, callbacks, court time, holidays, wages, specialty pay, leaves",
+    "first": 3473,
+    "last": 3483,
+    "sections": 11
+   },
+   {
+    "key": "b12",
+    "file": "b12-union-labor-contract.md",
+    "label": "Title 12 (second numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Compassionate leave, military leave and orders, vacation",
+    "first": 3484,
+    "last": 3488,
+    "sections": 5
+   },
+   {
+    "key": "b13",
+    "file": "b13-union-labor-contract.md",
+    "label": "Title 13 (second numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Transfers, leaves of absence, seniority scheduling, uniforms, training, grievances",
+    "first": 3489,
+    "last": 3499,
+    "sections": 11
+   },
+   {
+    "key": "b19",
+    "file": "b19-union-labor-contract.md",
+    "label": "Title 19 (second numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Time limits, arbitration, liability insurance, health and welfare, drug testing, union membership",
+    "first": 3500,
+    "last": 3530,
+    "sections": 26
+   },
+   {
+    "key": "c6",
+    "file": "c06-union-labor-contract.md",
+    "label": "Title 6 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Initial probation, entry-level hires, promotion probation, hours of work",
+    "first": 3532,
+    "last": 3540,
+    "sections": 5
+   },
+   {
+    "key": "c7",
+    "file": "c07-union-labor-contract.md",
+    "label": "Title 7 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Immediate call during rest and lunch breaks",
+    "first": 3541,
+    "last": 3541,
+    "sections": 1
+   },
+   {
+    "key": "c8",
+    "file": "c08-union-labor-contract.md",
+    "label": "Title 8 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Overtime, rates, callbacks, court time, holidays, wages and specialty pay",
+    "first": 3542,
+    "last": 3551,
+    "sections": 9
+   },
+   {
+    "key": "c11",
+    "file": "c11-union-labor-contract.md",
+    "label": "Title 11 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Specialty assignments and leaves other than vacation",
+    "first": 3552,
+    "last": 3553,
+    "sections": 2
+   },
+   {
+    "key": "c12",
+    "file": "c12-union-labor-contract.md",
+    "label": "Title 12 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Compassionate leave, family definition, military orders, vacation",
+    "first": 3554,
+    "last": 3558,
+    "sections": 4
+   },
+   {
+    "key": "c13",
+    "file": "c13-union-labor-contract.md",
+    "label": "Title 13 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Seniority, scheduling, shift requests, distance from residence",
+    "first": 3560,
+    "last": 3564,
+    "sections": 4
+   },
+   {
+    "key": "c15",
+    "file": "c15-union-labor-contract.md",
+    "label": "Title 15 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Uniforms, equipment, weapons and gear, training, grievances, insurance, health and welfare",
+    "first": 3565,
+    "last": 3578,
+    "sections": 11
+   },
+   {
+    "key": "c24",
+    "file": "c24-union-labor-contract.md",
+    "label": "Title 24 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Interview notice, investigations, police association recognition, drug testing, union membership",
+    "first": 3579,
+    "last": 3605,
+    "sections": 17
+   },
+   {
+    "key": "c3",
+    "file": "c03-union-labor-contract.md",
+    "label": "Title 3 (third numbering). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Grievance committee, negotiations, bulletin boards, management rights, salary and wages",
+    "first": 3606,
+    "last": 3611,
+    "sections": 6
+   },
+   {
+    "key": "d6",
+    "file": "d06-union-labor-contract.md",
+    "label": "Title 6 (numbering 4). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Pay dates, firefighter and paramedic ranks, battalion chief, working out of class",
+    "first": 3612,
+    "last": 3619,
+    "sections": 5
+   },
+   {
+    "key": "d8",
+    "file": "d08-union-labor-contract.md",
+    "label": "Title 8 (numbering 4). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Short-term vacancies, minimum service, hours of duty",
+    "first": 3620,
+    "last": 3622,
+    "sections": 3
+   },
+   {
+    "key": "d9",
+    "file": "d09-union-labor-contract.md",
+    "label": "Title 9 (numbering 4). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Physical fitness, house chores, community events, bid assignments, overtime and callback",
+    "first": 3623,
+    "last": 3628,
+    "sections": 6
+   },
+   {
+    "key": "d11",
+    "file": "d11-union-labor-contract.md",
+    "label": "Title 11 (numbering 4). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Vacation, sick leave, compensatory time, shift trades, bereavement, education, drug testing, seniority",
+    "first": 3629,
+    "last": 3654,
+    "sections": 26
+   },
+   {
+    "key": "d33",
+    "file": "d33-union-labor-contract.md",
+    "label": "Title 33 (numbering 4). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Grievance mediation and arbitration, arbitration costs, wellness fitness standards, union rights",
+    "first": 3655,
+    "last": 3667,
+    "sections": 13
+   },
+   {
+    "key": "d5",
+    "file": "d05-union-labor-contract.md",
+    "label": "Title 5 (numbering 4). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Employee classifications, step advancement, performance reviews, assistant harbormaster positions",
+    "first": 3668,
+    "last": 3677,
+    "sections": 9
+   },
+   {
+    "key": "e6",
+    "file": "e06-union-labor-contract.md",
+    "label": "Title 6 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Seniority, city seniority, bargaining unit seniority, layoffs",
+    "first": 3678,
+    "last": 3686,
+    "sections": 9
+   },
+   {
+    "key": "e7",
+    "file": "e07-union-labor-contract.md",
+    "label": "Title 7 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Workday schedules, attendance, comp time, meal and break periods, call-back order",
+    "first": 3687,
+    "last": 3704,
+    "sections": 17
+   },
+   {
+    "key": "e8",
+    "file": "e08-union-labor-contract.md",
+    "label": "Title 8 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Employee positions, wages, longevity pay, appendix of positions",
+    "first": 3705,
+    "last": 3709,
+    "sections": 5
+   },
+   {
+    "key": "e9",
+    "file": "e09-union-labor-contract.md",
+    "label": "Title 9 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Health and welfare benefits, part-time benefit eligibility",
+    "first": 3711,
+    "last": 3717,
+    "sections": 7
+   },
+   {
+    "key": "e10",
+    "file": "e10-union-labor-contract.md",
+    "label": "Title 10 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Safety equipment, uniforms, required safety rules, technology",
+    "first": 3718,
+    "last": 3725,
+    "sections": 8
+   },
+   {
+    "key": "e12",
+    "file": "e12-union-labor-contract.md",
+    "label": "Title 12 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Grievance definitions, time limits, submission of grievances",
+    "first": 3726,
+    "last": 3730,
+    "sections": 5
+   },
+   {
+    "key": "e13",
+    "file": "e13-union-labor-contract.md",
+    "label": "Title 13 (numbering 5). Union labor contract",
+    "name": "Union labor contract",
+    "about": "Union leave, time off for union training and conventions",
+    "first": 3731,
+    "last": 3735,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six hens on single-family or duplex lots, one per 1,500 sq ft of lot. No roosters. No coops in front yards or side yards facing a street. Private covenants may bar hens.",
+    "sections": [
+     1320
+    ],
+    "cites": [
+     {
+      "n": 1320,
+      "name": "§ 7.42.010",
+      "file": "07-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential: up to 6 feet on side and rear lot lines. Within the front setback, 3 feet maximum and not sight-obscuring. Corner lots have extra limits.",
+    "sections": [
+     3044
+    ],
+    "cites": [
+     {
+      "n": 3044,
+      "name": "§ 19.46.050",
+      "file": "19-zoning-code-6.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dangerous and potentially dangerous dogs must be registered yearly, with proof of microchip and $250,000 liability insurance or bond. A dog off its owner's property without a leash or control is running at large.",
+    "sections": [
+     1294,
+     1240
+    ],
+    "cites": [
+     {
+      "n": 1294,
+      "name": "§ 7.32.100",
+      "file": "07-animal-control.md"
+     },
+     {
+      "n": 1240,
+      "name": "§ 7.04.085",
+      "file": "07-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog with a known tendency to attack, or that bites unprovoked or menacingly chases someone, can be declared dangerous or potentially dangerous. Owners get 14 days to respond.",
+    "sections": [
+     1287,
+     1289
+    ],
+    "cites": [
+     {
+      "n": 1287,
+      "name": "§ 7.32.030",
+      "file": "07-animal-control.md"
+     },
+     {
+      "n": 1289,
+      "name": "§ 7.32.050",
+      "file": "07-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that annoys, disturbs or endangers others in Oak Harbor is unlawful. Needless horn sounding and amplified vehicle sound plainly audible 30 feet away are listed violations.",
+    "sections": [
+     1196,
+     1197
+    ],
+    "cites": [
+     {
+      "n": 1196,
+      "name": "§ 6.56.020",
+      "file": "06-crimes-parks-and-harbor-3.md"
+     },
+     {
+      "n": 1197,
+      "name": "§ 6.56.030",
+      "file": "06-crimes-parks-and-harbor-3.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking or storing an apparently inoperable vehicle on a city street, alley or public land is unlawful. That includes RVs, campers and trailers that look unsafe or are missing key parts.",
+    "sections": [
+     1484
+    ],
+    "cites": [
+     {
+      "n": 1484,
+      "name": "§ 10.12.185",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Wheeled all-terrain vehicles may use city streets posted 35 mph or less, with required lights, mirror, horn and proof of insurance. Helmets needed unless enclosed.",
+    "sections": [
+     1516,
+     1517
+    ],
+    "cites": [
+     {
+      "n": 1516,
+      "name": "§ 10.30.030",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 1517,
+      "name": "§ 10.30.040",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing a junk vehicle or its parts on any property is a public nuisance open to removal. A junk vehicle meets any three of: three years old or older, extensively damaged, inoperable, or scrap value only.",
+    "sections": [
+     1502,
+     1504
+    ],
+    "cites": [
+     {
+      "n": 1502,
+      "name": "§ 10.28.020",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 1504,
+      "name": "§ 10.28.040",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner of property abutting a sidewalk must maintain it and remove obstructions. The section does not name snow.",
+    "sections": [
+     1608
+    ],
+    "cites": [
+     {
+      "n": 1608,
+      "name": "§ 11.12.010",
+      "file": "11-streets-and-right-of-way-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work exempt from permit includes one-story detached tool sheds and playhouses. An exemption does not allow work that breaks the code. The exemption list is cut off in this text.",
+    "sections": [
+     2142
+    ],
+    "cites": [
+     {
+      "n": 2142,
+      "name": "§ 17.05.060",
+      "file": "17-building-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds, storage buildings, garages and shops up to 600 sq ft are allowed as accessory uses under the zone's rules. One-story detached tool sheds need no building permit.",
+    "sections": [
+     2860,
+     2142
+    ],
+    "cites": [
+     {
+      "n": 2860,
+      "name": "§ 19.20.1010",
+      "file": "19-zoning-code-3.md"
+     },
+     {
+      "n": 2142,
+      "name": "§ 17.05.060",
+      "file": "17-building-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and rummage sales do not need a special event permit. They are not home occupations.",
+    "sections": [
+     895,
+     2590
+    ],
+    "cites": [
+     {
+      "n": 895,
+      "name": "§ 5.55.020",
+      "file": "05-business-licenses-and-permits-2.md"
+     },
+     {
+      "n": 2590,
+      "name": "§ 19.08.380",
+      "file": "19-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home business run by residents plus one nonresident worker is an accessory use. More nonresident workers need a conditional use permit.",
+    "sections": [
+     2590
+    ],
+    "cites": [
+     {
+      "n": 2590,
+      "name": "§ 19.08.380",
+      "file": "19-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and canvassers need a city permit. Exempt: local newspapers, farm produce, political or First Amendment speech, and charities with 501(c)(3) status.",
+    "sections": [
+     871
+    ],
+    "cites": [
+     {
+      "n": 871,
+      "name": "§ 5.45.030",
+      "file": "05-business-licenses-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18s may not be on city streets, parks, docks or vacant land without permission from 11 p.m. to 5 a.m. Sunday through Thursday, and 1 a.m. to 5 a.m. Saturday and Sunday.",
+    "sections": [
+     1085
+    ],
+    "cites": [
+     {
+      "n": 1085,
+      "name": "§ 6.33.040",
+      "file": "06-crimes-parks-and-harbor-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in indoor public places and workplaces, and within 25 feet of them. Vaping rules cover indoor public places, not private homes.",
+    "sections": [
+     1186,
+     1189
+    ],
+    "cites": [
+     {
+      "n": 1186,
+      "name": "§ 6.45.005",
+      "file": "06-crimes-parks-and-harbor-3.md"
+     },
+     {
+      "n": 1189,
+      "name": "§ 6.46.020",
+      "file": "06-crimes-parks-and-harbor-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing or using fireworks is prohibited. Exceptions include permitted public displays and some consumer fireworks where other law allows. Selling fireworks needs a city permit.",
+    "sections": [
+     1332,
+     859
+    ],
+    "cites": [
+     {
+      "n": 1332,
+      "name": "§ 5601.1.3",
+      "file": "08-fire-code.md"
+     },
+     {
+      "n": 859,
+      "name": "§ 5.40.020",
+      "file": "05-business-licenses-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings where drugs were made or stored can be cut off from utilities, secured, and kept closed until the health district releases them. Abandoned property is property left unsecured or open to others.",
+    "sections": [
+     2251,
+     1060
+    ],
+    "cites": [
+     {
+      "n": 2251,
+      "name": "§ 17.22.080",
+      "file": "17-building-code-2.md"
+     },
+     {
+      "n": 1060,
+      "name": "§ 6.25.020",
+      "file": "06-crimes-parks-and-harbor-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use city-provided roll carts (OHMC 15.04). Set them at the curb facing the street, lids closed, 3 feet clear, by 7 a.m. on pickup day. Remove them the same day.",
+    "sections": [
+     2032,
+     2034
+    ],
+    "cites": [
+     {
+      "n": 2032,
+      "name": "(2) Location for All Containers",
+      "file": "15-garbage-and-recycling.md"
+     },
+     {
+      "n": 2034,
+      "name": "(1) Roll Cart Requirements for Commercial and…",
+      "file": "15-garbage-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations are misdemeanors with a fine up to $300, each week a separate violation. Chapter 16.60 violations carry up to $500 or six months in jail, each day separate.",
+    "sections": [
+     3158,
+     2131
+    ],
+    "cites": [
+     {
+      "n": 3158,
+      "name": "§ 19.100.010",
+      "file": "19-zoning-code-7.md"
+     },
+     {
+      "n": 2131,
+      "name": "§ 16.60.050",
+      "file": "16-mobile-home-parks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "pools",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "International Building Code, which governs building permits and construction: adopted by § 17.05.015.",
+   "International Mechanical Code, which governs heating and ventilation work: adopted by § 17.10.020.",
+   "Washington smoking law, RCW 70.160, which the smoking rules adopt: adopted by § 6.45.005."
+  ],
+  "topics": {
+   "pets-and-animals": 87,
+   "yards-and-weeds": 69,
+   "fences": 13,
+   "noise": 10,
+   "trash-and-burning": 41,
+   "parking-and-vehicles": 69,
+   "traffic": 114,
+   "streets-and-sidewalks": 176,
+   "building-and-permits": 264,
+   "zoning": 715,
+   "housing-and-rentals": 131,
+   "nuisances": 90,
+   "home-business": 5,
+   "business-licenses": 206,
+   "alcohol-and-tobacco": 34,
+   "fire-and-fireworks": 78,
+   "signs": 46,
+   "utilities": 386,
+   "taxes-and-fees": 317,
+   "parks-and-public-property": 124,
+   "public-offenses": 178,
+   "health": 77,
+   "emergencies": 58,
+   "enforcement": 357,
+   "government": 743
+  }
+ }
+}

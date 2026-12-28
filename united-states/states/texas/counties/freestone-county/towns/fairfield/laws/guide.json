@@ -1,0 +1,534 @@
+{
+ "us-tx-fairfield/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 768,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Code rules, records management, historic district approvals, penalties, facility procedures",
+    "first": 4,
+    "last": 99,
+    "sections": 88
+   },
+   {
+    "key": "2",
+    "file": "02-animals.md",
+    "label": "Title 2. Animals",
+    "name": "Animals",
+    "about": "Animal shelter, impounding, dangerous dogs, rabies, hog limits, animal sales",
+    "first": 102,
+    "last": 161,
+    "sections": 55
+   },
+   {
+    "key": "3",
+    "file": "03-buildings-and-housing-1.md",
+    "label": "Title 3. Buildings and housing (part 1 of 2)",
+    "name": "Buildings and housing",
+    "about": "Dilapidated buildings, boarding houses, building permits, board, repairs, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 164,
+    "last": 287,
+    "sections": 79
+   },
+   {
+    "key": "3",
+    "file": "03-buildings-and-housing-2.md",
+    "label": "Title 3. Buildings and housing (part 2 of 2)",
+    "name": "Buildings and housing",
+    "about": "Mobile home placement, tiedowns, skirting, driveways, plats, house numbers",
+    "part": 2,
+    "parts": 2,
+    "first": 289,
+    "last": 382,
+    "sections": 80
+   },
+   {
+    "key": "4",
+    "file": "04-business-regulations-1.md",
+    "label": "Title 4. Business regulations (part 1 of 2)",
+    "name": "Business regulations",
+    "about": "Solicitors, secondhand goods records, junkyards, wrecker fees, adult motels, day cares",
+    "part": 1,
+    "parts": 2,
+    "first": 386,
+    "last": 486,
+    "sections": 90
+   },
+   {
+    "key": "4",
+    "file": "04-business-regulations-2.md",
+    "label": "Title 4. Business regulations (part 2 of 2)",
+    "name": "Business regulations",
+    "about": "Well drilling permits, site rules, abandoned wells, fencing, bonds",
+    "part": 2,
+    "parts": 2,
+    "first": 488,
+    "last": 536,
+    "sections": 42
+   },
+   {
+    "key": "5",
+    "file": "05-fire-prevention.md",
+    "label": "Title 5. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Open burning, fire investigations, fire marshal inspections, hazardous conditions, penalties",
+    "first": 539,
+    "last": 555,
+    "sections": 17
+   },
+   {
+    "key": "6",
+    "file": "06-health-and-sanitation.md",
+    "label": "Title 6. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Health certificates for food handlers, sanitation rules, weeds, rubbish, out-of-date signs",
+    "first": 559,
+    "last": 605,
+    "sections": 45
+   },
+   {
+    "key": "7",
+    "file": "07-court-fees.md",
+    "label": "Title 7. Court fees",
+    "name": "Court fees",
+    "about": "Municipal court technology and building security funds",
+    "first": 608,
+    "last": 609,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-vehicles-and-ambulances.md",
+    "label": "Title 8. Nuisances, vehicles and ambulances",
+    "name": "Nuisances, vehicles and ambulances",
+    "about": "Public drinking, noise, towed vehicles, auctions, junk removal, ambulance service rules",
+    "first": 611,
+    "last": 644,
+    "sections": 31
+   },
+   {
+    "key": "9",
+    "file": "09-city-personnel.md",
+    "label": "Title 9. City personnel",
+    "name": "City personnel",
+    "about": "Retiree health benefits, hiring, nepotism, conflicts of interest, political activity",
+    "first": 646,
+    "last": 665,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions.md",
+    "label": "Title 10. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Final plats, construction plans, variances, streets, lots, water and sewer systems",
+    "first": 669,
+    "last": 711,
+    "sections": 41
+   },
+   {
+    "key": "11",
+    "file": "11-taxes.md",
+    "label": "Title 11. Taxes",
+    "name": "Taxes",
+    "about": "Bingo tax, homestead exemption, sales and use tax, utility taxes, penalties",
+    "first": 713,
+    "last": 724,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-rules.md",
+    "label": "Title 12. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Driving rules, speed limits, turns, U-turns, parking, bicycles, pedestrians",
+    "first": 729,
+    "last": 840,
+    "sections": 108
+   },
+   {
+    "key": "13",
+    "file": "13-garbage-and-sewer.md",
+    "label": "Title 13. Garbage and sewer",
+    "name": "Garbage and sewer",
+    "about": "Garbage containers, dumping grounds, sewer rates, grease interceptors, prohibited discharges, disconnection",
+    "first": 847,
+    "last": 906,
+    "sections": 58
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Homes on alley pickup set garbage containers at the rear of the lot, never in the alley. Street pickup goes inside the curbline. Brush goes between curb and sidewalk.",
+    "sections": [
+     855,
+     852
+    ],
+    "cites": [
+     {
+      "n": 855,
+      "name": "§ 13.02.009",
+      "file": "13-garbage-and-sewer.md"
+     },
+     {
+      "n": 852,
+      "name": "§ 13.02.006",
+      "file": "13-garbage-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run loose on public streets, sidewalks, parks or unfenced land in city limits. Impounded dogs unvaccinated for rabies must be vaccinated before release.",
+    "sections": [
+     123,
+     133
+    ],
+    "cites": [
+     {
+      "n": 123,
+      "name": "§ 2.03.002",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 133,
+      "name": "§ 2.03.065",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unnecessary noise that disturbs the peace or interferes with enjoyment of property is banned in city limits. Sound plainly audible 50 feet away is evidence of a violation.",
+    "sections": [
+     613,
+     615
+    ],
+    "cites": [
+     {
+      "n": 613,
+      "name": "§ 8.02.002",
+      "file": "08-nuisances-vehicles-and-ambulances.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 8.02.004",
+      "file": "08-nuisances-vehicles-and-ambulances.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and brush may not exceed 12 inches on any lot. Weeds over 48 inches, or immediately dangerous, may be cut without notice, with owner notice within 10 days.",
+    "sections": [
+     591,
+     596
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "§ 6.03.003",
+      "file": "06-health-and-sanitation.md"
+     },
+     {
+      "n": 596,
+      "name": "§ 6.03.008",
+      "file": "06-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked car: inoperable, with expired or no plate, for 30 days on private property or 72 hours on public. Removal needs 10 days' notice. Fully enclosed cars are exempt.",
+    "sections": [
+     624,
+     636
+    ],
+    "cites": [
+     {
+      "n": 624,
+      "name": "§ 8.04.001",
+      "file": "08-nuisances-vehicles-and-ambulances.md"
+     },
+     {
+      "n": 636,
+      "name": "§ 8.04.062",
+      "file": "08-nuisances-vehicles-and-ambulances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for building, enlarging, altering, repairing, moving or demolishing any building or structure. Ordinary minor repairs may proceed without one with building official approval.",
+    "sections": [
+     209,
+     210
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 3.02.001",
+      "file": "03-buildings-and-housing-1.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 3.02.002",
+      "file": "03-buildings-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of trash, garbage, debris, building materials or vegetation is unlawful in city limits. A permit may be requested only for extreme hardship. Violations carry $200 to $2,000 fines.",
+    "sections": [
+     539
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 5.01.001",
+      "file": "05-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Combustible fireworks may not be fired or thrown anywhere in city limits. Keeping them to sell is barred, except wholesale sales.",
+    "sections": [
+     553,
+     554
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 5.04.002",
+      "file": "05-fire-prevention.md"
+     },
+     {
+      "n": 554,
+      "name": "§ 5.04.003",
+      "file": "05-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations without a set penalty carry a fine up to $500; fire, zoning, health and refuse violations up to $2,000. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     12
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 1.01.009",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping chickens or other fowl becomes a nuisance if pens produce annoying odors or stay unclean, as the city health officer decides. The sections shown set no flock size.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "§ 2.01.002",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs follow the state definition in Health and Safety Code section 822.041, regulated under that chapter. The sections shown name no banned breeds.",
+    "sections": [
+     124
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 2.03.003",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a city permit first, including a background check and proof of bonding. Door-to-door work is allowed 9 a.m. to 7 p.m. only.",
+    "sections": [
+     392,
+     404
+    ],
+    "cites": [
+     {
+      "n": 392,
+      "name": "§ 4.03.004",
+      "file": "04-business-regulations-1.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 4.03.016",
+      "file": "04-business-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must secure vacant buildings and fix fire hazards. The fire marshal may order repairs within five days; a judge may allow city repairs at owner's cost or civil fines.",
+    "sections": [
+     548,
+     279,
+     284
+    ],
+    "cites": [
+     {
+      "n": 548,
+      "name": "§ 5.02.009",
+      "file": "05-fire-prevention.md"
+     },
+     {
+      "n": 279,
+      "name": "§ 3.05.005",
+      "file": "03-buildings-and-housing-1.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 3.05.010",
+      "file": "03-buildings-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a building permit. Without a plat or ordinance setback, the building official sets the minimum setback line on each lot.",
+    "sections": [
+     209,
+     226
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 3.02.001",
+      "file": "03-buildings-and-housing-1.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 3.03.054",
+      "file": "03-buildings-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "The city adopted the 2006 International Swimming Pool Code for hazards from pool installations.",
+    "sections": [
+     236
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 3.03.301",
+      "file": "03-buildings-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Food employees may not use tobacco in any form in rooms where food is prepared. The sections shown set no wider smoking or vaping ban.",
+    "sections": [
+     586
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 6.02.057",
+      "file": "06-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not park on sidewalks, crosswalks or intersections, in front of driveways, or within 15 feet of a fire hydrant, with exceptions.",
+    "sections": [
+     802
+    ],
+    "cites": [
+     {
+      "n": 802,
+      "name": "§ 12.05.004",
+      "file": "12-traffic-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The Texas dangerous dog law (Health and Safety Code, ch. 822, subch. D), adopted by reference in § 2.03.003.",
+   "The International Swimming Pool Code, 2006 edition, adopted by reference in § 3.03.301.",
+   "The International Plumbing Code, 2006 edition, adopted by reference in § 3.03.201."
+  ],
+  "topics": {
+   "pets-and-animals": 56,
+   "yards-and-weeds": 4,
+   "fences": 4,
+   "noise": 8,
+   "trash-and-burning": 25,
+   "parking-and-vehicles": 51,
+   "traffic": 103,
+   "streets-and-sidewalks": 52,
+   "building-and-permits": 88,
+   "zoning": 62,
+   "housing-and-rentals": 63,
+   "nuisances": 49,
+   "business-licenses": 99,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 21,
+   "signs": 5,
+   "utilities": 111,
+   "taxes-and-fees": 55,
+   "parks-and-public-property": 14,
+   "public-offenses": 31,
+   "health": 65,
+   "emergencies": 33,
+   "enforcement": 96,
+   "government": 127
+  }
+ }
+}

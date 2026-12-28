@@ -1,0 +1,677 @@
+{
+ "us-wy-worland/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 724,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code republication notes, chapter and section numbering",
+    "first": 5,
+    "last": 6,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, severability, implied powers, general penalty, corporate seal, council wards",
+    "first": 18,
+    "last": 29,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-officers-and-emergency-management.md",
+    "label": "Chapter 2. Officers and emergency management",
+    "name": "Officers and emergency management",
+    "about": "Officer appointments, bond fund rules, master plan, emergency management, airport maintenance",
+    "first": 35,
+    "last": 82,
+    "sections": 48
+   },
+   {
+    "key": "2A",
+    "file": "02a-airport-rules-and-zoning.md",
+    "label": "Chapter 2A. Airport rules and zoning",
+    "name": "Airport rules and zoning",
+    "about": "Airport operating rules, aircraft safety, airport zones, height limits, noise compatibility, penalties",
+    "first": 87,
+    "last": 105,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-and-animals-at-large.md",
+    "label": "Chapter 3. Alcohol and animals at large",
+    "name": "Alcohol and animals at large",
+    "about": "Alcohol sale hours, minors, public drinking, animals at large, impoundment, redemption",
+    "first": 109,
+    "last": 125,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Dogs and cats at large, impoundment, cruelty, pet licenses, kennels, chicken permits",
+    "first": 126,
+    "last": 155,
+    "sections": 23
+   },
+   {
+    "key": "5",
+    "file": "05-bicycle-registration.md",
+    "label": "Chapter 5. Bicycle registration",
+    "name": "Bicycle registration",
+    "about": "Bicycle registration, fees, serial numbers, registration plates, sidewalk rules",
+    "first": 159,
+    "last": 170,
+    "sections": 9
+   },
+   {
+    "key": "7",
+    "file": "07-building-codes-and-contractors.md",
+    "label": "Chapter 7. Building codes and contractors",
+    "name": "Building codes and contractors",
+    "about": "International building codes, permit fees, occupancy certificates, property maintenance, contractor licenses, board",
+    "first": 175,
+    "last": 225,
+    "sections": 50
+   },
+   {
+    "key": "7A",
+    "file": "07a-cemetery-rules.md",
+    "label": "Chapter 7A. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Plots, headstones, memorials, grave filling, burial gardens, hours, fees",
+    "first": 229,
+    "last": 250,
+    "sections": 22
+   },
+   {
+    "key": "8",
+    "file": "08-municipal-court.md",
+    "label": "Chapter 8. Municipal court",
+    "name": "Municipal court",
+    "about": "Jurisdiction, complaints, bail and bonds, fines, appeals, jail confinement",
+    "first": 254,
+    "last": 267,
+    "sections": 13
+   },
+   {
+    "key": "10A",
+    "file": "10a-floodplain-rules.md",
+    "label": "Chapter 10A. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Floodplain permits, administrator duties, variances, manufactured homes, recreational vehicles, floodways, penalties",
+    "first": 275,
+    "last": 298,
+    "sections": 24
+   },
+   {
+    "key": "11",
+    "file": "11-solid-waste-and-weeds.md",
+    "label": "Chapter 11. Solid waste and weeds",
+    "name": "Solid waste and weeds",
+    "about": "Waste accumulation, burning, containers, collection, sanitation fees, weed removal, nuisance removal",
+    "first": 302,
+    "last": 325,
+    "sections": 23
+   },
+   {
+    "key": "13",
+    "file": "13-special-business-licenses.md",
+    "label": "Chapter 13. Special business licenses",
+    "name": "Special business licenses",
+    "about": "License issuance, palmistry and fortune telling licenses, telephone secretarial service licenses, fees",
+    "first": 329,
+    "last": 341,
+    "sections": 12
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-and-parking-rules.md",
+    "label": "Chapter 14. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Crosswalks, careful driving, speed contests, parking tickets, abandoned vehicles, driver licenses",
+    "first": 346,
+    "last": 371,
+    "sections": 23
+   },
+   {
+    "key": "14A",
+    "file": "14a-noise-rules.md",
+    "label": "Chapter 14A. Noise rules",
+    "name": "Noise rules",
+    "about": "Loud and unnecessary noise, motorized vehicles, special permits, use districts, violations",
+    "first": 373,
+    "last": 381,
+    "sections": 9
+   },
+   {
+    "key": "15",
+    "file": "15-misdemeanors-and-public-safety.md",
+    "label": "Chapter 15. Misdemeanors and public safety",
+    "name": "Misdemeanors and public safety",
+    "about": "Assault, firearms, disorderly conduct, false alarms, drugs, petit theft, golf carts, snowmobiles",
+    "first": 383,
+    "last": 419,
+    "sections": 36
+   },
+   {
+    "key": "16",
+    "file": "16-secondhand-goods-dealers.md",
+    "label": "Chapter 16. Secondhand goods dealers",
+    "name": "Secondhand goods dealers",
+    "about": "Dealer licenses, transaction records, ten-day holds, inspections, transactions with minors",
+    "first": 421,
+    "last": 427,
+    "sections": 7
+   },
+   {
+    "key": "17",
+    "file": "17.md",
+    "label": "Chapter 17",
+    "name": "",
+    "about": "Prohibited activities, exceptions, permit rules, application fee, operating without a permit",
+    "first": 431,
+    "last": 439,
+    "sections": 9
+   },
+   {
+    "key": "18A",
+    "file": "18a-sign-code.md",
+    "label": "Chapter 18A. Sign code",
+    "name": "Sign code",
+    "about": "Sign permits, fees, prohibited signs, zone rules, maintenance, abandoned signs, variances",
+    "first": 443,
+    "last": 461,
+    "sections": 19
+   },
+   {
+    "key": "19",
+    "file": "19-streets-sidewalks-and-excavations.md",
+    "label": "Chapter 19. Streets, sidewalks and excavations",
+    "name": "Streets, sidewalks and excavations",
+    "about": "Obstructions, street debris, excavation permits, design standards, street maintenance, backfilling, penalties",
+    "first": 466,
+    "last": 483,
+    "sections": 15
+   },
+   {
+    "key": "20",
+    "file": "20-subdivision-regulations-1.md",
+    "label": "Chapter 20. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Subdivision review, final plats, vacating streets, reassigning public grounds, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 489,
+    "last": 546,
+    "sections": 58
+   },
+   {
+    "key": "20",
+    "file": "20-subdivision-regulations-2.md",
+    "label": "Chapter 20. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Guarantees, improvements, storm drainage, streets, fire hydrants, replats, street signs",
+    "part": 2,
+    "parts": 2,
+    "first": 547,
+    "last": 602,
+    "sections": 56
+   },
+   {
+    "key": "20A",
+    "file": "20a-local-tax-collection.md",
+    "label": "Chapter 20A. Local tax collection",
+    "name": "Local tax collection",
+    "about": "Tax imposition and collection, returns, penalties, hearings, state sales tax provisions",
+    "first": 604,
+    "last": 632,
+    "sections": 29
+   },
+   {
+    "key": "21A",
+    "file": "21a-telephone-rates-and-service.md",
+    "label": "Chapter 21A. Telephone rates and service",
+    "name": "Telephone rates and service",
+    "about": "Telephone rate filings, customer service centers, subscriber notices, billing, penalties",
+    "first": 640,
+    "last": 660,
+    "sections": 21
+   },
+   {
+    "key": "22",
+    "file": "22-trees-and-tree-board.md",
+    "label": "Chapter 22. Trees and tree board",
+    "name": "Trees and tree board",
+    "about": "Tree board, planting distances, public tree care, pruning, dead tree removal, interference",
+    "first": 662,
+    "last": 675,
+    "sections": 13
+   },
+   {
+    "key": "23",
+    "file": "23-water-and-sewer-service-1.md",
+    "label": "Chapter 23. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water service installation, shutoffs, meter testing, wastewater discharge, sewer replacement fund",
+    "part": 1,
+    "parts": 2,
+    "first": 683,
+    "last": 741,
+    "sections": 57
+   },
+   {
+    "key": "23",
+    "file": "23-water-and-sewer-service-2.md",
+    "label": "Chapter 23. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Sewer rates, wastewater permits, pollutant controls, sampling, enforcement, legal action",
+    "part": 2,
+    "parts": 2,
+    "first": 742,
+    "last": 758,
+    "sections": 16
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-code-1.md",
+    "label": "Chapter 24. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Zoning districts, accessory uses, yards, car washes, miniwarehouses, special exemption permits",
+    "part": 1,
+    "parts": 2,
+    "first": 763,
+    "last": 818,
+    "sections": 55
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-code-2.md",
+    "label": "Chapter 24. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Amendment procedures, landscaping requirements, site plan review, nonconforming properties, solar collectors, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 819,
+    "last": 851,
+    "sections": 32
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Side and rear yard fences: six feet max. Front yard fences: four feet max, open above 42 inches on corner lots. Industrial LI and HI zones differ. Measured from adjacent ground.",
+    "sections": [
+     784
+    ],
+    "cites": [
+     {
+      "n": 784,
+      "name": "§ 24-10-3",
+      "file": "24-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs and cats five months or older need a yearly city license: $12.50 if fixed, $35 if not. Off your property, dogs must be on a leash or chain.",
+    "sections": [
+     154,
+     127
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 4-26",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 127,
+      "name": "§ 4-1-2",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, with a yearly city permit costing $25 per residence, for people 18 or older. Up to eight chickens, no roosters, in a fenced pen and predator-proof coop.",
+    "sections": [
+     155
+    ],
+    "cites": [
+     {
+      "n": 155,
+      "name": "§ 4-30",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put containers at the curb on pickup day and remove them after pickup. Keep construction waste, hazardous waste, tires, appliances, furniture, mattresses and dirt out of city containers.",
+    "sections": [
+     310,
+     311
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 11-9",
+      "file": "11-solid-waste-and-weeds.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 11-10",
+      "file": "11-solid-waste-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings: 24 feet tall maximum, covering up to 30 percent of the rear yard. Tool sheds may go in the rear or side yard, subject to setbacks.",
+    "sections": [
+     783
+    ],
+    "cites": [
+     {
+      "n": 783,
+      "name": "§ 24-10-2",
+      "file": "24-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, in residential districts, with board approval. Residents only, with no outside storage, using at most one room or 25 percent of a floor, whichever is less.",
+    "sections": [
+     781,
+     782
+    ],
+    "cites": [
+     {
+      "n": 781,
+      "name": "§ 24-10-1",
+      "file": "24-zoning-code-1.md"
+     },
+     {
+      "n": 782,
+      "name": "Zoning",
+      "file": "24-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary or unusual noise that disturbs anyone in the city is unlawful, including yelling or loud sound devices. Sound clearly audible 50 feet away is evidence of a violation.",
+    "sections": [
+     381
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 14A-8",
+      "file": "14a-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No. Burning waste is unlawful inside city limits, and leaves and grass count as waste. Only the mayor and fire marshal together can grant a written permit, in isolated cases.",
+    "sections": [
+     304,
+     302
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 11-3",
+      "file": "11-solid-waste-and-weeds.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 11-1",
+      "file": "11-solid-waste-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using, setting off or selling fireworks inside city limits is a misdemeanor, unless the code allows it. The governing body can approve supervised public displays. Fines run up to $750.",
+    "sections": [
+     419
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 15-37",
+      "file": "15-misdemeanors-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motor homes and unhitched trailers may not be stored on city streets or alleys for over seven days a month. Business trailers can get a $50 yearly permit.",
+    "sections": [
+     362
+    ],
+    "cites": [
+     {
+      "n": 362,
+      "name": "§ 14-12",
+      "file": "14-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Partly dismantled, nonoperating, wrecked or junked vehicles, and vehicles without current registration, may not be left on any street or highway in the city, and abandoned ones may be towed.",
+    "sections": [
+     362
+    ],
+    "cites": [
+     {
+      "n": 362,
+      "name": "§ 14-12",
+      "file": "14-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds taller than eight inches are a public nuisance, and puncturevine and field bindweed are a nuisance at any size. The height rule is written for weeds.",
+    "sections": [
+     322
+    ],
+    "cites": [
+     {
+      "n": 322,
+      "name": "§ 11-21",
+      "file": "11-solid-waste-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts may not drive on city streets unless on an approved parade route. Streets directly next to the Worland municipal golf course are allowed. Violations are misdemeanors.",
+    "sections": [
+     407
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 15-25",
+      "file": "15-misdemeanors-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "What are the rules for snow on sidewalks and streets?",
+    "a": "Snow may not be shoveled or plowed onto city streets, alleys, sidewalks or parking lots. Non-City crews need Public Works approval to plow city streets, alleys or lots.",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 19-2",
+      "file": "19-streets-sidewalks-and-excavations.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog that is notoriously vicious or cross, or may show a disposition to bite anyone, must be kept secured and muzzled. After conviction, a judge may order it killed.",
+    "sections": [
+     147
+    ],
+    "cites": [
+     {
+      "n": 147,
+      "name": "§ 4-15",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools not designed as permanent structures are exempt from building permits under the city's adopted residential and building codes.",
+    "sections": [
+     185,
+     184
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 7-11",
+      "file": "07-building-codes-and-contractors.md"
+     },
+     {
+      "n": 184,
+      "name": "§ 7-10",
+      "file": "07-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I sell door to door?",
+    "a": "Canvassers, solicitors and peddlers may not do business in the city unless the code allows it. Violators can be prosecuted for a misdemeanor.",
+    "sections": [
+     432,
+     431
+    ],
+    "cites": [
+     {
+      "n": 432,
+      "name": "§ 17-2",
+      "file": "17.md"
+     },
+     {
+      "n": 431,
+      "name": "§ 17-1",
+      "file": "17.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew?",
+    "a": "Only during an emergency proclaimed by the mayor or council president after mob action or civil disobedience can the city impose a curfew on designated areas.",
+    "sections": [
+     394
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 15-12",
+      "file": "15-misdemeanors-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless another penalty applies, a violation is a misdemeanor: a fine up to $750 plus up to $10 costs. Each day a violation continues is a separate offense.",
+    "sections": [
+     25
+    ],
+    "cites": [
+     {
+      "n": 25,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "building-permit",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The official zoning map, which sets the districts many rules depend on: adopted by reference in § 24-8.",
+   "The 2021 International Residential Code and International Building Code: adopted with city changes in § 7-10 and § 7-11.",
+   "The 2021 International Fire Code, enforced by Wyoming's fire prevention department: adopted in § 7-16."
+  ],
+  "topics": {
+   "pets-and-animals": 32,
+   "yards-and-weeds": 27,
+   "fences": 6,
+   "noise": 12,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 28,
+   "traffic": 35,
+   "streets-and-sidewalks": 54,
+   "building-and-permits": 77,
+   "zoning": 194,
+   "housing-and-rentals": 6,
+   "nuisances": 27,
+   "home-business": 2,
+   "business-licenses": 62,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 6,
+   "signs": 19,
+   "utilities": 124,
+   "taxes-and-fees": 80,
+   "parks-and-public-property": 39,
+   "public-offenses": 45,
+   "health": 13,
+   "emergencies": 41,
+   "enforcement": 81,
+   "government": 97
+  }
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "us-wi-vernon-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 561,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Section numbering system, ordinance adoption",
+    "first": 18,
+    "last": 24,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-citations.md",
+    "label": "Chapter 1. Code rules and citations",
+    "name": "Code rules and citations",
+    "about": "Definitions, computation of time, penalties, severability, supplementation, repeal effects",
+    "first": 33,
+    "last": 44,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-records.md",
+    "label": "Chapter 2. County government and records",
+    "name": "County government and records",
+    "about": "Employee wages, bids over $25,000, service contracts, highway safety commission, records retention",
+    "first": 53,
+    "last": 84,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-dogs.md",
+    "label": "Chapter 6. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dogs at large, impoundment, dog licenses, license fees, livestock at large, penalties",
+    "first": 90,
+    "last": 127,
+    "sections": 37
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Chapter 10",
+    "name": "",
+    "about": "License required, fees, sanitation and infection control, skin preparation, dyes and inks, stencils, minors",
+    "first": 133,
+    "last": 159,
+    "sections": 26
+   },
+   {
+    "key": "14",
+    "file": "14-cemeteries.md",
+    "label": "Chapter 14. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery lot sizes, location rules, access roads, grazing protection, markers, private burials",
+    "first": 162,
+    "last": 170,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-emergency-management.md",
+    "label": "Chapter 18. Emergency management",
+    "name": "Emergency management",
+    "about": "State emergency plan, emergency management office, director duties, emergency vehicles, intergovernmental agreements",
+    "first": 175,
+    "last": 187,
+    "sections": 13
+   },
+   {
+    "key": "22",
+    "file": "22-1.md",
+    "label": "Chapter 22 (part 1 of 2)",
+    "name": "",
+    "about": "Manure storage facilities, environmental findings, permit conditions, fees, citations, violations",
+    "part": 1,
+    "parts": 2,
+    "first": 200,
+    "last": 264,
+    "sections": 63
+   },
+   {
+    "key": "22",
+    "file": "22-2.md",
+    "label": "Chapter 22 (part 2 of 2)",
+    "name": "",
+    "about": "Reclamation plans, financial assurance, permit suspension, annual fees, final reclamation, orders",
+    "part": 2,
+    "parts": 2,
+    "first": 265,
+    "last": 328,
+    "sections": 62
+   },
+   {
+    "key": "26",
+    "file": "26-floodplain-zoning.md",
+    "label": "Chapter 26. Floodplain zoning",
+    "name": "Floodplain zoning",
+    "about": "Floodway and floodfringe districts, nonconforming uses, board appeals, boundary disputes, amendments, penalties",
+    "first": 331,
+    "last": 350,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-health-nuisances.md",
+    "label": "Chapter 30. Health nuisances",
+    "name": "Health nuisances",
+    "about": "Health officer duties, public health nuisances, mosquito breeding, enforcement, penalties",
+    "first": 354,
+    "last": 366,
+    "sections": 13
+   },
+   {
+    "key": "31",
+    "file": "31-food-service-and-open-burning.md",
+    "label": "Chapter 31. Food service and open burning",
+    "name": "Food service and open burning",
+    "about": "Food service license applications, inspections, open burning limits, banned burn materials",
+    "first": 380,
+    "last": 424,
+    "sections": 40
+   },
+   {
+    "key": "34",
+    "file": "34-fair-housing.md",
+    "label": "Chapter 34. Fair housing",
+    "name": "Fair housing",
+    "about": "Fair and open housing, discrimination ban, state housing law",
+    "first": 426,
+    "last": 426,
+    "sections": 1
+   },
+   {
+    "key": "36",
+    "file": "36-survey-and-plat-recording.md",
+    "label": "Chapter 36. Survey and plat recording",
+    "name": "Survey and plat recording",
+    "about": "Certified survey maps, condominium plats, subdivision plats, recording requirements, fees",
+    "first": 433,
+    "last": 436,
+    "sections": 4
+   },
+   {
+    "key": "38",
+    "file": "38-library-property.md",
+    "label": "Chapter 38. Library property",
+    "name": "Library property",
+    "about": "State statute adopted, library books, personal property regulations",
+    "first": 440,
+    "last": 441,
+    "sections": 2
+   },
+   {
+    "key": "42",
+    "file": "42-public-conduct-and-safety.md",
+    "label": "Chapter 42. Public conduct and safety",
+    "name": "Public conduct and safety",
+    "about": "Marijuana, disorderly conduct, noise, theft, trespass, truancy, licenses, operating privileges",
+    "first": 448,
+    "last": 480,
+    "sections": 31
+   },
+   {
+    "key": "46",
+    "file": "46-county-parks-and-forests.md",
+    "label": "Chapter 46. County parks and forests",
+    "name": "County parks and forests",
+    "about": "Park use, pets, fires, hunting, littering, peddling, snowmobile and ATV rules",
+    "first": 485,
+    "last": 525,
+    "sections": 41
+   },
+   {
+    "key": "50",
+    "file": "50-shoreland-wetland-zoning.md",
+    "label": "Chapter 50. Shoreland-wetland zoning",
+    "name": "Shoreland-wetland zoning",
+    "about": "Shoreland-wetland maps, permitted uses, building setbacks, impervious surfaces, height, nonconforming structures",
+    "first": 527,
+    "last": 572,
+    "sections": 45
+   },
+   {
+    "key": "54",
+    "file": "54-solid-waste-and-recycling.md",
+    "label": "Chapter 54. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Waste hauling rules, flow control, recyclables, multifamily properties, outdoor events, parks",
+    "first": 576,
+    "last": 592,
+    "sections": 16
+   },
+   {
+    "key": "56",
+    "file": "56-road-names-and-addresses.md",
+    "label": "Chapter 56. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming procedure, road signs, address system, address signage, address assignment, fees",
+    "first": 598,
+    "last": 611,
+    "sections": 14
+   },
+   {
+    "key": "58",
+    "file": "58-property-taxes.md",
+    "label": "Chapter 58. Property taxes",
+    "name": "Property taxes",
+    "about": "Parcel numbers, overdue tax interest and penalties, tax lien collection",
+    "first": 616,
+    "last": 621,
+    "sections": 5
+   },
+   {
+    "key": "62",
+    "file": "62-mobile-service-towers.md",
+    "label": "Chapter 62. Mobile service towers",
+    "name": "Mobile service towers",
+    "about": "Tower siting and construction, permit exemptions, collocation, removal security, design standards, penalties",
+    "first": 624,
+    "last": 637,
+    "sections": 14
+   },
+   {
+    "key": "66",
+    "file": "66-traffic-and-weight-limits.md",
+    "label": "Chapter 66. Traffic and weight limits",
+    "name": "Traffic and weight limits",
+    "about": "Weight limits, accident reports, traffic signs, courthouse parking, highway routes, signage, penalties",
+    "first": 643,
+    "last": 659,
+    "sections": 17
+   },
+   {
+    "key": "70",
+    "file": "70-private-sewage-systems.md",
+    "label": "Chapter 70. Private sewage systems",
+    "name": "Private sewage systems",
+    "about": "Sanitary permits, soil evaluations, holding tank and mound inspections, septic maintenance, permit fees",
+    "first": 669,
+    "last": 712,
+    "sections": 43
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Recyclables must be kept apart from garbage and taken to the local municipal recycling program. Tenants in multifamily homes may not mix recyclables into garbage.",
+    "sections": [
+     588,
+     589
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 54-72",
+      "file": "54-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 589,
+      "name": "§ 54-73",
+      "file": "54-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or refuse is banned county-wide. Leaves, brush and clean wood may be burned only as the article allows, such as campfires in a ring, pit or barrel.",
+    "sections": [
+     419,
+     416
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 31-138",
+      "file": "31-food-service-and-open-burning.md"
+     },
+     {
+      "n": 416,
+      "name": "§ 31-135",
+      "file": "31-food-service-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "No one may make noise that annoys neighbors beyond normal daily activity, and barking dogs that disturb people are barred too. Forfeitures run up to $1,000.",
+    "sections": [
+     454
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 42-8",
+      "file": "42-public-conduct-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in the county. Owners pay for damage even when a dog escapes. State dog license rules (Wis. Stats. ch. 174) are adopted by reference.",
+    "sections": [
+     91,
+     99
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 6-2",
+      "file": "06-animals-and-dogs.md"
+     },
+     {
+      "n": 99,
+      "name": "§ 6-29",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal is a dangerous wild animal if, unprovoked, it bites, injures, kills or attacks a person or domestic animal. Trespassers, tormentors and those defending people are exceptions.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 6-27",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, for peddlers, solicitors, canvassers and transient merchants. Get a sheriff's license first. Solicitor and canvasser licenses carry no fee.",
+    "sections": [
+     134,
+     136
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 10-32",
+      "file": "10.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 10-34",
+      "file": "10.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a county rule costs a forfeiture of $10 to $500 plus court costs, unless a law sets another penalty. Unpaid amounts can mean jail for up to 90 days.",
+    "sections": [
+     44
+    ],
+    "cites": [
+     {
+      "n": 44,
+      "name": "§ 1-11",
+      "file": "01-code-rules-and-citations.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Operating a public swimming pool needs an annual county health department license.",
+    "sections": [
+     403
+    ],
+    "cites": [
+     {
+      "n": 403,
+      "name": "§ 31-71",
+      "file": "31-food-service-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In county campgrounds, camping runs April 15 to October 15. A site holds one camping unit, such as a trailer, motor home or vehicle, plus up to six people.",
+    "sections": [
+     488
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 46-4",
+      "file": "46-county-parks-and-forests.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In shoreland-wetland areas, activities like hiking, farming, trapping and duck blinds need no zoning permit if they involve no filling, draining or excavating.",
+    "sections": [
+     538
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "(1) Activities and uses which do not require…",
+      "file": "50-shoreland-wetland-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A bed and breakfast operating more than ten nights a year needs an annual county health department license.",
+    "sections": [
+     398
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 31-41",
+      "file": "31-food-service-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "In county parks and waysides, fireworks may not be set off without permission from the land and water conservation committee or its agent.",
+    "sections": [
+     513
+    ],
+    "cites": [
+     {
+      "n": 513,
+      "name": "§ 46-28",
+      "file": "46-county-parks-and-forests.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts, ATVs and other off-road vehicles may not be driven in county parks, forests or waysides, except on county-maintained snowmobile trails.",
+    "sections": [
+     524,
+     523
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "(2) Restricted use of snowmobiles, off-road,…",
+      "file": "46-county-parks-and-forests.md"
+     },
+     {
+      "n": 523,
+      "name": "(1) Definitions",
+      "file": "46-county-parks-and-forests.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "On DNR red flag days, smoking cigarettes or pipes in the open is barred on county park, forest and owned land.",
+    "sections": [
+     512
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 46-27",
+      "file": "46-county-parks-and-forests.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only as a court order: a minor with five or more unexcused school absences in a semester may be told to stay home except for school or worship.",
+    "sections": [
+     477
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 42-74",
+      "file": "42-public-conduct-and-safety.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "State dog law, Wis. Stats. ch. 174, and state rabies rules: adopted by reference in § 6-29.",
+   "State health codes for restaurants, pools and lodging (ATCP 73, 75, 76 and Comm. 90): referenced in § 31-31 and § 31-71.",
+   "State ATV and UTV route rules, Wis. Stat. § 23.33: adopted by reference in § 66-62.",
+   "Shoreland and floodplain zoning rules and setbacks: the county zoning ordinance in ch. 26 and ch. 50 cross-refers to them, and their full text is not shown here (§ 50-14.3)."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "yards-and-weeds": 5,
+   "noise": 7,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 4,
+   "traffic": 21,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 15,
+   "zoning": 146,
+   "housing-and-rentals": 2,
+   "nuisances": 16,
+   "home-business": 1,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 9,
+   "signs": 1,
+   "utilities": 91,
+   "taxes-and-fees": 43,
+   "parks-and-public-property": 50,
+   "public-offenses": 32,
+   "health": 69,
+   "emergencies": 38,
+   "enforcement": 74,
+   "government": 124
+  }
+ }
+}

@@ -1,0 +1,509 @@
+{
+ "us-va-greensville-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 506,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new code enactment, repeal of older ordinances, amending procedure",
+    "first": 60,
+    "last": 60,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, catchlines, history notes, severability, supplements, penalties",
+    "first": 69,
+    "last": 80,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-bad-check-and-court-fees.md",
+    "label": "Chapter 2. Bad check and court fees",
+    "name": "Bad check and court fees",
+    "about": "Bad check fee, civil action costs, law library funding",
+    "first": 81,
+    "last": 82,
+    "sections": 2
+   },
+   {
+    "key": "3",
+    "file": "03-public-entertainment-permits.md",
+    "label": "Chapter 3. Public entertainment permits",
+    "name": "Public entertainment permits",
+    "about": "Seating and stage safety, security personnel, minors, insurance, deposits, permit revocation",
+    "first": 86,
+    "last": 105,
+    "sections": 19
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control-and-dogs.md",
+    "label": "Chapter 4. Animal control and dogs",
+    "name": "Animal control and dogs",
+    "about": "Vicious animals, leash law, dog licenses, rabies vaccination, animal bites, coyote bounties",
+    "first": 108,
+    "last": 140,
+    "sections": 32
+   },
+   {
+    "key": "5",
+    "file": "05-building-inspections.md",
+    "label": "Chapter 5. Building inspections",
+    "name": "Building inspections",
+    "about": "Plumbing and mechanical certificates, inspection schedules, fire system reports, penalties, state code",
+    "first": 143,
+    "last": 155,
+    "sections": 9
+   },
+   {
+    "key": "6",
+    "file": "06-pawnbrokers-and-secondhand-dealers.md",
+    "label": "Chapter 6. Pawnbrokers and secondhand dealers",
+    "name": "Pawnbrokers and secondhand dealers",
+    "about": "Dealer records, prohibited purchases, seller credentials, dealer bonds, penalties",
+    "first": 156,
+    "last": 166,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-election-districts.md",
+    "label": "Chapter 7. Election districts",
+    "name": "Election districts",
+    "about": "Election districts, polling places, precincts",
+    "first": 167,
+    "last": 173,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "08-emergency-management.md",
+    "label": "Chapter 8. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency operations plan, director and coordinator, mutual aid, emergency powers, fire department creation",
+    "first": 178,
+    "last": 201,
+    "sections": 22
+   },
+   {
+    "key": "9",
+    "file": "09-erosion-and-stormwater-control.md",
+    "label": "Chapter 9. Erosion and stormwater control",
+    "name": "Erosion and stormwater control",
+    "about": "Erosion and stormwater permits, plan contents, technical criteria, monitoring, appeals, performance bonds",
+    "first": 204,
+    "last": 223,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-outdoor-burning.md",
+    "label": "Chapter 10. Outdoor burning",
+    "name": "Outdoor burning",
+    "about": "Outdoor burning prohibited, enforcement procedures, appeals",
+    "first": 226,
+    "last": 232,
+    "sections": 6
+   },
+   {
+    "key": "11",
+    "file": "11-business-licenses-and-litter.md",
+    "label": "Chapter 11. Business licenses and litter",
+    "name": "Business licenses and litter",
+    "about": "License taxes, carnivals and amusements, littering penalties, uncovered loads, litter receptacles",
+    "first": 233,
+    "last": 275,
+    "sections": 39
+   },
+   {
+    "key": "12",
+    "file": "12-massage-businesses.md",
+    "label": "Chapter 12. Massage businesses",
+    "name": "Massage businesses",
+    "about": "Massage permits, sanitation, linens, treatment records, opposite-sex service rules, suspensions",
+    "first": 278,
+    "last": 313,
+    "sections": 35
+   },
+   {
+    "key": "14",
+    "file": "14-vehicle-and-business-licenses.md",
+    "label": "Chapter 14. Vehicle and business licenses",
+    "name": "Vehicle and business licenses",
+    "about": "Inoperable vehicle removal, license tax, personal property tax prerequisite, through trucks",
+    "first": 320,
+    "last": 336,
+    "sections": 14
+   },
+   {
+    "key": "15",
+    "file": "15-noise-control.md",
+    "label": "Chapter 15. Noise control",
+    "name": "Noise control",
+    "about": "Noise prohibitions, measurement rules, exemptions, minors in public places curfew, parent responsibility",
+    "first": 339,
+    "last": 354,
+    "sections": 12
+   },
+   {
+    "key": "16",
+    "file": "16-sewage-and-biosolids.md",
+    "label": "Chapter 16. Sewage and biosolids",
+    "name": "Sewage and biosolids",
+    "about": "Sewage disposal approval, sewage permits, sludge disposal, inspection fees, biosolids land application",
+    "first": 357,
+    "last": 381,
+    "sections": 24
+   },
+   {
+    "key": "17",
+    "file": "17-solicitor-permits.md",
+    "label": "Chapter 17. Solicitor permits",
+    "name": "Solicitor permits",
+    "about": "Solicitor applications, fingerprints, photographs, bonds, fees, denials, revocation",
+    "first": 383,
+    "last": 400,
+    "sections": 17
+   },
+   {
+    "key": "18",
+    "file": "18-solid-waste-and-stormwater.md",
+    "label": "Chapter 18. Solid waste and stormwater",
+    "name": "Solid waste and stormwater",
+    "about": "Waste storage, landfill permits, fees, stormwater plans, performance bonds, address signs",
+    "first": 403,
+    "last": 451,
+    "sections": 44
+   },
+   {
+    "key": "19",
+    "file": "19-local-taxes-and-fees.md",
+    "label": "Chapter 19. Local taxes and fees",
+    "name": "Local taxes and fees",
+    "about": "Recordation tax, courthouse and security costs, emergency phone fee, use value assessment",
+    "first": 463,
+    "last": 547,
+    "sections": 84
+   },
+   {
+    "key": "20",
+    "file": "20-firearms-plumbing-and-water.md",
+    "label": "Chapter 20. Firearms, plumbing and water",
+    "name": "Firearms, plumbing and water",
+    "about": "Loaded firearms on highways, hunting restrictions, plumbing code, water shortage declarations, penalties",
+    "first": 548,
+    "last": 565,
+    "sections": 15
+   },
+   {
+    "key": "21",
+    "file": "21-subdivision-and-premises-rules.md",
+    "label": "Chapter 21. Subdivision and premises rules",
+    "name": "Subdivision and premises rules",
+    "about": "Premises cleanliness, platting, lot arrangement, sewerage, easements, cable franchise, regional development agreement",
+    "first": 566,
+    "last": 649,
+    "sections": 82
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats 4 months and older need rabies vaccination and a collar tag. Unlicensed dogs found running loose can be impounded. Town of Jarratt residents must keep pets under control.",
+    "sections": [
+     128,
+     127,
+     115
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 4-37",
+      "file": "04-animal-control-and-dogs.md"
+     },
+     {
+      "n": 127,
+      "name": "§ 4-31",
+      "file": "04-animal-control-and-dogs.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 4-8",
+      "file": "04-animal-control-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "On lots zoned residential, business, commercial or industrial, weeds and growth must stay under 18 inches. Improved lots must cut a 75-foot strip from adjoining property lines.",
+    "sections": [
+     566,
+     568
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 21-1",
+      "file": "21-subdivision-and-premises-rules.md"
+     },
+     {
+      "n": 568,
+      "name": "§ 21-3",
+      "file": "21-subdivision-and-premises-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste may be dumped only at a county disposal facility, county receptacle site or licensed private landfill. Littering on any property is banned.",
+    "sections": [
+     407,
+     259
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 18-5",
+      "file": "18-solid-waste-and-stormwater.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 11.5-16",
+      "file": "11-business-licenses-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles must be kept in a closed building or screened from ground-level view from outside the property. Fines: up to $50, then up to $200 within 12 months.",
+    "sections": [
+     321,
+     322
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 14-2",
+      "file": "14-vehicle-and-business-licenses.md"
+     },
+     {
+      "n": 322,
+      "name": "§ 14-3",
+      "file": "14-vehicle-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud sound that disturbs people in a home or vehicle is banned; audible at 50 feet is evidence. Devices audible at 50 feet from 11:00 p.m. to 7:00 a.m. violate it.",
+    "sections": [
+     340
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 15-52",
+      "file": "15-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places 11 p.m. to 6 a.m. unless with an adult, working, at a school or civic event, or on an emergency errand.",
+    "sections": [
+     347
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 15-78",
+      "file": "15-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "No building permit issues until the owner gets an official street number from the planning office. Occupancy permits wait until numbers are posted.",
+    "sections": [
+     449,
+     448
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 18.5-20",
+      "file": "18-solid-waste-and-stormwater.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 18.5-19",
+      "file": "18-solid-waste-and-stormwater.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog has bitten, attacked or injured a person or pet, or killed a pet. A vicious dog has killed or seriously injured a person.",
+    "sections": [
+     136
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 4-45",
+      "file": "04-animal-control-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a permit, $25 in the fee schedule. Listed exceptions: recreational and agricultural fires, and leaves or straw more than 100 feet from woods or 50 feet from lot lines.",
+    "sections": [
+     154
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 5-33",
+      "file": "05-building-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitor applications must include a $500 surety bond. Permit holders may not use loud language or block pedestrians or traffic.",
+    "sections": [
+     394,
+     385
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "Solicitors",
+      "file": "17-solicitor-permits.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 17-3",
+      "file": "17-solicitor-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Filling or refilling a swimming pool is listed among nonessential water uses that can be cut under mandatory drought reductions.",
+    "sections": [
+     563
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "§ 20.5-54",
+      "file": "20-firearms-plumbing-and-water.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Your home counts as a definite place of business for the license chapter if you have no other business location and aren't a licensed peddler or itinerant merchant.",
+    "sections": [
+     235
+    ],
+    "cites": [
+     {
+      "n": 235,
+      "name": "Licenses",
+      "file": "11-business-licenses-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Solid waste violation: up to $1,000 or 30 days' jail, each day a separate violation. Littering: $25 to $1,000 fine, jail up to 30 days, or litter pickup.",
+    "sections": [
+     406,
+     259
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 18-4",
+      "file": "18-solid-waste-and-stormwater.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 11.5-16",
+      "file": "11-business-licenses-and-litter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code, which governs construction, alteration and repair, is adopted by reference in § 5-21.",
+   "The county zoning ordinance (Appendix B), which sets fencing and setback rules, is mentioned in § 14-2 but not included in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 32,
+   "yards-and-weeds": 5,
+   "noise": 6,
+   "trash-and-burning": 36,
+   "parking-and-vehicles": 15,
+   "traffic": 3,
+   "streets-and-sidewalks": 22,
+   "building-and-permits": 32,
+   "zoning": 48,
+   "housing-and-rentals": 5,
+   "nuisances": 9,
+   "business-licenses": 97,
+   "fire-and-fireworks": 8,
+   "signs": 1,
+   "utilities": 77,
+   "taxes-and-fees": 131,
+   "parks-and-public-property": 20,
+   "public-offenses": 27,
+   "health": 42,
+   "emergencies": 25,
+   "enforcement": 79,
+   "government": 68
+  }
+ }
+}

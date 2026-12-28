@@ -1,0 +1,775 @@
+{
+ "us-wa-aberdeen/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1910,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-wards-and-elections.md",
+    "label": "Title 1. Wards and elections",
+    "name": "Wards and elections",
+    "about": "Ward boundaries, election conduct, city charter, infraction notices, appeals",
+    "first": 4,
+    "last": 85,
+    "sections": 77
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-1.md",
+    "label": "Title 2. City administration (part 1 of 3)",
+    "name": "City administration",
+    "about": "Bonds, personnel fund, municipal court costs, restitution, hearing examiner, council correspondence",
+    "part": 1,
+    "parts": 3,
+    "first": 89,
+    "last": 189,
+    "sections": 87
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-2.md",
+    "label": "Title 2. City administration (part 2 of 3)",
+    "name": "City administration",
+    "about": "Fire prevention and inspections, civil service hiring, promotions, leave, personnel policies",
+    "part": 2,
+    "parts": 3,
+    "first": 192,
+    "last": 292,
+    "sections": 92
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-3.md",
+    "label": "Title 2. City administration (part 3 of 3)",
+    "name": "City administration",
+    "about": "Police commission, emergency orders, public records, good time credit, assessments, bonds",
+    "part": 3,
+    "parts": 3,
+    "first": 294,
+    "last": 409,
+    "sections": 97
+   },
+   {
+    "key": "3",
+    "file": "03-city-finances-and-taxes-1.md",
+    "label": "Title 3. City finances and taxes (part 1 of 2)",
+    "name": "City finances and taxes",
+    "about": "Budget, claims, payroll, petty cash, loan fees, transportation district, tax",
+    "part": 1,
+    "parts": 2,
+    "first": 413,
+    "last": 527,
+    "sections": 89
+   },
+   {
+    "key": "3",
+    "file": "03-city-finances-and-taxes-2.md",
+    "label": "Title 3. City finances and taxes (part 2 of 2)",
+    "name": "City finances and taxes",
+    "about": "Sales tax rates, tax collection, property sales, leases, Shannon Slough fund",
+    "part": 2,
+    "parts": 2,
+    "first": 529,
+    "last": 605,
+    "sections": 67
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-rental-licenses-1.md",
+    "label": "Title 5. Business and rental licenses (part 1 of 3)",
+    "name": "Business and rental licenses",
+    "about": "Business tax deductions, rental business licenses, inspections, rent increase notices",
+    "part": 1,
+    "parts": 3,
+    "first": 609,
+    "last": 650,
+    "sections": 41
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-rental-licenses-2.md",
+    "label": "Title 5. Business and rental licenses (part 2 of 3)",
+    "name": "Business and rental licenses",
+    "about": "Tax returns, penalties, refunds, business license applications, solicitation rules, carnivals",
+    "part": 2,
+    "parts": 3,
+    "first": 653,
+    "last": 705,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-rental-licenses-3.md",
+    "label": "Title 5. Business and rental licenses (part 3 of 3)",
+    "name": "Business and rental licenses",
+    "about": "Fire permits, public performances, pawn reports, false advertising, liquor rules",
+    "part": 3,
+    "parts": 3,
+    "first": 707,
+    "last": 779,
+    "sections": 65
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal licenses, dangerous dogs, public nuisances, rabies, impounding, redemption and disposal",
+    "first": 783,
+    "last": 811,
+    "sections": 26
+   },
+   {
+    "key": "8",
+    "file": "08-tobacco-fireworks-and-nuisances.md",
+    "label": "Title 8. Tobacco, fireworks and nuisances",
+    "name": "Tobacco, fireworks and nuisances",
+    "about": "Tobacco sales to minors, fireworks ban, nuisance properties, abatement, penalties",
+    "first": 816,
+    "last": 874,
+    "sections": 54
+   },
+   {
+    "key": "9",
+    "file": "09-criminal-code.md",
+    "label": "Title 9. Criminal code",
+    "name": "Criminal code",
+    "about": "Firearms, weapons, disorderly conduct, property damage, prostitution, drug paraphernalia, controlled substances",
+    "first": 877,
+    "last": 897,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic code, parking meters, bicycle helmets, impoundments, tow operators, speed limits",
+    "first": 901,
+    "last": 1023,
+    "sections": 101
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-rights-of-way.md",
+    "label": "Title 12. Streets and rights of way",
+    "name": "Streets and rights of way",
+    "about": "Right-of-way use, street vacations, specifications, bonds, camping limits, vegetation removal",
+    "first": 1027,
+    "last": 1163,
+    "sections": 104
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-1.md",
+    "label": "Title 13. Utilities (part 1 of 2)",
+    "name": "Utilities",
+    "about": "Solid waste containers, curbside rates, sewer connections, cross-connections",
+    "part": 1,
+    "parts": 2,
+    "first": 1166,
+    "last": 1305,
+    "sections": 125
+   },
+   {
+    "key": "13",
+    "file": "13-utilities-2.md",
+    "label": "Title 13. Utilities (part 2 of 2)",
+    "name": "Utilities",
+    "about": "Water mains and service, shutoffs, fire protection, stormwater fund, ambulance billing",
+    "part": 2,
+    "parts": 2,
+    "first": 1308,
+    "last": 1413,
+    "sections": 102
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-1.md",
+    "label": "Title 14. Shoreline and environmental review (part 1 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "SEPA environmental review, shoreline goals, environment designations, historic resources",
+    "part": 1,
+    "parts": 7,
+    "first": 1417,
+    "last": 1550,
+    "sections": 68
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-2.md",
+    "label": "Title 14. Shoreline and environmental review (part 2 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "Shoreline buffers, vegetation standards, flood hazards, public access, water quality, boating facilities",
+    "part": 2,
+    "parts": 7,
+    "first": 1551,
+    "last": 1586,
+    "sections": 36
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-3.md",
+    "label": "Title 14. Shoreline and environmental review (part 3 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "Commercial, industrial and recreational development, parking, signs, dredging, clearing and fill",
+    "part": 3,
+    "parts": 7,
+    "first": 1587,
+    "last": 1640,
+    "sections": 54
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-4.md",
+    "label": "Title 14. Shoreline and environmental review (part 4 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "Shoreline permits, variances, appeals, enforcement, nonconforming development, penalties",
+    "part": 4,
+    "parts": 7,
+    "first": 1641,
+    "last": 1683,
+    "sections": 35
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-5.md",
+    "label": "Title 14. Shoreline and environmental review (part 5 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "Wetland and habitat mitigation, buffers, fish and wildlife areas, performance standards",
+    "part": 5,
+    "parts": 7,
+    "first": 1684,
+    "last": 1709,
+    "sections": 20
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-6.md",
+    "label": "Title 14. Shoreline and environmental review (part 6 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "Critical areas appeals, variances, reports, buffer requirements, critical area tracts, inspections",
+    "part": 6,
+    "parts": 7,
+    "first": 1710,
+    "last": 1747,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "14-shoreline-and-environmental-review-7.md",
+    "label": "Title 14. Shoreline and environmental review (part 7 of 7)",
+    "name": "Shoreline and environmental review",
+    "about": "Wetland mitigation, flood and geologic hazard areas, fish and wildlife habitat",
+    "part": 7,
+    "parts": 7,
+    "first": 1748,
+    "last": 1778,
+    "sections": 31
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-property-code-1.md",
+    "label": "Title 15. Building and property code (part 1 of 3)",
+    "name": "Building and property code",
+    "about": "Permit fees, building numbers, unsafe dwellings, demolition, appeals, exterior property rules",
+    "part": 1,
+    "parts": 3,
+    "first": 1782,
+    "last": 1818,
+    "sections": 32
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-property-code-2.md",
+    "label": "Title 15. Building and property code (part 2 of 3)",
+    "name": "Building and property code",
+    "about": "Ventilation, water, electrical and duct systems, inspections, board of appeals",
+    "part": 2,
+    "parts": 3,
+    "first": 1819,
+    "last": 1897,
+    "sections": 74
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-property-code-3.md",
+    "label": "Title 15. Building and property code (part 3 of 3)",
+    "name": "Building and property code",
+    "about": "Flood hazard permits, variances, manufactured homes, fireworks labeling, fire code amendments",
+    "part": 3,
+    "parts": 3,
+    "first": 1906,
+    "last": 1961,
+    "sections": 54
+   },
+   {
+    "key": "16",
+    "file": "16-historic-preservation.md",
+    "label": "Title 16. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic preservation commission, historic register, property changes, special tax valuation, appeals",
+    "first": 1964,
+    "last": 1970,
+    "sections": 7
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-division-1.md",
+    "label": "Title 17. Zoning and land division (part 1 of 5)",
+    "name": "Zoning and land division",
+    "about": "Permit applications, public hearings, decisions, permit expiration, preliminary land divisions",
+    "part": 1,
+    "parts": 5,
+    "first": 1973,
+    "last": 2043,
+    "sections": 62
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-division-2.md",
+    "label": "Title 17. Zoning and land division (part 2 of 5)",
+    "name": "Zoning and land division",
+    "about": "Final plats, subdivision review criteria, zones and districts, density, building height, household living",
+    "part": 2,
+    "parts": 5,
+    "first": 2044,
+    "last": 2101,
+    "sections": 48
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-division-3.md",
+    "label": "Title 17. Zoning and land division (part 3 of 5)",
+    "name": "Zoning and land division",
+    "about": "Land use categories, mobile home parks, industry, warehouses, agriculture, utilities",
+    "part": 3,
+    "parts": 5,
+    "first": 2102,
+    "last": 2176,
+    "sections": 66
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-division-4.md",
+    "label": "Title 17. Zoning and land division (part 4 of 5)",
+    "name": "Zoning and land division",
+    "about": "Block design, driveways, shared access, lighting, building massing, landscaping, irrigation",
+    "part": 4,
+    "parts": 5,
+    "first": 2178,
+    "last": 2225,
+    "sections": 43
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-division-5.md",
+    "label": "Title 17. Zoning and land division (part 5 of 5)",
+    "name": "Zoning and land division",
+    "about": "Parking spaces, signs, sign illumination, temporary signs, fence variances, nonconforming signs",
+    "part": 5,
+    "parts": 5,
+    "first": 2227,
+    "last": 2276,
+    "sections": 46
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over six months need a city license tag. Unneutered dogs pay $25; neutered dogs pay $5 for an annual license. Animals at large are public nuisances.",
+    "sections": [
+     784,
+     793
+    ],
+    "cites": [
+     {
+      "n": 784,
+      "name": "§ 6.04.020",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 793,
+      "name": "§ 6.04.110",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes in approved covered containers the owner supplies. Quantity and commercial bins need locking lids, kept shut and locked from 8 p.m. to 6 a.m.",
+    "sections": [
+     1817,
+     1184
+    ],
+    "cites": [
+     {
+      "n": 1817,
+      "name": "§ 15.10.230",
+      "file": "15-building-and-property-code-1.md"
+     },
+     {
+      "n": 1184,
+      "name": "§ 13.08.075",
+      "file": "13-utilities-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Within setbacks, fences may be 4 feet at the street and at a side street or alley, and 6 feet at the sides and rear. Three feet near street intersections.",
+    "sections": [
+     2269
+    ],
+    "cites": [
+     {
+      "n": 2269,
+      "name": "§ 17.67.030",
+      "file": "17-zoning-and-land-division-5.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens fall under agriculture. Penned fowl must be in the rear yard, 10 feet or more from a residence and 25 feet from other homes.",
+    "sections": [
+     2126
+    ],
+    "cites": [
+     {
+      "n": 2126,
+      "name": "§ 17.46.010",
+      "file": "17-zoning-and-land-division-3.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Stays under 30 days are allowed in a home with up to four guest rooms. You need an annual residential rental business license before renting.",
+    "sections": [
+     2106,
+     629
+    ],
+    "cites": [
+     {
+      "n": 2106,
+      "name": "§ 17.44.060",
+      "file": "17-zoning-and-land-division-3.md"
+     },
+     {
+      "n": 629,
+      "name": "§ 5.06.040",
+      "file": "05-business-and-rental-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are permitted in any zone with homes if they have no sales on site, no commercial truck deliveries, only one per home, and a business license.",
+    "sections": [
+     2133,
+     686
+    ],
+    "cites": [
+     {
+      "n": 2133,
+      "name": "§ 17.47.030",
+      "file": "17-zoning-and-land-division-3.md"
+     },
+     {
+      "n": 686,
+      "name": "§ 5.10.030",
+      "file": "05-business-and-rental-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Sales run 9 a.m. to 11 p.m. July 1 through 4. Without a permit, use is limited to 9 a.m. to midnight on July 4. The mayor may ban use in an emergency.",
+    "sections": [
+     832,
+     841
+    ],
+    "cites": [
+     {
+      "n": 832,
+      "name": "§ 8.04.180",
+      "file": "08-tobacco-fireworks-and-nuisances.md"
+     },
+     {
+      "n": 841,
+      "name": "§ 8.04.330",
+      "file": "08-tobacco-fireworks-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, trailers, campers and boats may not park on city streets, alleys or public lots over four hours. Exceptions: brief loading, or a temporary city permit shown in the window.",
+    "sections": [
+     943
+    ],
+    "cites": [
+     {
+      "n": 943,
+      "name": "§ 10.20.075",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 18 inches tall in a nonagricultural use are a public nuisance.",
+    "sections": [
+     845
+    ],
+    "cites": [
+     {
+      "n": 845,
+      "name": "§ 8.08.030",
+      "file": "08-tobacco-fireworks-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle on private property can be removed after notice. The owner may ask for a council hearing within 15 days. Vehicles fully inside a building are exempt.",
+    "sections": [
+     1009
+    ],
+    "cites": [
+     {
+      "n": 1009,
+      "name": "§ 10.58.070",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Intentionally making noise that unreasonably disturbs another is disorderly conduct. Barking or howling animals that unreasonably annoy neighbors are public nuisances.",
+    "sections": [
+     883,
+     793
+    ],
+    "cites": [
+     {
+      "n": 883,
+      "name": "§ 9.02.040",
+      "file": "09-criminal-code.md"
+     },
+     {
+      "n": 793,
+      "name": "§ 6.04.110",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous status turns on conduct, not breed: unprovoked severe injury to a person, unprovoked killing of a domestic animal off property, or a repeat attack after notice.",
+    "sections": [
+     783,
+     787
+    ],
+    "cites": [
+     {
+      "n": 783,
+      "name": "§ 6.04.010",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 787,
+      "name": "§ 6.04.050",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits issue only after a city business license and all fees owed are paid. Repairs ordered for an unsafe building need permits.",
+    "sections": [
+     701,
+     1887
+    ],
+    "cites": [
+     {
+      "n": 701,
+      "name": "§ 5.10.180",
+      "file": "05-business-and-rental-licenses-2.md"
+     },
+     {
+      "n": 1887,
+      "name": "§ 15.50.070",
+      "file": "15-building-and-property-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official can order an unfit building repaired, vacated or demolished after a hearing. Vacant commercial buildings must register within 10 days, unless repairs are underway or it's actively for sale.",
+    "sections": [
+     1887,
+     1871
+    ],
+    "cites": [
+     {
+      "n": 1887,
+      "name": "§ 15.50.070",
+      "file": "15-building-and-property-code-2.md"
+     },
+     {
+      "n": 1871,
+      "name": "§ 15.40.060",
+      "file": "15-building-and-property-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Under the code's definitions, a shed or garage is an accessory structure: a minor building on the same lot as a main building.",
+    "sections": [
+     1992
+    ],
+    "cites": [
+     {
+      "n": 1992,
+      "name": "A. A Definitions",
+      "file": "17-zoning-and-land-division-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or camp gear is unlawful on public parks, streets, sidewalks, rights-of-way and public lots. Living in a parked vehicle there to camp is also unlawful unless an ordinance allows it.",
+    "sections": [
+     1135
+    ],
+    "cites": [
+     {
+      "n": 1135,
+      "name": "§ 12.46.040",
+      "file": "12-streets-and-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "In theaters and other places of public entertainment, smoking is barred in the projection booth and behind the screen.",
+    "sections": [
+     717,
+     720
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 5.16.020",
+      "file": "05-business-and-rental-licenses-3.md"
+     },
+     {
+      "n": 720,
+      "name": "§ 5.16.050",
+      "file": "05-business-and-rental-licenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Animal rules (ch. 6.04): first offense in a year $25 to $150, second $50 to $300, third a misdemeanor up to 90 days and $500. Other chapters set their own penalties.",
+    "sections": [
+     803,
+     1191
+    ],
+    "cites": [
+     {
+      "n": 803,
+      "name": "§ 6.04.210",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 1191,
+      "name": "§ 13.08.140",
+      "file": "13-utilities-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Doing business in the city requires a business license first. Temporary licenses for short-term activity come from the finance director.",
+    "sections": [
+     686
+    ],
+    "cites": [
+     {
+      "n": 686,
+      "name": "§ 5.10.030",
+      "file": "05-business-and-rental-licenses-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "curfew"
+  ],
+  "missing": [
+   "Washington Model Traffic Ordinance (ch. 308-330 WAC), the city's traffic rules, adopted by reference (§ 10.04.010).",
+   "State Fireworks Law (ch. 70.77 RCW), adopted by reference (§ 8.04.010).",
+   "National Board of Fire Underwriters regulations, used to supplement fire rules (§ 2.44.050)."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 29,
+   "fences": 11,
+   "noise": 3,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 75,
+   "traffic": 65,
+   "streets-and-sidewalks": 161,
+   "building-and-permits": 131,
+   "zoning": 460,
+   "housing-and-rentals": 73,
+   "nuisances": 80,
+   "home-business": 5,
+   "business-licenses": 140,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 85,
+   "signs": 27,
+   "utilities": 232,
+   "taxes-and-fees": 213,
+   "parks-and-public-property": 65,
+   "public-offenses": 77,
+   "health": 29,
+   "emergencies": 88,
+   "enforcement": 251,
+   "government": 382
+  }
+ }
+}

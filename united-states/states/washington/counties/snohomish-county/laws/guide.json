@@ -1,0 +1,1140 @@
+{
+ "us-wa-snohomish-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 5479,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, penalties, council districts, county seal and flag",
+    "first": 3,
+    "last": 52,
+    "sections": 40
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-1.md",
+    "label": "Title 2. County government (part 1 of 7)",
+    "name": "County government",
+    "about": "Buildable lands program, advisory boards, indigency rules, attorney administrator, sheriff functions",
+    "part": 1,
+    "parts": 7,
+    "first": 56,
+    "last": 153,
+    "sections": 89
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-2.md",
+    "label": "Title 2. County government (part 2 of 7)",
+    "name": "County government",
+    "about": "Public advocate, parks advisory board, municipal judge salaries, assigned counsel program",
+    "part": 2,
+    "parts": 7,
+    "first": 156,
+    "last": 270,
+    "sections": 98
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-3.md",
+    "label": "Title 2. County government (part 3 of 7)",
+    "name": "County government",
+    "about": "Revenue rules, revolving fund, fair board, emergency proclamations, ordinance publication, meetings",
+    "part": 3,
+    "parts": 7,
+    "first": 272,
+    "last": 370,
+    "sections": 89
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-4.md",
+    "label": "Title 2. County government (part 4 of 7)",
+    "name": "County government",
+    "about": "Voters pamphlet, public records officer, medical examiner office, donations, indigent burials",
+    "part": 4,
+    "parts": 7,
+    "first": 373,
+    "last": 473,
+    "sections": 87
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-5.md",
+    "label": "Title 2. County government (part 5 of 7)",
+    "name": "County government",
+    "about": "Board of equalization, claims and lawsuits, employee defense, arts program, diversion programs",
+    "part": 5,
+    "parts": 7,
+    "first": 476,
+    "last": 578,
+    "sections": 88
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-6.md",
+    "label": "Title 2. County government (part 6 of 7)",
+    "name": "County government",
+    "about": "Board of health, health director, technology plan, veterans assistance fund, salary schedules",
+    "part": 6,
+    "parts": 7,
+    "first": 581,
+    "last": 711,
+    "sections": 102
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-7.md",
+    "label": "Title 2. County government (part 7 of 7)",
+    "name": "County government",
+    "about": "Employer discrimination, housing discrimination, county contracts, court fee surcharges, marriage license surcharge",
+    "part": 7,
+    "parts": 7,
+    "first": 714,
+    "last": 810,
+    "sections": 83
+   },
+   {
+    "key": "3",
+    "file": "03-purchasing-and-employment-1.md",
+    "label": "Title 3. Purchasing and employment (part 1 of 2)",
+    "name": "Purchasing and employment",
+    "about": "Surety bonds, competitive bidding, emergency buys, contractor licensing, green purchasing, bidder criteria",
+    "part": 1,
+    "parts": 2,
+    "first": 813,
+    "last": 920,
+    "sections": 84
+   },
+   {
+    "key": "3",
+    "file": "03-purchasing-and-employment-2.md",
+    "label": "Title 3. Purchasing and employment (part 2 of 2)",
+    "name": "Purchasing and employment",
+    "about": "Employment and training program, grievances, discipline, leave with pay, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 922,
+    "last": 1046,
+    "sections": 103
+   },
+   {
+    "key": "3A",
+    "file": "03a-county-personnel-rules-1.md",
+    "label": "Title 3A. County personnel rules (part 1 of 2)",
+    "name": "County personnel rules",
+    "about": "Classification, pay rates, promotions, layoffs, suspensions, holidays, vacation leave",
+    "part": 1,
+    "parts": 2,
+    "first": 1049,
+    "last": 1125,
+    "sections": 69
+   },
+   {
+    "key": "3A",
+    "file": "03a-county-personnel-rules-2.md",
+    "label": "Title 3A. County personnel rules (part 2 of 2)",
+    "name": "County personnel rules",
+    "about": "Recruitment, exams, grievances, performance reviews, dismissals, donated leave, work hours",
+    "part": 2,
+    "parts": 2,
+    "first": 1127,
+    "last": 1188,
+    "sections": 51
+   },
+   {
+    "key": "4",
+    "file": "04-county-taxes-and-funds-1.md",
+    "label": "Title 4. County taxes and funds (part 1 of 6)",
+    "name": "County taxes and funds",
+    "about": "Tax collection, audit reports, sales tax credits, insurance fund, fund manager",
+    "part": 1,
+    "parts": 6,
+    "first": 1191,
+    "last": 1330,
+    "sections": 114
+   },
+   {
+    "key": "4",
+    "file": "04-county-taxes-and-funds-2.md",
+    "label": "Title 4. County taxes and funds (part 2 of 6)",
+    "name": "County taxes and funds",
+    "about": "Budget contents, mid-biennium review, open space policy, special tax valuation, fund investments",
+    "part": 2,
+    "parts": 6,
+    "first": 1333,
+    "last": 1456,
+    "sections": 108
+   },
+   {
+    "key": "4",
+    "file": "04-county-taxes-and-funds-3.md",
+    "label": "Title 4. County taxes and funds (part 3 of 6)",
+    "name": "County taxes and funds",
+    "about": "Tax imposition, surplus property, county leases, property names, self-insurance, housing tests",
+    "part": 3,
+    "parts": 6,
+    "first": 1458,
+    "last": 1588,
+    "sections": 99
+   },
+   {
+    "key": "4",
+    "file": "04-county-taxes-and-funds-4.md",
+    "label": "Title 4. County taxes and funds (part 4 of 6)",
+    "name": "County taxes and funds",
+    "about": "Risk fund, insurance premiums, fee schedule, treasurer authority, fund purposes",
+    "part": 4,
+    "parts": 6,
+    "first": 1590,
+    "last": 1721,
+    "sections": 111
+   },
+   {
+    "key": "4",
+    "file": "04-county-taxes-and-funds-5.md",
+    "label": "Title 4. County taxes and funds (part 5 of 6)",
+    "name": "County taxes and funds",
+    "about": "VoIP excise tax, enhanced 911 board, surcharges and user fees, fund uses",
+    "part": 5,
+    "parts": 6,
+    "first": 1723,
+    "last": 1867,
+    "sections": 113
+   },
+   {
+    "key": "4",
+    "file": "04-county-taxes-and-funds-6.md",
+    "label": "Title 4. County taxes and funds (part 6 of 6)",
+    "name": "County taxes and funds",
+    "about": "Lodging tax rate, tourism promotion area, lodging business classes, access fee, sales tax credit",
+    "part": 6,
+    "parts": 6,
+    "first": 1869,
+    "last": 2006,
+    "sections": 111
+   },
+   {
+    "key": "5",
+    "file": "05-county-jail.md",
+    "label": "Title 5. County jail",
+    "name": "County jail",
+    "about": "Jail rules, prisoner health screening, medications, visitation, commissary, prisoner accounts",
+    "first": 2009,
+    "last": 2095,
+    "sections": 76
+   },
+   {
+    "key": "6",
+    "file": "06-licenses-animals-and-tenants-1.md",
+    "label": "Title 6. Licenses, animals and tenants (part 1 of 3)",
+    "name": "Licenses, animals and tenants",
+    "about": "Kennel, shelter and grooming licenses, fees, fingerprinting, civil penalties, suspensions",
+    "part": 1,
+    "parts": 3,
+    "first": 2100,
+    "last": 2176,
+    "sections": 72
+   },
+   {
+    "key": "6",
+    "file": "06-licenses-animals-and-tenants-2.md",
+    "label": "Title 6. Licenses, animals and tenants (part 2 of 3)",
+    "name": "Licenses, animals and tenants",
+    "about": "Animal advisory board, adult dance studio licenses, entertainer licenses, employee licenses",
+    "part": 2,
+    "parts": 3,
+    "first": 2178,
+    "last": 2271,
+    "sections": 89
+   },
+   {
+    "key": "6",
+    "file": "06-licenses-animals-and-tenants-3.md",
+    "label": "Title 6. Licenses, animals and tenants (part 3 of 3)",
+    "name": "Licenses, animals and tenants",
+    "about": "Tenant sale notices, vacating rights, repair warranties, payoff ban, liquor and nuisance bans",
+    "part": 3,
+    "parts": 3,
+    "first": 2273,
+    "last": 2357,
+    "sections": 72
+   },
+   {
+    "key": "7",
+    "file": "07-solid-waste-and-drainage-1.md",
+    "label": "Title 7. Solid waste and drainage (part 1 of 2)",
+    "name": "Solid waste and drainage",
+    "about": "Solid waste sites, garbage burning, public nuisances, civil penalties, rate changes",
+    "part": 1,
+    "parts": 2,
+    "first": 2362,
+    "last": 2433,
+    "sections": 58
+   },
+   {
+    "key": "7",
+    "file": "07-solid-waste-and-drainage-2.md",
+    "label": "Title 7. Solid waste and drainage (part 2 of 2)",
+    "name": "Solid waste and drainage",
+    "about": "Drainage manual, illegal discharges, dye testing, best practices, penalties, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 2437,
+    "last": 2515,
+    "sections": 65
+   },
+   {
+    "key": "9",
+    "file": "09-animal-control.md",
+    "label": "Title 9. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, dangerous dogs, cruelty, rabies control, impoundment redemption, habitual violators",
+    "first": 2519,
+    "last": 2575,
+    "sections": 49
+   },
+   {
+    "key": "10",
+    "file": "10-public-disturbances-and-noise-1.md",
+    "label": "Title 10. Public disturbances and noise (part 1 of 2)",
+    "name": "Public disturbances and noise",
+    "about": "Public disturbance noise, lewd conduct, prostitution, public urination, shooting areas",
+    "part": 1,
+    "parts": 2,
+    "first": 2579,
+    "last": 2635,
+    "sections": 45
+   },
+   {
+    "key": "10",
+    "file": "10-public-disturbances-and-noise-2.md",
+    "label": "Title 10. Public disturbances and noise (part 2 of 2)",
+    "name": "Public disturbances and noise",
+    "about": "Bridge fishing, unlawful fires, soliciting, towing abandoned vehicles, civil infraction hearings",
+    "part": 2,
+    "parts": 2,
+    "first": 2638,
+    "last": 2760,
+    "sections": 107
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Title 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking time limits, impoundment, speed limits, gravel road speeds, traffic fines",
+    "first": 2763,
+    "last": 2824,
+    "sections": 48
+   },
+   {
+    "key": "12",
+    "file": "12-boating-and-water-recreation.md",
+    "label": "Title 12. Boating and water recreation",
+    "name": "Boating and water recreation",
+    "about": "Motorboat bans on lakes, water-skiing, boat equipment, speed limits, boat liveries, littering",
+    "first": 2827,
+    "last": 2894,
+    "sections": 53
+   },
+   {
+    "key": "13",
+    "file": "13-county-roads-and-permits-1.md",
+    "label": "Title 13. County roads and permits (part 1 of 3)",
+    "name": "County roads and permits",
+    "about": "Heavy vehicle road permits, axle and load definitions, maintenance security, traffic control",
+    "part": 1,
+    "parts": 3,
+    "first": 2897,
+    "last": 3002,
+    "sections": 101
+   },
+   {
+    "key": "13",
+    "file": "13-county-roads-and-permits-2.md",
+    "label": "Title 13. County roads and permits (part 2 of 3)",
+    "name": "County roads and permits",
+    "about": "Utility permits, right-of-way uses, cable franchises, franchise disputes, permit fees",
+    "part": 2,
+    "parts": 3,
+    "first": 3004,
+    "last": 3080,
+    "sections": 70
+   },
+   {
+    "key": "13",
+    "file": "13-county-roads-and-permits-3.md",
+    "label": "Title 13. County roads and permits (part 3 of 3)",
+    "name": "County roads and permits",
+    "about": "Road creation and vacation, freeholder petitions, road improvement districts, utility review fees",
+    "part": 3,
+    "parts": 3,
+    "first": 3082,
+    "last": 3166,
+    "sections": 74
+   },
+   {
+    "key": "15",
+    "file": "15-airport-rules.md",
+    "label": "Title 15. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport charges, aircraft storage and repairs, fire safety, leases, daily rates, impoundment",
+    "first": 3171,
+    "last": 3324,
+    "sections": 137
+   },
+   {
+    "key": "22",
+    "file": "22-county-parks.md",
+    "label": "Title 22. County parks",
+    "name": "County parks",
+    "about": "Park fees, vehicles, boats, camping, pets, swimming, firearms, noise, criminal penalty",
+    "first": 3334,
+    "last": 3390,
+    "sections": 50
+   },
+   {
+    "key": "25",
+    "file": "25-stormwater-service-charges.md",
+    "label": "Title 25. Stormwater service charges",
+    "name": "Stormwater service charges",
+    "about": "Surface water service charges, impervious surfaces, billing, rate appeals, aquatic plant control",
+    "first": 3395,
+    "last": 3459,
+    "sections": 57
+   },
+   {
+    "key": "25B",
+    "file": "25b-river-improvement-program.md",
+    "label": "Title 25B. River improvement program",
+    "name": "River improvement program",
+    "about": "River improvement fund, cooperative bank stabilization, county participation, legal compliance",
+    "first": 3463,
+    "last": 3469,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-1.md",
+    "label": "Title 30. Land use and building rules (part 1 of 30)",
+    "name": "Land use and building rules",
+    "about": "Comprehensive plan, zone categories, use matrices, height rules, zoning maps, temporary uses",
+    "part": 1,
+    "parts": 30,
+    "first": 3478,
+    "last": 3507,
+    "sections": 24
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-2.md",
+    "label": "Title 30. Land use and building rules (part 2 of 30)",
+    "name": "Land use and building rules",
+    "about": "Density minimums, bulk matrices, setbacks, heights, binding site plans, corner sight triangles",
+    "part": 2,
+    "parts": 30,
+    "first": 3508,
+    "last": 3527,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-3.md",
+    "label": "Title 30. Land use and building rules (part 3 of 30)",
+    "name": "Land use and building rules",
+    "about": "Lot averaging, substandard lots, townhouse and multifamily design, road access, alleys, utilities",
+    "part": 3,
+    "parts": 30,
+    "first": 3528,
+    "last": 3583,
+    "sections": 51
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-4.md",
+    "label": "Title 30. Land use and building rules (part 4 of 30)",
+    "name": "Land use and building rules",
+    "about": "Landscaping, tree canopy, parking lots and spaces, loading spaces, junkyards, parking surfaces",
+    "part": 4,
+    "parts": 30,
+    "first": 3586,
+    "last": 3640,
+    "sections": 48
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-5.md",
+    "label": "Title 30. Land use and building rules (part 5 of 30)",
+    "name": "Land use and building rules",
+    "about": "Sign rules, political signs, accessory dwellings, bed and breakfasts, home occupations, farm stands",
+    "part": 5,
+    "parts": 30,
+    "first": 3642,
+    "last": 3687,
+    "sections": 42
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-6.md",
+    "label": "Title 30. Land use and building rules (part 6 of 30)",
+    "name": "Land use and building rules",
+    "about": "Woodwaste facilities, motocross tracks, marijuana retail, cell towers, site plan approvals",
+    "part": 6,
+    "parts": 30,
+    "first": 3688,
+    "last": 3764,
+    "sections": 68
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-7.md",
+    "label": "Title 30. Land use and building rules (part 7 of 30)",
+    "name": "Land use and building rules",
+    "about": "Rural business zones, drive-through and lighting design, farmland restrictions, blasting, appeals",
+    "part": 7,
+    "parts": 30,
+    "first": 3766,
+    "last": 3865,
+    "sections": 92
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-8.md",
+    "label": "Title 30. Land use and building rules (part 8 of 30)",
+    "name": "Land use and building rules",
+    "about": "Floor area bonuses, open space, transfer of development rights, airport areas, model homes",
+    "part": 8,
+    "parts": 30,
+    "first": 3866,
+    "last": 3974,
+    "sections": 90
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-9.md",
+    "label": "Title 30. Land use and building rules (part 9 of 30)",
+    "name": "Land use and building rules",
+    "about": "Final plats, dedications, homeowners associations, short plats, rural clusters, open space management",
+    "part": 9,
+    "parts": 30,
+    "first": 3975,
+    "last": 4048,
+    "sections": 66
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-10.md",
+    "label": "Title 30. Land use and building rules (part 10 of 30)",
+    "name": "Land use and building rules",
+    "about": "Site plans, right-of-way dedication, boundary line adjustments, cottage housing, rezones",
+    "part": 10,
+    "parts": 30,
+    "first": 4051,
+    "last": 4152,
+    "sections": 95
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-11.md",
+    "label": "Title 30. Land use and building rules (part 11 of 30)",
+    "name": "Land use and building rules",
+    "about": "Conditional use permits, variances, mobile home parks, flood hazard permits, development moratorium",
+    "part": 11,
+    "parts": 30,
+    "first": 4154,
+    "last": 4267,
+    "sections": 95
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-12.md",
+    "label": "Title 30. Land use and building rules (part 12 of 30)",
+    "name": "Land use and building rules",
+    "about": "Shoreline permit criteria, building official, building permit fees, inspections, temporary occupancy",
+    "part": 12,
+    "parts": 30,
+    "first": 4268,
+    "last": 4390,
+    "sections": 117
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-13.md",
+    "label": "Title 30. Land use and building rules (part 13 of 30)",
+    "name": "Land use and building rules",
+    "about": "Residential and building code adoption, fire code, fire marshal, permits, temporary tents",
+    "part": 13,
+    "parts": 30,
+    "first": 4391,
+    "last": 4783,
+    "sections": 142
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-14.md",
+    "label": "Title 30. Land use and building rules (part 14 of 30)",
+    "name": "Land use and building rules",
+    "about": "Fire code details, fire hydrants, standpipes, fireworks sales and discharge, unsafe buildings, fees",
+    "part": 14,
+    "parts": 30,
+    "first": 4784,
+    "last": 4922,
+    "sections": 128
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-15.md",
+    "label": "Title 30. Land use and building rules (part 15 of 30)",
+    "name": "Land use and building rules",
+    "about": "SEPA exemptions, environmental checklists, EIS hearings, SEPA appeals, wetlands, stream buffers",
+    "part": 15,
+    "parts": 30,
+    "first": 4926,
+    "last": 4988,
+    "sections": 54
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-16.md",
+    "label": "Title 30. Land use and building rules (part 16 of 30)",
+    "name": "Land use and building rules",
+    "about": "Habitat plans, mitigation, geotechnical reports, landslide and volcanic hazards, farm plans",
+    "part": 16,
+    "parts": 30,
+    "first": 4989,
+    "last": 5084,
+    "sections": 69
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-17.md",
+    "label": "Title 30. Land use and building rules (part 17 of 30)",
+    "name": "Land use and building rules",
+    "about": "Stormwater rules, drainage standards, pollution prevention plans, drainage inspections, construction acceptance",
+    "part": 17,
+    "parts": 30,
+    "first": 5085,
+    "last": 5151,
+    "sections": 54
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-18.md",
+    "label": "Title 30. Land use and building rules (part 18 of 30)",
+    "name": "Land use and building rules",
+    "about": "Grading permits, slope limits, tree retention, geology reports, floodplain rules, floodways",
+    "part": 18,
+    "parts": 30,
+    "first": 5153,
+    "last": 5226,
+    "sections": 68
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-19.md",
+    "label": "Title 30. Land use and building rules (part 19 of 30)",
+    "name": "Land use and building rules",
+    "about": "Park impact fees, traffic studies, concurrency tests, level of service, road impact fee",
+    "part": 19,
+    "parts": 30,
+    "first": 5227,
+    "last": 5300,
+    "sections": 69
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-20.md",
+    "label": "Title 30. Land use and building rules (part 20 of 30)",
+    "name": "Land use and building rules",
+    "about": "Road impact fee payment, frontage and right-of-way duties, transportation demand rules, fee refunds",
+    "part": 20,
+    "parts": 30,
+    "first": 5301,
+    "last": 5355,
+    "sections": 52
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-21.md",
+    "label": "Title 30. Land use and building rules (part 21 of 30)",
+    "name": "Land use and building rules",
+    "about": "Shoreline master program uses, docks and piers, dredging, fill, forestry, mining rules",
+    "part": 21,
+    "parts": 30,
+    "first": 5361,
+    "last": 5400,
+    "sections": 39
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-22.md",
+    "label": "Title 30. Land use and building rules (part 22 of 30)",
+    "name": "Land use and building rules",
+    "about": "Shoreline residential rules, vegetation, exemptions, permit notices, timelines, Type 1 appeals",
+    "part": 22,
+    "parts": 30,
+    "first": 5401,
+    "last": 5458,
+    "sections": 52
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-23.md",
+    "label": "Title 30. Land use and building rules (part 23 of 30)",
+    "name": "Land use and building rules",
+    "about": "Type 2 and Type 3 decisions, rezone requests, development agreements, code interpretations, security devices",
+    "part": 23,
+    "parts": 30,
+    "first": 5460,
+    "last": 5561,
+    "sections": 92
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-24.md",
+    "label": "Title 30. Land use and building rules (part 24 of 30)",
+    "name": "Land use and building rules",
+    "about": "Code enforcement, citations, fines, liens, permit fee tables, plumbing fees, SEPA fees",
+    "part": 24,
+    "parts": 30,
+    "first": 5564,
+    "last": 5650,
+    "sections": 84
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-25.md",
+    "label": "Title 30. Land use and building rules (part 25 of 30)",
+    "name": "Land use and building rules",
+    "about": "Definitions A and B, accessory dwellings, antennas, arterials, bedrooms, building height",
+    "part": 25,
+    "parts": 30,
+    "first": 5651,
+    "last": 5789,
+    "sections": 132
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-26.md",
+    "label": "Title 30. Land use and building rules (part 26 of 30)",
+    "name": "Land use and building rules",
+    "about": "Definitions C and D, carports, clubs, community, day care, development activity, drive aisles",
+    "part": 26,
+    "parts": 30,
+    "first": 5791,
+    "last": 5967,
+    "sections": 171
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-27.md",
+    "label": "Title 30. Land use and building rules (part 27 of 30)",
+    "name": "Land use and building rules",
+    "about": "Definitions F to J, farm products, floodplains, foster homes, governmental facilities, junkyards",
+    "part": 27,
+    "parts": 30,
+    "first": 5969,
+    "last": 6130,
+    "sections": 148
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-28.md",
+    "label": "Title 30. Land use and building rules (part 28 of 30)",
+    "name": "Land use and building rules",
+    "about": "Definitions L to N, libraries, lot lines, marijuana, medical clinics, nonconforming use",
+    "part": 28,
+    "parts": 30,
+    "first": 6132,
+    "last": 6258,
+    "sections": 119
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-29.md",
+    "label": "Title 30. Land use and building rules (part 29 of 30)",
+    "name": "Land use and building rules",
+    "about": "Definitions P to S, parking spaces, personal wireless services, porches, runoff, seawalls",
+    "part": 29,
+    "parts": 30,
+    "first": 6260,
+    "last": 6424,
+    "sections": 156
+   },
+   {
+    "key": "30",
+    "file": "30-land-use-and-building-rules-30.md",
+    "label": "Title 30. Land use and building rules (part 30 of 30)",
+    "name": "Land use and building rules",
+    "about": "Definitions S to W, stormwater plans, streams, temporary dwellings, wetlands, water purveyors",
+    "part": 30,
+    "parts": 30,
+    "first": 6425,
+    "last": 6604,
+    "sections": 161
+   },
+   {
+    "key": "32",
+    "file": "32-commute-trip-reduction.md",
+    "label": "Title 32. Commute trip reduction",
+    "name": "Commute trip reduction",
+    "about": "Employer commute trip reduction rules, program reviews, enforcement, appeals, exemptions",
+    "first": 6608,
+    "last": 6622,
+    "sections": 15
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dog licenses run $15 to $50 yearly (SCC 9.04.040), less if altered, microchipped or senior. Off premises, dogs must be under control (SCC 9.14.030), except in county park off-leash areas.",
+    "sections": [
+     2530,
+     2570
+    ],
+    "cites": [
+     {
+      "n": 2530,
+      "name": "§ 9.04.040",
+      "file": "09-animal-control.md"
+     },
+     {
+      "n": 2570,
+      "name": "§ 9.14.030",
+      "file": "09-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as small animal husbandry when not raised mainly for the household's own use. Animal housing must be 30 feet from all property lines.",
+    "sections": [
+     6445,
+     3528
+    ],
+    "cites": [
+     {
+      "n": 6445,
+      "name": "§ 30.91S.440",
+      "file": "30-land-use-and-building-rules-30.md"
+     },
+     {
+      "n": 3528,
+      "name": "§ 30.23.110",
+      "file": "30-land-use-and-building-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to six feet may have three wire strands on top. Site-obscuring fences over six feet must meet the building setback (SCC 30.28.040). Corner lots need vision clearance.",
+    "sections": [
+     3671
+    ],
+    "cites": [
+     {
+      "n": 3671,
+      "name": "§ 30.28.040",
+      "file": "30-land-use-and-building-rules-5.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Outdoor music 75 feet or more away, and animal noise that unreasonably disturbs, are public disturbances (SCC 10.01.040). Nights in rural or residential areas, limits drop 10 dB(A) (SCC 10.01.030).",
+    "sections": [
+     2582,
+     2581
+    ],
+    "cites": [
+     {
+      "n": 2582,
+      "name": "§ 10.01.040",
+      "file": "10-public-disturbances-and-noise-1.md"
+     },
+     {
+      "n": 2581,
+      "name": "§ 10.01.030",
+      "file": "10-public-disturbances-and-noise-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On unincorporated county roads, RVs may park up to 72 hours unless posted shorter (SCC 11.06.030). Large trailers and commercial vehicles: 12 hours in 24 in non-residential areas (SCC 11.05.040).",
+    "sections": [
+     2774,
+     2769
+    ],
+    "cites": [
+     {
+      "n": 2774,
+      "name": "§ 11.06.030",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 2769,
+      "name": "§ 11.05.040",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard-waste burn piles need a permit, sized 4x4x3 feet or less (SCC 30.53A.298). Garbage, plastics and treated wood are banned. No burning in urban growth areas or during burn bans.",
+    "sections": [
+     4765,
+     4847
+    ],
+    "cites": [
+     {
+      "n": 4765,
+      "name": "§ 30.53A.298",
+      "file": "30-land-use-and-building-rules-13.md"
+     },
+     {
+      "n": 4847,
+      "name": "§ 30.53A.504",
+      "file": "30-land-use-and-building-rules-14.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may be set off only on July 4, 9 a.m. to 11:59 p.m., and not in designated no-fireworks areas (SCC 30.53A.722). Novelties and sparklers are exempt from that window.",
+    "sections": [
+     4877
+    ],
+    "cites": [
+     {
+      "n": 4877,
+      "name": "§ 30.53A.722",
+      "file": "30-land-use-and-building-rules-14.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Most building, plumbing, gas and mechanical work needs a permit first (SCC 30.50.306). Listed small projects are exempt, but may still need one in flood or critical areas (SCC 30.50.103).",
+    "sections": [
+     4340,
+     4302
+    ],
+    "cites": [
+     {
+      "n": 4340,
+      "name": "§ 30.50.306",
+      "file": "30-land-use-and-building-rules-12.md"
+     },
+     {
+      "n": 4302,
+      "name": "§ 30.50.103",
+      "file": "30-land-use-and-building-rules-12.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "One-story sheds not used for living can skip a permit if within size limits; plumbing still needs one (SCC 30.50.103). Sheds over 2,400 sq ft have setbacks (SCC 30.23.110).",
+    "sections": [
+     4302,
+     3528
+    ],
+    "cites": [
+     {
+      "n": 4302,
+      "name": "§ 30.50.103",
+      "file": "30-land-use-and-building-rules-12.md"
+     },
+     {
+      "n": 3528,
+      "name": "§ 30.23.110",
+      "file": "30-land-use-and-building-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Waste containers over one cubic yard must show the owner's name and phone number (SCC 7.35.140). In the recycling zone, single-family homes get weekly recycling collection (SCC 7.42.040).",
+    "sections": [
+     2395,
+     2428
+    ],
+    "cites": [
+     {
+      "n": 2395,
+      "name": "§ 7.35.140",
+      "file": "07-solid-waste-and-drainage-1.md"
+     },
+     {
+      "n": 2428,
+      "name": "§ 7.42.040",
+      "file": "07-solid-waste-and-drainage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned, and what counts as a dangerous dog?",
+    "a": "A dog declared dangerous needs a registration certificate ($250 fee, $250,000 liability insurance, microchip, license, spay or neuter) (SCC 9.10.040). Breeds are not named in this rule.",
+    "sections": [
+     2539,
+     2537
+    ],
+    "cites": [
+     {
+      "n": 2539,
+      "name": "§ 9.10.040",
+      "file": "09-animal-control.md"
+     },
+     {
+      "n": 2537,
+      "name": "§ 9.10.020",
+      "file": "09-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must stay secondary to the home: no outside merchandise display, equipment up to five horsepower (SCC 30.28.050). Auto repair and sawmills are barred as rural home businesses.",
+    "sections": [
+     3672,
+     6089
+    ],
+    "cites": [
+     {
+      "n": 3672,
+      "name": "§ 30.28.050",
+      "file": "30-land-use-and-building-rules-5.md"
+     },
+     {
+      "n": 6089,
+      "name": "§ 30.91H.130",
+      "file": "30-land-use-and-building-rules-27.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on county property is unlawful except in county park camping areas, at fairgrounds or Paine Field, or where authorized (SCC 10.24.035). Vehicles used as living quarters count.",
+    "sections": [
+     2641
+    ],
+    "cites": [
+     {
+      "n": 2641,
+      "name": "§ 10.24.035",
+      "file": "10-public-disturbances-and-noise-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building official can order an unsafe structure taken down or made safe (SCC 30.50.386). A vacant building not secured against entry counts as unsafe.",
+    "sections": [
+     4383,
+     4830
+    ],
+    "cites": [
+     {
+      "n": 4383,
+      "name": "§ 30.50.386",
+      "file": "30-land-use-and-building-rules-12.md"
+     },
+     {
+      "n": 4830,
+      "name": "§ 30.53A.406",
+      "file": "30-land-use-and-building-rules-14.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties differ by chapter. Licensing violations under chapter 6.01 can bring a fine up to $1,000 or 90 days in jail, each day of business a separate offense (SCC 6.01.220).",
+    "sections": [
+     2129,
+     4827
+    ],
+    "cites": [
+     {
+      "n": 2129,
+      "name": "§ 6.01.220",
+      "file": "06-licenses-animals-and-tenants-1.md"
+     },
+     {
+      "n": 4827,
+      "name": "§ 30.53A.400",
+      "file": "30-land-use-and-building-rules-14.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "The 2018 International Building Code, as amended by the state, sets construction standards: § 30.52A.010.",
+   "The 2018 Uniform Plumbing Code sets plumbing standards: § 30.52E.010.",
+   "The 2018 International Mechanical Code sets heating and ventilation standards: § 30.52B.010.",
+   "State vehicle definitions in RCW 46.04 and 46.09, used for this chapter's road rules: § 11.50.020."
+  ],
+  "topics": {
+   "pets-and-animals": 110,
+   "yards-and-weeds": 71,
+   "fences": 11,
+   "noise": 20,
+   "trash-and-burning": 85,
+   "parking-and-vehicles": 120,
+   "traffic": 235,
+   "streets-and-sidewalks": 335,
+   "building-and-permits": 525,
+   "zoning": 1427,
+   "housing-and-rentals": 193,
+   "nuisances": 72,
+   "home-business": 5,
+   "business-licenses": 229,
+   "alcohol-and-tobacco": 32,
+   "fire-and-fireworks": 230,
+   "signs": 43,
+   "utilities": 406,
+   "taxes-and-fees": 447,
+   "parks-and-public-property": 410,
+   "public-offenses": 175,
+   "health": 134,
+   "emergencies": 199,
+   "enforcement": 446,
+   "government": 1565
+  }
+ }
+}

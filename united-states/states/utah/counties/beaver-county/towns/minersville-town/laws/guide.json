@@ -1,0 +1,583 @@
+{
+ "us-ut-minersville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 909,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, how the code was compiled from older ordinances",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, severability, amendments, infractions, misdemeanors, fines, sentencing, state law",
+    "first": 12,
+    "last": 42,
+    "sections": 30
+   },
+   {
+    "key": "2",
+    "file": "02-local-government-and-ethics.md",
+    "label": "Chapter 2. Local government and ethics",
+    "name": "Local government and ethics",
+    "about": "Council meetings, officer pay, ethics rules, public works bidding, stolen property",
+    "first": 66,
+    "last": 125,
+    "sections": 54
+   },
+   {
+    "key": "4",
+    "file": "04-livestock-on-streets.md",
+    "label": "Chapter 4. Livestock on streets",
+    "name": "Livestock on streets",
+    "about": "Driving herds and livestock on streets, permits, designated routes, county ordinance",
+    "first": 128,
+    "last": 129,
+    "sections": 2
+   },
+   {
+    "key": "6",
+    "file": "06-building-permits.md",
+    "label": "Chapter 6. Building permits",
+    "name": "Building permits",
+    "about": "Building permits, plan approval, inspector powers, stop orders, fee schedule, building code",
+    "first": 138,
+    "last": 146,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses.md",
+    "label": "Chapter 8. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, renewals, revocation, beer licenses, bonds, transfers, inspections, display",
+    "first": 162,
+    "last": 208,
+    "sections": 43
+   },
+   {
+    "key": "10",
+    "file": "10-nuisances-and-litter.md",
+    "label": "Chapter 10. Nuisances and litter",
+    "name": "Nuisances and litter",
+    "about": "Nuisance declarations, weed standards, litter rules, handbills, collection by lawsuit, offensive businesses",
+    "first": 226,
+    "last": 280,
+    "sections": 52
+   },
+   {
+    "key": "12",
+    "file": "12-fire-department.md",
+    "label": "Chapter 12. Fire department",
+    "name": "Fire department",
+    "about": "Fire department duties, fire code, prevention bureau, investigations, inspections, false alarms",
+    "first": 290,
+    "last": 315,
+    "sections": 24
+   },
+   {
+    "key": "14",
+    "file": "14-criminal-offenses-1.md",
+    "label": "Chapter 14. Criminal offenses (part 1 of 3)",
+    "name": "Criminal offenses",
+    "about": "Curfew, liquor possession, assault, theft, fraud, bail jumping, false statements",
+    "part": 1,
+    "parts": 3,
+    "first": 381,
+    "last": 488,
+    "sections": 97
+   },
+   {
+    "key": "14",
+    "file": "14-criminal-offenses-2.md",
+    "label": "Chapter 14. Criminal offenses (part 2 of 3)",
+    "name": "Criminal offenses",
+    "about": "Loitering, false reports, tobacco to minors, gambling, public nuisance, junk dealer records",
+    "part": 2,
+    "parts": 3,
+    "first": 489,
+    "last": 581,
+    "sections": 87
+   },
+   {
+    "key": "14",
+    "file": "14-criminal-offenses-3.md",
+    "label": "Chapter 14. Criminal offenses (part 3 of 3)",
+    "name": "Criminal offenses",
+    "about": "Prostitution, weapons possession, concealed carry licenses, loaded firearms, marked pistols",
+    "part": 3,
+    "parts": 3,
+    "first": 582,
+    "last": 608,
+    "sections": 27
+   },
+   {
+    "key": "16",
+    "file": "16-garbage-and-refuse.md",
+    "label": "Chapter 16. Garbage and refuse",
+    "name": "Garbage and refuse",
+    "about": "Garbage accumulation, refuse burning, dumping limits, containers, authorized contractors",
+    "first": 615,
+    "last": 626,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-streets-and-cemetery.md",
+    "label": "Chapter 18. Streets and cemetery",
+    "name": "Streets and cemetery",
+    "about": "Sidewalk and street permits, excavations, sidewalk sales, cemetery burials, vaults, grave fees",
+    "first": 654,
+    "last": 741,
+    "sections": 81
+   },
+   {
+    "key": "20",
+    "file": "20-subdivisions.md",
+    "label": "Chapter 20. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision plans and approval, required improvements, guarantees, final inspections, special improvement contracts",
+    "first": 764,
+    "last": 808,
+    "sections": 35
+   },
+   {
+    "key": "22",
+    "file": "22-taxes-and-tax-sales.md",
+    "label": "Chapter 22. Taxes and tax sales",
+    "name": "Taxes and tax sales",
+    "about": "Use tax, exemptions, telecom tax, delinquent property taxes, tax deeds, interest",
+    "first": 826,
+    "last": 903,
+    "sections": 75
+   },
+   {
+    "key": "24",
+    "file": "24-traffic-and-parking.md",
+    "label": "Chapter 24. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic penalties, speed limits, angle parking, no-parking zones, stop and yield signs",
+    "first": 913,
+    "last": 925,
+    "sections": 10
+   },
+   {
+    "key": "26",
+    "file": "26-water-and-sewer.md",
+    "label": "Chapter 26. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer connections, rates, sprinklers, waste, fire hydrants, backflow, sewer rules",
+    "first": 949,
+    "last": 1037,
+    "sections": 80
+   },
+   {
+    "key": "28",
+    "file": "28-zoning-1.md",
+    "label": "Chapter 28. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Site plans, amendments, public hearings, permitted and conditional uses, yard rules",
+    "part": 1,
+    "parts": 2,
+    "first": 1045,
+    "last": 1215,
+    "sections": 96
+   },
+   {
+    "key": "28",
+    "file": "28-zoning-2.md",
+    "label": "Chapter 28. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Dwelling lots, parking, clear view, planned unit developments, recreational vehicle parks, signs",
+    "part": 2,
+    "parts": 2,
+    "first": 1216,
+    "last": 1298,
+    "sections": 68
+   },
+   {
+    "key": "b8",
+    "file": "b08-animals-and-pets.md",
+    "label": "Chapter 8 (second numbering). Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal control, vicious animals, rabies vaccination, dog licenses, impounding, kennel licenses",
+    "first": 1299,
+    "last": 1327,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl kept for the household's own food are allowed in single-family residential zones, though these sections give no head count. Poultry farms are allowed in agricultural zones.",
+    "sections": [
+     1185,
+     1169
+    ],
+    "cites": [
+     {
+      "n": 1185,
+      "name": "§ 28-349",
+      "file": "28-zoning-1.md"
+     },
+     {
+      "n": 1169,
+      "name": "§ 28-286",
+      "file": "28-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a license and a collar with rabies and license tags (fine $10 per dog). In town, a dog off its owner's property must be leashed at all times.",
+    "sections": [
+     1313,
+     1304
+    ],
+    "cites": [
+     {
+      "n": 1313,
+      "name": "§ 8-411",
+      "file": "b08-animals-and-pets.md"
+     },
+     {
+      "n": 1304,
+      "name": "§ 8-401",
+      "file": "b08-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Six feet max in rear and interior side yards; three and a half feet along front and street-side lines (open fences like chain-link may reach six). No-fee permit from the town clerk.",
+    "sections": [
+     1239
+    ],
+    "cites": [
+     {
+      "n": 1239,
+      "name": "§ 28-629",
+      "file": "28-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit from the building inspector is required to build, alter, repair or remove a structure. Materials under $100 are exempt unless the work enlarges a structure or affects walls.",
+    "sections": [
+     1114,
+     141
+    ],
+    "cites": [
+     {
+      "n": 1114,
+      "name": "§ 28-7",
+      "file": "28-zoning-1.md"
+     },
+     {
+      "n": 141,
+      "name": "§ 6-73",
+      "file": "06-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in containers with tight lids or garbage-grade bags, holding 30 gallons or less and weighing no more than 75 pounds including the container, kept tightly closed.",
+    "sections": [
+     624,
+     625
+    ],
+    "cites": [
+     {
+      "n": 624,
+      "name": "§ 16-72",
+      "file": "16-garbage-and-refuse.md"
+     },
+     {
+      "n": 625,
+      "name": "§ 16-73",
+      "file": "16-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or occupants of property beside a paved sidewalk must clear snow and ice in a reasonable time, by 9 a.m. after storms from 5 p.m. to 6 a.m.",
+    "sections": [
+     666,
+     667
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 18-132",
+      "file": "18-streets-and-cemetery.md"
+     },
+     {
+      "n": 667,
+      "name": "§ 18-133",
+      "file": "18-streets-and-cemetery.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings such as sheds and garages serving a one- to four-family home may not be taller than one story or 20 feet.",
+    "sections": [
+     1237
+    ],
+    "cites": [
+     {
+      "n": 1237,
+      "name": "§ 28-627",
+      "file": "28-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places or vacant lots 10 p.m. to 4 a.m. unless accompanied or permitted by police; on school, civic or church function nights it is 1 to 4 a.m.",
+    "sections": [
+     390,
+     391
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 14-22",
+      "file": "14-criminal-offenses-1.md"
+     },
+     {
+      "n": 391,
+      "name": "§ 14-23",
+      "file": "14-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is unlawful except cooking in barbecues or pits up to six feet across and fire-chief-approved fires. Burning garbage or refuse is banned, even in a stove.",
+    "sections": [
+     315,
+     617
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 12-146",
+      "file": "12-fire-department.md"
+     },
+     {
+      "n": 617,
+      "name": "§ 16-3",
+      "file": "16-garbage-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that disturbs a neighborhood or person is a Class C misdemeanor. Outdoor loudspeakers are an infraction unless the police chief grants a permit.",
+    "sections": [
+     401,
+     403
+    ],
+    "cites": [
+     {
+      "n": 401,
+      "name": "§ 14-90",
+      "file": "14-criminal-offenses-1.md"
+     },
+     {
+      "n": 403,
+      "name": "§ 14-92",
+      "file": "14-criminal-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks fall under the open burning ban and are allowed only where another code part permits them and the fire chief approves.",
+    "sections": [
+     315
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 12-146",
+      "file": "12-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fire code violations are Class B misdemeanors: fines of $5 to $99, or 2 to 99 days in jail. Each 10 days a violation continues counts as a separate offense.",
+    "sections": [
+     314,
+     36
+    ],
+    "cites": [
+     {
+      "n": 314,
+      "name": "§ 12-113",
+      "file": "12-fire-department.md"
+     },
+     {
+      "n": 36,
+      "name": "§ 1-25",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door solicitors, canvassers, peddlers and transient merchants need a town license first. Licensees must wear a badge and show the license to anyone who asks.",
+    "sections": [
+     202,
+     206
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 8-231",
+      "file": "08-business-licenses.md"
+     },
+     {
+      "n": 206,
+      "name": "§ 8-235",
+      "file": "08-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog chases, harasses or shows aggression toward a person or animal, or bites without provocation. Vicious dogs face higher impound fines.",
+    "sections": [
+     1304,
+     1319
+    ],
+    "cites": [
+     {
+      "n": 1304,
+      "name": "§ 8-401",
+      "file": "b08-animals-and-pets.md"
+     },
+     {
+      "n": 1319,
+      "name": "§ 8-423",
+      "file": "b08-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The nuisance inspector may remove or destroy weeds, refuse or structures, and can add the cost to the property's tax notice.",
+    "sections": [
+     229
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 10-22",
+      "file": "10-nuisances-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In agricultural districts, home occupations are a permitted use. These sections do not give home business rules for other zones.",
+    "sections": [
+     1169
+    ],
+    "cites": [
+     {
+      "n": 1169,
+      "name": "§ 28-286",
+      "file": "28-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Businesses may not knowingly let under-21s use tobacco, e-cigarette or nicotine products on their premises.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 14-832",
+      "file": "14-criminal-offenses-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 50,
+   "yards-and-weeds": 11,
+   "fences": 1,
+   "noise": 5,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 21,
+   "traffic": 19,
+   "streets-and-sidewalks": 53,
+   "building-and-permits": 39,
+   "zoning": 177,
+   "housing-and-rentals": 32,
+   "nuisances": 42,
+   "home-business": 3,
+   "business-licenses": 74,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 31,
+   "signs": 9,
+   "utilities": 116,
+   "taxes-and-fees": 115,
+   "parks-and-public-property": 47,
+   "public-offenses": 170,
+   "health": 18,
+   "emergencies": 6,
+   "enforcement": 86,
+   "government": 152
+  }
+ }
+}

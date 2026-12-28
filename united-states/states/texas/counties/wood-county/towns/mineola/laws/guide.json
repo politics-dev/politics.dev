@@ -1,0 +1,759 @@
+{
+ "us-tx-mineola/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 675,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code adoption ordinance, repeal of old ordinances, penalties, effective date",
+    "first": 27,
+    "last": 28,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, severability, general penalty, culpability, pre-existing ordinances",
+    "first": 43,
+    "last": 54,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-council-and-records.md",
+    "label": "Chapter 2. City council and records",
+    "name": "City council and records",
+    "about": "Police mutual aid, council meetings, card payment fees, boards, records management",
+    "first": 60,
+    "last": 104,
+    "sections": 44
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales.md",
+    "label": "Chapter 3. Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcohol sales near schools, day cares and homes, signage, license fees",
+    "first": 108,
+    "last": 115,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-amusement-and-event-permits.md",
+    "label": "Chapter 4. Amusement and event permits",
+    "name": "Amusement and event permits",
+    "about": "Amusement permits, council approval, event exemptions, fees, inspections, revocation, appeals",
+    "first": 119,
+    "last": 143,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Stray animals, fighting, trapping, pet limits, quarantine, dangerous animals",
+    "first": 151,
+    "last": 203,
+    "sections": 52
+   },
+   {
+    "key": "8",
+    "file": "08-building-codes-and-permits.md",
+    "label": "Chapter 8. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building permits, fees, plumbing and wiring rules, inspections, historic landmarks",
+    "first": 214,
+    "last": 245,
+    "sections": 28
+   },
+   {
+    "key": "10",
+    "file": "10-peddlers-and-taxicabs.md",
+    "label": "Chapter 10. Peddlers and taxicabs",
+    "name": "Peddlers and taxicabs",
+    "about": "Peddler and vendor permits, drilling limits, taxi insurance, driver checks, meters",
+    "first": 251,
+    "last": 271,
+    "sections": 19
+   },
+   {
+    "key": "12",
+    "file": "12-municipal-court.md",
+    "label": "Chapter 12. Municipal court",
+    "name": "Municipal court",
+    "about": "Court creation, judge appointment, court technology fund, building security fund",
+    "first": 275,
+    "last": 278,
+    "sections": 4
+   },
+   {
+    "key": "14",
+    "file": "14-elections.md",
+    "label": "Chapter 14. Elections",
+    "name": "Elections",
+    "about": "Election procedures, election officers, ordering elections",
+    "first": 282,
+    "last": 283,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-management.md",
+    "label": "Chapter 16. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency director duties, emergency plan, interjurisdictional program, liability, NIMS",
+    "first": 287,
+    "last": 295,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-fire-prevention-and-investigation.md",
+    "label": "Chapter 18. Fire prevention and investigation",
+    "name": "Fire prevention and investigation",
+    "about": "Fireworks ban, open burning, fire investigations, witnesses, right of entry inspections",
+    "first": 299,
+    "last": 307,
+    "sections": 8
+   },
+   {
+    "key": "20",
+    "file": "20-floodplain-management.md",
+    "label": "Chapter 20. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, flood hazard areas, variances, manufactured homes, subdivision standards, penalties",
+    "first": 315,
+    "last": 336,
+    "sections": 22
+   },
+   {
+    "key": "22",
+    "file": "22-nuisances-and-junked-vehicles.md",
+    "label": "Chapter 22. Nuisances and junked vehicles",
+    "name": "Nuisances and junked vehicles",
+    "about": "Street dumping, standing water, weeds, junked vehicle removal, nuisance abatement",
+    "first": 341,
+    "last": 363,
+    "sections": 21
+   },
+   {
+    "key": "24",
+    "file": "24-auxiliary-police-force.md",
+    "label": "Chapter 24. Auxiliary police force",
+    "name": "Auxiliary police force",
+    "about": "Auxiliary police membership, chief's control, uniforms, removal, duties, powers",
+    "first": 368,
+    "last": 377,
+    "sections": 10
+   },
+   {
+    "key": "26",
+    "file": "26-city-parks.md",
+    "label": "Chapter 26. City parks",
+    "name": "City parks",
+    "about": "Park rules, camping, vehicles, wildlife, plants, archeological sites, penalties",
+    "first": 381,
+    "last": 389,
+    "sections": 9
+   },
+   {
+    "key": "28",
+    "file": "28.md",
+    "label": "Chapter 28",
+    "name": "",
+    "about": "Peace disturbances, airguns, street numbers, garage sale signs, city website policy",
+    "first": 397,
+    "last": 445,
+    "sections": 47
+   },
+   {
+    "key": "30",
+    "file": "30-employee-retirement.md",
+    "label": "Chapter 30. Employee retirement",
+    "name": "Employee retirement",
+    "about": "State retirement system participation, employee deposits, annuities, social security, death benefits",
+    "first": 450,
+    "last": 472,
+    "sections": 23
+   },
+   {
+    "key": "32",
+    "file": "32-outdoor-signs.md",
+    "label": "Chapter 32. Outdoor signs",
+    "name": "Outdoor signs",
+    "about": "Outdoor advertising, sign projection limits, traffic sight lines, political signs",
+    "first": 475,
+    "last": 480,
+    "sections": 6
+   },
+   {
+    "key": "34",
+    "file": "34-garbage-and-trash-collection.md",
+    "label": "Chapter 34. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Garbage containers, brush pickup, service rates, collection times, penalties",
+    "first": 486,
+    "last": 500,
+    "sections": 15
+   },
+   {
+    "key": "36",
+    "file": "36-right-of-way-and-utility-work.md",
+    "label": "Chapter 36. Right-of-way and utility work",
+    "name": "Right-of-way and utility work",
+    "about": "Excavation permits, network nodes, right-of-way rates, gross receipts, basketball standards",
+    "first": 507,
+    "last": 533,
+    "sections": 27
+   },
+   {
+    "key": "38",
+    "file": "38-subdivision-platting-1.md",
+    "label": "Chapter 38. Subdivision platting (part 1 of 2)",
+    "name": "Subdivision platting",
+    "about": "Plat stages, preliminary and minor plats, waivers, proportionality appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 538,
+    "last": 571,
+    "sections": 33
+   },
+   {
+    "key": "38",
+    "file": "38-subdivision-platting-2.md",
+    "label": "Chapter 38. Subdivision platting (part 2 of 2)",
+    "name": "Subdivision platting",
+    "about": "Utility connections, street design, stormwater systems, sidewalks, easements, lots, parkland dedication",
+    "part": 2,
+    "parts": 2,
+    "first": 572,
+    "last": 592,
+    "sections": 21
+   },
+   {
+    "key": "40",
+    "file": "40-sales-and-telecom-taxes.md",
+    "label": "Chapter 40. Sales and telecom taxes",
+    "name": "Sales and telecom taxes",
+    "about": "Sales and use tax, freeport goods, telecom services tax, tax reports, penalties",
+    "first": 598,
+    "last": 609,
+    "sections": 12
+   },
+   {
+    "key": "42",
+    "file": "42-traffic-and-parking.md",
+    "label": "Chapter 42. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Bicycles on sidewalks, truck routes, loading zones, U-turns, parking limits",
+    "first": 620,
+    "last": 653,
+    "sections": 33
+   },
+   {
+    "key": "44",
+    "file": "44-water-service-and-meters.md",
+    "label": "Chapter 44. Water service and meters",
+    "name": "Water service and meters",
+    "about": "Water connections, meters, bulk water rates, billing, drought curtailment",
+    "first": 663,
+    "last": 713,
+    "sections": 47
+   },
+   {
+    "key": "46",
+    "file": "46-sewer-use-and-utility-standards-1.md",
+    "label": "Chapter 46. Sewer use and utility standards (part 1 of 3)",
+    "name": "Sewer use and utility standards",
+    "about": "Wastewater pretreatment, discharge permits, inspections, emergency suspensions, nuisances",
+    "part": 1,
+    "parts": 3,
+    "first": 727,
+    "last": 809,
+    "sections": 81
+   },
+   {
+    "key": "46",
+    "file": "46-sewer-use-and-utility-standards-2.md",
+    "label": "Chapter 46. Sewer use and utility standards (part 2 of 3)",
+    "name": "Sewer use and utility standards",
+    "about": "Sewer rates, surcharges, grease traps, holding tanks, inspection schedules",
+    "part": 2,
+    "parts": 3,
+    "first": 810,
+    "last": 847,
+    "sections": 38
+   },
+   {
+    "key": "46",
+    "file": "46-sewer-use-and-utility-standards-3.md",
+    "label": "Chapter 46. Sewer use and utility standards (part 3 of 3)",
+    "name": "Sewer use and utility standards",
+    "about": "Water main specs, sewer testing, paving plans, drainage design, hydrology",
+    "part": 3,
+    "parts": 3,
+    "first": 849,
+    "last": 867,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage bags and cans may be set out only from 6 p.m. the day before collection until 7 a.m. on collection day. Cans must be out of view by 8 p.m. that day.",
+    "sections": [
+     494,
+     493
+    ],
+    "cites": [
+     {
+      "n": 494,
+      "name": "§ 34-27",
+      "file": "34-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 493,
+      "name": "§ 34-26",
+      "file": "34-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on any lot may not exceed 18 inches, occupied or not, except council-designated natural parks. After notice, the owner has 10 days to comply or the city mows and bills them.",
+    "sections": [
+     347,
+     348
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 22-26",
+      "file": "22-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 22-27",
+      "file": "22-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "A dog may not run at large. It is not at large on a strong enough leash, in its owner's vehicle, or at heel. Chain tethers are banned unless you hold them.",
+    "sections": [
+     157,
+     164,
+     151
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 6-6",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 164,
+      "name": "§ 6-12",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Owners may not allow an animal to threaten or terrorize people. Court-declared dangerous dogs taken off their enclosure need $100,000 liability insurance, a muzzle and a leash six feet or less.",
+    "sections": [
+     189,
+     194
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "§ 6-92",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 194,
+      "name": "§ 6-96",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors under 17 may not be in public places 11 p.m. to 6 a.m. Sunday through Thursday, or 12:01 to 6 a.m. Friday or Saturday. Accompaniment and emergencies are defenses.",
+    "sections": [
+     419,
+     418,
+     420
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 28-67",
+      "file": "28.md"
+     },
+     {
+      "n": 418,
+      "name": "§ 28-66",
+      "file": "28.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 28-68",
+      "file": "28.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I set off fireworks?",
+    "a": "Fireworks, including sparklers and firecrackers, may not be possessed for sale, sold, fired or discharged in the city. Permitted public displays are allowed.",
+    "sections": [
+     299
+    ],
+    "cites": [
+     {
+      "n": 299,
+      "name": "§ 18-1",
+      "file": "18-fire-prevention-and-investigation.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning follows state open-burning rules and needs a written permit and fee from the fire marshal. A violation can bring a fine up to $2,000.",
+    "sections": [
+     300
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 18-2",
+      "file": "18-fire-prevention-and-investigation.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building and electrical work needs a permit, and permit fees double if work starts without one. Replacing fixtures, switches, receptacles or ceiling fans needs no electrical permit.",
+    "sections": [
+     224,
+     849
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 8-74",
+      "file": "08-building-codes-and-permits.md"
+     },
+     {
+      "n": 849,
+      "name": "Mineola municipal code",
+      "file": "46-sewer-use-and-utility-standards-3.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles, boats included, travel trailers, and trucks over one ton that obstruct traffic may not park on residential streets over three hours in 24. Tradesmen and permitted construction are exempt.",
+    "sections": [
+     648,
+     624
+    ],
+    "cites": [
+     {
+      "n": 648,
+      "name": "§ 42-107",
+      "file": "42-traffic-and-parking.md"
+     },
+     {
+      "n": 624,
+      "name": "§ 42-6",
+      "file": "42-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sale signs may be up to two square feet, stay up no more than 72 consecutive hours, and may not be attached to utility poles. Conditions in section 32-1 also apply.",
+    "sections": [
+     417,
+     416
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "§ 28-39",
+      "file": "28.md"
+     },
+     {
+      "n": 416,
+      "name": "§ 28-38",
+      "file": "28.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking banned?",
+    "a": "Smoking is banned in enclosed city buildings and city vehicles, including city hall, the police station and the fire station. Violations cost $1 to $500.",
+    "sections": [
+     412
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 28-14",
+      "file": "28.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Only in subdivisions: decorative fences on perimeter arterial or collector streets may be no more than five feet, and no wood is allowed. Entry features may be up to eight feet.",
+    "sections": [
+     586,
+     587
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 38-66",
+      "file": "38-subdivision-platting-2.md"
+     },
+     {
+      "n": 587,
+      "name": "§ 38-67",
+      "file": "38-subdivision-platting-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "The building permit fee for an accessory building such as a shed or garage is $50. Its electrical work adds a $50 fee plus meter loop fees. Only the fees are shown here.",
+    "sections": [
+     849,
+     224
+    ],
+    "cites": [
+     {
+      "n": 849,
+      "name": "Mineola municipal code",
+      "file": "46-sewer-use-and-utility-standards-3.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 8-74",
+      "file": "08-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool wiring needs a $125 electrical permit. Draining or filling pools counts as water waste under Step II drought limits, which the city administrator starts in a moderate drought.",
+    "sections": [
+     849,
+     700
+    ],
+    "cites": [
+     {
+      "n": 849,
+      "name": "Mineola municipal code",
+      "file": "46-sewer-use-and-utility-standards-3.md"
+     },
+     {
+      "n": 700,
+      "name": "§ 44-132",
+      "file": "44-water-service-and-meters.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp in a city park?",
+    "a": "Camping in city parks needs a permit and must be in marked areas. Minors under 17 may not remain in a park after closing hours unless accompanied or within another exception.",
+    "sections": [
+     384,
+     383
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 26-4",
+      "file": "26-city-parks.md"
+     },
+     {
+      "n": 383,
+      "name": "§ 26-3",
+      "file": "26-city-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Animals that bark, whine or howl for more than ten consecutive minutes and disturb the neighborhood are a nuisance. In park campgrounds, sound beyond your campsite is an offense 10 p.m. to 6 a.m..",
+    "sections": [
+     160,
+     384
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 6-9",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 384,
+      "name": "§ 26-4",
+      "file": "26-city-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The fire marshal may inspect buildings in disrepair that endanger nearby property and order repairs. The owner must comply forthwith.",
+    "sections": [
+     307
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 18-28",
+      "file": "18-fire-prevention-and-investigation.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a permit to sell door to door?",
+    "a": "Door-to-door sales and solicitation need a city permit, approved by the police chief or city administrator. The permit must be carried and shown on request.",
+    "sections": [
+     257
+    ],
+    "cites": [
+     {
+      "n": 257,
+      "name": "§ 10-23",
+      "file": "10-peddlers-and-taxicabs.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car lacking both a current plate and inspection, inoperable 30 days on private land (72 hours on public property), may be removed as a nuisance. The owner may request a hearing.",
+    "sections": [
+     353,
+     355,
+     357
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "§ 22-48",
+      "file": "22-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 355,
+      "name": "§ 22-50",
+      "file": "22-nuisances-and-junked-vehicles.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 22-52",
+      "file": "22-nuisances-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are fined up to $500, or up to $2,000 for fire safety, zoning, health, sanitation or dumping. Each day a violation continues is a separate offense.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "snow",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "Building, property maintenance and other model codes, adopted by reference in § 8-3.",
+   "State open-burning rules, 30 Tex. Admin. Code §§ 111.201-111.211, adopted by reference in § 18-2."
+  ],
+  "topics": {
+   "pets-and-animals": 55,
+   "yards-and-weeds": 5,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 32,
+   "traffic": 32,
+   "streets-and-sidewalks": 54,
+   "building-and-permits": 41,
+   "zoning": 87,
+   "housing-and-rentals": 4,
+   "nuisances": 21,
+   "home-business": 4,
+   "business-licenses": 30,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 12,
+   "signs": 9,
+   "utilities": 177,
+   "taxes-and-fees": 55,
+   "parks-and-public-property": 29,
+   "public-offenses": 38,
+   "health": 33,
+   "emergencies": 45,
+   "enforcement": 87,
+   "government": 129
+  }
+ }
+}

@@ -1,0 +1,919 @@
+{
+ "us-va-fairfax-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 565,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code citation, general provisions, county code designation",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Repealed ordinances, references, conflicting provisions, county property, property disposal",
+    "first": 3,
+    "last": 8,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-property-and-personnel.md",
+    "label": "Title 2. Property and personnel",
+    "name": "Property and personnel",
+    "about": "Unclaimed bicycles, police-seized property, prevailing wage on county contracts, personnel administration",
+    "first": 9,
+    "last": 16,
+    "sections": 5
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-1.md",
+    "label": "Title 3. Personnel and retirement (part 1 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Retirement system board, fund management, membership, service credit, contributions, assets",
+    "part": 1,
+    "parts": 7,
+    "first": 17,
+    "last": 27,
+    "sections": 11
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-2.md",
+    "label": "Title 3. Personnel and retirement (part 2 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Retirement benefits, benefit restoration plan, general rules",
+    "part": 2,
+    "parts": 7,
+    "first": 28,
+    "last": 31,
+    "sections": 3
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-3.md",
+    "label": "Title 3. Personnel and retirement (part 3 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Post-employment physical exams, trustees, fund management, membership, contributions",
+    "part": 3,
+    "parts": 7,
+    "first": 32,
+    "last": 40,
+    "sections": 9
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-4.md",
+    "label": "Title 3. Personnel and retirement (part 4 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Benefits, benefit restoration plan, educational employees supplemental retirement",
+    "part": 4,
+    "parts": 7,
+    "first": 41,
+    "last": 43,
+    "sections": 3
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-5.md",
+    "label": "Title 3. Personnel and retirement (part 5 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Financial disclosures, plan operation, membership, service credit, contributions",
+    "part": 5,
+    "parts": 7,
+    "first": 44,
+    "last": 58,
+    "sections": 13
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-6.md",
+    "label": "Title 3. Personnel and retirement (part 6 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Benefits, benefit restoration, former officer restrictions, collective bargaining",
+    "part": 6,
+    "parts": 7,
+    "first": 59,
+    "last": 63,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "03-personnel-and-retirement-7.md",
+    "label": "Title 3. Personnel and retirement (part 7 of 7)",
+    "name": "Personnel and retirement",
+    "about": "Employee rights, county authority, recordation tax, law library fund, tax refunds, sales tax",
+    "part": 7,
+    "parts": 7,
+    "first": 64,
+    "last": 71,
+    "sections": 6
+   },
+   {
+    "key": "4",
+    "file": "04-local-taxes-1.md",
+    "label": "Title 4. Local taxes (part 1 of 4)",
+    "name": "Local taxes",
+    "about": "Tax definitions, levies, emergency telephone tax, electric and gas consumer taxes",
+    "part": 1,
+    "parts": 4,
+    "first": 73,
+    "last": 90,
+    "sections": 17
+   },
+   {
+    "key": "4",
+    "file": "04-local-taxes-2.md",
+    "label": "Title 4. Local taxes (part 2 of 4)",
+    "name": "Local taxes",
+    "about": "Bank franchise, mixed beverage, cigarette, transient occupancy and business license taxes",
+    "part": 2,
+    "parts": 4,
+    "first": 91,
+    "last": 104,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-local-taxes-3.md",
+    "label": "Title 4. Local taxes (part 3 of 4)",
+    "name": "Local taxes",
+    "about": "Tax levies, real estate exemptions, rent relief, vehicle taxes, farmland rollback",
+    "part": 3,
+    "parts": 4,
+    "first": 105,
+    "last": 132,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04-local-taxes-4.md",
+    "label": "Title 4. Local taxes (part 4 of 4)",
+    "name": "Local taxes",
+    "about": "Daily rental tax, plastic bag tax, food and beverage tax, economic incentives",
+    "part": 4,
+    "parts": 4,
+    "first": 133,
+    "last": 148,
+    "sections": 15
+   },
+   {
+    "key": "5",
+    "file": "05-offenses-and-public-rights-1.md",
+    "label": "Title 5. Offenses and public rights (part 1 of 3)",
+    "name": "Offenses and public rights",
+    "about": "False reports, obstructing justice, property offenses, obscenity, unlicensed mobile businesses",
+    "part": 1,
+    "parts": 3,
+    "first": 149,
+    "last": 177,
+    "sections": 22
+   },
+   {
+    "key": "5",
+    "file": "05-offenses-and-public-rights-2.md",
+    "label": "Title 5. Offenses and public rights (part 2 of 3)",
+    "name": "Offenses and public rights",
+    "about": "Cable franchises, consumer protection, open video systems, fuel prices, human rights ordinance",
+    "part": 2,
+    "parts": 3,
+    "first": 178,
+    "last": 197,
+    "sections": 18
+   },
+   {
+    "key": "5",
+    "file": "05-offenses-and-public-rights-3.md",
+    "label": "Title 5. Offenses and public rights (part 3 of 3)",
+    "name": "Offenses and public rights",
+    "about": "Fair housing complaints, conciliation, condominium conversions, emergency declarations",
+    "part": 3,
+    "parts": 3,
+    "first": 198,
+    "last": 215,
+    "sections": 14
+   },
+   {
+    "key": "14",
+    "file": "14-business-and-child-care-licenses-1.md",
+    "label": "Title 14. Business and child care licenses (part 1 of 2)",
+    "name": "Business and child care licenses",
+    "about": "Massage permits, inspections, fee schedule, child care centers, home child care",
+    "part": 1,
+    "parts": 2,
+    "first": 217,
+    "last": 237,
+    "sections": 13
+   },
+   {
+    "key": "14",
+    "file": "14-business-and-child-care-licenses-2.md",
+    "label": "Title 14. Business and child care licenses (part 2 of 2)",
+    "name": "Business and child care licenses",
+    "about": "Precious metals and gems dealers, pawnbrokers, sanitary requirements, licenses",
+    "part": 2,
+    "parts": 2,
+    "first": 238,
+    "last": 251,
+    "sections": 9
+   },
+   {
+    "key": "35",
+    "file": "35-health-food-and-animals-1.md",
+    "label": "Title 35. Health, food and animals (part 1 of 2)",
+    "name": "Health, food and animals",
+    "about": "Tattoo sanitation, animal control, rabies, pet shops, wild animal bans",
+    "part": 1,
+    "parts": 2,
+    "first": 252,
+    "last": 274,
+    "sections": 20
+   },
+   {
+    "key": "35",
+    "file": "35-health-food-and-animals-2.md",
+    "label": "Title 35. Health, food and animals (part 2 of 2)",
+    "name": "Health, food and animals",
+    "about": "Food manager certificates, mobile food units, cottage foods, food fees",
+    "part": 2,
+    "parts": 2,
+    "first": 275,
+    "last": 290,
+    "sections": 12
+   },
+   {
+    "key": "61",
+    "file": "61-building-and-fire-codes-1.md",
+    "label": "Title 61. Building and fire codes (part 1 of 2)",
+    "name": "Building and fire codes",
+    "about": "Building board members, contractor contracts, smoke detectors, unsafe buildings, fire marshal",
+    "part": 1,
+    "parts": 2,
+    "first": 291,
+    "last": 310,
+    "sections": 19
+   },
+   {
+    "key": "61",
+    "file": "61-building-and-fire-codes-2.md",
+    "label": "Title 61. Building and fire codes (part 2 of 2)",
+    "name": "Building and fire codes",
+    "about": "Fire code amendments, explosives storage, periodic retests, junior firefighters",
+    "part": 2,
+    "parts": 2,
+    "first": 311,
+    "last": 316,
+    "sections": 5
+   },
+   {
+    "key": "63",
+    "file": "63-demolition-and-excavation.md",
+    "label": "Title 63. Demolition and excavation",
+    "name": "Demolition and excavation",
+    "about": "Demolition or excavation notice, performance rules, operator duties, hazardous emergency procedures",
+    "first": 318,
+    "last": 322,
+    "sections": 5
+   },
+   {
+    "key": "64",
+    "file": "64-mechanical-code.md",
+    "label": "Title 64. Mechanical code",
+    "name": "Mechanical code",
+    "about": "Mechanical permits, appeals board, contractor license checks, penalties",
+    "first": 324,
+    "last": 329,
+    "sections": 6
+   },
+   {
+    "key": "65",
+    "file": "65-building-sewer-and-pool-rules-1.md",
+    "label": "Title 65. Building, sewer and pool rules (part 1 of 5)",
+    "name": "Building, sewer and pool rules",
+    "about": "Building permits, contractor licenses, sewer use, wastewater pretreatment, reporting",
+    "part": 1,
+    "parts": 5,
+    "first": 331,
+    "last": 353,
+    "sections": 20
+   },
+   {
+    "key": "65",
+    "file": "65-building-sewer-and-pool-rules-2.md",
+    "label": "Title 65. Building, sewer and pool rules (part 2 of 5)",
+    "name": "Building, sewer and pool rules",
+    "about": "Sewer sampling, compliance monitoring, enforcement, sewer connections, septic systems, spray irrigation",
+    "part": 2,
+    "parts": 5,
+    "first": 354,
+    "last": 378,
+    "sections": 23
+   },
+   {
+    "key": "65",
+    "file": "65-building-sewer-and-pool-rules-3.md",
+    "label": "Title 65. Building, sewer and pool rules (part 3 of 5)",
+    "name": "Building, sewer and pool rules",
+    "about": "Pool permits, pool design and construction, pool operation, lighting, safety requirements",
+    "part": 3,
+    "parts": 5,
+    "first": 382,
+    "last": 395,
+    "sections": 14
+   },
+   {
+    "key": "65",
+    "file": "65-building-sewer-and-pool-rules-4.md",
+    "label": "Title 65. Building, sewer and pool rules (part 4 of 5)",
+    "name": "Building, sewer and pool rules",
+    "about": "Pool fencing, drinking fountains, spa operation, waterpark and bathhouse rules, well licenses",
+    "part": 4,
+    "parts": 5,
+    "first": 396,
+    "last": 412,
+    "sections": 13
+   },
+   {
+    "key": "65",
+    "file": "65-building-sewer-and-pool-rules-5.md",
+    "label": "Title 65. Building, sewer and pool rules (part 5 of 5)",
+    "name": "Building, sewer and pool rules",
+    "about": "Signs, signals, markers, vehicle inspections, parking zones, traffic rules",
+    "part": 5,
+    "parts": 5,
+    "first": 413,
+    "last": 419,
+    "sections": 6
+   },
+   {
+    "key": "82",
+    "file": "82-parking-and-traffic-1.md",
+    "label": "Title 82. Parking and traffic (part 1 of 3)",
+    "name": "Parking and traffic",
+    "about": "Parking on private property, commercial vehicles, residential permit parking districts",
+    "part": 1,
+    "parts": 3,
+    "first": 420,
+    "last": 423,
+    "sections": 4
+   },
+   {
+    "key": "82",
+    "file": "82-parking-and-traffic-2.md",
+    "label": "Title 82. Parking and traffic (part 2 of 3)",
+    "name": "Parking and traffic",
+    "about": "Traffic signs, parking restrictions, watercraft parking, lighting equipment, administration",
+    "part": 2,
+    "parts": 3,
+    "first": 424,
+    "last": 430,
+    "sections": 6
+   },
+   {
+    "key": "82",
+    "file": "82-parking-and-traffic-3.md",
+    "label": "Title 82. Parking and traffic (part 3 of 3)",
+    "name": "Parking and traffic",
+    "about": "Vehicle size and weight, accidents, pedestrian protection, removal notices, golf carts, vehicle tax",
+    "part": 3,
+    "parts": 3,
+    "first": 431,
+    "last": 442,
+    "sections": 10
+   },
+   {
+    "key": "83",
+    "file": "83-taxicabs-and-shared-mobility.md",
+    "label": "Title 83. Taxicabs and shared mobility",
+    "name": "Taxicabs and shared mobility",
+    "about": "Taxicab certificates, driver licenses, rates, taximeters, records, shared mobility devices",
+    "first": 443,
+    "last": 470,
+    "sections": 23
+   },
+   {
+    "key": "101",
+    "file": "101-land-development-rules-1.md",
+    "label": "Title 101. Land development rules (part 1 of 2)",
+    "name": "Land development rules",
+    "about": "Subdivision applications, approval process, minimum requirements, special subdivision provisions",
+    "part": 1,
+    "parts": 2,
+    "first": 471,
+    "last": 475,
+    "sections": 5
+   },
+   {
+    "key": "101",
+    "file": "101-land-development-rules-2.md",
+    "label": "Title 101. Land development rules (part 2 of 2)",
+    "name": "Land development rules",
+    "about": "Pro rata road reimbursement, property numbers, street names, air pollution control, regulations",
+    "part": 2,
+    "parts": 2,
+    "first": 476,
+    "last": 485,
+    "sections": 8
+   },
+   {
+    "key": "103",
+    "file": "103-air-pollution-control.md",
+    "label": "Title 103. Air pollution control",
+    "name": "Air pollution control",
+    "about": "Variances from board, air quality standards, new stationary sources, hazardous pollutant standards",
+    "first": 486,
+    "last": 491,
+    "sections": 4
+   },
+   {
+    "key": "107",
+    "file": "107-soils-noise-and-waste-1.md",
+    "label": "Title 107. Soils, noise and waste (part 1 of 2)",
+    "name": "Soils, noise and waste",
+    "about": "Soil classes, geotechnical reports and review board, prohibited sounds, noise exceptions, waivers",
+    "part": 1,
+    "parts": 2,
+    "first": 492,
+    "last": 518,
+    "sections": 25
+   },
+   {
+    "key": "107",
+    "file": "107-soils-noise-and-waste-2.md",
+    "label": "Title 107. Soils, noise and waste (part 2 of 2)",
+    "name": "Soils, noise and waste",
+    "about": "Solid waste disposal penalties, unauthorized collectors, repeat offender penalties, inoperative vehicles",
+    "part": 2,
+    "parts": 2,
+    "first": 519,
+    "last": 526,
+    "sections": 7
+   },
+   {
+    "key": "110",
+    "file": "110-inoperative-vehicles-and-impoundment.md",
+    "label": "Title 110. Inoperative vehicles and impoundment",
+    "name": "Inoperative vehicles and impoundment",
+    "about": "Appeals, removal of inoperative vehicles, impoundment officer",
+    "first": 527,
+    "last": 533,
+    "sections": 5
+   },
+   {
+    "key": "114",
+    "file": "114-agricultural-and-forestal-districts.md",
+    "label": "Title 114. Agricultural and forestal districts",
+    "name": "Agricultural and forestal districts",
+    "about": "Districts policy, establishment criteria, applications, review process",
+    "first": 534,
+    "last": 542,
+    "sections": 8
+   },
+   {
+    "key": "115",
+    "file": "115-agricultural-and-forestal-districts.md",
+    "label": "Title 115. Agricultural and forestal districts",
+    "name": "Agricultural and forestal districts",
+    "about": "Public hearings, criteria for establishment, discontinuance, advisory committee, administration and fees",
+    "first": 543,
+    "last": 550,
+    "sections": 7
+   },
+   {
+    "key": "116",
+    "file": "116.md",
+    "label": "Title 116",
+    "name": "",
+    "about": "Permit bonds, processing fees, expedited land review, water quality impact assessments, exceptions",
+    "first": 551,
+    "last": 565,
+    "sections": 14
+   },
+   {
+    "key": "118",
+    "file": "118-tree-conservation-and-exceptions.md",
+    "label": "Title 118. Tree conservation and exceptions",
+    "name": "Tree conservation and exceptions",
+    "about": "Exception requests, review committee, appeals, tree designation, tree damage, penalties",
+    "first": 566,
+    "last": 588,
+    "sections": 20
+   },
+   {
+    "key": "122",
+    "file": "122-tree-preservation-and-planting.md",
+    "label": "Title 122. Tree preservation and planting",
+    "name": "Tree preservation and planting",
+    "about": "Tree conservation and planting requirements, plan requirements, monitoring, violations, tree commission",
+    "first": 589,
+    "last": 599,
+    "sections": 10
+   },
+   {
+    "key": "123",
+    "file": "123-1.md",
+    "label": "Title 123 (part 1 of 9)",
+    "name": "",
+    "about": "Definitions, land-disturbing permits, stormwater management plans, water quality criteria",
+    "part": 1,
+    "parts": 9,
+    "first": 600,
+    "last": 606,
+    "sections": 6
+   },
+   {
+    "key": "123",
+    "file": "123-2.md",
+    "label": "Title 123 (part 2 of 9)",
+    "name": "",
+    "about": "Erosion control plans, exceptions, enforcement penalties, fees, illicit discharges, debris landfill",
+    "part": 2,
+    "parts": 9,
+    "first": 607,
+    "last": 617,
+    "sections": 9
+   },
+   {
+    "key": "123",
+    "file": "123-3.md",
+    "label": "Title 123 (part 3 of 9)",
+    "name": "",
+    "about": "C-PACE financing ordinance, short title, purpose, authority, general provisions",
+    "part": 3,
+    "parts": 9,
+    "first": 619,
+    "last": 619,
+    "sections": 1
+   },
+   {
+    "key": "123",
+    "file": "123-4.md",
+    "label": "Title 123 (part 4 of 9)",
+    "name": "",
+    "about": "C-PACE program structure, eligible improvements, capital providers, contractors",
+    "part": 4,
+    "parts": 9,
+    "first": 620,
+    "last": 620,
+    "sections": 1
+   },
+   {
+    "key": "123",
+    "file": "123-5.md",
+    "label": "Title 123 (part 5 of 9)",
+    "name": "",
+    "about": "Additional provisions, purpose, residential permit parking, South Lakes district",
+    "part": 5,
+    "parts": 9,
+    "first": 621,
+    "last": 626,
+    "sections": 6
+   },
+   {
+    "key": "123",
+    "file": "123-6.md",
+    "label": "Title 123 (part 6 of 9)",
+    "name": "",
+    "about": "Residential permit parking districts, Oakton and Sydenstricker, annual tax levy, forest pest control",
+    "part": 6,
+    "parts": 9,
+    "first": 627,
+    "last": 633,
+    "sections": 7
+   },
+   {
+    "key": "123",
+    "file": "123-7.md",
+    "label": "Title 123 (part 7 of 9)",
+    "name": "",
+    "about": "Community parking districts, Centre Ridge district, district provisions",
+    "part": 7,
+    "parts": 9,
+    "first": 634,
+    "last": 641,
+    "sections": 8
+   },
+   {
+    "key": "123",
+    "file": "123-8.md",
+    "label": "Title 123 (part 8 of 9)",
+    "name": "",
+    "about": "Community parking districts, Ashgrove Plantation, Springfield, stormwater service district",
+    "part": 8,
+    "parts": 9,
+    "first": 642,
+    "last": 649,
+    "sections": 8
+   },
+   {
+    "key": "123",
+    "file": "123-9.md",
+    "label": "Title 123 (part 9 of 9)",
+    "name": "",
+    "about": "Stormwater management fund, Mosaic development authority, Reston transportation district, land development fees",
+    "part": 9,
+    "parts": 9,
+    "first": 650,
+    "last": 666,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass may not exceed 12 inches on developed residential lots under half an acre, or on vacant commercial or industrial sites. Parks and detention ponds are exempt.",
+    "sections": [
+     575
+    ],
+    "cites": [
+     {
+      "n": 575,
+      "name": "ARTICLE 3. - Regulations and Procedures",
+      "file": "118-tree-conservation-and-exceptions.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Yard waste from single-family and townhouse homes goes out weekly, March 1 to December 24, in up to ten paper bags or reusable containers, no plastic. Other trash needs secure, sanitary storage.",
+    "sections": [
+     514,
+     512
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "ARTICLE 5. - Collection of Solid Waste",
+      "file": "107-soils-noise-and-waste-1.md"
+     },
+     {
+      "n": 512,
+      "name": "ARTICLE 3. - Pre-collection and Storage",
+      "file": "107-soils-noise-and-waste-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Living in a vehicle on public streets or property is unlawful, except in designated campgrounds. Six or more consecutive hours of eating, resting or sleeping in one counts as habitation.",
+    "sections": [
+     422
+    ],
+    "cites": [
+     {
+      "n": 422,
+      "name": "§ 82-5-7",
+      "file": "82-parking-and-traffic-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Only in some places. Petitioned community parking districts can bar boats, boat trailers, motor homes and camping trailers. Named streets, such as Pender Drive, restrict RVs and trailers.",
+    "sections": [
+     427,
+     661
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "ARTICLE 5B. - Prohibition Against Parking…",
+      "file": "82-parking-and-traffic-2.md"
+     },
+     {
+      "n": 661,
+      "name": "APPENDIX R. - Ordinance Designating Long Term…",
+      "file": "123-9.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rental businesses need an annual certificate of registration from the County tax director, and must collect the daily rental tax.",
+    "sections": [
+     129
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "ARTICLE 21. - Daily Rental Property Tax",
+      "file": "04-local-taxes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work covered by the Virginia building code needs a permit. The minimum permit fee is $135, and starting work without one adds a fee.",
+    "sections": [
+     288,
+     658
+    ],
+    "cites": [
+     {
+      "n": 288,
+      "name": "ARTICLE 1. - Administration and Standards",
+      "file": "35-health-food-and-animals-2.md"
+     },
+     {
+      "n": 658,
+      "name": "I. building development fees",
+      "file": "123-9.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires need an operational permit from the County Fire Marshal. Bonfires get a 10-day permit and controlled burns a 90-day permit, each $195.",
+    "sections": [
+     305
+    ],
+    "cites": [
+     {
+      "n": 305,
+      "name": "ARTICLE 2. - Fire Marshal",
+      "file": "61-building-and-fire-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool facilities need a non-climbable barrier at least six feet high, with no gap a 1-3/4-inch sphere can pass.",
+    "sections": [
+     393
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 69.1-2-22",
+      "file": "65-building-sewer-and-pool-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A lot exposed to the weather with more than five inoperable motor vehicles is an automobile graveyard, which must be enclosed by a fence or hedge.",
+    "sections": [
+     218
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "Article 1",
+      "file": "14-business-and-child-care-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may not be driven on County public highways, except on streets the Board has designated for golf cart use under this article.",
+    "sections": [
+     437
+    ],
+    "cites": [
+     {
+      "n": 437,
+      "name": "ARTICLE 82-13. - Golf Cart Usage",
+      "file": "82-parking-and-traffic-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door canvassers, peddlers and solicitors need a County license. They may work only 9 a.m. to 8 p.m. and may not knock at homes posted No Peddlers or Solicitors.",
+    "sections": [
+     240,
+     241
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "Article 1. - In General",
+      "file": "14-business-and-child-care-licenses-2.md"
+     },
+     {
+      "n": 241,
+      "name": "Article 2. - Licenses",
+      "file": "14-business-and-child-care-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home child care needs an annual County permit, and adults in the home are fingerprinted. Business service occupations, such as messenger services, pay 19 cents per $100 of gross receipts.",
+    "sections": [
+     237,
+     88
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "ARTICLE 3. - Home Child Care Facilities",
+      "file": "14-business-and-child-care-licenses-1.md"
+     },
+     {
+      "n": 88,
+      "name": "§ 4-7-16",
+      "file": "04-local-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in certain indoor places. Owners must post No Smoking signs about lighted tobacco, citing a $25 fine.",
+    "sections": [
+     283
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "ARTICLE 1. - In General",
+      "file": "35-health-food-and-animals-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Officials can condemn an unsafe building and have it removed or made safe. A vacant structure not secured against entry counts as unsafe.",
+    "sections": [
+     301
+    ],
+    "cites": [
+     {
+      "n": 301,
+      "name": "ARTICLE 6. - Unsafe Buildings",
+      "file": "61-building-and-fire-codes-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "curfew",
+   "penalties"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, the building rules that apply in the County: § 61-1-1",
+   "Public Facilities Manual, the road, sidewalk and site standards for subdivisions: § 101-2-2"
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 24,
+   "noise": 8,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 53,
+   "traffic": 26,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 66,
+   "zoning": 81,
+   "housing-and-rentals": 16,
+   "nuisances": 10,
+   "home-business": 2,
+   "business-licenses": 87,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 12,
+   "signs": 4,
+   "utilities": 58,
+   "taxes-and-fees": 94,
+   "parks-and-public-property": 30,
+   "public-offenses": 25,
+   "health": 57,
+   "emergencies": 12,
+   "enforcement": 55,
+   "government": 108
+  }
+ }
+}

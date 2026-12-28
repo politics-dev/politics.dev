@@ -1,0 +1,656 @@
+{
+ "us-ut-garfield-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 579,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "010-code-rules-and-penalties.md",
+    "label": "Chapter 10. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code title, interpretation, severability, limitation periods, general penalty",
+    "first": 4,
+    "last": 20,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "030-wildland-fire-and-public-records.md",
+    "label": "Chapter 30. Wildland fire and public records",
+    "name": "Wildland fire and public records",
+    "about": "Wildland fire code, property disposal, public records access, records fees",
+    "first": 22,
+    "last": 65,
+    "sections": 43
+   },
+   {
+    "key": "31",
+    "file": "031-county-boards-and-officers.md",
+    "label": "Chapter 31. County boards and officers",
+    "name": "County boards and officers",
+    "about": "Officer bonds, county attorney, protection area board, library board, meetings, appointments",
+    "first": 71,
+    "last": 115,
+    "sections": 44
+   },
+   {
+    "key": "32",
+    "file": "032-survey-corner-preservation-fund.md",
+    "label": "Chapter 32. Survey corner preservation fund",
+    "name": "Survey corner preservation fund",
+    "about": "Public Land Corner Preservation Fund, survey map filing fee, county treasurer deposits",
+    "first": 117,
+    "last": 117,
+    "sections": 1
+   },
+   {
+    "key": "33",
+    "file": "033-campaign-finance-disclosure.md",
+    "label": "Chapter 33. Campaign finance disclosure",
+    "name": "Campaign finance disclosure",
+    "about": "Disclosure report filing time, financial report contents, public information, penalties",
+    "first": 120,
+    "last": 126,
+    "sections": 7
+   },
+   {
+    "key": "50",
+    "file": "050-solid-waste-and-landfill.md",
+    "label": "Chapter 50. Solid waste and landfill",
+    "name": "Solid waste and landfill",
+    "about": "On-site containers, illegal dumping, stop work orders, landfill rates, penalties",
+    "first": 128,
+    "last": 135,
+    "sections": 8
+   },
+   {
+    "key": "51",
+    "file": "051-monthly-service-charges.md",
+    "label": "Chapter 51. Monthly service charges",
+    "name": "Monthly service charges",
+    "about": "Monthly charges, hook-up fees, minimum charge, late payment penalties, service termination",
+    "first": 137,
+    "last": 142,
+    "sections": 6
+   },
+   {
+    "key": "52",
+    "file": "052-underground-wastewater-rules.md",
+    "label": "Chapter 52. Underground wastewater rules",
+    "name": "Underground wastewater rules",
+    "about": "Disposal system boundaries, proximity limits, appeals, permits and fees, enforcement",
+    "first": 144,
+    "last": 153,
+    "sections": 9
+   },
+   {
+    "key": "70",
+    "file": "070-off-highway-vehicle-roads.md",
+    "label": "Chapter 70. Off-highway vehicle roads",
+    "name": "Off-highway vehicle roads",
+    "about": "Designated off-highway vehicle roads and maps, traffic laws, registration, equipment, penalties",
+    "first": 160,
+    "last": 176,
+    "sections": 16
+   },
+   {
+    "key": "90",
+    "file": "090-animals-and-pets.md",
+    "label": "Chapter 90. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal control, running at large, dog pound, vicious animals, nuisances, predator control",
+    "first": 183,
+    "last": 204,
+    "sections": 21
+   },
+   {
+    "key": "91",
+    "file": "091-glamping-and-camping.md",
+    "label": "Chapter 91. Glamping and camping",
+    "name": "Glamping and camping",
+    "about": "Glamping units, applications, camping and parking, sanitation, animals, enforcement, inspection checklist",
+    "first": 209,
+    "last": 229,
+    "sections": 21
+   },
+   {
+    "key": "92",
+    "file": "092-burials-outside-cemeteries.md",
+    "label": "Chapter 92. Burials outside cemeteries",
+    "name": "Burials outside cemeteries",
+    "about": "Ban on burials outside established cemeteries, exception for immediate family",
+    "first": 232,
+    "last": 234,
+    "sections": 3
+   },
+   {
+    "key": "93",
+    "file": "093-road-rights-of-way.md",
+    "label": "Chapter 93. Road rights-of-way",
+    "name": "Road rights-of-way",
+    "about": "Road acceptance and abandonment, right-of-way scope, public comment, obstruction penalties",
+    "first": 236,
+    "last": 243,
+    "sections": 8
+   },
+   {
+    "key": "94",
+    "file": "094-public-nuisances.md",
+    "label": "Chapter 94. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Nuisance definition, threats to health, impure soil, water or food, penalties",
+    "first": 245,
+    "last": 246,
+    "sections": 2
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications, costs, display, denial or revocation, cannabis farms banned, penalties",
+    "first": 251,
+    "last": 268,
+    "sections": 17
+   },
+   {
+    "key": "111",
+    "file": "111-short-term-rentals.md",
+    "label": "Chapter 111. Short-term rentals",
+    "name": "Short-term rentals",
+    "about": "Rental inspections, permits, parking, noise, local contact, fees, aviation, wood removal",
+    "first": 274,
+    "last": 301,
+    "sections": 26
+   },
+   {
+    "key": "112",
+    "file": "112-business-licenses.md",
+    "label": "Chapter 112. Business licenses",
+    "name": "Business licenses",
+    "about": "License classes, applications, fees, location, hours, display, transfers, screened enclosures",
+    "first": 303,
+    "last": 316,
+    "sections": 14
+   },
+   {
+    "key": "113",
+    "file": "113-transient-tax-and-tax-sales.md",
+    "label": "Chapter 113. Transient tax and tax sales",
+    "name": "Transient tax and tax sales",
+    "about": "Tax imposed, exemptions, audits, appeals, convention bureau fund, tax sale redemption",
+    "first": 318,
+    "last": 358,
+    "sections": 40
+   },
+   {
+    "key": "114",
+    "file": "114-campgrounds.md",
+    "label": "Chapter 114. Campgrounds",
+    "name": "Campgrounds",
+    "about": "Health permits, campground standards, water, wastewater, plumbing, parking, noise",
+    "first": 360,
+    "last": 383,
+    "sections": 23
+   },
+   {
+    "key": "130",
+    "file": "130-firearms-and-spotlighting.md",
+    "label": "Chapter 130. Firearms and spotlighting",
+    "name": "Firearms and spotlighting",
+    "about": "Weapons in prohibited areas, reckless shooting, spotlighting, property damage",
+    "first": 389,
+    "last": 401,
+    "sections": 13
+   },
+   {
+    "key": "131",
+    "file": "131.md",
+    "label": "Chapter 131",
+    "name": "",
+    "about": "License required, conditions for issuing, application, issuance, revocation, enforcement, intent",
+    "first": 403,
+    "last": 409,
+    "sections": 7
+   },
+   {
+    "key": "150",
+    "file": "150-building-codes.md",
+    "label": "Chapter 150. Building codes",
+    "name": "Building codes",
+    "about": "State building codes, fees, smoke shop ban, permits, inspector, penalty",
+    "first": 413,
+    "last": 421,
+    "sections": 9
+   },
+   {
+    "key": "151",
+    "file": "151-planned-unit-developments.md",
+    "label": "Chapter 151. Planned unit developments",
+    "name": "Planned unit developments",
+    "about": "Permit conditions, allowed uses, site plans, planning commission review, construction limits",
+    "first": 423,
+    "last": 431,
+    "sections": 9
+   },
+   {
+    "key": "152",
+    "file": "152-dry-subdivision-lots.md",
+    "label": "Chapter 152. Dry subdivision lots",
+    "name": "Dry subdivision lots",
+    "about": "Road improvements, lot development rules, nonconforming properties, appeals, permit fees",
+    "first": 433,
+    "last": 440,
+    "sections": 8
+   },
+   {
+    "key": "153",
+    "file": "153-cultural-and-historic-resources.md",
+    "label": "Chapter 153. Cultural and historic resources",
+    "name": "Cultural and historic resources",
+    "about": "Archaeological permits, preservation commission, landmark register, design guidelines, scenery",
+    "first": 443,
+    "last": 476,
+    "sections": 34
+   },
+   {
+    "key": "154",
+    "file": "154-flood-damage-prevention.md",
+    "label": "Chapter 154. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Special flood hazard areas, development permits, flood standards, watercourse changes, penalties",
+    "first": 481,
+    "last": 502,
+    "sections": 22
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-1.md",
+    "label": "Chapter 155. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning board, amendments, fencing, zones, permitted and conditional uses, height limits",
+    "part": 1,
+    "parts": 2,
+    "first": 511,
+    "last": 619,
+    "sections": 104
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-2.md",
+    "label": "Chapter 155. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Sign rules, plat and subdivision procedures, design standards, permits, nonconforming units",
+    "part": 2,
+    "parts": 2,
+    "first": 620,
+    "last": 659,
+    "sections": 38
+   },
+   {
+    "key": "156",
+    "file": "156-large-livestock-operations.md",
+    "label": "Chapter 156. Large livestock operations",
+    "name": "Large livestock operations",
+    "about": "Nutrient management plans, conditional use permits, overlay zone, nonconforming operations, penalties",
+    "first": 668,
+    "last": 676,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Yes, one per parcel. Commercial and resort zones permit it. Agricultural, forest, residential and estate zones need a conditional use permit. Also needs inspection and a county business license.",
+    "sections": [
+     278,
+     277,
+     298
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 111.05",
+      "file": "111-short-term-rentals.md"
+     },
+     {
+      "n": 277,
+      "name": "§ 111.04",
+      "file": "111-short-term-rentals.md"
+     },
+     {
+      "n": 298,
+      "name": "Appendix a: short-term rental inspection…",
+      "file": "111-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, a written permit from the Building Official is required before building, altering, repairing or demolishing a structure. Work must start within one-hundred eighty days or a new permit is needed.",
+    "sections": [
+     549,
+     418
+    ],
+    "cites": [
+     {
+      "n": 549,
+      "name": "§ 155.098",
+      "file": "155-zoning-1.md"
+     },
+     {
+      "n": 418,
+      "name": "§ 150.17",
+      "file": "150-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Maximum height: 3.5 feet in front yards, 6 feet in side and rear yards. Non-see-through fences: 3.5 feet within 25 feet of a front or street-side line. County may approve more.",
+    "sections": [
+     553
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 155.111",
+      "file": "155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages: 10-foot side and rear setbacks; front setback matches the house; 10 feet from other buildings. Fireproof ones may sit on side or rear lines with Building Official approval.",
+    "sections": [
+     554
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 155.112",
+      "file": "155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large. Off your property, a dog must be under control, such as on a leash. Owners violate this even with precautions.",
+    "sections": [
+     188,
+     187
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 90.16",
+      "file": "090-animals-and-pets.md"
+     },
+     {
+      "n": 187,
+      "name": "§ 90.15",
+      "file": "090-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Covers short-term rental and campground occupants only. Quiet hours: 10 p.m. to 10 a.m. for rentals, 10 p.m. to 9 a.m. for campgrounds. Out-of-character noise is barred.",
+    "sections": [
+     286,
+     369
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 111.13",
+      "file": "111-short-term-rentals.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 114.10",
+      "file": "114-campgrounds.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Temporary dry camping: no permanent utilities, waste to an approved dump station, RVs 30 consecutive days max. Public lands: camp only in authorized campgrounds. Cars aren't addressed.",
+    "sections": [
+     613,
+     221
+    ],
+    "cites": [
+     {
+      "n": 613,
+      "name": "§ 155.285",
+      "file": "155-zoning-1.md"
+     },
+     {
+      "n": 221,
+      "name": "§ 91.38",
+      "file": "091-glamping-and-camping.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Wood fires must be in a pit, grill or ring provided for that purpose, not where signs prohibit them, and never left unattended.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 91.38",
+      "file": "091-glamping-and-camping.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Placing refuse in streets, alleys, gutters, washes or vacant land is a nuisance, except at designated sites. Short-term rentals must keep trash out of public view, except for scheduled pickup.",
+    "sections": [
+     245,
+     298
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 94.01",
+      "file": "094-public-nuisances.md"
+     },
+     {
+      "n": 298,
+      "name": "Appendix a: short-term rental inspection…",
+      "file": "111-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a business license. Class B (outdoor storage, daycares, salons, retail) needs a conditional use permit, one per parcel. Inventory and equipment limited to 50% of primary structure.",
+    "sections": [
+     557
+    ],
+    "cites": [
+     {
+      "n": 557,
+      "name": "§ 155.115",
+      "file": "155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone doing business in the county needs a county business license, valid one year and expiring December 31. Licenses can't be transferred.",
+    "sections": [
+     251
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 110.01",
+      "file": "110-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and other off-highway vehicles may use county roads designated on the OHV route map, at 25 mph or less, if state-licensed or registered. Golf carts aren't addressed.",
+    "sections": [
+     160,
+     165,
+     163
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 70.01",
+      "file": "070-off-highway-vehicle-roads.md"
+     },
+     {
+      "n": 165,
+      "name": "§ 70.06",
+      "file": "070-off-highway-vehicle-roads.md"
+     },
+     {
+      "n": 163,
+      "name": "§ 70.04",
+      "file": "070-off-highway-vehicle-roads.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Under the zoning use rules, outdoor storage of inoperable vehicles is prohibited. Indoor storage isn't addressed.",
+    "sections": [
+     611
+    ],
+    "cites": [
+     {
+      "n": 611,
+      "name": "§ 155.283",
+      "file": "155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog is defined by behavior, not breed: one that bit someone without provocation or has a known attack tendency. Owning one in the county is unlawful.",
+    "sections": [
+     187,
+     192
+    ],
+    "cites": [
+     {
+      "n": 187,
+      "name": "§ 90.15",
+      "file": "090-animals-and-pets.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 90.20",
+      "file": "090-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The County Building Inspector may enter premises deemed unsafe to inspect and stop work done in violation. Vacant landmark or contributing buildings should be weather- and vandal-proofed.",
+    "sections": [
+     418,
+     472
+    ],
+    "cites": [
+     {
+      "n": 418,
+      "name": "§ 150.17",
+      "file": "150-building-codes.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 153.40",
+      "file": "153-cultural-and-historic-resources.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty carry Class B misdemeanor penalties, lesser Class C penalties, or infraction penalties, depending on the offense. Each day a violation continues counts separately.",
+    "sections": [
+     20
+    ],
+    "cites": [
+     {
+      "n": 20,
+      "name": "§ 10.99",
+      "file": "010-code-rules-and-penalties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "pools",
+   "garage-sales",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "County Zoning Ordinance, whose definitions chapter 155 uses for zoning districts and use rules (§ 155.396).",
+   "FEMA Flood Insurance Rate Maps (FIRM), dated August 5, 1986, which mark flood hazard areas (§ 154.07).",
+   "Utah Code sections on county taxes and county statutes, UCA § 17-31 and § 59-12-3 (§ 113.077)."
+  ],
+  "topics": {
+   "pets-and-animals": 39,
+   "fences": 5,
+   "noise": 2,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 9,
+   "traffic": 15,
+   "streets-and-sidewalks": 16,
+   "building-and-permits": 37,
+   "zoning": 153,
+   "housing-and-rentals": 34,
+   "nuisances": 5,
+   "home-business": 2,
+   "business-licenses": 30,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 3,
+   "signs": 8,
+   "utilities": 17,
+   "taxes-and-fees": 63,
+   "parks-and-public-property": 86,
+   "public-offenses": 28,
+   "health": 35,
+   "emergencies": 22,
+   "enforcement": 64,
+   "government": 151
+  }
+ }
+}

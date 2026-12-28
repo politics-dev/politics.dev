@@ -1,0 +1,565 @@
+{
+ "us-tx-big-lake/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 401,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-records-and-emergencies.md",
+    "label": "Title 1. Code, records and emergencies",
+    "name": "Code, records and emergencies",
+    "about": "Code adoption, city records, emergency management plan, board of directors, bonds, bylaws",
+    "first": 4,
+    "last": 46,
+    "sections": 39
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Title 2. Animal control",
+    "name": "Animal control",
+    "about": "Animal registration, dog restraint, impoundment, rabies quarantine, dangerous dogs, pig bans",
+    "first": 48,
+    "last": 100,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-building-codes-and-contractors.md",
+    "label": "Title 3. Building codes and contractors",
+    "name": "Building codes and contractors",
+    "about": "Contractor registration, subfloor enclosures, building permits, hearings, liens, floodplain variances, excavation",
+    "first": 108,
+    "last": 185,
+    "sections": 68
+   },
+   {
+    "key": "4",
+    "file": "04-saltwater-disposal-and-adult-businesses.md",
+    "label": "Title 4. Saltwater disposal and adult businesses",
+    "name": "Saltwater disposal and adult businesses",
+    "about": "Saltwater disposal ban, adult business permits, explicit films, operating hours, revocation, fees",
+    "first": 188,
+    "last": 237,
+    "sections": 48
+   },
+   {
+    "key": "5",
+    "file": "05-arson-reward-and-fireworks.md",
+    "label": "Title 5. Arson reward and fireworks",
+    "name": "Arson reward and fireworks",
+    "about": "Arson reward, fireworks rules, mobile service units, adoption",
+    "first": 239,
+    "last": 242,
+    "sections": 4
+   },
+   {
+    "key": "6",
+    "file": "06-grass-and-weeds.md",
+    "label": "Title 6. Grass and weeds",
+    "name": "Grass and weeds",
+    "about": "Grass and weeds, dangerous weeds, definitions",
+    "first": 246,
+    "last": 247,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Title 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Court of record abolition, judge appointment, building security fund, technology fund",
+    "first": 249,
+    "last": 252,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-offenses-noise-and-vehicles.md",
+    "label": "Title 8. Offenses, noise and vehicles",
+    "name": "Offenses, noise and vehicles",
+    "about": "Firearm discharge, unreasonable noise, littering, obstructing vehicle removal, smoking paraphernalia",
+    "first": 255,
+    "last": 300,
+    "sections": 44
+   },
+   {
+    "key": "9",
+    "file": "09-employee-drug-testing.md",
+    "label": "Title 9. Employee drug testing",
+    "name": "Employee drug testing",
+    "about": "Drug testing, employee assistance program, prescribed drugs, work accidents, appeals",
+    "first": 303,
+    "last": 312,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-subdivision-platting.md",
+    "label": "Title 10. Subdivision platting",
+    "name": "Subdivision platting",
+    "about": "Preliminary and final plats, replats, improvement bonds, inspections, fees, extraterritorial jurisdiction",
+    "first": 317,
+    "last": 331,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-taxes-and-tax-liens.md",
+    "label": "Title 11. Taxes and tax liens",
+    "name": "Taxes and tax liens",
+    "about": "Tax levy and rate, delinquency dates, tax liens, collection, reports, penalties, reimbursement",
+    "first": 334,
+    "last": 343,
+    "sections": 10
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-and-parking.md",
+    "label": "Title 12. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Wireless device ban, truck routes, stop intersections, no-parking zones, golf carts, mufflers",
+    "first": 353,
+    "last": 396,
+    "sections": 42
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-garbage-service.md",
+    "label": "Title 13. Water and garbage service",
+    "name": "Water and garbage service",
+    "about": "Water rates, meter tampering, sewer connections, trash collection, dead animal disposal",
+    "first": 401,
+    "last": 430,
+    "sections": 28
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-and-land-use-1.md",
+    "label": "Title 14. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning map, district rules, use permits, parking requirements, home occupations, nonconforming uses",
+    "part": 1,
+    "parts": 2,
+    "first": 433,
+    "last": 466,
+    "sections": 31
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-and-land-use-2.md",
+    "label": "Title 14. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Board of adjustment, zoning definitions, penalties, severability, effective date, fee schedule",
+    "part": 2,
+    "parts": 2,
+    "first": 467,
+    "last": 475,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers may not be placed in an alley; they go inside the lot line beside it. Without alley access, containers go just behind the curb, off the street and sidewalk.",
+    "sections": [
+     414
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 13.02.042",
+      "file": "13-water-and-garbage-service.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Every dog and cat kept in the city must be registered yearly; newborns within four months. Dogs must be restrained at all times, and running at large is unlawful.",
+    "sections": [
+     61,
+     63,
+     64
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "§ 2.02.001",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 63,
+      "name": "§ 2.02.003",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 64,
+      "name": "§ 2.02.004",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise over 50 decibels from 10 p.m. to 9 a.m., or 65 from 9 a.m. to 10 p.m., measured at the property line, is banned.",
+    "sections": [
+     269,
+     271
+    ],
+    "cites": [
+     {
+      "n": 269,
+      "name": "§ 8.04.003",
+      "file": "08-offenses-noise-and-vehicles.md"
+     },
+     {
+      "n": 271,
+      "name": "§ 8.04.005",
+      "file": "08-offenses-noise-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 24 inches on city lots. Tracts of one acre or more are exempt beyond 300 feet from streets, alleys, or neighboring homes.",
+    "sections": [
+     246
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 6.02.001",
+      "file": "06-grass-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car lacking current plates or inspection, inoperable over 30 consecutive days on private land, is a nuisance. Cars enclosed or not visible from streets or other property are exempt.",
+    "sections": [
+     277,
+     280
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 8.06.001",
+      "file": "08-offenses-noise-and-vehicles.md"
+     },
+     {
+      "n": 280,
+      "name": "§ 8.06.004",
+      "file": "08-offenses-noise-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping poultry or livestock in city limits needs a permit the city council approves, applied for through the city secretary with a nonrefundable fee.",
+    "sections": [
+     91
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 2.06.031",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required from the Building Inspector to erect, alter, or enlarge any building, and the structure must conform to the zoning ordinance. Repairs are not named.",
+    "sections": [
+     438
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "B. interpretation and appeals",
+      "file": "14-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, the fine is up to $500; fire safety, zoning, health, and refuse dumping up to $2,000. Each day a violation continues is a separate offense.",
+    "sections": [
+     12,
+     49,
+     469
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 1.01.009",
+      "file": "01-code-records-and-emergencies.md"
+     },
+     {
+      "n": 49,
+      "name": "§ 2.01.002",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 469,
+      "name": "§ 26",
+      "file": "14-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Door-to-door sellers need a city secretary license or permit, carried while selling. Sales are allowed only from half an hour after sunrise to half an hour before sunset.",
+    "sections": [
+     199,
+     201,
+     203
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 4.03.003",
+      "file": "04-saltwater-disposal-and-adult-businesses.md"
+     },
+     {
+      "n": 201,
+      "name": "§ 4.03.005",
+      "file": "04-saltwater-disposal-and-adult-businesses.md"
+     },
+     {
+      "n": 203,
+      "name": "§ 4.03.007",
+      "file": "04-saltwater-disposal-and-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Yes. A minor may not stay in a public place or establishment during curfew hours, unless an exception applies, such as an errand or school activity.",
+    "sections": [
+     260,
+     261
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 260,
+      "name": "(a) Offenses",
+      "file": "08-offenses-noise-and-vehicles.md"
+     },
+     {
+      "n": 261,
+      "name": "(b) Defenses",
+      "file": "08-offenses-noise-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes in residential districts: only residents may work inside the home or garage, using up to 25% of living area (max 400 sq ft), with one 1-square-foot sign.",
+    "sections": [
+     459
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 16",
+      "file": "14-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in city limits: no selling, using, or exploding any type.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 5.01.002",
+      "file": "05-arson-reward-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs and trailers stored at a home must be parked off public property and rights-of-way, one per lot, not over the sidewalk.",
+    "sections": [
+     149
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 3.04.009",
+      "file": "03-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "A golf cart on a city street needs operating headlamps, tail lamps, reflectors, a parking brake, rearview mirrors, and a slow-moving vehicle emblem.",
+    "sections": [
+     393
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 12.06.004",
+      "file": "12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools next to a residential use or district must be screened from view with shrubs at least 2 feet tall.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 18",
+      "file": "14-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unsafe building gets written notice from the building inspector. Repairs or demolition must start within 10 days and finish within 30 days, and the building must be vacated.",
+    "sections": [
+     134,
+     136
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 3.03.004",
+      "file": "03-building-codes-and-contractors.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 3.03.006",
+      "file": "03-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breed. A dog is dangerous after an attack the owner knows of, or when animal control says so. Appeal to municipal court within 30 days.",
+    "sections": [
+     68,
+     63
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 2.03.002",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 63,
+      "name": "§ 2.02.003",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales are permitted under the city's code of ordinances.",
+    "sections": [
+     443
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 5",
+      "file": "14-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Where incompatible zoning districts meet, the less restrictive owner must build screening 6 to 8 feet tall. Corner lots must meet visibility rules.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 18",
+      "file": "14-zoning-and-land-use-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "snow",
+   "sheds",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Standard Fire Prevention Code (1991 edition), which governs fire safety: adopted by § 5.02.001.",
+   "International Building Code and International Residential Code (2009 editions), which set building standards: adopted by § 3.02.051.",
+   "Standard Housing Code, which sets housing standards: adopted by § 3.02.421.",
+   "Texas food establishment rules (25 Texas Administrative Code ch. 229), which govern food businesses: adopted by § 4.06.001."
+  ],
+  "topics": {
+   "pets-and-animals": 49,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 9,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 33,
+   "traffic": 41,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 33,
+   "zoning": 59,
+   "housing-and-rentals": 14,
+   "nuisances": 22,
+   "home-business": 1,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 5,
+   "signs": 4,
+   "utilities": 26,
+   "taxes-and-fees": 33,
+   "parks-and-public-property": 1,
+   "public-offenses": 30,
+   "health": 15,
+   "emergencies": 31,
+   "enforcement": 60,
+   "government": 65
+  }
+ }
+}

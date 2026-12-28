@@ -1,0 +1,571 @@
+{
+ "us-wi-burnett-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 706,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, ordinance adopting new county code",
+    "first": 12,
+    "last": 15,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Definitions, references, penalties, citation procedure, fee for insufficient funds, severability",
+    "first": 24,
+    "last": 39,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-county-offices-and-records.md",
+    "label": "Chapter 2. County offices and records",
+    "name": "County offices and records",
+    "about": "Medical examiner assistants, records retention, microfilming, destroying records, document filing",
+    "first": 53,
+    "last": 71,
+    "sections": 17
+   },
+   {
+    "key": "6",
+    "file": "06-dog-licenses.md",
+    "label": "Chapter 6. Dog licenses",
+    "name": "Dog licenses",
+    "about": "Dog license requirement, fines for unlicensed dogs, repeat offense penalties",
+    "first": 76,
+    "last": 76,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-airport-rules.md",
+    "label": "Chapter 10. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport zones, permits, aircraft operations, vehicle speed, aviation services, leases, flight training",
+    "first": 83,
+    "last": 126,
+    "sections": 43
+   },
+   {
+    "key": "12",
+    "file": "12-dealer-licenses-and-records.md",
+    "label": "Chapter 12. Dealer licenses and records",
+    "name": "Dealer licenses and records",
+    "about": "Dealer fees, records, sheriff reports, holding and redemption periods, inspections, label rules",
+    "first": 132,
+    "last": 154,
+    "sections": 23
+   },
+   {
+    "key": "14",
+    "file": "14-alarm-systems-and-911.md",
+    "label": "Chapter 14. Alarm systems and 911",
+    "name": "Alarm systems and 911",
+    "about": "Automatic dialing devices, alarm testing, notification, violations, 911 system, cost assessment",
+    "first": 160,
+    "last": 167,
+    "sections": 8
+   },
+   {
+    "key": "18",
+    "file": "18-livestock-facilities.md",
+    "label": "Chapter 18. Livestock facilities",
+    "name": "Livestock facilities",
+    "about": "Livestock permits, animal waste, setbacks, agricultural performance standards, unfit dwellings, licenses, variances",
+    "first": 183,
+    "last": 255,
+    "sections": 68
+   },
+   {
+    "key": "22",
+    "file": "22-floodplain-zoning.md",
+    "label": "Chapter 22. Floodplain zoning",
+    "name": "Floodplain zoning",
+    "about": "Flood fringe and floodway districts, floodplain boundaries, campgrounds, appeals, amendments",
+    "first": 271,
+    "last": 330,
+    "sections": 59
+   },
+   {
+    "key": "26",
+    "file": "26-fair-housing.md",
+    "label": "Chapter 26. Fair housing",
+    "name": "Fair housing",
+    "about": "Adopted state statutes, prevention of housing discrimination, violations",
+    "first": 336,
+    "last": 338,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-zoning-1.md",
+    "label": "Chapter 30. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Zoning map, permitted and conditional uses, rezoning standards, farmland preservation plan",
+    "part": 1,
+    "parts": 3,
+    "first": 378,
+    "last": 449,
+    "sections": 66
+   },
+   {
+    "key": "30",
+    "file": "30-zoning-2.md",
+    "label": "Chapter 30. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Open space, lot sizes, setbacks, accessory buildings, parking, driveways, signs, mining, campgrounds",
+    "part": 2,
+    "parts": 3,
+    "first": 450,
+    "last": 497,
+    "sections": 45
+   },
+   {
+    "key": "30",
+    "file": "30-zoning-3.md",
+    "label": "Chapter 30. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Telecommunication towers, variances, land use permits, enforcement, nonconforming uses, fees",
+    "part": 3,
+    "parts": 3,
+    "first": 498,
+    "last": 518,
+    "sections": 20
+   },
+   {
+    "key": "32",
+    "file": "32-nonmetallic-mining.md",
+    "label": "Chapter 32. Nonmetallic mining",
+    "name": "Nonmetallic mining",
+    "about": "Mine reclamation standards, financial assurance, mining permits, permit denial, procedures, citations",
+    "first": 531,
+    "last": 598,
+    "sections": 61
+   },
+   {
+    "key": "34",
+    "file": "34-truancy-and-other-offenses.md",
+    "label": "Chapter 34. Truancy and other offenses",
+    "name": "Truancy and other offenses",
+    "about": "Truancy, parent liability, forest products consent, drug manufacturing, food plot construction, penalties",
+    "first": 604,
+    "last": 618,
+    "sections": 14
+   },
+   {
+    "key": "38",
+    "file": "38-recreation-areas.md",
+    "label": "Chapter 38. Recreation areas",
+    "name": "Recreation areas",
+    "about": "Recreation area classes, gathering permits, restricted areas, red flag alerts, litter",
+    "first": 626,
+    "last": 652,
+    "sections": 24
+   },
+   {
+    "key": "45",
+    "file": "45-shoreland-zoning-1.md",
+    "label": "Chapter 45. Shoreland zoning (part 1 of 2)",
+    "name": "Shoreland zoning",
+    "about": "Shoreland setbacks, lake access, impervious surface limits, nonconforming structures, fences, grading",
+    "part": 1,
+    "parts": 2,
+    "first": 682,
+    "last": 750,
+    "sections": 63
+   },
+   {
+    "key": "45",
+    "file": "45-shoreland-zoning-2.md",
+    "label": "Chapter 45. Shoreland zoning (part 2 of 2)",
+    "name": "Shoreland zoning",
+    "about": "Lake class standards, mitigation, salvage yards, mobile home parks, campgrounds, signs, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 751,
+    "last": 784,
+    "sections": 30
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-and-recycling.md",
+    "label": "Chapter 50. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Waste collector permits, mandatory recycling, curbside collection, littering, container rules, penalties",
+    "first": 789,
+    "last": 818,
+    "sections": 28
+   },
+   {
+    "key": "54",
+    "file": "54-property-address-numbers.md",
+    "label": "Chapter 54. Property address numbers",
+    "name": "Property address numbers",
+    "about": "Display of numbers, owner maintenance, new construction, removal, enforcement, cost",
+    "first": 825,
+    "last": 834,
+    "sections": 10
+   },
+   {
+    "key": "58",
+    "file": "58-land-division-and-subdivisions.md",
+    "label": "Chapter 58. Land division and subdivisions",
+    "name": "Land division and subdivisions",
+    "about": "Subdivision surveys, plats, improvements, bonds, access, fees, variances, appeals, violations",
+    "first": 841,
+    "last": 879,
+    "sections": 38
+   },
+   {
+    "key": "62",
+    "file": "62-sale-of-tax-delinquent-property.md",
+    "label": "Chapter 62. Sale of tax-delinquent property",
+    "name": "Sale of tax-delinquent property",
+    "about": "Repurchase by former owner, sale procedures, tax overpayments, timeliness, sale provisions",
+    "first": 885,
+    "last": 895,
+    "sections": 11
+   },
+   {
+    "key": "66",
+    "file": "66-snowmobiles-and-atvs.md",
+    "label": "Chapter 66. Snowmobiles and ATVs",
+    "name": "Snowmobiles and ATVs",
+    "about": "Snowmobiles on open water, ATV routes, abandoned vehicle removal, speed limits, penalties",
+    "first": 900,
+    "last": 915,
+    "sections": 14
+   },
+   {
+    "key": "70",
+    "file": "70-private-sewage-systems.md",
+    "label": "Chapter 70. Private sewage systems",
+    "name": "Private sewage systems",
+    "about": "Sanitary permits, plans, inspections, maintenance records, reinspection fees, penalties",
+    "first": 929,
+    "last": 972,
+    "sections": 43
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a town license (Wis. Stats. ch. 174). Unlicensed: $25 to $100 first offense, $50 to $200 later, plus costs. Leashes: county class 1 recreation areas only.",
+    "sections": [
+     76,
+     628
+    ],
+    "cites": [
+     {
+      "n": 76,
+      "name": "§ 6-19",
+      "file": "06-dog-licenses.md"
+     },
+     {
+      "n": 628,
+      "name": "§ 38-21",
+      "file": "38-recreation-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to ten feet may sit on lot lines; taller ones need a land use permit. Solid fences on shoreland need 75 feet from the ordinary high water mark.",
+    "sections": [
+     478,
+     726
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 30-490",
+      "file": "30-zoning-2.md"
+     },
+     {
+      "n": 726,
+      "name": "§ 45-191",
+      "file": "45-shoreland-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the A Exclusive Agricultural District, poultry raising is a permitted farm use. Poultry buildings must sit 100 feet from neighboring residential lots.",
+    "sections": [
+     393,
+     381
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 30-116",
+      "file": "30-zoning-1.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 30-4",
+      "file": "30-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting more than ten nights a year requires an annual county Short-Term Rental License, plus a state license, a local contact within 50 driving miles, and no unresolved zoning violations.",
+    "sections": [
+     474
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "§ 30-455",
+      "file": "30-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A county land use permit is required before building, moving or structurally altering a structure. Non-habitable farm buildings outside floodplains, and some accessory buildings, are exempt.",
+    "sections": [
+     510
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "§ 30-658",
+      "file": "30-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Attached sheds count as part of the home. Detached sheds and garages must meet district setbacks for road, property line and wetland. Shoreland lots need a 75-foot water setback.",
+    "sections": [
+     466,
+     712
+    ],
+    "cites": [
+     {
+      "n": 466,
+      "name": "§ 30-447",
+      "file": "30-zoning-2.md"
+     },
+     {
+      "n": 712,
+      "name": "§ 45-102",
+      "file": "45-shoreland-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Single-family and two-to-four-unit occupants set out waste and recyclables at the curbside location the collector designates, before pickup times. Containers must be watertight and kept covered.",
+    "sections": [
+     811,
+     807
+    ],
+    "cites": [
+     {
+      "n": 811,
+      "name": "§ 50-83",
+      "file": "50-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 807,
+      "name": "§ 50-79",
+      "file": "50-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the county code cost $5 to $500 plus court costs, or $10 to $500 for a repeat within one year. Each day it continues is a separate offense.",
+    "sections": [
+     37
+    ],
+    "cites": [
+     {
+      "n": 37,
+      "name": "§ 1-14",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In county class 1 and 3 recreation areas, open fires are allowed only in provided rings, fireplaces or grills, and must be cool to the touch before you leave.",
+    "sections": [
+     628,
+     630
+    ],
+    "cites": [
+     {
+      "n": 628,
+      "name": "§ 38-21",
+      "file": "38-recreation-areas.md"
+     },
+     {
+      "n": 630,
+      "name": "§ 38-23",
+      "file": "38-recreation-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in county class 1 and class 3 recreation areas.",
+    "sections": [
+     628,
+     630
+    ],
+    "cites": [
+     {
+      "n": 628,
+      "name": "§ 38-21",
+      "file": "38-recreation-areas.md"
+     },
+     {
+      "n": 630,
+      "name": "§ 38-23",
+      "file": "38-recreation-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In county recreation areas: no overnight camping in class 1 areas, camping only at designated sites in class 3, and a county permit for county forest camping.",
+    "sections": [
+     628,
+     630,
+     632
+    ],
+    "cites": [
+     {
+      "n": 628,
+      "name": "§ 38-21",
+      "file": "38-recreation-areas.md"
+     },
+     {
+      "n": 630,
+      "name": "§ 38-23",
+      "file": "38-recreation-areas.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 38-25",
+      "file": "38-recreation-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Occasional garage or yard sales are excluded from the definition of a secondhand article dealer, which the license rules cover.",
+    "sections": [
+     133
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "§ 12-20",
+      "file": "12-dealer-licenses-and-records.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation is run by a family member inside the home, takes up space that is incidental to housing, and sells only items it produced.",
+    "sections": [
+     381
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 30-4",
+      "file": "30-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dwelling or structure that is so damaged, decayed or unsafe that it creates a serious hazard, or that lacks sanitation facilities, is condemned as unfit for habitation.",
+    "sections": [
+     185
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 18-21",
+      "file": "18-livestock-facilities.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "noise",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Wis. Admin. Code ch. ATCP 51, the livestock facility siting standards, adopted by reference (§ 18-134).",
+   "Wis. Admin. Code ch. NR 151, the runoff management standards, adopted by reference (§ 18-201)."
+  ],
+  "topics": {
+   "pets-and-animals": 53,
+   "yards-and-weeds": 6,
+   "fences": 6,
+   "noise": 1,
+   "trash-and-burning": 35,
+   "parking-and-vehicles": 13,
+   "traffic": 20,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 54,
+   "zoning": 345,
+   "housing-and-rentals": 29,
+   "nuisances": 19,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 8,
+   "signs": 14,
+   "utilities": 74,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 68,
+   "public-offenses": 28,
+   "health": 19,
+   "emergencies": 66,
+   "enforcement": 86,
+   "government": 140
+  }
+ }
+}

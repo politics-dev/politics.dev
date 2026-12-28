@@ -1,0 +1,713 @@
+{
+ "us-va-luray-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 740,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter powers, boundaries, council, mayor, vice-mayor, vacancies, appointments",
+    "first": 89,
+    "last": 126,
+    "sections": 19
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code construction rules, amendments, public inspection, severability, penalties",
+    "first": 130,
+    "last": 142,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-town-government-and-purchasing-1.md",
+    "label": "Chapter 2. Town government and purchasing (part 1 of 2)",
+    "name": "Town government and purchasing",
+    "about": "Council meetings, quorum, debt limits, clerk duties, purchasing system, small purchases",
+    "part": 1,
+    "parts": 2,
+    "first": 144,
+    "last": 259,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02-town-government-and-purchasing-2.md",
+    "label": "Chapter 2. Town government and purchasing (part 2 of 2)",
+    "name": "Town government and purchasing",
+    "about": "Bid bonds, performance bonds, bid openings, contract awards, debarment, federal contract clauses",
+    "part": 2,
+    "parts": 2,
+    "first": 260,
+    "last": 309,
+    "sections": 49
+   },
+   {
+    "key": "6",
+    "file": "06-advertising-and-solicitation.md",
+    "label": "Chapter 6. Advertising and solicitation",
+    "name": "Advertising and solicitation",
+    "about": "Posting ads on public property, false advertising, loud solicitation, vehicle ads",
+    "first": 313,
+    "last": 324,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-alcohol-license-taxes.md",
+    "label": "Chapter 10. Alcohol license taxes",
+    "name": "Alcohol license taxes",
+    "about": "License tax on distillers and sellers of beverages over 3.2 percent alcohol",
+    "first": 326,
+    "last": 326,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-public-dance-halls.md",
+    "label": "Chapter 14. Public dance halls",
+    "name": "Public dance halls",
+    "about": "Dance hall closing hours, interior visibility, minors prohibited, violations",
+    "first": 329,
+    "last": 334,
+    "sections": 5
+   },
+   {
+    "key": "18",
+    "file": "18-animals-and-dog-control.md",
+    "label": "Chapter 18. Animals and dog control",
+    "name": "Animals and dog control",
+    "about": "Livestock at large, dangerous animals, vicious dogs, dog confinement, rabies emergencies",
+    "first": 337,
+    "last": 355,
+    "sections": 17
+   },
+   {
+    "key": "22",
+    "file": "22.md",
+    "label": "Chapter 22",
+    "name": "",
+    "about": "Commission creation continued in effect, limits on its authority",
+    "first": 358,
+    "last": 359,
+    "sections": 2
+   },
+   {
+    "key": "26",
+    "file": "26-blight-and-building-code.md",
+    "label": "Chapter 26. Blight and building code",
+    "name": "Blight and building code",
+    "about": "Blighted and derelict buildings, building code, permit fees, penalties",
+    "first": 362,
+    "last": 368,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-business-licenses-and-taxes.md",
+    "label": "Chapter 30. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Peddler and solicitor licenses, gross receipts tax, vending machines, restaurants",
+    "first": 373,
+    "last": 407,
+    "sections": 34
+   },
+   {
+    "key": "34",
+    "file": "34-industrial-development-authority.md",
+    "label": "Chapter 34. Industrial development authority",
+    "name": "Industrial development authority",
+    "about": "Creation of the town's industrial development authority and its powers",
+    "first": 413,
+    "last": 414,
+    "sections": 2
+   },
+   {
+    "key": "38",
+    "file": "38-election-districts-and-polling-places.md",
+    "label": "Chapter 38. Election districts and polling places",
+    "name": "Election districts and polling places",
+    "about": "Election district boundaries and polling places",
+    "first": 417,
+    "last": 420,
+    "sections": 4
+   },
+   {
+    "key": "42",
+    "file": "42-nuisances-and-abatement.md",
+    "label": "Chapter 42. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Nuisance definitions, written notice, town abatement, hearings, penalties",
+    "first": 423,
+    "last": 428,
+    "sections": 6
+   },
+   {
+    "key": "46",
+    "file": "46-fire-burning-and-explosives.md",
+    "label": "Chapter 46. Fire, burning and explosives",
+    "name": "Fire, burning and explosives",
+    "about": "Open burning, fireworks display permits, explosives storage, blasting bonds, junior fire department",
+    "first": 431,
+    "last": 442,
+    "sections": 12
+   },
+   {
+    "key": "50",
+    "file": "50.md",
+    "label": "Chapter 50",
+    "name": "",
+    "about": "Composition, general powers and duties, rules set by the director",
+    "first": 448,
+    "last": 449,
+    "sections": 2
+   },
+   {
+    "key": "54",
+    "file": "54-police-department.md",
+    "label": "Chapter 54. Police department",
+    "name": "Police department",
+    "about": "Police appointments, chief duties, special officers, unclaimed property, trespass enforcement",
+    "first": 452,
+    "last": 458,
+    "sections": 7
+   },
+   {
+    "key": "58",
+    "file": "58-public-conduct-and-misdemeanors.md",
+    "label": "Chapter 58. Public conduct and misdemeanors",
+    "name": "Public conduct and misdemeanors",
+    "about": "Juvenile curfew, noise, loitering, trespass, dumping, firearms, skateboarding, barbed wire",
+    "first": 461,
+    "last": 487,
+    "sections": 26
+   },
+   {
+    "key": "62",
+    "file": "62.md",
+    "label": "Chapter 62",
+    "name": "",
+    "about": "Board creation, membership, appointments, compensation, vacancies, work program",
+    "first": 491,
+    "last": 497,
+    "sections": 7
+   },
+   {
+    "key": "66",
+    "file": "66.md",
+    "label": "Chapter 66",
+    "name": "",
+    "about": "License requirements, application fee, daily hours, posted signs, traffic impeding, exemptions",
+    "first": 501,
+    "last": 508,
+    "sections": 8
+   },
+   {
+    "key": "70",
+    "file": "70-trash-and-refuse-collection.md",
+    "label": "Chapter 70. Trash and refuse collection",
+    "name": "Trash and refuse collection",
+    "about": "Refuse types, rates and charges, bulk collection, scattering penalties, outside collection",
+    "first": 511,
+    "last": 518,
+    "sections": 8
+   },
+   {
+    "key": "74",
+    "file": "74-streets-sidewalks-and-road-names.md",
+    "label": "Chapter 74. Streets, sidewalks and road names",
+    "name": "Streets, sidewalks and road names",
+    "about": "Curbs and gutters, sidewalk work, road naming and signs, street permits, insurance",
+    "first": 526,
+    "last": 585,
+    "sections": 58
+   },
+   {
+    "key": "78",
+    "file": "78-local-taxes.md",
+    "label": "Chapter 78. Local taxes",
+    "name": "Local taxes",
+    "about": "Tax year, exemptions, electric utility tax, bank franchise tax, tobacco stamps, abatement",
+    "first": 596,
+    "last": 662,
+    "sections": 63
+   },
+   {
+    "key": "82",
+    "file": "82-traffic-and-parking.md",
+    "label": "Chapter 82. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic rules, one-way streets, speeding, truck routes, parking, scooters, license year",
+    "first": 669,
+    "last": 726,
+    "sections": 57
+   },
+   {
+    "key": "86",
+    "file": "86-water-and-sewer-systems.md",
+    "label": "Chapter 86. Water and sewer systems",
+    "name": "Water and sewer systems",
+    "about": "Water and sewer service, meters, water waste, drought plan, sewer discharges, user charges",
+    "first": 746,
+    "last": 838,
+    "sections": 88
+   },
+   {
+    "key": "90",
+    "file": "90-grass-and-weed-cutting.md",
+    "label": "Chapter 90. Grass and weed cutting",
+    "name": "Grass and weed cutting",
+    "about": "Ten-inch grass height limit, town cutting, owner charges, liens",
+    "first": 840,
+    "last": 840,
+    "sections": 1
+   },
+   {
+    "key": "94",
+    "file": "94-taxicabs.md",
+    "label": "Chapter 94. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxicab certificates, permits, insurance, fares, identification, maintenance, revocation",
+    "first": 847,
+    "last": 884,
+    "sections": 38
+   },
+   {
+    "key": "98",
+    "file": "98-parks-zoning-and-subdivisions-1.md",
+    "label": "Chapter 98. Parks, zoning and subdivisions (part 1 of 4)",
+    "name": "Parks, zoning and subdivisions",
+    "about": "Park hours, park rules, boating, swimming, pets, zoning map and districts",
+    "part": 1,
+    "parts": 4,
+    "first": 889,
+    "last": 929,
+    "sections": 32
+   },
+   {
+    "key": "98",
+    "file": "98-parks-zoning-and-subdivisions-2.md",
+    "label": "Chapter 98. Parks, zoning and subdivisions (part 2 of 4)",
+    "name": "Parks, zoning and subdivisions",
+    "about": "Zoning purpose, boundaries, penalties, recreational vehicles, fences, off-street parking",
+    "part": 2,
+    "parts": 4,
+    "first": 930,
+    "last": 954,
+    "sections": 25
+   },
+   {
+    "key": "98",
+    "file": "98-parks-zoning-and-subdivisions-3.md",
+    "label": "Chapter 98. Parks, zoning and subdivisions (part 3 of 4)",
+    "name": "Parks, zoning and subdivisions",
+    "about": "Townhouses, garden apartments, nonconforming uses, signs, adult homes, accessory dwellings",
+    "part": 3,
+    "parts": 4,
+    "first": 955,
+    "last": 999,
+    "sections": 36
+   },
+   {
+    "key": "98",
+    "file": "98-parks-zoning-and-subdivisions-4.md",
+    "label": "Chapter 98. Parks, zoning and subdivisions (part 4 of 4)",
+    "name": "Parks, zoning and subdivisions",
+    "about": "Plat filing, preliminary and final plats, monuments, curbs, sidewalks, penalties",
+    "part": 4,
+    "parts": 4,
+    "first": 1000,
+    "last": 1031,
+    "sections": 30
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must stay 10 inches or less. After a mailed notice, the town may cut and bill the owner. Fines: $50 first, $200 later, $3,000 yearly cap.",
+    "sections": [
+     840
+    ],
+    "cites": [
+     {
+      "n": 840,
+      "name": "§ 90-1",
+      "file": "90-grass-and-weed-cutting.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Clear snow and ice from the adjacent sidewalk within 2 hours after it stops between 6 a.m. and 6 p.m., or by 10 a.m. after overnight snow. Class 4 misdemeanor if not.",
+    "sections": [
+     544
+    ],
+    "cites": [
+     {
+      "n": 544,
+      "name": "§ 74-19",
+      "file": "74-streets-sidewalks-and-road-names.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud radios, TVs, instruments and pets are banned if plainly audible across a residential property line or 50 feet away. Car horns only as a warning.",
+    "sections": [
+     465
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 58-5",
+      "file": "58-public-conduct-and-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 6 feet tall in residential and commercial districts, and 14 feet around industrial sites, schools and playgrounds. Fences parallel to a street need a permit.",
+    "sections": [
+     949,
+     948
+    ],
+    "cites": [
+     {
+      "n": 949,
+      "name": "§ 504",
+      "file": "98-parks-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 948,
+      "name": "§ 503",
+      "file": "98-parks-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "A dog may not run at large. It may not go on public property or another person's land unless held on a leash by a responsible person.",
+    "sections": [
+     353
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "§ 18-40",
+      "file": "18-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "These sections set no flock size. Coops must be kept clean without odors reaching neighbors, and birds must be housed or fenced so they cannot stray.",
+    "sections": [
+     337,
+     338
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 18-1",
+      "file": "18-animals-and-dog-control.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 18-2",
+      "file": "18-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The town manager sets refuse and recycling collection dates. Bulk items and yard waste may go curbside no more than 24 hours before collection.",
+    "sections": [
+     511,
+     517
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 70-1",
+      "file": "70-trash-and-refuse-collection.md"
+     },
+     {
+      "n": 517,
+      "name": "§ 70-7",
+      "file": "70-trash-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter or play in public places from 11 p.m. to 6 a.m. unless with a parent or adult, or on an errand. Parents may not knowingly allow it.",
+    "sections": [
+     463
+    ],
+    "cites": [
+     {
+      "n": 463,
+      "name": "§ 58-3",
+      "file": "58-public-conduct-and-misdemeanors.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles on residential, commercial or farm land must sit in a fully enclosed building; covers don't count. Licensed dealers and salvage yards operating June 26, 1970 are exempt.",
+    "sections": [
+     725
+    ],
+    "cites": [
+     {
+      "n": 725,
+      "name": "§ 82-140",
+      "file": "82-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves: home property only, 9 a.m. to 5 p.m. (4 p.m. to midnight March 1 to May 15 near woods), attended. Trash: not within 25 feet of buildings without town manager permission.",
+    "sections": [
+     431,
+     432
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "§ 46-1",
+      "file": "46-fire-burning-and-explosives.md"
+     },
+     {
+      "n": 432,
+      "name": "§ 46-2",
+      "file": "46-fire-burning-and-explosives.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Accessory dwelling structures can't be short-term rentals. Bed and breakfasts may host guests up to 14 consecutive days, in at most three rooms and six guests.",
+    "sections": [
+     973,
+     975
+    ],
+    "cites": [
+     {
+      "n": 973,
+      "name": "§ 516",
+      "file": "98-parks-zoning-and-subdivisions-3.md"
+     },
+     {
+      "n": 975,
+      "name": "§ 517.1",
+      "file": "98-parks-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers pay $500 a year, or if they are direct sellers over $4,000 in sales, $0.20 per $100 of retail sales. Nonprofits and town-sponsored vendors are exempt.",
+    "sections": [
+     407,
+     395
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 30-102",
+      "file": "30-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 30-71",
+      "file": "30-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The town may declare a building derelict. The owner then has 90 days to submit a plan to demolish or renovate it. Unsafe structures are public nuisances.",
+    "sections": [
+     364,
+     423
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 26-3",
+      "file": "26-blight-and-building-code.md"
+     },
+     {
+      "n": 423,
+      "name": "§ 42-1",
+      "file": "42-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog known or reasonably suspected to be dangerous may not run at large. A vicious dog has bitten people before. No breed is named in these sections.",
+    "sections": [
+     339,
+     348
+    ],
+    "cites": [
+     {
+      "n": 339,
+      "name": "§ 18-3",
+      "file": "18-animals-and-dog-control.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 18-35",
+      "file": "18-animals-and-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 districts, accessory buildings over one story must sit at least 10 feet from any lot line and be shorter than the main building.",
+    "sections": [
+     929,
+     927
+    ],
+    "cites": [
+     {
+      "n": 929,
+      "name": "Article iv. district regulations",
+      "file": "98-parks-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 927,
+      "name": "§ 202",
+      "file": "98-parks-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Organized fireworks displays need a town council permit. Fireworks are banned in parks unless the town manager authorizes them in writing.",
+    "sections": [
+     436,
+     899
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 46-6",
+      "file": "46-fire-burning-and-explosives.md"
+     },
+     {
+      "n": 899,
+      "name": "§ 98-30",
+      "file": "98-parks-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Connecting to, opening or altering a public sewer needs a written town permit. Building permits fall under the state building code the town adopts.",
+    "sections": [
+     790,
+     365
+    ],
+    "cites": [
+     {
+      "n": 790,
+      "name": "§ 86-173",
+      "file": "86-water-and-sewer-systems.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 26-31",
+      "file": "26-blight-and-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Town code violations are misdemeanors, punishable by up to $2,500 and 12 months in jail, unless a lower penalty applies. Each day a violation continues is a separate offense.",
+    "sections": [
+     141
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 1-12",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, which governs construction and permits: adopted in § 26-31.",
+   "Virginia Statewide Fire Prevention Code, which sets fireworks display terms: adopted in § 46-6.",
+   "Virginia Administrative Code, 12 VAC 5-590 (waterworks regulations): adopted in § 86-93."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 5,
+   "fences": 6,
+   "noise": 7,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 39,
+   "traffic": 41,
+   "streets-and-sidewalks": 68,
+   "building-and-permits": 28,
+   "zoning": 86,
+   "housing-and-rentals": 23,
+   "nuisances": 21,
+   "home-business": 8,
+   "business-licenses": 96,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 16,
+   "signs": 7,
+   "utilities": 104,
+   "taxes-and-fees": 100,
+   "parks-and-public-property": 34,
+   "public-offenses": 52,
+   "health": 18,
+   "emergencies": 14,
+   "enforcement": 66,
+   "government": 212
+  }
+ }
+}

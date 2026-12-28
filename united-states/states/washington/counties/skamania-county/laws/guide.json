@@ -1,0 +1,651 @@
+{
+ "us-wa-skamania-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1255,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, definitions, penalties, prisoner labor, county work program, constitutionality",
+    "first": 2,
+    "last": 26,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-1.md",
+    "label": "Title 2. County government (part 1 of 2)",
+    "name": "County government",
+    "about": "Meetings, quorum, coroner duties, burial permits, courthouse facilitator, county vehicles, public records",
+    "part": 1,
+    "parts": 2,
+    "first": 30,
+    "last": 99,
+    "sections": 67
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-2.md",
+    "label": "Title 2. County government (part 2 of 2)",
+    "name": "County government",
+    "about": "Public records exemptions and fees, hearing examiner, public defense standards and caseloads",
+    "part": 2,
+    "parts": 2,
+    "first": 100,
+    "last": 128,
+    "sections": 29
+   },
+   {
+    "key": "3",
+    "file": "03-county-taxes-and-funds.md",
+    "label": "Title 3. County taxes and funds",
+    "name": "County taxes and funds",
+    "about": "911 tax, public works reserve fund, timber land classification, seized currency, tax rates",
+    "first": 134,
+    "last": 236,
+    "sections": 103
+   },
+   {
+    "key": "5",
+    "file": "05-cable-tv-franchise.md",
+    "label": "Title 5. Cable TV franchise",
+    "name": "Cable TV franchise",
+    "about": "Cable permits, franchise area, CATV board, customer service, complaints, channel capacity",
+    "first": 239,
+    "last": 314,
+    "sections": 76
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-livestock.md",
+    "label": "Title 6. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Dog licenses, running at large, impoundment, dangerous animals, livestock enclosures",
+    "first": 319,
+    "last": 350,
+    "sections": 31
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-nuisances-1.md",
+    "label": "Title 8. Health and nuisances (part 1 of 2)",
+    "name": "Health and nuisances",
+    "about": "911 use, health officer, sanitary landfills, litter, nuisances, fire permits, smoking in county buildings",
+    "part": 1,
+    "parts": 2,
+    "first": 365,
+    "last": 463,
+    "sections": 97
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-nuisances-2.md",
+    "label": "Title 8. Health and nuisances (part 2 of 2)",
+    "name": "Health and nuisances",
+    "about": "Track grinding rules, collective garden licenses, buffers, liability, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 464,
+    "last": 487,
+    "sections": 23
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-offenses.md",
+    "label": "Title 9. Public conduct offenses",
+    "name": "Public conduct offenses",
+    "about": "Urinating in public, disorderly conduct, drug paraphernalia, park prohibitions",
+    "first": 490,
+    "last": 501,
+    "sections": 8
+   },
+   {
+    "key": "10",
+    "file": "10-roads-and-traffic.md",
+    "label": "Title 10. Roads and traffic",
+    "name": "Roads and traffic",
+    "about": "County road speed limits, parking, snow parking permits, bridges, load limits, impounded vehicles",
+    "first": 515,
+    "last": 574,
+    "sections": 60
+   },
+   {
+    "key": "12",
+    "file": "12-roads-parks-and-camping.md",
+    "label": "Title 12. Roads, parks and camping",
+    "name": "Roads, parks and camping",
+    "about": "Road approval, road signs, weapons, camping rules, park rentals, fairground fees",
+    "first": 581,
+    "last": 628,
+    "sections": 47
+   },
+   {
+    "key": "15",
+    "file": "15-flood-hazards-and-fire-hydrants.md",
+    "label": "Title 15. Flood hazards and fire hydrants",
+    "name": "Flood hazards and fire hydrants",
+    "about": "Floodway rules, flood variances, fire hydrant maintenance, fire flow standards, penalties",
+    "first": 631,
+    "last": 706,
+    "sections": 74
+   },
+   {
+    "key": "16",
+    "file": "16-environmental-review.md",
+    "label": "Title 16. Environmental review",
+    "name": "Environmental review",
+    "about": "SEPA checklists, environmental impact statements, public notice, appeals, fees",
+    "first": 708,
+    "last": 724,
+    "sections": 17
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions-and-short-plats.md",
+    "label": "Title 17. Subdivisions and short plats",
+    "name": "Subdivisions and short plats",
+    "about": "Plat approval, short plats, lot sizes, drainage easements, plat vacation",
+    "first": 736,
+    "last": 849,
+    "sections": 113
+   },
+   {
+    "key": "18",
+    "file": "18-site-development-rules.md",
+    "label": "Title 18. Site development rules",
+    "name": "Site development rules",
+    "about": "Setbacks, open space, roads, fences, signs, water and sewage, preliminary and final plans",
+    "first": 854,
+    "last": 879,
+    "sections": 25
+   },
+   {
+    "key": "19",
+    "file": "19-critical-areas-protection-1.md",
+    "label": "Title 19. Critical areas protection (part 1 of 2)",
+    "name": "Critical areas protection",
+    "about": "Critical area maps, regulated activities, mitigation, enforcement, property tax relief",
+    "part": 1,
+    "parts": 2,
+    "first": 882,
+    "last": 895,
+    "sections": 14
+   },
+   {
+    "key": "19",
+    "file": "19-critical-areas-protection-2.md",
+    "label": "Title 19. Critical areas protection (part 2 of 2)",
+    "name": "Critical areas protection",
+    "about": "Wetland mitigation, aquifer recharge areas, landslide hazard reports, shoreline master program",
+    "part": 2,
+    "parts": 2,
+    "first": 896,
+    "last": 920,
+    "sections": 24
+   },
+   {
+    "key": "20",
+    "file": "20-shoreline-master-program.md",
+    "label": "Title 20. Shoreline master program",
+    "name": "Shoreline master program",
+    "about": "Shoreline master program adopted by reference in 2017 and 2020",
+    "first": 922,
+    "last": 922,
+    "sections": 1
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-rules-1.md",
+    "label": "Title 21. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "General zoning rules, permits, nonconforming dwellings, buildable lots, zone boundaries",
+    "part": 1,
+    "parts": 3,
+    "first": 930,
+    "last": 1022,
+    "sections": 85
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-rules-2.md",
+    "label": "Title 21. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Zone classes, rural residential zone, destination resort, allowed and conditional uses",
+    "part": 2,
+    "parts": 3,
+    "first": 1023,
+    "last": 1138,
+    "sections": 111
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-rules-3.md",
+    "label": "Title 21. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Forest and recreation zones, parking, signs, lot reduction, day care centers",
+    "part": 3,
+    "parts": 3,
+    "first": 1139,
+    "last": 1208,
+    "sections": 66
+   },
+   {
+    "key": "22",
+    "file": "22-columbia-gorge-scenic-area-rules-1.md",
+    "label": "Title 22. Columbia Gorge scenic area rules (part 1 of 6)",
+    "name": "Columbia Gorge scenic area rules",
+    "about": "Gorge review and approval, site plans, variances, cultural resources, quarry applications",
+    "part": 1,
+    "parts": 6,
+    "first": 1221,
+    "last": 1251,
+    "sections": 30
+   },
+   {
+    "key": "22",
+    "file": "22-columbia-gorge-scenic-area-rules-2.md",
+    "label": "Title 22. Columbia Gorge scenic area rules (part 2 of 6)",
+    "name": "Columbia Gorge scenic area rules",
+    "about": "Lot line adjustments, land divisions, home occupations, signs, bed and breakfasts",
+    "part": 2,
+    "parts": 6,
+    "first": 1252,
+    "last": 1283,
+    "sections": 32
+   },
+   {
+    "key": "22",
+    "file": "22-columbia-gorge-scenic-area-rules-3.md",
+    "label": "Title 22. Columbia Gorge scenic area rules (part 3 of 6)",
+    "name": "Columbia Gorge scenic area rules",
+    "about": "Recreation resorts, agricultural, forest, residential, commercial and open space zones",
+    "part": 3,
+    "parts": 6,
+    "first": 1284,
+    "last": 1295,
+    "sections": 12
+   },
+   {
+    "key": "22",
+    "file": "22-columbia-gorge-scenic-area-rules-4.md",
+    "label": "Title 22. Columbia Gorge scenic area rules (part 4 of 6)",
+    "name": "Columbia Gorge scenic area rules",
+    "about": "Agriculture, forest, public recreation and open space zones, scenic viewing standards, wildlife protection",
+    "part": 4,
+    "parts": 6,
+    "first": 1296,
+    "last": 1309,
+    "sections": 13
+   },
+   {
+    "key": "22",
+    "file": "22-columbia-gorge-scenic-area-rules-5.md",
+    "label": "Title 22. Columbia Gorge scenic area rules (part 5 of 6)",
+    "name": "Columbia Gorge scenic area rules",
+    "about": "Cultural resource surveys, significance, mitigation, human remains, design standards, water protection",
+    "part": 5,
+    "parts": 6,
+    "first": 1310,
+    "last": 1330,
+    "sections": 21
+   },
+   {
+    "key": "22",
+    "file": "22-columbia-gorge-scenic-area-rules-6.md",
+    "label": "Title 22. Columbia Gorge scenic area rules (part 6 of 6)",
+    "name": "Columbia Gorge scenic area rules",
+    "about": "Practicable alternative test, natural resource mitigation, cultural effects, recreation intensity classes",
+    "part": 6,
+    "parts": 6,
+    "first": 1331,
+    "last": 1350,
+    "sections": 19
+   },
+   {
+    "key": "23",
+    "file": "23-forest-practices-moratorium.md",
+    "label": "Title 23. Forest practices moratorium",
+    "name": "Forest practices moratorium",
+    "about": "Moratorium establishment, waivers, fees, permits allowed, enforcement, removal",
+    "first": 1352,
+    "last": 1370,
+    "sections": 19
+   },
+   {
+    "key": "24",
+    "file": "24-grading-and-excavation.md",
+    "label": "Title 24. Grading and excavation",
+    "name": "Grading and excavation",
+    "about": "Grading permits, plans, standards, inspections, appeals, violation penalties",
+    "first": 1373,
+    "last": 1386,
+    "sections": 14
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes, annual county tag: $15; seven dollars and fifty cents if spayed or neutered; three dollars and seventy-five cents for seniors 60+. Dogs off their owner's property must be leashed.",
+    "sections": [
+     322,
+     328
+    ],
+    "cites": [
+     {
+      "n": 322,
+      "name": "§ 6.04.040",
+      "file": "06-animals-and-livestock.md"
+     },
+     {
+      "n": 328,
+      "name": "§ 6.04.090",
+      "file": "06-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs neighbors, like frequent barking, is unlawful. Temporary home repairs from 7 a.m. to 10 p.m. are exempt. Amplified street ads barred 8 p.m. to 7 a.m.",
+    "sections": [
+     422,
+     423,
+     609
+    ],
+    "cites": [
+     {
+      "n": 422,
+      "name": "§ 8.22.050",
+      "file": "08-health-and-nuisances-1.md"
+     },
+     {
+      "n": 423,
+      "name": "§ 8.22.060",
+      "file": "08-health-and-nuisances-1.md"
+     },
+     {
+      "n": 609,
+      "name": "§ 12.04.090",
+      "file": "12-roads-parks-and-camping.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burn leaves, clippings and prunings Oct. 1 to June 30 with a free yearly permit. Piles up to 10x10x5 feet, attended. No burning on burn-ban days; trash is barred.",
+    "sections": [
+     395,
+     393,
+     397
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 8.14.050",
+      "file": "08-health-and-nuisances-1.md"
+     },
+     {
+      "n": 393,
+      "name": "§ 8.14.030",
+      "file": "08-health-and-nuisances-1.md"
+     },
+     {
+      "n": 397,
+      "name": "§ 8.14.060",
+      "file": "08-health-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Heights apply only to some lots. Scenic-area yards: wire fences up to ten feet, under five hundred feet long, for a home. RV parks: fences at least five feet.",
+    "sections": [
+     1264,
+     871
+    ],
+    "cites": [
+     {
+      "n": 1264,
+      "name": "§ 22.10.040",
+      "file": "22-columbia-gorge-scenic-area-rules-2.md"
+     },
+     {
+      "n": 871,
+      "name": "§ 18.06.100",
+      "file": "18-site-development-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles can be removed only after notice to you and the owner, with a hearing if requested. Vehicles completely enclosed in a building are exempt.",
+    "sections": [
+     429
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 8.30.020",
+      "file": "08-health-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "You need a county short-term vacation rental permit before you rent, offer or advertise a short-term rental.",
+    "sections": [
+     1192
+    ],
+    "cites": [
+     {
+      "n": 1192,
+      "name": "D. Short-Term Vacation Rental Permits",
+      "file": "21-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed where zoning permits if secondary to the home and not causing excessive noise, dust, smoke, odor, glare or traffic. In scenic-area zones, no on-site retail sales.",
+    "sections": [
+     1160,
+     1275
+    ],
+    "cites": [
+     {
+      "n": 1160,
+      "name": "§ 21.70.040",
+      "file": "21-zoning-rules-3.md"
+     },
+     {
+      "n": 1275,
+      "name": "§ 22.12.060",
+      "file": "22-columbia-gorge-scenic-area-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Forest zones, parcels of ten acres or less: buildings over two hundred square feet total one thousand five hundred square feet at most, and none may exceed twenty-four feet.",
+    "sections": [
+     1298
+    ],
+    "cites": [
+     {
+      "n": 1298,
+      "name": "§ 22.16.020",
+      "file": "22-columbia-gorge-scenic-area-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Private fireworks are barred in county parks, in the safety corridor, and while the fire marshal's recreational-fire ban lasts. These sections set no fireworks dates.",
+    "sections": [
+     443,
+     605,
+     446
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 8.58.030",
+      "file": "08-health-and-nuisances-1.md"
+     },
+     {
+      "n": 605,
+      "name": "§ 12.04.050",
+      "file": "12-roads-parks-and-camping.md"
+     },
+     {
+      "n": 446,
+      "name": "§ 8.60.030",
+      "file": "08-health-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is barred in the county's safety corridor except in DNR and county-approved private campgrounds. Camping cabin facilities need a conditional use permit.",
+    "sections": [
+     446,
+     1185
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 8.60.030",
+      "file": "08-health-and-nuisances-1.md"
+     },
+     {
+      "n": 1185,
+      "name": "E. Proposed Site Plan Requirements",
+      "file": "21-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are nuisances the building official can abate, or the prosecutor can sue to remove. Violators owe twenty dollars per day from correction date until fixed, plus county costs.",
+    "sections": [
+     634
+    ],
+    "cites": [
+     {
+      "n": 634,
+      "name": "§ 15.04.030",
+      "file": "15-flood-hazards-and-fire-hydrants.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Infractions carry fines up to two hundred fifty dollars; misdemeanors up to one thousand dollars and ninety days; gross misdemeanors up to five thousand dollars and one year.",
+    "sections": [
+     24
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 1.16.020",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Breeds aren't named. A dog is potentially dangerous if it injures a person or animal, or two people see it menace one. After an officer's notice, owners must confine it.",
+    "sections": [
+     336
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 6.04.160",
+      "file": "06-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At county facilities rented by users, smoking is barred except in designated areas.",
+    "sections": [
+     625
+    ],
+    "cites": [
+     {
+      "n": 625,
+      "name": "§ 12.04.260",
+      "file": "12-roads-parks-and-camping.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "trash"
+  ],
+  "missing": [
+   "Washington Model Traffic Ordinance, Ch. 308-330 WAC: adopted by § 10.50.010.",
+   "On-site sewage rules, Chapters 246-272A and 246-274 WAC: adopted by § 8.84.020.",
+   "Group B water system rules, Chapter 246-291 WAC: adopted by § 8.68.010.",
+   "Solid waste handling standards, Chapter 173-350 WAC: adopted by § 8.13.010.",
+   "International Building Code (2003 edition), which chapter 15.04 applies: see § 15.04.030."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 14,
+   "trash-and-burning": 42,
+   "parking-and-vehicles": 41,
+   "traffic": 42,
+   "streets-and-sidewalks": 65,
+   "building-and-permits": 79,
+   "zoning": 562,
+   "housing-and-rentals": 56,
+   "nuisances": 32,
+   "home-business": 17,
+   "business-licenses": 66,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 42,
+   "signs": 10,
+   "utilities": 94,
+   "taxes-and-fees": 96,
+   "parks-and-public-property": 75,
+   "public-offenses": 31,
+   "health": 25,
+   "emergencies": 58,
+   "enforcement": 122,
+   "government": 259
+  }
+ }
+}

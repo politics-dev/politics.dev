@@ -1,0 +1,428 @@
+{
+ "us-tx-holliday/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 453,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, penalties, city records, records retention, emergency plan, council meetings",
+    "first": 5,
+    "last": 51,
+    "sections": 44
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Chapter 2. Animal control",
+    "name": "Animal control",
+    "about": "Dog bites, animals at large, licensing, tethering, vicious animals, pens and stables",
+    "first": 54,
+    "last": 99,
+    "sections": 45
+   },
+   {
+    "key": "3",
+    "file": "03-building-code.md",
+    "label": "Chapter 3. Building code",
+    "name": "Building code",
+    "about": "Building permits, residential code, demolition, flood rules, mobile homes, RV parks",
+    "first": 104,
+    "last": 169,
+    "sections": 63
+   },
+   {
+    "key": "4",
+    "file": "04-drilling-and-housing-rules.md",
+    "label": "Chapter 4. Drilling and housing rules",
+    "name": "Drilling and housing rules",
+    "about": "Drilling licenses, fees, compliance rulings, fair housing bans, unlawful intimidation, enforcement",
+    "first": 172,
+    "last": 198,
+    "sections": 27
+   },
+   {
+    "key": "5",
+    "file": "05-fire-marshal.md",
+    "label": "Chapter 5. Fire marshal",
+    "name": "Fire marshal",
+    "about": "Arson investigations, fire marshal powers, dangerous conditions, fire department reports",
+    "first": 200,
+    "last": 220,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-public-health.md",
+    "label": "Chapter 6. Public health",
+    "name": "Public health",
+    "about": "Health officer, quarantines, health inspector, fees, waste disposal, operating procedures",
+    "first": 222,
+    "last": 234,
+    "sections": 13
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Chapter 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge appointment and term, court clerk, procedure, substitute judge, court fees, technology fund",
+    "first": 236,
+    "last": 255,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-weeds.md",
+    "label": "Chapter 8. Nuisances and weeds",
+    "name": "Nuisances and weeds",
+    "about": "Dangerous weeds, nuisance notices, liens, discharge limits, hearings, appeals, abatement",
+    "first": 259,
+    "last": 305,
+    "sections": 42
+   },
+   {
+    "key": "9",
+    "file": "09-city-administrator.md",
+    "label": "Chapter 9. City administrator",
+    "name": "City administrator",
+    "about": "City administrator duties, retirement board, drug testing policy, employee consent, disclosure",
+    "first": 308,
+    "last": 353,
+    "sections": 46
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions-and-plats.md",
+    "label": "Chapter 10. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, variances, installation costs, subdivision construction, acceptance, building permits",
+    "first": 356,
+    "last": 394,
+    "sections": 37
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-and-parking.md",
+    "label": "Chapter 12. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, no-parking streets, traffic signs, weight limits, stop intersections, left turns",
+    "first": 398,
+    "last": 433,
+    "sections": 33
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-service.md",
+    "label": "Chapter 13. Sewer service",
+    "name": "Sewer service",
+    "about": "Sewer rates, fees, discharge limits, building sewers, tampering, water rationing, appeals",
+    "first": 436,
+    "last": 500,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put receptacles curbside no earlier than 5 p.m. the day before pickup and by 7 a.m. on pickup day; remove by 11:59 p.m. Applies to city water customers.",
+    "sections": [
+     499
+    ],
+    "cites": [
+     {
+      "n": 499,
+      "name": "§ 13.903",
+      "file": "13-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be licensed and can't run at large. A dog not leashed or restrained on its owner's property is at large. Unlicensed dogs are impounded.",
+    "sections": [
+     54,
+     59,
+     66
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "§ 2.101",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 59,
+      "name": "§ 2.106",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 66,
+      "name": "§ 2.302",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise above 85 decibels at 50 feet from the property line is a nuisance. Music gets extra limits 10 p.m. to 6 a.m. weekdays and 11 p.m. to 6 a.m. weekends.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 8.602",
+      "file": "08-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, to build, enlarge, alter, move or demolish a building, erect a sign, or install a mobile home. Minor repairs need no permit if the building official approves.",
+    "sections": [
+     116
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 3.402",
+      "file": "03-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl can be kept inside city limits if penned and not at large. Pens must be at least 50 feet from any residence, church or school and kept clean.",
+    "sections": [
+     83,
+     84
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "§ 2.701",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 84,
+      "name": "§ 2.702",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over nine inches tall count as nuisance weeds. The city may immediately remove weeds over 48 inches that endanger health or safety.",
+    "sections": [
+     262,
+     267
+    ],
+    "cites": [
+     {
+      "n": 262,
+      "name": "§ 8.201",
+      "file": "08-nuisances-and-weeds.md"
+     },
+     {
+      "n": 267,
+      "name": "§ 8.206",
+      "file": "08-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked car (no current plate or inspection, wrecked, or inoperable over 30 consecutive days on private land) can't stay outside unless enclosed. Screened collector antiques are exempt.",
+    "sections": [
+     284,
+     286,
+     299
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 8.901",
+      "file": "08-nuisances-and-weeds.md"
+     },
+     {
+      "n": 286,
+      "name": "§ 8.903",
+      "file": "08-nuisances-and-weeds.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 8.916",
+      "file": "08-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The sections shown name no breeds. A dog may be declared vicious by the animal control warden after its behavior poses a physical threat or shows dangerous aggression.",
+    "sections": [
+     74,
+     54
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ 2.403",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 54,
+      "name": "§ 2.101",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines run up to $500, or $2,000 for fire safety, zoning, health or refuse dumping, where no specific penalty is set. Each day of violation is a separate offense.",
+    "sections": [
+     13
+    ],
+    "cites": [
+     {
+      "n": 13,
+      "name": "§ 1.109",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that are dangerous, such as 33% deterioration of supporting members, or unfit for habitation, are ordered vacated, repaired, or demolished by notice from the building and code administrator.",
+    "sections": [
+     107,
+     110
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 3.301",
+      "file": "03-building-code.md"
+     },
+     {
+      "n": 110,
+      "name": "§ 3.304",
+      "file": "03-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A city license is needed to sell goods temporarily in the city or take book or magazine orders for later delivery. Applicants show a Texas sales tax permit and insurance.",
+    "sections": [
+     181,
+     178
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 4.204",
+      "file": "04-drilling-and-housing-rules.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 4.201",
+      "file": "04-drilling-and-housing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "On a lot with a mobile home, auxiliary buildings need at least 200 cubic feet of capacity and must meet the building code.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 3.1101",
+      "file": "03-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing, firing or exploding fireworks or firecrackers in the city requires a permit from the city council. The sections shown set no dates or hours.",
+    "sections": [
+     201
+    ],
+    "cites": [
+     {
+      "n": 201,
+      "name": "Article 5.200",
+      "file": "05-fire-marshal.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The International Building Code, which the mobile home rules apply by reference (§ 3.1101).",
+   "The FEMA flood insurance study that sets flood hazard areas (§ 3.1007).",
+   "Texas on-site sewage design criteria, 30 TAC 285, which the city adopts for wastewater (§ 13.805)."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 9,
+   "fences": 3,
+   "noise": 5,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 22,
+   "traffic": 25,
+   "streets-and-sidewalks": 9,
+   "building-and-permits": 28,
+   "zoning": 63,
+   "housing-and-rentals": 27,
+   "nuisances": 33,
+   "business-licenses": 25,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 21,
+   "signs": 7,
+   "utilities": 60,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 9,
+   "public-offenses": 25,
+   "health": 33,
+   "emergencies": 28,
+   "enforcement": 86,
+   "government": 131
+  }
+ }
+}

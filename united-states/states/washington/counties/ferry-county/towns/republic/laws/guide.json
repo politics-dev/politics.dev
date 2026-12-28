@@ -1,0 +1,528 @@
+{
+ "us-wa-republic/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 549,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, its titles and chapters",
+    "first": 15,
+    "last": 18,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-basics.md",
+    "label": "Title 1. Code basics",
+    "name": "Code basics",
+    "about": "Adoption, city seal, corporate limits, definitions, general penalty, computation of time, construction",
+    "first": 38,
+    "last": 55,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Title 2. City government",
+    "name": "City government",
+    "about": "Library board, council meetings, official salaries, travel expenses, City Hall hours",
+    "first": 58,
+    "last": 111,
+    "sections": 41
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-city-revenue.md",
+    "label": "Title 3. Taxes and city revenue",
+    "name": "Taxes and city revenue",
+    "about": "Tax rates, collection, penalties, appeals, credit card purchasing, city investments",
+    "first": 114,
+    "last": 217,
+    "sections": 90
+   },
+   {
+    "key": "5",
+    "file": "05-business-registration-and-licenses.md",
+    "label": "Title 5. Business registration and licenses",
+    "name": "Business registration and licenses",
+    "about": "Registration applications, renewals, denials, revocations, fees, pawnbrokers and secondhand dealers",
+    "first": 221,
+    "last": 241,
+    "sections": 19
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control-and-dog-licenses.md",
+    "label": "Title 6. Animal control and dog licenses",
+    "name": "Animal control and dog licenses",
+    "about": "Dog licenses, dangerous dogs, impoundment, exotic animal permits, keeping bees",
+    "first": 245,
+    "last": 293,
+    "sections": 45
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-burning-and-flood-rules.md",
+    "label": "Title 8. Nuisances, burning and flood rules",
+    "name": "Nuisances, burning and flood rules",
+    "about": "Public nuisances, outdoor burning, public urination, flood hazard rules, variances",
+    "first": 297,
+    "last": 328,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09-weapons-and-false-alarms.md",
+    "label": "Title 9. Weapons and false alarms",
+    "name": "Weapons and false alarms",
+    "about": "Weapons discharge rules, false alarm charges, penalties, forfeiture",
+    "first": 332,
+    "last": 344,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-parking-and-speed-limits.md",
+    "label": "Title 10. Traffic, parking and speed limits",
+    "name": "Traffic, parking and speed limits",
+    "about": "U-turns, speed limits, parking limits, vehicle removal, off-road vehicles",
+    "first": 347,
+    "last": 377,
+    "sections": 27
+   },
+   {
+    "key": "12",
+    "file": "12-streets-sidewalks-and-public-property.md",
+    "label": "Title 12. Streets, sidewalks and public property",
+    "name": "Streets, sidewalks and public property",
+    "about": "Sidewalk repair, snow removal, street names, house numbers, park hours, camping",
+    "first": 381,
+    "last": 431,
+    "sections": 46
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service.md",
+    "label": "Title 13. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer rates, billing, connections, hydrants, shutoffs, violations",
+    "first": 435,
+    "last": 482,
+    "sections": 45
+   },
+   {
+    "key": "15",
+    "file": "15-mobile-home-parks-and-signs.md",
+    "label": "Title 15. Mobile home parks and signs",
+    "name": "Mobile home parks and signs",
+    "about": "Mobile home and RV park plans, inspections, sign restrictions, temporary signs, electrical, variances",
+    "first": 486,
+    "last": 528,
+    "sections": 37
+   },
+   {
+    "key": "16",
+    "file": "16-land-division-and-plats-1.md",
+    "label": "Title 16. Land division and plats (part 1 of 2)",
+    "name": "Land division and plats",
+    "about": "Short and long plat approval, hearings, final plat rules, drawings, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 531,
+    "last": 601,
+    "sections": 68
+   },
+   {
+    "key": "16",
+    "file": "16-land-division-and-plats-2.md",
+    "label": "Title 16. Land division and plats (part 2 of 2)",
+    "name": "Land division and plats",
+    "about": "Subdivision design for streets, alleys, utilities, lots, blocks, parks, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 603,
+    "last": 624,
+    "sections": 19
+   },
+   {
+    "key": "17",
+    "file": "17-project-permits-and-appeals.md",
+    "label": "Title 17. Project permits and appeals",
+    "name": "Project permits and appeals",
+    "about": "Permit types, public notices, hearings, appeals, architectural style, permit fees, violations",
+    "first": 627,
+    "last": 650,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-environmental-review-sepa.md",
+    "label": "Title 18. Environmental review (SEPA)",
+    "name": "Environmental review (SEPA)",
+    "about": "Environmental checklists, impact statements, exemptions, hazard areas, variances",
+    "first": 656,
+    "last": 783,
+    "sections": 39
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "City trash collection is compulsory for every residence and business. Containers must be rodent-proof with a snug lid. Don't put materials in others' bins without permission.",
+    "sections": [
+     467,
+     468
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 13.04.300",
+      "file": "13-water-and-sewer-service.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 13.04.305",
+      "file": "13-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a city license, with fees set by council. A dog not restrained on the owner's property must be leashed, and may not run at large.",
+    "sections": [
+     247,
+     251
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 6.04.030",
+      "file": "06-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 251,
+      "name": "§ 6.04.070",
+      "file": "06-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Brush, leaves, grass, paper and boxes may be burned only in an approved furnace, fireplace or incinerator with an approved screen. Other trash may not be burned. Burn bans apply.",
+    "sections": [
+     467,
+     311,
+     312
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 13.04.300",
+      "file": "13-water-and-sewer-service.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 8.08.010",
+      "file": "08-nuisances-burning-and-flood-rules.md"
+     },
+     {
+      "n": 312,
+      "name": "§ 8.08.020",
+      "file": "08-nuisances-burning-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear sidewalks of snow and ice by 9 a.m. after each snowfall. If they don't, the city clears it and assesses cost on the property.",
+    "sections": [
+     390,
+     392
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 12.04.090",
+      "file": "12-streets-sidewalks-and-public-property.md"
+     },
+     {
+      "n": 392,
+      "name": "§ 12.04.110",
+      "file": "12-streets-sidewalks-and-public-property.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales are exempt from the business license, up to two a year of over five days each. One yard-sale sign set per address a year is exempt.",
+    "sections": [
+     222,
+     521
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 5.04.020",
+      "file": "05-business-registration-and-licenses.md"
+     },
+     {
+      "n": 521,
+      "name": "§ 15.28.080",
+      "file": "15-mobile-home-parks-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Doing business here, including using property in the city or soliciting sales, requires a city business license. Approval depends on the building meeting building and fire codes.",
+    "sections": [
+     221,
+     223
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 5.04.010",
+      "file": "05-business-registration-and-licenses.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 5.04.030",
+      "file": "05-business-registration-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry counts as small livestock, and 6.08.030 sets a limit on how many may be kept. Selling chicks as pets or novelties is banned.",
+    "sections": [
+     284,
+     287,
+     271
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 6.08.020",
+      "file": "06-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 287,
+      "name": "§ 6.08.050",
+      "file": "06-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 271,
+      "name": "§ 6.05.090",
+      "file": "06-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named. Dogs that injure a person unprovoked, or kill a domestic animal off their owner's land, are dangerous. Keeping one in city limits needs a clerk license.",
+    "sections": [
+     255
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 6.04.110",
+      "file": "06-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits are applied for at Town Hall under the Uniform Building, Mechanical, Plumbing and Fire codes. These sections do not list which projects need one.",
+    "sections": [
+     647
+    ],
+    "cites": [
+     {
+      "n": 647,
+      "name": "§ 17.12.030",
+      "file": "17-project-permits-and-appeals.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting out property in the city, even temporarily, counts as engaging in business and requires a city business license.",
+    "sections": [
+     221,
+     223
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 5.04.010",
+      "file": "05-business-registration-and-licenses.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 5.04.030",
+      "file": "05-business-registration-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Soliciting sales in the city requires a business license, plus an occupation license for taxed businesses. Some exemptions apply.",
+    "sections": [
+     221,
+     187,
+     222
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 5.04.010",
+      "file": "05-business-registration-and-licenses.md"
+     },
+     {
+      "n": 187,
+      "name": "§ 3.40.020",
+      "file": "03-taxes-and-city-revenue.md"
+     },
+     {
+      "n": 222,
+      "name": "§ 5.04.020",
+      "file": "05-business-registration-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In posted restricted parking areas, a vehicle left 12 hours may be towed. Boats, trailers and ATVs count as recreational vehicles.",
+    "sections": [
+     363,
+     508
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "§ 10.12.060",
+      "file": "10-traffic-parking-and-speed-limits.md"
+     },
+     {
+      "n": 508,
+      "name": "§ 15.24.020",
+      "file": "15-mobile-home-parks-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Wheeled ATVs may use city streets and highways as state law allows. ORV riders on streets need a helmet unless the vehicle has seatbelts, roll bars or an enclosed cabin.",
+    "sections": [
+     375,
+     374
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "A. Non-Highway Vehicles/ORVs",
+      "file": "10-traffic-parking-and-speed-limits.md"
+     },
+     {
+      "n": 374,
+      "name": "§ 10.20.010",
+      "file": "10-traffic-parking-and-speed-limits.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Outside a park, an RV or tent may be a temporary home for 30 days a year, or an RV for 180 consecutive days while building a home. Permanent living is not allowed outside RV parks.",
+    "sections": [
+     509
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 15.24.030",
+      "file": "15-mobile-home-parks-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating city ordinances is a civil infraction, fined up to $250 each, and each day is a separate offense.",
+    "sections": [
+     47
+    ],
+    "cites": [
+     {
+      "n": 47,
+      "name": "§ 1.24.010",
+      "file": "01-code-basics.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "junk-cars",
+   "sheds",
+   "pools",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Uniform Building, Mechanical, Plumbing and Fire codes, which set which work needs a permit, adopted by § 17.12.030.",
+   "The Washington Model Traffic Ordinance (Chapter 308-330 WAC), the state traffic rules, adopted by § 10.04.060."
+  ],
+  "topics": {
+   "pets-and-animals": 47,
+   "yards-and-weeds": 6,
+   "fences": 3,
+   "noise": 2,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 14,
+   "traffic": 25,
+   "streets-and-sidewalks": 41,
+   "building-and-permits": 36,
+   "zoning": 149,
+   "housing-and-rentals": 23,
+   "nuisances": 8,
+   "business-licenses": 26,
+   "fire-and-fireworks": 3,
+   "signs": 15,
+   "utilities": 51,
+   "taxes-and-fees": 110,
+   "parks-and-public-property": 32,
+   "public-offenses": 31,
+   "health": 13,
+   "emergencies": 23,
+   "enforcement": 78,
+   "government": 94
+  }
+ }
+}

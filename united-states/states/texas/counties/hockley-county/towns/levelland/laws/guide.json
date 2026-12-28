@@ -1,0 +1,661 @@
+{
+ "us-tx-levelland/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 890,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City boundaries, corporate powers, utilities, health, elections, council, taxes, public act",
+    "first": 5,
+    "last": 70,
+    "sections": 60
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code penalties, sales and occupancy taxes, records management, emergency plan, competitive bids",
+    "first": 73,
+    "last": 118,
+    "sections": 45
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Chapter 2. Animal control",
+    "name": "Animal control",
+    "about": "Dogs at large, tags, impoundment, pet limits, manure, vaccinations, cats",
+    "first": 121,
+    "last": 162,
+    "sections": 42
+   },
+   {
+    "key": "3",
+    "file": "03-building-plumbing-and-water-codes-1.md",
+    "label": "Chapter 3. Building, plumbing and water codes (part 1 of 2)",
+    "name": "Building, plumbing and water codes",
+    "about": "Building code adoption, vacant structures, inspections, abatement, permits, floodplain rules",
+    "part": 1,
+    "parts": 2,
+    "first": 166,
+    "last": 238,
+    "sections": 71
+   },
+   {
+    "key": "3",
+    "file": "03-building-plumbing-and-water-codes-2.md",
+    "label": "Chapter 3. Building, plumbing and water codes (part 2 of 2)",
+    "name": "Building, plumbing and water codes",
+    "about": "Backflow prevention, plumbing code, water service inspections, tester certification, tower siting",
+    "part": 2,
+    "parts": 2,
+    "first": 239,
+    "last": 277,
+    "sections": 38
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-permits-1.md",
+    "label": "Chapter 4. Business licenses and permits (part 1 of 3)",
+    "name": "Business licenses and permits",
+    "about": "Vehicle permits, insurance, fares, well drilling permits, truck routes, housing discrimination",
+    "part": 1,
+    "parts": 3,
+    "first": 281,
+    "last": 348,
+    "sections": 68
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-permits-2.md",
+    "label": "Chapter 4. Business licenses and permits (part 2 of 3)",
+    "name": "Business licenses and permits",
+    "about": "Permit board, food handler training, reinvestment zones, adult motels, sexually explicit films",
+    "part": 2,
+    "parts": 3,
+    "first": 349,
+    "last": 417,
+    "sections": 65
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-permits-3.md",
+    "label": "Chapter 4. Business licenses and permits (part 3 of 3)",
+    "name": "Business licenses and permits",
+    "about": "Covered substances sales, game room licenses, residential district operation, hours, fire safety",
+    "part": 3,
+    "parts": 3,
+    "first": 418,
+    "last": 454,
+    "sections": 37
+   },
+   {
+    "key": "5",
+    "file": "05-fire-investigations-and-burning.md",
+    "label": "Chapter 5. Fire investigations and burning",
+    "name": "Fire investigations and burning",
+    "about": "Arson investigations, fireworks, fuel station permits, mobile fuel units, open burning ban",
+    "first": 458,
+    "last": 490,
+    "sections": 33
+   },
+   {
+    "key": "6",
+    "file": "06-sanitation-and-weed-abatement.md",
+    "label": "Chapter 6. Sanitation and weed abatement",
+    "name": "Sanitation and weed abatement",
+    "about": "Sewer connections, privies, dangerous weeds, prohibited activities within 150 feet, commodity storage",
+    "first": 493,
+    "last": 518,
+    "sections": 26
+   },
+   {
+    "key": "7",
+    "file": "07-nuisances-and-public-safety.md",
+    "label": "Chapter 7. Nuisances and public safety",
+    "name": "Nuisances and public safety",
+    "about": "Junked vehicles, curfew hours, parental liability, firearms, tobacco on city property",
+    "first": 523,
+    "last": 572,
+    "sections": 49
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Municipal court judge, bail and bonds, juries, retirement system, city vehicles, indemnity",
+    "first": 574,
+    "last": 608,
+    "sections": 35
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-signs-and-subdivisions-1.md",
+    "label": "Chapter 9. Zoning, signs and subdivisions (part 1 of 2)",
+    "name": "Zoning, signs and subdivisions",
+    "about": "Sign rules, billboards, electronic signs, plat rules, subdivision design, single-family districts",
+    "part": 1,
+    "parts": 2,
+    "first": 612,
+    "last": 645,
+    "sections": 34
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-signs-and-subdivisions-2.md",
+    "label": "Chapter 9. Zoning, signs and subdivisions (part 2 of 2)",
+    "name": "Zoning, signs and subdivisions",
+    "about": "Multifamily, business and industrial districts, zoning board, special permits, height limits, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 646,
+    "last": 688,
+    "sections": 43
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Chapter 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, parking spaces, handicapped parking, crosswalks, neighborhood parking permits",
+    "first": 693,
+    "last": 782,
+    "sections": 88
+   },
+   {
+    "key": "11",
+    "file": "11-utility-rates-and-franchises.md",
+    "label": "Chapter 11. Utility rates and franchises",
+    "name": "Utility rates and franchises",
+    "about": "Garbage, water and wastewater rates, meter rereads, service charges, gross receipts fees",
+    "first": 783,
+    "last": 883,
+    "sections": 95
+   },
+   {
+    "key": "12",
+    "file": "12-park-and-lake-rules.md",
+    "label": "Chapter 12. Park and lake rules",
+    "name": "Park and lake rules",
+    "about": "Dumping, lake building permits, park camping, skate park, boats, fishing, trespass notices",
+    "first": 884,
+    "last": 913,
+    "sections": 30
+   },
+   {
+    "key": "b1",
+    "file": "b01-animal-control-fees.md",
+    "label": "Chapter 1 (second numbering). Animal control fees",
+    "name": "Animal control fees",
+    "about": "Dog and cat tag fees, redemption fees, livestock permit fees",
+    "first": 916,
+    "last": 922,
+    "sections": 7
+   },
+   {
+    "key": "b2",
+    "file": "b02-permit-fees.md",
+    "label": "Chapter 2 (second numbering). Permit fees",
+    "name": "Permit fees",
+    "about": "Taxicab, peddler, drilling, carnival, liquefied petroleum sale, special event permit fees",
+    "first": 923,
+    "last": 928,
+    "sections": 6
+   },
+   {
+    "key": "b3",
+    "file": "b03-construction-permit-fees.md",
+    "label": "Chapter 3 (second numbering). Construction permit fees",
+    "name": "Construction permit fees",
+    "about": "Five-dollar application fee for building inspector permits",
+    "first": 930,
+    "last": 930,
+    "sections": 1
+   },
+   {
+    "key": "b4",
+    "file": "b04-plat-and-plan-fees.md",
+    "label": "Chapter 4 (second numbering). Plat and plan fees",
+    "name": "Plat and plan fees",
+    "about": "Preliminary plat, cut and fill plan, floodplain plan filing fees",
+    "first": 931,
+    "last": 931,
+    "sections": 1
+   },
+   {
+    "key": "b5",
+    "file": "b05-utility-rates-and-billing.md",
+    "label": "Chapter 5 (second numbering). Utility rates and billing",
+    "name": "Utility rates and billing",
+    "about": "Water, garbage and wastewater rates, street lighting, reconnection fees",
+    "first": 933,
+    "last": 942,
+    "sections": 10
+   },
+   {
+    "key": "b6",
+    "file": "b06-municipal-court-fees.md",
+    "label": "Chapter 6 (second numbering). Municipal court fees",
+    "name": "Municipal court fees",
+    "about": "Court building security fee, technology fund, collection of delinquent amounts",
+    "first": 944,
+    "last": 946,
+    "sections": 3
+   },
+   {
+    "key": "b7",
+    "file": "b07-building-and-trade-permit-fees.md",
+    "label": "Chapter 7 (second numbering). Building and trade permit fees",
+    "name": "Building and trade permit fees",
+    "about": "Certificate of occupancy fees, plumbing, mechanical, gas and electrical permit fees",
+    "first": 949,
+    "last": 950,
+    "sections": 2
+   },
+   {
+    "key": "b8",
+    "file": "b08-water-sampling-fees.md",
+    "label": "Chapter 8 (second numbering). Water sampling fees",
+    "name": "Water sampling fees",
+    "about": "Regular and other-day water sampling fees",
+    "first": 953,
+    "last": 953,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Owners may not let dogs run at large unless the dog is in a secure enclosure, leashed or under physical control, or obedient and away from others.",
+    "sections": [
+     122,
+     121
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 2.102",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 121,
+      "name": "§ 2.101",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as livestock. Keeping them needs a Health Officer permit, $1.50 a year, and no permit within 200 feet of any resident dwelling.",
+    "sections": [
+     134,
+     135,
+     918
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 2.201",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 135,
+      "name": "§ 2.202",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 918,
+      "name": "§ 1.300",
+      "file": "b01-animal-control-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car lacking an unexpired plate or valid inspection, or inoperable over 30 days on private land, is a nuisance unless enclosed in a building or, for collectors, screened.",
+    "sections": [
+     523,
+     524
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 7.101",
+      "file": "07-nuisances-and-public-safety.md"
+     },
+     {
+      "n": 524,
+      "name": "§ 7.102",
+      "file": "07-nuisances-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash must sit in city-provided metal containers with a fitting lid, and dead animals may not go in them. A single-family home pays $29.50 a month inside the city.",
+    "sections": [
+     784,
+     934
+    ],
+    "cites": [
+     {
+      "n": 784,
+      "name": "§ 11.103",
+      "file": "11-utility-rates-and-franchises.md"
+     },
+     {
+      "n": 934,
+      "name": "§ 5.200",
+      "file": "b05-utility-rates-and-billing.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors 16 or younger may not be in public places or establishments from 11 p.m. to 6 a.m., or midnight to 6 a.m. Friday and Saturday, except for excepted activities.",
+    "sections": [
+     537,
+     539
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 537,
+      "name": "§ 7.501",
+      "file": "07-nuisances-and-public-safety.md"
+     },
+     {
+      "n": 539,
+      "name": "§ 7.503",
+      "file": "07-nuisances-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Trash and brush may be burned in city limits only with the fire chief's consent and supervision. Open burning is banned during council-declared periods; grills and indoor fireplaces are exempt.",
+    "sections": [
+     489,
+     488,
+     784
+    ],
+    "cites": [
+     {
+      "n": 489,
+      "name": "§ 5.802",
+      "file": "05-fire-investigations-and-burning.md"
+     },
+     {
+      "n": 488,
+      "name": "§ 5.801",
+      "file": "05-fire-investigations-and-burning.md"
+     },
+     {
+      "n": 784,
+      "name": "§ 11.103",
+      "file": "11-utility-rates-and-franchises.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Within city limits, fireworks such as firecrackers, sky rockets, roman candles and fireworks containing explosives may not be sold, used, discharged or exploded.",
+    "sections": [
+     472
+    ],
+    "cites": [
+     {
+      "n": 472,
+      "name": "§ 5.301",
+      "file": "05-fire-investigations-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Several zoning districts bar uses that emit noise injurious to neighbors or that amount to a public nuisance. Mobile food trucks may not make loud or obnoxious noise.",
+    "sections": [
+     654,
+     451
+    ],
+    "cites": [
+     {
+      "n": 654,
+      "name": "§ 9.512",
+      "file": "09-zoning-signs-and-subdivisions-2.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 4.1508",
+      "file": "04-business-licenses-and-permits-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "These sections require a six-foot solid screening fence in some cases: a downtown B-3 lot beside a residential zone, and near some accessory buildings beside a home.",
+    "sections": [
+     655,
+     643
+    ],
+    "cites": [
+     {
+      "n": 655,
+      "name": "§ 9.513",
+      "file": "09-zoning-signs-and-subdivisions-2.md"
+     },
+     {
+      "n": 643,
+      "name": "§ 9.505",
+      "file": "09-zoning-signs-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In SF-1 and SF-2 zones, a shed or garage built before the house is 18 feet tall at most, 100 feet back in front, 20 feet from sides and rear.",
+    "sections": [
+     643,
+     644
+    ],
+    "cites": [
+     {
+      "n": 643,
+      "name": "§ 9.505",
+      "file": "09-zoning-signs-and-subdivisions-1.md"
+     },
+     {
+      "n": 644,
+      "name": "§ 9.506",
+      "file": "09-zoning-signs-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dangerous dogs follow Texas Health and Safety Code Chapter 822, Subchapter D, which the city adopts. A dog's secure enclosure must be locked and marked as dangerous.",
+    "sections": [
+     130,
+     121
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 2.112",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 121,
+      "name": "§ 2.101",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In city parks and recreation areas, camping or overnight stays are allowed only in designated areas, for up to three consecutive days.",
+    "sections": [
+     900,
+     906
+    ],
+    "cites": [
+     {
+      "n": 900,
+      "name": "§ 12.211",
+      "file": "12-park-and-lake-rules.md"
+     },
+     {
+      "n": 906,
+      "name": "§ 12.217",
+      "file": "12-park-and-lake-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Vaping is banned wherever tobacco smoking is banned under this article. Outdoor smoking counts as burning during council burn bans, unless in an enclosed vehicle.",
+    "sections": [
+     570,
+     489
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 7.1202",
+      "file": "07-nuisances-and-public-safety.md"
+     },
+     {
+      "n": 489,
+      "name": "§ 5.802",
+      "file": "05-fire-investigations-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A housing inspector may board up an unoccupied building violating minimum standards, without prior notice, and must notify the owner within 10 days. Hazardous dilapidated buildings are public nuisances.",
+    "sections": [
+     193,
+     191
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 3.705",
+      "file": "03-building-plumbing-and-water-codes-1.md"
+     },
+     {
+      "n": 191,
+      "name": "§ 3.703",
+      "file": "03-building-plumbing-and-water-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations: fine up to $500 or the state amount. Fire, safety, zoning, health, sanitation, dumping, vegetation and litter violations: up to $2,000. Each day is separate.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "§ 1.106",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers, as itinerant vendors, peddlers or solicitors, need a city secretary permit: $25 fee, sworn details, sales tax proof and $1,000 insurance bond.",
+    "sections": [
+     924,
+     304
+    ],
+    "cites": [
+     {
+      "n": 924,
+      "name": "§ 2.200",
+      "file": "b02-permit-fees.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 4.303",
+      "file": "04-business-licenses-and-permits-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "International Fire Code sections 307 and 308 on open burning, adopted under Article 3.100 and cited in § 5.801.",
+   "Texas Health and Safety Code Chapter 822, Subchapter D on dangerous dogs, adopted by § 2.112."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 4,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 55,
+   "traffic": 45,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 64,
+   "zoning": 104,
+   "housing-and-rentals": 44,
+   "nuisances": 47,
+   "home-business": 2,
+   "business-licenses": 140,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 38,
+   "signs": 21,
+   "utilities": 146,
+   "taxes-and-fees": 102,
+   "parks-and-public-property": 46,
+   "public-offenses": 72,
+   "health": 67,
+   "emergencies": 39,
+   "enforcement": 177,
+   "government": 173
+  }
+ }
+}

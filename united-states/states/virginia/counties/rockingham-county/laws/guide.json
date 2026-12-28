@@ -1,0 +1,550 @@
+{
+ "us-va-rockingham-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 838,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How chapter and section numbers are assigned in the code",
+    "first": 34,
+    "last": 34,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, severability, general penalty, courthouse and law library fees",
+    "first": 45,
+    "last": 57,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Officer bonds, pay, meetings, boards, capital budget, property sales, street addresses, probation",
+    "first": 71,
+    "last": 126,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-dance-halls-and-music-festivals.md",
+    "label": "Chapter 3. Dance halls and music festivals",
+    "name": "Dance halls and music festivals",
+    "about": "Dance hall and festival permits, applications, conditions, transfers, revocation, time limits",
+    "first": 130,
+    "last": 141,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Fences, loose animals, dog licenses, dangerous dogs, rabies vaccination, cruelty",
+    "first": 147,
+    "last": 192,
+    "sections": 41
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-permits.md",
+    "label": "Chapter 6. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "State building code adoption, inspections, permit fees, unsafe buildings, appeals",
+    "first": 197,
+    "last": 212,
+    "sections": 13
+   },
+   {
+    "key": "6A",
+    "file": "06a-election-districts-and-precincts.md",
+    "label": "Chapter 6A. Election districts and precincts",
+    "name": "Election districts and precincts",
+    "about": "Election districts, supervisor elections, school board seats, precinct boundaries, polling places",
+    "first": 214,
+    "last": 232,
+    "sections": 19
+   },
+   {
+    "key": "6B",
+    "file": "06b.md",
+    "label": "Chapter 6B",
+    "name": "",
+    "about": "Purpose, definitions, noncontrolled activities, inspections, enforcement, appeals, penalties",
+    "first": 234,
+    "last": 246,
+    "sections": 13
+   },
+   {
+    "key": "6C",
+    "file": "06c-stormwater-management.md",
+    "label": "Chapter 6C. Stormwater management",
+    "name": "Stormwater management",
+    "about": "Stormwater plans, pollution prevention, riparian buffers, inspections, bonding, long-term maintenance, fees",
+    "first": 248,
+    "last": 266,
+    "sections": 19
+   },
+   {
+    "key": "6D",
+    "file": "06d-floodplain-management.md",
+    "label": "Chapter 6D. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain districts, flood maps, permits, elevation standards, variances, administrator",
+    "first": 274,
+    "last": 295,
+    "sections": 22
+   },
+   {
+    "key": "7",
+    "file": "07-local-taxes-and-exemptions-1.md",
+    "label": "Chapter 7. Local taxes and exemptions (part 1 of 2)",
+    "name": "Local taxes and exemptions",
+    "about": "New building assessments, tax returns, use value, personal property taxes, exemptions",
+    "part": 1,
+    "parts": 2,
+    "first": 303,
+    "last": 388,
+    "sections": 79
+   },
+   {
+    "key": "7",
+    "file": "07-local-taxes-and-exemptions-2.md",
+    "label": "Chapter 7. Local taxes and exemptions (part 2 of 2)",
+    "name": "Local taxes and exemptions",
+    "about": "Named tax exemptions, food and beverage tax, cigarette tax, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 389,
+    "last": 423,
+    "sections": 35
+   },
+   {
+    "key": "8",
+    "file": "08-fire-and-rescue.md",
+    "label": "Chapter 8. Fire and rescue",
+    "name": "Fire and rescue",
+    "about": "Fire lanes, hydrant parking, hazmat costs, fire code, volunteer companies",
+    "first": 428,
+    "last": 458,
+    "sections": 29
+   },
+   {
+    "key": "9",
+    "file": "09-human-waste-disposal.md",
+    "label": "Chapter 9. Human waste disposal",
+    "name": "Human waste disposal",
+    "about": "Human waste deposits, septic and disposal system rules, exemptions, supervision",
+    "first": 462,
+    "last": 466,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-carnivals-and-amusements.md",
+    "label": "Chapter 10. Carnivals and amusements",
+    "name": "Carnivals and amusements",
+    "about": "Dance halls, fortune-tellers, carnivals, circuses, coin-operated machines",
+    "first": 469,
+    "last": 472,
+    "sections": 4
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Chapter 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking rules, towing unattended vehicles, inoperable vehicles, speed limits, snowmobiles, bicycles",
+    "first": 479,
+    "last": 540,
+    "sections": 58
+   },
+   {
+    "key": "12",
+    "file": "12-county-property-and-officers.md",
+    "label": "Chapter 12. County property and officers",
+    "name": "County property and officers",
+    "about": "Interfering with county officers, impersonation, county property damage, court fees",
+    "first": 542,
+    "last": 550,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-solid-waste-and-landfill.md",
+    "label": "Chapter 14. Solid waste and landfill",
+    "name": "Solid waste and landfill",
+    "about": "Refuse disposal, dumpsters, landfill rules, acceptable waste, disposal fees, burning waste",
+    "first": 555,
+    "last": 575,
+    "sections": 21
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Registration, permit issuance, fees, prohibited acts, exceptions, application limits",
+    "first": 577,
+    "last": 583,
+    "sections": 7
+   },
+   {
+    "key": "16",
+    "file": "16-land-subdivisions-and-plats.md",
+    "label": "Chapter 16. Land subdivisions and plats",
+    "name": "Land subdivisions and plats",
+    "about": "Plat approval, streets, sewer and water installations, fire protection, variances, fees",
+    "first": 593,
+    "last": 647,
+    "sections": 53
+   },
+   {
+    "key": "16A",
+    "file": "16a-sewer-and-water-service.md",
+    "label": "Chapter 16A. Sewer and water service",
+    "name": "Sewer and water service",
+    "about": "Mandatory sewer use, private sewage, pretreatment, cross-connections, drought response, sewer liens",
+    "first": 652,
+    "last": 676,
+    "sections": 24
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-ordinance-1.md",
+    "label": "Chapter 17. Zoning ordinance (part 1 of 5)",
+    "name": "Zoning ordinance",
+    "about": "Zoning districts, development standards, permits, vested rights, replacement dwellings, definitions",
+    "part": 1,
+    "parts": 5,
+    "first": 683,
+    "last": 749,
+    "sections": 52
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-ordinance-2.md",
+    "label": "Chapter 17. Zoning ordinance (part 2 of 5)",
+    "name": "Zoning ordinance",
+    "about": "District standards, minimum area, setbacks, heights, water and sewer, permits, conditions",
+    "part": 2,
+    "parts": 5,
+    "first": 751,
+    "last": 948,
+    "sections": 122
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-ordinance-3.md",
+    "label": "Chapter 17. Zoning ordinance (part 3 of 5)",
+    "name": "Zoning ordinance",
+    "about": "Permitted and special uses, agriculture, animal shelters, bed and breakfasts, hog operations",
+    "part": 3,
+    "parts": 5,
+    "first": 950,
+    "last": 988,
+    "sections": 34
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-ordinance-4.md",
+    "label": "Chapter 17. Zoning ordinance (part 4 of 5)",
+    "name": "Zoning ordinance",
+    "about": "Street design, off-street parking, landscaping, screening, signs, setbacks, density, height",
+    "part": 4,
+    "parts": 5,
+    "first": 989,
+    "last": 1042,
+    "sections": 51
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-ordinance-5.md",
+    "label": "Chapter 17. Zoning ordinance (part 5 of 5)",
+    "name": "Zoning ordinance",
+    "about": "Rezonings, proffers, site plans, nonconforming uses, zoning appeals, penalties, enforcement",
+    "part": 5,
+    "parts": 5,
+    "first": 1043,
+    "last": 1098,
+    "sections": 55
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register my dog?",
+    "a": "Dogs need a county license from the treasurer: $4 for a male or female, $2 unsexed, or $10 lifetime.",
+    "sections": [
+     177,
+     175,
+     160
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 4-27",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 175,
+      "name": "§ 4-25",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 4-13",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before any construction, alteration, addition, repair, removal or demolition of a building or structure. Get permit from building inspection office; report changes within 30 days of substantial completion.",
+    "sections": [
+     205,
+     206
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 6-9",
+      "file": "06-building-codes-and-permits.md"
+     },
+     {
+      "n": 206,
+      "name": "§ 6-10",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Refuse may not be thrown or left to accumulate on streets, parks, rivers or private premises. Garbage hauled on public roads must be in a covered container or bag.",
+    "sections": [
+     556
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 14-2",
+      "file": "14-solid-waste-and-landfill.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning of leaves, brush, or trash is banned only while a dry or drought emergency is declared. Dumping refuse on property or roads is also unlawful.",
+    "sections": [
+     451,
+     556
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "F-307.6.2-Open flames or Burning During…",
+      "file": "08-fire-and-rescue.md"
+     },
+     {
+      "n": 556,
+      "name": "§ 14-2",
+      "file": "14-solid-waste-and-landfill.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "For a county code violation with no set penalty, the fine is up to $2,500, up to 12 months jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     50
+    ],
+    "cites": [
+     {
+      "n": 50,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicles may not make unnecessary loud noise, like racing engines or amplified sales ads on highways. Festival music is limited to eight hours in any 24-hour period.",
+    "sections": [
+     496,
+     139
+    ],
+    "cites": [
+     {
+      "n": 496,
+      "name": "§ 11-17",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 139,
+      "name": "§ 3-9",
+      "file": "03-dance-halls-and-music-festivals.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The board can require owners to remove, repair or secure unsafe buildings, after notice. If owners don't, the county may do it and bill them; unpaid charges become a lien.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 6-6",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A county official may dispose of an inoperable vehicle that can't feasibly be restored. Vehicles on public streets lacking plates or inspection and unmoved for four days are presumed abandoned.",
+    "sections": [
+     526,
+     516
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 11-36",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 516,
+      "name": "§ 11-27",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles and trailers on public streets may be towed if illegally parked, a hazard, or unattended over ten days.",
+    "sections": [
+     516
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 11-27",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed ban appears in these sections. A dog a court finds dangerous or vicious needs a $150 registration certificate within 45 days, and a tag on its collar.",
+    "sections": [
+     157
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 4-11",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Campgrounds in A-1, A-2 and R-4 only: RVs and sites 100 feet from property lines; non-full-time stays up to 30 days in three months.",
+    "sections": [
+     984
+    ],
+    "cites": [
+     {
+      "n": 984,
+      "name": "Bulk storage of liquid petroleum gas",
+      "file": "17-zoning-ordinance-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages are accessory structures. Their setbacks and height limits vary by zoning district in the table at Sec. 17-806.",
+    "sections": [
+     1042
+    ],
+    "cites": [
+     {
+      "n": 1042,
+      "name": "§ 17-806",
+      "file": "17-zoning-ordinance-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Code Title 46.2, the state motor vehicle and traffic law: adopted by § 11-1.",
+   "Virginia Uniform Statewide Building Code: invoked for building permits by § 6-9, adopting text not shown.",
+   "Virginia stormwater regulations (9VAC25-870): adopted by § 6C-2."
+  ],
+  "topics": {
+   "pets-and-animals": 48,
+   "yards-and-weeds": 4,
+   "fences": 3,
+   "noise": 3,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 49,
+   "traffic": 42,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 50,
+   "zoning": 353,
+   "housing-and-rentals": 22,
+   "nuisances": 14,
+   "business-licenses": 30,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 25,
+   "signs": 9,
+   "utilities": 78,
+   "taxes-and-fees": 128,
+   "parks-and-public-property": 18,
+   "public-offenses": 29,
+   "health": 19,
+   "emergencies": 32,
+   "enforcement": 84,
+   "government": 139
+  }
+ }
+}

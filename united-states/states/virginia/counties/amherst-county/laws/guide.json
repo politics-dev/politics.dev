@@ -1,0 +1,620 @@
+{
+ "us-va-amherst-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 979,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, source notes, adopting ordinance",
+    "first": 63,
+    "last": 68,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, penalties, severability, supplementation, public copies",
+    "first": 77,
+    "last": 88,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-purchasing.md",
+    "label": "Chapter 2. Administration and purchasing",
+    "name": "Administration and purchasing",
+    "about": "Purchasing rules, contracts, ethics, disclosure forms, jail and court fees, fingerprinting",
+    "first": 100,
+    "last": 133,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-dogs.md",
+    "label": "Chapter 3. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Animals at large, dog tags and licenses, dangerous dogs, quarantine, kennel licenses",
+    "first": 143,
+    "last": 187,
+    "sections": 40
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-enforcement.md",
+    "label": "Chapter 4. Building code enforcement",
+    "name": "Building code enforcement",
+    "about": "Building code adoption, notices to abate, liens, inspection warrants, appeals",
+    "first": 199,
+    "last": 250,
+    "sections": 49
+   },
+   {
+    "key": "5",
+    "file": "05-elections-and-precincts.md",
+    "label": "Chapter 5. Elections and precincts",
+    "name": "Elections and precincts",
+    "about": "Precincts, polling places, election district lists, central absentee precinct",
+    "first": 256,
+    "last": 264,
+    "sections": 9
+   },
+   {
+    "key": "6",
+    "file": "06-public-library.md",
+    "label": "Chapter 6. Public library",
+    "name": "Public library",
+    "about": "Library board, director duties, public use, materials, book selection, gifts",
+    "first": 265,
+    "last": 278,
+    "sections": 14
+   },
+   {
+    "key": "7",
+    "file": "07-public-entertainment-and-franchises.md",
+    "label": "Chapter 7. Public entertainment and franchises",
+    "name": "Public entertainment and franchises",
+    "about": "Sunday beer and wine sales, bingo hours, entertainment permits, cable franchise terms",
+    "first": 302,
+    "last": 407,
+    "sections": 98
+   },
+   {
+    "key": "8",
+    "file": "08-dealer-and-trailer-park-licenses.md",
+    "label": "Chapter 8. Dealer and trailer park licenses",
+    "name": "Dealer and trailer park licenses",
+    "about": "Annual license taxes, inspection fees, dealer records, permits, trailer park fees",
+    "first": 411,
+    "last": 423,
+    "sections": 13
+   },
+   {
+    "key": "9",
+    "file": "09-vehicles-and-traffic.md",
+    "label": "Chapter 9. Vehicles and traffic",
+    "name": "Vehicles and traffic",
+    "about": "Vehicle license fees, parking, mopeds, abandoned vehicles, accident removals, traffic enforcement",
+    "first": 434,
+    "last": 486,
+    "sections": 47
+   },
+   {
+    "key": "10",
+    "file": "10-public-order-and-conduct.md",
+    "label": "Chapter 10. Public order and conduct",
+    "name": "Public order and conduct",
+    "about": "Trespass, disorderly conduct, fireworks, shooting, prohibited noises, riots, weapons",
+    "first": 495,
+    "last": 545,
+    "sections": 45
+   },
+   {
+    "key": "11",
+    "file": "11-fire-and-emergency-services-1.md",
+    "label": "Chapter 11. Fire and emergency services (part 1 of 2)",
+    "name": "Fire and emergency services",
+    "about": "Fire prevention code, permits, EMS division, volunteer firefighters, rescue privileges",
+    "part": 1,
+    "parts": 2,
+    "first": 552,
+    "last": 631,
+    "sections": 59
+   },
+   {
+    "key": "11",
+    "file": "11-fire-and-emergency-services-2.md",
+    "label": "Chapter 11. Fire and emergency services (part 2 of 2)",
+    "name": "Fire and emergency services",
+    "about": "Hazmat incidents, false alarms, alarm systems, key boxes, road names, addresses",
+    "part": 2,
+    "parts": 2,
+    "first": 633,
+    "last": 654,
+    "sections": 20
+   },
+   {
+    "key": "12",
+    "file": "12-parks-and-shooting-matches.md",
+    "label": "Chapter 12. Parks and shooting matches",
+    "name": "Parks and shooting matches",
+    "about": "Shooting matches, park rules, recreation, sanitation, parking, weapons, fines",
+    "first": 656,
+    "last": 682,
+    "sections": 27
+   },
+   {
+    "key": "13",
+    "file": "13-waste-and-litter.md",
+    "label": "Chapter 13. Waste and litter",
+    "name": "Waste and litter",
+    "about": "Convenience centers, dumping fees, hauler permits, litter, handbills, biosolids",
+    "first": 694,
+    "last": 736,
+    "sections": 39
+   },
+   {
+    "key": "14",
+    "file": "14-county-taxes-1.md",
+    "label": "Chapter 14. County taxes (part 1 of 2)",
+    "name": "County taxes",
+    "about": "Sales and use taxes, personal property taxes, utility consumer tax, delinquent penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 757,
+    "last": 834,
+    "sections": 74
+   },
+   {
+    "key": "14",
+    "file": "14-county-taxes-2.md",
+    "label": "Chapter 14. County taxes (part 2 of 2)",
+    "name": "County taxes",
+    "about": "Business license tax due dates, gross receipts, license revocation, cigarette stamps, vending",
+    "part": 2,
+    "parts": 2,
+    "first": 835,
+    "last": 881,
+    "sections": 46
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-1.md",
+    "label": "Chapter 15. Zoning ordinance (part 1 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Sewer discharge rules, septic permits, well easements, water denial, pretreatment fees",
+    "part": 1,
+    "parts": 7,
+    "first": 890,
+    "last": 998,
+    "sections": 80
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-2.md",
+    "label": "Chapter 15. Zoning ordinance (part 2 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Zoning definitions, permitted uses, lots and yards, zoning map, nonconforming uses, parking",
+    "part": 2,
+    "parts": 7,
+    "first": 999,
+    "last": 1035,
+    "sections": 37
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-3.md",
+    "label": "Chapter 15. Zoning ordinance (part 3 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Loading spaces, sidewalks, district uses, special exceptions, watershed rules, building height",
+    "part": 3,
+    "parts": 7,
+    "first": 1036,
+    "last": 1070,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-4.md",
+    "label": "Chapter 15. Zoning ordinance (part 4 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Floodplain districts and standards, accessory buildings, multi-family developments, signs, site plans",
+    "part": 4,
+    "parts": 7,
+    "first": 1071,
+    "last": 1104,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-5.md",
+    "label": "Chapter 15. Zoning ordinance (part 5 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Manufactured home parks, adult businesses, short-term rentals, farm wineries, signs",
+    "part": 5,
+    "parts": 7,
+    "first": 1105,
+    "last": 1144,
+    "sections": 39
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-6.md",
+    "label": "Chapter 15. Zoning ordinance (part 6 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Density, parking, solar facilities, food trucks, conditional zoning, variances, plat review",
+    "part": 6,
+    "parts": 7,
+    "first": 1145,
+    "last": 1205,
+    "sections": 60
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-7.md",
+    "label": "Chapter 15. Zoning ordinance (part 7 of 7)",
+    "name": "Zoning ordinance",
+    "about": "Final plats, subdivision design, water and sewage, tree canopy, cable franchises, penalties",
+    "part": 7,
+    "parts": 7,
+    "first": 1206,
+    "last": 1275,
+    "sections": 69
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months must wear a license tag on a collar. Dogs may not run at large unless hunting or under the owner's immediate control.",
+    "sections": [
+     157,
+     159
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 3-24",
+      "file": "03-animals-and-dogs.md"
+     },
+     {
+      "n": 159,
+      "name": "§ 3-26",
+      "file": "03-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage may not go on the curb before 6 p.m. the night before scheduled pickup. Containers must leave the curb within 12 hours of collection.",
+    "sections": [
+     711
+    ],
+    "cites": [
+     {
+      "n": 711,
+      "name": "§ 13-31",
+      "file": "13-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound devices may not be audible in another home 11 p.m. to 7 a.m.. Barking or howling 30 minutes or more is banned, except livestock, poultry and licensed kennels.",
+    "sections": [
+     510
+    ],
+    "cites": [
+     {
+      "n": 510,
+      "name": "§ 10-31",
+      "file": "10-public-order-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals under 30 consecutive days need an approved site plan and special exception (Sec. 916). Occupancy is limited to two adults per bedroom, and the outside appearance must not change.",
+    "sections": [
+     1127
+    ],
+    "cites": [
+     {
+      "n": 1127,
+      "name": "§ 916",
+      "file": "15-zoning-ordinance-5.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential districts, a detached shed must be 15 feet from the rear lot line, meet side setbacks, and stay out of the front yard.",
+    "sections": [
+     1085
+    ],
+    "cites": [
+     {
+      "n": 1085,
+      "name": "§ 901.02",
+      "file": "15-zoning-ordinance-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles (not running, or missing valid plates or inspection decal) can be impounded after an ignored notice. The owner has 15 days to reclaim.",
+    "sections": [
+     465,
+     475
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 9-150",
+      "file": "09-vehicles-and-traffic.md"
+     },
+     {
+      "n": 475,
+      "name": "§ 9-172",
+      "file": "09-vehicles-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Most fireworks that explode or fly are banned. Sparklers, fountains, pinwheels and pistol caps are allowed only on private property with the owner's consent. Public shows need a permit.",
+    "sections": [
+     500
+    ],
+    "cites": [
+     {
+      "n": 500,
+      "name": "§ 10-5",
+      "file": "10-public-order-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "The county can ban open burning countywide or in parts when conditions threaten life or property. Hauling trash into the county to burn needs a permit.",
+    "sections": [
+     605,
+     701
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 11.5-16",
+      "file": "11-fire-and-emergency-services-1.md"
+     },
+     {
+      "n": 701,
+      "name": "§ 13-8",
+      "file": "13-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, plants or other vegetation over 12 inches tall count as weeds. Gardens, crops, trees, ornamental shrubs and undisturbed woodland are excluded.",
+    "sections": [
+     522
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 10-71",
+      "file": "10-public-order-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official inspects unsafe or unfit structures and can order occupants out at once. A posted placard bars use until the building official removes it.",
+    "sections": [
+     241,
+     237
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "§ 4-150",
+      "file": "04-building-code-enforcement.md"
+     },
+     {
+      "n": 237,
+      "name": "§ 4-146",
+      "file": "04-building-code-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is banned, but pit bulls, Rottweilers, Dobermans, German Shepherds and hybrids must be under control when at large. A court-found vicious dog is euthanized.",
+    "sections": [
+     159,
+     107,
+     162
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 3-26",
+      "file": "03-animals-and-dogs.md"
+     },
+     {
+      "n": 107,
+      "name": "§ 2-7",
+      "file": "02-administration-and-purchasing.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 3-28",
+      "file": "03-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in A-1 districts. Only family members living on site may run one, with no excess traffic, odor or noise.",
+    "sections": [
+     1095,
+     1044
+    ],
+    "cites": [
+     {
+      "n": 1095,
+      "name": "§ 904.06",
+      "file": "15-zoning-ordinance-4.md"
+     },
+     {
+      "n": 1044,
+      "name": "§ 702.02",
+      "file": "15-zoning-ordinance-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door peddlers and itinerant merchants pay $200 per month or part of a month, or $50 a year for fresh farm produce. The total is capped at $500 a year.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 7-91",
+      "file": "07-public-entertainment-and-franchises.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In the A-1 agricultural district, tent or camper camping is permitted for less than four consecutive weeks.",
+    "sections": [
+     1044
+    ],
+    "cites": [
+     {
+      "n": 1044,
+      "name": "§ 702.02",
+      "file": "15-zoning-ordinance-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set class are class 1 misdemeanors: fines up to $1,000 or 12 months in jail. Zoning violations are fined up to $300, each day a separate offense.",
+    "sections": [
+     80,
+     1234
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "§ 1-4",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 1234,
+      "name": "§ 1503.01",
+      "file": "15-zoning-ordinance-7.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only after a declared emergency may the county administrator impose a curfew, which must be announced and limited to areas and times needed for public safety.",
+    "sections": [
+     597
+    ],
+    "cites": [
+     {
+      "n": 597,
+      "name": "§ 11.5-9",
+      "file": "11-fire-and-emergency-services-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "In county parks, no one may smoke in an area posted no smoking by the director. Fires are allowed only in designated places.",
+    "sections": [
+     676
+    ],
+    "cites": [
+     {
+      "n": 676,
+      "name": "Recreation",
+      "file": "12-parks-and-shooting-matches.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, which sets building permit rules: adopted by § 4-147.",
+   "Virginia Statewide Fire Prevention Code, for burning and fire safety: adopted by § 11.5-37."
+  ],
+  "topics": {
+   "pets-and-animals": 44,
+   "yards-and-weeds": 8,
+   "fences": 5,
+   "noise": 8,
+   "trash-and-burning": 35,
+   "parking-and-vehicles": 41,
+   "traffic": 32,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 89,
+   "zoning": 232,
+   "housing-and-rentals": 55,
+   "nuisances": 48,
+   "home-business": 7,
+   "business-licenses": 117,
+   "alcohol-and-tobacco": 30,
+   "fire-and-fireworks": 11,
+   "signs": 6,
+   "utilities": 175,
+   "taxes-and-fees": 156,
+   "parks-and-public-property": 55,
+   "public-offenses": 65,
+   "health": 54,
+   "emergencies": 59,
+   "enforcement": 144,
+   "government": 146
+  }
+ }
+}

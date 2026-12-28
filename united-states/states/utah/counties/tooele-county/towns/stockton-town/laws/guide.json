@@ -1,0 +1,528 @@
+{
+ "us-ut-stockton-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 444,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface: code supplemented through ordinance 2023-05 and superseding ordinances",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code acceptance, amendments, repeal, court proceedings, justice court, bonds, compensation, records access",
+    "first": 6,
+    "last": 29,
+    "sections": 21
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses.md",
+    "label": "Title 3. Business licenses",
+    "name": "Business licenses",
+    "about": "License requirements, reciprocal licenses, fees, employee licenses, nude entertainment businesses, penalties",
+    "first": 33,
+    "last": 97,
+    "sections": 63
+   },
+   {
+    "key": "4",
+    "file": "04-garbage-collection.md",
+    "label": "Title 4. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage pickup schedule, service charges, nuisance rules, wrecking yards, code enforcement, hearings",
+    "first": 98,
+    "last": 111,
+    "sections": 14
+   },
+   {
+    "key": "5",
+    "file": "05-police-and-public-safety.md",
+    "label": "Title 5. Police and public safety",
+    "name": "Police and public safety",
+    "about": "Police department, arrest records, property, fire protection, fireworks, noise, traffic code",
+    "first": 112,
+    "last": 165,
+    "sections": 49
+   },
+   {
+    "key": "6",
+    "file": "06-railroad-crossings-and-tracks.md",
+    "label": "Title 6. Railroad crossings and tracks",
+    "name": "Railroad crossings and tracks",
+    "about": "Railroad switchyards, warning signals, crossing traffic limits, track construction, street repair",
+    "first": 166,
+    "last": 176,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-streets-and-cemetery.md",
+    "label": "Title 7. Streets and cemetery",
+    "name": "Streets and cemetery",
+    "about": "Obstructions, snow event parking, excavation permits, cemetery burial rights, grave decoration, hours",
+    "first": 178,
+    "last": 241,
+    "sections": 61
+   },
+   {
+    "key": "8",
+    "file": "08-water-and-sewer.md",
+    "label": "Title 8. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water department, meters, rates and deposits, backflow testing, cross connections, sewer use charges",
+    "first": 244,
+    "last": 278,
+    "sections": 34
+   },
+   {
+    "key": "9",
+    "file": "09-building-permits-and-impact-fees.md",
+    "label": "Title 9. Building permits and impact fees",
+    "name": "Building permits and impact fees",
+    "about": "Building permits, inspections, impact fees, board of appeals, planning commission, specifications",
+    "first": 280,
+    "last": 303,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-land-use-1.md",
+    "label": "Title 10. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Planning commission terms, appeals, zoning clearance, zone map, permitted uses, height and density",
+    "part": 1,
+    "parts": 3,
+    "first": 304,
+    "last": 374,
+    "sections": 62
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-land-use-2.md",
+    "label": "Title 10. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Setbacks, fences, off-street parking, mobile homes, antennas, lot sizes, site plans",
+    "part": 2,
+    "parts": 3,
+    "first": 377,
+    "last": 439,
+    "sections": 60
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-land-use-3.md",
+    "label": "Title 10. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Subdivision plans, improvement requirements, plat exemptions, lot design, soil testing, signs",
+    "part": 3,
+    "parts": 3,
+    "first": 441,
+    "last": 481,
+    "sections": 40
+   },
+   {
+    "key": "11",
+    "file": "11-flood-damage-prevention.md",
+    "label": "Title 11. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, statement of purpose, flood loss reduction methods, definitions",
+    "first": 484,
+    "last": 493,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, if kept 50 feet or more from any home. Ten fowl equal one animal unit, three units per acre. R zones: fowl need Planning Commission approval.",
+    "sections": [
+     140,
+     301,
+     350
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "§ 5-4-6",
+      "file": "05-police-and-public-safety.md"
+     },
+     {
+      "n": 301,
+      "name": "Chapter 2",
+      "file": "09-building-permits-and-impact-fees.md"
+     },
+     {
+      "n": 350,
+      "name": "§ 10-7A-3",
+      "file": "10-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs kept over seven days need a Town license, renewed each calendar year. Off the owner's property, dogs must be under restraint, such as a leash.",
+    "sections": [
+     136,
+     138,
+     140
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "Chapter 4",
+      "file": "05-police-and-public-safety.md"
+     },
+     {
+      "n": 138,
+      "name": "§ 5-4-4",
+      "file": "05-police-and-public-safety.md"
+     },
+     {
+      "n": 140,
+      "name": "§ 5-4-6",
+      "file": "05-police-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must be out by 7 a.m. Thursday, no earlier than the evening before. Containers need 4 feet between them. Holidays can shift the day.",
+    "sections": [
+     100
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "§ 4-1-4",
+      "file": "04-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Whoever owns or controls property next to a public sidewalk must clear snow, hail, sleet and ice within 24 hours. Fine is $50 per violation.",
+    "sections": [
+     183
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 7-1-6",
+      "file": "07-streets-and-cemetery.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yard by a street: 36 inches max, or 48 inches for open-mesh fence that isn't sight-obscuring. Other parts of the lot: six feet. Plans need approval first.",
+    "sections": [
+     389
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 10-10-13",
+      "file": "10-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners may not let weeds over ten inches grow within 20 feet of any structure or between sidewalk and curb. Grass is not named.",
+    "sections": [
+     104
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "§ 4-2-4",
+      "file": "04-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, unlicensed or wrecked vehicles may not sit on private property over 30 days. Up to two may be stored inside or behind a sight-obscuring fence.",
+    "sections": [
+     102,
+     104
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "§ 4-2-2",
+      "file": "04-garbage-collection.md"
+     },
+     {
+      "n": 104,
+      "name": "§ 4-2-4",
+      "file": "04-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Between 10 p.m. and 7 a.m., construction, power tools, mowers and loud audio are barred in residential areas. Deliberate or reckless excessive noise is barred at all hours.",
+    "sections": [
+     158,
+     159
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 5-7-1",
+      "file": "05-police-and-public-safety.md"
+     },
+     {
+      "n": 159,
+      "name": "§ 5-7-2",
+      "file": "05-police-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning, including leaves and trash, needs a Fire Department burn permit. Permits issue only when the state and county burn index is in the safe zone.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 5-2-14",
+      "file": "05-police-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Written Town Council permission is needed to set off fireworks. Class C fireworks are limited to state-set days and times. The two sections conflict.",
+    "sections": [
+     135,
+     149
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "§ 5-3-2",
+      "file": "05-police-and-public-safety.md"
+     },
+     {
+      "n": 149,
+      "name": "§ 5-5-1",
+      "file": "05-police-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A Building Inspector's written permit is needed before construction, alteration or repair, except minor work. Exempt: accessory buildings under 200 square feet and retaining walls under 4 feet.",
+    "sections": [
+     281,
+     282
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 9-1A-2",
+      "file": "09-building-permits-and-impact-fees.md"
+     },
+     {
+      "n": 282,
+      "name": "§ 9-1A-3",
+      "file": "09-building-permits-and-impact-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds up to 200 square feet need no building permit, but setbacks still apply. In the A-1 zone, accessory buildings sit 20 feet back from front lot line.",
+    "sections": [
+     282,
+     346
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 9-1A-3",
+      "file": "09-building-permits-and-impact-fees.md"
+     },
+     {
+      "n": 346,
+      "name": "Article c. a-1 agricultural zone (not less than…",
+      "file": "10-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Street parking is limited to one hour during a snow event or within 24 hours after one. Homes need two off-street spaces.",
+    "sections": [
+     182,
+     391
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "§ 7-1-5",
+      "file": "07-streets-and-cemetery.md"
+     },
+     {
+      "n": 391,
+      "name": "§ 10-10-15",
+      "file": "10-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales of your own goods, not bought for resale, are exempt from the business license, up to four days a month at the same home.",
+    "sections": [
+     38
+    ],
+    "cites": [
+     {
+      "n": 38,
+      "name": "§ 3-1-6",
+      "file": "03-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Town ordinance violations can bring a fine and jail: up to six months for Class B misdemeanors, 90 days for Class C. Class B fines reach $1,000.",
+    "sections": [
+     15
+    ],
+    "cites": [
+     {
+      "n": 15,
+      "name": "Chapter 4",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious animal is one that threatens people or animals. Animals that attack people or other animals are a public nuisance. No breed ban appears in these sections.",
+    "sections": [
+     136,
+     140
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "Chapter 4",
+      "file": "05-police-and-public-safety.md"
+     },
+     {
+      "n": 140,
+      "name": "§ 5-4-6",
+      "file": "05-police-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Motor vehicles, including ATVs, may not be driven on another's property, or non-street public property, without written permission. Street use follows the Utah Traffic Code, adopted by reference.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "Traffic code and regulations",
+      "file": "05-police-and-public-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsightly or deleterious objects or structures may not stand on property unless a licensed business uses them. The shown sections set no abandoned-building procedure.",
+    "sections": [
+     104
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "§ 4-2-4",
+      "file": "04-garbage-collection.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Utah Traffic Code (UCA title 41), which governs street driving and the other traffic rules: adopted by § 6-1-1.",
+   "Building and related codes that govern construction, with their adopted editions: adopted by § 9-1-2.",
+   "Utah fireworks days and times (UCA 53-7-225): cited by § 5-3-2.",
+   "Utah abandoned motor vehicle definition (UCA 41-6a-1408): adopted by § 4-2-2."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 5,
+   "fences": 2,
+   "noise": 7,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 7,
+   "traffic": 18,
+   "streets-and-sidewalks": 62,
+   "building-and-permits": 55,
+   "zoning": 138,
+   "housing-and-rentals": 15,
+   "nuisances": 10,
+   "home-business": 2,
+   "business-licenses": 55,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 21,
+   "signs": 9,
+   "utilities": 62,
+   "taxes-and-fees": 24,
+   "parks-and-public-property": 20,
+   "public-offenses": 26,
+   "health": 17,
+   "emergencies": 15,
+   "enforcement": 48,
+   "government": 50
+  }
+ }
+}

@@ -1,0 +1,153 @@
+---
+code: us-va-berryville-town/code
+place: us-va-berryville-town
+chapter: "Chapter 6. Open burning"
+sections: "224-225"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_c6139ae0c60e5a757431a5eb"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 6. Open burning
+
+[United States](../../../../../../../../README.md) › [Virginia](../../../../../../README.md) › [Clarke County, VA](../../../../README.md) › [Berryville Town, VA](../../README.md) › [All chapters](README.md) › **Chapter 6. Open burning**
+
+Open burning rules, key box requirement
+
+2 sections. The law starts [below the list](#224): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 6-1 Open burning, generally](#224) | Regulates open burning within town limits to protect health, supplementing state air pollution board rules. |
+| [§ 6-2 Key box requirement](#225) | Required fire key boxes must be installed and kept current, with civil penalties of $100, then $350 per added violation. |
+
+<!-- section us-va-berryville-town/code/224 -->
+<a name="224"></a>
+
+## Sec. 6-1. Open burning, generally
+
+<sub>[us-va-berryville-town/code/224](#224)</sub>
+
+(a) *Purpose*. The purpose of this section is to protect public health, safety, and welfare by regulating open burning within the Town of Berryville to achieve and maintain, to the greatest extent practicable, a level of air quality that will provide comfort and convenience while promoting economic and social development. This ordinance is intended to supplement the applicable regulations promulgated by the State Air Pollution Control Board and other applicable regulations and laws.
+
+(b) *Definitions*. For the purpose of this section and subsequent amendments or any orders issued by the town, the words or phrases shall have the meaning given them in this section.
+
+(1) *Clean burning waste* means waste that is not prohibited to be burned under this ordinance and that consists only of (i) one hundred (100) percent wood waste, (ii) one hundred (100) percent clean lumber or clean wood, (iii) one hundred (100) yard waste, or (iv) one hundred (100) mixture of only any combination of wood waste, clean lumber, clean wood, or yard waste.
+
+(2) *Clean lumber* means wood or wood products that have been cut or shaped and include wet, air-dried, and kiln-dried wood products. Clean lumber does not include wood products that have been painted, pigment-stained, or pressure treated by compounds such as chromate copper arsenate, pentachlorophenol, and creosote.
+
+(3) *Clean wood* means uncontaminated natural or untreated wood. Clean wood includes, but is not limited to, by-products of harvesting activities conducted for forest management or commercial logging, or mill residues consisting of bark, chips, edgings, sawdust, shavings, or slabs. It does not include wood that has been treated, adulterated, or chemically changed in some way; treated with glues, binders, or resins; or painted, stained, or coated.
+
+(4) *Construction waste* means solid waste that is produced or generated during construction remodeling, or repair of pavements, houses, commercial buildings and other structures. Construction waste consists of lumber, wire, sheetrock, broken brick, shingles, glass, pipes, concrete, and metal and plastics if the metal or plastics are a part of the materials of construction or empty containers for such materials. Paints, coatings, solvents, asbestos, any liquid, compressed gases or semi-liquids, and garbage are not construction wastes and the disposal of such materials must be in accordance with the regulations of the Virginia Waste Management Board.
+
+(5) *Debris waste* means wastes resulting from land clearing operations. Debris wastes include but are not limited to stumps, wood, brush, leaves, soil and road spoils.
+
+(6) *Demolition waste* means that solid waste which is produced by the destruction of structures, or their foundations, or both, and includes the same materials as construction waste.
+
+(7) *Garbage* means readily putrescible discarded materials composed of animal, vegetable, or other organic matter.
+BERRYVILLE CODE
+
+(8) *Hazardous waste* means a "hazardous waste" as described in 9VAC 20-60, Hazardous Waste Management Regulations.
+
+(9) *Household waste* means any waste material, including garbage, trash, and refuse derived from households. For purposes of this regulation, households include single and multiple residences, hotels and motels, campgrounds, picnic grounds, and day-use recreation areas. Household wastes do not include sanitary waste in septic tanks (septage) which is regulated by state agencies.
+
+(10) *Industrial waste* means any solid waste generated by manufacturing or industrial process that is not a regulated hazardous waste. Such waste may include but is not limited to waste resulting from the following processes: electric power generation; fertilizer/agricultural chemicals; food and related products/by products; inorganic chemicals; iron and steel manufacturing; leather and leather products; nonferrous metals manufacturing/foundries; organic chemicals; plastics and resins manufacturing; pulp and paper industry; rubber and miscellaneous plastic products; stone, glass, clay and concrete products; textile manufacturing; transportation equipment; and water treatment. This term does not include mining waste or oil and gas waste.
+
+(11) *Junk* means old or scrap copper, brass, rope, rags, batteries, paper, trash, rubber, debris, waste, or junked, dismantled, or wrecked automobiles, or parts thereof, iron, steel, and other old or scrap ferrous or nonferrous material.
+
+(12) *Junkyard* means an establishment or place of business that is maintained, operated, or used for storing, keeping, buying, or selling junk, or for the maintenance or operation of an automobile graveyard, and the term shall include garbage dumps and sanitary landfills.
+
+(13) *Open burning* means the combustion of solid waste without:
+
+a. Control of combustion air to maintain adequate temperature for efficient combustion;
+
+b. Containment of the combustion reaction in an enclosed device to provide sufficient residence time and mixing for complete combustion; and
+
+c. Control of the combustion products' emission.
+
+(14) *Open pit incinerator* means a device used to burn waste for the primary purpose of reducing the volume by removing combustible matter. Such devices function by directing a curtain of air at an angle across the top of a trench or similarly enclosed space, thus reducing the amount of combustion byproducts emitted into the atmosphere. The term also includes trench burners, air curtain incinerators and over draft incinerators.
+
+(15) *Refuse* means all solid waste products having the characteristics of solids rather than liquids and which are composed wholly or partially of materials such as garbage, trash, rubbish, litter, residues from clean up of spills or containment or other discarded materials.
+(16) *Salvage operation* means any operation consisting of a business, trade, or industry participating in salvaging or reclaiming any product or material, such as, but not limited to, reprocessing of used motor oils, metals, chemicals, shipping containers or drums, and specifically including automobile graveyards and junkyards.
+
+(17) *Smoke* means small gas-borne particulate matter consisting mostly, but not exclusively, of carbon, ash, and other material in concentrations sufficient to form a visible plume.
+
+(18) *Special incinerator device* means an open pit incinerator, conical, or teepee burner, or any other device specifically designed to provide good combustion performance.
+
+(19) *Wood waste* means untreated wood and untreated wood products, including tree stumps (whole or chipped), trees, tree limbs (whole or chipped), bark, sawdust, chips, scraps, slabs, millings, and shavings. Wood waste does not include:
+
+a. Grass, grass clippings, bushes, shrubs, and clippings from bushes and shrubs from residential, commercial/retail, institutional, or industrial sources as part of maintaining yards or other private or public lands.
+
+b. Construction, renovation, or demolition wastes.
+
+c. Clean lumber.
+
+(20) *Yard waste* means grass, grass clippings, bushes, shrubs, and clippings from bushes and shrubs that come from residential, commercial/retail, institutional, or industrial sources as part of maintaining yards or other private or public lands. Yard waste does not include (i) construction, renovation, and demolition wastes or (ii) clean wood.
+
+(c) *Prohibitions on open burning*. No owner, tenant, or other person shall cause, suffer, allow or permit open burning within the corporate limits of the Town of Berryville, except as provided in this section.
+
+(1) No owner, tenant, or other person shall cause or permit open burning or the use of a special incineration device for the destruction of rubber tires, asphaltic materials, crankcase oil, impregnated wood or other rubber or petroleum based materials except when conducting bona fide fire fighting instruction at fire fighting training schools having permanent facilities.
+
+(2) No owner, tenant, or other person shall cause or permit open burning or the use of a special incineration device for the destruction of hazardous waste or containers for such materials.
+
+(3) No owner, tenant, or other person shall cause or permit open burning or the use of a special incineration device for the purpose of a salvage operation or for the destruction of commercial/industrial waste.
+
+(4) Open burning or the use of special incineration devices permitted under the provisions of this section does not exempt or excuse any owner, tenant, or other person from the consequences, liability, damages or injuries that may result from
+BERRYVILLE CODE
+
+such conduct; nor does it excuse or exempt any owner, tenant, or other person from complying with other applicable laws, ordinances, regulations and orders of governmental entities having jurisdiction, even though the open burning is conducted in compliance with this ordinance. In this regard special attention should be directed to § 10.1-1142 of the Forest Fire Law of Virginia, the regulations of the Virginia Waste Management Board, and the State Air Pollution Control Board's Regulations for the Control and Abatement of Air Pollution.
+
+(5) Upon declaration of an alert, warning, or emergency stage of an air pollution episode as described in 9 VAC 5 Chapter 70 (9VAC 5-70) or when deemed advisable by the State Air Pollution Control Board to prevent a hazard to, or an unreasonable burden upon, public health or welfare, no owner, tenant, or other person shall cause or permit open burning or use of a special incineration device; and any in process burning or use of special incineration devices shall be immediately terminated in the designated air quality control region.
+
+(d) Exemptions. Open fire may be set when approved by the town manager and the chief of the John H. Enders Fire Company Inc. or Chief of Clarke County Department of Fire and EMS for one or more of the following reasons:
+
+(1) For the prevention of a hazard, that cannot be abated by other means.
+
+(2) For instruction of firefighters.
+
+(3) For protection of public health.
+
+(4) For recognized practices of agriculture, including the burning of fence rows, diseased trees, brush or weeds on properties that are included in farming land use.
+
+(5) For recognized practices of reforestation, when such burnings are undertaken in compliance with existing forestry practices.
+
+(e) Permissible open burning.
+
+(1) Open fires of clean wood, lumber, and wood waste may be used for cooking food for human consumption, recreational purposes, ceremonial purposes and the operation of craft exhibits, and pageants of historical significance. Those who plan to use open fires at ceremonies, craft exhibits, and pageants of historical significance should notify the town manager of the event date, time, and purpose.
+
+(2) Salamanders or other devices providing good combustion may be used for heating by construction or other workers. Workers may also burn clean burning waste, not to include construction or demolition waste, in a metal barrel for warmth provided the barrel has a mesh screen of not greater than three-quarters (¾) inches so affixed and maintained so as to prevent the exit of sparks; provided that no fire shall be built within twenty (20) feet of any building, fence, or other structure, nor left unattended. Burning for warmth of construction workers may only be done provided no smoke violation or other nuisance is created.
+(3) Since the public collection of yard and household waste is available through agents of the Town of Berryville, the open burning of grass, leaves, landscape debris waste, commercial waste, household waste, and other yard waste is not permitted. If any person wishes to burn wood waste, yard waste, or debris waste which the Town of Berryville and it's agents decline to collect, then that person must obtain a permit from the town manager before they conduct such burning. Permits will only be issued once the site has been inspected by an agent of the Town of Berryville for potential impact on adjacent properties.
+
+(f) Violations. Any person who violates or fails to comply with any of the mandatory provisions of this section shall be charged with a Class 1 misdemeanor (see § 15.2-1429 of the Code of Virginia) as provided by law. Enforcement of this section shall be by the town police department,
+
+(1) Any Berryville Police Department officer who is summoned to the scene of an open burn in violation of this section shall instruct the owner or other person to extinguish the fire. If necessary, the fire department with jurisdiction may be called upon to assist with extinguishment.
+
+(2) Each separate incident may be considered a new violation.
+
+(Ord. of 4-10-07; Ord. of 11-14-23(1))
+
+**State law reference—**State air pollution control board, 9VAC 5-40-5641.
+
+<!-- section us-va-berryville-town/code/225 -->
+<a name="225"></a>
+
+## Sec. 6-2. Key box requirement.
+
+<sub>[us-va-berryville-town/code/225](#225)</sub>
+
+(a) A key box shall be installed on property when required by the building official pursuant to the Virginia Statewide Fire Prevention Code.
+
+(b) Such key box shall meet the requirements of the Virginia Statewide Fire Prevention Code, and shall be installed in a location approved by the building official.
+
+(c) Such key box shall be maintained as required by the Virginia Statewide Fire Prevention Code with current keys when a lock is changed or rekeyed.
+
+(d) A violation of the provisions of the Virginia Statewide Fire Prevention Code regarding key boxes shall be subject to a civil penalty of not more than one hundred dollars ($100.00) for an initial violation and not more than three hundred fifty dollars ($350.00) for each additional violation. Each day during which the violation is found to have existed shall constitute a separate offense; provided, however, specified violations arising from the same operative set of facts shall not be charged more frequently than once in any ten-day period, and a series of specified violations arising from the same operative set of facts shall not result in civil penalties which exceed a total of four thousand dollars ($4,000.00).
+
+(Ord. of 2-12-2013)
+
+**State law references—**Code of Virginia, § 36-106; Section 506, Virginia Statewide Building Code.
+
+339 [The next page is 385]

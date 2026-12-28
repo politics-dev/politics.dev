@@ -1,0 +1,613 @@
+{
+ "us-va-goochland-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 958,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new code enactment, repeal of older ordinances, certificate of adoption",
+    "first": 34,
+    "last": 35,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, severability, penalties, fines and costs, courthouse assessment, supplements",
+    "first": 43,
+    "last": 55,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-elections.md",
+    "label": "Chapter 2. Boards and elections",
+    "name": "Boards and elections",
+    "about": "Election districts, school board terms, polling places, planning commission, economic development authority",
+    "first": 66,
+    "last": 97,
+    "sections": 28
+   },
+   {
+    "key": "3",
+    "file": "03-dog-tags-and-animal-control.md",
+    "label": "Chapter 3. Dog tags and animal control",
+    "name": "Dog tags and animal control",
+    "about": "Dog tags and licenses, rabies vaccination, vicious dogs, wild animals, impoundment, livestock",
+    "first": 103,
+    "last": 157,
+    "sections": 41
+   },
+   {
+    "key": "5",
+    "file": "05-erosion-and-stormwater-control.md",
+    "label": "Chapter 5. Erosion and stormwater control",
+    "name": "Erosion and stormwater control",
+    "about": "Erosion and stormwater permits, plan contents, technical criteria, inspections, enforcement, fees",
+    "first": 161,
+    "last": 178,
+    "sections": 18
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-services-and-fire.md",
+    "label": "Chapter 6. Emergency services and fire",
+    "name": "Emergency services and fire",
+    "about": "Emergency management, ambulance transport permits, fireworks, open burning, alarm systems, fire official",
+    "first": 188,
+    "last": 224,
+    "sections": 36
+   },
+   {
+    "key": "7",
+    "file": "07-solid-waste-and-refuse.md",
+    "label": "Chapter 7. Solid waste and refuse",
+    "name": "Solid waste and refuse",
+    "about": "Waste collection permits, landfill closure, weed cutting, biosolids land application, reimbursement",
+    "first": 234,
+    "last": 272,
+    "sections": 36
+   },
+   {
+    "key": "8",
+    "file": "08-business-licenses-and-taxes.md",
+    "label": "Chapter 8. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Gross receipts taxes, amusement machines, special event permits, juvenile material rules",
+    "first": 283,
+    "last": 359,
+    "sections": 73
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-and-parking.md",
+    "label": "Chapter 9. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic law, funeral processions, unlawful riding, inspection stickers, parking, abandoned vehicles",
+    "first": 367,
+    "last": 433,
+    "sections": 61
+   },
+   {
+    "key": "10",
+    "file": "10-public-order-and-trespass.md",
+    "label": "Chapter 10. Public order and trespass",
+    "name": "Public order and trespass",
+    "about": "Assault, disorderly conduct, trespass, hunting weapons, alcohol possession, public indecency, courtroom fees",
+    "first": 440,
+    "last": 470,
+    "sections": 28
+   },
+   {
+    "key": "11",
+    "file": "11-purchasing-and-procurement-1.md",
+    "label": "Chapter 11. Purchasing and procurement (part 1 of 2)",
+    "name": "Purchasing and procurement",
+    "about": "Purchasing director, competitive bids, sole source, emergency purchases, prequalification",
+    "part": 1,
+    "parts": 2,
+    "first": 485,
+    "last": 502,
+    "sections": 18
+   },
+   {
+    "key": "11",
+    "file": "11-purchasing-and-procurement-2.md",
+    "label": "Chapter 11. Purchasing and procurement (part 2 of 2)",
+    "name": "Purchasing and procurement",
+    "about": "Small purchases, bid collusion, contract changes, contractor eligibility, protests, gifts, ethics",
+    "part": 2,
+    "parts": 2,
+    "first": 503,
+    "last": 545,
+    "sections": 42
+   },
+   {
+    "key": "12",
+    "file": "12-building-code-and-addresses.md",
+    "label": "Chapter 12. Building code and addresses",
+    "name": "Building code and addresses",
+    "about": "Building permits and fees, building official, building abatement, liens, road names",
+    "first": 549,
+    "last": 565,
+    "sections": 16
+   },
+   {
+    "key": "13",
+    "file": "13-local-taxes-1.md",
+    "label": "Chapter 13. Local taxes (part 1 of 2)",
+    "name": "Local taxes",
+    "about": "Tax exemptions, late payment penalties, vehicle proration, county assessor, telecommunication tax",
+    "part": 1,
+    "parts": 2,
+    "first": 575,
+    "last": 671,
+    "sections": 76
+   },
+   {
+    "key": "13",
+    "file": "13-local-taxes-2.md",
+    "label": "Chapter 13. Local taxes (part 2 of 2)",
+    "name": "Local taxes",
+    "about": "Short-term rental tax, return filing, collection, penalties, service district",
+    "part": 2,
+    "parts": 2,
+    "first": 672,
+    "last": 702,
+    "sections": 30
+   },
+   {
+    "key": "14",
+    "file": "14-water-and-sewer-service-1.md",
+    "label": "Chapter 14. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water meters, private wells, grease traps, sewer rates, sewer connections, violations",
+    "part": 1,
+    "parts": 2,
+    "first": 726,
+    "last": 825,
+    "sections": 94
+   },
+   {
+    "key": "14",
+    "file": "14-water-and-sewer-service-2.md",
+    "label": "Chapter 14. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Assessments for water and sewer line construction, apportionment, notices, appeals, installment payments",
+    "part": 2,
+    "parts": 2,
+    "first": 829,
+    "last": 837,
+    "sections": 9
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-1.md",
+    "label": "Chapter 15. Zoning ordinance (part 1 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Zoning compliance, conditional use permits, district boundaries, landscape and open space rules",
+    "part": 1,
+    "parts": 6,
+    "first": 899,
+    "last": 973,
+    "sections": 73
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-2.md",
+    "label": "Chapter 15. Zoning ordinance (part 2 of 6)",
+    "name": "Zoning ordinance",
+    "about": "District and development standards, specific uses such as adult businesses, short-term rentals",
+    "part": 2,
+    "parts": 6,
+    "first": 975,
+    "last": 1038,
+    "sections": 63
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-3.md",
+    "label": "Chapter 15. Zoning ordinance (part 3 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Communication towers, plans of development, parking facilities, access standards, landscaping, maintenance",
+    "part": 3,
+    "parts": 6,
+    "first": 1039,
+    "last": 1115,
+    "sections": 73
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-4.md",
+    "label": "Chapter 15. Zoning ordinance (part 4 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Signs and sign permits, overlay districts, entrance corridors, floodplain districts",
+    "part": 4,
+    "parts": 6,
+    "first": 1116,
+    "last": 1164,
+    "sections": 47
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-5.md",
+    "label": "Chapter 15. Zoning ordinance (part 5 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Floodplain uses, nonconforming lots and structures, variances, appeals, lot and yard rules",
+    "part": 5,
+    "parts": 6,
+    "first": 1165,
+    "last": 1194,
+    "sections": 30
+   },
+   {
+    "key": "15",
+    "file": "15-zoning-ordinance-6.md",
+    "label": "Chapter 15. Zoning ordinance (part 6 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Setbacks, height and floor area measurement, sight triangles, road sections, subdivision plats",
+    "part": 6,
+    "parts": 6,
+    "first": 1195,
+    "last": 1264,
+    "sections": 51
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months need the county tag to run loose. Dogs must be leashed or penned on county property and cannot run loose countywide April 1 to May 31.",
+    "sections": [
+     122,
+     123
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 3-53",
+      "file": "03-dog-tags-and-animal-control.md"
+     },
+     {
+      "n": 123,
+      "name": "§ 3-54",
+      "file": "03-dog-tags-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Keep weeds and grass cut to 12 inches or less on lots in platted subdivisions or zoned residential, business, commercial or industrial. Active farmland is exempt.",
+    "sections": [
+     253
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 7-82",
+      "file": "07-solid-waste-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash in residential and business areas goes in durable, watertight containers with close-fitting lids. Dumping or burying trash on your land is unlawful except at approved waste facilities.",
+    "sections": [
+     244
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "§ 7-56",
+      "file": "07-solid-waste-and-refuse.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Repetitive noise on residential property that unreasonably disturbs a neighbor can be a violation after a stop request and certified mail notice. Farming, lawful gunfire, and permitted events are exempt.",
+    "sections": [
+     460,
+     461
+    ],
+    "cites": [
+     {
+      "n": 460,
+      "name": "§ 10-43",
+      "file": "10-public-order-and-trespass.md"
+     },
+     {
+      "n": 461,
+      "name": "§ 10-44",
+      "file": "10-public-order-and-trespass.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard and garden trimmings and leaves may be burned on your property if attended and 300 feet from occupied neighboring buildings. Garbage, rubber and petroleum materials may not.",
+    "sections": [
+     205,
+     206
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 6-53",
+      "file": "06-emergency-services-and-fire.md"
+     },
+     {
+      "n": 206,
+      "name": "§ 6-54",
+      "file": "06-emergency-services-and-fire.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On residential land, one inoperable vehicle per lot is allowed, and it must be hidden from roads and neighbors by solid screening. Vehicles without valid plates or inspection count as inoperable.",
+    "sections": [
+     1035
+    ],
+    "cites": [
+     {
+      "n": 1035,
+      "name": "§ 15-286",
+      "file": "15-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Under the standards for one zoning district: sheds and garages need 5-foot side and rear setbacks, 75 feet from most roads, and must be no taller than the house.",
+    "sections": [
+     940
+    ],
+    "cites": [
+     {
+      "n": 940,
+      "name": "§ 15-133",
+      "file": "15-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or utility vehicle on the street?",
+    "a": "Golf carts and utility vehicles may use only board-designated streets posted 25 mph or less. Operators need a valid license and must drive by daylight unless equipped with required lights.",
+    "sections": [
+     396
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "§ 9-27",
+      "file": "09-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Hosted short-term rentals are allowed in the main home with annual county registration, capped at 10 people and the septic permit limit. Unhosted rentals need a conditional use permit.",
+    "sections": [
+     1033,
+     927
+    ],
+    "cites": [
+     {
+      "n": 1033,
+      "name": "G. Short-term rental, hosted and unhosted; bed…",
+      "file": "15-zoning-ordinance-2.md"
+     },
+     {
+      "n": 927,
+      "name": "§ 15-102",
+      "file": "15-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed if the resident runs it, employs only household members, stores nothing outside, and takes visits by appointment. Larger home-based businesses need a conditional use permit.",
+    "sections": [
+     1031,
+     927
+    ],
+    "cites": [
+     {
+      "n": 1031,
+      "name": "E. Home occupation",
+      "file": "15-zoning-ordinance-2.md"
+     },
+     {
+      "n": 927,
+      "name": "§ 15-102",
+      "file": "15-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits follow the Virginia Uniform Statewide Building Code. Zoning staff must approve the plans first, and fees must be paid before a permit issues.",
+    "sections": [
+     912,
+     551
+    ],
+    "cites": [
+     {
+      "n": 912,
+      "name": "§ 15-53",
+      "file": "15-zoning-ordinance-1.md"
+     },
+     {
+      "n": 551,
+      "name": "§ 12-3",
+      "file": "12-building-code-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Most fireworks that explode or fly are unlawful, unless this article permits them. Sparklers, fountains, pistol caps and pinwheels are allowed only on private property with the owner's consent.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 6-70",
+      "file": "06-emergency-services-and-fire.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous or vicious dog?",
+    "a": "A dog that bites, attacks or injures a dog or cat, or kills one, is dangerous unless an exception applies. Killing or seriously injuring a person makes a dog vicious.",
+    "sections": [
+     126,
+     127
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 3-59",
+      "file": "03-dog-tags-and-animal-control.md"
+     },
+     {
+      "n": 127,
+      "name": "§ 3-60",
+      "file": "03-dog-tags-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Any business here needs a county business license unless state law exempts it, including peddlers with no fixed place of business. Wholesale peddlers are excluded.",
+    "sections": [
+     289,
+     288
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 8-33",
+      "file": "08-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 8-32",
+      "file": "08-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official may make an unsafe structure temporarily safe, close nearby streets and premises, and demolish it if the owner misses the notice deadline.",
+    "sections": [
+     558
+    ],
+    "cites": [
+     {
+      "n": 558,
+      "name": "§ 12-25",
+      "file": "12-building-code-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Rules with no set penalty are Class 1 misdemeanors, with a fine up to $2,500, up to 12 months in jail, or both.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "§ 1-6",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "In subdivisions under an approved plan of development, the developer must clear snow from streets and sidewalks until the approving county, state or other agency accepts them.",
+    "sections": [
+     1063
+    ],
+    "cites": [
+     {
+      "n": 1063,
+      "name": "§ 15-322",
+      "file": "15-zoning-ordinance-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "pools",
+   "garage-sales",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code, which sets building and permit rules: adopted by § 15-53.",
+   "The Virginia Statewide Fire Prevention Code, which sets fire safety rules: adopted by § 6-100.",
+   "State motor vehicle and traffic law (Title 46.2 of the Code of Virginia): adopted by § 9-3."
+  ],
+  "topics": {
+   "pets-and-animals": 54,
+   "yards-and-weeds": 21,
+   "fences": 6,
+   "noise": 9,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 49,
+   "traffic": 54,
+   "streets-and-sidewalks": 43,
+   "building-and-permits": 46,
+   "zoning": 307,
+   "housing-and-rentals": 35,
+   "nuisances": 20,
+   "home-business": 3,
+   "business-licenses": 74,
+   "alcohol-and-tobacco": 4,
+   "fire-and-fireworks": 16,
+   "signs": 17,
+   "utilities": 148,
+   "taxes-and-fees": 144,
+   "parks-and-public-property": 25,
+   "public-offenses": 54,
+   "health": 44,
+   "emergencies": 50,
+   "enforcement": 107,
+   "government": 156
+  }
+ }
+}

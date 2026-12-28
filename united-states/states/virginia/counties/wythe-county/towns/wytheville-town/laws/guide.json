@@ -1,0 +1,575 @@
+{
+ "us-va-wytheville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 802,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter, council and mayor powers, town officers, treasurer, clerk, taxes",
+    "first": 5,
+    "last": 43,
+    "sections": 22
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Chapter 1. General provisions",
+    "name": "General provisions",
+    "about": "Code citation, definitions, penalties, court costs, failure to pay fines, supplementation",
+    "first": 47,
+    "last": 63,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-council-meetings-and-purchasing.md",
+    "label": "Chapter 2. Council meetings and purchasing",
+    "name": "Council meetings and purchasing",
+    "about": "Council meetings, purchasing bids, identity theft program, tourism zone, tech incentives",
+    "first": 81,
+    "last": 191,
+    "sections": 105
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-livestock.md",
+    "label": "Chapter 3. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Dogs and cats at large, vaccines, dangerous dogs, backyard chickens, hogs",
+    "first": 195,
+    "last": 215,
+    "sections": 20
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-and-permits.md",
+    "label": "Chapter 4. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building official, state building code, permits, derelict buildings, tax abatement",
+    "first": 223,
+    "last": 244,
+    "sections": 21
+   },
+   {
+    "key": "5",
+    "file": "05-cemeteries.md",
+    "label": "Chapter 5. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Interments, disinterments, cemetery traffic, monument work, mausoleums, firearms",
+    "first": 247,
+    "last": 258,
+    "sections": 12
+   },
+   {
+    "key": "6",
+    "file": "06-fire-and-rescue.md",
+    "label": "Chapter 6. Fire and rescue",
+    "name": "Fire and rescue",
+    "about": "Fire chief, fire marshal, fire investigations, hazardous materials, false alarms, burn rules",
+    "first": 265,
+    "last": 305,
+    "sections": 40
+   },
+   {
+    "key": "7",
+    "file": "07-business-licenses.md",
+    "label": "Chapter 7. Business licenses",
+    "name": "Business licenses",
+    "about": "Door-to-door solicitors, contractors, yard sales, flea markets, fortunetellers, dance halls",
+    "first": 321,
+    "last": 397,
+    "sections": 75
+   },
+   {
+    "key": "8",
+    "file": "08-traffic-and-parking.md",
+    "label": "Chapter 8. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Stop signs, parking bans, loading zones, tow-away vehicles, truck routes, parades",
+    "first": 407,
+    "last": 480,
+    "sections": 71
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-nuisances.md",
+    "label": "Chapter 9. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Abusive language, public drinking, camping, Halloween curfew, gambling, excessive noise, blight",
+    "first": 489,
+    "last": 571,
+    "sections": 76
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Chapter 10",
+    "name": "",
+    "about": "Board and authority members, directors, meetings, bonds, erosion control, stormwater management",
+    "first": 579,
+    "last": 603,
+    "sections": 22
+   },
+   {
+    "key": "11",
+    "file": "11-police-department.md",
+    "label": "Chapter 11. Police department",
+    "name": "Police department",
+    "about": "Police chief role, impersonating officers, false reports, unclaimed property, false alarm penalties",
+    "first": 608,
+    "last": 620,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-trash-and-solid-waste.md",
+    "label": "Chapter 12. Trash and solid waste",
+    "name": "Trash and solid waste",
+    "about": "Trash containers, curbside collection, disposal fees, inoperative vehicles, excess vegetation",
+    "first": 637,
+    "last": 701,
+    "sections": 62
+   },
+   {
+    "key": "13",
+    "file": "13-sidewalks-and-street-trees.md",
+    "label": "Chapter 13. Sidewalks and street trees",
+    "name": "Sidewalks and street trees",
+    "about": "Sidewalks, excavations, street trees, hazard trees, running bamboo, trash on streets",
+    "first": 707,
+    "last": 750,
+    "sections": 44
+   },
+   {
+    "key": "14",
+    "file": "14-taxes.md",
+    "label": "Chapter 14. Taxes",
+    "name": "Taxes",
+    "about": "Tax returns, delinquent taxes, tax rates, retail dealer duties, hospital revenue fees",
+    "first": 762,
+    "last": 840,
+    "sections": 75
+   },
+   {
+    "key": "15",
+    "file": "15-trailers-and-trailer-camps.md",
+    "label": "Chapter 15. Trailers and trailer camps",
+    "name": "Trailers and trailer camps",
+    "about": "Trailer removal, parking restrictions, trailer camp locations, penalties",
+    "first": 845,
+    "last": 850,
+    "sections": 6
+   },
+   {
+    "key": "16",
+    "file": "16-water-and-sewer-1.md",
+    "label": "Chapter 16. Water and sewer (part 1 of 2)",
+    "name": "Water and sewer",
+    "about": "Sewer connections, septic tanks, water and sewer rates, water mains, wastewater permits",
+    "part": 1,
+    "parts": 2,
+    "first": 878,
+    "last": 945,
+    "sections": 64
+   },
+   {
+    "key": "16",
+    "file": "16-water-and-sewer-2.md",
+    "label": "Chapter 16. Water and sewer (part 2 of 2)",
+    "name": "Water and sewer",
+    "about": "Industrial wastewater permits, pretreatment reports, inspections, water emergencies, conservation",
+    "part": 2,
+    "parts": 2,
+    "first": 946,
+    "last": 1005,
+    "sections": 58
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, on single-family detached home lots. Up to six hens, no roosters, in a rear-yard pen of 128 square feet or less, 10 feet from property lines. No other fowl.",
+    "sections": [
+     214,
+     215
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 3-40",
+      "file": "03-animals-and-livestock.md"
+     },
+     {
+      "n": 215,
+      "name": "Animals",
+      "file": "03-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months need a rabies vaccination, with proof shown on request. Off the owner's property, a dog must be leashed or under the owner's immediate control.",
+    "sections": [
+     201,
+     204
+    ],
+    "cites": [
+     {
+      "n": 201,
+      "name": "§ 3-17",
+      "file": "03-animals-and-livestock.md"
+     },
+     {
+      "n": 204,
+      "name": "§ 3-20",
+      "file": "03-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put covered, approved containers or bundles at the street edge by 7 a.m. on collection day. Containers come in by 7 p.m. Needles need a sharps container.",
+    "sections": [
+     656,
+     641
+    ],
+    "cites": [
+     {
+      "n": 656,
+      "name": "§ 12-28",
+      "file": "12-trash-and-solid-waste.md"
+     },
+     {
+      "n": 641,
+      "name": "§ 12-4",
+      "file": "12-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 12 inches. Exempt: approved mowing or nontraditional landscaping, and A-1 agricultural hay land. The town may cut and charge owners.",
+    "sections": [
+     687
+    ],
+    "cites": [
+     {
+      "n": 687,
+      "name": "§ 12-92",
+      "file": "12-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound plainly audible across a residential property line or 50 feet away is excessive noise, subject to exceptions. Outdoor gatherings of 200 or more need a sound permit.",
+    "sections": [
+     558,
+     561,
+     556
+    ],
+    "cites": [
+     {
+      "n": 558,
+      "name": "§ 9-113",
+      "file": "09-public-order-and-nuisances.md"
+     },
+     {
+      "n": 561,
+      "name": "§ 9-116",
+      "file": "09-public-order-and-nuisances.md"
+     },
+     {
+      "n": 556,
+      "name": "§ 9-111",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Trash may not be burned. Yard leaves and brush may be burned 9 a.m. to midnight, if no burn ban, 100 feet from occupied buildings unless occupant consents in writing.",
+    "sections": [
+     303
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 6-78",
+      "file": "06-fire-and-rescue.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are unlawful unless permitted and need the owner's consent on private land. Late-night use, 10 p.m. to 8 a.m., near homes or public land needs council permission.",
+    "sections": [
+     283,
+     558
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "§ 6-58",
+      "file": "06-fire-and-rescue.md"
+     },
+     {
+      "n": 558,
+      "name": "§ 9-113",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs that bite, attack or injure a person, dog or cat are dangerous; owners must register them within ten days for $50. Police dogs and dogs defending themselves are exempt.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 3-25",
+      "file": "03-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential-zoned streets, no vehicle over 20 feet long or 8 feet wide, and no trailer or camper, may park unless loading or unloading. Fines: $25 to $100.",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 8-140",
+      "file": "08-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not loiter in public places 11 p.m. to 4 a.m. unless with a parent or adult. Repeat violations are class 4 misdemeanors. Halloween trick-or-treating has its own rules.",
+    "sections": [
+     534,
+     535
+    ],
+    "cites": [
+     {
+      "n": 534,
+      "name": "§ 9-57",
+      "file": "09-public-order-and-nuisances.md"
+     },
+     {
+      "n": 535,
+      "name": "§ 9-58",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Business and industrial zone owners or occupants clear adjacent sidewalks within eight hours after snow stops, or by 4 p.m. after overnight snow. Main Street, Fifth to Sixth, is exempt.",
+    "sections": [
+     713
+    ],
+    "cites": [
+     {
+      "n": 713,
+      "name": "§ 13-7",
+      "file": "13-sidewalks-and-street-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car that doesn't run is inoperative. One lacking current plates or an inspection sticker, left four days in one spot, is presumed abandoned and may be removed.",
+    "sections": [
+     693,
+     458
+    ],
+    "cites": [
+     {
+      "n": 693,
+      "name": "§ 12-130",
+      "file": "12-trash-and-solid-waste.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 8-121",
+      "file": "08-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is unlawful in elevators, school common areas, indoor service and cashier lines, school buses, public conveyances and no-smoking restaurant sections. Town buildings set their own smoking and vaping areas.",
+    "sections": [
+     546
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 9-84",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door peddlers pay a local license tax: $250 on foot, and $500 a year per location for itinerant sellers of furniture, electronics or tools they did not make.",
+    "sections": [
+     347
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 7-52",
+      "file": "07-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A person or family may hold no more than two garage or yard sales per calendar year, each up to four consecutive days, selling only secondhand goods they owned.",
+    "sections": [
+     362,
+     361
+    ],
+    "cites": [
+     {
+      "n": 362,
+      "name": "(b) Garage and/or yard sales",
+      "file": "07-business-licenses.md"
+     },
+     {
+      "n": 361,
+      "name": "§ 7-66",
+      "file": "07-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on public property, meaning overnight sleep with a tent, shelter or bedding, is unlawful outside a designated camping area or without town permission.",
+    "sections": [
+     525
+    ],
+    "cites": [
+     {
+      "n": 525,
+      "name": "§ 9-37",
+      "file": "09-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building vacant over six months, boarded up and without electric service may be declared derelict. Its owner then has 90 days from notice to file a demolish-or-renovate work plan.",
+    "sections": [
+     237
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "§ 4-32",
+      "file": "04-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "When water is very limited, the town manager must curtail less essential uses, including filling a pool or refilling one drained after the order.",
+    "sections": [
+     1003
+    ],
+    "cites": [
+     {
+      "n": 1003,
+      "name": "§ 16-304",
+      "file": "16-water-and-sewer-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations without a set class: fine up to $2,500 or up to 12 months, or both. Class 4 misdemeanor: fine up to $250.",
+    "sections": [
+     54
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "§ 1-7",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "building-permit",
+   "sheds",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The town zoning ordinance, which sets fence, home-use and trailer-park rules, is kept at the town clerk's office (§ 15-21).",
+   "State motor-vehicle and driving-under-influence laws, adopted by reference in § 8-4."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 21,
+   "noise": 9,
+   "trash-and-burning": 41,
+   "parking-and-vehicles": 59,
+   "traffic": 48,
+   "streets-and-sidewalks": 42,
+   "building-and-permits": 25,
+   "zoning": 19,
+   "housing-and-rentals": 14,
+   "nuisances": 47,
+   "home-business": 5,
+   "business-licenses": 92,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 39,
+   "signs": 7,
+   "utilities": 140,
+   "taxes-and-fees": 138,
+   "parks-and-public-property": 30,
+   "public-offenses": 81,
+   "health": 54,
+   "emergencies": 17,
+   "enforcement": 113,
+   "government": 198
+  }
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "us-tx-big-spring/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1081,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Council authority, ordinance readings, mayor vetoes, recall, initiative and referendum petitions, charter",
+    "first": 21,
+    "last": 112,
+    "sections": 64
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-rules.md",
+    "label": "Chapter 1. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code designation, definitions, amendments, supplementation, severability, penalties",
+    "first": 116,
+    "last": 127,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-staff-records-and-boards.md",
+    "label": "Chapter 2. City staff, records and boards",
+    "name": "City staff, records and boards",
+    "about": "Employee benefits, records management, boards and committees, abandoned vehicles, disability coordinator",
+    "first": 159,
+    "last": 273,
+    "sections": 106
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales.md",
+    "label": "Chapter 4. Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcohol license fees, sales near churches, late hour sales, public consumption ban",
+    "first": 277,
+    "last": 282,
+    "sections": 6
+   },
+   {
+    "key": "6",
+    "file": "06-carnivals-and-amusement-machines.md",
+    "label": "Chapter 6. Carnivals and amusement machines",
+    "name": "Carnivals and amusement machines",
+    "about": "Carnival licenses, coin-operated machine limits, advertising, insurance bonds, license fees, terms",
+    "first": 287,
+    "last": 301,
+    "sections": 13
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Chapter 8. Animal control",
+    "name": "Animal control",
+    "about": "Beekeeping ban, rabies vaccinations, quarantine, dangerous dog permits, at-large animals, nuisances",
+    "first": 308,
+    "last": 383,
+    "sections": 65
+   },
+   {
+    "key": "10",
+    "file": "10-airport-commercial-operator-rules.md",
+    "label": "Chapter 10. Airport commercial operator rules",
+    "name": "Airport commercial operator rules",
+    "about": "Airport vehicle communications, commercial aviation standards, aircraft sales, repair, rental, flight training",
+    "first": 389,
+    "last": 413,
+    "sections": 24
+   },
+   {
+    "key": "12",
+    "file": "12-building-and-electrical-codes.md",
+    "label": "Chapter 12. Building and electrical codes",
+    "name": "Building and electrical codes",
+    "about": "Swimming pools, grease traps, electrical permits, manufactured home replacement, installation",
+    "first": 420,
+    "last": 457,
+    "sections": 35
+   },
+   {
+    "key": "14",
+    "file": "14-cemetery-rules.md",
+    "label": "Chapter 14. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Cemetery lot purchases, burial fees, monuments, permanent care fund, records",
+    "first": 462,
+    "last": 473,
+    "sections": 12
+   },
+   {
+    "key": "16",
+    "file": "16-development-incentive-program.md",
+    "label": "Chapter 16. Development incentive program",
+    "name": "Development incentive program",
+    "about": "Incentive criteria, evaluation procedures, application requirements, program purpose",
+    "first": 479,
+    "last": 483,
+    "sections": 5
+   },
+   {
+    "key": "18",
+    "file": "18-emergency-management-and-alarms.md",
+    "label": "Chapter 18. Emergency management and alarms",
+    "name": "Emergency management and alarms",
+    "about": "Emergency declarations, director duties, sirens, false alarm fees, public funds approval",
+    "first": 488,
+    "last": 508,
+    "sections": 20
+   },
+   {
+    "key": "20",
+    "file": "20-oil-and-gas-wells.md",
+    "label": "Chapter 20. Oil and gas wells",
+    "name": "Oil and gas wells",
+    "about": "Well permits, bonds, saltwater disposal, well abandonment, pollution investigations, tank rules",
+    "first": 516,
+    "last": 567,
+    "sections": 52
+   },
+   {
+    "key": "22",
+    "file": "22-fees-and-street-changes.md",
+    "label": "Chapter 22. Fees and street changes",
+    "name": "Fees and street changes",
+    "about": "Animal registration fees, street vacations, street renaming, plat fees, zone change fees",
+    "first": 570,
+    "last": 579,
+    "sections": 8
+   },
+   {
+    "key": "24",
+    "file": "24-fire-code-and-fire-fees.md",
+    "label": "Chapter 24. Fire code and fire fees",
+    "name": "Fire code and fire fees",
+    "about": "Fire service fees, hazmat, vehicle incidents, fire investigations, inspections, illegal fires",
+    "first": 587,
+    "last": 610,
+    "sections": 22
+   },
+   {
+    "key": "26",
+    "file": "26-flood-protection.md",
+    "label": "Chapter 26. Flood protection",
+    "name": "Flood protection",
+    "about": "Saved from repeal, existing flood protection ordinance",
+    "first": 615,
+    "last": 615,
+    "sections": 1
+   },
+   {
+    "key": "28",
+    "file": "28-food-tobacco-and-ambulance-permits.md",
+    "label": "Chapter 28. Food, tobacco and ambulance permits",
+    "name": "Food, tobacco and ambulance permits",
+    "about": "Food sanitation permits, tobacco sales to minors, ambulance fees, inspections, permit suspension",
+    "first": 637,
+    "last": 690,
+    "sections": 52
+   },
+   {
+    "key": "30",
+    "file": "30-reserve-officers-and-jail-guards.md",
+    "label": "Chapter 30. Reserve officers and jail guards",
+    "name": "Reserve officers and jail guards",
+    "about": "Reserve force membership, rewards, contraband, uniforms, firearms, prison guard appointments",
+    "first": 696,
+    "last": 724,
+    "sections": 29
+   },
+   {
+    "key": "32",
+    "file": "32-hotel-tax-and-business-licenses.md",
+    "label": "Chapter 32. Hotel tax and business licenses",
+    "name": "Hotel tax and business licenses",
+    "about": "Hotel tax collection, business licenses, adult theater licenses, records, city property use",
+    "first": 736,
+    "last": 807,
+    "sections": 66
+   },
+   {
+    "key": "34",
+    "file": "34-municipal-court-fees.md",
+    "label": "Chapter 34. Municipal court fees",
+    "name": "Municipal court fees",
+    "about": "Court security fee, citations to appear, court technology fund",
+    "first": 811,
+    "last": 813,
+    "sections": 3
+   },
+   {
+    "key": "36",
+    "file": "36-property-maintenance-and-nuisances.md",
+    "label": "Chapter 36. Property maintenance and nuisances",
+    "name": "Property maintenance and nuisances",
+    "about": "Hazardous structures, demolition, foundation skirting, rat control, junked vehicles, abatement hearings",
+    "first": 824,
+    "last": 882,
+    "sections": 54
+   },
+   {
+    "key": "38",
+    "file": "38-public-conduct-and-curfew.md",
+    "label": "Chapter 38. Public conduct and curfew",
+    "name": "Public conduct and curfew",
+    "about": "Firearm discharge, noise, public sleeping, BB guns, park glass ban, minors curfew",
+    "first": 888,
+    "last": 911,
+    "sections": 23
+   },
+   {
+    "key": "40",
+    "file": "40-city-parks-and-facilities.md",
+    "label": "Chapter 40. City parks and facilities",
+    "name": "City parks and facilities",
+    "about": "Park hours, facility rentals, alcohol permits, reservations, insurance, rental fees, lake skiing",
+    "first": 943,
+    "last": 1057,
+    "sections": 113
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-changes-and-permits.md",
+    "label": "Chapter 42. Zoning changes and permits",
+    "name": "Zoning changes and permits",
+    "about": "Zone change applications, planned development, specific use permits",
+    "first": 1064,
+    "last": 1064,
+    "sections": 1
+   },
+   {
+    "key": "44",
+    "file": "44-garbage-litter-and-dumping.md",
+    "label": "Chapter 44. Garbage, litter and dumping",
+    "name": "Garbage, litter and dumping",
+    "about": "Trash collection, city containers, rates, delinquent fees, littering, illegal dumping, cleanup",
+    "first": 1071,
+    "last": 1111,
+    "sections": 39
+   },
+   {
+    "key": "46",
+    "file": "46-streets-curbs-and-sidewalks.md",
+    "label": "Chapter 46. Streets, curbs and sidewalks",
+    "name": "Streets, curbs and sidewalks",
+    "about": "Street permits, curb cuts, sidewalk obstructions, street abandonment, barricades, bonds, house numbers",
+    "first": 1127,
+    "last": 1183,
+    "sections": 54
+   },
+   {
+    "key": "48",
+    "file": "48-traffic-parking-and-towing-1.md",
+    "label": "Chapter 48. Traffic, parking and towing (part 1 of 2)",
+    "name": "Traffic, parking and towing",
+    "about": "Speed limits, truck routes, crosswalks, stop intersections, fire lanes, impoundment fees",
+    "part": 1,
+    "parts": 2,
+    "first": 1196,
+    "last": 1279,
+    "sections": 79
+   },
+   {
+    "key": "48",
+    "file": "48-traffic-parking-and-towing-2.md",
+    "label": "Chapter 48. Traffic, parking and towing (part 2 of 2)",
+    "name": "Traffic, parking and towing",
+    "about": "Tow company permits and suspensions, towing fees, response times, criminal penalties, complaints",
+    "part": 2,
+    "parts": 2,
+    "first": 1280,
+    "last": 1313,
+    "sections": 17
+   },
+   {
+    "key": "50",
+    "file": "50-water-sewer-and-drought-rules-1.md",
+    "label": "Chapter 50. Water, sewer and drought rules (part 1 of 2)",
+    "name": "Water, sewer and drought rules",
+    "about": "Water connections, sewer rules, billing, turn-off fees, tampering fees, industrial pretreatment",
+    "part": 1,
+    "parts": 2,
+    "first": 1314,
+    "last": 1391,
+    "sections": 73
+   },
+   {
+    "key": "50",
+    "file": "50-water-sewer-and-drought-rules-2.md",
+    "label": "Chapter 50. Water, sewer and drought rules (part 2 of 2)",
+    "name": "Water, sewer and drought rules",
+    "about": "Drought stages, water use restrictions, water rationing, wastewater permits, show cause hearings",
+    "part": 2,
+    "parts": 2,
+    "first": 1392,
+    "last": 1426,
+    "sections": 33
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Only with a valid ACD fowl permit, and only where zoned. Keep fowl 200 feet from other homes, with 300 square feet per bird. No keeping for commercial purposes.",
+    "sections": [
+     370,
+     374
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 8-213",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 374,
+      "name": "§ 8-216",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at-large. Keep them enclosed on the owner's property or on a leash or harness. Dangerous dog license: $50 altered, $150 unaltered.",
+    "sections": [
+     335,
+     571
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "§ 8-120",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 571,
+      "name": "§ 22-2",
+      "file": "22-fees-and-street-changes.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no banned breeds. The ACD may declare a dog dangerous after investigation. Dangerous dogs need a city permit and a six-foot secured enclosure at home.",
+    "sections": [
+     355,
+     358,
+     366
+    ],
+    "cites": [
+     {
+      "n": 355,
+      "name": "§ 8-179",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 8-182",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 366,
+      "name": "a",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Roll-out containers go out the morning of pickup and return after collection. Spills around containers must be cleaned within 24 hours, and rights-of-way kept free of waste.",
+    "sections": [
+     553,
+     1096
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 20-77",
+      "file": "20-oil-and-gas-wells.md"
+     },
+     {
+      "n": 1096,
+      "name": "§ 44-102",
+      "file": "44-garbage-litter-and-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, raucous noise from public streets or public places is unlawful. Examples include unneeded vehicle motor noise, unpermitted gunfire, and amplified voices carried onto private property.",
+    "sections": [
+     890
+    ],
+    "cites": [
+     {
+      "n": 890,
+      "name": "§ 38-3",
+      "file": "38-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $500. Fire safety, zoning and public health violations carry up to $2,000, and refuse dumping up to $4,000. Each day of a continuing violation counts.",
+    "sections": [
+     124
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 1-8",
+      "file": "01-code-citation-and-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors may not be in public places 11 p.m. to 6 a.m. Sunday through Thursday, or 12:01 to 6 a.m. Friday and Saturday. Subsection (f) says it runs only until September 1, 2024.",
+    "sections": [
+     896,
+     898
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 896,
+      "name": "§ 38-9",
+      "file": "38-public-conduct-and-curfew.md"
+     },
+     {
+      "n": 898,
+      "name": "(f) Extension of curfew ordinance",
+      "file": "38-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are barred in enclosed public places and workplaces, except designated smoking areas. Those areas cannot be in schools, elevators, hospitals or restrooms.",
+    "sections": [
+     664,
+     665,
+     503
+    ],
+    "cites": [
+     {
+      "n": 664,
+      "name": "§ 28-108",
+      "file": "28-food-tobacco-and-ambulance-permits.md"
+     },
+     {
+      "n": 665,
+      "name": "§ 28-109",
+      "file": "28-food-tobacco-and-ambulance-permits.md"
+     },
+     {
+      "n": 503,
+      "name": "§ 18-57",
+      "file": "18-emergency-management-and-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 12 inches, and weeds over 48 inches that threaten safety are banned. Agricultural A zoned land may grow naturally if 200-foot clear zones stay at 12 inches.",
+    "sections": [
+     837
+    ],
+    "cites": [
+     {
+      "n": 837,
+      "name": "§ 302",
+      "file": "36-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permit fees include roofing $75, pools $210, fences $40, and sheds or accessory structures up to 400 sq. ft. $40. Pavement cuts need a street permit at least 48 hours ahead.",
+    "sections": [
+     422,
+     1162
+    ],
+    "cites": [
+     {
+      "n": 422,
+      "name": "§ 12-44",
+      "file": "12-building-and-electrical-codes.md"
+     },
+     {
+      "n": 1162,
+      "name": "§ 46-121",
+      "file": "46-streets-curbs-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A pool deeper than 24 inches must be enclosed by a barrier at least 48 inches high, with openings of 5 inches or less and gates latched at 48 inches. Pool building fee: $210.",
+    "sections": [
+     420,
+     422
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 12-1",
+      "file": "12-building-and-electrical-codes.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 12-44",
+      "file": "12-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Electric fences, battery or transformer type, are prohibited. A fence or retaining wall carries a $40 building fee.",
+    "sections": [
+     438,
+     422
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "(C) Electric fences prohibited",
+      "file": "12-building-and-electrical-codes.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 12-44",
+      "file": "12-building-and-electrical-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Commercial short-term rentals, bed and breakfasts and hotels pay commercial rates under sections 44-44 and 50-95.",
+    "sections": [
+     1089,
+     1353
+    ],
+    "cites": [
+     {
+      "n": 1089,
+      "name": "§ 44-44",
+      "file": "44-garbage-litter-and-dumping.md"
+     },
+     {
+      "n": 1353,
+      "name": "§ 50-95",
+      "file": "50-water-sewer-and-drought-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a license from the police chief, at $50 per 10 days. Exempt are people invited in by the occupant, and nonprofit or charitable solicitors.",
+    "sections": [
+     762,
+     579,
+     763
+    ],
+    "cites": [
+     {
+      "n": 762,
+      "name": "§ 32-138",
+      "file": "32-hotel-tax-and-business-licenses.md"
+     },
+     {
+      "n": 579,
+      "name": "§ 22-10",
+      "file": "22-fees-and-street-changes.md"
+     },
+     {
+      "n": 763,
+      "name": "§ 32-139",
+      "file": "32-hotel-tax-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residents may hold garage sales without a city license if they sell used household goods for two days or less, no more than twice a year.",
+    "sections": [
+     763
+    ],
+    "cites": [
+     {
+      "n": 763,
+      "name": "§ 32-139",
+      "file": "32-hotel-tax-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping on city sidewalks, streets, alleys or public thoroughfares is unlawful. Campground stays are capped at 5 days in any 30 at Comanche Trail, or 10 in 30 at Moss Creek Lake.",
+    "sections": [
+     891,
+     954
+    ],
+    "cites": [
+     {
+      "n": 891,
+      "name": "§ 38-4",
+      "file": "38-public-conduct-and-curfew.md"
+     },
+     {
+      "n": 954,
+      "name": "§ 40-28",
+      "file": "40-city-parks-and-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires need an operational permit under the adopted fire code, item 105.5.34.",
+    "sections": [
+     587
+    ],
+    "cites": [
+     {
+      "n": 587,
+      "name": "§ 24-1",
+      "file": "24-fire-code-and-fire-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be discharged at the Moss Creek Lake facility or on lake property.",
+    "sections": [
+     1000
+    ],
+    "cites": [
+     {
+      "n": 1000,
+      "name": "§ 40-159",
+      "file": "40-city-parks-and-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking in a home's front or street yard must be on a paved surface, which includes gravel. Rear and side yards may be unpaved if other city rules are met.",
+    "sections": [
+     1253,
+     1238
+    ],
+    "cites": [
+     {
+      "n": 1253,
+      "name": "§ 48-124",
+      "file": "48-traffic-parking-and-towing-1.md"
+     },
+     {
+      "n": 1238,
+      "name": "§ 48-111",
+      "file": "48-traffic-parking-and-towing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A visible, self-propelled vehicle that is wrecked, discarded, or inoperable over 30 days on private property (72 hours on public) is a public nuisance. Owners may request a hearing within 10 days of notice.",
+    "sections": [
+     872,
+     873,
+     877
+    ],
+    "cites": [
+     {
+      "n": 872,
+      "name": "§ 36-115",
+      "file": "36-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 873,
+      "name": "§ 36-116",
+      "file": "36-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 877,
+      "name": "§ 36-119",
+      "file": "36-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned or unsecured buildings that attract children, vagrants or crime count as hazardous under the adopted codes. Downtown broken windows must be fixed within 30 days.",
+    "sections": [
+     830,
+     850
+    ],
+    "cites": [
+     {
+      "n": 830,
+      "name": "§ 111.1.5",
+      "file": "36-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 850,
+      "name": "§ 36-11",
+      "file": "36-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory structures such as sheds carry a permit fee of $40 up to 400 sq. ft., and $40 plus $0.20 per sq. ft. above that.",
+    "sections": [
+     422
+    ],
+    "cites": [
+     {
+      "n": 422,
+      "name": "§ 12-44",
+      "file": "12-building-and-electrical-codes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "home-business"
+  ],
+  "missing": [
+   "Building codes (International Building Code, 2012 edition, and related codes): adopted by reference in § 12-44.",
+   "Fire code (International Fire Code, 2021 edition): adopted by reference in § 24-1.",
+   "Food establishment rules (25 Tex. Admin. Code ch. 228 and §§ 229.370 to 229.374): adopted by reference in § 28-20.",
+   "Property Maintenance Code (International Property Maintenance Code): adopted by reference in § 36-1."
+  ],
+  "topics": {
+   "pets-and-animals": 70,
+   "yards-and-weeds": 4,
+   "fences": 5,
+   "noise": 6,
+   "trash-and-burning": 46,
+   "parking-and-vehicles": 46,
+   "traffic": 72,
+   "streets-and-sidewalks": 68,
+   "building-and-permits": 94,
+   "zoning": 32,
+   "housing-and-rentals": 26,
+   "nuisances": 53,
+   "home-business": 2,
+   "business-licenses": 150,
+   "alcohol-and-tobacco": 24,
+   "fire-and-fireworks": 22,
+   "signs": 10,
+   "utilities": 135,
+   "taxes-and-fees": 103,
+   "parks-and-public-property": 165,
+   "public-offenses": 76,
+   "health": 81,
+   "emergencies": 39,
+   "enforcement": 100,
+   "government": 232
+  }
+ }
+}

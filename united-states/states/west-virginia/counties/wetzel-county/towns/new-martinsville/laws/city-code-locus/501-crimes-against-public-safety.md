@@ -1,0 +1,197 @@
+---
+code: us-wv-new-martinsville/code
+place: us-wv-new-martinsville
+chapter: "Chapter 501. Crimes against public safety"
+sections: "483-493"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_2329a0d0c5738c20c392dfea"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 501. Crimes against public safety
+
+[United States](../../../../../../../../README.md) › [West Virginia](../../../../../../README.md) › [Wetzel County, WV](../../../../README.md) › [New Martinsville, WV](../../README.md) › [All chapters](README.md) › **Chapter 501. Crimes against public safety**
+
+Obstructing officers, false alarms, false bomb reports, impersonating officers, false reports
+
+11 sections. The law starts [below the list](#483): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 501.01 Refusal to aid officer](#483) | No one may refuse to help a police chief or officer with a criminal case, peacekeeping or arrests when asked. |
+| [§ 501.02 Obstructing or giving false information to an officer; fleeing](#484) | Hindering an officer, lying to police in a felony probe, or fleeing a stop signal is banned. |
+| [§ 501.03 False fire alarm](#485) | No one may make or help make a fire alarm they know is false. |
+| [§ 501.04 False reports concerning bombs or other explosive devices](#486) | Falsely reporting a bomb or explosive device is prohibited, and a second offense or serious injury is a felony. |
+| [§ 501.05 Impersonating an official or law enforcement officer](#487) | No one may falsely claim to be a police officer or city official, or wear a fire uniform to deceive. |
+| [§ 501.06 Attempts](#488) | Attempting an offense punishable by jail is itself punishable under the general penalty in Section 501.99. |
+| [§ 501.07 Conspiracy to commit bodily injury or property destruction](#489) | Banned: one or more people combining, under any name, to punish, injure or destroy property not their own. |
+| [§ 501.08 Falsely reporting an emergency incident](#490) | Knowingly starting a false report of a fire, explosion, crime or other emergency is an offense. |
+| [§ 501.09 False report](#491) | No one may make a false report or give false information to a city police or fire officer. |
+| [§ 501.10 Arrest for offenses committed in presence of officer](#492) | Police may arrest on the spot anyone committing a Municipal Court offense in their presence. |
+| [§ 501.99 Penalty](#493) | Violations with no set penalty cost up to $500.00, and each day counts as a separate offense. |
+
+<!-- section us-wv-new-martinsville/code/483 -->
+<a name="483"></a>
+
+## 501.01 REFUSAL TO AID OFFICER.
+
+<sub>[us-wv-new-martinsville/code/483](#483)</sub>
+
+No person shall, when required by the Police Chief or any other officer, refuse or neglect to assist him in the execution of his office in a criminal case, in the preservation of the peace or in the apprehension or securing of any person for a breach of the peace or in any case of escape or rescue.
+
+(WVaC 61-5-14)
+
+<!-- section us-wv-new-martinsville/code/484 -->
+<a name="484"></a>
+
+## 501.02 OBSTRUCTING OR GIVING FALSE INFORMATION TO AN OFFICER; FLEEING.
+
+<sub>[us-wv-new-martinsville/code/484](#484)</sub>
+
+(a) No person shall by threats, menaces, acts or otherwise, forcibly or illegally hinder or obstruct, or attempt to hinder or obstruct, any law-enforcement officer, probation officer, or parole officer acting in his or her official capacity.
+
+(b) No person shall, with intent to impede or obstruct a law enforcement officer in the conduct of an investigation of a felony offense, knowingly and willfully make a materially false statement. Provided, that the provisions of this subsection (b) shall not apply to statements made by a spouse, parent, stepparent, grandparent, sibling, half-sibling, child, stepchild or grandchild, whether related by blood or marriage, of the person under investigation. Statements made by the person under investigation may not be used as the basis for prosecution under this subsection. For the purposes of this subsection, “law enforcement officer” shall not include a watchman, state police or college security personnel who is not a certified law-enforcement officer.
+
+(c) No person shall intentionally flee or attempt to flee by any means other than the use of a vehicle from any law-enforcement officer, probation officer, or parole officer acting in his or her official capacity who is attempting to make a lawful arrest of the person, and who knows or reasonably believes that the officer is attempting to arrest him or her.
+
+(d) No person shall intentionally flee or attempt to flee in a vehicle from any law-enforcement officer, probation officer, or parole officer acting in his or her official capacity, after the officer has given a clear visual or audible signal directing the person to stop.
+
+(e) No person shall intentionally flee or attempt to flee in a vehicle from any law-enforcement officer, probation officer or parole officer acting in his or her official capacity, after the officer has given a clear visual or audible signal directing the person to stop, and cause damage to the real or personal property of any person during or resulting from his or her flight.
+
+(f) For purposes of this section, “vehicle” includes any motor vehicle, motorcycle, motorboat, all-terrain vehicle or snowmobile, as those terms are defined in West Virginia Code 17A-1-1 whether or not it is being operated on a public highway at the time and whether or not it is licensed by the State.
+
+(g) For purposes of this section, “flee”, “fleeing” and “flight” do not include any person’s reasonable attempt to travel to a safe place, allowing the pursuing law-enforcement officer, probation officer, or parole officer to maintain appropriate surveillance, for the purpose of complying with the officer’s direction to stop.
+
+(h) (1) No person, with the intent to purposefully deprive another person of emergency services, shall interfere with or prevent another person from making an emergency communication, which a reasonable person would consider necessary under the circumstances, to law-enforcement, fire or emergency medical service personnel.
+
+(2) For the purpose of this subsection, “interfere with or prevent” includes, but is not limited to, seizing, concealing, obstructing access to or disabling or disconnecting a telephone, telephone line, or equipment or other communication device.
+
+(3) For the purpose of this subsection, “emergency communication” means communication to transmit warnings or other information pertaining to a crime, fire, accident, power outage, disaster or risk of injury or damage to a person or property. (WVaC 61-5-17)
+
+(i) No person shall refuse or fail to comply with any lawful order, direction or signal of a police officer.
+
+<!-- section us-wv-new-martinsville/code/485 -->
+<a name="485"></a>
+
+## 501.03 FALSE FIRE ALARM.
+
+<sub>[us-wv-new-martinsville/code/485](#485)</sub>
+
+No person shall make, turn in or telephone, or by use of any means or method of communication aid or abet in the making or turning in of any alarm of fire which he knows to be false at the time of making such alarm.
+
+(WVaC 29-3-21)
+
+<!-- section us-wv-new-martinsville/code/486 -->
+<a name="486"></a>
+
+## 501.04 FALSE REPORTS CONCERNING BOMBS OR OTHER EXPLOSIVE DEVICES.
+
+<sub>[us-wv-new-martinsville/code/486](#486)</sub>
+
+(a) No person shall impart or convey or cause to be imparted or conveyed any false information, knowing or having reasonable cause to believe such information to be false, concerning the presence of any bomb or other explosive device in, at, on, near, under or against any dwelling house, structure, improvement, building, bridge, motor vehicle, vessel, boat, railroad car, airplane or other place, or concerning an attempt or alleged attempt being made or to be made to so place or explode any such bomb or other explosive device.
+
+(b) Notwithstanding any provision of this section to the contrary, any person violating the provisions of subsection (a) of this section for a second offense or whose violation of the subsection results in another suffering serious bodily injury shall be guilty of a felony and prosecuted under appropriate State law.
+
+(WVaC 61-6-17)
+
+<!-- section us-wv-new-martinsville/code/487 -->
+<a name="487"></a>
+
+## 501.05 IMPERSONATING AN OFFICIAL OR LAW ENFORCEMENT OFFICER.
+
+<sub>[us-wv-new-martinsville/code/487](#487)</sub>
+
+(a) No person shall falsely represent himself or herself to be a law-enforcement officer or law-enforcement official or be under the order or direction of any such person. No person not a law-enforcement officer or law-enforcement official shall wear the uniform prescribed for such persons, or the badge or other insignia adopted for use by such persons with the intent to deceive another person.
+
+For purposes of this section, "law-enforcement officer" and "law-enforcement official" shall have the meanings set forth in West Virginia Code 30-29-1 except that such terms shall not include members of the State Division of Public Safety and shall not include individuals hired by non-public entities for the provision of security services.
+
+(WVaC 61-1-9)
+
+(b) No person shall falsely represent himself to be an officer or employee of the Municipality, or exercise or attempt to exercise any of the duties, functions or powers of a Municipal officer. No person not a member of the Fire Department, for the purpose of such false representation, shall wear a uniform or part thereof similar to the uniform worn by a member of the Fire Department.
+
+<!-- section us-wv-new-martinsville/code/488 -->
+<a name="488"></a>
+
+## 501.06 ATTEMPTS.
+
+<sub>[us-wv-new-martinsville/code/488](#488)</sub>
+
+Every person who attempts to commit an offense, but fails to commit or is prevented from committing it, shall be subject to the penalty provided in Section 501.99 if the offense is punishable by confinement in jail.
+
+(WVaC 61-11-8)
+
+<!-- section us-wv-new-martinsville/code/489 -->
+<a name="489"></a>
+
+## 501.07 CONSPIRACY TO COMMIT BODILY INJURY OR PROPERTY DESTRUCTION.
+
+<sub>[us-wv-new-martinsville/code/489](#489)</sub>
+
+No person shall, with one or more other persons, under the name of "red men", "regulators", "vigilance committee" or any other name or without a name, combine or conspire for the purpose of inflicting any punishment or bodily injury upon any other person or persons, or for the purpose of destroying, injuring, defacing or taking and carrying away any property, real or personal, not their own.
+
+(WVaC 61-6-7)
+
+<!-- section us-wv-new-martinsville/code/490 -->
+<a name="490"></a>
+
+## 501.08 FALSELY REPORTING AN EMERGENCY INCIDENT.
+
+<sub>[us-wv-new-martinsville/code/490](#490)</sub>
+
+A person is guilty of reporting a false emergency incident when knowing the information reported, conveyed or circulated is false or baseless, he:
+
+(a) Initiates or circulates a false report or warning of or impending occurrence of a fire, explosion, crime, catastrophe, accident, illness or other emergency under circumstances in which it is likely that public alarm or inconvenience will result or that firefighting apparatus, ambulance apparatus, one or more rescue vehicles or other emergency apparatus might be summoned; or
+
+(b) Reports, by word or action, to any official or quasi-official agency or organization having the function of dealing with emergencies involving danger to life or property, an alleged occurrence or impending occurrence of a fire, explosion, crime, catastrophe, accident, illness or other emergency in which it is likely that public alarm or inconvenience will result or that firefighting apparatus, ambulance apparatus, one or more rescue vehicles or other emergency apparatus might be summoned, which did not occur, does not in fact exist; or
+
+(c) Reports to a law enforcement officer or agency the alleged occurrence of any offense or incident which did not in fact occur or an allegedly impending occurrence of an offense or incident which is not in fact about to occur or false information relating to an actual offense or incident or to the alleged implication of some person therein; or
+
+(d) Without just cause, calls or summons by telephone, fire alarm system or otherwise, any firefighting apparatus, ambulance apparatus, rescue vehicles or other emergency vehicles. (WvaC 61-6-20)
+
+<!-- section us-wv-new-martinsville/code/491 -->
+<a name="491"></a>
+
+## 501.09 FALSE REPORT.
+
+<sub>[us-wv-new-martinsville/code/491](#491)</sub>
+
+No person shall make or give a false report or false information to any police or fire officer of the City.
+
+<!-- section us-wv-new-martinsville/code/492 -->
+<a name="492"></a>
+
+## 501.10 ARREST FOR OFFENSES COMMITTED IN PRESENCE OF OFFICER.
+
+<sub>[us-wv-new-martinsville/code/492](#492)</sub>
+
+When an offense of which the Municipal Court has jurisdiction is committed in the presence of an officer of the Police Department, such officer may forthwith apprehend the offender or cause him to be apprehended, and in such case the offender may be tried before the Municipal Court and dealt with according to law.
+
+<!-- section us-wv-new-martinsville/code/493 -->
+<a name="493"></a>
+
+## 501.99 PENALTY.
+
+<sub>[us-wv-new-martinsville/code/493](#493)</sub>
+
+(a) Whoever violates any provision of this Part Five - General Offenses Code for which no other penalty is provided shall be fined not more than five hundred dollars ($500.00). Each day such violation continues shall constitute a separate offense.
+
+(b) Whoever violates Section 501.01 shall be fined not more than one hundred dollars ($100.00).
+
+(WVaC 61-5-14)
+
+(c) Whoever violates Section 501.03 shall be fined not more than two hundred dollars ($200.00).
+
+(d) Whoever violates Section 501.04(a) shall be fined not more than one thousand dollars ($1,000).
+
+(WVaC 61-6-17)
+
+(e) Whoever violates Section 501.05(a) shall be fined not less than one thousand dollars ($1,000) nor more than three thousand dollars ($3,000).
+
+(WVaC 61-1-9)
+
+(f) Whoever violates Section 501.05(b) shall be fined not less than two hundred fifty dollars ($250.00) nor more than two thousand dollars ($2,000).
+
+---

@@ -1,0 +1,378 @@
+{
+ "us-ut-manila-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 276,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-elections-and-penalties.md",
+    "label": "Title 1. Elections and penalties",
+    "name": "Elections and penalties",
+    "about": "Nonprimary elections, candidate requirements, civil penalties for unauthorized land use",
+    "first": 4,
+    "last": 6,
+    "sections": 3
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Title 2. City government",
+    "name": "City government",
+    "about": "Officer pay and mileage, departments, planning commission, meetings, budgets, ordinance procedures",
+    "first": 9,
+    "last": 40,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-sales-and-use-tax.md",
+    "label": "Title 3. Sales and use tax",
+    "name": "Sales and use tax",
+    "about": "Sales tax, use tax, state tax commission contract, penalties",
+    "first": 42,
+    "last": 49,
+    "sections": 7
+   },
+   {
+    "key": "5",
+    "file": "05-beer-licenses.md",
+    "label": "Title 5. Beer licenses",
+    "name": "Beer licenses",
+    "about": "Beer license fees, applications, age limits, sales hours, underage persons, premises",
+    "first": 53,
+    "last": 86,
+    "sections": 34
+   },
+   {
+    "key": "6",
+    "file": "06-dogs-and-animals.md",
+    "label": "Title 6. Dogs and animals",
+    "name": "Dogs and animals",
+    "about": "Unclaimed dogs, enclosures, dogs running at large, liability for damage, nuisances, penalties",
+    "first": 89,
+    "last": 99,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-and-trash.md",
+    "label": "Title 8. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Sanitation board, collection schedule, containers, bulky waste, garbage fees, permits, penalties",
+    "first": 104,
+    "last": 143,
+    "sections": 40
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-off-road-vehicles.md",
+    "label": "Title 10. Traffic and off-road vehicles",
+    "name": "Traffic and off-road vehicles",
+    "about": "Traffic code, speed limits, stop signs, parking, ATV and off-highway use",
+    "first": 145,
+    "last": 161,
+    "sections": 17
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Title 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water connections, rates, discontinuance, private wastewater, sewer use, impact fees, backflow protection",
+    "first": 168,
+    "last": 254,
+    "sections": 85
+   },
+   {
+    "key": "15",
+    "file": "15-building-code.md",
+    "label": "Title 15. Building code",
+    "name": "Building code",
+    "about": "Adopted Uniform Building Code, fire districts",
+    "first": 257,
+    "last": 258,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-impact-fees.md",
+    "label": "Title 16. Impact fees",
+    "name": "Impact fees",
+    "about": "Impact fee facilities plan, calculations, developer credits, refunds, accounts, appeals",
+    "first": 260,
+    "last": 278,
+    "sections": 19
+   },
+   {
+    "key": "17",
+    "file": "17-subdivisions.md",
+    "label": "Title 17. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Preliminary and final plats, required improvements, street and lot standards, minor subdivisions",
+    "first": 281,
+    "last": 308,
+    "sections": 26
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large within Manila city limits. Owners must lock dogs up from an hour after sunset until an hour before sunrise.",
+    "sections": [
+     91,
+     90
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 6.05.030",
+      "file": "06-dogs-and-animals.md"
+     },
+     {
+      "n": 90,
+      "name": "§ 6.05.020",
+      "file": "06-dogs-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Beer-license violations: fine up to $299, six months in jail, or both. Dog violations: fine of at least $10, up to 30 days in jail, or both.",
+    "sections": [
+     85,
+     93
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 5.10.180",
+      "file": "05-beer-licenses.md"
+     },
+     {
+      "n": 93,
+      "name": "§ 6.05.050",
+      "file": "06-dogs-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Noxious weeds, weeds over 12 inches tall, and weeds within 30 feet of a structure are a nuisance. Other weeds count if they are an unreasonable fire hazard.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 8.05.270",
+      "file": "08-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Dog owners who allow barking, growling or howling from 10 p.m. to 6 a.m. on three separate days in three months commit a nuisance. Applies to dogs and livestock only.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "§ 6.10.010",
+      "file": "06-dogs-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, refuse, garbage or other solid waste is unlawful unless the town authorizes it, subject to air quality and fire safety rules.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 8.05.270",
+      "file": "08-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Street-legal ATVs may use Manila streets with one lane each direction if they meet Utah Code 41-6a-1509. Nonstreet-legal off-highway vehicles may not use any town street.",
+    "sections": [
+     159,
+     160
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 10.10.030",
+      "file": "10-traffic-and-off-road-vehicles.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 10.10.040",
+      "file": "10-traffic-and-off-road-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, solicitors and vendors with no fixed place of business need a town license, set at $25. Businesses solely in interstate commerce are exempt.",
+    "sections": [
+     53,
+     55
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 5.05.010",
+      "file": "05-beer-licenses.md"
+     },
+     {
+      "n": 55,
+      "name": "§ 5.05.030",
+      "file": "05-beer-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Businesses need a town license before operating. The fee is a flat $10, paid before opening and then within 30 days after each January 1. Interstate-only businesses are exempt.",
+    "sections": [
+     53,
+     55,
+     67
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 5.05.010",
+      "file": "05-beer-licenses.md"
+     },
+     {
+      "n": 55,
+      "name": "§ 5.05.030",
+      "file": "05-beer-licenses.md"
+     },
+     {
+      "n": 67,
+      "name": "§ 5.05.150",
+      "file": "05-beer-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Manila adopts the 1970 Uniform Building Code for erecting, altering, moving and demolishing structures. It provides for permits and fees.",
+    "sections": [
+     257
+    ],
+    "cites": [
+     {
+      "n": 257,
+      "name": "§ 15.05.010",
+      "file": "15-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put residential containers out no more than 24 hours before pickup and remove them within 24 hours after. Five bags per weekly pickup are included; extra bags cost $2.00 each.",
+    "sections": [
+     121,
+     125
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "§ 8.05.180",
+      "file": "08-garbage-and-trash.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 8.05.220",
+      "file": "08-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit or hazardous buildings are nuisances. If waste or a nuisance isn't removed 30 days after certified-mail notice, the town may order its disposal and assess costs against the land.",
+    "sections": [
+     131,
+     132
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 8.05.270",
+      "file": "08-garbage-and-trash.md"
+     },
+     {
+      "n": 132,
+      "name": "§ 8.05.280",
+      "file": "08-garbage-and-trash.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The building code, Uniform Building Code 1970 Edition, is adopted by § 15.05.010, so its construction and permit rules aren't in these sections.",
+   "The Utah Traffic Code, Rules of the Road 1967 with its 1969 supplement, is adopted by § 10.05.120."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 12,
+   "noise": 1,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 2,
+   "traffic": 18,
+   "building-and-permits": 8,
+   "zoning": 37,
+   "nuisances": 5,
+   "business-licenses": 18,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 14,
+   "utilities": 85,
+   "taxes-and-fees": 51,
+   "public-offenses": 1,
+   "health": 7,
+   "emergencies": 2,
+   "enforcement": 27,
+   "government": 36
+  }
+ }
+}

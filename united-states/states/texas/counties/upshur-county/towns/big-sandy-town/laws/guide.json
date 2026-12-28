@@ -1,0 +1,605 @@
+{
+ "us-tx-big-sandy-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 270,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-citation-and-rules.md",
+    "label": "Chapter 10. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code title, interpretation, definitions, severability, ordinance repeal, public records, general penalty",
+    "first": 4,
+    "last": 24,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-city-council-and-elections.md",
+    "label": "Chapter 30. City council and elections",
+    "name": "City council and elections",
+    "about": "Council meetings, election dates, filing for office, council pay, quorum",
+    "first": 26,
+    "last": 35,
+    "sections": 10
+   },
+   {
+    "key": "31",
+    "file": "31-court-library-and-planning.md",
+    "label": "Chapter 31. Court, library and planning",
+    "name": "Court, library and planning",
+    "about": "Municipal court, library board, gifts, zoning commission, city plan",
+    "first": 37,
+    "last": 54,
+    "sections": 18
+   },
+   {
+    "key": "32",
+    "file": "32-emergency-management.md",
+    "label": "Chapter 32. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency director duties, emergency plan, interjurisdictional program, liability, offenses, penalties",
+    "first": 56,
+    "last": 65,
+    "sections": 10
+   },
+   {
+    "key": "33",
+    "file": "33-city-officials-and-records.md",
+    "label": "Chapter 33. City officials and records",
+    "name": "City officials and records",
+    "about": "City secretary, police chief, official appointments, records management, police hiring",
+    "first": 67,
+    "last": 80,
+    "sections": 14
+   },
+   {
+    "key": "34",
+    "file": "34-sales-and-property-taxes.md",
+    "label": "Chapter 34. Sales and property taxes",
+    "name": "Sales and property taxes",
+    "about": "Sales tax, driving safety fee, property tax levy, rate, delinquent tax expenses",
+    "first": 82,
+    "last": 86,
+    "sections": 5
+   },
+   {
+    "key": "50",
+    "file": "50-debris-in-streets-and-alleys.md",
+    "label": "Chapter 50. Debris in streets and alleys",
+    "name": "Debris in streets and alleys",
+    "about": "Garbage, brush and leaves in streets or alleys, penalty",
+    "first": 89,
+    "last": 90,
+    "sections": 2
+   },
+   {
+    "key": "51",
+    "file": "51.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Purpose, definitions, prohibited activities, right of entry, removal, penalty",
+    "first": 92,
+    "last": 97,
+    "sections": 6
+   },
+   {
+    "key": "70",
+    "file": "70-parking-and-traffic.md",
+    "label": "Chapter 70. Parking and traffic",
+    "name": "Parking and traffic",
+    "about": "Obstructive parking, parking direction, fire lanes, parking near businesses, speed limits",
+    "first": 100,
+    "last": 106,
+    "sections": 6
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animal vaccination, running at large, vicious animals, poultry rules, animal nuisances, confiscation",
+    "first": 110,
+    "last": 127,
+    "sections": 18
+   },
+   {
+    "key": "91",
+    "file": "91-fire-marshal-and-fire-code.md",
+    "label": "Chapter 91. Fire marshal and fire code",
+    "name": "Fire marshal and fire code",
+    "about": "Fire investigations, witness summons, hazardous buildings, flammable liquids, fire code",
+    "first": 129,
+    "last": 150,
+    "sections": 22
+   },
+   {
+    "key": "92",
+    "file": "92-fireworks-use-and-sales.md",
+    "label": "Chapter 92. Fireworks use and sales",
+    "name": "Fireworks use and sales",
+    "about": "Fireworks definitions, usage and sales rules, exceptions, penalty",
+    "first": 152,
+    "last": 156,
+    "sections": 5
+   },
+   {
+    "key": "93",
+    "file": "93-litter-and-nuisance-cleanup.md",
+    "label": "Chapter 93. Litter and nuisance cleanup",
+    "name": "Litter and nuisance cleanup",
+    "about": "Litter on streets and property, throwing litter, cleanup notices, appeals, city removal, liens",
+    "first": 160,
+    "last": 172,
+    "sections": 13
+   },
+   {
+    "key": "94",
+    "file": "94-driveways-and-house-numbers.md",
+    "label": "Chapter 94. Driveways and house numbers",
+    "name": "Driveways and house numbers",
+    "about": "Driveways near fire hydrants, driveway permits, barricades and signs, house number rules",
+    "first": 179,
+    "last": 186,
+    "sections": 7
+   },
+   {
+    "key": "110",
+    "file": "110-franchise-and-rental-fees.md",
+    "label": "Chapter 110. Franchise and rental fees",
+    "name": "Franchise and rental fees",
+    "about": "Quarterly reports, rental rates, rental fee receipts, required connections, permits, charges, penalties",
+    "first": 191,
+    "last": 200,
+    "sections": 10
+   },
+   {
+    "key": "111",
+    "file": "111-public-alcohol-consumption.md",
+    "label": "Chapter 111. Public alcohol consumption",
+    "name": "Public alcohol consumption",
+    "about": "Alcohol in public ban, fees, injunctive relief, penalty",
+    "first": 204,
+    "last": 209,
+    "sections": 6
+   },
+   {
+    "key": "112",
+    "file": "112-pool-halls-and-electronic-games.md",
+    "label": "Chapter 112. Pool halls and electronic games",
+    "name": "Pool halls and electronic games",
+    "about": "Pool table and electronic game licenses, license fees, hours, alcohol, inspections, revocation",
+    "first": 211,
+    "last": 222,
+    "sections": 12
+   },
+   {
+    "key": "113",
+    "file": "113-health-permits-and-inspections.md",
+    "label": "Chapter 113. Health permits and inspections",
+    "name": "Health permits and inspections",
+    "about": "Permit requirements, sanitation, health certificates, infection suspicion, condemnation, penalties",
+    "first": 224,
+    "last": 232,
+    "sections": 9
+   },
+   {
+    "key": "114",
+    "file": "114-wreckers-and-tow-trucks.md",
+    "label": "Chapter 114. Wreckers and tow trucks",
+    "name": "Wreckers and tow trucks",
+    "about": "Tow truck inspections, rotation list, wrecker selection, storage, police tow fees, suspension",
+    "first": 234,
+    "last": 251,
+    "sections": 18
+   },
+   {
+    "key": "115",
+    "file": "115-garage-and-yard-sales.md",
+    "label": "Chapter 115. Garage and yard sales",
+    "name": "Garage and yard sales",
+    "about": "Sale definition, limitations, sign requirements, penalty",
+    "first": 253,
+    "last": 256,
+    "sections": 4
+   },
+   {
+    "key": "116",
+    "file": "116.md",
+    "label": "Chapter 116",
+    "name": "",
+    "about": "Permit requirements, mayoral powers, non-profit status, posting rules, dates and times, penalty",
+    "first": 258,
+    "last": 265,
+    "sections": 8
+   },
+   {
+    "key": "130",
+    "file": "130-firearm-discharge.md",
+    "label": "Chapter 130. Firearm discharge",
+    "name": "Firearm discharge",
+    "about": "Firing guns, rifles, shotguns and other weapons, penalty",
+    "first": 268,
+    "last": 269,
+    "sections": 2
+   },
+   {
+    "key": "131",
+    "file": "131-possession-in-public-parks.md",
+    "label": "Chapter 131. Possession in public parks",
+    "name": "Possession in public parks",
+    "about": "Possession or consumption in public parks, penalty",
+    "first": 271,
+    "last": 272,
+    "sections": 2
+   },
+   {
+    "key": "132",
+    "file": "132.md",
+    "label": "Chapter 132",
+    "name": "",
+    "about": "Application, definitions, offenses, defenses, enforcement, penalty",
+    "first": 274,
+    "last": 279,
+    "sections": 6
+   },
+   {
+    "key": "150",
+    "file": "150-minimum-housing-code.md",
+    "label": "Chapter 150. Minimum housing code",
+    "name": "Minimum housing code",
+    "about": "Minimum housing code adoption, housing official duties, appeals board, right of entry",
+    "first": 282,
+    "last": 286,
+    "sections": 5
+   },
+   {
+    "key": "151",
+    "file": "151-building-electrical-and-plumbing-codes.md",
+    "label": "Chapter 151. Building, electrical and plumbing codes",
+    "name": "Building, electrical and plumbing codes",
+    "about": "Electrician licenses, building inspections, permits, bonds, street openings, cross-connections",
+    "first": 292,
+    "last": 319,
+    "sections": 28
+   },
+   {
+    "key": "152",
+    "file": "152.md",
+    "label": "Chapter 152",
+    "name": "",
+    "about": "Purpose, copy available from city secretary, enforcement, penalty",
+    "first": 321,
+    "last": 324,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Loose poultry, chickens included, is a public nuisance in city limits, and loose birds may be confiscated.",
+    "sections": [
+     122,
+     124
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 90.25",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 124,
+      "name": "§ 90.27",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog may not run at large: it must be fully confined, leashed or held, unless under the owner's supervision on the owner's property.",
+    "sections": [
+     110,
+     112
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 90.01",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 112,
+      "name": "§ 90.03",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors under 17 may not remain in public during curfew: 10 p.m. to 6 a.m., or midnight to 6 a.m. Friday and Saturday. Parents and operators can be liable.",
+    "sections": [
+     275,
+     276,
+     277
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 132.02",
+      "file": "132.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 132.03",
+      "file": "132.md"
+     },
+     {
+      "n": 277,
+      "name": "§ 132.04",
+      "file": "132.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be used only two days before and after New Year's Day, July 4 and Christmas Day, ending by 10 p.m., or midnight on those holidays.",
+    "sections": [
+     153
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 92.02",
+      "file": "92-fireworks-use-and-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Litter goes in a tight-lidded metal receptacle of 10 to 30 gallons, kept from blowing away. Garbage, trash and brush may not go in streets, alleys or ditches.",
+    "sections": [
+     160,
+     161,
+     89
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 93.01",
+      "file": "93-litter-and-nuisance-cleanup.md"
+     },
+     {
+      "n": 161,
+      "name": "§ 93.02",
+      "file": "93-litter-and-nuisance-cleanup.md"
+     },
+     {
+      "n": 89,
+      "name": "§ 50.01",
+      "file": "50-debris-in-streets-and-alleys.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not leave less than ten feet of roadway open, and must park parallel to the curb within six inches of it. These rules cover every vehicle.",
+    "sections": [
+     100,
+     101
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "§ 70.01",
+      "file": "70-parking-and-traffic.md"
+     },
+     {
+      "n": 101,
+      "name": "§ 70.02",
+      "file": "70-parking-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales are limited to four days in any 30-day period and three per 12 months. A garage sale sells four or more items from residential property.",
+    "sections": [
+     254,
+     253
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 115.02",
+      "file": "115-garage-and-yard-sales.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 115.01",
+      "file": "115-garage-and-yard-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, dismantled, wrecked or junked vehicles kept on premises are listed as a nuisance.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 93.15",
+      "file": "93-litter-and-nuisance-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious animal has bitten or attacked without provocation, or chased someone to cause harm. Owners may be ordered to remove it from the city. These sections name no breed.",
+    "sections": [
+     110,
+     118
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 90.01",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 90.09",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Keeping an animal whose frequent or long barking or noise disturbs nearby people is a public nuisance and unlawful.",
+    "sections": [
+     116
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 90.07",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a permit from the City Secretary, with the fee on file there. A solicitor sells goods by calling on homes in person or by phone.",
+    "sections": [
+     259,
+     258
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 116.02",
+      "file": "116.md"
+     },
+     {
+      "n": 258,
+      "name": "§ 116.01",
+      "file": "116.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Plumbing work needs a permit first. Owner-occupiers of single-family homes may do their own, with a permit. The 2000 International Building Code, including its permits, is adopted.",
+    "sections": [
+     305,
+     309
+    ],
+    "cites": [
+     {
+      "n": 305,
+      "name": "§ 151.27",
+      "file": "151-building-electrical-and-plumbing-codes.md"
+     },
+     {
+      "n": 309,
+      "name": "§ 151.40",
+      "file": "151-building-electrical-and-plumbing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Fire Marshal may order a dilapidated or fire-prone building repaired or removed, and the owner must comply; appeal to the Mayor within five days.",
+    "sections": [
+     136
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 91.08",
+      "file": "91-fire-marshal-and-fire-code.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines up to $2,000 for fire, zoning, health, sanitation or trash-dumping; up to $500 otherwise, never more or less than state law for the same offense. Each day counts separately.",
+    "sections": [
+     24
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-code-citation-and-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The 2000 International Building Code (construction, alterations and permits): adopted by § 151.40."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "noise": 1,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 23,
+   "traffic": 6,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 33,
+   "zoning": 16,
+   "housing-and-rentals": 5,
+   "nuisances": 11,
+   "home-business": 4,
+   "business-licenses": 26,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 30,
+   "utilities": 14,
+   "taxes-and-fees": 19,
+   "parks-and-public-property": 7,
+   "public-offenses": 13,
+   "health": 17,
+   "emergencies": 12,
+   "enforcement": 51,
+   "government": 75
+  }
+ }
+}

@@ -1,0 +1,584 @@
+{
+ "us-tx-friona/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 540,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Chapter 1. General provisions",
+    "name": "General provisions",
+    "about": "Code rules, cemeteries, council elections, emergency management, records, check fees",
+    "first": 4,
+    "last": 44,
+    "sections": 41
+   },
+   {
+    "key": "2",
+    "file": "02-animals.md",
+    "label": "Chapter 2. Animals",
+    "name": "Animals",
+    "about": "Animals at large, registration, impoundment, vicious animals, livestock, fowl",
+    "first": 46,
+    "last": 58,
+    "sections": 13
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-construction-1.md",
+    "label": "Chapter 3. Building and construction (part 1 of 2)",
+    "name": "Building and construction",
+    "about": "Electrical inspector, contractor licenses, building and fire codes, floodplain rules",
+    "part": 1,
+    "parts": 2,
+    "first": 65,
+    "last": 125,
+    "sections": 60
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-construction-2.md",
+    "label": "Chapter 3. Building and construction (part 2 of 2)",
+    "name": "Building and construction",
+    "about": "Dangerous buildings, roofing permits, right-of-way construction, restoration rules",
+    "part": 2,
+    "parts": 2,
+    "first": 126,
+    "last": 180,
+    "sections": 52
+   },
+   {
+    "key": "4",
+    "file": "04-peddlers-and-solicitors.md",
+    "label": "Chapter 4. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Solicitor permits, hours, handbills, traffic limits, approved sale locations, dealer certificates",
+    "first": 182,
+    "last": 221,
+    "sections": 40
+   },
+   {
+    "key": "5",
+    "file": "05-fire-marshal-and-fireworks.md",
+    "label": "Chapter 5. Fire marshal and fireworks",
+    "name": "Fire marshal and fireworks",
+    "about": "Fire marshal duties, hazardous conditions, fireworks ban, temporary fireworks permits, rewards",
+    "first": 223,
+    "last": 241,
+    "sections": 19
+   },
+   {
+    "key": "6",
+    "file": "06-health-and-nuisances.md",
+    "label": "Chapter 6. Health and nuisances",
+    "name": "Health and nuisances",
+    "about": "Health officer, prohibited conditions, burning bans, liens for city cleanup, fire hazards",
+    "first": 243,
+    "last": 254,
+    "sections": 12
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Chapter 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Court hours, jury trials, appeals, court fees, technology fund",
+    "first": 256,
+    "last": 285,
+    "sections": 30
+   },
+   {
+    "key": "8",
+    "file": "08-noise-and-nuisances.md",
+    "label": "Chapter 8. Noise and nuisances",
+    "name": "Noise and nuisances",
+    "about": "Loud noise, public drinking, impounded property sales, target ranges, minors",
+    "first": 288,
+    "last": 341,
+    "sections": 53
+   },
+   {
+    "key": "9",
+    "file": "09-city-manager-and-police.md",
+    "label": "Chapter 9. City manager and police",
+    "name": "City manager and police",
+    "about": "City manager powers, police department, reserve force, training, retiree benefits",
+    "first": 342,
+    "last": 373,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions-and-plats.md",
+    "label": "Chapter 10. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, subdivision design, improvements, replats, final acceptance, drawing standards",
+    "first": 375,
+    "last": 392,
+    "sections": 18
+   },
+   {
+    "key": "11",
+    "file": "11-taxes.md",
+    "label": "Chapter 11. Taxes",
+    "name": "Taxes",
+    "about": "Tax exemptions, leased vehicle tax, tax levy, collection, reports, penalties",
+    "first": 394,
+    "last": 405,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-and-parking.md",
+    "label": "Chapter 12. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Street parking, speed limits, racing ban, loading zones, crosswalks, penalties",
+    "first": 408,
+    "last": 448,
+    "sections": 41
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Chapter 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water service rules, meter deposits, sewer rates, disconnections, drought stages, variances",
+    "first": 450,
+    "last": 531,
+    "sections": 79
+   },
+   {
+    "key": "14",
+    "file": "14-zoning.md",
+    "label": "Chapter 14. Zoning",
+    "name": "Zoning",
+    "about": "Zoning districts, height and yard rules, permits, amendments, violations, view obstruction",
+    "first": 533,
+    "last": 574,
+    "sections": 38
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable loud noise that disturbs nearby people is a nuisance. Running stationary loudspeakers on weekday nights (7pm to 7am) or at any time on Sunday is also declared a nuisance.",
+    "sections": [
+     288,
+     290
+    ],
+    "cites": [
+     {
+      "n": 288,
+      "name": "§ 8.101",
+      "file": "08-noise-and-nuisances.md"
+     },
+     {
+      "n": 290,
+      "name": "§ 8.103",
+      "file": "08-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Putting kitchen garbage, trash, or rubbish in any street or alley is prohibited.",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 13.304",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, leaves, or grass is unlawful in streets, alleys, or on lots within 200 feet of a building, unless in an approved container. Burning uncut grass or weeds is unlawful.",
+    "sections": [
+     251,
+     252
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 6.208",
+      "file": "06-health-and-nuisances.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 6.209",
+      "file": "06-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or vaccinate my dog?",
+    "a": "Dogs and cats over four months need rabies shots every three years, with a metal tag on the collar. Buyers of dogs or cats need a city license within 30 days.",
+    "sections": [
+     49,
+     51,
+     48
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 2.104",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 51,
+      "name": "§ 2.106",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 48,
+      "name": "§ 2.103",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds 12 inches or taller are deemed unsightly and unsanitary, and lot owners may not let them remain.",
+    "sections": [
+     244
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "§ 6.201",
+      "file": "06-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle lacking an unexpired plate or valid inspection, inoperable over 30 days on private land (72 hours on public), is junked. Enclosed and screened collector cars are exempt.",
+    "sections": [
+     304,
+     308
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 8.401",
+      "file": "08-noise-and-nuisances.md"
+     },
+     {
+      "n": 308,
+      "name": "§ 8.405",
+      "file": "08-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers, RVs, and mobile homes may not be parked in a public alley. An RV or trailer may not stay on a public street over 72 continuous hours.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 12.501",
+      "file": "12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the building inspector is required to erect, enlarge, alter, replace, move, or demolish any building or structure. Small work may skip plans with inspector approval.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 14.220",
+      "file": "14-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Customary home occupations, like dressmaking or renting rooms to up to five people, must not harm neighbors. Barber, beauty, carpentry, auto repair and sign-painting shops are excluded.",
+    "sections": [
+     539
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 14.202",
+      "file": "14-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard, estate, flea market, and garage sales need a permit from city hall. File a written statement at least three business days ahead.",
+    "sections": [
+     207,
+     205
+    ],
+    "cites": [
+     {
+      "n": 207,
+      "name": "§ 4.503",
+      "file": "04-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 4.501",
+      "file": "04-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "What are the rules for door-to-door sales?",
+    "a": "Solicitors may not enter property with a posted no-soliciting sign, or stay where a no-soliciting notice is on the door. Door-to-door sales at homes may not start before 9 a.m. or after 7 p.m.",
+    "sections": [
+     191,
+     186
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "§ 4.110",
+      "file": "04-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 186,
+      "name": "§ 4.105",
+      "file": "04-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Hazardous dilapidated or substandard buildings, and unoccupied buildings left unsecured, are public nuisances. Vacant buildings over six months that are an attractive nuisance also qualify.",
+    "sections": [
+     130
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 3.705",
+      "file": "03-building-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In a required front yard, fences and hedges may not block view of lot boundaries. Anything above a baseline starting two and one half feet above the walk is an obstruction.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 14.217",
+      "file": "14-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious means two unprovoked bites or attacks, or a dangerous disposition the animal control supervisor finds. Such dogs stay in a secure enclosure and are muzzled when taken out.",
+    "sections": [
+     46,
+     48
+    ],
+    "cites": [
+     {
+      "n": 46,
+      "name": "§ 2.101",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 48,
+      "name": "§ 2.103",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks is fined under the general penalty. A parent who lets a child under 14 set them off is also fined.",
+    "sections": [
+     238,
+     12
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "§ 5.206",
+      "file": "05-fire-marshal-and-fireworks.md"
+     },
+     {
+      "n": 12,
+      "name": "§ 1.109",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Filling a pool is nonessential water use that drought stages can limit. Private pools need a backflow prevention device (PVB or air gap).",
+    "sections": [
+     509,
+     518,
+     531
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 13.404",
+      "file": "13-water-and-sewer.md"
+     },
+     {
+      "n": 518,
+      "name": "§ 13.408",
+      "file": "13-water-and-sewer.md"
+     },
+     {
+      "n": 531,
+      "name": "§ 13.533",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a building permit. In A, B, C and D districts, building height is capped at 35 to 45 feet.",
+    "sections": [
+     564,
+     554
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 14.220",
+      "file": "14-zoning.md"
+     },
+     {
+      "n": 554,
+      "name": "§ 14.212",
+      "file": "14-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "How long can a vehicle sit on a public street?",
+    "a": "A vehicle left unattended more than 48 continuous hours on a public street, alley, sidewalk, or park is a nuisance and is removed to the police pound.",
+    "sections": [
+     294
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 8.301",
+      "file": "08-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors may not remain in public places or businesses during curfew hours, and parents or businesses who allow it commit an offense.",
+    "sections": [
+     324
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 324,
+      "name": "§ 8.702",
+      "file": "08-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section sets its own fine, violations carry up to $500. Fire, zoning, health, and dumping violations carry up to $2,000. Each day is a separate offense.",
+    "sections": [
+     12
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 1.109",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The electrical code (NFPA 70, 2011 edition) that governs city electrical work, adopted by § 3.112.",
+   "The International Mechanical Code, 2012 edition, adopted by § 3.204.",
+   "The International Unsafe Building Code and International Housing Code (both 2000 editions), adopted by § 3.206."
+  ],
+  "topics": {
+   "pets-and-animals": 14,
+   "yards-and-weeds": 4,
+   "fences": 1,
+   "noise": 6,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 37,
+   "traffic": 33,
+   "streets-and-sidewalks": 55,
+   "building-and-permits": 47,
+   "zoning": 60,
+   "housing-and-rentals": 5,
+   "nuisances": 41,
+   "home-business": 8,
+   "business-licenses": 45,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 20,
+   "signs": 1,
+   "utilities": 90,
+   "taxes-and-fees": 49,
+   "parks-and-public-property": 20,
+   "public-offenses": 33,
+   "health": 21,
+   "emergencies": 41,
+   "enforcement": 83,
+   "government": 105
+  }
+ }
+}

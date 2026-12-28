@@ -1,0 +1,822 @@
+{
+ "us-wa-san-juan-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1686,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Acknowledgement, preamble, declaration of community values, economy, climate and ecosystem",
+    "first": 3,
+    "last": 8,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-county-powers-and-boundaries.md",
+    "label": "Title 1. County powers and boundaries",
+    "name": "County powers and boundaries",
+    "about": "General powers, intergovernmental relations, construction, county name, boundaries, county seat",
+    "first": 9,
+    "last": 12,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-county-council-and-ordinances.md",
+    "label": "Title 2. County council and ordinances",
+    "name": "County council and ordinances",
+    "about": "Council elections, powers, rules, ordinances, emergency ordinances, resolutions, open meetings",
+    "first": 13,
+    "last": 27,
+    "sections": 15
+   },
+   {
+    "key": "3",
+    "file": "03-elected-county-officials.md",
+    "label": "Title 3. Elected county officials",
+    "name": "Elected county officials",
+    "about": "Assessor, auditor, clerk, treasurer, prosecutor, sheriff, and their duties",
+    "first": 28,
+    "last": 28,
+    "sections": 1
+   },
+   {
+    "key": "4",
+    "file": "04-county-manager-and-departments.md",
+    "label": "Title 4. County manager and departments",
+    "name": "County manager and departments",
+    "about": "Department head appointments, county manager duties, hearing examiner system",
+    "first": 29,
+    "last": 34,
+    "sections": 6
+   },
+   {
+    "key": "5",
+    "file": "05-county-council-elections.md",
+    "label": "Title 5. County council elections",
+    "name": "County council elections",
+    "about": "Election procedures, council residency districts, terms, nominations, districting, vacancies",
+    "first": 35,
+    "last": 45,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-initiative-referendum-and-recall.md",
+    "label": "Title 6. Initiative, referendum and recall",
+    "name": "Initiative, referendum and recall",
+    "about": "Initiatives and their limits, mini-initiatives, referendums, numbering, recall",
+    "first": 46,
+    "last": 57,
+    "sections": 12
+   },
+   {
+    "key": "7",
+    "file": "07-county-budget-process.md",
+    "label": "Title 7. County budget process",
+    "name": "County budget process",
+    "about": "Budget cycle, budget message, review, adoption, contingency and emergency appropriations",
+    "first": 58,
+    "last": 69,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08-county-personnel-system.md",
+    "label": "Title 8. County personnel system",
+    "name": "County personnel system",
+    "about": "Personnel system, purpose, exemptions and compensation",
+    "first": 70,
+    "last": 72,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-charter-review-and-amendments.md",
+    "label": "Title 9. Charter review and amendments",
+    "name": "Charter review and amendments",
+    "about": "Charter review commission, duties, election, vacancies, charter amendments by public, council, repeal",
+    "first": 73,
+    "last": 83,
+    "sections": 11
+   },
+   {
+    "key": "10",
+    "file": "10-purchasing-franchises-and-disclosure.md",
+    "label": "Title 10. Purchasing, franchises and disclosure",
+    "name": "Purchasing, franchises and disclosure",
+    "about": "Severability, purchasing and contracts, claims and bonds, franchises, public disclosure, nondiscrimination",
+    "first": 84,
+    "last": 89,
+    "sections": 6
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-adoption-and-voting-precincts.md",
+    "label": "Title 1 (second numbering). Code adoption and voting precincts",
+    "name": "Code adoption and voting precincts",
+    "about": "Code adoption, voting precincts, code reviser, initiative and referendum procedures",
+    "first": 92,
+    "last": 166,
+    "sections": 73
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-government-administration-1.md",
+    "label": "Title 2 (second numbering). County government administration (part 1 of 4)",
+    "name": "County government administration",
+    "about": "Council meetings, public comment, agendas, human services board, credit cards, court sessions",
+    "part": 1,
+    "parts": 4,
+    "first": 195,
+    "last": 306,
+    "sections": 84
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-government-administration-2.md",
+    "label": "Title 2 (second numbering). County government administration (part 2 of 4)",
+    "name": "County government administration",
+    "about": "Appeal hearings, housing advisory committee, parks department duties, board appointments, goals",
+    "part": 2,
+    "parts": 4,
+    "first": 308,
+    "last": 403,
+    "sections": 77
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-government-administration-3.md",
+    "label": "Title 2 (second numbering). County government administration (part 3 of 4)",
+    "name": "County government administration",
+    "about": "Disaster declarations, personnel department, retirement system, property sales and leases, public records",
+    "part": 3,
+    "parts": 4,
+    "first": 404,
+    "last": 504,
+    "sections": 90
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-government-administration-4.md",
+    "label": "Title 2 (second numbering). County government administration (part 4 of 4)",
+    "name": "County government administration",
+    "about": "Meeting rules, land bank commission, conservation fund, credit card transactions, attorney contracts",
+    "part": 4,
+    "parts": 4,
+    "first": 506,
+    "last": 611,
+    "sections": 101
+   },
+   {
+    "key": "b3",
+    "file": "b03-county-taxes-and-funds-1.md",
+    "label": "Title 3 (second numbering). County taxes and funds (part 1 of 2)",
+    "name": "County taxes and funds",
+    "about": "Sales and use tax, lodging tax, tax exemptions, public facilities fund, purchasing over $50,000",
+    "part": 1,
+    "parts": 2,
+    "first": 625,
+    "last": 755,
+    "sections": 114
+   },
+   {
+    "key": "b3",
+    "file": "b03-county-taxes-and-funds-2.md",
+    "label": "Title 3 (second numbering). County taxes and funds (part 2 of 2)",
+    "name": "County taxes and funds",
+    "about": "Cultural access program, domestic case surcharge, court funds, reserve policy, budget reserves",
+    "part": 2,
+    "parts": 2,
+    "first": 756,
+    "last": 802,
+    "sections": 45
+   },
+   {
+    "key": "b4",
+    "file": "b04.md",
+    "label": "Title 4 (second numbering)",
+    "name": "",
+    "about": "Tax definitions, tax levy and rate, use of proceeds, collection, county records inspection",
+    "first": 804,
+    "last": 819,
+    "sections": 16
+   },
+   {
+    "key": "b5",
+    "file": "b05-street-vending-rules.md",
+    "label": "Title 5 (second numbering). Street vending rules",
+    "name": "Street vending rules",
+    "about": "Stationary vending ban on county streets and sidewalks, exemptions, vendor restrictions, violations",
+    "first": 821,
+    "last": 835,
+    "sections": 15
+   },
+   {
+    "key": "b6",
+    "file": "b06-dogs-and-animal-control.md",
+    "label": "Title 6 (second numbering). Dogs and animal control",
+    "name": "Dogs and animal control",
+    "about": "Dog licenses, control zones, dangerous dogs, at-large dogs, rabies, impounds, damage",
+    "first": 837,
+    "last": 865,
+    "sections": 27
+   },
+   {
+    "key": "b8",
+    "file": "b08-health-water-and-waste-rules-1.md",
+    "label": "Title 8 (second numbering). Health, water and waste rules (part 1 of 3)",
+    "name": "Health, water and waste rules",
+    "about": "Water system permits, Group B water systems, potable water trucks, subdivision water",
+    "part": 1,
+    "parts": 3,
+    "first": 877,
+    "last": 947,
+    "sections": 62
+   },
+   {
+    "key": "b8",
+    "file": "b08-health-water-and-waste-rules-2.md",
+    "label": "Title 8 (second numbering). Health, water and waste rules (part 2 of 3)",
+    "name": "Health, water and waste rules",
+    "about": "Solid waste utility, customer billing and liens, service zones, recyclables, inspections, penalties",
+    "part": 2,
+    "parts": 3,
+    "first": 948,
+    "last": 1044,
+    "sections": 83
+   },
+   {
+    "key": "b8",
+    "file": "b08-health-water-and-waste-rules-3.md",
+    "label": "Title 8 (second numbering). Health, water and waste rules (part 3 of 3)",
+    "name": "Health, water and waste rules",
+    "about": "Septic system rules, sewage charges, tobacco sales to minors, county smoking ban, appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 1045,
+    "last": 1090,
+    "sections": 44
+   },
+   {
+    "key": "b9",
+    "file": "b09-fireworks-weapons-and-fire-bans.md",
+    "label": "Title 9 (second numbering). Fireworks, weapons and fire bans",
+    "name": "Fireworks, weapons and fire bans",
+    "about": "Weapons discharge, fireworks permits and displays, fire danger bans, false alarms, penalties",
+    "first": 1094,
+    "last": 1149,
+    "sections": 54
+   },
+   {
+    "key": "b10",
+    "file": "b10-roads-and-personal-watercraft.md",
+    "label": "Title 10 (second numbering). Roads and personal watercraft",
+    "name": "Roads and personal watercraft",
+    "about": "County roads, road work permits, traffic engineer, personal watercraft limits, whale protection",
+    "first": 1153,
+    "last": 1191,
+    "sections": 26
+   },
+   {
+    "key": "b12",
+    "file": "b12-county-parks-and-public-land.md",
+    "label": "Title 12 (second numbering). County parks and public land",
+    "name": "County parks and public land",
+    "about": "Camping, fires and fireworks, animals at large, barge use, permits, signs, park fees",
+    "first": 1208,
+    "last": 1283,
+    "sections": 69
+   },
+   {
+    "key": "b13",
+    "file": "b13-stormwater-and-fire-hydrants.md",
+    "label": "Title 13 (second numbering). Stormwater and fire hydrants",
+    "name": "Stormwater and fire hydrants",
+    "about": "Stormwater charges, clean water fund, fire hydrant spacing and installation, sprinklers",
+    "first": 1285,
+    "last": 1329,
+    "sections": 41
+   },
+   {
+    "key": "b15",
+    "file": "b15-building-code-and-addresses.md",
+    "label": "Title 15 (second numbering). Building code and addresses",
+    "name": "Building code and addresses",
+    "about": "Building code scope, inspections, building address numbers, flood hazard permits, appeals",
+    "first": 1334,
+    "last": 1396,
+    "sections": 59
+   },
+   {
+    "key": "b16",
+    "file": "b16-land-use-surveys-and-open-space-1.md",
+    "label": "Title 16 (second numbering). Land use, surveys and open space (part 1 of 2)",
+    "name": "Land use, surveys and open space",
+    "about": "Survey and plat standards, monument records, subarea plans, appeals, amendments",
+    "part": 1,
+    "parts": 2,
+    "first": 1405,
+    "last": 1450,
+    "sections": 40
+   },
+   {
+    "key": "b16",
+    "file": "b16-land-use-surveys-and-open-space-2.md",
+    "label": "Title 16 (second numbering). Land use, surveys and open space (part 2 of 2)",
+    "name": "Land use, surveys and open space",
+    "about": "Open space tax agreements, public benefit rating, farm land, public access levels",
+    "part": 2,
+    "parts": 2,
+    "first": 1451,
+    "last": 1506,
+    "sections": 49
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-1.md",
+    "label": "Title 18 (second numbering). Unified development code (part 1 of 14)",
+    "name": "Unified development code",
+    "about": "Code interpretations, administrative decisions, appeals, land use designations, A definitions",
+    "part": 1,
+    "parts": 14,
+    "first": 1516,
+    "last": 1530,
+    "sections": 15
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-2.md",
+    "label": "Title 18 (second numbering). Unified development code (part 2 of 14)",
+    "name": "Unified development code",
+    "about": "Definitions for terms starting with B and F",
+    "part": 2,
+    "parts": 14,
+    "first": 1531,
+    "last": 1532,
+    "sections": 2
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-3.md",
+    "label": "Title 18 (second numbering). Unified development code (part 3 of 14)",
+    "name": "Unified development code",
+    "about": "Land use designations, allowed uses, archaeological sites, essential facilities, subarea plans, parking",
+    "part": 3,
+    "parts": 14,
+    "first": 1534,
+    "last": 1582,
+    "sections": 45
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-4.md",
+    "label": "Title 18 (second numbering). Unified development code (part 4 of 14)",
+    "name": "Unified development code",
+    "about": "Definitions, resource buffers, Eastsound and Country Corner districts, service and airport districts",
+    "part": 4,
+    "parts": 14,
+    "first": 1583,
+    "last": 1624,
+    "sections": 42
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-5.md",
+    "label": "Title 18 (second numbering). Unified development code (part 5 of 14)",
+    "name": "Unified development code",
+    "about": "Conservancy overlay, height, signs, lighting, fences, landscaping, parking, bicycle parking",
+    "part": 5,
+    "parts": 14,
+    "first": 1625,
+    "last": 1674,
+    "sections": 47
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-6.md",
+    "label": "Title 18 (second numbering). Unified development code (part 6 of 14)",
+    "name": "Unified development code",
+    "about": "Critical areas, wetlands, geologic hazards, flood areas, aquifer recharge, fish and wildlife habitat",
+    "part": 6,
+    "parts": 14,
+    "first": 1676,
+    "last": 1704,
+    "sections": 29
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-7.md",
+    "label": "Title 18 (second numbering). Unified development code (part 7 of 14)",
+    "name": "Unified development code",
+    "about": "Buffer sizing, open space and airport overlays, agricultural activities, kennels, junkyards, commercial standards",
+    "part": 7,
+    "parts": 14,
+    "first": 1705,
+    "last": 1732,
+    "sections": 27
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-8.md",
+    "label": "Title 18 (second numbering). Unified development code (part 8 of 14)",
+    "name": "Unified development code",
+    "about": "Cottage enterprises, day care, accessory dwellings, vacation rentals, signs, wireless facilities",
+    "part": 8,
+    "parts": 14,
+    "first": 1733,
+    "last": 1788,
+    "sections": 39
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-9.md",
+    "label": "Title 18 (second numbering). Unified development code (part 9 of 14)",
+    "name": "Unified development code",
+    "about": "Shoreline modifications, docks and piers, marinas, mooring buoys, shoreline stabilization",
+    "part": 9,
+    "parts": 14,
+    "first": 1789,
+    "last": 1835,
+    "sections": 46
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-10.md",
+    "label": "Title 18 (second numbering). Unified development code (part 10 of 14)",
+    "name": "Unified development code",
+    "about": "Mineral extraction, shoreline land divisions, transportation and utilities, water and wastewater",
+    "part": 10,
+    "parts": 14,
+    "first": 1836,
+    "last": 1863,
+    "sections": 27
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-11.md",
+    "label": "Title 18 (second numbering). Unified development code (part 11 of 14)",
+    "name": "Unified development code",
+    "about": "Parking, pedestrian paths, loading, landscaping, lighting, home occupations, planned unit developments",
+    "part": 11,
+    "parts": 14,
+    "first": 1864,
+    "last": 1887,
+    "sections": 24
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-12.md",
+    "label": "Title 18 (second numbering). Unified development code (part 12 of 14)",
+    "name": "Unified development code",
+    "about": "Subdivisions, short subdivisions, alterations, binding site plans, dedications, time extensions",
+    "part": 12,
+    "parts": 14,
+    "first": 1888,
+    "last": 1906,
+    "sections": 19
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-13.md",
+    "label": "Title 18 (second numbering). Unified development code (part 13 of 14)",
+    "name": "Unified development code",
+    "about": "Temporary events, provisional and conditional use permits, nonconforming uses, appeals, road vacations",
+    "part": 13,
+    "parts": 14,
+    "first": 1907,
+    "last": 1938,
+    "sections": 32
+   },
+   {
+    "key": "b18",
+    "file": "b18-unified-development-code-14.md",
+    "label": "Title 18 (second numbering). Unified development code (part 14 of 14)",
+    "name": "Unified development code",
+    "about": "Legislative decisions, subarea plans, violation notices, stop work orders, liens, penalties",
+    "part": 14,
+    "parts": 14,
+    "first": 1939,
+    "last": 1976,
+    "sections": 37
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Licenses cost $25 a year if spayed or neutered, $50 if intact over 12 months. Dogs in parks and land bank preserves need a leash of 10 feet or less.",
+    "sections": [
+     846,
+     1247
+    ],
+    "cites": [
+     {
+      "n": 846,
+      "name": "§ 6.08.070",
+      "file": "b06-dogs-and-animal-control.md"
+     },
+     {
+      "n": 1247,
+      "name": "§ 12.08.220",
+      "file": "b12-county-parks-and-public-land.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and recycling are offered only together, and haulers serve zones A, B, C and E on request. Zone D islands need an agreed pickup point.",
+    "sections": [
+     978
+    ],
+    "cites": [
+     {
+      "n": 978,
+      "name": "§ 8.12.330",
+      "file": "b08-health-water-and-waste-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is unlawful 10 p.m. to 7 a.m. Repeated animal noise that disturbs neighbors is unlawful any time. Farm animal and agricultural noise is exempt.",
+    "sections": [
+     1097,
+     1099
+    ],
+    "cites": [
+     {
+      "n": 1097,
+      "name": "§ 9.06.040",
+      "file": "b09-fireworks-weapons-and-fire-bans.md"
+     },
+     {
+      "n": 1099,
+      "name": "§ 9.06.050",
+      "file": "b09-fireworks-weapons-and-fire-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires on any ground need a permit from the fire code official. In parks, fires are limited to designated spots, and household trash may not be burned in them.",
+    "sections": [
+     1340,
+     1239
+    ],
+    "cites": [
+     {
+      "n": 1340,
+      "name": "§ 15.04.070",
+      "file": "b15-building-code-and-addresses.md"
+     },
+     {
+      "n": 1239,
+      "name": "§ 12.08.150",
+      "file": "b12-county-parks-and-public-land.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are unlawful in unincorporated areas unless a county permit covers a public or private display. Applications for displays other than on July 4 are due 10 days before the event.",
+    "sections": [
+     1137,
+     1138
+    ],
+    "cites": [
+     {
+      "n": 1137,
+      "name": "§ 9.20.030",
+      "file": "b09-fireworks-weapons-and-fire-bans.md"
+     },
+     {
+      "n": 1138,
+      "name": "§ 9.20.040",
+      "file": "b09-fireworks-weapons-and-fire-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is unlawful on county roads, rights-of-way and county property except designated camp or rest areas. Driving or parking in parks is barred 10:30 p.m. to 6:30 a.m.",
+    "sections": [
+     1256,
+     1236
+    ],
+    "cites": [
+     {
+      "n": 1256,
+      "name": "§ 12.12.020",
+      "file": "b12-county-parks-and-public-land.md"
+     },
+     {
+      "n": 1236,
+      "name": "§ 12.08.130",
+      "file": "b12-county-parks-and-public-land.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Where allowed, outside urban growth areas, one vacation rental per property. Detached ADUs built after June 29, 2007 can't be rentals. Two guests per bedroom, plus three.",
+    "sections": [
+     1743
+    ],
+    "cites": [
+     {
+      "n": 1743,
+      "name": "§ 18.40.275",
+      "file": "b18-unified-development-code-8.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must stay inside the home or an accessory building, with no outdoor display. Up to two non-resident staff and five daily round trips.",
+    "sections": [
+     1871
+    ],
+    "cites": [
+     {
+      "n": 1871,
+      "name": "§ 18.60.180",
+      "file": "b18-unified-development-code-11.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Vaping is banned wherever state law bans smoking (chapter 70.160 RCW), except shops selling only vaping devices and e-liquids where minors are barred.",
+    "sections": [
+     1086,
+     1080
+    ],
+    "cites": [
+     {
+      "n": 1086,
+      "name": "§ 8.28.070",
+      "file": "b08-health-water-and-waste-rules-3.md"
+     },
+     {
+      "n": 1080,
+      "name": "§ 8.28.020",
+      "file": "b08-health-water-and-waste-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating county ordinances is a misdemeanor, with a fine up to $1,000, up to 90 days in jail, or both. Some chapters set their own penalties.",
+    "sections": [
+     148,
+     1076
+    ],
+    "cites": [
+     {
+      "n": 148,
+      "name": "§ 1.16.010",
+      "file": "b01-code-adoption-and-voting-precincts.md"
+     },
+     {
+      "n": 1076,
+      "name": "§ 8.26.060",
+      "file": "b08-health-water-and-waste-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Applicants for building permits for new structures with potable-water plumbing need a water availability certificate. Owners may get one owner-builder residence permit per five years.",
+    "sections": [
+     911,
+     1348
+    ],
+    "cites": [
+     {
+      "n": 911,
+      "name": "§ 8.06.140",
+      "file": "b08-health-water-and-waste-rules-1.md"
+     },
+     {
+      "n": 1348,
+      "name": "§ 15.04.540",
+      "file": "b15-building-code-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous: unprovoked severe injury to a person, killing a pet off its owner's land, or biting after a prior potentially dangerous finding. Dangerous dogs need a $100 yearly registration.",
+    "sections": [
+     839,
+     856
+    ],
+    "cites": [
+     {
+      "n": 839,
+      "name": "§ 6.08.015",
+      "file": "b06-dogs-and-animal-control.md"
+     },
+     {
+      "n": 856,
+      "name": "§ 6.08.095",
+      "file": "b06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Only in the Lopez Village urban growth area: fences up to eight feet, with only the bottom three feet solid.",
+    "sections": [
+     1652
+    ],
+    "cites": [
+     {
+      "n": 1652,
+      "name": "§ 18.30.770",
+      "file": "b18-unified-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk vehicle is one certified under RCW 46.55.230 meeting three of four tests: three years or older, extensively damaged, inoperable, or worth only scrap.",
+    "sections": [
+     988
+    ],
+    "cites": [
+     {
+      "n": 988,
+      "name": "§ 8.14.020",
+      "file": "b08-health-water-and-waste-rules-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The building code (International Building and Residential codes, including the pool appendix) is adopted by reference (§ 15.04.050), so its construction and pool rules are not in these sections.",
+   "The Washington Model Traffic Ordinance, WAC 308-330, is adopted by reference (§ 10.04.010), so the road and vehicle rules it sets are not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 33,
+   "fences": 5,
+   "noise": 12,
+   "trash-and-burning": 59,
+   "parking-and-vehicles": 23,
+   "traffic": 35,
+   "streets-and-sidewalks": 71,
+   "building-and-permits": 86,
+   "zoning": 466,
+   "housing-and-rentals": 55,
+   "nuisances": 21,
+   "home-business": 6,
+   "business-licenses": 59,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 49,
+   "signs": 12,
+   "utilities": 138,
+   "taxes-and-fees": 271,
+   "parks-and-public-property": 105,
+   "public-offenses": 61,
+   "health": 81,
+   "emergencies": 56,
+   "enforcement": 127,
+   "government": 583
+  }
+ }
+}

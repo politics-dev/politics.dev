@@ -1,0 +1,570 @@
+{
+ "us-tx-emory/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 523,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Council meetings, salaries, emergency management, city records, alcohol, drilling bans",
+    "first": 5,
+    "last": 115,
+    "sections": 98
+   },
+   {
+    "key": "2",
+    "file": "02-animals.md",
+    "label": "Title 2. Animals",
+    "name": "Animals",
+    "about": "Dog and cat tags, rabies vaccines, dangerous dogs, animal fights, sterilization",
+    "first": 118,
+    "last": 169,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-building-permits.md",
+    "label": "Title 3. Building permits",
+    "name": "Building permits",
+    "about": "Building permits, certificates of occupancy, floodplain rules, drainage, road bores, penalties",
+    "first": 173,
+    "last": 242,
+    "sections": 65
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses.md",
+    "label": "Title 4. Business licenses",
+    "name": "Business licenses",
+    "about": "Eight-line machine fees, business permits, hours, door sales, revocations",
+    "first": 244,
+    "last": 277,
+    "sections": 31
+   },
+   {
+    "key": "5",
+    "file": "05-fire-hydrants-and-fireworks.md",
+    "label": "Title 5. Fire hydrants and fireworks",
+    "name": "Fire hydrants and fireworks",
+    "about": "Requests to move hydrants, paid by requesting party, fireworks rules",
+    "first": 279,
+    "last": 281,
+    "sections": 3
+   },
+   {
+    "key": "6",
+    "file": "06-smoking-and-sanitation.md",
+    "label": "Title 6. Smoking and sanitation",
+    "name": "Smoking and sanitation",
+    "about": "Smoking bans, restricted smoking products, overgrown weeds, rubbish nuisances, liens",
+    "first": 286,
+    "last": 314,
+    "sections": 26
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Title 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge office, temporary judges, bonds, building security fund, technology fund",
+    "first": 316,
+    "last": 328,
+    "sections": 13
+   },
+   {
+    "key": "8",
+    "file": "08-public-nuisances.md",
+    "label": "Title 8. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Public drinking, junk storage, junkyards, tires, vehicle removal, sex offender rentals",
+    "first": 331,
+    "last": 378,
+    "sections": 45
+   },
+   {
+    "key": "9",
+    "file": "09-police-department.md",
+    "label": "Title 9. Police department",
+    "name": "Police department",
+    "about": "Police department, chief of police, court clerk, marshal office",
+    "first": 381,
+    "last": 385,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions.md",
+    "label": "Title 10. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision rules, plats, annexation, acceptance of subdivisions, as-built plans, filing fees",
+    "first": 388,
+    "last": 407,
+    "sections": 19
+   },
+   {
+    "key": "11",
+    "file": "11-taxes.md",
+    "label": "Title 11. Taxes",
+    "name": "Taxes",
+    "about": "Tax due dates, interest, economic development tax, telecom tax, tax abatements, penalties",
+    "first": 410,
+    "last": 431,
+    "sections": 22
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-control.md",
+    "label": "Title 12. Traffic control",
+    "name": "Traffic control",
+    "about": "Traffic signs, stop intersections, parking zones, brakes, curb loading",
+    "first": 434,
+    "last": 446,
+    "sections": 13
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-garbage-1.md",
+    "label": "Title 13. Water, sewer and garbage (part 1 of 2)",
+    "name": "Water, sewer and garbage",
+    "about": "Garbage containers, water meters, backflow devices, sewer connections, fees, prohibited wastes",
+    "part": 1,
+    "parts": 2,
+    "first": 451,
+    "last": 511,
+    "sections": 56
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-garbage-2.md",
+    "label": "Title 13. Water, sewer and garbage (part 2 of 2)",
+    "name": "Water, sewer and garbage",
+    "about": "Drought stages, water conservation plan, public education, variances, enforcement",
+    "part": 2,
+    "parts": 2,
+    "first": 513,
+    "last": 547,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-1.md",
+    "label": "Title 14. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning districts, conditional uses, planned development, mobile home parks, floodplain",
+    "part": 1,
+    "parts": 2,
+    "first": 549,
+    "last": 566,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-2.md",
+    "label": "Title 14. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Lot size, yards, building coverage, fences, parking, nonconforming uses, amendments",
+    "part": 2,
+    "parts": 2,
+    "first": 567,
+    "last": 594,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large: keep them leashed, or restrained on your property by a leash or fence. Registration shown covers only dangerous dogs: $50 a year.",
+    "sections": [
+     124,
+     155
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 2.01.006",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 155,
+      "name": "§ 2.03.005",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl and rabbits must be kept in a pen, coop or hutch; a fenced yard does not count. These sections show no limit on how many birds.",
+    "sections": [
+     136
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 2.01.018",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches are prohibited on any property in city limits, parkway included. Two-plus-acre tracts 50 feet from streets and structures, and agricultural land, are exempt.",
+    "sections": [
+     307,
+     313
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 6.03.002",
+      "file": "06-smoking-and-sanitation.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 6.03.007",
+      "file": "06-smoking-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car with no current plate or inspection, inoperable 30 days on private property (72 hours on public), counts as junked. Removal requires 15 days' notice first.",
+    "sections": [
+     362,
+     365
+    ],
+    "cites": [
+     {
+      "n": 362,
+      "name": "§ 8.08.001",
+      "file": "08-public-nuisances.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 8.08.004",
+      "file": "08-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents put garbage in plastic bags at the curb on collection day. Garbage cans hold up to 30 gallons and 35 pounds with contents. Large items like refrigerators can be removed for an extra fee.",
+    "sections": [
+     461,
+     457
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 13.03.006",
+      "file": "13-water-sewer-and-garbage-1.md"
+     },
+     {
+      "n": 457,
+      "name": "§ 13.03.002",
+      "file": "13-water-sewer-and-garbage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before building, enlarging or structurally changing any building, and a certificate of occupancy before use. Permits issue in 10 working days and expire in six months.",
+    "sections": [
+     173,
+     237
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 3.01.001",
+      "file": "03-building-permits.md"
+     },
+     {
+      "n": 237,
+      "name": "§ 3.07.002",
+      "file": "03-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog makes an unprovoked attack that injures a person or pet outside its enclosure, or acts that make someone fear attack. No breed ban appears here.",
+    "sections": [
+     118,
+     156
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 2.01.001",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 2.03.006",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary noise is barred, including radios or instruments 10 p.m. to 7 a.m. that disturb neighbors, unnecessary horns, and truck loudspeakers unless the city licenses them.",
+    "sections": [
+     360
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 8.07.003",
+      "file": "08-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Firecrackers may not be kept, sold or set off anywhere in city limits: a misdemeanor, fined up to $25. In city parks, fireworks need written permission from the city administrator.",
+    "sections": [
+     280,
+     109
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 5.01.002",
+      "file": "05-fire-hydrants-and-fireworks.md"
+     },
+     {
+      "n": 109,
+      "name": "§ 1.09.011",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in enclosed public places outside designated areas, including elevators and restrooms, and within 15 feet of their entrances. Violators face a fine of two hundred to two thousand dollars.",
+    "sections": [
+     287,
+     294
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 6.02.032",
+      "file": "06-smoking-and-sanitation.md"
+     },
+     {
+      "n": 294,
+      "name": "§ 6.02.037",
+      "file": "06-smoking-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors may not stay in public places or businesses during curfew hours, except with a parent, on errands, going to or from work, or in emergencies.",
+    "sections": [
+     338,
+     339
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 8.02.034",
+      "file": "08-public-nuisances.md"
+     },
+     {
+      "n": 339,
+      "name": "§ 8.02.035",
+      "file": "08-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking an RV, boat or trailer in a residential front yard is illegal unless it sits on a hard-surfaced or gravel driveway or parking area.",
+    "sections": [
+     588
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 22",
+      "file": "14-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Under drought restrictions, filling any swimming pool is barred except on designated watering days, midnight to 10 a.m. or 8 p.m. to midnight. Only drought limits are shown here.",
+    "sections": [
+     522
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 13.09.039",
+      "file": "13-water-sewer-and-garbage-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in residential districts only if run by household members, inside the home or garage, using no more than 25% of one story, with no outside storage.",
+    "sections": [
+     557
+    ],
+    "cites": [
+     {
+      "n": 557,
+      "name": "§ 5",
+      "file": "14-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales may sell only items generated on the property or other household items. Other goods are allowed only in a joint sale of the same type with other citizens.",
+    "sections": [
+     275
+    ],
+    "cites": [
+     {
+      "n": 275,
+      "name": "§ 4.04.001",
+      "file": "04-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping in a vehicle is exempt from the loitering ban if parked on private property with the owner's permission, or on public property with a police officer's permission.",
+    "sections": [
+     349
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 8.04.005",
+      "file": "08-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Interstate-commerce merchants going house to house must register with the city manager and carry a registration card. The fee is set by council resolution.",
+    "sections": [
+     261
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 4.03.005",
+      "file": "04-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Anyone may file a complaint. The council can order an unsafe building vacated, secured, repaired or demolished, with 30 days to act unless the work reasonably takes longer.",
+    "sections": [
+     233,
+     230
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 3.06.003",
+      "file": "03-building-permits.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 3.06.001",
+      "file": "03-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "The default fine is up to $500. Fire, zoning, health and refuse violations can be fined up to $2,000. Each day a violation continues is a separate offense.",
+    "sections": [
+     14
+    ],
+    "cites": [
+     {
+      "n": 14,
+      "name": "§ 1.01.009",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "FEMA Flood Insurance Rate Maps (community 480977, dated April 17, 2012), adopted by reference in § 3.03.007."
+  ],
+  "topics": {
+   "pets-and-animals": 51,
+   "yards-and-weeds": 8,
+   "fences": 17,
+   "noise": 4,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 25,
+   "traffic": 13,
+   "streets-and-sidewalks": 15,
+   "building-and-permits": 29,
+   "zoning": 75,
+   "housing-and-rentals": 18,
+   "nuisances": 23,
+   "home-business": 5,
+   "business-licenses": 28,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 3,
+   "signs": 20,
+   "utilities": 81,
+   "taxes-and-fees": 47,
+   "parks-and-public-property": 18,
+   "public-offenses": 37,
+   "health": 18,
+   "emergencies": 51,
+   "enforcement": 60,
+   "government": 115
+  }
+ }
+}

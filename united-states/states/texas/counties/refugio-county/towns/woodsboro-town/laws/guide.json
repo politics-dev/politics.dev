@@ -1,0 +1,651 @@
+{
+ "us-tx-woodsboro-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 592,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, numbering system, source ordinances",
+    "first": 3,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code definitions, interpretation, catchlines, amendments, supplements, conflicting regulations, penalties",
+    "first": 15,
+    "last": 29,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-town-government-and-records.md",
+    "label": "Chapter 2. Town government and records",
+    "name": "Town government and records",
+    "about": "Meetings, town secretary, police chief, department heads, audits, public records",
+    "first": 42,
+    "last": 100,
+    "sections": 53
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Pet limits, exotic animals, dangerous dogs, impoundment, rabies reporting, enclosures",
+    "first": 108,
+    "last": 138,
+    "sections": 30
+   },
+   {
+    "key": "6",
+    "file": "06-property-standards-and-enforcement.md",
+    "label": "Chapter 6. Property standards and enforcement",
+    "name": "Property standards and enforcement",
+    "about": "Minimum building standards, code enforcement, vacating premises, liens, drainage, accessory structures",
+    "first": 150,
+    "last": 231,
+    "sections": 80
+   },
+   {
+    "key": "8",
+    "file": "08-business-permits-and-handbills.md",
+    "label": "Chapter 8. Business permits and handbills",
+    "name": "Business permits and handbills",
+    "about": "Job placement sites, permit fees, loudspeaker vehicles, adult motels, handbill distribution",
+    "first": 247,
+    "last": 328,
+    "sections": 79
+   },
+   {
+    "key": "10",
+    "file": "10-municipal-court.md",
+    "label": "Chapter 10. Municipal court",
+    "name": "Municipal court",
+    "about": "Court creation, judge appointment, clerk duties, defensive driving fee, technology and security funds",
+    "first": 332,
+    "last": 340,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "911 system, emergency director duties, plan, curfews, fund commitments, impersonation, overcharging",
+    "first": 345,
+    "last": 360,
+    "sections": 15
+   },
+   {
+    "key": "14",
+    "file": "14-flood-and-drought-rules.md",
+    "label": "Chapter 14. Flood and drought rules",
+    "name": "Flood and drought rules",
+    "about": "Flood hazard areas, variances, water shortage stages, drought allocations, public education",
+    "first": 373,
+    "last": 440,
+    "sections": 65
+   },
+   {
+    "key": "16",
+    "file": "16-fire-and-burning-rules.md",
+    "label": "Chapter 16. Fire and burning rules",
+    "name": "Fire and burning rules",
+    "about": "Arson reward, hydrant interference, fireworks, brush and debris burning, outdoor cooking fires",
+    "first": 445,
+    "last": 449,
+    "sections": 5
+   },
+   {
+    "key": "22",
+    "file": "22-police-department.md",
+    "label": "Chapter 22. Police department",
+    "name": "Police department",
+    "about": "Police chief duties, department rules, lost and stolen property, witness fees",
+    "first": 458,
+    "last": 473,
+    "sections": 16
+   },
+   {
+    "key": "24",
+    "file": "24-public-peace-and-nuisances.md",
+    "label": "Chapter 24. Public peace and nuisances",
+    "name": "Public peace and nuisances",
+    "about": "Disturbing peace, loudspeakers, minors' curfew, weeds and grass, abatement liens, loud noise",
+    "first": 485,
+    "last": 524,
+    "sections": 37
+   },
+   {
+    "key": "26",
+    "file": "26-parks-and-recreation.md",
+    "label": "Chapter 26. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, littering, camping, leashed animals, alcohol and glass bans, reservations",
+    "first": 528,
+    "last": 544,
+    "sections": 17
+   },
+   {
+    "key": "28",
+    "file": "28-trash-collection.md",
+    "label": "Chapter 28. Trash collection",
+    "name": "Trash collection",
+    "about": "Mandatory collection charges, approved containers, bulk and brush pickup, burning bans, tampering rules",
+    "first": 548,
+    "last": 561,
+    "sections": 13
+   },
+   {
+    "key": "30",
+    "file": "30-streets-and-drainage.md",
+    "label": "Chapter 30. Streets and drainage",
+    "name": "Streets and drainage",
+    "about": "Culverts, drainage obstructions, dumping, sidewalks, street signs, house numbering, tree trimming",
+    "first": 567,
+    "last": 588,
+    "sections": 21
+   },
+   {
+    "key": "32",
+    "file": "32-subdivision-rules.md",
+    "label": "Chapter 32. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plats, lot and block sizes, easements, drainage, sewer improvements, variances",
+    "first": 595,
+    "last": 631,
+    "sections": 35
+   },
+   {
+    "key": "34",
+    "file": "34-traffic-and-parking.md",
+    "label": "Chapter 34. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic rules, golf carts and ATVs, no-parking zones, handicap parking, speed zones",
+    "first": 638,
+    "last": 655,
+    "sections": 17
+   },
+   {
+    "key": "36",
+    "file": "36-water-and-sewer-service.md",
+    "label": "Chapter 36. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Outside-town water service, connections, meters, discharge limits, billing, gas rates",
+    "first": 665,
+    "last": 751,
+    "sections": 83
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, up to five chickens in a pen at least 50 feet from other homes, churches, schools and hospitals. Section 4-6 bans keeping chickens in town, conflicting with this.",
+    "sections": [
+     120,
+     122,
+     114
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 4-37",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 4-39",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 114,
+      "name": "§ 4-6",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats four months or older may not roam unrestrained off the owner's property. Dangerous dogs must be registered and leashed or kept in a secure enclosure.",
+    "sections": [
+     113,
+     125
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "§ 4-5",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 4-69",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog's owner must register it within 30 days of learning of ownership, pay the fee, keep it leashed or in a secure enclosure, and show $100,000 in financial responsibility.",
+    "sections": [
+     125,
+     126
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "§ 4-69",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 126,
+      "name": "§ 4-70",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 24 inches on a lot violate the code. The right-of-way next to your lot must be kept at a uniform height of no more than nine inches.",
+    "sections": [
+     502,
+     504
+    ],
+    "cites": [
+     {
+      "n": 502,
+      "name": "§ 24-82",
+      "file": "24-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 504,
+      "name": "(b) Grass and weed maintenance standards",
+      "file": "24-public-peace-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use only town-issued receptacles, collected weekly. Residential bulk pickup is monthly, up to six cubic yards. Apartment buildings and B&Bs over two units are excluded.",
+    "sections": [
+     553,
+     554,
+     555
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 28-26",
+      "file": "28-trash-collection.md"
+     },
+     {
+      "n": 554,
+      "name": "§ 28-27",
+      "file": "28-trash-collection.md"
+     },
+     {
+      "n": 555,
+      "name": "§ 28-28",
+      "file": "28-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable, loud or disturbing noise is banned, including non-emergency car horns and loud radios or music in residential areas. Knowingly making loud noise in town parks is banned.",
+    "sections": [
+     488,
+     516,
+     531
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 24-4",
+      "file": "24-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 516,
+      "name": "§ 24-110",
+      "file": "24-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 531,
+      "name": "§ 26-4",
+      "file": "26-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Near streets only: fences in restricted use areas may not exceed three feet from the gutter flow line, and corner-lot sight triangles are limited to three feet.",
+    "sections": [
+     581
+    ],
+    "cites": [
+     {
+      "n": 581,
+      "name": "§ 30-57",
+      "file": "30-streets-and-drainage.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles lacking either an unexpired plate or valid inspection, left on private property 30 consecutive days, are public nuisances. Enclosed cars and dealer or junkyard stock are exempt.",
+    "sections": [
+     518,
+     517
+    ],
+    "cites": [
+     {
+      "n": 518,
+      "name": "§ 24-135",
+      "file": "24-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 517,
+      "name": "§ 24-134",
+      "file": "24-public-peace-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No parking on a street's traveled part to store, repair or obstruct traffic. Trailers are exempt. A vehicle left over 24 hours is presumed stored.",
+    "sections": [
+     650
+    ],
+    "cites": [
+     {
+      "n": 650,
+      "name": "§ 34-62",
+      "file": "34-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and NEVs need a town permit and may use streets 35 mph or less in daylight with required equipment. ATVs also need a town permit.",
+    "sections": [
+     640,
+     639
+    ],
+    "cites": [
+     {
+      "n": 640,
+      "name": "§ 34-3",
+      "file": "34-traffic-and-parking.md"
+     },
+     {
+      "n": 639,
+      "name": "§ 34-2",
+      "file": "34-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning brush, debris, trash, garbage or rubbish is banned town-wide. Charcoal-making from wood is allowed outside the fire district.",
+    "sections": [
+     448,
+     550,
+     449
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 16-4",
+      "file": "16-fire-and-burning-rules.md"
+     },
+     {
+      "n": 550,
+      "name": "§ 28-3",
+      "file": "28-trash-collection.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 16-5",
+      "file": "16-fire-and-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Casting, throwing or firing fireworks such as firecrackers, rockets or other combustibles is unlawful in town, except a public display with a fire marshal permit.",
+    "sections": [
+     447
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 16-3",
+      "file": "16-fire-and-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A town building permit is needed before building, altering or placing any structure, except interior work. Permits are void if work does not start within one year.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 6-85",
+      "file": "06-property-standards-and-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Placing a shed or garage needs a town building permit. RV park sites may not have accessory structures such as sheds.",
+    "sections": [
+     169,
+     228
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 6-85",
+      "file": "06-property-standards-and-enforcement.md"
+     },
+     {
+      "n": 228,
+      "name": "§ 6-243",
+      "file": "06-property-standards-and-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "During drought water-shortage stages, filling or refilling a swimming or jacuzzi-type pool is a restricted non-essential water use.",
+    "sections": [
+     424,
+     432
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 14-173",
+      "file": "14-flood-and-drought-rules.md"
+     },
+     {
+      "n": 432,
+      "name": "(2) Stage 2 - Moderate water shortage conditions",
+      "file": "14-flood-and-drought-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Commercial solicitors need a town permit and photo ID. Home solicitation runs only from half an hour after sunrise to half an hour before sunset, unless invited.",
+    "sections": [
+     313,
+     312
+    ],
+    "cites": [
+     {
+      "n": 313,
+      "name": "§ 8-259",
+      "file": "08-business-permits-and-handbills.md"
+     },
+     {
+      "n": 312,
+      "name": "§ 8-240",
+      "file": "08-business-permits-and-handbills.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Under-18s may not be in public places 11 p.m. to 6 a.m. Sunday to Thursday, or midnight to 6 a.m. Friday and Saturday. Exceptions include work and being with a parent.",
+    "sections": [
+     498,
+     499
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 498,
+      "name": "§ 24-60",
+      "file": "24-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 499,
+      "name": "§ 24-61",
+      "file": "24-public-peace-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or sleeping overnight in a town park or recreation area is unlawful, as is staying after closing hours. Town employees, concession operators and special-event permit holders are exempt.",
+    "sections": [
+     534
+    ],
+    "cites": [
+     {
+      "n": 534,
+      "name": "§ 26-7",
+      "file": "26-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a hearing, the council may order a substandard building vacated, secured, repaired or demolished. If owners ignore the order, the town may act, charge them and place a lien.",
+    "sections": [
+     191,
+     182
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "§ 6-164",
+      "file": "06-property-standards-and-enforcement.md"
+     },
+     {
+      "n": 182,
+      "name": "§ 6-127",
+      "file": "06-property-standards-and-enforcement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Rules with no set penalty carry a fine up to $500. Fire, zoning, public health and sanitation violations can draw fines up to $2,000.",
+    "sections": [
+     28,
+     179
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-13",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 179,
+      "name": "§ 6-124",
+      "file": "06-property-standards-and-enforcement.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Building, residential and other ICC technical codes, 2015 editions, adopted by reference (§ 6-23).",
+   "Town fee schedule, which sets the amounts for permits and fees referred to in this code (§ 2-167).",
+   "Flood Insurance Study and maps for Woodsboro, adopted for floodplain rules (§ 14-50)."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 15,
+   "fences": 2,
+   "noise": 12,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 15,
+   "traffic": 17,
+   "streets-and-sidewalks": 48,
+   "building-and-permits": 52,
+   "zoning": 44,
+   "housing-and-rentals": 30,
+   "nuisances": 42,
+   "business-licenses": 75,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 9,
+   "signs": 6,
+   "utilities": 140,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 19,
+   "public-offenses": 49,
+   "health": 22,
+   "emergencies": 59,
+   "enforcement": 91,
+   "government": 123
+  }
+ }
+}

@@ -1,0 +1,528 @@
+{
+ "us-va-bland-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 679,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, adopting ordinance",
+    "first": 18,
+    "last": 24,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, catchlines, amendments, severability, penalties, supplements",
+    "first": 35,
+    "last": 49,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-election-districts.md",
+    "label": "Chapter 2. Boards and election districts",
+    "name": "Boards and election districts",
+    "about": "Board composition, officer duties, election districts, precincts, membership, funding",
+    "first": 64,
+    "last": 104,
+    "sections": 35
+   },
+   {
+    "key": "4",
+    "file": "04-farm-and-forest-districts.md",
+    "label": "Chapter 4. Farm and forest districts",
+    "name": "Farm and forest districts",
+    "about": "District creation, criteria, advisory committee, additions, reviews, withdrawals",
+    "first": 108,
+    "last": 121,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Dead animal disposal, dog licenses, rabies shots, dogs killing livestock, impoundment",
+    "first": 132,
+    "last": 167,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-music-entertainment-permits.md",
+    "label": "Chapter 10. Music entertainment permits",
+    "name": "Music entertainment permits",
+    "about": "Entertainment permits, music hour limits, admitting minors, bonds, fees",
+    "first": 171,
+    "last": 182,
+    "sections": 12
+   },
+   {
+    "key": "14",
+    "file": "14-building-code.md",
+    "label": "Chapter 14. Building code",
+    "name": "Building code",
+    "about": "Virginia building code, fee schedule",
+    "first": 185,
+    "last": 186,
+    "sections": 2
+   },
+   {
+    "key": "18",
+    "file": "18-secondhand-dealers-and-tourism-zone.md",
+    "label": "Chapter 18. Secondhand dealers and tourism zone",
+    "name": "Secondhand dealers and tourism zone",
+    "about": "Secondhand dealer permits, purchase records, penalties, tourism zone certification",
+    "first": 194,
+    "last": 222,
+    "sections": 29
+   },
+   {
+    "key": "20",
+    "file": "20-court-security-fees.md",
+    "label": "Chapter 20. Court security fees",
+    "name": "Court security fees",
+    "about": "Courthouse security assessment, processing fee, electronic summons fee",
+    "first": 226,
+    "last": 228,
+    "sections": 3
+   },
+   {
+    "key": "22",
+    "file": "22-erosion-and-water-conservation.md",
+    "label": "Chapter 22. Erosion and water conservation",
+    "name": "Erosion and water conservation",
+    "about": "Sediment plans, permits, water emergencies, water conservation, clean air ordinance",
+    "first": 238,
+    "last": 268,
+    "sections": 30
+   },
+   {
+    "key": "26",
+    "file": "26-fireworks-and-volunteer-firefighters.md",
+    "label": "Chapter 26. Fireworks and volunteer firefighters",
+    "name": "Fireworks and volunteer firefighters",
+    "about": "Fireworks sales and displays, permits, junior volunteer firefighters, illegal fireworks",
+    "first": 274,
+    "last": 283,
+    "sections": 10
+   },
+   {
+    "key": "30",
+    "file": "30-floodplain-development.md",
+    "label": "Chapter 30. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Flood hazard areas, development permits, variances, flood standards, boundaries",
+    "first": 290,
+    "last": 317,
+    "sections": 27
+   },
+   {
+    "key": "34",
+    "file": "34-manufactured-home-parks.md",
+    "label": "Chapter 34. Manufactured home parks",
+    "name": "Manufactured home parks",
+    "about": "Park plan approval, inspections, fees, lot sizes, streets, utilities, travel trailers",
+    "first": 325,
+    "last": 359,
+    "sections": 35
+   },
+   {
+    "key": "36",
+    "file": "36-concealed-handgun-permits.md",
+    "label": "Chapter 36. Concealed handgun permits",
+    "name": "Concealed handgun permits",
+    "about": "Fingerprints for handgun permits, convicted persons, exemptions from state code",
+    "first": 362,
+    "last": 364,
+    "sections": 3
+   },
+   {
+    "key": "38",
+    "file": "38-law-library-assessment.md",
+    "label": "Chapter 38. Law library assessment",
+    "name": "Law library assessment",
+    "about": "Assessment amount, collection, use of funds, law books, contributions",
+    "first": 379,
+    "last": 390,
+    "sections": 11
+   },
+   {
+    "key": "42",
+    "file": "42-garbage-and-trash.md",
+    "label": "Chapter 42. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Trash containers, collection fees, private dumps, hazardous waste, illegal dumping",
+    "first": 400,
+    "last": 439,
+    "sections": 37
+   },
+   {
+    "key": "44",
+    "file": "44-road-names-and-address-numbers.md",
+    "label": "Chapter 44. Road names and address numbers",
+    "name": "Road names and address numbers",
+    "about": "Road naming, street signs, building numbers, address number specs, future numbering",
+    "first": 442,
+    "last": 445,
+    "sections": 4
+   },
+   {
+    "key": "46",
+    "file": "46-subdivision-of-land.md",
+    "label": "Chapter 46. Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Plat requirements, final plat deadlines, suitable land, lot sizes, bonds",
+    "first": 454,
+    "last": 537,
+    "sections": 57
+   },
+   {
+    "key": "50",
+    "file": "50-local-taxes-and-fees.md",
+    "label": "Chapter 50. Local taxes and fees",
+    "name": "Local taxes and fees",
+    "about": "Due dates, penalties, tax exemptions, E-911 tax, cigarette tax",
+    "first": 538,
+    "last": 663,
+    "sections": 110
+   },
+   {
+    "key": "54",
+    "file": "54-citation-form.md",
+    "label": "Chapter 54. Citation form",
+    "name": "Citation form",
+    "about": "Code of Virginia section numbers on county warrants and citations",
+    "first": 667,
+    "last": 667,
+    "sections": 1
+   },
+   {
+    "key": "55",
+    "file": "55-speed-camera-enforcement.md",
+    "label": "Chapter 55. Speed camera enforcement",
+    "name": "Speed camera enforcement",
+    "about": "Legal authority for speed monitoring cameras under state code",
+    "first": 670,
+    "last": 672,
+    "sections": 3
+   },
+   {
+    "key": "58",
+    "file": "58-water-and-sewer-use.md",
+    "label": "Chapter 58. Water and sewer use",
+    "name": "Water and sewer use",
+    "about": "Water connections, backflow protection, sewer connections, industrial discharges, fees",
+    "first": 693,
+    "last": 778,
+    "sections": 83
+   },
+   {
+    "key": "62",
+    "file": "62-zoning-1.md",
+    "label": "Chapter 62. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning authority, vested rights, planning commission, applications, variance appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 804,
+    "last": 865,
+    "sections": 59
+   },
+   {
+    "key": "62",
+    "file": "62-zoning-2.md",
+    "label": "Chapter 62. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Rezoning conditions, zoning map, districts, lot size, fences, signs, manufactured homes",
+    "part": 2,
+    "parts": 2,
+    "first": 866,
+    "last": 934,
+    "sections": 65
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put out up to five containers curbside by 6:00 a.m. on your weekly pickup day, only your own household's waste. Furniture and appliances aren't picked up curbside.",
+    "sections": [
+     421,
+     414
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 42-61",
+      "file": "42-garbage-and-trash.md"
+     },
+     {
+      "n": 414,
+      "name": "§ 42-39",
+      "file": "42-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs four months or older need a license tag worn on a collar. Dogs may not roam off their owner's property unless under immediate control.",
+    "sections": [
+     158,
+     145
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 6-96",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 145,
+      "name": "§ 6-66",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit is needed before building, moving, enlarging or altering a structure, or using land. Structures exempt from building and electrical permits need none, unless a use condition requires it.",
+    "sections": [
+     844,
+     847
+    ],
+    "cites": [
+     {
+      "n": 844,
+      "name": "§ 62-116",
+      "file": "62-zoning-1.md"
+     },
+     {
+      "n": 847,
+      "name": "§ 62-119",
+      "file": "62-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences, walls and hedges up to six feet tall are allowed in required yards. Corner lots must keep sight lines clear within 15 feet of intersecting streets.",
+    "sections": [
+     919,
+     918
+    ],
+    "cites": [
+     {
+      "n": 919,
+      "name": "§ 62-285",
+      "file": "62-zoning-2.md"
+     },
+     {
+      "n": 918,
+      "name": "§ 62-284",
+      "file": "62-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks that explode, rise or fire projectiles are banned, except sparks and other state-excepted types. Sale or discharge within 1,000 feet of gas stations or explosives sites is also barred.",
+    "sections": [
+     276,
+     281,
+     283
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 26-32",
+      "file": "26-fireworks-and-volunteer-firefighters.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 26-37",
+      "file": "26-fireworks-and-volunteer-firefighters.md"
+     },
+     {
+      "n": 283,
+      "name": "§ 26-39",
+      "file": "26-fireworks-and-volunteer-firefighters.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In the agricultural district, home businesses may use up to 25 percent of the home, employ only residing family, and show one sign up to two square feet.",
+    "sections": [
+     923,
+     887
+    ],
+    "cites": [
+     {
+      "n": 923,
+      "name": "§ 62-289",
+      "file": "62-zoning-2.md"
+     },
+     {
+      "n": 887,
+      "name": "§ 62-222",
+      "file": "62-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals under 30 consecutive days count as lodging for the county's accommodations tax, collected when payment is made. These sections cover only the tax, not zoning.",
+    "sections": [
+     625,
+     623
+    ],
+    "cites": [
+     {
+      "n": 625,
+      "name": "§ 50-272",
+      "file": "50-local-taxes-and-fees.md"
+     },
+     {
+      "n": 623,
+      "name": "§ 50-270",
+      "file": "50-local-taxes-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "During a declared drought emergency, filling or refilling swimming pools is prohibited. In the agricultural district, a pool that isn't an accessory use needs a conditional use permit.",
+    "sections": [
+     265,
+     887
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 22-95",
+      "file": "22-erosion-and-water-conservation.md"
+     },
+     {
+      "n": 887,
+      "name": "§ 62-222",
+      "file": "62-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings may not be taller than the main house, except garages or farm buildings built after the house. A private garage holds up to three cars its residents use.",
+    "sections": [
+     921,
+     806
+    ],
+    "cites": [
+     {
+      "n": 921,
+      "name": "§ 62-287",
+      "file": "62-zoning-2.md"
+     },
+     {
+      "n": 806,
+      "name": "Zoning",
+      "file": "62-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are fined or jailed under the state's class 1 misdemeanor limits. Each day a violation continues is a separate offense.",
+    "sections": [
+     48
+    ],
+    "cites": [
+     {
+      "n": 48,
+      "name": "§ 1-14",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Music at a festival may run no more than eight hours in any 24-hour period. The sections shown cover festivals only.",
+    "sections": [
+     178
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 10-38",
+      "file": "10-music-entertainment-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code (Volume I, New Construction), which governs construction, adopted by reference in § 14-1."
+  ],
+  "topics": {
+   "pets-and-animals": 32,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 40,
+   "parking-and-vehicles": 17,
+   "traffic": 9,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 36,
+   "zoning": 197,
+   "housing-and-rentals": 53,
+   "nuisances": 5,
+   "home-business": 4,
+   "business-licenses": 59,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 10,
+   "signs": 4,
+   "utilities": 128,
+   "taxes-and-fees": 138,
+   "parks-and-public-property": 4,
+   "public-offenses": 14,
+   "health": 30,
+   "emergencies": 37,
+   "enforcement": 100,
+   "government": 105
+  }
+ }
+}

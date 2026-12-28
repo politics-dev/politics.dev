@@ -1,0 +1,1056 @@
+{
+ "us-tx-spearman/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 654,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-general-code-and-city-services-1.md",
+    "label": "Title 1. General code and city services (part 1 of 2)",
+    "name": "General code and city services",
+    "about": "Code adoption, mayor and council, residency, records management, fire department, emergency regulations",
+    "part": 1,
+    "parts": 2,
+    "first": 19,
+    "last": 118,
+    "sections": 88
+   },
+   {
+    "key": "1",
+    "file": "001-general-code-and-city-services-2.md",
+    "label": "Title 1. General code and city services (part 2 of 2)",
+    "name": "General code and city services",
+    "about": "Pool and park rules, airport zoning, aircraft safety, T-hangar rentals",
+    "part": 2,
+    "parts": 2,
+    "first": 121,
+    "last": 155,
+    "sections": 29
+   },
+   {
+    "key": "2",
+    "file": "002-animal-control.md",
+    "label": "Title 2. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat licenses, dangerous dogs, impoundment, rabies quarantine, guard dogs",
+    "first": 158,
+    "last": 218,
+    "sections": 57
+   },
+   {
+    "key": "3",
+    "file": "003-buildings-and-utility-lines-1.md",
+    "label": "Title 3. Buildings and utility lines (part 1 of 2)",
+    "name": "Buildings and utility lines",
+    "about": "Energy and property maintenance codes, permits, inspections, dangerous buildings, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 225,
+    "last": 257,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "003-buildings-and-utility-lines-2.md",
+    "label": "Title 3. Buildings and utility lines (part 2 of 2)",
+    "name": "Buildings and utility lines",
+    "about": "Utility line heights, wire permits, right-of-way damage, erosion control, house numbering",
+    "part": 2,
+    "parts": 2,
+    "first": 259,
+    "last": 311,
+    "sections": 49
+   },
+   {
+    "key": "4",
+    "file": "004-business-licenses-and-cable-rates.md",
+    "label": "Title 4. Business licenses and cable rates",
+    "name": "Business licenses and cable rates",
+    "about": "License and permit fees, hours, cable rates, subscriber bills, investigations, appeals",
+    "first": 315,
+    "last": 367,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "005-fire-burning-and-fireworks.md",
+    "label": "Title 5. Fire, burning and fireworks",
+    "name": "Fire, burning and fireworks",
+    "about": "Burn bans, trash burning, fire department, fireworks, arson reward, fuel tanks",
+    "first": 369,
+    "last": 397,
+    "sections": 29
+   },
+   {
+    "key": "6",
+    "file": "006-sewage-and-livestock-waste.md",
+    "label": "Title 6. Sewage and livestock waste",
+    "name": "Sewage and livestock waste",
+    "about": "Septic tanks, cesspools, sewage plants, drainage ditches, stock pens, landfills",
+    "first": 400,
+    "last": 408,
+    "sections": 9
+   },
+   {
+    "key": "7",
+    "file": "007-municipal-court-fees.md",
+    "label": "Title 7. Municipal court fees",
+    "name": "Municipal court fees",
+    "about": "Collection fee, court technology fund, appointments, duties, term and pay",
+    "first": 411,
+    "last": 417,
+    "sections": 7
+   },
+   {
+    "key": "8",
+    "file": "008-nuisances-and-abandoned-vehicles.md",
+    "label": "Title 8. Nuisances and abandoned vehicles",
+    "name": "Nuisances and abandoned vehicles",
+    "about": "Property cleanup, nuisances, dead animals, abandoned vehicles, storage fees",
+    "first": 420,
+    "last": 480,
+    "sections": 53
+   },
+   {
+    "key": "9",
+    "file": "009-retirement-and-death-benefits.md",
+    "label": "Title 9. Retirement and death benefits",
+    "name": "Retirement and death benefits",
+    "about": "Participation in system, supplemental benefits, annuity reserve, death benefits fund",
+    "first": 483,
+    "last": 487,
+    "sections": 5
+   },
+   {
+    "key": "11",
+    "file": "011-sales-tax-for-development.md",
+    "label": "Title 11. Sales tax for development",
+    "name": "Sales tax for development",
+    "about": "Sales tax levy, economic development and property tax relief, quarterly reports, penalties",
+    "first": 492,
+    "last": 508,
+    "sections": 15
+   },
+   {
+    "key": "12",
+    "file": "012-traffic-and-parking.md",
+    "label": "Title 12. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic direction, stop signs, speed limits, parking, wrecked vehicles, tree limbs",
+    "first": 513,
+    "last": 558,
+    "sections": 41
+   },
+   {
+    "key": "13",
+    "file": "013-water-gas-and-garbage-service.md",
+    "label": "Title 13. Water, gas and garbage service",
+    "name": "Water, gas and garbage service",
+    "about": "Water and gas rates, utility extensions, drought stages, garbage receptacles",
+    "first": 561,
+    "last": 624,
+    "sections": 60
+   },
+   {
+    "key": "14",
+    "file": "014-driveway-and-curb-cut-rules.md",
+    "label": "Title 14. Driveway and curb cut rules",
+    "name": "Driveway and curb cut rules",
+    "about": "Approved curb and gutter cuts, driveway definitions",
+    "first": 627,
+    "last": 627,
+    "sections": 1
+   },
+   {
+    "key": "101",
+    "file": "101-zoning-ordinance.md",
+    "label": "Title 101. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Short title and citation of zoning ordinance",
+    "first": 631,
+    "last": 631,
+    "sections": 1
+   },
+   {
+    "key": "102",
+    "file": "102-zoning-ordinance.md",
+    "label": "Title 102. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Purpose, public health, safety, welfare, light and air, overcrowding",
+    "first": 632,
+    "last": 632,
+    "sections": 1
+   },
+   {
+    "key": "103",
+    "file": "103-zoning-ordinance.md",
+    "label": "Title 103. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Interpretation, application, minimum requirements, conflicts with other rules",
+    "first": 633,
+    "last": 633,
+    "sections": 1
+   },
+   {
+    "key": "104",
+    "file": "104-zoning-ordinance.md",
+    "label": "Title 104. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Jurisdiction over city limits and annexed territory",
+    "first": 634,
+    "last": 634,
+    "sections": 1
+   },
+   {
+    "key": "105",
+    "file": "105-zoning-ordinance.md",
+    "label": "Title 105. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Severability of invalid parts",
+    "first": 635,
+    "last": 635,
+    "sections": 1
+   },
+   {
+    "key": "106",
+    "file": "106-zoning-ordinance.md",
+    "label": "Title 106. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Repeal of conflicting ordinances, rights saved",
+    "first": 636,
+    "last": 636,
+    "sections": 1
+   },
+   {
+    "key": "201",
+    "file": "201-zoning-ordinance.md",
+    "label": "Title 201. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning districts, zoning map, district boundaries",
+    "first": 637,
+    "last": 640,
+    "sections": 4
+   },
+   {
+    "key": "301",
+    "file": "301-zoning-ordinance.md",
+    "label": "Title 301. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Definitions of zoning words and terms",
+    "first": 641,
+    "last": 641,
+    "sections": 1
+   },
+   {
+    "key": "401",
+    "file": "401-zoning-ordinance.md",
+    "label": "Title 401. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Use limits by district, residential uses on residential lots",
+    "first": 642,
+    "last": 644,
+    "sections": 3
+   },
+   {
+    "key": "402",
+    "file": "402-zoning-ordinance.md",
+    "label": "Title 402. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Division of lots, yard, space, area and parking compliance",
+    "first": 645,
+    "last": 645,
+    "sections": 1
+   },
+   {
+    "key": "403",
+    "file": "403-zoning-ordinance.md",
+    "label": "Title 403. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Use of required yards, encroachments, fences, signs, gasoline pumps",
+    "first": 646,
+    "last": 646,
+    "sections": 1
+   },
+   {
+    "key": "404",
+    "file": "404-zoning-ordinance.md",
+    "label": "Title 404. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Principal buildings must abut a public street",
+    "first": 647,
+    "last": 647,
+    "sections": 1
+   },
+   {
+    "key": "405",
+    "file": "405-zoning-ordinance.md",
+    "label": "Title 405. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Trailer and commercial vehicle storage, commercial vehicle display",
+    "first": 648,
+    "last": 649,
+    "sections": 2
+   },
+   {
+    "key": "406",
+    "file": "406-zoning-ordinance.md",
+    "label": "Title 406. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Off-street parking spaces, size, amounts required, location, hard surface, exceptions",
+    "first": 650,
+    "last": 658,
+    "sections": 9
+   },
+   {
+    "key": "407",
+    "file": "407-zoning-ordinance.md",
+    "label": "Title 407. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Screening specifications, location, standards and maintenance",
+    "first": 659,
+    "last": 662,
+    "sections": 4
+   },
+   {
+    "key": "408",
+    "file": "408-zoning-ordinance.md",
+    "label": "Title 408. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Required connection to public sewer system",
+    "first": 663,
+    "last": 663,
+    "sections": 1
+   },
+   {
+    "key": "409",
+    "file": "409-zoning-ordinance.md",
+    "label": "Title 409. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Carport enclosure limits and placement",
+    "first": 664,
+    "last": 664,
+    "sections": 1
+   },
+   {
+    "key": "410",
+    "file": "410-zoning-ordinance.md",
+    "label": "Title 410. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Performance standards, fire and explosion hazard safety devices",
+    "first": 665,
+    "last": 665,
+    "sections": 1
+   },
+   {
+    "key": "411",
+    "file": "411-zoning-ordinance.md",
+    "label": "Title 411. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Limits on radioactivity and electrical disturbance",
+    "first": 666,
+    "last": 666,
+    "sections": 1
+   },
+   {
+    "key": "412",
+    "file": "412-zoning-ordinance.md",
+    "label": "Title 412. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Mobile homes prohibited, maximum age for HUD-code homes",
+    "first": 667,
+    "last": 668,
+    "sections": 2
+   },
+   {
+    "key": "501",
+    "file": "501-zoning-ordinance.md",
+    "label": "Title 501. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Intent of rules for lawful nonconforming lots, structures and uses",
+    "first": 669,
+    "last": 669,
+    "sections": 1
+   },
+   {
+    "key": "502",
+    "file": "502-zoning-ordinance.md",
+    "label": "Title 502. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Building on nonconforming lots of record",
+    "first": 670,
+    "last": 670,
+    "sections": 1
+   },
+   {
+    "key": "503",
+    "file": "503-zoning-ordinance.md",
+    "label": "Title 503. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Lawful structures that do not meet current size and location rules",
+    "first": 671,
+    "last": 671,
+    "sections": 1
+   },
+   {
+    "key": "504",
+    "file": "504-zoning-ordinance.md",
+    "label": "Title 504. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Continuing lawful uses of structures that would not be allowed now",
+    "first": 672,
+    "last": 672,
+    "sections": 1
+   },
+   {
+    "key": "505",
+    "file": "505-zoning-ordinance.md",
+    "label": "Title 505. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Continuing lawful uses of land that no longer conform",
+    "first": 673,
+    "last": 673,
+    "sections": 1
+   },
+   {
+    "key": "506",
+    "file": "506-zoning-ordinance.md",
+    "label": "Title 506. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Changing nonconforming uses, board of adjustment permits",
+    "first": 674,
+    "last": 674,
+    "sections": 1
+   },
+   {
+    "key": "601",
+    "file": "601-zoning-ordinance.md",
+    "label": "Title 601. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Agricultural district uses, area and height rules, signs",
+    "first": 675,
+    "last": 678,
+    "sections": 4
+   },
+   {
+    "key": "602",
+    "file": "602-zoning-ordinance.md",
+    "label": "Title 602. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Single-family residential district uses, area, height, accessory uses",
+    "first": 679,
+    "last": 684,
+    "sections": 6
+   },
+   {
+    "key": "603",
+    "file": "603-zoning-ordinance.md",
+    "label": "Title 603. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "General residential uses, manufactured home and travel trailer parks",
+    "first": 685,
+    "last": 692,
+    "sections": 8
+   },
+   {
+    "key": "604",
+    "file": "604-zoning-ordinance.md",
+    "label": "Title 604. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Manufactured home district uses, area and height, home parks, accessory uses",
+    "first": 693,
+    "last": 699,
+    "sections": 7
+   },
+   {
+    "key": "605",
+    "file": "605-zoning-ordinance.md",
+    "label": "Title 605. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Convenience commercial uses, area rules, business signs",
+    "first": 700,
+    "last": 703,
+    "sections": 4
+   },
+   {
+    "key": "606",
+    "file": "606-zoning-ordinance.md",
+    "label": "Title 606. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Automotive and commercial recreation uses, area and height, business signs",
+    "first": 704,
+    "last": 707,
+    "sections": 4
+   },
+   {
+    "key": "607",
+    "file": "607-zoning-ordinance.md",
+    "label": "Title 607. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "General commercial uses, area and height rules, signs and billboards",
+    "first": 708,
+    "last": 712,
+    "sections": 5
+   },
+   {
+    "key": "608",
+    "file": "608-zoning-ordinance.md",
+    "label": "Title 608. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Light industrial standards, uses, area and height rules, signs",
+    "first": 713,
+    "last": 718,
+    "sections": 6
+   },
+   {
+    "key": "609",
+    "file": "609-zoning-ordinance.md",
+    "label": "Title 609. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Heavy industrial standards, uses, area rules, signs and billboards",
+    "first": 719,
+    "last": 723,
+    "sections": 5
+   },
+   {
+    "key": "610",
+    "file": "610-zoning-ordinance.md",
+    "label": "Title 610. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Public use areas, rezoning after a public use stops",
+    "first": 724,
+    "last": 725,
+    "sections": 2
+   },
+   {
+    "key": "611",
+    "file": "611-zoning-ordinance.md",
+    "label": "Title 611. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Planned development requirements, amended required plans",
+    "first": 726,
+    "last": 728,
+    "sections": 3
+   },
+   {
+    "key": "612",
+    "file": "612-zoning-ordinance.md",
+    "label": "Title 612. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Authorized special uses, applications, considerations, restrictions, expiration",
+    "first": 729,
+    "last": 735,
+    "sections": 7
+   },
+   {
+    "key": "701",
+    "file": "701-zoning-ordinance.md",
+    "label": "Title 701. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Board of adjustment creation, appeals, public hearings, fees, powers, four votes",
+    "first": 736,
+    "last": 742,
+    "sections": 7
+   },
+   {
+    "key": "702",
+    "file": "702-zoning-ordinance.md",
+    "label": "Title 702. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Certiorari petitions, restraining orders, testimony and adjudication",
+    "first": 743,
+    "last": 745,
+    "sections": 3
+   },
+   {
+    "key": "801",
+    "file": "801-zoning-ordinance.md",
+    "label": "Title 801. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "City manager enforcement duties, written violation notices",
+    "first": 746,
+    "last": 746,
+    "sections": 1
+   },
+   {
+    "key": "802",
+    "file": "802-zoning-ordinance.md",
+    "label": "Title 802. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Clearance permits for new construction and change of use, applications, fees",
+    "first": 747,
+    "last": 752,
+    "sections": 6
+   },
+   {
+    "key": "803",
+    "file": "803-zoning-ordinance.md",
+    "label": "Title 803. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Misdemeanor violations, fines and penalties",
+    "first": 753,
+    "last": 753,
+    "sections": 1
+   },
+   {
+    "key": "901",
+    "file": "901-zoning-ordinance.md",
+    "label": "Title 901. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning amendments, commission recommendations, public hearings, protest rules",
+    "first": 754,
+    "last": 759,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city collects trash; a one-family home pays $30.25 a month. Batteries, tires, motor oil, appliances and dead animals are unacceptable in the landfill pit.",
+    "sections": [
+     605,
+     620
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 13.06.040",
+      "file": "013-water-gas-and-garbage-service.md"
+     },
+     {
+      "n": 620,
+      "name": "(a) Unacceptable items in the landfill pit",
+      "file": "013-water-gas-and-garbage-service.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches are a nuisance on any city lot. Farm crops and grass on unplatted land are exempt.",
+    "sections": [
+     454
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 8.04.096",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, brush, rubbish, grass or yard waste is banned in city limits, except outdoor grills, fireplaces, campfires, firefighter training or approved burns. Fines up to $2,000 per occurrence.",
+    "sections": [
+     371
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 5.01.003",
+      "file": "005-fire-burning-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors may not remain in public 11 p.m. to 6 a.m. Sunday to Thursday, or midnight to 6 a.m. Friday, Saturday and legal holidays. Exceptions include trips with a parent or to work.",
+    "sections": [
+     426,
+     427,
+     428
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 426,
+      "name": "§ 8.03.031",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 8.03.032",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 428,
+      "name": "§ 8.03.033",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as 'other animals' and may not be kept in any residential zoned area. Any kept must stay on the owner's premises and not run at large.",
+    "sections": [
+     158,
+     160
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 2.01.001",
+      "file": "002-animal-control.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 2.01.003",
+      "file": "002-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dangerous dogs must register within 30 days after notice. Dogs in parks need a leash unless in an off-leash area.",
+    "sections": [
+     195,
+     160
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 2.03.067",
+      "file": "002-animal-control.md"
+     },
+     {
+      "n": 160,
+      "name": "§ 2.01.003",
+      "file": "002-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Cars without a valid plate or inspection, inoperable 30 days on private land, can be removed after notice. Disabled cars need an enclosure or six-foot privacy fence beyond 48 hours.",
+    "sections": [
+     463,
+     478,
+     446
+    ],
+    "cites": [
+     {
+      "n": 463,
+      "name": "§ 8.05.002",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 478,
+      "name": "§ 8.05.063",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 446,
+      "name": "§ 8.04.062",
+      "file": "008-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Front-yard RVs, boats and trailers need a permitted improved surface, except recreational vehicles and boats on interior side yards. Street rules shown cover only commercial vehicles 30 feet or longer.",
+    "sections": [
+     550,
+     549
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "§ 12.05.006",
+      "file": "012-traffic-and-parking.md"
+     },
+     {
+      "n": 549,
+      "name": "§ 12.05.005",
+      "file": "012-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Firecrackers over 2 inches, Roman candles with over 15 balls, and skyrockets with over 6 ounces of filler are banned. The mayor can ban fireworks in hazardous conditions.",
+    "sections": [
+     392,
+     369
+    ],
+    "cites": [
+     {
+      "n": 392,
+      "name": "§ 5.04.002",
+      "file": "005-fire-burning-and-fireworks.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 5.01.001",
+      "file": "005-fire-burning-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "During drought response stages, filling a pool with city water is allowed only on designated watering days, midnight to 10 a.m. or 8 p.m. to midnight.",
+    "sections": [
+     592,
+     591
+    ],
+    "cites": [
+     {
+      "n": 592,
+      "name": "§ 13.05.011",
+      "file": "013-water-gas-and-garbage-service.md"
+     },
+     {
+      "n": 591,
+      "name": "§ 13.05.010",
+      "file": "013-water-gas-and-garbage-service.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-M and R-G districts, sheds and garages stay 10 feet or more from the rear lot line. Accessory buildings can never be living quarters.",
+    "sections": [
+     696,
+     688,
+     641
+    ],
+    "cites": [
+     {
+      "n": 696,
+      "name": "§ 604.4",
+      "file": "604-zoning-ordinance.md"
+     },
+     {
+      "n": 688,
+      "name": "§ 603.4",
+      "file": "603-zoning-ordinance.md"
+     },
+     {
+      "n": 641,
+      "name": "§ 301.1",
+      "file": "301-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning clearance permit is not a building permit and does not authorize construction. Work in streets or rights-of-way needs permits first.",
+    "sections": [
+     747,
+     281
+    ],
+    "cites": [
+     {
+      "n": 747,
+      "name": "§ 802.1",
+      "file": "802-zoning-ordinance.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 3.08.072",
+      "file": "003-buildings-and-utility-lines-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed ban appears here. A dog that unprovoked attacks and seriously injures or kills someone, or is found nonregisterable, may not be kept in the city.",
+    "sections": [
+     183,
+     184
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 2.03.055",
+      "file": "002-animal-control.md"
+     },
+     {
+      "n": 184,
+      "name": "§ 2.03.056",
+      "file": "002-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No general fence height appears here. Where screening is required, a solid wood fence must be 6 to 8 feet tall.",
+    "sections": [
+     661
+    ],
+    "cites": [
+     {
+      "n": 661,
+      "name": "§ 407.3",
+      "file": "407-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Only narrow noise rules appear here. Animal noise that repeats or occurs at unreasonable hours is a public nuisance. Industrial zones have decibel limits at lot lines.",
+    "sections": [
+     160,
+     714
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 2.01.003",
+      "file": "002-animal-control.md"
+     },
+     {
+      "n": 714,
+      "name": "§ 608.2",
+      "file": "608-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Itinerant merchants and vendors pay a $75 license fee, plus $20 per agent, valid one year. They may solicit only 10 a.m. to 9 p.m. and must carry the license.",
+    "sections": [
+     321,
+     323
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 4.02.007",
+      "file": "004-business-licenses-and-cable-rates.md"
+     },
+     {
+      "n": 323,
+      "name": "§ 4.02.009",
+      "file": "004-business-licenses-and-cable-rates.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation may be allowed by the Planning and Zoning Commission if it fits the code's definition of that term.",
+    "sections": [
+     681
+    ],
+    "cites": [
+     {
+      "n": 681,
+      "name": "§ 602.3",
+      "file": "602-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous buildings get written notice to owners and a hearing before the board of adjustments and appeals. The city secures unoccupied, unsecured dangerous buildings.",
+    "sections": [
+     241,
+     243,
+     238
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "§ 3.06.007",
+      "file": "003-buildings-and-utility-lines-1.md"
+     },
+     {
+      "n": 243,
+      "name": "§ 3.06.009",
+      "file": "003-buildings-and-utility-lines-1.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 3.06.004",
+      "file": "003-buildings-and-utility-lines-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $500. Fire, zoning, health and refuse rules can reach $2,000. Each day a violation continues is a separate offense.",
+    "sections": [
+     27,
+     390
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 1.01.009",
+      "file": "001-general-code-and-city-services-1.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 5.03.010",
+      "file": "005-fire-burning-and-fireworks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "International Building Code and International Residential Code, 2003 editions, governing construction (§ 3.02.001, § 3.03.001).",
+   "Texas Transportation Code chapter 683, on abandoned and junked vehicles (§ 8.05.001).",
+   "Federal flood insurance rate maps, which set the floodplain areas (§ 3.07.003)."
+  ],
+  "topics": {
+   "pets-and-animals": 62,
+   "yards-and-weeds": 9,
+   "fences": 9,
+   "noise": 2,
+   "trash-and-burning": 37,
+   "parking-and-vehicles": 39,
+   "traffic": 34,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 42,
+   "zoning": 137,
+   "housing-and-rentals": 14,
+   "nuisances": 47,
+   "home-business": 1,
+   "business-licenses": 44,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 29,
+   "signs": 9,
+   "utilities": 75,
+   "taxes-and-fees": 58,
+   "parks-and-public-property": 32,
+   "public-offenses": 27,
+   "health": 35,
+   "emergencies": 33,
+   "enforcement": 107,
+   "government": 151
+  }
+ }
+}

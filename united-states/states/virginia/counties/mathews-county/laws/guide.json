@@ -1,0 +1,699 @@
+{
+ "us-va-mathews-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 821,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code adoption, prior ordinances, amendments, copies, penalties for tampering, severability",
+    "first": 3,
+    "last": 16,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control-and-licenses.md",
+    "label": "Chapter 6. Animal control and licenses",
+    "name": "Animal control and licenses",
+    "about": "Dangerous dogs, dog licenses, rabies vaccination, kennels, livestock killed by dogs",
+    "first": 20,
+    "last": 69,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Creation, name, and governing structure of the authority",
+    "first": 73,
+    "last": 75,
+    "sections": 3
+   },
+   {
+    "key": "15",
+    "file": "15-boats-and-waterways.md",
+    "label": "Chapter 15. Boats and waterways",
+    "name": "Boats and waterways",
+    "about": "Prohibited boating acts, specified areas, posted signs, abandoned boat removal",
+    "first": 78,
+    "last": 89,
+    "sections": 10
+   },
+   {
+    "key": "20",
+    "file": "20-building-code.md",
+    "label": "Chapter 20. Building code",
+    "name": "Building code",
+    "about": "Building official, permits, fees, appeals, unsafe buildings, maintenance code",
+    "first": 91,
+    "last": 115,
+    "sections": 25
+   },
+   {
+    "key": "24",
+    "file": "24.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Franchise requirement, existing rights, application fee, renewal, transfer",
+    "first": 117,
+    "last": 126,
+    "sections": 10
+   },
+   {
+    "key": "30",
+    "file": "30.md",
+    "label": "Chapter 30",
+    "name": "",
+    "about": "Offenses, defenses, enforcement, violations and penalties",
+    "first": 128,
+    "last": 134,
+    "sections": 7
+   },
+   {
+    "key": "35",
+    "file": "35.md",
+    "label": "Chapter 35",
+    "name": "",
+    "about": "Permits and licenses, hours of operation, intoxicated or disorderly persons, revocation",
+    "first": 136,
+    "last": 144,
+    "sections": 9
+   },
+   {
+    "key": "44",
+    "file": "44-voting-precincts.md",
+    "label": "Chapter 44. Voting precincts",
+    "name": "Voting precincts",
+    "about": "Precinct names, polling place locations, boundaries, maps, absentee precinct",
+    "first": 146,
+    "last": 152,
+    "sections": 7
+   },
+   {
+    "key": "50",
+    "file": "50-erosion-and-sediment-control.md",
+    "label": "Chapter 50. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion control plans, plan review, performance bonds, inspections, penalties",
+    "first": 155,
+    "last": 181,
+    "sections": 27
+   },
+   {
+    "key": "58",
+    "file": "58-court-and-jail-fees.md",
+    "label": "Chapter 58. Court and jail fees",
+    "name": "Court and jail fees",
+    "about": "Courthouse security fee, jail processing fee, collection and disbursement",
+    "first": 185,
+    "last": 189,
+    "sections": 5
+   },
+   {
+    "key": "61",
+    "file": "61.md",
+    "label": "Chapter 61",
+    "name": "",
+    "about": "Regulation and prohibition, violations and penalties",
+    "first": 191,
+    "last": 193,
+    "sections": 3
+   },
+   {
+    "key": "63",
+    "file": "63-floodplain-regulations.md",
+    "label": "Chapter 63. Floodplain regulations",
+    "name": "Floodplain regulations",
+    "about": "Flood hazard districts, permits, elevation standards, subdivision rules, violations, penalties",
+    "first": 196,
+    "last": 219,
+    "sections": 24
+   },
+   {
+    "key": "67",
+    "file": "67-youth-athletic-activities.md",
+    "label": "Chapter 67. Youth athletic activities",
+    "name": "Youth athletic activities",
+    "about": "Recognition of youth athletic activities, exemption from restaurant regulations",
+    "first": 222,
+    "last": 226,
+    "sections": 5
+   },
+   {
+    "key": "86",
+    "file": "86-litter-and-property-nuisances.md",
+    "label": "Chapter 86. Litter and property nuisances",
+    "name": "Litter and property nuisances",
+    "about": "Littering, litter receptacles, neglected property, derelict structures, nuisance abatement",
+    "first": 228,
+    "last": 244,
+    "sections": 17
+   },
+   {
+    "key": "93",
+    "file": "93.md",
+    "label": "Chapter 93",
+    "name": "",
+    "about": "Prohibited acts, exceptions, enforcement, violations and penalties, severability",
+    "first": 246,
+    "last": 252,
+    "sections": 7
+   },
+   {
+    "key": "99",
+    "file": "99-employee-bonuses.md",
+    "label": "Chapter 99. Employee bonuses",
+    "name": "Employee bonuses",
+    "about": "Monetary bonuses for officers and employees in lieu of pay increases",
+    "first": 256,
+    "last": 256,
+    "sections": 1
+   },
+   {
+    "key": "101",
+    "file": "101-volunteer-fire-and-rescue.md",
+    "label": "Chapter 101. Volunteer fire and rescue",
+    "name": "Volunteer fire and rescue",
+    "about": "Recognition of volunteer fire department and rescue squad members",
+    "first": 259,
+    "last": 260,
+    "sections": 2
+   },
+   {
+    "key": "109",
+    "file": "109-parks-and-recreation.md",
+    "label": "Chapter 109. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park use restrictions, park regulations, violations and penalties",
+    "first": 263,
+    "last": 270,
+    "sections": 7
+   },
+   {
+    "key": "122",
+    "file": "122-sand-dune-protection.md",
+    "label": "Chapter 122. Sand dune protection",
+    "name": "Sand dune protection",
+    "about": "Permitted dune activities, permit fees, public hearings, bonds, permit criteria",
+    "first": 272,
+    "last": 284,
+    "sections": 13
+   },
+   {
+    "key": "125",
+    "file": "125-sewer-connections-and-billing.md",
+    "label": "Chapter 125. Sewer connections and billing",
+    "name": "Sewer connections and billing",
+    "about": "Connection permits, hookup fees, flow criteria, pro rata bills, deposits, billing",
+    "first": 289,
+    "last": 345,
+    "sections": 56
+   },
+   {
+    "key": "130",
+    "file": "130-septic-systems.md",
+    "label": "Chapter 130. Septic systems",
+    "name": "Septic systems",
+    "about": "Septic system permits, installation inspections, tank cleaning, water supply protection",
+    "first": 347,
+    "last": 353,
+    "sections": 7
+   },
+   {
+    "key": "136",
+    "file": "136-street-names-and-addresses.md",
+    "label": "Chapter 136. Street names and addresses",
+    "name": "Street names and addresses",
+    "about": "Road names, building numbering system, street name rules, violations",
+    "first": 355,
+    "last": 364,
+    "sections": 10
+   },
+   {
+    "key": "140",
+    "file": "140-subdivision-rules.md",
+    "label": "Chapter 140. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plats, improvements, bonds, drainage, lots, open space, waivers, plat vacation",
+    "first": 368,
+    "last": 457,
+    "sections": 89
+   },
+   {
+    "key": "145",
+    "file": "145-local-taxes-1.md",
+    "label": "Chapter 145. Local taxes (part 1 of 2)",
+    "name": "Local taxes",
+    "about": "Tax imposed, administration, penalties, exemptions, motor vehicle fees, interest",
+    "part": 1,
+    "parts": 2,
+    "first": 461,
+    "last": 580,
+    "sections": 103
+   },
+   {
+    "key": "145",
+    "file": "145-local-taxes-2.md",
+    "label": "Chapter 145. Local taxes (part 2 of 2)",
+    "name": "Local taxes",
+    "about": "Treasurer duties, tax levy, collection procedures, remittance, records, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 581,
+    "last": 598,
+    "sections": 17
+   },
+   {
+    "key": "158",
+    "file": "158-parking-and-towing.md",
+    "label": "Chapter 158. Parking and towing",
+    "name": "Parking and towing",
+    "about": "Parking prohibitions, handicapped spaces, towing, signs, unattended vehicles",
+    "first": 602,
+    "last": 623,
+    "sections": 20
+   },
+   {
+    "key": "163",
+    "file": "163-water-emergencies-and-conservation.md",
+    "label": "Chapter 163. Water emergencies and conservation",
+    "name": "Water emergencies and conservation",
+    "about": "Drought monitoring, conservation measures, water emergencies, penalties, ending emergencies",
+    "first": 625,
+    "last": 629,
+    "sections": 5
+   },
+   {
+    "key": "166",
+    "file": "166-wetlands-protection.md",
+    "label": "Chapter 166. Wetlands protection",
+    "name": "Wetlands protection",
+    "about": "Wetland permits, public hearings, bonds, compensation funds, permit criteria",
+    "first": 631,
+    "last": 644,
+    "sections": 13
+   },
+   {
+    "key": "175",
+    "file": "175-zoning-1.md",
+    "label": "Chapter 175. Zoning (part 1 of 4)",
+    "name": "Zoning",
+    "about": "Zoning map, district boundaries, lot area and height rules, off-street parking",
+    "part": 1,
+    "parts": 4,
+    "first": 650,
+    "last": 701,
+    "sections": 50
+   },
+   {
+    "key": "175",
+    "file": "175-zoning-2.md",
+    "label": "Chapter 175. Zoning (part 2 of 4)",
+    "name": "Zoning",
+    "about": "Conditional use permits, home occupations, nonconforming signs, adult uses, auto service",
+    "part": 2,
+    "parts": 4,
+    "first": 702,
+    "last": 788,
+    "sections": 80
+   },
+   {
+    "key": "175",
+    "file": "175-zoning-3.md",
+    "label": "Chapter 175. Zoning (part 3 of 4)",
+    "name": "Zoning",
+    "about": "Zoning amendments, hearings, appeals, zoning permits, occupancy certificates, Chesapeake Bay overlay",
+    "part": 3,
+    "parts": 4,
+    "first": 789,
+    "last": 848,
+    "sections": 58
+   },
+   {
+    "key": "175",
+    "file": "175-zoning-4.md",
+    "label": "Chapter 175. Zoning (part 4 of 4)",
+    "name": "Zoning",
+    "about": "Buffer areas, water quality assessments, site plans, stormwater plans, wetlands",
+    "part": 4,
+    "parts": 4,
+    "first": 849,
+    "last": 930,
+    "sections": 74
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog?",
+    "a": "Each dog owner must pay the county dog license tax before February 1. An unlicensed, unowned dog found loose is held five days before action.",
+    "sections": [
+     52,
+     48
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "§ 6-31",
+      "file": "06-animal-control-and-licenses.md"
+     },
+     {
+      "n": 48,
+      "name": "§ 6-27",
+      "file": "06-animal-control-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In the county's eight zoning districts, parking more than one inoperable vehicle outside for over 60 days is barred unless enclosed or screened. Farm vehicles, boat trailers and operable antiques are excluded.",
+    "sections": [
+     764
+    ],
+    "cites": [
+     {
+      "n": 764,
+      "name": "§ 175-15.10",
+      "file": "175-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "From midnight to 6 a.m., playing radios or instruments audible across a residential property line, or heard 50 feet away, is prohibited. Loudspeakers audible across residential lines are also barred.",
+    "sections": [
+     248
+    ],
+    "cites": [
+     {
+      "n": 248,
+      "name": "§ 93-3",
+      "file": "93.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A zoning permit and a use agreement are required. Guests are limited to two per bedroom, and a designated agent must respond within two hours.",
+    "sections": [
+     786
+    ],
+    "cites": [
+     {
+      "n": 786,
+      "name": "§ 175-15.28",
+      "file": "175-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in R-1 if incidental to the home: up to the greater of 400 square feet or 25% of living space, with no business sign.",
+    "sections": [
+     758,
+     676
+    ],
+    "cites": [
+     {
+      "n": 758,
+      "name": "§ 175-15.5",
+      "file": "175-zoning-2.md"
+     },
+     {
+      "n": 676,
+      "name": "§ 175-6.2",
+      "file": "175-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required to build, enlarge, alter or demolish a building, except ordinary repairs. A zoning permit is also needed, except for fences, mailboxes, flagpoles and dog pens.",
+    "sections": [
+     105,
+     821
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 20-14",
+      "file": "20-building-code.md"
+     },
+     {
+      "n": 821,
+      "name": "§ 175-20.1",
+      "file": "175-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds need a zoning permit; the exemptions are fences, mailboxes, flagpoles, hunting blinds, dog pens and antennas.",
+    "sections": [
+     821
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 175-20.1",
+      "file": "175-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the R-1 residential district, fowl may be kept for personal use, excluding hogs. Poultry houses and concentrated animal operations are not allowed there.",
+    "sections": [
+     676
+    ],
+    "cites": [
+     {
+      "n": 676,
+      "name": "§ 175-6.2",
+      "file": "175-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public 11:01 p.m. to 6 a.m. Sunday through Thursday, or 12:01 to 6 a.m. Saturday and Sunday. Accompaniment by a parent is a defense.",
+    "sections": [
+     129,
+     130,
+     131
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "§ 30-2",
+      "file": "30.md"
+     },
+     {
+      "n": 130,
+      "name": "§ 30-3",
+      "file": "30.md"
+     },
+     {
+      "n": 131,
+      "name": "§ 30-4",
+      "file": "30.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts and utility vehicles may use only designated public roads posted 25 mph or less, sunrise to sunset unless lit, with a valid driver's license.",
+    "sections": [
+     621,
+     497
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 158-18",
+      "file": "158-parking-and-towing.md"
+     },
+     {
+      "n": 497,
+      "name": "§ 145-23",
+      "file": "145-local-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The county cannot ban a breed, and no dog is dangerous just for its breed. A court decides whether a dog is dangerous or vicious.",
+    "sections": [
+     24,
+     23
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 6-4",
+      "file": "06-animal-control-and-licenses.md"
+     },
+     {
+      "n": 23,
+      "name": "§ 6-3",
+      "file": "06-animal-control-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "During a declared water emergency, filling or refilling a pool that needs over five gallons may be restricted, depending on the condition in force.",
+    "sections": [
+     627
+    ],
+    "cites": [
+     {
+      "n": 627,
+      "name": "§ 163-3",
+      "file": "163-water-emergencies-and-conservation.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After written notice, an owner must repair, remove or secure an unsafe building. If not done within 30 days, the county may act and bill the owner.",
+    "sections": [
+     114,
+     230
+    ],
+    "cites": [
+     {
+      "n": 114,
+      "name": "§ 20-23",
+      "file": "20-building-code.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 86-3",
+      "file": "86-litter-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants must get a county business license, with a $30 fee plus a license tax on gross receipts.",
+    "sections": [
+     533,
+     543
+    ],
+    "cites": [
+     {
+      "n": 533,
+      "name": "§ 145-56",
+      "file": "145-local-taxes-1.md"
+     },
+     {
+      "n": 543,
+      "name": "§ 145-66",
+      "file": "145-local-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In manufactured home parks, each home needs tightly covered, leak-proof garbage containers and adequate collection service.",
+    "sections": [
+     753
+    ],
+    "cites": [
+     {
+      "n": 753,
+      "name": "§ 175-14.8",
+      "file": "175-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary. A public nuisance is punishable by a fine up to $1,000 per violation. Dog-law violations are Class 4 misdemeanors.",
+    "sections": [
+     240,
+     52
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 86-13",
+      "file": "86-litter-and-property-nuisances.md"
+     },
+     {
+      "n": 52,
+      "name": "§ 6-31",
+      "file": "06-animal-control-and-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code (the Basic Code), which the code adopts for building permits and inspections: § 20-13.",
+   "Virginia Code Title 46.2, the state motor vehicle and traffic laws, adopted by reference: § 158-15.",
+   "Virginia State Septic Tank Bulletin, the standard for septic systems, adopted by reference: § 130-3."
+  ],
+  "topics": {
+   "pets-and-animals": 47,
+   "yards-and-weeds": 10,
+   "fences": 2,
+   "noise": 7,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 43,
+   "traffic": 24,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 64,
+   "zoning": 341,
+   "housing-and-rentals": 26,
+   "nuisances": 25,
+   "home-business": 7,
+   "business-licenses": 43,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 5,
+   "signs": 12,
+   "utilities": 147,
+   "taxes-and-fees": 134,
+   "parks-and-public-property": 20,
+   "public-offenses": 11,
+   "health": 27,
+   "emergencies": 32,
+   "enforcement": 86,
+   "government": 141
+  }
+ }
+}

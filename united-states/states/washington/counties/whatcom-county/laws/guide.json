@@ -1,0 +1,1012 @@
+{
+ "us-wa-whatcom-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 4068,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preamble to the county charter",
+    "first": 10,
+    "last": 10,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-county-charter.md",
+    "label": "Title 1. County charter",
+    "name": "County charter",
+    "about": "General powers, citizens' rights, intergovernmental relations, separation of powers, planning",
+    "first": 11,
+    "last": 17,
+    "sections": 7
+   },
+   {
+    "key": "2",
+    "file": "02-county-council.md",
+    "label": "Title 2. County council",
+    "name": "County council",
+    "about": "Council districts, terms, powers, rules, ordinances, resolutions, subpoenas, performance audits",
+    "first": 18,
+    "last": 33,
+    "sections": 16
+   },
+   {
+    "key": "3",
+    "file": "03-county-executive.md",
+    "label": "Title 3. County executive",
+    "name": "County executive",
+    "about": "Executive election and powers, appointments, administrative offices, prosecutor, medical examiner",
+    "first": 34,
+    "last": 52,
+    "sections": 19
+   },
+   {
+    "key": "4",
+    "file": "04-elections-and-district-maps.md",
+    "label": "Title 4. Elections and district maps",
+    "name": "Elections and district maps",
+    "about": "Election procedures, candidate qualifications, conflict rules, district boundaries, vacancies",
+    "first": 53,
+    "last": 60,
+    "sections": 8
+   },
+   {
+    "key": "5",
+    "file": "05-initiatives-referendums-and-recalls.md",
+    "label": "Title 5. Initiatives, referendums and recalls",
+    "name": "Initiatives, referendums and recalls",
+    "about": "Initiative and referendum procedures, mini-initiatives, signature limits, council role, recall",
+    "first": 61,
+    "last": 71,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-county-budget.md",
+    "label": "Title 6. County budget",
+    "name": "County budget",
+    "about": "Budget cycle, budget contents, appropriations, illegal contracts, elected officials' salaries",
+    "first": 72,
+    "last": 86,
+    "sections": 15
+   },
+   {
+    "key": "7",
+    "file": "07-county-personnel-system.md",
+    "label": "Title 7. County personnel system",
+    "name": "County personnel system",
+    "about": "Personnel system, exemptions, administration",
+    "first": 87,
+    "last": 89,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-charter-amendments.md",
+    "label": "Title 8. Charter amendments",
+    "name": "Charter amendments",
+    "about": "Charter review commission, amendments by public or council, charter repeal",
+    "first": 90,
+    "last": 99,
+    "sections": 10
+   },
+   {
+    "key": "9",
+    "file": "09-contracts-franchises-and-records.md",
+    "label": "Title 9. Contracts, franchises and records",
+    "name": "Contracts, franchises and records",
+    "about": "Purchasing, contracts, claims, franchises, public disclosure, bonds",
+    "first": 100,
+    "last": 105,
+    "sections": 6
+   },
+   {
+    "key": "b1",
+    "file": "b01-1.md",
+    "label": "Title 1 (second numbering) (part 1 of 2)",
+    "name": "",
+    "about": "Initiatives, public property sales, surplus property, leasing, interlocal agreements",
+    "part": 1,
+    "parts": 2,
+    "first": 112,
+    "last": 202,
+    "sections": 85
+   },
+   {
+    "key": "b1",
+    "file": "b01-2.md",
+    "label": "Title 1 (second numbering) (part 2 of 2)",
+    "name": "",
+    "about": "Inmate rules, health care, food, sanitation, visitation, work release",
+    "part": 2,
+    "parts": 2,
+    "first": 203,
+    "last": 266,
+    "sections": 63
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-council-and-boards-1.md",
+    "label": "Title 2 (second numbering). County council and boards (part 1 of 5)",
+    "name": "County council and boards",
+    "about": "Council vacancies, standing committees, ordinance publication, limited terms, nominee review",
+    "part": 1,
+    "parts": 5,
+    "first": 284,
+    "last": 406,
+    "sections": 118
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-council-and-boards-2.md",
+    "label": "Title 2 (second numbering). County council and boards (part 2 of 5)",
+    "name": "County council and boards",
+    "about": "Board meetings, noxious weed control, horticultural pests, notices, appointments, quorum",
+    "part": 2,
+    "parts": 5,
+    "first": 407,
+    "last": 529,
+    "sections": 117
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-council-and-boards-3.md",
+    "label": "Title 2 (second numbering). County council and boards (part 3 of 5)",
+    "name": "County council and boards",
+    "about": "Council of governments articles, emergency management fund, planning commission, indemnification, reports",
+    "part": 3,
+    "parts": 5,
+    "first": 530,
+    "last": 657,
+    "sections": 125
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-council-and-boards-4.md",
+    "label": "Title 2 (second numbering). County council and boards (part 4 of 5)",
+    "name": "County council and boards",
+    "about": "Lake management district, ethics commission, open meetings, appeals to council, remote interests",
+    "part": 4,
+    "parts": 5,
+    "first": 663,
+    "last": 795,
+    "sections": 123
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-council-and-boards-5.md",
+    "label": "Title 2 (second numbering). County council and boards (part 5 of 5)",
+    "name": "County council and boards",
+    "about": "Veterans' advisory board, committee membership, mission, signage style, ex-officio members",
+    "part": 5,
+    "parts": 5,
+    "first": 796,
+    "last": 919,
+    "sections": 117
+   },
+   {
+    "key": "b3",
+    "file": "b03-county-finance-and-taxes-1.md",
+    "label": "Title 3 (second numbering). County finance and taxes (part 1 of 3)",
+    "name": "County finance and taxes",
+    "about": "Continuing appropriations, voucher approval, tort settlements, bonds, excise tax rate, treasurer",
+    "part": 1,
+    "parts": 3,
+    "first": 930,
+    "last": 1051,
+    "sections": 113
+   },
+   {
+    "key": "b3",
+    "file": "b03-county-finance-and-taxes-2.md",
+    "label": "Title 3 (second numbering). County finance and taxes (part 2 of 3)",
+    "name": "County finance and taxes",
+    "about": "Sales and use tax, convention center fund, conservation easements, records inspection, budgets",
+    "part": 2,
+    "parts": 3,
+    "first": 1052,
+    "last": 1172,
+    "sections": 118
+   },
+   {
+    "key": "b3",
+    "file": "b03-county-finance-and-taxes-3.md",
+    "label": "Title 3 (second numbering). County finance and taxes (part 3 of 3)",
+    "name": "County finance and taxes",
+    "about": "Housing and health sales tax, timber tax, returned checks, apprentice labor hours",
+    "part": 3,
+    "parts": 3,
+    "first": 1173,
+    "last": 1219,
+    "sections": 45
+   },
+   {
+    "key": "b5",
+    "file": "b05-ambulances-and-business-permits.md",
+    "label": "Title 5 (second numbering). Ambulances and business permits",
+    "name": "Ambulances and business permits",
+    "about": "Ambulance permits, EMS advisory board, business licenses, operating hours, false alarm fees",
+    "first": 1224,
+    "last": 1347,
+    "sections": 118
+   },
+   {
+    "key": "b6",
+    "file": "b06-animal-control.md",
+    "label": "Title 6 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, control zones, dangerous dogs, impoundment, exotic animal permits, rabies",
+    "first": 1351,
+    "last": 1382,
+    "sections": 30
+   },
+   {
+    "key": "b8",
+    "file": "b08-garbage-and-illegal-dumping.md",
+    "label": "Title 8 (second numbering). Garbage and illegal dumping",
+    "name": "Garbage and illegal dumping",
+    "about": "Garbage collection, unlawful disposal, disposal sites, illegal dumping, abatement costs",
+    "first": 1390,
+    "last": 1487,
+    "sections": 94
+   },
+   {
+    "key": "b9",
+    "file": "b09-public-peace-and-nuisances.md",
+    "label": "Title 9 (second numbering). Public peace and nuisances",
+    "name": "Public peace and nuisances",
+    "about": "Nuisance abatement, park firearm zones, noise standards, adult entertainment licenses, nudity",
+    "first": 1498,
+    "last": 1607,
+    "sections": 106
+   },
+   {
+    "key": "b10",
+    "file": "b10-traffic-speed-limits-1.md",
+    "label": "Title 10 (second numbering). Traffic speed limits (part 1 of 3)",
+    "name": "Traffic speed limits",
+    "about": "Speed limits by road, school zones, township roads, violations as infractions",
+    "part": 1,
+    "parts": 3,
+    "first": 1609,
+    "last": 1742,
+    "sections": 133
+   },
+   {
+    "key": "b10",
+    "file": "b10-traffic-speed-limits-2.md",
+    "label": "Title 10 (second numbering). Traffic speed limits (part 2 of 3)",
+    "name": "Traffic speed limits",
+    "about": "Speed limits on named county roads, subdivision roads, road-specific traffic rules",
+    "part": 2,
+    "parts": 3,
+    "first": 1743,
+    "last": 1886,
+    "sections": 144
+   },
+   {
+    "key": "b10",
+    "file": "b10-traffic-speed-limits-3.md",
+    "label": "Title 10 (second numbering). Traffic speed limits (part 3 of 3)",
+    "name": "Traffic speed limits",
+    "about": "Speed limits on more named roads, permit display, replacements, exceptions, parades",
+    "part": 3,
+    "parts": 3,
+    "first": 1887,
+    "last": 2055,
+    "sections": 166
+   },
+   {
+    "key": "b11",
+    "file": "b11-boating-and-water-safety.md",
+    "label": "Title 11 (second numbering). Boating and water safety",
+    "name": "Boating and water safety",
+    "about": "Vessel numbering, safety equipment, boating intoxication, lake rules, boat rentals, impoundments",
+    "first": 2061,
+    "last": 2113,
+    "sections": 51
+   },
+   {
+    "key": "b12",
+    "file": "b12-road-and-utility-standards-1.md",
+    "label": "Title 12 (second numbering). Road and utility standards (part 1 of 2)",
+    "name": "Road and utility standards",
+    "about": "Road design standards, permits, bonds, inspections, dedication, underground utilities, aesthetics",
+    "part": 1,
+    "parts": 2,
+    "first": 2115,
+    "last": 2229,
+    "sections": 108
+   },
+   {
+    "key": "b12",
+    "file": "b12-road-and-utility-standards-2.md",
+    "label": "Title 12 (second numbering). Road and utility standards (part 2 of 2)",
+    "name": "Road and utility standards",
+    "about": "Road naming, road signs, address numbers, developer reimbursement, trenching, herbicide use",
+    "part": 2,
+    "parts": 2,
+    "first": 2231,
+    "last": 2333,
+    "sections": 77
+   },
+   {
+    "key": "b14",
+    "file": "b14-nuisances-and-disorderly-houses.md",
+    "label": "Title 14 (second numbering). Nuisances and disorderly houses",
+    "name": "Nuisances and disorderly houses",
+    "about": "Disorderly houses, breach of peace, nuisance policy, disclosure, legal action agreements",
+    "first": 2336,
+    "last": 2348,
+    "sections": 12
+   },
+   {
+    "key": "b15",
+    "file": "b15-building-and-fire-codes.md",
+    "label": "Title 15 (second numbering). Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Adopted building codes, amendments, residential code, fire code amendments, permit expirations",
+    "first": 2350,
+    "last": 2367,
+    "sections": 17
+   },
+   {
+    "key": "b16",
+    "file": "b16-environment-and-critical-areas-1.md",
+    "label": "Title 16 (second numbering). Environment and critical areas (part 1 of 5)",
+    "name": "Environment and critical areas",
+    "about": "SEPA review, environmental impact statements, categorical exemptions, critical area identification",
+    "part": 1,
+    "parts": 5,
+    "first": 2372,
+    "last": 2435,
+    "sections": 55
+   },
+   {
+    "key": "b16",
+    "file": "b16-environment-and-critical-areas-2.md",
+    "label": "Title 16 (second numbering). Environment and critical areas (part 2 of 5)",
+    "name": "Environment and critical areas",
+    "about": "Mitigation, variances, landslide, seismic, flood, aquifer recharge, well spacing rules",
+    "part": 2,
+    "parts": 5,
+    "first": 2436,
+    "last": 2500,
+    "sections": 56
+   },
+   {
+    "key": "b16",
+    "file": "b16-environment-and-critical-areas-3.md",
+    "label": "Title 16 (second numbering). Environment and critical areas (part 3 of 5)",
+    "name": "Environment and critical areas",
+    "about": "Wetland designation and buffers, habitat conservation areas, mitigation standards, reviews",
+    "part": 3,
+    "parts": 5,
+    "first": 2501,
+    "last": 2544,
+    "sections": 40
+   },
+   {
+    "key": "b16",
+    "file": "b16-environment-and-critical-areas-4.md",
+    "label": "Title 16 (second numbering). Environment and critical areas (part 4 of 5)",
+    "name": "Environment and critical areas",
+    "about": "Conservation farm plans, monitoring, conservation districts, district charges, advisory groups",
+    "part": 4,
+    "parts": 5,
+    "first": 2545,
+    "last": 2574,
+    "sections": 29
+   },
+   {
+    "key": "b16",
+    "file": "b16-environment-and-critical-areas-5.md",
+    "label": "Title 16 (second numbering). Environment and critical areas (part 5 of 5)",
+    "name": "Environment and critical areas",
+    "about": "Program purpose, applicability, appeals, delinquent charge liens, penalties, C-PACER financing",
+    "part": 5,
+    "parts": 5,
+    "first": 2575,
+    "last": 2655,
+    "sections": 76
+   },
+   {
+    "key": "b17",
+    "file": "b17-flood-damage-prevention.md",
+    "label": "Title 17 (second numbering). Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard definitions, floodways, construction standards, permit review, variances, enforcement",
+    "first": 2662,
+    "last": 2744,
+    "sections": 78
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-1.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 1 of 13)",
+    "name": "Zoning rules",
+    "about": "Administration, appeals, conditional uses, wireless facility siting, noise, temporary encampments",
+    "part": 1,
+    "parts": 13,
+    "first": 2791,
+    "last": 2886,
+    "sections": 81
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-2.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 2 of 13)",
+    "name": "Zoning rules",
+    "about": "Permitted and conditional uses, lot sizes, setbacks, livestock rules, density, height, parking",
+    "part": 2,
+    "parts": 13,
+    "first": 2887,
+    "last": 3004,
+    "sections": 90
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-3.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 3 of 13)",
+    "name": "Zoning rules",
+    "about": "Rural density overlay, lot clustering, reserve tracts, subdivision language, parking, setbacks",
+    "part": 3,
+    "parts": 13,
+    "first": 3005,
+    "last": 3119,
+    "sections": 83
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-4.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 4 of 13)",
+    "name": "Zoning rules",
+    "about": "Minimum lot size and density, setbacks, lot coverage, landscaping, drainage, permitted uses",
+    "part": 4,
+    "parts": 13,
+    "first": 3122,
+    "last": 3191,
+    "sections": 56
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-5.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 5 of 13)",
+    "name": "Zoning rules",
+    "about": "Reforestation areas, height limits, parking, domestic water, signs, cluster design",
+    "part": 5,
+    "parts": 13,
+    "first": 3192,
+    "last": 3300,
+    "sections": 86
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-6.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 6 of 13)",
+    "name": "Zoning rules",
+    "about": "Prohibited uses, height limits, landscaping, lighting, buffer areas, performance standards, driveways",
+    "part": 6,
+    "parts": 13,
+    "first": 3301,
+    "last": 3447,
+    "sections": 128
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-7.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 7 of 13)",
+    "name": "Zoning rules",
+    "about": "Density, height limits, sign rules, driveways, site design, ground vibration, liquid pollutants",
+    "part": 7,
+    "parts": 13,
+    "first": 3448,
+    "last": 3569,
+    "sections": 98
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-8.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 8 of 13)",
+    "name": "Zoning rules",
+    "about": "Setbacks, buffer areas, toxic fumes, odor and dust, enclosure, pollution control, noise",
+    "part": 8,
+    "parts": 13,
+    "first": 3571,
+    "last": 3679,
+    "sections": 93
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-9.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 9 of 13)",
+    "name": "Zoning rules",
+    "about": "Cluster subdivisions, tree retention, alternative surfacing, roads and sidewalks, noise, public safety",
+    "part": 9,
+    "parts": 13,
+    "first": 3680,
+    "last": 3766,
+    "sections": 78
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-10.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 10 of 13)",
+    "name": "Zoning rules",
+    "about": "School capacity findings, impact fees, concurrency extensions, plantings, sign controls",
+    "part": 10,
+    "parts": 13,
+    "first": 3767,
+    "last": 3860,
+    "sections": 82
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-11.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 11 of 13)",
+    "name": "Zoning rules",
+    "about": "Sign rules, parking spaces, stormwater, road access, accessory dwellings, mobile home parks",
+    "part": 11,
+    "parts": 13,
+    "first": 3861,
+    "last": 3966,
+    "sections": 83
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-12.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 12 of 13)",
+    "name": "Zoning rules",
+    "about": "Nonconforming uses, planned developments, buffering, density increases, stop work orders",
+    "part": 12,
+    "parts": 13,
+    "first": 3967,
+    "last": 4080,
+    "sections": 92
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning-rules-13.md",
+    "label": "Title 20 (second numbering). Zoning rules (part 13 of 13)",
+    "name": "Zoning rules",
+    "about": "Zoning definitions, general provisions, severability",
+    "part": 13,
+    "parts": 13,
+    "first": 4081,
+    "last": 4107,
+    "sections": 25
+   },
+   {
+    "key": "b21",
+    "file": "b21-land-division-rules.md",
+    "label": "Title 21 (second numbering). Land division rules",
+    "name": "Land division rules",
+    "about": "Subdivision approval criteria, water supply, fire protection, easements, binding site plans, phasing",
+    "first": 4114,
+    "last": 4235,
+    "sections": 94
+   },
+   {
+    "key": "b22",
+    "file": "b22-land-use-permits-and-amendments-1.md",
+    "label": "Title 22 (second numbering). Land use permits and amendments (part 1 of 2)",
+    "name": "Land use permits and amendments",
+    "about": "Site plans, variances, conditional use permits, permit review periods, notices, hearings, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 4242,
+    "last": 4270,
+    "sections": 26
+   },
+   {
+    "key": "b22",
+    "file": "b22-land-use-permits-and-amendments-2.md",
+    "label": "Title 22 (second numbering). Land use permits and amendments (part 2 of 2)",
+    "name": "Land use permits and amendments",
+    "about": "Shoreline permits, shoreline variances, comprehensive plan amendments, docketing, interpretations, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 4271,
+    "last": 4297,
+    "sections": 25
+   },
+   {
+    "key": "b23",
+    "file": "b23-shoreline-management-1.md",
+    "label": "Title 23 (second numbering). Shoreline management (part 1 of 3)",
+    "name": "Shoreline management",
+    "about": "Shoreline permits, violations, enforcement, environment designations, public access, cultural resources",
+    "part": 1,
+    "parts": 3,
+    "first": 4305,
+    "last": 4345,
+    "sections": 41
+   },
+   {
+    "key": "b23",
+    "file": "b23-shoreline-management-2.md",
+    "label": "Title 23 (second numbering). Shoreline management (part 2 of 3)",
+    "name": "Shoreline management",
+    "about": "Commercial, dredging, fill, mining, moorage, residential, signs, utilities",
+    "part": 2,
+    "parts": 3,
+    "first": 4346,
+    "last": 4364,
+    "sections": 19
+   },
+   {
+    "key": "b23",
+    "file": "b23-shoreline-management-3.md",
+    "label": "Title 23 (second numbering). Shoreline management (part 3 of 3)",
+    "name": "Shoreline management",
+    "about": "Nonconforming shoreline uses, structures and lots, shoreline definitions",
+    "part": 3,
+    "parts": 3,
+    "first": 4365,
+    "last": 4374,
+    "sections": 10
+   },
+   {
+    "key": "b24",
+    "file": "b24-health-code-1.md",
+    "label": "Title 24 (second numbering). Health code (part 1 of 4)",
+    "name": "Health code",
+    "about": "Health department rules, plumbing, park management, water supply, sewage technologies, product registration",
+    "part": 1,
+    "parts": 4,
+    "first": 4393,
+    "last": 4440,
+    "sections": 48
+   },
+   {
+    "key": "b24",
+    "file": "b24-health-code-2.md",
+    "label": "Title 24 (second numbering). Health code (part 2 of 4)",
+    "name": "Health code",
+    "about": "Septic systems, soil evaluation, tank sizing, inspections, maintenance, remediation, licensing",
+    "part": 2,
+    "parts": 4,
+    "first": 4441,
+    "last": 4488,
+    "sections": 48
+   },
+   {
+    "key": "b24",
+    "file": "b24-health-code-3.md",
+    "label": "Title 24 (second numbering). Health code (part 3 of 4)",
+    "name": "Health code",
+    "about": "Civil penalties, hearings, appeals, compost registration, compost testing, abatement",
+    "part": 3,
+    "parts": 4,
+    "first": 4489,
+    "last": 4542,
+    "sections": 52
+   },
+   {
+    "key": "b24",
+    "file": "b24-health-code-4.md",
+    "label": "Title 24 (second numbering). Health code (part 4 of 4)",
+    "name": "Health code",
+    "about": "Water adequacy, water disclosure, smoking and vaping bans, drug disposal, fees",
+    "part": 4,
+    "parts": 4,
+    "first": 4543,
+    "last": 4609,
+    "sections": 66
+   },
+   {
+    "key": "b100",
+    "file": "b100-flood-control-districts.md",
+    "label": "Title 100 (second numbering). Flood control districts",
+    "name": "Flood control districts",
+    "about": "Flood control district membership, meetings, advisory committees, project agreements, billing, funds",
+    "first": 4614,
+    "last": 4669,
+    "sections": 54
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog?",
+    "a": "In unincorporated Whatcom County, dogs over seven months need a license for one year. Renewal is due at the end of the twelfth month after purchase. Sterilized dogs pay half.",
+    "sections": [
+     1357
+    ],
+    "cites": [
+     {
+      "n": 1357,
+      "name": "§ 6.04.050",
+      "file": "b06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that disturbs neighbors is unlawful. Outdoor musical assemblies are barred in unincorporated areas from 12:01 a.m. to 9 a.m..",
+    "sections": [
+     1573,
+     1577,
+     1317
+    ],
+    "cites": [
+     {
+      "n": 1573,
+      "name": "§ 9.40.010",
+      "file": "b09-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 1577,
+      "name": "§ 9.44.010",
+      "file": "b09-public-peace-and-nuisances.md"
+     },
+     {
+      "n": 1317,
+      "name": "§ 5.40.050",
+      "file": "b05-ambulances-and-business-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable or wrecked cars must be stored out of public view. Derelict vehicles must be removed 14 days after county notice, unless screened from public roads.",
+    "sections": [
+     1478,
+     3884
+    ],
+    "cites": [
+     {
+      "n": 1478,
+      "name": "§ 8.32.020",
+      "file": "b08-garbage-and-illegal-dumping.md"
+     },
+     {
+      "n": 3884,
+      "name": "§ 20.80.540",
+      "file": "b20-zoning-rules-11.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Single-family homes choose weekly, every-other-week or monthly pickup from a hauler. Cans are 15 to 20 or 30 to 32 gallons. Point Roberts homes must take curbside service.",
+    "sections": [
+     1398
+    ],
+    "cites": [
+     {
+      "n": 1398,
+      "name": "§ 8.10.040",
+      "file": "b08-garbage-and-illegal-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, under four types with limits. Auto repair, shooting ranges, cannabis and mortuaries are banned. Type I allows two people besides household members, and no customers 8 p.m. to 7 a.m.",
+    "sections": [
+     3955,
+     3956
+    ],
+    "cites": [
+     {
+      "n": 3955,
+      "name": "§ 20.80.970",
+      "file": "b20-zoning-rules-11.md"
+     },
+     {
+      "n": 3956,
+      "name": "§ 20.80.970",
+      "file": "b20-zoning-rules-11.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "How long does a building permit last?",
+    "a": "A building or fire permit expires two years after issue if the work is not finished. One one-year extension is allowed for a fee.",
+    "sections": [
+     2367
+    ],
+    "cites": [
+     {
+      "n": 2367,
+      "name": "§ 15.04.050",
+      "file": "b15-building-and-fire-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "July 3, 6 to 11 p.m.; July 4, 6 p.m. to midnight; July 5, 6 to 11 p.m.; and December 31, 6 p.m. to 1 a.m. Selling fireworks needs a county permit.",
+    "sections": [
+     1287,
+     1277
+    ],
+    "cites": [
+     {
+      "n": 1287,
+      "name": "§ 5.20.095",
+      "file": "b05-ambulances-and-business-permits.md"
+     },
+     {
+      "n": 1277,
+      "name": "§ 5.20.010",
+      "file": "b05-ambulances-and-business-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "No smoking or vaping in indoor public places or workplaces. Vaping is presumed barred within 25 feet of their doors and open windows, a distance owners may seek to shorten.",
+    "sections": [
+     4586,
+     4585
+    ],
+    "cites": [
+     {
+      "n": 4586,
+      "name": "§ 24.14.040",
+      "file": "b24-health-code-4.md"
+     },
+     {
+      "n": 4585,
+      "name": "§ 24.14.030",
+      "file": "b24-health-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Outside city and town limits, solicitors and canvassers need a county permit or license. The sheriff can revoke one after a hearing for fraud or unlawful conduct.",
+    "sections": [
+     1323,
+     1333
+    ],
+    "cites": [
+     {
+      "n": 1323,
+      "name": "§ 5.52.020",
+      "file": "b05-ambulances-and-business-permits.md"
+     },
+     {
+      "n": 1333,
+      "name": "§ 5.52.100",
+      "file": "b05-ambulances-and-business-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages must meet their zone's setbacks. In shoreline areas, accessory structures need a 5-foot side setback and a 15-foot height limit.",
+    "sections": [
+     3816,
+     4339
+    ],
+    "cites": [
+     {
+      "n": 3816,
+      "name": "§ 20.80.210",
+      "file": "b20-zoning-rules-10.md"
+     },
+     {
+      "n": 4339,
+      "name": "§ 23.40.020",
+      "file": "b23-shoreline-management-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties are set chapter by chapter. Examples: up to $250 or 30 days in jail; up to $500 or 90 days for closed county roads; up to $1,000 or 90 days.",
+    "sections": [
+     1119,
+     2124,
+     1446
+    ],
+    "cites": [
+     {
+      "n": 1119,
+      "name": "§ 3.36.110",
+      "file": "b03-county-finance-and-taxes-2.md"
+     },
+     {
+      "n": 2124,
+      "name": "§ 12.06.080",
+      "file": "b12-road-and-utility-standards-1.md"
+     },
+     {
+      "n": 1446,
+      "name": "§ 8.15.130",
+      "file": "b08-garbage-and-illegal-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What makes a dog dangerous, and what rules apply?",
+    "a": "After a complaint, bite report or officer sighting, the county may declare a dog dangerous. Owners may be required to keep it locked up, muzzled, microchipped and insured.",
+    "sections": [
+     1362,
+     1363
+    ],
+    "cites": [
+     {
+      "n": 1362,
+      "name": "§ 6.04.090",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 1363,
+      "name": "§ 6.04.095",
+      "file": "b06-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Traffic: Revised Code of Washington traffic statutes, adopted by reference in § 10.40.010.",
+   "Building: International Building and Residential Codes, adopted and amended in § 15.04.020 and § 15.04.030; which projects need a permit is set there.",
+   "Fire: International Fire Code, referenced and amended in § 15.04.050.",
+   "Health: Washington public water supply rules, Chapters 246-290 and 246-291 WAC, adopted in § 24.11.080."
+  ],
+  "topics": {
+   "pets-and-animals": 70,
+   "yards-and-weeds": 113,
+   "fences": 8,
+   "noise": 26,
+   "trash-and-burning": 98,
+   "parking-and-vehicles": 137,
+   "traffic": 488,
+   "streets-and-sidewalks": 188,
+   "building-and-permits": 134,
+   "zoning": 1315,
+   "housing-and-rentals": 108,
+   "nuisances": 93,
+   "home-business": 15,
+   "business-licenses": 115,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 34,
+   "signs": 30,
+   "utilities": 332,
+   "taxes-and-fees": 335,
+   "parks-and-public-property": 131,
+   "public-offenses": 132,
+   "health": 306,
+   "emergencies": 143,
+   "enforcement": 336,
+   "government": 992
+  }
+ }
+}

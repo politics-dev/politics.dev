@@ -1,0 +1,986 @@
+{
+ "us-tx-lubbock/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 2316,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City charter: corporate powers, property, elections, council, finance, bonds, nepotism",
+    "first": 4,
+    "last": 103,
+    "sections": 100
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Title 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, violations, fiscal year, contracts, municipal records, jurors, city marshal",
+    "first": 107,
+    "last": 177,
+    "sections": 69
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-city-personnel-1.md",
+    "label": "Title 2. Boards and city personnel (part 1 of 2)",
+    "name": "Boards and city personnel",
+    "about": "Board creation, appointments, hearings, removal, nonconforming structures",
+    "part": 1,
+    "parts": 2,
+    "first": 187,
+    "last": 300,
+    "sections": 105
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-city-personnel-2.md",
+    "label": "Title 2. Boards and city personnel (part 2 of 2)",
+    "name": "Boards and city personnel",
+    "about": "Civil service classes, employee pay, fire department, arrest procedures",
+    "part": 2,
+    "parts": 2,
+    "first": 301,
+    "last": 418,
+    "sections": 106
+   },
+   {
+    "key": "4",
+    "file": "04-animal-services.md",
+    "label": "Title 4. Animal services",
+    "name": "Animal services",
+    "about": "Animal services office, dangerous dogs, feral cats, impoundment, animal permits, traps",
+    "first": 424,
+    "last": 473,
+    "sections": 46
+   },
+   {
+    "key": "6",
+    "file": "06-airport-rules.md",
+    "label": "Title 6. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport board, revenue fund, aircraft licensing, flight minimums, wrecks",
+    "first": 476,
+    "last": 506,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-businesses-and-amusements-1.md",
+    "label": "Title 8. Businesses and amusements (part 1 of 5)",
+    "name": "Businesses and amusements",
+    "about": "Amusement inspections, illegal machines, film ratings, drilling permits, fences",
+    "part": 1,
+    "parts": 5,
+    "first": 533,
+    "last": 622,
+    "sections": 78
+   },
+   {
+    "key": "8",
+    "file": "08-businesses-and-amusements-2.md",
+    "label": "Title 8. Businesses and amusements (part 2 of 5)",
+    "name": "Businesses and amusements",
+    "about": "Sexually oriented businesses, tattoo and body piercing rules, infectious waste",
+    "part": 2,
+    "parts": 5,
+    "first": 624,
+    "last": 695,
+    "sections": 63
+   },
+   {
+    "key": "8",
+    "file": "08-businesses-and-amusements-3.md",
+    "label": "Title 8. Businesses and amusements (part 3 of 5)",
+    "name": "Businesses and amusements",
+    "about": "Alarm company standards, automatic dialers, alarm maintenance, soliciting and loitering conditions",
+    "part": 3,
+    "parts": 5,
+    "first": 697,
+    "last": 769,
+    "sections": 65
+   },
+   {
+    "key": "8",
+    "file": "08-businesses-and-amusements-4.md",
+    "label": "Title 8. Businesses and amusements (part 4 of 5)",
+    "name": "Businesses and amusements",
+    "about": "Franchise rules, right-of-way work, identification cards, food plant rules, penalties",
+    "part": 4,
+    "parts": 5,
+    "first": 770,
+    "last": 866,
+    "sections": 88
+   },
+   {
+    "key": "8",
+    "file": "08-businesses-and-amusements-5.md",
+    "label": "Title 8. Businesses and amusements (part 5 of 5)",
+    "name": "Businesses and amusements",
+    "about": "Tobacco sales to minors, food vendor permits, commissaries, transport vehicles, hours",
+    "part": 5,
+    "parts": 5,
+    "first": 868,
+    "last": 920,
+    "sections": 48
+   },
+   {
+    "key": "10",
+    "file": "10-fire-prevention-and-fire-department.md",
+    "label": "Title 10. Fire prevention and fire department",
+    "name": "Fire prevention and fire department",
+    "about": "Burning trash, false alarms, fire investigations, certificates of occupancy, explosives permits",
+    "first": 936,
+    "last": 1022,
+    "sections": 80
+   },
+   {
+    "key": "12",
+    "file": "12-health-and-sanitation.md",
+    "label": "Title 12. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Public pools and spas, on-site sewage rules, nuisances, temporary toilets, fees",
+    "first": 1025,
+    "last": 1059,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-public-order-and-noise.md",
+    "label": "Title 14. Public order and noise",
+    "name": "Public order and noise",
+    "about": "Loitering, trespass, firearm discharge, prohibited noise, motor vehicle noise, property auctions",
+    "first": 1065,
+    "last": 1120,
+    "sections": 55
+   },
+   {
+    "key": "16",
+    "file": "16-parks-and-public-trees.md",
+    "label": "Title 16. Parks and public trees",
+    "name": "Parks and public trees",
+    "about": "Park rules, street trees, tree care, tree topping, inflatable play equipment",
+    "first": 1126,
+    "last": 1160,
+    "sections": 35
+   },
+   {
+    "key": "18",
+    "file": "18-taxes-and-tax-relief.md",
+    "label": "Title 18. Taxes and tax relief",
+    "name": "Taxes and tax relief",
+    "about": "Tax liens, gas and electricity sales tax, senior and disabled exemptions",
+    "first": 1163,
+    "last": 1188,
+    "sections": 26
+   },
+   {
+    "key": "20",
+    "file": "20-traffic-and-parking-rules-1.md",
+    "label": "Title 20. Traffic and parking rules (part 1 of 2)",
+    "name": "Traffic and parking rules",
+    "about": "Traffic lanes, parking rules, impounding vehicles, golf carts, turnarounds",
+    "part": 1,
+    "parts": 2,
+    "first": 1198,
+    "last": 1279,
+    "sections": 75
+   },
+   {
+    "key": "20",
+    "file": "20-traffic-and-parking-rules-2.md",
+    "label": "Title 20. Traffic and parking rules (part 2 of 2)",
+    "name": "Traffic and parking rules",
+    "about": "Funeral processions, work zone speeds, collisions, juvenile drivers, parade permits",
+    "part": 2,
+    "parts": 2,
+    "first": 1280,
+    "last": 1331,
+    "sections": 48
+   },
+   {
+    "key": "22",
+    "file": "22-utilities-sewer-and-waste-1.md",
+    "label": "Title 22. Utilities, sewer and waste (part 1 of 5)",
+    "name": "Utilities, sewer and waste",
+    "about": "Utility meter tampering, water board, water rates, electric board, landscaping irrigation",
+    "part": 1,
+    "parts": 5,
+    "first": 1350,
+    "last": 1432,
+    "sections": 72
+   },
+   {
+    "key": "22",
+    "file": "22-utilities-sewer-and-waste-2.md",
+    "label": "Title 22. Utilities, sewer and waste (part 2 of 5)",
+    "name": "Utilities, sewer and waste",
+    "about": "Sewer use rules, industrial discharges, pretreatment, hydrocarbon removal units",
+    "part": 2,
+    "parts": 5,
+    "first": 1434,
+    "last": 1487,
+    "sections": 49
+   },
+   {
+    "key": "22",
+    "file": "22-utilities-sewer-and-waste-3.md",
+    "label": "Title 22. Utilities, sewer and waste (part 3 of 5)",
+    "name": "Utilities, sewer and waste",
+    "about": "Compliance reports, inspections, legal penalties, sewer extensions, pro rata costs",
+    "part": 3,
+    "parts": 5,
+    "first": 1488,
+    "last": 1536,
+    "sections": 47
+   },
+   {
+    "key": "22",
+    "file": "22-utilities-sewer-and-waste-4.md",
+    "label": "Title 22. Utilities, sewer and waste (part 4 of 5)",
+    "name": "Utilities, sewer and waste",
+    "about": "Brush and waste removal, dead animals, landfill, containers, water conservation",
+    "part": 4,
+    "parts": 5,
+    "first": 1538,
+    "last": 1635,
+    "sections": 90
+   },
+   {
+    "key": "22",
+    "file": "22-utilities-sewer-and-waste-5.md",
+    "label": "Title 22. Utilities, sewer and waste (part 5 of 5)",
+    "name": "Utilities, sewer and waste",
+    "about": "Utility locates, damage to utilities, stormwater plans, rate filings",
+    "part": 5,
+    "parts": 5,
+    "first": 1636,
+    "last": 1685,
+    "sections": 45
+   },
+   {
+    "key": "24",
+    "file": "24-taxis-ambulances-and-towing-1.md",
+    "label": "Title 24. Taxis, ambulances and towing (part 1 of 2)",
+    "name": "Taxis, ambulances and towing",
+    "about": "Taxi permits, driver rules, vehicle standards, insurance, wheelchair access",
+    "part": 1,
+    "parts": 2,
+    "first": 1694,
+    "last": 1774,
+    "sections": 71
+   },
+   {
+    "key": "24",
+    "file": "24-taxis-ambulances-and-towing-2.md",
+    "label": "Title 24. Taxis, ambulances and towing (part 2 of 2)",
+    "name": "Taxis, ambulances and towing",
+    "about": "Operator rules, ambulance standards, emergency calls, tow truck duties, suspensions",
+    "part": 2,
+    "parts": 2,
+    "first": 1775,
+    "last": 1839,
+    "sections": 53
+   },
+   {
+    "key": "28",
+    "file": "28-building-code-and-inspections-1.md",
+    "label": "Title 28. Building code and inspections (part 1 of 4)",
+    "name": "Building code and inspections",
+    "about": "Building permits, inspections, work exempt from permit, fees, appeals, stop-work orders",
+    "part": 1,
+    "parts": 4,
+    "first": 1854,
+    "last": 1978,
+    "sections": 118
+   },
+   {
+    "key": "28",
+    "file": "28-building-code-and-inspections-2.md",
+    "label": "Title 28. Building code and inspections (part 2 of 4)",
+    "name": "Building code and inspections",
+    "about": "Manufactured housing, means of egress, site plans, framing, final inspection, water supply",
+    "part": 2,
+    "parts": 4,
+    "first": 1979,
+    "last": 2033,
+    "sections": 48
+   },
+   {
+    "key": "28",
+    "file": "28-building-code-and-inspections-3.md",
+    "label": "Title 28. Building code and inspections (part 3 of 4)",
+    "name": "Building code and inspections",
+    "about": "Electrical code amendments, fire escapes, parapet walls, high-voltage wiring, enclosures",
+    "part": 3,
+    "parts": 4,
+    "first": 2034,
+    "last": 2095,
+    "sections": 59
+   },
+   {
+    "key": "28",
+    "file": "28-building-code-and-inspections-4.md",
+    "label": "Title 28. Building code and inspections (part 4 of 4)",
+    "name": "Building code and inspections",
+    "about": "Commercial and residential amendments, high-rise sprinklers, moved structures, mobile home ban",
+    "part": 4,
+    "parts": 4,
+    "first": 2096,
+    "last": 2115,
+    "sections": 17
+   },
+   {
+    "key": "411",
+    "file": "411-swimming-pool-standards.md",
+    "label": "Title 411. Swimming pool standards",
+    "name": "Swimming pool standards",
+    "about": "Pool step risers and swimout standards",
+    "first": 2116,
+    "last": 2117,
+    "sections": 2
+   },
+   {
+    "key": "30",
+    "file": "30-lake-regulations.md",
+    "label": "Title 30. Lake regulations",
+    "name": "Lake regulations",
+    "about": "Lake regulations, penalties, complaints, naming of locations and facilities",
+    "first": 2121,
+    "last": 2124,
+    "sections": 4
+   },
+   {
+    "key": "34",
+    "file": "34-property-maintenance-and-nuisances.md",
+    "label": "Title 34. Property maintenance and nuisances",
+    "name": "Property maintenance and nuisances",
+    "about": "Property maintenance code, nuisances, mosquito breeding, privies, oil wells, abatement",
+    "first": 2129,
+    "last": 2192,
+    "sections": 61
+   },
+   {
+    "key": "36",
+    "file": "36-streets-and-sidewalks-1.md",
+    "label": "Title 36. Streets and sidewalks (part 1 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Official street map, sidewalk maintenance, street naming, construction permits, sidewalk design",
+    "part": 1,
+    "parts": 2,
+    "first": 2195,
+    "last": 2284,
+    "sections": 83
+   },
+   {
+    "key": "36",
+    "file": "36-streets-and-sidewalks-2.md",
+    "label": "Title 36. Streets and sidewalks (part 2 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Trench backfill, street permits, paving standards, paving assessments, alley use permits",
+    "part": 2,
+    "parts": 2,
+    "first": 2285,
+    "last": 2316,
+    "sections": 29
+   },
+   {
+    "key": "37",
+    "file": "37-right-of-way-permits.md",
+    "label": "Title 37. Right-of-way permits",
+    "name": "Right-of-way permits",
+    "about": "Registration, permits, insurance, restoration, notices, construction schedules, fees",
+    "first": 2322,
+    "last": 2383,
+    "sections": 57
+   },
+   {
+    "key": "40",
+    "file": "40-airport-hazard-zoning.md",
+    "label": "Title 40. Airport hazard zoning",
+    "name": "Airport hazard zoning",
+    "about": "Airport hazard zones, height limits, land use restrictions, permits, variances",
+    "first": 2388,
+    "last": 2405,
+    "sections": 18
+   },
+   {
+    "key": "41",
+    "file": "41-impact-fees.md",
+    "label": "Title 41. Impact fees",
+    "name": "Impact fees",
+    "about": "Impact fee study, service areas, assessments, credits, collection, refunds",
+    "first": 2419,
+    "last": 2433,
+    "sections": 14
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-1.md",
+    "label": "Title 39. Unified development code (part 1 of 9)",
+    "name": "Unified development code",
+    "about": "Code purpose, zoning map, base districts, light poles, heights, setbacks",
+    "part": 1,
+    "parts": 9,
+    "first": 2443,
+    "last": 2474,
+    "sections": 28
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-2.md",
+    "label": "Title 39. Unified development code (part 2 of 9)",
+    "name": "Unified development code",
+    "about": "Mixed-use and overlay districts, environmental management, historic and infill overlays",
+    "part": 2,
+    "parts": 9,
+    "first": 2475,
+    "last": 2482,
+    "sections": 6
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-3.md",
+    "label": "Title 39. Unified development code (part 3 of 9)",
+    "name": "Unified development code",
+    "about": "South Overton overlay, land use matrix, unlisted uses, limited use standards",
+    "part": 3,
+    "parts": 9,
+    "first": 2483,
+    "last": 2491,
+    "sections": 9
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-4.md",
+    "label": "Title 39. Unified development code (part 4 of 9)",
+    "name": "Unified development code",
+    "about": "Specific use standards, accessory structures, special exceptions, building types, shop and live-work",
+    "part": 4,
+    "parts": 9,
+    "first": 2492,
+    "last": 2551,
+    "sections": 49
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-5.md",
+    "label": "Title 39. Unified development code (part 5 of 9)",
+    "name": "Unified development code",
+    "about": "Nonresidential building design, parking, loading, landscaping, signs, outdoor lighting",
+    "part": 5,
+    "parts": 9,
+    "first": 2552,
+    "last": 2573,
+    "sections": 22
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-6.md",
+    "label": "Title 39. Unified development code (part 6 of 9)",
+    "name": "Unified development code",
+    "about": "Subdivision design, street standards, blocks, lots, easements, utilities, open space, plats",
+    "part": 6,
+    "parts": 9,
+    "first": 2575,
+    "last": 2603,
+    "sections": 29
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-7.md",
+    "label": "Title 39. Unified development code (part 7 of 9)",
+    "name": "Unified development code",
+    "about": "Floodplain rules, flood damage standards, playa lakes, plan approvals, building permits",
+    "part": 7,
+    "parts": 9,
+    "first": 2605,
+    "last": 2661,
+    "sections": 54
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-8.md",
+    "label": "Title 39. Unified development code (part 8 of 9)",
+    "name": "Unified development code",
+    "about": "Temporary use permits, certificates of occupancy, zone changes, variances, nonconforming uses",
+    "part": 8,
+    "parts": 9,
+    "first": 2662,
+    "last": 2695,
+    "sections": 32
+   },
+   {
+    "key": "39",
+    "file": "39-unified-development-code-9.md",
+    "label": "Title 39. Unified development code (part 9 of 9)",
+    "name": "Unified development code",
+    "about": "Rules of construction, definitions, setback figure, shall and may",
+    "part": 9,
+    "parts": 9,
+    "first": 2697,
+    "last": 2699,
+    "sections": 3
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, up to six hens in R-1, R-1A or R-2 residential zones, kept in a rear-yard enclosure. No roosters. More than six needs a multipet permit.",
+    "sections": [
+     470
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 4.07.001",
+      "file": "04-animal-services.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs and cats over four months need a yearly city registration and traceable ID, $15, waived for some owners. The shown rules require a leash only for dangerous dogs.",
+    "sections": [
+     446,
+     439,
+     466
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 4.03.004",
+      "file": "04-animal-services.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 4.02.041",
+      "file": "04-animal-services.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 4.06.033",
+      "file": "04-animal-services.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no banned breed. A dog that makes an unprovoked attack causing injury off its enclosure is dangerous. Owners need a $200 yearly permit and $1,000,000 liability insurance.",
+    "sections": [
+     424,
+     466
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 4.01.001",
+      "file": "04-animal-services.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 4.06.033",
+      "file": "04-animal-services.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car with an expired or no plate, inoperable over 30 consecutive days on private property (72 hours on public), is a junked vehicle and public nuisance. Fully enclosed cars are exempt.",
+    "sections": [
+     2179,
+     2182,
+     2184
+    ],
+    "cites": [
+     {
+      "n": 2179,
+      "name": "§ 34.06.001",
+      "file": "34-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 2182,
+      "name": "§ 34.06.004",
+      "file": "34-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 2184,
+      "name": "§ 34.06.006",
+      "file": "34-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or uncultivated plants may not average more than eight inches on a lot inside city limits. Rubbish and brush must not accumulate.",
+    "sections": [
+     2134
+    ],
+    "cites": [
+     {
+      "n": 2134,
+      "name": "§ 34.02.033",
+      "file": "34-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences in a required front setback max 48 inches; other residential fences and walls max 10 feet. Apartments may have six-foot ornamental metal fences that reach into front or side setbacks.",
+    "sections": [
+     2493
+    ],
+    "cites": [
+     {
+      "n": 2493,
+      "name": "§ 39.02.020",
+      "file": "39-unified-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Without a city permit, noise that unreasonably disturbs neighbors is barred, including animal noise and mechanical devices in residential areas from 10 p.m. to 6 a.m..",
+    "sections": [
+     1094
+    ],
+    "cites": [
+     {
+      "n": 1094,
+      "name": "§ 14.04.003",
+      "file": "14-public-order-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or debris is unlawful if it endangers property or puts smoke, odor or ash on neighbors. Open fires must stay 300 feet from any structure. Leaves are not named.",
+    "sections": [
+     1042,
+     939,
+     970
+    ],
+    "cites": [
+     {
+      "n": 1042,
+      "name": "§ 12.03.002",
+      "file": "12-health-and-sanitation.md"
+     },
+     {
+      "n": 939,
+      "name": "§ 10.01.004",
+      "file": "10-fire-prevention-and-fire-department.md"
+     },
+     {
+      "n": 970,
+      "name": "§ 10.03.002",
+      "file": "10-fire-prevention-and-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Oversize RVs, trailers and trucks (over 18 feet long, 7 feet wide or high, or one and one-half tons) can't park on collector streets or within 250 feet of a single-family home.",
+    "sections": [
+     1240
+    ],
+    "cites": [
+     {
+      "n": 1240,
+      "name": "§ 20.04.017",
+      "file": "20-traffic-and-parking-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use residential streets only for holiday parcel delivery, Nov 1 to Dec 31, 8 a.m. to 6 p.m., with lights, mirrors and plates.",
+    "sections": [
+     1272
+    ],
+    "cites": [
+     {
+      "n": 1272,
+      "name": "§ 20.05.011",
+      "file": "20-traffic-and-parking-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Storage, use and handling of fireworks must follow the city fire code and state rules (Occupations Code ch. 2154). The sections shown set no days or hours.",
+    "sections": [
+     1011
+    ],
+    "cites": [
+     {
+      "n": 1011,
+      "name": "§ 10.08.005",
+      "file": "10-fire-prevention-and-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: 16 and under: no public places 11 p.m. to 6 a.m. (midnight Fridays, Saturdays). Ages 6 to 16: none 9 a.m. to 2:30 p.m. on school days. Parent accompaniment exempts.",
+    "sections": [
+     1083,
+     1084
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 1083,
+      "name": "§ 14.03.031",
+      "file": "14-public-order-and-noise.md"
+     },
+     {
+      "n": 1084,
+      "name": "§ 14.03.032",
+      "file": "14-public-order-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential garbage containers go at the alley edge of the property line. Without an alley, put them between the sidewalk and curb. Sanitation may pick another spot in bad weather.",
+    "sections": [
+     1573
+    ],
+    "cites": [
+     {
+      "n": 1573,
+      "name": "§ 22.06.145",
+      "file": "22-utilities-sewer-and-waste-4.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places and enclosed workplaces, except designated smoking areas. Schools, hospitals, libraries and restrooms can't have smoking areas.",
+    "sections": [
+     874,
+     876
+    ],
+    "cites": [
+     {
+      "n": 874,
+      "name": "§ 8.17.031",
+      "file": "08-businesses-and-amusements-5.md"
+     },
+     {
+      "n": 876,
+      "name": "§ 8.17.033",
+      "file": "08-businesses-and-amusements-5.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Yes, a short-term rental needs a city permit first, and operating without one is unlawful. It costs $100 a year and doesn't transfer on sale.",
+    "sections": [
+     2666
+    ],
+    "cites": [
+     {
+      "n": 2666,
+      "name": "§ 39.07.029",
+      "file": "39-unified-development-code-8.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction, additions and structural alterations generally need a permit. A principal structure also needs a recorded plat, paid impact fee and City Engineer notice.",
+    "sections": [
+     2656,
+     2233
+    ],
+    "cites": [
+     {
+      "n": 2656,
+      "name": "§ 39.07.020",
+      "file": "39-unified-development-code-7.md"
+     },
+     {
+      "n": 2233,
+      "name": "§ 36.04.003",
+      "file": "36-streets-and-sidewalks-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds must sit behind the front of the house and 5 feet from side and rear lines. Accessory buildings can't cover over 10% of the lot.",
+    "sections": [
+     2493,
+     2698
+    ],
+    "cites": [
+     {
+      "n": 2493,
+      "name": "§ 39.02.020",
+      "file": "39-unified-development-code-4.md"
+     },
+     {
+      "n": 2698,
+      "name": "§ 39.10.002",
+      "file": "39-unified-development-code-9.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Public pools must meet the Texas DSHS standards. Swimming in a closed city pool needs the parks director's consent.",
+    "sections": [
+     1029,
+     1135
+    ],
+    "cites": [
+     {
+      "n": 1029,
+      "name": "§ 12.02.002",
+      "file": "12-health-and-sanitation.md"
+     },
+     {
+      "n": 1135,
+      "name": "§ 16.01.006",
+      "file": "16-parks-and-public-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Only office and professional services, or customary home occupations, may run from a home. No signs, outside storage or non-resident staff, and no nuisance to neighbors.",
+    "sections": [
+     2493
+    ],
+    "cites": [
+     {
+      "n": 2493,
+      "name": "§ 39.02.020",
+      "file": "39-unified-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Doing the door-to-door activities listed in § 8.12.031 without the license from § 8.12.032 is a misdemeanor, fined up to $200.",
+    "sections": [
+     730
+    ],
+    "cites": [
+     {
+      "n": 730,
+      "name": "§ 8.12.035",
+      "file": "08-businesses-and-amusements-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, the fine follows general Texas law. Building code violations are fined, and each day counts as a separate offense.",
+    "sections": [
+     110,
+     1877
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 1.01.004",
+      "file": "01-general-code-rules.md"
+     },
+     {
+      "n": 1877,
+      "name": "§ 28.02.006",
+      "file": "28-building-code-and-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings, including dilapidated, abandoned or fire-hazard structures, are public nuisances. The city can have them repaired, demolished or removed.",
+    "sections": [
+     1868
+    ],
+    "cites": [
+     {
+      "n": 1868,
+      "name": "§ 28.01.014",
+      "file": "28-building-code-and-inspections-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "snow",
+   "garage-sales",
+   "camping"
+  ],
+  "missing": [
+   "Building code: the International Building Code, as amended, is adopted by reference in § 28.09.001.",
+   "Property maintenance code: the 2011 Property Maintenance Code is adopted by reference in § 34.01.001.",
+   "Pool and spa standards: the Texas DSHS standards for public pools are adopted by reference in § 12.02.002."
+  ],
+  "topics": {
+   "pets-and-animals": 52,
+   "yards-and-weeds": 27,
+   "fences": 7,
+   "noise": 23,
+   "trash-and-burning": 60,
+   "parking-and-vehicles": 83,
+   "traffic": 149,
+   "streets-and-sidewalks": 275,
+   "building-and-permits": 324,
+   "zoning": 291,
+   "housing-and-rentals": 37,
+   "nuisances": 106,
+   "home-business": 2,
+   "business-licenses": 384,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 48,
+   "signs": 51,
+   "utilities": 395,
+   "taxes-and-fees": 179,
+   "parks-and-public-property": 106,
+   "public-offenses": 111,
+   "health": 161,
+   "emergencies": 87,
+   "enforcement": 319,
+   "government": 351
+  }
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "us-va-nelson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 604,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, repeal of old ordinances, penalties, code amendments",
+    "first": 45,
+    "last": 45,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, penalties, continuing violations, fines, supplements",
+    "first": 50,
+    "last": 60,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-board-rules-and-emergencies.md",
+    "label": "Chapter 2. Board rules and emergencies",
+    "name": "Board rules and emergencies",
+    "about": "Purchasing, board meetings and voting, unclaimed property, emergency operations, citizens' resource bank",
+    "first": 77,
+    "last": 129,
+    "sections": 47
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-dog-licenses.md",
+    "label": "Chapter 3. Animals and dog licenses",
+    "name": "Animals and dog licenses",
+    "about": "Bird protection, dog licenses, rabies shots, dogs at large, livestock running loose",
+    "first": 140,
+    "last": 169,
+    "sections": 27
+   },
+   {
+    "key": "4",
+    "file": "04-building-inspections-and-trades.md",
+    "label": "Chapter 4. Building inspections and trades",
+    "name": "Building inspections and trades",
+    "about": "Building code appeals, flood construction, electricians, plumbers, trade permits",
+    "first": 173,
+    "last": 211,
+    "sections": 39
+   },
+   {
+    "key": "5",
+    "file": "05-junior-firefighters.md",
+    "label": "Chapter 5. Junior firefighters",
+    "name": "Junior firefighters",
+    "about": "Volunteer firefighter certification for 16 and 17 year olds, with parental approval",
+    "first": 213,
+    "last": 213,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "06-business-licenses-and-fees.md",
+    "label": "Chapter 6. Business licenses and fees",
+    "name": "Business licenses and fees",
+    "about": "Amusement device inspections, secondhand dealer records, fair housing, license fees, penalties",
+    "first": 221,
+    "last": 258,
+    "sections": 37
+   },
+   {
+    "key": "7",
+    "file": "07-parking-and-abandoned-vehicles.md",
+    "label": "Chapter 7. Parking and abandoned vehicles",
+    "name": "Parking and abandoned vehicles",
+    "about": "Parking limits, handicapped spaces, business license fees, abandoned vehicles, towing",
+    "first": 267,
+    "last": 310,
+    "sections": 41
+   },
+   {
+    "key": "8",
+    "file": "08-noise-burning-and-hunting.md",
+    "label": "Chapter 8. Noise, burning and hunting",
+    "name": "Noise, burning and hunting",
+    "about": "Hunting near roads, emergency open burning, noise limits, vehicle noise, nuisances",
+    "first": 313,
+    "last": 330,
+    "sections": 16
+   },
+   {
+    "key": "9",
+    "file": "09-land-use-and-development.md",
+    "label": "Chapter 9. Land use and development",
+    "name": "Land use and development",
+    "about": "Erosion control permits, street numbers, road names, farmland districts",
+    "first": 339,
+    "last": 388,
+    "sections": 48
+   },
+   {
+    "key": "10",
+    "file": "10-solid-waste-and-recycling.md",
+    "label": "Chapter 10. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Trash disposal, recycling, transfer stations, tipping fees, waste collector licenses, biosolids",
+    "first": 391,
+    "last": 433,
+    "sections": 42
+   },
+   {
+    "key": "11",
+    "file": "11-local-taxes.md",
+    "label": "Chapter 11. Local taxes",
+    "name": "Local taxes",
+    "about": "Sales tax, property tax relief, utility consumer tax, late penalties",
+    "first": 455,
+    "last": 549,
+    "sections": 90
+   },
+   {
+    "key": "12",
+    "file": "12-water-and-sewer-service.md",
+    "label": "Chapter 12. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer connections, usage surcharges, liens, grease traps, utility fees",
+    "first": 574,
+    "last": 671,
+    "sections": 93
+   },
+   {
+    "key": "13",
+    "file": "13-ambulance-service-fees.md",
+    "label": "Chapter 13. Ambulance service fees",
+    "name": "Ambulance service fees",
+    "about": "Ambulance fees, administration, billing, emergency service",
+    "first": 674,
+    "last": 676,
+    "sections": 3
+   },
+   {
+    "key": "b1",
+    "file": "b01-zoning.md",
+    "label": "Chapter 1 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Purpose, definitions, conservation district C-1 rules",
+    "first": 699,
+    "last": 702,
+    "sections": 4
+   },
+   {
+    "key": "b3",
+    "file": "b03-zoning.md",
+    "label": "Chapter 3 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Yard setbacks, agricultural A-1, residential R-1 and R-2 districts",
+    "first": 703,
+    "last": 710,
+    "sections": 8
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning.md",
+    "label": "Chapter 6 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Setbacks, lot frontage, side and rear yards, height limits",
+    "first": 711,
+    "last": 717,
+    "sections": 7
+   },
+   {
+    "key": "b7",
+    "file": "b07-zoning.md",
+    "label": "Chapter 7 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Master plans, applications, utilities, street improvements, business districts B-1 and B-2",
+    "first": 718,
+    "last": 725,
+    "sections": 8
+   },
+   {
+    "key": "b8B",
+    "file": "b08b-zoning.md",
+    "label": "Chapter 8B (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Industrial district M-2, site plans for expansions",
+    "first": 726,
+    "last": 727,
+    "sections": 2
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning.md",
+    "label": "Chapter 9 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "General floodplain district FP and permitted uses",
+    "first": 728,
+    "last": 732,
+    "sections": 5
+   },
+   {
+    "key": "b10",
+    "file": "b10-floodplain-management.md",
+    "label": "Chapter 10 (second numbering). Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood hazard permits, construction standards, technical data, subdivision standards, penalties",
+    "first": 733,
+    "last": 742,
+    "sections": 10
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning.md",
+    "label": "Chapter 11 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Nonconforming lots and structures, mobile home park compliance",
+    "first": 743,
+    "last": 748,
+    "sections": 6
+   },
+   {
+    "key": "b12",
+    "file": "b12-zoning.md",
+    "label": "Chapter 12 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Places of assembly, recreation, site development plans",
+    "first": 749,
+    "last": 752,
+    "sections": 4
+   },
+   {
+    "key": "b13",
+    "file": "b13-zoning.md",
+    "label": "Chapter 13 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning fees, density, road standards, board of zoning appeals, violation penalties",
+    "first": 753,
+    "last": 758,
+    "sections": 6
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning.md",
+    "label": "Chapter 16 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Amendment procedure, denial of petitions, administration and interpretation",
+    "first": 759,
+    "last": 764,
+    "sections": 6
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning.md",
+    "label": "Chapter 17 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Interpretation, effective date, conflicting rules, limited industrial M-1, nuclear waste",
+    "first": 765,
+    "last": 773,
+    "sections": 9
+   },
+   {
+    "key": "b20",
+    "file": "b20-zoning.md",
+    "label": "Chapter 20 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Conservation C-1, agricultural A-1, residential R-1 districts, cluster housing",
+    "first": 776,
+    "last": 788,
+    "sections": 13
+   },
+   {
+    "key": "b21",
+    "file": "b21-zoning.md",
+    "label": "Chapter 21 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Development design, subdivision streets, lot standards",
+    "first": 789,
+    "last": 791,
+    "sections": 3
+   },
+   {
+    "key": "b22",
+    "file": "b22-zoning.md",
+    "label": "Chapter 22 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Solar energy, temporary family health care structures, title and purpose",
+    "first": 792,
+    "last": 797,
+    "sections": 6
+   },
+   {
+    "key": "b24",
+    "file": "b24-zoning.md",
+    "label": "Chapter 24 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Definitions, agritourism activity, purpose and title",
+    "first": 798,
+    "last": 801,
+    "sections": 4
+   },
+   {
+    "key": "c3",
+    "file": "c03-subdivisions.md",
+    "label": "Chapter 3 (third numbering). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Administration and enforcement by planning director",
+    "first": 802,
+    "last": 802,
+    "sections": 1
+   },
+   {
+    "key": "c4",
+    "file": "c04-subdivisions.md",
+    "label": "Chapter 4 (third numbering). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Design standards, substandard subdivisions, redevelopment",
+    "first": 803,
+    "last": 803,
+    "sections": 1
+   },
+   {
+    "key": "c5",
+    "file": "c05-subdivisions.md",
+    "label": "Chapter 5 (third numbering). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Preliminary sketches, plat changes, general requirements, vacation of plats",
+    "first": 804,
+    "last": 808,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Licensed dogs four months and older must wear a tag. Dogs may not roam off owner's property unless leashed or under control. Hunting dogs and fenced dog parks are exempt.",
+    "sections": [
+     152,
+     162
+    ],
+    "cites": [
+     {
+      "n": 152,
+      "name": "§ 3-33",
+      "file": "03-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 3-43",
+      "file": "03-animals-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Owners may not let poultry run at large beyond their own land. Each lot's boundary line counts as a lawful fence.",
+    "sections": [
+     168,
+     298
+    ],
+    "cites": [
+     {
+      "n": 168,
+      "name": "§ 3-82",
+      "file": "03-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 298,
+      "name": "§ 7-138",
+      "file": "07-parking-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "At county collection sites, the compactor takes household refuse only. Where provided, other containers take household rubbish, appliances, and recyclables, and nothing else.",
+    "sections": [
+     401,
+     391
+    ],
+    "cites": [
+     {
+      "n": 401,
+      "name": "§ 10-11",
+      "file": "10-solid-waste-and-recycling.md"
+     },
+     {
+      "n": 391,
+      "name": "§ 10-1",
+      "file": "10-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound may not cross a property line to harm people or property. Residential limits: 55 decibels at night, 65 by day. Construction 7 a.m. to 9 p.m. is exempt.",
+    "sections": [
+     317,
+     319
+    ],
+    "cites": [
+     {
+      "n": 317,
+      "name": "§ 8-35",
+      "file": "08-noise-burning-and-hunting.md"
+     },
+     {
+      "n": 319,
+      "name": "§ 8-37",
+      "file": "08-noise-burning-and-hunting.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Any excavation, grading, fill, or construction needs a permit from the building official. Starting, reconstructing, enlarging or altering improvements also needs a zoning permit.",
+    "sections": [
+     192,
+     749
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 4-55",
+      "file": "04-building-inspections-and-trades.md"
+     },
+     {
+      "n": 749,
+      "name": "§ 12-1-1",
+      "file": "b12-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles left 48 hours on public land, or any vehicle left 48 hours on private land without the owner's consent, count as abandoned. The county may then dispose of them.",
+    "sections": [
+     302,
+     306
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 7-142",
+      "file": "07-parking-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 306,
+      "name": "§ 7-146",
+      "file": "07-parking-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Only while a declared emergency is in effect: open burning of trash, yard debris, construction materials, and land clearing is banned, on streets and private property. Food grills are excluded.",
+    "sections": [
+     314
+    ],
+    "cites": [
+     {
+      "n": 314,
+      "name": "§ 8-2",
+      "file": "08-noise-burning-and-hunting.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations, class A and B, are permitted by right in the A-1 agricultural district, and class A in C-1. Home occupation signs are 12 square feet in A-1 and 4 in C-1.",
+    "sections": [
+     708,
+     702
+    ],
+    "cites": [
+     {
+      "n": 708,
+      "name": "Article 4. agricultural district a-1",
+      "file": "b03-zoning.md"
+     },
+     {
+      "n": 702,
+      "name": "Article 3. conservation district c-1",
+      "file": "b01-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone doing business in the county needs a yearly license. Selling your own farm or nursery products outside county market houses is exempt from the license fee.",
+    "sections": [
+     253,
+     256
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 6-85",
+      "file": "06-business-licenses-and-fees.md"
+     },
+     {
+      "n": 256,
+      "name": "§ 6-88",
+      "file": "06-business-licenses-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Hybrid canines, meaning animals represented as wolf or coyote hybrids, left unsupervised on their owner's property need a locked enclosure with 100 square feet per adult. Tethering doesn't count.",
+    "sections": [
+     163
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "§ 3-61",
+      "file": "03-animals-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A yard sale is a permitted use by right in the A-1 agricultural district.",
+    "sections": [
+     708
+    ],
+    "cites": [
+     {
+      "n": 708,
+      "name": "Article 4. agricultural district a-1",
+      "file": "b03-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe, dangerous or unsanitary buildings that threaten health or safety are a public nuisance. The owner, occupier or possessor of the property is a responsible party.",
+    "sections": [
+     329
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 8-60",
+      "file": "08-noise-burning-and-hunting.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Some permitted uses may be required to sit inside a solid masonry wall, board fence or evergreen hedge 6 to 10 feet high. Not a general home fence limit.",
+    "sections": [
+     731
+    ],
+    "cites": [
+     {
+      "n": 731,
+      "name": "§ 9-1-4",
+      "file": "b09-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations with no set penalty carry a fine up to $2,500, up to 12 months in jail, or both. Zoning violations carry fines of $10 to $1,000 per conviction.",
+    "sections": [
+     55,
+     758
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "§ 1-6",
+      "file": "01-how-the-code-works.md"
+     },
+     {
+      "n": 758,
+      "name": "Article 15. violation and penalty",
+      "file": "b13-zoning.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code, the state building rules the county adopts by reference (§ 4-26).",
+   "Title 46.2 of the Code of Virginia, the state highway and motor vehicle laws the county adopts by reference (§ 7-148)."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 1,
+   "fences": 2,
+   "noise": 10,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 28,
+   "traffic": 12,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 40,
+   "zoning": 132,
+   "housing-and-rentals": 21,
+   "nuisances": 25,
+   "business-licenses": 36,
+   "fire-and-fireworks": 2,
+   "signs": 2,
+   "utilities": 110,
+   "taxes-and-fees": 141,
+   "parks-and-public-property": 3,
+   "public-offenses": 3,
+   "health": 25,
+   "emergencies": 38,
+   "enforcement": 60,
+   "government": 91
+  }
+ }
+}

@@ -1,0 +1,629 @@
+{
+ "us-wa-okanogan-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1802,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-jail-1.md",
+    "label": "Title 1. Code adoption and jail (part 1 of 3)",
+    "name": "Code adoption and jail",
+    "about": "Code adoption, definitions, voting precinct boundaries",
+    "part": 1,
+    "parts": 3,
+    "first": 3,
+    "last": 31,
+    "sections": 22
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-jail-2.md",
+    "label": "Title 1. Code adoption and jail (part 2 of 3)",
+    "name": "Code adoption and jail",
+    "about": "Voting precincts and districts, jail staffing, admissions, classification, supervision, emergency procedures",
+    "part": 2,
+    "parts": 3,
+    "first": 32,
+    "last": 72,
+    "sections": 31
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-jail-3.md",
+    "label": "Title 1. Code adoption and jail (part 3 of 3)",
+    "name": "Code adoption and jail",
+    "about": "Jail health care, prisoner rights and rules, food, sanitation, programs, mail, visitation",
+    "part": 3,
+    "parts": 3,
+    "first": 73,
+    "last": 103,
+    "sections": 31
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-1.md",
+    "label": "Title 2. County government (part 1 of 2)",
+    "name": "County government",
+    "about": "Board meetings, surplus property leases, cemetery districts, planning commission, hearing examiner",
+    "part": 1,
+    "parts": 2,
+    "first": 108,
+    "last": 224,
+    "sections": 85
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-2.md",
+    "label": "Title 2. County government (part 2 of 2)",
+    "name": "County government",
+    "about": "Emergency services, hearing examiner, legal defense attorneys, public records requests, nondiscrimination",
+    "part": 2,
+    "parts": 2,
+    "first": 227,
+    "last": 307,
+    "sections": 66
+   },
+   {
+    "key": "3",
+    "file": "03-county-taxes.md",
+    "label": "Title 3. County taxes",
+    "name": "County taxes",
+    "about": "Tax liens, collection, revenue department contract, vendor list, telecom tax",
+    "first": 311,
+    "last": 468,
+    "sections": 124
+   },
+   {
+    "key": "5",
+    "file": "05-licenses-and-farm-rules.md",
+    "label": "Title 5. Licenses and farm rules",
+    "name": "Licenses and farm rules",
+    "about": "Hawker licenses, festival permits, pawned property sales, closing hours, farm protections",
+    "first": 472,
+    "last": 540,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-butchers-and-animal-control.md",
+    "label": "Title 6. Butchers and animal control",
+    "name": "Butchers and animal control",
+    "about": "Butcher licenses, meat inspections, dog control zones, impoundment, livestock at large",
+    "first": 543,
+    "last": 581,
+    "sections": 33
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-1.md",
+    "label": "Title 8. Health and sanitation (part 1 of 2)",
+    "name": "Health and sanitation",
+    "about": "Food permits, noxious weeds, boat noise, races, scuba diving, swimming, boat intoxication",
+    "part": 1,
+    "parts": 2,
+    "first": 587,
+    "last": 710,
+    "sections": 103
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-2.md",
+    "label": "Title 8. Health and sanitation (part 2 of 2)",
+    "name": "Health and sanitation",
+    "about": "Sanitary facilities, water supply, sewage disposal, infectious waste, cremated remains, county services",
+    "part": 2,
+    "parts": 2,
+    "first": 714,
+    "last": 753,
+    "sections": 34
+   },
+   {
+    "key": "9",
+    "file": "09-curfew-and-public-nuisances.md",
+    "label": "Title 9. Curfew and public nuisances",
+    "name": "Curfew and public nuisances",
+    "about": "Juvenile curfew, parental duties, false reports, procuring for minors, contraband, public nuisances",
+    "first": 756,
+    "last": 794,
+    "sections": 27
+   },
+   {
+    "key": "10",
+    "file": "10-off-road-vehicles-and-snowmobiles.md",
+    "label": "Title 10. Off-road vehicles and snowmobiles",
+    "name": "Off-road vehicles and snowmobiles",
+    "about": "Impounded vehicle disposal, snowmobile and off-road roads, all-terrain vehicle rules, unpaved roads",
+    "first": 798,
+    "last": 821,
+    "sections": 19
+   },
+   {
+    "key": "12",
+    "file": "12-roads-and-road-permits.md",
+    "label": "Title 12. Roads and road permits",
+    "name": "Roads and road permits",
+    "about": "Road franchises, use permits, underground utilities, traffic control, road names, sight distance",
+    "first": 825,
+    "last": 962,
+    "sections": 117
+   },
+   {
+    "key": "13",
+    "file": "13-septic-systems.md",
+    "label": "Title 13. Septic systems",
+    "name": "Septic systems",
+    "about": "Septic permits, installer licenses, system capacity, sewer connections, designer bonds, appeals",
+    "first": 965,
+    "last": 1043,
+    "sections": 73
+   },
+   {
+    "key": "14",
+    "file": "14-critical-areas-and-shorelines-1.md",
+    "label": "Title 14. Critical areas and shorelines (part 1 of 5)",
+    "name": "Critical areas and shorelines",
+    "about": "SEPA review, open space tax agreements, land use assessment, public access",
+    "part": 1,
+    "parts": 5,
+    "first": 1053,
+    "last": 1158,
+    "sections": 95
+   },
+   {
+    "key": "14",
+    "file": "14-critical-areas-and-shorelines-2.md",
+    "label": "Title 14. Critical areas and shorelines (part 2 of 5)",
+    "name": "Critical areas and shorelines",
+    "about": "Critical aquifer recharge areas, wetland ratings, habitat standards, mitigation plans, performance bonds",
+    "part": 2,
+    "parts": 5,
+    "first": 1163,
+    "last": 1240,
+    "sections": 78
+   },
+   {
+    "key": "14",
+    "file": "14-critical-areas-and-shorelines-3.md",
+    "label": "Title 14. Critical areas and shorelines (part 3 of 5)",
+    "name": "Critical areas and shorelines",
+    "about": "Shoreline permits, single-family residences, repairs, SEPA review, appeals, definitions",
+    "part": 3,
+    "parts": 5,
+    "first": 1242,
+    "last": 1273,
+    "sections": 27
+   },
+   {
+    "key": "14",
+    "file": "14-critical-areas-and-shorelines-4.md",
+    "label": "Title 14. Critical areas and shorelines (part 4 of 5)",
+    "name": "Critical areas and shorelines",
+    "about": "Shoreline critical areas, vegetation, water quality, agriculture, boating facilities, docks, bulkheads, dredging",
+    "part": 4,
+    "parts": 5,
+    "first": 1274,
+    "last": 1291,
+    "sections": 18
+   },
+   {
+    "key": "14",
+    "file": "14-critical-areas-and-shorelines-5.md",
+    "label": "Title 14. Critical areas and shorelines (part 5 of 5)",
+    "name": "Critical areas and shorelines",
+    "about": "Shoreline parking, public access, utilities, signage, stabilization, environment designations, permits",
+    "part": 5,
+    "parts": 5,
+    "first": 1292,
+    "last": 1327,
+    "sections": 36
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-fire-codes.md",
+    "label": "Title 15. Building and fire codes",
+    "name": "Building and fire codes",
+    "about": "Adopted building codes, permit fees, fire inspections, flood hazard rules",
+    "first": 1330,
+    "last": 1368,
+    "sections": 34
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-plats.md",
+    "label": "Title 16. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Short plats, lot line adjustments, final plats, roads, monuments, surety",
+    "first": 1371,
+    "last": 1498,
+    "sections": 115
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-1.md",
+    "label": "Title 17. Zoning and land use (part 1 of 5)",
+    "name": "Zoning and land use",
+    "about": "Zoning definitions and uses such as day care, RV parks, billboards, sawmills",
+    "part": 1,
+    "parts": 5,
+    "first": 1502,
+    "last": 1692,
+    "sections": 188
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-2.md",
+    "label": "Title 17. Zoning and land use (part 2 of 5)",
+    "name": "Zoning and land use",
+    "about": "Shoreline, solar energy facilities, temporary uses, wineries, setbacks, lot coverage",
+    "part": 2,
+    "parts": 5,
+    "first": 1693,
+    "last": 1880,
+    "sections": 129
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-3.md",
+    "label": "Title 17. Zoning and land use (part 3 of 5)",
+    "name": "Zoning and land use",
+    "about": "Lot sizes, building height, signs, setbacks, planned developments, open space",
+    "part": 3,
+    "parts": 5,
+    "first": 1882,
+    "last": 1980,
+    "sections": 70
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-4.md",
+    "label": "Title 17. Zoning and land use (part 4 of 5)",
+    "name": "Zoning and land use",
+    "about": "Use chart, height chart, parking, lighting, signs, cannabis operations, utilities",
+    "part": 4,
+    "parts": 5,
+    "first": 1983,
+    "last": 2061,
+    "sections": 69
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-5.md",
+    "label": "Title 17. Zoning and land use (part 5 of 5)",
+    "name": "Zoning and land use",
+    "about": "Airport zones, nonconforming uses, unsafe buildings, violations, appeals, abatement",
+    "part": 5,
+    "parts": 5,
+    "first": 2063,
+    "last": 2142,
+    "sections": 72
+   },
+   {
+    "key": "18",
+    "file": "18-growth-and-resource-planning.md",
+    "label": "Title 18. Growth and resource planning",
+    "name": "Growth and resource planning",
+    "about": "Agriculture, timber, water, mining, growth management, development agreements",
+    "first": 2148,
+    "last": 2172,
+    "sections": 24
+   },
+   {
+    "key": "20",
+    "file": "20-land-use-permit-procedures.md",
+    "label": "Title 20. Land use permit procedures",
+    "name": "Land use permit procedures",
+    "about": "Permit applications, notice, public hearings, review criteria, roles of officials",
+    "first": 2175,
+    "last": 2204,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that unreasonably disturbs others' peace is unlawful, including continuous or repetitive loud music, motors, yelling, barking animals, and noisemaking fireworks.",
+    "sections": [
+     775,
+     776
+    ],
+    "cites": [
+     {
+      "n": 775,
+      "name": "§ 9.16.010",
+      "file": "09-curfew-and-public-nuisances.md"
+     },
+     {
+      "n": 776,
+      "name": "§ 9.16.020",
+      "file": "09-curfew-and-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "No license or leash rule is shown. A dog running at large without an identification tag can be impounded and redeemed for a fee. A new owner must get a new tag.",
+    "sections": [
+     567,
+     568
+    ],
+    "cites": [
+     {
+      "n": 567,
+      "name": "§ 6.08.070",
+      "file": "06-butchers-and-animal-control.md"
+     },
+     {
+      "n": 568,
+      "name": "§ 6.08.080",
+      "file": "06-butchers-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Officers may destroy a dog while it attacks, chases, or threatens injury to people, pets, or livestock.",
+    "sections": [
+     568
+    ],
+    "cites": [
+     {
+      "n": 568,
+      "name": "§ 6.08.080",
+      "file": "06-butchers-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in county streets or public places after 10:30 p.m. without a parent or guardian. Federally operated towns of 1,000+ use midnight on Friday and Saturday.",
+    "sections": [
+     756,
+     759
+    ],
+    "cites": [
+     {
+      "n": 756,
+      "name": "§ 9.04.010",
+      "file": "09-curfew-and-public-nuisances.md"
+     },
+     {
+      "n": 759,
+      "name": "§ 9.04.040",
+      "file": "09-curfew-and-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, enlarging, altering, moving or demolishing a structure needs a building permit, except exemptions in 15.02.050, such as agricultural fences and agricultural buildings under 4,000 square feet.",
+    "sections": [
+     1332,
+     1335
+    ],
+    "cites": [
+     {
+      "n": 1332,
+      "name": "A. Permits Required",
+      "file": "15-building-and-fire-codes.md"
+     },
+     {
+      "n": 1335,
+      "name": "§ 15.02.050",
+      "file": "15-building-and-fire-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In designated deer migration corridors, residential fences must be Type A: top wire at most 42 inches up, bottom wire at least 17 inches.",
+    "sections": [
+     1199
+    ],
+    "cites": [
+     {
+      "n": 1199,
+      "name": "B. Riparian Vegetation Protection",
+      "file": "14-critical-areas-and-shorelines-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed if the owner or manager lives on site. Up to three non-resident workers at once, two 12-square-foot signs, and 2,500 square feet of total space at most.",
+    "sections": [
+     1623,
+     2047
+    ],
+    "cites": [
+     {
+      "n": 1623,
+      "name": "§ 17.20.475",
+      "file": "17-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 2047,
+      "name": "§ 17.280.020",
+      "file": "17-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Stays of 30 days or less need an annual permit and a Washington UBI number. Each owner may rent only one nightly rental. Some conditions apply only in designated areas.",
+    "sections": [
+     1654,
+     2042,
+     477
+    ],
+    "cites": [
+     {
+      "n": 1654,
+      "name": "§ 17.20.645",
+      "file": "17-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 2042,
+      "name": "§ 17.270.040",
+      "file": "17-zoning-and-land-use-4.md"
+     },
+     {
+      "n": 477,
+      "name": "§ 5.06.020",
+      "file": "05-licenses-and-farm-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Supervised displays need a sheriff's permit, applied for 15 days ahead. Fireworks stands may operate only June 14 to July 5.",
+    "sections": [
+     683,
+     1990
+    ],
+    "cites": [
+     {
+      "n": 683,
+      "name": "§ 8.48.030",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 1990,
+      "name": "§ 17.230.040",
+      "file": "17-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A lot used to store unregistered, inoperable motor vehicles is a salvage (junk) yard under 17.20.760. The number of vehicles is garbled in the OCR text.",
+    "sections": [
+     1682
+    ],
+    "cites": [
+     {
+      "n": 1682,
+      "name": "§ 17.20.760",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A legal nonconforming use or structure abandoned for three consecutive years cannot continue or be rebuilt unless it meets current code.",
+    "sections": [
+     2120
+    ],
+    "cites": [
+     {
+      "n": 2120,
+      "name": "§ 17.330.040",
+      "file": "17-zoning-and-land-use-5.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking rules cover common areas and enclosed work areas of county-owned or leased buildings.",
+    "sections": [
+     592,
+     593
+    ],
+    "cites": [
+     {
+      "n": 592,
+      "name": "§ 8.14.010",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 593,
+      "name": "§ 8.14.020",
+      "file": "08-health-and-sanitation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Septic violations carry fines up to $500, each day a separate offense. Chapter 6.16 allows up to $1,000 and 90 days in jail.",
+    "sections": [
+     1043,
+     581
+    ],
+    "cites": [
+     {
+      "n": 1043,
+      "name": "§ 13.08.600",
+      "file": "13-septic-systems.md"
+     },
+     {
+      "n": 581,
+      "name": "§ 6.16.060",
+      "file": "06-butchers-and-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "The International Building Code and International Fire Code, as amended: adopted by § 15.02.050.",
+   "Washington food service sanitation rules (WAC 248-84): adopted by § 8.16.030.",
+   "State environmental review rules (SEPA, WAC sections): adopted by § 14.04.160."
+  ],
+  "topics": {
+   "pets-and-animals": 50,
+   "yards-and-weeds": 26,
+   "fences": 6,
+   "noise": 7,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 34,
+   "traffic": 26,
+   "streets-and-sidewalks": 130,
+   "building-and-permits": 93,
+   "zoning": 741,
+   "housing-and-rentals": 85,
+   "nuisances": 28,
+   "home-business": 22,
+   "business-licenses": 76,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 25,
+   "signs": 16,
+   "utilities": 130,
+   "taxes-and-fees": 158,
+   "parks-and-public-property": 80,
+   "public-offenses": 38,
+   "health": 133,
+   "emergencies": 83,
+   "enforcement": 202,
+   "government": 358
+  }
+ }
+}

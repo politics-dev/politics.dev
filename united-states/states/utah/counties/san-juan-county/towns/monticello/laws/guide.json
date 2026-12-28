@@ -1,0 +1,549 @@
+{
+ "us-ut-monticello/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 462,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code supplement, which ordinances it includes",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "City council, meetings, officer duties, city manager, city attorney, sentencing, administrative remedies",
+    "first": 5,
+    "last": 37,
+    "sections": 28
+   },
+   {
+    "key": "2",
+    "file": "02-appeals-and-variances.md",
+    "label": "Title 2. Appeals and variances",
+    "name": "Appeals and variances",
+    "about": "Board organization, appointments, terms, appeals, variance requests, decisions",
+    "first": 38,
+    "last": 49,
+    "sections": 11
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-1.md",
+    "label": "Title 3. Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "License fees, renewals, revocation, police referral, alcohol training, cabarets, solicitors, sales tax",
+    "part": 1,
+    "parts": 2,
+    "first": 51,
+    "last": 114,
+    "sections": 57
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-2.md",
+    "label": "Title 3. Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Sexually oriented business permits, license fees, employee conduct, suspension, hearings, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 116,
+    "last": 162,
+    "sections": 46
+   },
+   {
+    "key": "4",
+    "file": "04-nuisances-and-noise.md",
+    "label": "Title 4. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Nuisance abatement, noise limits, handbills, street trees, animal and fowl facilities",
+    "first": 163,
+    "last": 206,
+    "sections": 40
+   },
+   {
+    "key": "5",
+    "file": "05-animals-and-pets.md",
+    "label": "Title 5. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal licenses, dangerous animals, rabies, impounding, firearm discharge, loudspeakers, ATV use",
+    "first": 207,
+    "last": 222,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-atvs-and-golf-carts.md",
+    "label": "Title 6. ATVs and golf carts",
+    "name": "ATVs and golf carts",
+    "about": "Street-legal ATVs, off-highway vehicles, protective headgear, golf cart restrictions, traffic rules",
+    "first": 223,
+    "last": 234,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-sidewalks-and-franchises.md",
+    "label": "Title 7. Sidewalks and franchises",
+    "name": "Sidewalks and franchises",
+    "about": "Sidewalk permits, curb and gutter, restoration, franchise applications, rights-of-way",
+    "first": 235,
+    "last": 289,
+    "sections": 54
+   },
+   {
+    "key": "8",
+    "file": "08-water-service.md",
+    "label": "Title 8. Water service",
+    "name": "Water service",
+    "about": "Water fees, discontinuance, meters, watering restrictions, scarcity, private wastewater, mandatory system use",
+    "first": 292,
+    "last": 346,
+    "sections": 51
+   },
+   {
+    "key": "9",
+    "file": "09-building-codes.md",
+    "label": "Title 9. Building codes",
+    "name": "Building codes",
+    "about": "Building, electrical, plumbing and mechanical codes, permits, inspections, fees, appeals",
+    "first": 348,
+    "last": 375,
+    "sections": 26
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-land-use-1.md",
+    "label": "Title 10. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Lot frontage, boundary adjustments, off-street parking, recreational vehicle storage, temporary uses",
+    "part": 1,
+    "parts": 3,
+    "first": 376,
+    "last": 386,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-land-use-2.md",
+    "label": "Title 10. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Portable storage containers, rental housing, junk vehicles, dwelling size, yards, commercial vehicles",
+    "part": 2,
+    "parts": 3,
+    "first": 387,
+    "last": 446,
+    "sections": 57
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-land-use-3.md",
+    "label": "Title 10. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Site plans, gasoline pumps, sewage disposal, condominium projects, preliminary plans, development standards",
+    "part": 3,
+    "parts": 3,
+    "first": 447,
+    "last": 493,
+    "sections": 41
+   },
+   {
+    "key": "11",
+    "file": "11-subdivisions.md",
+    "label": "Title 11. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Sketch and preliminary plats, street standards, plat amendments, vacating streets, fees",
+    "first": 494,
+    "last": 507,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months old must be licensed and registered with the city, with proof of rabies shots. Owners may not let dogs run at large. Dogs of non-resident visitors are exempt.",
+    "sections": [
+     210,
+     214
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 5-2-4",
+      "file": "05-animals-and-pets.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 5-2-9",
+      "file": "05-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put polycarts at the city's pickup point by 7 a.m. on collection day, not out before the evening before. Dumpsters stay at their assigned spot; moving one costs a $50 fee.",
+    "sections": [
+     188
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 4-4-2",
+      "file": "04-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, occupants and agents must clear snow, hail or sleet from the paved sidewalk abutting their property within a reasonable time. After overnight storms, clear it before 9 a.m.",
+    "sections": [
+     234
+    ],
+    "cites": [
+     {
+      "n": 234,
+      "name": "Chapter 1",
+      "file": "06-atvs-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential lots: fences may be 4 feet tall in the required front yard and 6 feet in side and back yards. Corner lots are limited to 4 feet near the street.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 10-2-10",
+      "file": "10-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise disturbances are banned. From 9 p.m. to 7 a.m., radios, TVs and similar devices may not be plainly audible at the property line, or 50 feet away from a parked car.",
+    "sections": [
+     178
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 4-2A-3",
+      "file": "04-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18s may not be on streets, alleys, public places or vacant lots 11 p.m. to 5 a.m. without a guardian or police permit. No one may be in city parks 11 p.m. to 6 a.m.",
+    "sections": [
+     217,
+     269
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 5-3-2",
+      "file": "05-animals-and-pets.md"
+     },
+     {
+      "n": 269,
+      "name": "Chapter 6",
+      "file": "07-sidewalks-and-franchises.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the zoning administrator is needed to build or alter any structure, except a fence. New or changed wiring needs one too, except minor repairs like switches and cords.",
+    "sections": [
+     350,
+     353
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 9-1-3",
+      "file": "09-building-codes.md"
+     },
+     {
+      "n": 353,
+      "name": "§ 9-2-3",
+      "file": "09-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Yards and open space may not hold junk, debris or inoperable vehicles. One restorable vehicle may stay in a backyard for six months with the zoning administrator's approval.",
+    "sections": [
+     396,
+     436,
+     472
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "§ 10-5-14",
+      "file": "10-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 436,
+      "name": "§ 10-7-13",
+      "file": "10-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 10-13-11",
+      "file": "10-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the A-1 zone, sheds and garages must sit at least 20 feet behind the main building and 12 feet from its side wall. In the 10-6 chapter, 12 feet behind the main building.",
+    "sections": [
+     394,
+     408
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 10-5-5",
+      "file": "10-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 408,
+      "name": "§ 10-6-5",
+      "file": "10-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Set off 3 days before to 3 days after July 4, July 24, Jan. 1 or Chinese New Year. Sold June 20-July 25 and Dec. 20-Jan. 2.",
+    "sections": [
+     182,
+     180
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "§ 4-3-3",
+      "file": "04-nuisances-and-noise.md"
+     },
+     {
+      "n": 180,
+      "name": "Chapter 3",
+      "file": "04-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, manure or other refuse in the open or in a stove is banned. Burning community waste is allowed if safe and contained, after calling non-emergency dispatch.",
+    "sections": [
+     190
+    ],
+    "cites": [
+     {
+      "n": 190,
+      "name": "§ 4-4-4",
+      "file": "04-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs may not attack, chase or worry people, livestock or fowl, and owners are strictly liable. Owning a fierce, dangerous or vicious animal is unlawful. No breeds are named.",
+    "sections": [
+     211
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "§ 5-2-6",
+      "file": "05-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a city license if they run in-home child care or preschool, draw over ten vehicle trips a day, or need a fire or other agency license. Others are exempt.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 3-1-3",
+      "file": "03-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, transient merchants and anyone soliciting orders at homes need a city license first. Solicitors the occupant specifically invited are exempt, and some noncommercial groups are exempt.",
+    "sections": [
+     97,
+     96
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "§ 3-6-3",
+      "file": "03-business-licenses-1.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 3-6-2",
+      "file": "03-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may be driven on city streets within limits: not on streets posted 30 mph or more, not on HWY-191 or HWY-491 except at designated crossings, and not on sidewalks.",
+    "sections": [
+     228,
+     232
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "Chapter 3",
+      "file": "06-atvs-and-golf-carts.md"
+     },
+     {
+      "n": 232,
+      "name": "§ 6-3-6",
+      "file": "06-atvs-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Operating a public swimming pool, or letting the public use one, needs a Board of Health permit. The sections shown do not cover private backyard pools.",
+    "sections": [
+     193
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "Chapter 6",
+      "file": "04-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An uninhabitable noncomplying building not repaired within six months of written notice can lose its right to be rebuilt. Nuisances are defined in section 4-2-1-1.",
+    "sections": [
+     390,
+     162
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "Chapter 3",
+      "file": "10-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 162,
+      "name": "Chapter 1",
+      "file": "03-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Uncorrected violations in a notice of violation carry a $50 civil fine per day after the completion date, payable within 30 days. Letting a dog run at large is an infraction.",
+    "sections": [
+     170,
+     214
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "D. Civil Fines",
+      "file": "04-nuisances-and-noise.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 5-2-9",
+      "file": "05-animals-and-pets.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "rv-parking",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "State Fire Prevention Board safety rules for fireworks sellers, which the city adopts (§ 4-3-3)",
+   "Building codes the city has adopted, not named in the text shown (§ 9-1-2)"
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 18,
+   "fences": 3,
+   "noise": 4,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 10,
+   "traffic": 27,
+   "streets-and-sidewalks": 67,
+   "building-and-permits": 51,
+   "zoning": 127,
+   "housing-and-rentals": 25,
+   "nuisances": 37,
+   "home-business": 1,
+   "business-licenses": 84,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 11,
+   "utilities": 97,
+   "taxes-and-fees": 57,
+   "parks-and-public-property": 3,
+   "public-offenses": 35,
+   "health": 30,
+   "emergencies": 3,
+   "enforcement": 41,
+   "government": 45
+  }
+ }
+}

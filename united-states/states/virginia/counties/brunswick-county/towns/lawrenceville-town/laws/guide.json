@@ -1,0 +1,813 @@
+{
+ "us-va-lawrenceville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 711,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town charter, boundaries, officers and salaries, council meetings, license taxes, capitation tax",
+    "first": 6,
+    "last": 49,
+    "sections": 27
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, definitions, catchlines, severability, penalties, supplementation",
+    "first": 53,
+    "last": 67,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-council-rules-and-officers.md",
+    "label": "Chapter 2. Council rules and officers",
+    "name": "Council rules and officers",
+    "about": "Council meetings, quorum, ordinance publishing, officer terms, bonds, expense allowances",
+    "first": 80,
+    "last": 123,
+    "sections": 37
+   },
+   {
+    "key": "6",
+    "file": "06-handbills-and-public-notices.md",
+    "label": "Chapter 6. Handbills and public notices",
+    "name": "Handbills and public notices",
+    "about": "Damaging or removing posted handbills and public notices",
+    "first": 126,
+    "last": 126,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-minors-in-pool-rooms.md",
+    "label": "Chapter 10. Minors in pool rooms",
+    "name": "Minors in pool rooms",
+    "about": "Minors frequenting pool and billiard rooms, proprietor penalties",
+    "first": 129,
+    "last": 129,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-animals-and-livestock.md",
+    "label": "Chapter 14. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Livestock, vicious and guard dogs, animal seizure, confining female dogs in season",
+    "first": 132,
+    "last": 143,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-rental-housing-inspections.md",
+    "label": "Chapter 18. Rental housing inspections",
+    "name": "Rental housing inspections",
+    "about": "Rental inspection districts, certificates of compliance, inspection fees, appeals, multi-family complexes, penalties",
+    "first": 153,
+    "last": 182,
+    "sections": 27
+   },
+   {
+    "key": "22",
+    "file": "22-precious-metals-dealers.md",
+    "label": "Chapter 22. Precious metals dealers",
+    "name": "Precious metals dealers",
+    "about": "State precious metals dealer law adopted by reference",
+    "first": 185,
+    "last": 185,
+    "sections": 1
+   },
+   {
+    "key": "26",
+    "file": "26-cemetery-rules.md",
+    "label": "Chapter 26. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Burial spaces, title and transfers, disinterment, traffic rules, service charges, records",
+    "first": 190,
+    "last": 209,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-noise-control.md",
+    "label": "Chapter 30. Noise control",
+    "name": "Noise control",
+    "about": "Prohibited noise, sound pressure limits, meter testing, administration, penalties",
+    "first": 213,
+    "last": 221,
+    "sections": 8
+   },
+   {
+    "key": "34",
+    "file": "34-fireworks-ban.md",
+    "label": "Chapter 34. Fireworks ban",
+    "name": "Fireworks ban",
+    "about": "Fireworks use, sale, and trade ban, mayor-ordered public displays",
+    "first": 225,
+    "last": 225,
+    "sections": 1
+   },
+   {
+    "key": "38",
+    "file": "38-floodplain-rules.md",
+    "label": "Chapter 38. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Flood districts and floodway, official flood maps, variances, existing structures, hazard mitigation",
+    "first": 233,
+    "last": 252,
+    "sections": 19
+   },
+   {
+    "key": "42",
+    "file": "42-clean-premises-and-sanitation.md",
+    "label": "Chapter 42. Clean premises and sanitation",
+    "name": "Clean premises and sanitation",
+    "about": "Keeping premises clean, debris disposal, poultry and animal sanitation, town abatement costs",
+    "first": 258,
+    "last": 261,
+    "sections": 4
+   },
+   {
+    "key": "46",
+    "file": "46-fair-housing.md",
+    "label": "Chapter 46. Fair housing",
+    "name": "Fair housing",
+    "about": "Adopts federal and Virginia fair housing laws by reference",
+    "first": 263,
+    "last": 263,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-police-and-officer-offenses.md",
+    "label": "Chapter 50. Police and officer offenses",
+    "name": "Police and officer offenses",
+    "about": "Police uniforms, special officers, bribery, false reports, refusing to aid officers",
+    "first": 267,
+    "last": 273,
+    "sections": 6
+   },
+   {
+    "key": "54",
+    "file": "54-water-impoundment-protection.md",
+    "label": "Chapter 54. Water impoundment protection",
+    "name": "Water impoundment protection",
+    "about": "Intensive livestock facility limits, pollution rules near Great Creek impoundment",
+    "first": 276,
+    "last": 276,
+    "sections": 1
+   },
+   {
+    "key": "58",
+    "file": "58-public-order-offenses.md",
+    "label": "Chapter 58. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Peeping, bad checks, gambling, prostitution, concealed weapons, obscenity, begging, profane language",
+    "first": 311,
+    "last": 407,
+    "sections": 89
+   },
+   {
+    "key": "62",
+    "file": "62-garbage-and-trash-collection.md",
+    "label": "Chapter 62. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Garbage and rubbish containers, collection schedule, dumping, dead animals, collection fees",
+    "first": 412,
+    "last": 435,
+    "sections": 24
+   },
+   {
+    "key": "66",
+    "file": "66-streets-and-sidewalks.md",
+    "label": "Chapter 66. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Excavations, sidewalk obstructions, awnings, snow removal, driveways, culverts, sidewalk construction",
+    "first": 441,
+    "last": 462,
+    "sections": 22
+   },
+   {
+    "key": "70",
+    "file": "70-local-taxes.md",
+    "label": "Chapter 70. Local taxes",
+    "name": "Local taxes",
+    "about": "Natural gas consumer tax, due dates, penalties, exemptions, bank tax, collection",
+    "first": 476,
+    "last": 549,
+    "sections": 67
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-and-parking.md",
+    "label": "Chapter 74. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking limits, taxi insurance, license plate decals, vehicle auctions, blocked intersections",
+    "first": 555,
+    "last": 625,
+    "sections": 66
+   },
+   {
+    "key": "78",
+    "file": "78-sewer-use-and-discharge-rules-1.md",
+    "label": "Chapter 78. Sewer use and discharge rules (part 1 of 2)",
+    "name": "Sewer use and discharge rules",
+    "about": "Sewer connection permits, discharge limits, drought plan, pretreatment permits, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 639,
+    "last": 740,
+    "sections": 76
+   },
+   {
+    "key": "78",
+    "file": "78-sewer-use-and-discharge-rules-2.md",
+    "label": "Chapter 78. Sewer use and discharge rules (part 2 of 2)",
+    "name": "Sewer use and discharge rules",
+    "about": "Compliance reports, violation notices, hearings, cease and desist orders, fines, pretreatment fees",
+    "part": 2,
+    "parts": 2,
+    "first": 742,
+    "last": 785,
+    "sections": 43
+   },
+   {
+    "key": "b1",
+    "file": "b01-zoning-general-rules.md",
+    "label": "Chapter 1 (second numbering). Zoning general rules",
+    "name": "Zoning general rules",
+    "about": "Zoning title, authority, purpose, district classifications",
+    "first": 807,
+    "last": 810,
+    "sections": 4
+   },
+   {
+    "key": "b2",
+    "file": "b02-zoning-districts.md",
+    "label": "Chapter 2 (second numbering). Zoning districts",
+    "name": "Zoning districts",
+    "about": "District boundaries, manufactured housing, statement of intent, use regulations",
+    "first": 811,
+    "last": 814,
+    "sections": 4
+   },
+   {
+    "key": "b3",
+    "file": "b03-r-1-residential-district.md",
+    "label": "Chapter 3 (second numbering). R-1 residential district",
+    "name": "R-1 residential district",
+    "about": "Use by right, schools, area, setbacks, frontage, yards, height, corner lots, signs",
+    "first": 815,
+    "last": 826,
+    "sections": 12
+   },
+   {
+    "key": "b4",
+    "file": "b04-residential-district.md",
+    "label": "Chapter 4 (second numbering). Residential district",
+    "name": "Residential district",
+    "about": "Use by right, frontage, side and rear yards, height, site plans",
+    "first": 827,
+    "last": 838,
+    "sections": 12
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-district.md",
+    "label": "Chapter 5 (second numbering). Business district",
+    "name": "Business district",
+    "about": "General hospitals, parking, small business signs, screening, site plans, height, use rules",
+    "first": 839,
+    "last": 849,
+    "sections": 10
+   },
+   {
+    "key": "b6",
+    "file": "b06.md",
+    "label": "Chapter 6 (second numbering)",
+    "name": "",
+    "about": "Use by right, area, setbacks, frontage and yards, height, permitted use requirements",
+    "first": 850,
+    "last": 857,
+    "sections": 8
+   },
+   {
+    "key": "b7",
+    "file": "b07.md",
+    "label": "Chapter 7 (second numbering)",
+    "name": "",
+    "about": "Use by right, setbacks, frontage and yards, height, coverage limits",
+    "first": 858,
+    "last": 863,
+    "sections": 6
+   },
+   {
+    "key": "b8",
+    "file": "b08.md",
+    "label": "Chapter 8 (second numbering)",
+    "name": "",
+    "about": "Schools, government buildings, parks, cemeteries, pools, utilities, parking, signs",
+    "first": 864,
+    "last": 866,
+    "sections": 3
+   },
+   {
+    "key": "b9",
+    "file": "b09-parking-standards.md",
+    "label": "Chapter 9 (second numbering). Parking standards",
+    "name": "Parking standards",
+    "about": "Minimum off-street parking spaces, new buildings, dwelling units",
+    "first": 867,
+    "last": 868,
+    "sections": 2
+   },
+   {
+    "key": "b10",
+    "file": "b10-zoning-supplemental-rules.md",
+    "label": "Chapter 10 (second numbering). Zoning supplemental rules",
+    "name": "Zoning supplemental rules",
+    "about": "Supplemental signs, stormwater rules, screening and transitional yards, sight triangles, street yards",
+    "first": 869,
+    "last": 877,
+    "sections": 9
+   },
+   {
+    "key": "b11",
+    "file": "b11-nonconforming-uses-and-lots.md",
+    "label": "Chapter 11 (second numbering). Nonconforming uses and lots",
+    "name": "Nonconforming uses and lots",
+    "about": "Continuation, permits, repairs and maintenance, expansion, nonconforming lots, restoration",
+    "first": 878,
+    "last": 886,
+    "sections": 9
+   },
+   {
+    "key": "b12",
+    "file": "b12-site-plans.md",
+    "label": "Chapter 12 (second numbering). Site plans",
+    "name": "Site plans",
+    "about": "Developments requiring a site plan, plan contents, preparation and processing procedures",
+    "first": 887,
+    "last": 891,
+    "sections": 5
+   },
+   {
+    "key": "b13",
+    "file": "b13-road-widening-rules.md",
+    "label": "Chapter 13 (second numbering). Road widening rules",
+    "name": "Road widening rules",
+    "about": "Highway and street widening, administration, interpretation, existing plans",
+    "first": 892,
+    "last": 899,
+    "sections": 8
+   },
+   {
+    "key": "b14",
+    "file": "b14-board-of-zoning-appeals.md",
+    "label": "Chapter 14 (second numbering). Board of zoning appeals",
+    "name": "Board of zoning appeals",
+    "about": "Appeal powers and procedures for the zoning appeals board",
+    "first": 900,
+    "last": 903,
+    "sections": 4
+   },
+   {
+    "key": "b15",
+    "file": "b15-zoning-enforcement.md",
+    "label": "Chapter 15 (second numbering). Zoning enforcement",
+    "name": "Zoning enforcement",
+    "about": "Permit issuance, violation penalties, violation notices, rental property occupants",
+    "first": 904,
+    "last": 907,
+    "sections": 4
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-amendments.md",
+    "label": "Chapter 16 (second numbering). Zoning amendments",
+    "name": "Zoning amendments",
+    "about": "Zoning amendment procedure, public hearings, governing body votes, definitions",
+    "first": 908,
+    "last": 909,
+    "sections": 2
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-definitions.md",
+    "label": "Chapter 17 (second numbering). Zoning definitions",
+    "name": "Zoning definitions",
+    "about": "Definitions of accessory uses, floodplain, group homes, garages, gasoline stations",
+    "first": 910,
+    "last": 932,
+    "sections": 23
+   },
+   {
+    "key": "b18",
+    "file": "b18-floodplain-rules.md",
+    "label": "Chapter 18 (second numbering). Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Flood districts and overlays, existing structures, flood hazard mitigation, penalties",
+    "first": 933,
+    "last": 943,
+    "sections": 11
+   },
+   {
+    "key": "b22",
+    "file": "b22-courthouse-square-district.md",
+    "label": "Chapter 22 (second numbering). Courthouse Square district",
+    "name": "Courthouse Square district",
+    "about": "Statement of intent, public-use limits, special exception uses",
+    "first": 944,
+    "last": 946,
+    "sections": 3
+   },
+   {
+    "key": "b23",
+    "file": "b23-historic-district.md",
+    "label": "Chapter 23 (second numbering). Historic district",
+    "name": "Historic district",
+    "about": "Historic district boundaries, permit approvals, ancillary structures, North Main Street rules",
+    "first": 947,
+    "last": 958,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and occupants must keep grass and weeds at 12 inches or less, and fix it within ten days of written notice from the town manager.",
+    "sections": [
+     258
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 42-31",
+      "file": "42-clean-premises-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Household garbage goes in drained, approved containers of 20 gallons or less, weighing 50 pounds or less with contents. Set containers at the curb or sidewalk line for pickup.",
+    "sections": [
+     424,
+     419
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 62-48",
+      "file": "62-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 62-43",
+      "file": "62-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The occupant must clear snow from the sidewalk within five hours after it stops, or by 10 a.m. if it fell overnight. The owner does it when no occupant lives there.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 66-45",
+      "file": "66-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On residential, commercial or farmland, keep inoperable vehicles inside a closed building or screened from view. Town notice gives owners 21 days to remove them.",
+    "sections": [
+     619
+    ],
+    "cites": [
+     {
+      "n": 619,
+      "name": "§ 74-241",
+      "file": "74-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be on town streets or public places from 10 p.m. to 6 a.m. without a parent or adult in charge, and parents may not allow it.",
+    "sections": [
+     399
+    ],
+    "cites": [
+     {
+      "n": 399,
+      "name": "§ 58-423",
+      "file": "58-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise measured at the property line may not exceed 57 dB(A) in residential areas from 7 a.m. to 10 p.m., or 52 dB(A) overnight. Business and industrial limits are higher.",
+    "sections": [
+     218,
+     221
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "Environment",
+      "file": "30-noise-control.md"
+     },
+     {
+      "n": 221,
+      "name": "Maximum sound pressure levels",
+      "file": "30-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using, selling, transporting, displaying or trading fireworks is banned within town limits. The mayor may approve a public display by qualified people.",
+    "sections": [
+     225
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 34-1",
+      "file": "34-fireworks-ban.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "These sections set no general fence height. Where screening is required between incompatible uses, a fence or other architectural screen must be at least six feet tall.",
+    "sections": [
+     874
+    ],
+    "cites": [
+     {
+      "n": 874,
+      "name": "§ 10-6",
+      "file": "b10-zoning-supplemental-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds may cover at most half the house's area and can't be taller than it. Keep them behind the house, 10 feet from it and 5 feet from neighbors.",
+    "sections": [
+     827
+    ],
+    "cites": [
+     {
+      "n": 827,
+      "name": "§ 4-1",
+      "file": "b04-residential-district.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Class 1 misdemeanors carry up to $2,500 or 12 months in jail, class 2 up to $1,000 or six months. Each day a violation continues is a separate offense.",
+    "sections": [
+     61
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "§ 1-8",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "During town-set confinement periods of up to 10 days, dogs may not run loose. Fines are $25 to $100 per day.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 14-36",
+      "file": "14-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breeds. Keeping a vicious dog in town is unlawful, fined $100 to $500, and the court may order it put down.",
+    "sections": [
+     137,
+     135
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 14-32",
+      "file": "14-animals-and-livestock.md"
+     },
+     {
+      "n": 135,
+      "name": "§ 14-31",
+      "file": "14-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Units rented over 30 days in inspection districts need a current certificate of compliance before occupancy. Stays of 30 days or less are outside these rules.",
+    "sections": [
+     164,
+     174
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 18-76",
+      "file": "18-rental-housing-inspections.md"
+     },
+     {
+      "n": 174,
+      "name": "Buildings",
+      "file": "18-rental-housing-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit from the zoning administrator is needed before building, moving or adding to a structure. Rebuilding a conforming structure of the same size and use doesn't need one.",
+    "sections": [
+     891
+    ],
+    "cites": [
+     {
+      "n": 891,
+      "name": "Article 13. general provisions",
+      "file": "b12-site-plans.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed by right as a secondary use. Only family members living on the premises may work in one.",
+    "sections": [
+     827,
+     931
+    ],
+    "cites": [
+     {
+      "n": 827,
+      "name": "§ 4-1",
+      "file": "b04-residential-district.md"
+     },
+     {
+      "n": 931,
+      "name": "§ 17-3-43b",
+      "file": "b17-zoning-definitions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A license is required if you have no business address and live here, or work as an itinerant merchant or peddler. Peddlers pay $50 a year.",
+    "sections": [
+     484,
+     495
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "§ 70-33",
+      "file": "70-local-taxes.md"
+     },
+     {
+      "n": 495,
+      "name": "Taxation",
+      "file": "70-local-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe or dilapidated buildings get written notice giving the owner 10 to 90 days to repair or demolish. Unsafe buildings are posted and vacated until fixed.",
+    "sections": [
+     180,
+     181
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 18-101",
+      "file": "18-rental-housing-inspections.md"
+     },
+     {
+      "n": 181,
+      "name": "Buildings",
+      "file": "18-rental-housing-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "These sections don't name RVs, boats or trailers. Vehicles may not park on sidewalks, in front of driveways, or within 15 feet of a fire hydrant.",
+    "sections": [
+     586
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 74-114",
+      "file": "74-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "During a declared water emergency, the mayor or town manager may bar filling or refilling swimming pools. These sections set no other pool rules.",
+    "sections": [
+     680
+    ],
+    "cites": [
+     {
+      "n": 680,
+      "name": "§ 78-151",
+      "file": "78-sewer-use-and-discharge-rules-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "burning",
+   "golf-carts",
+   "garage-sales",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Traffic: the state motor vehicle laws in Code of Virginia title 46.2 are adopted by reference (§ 74-1).",
+   "Health: the Virginia Waterworks Regulations on cross-connection and backflow control are adopted by reference (§ 78-427)."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 4,
+   "fences": 6,
+   "noise": 8,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 61,
+   "traffic": 33,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 50,
+   "zoning": 143,
+   "housing-and-rentals": 32,
+   "nuisances": 20,
+   "home-business": 2,
+   "business-licenses": 30,
+   "fire-and-fireworks": 1,
+   "signs": 9,
+   "utilities": 118,
+   "taxes-and-fees": 96,
+   "parks-and-public-property": 25,
+   "public-offenses": 97,
+   "health": 28,
+   "emergencies": 46,
+   "enforcement": 91,
+   "government": 116
+  }
+ }
+}

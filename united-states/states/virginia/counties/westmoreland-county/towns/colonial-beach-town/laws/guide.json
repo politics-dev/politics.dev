@@ -1,0 +1,731 @@
+{
+ "us-va-colonial-beach-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 580,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, town incorporation, boundaries, council elections, transit system",
+    "first": 92,
+    "last": 107,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, definitions, continuation of ordinances, prior offenses, supplementation, penalties",
+    "first": 111,
+    "last": 122,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-town-manager-and-boards.md",
+    "label": "Chapter 2. Town manager and boards",
+    "name": "Town manager and boards",
+    "about": "Manager authority over staff, personnel rules, bonuses, parks and recreation commission, bylaws",
+    "first": 136,
+    "last": 173,
+    "sections": 33
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control-and-pets.md",
+    "label": "Chapter 3. Animal control and pets",
+    "name": "Animal control and pets",
+    "about": "Leash law, dangerous animals, livestock, fowl, dead animals, dog waste, bird sanctuary",
+    "first": 179,
+    "last": 190,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-automobile-graveyards.md",
+    "label": "Chapter 4. Automobile graveyards",
+    "name": "Automobile graveyards",
+    "about": "Automobile graveyard definition, violations, fencing rules",
+    "first": 193,
+    "last": 195,
+    "sections": 3
+   },
+   {
+    "key": "5",
+    "file": "05-beaches-boardwalk-and-boats.md",
+    "label": "Chapter 5. Beaches, boardwalk and boats",
+    "name": "Beaches, boardwalk and boats",
+    "about": "Beach and boardwalk rules, boats, no-wake areas, sand removal, animals, dog park",
+    "first": 200,
+    "last": 224,
+    "sections": 21
+   },
+   {
+    "key": "6",
+    "file": "06-bicycle-paths.md",
+    "label": "Chapter 6. Bicycle paths",
+    "name": "Bicycle paths",
+    "about": "Bicycle definition and bicycle path rules",
+    "first": 228,
+    "last": 230,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-buildings-floodplains-and-rentals.md",
+    "label": "Chapter 7. Buildings, floodplains and rentals",
+    "name": "Buildings, floodplains and rentals",
+    "about": "Dangerous buildings, street numbers, permit fees, floodplain rules, rental housing licenses and inspections",
+    "first": 235,
+    "last": 284,
+    "sections": 48
+   },
+   {
+    "key": "9",
+    "file": "09-erosion-and-sediment-control.md",
+    "label": "Chapter 9. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion control program, plan approval, permit fees, inspections, penalties, appeals",
+    "first": 287,
+    "last": 294,
+    "sections": 8
+   },
+   {
+    "key": "10",
+    "file": "10-fire-safety-and-burning.md",
+    "label": "Chapter 10. Fire safety and burning",
+    "name": "Fire safety and burning",
+    "about": "Fire chief authority, burning rules, open fire precautions, fireworks permits, hydrant use",
+    "first": 297,
+    "last": 308,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-trash-and-business-licenses.md",
+    "label": "Chapter 12. Trash and business licenses",
+    "name": "Trash and business licenses",
+    "about": "Trash containers, littering, business licenses, license exclusions, contractor insurance, fee remittance",
+    "first": 312,
+    "last": 369,
+    "sections": 48
+   },
+   {
+    "key": "14",
+    "file": "14-parking-and-motor-vehicles.md",
+    "label": "Chapter 14. Parking and motor vehicles",
+    "name": "Parking and motor vehicles",
+    "about": "Motor vehicle licenses, parking meters, disabled parking, snow routes, abandoned vehicles, inspections",
+    "first": 382,
+    "last": 448,
+    "sections": 51
+   },
+   {
+    "key": "15",
+    "file": "15-nuisances-and-noise.md",
+    "label": "Chapter 15. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Trash and weed conditions, abatement notices, appeals, noise limits, quiet zones",
+    "first": 450,
+    "last": 470,
+    "sections": 21
+   },
+   {
+    "key": "17",
+    "file": "17-public-offenses-and-conduct.md",
+    "label": "Chapter 17. Public offenses and conduct",
+    "name": "Public offenses and conduct",
+    "about": "Obstructing justice, curfew, loitering, begging, boardwalk obstructions, signs on poles",
+    "first": 478,
+    "last": 492,
+    "sections": 14
+   },
+   {
+    "key": "18",
+    "file": "18-auxiliary-police.md",
+    "label": "Chapter 18. Auxiliary police",
+    "name": "Auxiliary police",
+    "about": "Auxiliary police members, appointments, compensation, insurance, uniforms, mutual aid",
+    "first": 497,
+    "last": 512,
+    "sections": 11
+   },
+   {
+    "key": "19",
+    "file": "19-streets-and-sidewalks.md",
+    "label": "Chapter 19. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Gates opening onto sidewalks, hazardous deposits, street permits, utility work, pedestrian access",
+    "first": 515,
+    "last": 522,
+    "sections": 8
+   },
+   {
+    "key": "20",
+    "file": "20-local-taxes-and-levies.md",
+    "label": "Chapter 20. Local taxes and levies",
+    "name": "Local taxes and levies",
+    "about": "Personal property tax dates, 911 levy, elderly exemptions, rollback taxes, cigarette tax",
+    "first": 536,
+    "last": 638,
+    "sections": 94
+   },
+   {
+    "key": "21",
+    "file": "21-sewer-and-water-service-1.md",
+    "label": "Chapter 21. Sewer and water service (part 1 of 2)",
+    "name": "Sewer and water service",
+    "about": "Sanitary sewer connections, cross-connection checks, separate meters, prohibited discharges, pretreatment, water charges",
+    "part": 1,
+    "parts": 2,
+    "first": 647,
+    "last": 719,
+    "sections": 69
+   },
+   {
+    "key": "21",
+    "file": "21-sewer-and-water-service-2.md",
+    "label": "Chapter 21. Sewer and water service (part 2 of 2)",
+    "name": "Sewer and water service",
+    "about": "Water shutoffs, delinquent charges, sewer fees, extensions, plan approval, water shortage",
+    "part": 2,
+    "parts": 2,
+    "first": 720,
+    "last": 775,
+    "sections": 54
+   },
+   {
+    "key": "22",
+    "file": "22-weapons-and-firearms.md",
+    "label": "Chapter 22. Weapons and firearms",
+    "name": "Weapons and firearms",
+    "about": "Concealed weapons, firearm discharge, pneumatic guns, missiles, banned weapons, sales to minors",
+    "first": 776,
+    "last": 783,
+    "sections": 8
+   },
+   {
+    "key": "23",
+    "file": "23-technology-and-tourism-incentives.md",
+    "label": "Chapter 23. Technology and tourism incentives",
+    "name": "Technology and tourism incentives",
+    "about": "Technology and tourism zones, qualified business definitions, tax incentives",
+    "first": 788,
+    "last": 793,
+    "sections": 5
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-ordinance.md",
+    "label": "Chapter 1 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Authority, purpose, title and definitions for subdivision rules",
+    "first": 806,
+    "last": 810,
+    "sections": 4
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-ordinance.md",
+    "label": "Chapter 3 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Administration, duties, consultation, additional authority, right of appeal",
+    "first": 811,
+    "last": 815,
+    "sections": 5
+   },
+   {
+    "key": "b4",
+    "file": "b04-subdivision-ordinance.md",
+    "label": "Chapter 4 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Mutual responsibility, street standards, alleys, flood plain layout, surety, unsuitable land",
+    "first": 816,
+    "last": 825,
+    "sections": 10
+   },
+   {
+    "key": "b5",
+    "file": "b05-subdivision-ordinance.md",
+    "label": "Chapter 5 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Lot shape, remnants, corner and flag lots, access, low impact development, retention ponds",
+    "first": 826,
+    "last": 835,
+    "sections": 10
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivision-ordinance.md",
+    "label": "Chapter 6 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Minor subdivision plat requirements",
+    "first": 836,
+    "last": 838,
+    "sections": 3
+   },
+   {
+    "key": "b7",
+    "file": "b07-subdivision-ordinance.md",
+    "label": "Chapter 7 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Surveyor certification, pro-rata share payments, sidewalk extensions, phase I assessments",
+    "first": 840,
+    "last": 843,
+    "sections": 4
+   },
+   {
+    "key": "b8",
+    "file": "b08-subdivision-ordinance.md",
+    "label": "Chapter 8 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Civil penalties for violations, severability, repeal",
+    "first": 844,
+    "last": 846,
+    "sections": 3
+   },
+   {
+    "key": "b9",
+    "file": "b09-subdivision-ordinance.md",
+    "label": "Chapter 9 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Plat certifications, owner consent, surveyor certificate, approval certificate",
+    "first": 847,
+    "last": 850,
+    "sections": 4
+   },
+   {
+    "key": "b10",
+    "file": "b10-subdivision-ordinance.md",
+    "label": "Chapter 10 (second numbering). Subdivision ordinance",
+    "name": "Subdivision ordinance",
+    "about": "Final plats recorded within six months, plat validity",
+    "first": 851,
+    "last": 854,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set your town toter cart out on collection day by 7 a.m., handles outward, at the easement by the street. Bag household trash; loose trash isn't collected.",
+    "sections": [
+     315,
+     313
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 12-4",
+      "file": "12-trash-and-business-licenses.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 12-2",
+      "file": "12-trash-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Inside another person's home, sound may not exceed 55 dBA from 11 p.m. to 7 a.m., or 65 dBA from 7 a.m. to 11 p.m., with windows closed.",
+    "sections": [
+     465
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "§ 15-32",
+      "file": "15-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large off their owner's property. Fine is $100, or $200 for a repeat within 12 months. Dog park entry requires a valid county dog tag.",
+    "sections": [
+     181,
+     224
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 3-14",
+      "file": "03-animal-control-and-pets.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 5-61",
+      "file": "05-beaches-boardwalk-and-boats.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Keeping domestic fowl, pigeons or bees anywhere in town is unlawful, with a $100 civil penalty. Licensed businesses like slaughterhouses and zoos are exempt.",
+    "sections": [
+     187
+    ],
+    "cites": [
+     {
+      "n": 187,
+      "name": "§ 3-56",
+      "file": "03-animal-control-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and utility vehicles may use town streets, except State Route 205, and only sunrise to sunset unless lit. The driver needs a Virginia license and liability insurance.",
+    "sections": [
+     446,
+     448
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 14-95",
+      "file": "14-parking-and-motor-vehicles.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 14-97",
+      "file": "14-parking-and-motor-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a unit for habitation needs a yearly town license, $25 for the first unit plus $5 each more. Short-term rentals pay $45 quarterly for trash.",
+    "sections": [
+     277,
+     281,
+     320
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 7-53",
+      "file": "07-buildings-floodplains-and-rentals.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 7-57",
+      "file": "07-buildings-floodplains-and-rentals.md"
+     },
+     {
+      "n": 320,
+      "name": "§ 12-9",
+      "file": "12-trash-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles must sit in a closed building or behind a natural buffer or fence; a tarp doesn't count. The town may order removal and charge you.",
+    "sections": [
+     428,
+     429
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 14-78",
+      "file": "14-parking-and-motor-vehicles.md"
+     },
+     {
+      "n": 429,
+      "name": "§ 14-79",
+      "file": "14-parking-and-motor-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or brush may not exceed 12 inches on any property in town, including lots with buildings. After written notice, owners have 10 days to cut.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 15-2",
+      "file": "15-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No open fires on streets, public parking or the boardwalk; leaf burning with a permit is exempt. On your land, clear the area first to stop spread; fine $10 to $100.",
+    "sections": [
+     303,
+     302
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 10-4.1",
+      "file": "10-fire-safety-and-burning.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 10-4",
+      "file": "10-fire-safety-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are generally banned, except state-permissible ones and town-permitted displays. The sections show no set dates. Violations are Class 1 misdemeanors.",
+    "sections": [
+     306,
+     307
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 10-7",
+      "file": "10-fire-safety-and-burning.md"
+     },
+     {
+      "n": 307,
+      "name": "§ 10-8",
+      "file": "10-fire-safety-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be on streets or public places from 10 p.m. to 6 a.m. unless an adult is with them. Exceptions include work permits from the police chief.",
+    "sections": [
+     486
+    ],
+    "cites": [
+     {
+      "n": 486,
+      "name": "§ 17-9",
+      "file": "17-public-offenses-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools need a water meter, but the manager may let pools under 50,000 gallons share one. Filling a pool from outside town carries a $100 minimum for 5,000 gallons.",
+    "sections": [
+     682,
+     717
+    ],
+    "cites": [
+     {
+      "n": 682,
+      "name": "§ 21-36",
+      "file": "21-sewer-and-water-service-1.md"
+     },
+     {
+      "n": 717,
+      "name": "§ 21-71",
+      "file": "21-sewer-and-water-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yes. Get a $5 license from the town clerk for each yard sale. Limit three per location a year; daylight hours only; no posting on others' property without consent.",
+    "sections": [
+     356
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 13.1-32",
+      "file": "12-trash-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "The town requires a business license tax for residents with no other place of business. Apply before starting, or by March 1 for renewals.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 13.1-4",
+      "file": "12-trash-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants with no fixed place must get a town business license before starting.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 13.1-4",
+      "file": "12-trash-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Any citizen can report a dangerous or unsafe building to the town manager, who has it inspected. If unsafe, the building inspector posts a warning placard.",
+    "sections": [
+     235
+    ],
+    "cites": [
+     {
+      "n": 235,
+      "name": "§ 7-1",
+      "file": "07-buildings-floodplains-and-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping is unlawful on public beaches, boardwalk, sidewalks, parks and parking lots from 8 p.m. to 8 a.m., except Scout events approved by council.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 5-7",
+      "file": "05-beaches-boardwalk-and-boats.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Many town violations are misdemeanors, and each day a violation continues is a separate offense. Some carry civil penalties, such as $100 for a dog running loose.",
+    "sections": [
+     121,
+     181
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "§ 1-10",
+      "file": "01-code-rules-and-penalties.md"
+     },
+     {
+      "n": 181,
+      "name": "§ 3-14",
+      "file": "03-animal-control-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On listed snow routes, vehicles may not park when snow, ice, flood or high wind is threatened. Fine $50 plus removal and storage costs.",
+    "sections": [
+     426
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 14-68",
+      "file": "14-parking-and-motor-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In a floodplain, the building official will not issue a building permit until state and federal permits are shown or waived.",
+    "sections": [
+     247
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 7-29",
+      "file": "07-buildings-floodplains-and-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Any canine or crossbreed that bites, attacks or injures a person or a non-dog pet, or kills a companion animal, is dangerous.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 3-1",
+      "file": "03-animal-control-and-pets.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "snow",
+   "sheds",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning ordinance (App. A): districts and uses, referred to in the code (§ 7-39.3).",
+   "Virginia Uniform Statewide Building Code: inspection procedures the town follows (§ 7-55).",
+   "Virginia Statewide Fire Prevention Code: minimum terms for fireworks displays (§ 10-8)."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 2,
+   "fences": 3,
+   "noise": 18,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 48,
+   "traffic": 23,
+   "streets-and-sidewalks": 24,
+   "building-and-permits": 43,
+   "zoning": 63,
+   "housing-and-rentals": 12,
+   "nuisances": 29,
+   "home-business": 1,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 22,
+   "fire-and-fireworks": 11,
+   "signs": 3,
+   "utilities": 150,
+   "taxes-and-fees": 139,
+   "parks-and-public-property": 30,
+   "public-offenses": 31,
+   "health": 25,
+   "emergencies": 29,
+   "enforcement": 65,
+   "government": 84
+  }
+ }
+}

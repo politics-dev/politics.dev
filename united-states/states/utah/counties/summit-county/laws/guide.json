@@ -1,0 +1,709 @@
+{
+ "us-ut-summit-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1163,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the county code",
+    "first": 7,
+    "last": 7,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-county-code-and-administration-1.md",
+    "label": "Title 1. County code and administration (part 1 of 3)",
+    "name": "County code and administration",
+    "about": "Code amendments, definitions, misdemeanors, bonds, takings review, sale of county property",
+    "part": 1,
+    "parts": 3,
+    "first": 38,
+    "last": 99,
+    "sections": 59
+   },
+   {
+    "key": "1",
+    "file": "01-county-code-and-administration-2.md",
+    "label": "Title 1. County code and administration (part 2 of 3)",
+    "name": "County code and administration",
+    "about": "Enforcement, administrative citations, civil fees, council and manager, housing practices",
+    "part": 2,
+    "parts": 3,
+    "first": 100,
+    "last": 148,
+    "sections": 49
+   },
+   {
+    "key": "1",
+    "file": "01-county-code-and-administration-3.md",
+    "label": "Title 1. County code and administration (part 3 of 3)",
+    "name": "County code and administration",
+    "about": "Housing discrimination complaints, purchasing bids and proposals, emergency buys, county finance and investments",
+    "part": 3,
+    "parts": 3,
+    "first": 149,
+    "last": 179,
+    "sections": 30
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-and-boards-1.md",
+    "label": "Title 2. Special districts and boards (part 1 of 4)",
+    "name": "Special districts and boards",
+    "about": "Heritage commission, right-to-farm, board terms, mountain water district, audit committee, insurance",
+    "part": 1,
+    "parts": 4,
+    "first": 225,
+    "last": 292,
+    "sections": 68
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-and-boards-2.md",
+    "label": "Title 2. Special districts and boards (part 2 of 4)",
+    "name": "Special districts and boards",
+    "about": "Public arts, cemetery maintenance district, building authority, board members, insurance",
+    "part": 2,
+    "parts": 4,
+    "first": 293,
+    "last": 348,
+    "sections": 52
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-and-boards-3.md",
+    "label": "Title 2. Special districts and boards (part 3 of 4)",
+    "name": "Special districts and boards",
+    "about": "Wastewater systems, public sewer availability, service area rules, annual reports, special districts",
+    "part": 3,
+    "parts": 4,
+    "first": 349,
+    "last": 428,
+    "sections": 77
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-and-boards-4.md",
+    "label": "Title 2. Special districts and boards (part 4 of 4)",
+    "name": "Special districts and boards",
+    "about": "Historical society, open space advisory committee, criminal justice council, notification of interest",
+    "part": 4,
+    "parts": 4,
+    "first": 429,
+    "last": 488,
+    "sections": 56
+   },
+   {
+    "key": "3",
+    "file": "03-licenses-and-business-regulation-1.md",
+    "label": "Title 3. Licenses and business regulation (part 1 of 3)",
+    "name": "Licenses and business regulation",
+    "about": "Business licenses, fees, license review board, identification, appeals, open dump ban",
+    "part": 1,
+    "parts": 3,
+    "first": 514,
+    "last": 592,
+    "sections": 79
+   },
+   {
+    "key": "3",
+    "file": "03-licenses-and-business-regulation-2.md",
+    "label": "Title 3. Licenses and business regulation (part 2 of 3)",
+    "name": "Licenses and business regulation",
+    "about": "Local consent, transient rules, sales and transit taxes, special event permits",
+    "part": 2,
+    "parts": 3,
+    "first": 593,
+    "last": 650,
+    "sections": 58
+   },
+   {
+    "key": "3",
+    "file": "03-licenses-and-business-regulation-3.md",
+    "label": "Title 3. Licenses and business regulation (part 3 of 3)",
+    "name": "Licenses and business regulation",
+    "about": "Adult businesses, obscenity rules, employee licenses, alcohol bans, outcall services, appeals, penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 651,
+    "last": 665,
+    "sections": 15
+   },
+   {
+    "key": "4",
+    "file": "04-weeds-waste-and-water.md",
+    "label": "Title 4. Weeds, waste and water",
+    "name": "Weeds, waste and water",
+    "about": "Hydrant marking, dumpsters, loitering, noxious weeds, illicit discharges, watercourse protection",
+    "first": 673,
+    "last": 724,
+    "sections": 52
+   },
+   {
+    "key": "5",
+    "file": "05-animals-noise-and-emergencies.md",
+    "label": "Title 5. Animals, noise and emergencies",
+    "name": "Animals, noise and emergencies",
+    "about": "Animal control, stray dogs, kennel permits, noise limits, emergency powers, penalties",
+    "first": 730,
+    "last": 773,
+    "sections": 44
+   },
+   {
+    "key": "6",
+    "file": "06-driving-parking-and-idling.md",
+    "label": "Title 6. Driving, parking and idling",
+    "name": "Driving, parking and idling",
+    "about": "Driving rules, highway weight limits, standard parking rules, no-idling fines, parking fees",
+    "first": 779,
+    "last": 798,
+    "sections": 19
+   },
+   {
+    "key": "7",
+    "file": "07-streets-and-right-of-way.md",
+    "label": "Title 7. Streets and right-of-way",
+    "name": "Streets and right-of-way",
+    "about": "Franchises, excavation permits, snow removal priorities, snowmobiles, bicycles, construction mitigation",
+    "first": 806,
+    "last": 859,
+    "sections": 54
+   },
+   {
+    "key": "8",
+    "file": "08-utility-boxes-and-flags.md",
+    "label": "Title 8. Utility boxes and flags",
+    "name": "Utility boxes and flags",
+    "about": "Utility box marking, flag size and maintenance, penalties",
+    "first": 861,
+    "last": 864,
+    "sections": 4
+   },
+   {
+    "key": "9",
+    "file": "09-building-engineering-and-impact-fees.md",
+    "label": "Title 9. Building, engineering and impact fees",
+    "name": "Building, engineering and impact fees",
+    "about": "Adopted codes, transportation impact fees, stormwater plans, completion bonds, detention, engineering standards",
+    "first": 873,
+    "last": 925,
+    "sections": 43
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-1.md",
+    "label": "Title 10. Zoning and development code (part 1 of 7)",
+    "name": "Zoning and development code",
+    "about": "Zone districts, rural residential zone, setbacks, building height, use table, incentive density",
+    "part": 1,
+    "parts": 7,
+    "first": 926,
+    "last": 960,
+    "sections": 34
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-2.md",
+    "label": "Title 10. Zoning and development code (part 2 of 7)",
+    "name": "Zoning and development code",
+    "about": "Temporary and conditional uses, permits, plat requirements, master planned developments, subdivision plats",
+    "part": 2,
+    "parts": 7,
+    "first": 961,
+    "last": 993,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-3.md",
+    "label": "Title 10. Zoning and development code (part 3 of 7)",
+    "name": "Zoning and development code",
+    "about": "Development agreements, certificates of occupancy, watershed protection, critical lands, roads, trails, sidewalks",
+    "part": 3,
+    "parts": 7,
+    "first": 994,
+    "last": 1038,
+    "sections": 45
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-4.md",
+    "label": "Title 10. Zoning and development code (part 4 of 7)",
+    "name": "Zoning and development code",
+    "about": "Architecture rules, siding and roofs, irrigation, gas station canopies, lighting, accessory dwellings, improvements",
+    "part": 4,
+    "parts": 7,
+    "first": 1039,
+    "last": 1096,
+    "sections": 53
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-5.md",
+    "label": "Title 10. Zoning and development code (part 5 of 7)",
+    "name": "Zoning and development code",
+    "about": "Nonconforming uses, signs, home occupations, daycare, service stations, accessory buildings",
+    "part": 5,
+    "parts": 7,
+    "first": 1097,
+    "last": 1131,
+    "sections": 35
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-6.md",
+    "label": "Title 10. Zoning and development code (part 6 of 7)",
+    "name": "Zoning and development code",
+    "about": "Planning authority, county manager powers, planning commission, board of adjustment, violations and penalties",
+    "part": 6,
+    "parts": 7,
+    "first": 1132,
+    "last": 1159,
+    "sections": 28
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-and-development-code-7.md",
+    "label": "Title 10. Zoning and development code (part 7 of 7)",
+    "name": "Zoning and development code",
+    "about": "Adopted engineering provisions incorporated by reference, development code definitions",
+    "part": 7,
+    "parts": 7,
+    "first": 1160,
+    "last": 1161,
+    "sections": 2
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-districts-and-agriculture-1.md",
+    "label": "Title 11. Zoning districts and agriculture (part 1 of 4)",
+    "name": "Zoning districts and agriculture",
+    "about": "Agriculture protection areas, residential and agriculture zones, village overlay, light industrial, use table",
+    "part": 1,
+    "parts": 4,
+    "first": 1171,
+    "last": 1201,
+    "sections": 30
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-districts-and-agriculture-2.md",
+    "label": "Title 11. Zoning districts and agriculture (part 2 of 4)",
+    "name": "Zoning districts and agriculture",
+    "about": "Lot eligibility, subdivisions, site plans, conditional uses, variances, master planned developments",
+    "part": 2,
+    "parts": 4,
+    "first": 1202,
+    "last": 1234,
+    "sections": 32
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-districts-and-agriculture-3.md",
+    "label": "Title 11. Zoning districts and agriculture (part 3 of 4)",
+    "name": "Zoning districts and agriculture",
+    "about": "Home occupations, signs, fire and road standards, outdoor lighting, solar energy systems",
+    "part": 3,
+    "parts": 4,
+    "first": 1235,
+    "last": 1269,
+    "sections": 35
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-districts-and-agriculture-4.md",
+    "label": "Title 11. Zoning districts and agriculture (part 4 of 4)",
+    "name": "Zoning districts and agriculture",
+    "about": "Contractor yards, event parking, development fees, vested rights, board of adjustment, appeals",
+    "part": 4,
+    "parts": 4,
+    "first": 1270,
+    "last": 1306,
+    "sections": 36
+   },
+   {
+    "key": "12",
+    "file": "12-flood-damage-prevention.md",
+    "label": "Title 12. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, floodplain administration, permits, variances, floodways, violations",
+    "first": 1312,
+    "last": 1331,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "13-pipelines-and-pipeline-permits.md",
+    "label": "Title 13. Pipelines and pipeline permits",
+    "name": "Pipelines and pipeline permits",
+    "about": "Pipeline permits, drainage, excavation and reclamation rules, hazardous material pipelines, one-call",
+    "first": 1338,
+    "last": 1358,
+    "sections": 21
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Licenses are due 30 days after a dog turns four months, or 10 days after you get it. Off your property, dogs must be leashed or restrained.",
+    "sections": [
+     734,
+     738
+    ],
+    "cites": [
+     {
+      "n": 734,
+      "name": "§ 5-1-5",
+      "file": "05-animals-noise-and-emergencies.md"
+     },
+     {
+      "n": 738,
+      "name": "§ 5-1-9",
+      "file": "05-animals-noise-and-emergencies.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. Constructing or removing any building or structure in Snyderville Basin requires a county building permit first. Agricultural structures may be exempt (Appendix A).",
+    "sections": [
+     995,
+     1288
+    ],
+    "cites": [
+     {
+      "n": 995,
+      "name": "§ 10-3-20",
+      "file": "10-zoning-and-development-code-3.md"
+     },
+     {
+      "n": 1288,
+      "name": "Appendix a",
+      "file": "11-zoning-districts-and-agriculture-4.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In front setbacks, fences and retaining walls up to four feet are allowed. On corner lots, fences over three feet are barred within 25 feet of an intersection.",
+    "sections": [
+     934
+    ],
+    "cites": [
+     {
+      "n": 934,
+      "name": "F. Front Setback Exceptions",
+      "file": "10-zoning-and-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Large accessory buildings need a conditional use permit: lot of 1 acre or more, footprint 2,500 to 12,500 sq ft by lot size, 26-foot height limit, one per lot.",
+    "sections": [
+     1126
+    ],
+    "cites": [
+     {
+      "n": 1126,
+      "name": "D. Major Accessory Building",
+      "file": "10-zoning-and-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, in a single-family home, if it is incidental, low-traffic, and has no outside ads or retail sales. Class 1 bars customer visits and needs a business license.",
+    "sections": [
+     1235,
+     1109
+    ],
+    "cites": [
+     {
+      "n": 1235,
+      "name": "§ 11-6-3",
+      "file": "11-zoning-districts-and-agriculture-3.md"
+     },
+     {
+      "n": 1109,
+      "name": "B. Types of Home Based Businesses Permitted",
+      "file": "10-zoning-and-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No parking on sidewalks, or within 5 feet of driveways or hydrants. Unregistered or abandoned RVs and boats may not sit on Snyderville Basin roads.",
+    "sections": [
+     783,
+     686
+    ],
+    "cites": [
+     {
+      "n": 783,
+      "name": "§ 6-2-3",
+      "file": "06-driving-parking-and-idling.md"
+     },
+     {
+      "n": 686,
+      "name": "§ 4-3-1",
+      "file": "04-weeds-waste-and-water.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In Snyderville Basin, an unregistered, inoperable or abandoned vehicle may not sit on residential property, except as section 4-3-3 exempts.",
+    "sections": [
+     686
+    ],
+    "cites": [
+     {
+      "n": 686,
+      "name": "§ 4-3-1",
+      "file": "04-weeds-waste-and-water.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "From 9 p.m. to 7 a.m. Monday through Saturday, and before 9 a.m. Sunday, radios, TVs, instruments and similar devices may not be plainly audible beyond your property.",
+    "sections": [
+     759
+    ],
+    "cites": [
+     {
+      "n": 759,
+      "name": "§ 5-3-9",
+      "file": "05-animals-noise-and-emergencies.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "County dumpsters take household garbage only, for homes without curbside pickup, up to 1.3 cubic yards a month. Flatten cardboard; recycling goes in the recycling dumpster.",
+    "sections": [
+     678
+    ],
+    "cites": [
+     {
+      "n": 678,
+      "name": "§ 4-2-2",
+      "file": "04-weeds-waste-and-water.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In Snyderville Basin, open burning of rubbish or garbage is banned, and yard waste may be burned only when the fire district permits it.",
+    "sections": [
+     999
+    ],
+    "cites": [
+     {
+      "n": 999,
+      "name": "§ 10-4-2",
+      "file": "10-zoning-and-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "In wildfire fuel breaks, annual grasses within 30 feet of structures must be mowed to 4 inches or less. Other grass heights are not in the sections shown.",
+    "sections": [
+     1013
+    ],
+    "cites": [
+     {
+      "n": 1013,
+      "name": "c",
+      "file": "10-zoning-and-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "County snow removal is optional and selected, such as some Kimball Junction sidewalks. Pushing snow onto traveled streets or sidewalks is unlawful.",
+    "sections": [
+     825
+    ],
+    "cites": [
+     {
+      "n": 825,
+      "name": "§ 7-3-1",
+      "file": "07-streets-and-right-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Nightly rentals are licensed. The application lists the managing agent, each unit's street address, owner contact details and a sales tax number.",
+    "sections": [
+     546
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "A. Nightly Rental Licenses",
+      "file": "03-licenses-and-business-regulation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Holding more than four garage sales a year, each up to three days, makes you a garage sale dealer, who needs a business license.",
+    "sections": [
+     563
+    ],
+    "cites": [
+     {
+      "n": 563,
+      "name": "Article i. secondhand and junk dealers",
+      "file": "03-licenses-and-business-regulation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, if you are a solicitor selling at homes. Apply for a county solicitor's license, paying a fee and passing a state criminal background check.",
+    "sections": [
+     565,
+     569
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 3-1J-2",
+      "file": "03-licenses-and-business-regulation-1.md"
+     },
+     {
+      "n": 569,
+      "name": "§ 3-1J-8",
+      "file": "03-licenses-and-business-regulation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious animal must be restrained and muzzled off its owner's premises, and animal control may seize one it reasonably believes is vicious.",
+    "sections": [
+     741
+    ],
+    "cites": [
+     {
+      "n": 741,
+      "name": "§ 5-1-12",
+      "file": "05-animals-noise-and-emergencies.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Inside parks, no one may discharge fireworks without a special permit from the park's supervisory authority, such as for a fireworks show (park rules).",
+    "sections": [
+     838
+    ],
+    "cites": [
+     {
+      "n": 838,
+      "name": "H. Animals Prohibited; Exceptions",
+      "file": "07-streets-and-right-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations can bring fines up to $1,000 (class B misdemeanor) or $750 (class C misdemeanor or infraction), and jail up to six months for class B.",
+    "sections": [
+     51
+    ],
+    "cites": [
+     {
+      "n": 51,
+      "name": "Chapter 4 general penalty",
+      "file": "01-county-code-and-administration-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Shown rule: during a declared emergency, the county manager may set curfews in affected areas to protect life and property.",
+    "sections": [
+     770
+    ],
+    "cites": [
+     {
+      "n": 770,
+      "name": "§ 5-4-6",
+      "file": "05-animals-noise-and-emergencies.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "pools",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The International Building Code and other building and fire codes that structural work must follow (§ 10-3-20)."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 22,
+   "fences": 8,
+   "noise": 17,
+   "trash-and-burning": 26,
+   "parking-and-vehicles": 15,
+   "traffic": 38,
+   "streets-and-sidewalks": 83,
+   "building-and-permits": 96,
+   "zoning": 332,
+   "housing-and-rentals": 41,
+   "nuisances": 19,
+   "home-business": 5,
+   "business-licenses": 108,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 25,
+   "signs": 9,
+   "utilities": 123,
+   "taxes-and-fees": 104,
+   "parks-and-public-property": 91,
+   "public-offenses": 8,
+   "health": 34,
+   "emergencies": 50,
+   "enforcement": 129,
+   "government": 340
+  }
+ }
+}

@@ -1,0 +1,587 @@
+---
+code: us-tx-weatherford/code
+place: us-tx-weatherford
+chapter: "Title 13. Flood damage prevention"
+sections: "1509-1528"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_bc910a34264941ed17c8978d"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Title 13. Flood damage prevention
+
+[United States](../../../../../../../../README.md) › [Texas](../../../../../../README.md) › [Parker County, TX](../../../../README.md) › [Weatherford, TX](../../README.md) › [All chapters](README.md) › **Title 13. Flood damage prevention**
+
+Flood hazard areas, development permits, variances, floodway standards, penalties
+
+20 sections. The law starts [below the list](#1509): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 13-1-1 Statement of purpose](#1509) | Sets the flood chapter's goals: protect life, limit flood costs, and tell buyers when property is in a flood area. |
+| [§ 13-1-2 Methods of reducing flood losses](#1510) | Lists the flood chapter's methods: restrict risky uses, require protection, and control fill, grading and dredging. |
+| [§ 13-2-1 Definitions](#1511) | Defines flood terms, including substantial damage: repairs costing 50 percent or more of the structure's market value. |
+| [§ 13-3-1 Lands to which this chapter applies](#1512) | The flood chapter applies to all special flood hazard areas within city limits. |
+| [§ 13-3-2 Basis for establishing the areas of special flood hazard](#1513) | Adopts FEMA's April 5, 2019 Flood Insurance Study and rate maps to identify the special flood hazard areas. |
+| [§ 13-3-3 Establishment of development permit](#1514) | Requires a development permit to make sure construction and land changes follow the flood chapter. |
+| [§ 13-3-4 Compliance](#1515) | Buildings and land must fully follow the flood chapter and other rules when built, altered or changed in use. |
+| [§ 13-3-5 Abrogation and greater restrictions](#1516) | Flood rules don't cancel easements, covenants or deed restrictions, and the stricter rule controls if they conflict. |
+| [§ 13-3-6 Interpretation](#1517) | Flood provisions are minimum requirements, read liberally in the city's favor, and don't limit other state powers. |
+| [§ 13-3-7 Warning and disclaimer of liability](#1518) | The city isn't liable for flood damage from relying on the flood chapter; land outside flood zones can still flood. |
+| [§ 13-3-8 Severability](#1519) | If a court strikes part of the flood chapter, the rest of the ordinance stays in effect. |
+| [§ 13-3-9 Offense and penalties](#1520) | Violating the flood chapter is an offense, fined $1.00 to $500.00, and each day counts as a separate offense. |
+| [§ 13-4-1 Designation of the floodplain administrator](#1521) | The city engineer, or designee, is the floodplain administrator who runs the flood chapter and federal flood insurance rules. |
+| [§ 13-4-2 Duties and responsibilities of the floodplain administrator](#1522) | The floodplain administrator keeps flood records open to the public, reviews permits for flood safety, and approves or denies them. |
+| [§ 13-4-3 Permit procedures](#1523) | Permit applications need scaled plans showing elevations and the lowest floor height of new or substantially improved buildings. |
+| [§ 13-4-4 Variance procedures](#1524) | The appeal board decides flood variance requests and appeals, and bars variances that would raise flood levels in a floodway. |
+| [§ 13-5-1 General standards](#1525) | New buildings and major improvements must be anchored, use flood-resistant materials, and minimize flood damage. |
+| [§ 13-5-2 Specific standards](#1526) | New and substantially improved homes must raise the lowest floor two feet above base flood elevation. |
+| [§ 13-5-3 Standards for subdivision proposals](#1527) | Subdivisions and manufactured home parks in flood areas must follow the flood chapter's permit and standards rules. |
+| [§ 13-5-4 Floodways](#1528) | Floodways are extremely hazardous, so fill, new buildings and improvements are barred unless analysis shows no rise in flood levels. |
+
+<!-- section us-tx-weatherford/code/1509 -->
+<a name="1509"></a>
+
+## Sec. 13-1-1. Statement of purpose.
+
+<sub>[us-tx-weatherford/code/1509](#1509)</sub>
+
+It is the purpose of this chapter to promote the public health, safety and general welfare and to minimize public and private losses due to flood conditions in specific areas by provisions designed to:
+
+(1) Protect human life and health;
+
+(2) Minimize expenditure of public money for costly flood control projects;
+
+(3) Minimize the need for rescue and relief efforts associated with flooding and generally undertaken at the expense of the general public;
+
+(4) Minimize prolonged business interruptions;
+
+(5) Minimize damage to public facilities and utilities such as water and gas mains, electric, telephone and sewer lines, streets and bridges located in floodplains;
+
+(6) Help maintain a stable tax base by providing for the sound use and development of flood prone areas in such a manner as to minimize future flood blight areas; and
+
+(7) Insure that potential buyers are notified that property is in a flood area.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1510 -->
+<a name="1510"></a>
+
+## Sec. 13-1-2. Methods of reducing flood losses.
+
+<sub>[us-tx-weatherford/code/1510](#1510)</sub>
+
+In order to accomplish its purposes, this chapter uses the following methods:
+
+(1) Restrict or prohibit uses that are dangerous to health, safety or property in times of flood, or cause excessive increases in flood heights or velocities;
+
+(2) Require that uses vulnerable to floods, including facilities which serve such uses, be protected against flood damage at the time of initial construction;
+
+(3) Control the alteration of natural floodplains, stream channels, and natural protective barriers, which are involved in the accommodation of floodwaters;
+
+(4) Control filling, grading, dredging and other development which may increase flood damage;
+
+(5) Prevent or regulate the construction of flood barriers which will unnaturally divert floodwaters or which may increase flood hazards to other lands.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1511 -->
+<a name="1511"></a>
+
+## Sec. 13-2-1. Definitions.
+
+<sub>[us-tx-weatherford/code/1511](#1511)</sub>
+
+Unless specifically defined below, words or phrases used in this chapter shall be interpreted to give them the meanings they have in common usage and to give this chapter its most reasonable application.
+
+*Alluvial fan flooding* means flooding occurring on the surface of an alluvial fan or similar landform which originates at the apex and is characterized by high-velocity flows; active processes of erosion, sediment transport, and deposition; and unpredictable flow paths.
+
+*Apex* means a point on an alluvial fan or similar landform below which the flow path of the major stream that formed the fan becomes unpredictable and alluvial fan flooding can occur.
+
+*Area of shallow flooding* means a designated AC, AH, or VO zone on a community’s flood insurance rate map with a one percent change or greater annual chance of flooding to an average depth of one to three feet where a clearly defined channel does not exist, where the path of flooding is unpredictable and where velocity flow may be evident. Such flooding is characterized by ponding or sheet flow.
+
+*Area of special flood hazard* is the land in the floodplain within a community subject to a one percent or greater chance of flooding in any given year. The area may be designated as Zone A on the flood hazard boundary map (FHBM). After detailed ratemaking has been completed in
+WEATHERFORD CODE
+
+preparation for publication of the FIRM. Zone A usually is refined into Zones A, AE, AH, AC, AI-CC, VO, VI-30, VE or V.
+
+*Base flood* means the flood having a one percent chance of being equaled or exceeded in any given year.
+
+*Base flood elevation* means the computed elevation to which floodwater is anticipated to rise during the base flood. Base flood elevations (BFEs) are shown on flood insurance rate maps (FIRMs) and on the flood profiles. The BFE is the regulatory requirement for the elevation or floodproofing of structures. The relationship between the BFE and a structure’s elevation determines the flood insurance premium.
+
+*Basement* means any area of the building having its floor subgrade (below ground level) on all sides.
+
+*Critical feature* means an integral and readily identifiable part of a flood protection system, without which the flood protection provided by the entire system would be compromised.
+
+*Development* means any manmade change in improved and unimproved real estate, including, but not limited to, buildings or other structures, mining, dredging, filling, grading, paving, excavation or drilling operations or storage of equipment or materials.
+
+*Elevated building* means a non-basement building (i) built, in the case of a building in Zones AI-30, AE, A, A99, AC, AH, B, C, X, and D, to have the top of the elevated floor, or in the case of a building in Zones V1-30, yE, or V, to have the bottom of the lowest horizontal structure member of the elevated floor elevated above the ground level by means of pilings, columns (posts and piers), or shear walls parallel to the flow of the water and (ii) adequately anchored so as not to impair the structural integrity of the building during a flood of up to the magnitude of the base flood. In the case of Zones AI-30, AE, A, A99, AC, AH, B, C, X, and D, “elevated building” also includes a building elevated by means of fill or solid foundation perimeter walls with openings sufficient to facilitate the unimpeded movement of floodwaters. In the case of Zones VI-30, yE, or V, “elevated building” also includes a building
+
+otherwise meeting the definition of “elevated building,” even though the lower area is enclosed by means of breakaway walls if the breakaway walls met the standards of Section 60.3(e)(5) of the National Flood Insurance Program regulations.
+
+*Existing construction* means, for the purpose of determining rates, structures for which the “start of construction” commenced before the effective date of the FIRM or before January 1, 1975, for FIRMs effective before that date. “Existing construction” may also be referred to as “existing structures.”
+
+*Existing manufactured home park or subdivision* means a manufactured home park or subdivision for which the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including, at a minimum, the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads) is completed before the effective date of the floodplain management regulations adopted by a community.
+
+*Expansion to an existing manufactured home park or subdivision* means the preparation of additional sites by the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads).
+
+*Flood or flooding* means a general and temporary condition of partial or complete inundation of normally dry land areas from:
+
+(1) The overflow of inland or tidal waters.
+
+(2) The unusual and rapid accumulation of runoff of surface waters from any source.
+
+*Flood insurance rate map (FIRM)* means an official map of a community, on which the Federal Emergency Management Agency has delineated both the areas of special flood hazards and the risk premium zones applicable to the community.
+
+*Flood insurance study* is the official report provided by the Federal Emergency Management Agency. The report contains flood profiles, water surface elevation of the base flood, as well as the flood boundary-floodway map.
+
+*Floodplain or flood prone area* means any land area susceptible to being inundated by water from any source (see definition of flooding).
+
+*Floodplain management* means the operation of an overall program of corrective and preventive measures for reducing flood damage, including but not limited to emergency preparedness plans, flood control works and floodplain management regulations.
+
+*Floodplain management regulations* means zoning ordinances, subdivision regulations, building codes, health regulations, special purpose ordinances (such as a floodplain ordinance, grading ordinance and erosion control ordinance) and other applications of police power. The term describes such state or local regulations, in any combination thereof, which provide standards for the purpose of flood damage prevention and reduction.
+
+*Flood protection system* means those physical structural works for which funds have been authorized, appropriated, and expended and which have been constructed specifically to modify flooding in order to reduce the extent of the areas within a community subject to a "special flood hazard" and the extent of the depths of associated flooding. Such a system typically includes hurricane tidal barriers, dams, reservoirs, levees or dikes. These specialized flood modifying works are those constructed in conformance with sound engineering standards.
+
+*Flood proofing* means any combination of structural and non-structural additions, changes, or adjustments to structures which reduce or eliminate flood damage to real estate or improved real property, water and sanitary facilities, structures and their contents.
+
+*Floodway (regulatory floodway)* means the channel of a river or other watercourse and the adjacent land areas that must be reserved in order to discharge the base flood without cumulatively increasing the water surface elevation more than a designated height.
+
+*Functionally dependent use* means a use which cannot perform its intended purpose unless it is located or carried out in close proximity to water. The term includes only docking facilities, port facilities that are necessary for the loading and unloading of cargo or passengers, and ship building and ship repair facilities, but does not include long-term storage or related manufacturing facilities.
+
+*Highest adjacent grade* means the highest natural elevation of the ground surface prior to construction next to the proposed walls of a structure.
+
+*Historic structure* means any structure that is:
+
+(1) Listed individually in the National Register of Historic Places (a listing maintained by the Department of Interior) or preliminarily determined by the Secretary of the Interior as meeting the requirements for individual listing on the Natural Register;
+
+(2) Certified or preliminarily determined by the Secretary of the Interior as contributing to the historical significance of a registered historic district of a district preliminarily determined by the Secretary to qualify as a registered historic district;
+
+(3) Individually listed on a state inventory of historic places in states with historic preservation programs which have been approved by the Secretary of Interior; or
+
+(4) Individually listed on a local inventory of historic places in communities with historic preservation programs that have been certified either;
+
+a. By an approved state program as determined by the Secretary of the Interior or;
+
+b. Directly by the Secretary of the Interior in states without approved programs.
+
+*Levee* means a manmade structure, usually an earthen embankment, designed and constructed in accordance with sound engineering practices
+to contain, control, or divert the flow of water so as to provide protection from temporary flooding.
+
+*Levee system* means a flood protection system which consists of a levee, or levees, and associated structures, such as closure and drainage devices, which are constructed and operated in accordance with sound engineering practices.
+
+*Lowest floor* means the lowest floor of the lowest enclosed area (including basement). An unfinished or flood resistant enclosure, usable solely for parking of vehicles, building access or storage in an area other than a basement area is not considered a building’s lowest floor; provided that such enclosure is not built so as to render the structure in violation of the applicable non-elevation design requirement of Section 60.3 of the National Flood Insurance Program regulations.
+
+*Manufactured home* means a structure transportable in one or more sections, which is built on a permanent chassis and is designed for use with or without a permanent foundation when connected to the required utilities. The term “manufactured home” does not include a “recreational vehicle.”
+
+*Manufactured home park or subdivision* means a parcel (or contiguous parcels) of land divided into two or more manufactured home lots for rent or sale.
+
+*Mean sea level* means, for purposes of the National Flood Insurance Program, the North American Vertical Datum (NAVD) of 1988 or other datum, to which base flood elevations shown on a community’s flood insurance rate map are referenced.
+
+*New construction* means, for the purpose of determining insurance rates, structures for which the “start of construction” commenced on or after the effective date of an initial FIRM or after December 31, 1974, whichever is later, and includes any subsequent improvements to such structures. For floodplain management purposes, “new construction” means structures for which the “start of construction” commenced on or after the effective date of a floodplain management regulation adopted by a community and includes any subsequent improvements to such structures.
+
+*New manufactured home park or subdivision* means a manufactured home park or subdivision for which the construction of facilities for servicing the lots on which the manufactured homes are to be affixed (including at a minimum, the installation of utilities, the construction of streets, and either final site grading or the pouring of concrete pads) is completed on or after the effective date of floodplain management regulations adopted by a community.
+
+*Recreational vehicle* means a vehicle which is
+
+(1) Built on a single chassis;
+
+(2) Four hundred square feet or less when measured at the largest horizontal projections;
+
+(3) Designed to be self-propelled or permanently towable by a light duty truck; and
+
+(4) Designed primarily not for use as a permanent dwelling but as temporary living quarters for recreational, camping, travel, or seasonal use.
+
+*Start of construction* (for other than new construction or substantial improvements under the Coastal Barrier Resources Act (Pub. L. 97-348)). Includes substantial improvement and means the date the building permit was issued, provided the actual start of construction, repair, reconstruction, rehabilitation, addition, placement, or other improvement was within 180 days of the permit date. The actual start means either the first placement of permanent construction of a structure on a site, such as the pouring of slab or footings, the installation of piles, the construction of columns, or any work beyond the stage of excavation; or the placement of a manufactured home on a foundation. Permanent construction does not include land preparation, such as clearing, grading and filling; nor does it include the installation of streets and/or walkways; nor does it include excavation for basement, footings, piers or foundations or the erection of temporary forms; nor does it include the installation on the property of accessory buildings, such as garages or sheds not occupied as dwelling units or not part of the main structure. For a substantial improvement, the actual start of construction
+means the first alteration of any wall, ceiling, floor, or other structural part of a building, whether or not that alteration affects the external dimensions of the building.
+
+Structure means a walled and roofed building, including a gas or liquid storage tank that is principally above ground, as well as a manufactured home.
+
+*Substantial damage* means damage of any origin sustained by a structure whereby the cost of restoring the structure to its before damaged condition would equal or exceed 50 percent of the market value of the structure before the damage occurred.
+
+*Substantial improvement* means any reconstruction, rehabilitation, addition, or other improvement of a structure, the cost of which equals or exceeds 50 percent of the market value of the structure before "start of construction" of the improvement. This includes structures which have incurred "substantial damage," regardless of the actual repair work performed. The term does not, however, include either:
+
+(1) Any project for improvement of a structure to correct existing violations of state or local health, sanitary, or safety code specifications which have been identified by the local code enforcement official and which are the minimum necessary conditions; or
+
+(2) Any alteration of a "historic structure" provided that the alteration will not preclude the structure's continued designation as a "historic structure."
+
+*Variance* is a grant of relief to a person from the requirement of this chapter when specific enforcement would result in unnecessary hardship. A variance, therefore, permits construction or development in a manner otherwise prohibited by this chapter. (For full requirements see Section 60.6 of the National Flood Insurance Program regulations.)
+
+*Violation* means the failure of a structure or other development to be fully compliant with the community's floodplain management regulations. A structure or other development without the elevation certificate, other certifications, or
+
+other evidence of compliance required in Section 60.3(b)(5), (c)(4), (c)(10), (d)(3), (e)(2), (3),(4), or (e)(5) is presumed to be in violation until such time as that documentation is provided.
+
+*Water surface elevation* means the height, in relation to the North American Vertical Datum (NAVD) of 1988 (or other datum, where specified), of floods of various magnitudes and frequencies in the floodplains of coastal or riverine areas.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1512 -->
+<a name="1512"></a>
+
+## Sec. 13-3-1. Lands to which this chapter applies.
+
+<sub>[us-tx-weatherford/code/1512](#1512)</sub>
+
+This chapter shall apply to all areas of special flood hazard with the jurisdiction of the city.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1513 -->
+<a name="1513"></a>
+
+## Sec. 13-3-2. Basis for establishing the areas of special flood hazard.
+
+<sub>[us-tx-weatherford/code/1513](#1513)</sub>
+
+The areas of special flood hazard identified by the Federal Emergency Management Agency in a scientific and engineering report entitled, "The Flood Insurance Study for Parker County, Texas and Incorporated Areas, dated April 5, 2019, with accompanying flood insurance rate maps and any revisions thereto are hereby adopted by reference and declared to be a part of this chapter.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1514 -->
+<a name="1514"></a>
+
+## Sec. 13-3-3. Establishment of development permit.
+
+<sub>[us-tx-weatherford/code/1514](#1514)</sub>
+
+A development permit shall be required to ensure conformance with the provisions of this chapter.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1515 -->
+<a name="1515"></a>
+
+## Sec. 13-3-4. Compliance.
+
+<sub>[us-tx-weatherford/code/1515](#1515)</sub>
+
+No structure or land shall be located, altered, or have its use changed without full compliance with the terms of this chapter and other applicable regulations.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1516 -->
+<a name="1516"></a>
+
+## Sec. 13-3-5. Abrogation and greater restrictions.
+
+<sub>[us-tx-weatherford/code/1516](#1516)</sub>
+
+This chapter is not intended to repeal, abrogate, or impair any existing easements, covenants, or deed restrictions. However, where this chapter and another ordinance, easement, covenant, or deed restriction conflict or overlap, whichever imposes the more stringent restrictions shall prevail.
+
+(Ord. No. O2019-08, 3-26-19)
+
+---
+
+<!-- section us-tx-weatherford/code/1517 -->
+<a name="1517"></a>
+
+## Sec. 13-3-6. Interpretation.
+
+<sub>[us-tx-weatherford/code/1517](#1517)</sub>
+
+In the interpretation and application of this chapter, all provisions shall be:
+
+(1) Considered as minimum requirements;
+
+(2) Liberally construed in favor of the governing body; and
+
+(3) Deemed neither to limit nor repeal any other powers granted under state statutes.
+
+(Ord. No. O2019-08, 3-26-19)
+
+---
+
+<!-- section us-tx-weatherford/code/1518 -->
+<a name="1518"></a>
+
+## Sec. 13-3-7. Warning and disclaimer of liability.
+
+<sub>[us-tx-weatherford/code/1518](#1518)</sub>
+
+The degree of flood protection required by this chapter is considered reasonable for regulatory purposes and is based on scientific and engineering construction. On rare occasions greater floods can and will occur and flood heights may be increased by manmade or natural causes. This chapter does not imply that land outside the areas of special flood hazards or uses permitted within such areas will be free from flooding or flood damages. This chapter shall not create liability on the part of the city or any official or employee thereof for any flood damages that result from reliance on this chapter or any administrative decision lawfully made thereunder.
+
+(Ord. No. O2019-08, 3-26-19)
+
+---
+
+<!-- section us-tx-weatherford/code/1519 -->
+<a name="1519"></a>
+
+## Sec. 13-3-8. Severability.
+
+<sub>[us-tx-weatherford/code/1519](#1519)</sub>
+
+If any section, clause, sentence or phrase of this chapter is held to be invalid or unconstitutional by any court or competent jurisdiction, then said holding shall in no way affect the validity of the remaining portion of the ordinance.
+
+(Ord. No. O2019-08, 3-26-19)
+
+---
+
+<!-- section us-tx-weatherford/code/1520 -->
+<a name="1520"></a>
+
+## Sec. 13-3-9. Offense and penalties.
+
+<sub>[us-tx-weatherford/code/1520](#1520)</sub>
+
+(a) A person commits an offense if he constructs, locates, extends, converts, alters or causes to be constructed, located, extended, converted or altered land or a structure(s) without full compliance with the provisions of this chapter.
+
+(b) An offense under this section shall be punishable by a fine of not less than $1.00 nor more than $500.00. Each and every day that a violation of this chapter continues shall constitute a separate offense.
+
+(c) Nothing in this section shall be construed to limit or otherwise prevent the City from taking such other action as may be necessary to prevent or remedy a violation of this chapter.
+
+(Ord. No. O2019-08, 3-26-19)
+
+---
+
+<!-- section us-tx-weatherford/code/1521 -->
+<a name="1521"></a>
+
+## Sec. 13-4-1. Designation of the floodplain administrator.
+
+<sub>[us-tx-weatherford/code/1521](#1521)</sub>
+
+The city engineer, or his/her designee, is hereby appointed the floodplain administrator to administer and implement the provisions of this chapter and other appropriate sections of 44 CFR (National Flood Insurance Program Regulations) pertaining to floodplain management.
+
+(Ord. No. O2019-08, 3-26-19)
+
+---
+
+<!-- section us-tx-weatherford/code/1522 -->
+<a name="1522"></a>
+
+## Sec. 13-4-2. Duties and responsibilities of the floodplain administrator.
+
+<sub>[us-tx-weatherford/code/1522](#1522)</sub>
+
+Duties and responsibilities of the floodplain administrator shall include, but not be limited to, the following:
+
+(1) Maintain and hold open for public inspection all records pertaining to the provisions of this chapter;
+
+(2) Review the permit application to determine whether the proposed building site, including the placement of manufactured homes, will be reasonably safe from flooding;
+
+(3) Review, approve or deny all applications for development permits required by adoption of this chapter;
+(4) Review permits for proposed development to assure that all necessary permits have been obtained from those federal, state or local governmental agencies (including Section 404 of the Federal Water Pollution Control Act Amendments of 1972, 33 U.S.C. 1334) from which prior approval is required;
+
+(5) Where interpretation is needed as to the exact location of the boundaries of the areas of special flood hazards (for example, where there appears to be a conflict between a mapped boundary and actual field conditions) the floodplain administrator shall make the necessary interpretation:
+
+(6) Notify, in riverine situations, adjacent communities and the state coordinating agency which is the Texas Commission on Environmental Quality (TCEQ) and the Texas Water Development Board (TWDB). prior to any alteration or relocation of a watercourse, and submit evidence of such notification to the Federal Emergency Management Agency;
+
+(7) Assure that the flood carrying capacity within the altered or relocated portion of any watercourse is maintained:
+
+(8) When base flood elevation data has not been provided in accordance with section 13-3-2. the floodplain administrator shall obtain, review and reasonably utilize any base flood elevation data and floodway data available from a federal, state or other source, in order to administer the provisions of article V;
+
+(9) When a regulatory floodway has not been designated, the floodplain administrator must require that no new construction, substantial improvements, or other development (including fill) shall be permitted within Zones A and AE on the community’s FIRM, unless it is demonstrated that the cumulative effect of the proposed development, when combined with all other existing and anticipated development, will not increase the water surface elevation of the base flood more than one foot at any point within the community;
+
+(10) Under the provisions of 44 CFR Chapter 1, Section 65.12, of the National Flood Insurance Program regulations, a community may approve certain development in Zones A and AE on the community’s FIRM which increases the water surface elevation of the base flood by more than one foot, provided that the community first applies for a conditional FIRM revision through FEMA.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1523 -->
+<a name="1523"></a>
+
+## Sec. 13-4-3. Permit procedures.
+
+<sub>[us-tx-weatherford/code/1523](#1523)</sub>
+
+Application for a development permit shall be presented to the floodplain administrator on forms furnished by him and may include, but not be limited to, plans in duplicate drawn to scale showing the location, dimensions, and elevation of proposed landscape alterations, existing and proposed structures, including the placement of manufactured homes, and the location of the foregoing in relation to areas of special flood hazard. Additionally, the following information is required:
+
+(1) Elevation (in relation to mean sea level), of the lowest floor (including basement) of all new and substantially improved structures;
+
+(2) Elevation in relation to mean sea level to which any nonresidential structure shall be flood proofed;
+
+(3) A certificate from a registered professional engineer or architect that the nonresidential flood proofed structure shall meet the flood proofing criteria of subsection 13-5-2(2);
+
+(4) Description of the extent to which any watercourse or natural drainage will be altered or relocated as a result of proposed development;
+
+(5) Maintain a record of all such information in accordance with subsection 13-4-2(1).
+Approval or denial of a development permit by the floodplain administrator shall be based on all of the provisions of this chapter and the following relevant factors:
+
+(1) The danger to life and property due to flooding or erosion damage;
+
+(2) The susceptibility of the proposed facility and its contents to flood damage and the effect of such damage on the individual owner;
+
+(3) The danger that materials may be swept onto other lands to the injury of others;
+
+(4) The compatibility of the proposed use with existing and anticipated development;
+
+(5) The safety of access to the property in times of flood for ordinary and emergency vehicles;
+
+(6) The costs of providing governmental services during and after flood conditions including maintenance and repair of streets and bridges, and public utilities and facilities such as sewer, gas, electrical and water systems;
+
+(7) The expected heights, velocity, duration, rate of rise and sediment transport of the floodwaters and the effects of wave action, if applicable, expected at the site;
+
+(8) The necessity to the facility of a waterfront location, where applicable;
+
+(9) The availability of alternative locations, not subject to flooding or erosion damage, for the proposed use;
+
+(10) The relationship of the proposed use to the comprehensive plan for that area.
+
+A fee as established by resolution of the city council shall be assessed.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1524 -->
+<a name="1524"></a>
+
+## Sec. 13-4-4. Variance procedures.
+
+<sub>[us-tx-weatherford/code/1524](#1524)</sub>
+
+(a) The appeal board as established by the community shall hear and render judgment on requests for variances from the requirements of this chapter.
+
+(b) The appeal board shall hear and render judgment on an appeal only when it is alleged there is an error in any requirement, decision, or determination made by the floodplain administrator in the enforcement or administration of this chapter.
+
+(c) Any person or persons aggrieved by the decision of the appeal board may appeal such decision in the courts of competent jurisdiction.
+
+(d) The floodplain administrator shall maintain a record of all actions involving an appeal and shall report variances to the Federal Emergency Management Agency upon request.
+
+(e) Variances may be issued for the reconstruction, rehabilitation or restoration of structures listed on the National Register of Historic Places or the State Inventory of Historic Places, without regard to the procedures set forth in the remainder of this chapter.
+
+(f) Variances may be issued for new construction and substantial improvements to be erected on a lot of one-half acre or less in size contiguous to and surrounded by lots with existing structures constructed below the base flood level, providing the relevant factors in subsection 9.5-32(b)[sic] of this article have been fully considered. As the lot size increases beyond one-half acre, the technical justification required for issuing the variance increases.
+
+(g) Upon consideration of the factors noted above and the intent of this chapter, the appeal board may attach such conditions to the granting of variances as it deems necessary to further the purpose and objectives of this chapter (section 13-1-3).
+
+(h) Variances shall not be issued within any designated floodway if any increase in flood levels during the base flood discharge would result.
+
+(i) Variances may be issued for the repair or rehabilitation of historic structures upon a determination that the proposed repair or rehabilitation will not preclude the structure's continued designation as a historic structure
+and the variance is the minimum necessary to preserve the historic character and design of the structure.
+
+(j) Prerequisites for granting variances:
+
+(1) Variances shall only be issued upon a determination that the variance is the minimum necessary, considering the flood hazard, to afford relief.
+
+(2) Variances shall only be issued upon,
+
+a. showing a good and sufficient cause;
+
+b. a determination that failure to grant the variance would result in exceptional hardship to the applicant, and
+
+c. a determination that the granting of a variance will not result in increased flood heights, additional threats to public safety, extraordinary public expense, create nuisances, cause fraud on or victimization of the public, or conflict with existing local laws or ordinances.
+
+(3) Any applicant to whom a variance is granted shall be given written notice that the structure will be permitted to be built with the lowest floor elevation below the base flood elevation, and that the cost of flood insurance will be commensurate with the increased risk resulting from the reduced lowest floor elevation.
+
+Variances may be issued by a community for new construction and substantial improvements and for other development necessary for the conduct of a functionally dependent use provided that:
+
+(1) the criteria outlined in subsections 1-9 above are met, and
+
+(2) the structure or other development is protected by methods that minimize flood damages during the base flood and create no additional threats to public safety.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1525 -->
+<a name="1525"></a>
+
+## Sec. 13-5-1. General standards.
+
+<sub>[us-tx-weatherford/code/1525](#1525)</sub>
+
+In all areas of special flood hazards the following provisions are required for all new construction and substantial improvements.
+
+(1) All new construction or substantial improvements shall be designed (or modified) and adequately anchored to prevent flotation, collapse or lateral movement of the structure resulting from hydrodynamic and hydrostatic loads, including the effects of buoyancy;
+
+(2) All new construction or substantial improvements shall be constructed by methods and practices that minimize flood damage;
+
+(3) All new construction or substantial improvements shall be constructed with materials resistant to flood damage;
+
+(4) All new construction or substantial improvements shall be constructed with electrical, heating, ventilation, plumbing, and air conditioning equipment and other service facilities that are designed and/or located so as to prevent water from entering or accumulating within the components during conditions of flooding;
+
+(5) All new and replacement water supply systems shall be designed to minimize or eliminate infiltration of floodwaters into the system;
+
+(6) New and replacement sanitary sewage systems shall be designed to minimize or eliminate infiltration of floodwaters into the system and discharge from the systems into floodwaters; and,
+
+(7) On-site waste disposal systems shall be located to avoid impairment to them or contamination from them during flooding.
+
+(Ord. No. O2019-08, 3-26-19)
+$\S$ 13-5-2
+
+<!-- section us-tx-weatherford/code/1526 -->
+<a name="1526"></a>
+
+## Sec. 13-5-2. Specific standards.
+
+<sub>[us-tx-weatherford/code/1526](#1526)</sub>
+
+In all areas of special flood hazards where base flood elevation data has been provided as set forth in (i) section 13-2-2, (ii) subsection 13-4-2(8), or (iii) subsection 13-5-3(c), the following provisions are required:
+
+(1) *Residential construction.* New construction and substantial improvement of any residential structure shall have the lowest floor (including basement), elevated to two feet above the base flood elevation. A registered professional engineer, architect, or land surveyor shall submit a certification to the floodplain administrator that the standard of this subsection as proposed in subsection 13-4-3(a)(1) [sic], is satisfied.
+
+(2) *Nonresidential construction.* New construction and substantial improvements of any commercial, industrial or other nonresidential structure shall either have the lowest floor (including basement) elevated to two feet above the base flood level or together with attendant utility and sanitary facilities, be designed so that from below to two feet above the base flood level, the structure is watertight with walls substantially impermeable to the passage of water and with structural components having the capability of resisting hydrostatic and hydrodynamic loads and effects of buoyancy. A registered professional engineer or architect shall develop and/or review structural design, specifications, and plans for the construction, and shall certify that the design and methods of construction are in accordance with accepted standards of practice as outlined in this subsection. A record of such certification which includes the specific elevation (in relation to mean sea level) to which such structures are flood proofed shall be maintained by the floodplain administrator.
+
+(3) *Enclosures.* New construction and substantial improvements, with fully enclosed areas below the lowest floor that are usable solely for parking of vehicles, building access or storage in an area other than a basement and which are subject to flooding, shall be designed to automatically equalize hydrostatic flood forces on exterior walls by allowing for the entry and exit of floodwaters. Designs for meeting this requirement must either be certified by a registered professional engineer or architect or meet or exceed the following minimum criteria:
+
+a. A minimum of two openings having a total net area of not less than one square inch for every square foot of enclosed area subject to flooding shall be provided on at least two separate walls.
+
+b. The bottom of all openings shall be no higher than one foot above grade.
+
+c. Openings may be equipped with screens, louvers, valves, or other coverings or devices provided that they permit the automatic entry and exit of floodwaters.
+
+(4) *Manufactured homes:*
+
+a. Require that all manufactured homes to be placed with Zone A on a community’s FHBM or FIRM shall be installed using methods and practices which minimize flood damage. For the purposes of this requirement, manufactured homes must be elevated and anchored to resist flotation, collapse, or lateral movement. Methods of anchoring may include, but are not limited to, use of over-the-top or frame ties to ground anchors. This requirement is in addition to applicable state and local anchoring requirements for resisting wind forces.
+
+b. Require that manufactured homes that are placed or substantially improved within Zones A and AE on the community’s FIRM on sites
+
+1. outside of a manufactured home park or subdivision;
+2. in a new manufactured home park or subdivision;
+
+3. in an expansion to an existing manufactured home park or subdivision; or
+
+4. in an existing manufactured home park or subdivision on which a manufactured home has incurred "substantial damage" as a result of a flood, be elevated on a permanent foundation such that the lowest floor of the manufactured home is elevated to two feet above the base flood elevation and be securely anchored to an adequately anchored foundation system to resist flotation, collapse, and lateral movement.
+
+c. Require that manufactured homes be placed or substantially improved on sites in an existing manufactured home park or subdivision with Zones A and AE on the community's FIRM that are not subject to the provisions of paragraph (4) of this section be elevated so that either:
+
+1. The lowest floor of the manufactured home is two feet above the base flood elevation, or
+
+2. The manufactured home chassis is supported by reinforced piers or other foundation elements of at least equivalent strength that are no less than 36 inches in height above grade and be securely anchored to an adequately anchored foundation system to resist flotation, collapse, and lateral movement.
+
+(5) Recreational vehicles. Require that recreational vehicles placed on sites within Zones A and AE on the community's FIRM either:
+
+a. be on the site for fewer than 180 consecutive days;
+
+b. be fully licensed and ready for highway use; or
+
+c. meet the permit requirements of subsection 13-4-3, and the elevation and anchoring requirements for "manufactured homes" in paragraph (4) of this section.
+
+A recreational vehicle is ready for highway use if it is on its wheels or jacking system, is attached to the site only by quick disconnect type utilities and security devices, and has no permanently attached additions.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1527 -->
+<a name="1527"></a>
+
+## Sec. 13-5-3. Standards for subdivision proposals.
+
+<sub>[us-tx-weatherford/code/1527](#1527)</sub>
+
+(a) All subdivision proposals including the placement of manufactured home parks and subdivisions shall be consistent with sections 13-1-2, 13-13, and 13-1-4 of this chapter.
+
+(b) All proposals for the development of subdivisions including the placement of manufactured home parks and subdivisions shall meet development permit requirements of section 13-3-3, section 13-4-4; and the provisions of article V [sic] of this chapter.
+
+(c) Base flood elevation data shall be generated for subdivision proposals and other proposed development including the placement of manufactured home parks and subdivisions which is greater than 50 lots or five acres, whichever is lesser, if not otherwise provided pursuant to section 13-3-2 or subsection 13-4-2(8) of this chapter.
+
+(d) All subdivision proposals including the placement of manufactured home parks and subdivisions shall have adequate drainage provided to reduce exposure to flood hazards.
+
+(e) All subdivision proposals including the placement of manufactured home parks and subdivisions shall have public utilities and facilities such as sewer, gas, electrical and water systems located and constructed to minimize or eliminate flood damage.
+
+(Ord. No. O2019-08, 3-26-19)
+
+<!-- section us-tx-weatherford/code/1528 -->
+<a name="1528"></a>
+
+## Sec. 13-5-4. Floodways.
+
+<sub>[us-tx-weatherford/code/1528](#1528)</sub>
+
+Floodways located within areas of special flood hazard established in section 13-3-2, are areas designated as floodways. Since the floodway is an extremely hazardous area due to the velocity of floodwaters which carry debris, potential projectiles and erosion potential, the following provisions shall apply:
+
+(1) Encroachments are prohibited, including fill, new construction, substantial improvements and other development within the adopted regulatory floodway unless it has been demonstrated through hydrologic and hydraulic analyses performed in accordance with standard engineering practice that the proposed encroachment would not result in any increase in flood levels within the community during the occurrence of the base flood discharge.
+
+(2) If subsection (1) above is satisfied, all new construction and substantial improvements shall comply with all applicable flood hazard reduction provisions of article V [sic].
+
+(3) Under the provisions of 44 CFR Chapter 1, Section 65.12, of the National Flood Insurance Regulations, a community may permit encroachments within the adopted regulatory floodway that would result in an increase in base flood elevations, provided that the community first applies for a conditional FIRM and floodway revision through FEMA.
+
+(Ord. No. O2019-08, 3-26-19)

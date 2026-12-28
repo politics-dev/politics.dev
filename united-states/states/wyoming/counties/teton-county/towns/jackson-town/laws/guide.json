@@ -1,0 +1,420 @@
+{
+ "us-wy-jackson-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 749,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Applicability, title, authority, purpose and intent of the land development code",
+    "first": 21,
+    "last": 30,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-land-development-rules.md",
+    "label": "Title 1. Land development rules",
+    "name": "Land development rules",
+    "about": "Community vision, growth management, zone map, nonconforming uses, violations, amendments",
+    "first": 31,
+    "last": 86,
+    "sections": 52
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-development-1.md",
+    "label": "Title 2. Zoning and development (part 1 of 3)",
+    "name": "Zoning and development",
+    "about": "Character zones, pedestrian frontage, transparency, blank walls, bulk and mass, lot standards",
+    "part": 1,
+    "parts": 3,
+    "first": 87,
+    "last": 177,
+    "sections": 82
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-development-2.md",
+    "label": "Title 2. Zoning and development (part 2 of 3)",
+    "name": "Zoning and development",
+    "about": "Density, setbacks, steep slopes, vehicle access, design guidelines, operational standards",
+    "part": 2,
+    "parts": 3,
+    "first": 178,
+    "last": 262,
+    "sections": 61
+   },
+   {
+    "key": "2",
+    "file": "02-zoning-and-development-3.md",
+    "label": "Title 2. Zoning and development (part 3 of 3)",
+    "name": "Zoning and development",
+    "about": "Conditional use permits, business park, mobile home parks, parking screens, grading, infrastructure",
+    "part": 3,
+    "parts": 3,
+    "first": 266,
+    "last": 336,
+    "sections": 54
+   },
+   {
+    "key": "3",
+    "file": "03-rural-zones.md",
+    "label": "Title 3. Rural zones",
+    "name": "Rural zones",
+    "about": "Rural residential zone, legacy zones, subdivisions, scale of use, infrastructure",
+    "first": 341,
+    "last": 354,
+    "sections": 11
+   },
+   {
+    "key": "4",
+    "file": "04-special-purpose-zones.md",
+    "label": "Title 4. Special purpose zones",
+    "name": "Special purpose zones",
+    "about": "Civic zones, planned resort zones, planned unit developments, Downtown Design Overlay, structure location",
+    "first": 355,
+    "last": 394,
+    "sections": 27
+   },
+   {
+    "key": "5",
+    "file": "05-development-standards-1.md",
+    "label": "Title 5. Development standards (part 1 of 2)",
+    "name": "Development standards",
+    "about": "Wetland and waterbody buffers, wildlife fencing, trumpeter swans, bald eagles, scenic standards",
+    "part": 1,
+    "parts": 2,
+    "first": 395,
+    "last": 437,
+    "sections": 41
+   },
+   {
+    "key": "5",
+    "file": "05-development-standards-2.md",
+    "label": "Title 5. Development standards (part 2 of 2)",
+    "name": "Development standards",
+    "about": "Steep slopes, floodplains, drainageways, grading, landscaping, signs, historic register",
+    "part": 2,
+    "parts": 2,
+    "first": 438,
+    "last": 498,
+    "sections": 55
+   },
+   {
+    "key": "6",
+    "file": "06-land-uses-parking-and-housing-1.md",
+    "label": "Title 6. Land uses, parking and housing (part 1 of 2)",
+    "name": "Land uses, parking and housing",
+    "about": "Use schedule, accessory uses, home daycare, temporary uses, vehicle and bicycle parking",
+    "part": 1,
+    "parts": 2,
+    "first": 503,
+    "last": 562,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-land-uses-parking-and-housing-2.md",
+    "label": "Title 6. Land uses, parking and housing (part 2 of 2)",
+    "name": "Land uses, parking and housing",
+    "about": "Parking standards, snow storage, workforce housing requirements, refuse, vibration, electrical disturbances",
+    "part": 2,
+    "parts": 2,
+    "first": 563,
+    "last": 618,
+    "sections": 47
+   },
+   {
+    "key": "7",
+    "file": "07-subdivisions-and-roads.md",
+    "label": "Title 7. Subdivisions and roads",
+    "name": "Subdivisions and roads",
+    "about": "Subdivision types, roads, pavement, water and sewer systems, irrigation, utilities",
+    "first": 619,
+    "last": 653,
+    "sections": 31
+   },
+   {
+    "key": "8",
+    "file": "08-permits-and-enforcement-1.md",
+    "label": "Title 8. Permits and enforcement (part 1 of 3)",
+    "name": "Permits and enforcement",
+    "about": "Environmental analysis, neighborhood meetings, sketch plans, building permits, sign permits",
+    "part": 1,
+    "parts": 3,
+    "first": 660,
+    "last": 727,
+    "sections": 68
+   },
+   {
+    "key": "8",
+    "file": "08-permits-and-enforcement-2.md",
+    "label": "Title 8. Permits and enforcement (part 2 of 3)",
+    "name": "Permits and enforcement",
+    "about": "Subdivision plats, exempt land divisions, interpretations, zoning map amendments, variances, appeals",
+    "part": 2,
+    "parts": 3,
+    "first": 728,
+    "last": 807,
+    "sections": 80
+   },
+   {
+    "key": "8",
+    "file": "08-permits-and-enforcement-3.md",
+    "label": "Title 8. Permits and enforcement (part 3 of 3)",
+    "name": "Permits and enforcement",
+    "about": "Violations, permit revocation, enforcement duties, town boards, hearing officer, housing director",
+    "part": 3,
+    "parts": 3,
+    "first": 808,
+    "last": 839,
+    "sections": 26
+   },
+   {
+    "key": "9",
+    "file": "09-measurements-and-parking.md",
+    "label": "Title 9. Measurements and parking",
+    "name": "Measurements and parking",
+    "about": "Floor area, building height, setbacks, blank walls, parking minimums, bicycle racks",
+    "first": 840,
+    "last": 893,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "All uses must follow the noise standards in Chapter 9.44 of the Jackson Municipal Code. The decibel limits and hours are in that chapter, not in this excerpt.",
+    "sections": [
+     603
+    ],
+    "cites": [
+     {
+      "n": 603,
+      "name": "§ 6.4.3",
+      "file": "06-land-uses-parking-and-housing-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "The Town Council can seek fines, abatement and injunctions, and code officers can issue citations. Starting work without a required permit means paying twice the permit fee.",
+    "sections": [
+     808,
+     809
+    ],
+    "cites": [
+     {
+      "n": 808,
+      "name": "§ 8.9.1",
+      "file": "08-permits-and-enforcement-3.md"
+     },
+     {
+      "n": 809,
+      "name": "§ 8.9.2",
+      "file": "08-permits-and-enforcement-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit must be issued before construction starts. The Building Official approves, conditions or denies it under the Town's adopted Building and Fire Codes.",
+    "sections": [
+     703
+    ],
+    "cites": [
+     {
+      "n": 703,
+      "name": "Building Permit",
+      "file": "08-permits-and-enforcement-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "In the listed residential zones (NL-1 to NL-5, NM-1, NM-2, NH-1, R, MHP, OR), stays under 30 days are limited to 3 rentals a year and 60 rental days in total.",
+    "sections": [
+     517
+    ],
+    "cites": [
+     {
+      "n": 517,
+      "name": "B. Conventional Lodging",
+      "file": "06-land-uses-parking-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses: only residents may work there, up to 25% of the home's habitable floor area, on-site parking only, no window display, and one wall sign up to 2 square feet.",
+    "sections": [
+     540,
+     542
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 1",
+      "file": "06-land-uses-parking-and-housing-1.md"
+     },
+     {
+      "n": 542,
+      "name": "§ 3",
+      "file": "06-land-uses-parking-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In the NRO, fences other than livestock fences can be 38 inches tall at most, livestock fences 42 inches. Within a corner sight triangle, nothing over 2.5 feet tall.",
+    "sections": [
+     406,
+     639
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 5.1.2",
+      "file": "05-development-standards-1.md"
+     },
+     {
+      "n": 639,
+      "name": "K. Vertical Alignment",
+      "file": "07-subdivisions-and-roads.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles can't be stored in required off-street parking, and repair work leaving a vehicle inoperable over 24 hours isn't allowed there. On vacant residential land, a vehicle can't stay over three consecutive days.",
+    "sections": [
+     564,
+     601
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 6.2.4",
+      "file": "06-land-uses-parking-and-housing-2.md"
+     },
+     {
+      "n": 601,
+      "name": "C. Vehicle and Equipment Storage-Vacant Property",
+      "file": "06-land-uses-parking-and-housing-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Only for buildings on the Jackson Historic Register: owners must prevent significant exterior deterioration. The Town must give notice and reasonable time to repair before enforcing.",
+    "sections": [
+     497
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 5.9.7",
+      "file": "05-development-standards-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "These sections cover only vacant residential land: boats, trailers, RVs and similar vehicles may not be stored there more than three consecutive days.",
+    "sections": [
+     601
+    ],
+    "cites": [
+     {
+      "n": 601,
+      "name": "C. Vehicle and Equipment Storage-Vacant Property",
+      "file": "06-land-uses-parking-and-housing-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds not made a permanent part of a structure are prohibited in the NL-5 zone. In the Business Park zone, detached buildings under 14 feet need 5-foot side and rear setbacks.",
+    "sections": [
+     248,
+     324
+    ],
+    "cites": [
+     {
+      "n": 248,
+      "name": "§ 10",
+      "file": "02-zoning-and-development-2.md"
+     },
+     {
+      "n": 324,
+      "name": "§ 2.3.10",
+      "file": "02-zoning-and-development-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The Official Zoning Map, which sets the zones and overlays that decide which rules apply to a lot, is incorporated by reference (§ 1.7.3)."
+  ],
+  "topics": {
+   "pets-and-animals": 5,
+   "yards-and-weeds": 16,
+   "fences": 14,
+   "noise": 1,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 36,
+   "traffic": 16,
+   "streets-and-sidewalks": 38,
+   "building-and-permits": 69,
+   "zoning": 581,
+   "housing-and-rentals": 87,
+   "nuisances": 9,
+   "home-business": 5,
+   "business-licenses": 15,
+   "fire-and-fireworks": 2,
+   "signs": 18,
+   "utilities": 29,
+   "taxes-and-fees": 3,
+   "parks-and-public-property": 7,
+   "public-offenses": 3,
+   "health": 3,
+   "emergencies": 14,
+   "enforcement": 28,
+   "government": 77
+  }
+ }
+}

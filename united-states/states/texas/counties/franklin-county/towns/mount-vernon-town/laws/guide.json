@@ -1,0 +1,738 @@
+{
+ "us-tx-mount-vernon-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 819,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface and Ordinance no. 1982-1 adopting the code",
+    "first": 15,
+    "last": 19,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, rules of construction, severability, general penalty, amendments",
+    "first": 30,
+    "last": 36,
+    "sections": 7
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-officials.md",
+    "label": "Chapter 2. City government and officials",
+    "name": "City government and officials",
+    "about": "Council, officers, planning commission, records, court funds, elections",
+    "first": 38,
+    "last": 57,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-and-licenses.md",
+    "label": "Chapter 3. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol sale limits near schools, residential areas, open containers, signs",
+    "first": 58,
+    "last": 66,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, dog and cat limits, dangerous dogs, impoundment, rabies, fees",
+    "first": 69,
+    "last": 127,
+    "sections": 58
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-historic-sites-1.md",
+    "label": "Chapter 5. Building codes and historic sites (part 1 of 3)",
+    "name": "Building codes and historic sites",
+    "about": "Building official, construction codes, electrical, plumbing, fuel gas, floodplains",
+    "part": 1,
+    "parts": 3,
+    "first": 129,
+    "last": 191,
+    "sections": 60
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-historic-sites-2.md",
+    "label": "Chapter 5. Building codes and historic sites (part 2 of 3)",
+    "name": "Building codes and historic sites",
+    "about": "Substandard buildings, apartment inspections, smoke detectors, historic landmarks, backflow",
+    "part": 2,
+    "parts": 3,
+    "first": 192,
+    "last": 243,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-historic-sites-3.md",
+    "label": "Chapter 5. Building codes and historic sites (part 3 of 3)",
+    "name": "Building codes and historic sites",
+    "about": "Historic landmark commission, design guidelines, demolition by neglect, setbacks",
+    "part": 3,
+    "parts": 3,
+    "first": 244,
+    "last": 280,
+    "sections": 35
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-management.md",
+    "label": "Chapter 6. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency director and plan, offenses and penalties, drought contingency plan",
+    "first": 284,
+    "last": 292,
+    "sections": 9
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Chapter 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Court seal, judge, clerk, service of process, fee collection, witnesses",
+    "first": 293,
+    "last": 303,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08-city-taxes.md",
+    "label": "Chapter 8. City taxes",
+    "name": "City taxes",
+    "about": "Property tax freeze, personal property in transit, lodging tax, returns, violations",
+    "first": 305,
+    "last": 327,
+    "sections": 22
+   },
+   {
+    "key": "9",
+    "file": "09-fire-prevention-and-arson.md",
+    "label": "Chapter 9. Fire prevention and arson",
+    "name": "Fire prevention and arson",
+    "about": "Arson investigations, fireworks, unsafe premises, open fires, fire code, flammable liquids",
+    "first": 329,
+    "last": 352,
+    "sections": 22
+   },
+   {
+    "key": "10",
+    "file": "10-health-and-sanitation.md",
+    "label": "Chapter 10. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Sewer connections, nuisances, food establishment permits, inspections, animal carcasses, penalties",
+    "first": 354,
+    "last": 399,
+    "sections": 46
+   },
+   {
+    "key": "11",
+    "file": "11-mobile-home-parks.md",
+    "label": "Chapter 11. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park spacing, driveways, walkways, parking, HUD manufactured homes, renovation permits, fees",
+    "first": 401,
+    "last": 427,
+    "sections": 25
+   },
+   {
+    "key": "12",
+    "file": "12-water-sewer-and-garbage.md",
+    "label": "Chapter 12. Water, sewer and garbage",
+    "name": "Water, sewer and garbage",
+    "about": "Water and sewer service, disconnection, user charges, garbage containers, debris, fees",
+    "first": 429,
+    "last": 505,
+    "sections": 68
+   },
+   {
+    "key": "13",
+    "file": "13-misdemeanors-and-local-offenses.md",
+    "label": "Chapter 13. Misdemeanors and local offenses",
+    "name": "Misdemeanors and local offenses",
+    "about": "Loitering near schools, garage sales, fair housing, explicit film licenses, penalties",
+    "first": 507,
+    "last": 570,
+    "sections": 60
+   },
+   {
+    "key": "14",
+    "file": "14-parks-and-recreation.md",
+    "label": "Chapter 14. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Parks board, city lake swimming, shooting near the lake, fishing and boating",
+    "first": 571,
+    "last": 578,
+    "sections": 8
+   },
+   {
+    "key": "15",
+    "file": "15-solicitors-and-handbills.md",
+    "label": "Chapter 15. Solicitors and handbills",
+    "name": "Solicitors and handbills",
+    "about": "Door solicitation, do-not-solicit list, handbills, permits, time limits, penalties",
+    "first": 580,
+    "last": 613,
+    "sections": 30
+   },
+   {
+    "key": "16",
+    "file": "16-employee-benefits-and-retirement.md",
+    "label": "Chapter 16. Employee benefits and retirement",
+    "name": "Employee benefits and retirement",
+    "about": "Social security, Texas municipal retirement, supplemental death benefits, health coverage",
+    "first": 616,
+    "last": 627,
+    "sections": 11
+   },
+   {
+    "key": "17",
+    "file": "17-utility-franchise-and-street-cuts.md",
+    "label": "Chapter 17. Utility franchise and street cuts",
+    "name": "Utility franchise and street cuts",
+    "about": "Utility franchise payments, street cut permits, reports, receipts, penalties, unsafe conditions",
+    "first": 629,
+    "last": 642,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-streets-and-right-of-way-work.md",
+    "label": "Chapter 18. Streets and right-of-way work",
+    "name": "Streets and right-of-way work",
+    "about": "Driveway access, excavation permits, drainage ditches, curbs, underground utilities, insurance, bonds",
+    "first": 645,
+    "last": 702,
+    "sections": 57
+   },
+   {
+    "key": "19",
+    "file": "19-traffic-and-vehicle-rules-1.md",
+    "label": "Chapter 19. Traffic and vehicle rules (part 1 of 2)",
+    "name": "Traffic and vehicle rules",
+    "about": "Traffic signs, right-of-way, turns, engine braking, parking limits, crossings",
+    "part": 1,
+    "parts": 2,
+    "first": 704,
+    "last": 834,
+    "sections": 129
+   },
+   {
+    "key": "19",
+    "file": "19-traffic-and-vehicle-rules-2.md",
+    "label": "Chapter 19. Traffic and vehicle rules (part 2 of 2)",
+    "name": "Traffic and vehicle rules",
+    "about": "For-hire vehicle registration, drivers, insurance, rates, vehicle requirements, revocation",
+    "part": 2,
+    "parts": 2,
+    "first": 835,
+    "last": 856,
+    "sections": 21
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-rules.md",
+    "label": "Chapter 1 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Land division controls, definitions, appeals, variances, unit development plans, street names",
+    "first": 860,
+    "last": 872,
+    "sections": 13
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivision-approval-and-plats.md",
+    "label": "Chapter 2 (second numbering). Subdivision approval and plats",
+    "name": "Subdivision approval and plats",
+    "about": "Approval required, notice of intent, preliminary plan, final plat, monuments",
+    "first": 873,
+    "last": 878,
+    "sections": 6
+   },
+   {
+    "key": "b3",
+    "file": "b03-preliminary-plan-exhibits.md",
+    "label": "Chapter 3 (second numbering). Preliminary plan exhibits",
+    "name": "Preliminary plan exhibits",
+    "about": "Ownership and identification, protective covenants",
+    "first": 879,
+    "last": 881,
+    "sections": 3
+   },
+   {
+    "key": "b4",
+    "file": "b04-final-plat-requirements.md",
+    "label": "Chapter 4 (second numbering). Final plat requirements",
+    "name": "Final plat requirements",
+    "about": "Protective covenants, survey notes, general requirements, street class requirements",
+    "first": 882,
+    "last": 886,
+    "sections": 5
+   },
+   {
+    "key": "b5",
+    "file": "b05-street-and-lot-design.md",
+    "label": "Chapter 5 (second numbering). Street and lot design",
+    "name": "Street and lot design",
+    "about": "Street design, alleys and easements, blocks, lots, building lines, recreation and public lands",
+    "first": 887,
+    "last": 892,
+    "sections": 6
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivision-construction-standards.md",
+    "label": "Chapter 6 (second numbering). Subdivision construction standards",
+    "name": "Subdivision construction standards",
+    "about": "Compliance, city design standards, installation and financing, streets, drainage, utilities",
+    "first": 893,
+    "last": 900,
+    "sections": 8
+   },
+   {
+    "key": "b7",
+    "file": "b07-streets-water-and-septic-rules.md",
+    "label": "Chapter 7 (second numbering). Streets, water and septic rules",
+    "name": "Streets, water and septic rules",
+    "about": "Street and road standards, drainage, water supply, septic tanks, lignite, swine",
+    "first": 901,
+    "last": 1026,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set out bags by 7 a.m. and bring containers in by 8 p.m. Containers can't be kept in front or side yards next to a street. Bags must be weatherproof.",
+    "sections": [
+     484,
+     488
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "§ 12-93",
+      "file": "12-water-sewer-and-garbage.md"
+     },
+     {
+      "n": 488,
+      "name": "§ 12-97",
+      "file": "12-water-sewer-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, in back yards only. No roosters. Up to 10 chickens or ducks within 50 feet of a neighbor's home. Enclosures stay 100 feet from other homes, with a privacy fence.",
+    "sections": [
+     79,
+     80
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "§ 4-7",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 80,
+      "name": "Animals",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds may not exceed 12 inches within 150 feet of a property line or street, or 75 feet of a structure. City may cut after 10 days' notice.",
+    "sections": [
+     362
+    ],
+    "cites": [
+     {
+      "n": 362,
+      "name": "§ 10-22",
+      "file": "10-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog or cat?",
+    "a": "Owners may not let any animal run at large in city limits. Cats are exempt from leash rules, but may not stray onto others' property.",
+    "sections": [
+     71
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "§ 4-3",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unreasonably disturbing noise that is a nuisance, in public or near a residence, is unlawful. The fine can reach $500.",
+    "sections": [
+     524
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 13-18",
+      "file": "13-misdemeanors-and-local-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash outside?",
+    "a": "Outdoor burning must follow state (TCEQ) rules, be attended dawn to dusk, and stop if neighbors complain. The burner repays any fire department response.",
+    "sections": [
+     345
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 9-33",
+      "file": "09-fire-prevention-and-arson.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles or trailers over 25 feet may not park on city streets or alleys, and no vehicle may stay on a street over 72 continuous hours.",
+    "sections": [
+     821,
+     814
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 19-160",
+      "file": "19-traffic-and-vehicle-rules-1.md"
+     },
+     {
+      "n": 814,
+      "name": "§ 19-153",
+      "file": "19-traffic-and-vehicle-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts may use streets posted 35 mph or less, in daytime only, except listed highways. Operators must be 17 and licensed. A city registration permit is required.",
+    "sections": [
+     850,
+     851,
+     853
+    ],
+    "cites": [
+     {
+      "n": 850,
+      "name": "§ 19-242",
+      "file": "19-traffic-and-vehicle-rules-2.md"
+     },
+     {
+      "n": 851,
+      "name": "§ 19-243",
+      "file": "19-traffic-and-vehicle-rules-2.md"
+     },
+     {
+      "n": 853,
+      "name": "§ 19-245",
+      "file": "19-traffic-and-vehicle-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Max three garage sales per location a year, three days. Sign rules at city hall the day before. Two unlit signs up to 12 sq ft; none on utility poles.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 13-15",
+      "file": "13-misdemeanors-and-local-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Under 17s face a curfew: 11 p.m. to 6 a.m., or midnight to 6 a.m. Friday and Saturday. Parents who allow it can be charged. Being with a parent is a defense.",
+    "sections": [
+     562,
+     563,
+     564
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 562,
+      "name": "§ 13-91",
+      "file": "13-misdemeanors-and-local-offenses.md"
+     },
+     {
+      "n": 563,
+      "name": "§ 13-92",
+      "file": "13-misdemeanors-and-local-offenses.md"
+     },
+     {
+      "n": 564,
+      "name": "§ 13-93",
+      "file": "13-misdemeanors-and-local-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Is keeping a dangerous dog allowed?",
+    "a": "Keeping a dangerous dog in city limits is unlawful. After an incident, a municipal court decides. A dog found dangerous must leave the city within 24 hours or be destroyed.",
+    "sections": [
+     92,
+     93
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 4-16",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 93,
+      "name": "§ 4-17",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my house?",
+    "a": "Rented single- or two-family homes need a new certificate of occupancy after each vacancy, before anyone moves in. Water service requires it. Short stays aren't specified.",
+    "sections": [
+     222,
+     236
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 5-161",
+      "file": "05-building-codes-and-historic-sites-2.md"
+     },
+     {
+      "n": 236,
+      "name": "§ 5.2-4",
+      "file": "05-building-codes-and-historic-sites-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Renovating a mobile or manufactured home needs a renovation permit from the building inspector. Work in historic districts needing a building permit follows their guidelines.",
+    "sections": [
+     426,
+     249
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 11-50",
+      "file": "11-mobile-home-parks.md"
+     },
+     {
+      "n": 249,
+      "name": "§ 5.2-32",
+      "file": "05-building-codes-and-historic-sites-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a permit to sell door to door?",
+    "a": "Door-to-door sellers need a city permit, one for each person and company. Exempt: farm produce sold by its grower, charity sales, nonprofit groups, invited visits.",
+    "sections": [
+     593,
+     589
+    ],
+    "cites": [
+     {
+      "n": 593,
+      "name": "§ 15-33",
+      "file": "15-solicitors-and-handbills.md"
+     },
+     {
+      "n": 589,
+      "name": "§ 15-10",
+      "file": "15-solicitors-and-handbills.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Every swimming pool installed must have recirculating filtration equipment.",
+    "sections": [
+     141
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "§ 5-13",
+      "file": "05-building-codes-and-historic-sites-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off firecrackers, rockets or any fireworks inside city limits is unlawful. The section lists no exceptions.",
+    "sections": [
+     330
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "§ 9-2",
+      "file": "09-fire-prevention-and-arson.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car is junked if it lacks a valid plate and inspection sticker and is wrecked, dismantled, discarded, or inoperable over 120 days.",
+    "sections": [
+     366,
+     367
+    ],
+    "cites": [
+     {
+      "n": 366,
+      "name": "§ 10-30",
+      "file": "10-health-and-sanitation.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 10-31",
+      "file": "10-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "For fire hazards, the fire marshal can order repairs, owners must comply right away, and violators face $10 to $50 fines.",
+    "sections": [
+     339,
+     341
+    ],
+    "cites": [
+     {
+      "n": 339,
+      "name": "§ 9-27",
+      "file": "09-fire-prevention-and-arson.md"
+     },
+     {
+      "n": 341,
+      "name": "§ 9-29",
+      "file": "09-fire-prevention-and-arson.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations without a set penalty get a fine from the city fee schedule, and each day is a separate offense. Some rules set their own fines.",
+    "sections": [
+     35,
+     524
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 1-5",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 524,
+      "name": "§ 13-18",
+      "file": "13-misdemeanors-and-local-offenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "snow",
+   "sheds",
+   "home-business",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The city's building and property maintenance codes, which govern permits and inspections: § 5-151.",
+   "Texas outdoor burning rules, 30 Tex. Admin. Code 111.201-221, adopted by reference: § 9-33.",
+   "FEMA flood insurance rate maps (Community 480821A), which set flood zones: § 5-45.5."
+  ],
+  "topics": {
+   "pets-and-animals": 60,
+   "yards-and-weeds": 6,
+   "fences": 2,
+   "noise": 4,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 38,
+   "traffic": 119,
+   "streets-and-sidewalks": 78,
+   "building-and-permits": 77,
+   "zoning": 108,
+   "housing-and-rentals": 58,
+   "nuisances": 32,
+   "home-business": 1,
+   "business-licenses": 75,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 32,
+   "signs": 8,
+   "utilities": 136,
+   "taxes-and-fees": 64,
+   "parks-and-public-property": 37,
+   "public-offenses": 52,
+   "health": 46,
+   "emergencies": 40,
+   "enforcement": 109,
+   "government": 132
+  }
+ }
+}

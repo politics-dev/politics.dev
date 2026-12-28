@@ -1,0 +1,1250 @@
+{
+ "us-tx-giddings/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1412,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, council powers, elections, budget, franchises, water and sewer systems, recall",
+    "first": 6,
+    "last": 136,
+    "sections": 131
+   },
+   {
+    "key": "1",
+    "file": "01-1.md",
+    "label": "Title 1 (part 1 of 2)",
+    "name": "",
+    "about": "Code adoption, records management, library and course fees, mausoleum rules, parking",
+    "part": 1,
+    "parts": 2,
+    "first": 140,
+    "last": 245,
+    "sections": 99
+   },
+   {
+    "key": "1",
+    "file": "01-2.md",
+    "label": "Title 1 (part 2 of 2)",
+    "name": "",
+    "about": "Airport board membership, airport rules, financing, city street purchases, board terms",
+    "part": 2,
+    "parts": 2,
+    "first": 247,
+    "last": 285,
+    "sections": 33
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Title 2. Animal control",
+    "name": "Animal control",
+    "about": "Animal control organization, citations, dangerous animals, livestock, fowl, impoundment, adoption",
+    "first": 287,
+    "last": 319,
+    "sections": 33
+   },
+   {
+    "key": "3",
+    "file": "03-building-regulations.md",
+    "label": "Title 3. Building regulations",
+    "name": "Building regulations",
+    "about": "Building and utility permits, licenses, unsafe buildings, meter tampering, flood standards",
+    "first": 324,
+    "last": 425,
+    "sections": 94
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-wells-1.md",
+    "label": "Title 4. Business licenses and wells (part 1 of 2)",
+    "name": "Business licenses and wells",
+    "about": "Massage business licenses, license fees, revocations, business location changes, injunctions",
+    "part": 1,
+    "parts": 2,
+    "first": 435,
+    "last": 519,
+    "sections": 73
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-wells-2.md",
+    "label": "Title 4. Business licenses and wells (part 2 of 2)",
+    "name": "Business licenses and wells",
+    "about": "Gas well locations, safety rules, cleanup, ambulance service, signage, permit fees",
+    "part": 2,
+    "parts": 2,
+    "first": 520,
+    "last": 574,
+    "sections": 53
+   },
+   {
+    "key": "5",
+    "file": "05-fire-protection.md",
+    "label": "Title 5. Fire protection",
+    "name": "Fire protection",
+    "about": "Fire department, arson investigations, fire hazards, fireworks seizure, outdoor burning",
+    "first": 577,
+    "last": 622,
+    "sections": 43
+   },
+   {
+    "key": "6",
+    "file": "06-health-and-sanitation.md",
+    "label": "Title 6. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Dangerous weeds, prohibited conditions, abatement expenses, donation container permits, penalties",
+    "first": 625,
+    "last": 640,
+    "sections": 16
+   },
+   {
+    "key": "7",
+    "file": "07-municipal-court.md",
+    "label": "Title 7. Municipal court",
+    "name": "Municipal court",
+    "about": "Associate judges, assessments, fine collection, court use",
+    "first": 642,
+    "last": 646,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-firearms-vehicles-and-nuisances.md",
+    "label": "Title 8. Firearms, vehicles and nuisances",
+    "name": "Firearms, vehicles and nuisances",
+    "about": "Discharging firearms, abandoned vehicles, impoundment, auctions, sex offender rentals",
+    "first": 648,
+    "last": 689,
+    "sections": 42
+   },
+   {
+    "key": "9",
+    "file": "09-police-reserve.md",
+    "label": "Title 9. Police reserve",
+    "name": "Police reserve",
+    "about": "Police reserve membership, qualifications, duties, identification cards, uniforms, penalties",
+    "first": 692,
+    "last": 704,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-subdivision-replats.md",
+    "label": "Title 10. Subdivision replats",
+    "name": "Subdivision replats",
+    "about": "Revising recorded plats, replat applications, city council approval",
+    "first": 706,
+    "last": 709,
+    "sections": 4
+   },
+   {
+    "key": "152",
+    "file": "152-subdivisions-1.md",
+    "label": "Title 152. Subdivisions (part 1 of 2)",
+    "name": "Subdivisions",
+    "about": "Plat processing, construction plans, performance guarantees, warranties, flood warnings",
+    "part": 1,
+    "parts": 2,
+    "first": 712,
+    "last": 758,
+    "sections": 46
+   },
+   {
+    "key": "152",
+    "file": "152-subdivisions-2.md",
+    "label": "Title 152. Subdivisions (part 2 of 2)",
+    "name": "Subdivisions",
+    "about": "Street names, sidewalks, street lights, block lengths, easements, stormwater rules",
+    "part": 2,
+    "parts": 2,
+    "first": 759,
+    "last": 817,
+    "sections": 55
+   },
+   {
+    "key": "504",
+    "file": "504-water-and-sewer-standards.md",
+    "label": "Title 504. Water and sewer standards",
+    "name": "Water and sewer standards",
+    "about": "Water system approval, sewer connections, utility easements, construction standards, variances",
+    "first": 818,
+    "last": 824,
+    "sections": 7
+   },
+   {
+    "key": "603",
+    "file": "603-duplex-and-multifamily-housing.md",
+    "label": "Title 603. Duplex and multifamily housing",
+    "name": "Duplex and multifamily housing",
+    "about": "Duplex and multifamily standards, alternative sewage treatment facilities",
+    "first": 825,
+    "last": 827,
+    "sections": 3
+   },
+   {
+    "key": "604",
+    "file": "604-subdivisions.md",
+    "label": "Title 604. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Variances, TCEQ approval, utility easements, street system layout",
+    "first": 828,
+    "last": 831,
+    "sections": 4
+   },
+   {
+    "key": "701",
+    "file": "701-street-design.md",
+    "label": "Title 701. Street design",
+    "name": "Street design",
+    "about": "Street classification, construction standards, alleys, cul-de-sacs, sidewalks, street names",
+    "first": 832,
+    "last": 848,
+    "sections": 17
+   },
+   {
+    "key": "714",
+    "file": "714-street-design.md",
+    "label": "Title 714. Street design",
+    "name": "Street design",
+    "about": "Street pavement options for residential, commercial and rural subdivision streets",
+    "first": 849,
+    "last": 851,
+    "sections": 3
+   },
+   {
+    "key": "715",
+    "file": "715-street-design.md",
+    "label": "Title 715. Street design",
+    "name": "Street design",
+    "about": "Engineered street structure, street lighting standards",
+    "first": 852,
+    "last": 853,
+    "sections": 2
+   },
+   {
+    "key": "801",
+    "file": "801-parking-lots.md",
+    "label": "Title 801. Parking lots",
+    "name": "Parking lots",
+    "about": "Minimum parking spaces, parking lot design, loading spaces, driveway standards",
+    "first": 854,
+    "last": 857,
+    "sections": 4
+   },
+   {
+    "key": "802",
+    "file": "802-driveways.md",
+    "label": "Title 802. Driveways",
+    "name": "Driveways",
+    "about": "Driveway location and construction, abandoned approaches, refuse container pads, buffers",
+    "first": 858,
+    "last": 863,
+    "sections": 5
+   },
+   {
+    "key": "1001",
+    "file": "1001-land-use-buffers.md",
+    "label": "Title 1001. Land use buffers",
+    "name": "Land use buffers",
+    "about": "Buffers between land uses, nuisance separation, general buffer standards",
+    "first": 864,
+    "last": 865,
+    "sections": 2
+   },
+   {
+    "key": "1002",
+    "file": "1002-park-land-dedication.md",
+    "label": "Title 1002. Park land dedication",
+    "name": "Park land dedication",
+    "about": "Parkland dedication, money in lieu of land, private park credit, insurance",
+    "first": 866,
+    "last": 874,
+    "sections": 9
+   },
+   {
+    "key": "b1",
+    "file": "b01.md",
+    "label": "Title 1 (second numbering)",
+    "name": "",
+    "about": "Summary, measurement and payment, references, system description, submittals, site conditions",
+    "first": 877,
+    "last": 882,
+    "sections": 6
+   },
+   {
+    "key": "b2",
+    "file": "b02-stormwater-pollution-prevention.md",
+    "label": "Title 2 (second numbering). Stormwater pollution prevention",
+    "name": "Stormwater pollution prevention",
+    "about": "Stormwater control materials and equipment, contractor responsibility, typical drawings",
+    "first": 883,
+    "last": 883,
+    "sections": 1
+   },
+   {
+    "key": "b3",
+    "file": "b03-stormwater-pollution-prevention.md",
+    "label": "Title 3 (second numbering). Stormwater pollution prevention",
+    "name": "Stormwater pollution prevention",
+    "about": "Large and small project requirements, stormwater details, removal of controls",
+    "first": 884,
+    "last": 889,
+    "sections": 6
+   },
+   {
+    "key": "c1",
+    "file": "c01-construction-specifications.md",
+    "label": "Title 1 (third numbering). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, regulatory compliance, scheduling",
+    "first": 891,
+    "last": 897,
+    "sections": 6
+   },
+   {
+    "key": "c2",
+    "file": "c02-sand-backfill.md",
+    "label": "Title 2 (third numbering). Sand backfill",
+    "name": "Sand backfill",
+    "about": "Cement-stabilized sand, bank sand, backfill material requirements",
+    "first": 898,
+    "last": 898,
+    "sections": 1
+   },
+   {
+    "key": "c3",
+    "file": "c03-construction-specifications.md",
+    "label": "Title 3 (third numbering). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and adjusting or cleaning work",
+    "first": 899,
+    "last": 902,
+    "sections": 4
+   },
+   {
+    "key": "d1",
+    "file": "d01-construction-specifications.md",
+    "label": "Title 1 (numbering 4). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement and payment, definitions, delivery, storage and handling, site conditions",
+    "first": 904,
+    "last": 912,
+    "sections": 7
+   },
+   {
+    "key": "d2",
+    "file": "d02-embankment-material.md",
+    "label": "Title 2 (numbering 4). Embankment material",
+    "name": "Embankment material",
+    "about": "Embankment sources, borrow and excavation material, approval by engineer",
+    "first": 913,
+    "last": 913,
+    "sections": 1
+   },
+   {
+    "key": "d3",
+    "file": "d03-pipe-casings.md",
+    "label": "Title 3 (numbering 4). Pipe casings",
+    "name": "Pipe casings",
+    "about": "Casing installation by bore or tunnel, grout, carrier pipe, split steel casings",
+    "first": 914,
+    "last": 931,
+    "sections": 15
+   },
+   {
+    "key": "e1",
+    "file": "e01-construction-specifications.md",
+    "label": "Title 1 (numbering 5). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, quality assurance, delivery and handling",
+    "first": 933,
+    "last": 949,
+    "sections": 14
+   },
+   {
+    "key": "e2",
+    "file": "e02-construction-specifications.md",
+    "label": "Title 2 (numbering 5). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Materials and equipment, source quality control, technical standard specifications",
+    "first": 950,
+    "last": 952,
+    "sections": 3
+   },
+   {
+    "key": "e3",
+    "file": "e03-construction-specifications.md",
+    "label": "Title 3 (numbering 5). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and field quality control",
+    "first": 953,
+    "last": 956,
+    "sections": 4
+   },
+   {
+    "key": "f1",
+    "file": "f01-construction-specifications.md",
+    "label": "Title 1 (numbering 6). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, quality assurance, delivery and storage",
+    "first": 958,
+    "last": 965,
+    "sections": 7
+   },
+   {
+    "key": "f2",
+    "file": "f02-sand-bedding.md",
+    "label": "Title 2 (numbering 6). Sand bedding",
+    "name": "Sand bedding",
+    "about": "Sand quality, clay lumps, lightweight pieces, organic impurities",
+    "first": 966,
+    "last": 966,
+    "sections": 1
+   },
+   {
+    "key": "f3",
+    "file": "f03-sand-bedding.md",
+    "label": "Title 3 (numbering 6). Sand bedding",
+    "name": "Sand bedding",
+    "about": "Bedding, foundations, backfill, field quality control",
+    "first": 967,
+    "last": 971,
+    "sections": 5
+   },
+   {
+    "key": "g1",
+    "file": "g01-construction-specifications.md",
+    "label": "Title 1 (numbering 7). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, delivery, materials and equipment",
+    "first": 973,
+    "last": 982,
+    "sections": 9
+   },
+   {
+    "key": "g3",
+    "file": "g03-construction-specifications.md",
+    "label": "Title 3 (numbering 7). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and field quality control",
+    "first": 983,
+    "last": 987,
+    "sections": 5
+   },
+   {
+    "key": "h1",
+    "file": "h01-construction-specifications.md",
+    "label": "Title 1 (numbering 8). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, delivery, project conditions",
+    "first": 989,
+    "last": 995,
+    "sections": 7
+   },
+   {
+    "key": "h2",
+    "file": "h02-lime-materials.md",
+    "label": "Title 2 (numbering 8). Lime materials",
+    "name": "Lime materials",
+    "about": "Hydrated lime, lime slurry, quicklime grades, water quality",
+    "first": 996,
+    "last": 996,
+    "sections": 1
+   },
+   {
+    "key": "h3",
+    "file": "h03-construction-specifications.md",
+    "label": "Title 3 (numbering 8). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and technical standards",
+    "first": 997,
+    "last": 1000,
+    "sections": 4
+   },
+   {
+    "key": "i1",
+    "file": "i01-construction-specifications.md",
+    "label": "Title 1 (numbering 9). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, definitions, system description, submittals",
+    "first": 1003,
+    "last": 1010,
+    "sections": 6
+   },
+   {
+    "key": "i2",
+    "file": "i02-riprap.md",
+    "label": "Title 2 (numbering 9). Riprap",
+    "name": "Riprap",
+    "about": "Concrete riprap, stone riprap, wire reinforcement, stone quality",
+    "first": 1011,
+    "last": 1011,
+    "sections": 1
+   },
+   {
+    "key": "i3",
+    "file": "i03-construction-specifications.md",
+    "label": "Title 3 (numbering 9). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation and installation requirements",
+    "first": 1012,
+    "last": 1013,
+    "sections": 2
+   },
+   {
+    "key": "j1",
+    "file": "j01-construction-specifications.md",
+    "label": "Title 1 (numbering 10). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, quality assurance, project conditions",
+    "first": 1015,
+    "last": 1022,
+    "sections": 8
+   },
+   {
+    "key": "j2",
+    "file": "j02-construction-specifications.md",
+    "label": "Title 2 (numbering 10). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Manufacturers, materials, fabrication, supply approval by the engineer",
+    "first": 1023,
+    "last": 1025,
+    "sections": 3
+   },
+   {
+    "key": "j3",
+    "file": "j03-construction-specifications.md",
+    "label": "Title 3 (numbering 10). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, laying, repair and field quality control",
+    "first": 1026,
+    "last": 1030,
+    "sections": 5
+   },
+   {
+    "key": "k1",
+    "file": "k01-construction-specifications.md",
+    "label": "Title 1 (numbering 11). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, submittals, quality assurance, bituminous materials, precoated aggregate",
+    "first": 1032,
+    "last": 1041,
+    "sections": 9
+   },
+   {
+    "key": "k3",
+    "file": "k03-construction-specifications.md",
+    "label": "Title 3 (numbering 11). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and field quality control",
+    "first": 1042,
+    "last": 1045,
+    "sections": 4
+   },
+   {
+    "key": "l1",
+    "file": "l01-construction-specifications.md",
+    "label": "Title 1 (numbering 12). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, quality assurance, delivery and handling",
+    "first": 1047,
+    "last": 1052,
+    "sections": 5
+   },
+   {
+    "key": "l2",
+    "file": "l02-concrete-pavement.md",
+    "label": "Title 2 (numbering 12). Concrete pavement",
+    "name": "Concrete pavement",
+    "about": "Structural concrete strength, pavement materials, concrete requirements",
+    "first": 1053,
+    "last": 1053,
+    "sections": 1
+   },
+   {
+    "key": "l3",
+    "file": "l03-construction-specifications.md",
+    "label": "Title 3 (numbering 12). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and field quality control",
+    "first": 1054,
+    "last": 1057,
+    "sections": 4
+   },
+   {
+    "key": "m1",
+    "file": "m01-curbs-and-gutters.md",
+    "label": "Title 1 (numbering 13). Curbs and gutters",
+    "name": "Curbs and gutters",
+    "about": "Curb and gutter, valley gutters, concrete driveway removal and replacement, facilities",
+    "first": 1059,
+    "last": 1067,
+    "sections": 8
+   },
+   {
+    "key": "m2",
+    "file": "m02-curbs-and-gutters.md",
+    "label": "Title 2 (numbering 13). Curbs and gutters",
+    "name": "Curbs and gutters",
+    "about": "Class D concrete, expansion joints, curb and gutter materials",
+    "first": 1068,
+    "last": 1068,
+    "sections": 1
+   },
+   {
+    "key": "m3",
+    "file": "m03-construction-specifications.md",
+    "label": "Title 3 (numbering 13). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation and field quality control",
+    "first": 1069,
+    "last": 1071,
+    "sections": 3
+   },
+   {
+    "key": "n1",
+    "file": "n01-construction-specifications.md",
+    "label": "Title 1 (numbering 14). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, quality assurance, delivery and handling",
+    "first": 1073,
+    "last": 1077,
+    "sections": 5
+   },
+   {
+    "key": "n2",
+    "file": "n02-construction-specifications.md",
+    "label": "Title 2 (numbering 14). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Materials and equipment, technical standard specifications",
+    "first": 1078,
+    "last": 1079,
+    "sections": 2
+   },
+   {
+    "key": "n3",
+    "file": "n03-construction-specifications.md",
+    "label": "Title 3 (numbering 14). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Installation, repair, field and testing requirements, manufacturers",
+    "first": 1080,
+    "last": 1097,
+    "sections": 16
+   },
+   {
+    "key": "o1",
+    "file": "o01-construction-specifications.md",
+    "label": "Title 1 (numbering 15). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, submittals, quality assurance, delivery and storage",
+    "first": 1099,
+    "last": 1107,
+    "sections": 8
+   },
+   {
+    "key": "o2",
+    "file": "o02-water-pipe.md",
+    "label": "Title 2 (numbering 15). Water pipe",
+    "name": "Water pipe",
+    "about": "PVC and water line pipe, NSF 61 certification, domestic origin",
+    "first": 1108,
+    "last": 1108,
+    "sections": 1
+   },
+   {
+    "key": "o3",
+    "file": "o03-construction-specifications.md",
+    "label": "Title 3 (numbering 15). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Trace wire, water and sewer line separation, installation, field quality control",
+    "first": 1109,
+    "last": 1116,
+    "sections": 8
+   },
+   {
+    "key": "p1",
+    "file": "p01-construction-specifications.md",
+    "label": "Title 1 (numbering 16). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, system description, delivery, scheduling",
+    "first": 1118,
+    "last": 1124,
+    "sections": 6
+   },
+   {
+    "key": "p2",
+    "file": "p02-water-line-disinfection.md",
+    "label": "Title 2 (numbering 16). Water line disinfection",
+    "name": "Water line disinfection",
+    "about": "Chlorine, sodium hypochlorite and calcium hypochlorite disinfecting agents",
+    "first": 1125,
+    "last": 1125,
+    "sections": 1
+   },
+   {
+    "key": "p3",
+    "file": "p03-water-line-disinfection.md",
+    "label": "Title 3 (numbering 16). Water line disinfection",
+    "name": "Water line disinfection",
+    "about": "Chlorination of appurtenances, bacteriological testing, application procedure, repairs",
+    "first": 1126,
+    "last": 1143,
+    "sections": 15
+   },
+   {
+    "key": "q1",
+    "file": "q01-storm-sewers-and-culverts.md",
+    "label": "Title 1 (numbering 17). Storm sewers and culverts",
+    "name": "Storm sewers and culverts",
+    "about": "Storm sewers, culvert connections and extensions, headwalls, curb inlets",
+    "first": 1145,
+    "last": 1156,
+    "sections": 10
+   },
+   {
+    "key": "q2",
+    "file": "q02-storm-sewers-and-culverts.md",
+    "label": "Title 2 (numbering 17). Storm sewers and culverts",
+    "name": "Storm sewers and culverts",
+    "about": "Reinforced concrete pipe, polyethylene pipe, rubber gasket joints, pipe standards",
+    "first": 1157,
+    "last": 1159,
+    "sections": 2
+   },
+   {
+    "key": "q3",
+    "file": "q03-construction-specifications.md",
+    "label": "Title 3 (numbering 17). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Installation and repair requirements",
+    "first": 1160,
+    "last": 1161,
+    "sections": 2
+   },
+   {
+    "key": "r1",
+    "file": "r01-sanitary-sewer-lines.md",
+    "label": "Title 1 (numbering 18). Sanitary sewer lines",
+    "name": "Sanitary sewer lines",
+    "about": "Sanitary sewer pipe, manholes, cleanouts, submittals, delivery and storage",
+    "first": 1163,
+    "last": 1171,
+    "sections": 7
+   },
+   {
+    "key": "r2",
+    "file": "r02-construction-specifications.md",
+    "label": "Title 2 (numbering 18). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Materials and equipment, technical standards",
+    "first": 1172,
+    "last": 1173,
+    "sections": 2
+   },
+   {
+    "key": "r3",
+    "file": "r03-construction-specifications.md",
+    "label": "Title 3 (numbering 18). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Pipe laying and jointing, PVC and ductile iron pipe, field quality control",
+    "first": 1174,
+    "last": 1187,
+    "sections": 13
+   },
+   {
+    "key": "s1",
+    "file": "s01-construction-specifications.md",
+    "label": "Title 1 (numbering 19). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, quality assurance, delivery and handling",
+    "first": 1189,
+    "last": 1192,
+    "sections": 4
+   },
+   {
+    "key": "s2",
+    "file": "s02-grass-seeding.md",
+    "label": "Title 2 (numbering 19). Grass seeding",
+    "name": "Grass seeding",
+    "about": "Bermuda and ryegrass seed, Texas Seed Law labeling, seed purity and germination",
+    "first": 1193,
+    "last": 1194,
+    "sections": 2
+   },
+   {
+    "key": "s3",
+    "file": "s03-construction-specifications.md",
+    "label": "Title 3 (numbering 19). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, repair and field quality control",
+    "first": 1195,
+    "last": 1216,
+    "sections": 18
+   },
+   {
+    "key": "t1",
+    "file": "t01-construction-specifications.md",
+    "label": "Title 1 (numbering 20). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, references, submittals, quality assurance, delivery, scheduling",
+    "first": 1218,
+    "last": 1225,
+    "sections": 6
+   },
+   {
+    "key": "t2",
+    "file": "t02-reinforcing-steel.md",
+    "label": "Title 2 (numbering 20). Reinforcing steel",
+    "name": "Reinforcing steel",
+    "about": "Steel reinforcing bars, welded wire fabric, Grade 60 bars, fabrication",
+    "first": 1226,
+    "last": 1227,
+    "sections": 2
+   },
+   {
+    "key": "t3",
+    "file": "t03-construction-specifications.md",
+    "label": "Title 3 (numbering 20). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, field quality control, materials",
+    "first": 1228,
+    "last": 1237,
+    "sections": 7
+   },
+   {
+    "key": "u1",
+    "file": "u01-construction-specifications.md",
+    "label": "Title 1 (numbering 21). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Summary, measurement, references, system description, submittals, quality assurance, delivery",
+    "first": 1239,
+    "last": 1247,
+    "sections": 7
+   },
+   {
+    "key": "u2",
+    "file": "u02-concrete-materials.md",
+    "label": "Title 2 (numbering 21). Concrete materials",
+    "name": "Concrete materials",
+    "about": "Portland cement types, air entrainment, concrete materials, ASTM standards",
+    "first": 1248,
+    "last": 1248,
+    "sections": 1
+   },
+   {
+    "key": "u3",
+    "file": "u03-construction-specifications.md",
+    "label": "Title 3 (numbering 21). Construction specifications",
+    "name": "Construction specifications",
+    "about": "Preparation, installation, technical standards, field and adjusting work",
+    "first": 1249,
+    "last": 1254,
+    "sections": 6
+   },
+   {
+    "key": "u11",
+    "file": "u11-taxes-and-exemptions.md",
+    "label": "Title 11 (numbering 21). Taxes and exemptions",
+    "name": "Taxes and exemptions",
+    "about": "Gas and electric taxes, telecom tax, homestead exemptions, freeport goods, delinquency",
+    "first": 1257,
+    "last": 1275,
+    "sections": 18
+   },
+   {
+    "key": "u12",
+    "file": "u12-traffic-and-parking.md",
+    "label": "Title 12 (numbering 21). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, stop signs, truck routes, golf carts, parking, handicapped spaces, crosswalks",
+    "first": 1278,
+    "last": 1311,
+    "sections": 33
+   },
+   {
+    "key": "u13",
+    "file": "u13-water-and-sewer.md",
+    "label": "Title 13 (numbering 21). Water and sewer",
+    "name": "Water and sewer",
+    "about": "Utility deposits and liens, sewer charges, discharge permits, drought declaration, grease traps",
+    "first": 1326,
+    "last": 1433,
+    "sections": 96
+   },
+   {
+    "key": "u14",
+    "file": "u14-zoning-1.md",
+    "label": "Title 14 (numbering 21). Zoning (part 1 of 4)",
+    "name": "Zoning",
+    "about": "Zoning districts, permit applications, conditional use permits, zoning map, fees, amendments",
+    "part": 1,
+    "parts": 4,
+    "first": 1438,
+    "last": 1470,
+    "sections": 29
+   },
+   {
+    "key": "u14",
+    "file": "u14-zoning-2.md",
+    "label": "Title 14 (numbering 21). Zoning (part 2 of 4)",
+    "name": "Zoning",
+    "about": "Commercial and industrial districts, home occupations, group homes, child care, special events",
+    "part": 2,
+    "parts": 4,
+    "first": 1471,
+    "last": 1488,
+    "sections": 16
+   },
+   {
+    "key": "u14",
+    "file": "u14-zoning-3.md",
+    "label": "Title 14 (numbering 21). Zoning (part 3 of 4)",
+    "name": "Zoning",
+    "about": "Noise, vibration, hazardous materials, parking matrix, planning commission, board of adjustment appeals",
+    "part": 3,
+    "parts": 4,
+    "first": 1489,
+    "last": 1541,
+    "sections": 46
+   },
+   {
+    "key": "u14",
+    "file": "u14-zoning-4.md",
+    "label": "Title 14 (numbering 21). Zoning (part 4 of 4)",
+    "name": "Zoning",
+    "about": "Sign permits, historic landmarks, demolition permits, mobile food units, golf carts",
+    "part": 4,
+    "parts": 4,
+    "first": 1542,
+    "last": 1634,
+    "sections": 60
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and brush may not grow taller than 12 inches on any property, occupied or not, including the strip up to the street curb.",
+    "sections": [
+     627
+    ],
+    "cites": [
+     {
+      "n": 627,
+      "name": "§ 6.02.002",
+      "file": "06-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need rabies shots and a tag on the collar. Off its owner's property, an animal must be leashed or restrained; cats are exempt from leash rules.",
+    "sections": [
+     303,
+     304,
+     288
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 2.01.016",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 2.01.017",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 2.01.002",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put daily garbage and rubbish in the containers the city's contracted hauler requires, drained of liquid and easy for collection to reach.",
+    "sections": [
+     1397
+    ],
+    "cites": [
+     {
+      "n": 1397,
+      "name": "§ 13.06.031",
+      "file": "u13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is covered by state law. Playing a stereo or similar device loudly enough to be heard from a set distance is presumed an offense.",
+    "sections": [
+     1506
+    ],
+    "cites": [
+     {
+      "n": 1506,
+      "name": "§ 14.02.283",
+      "file": "u14-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Only listed burns are allowed, such as leaves, brush and untreated lumber from the same property when no practical alternative exists. Tires, plastics and furniture can't be burned.",
+    "sections": [
+     616
+    ],
+    "cites": [
+     {
+      "n": 616,
+      "name": "§ 5.07.005",
+      "file": "05-fire-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers may not park on alleys or mapped streets unless at the curb by your home or business in a commercial or R-1 zone. RVs may not park on mapped streets.",
+    "sections": [
+     1308
+    ],
+    "cites": [
+     {
+      "n": 1308,
+      "name": "§ 12.06.005",
+      "file": "u12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts need a city registration ($20 permit) and may use public roads only by day, for drivers 17+, on roads posted 35 mph or less.",
+    "sections": [
+     1284,
+     1616
+    ],
+    "cites": [
+     {
+      "n": 1284,
+      "name": "§ 12.01.006",
+      "file": "u12-traffic-and-parking.md"
+     },
+     {
+      "n": 1616,
+      "name": "§ A12.01.006. Golf carts and neighborhood…",
+      "file": "u14-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Visible junked cars (no valid plates, wrecked or inoperable over 30 days on private land) are a nuisance. Fully enclosed cars and screened collector antiques are exempt.",
+    "sections": [
+     665,
+     667
+    ],
+    "cites": [
+     {
+      "n": 665,
+      "name": "§ 8.03.001",
+      "file": "08-firearms-vehicles-and-nuisances.md"
+     },
+     {
+      "n": 667,
+      "name": "§ 8.03.003",
+      "file": "08-firearms-vehicles-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Before construction, demolition, electrical, mechanical or plumbing work, the owner or agent must get a permit; late permits cost double. Signs need a permit too.",
+    "sections": [
+     327,
+     1550
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 3.01.004",
+      "file": "03-building-regulations.md"
+     },
+     {
+      "n": 1550,
+      "name": "§ 14.02.494",
+      "file": "u14-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are allowed only in AR, R-1 and manufactured home districts, must stay indoors, have at most one non-family worker, and need an annual city license.",
+    "sections": [
+     1484
+    ],
+    "cites": [
+     {
+      "n": 1484,
+      "name": "§ 14.02.173",
+      "file": "u14-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are fined up to $500, or up to $2,000 for fire, zoning, health or dumping rules. Each day a violation continues is a separate offense.",
+    "sections": [
+     148
+    ],
+    "cites": [
+     {
+      "n": 148,
+      "name": "§ 1.01.009",
+      "file": "01-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a dangerous animal in the city is unlawful. An animal counts as dangerous once the owner knows of an unprovoked attack or a court finds it dangerous.",
+    "sections": [
+     306,
+     307
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 2.01.019",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 307,
+      "name": "§ 2.01.020",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings with defects like leaning walls, fire damage or unsafe floors count as unsafe. The building official inspects, gives notice, and can seek a hearing.",
+    "sections": [
+     387,
+     389
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 3.12.002",
+      "file": "03-building-regulations.md"
+     },
+     {
+      "n": 389,
+      "name": "§ 3.12.004",
+      "file": "03-building-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A solicitor's license is required. The fee is $50 for up to 30 days and $75 for 30 to 60 days (§ A4.02.012). Ignoring a posted no-soliciting sign is an offense.",
+    "sections": [
+     1603,
+     444
+    ],
+    "cites": [
+     {
+      "n": 1603,
+      "name": "Peddlers, solicitors, multiple vendors",
+      "file": "u14-zoning-4.md"
+     },
+     {
+      "n": 444,
+      "name": "§ 4.02.009",
+      "file": "04-business-licenses-and-wells-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks in city parks is banned. The sections shown set no dates or places outside parks.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 1.10.064",
+      "file": "01-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Fire code and life safety code, adopted by reference in chapter 5 (§ 3.01.002).",
+   "Building and construction codes adopted by reference in chapter 3 (§ 3.01.002)."
+  ],
+  "topics": {
+   "pets-and-animals": 35,
+   "yards-and-weeds": 28,
+   "fences": 5,
+   "noise": 5,
+   "trash-and-burning": 33,
+   "parking-and-vehicles": 39,
+   "traffic": 48,
+   "streets-and-sidewalks": 306,
+   "building-and-permits": 111,
+   "zoning": 193,
+   "housing-and-rentals": 42,
+   "nuisances": 59,
+   "home-business": 1,
+   "business-licenses": 116,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 62,
+   "signs": 17,
+   "utilities": 256,
+   "taxes-and-fees": 97,
+   "parks-and-public-property": 60,
+   "public-offenses": 35,
+   "health": 64,
+   "emergencies": 41,
+   "enforcement": 132,
+   "government": 279
+  }
+ }
+}

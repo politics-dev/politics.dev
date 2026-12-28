@@ -1,0 +1,562 @@
+{
+ "us-wi-medford/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 611,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance supplements, index, charter ordinances, code adoption, administrator office",
+    "first": 3,
+    "last": 59,
+    "sections": 46
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Title 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code interpretation, definitions, severability, effective dates, general penalty",
+    "first": 63,
+    "last": 82,
+    "sections": 20
+   },
+   {
+    "key": "3",
+    "file": "03-city-government-and-taxes.md",
+    "label": "Title 3. City government and taxes",
+    "name": "City government and taxes",
+    "about": "Council rules, ethics, elections, tax collection, claims, audits",
+    "first": 85,
+    "last": 167,
+    "sections": 59
+   },
+   {
+    "key": "5",
+    "file": "05-utilities-waste-and-streets-1.md",
+    "label": "Title 5. Utilities, waste and streets (part 1 of 2)",
+    "name": "Utilities, waste and streets",
+    "about": "Recycling separation, hauler licenses, collection schedule, open burning, sewer discharges",
+    "part": 1,
+    "parts": 2,
+    "first": 171,
+    "last": 242,
+    "sections": 61
+   },
+   {
+    "key": "5",
+    "file": "05-utilities-waste-and-streets-2.md",
+    "label": "Title 5. Utilities, waste and streets (part 2 of 2)",
+    "name": "Utilities, waste and streets",
+    "about": "Outside water meters, water and sewer connections, sidewalks, street assessments",
+    "part": 2,
+    "parts": 2,
+    "first": 252,
+    "last": 313,
+    "sections": 48
+   },
+   {
+    "key": "7",
+    "file": "07-traffic-and-parking.md",
+    "label": "Title 7. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic laws, parking signs, snowmobile and ATV routes, nuisance vehicles",
+    "first": 321,
+    "last": 408,
+    "sections": 59
+   },
+   {
+    "key": "9",
+    "file": "09-parks-trees-and-animals.md",
+    "label": "Title 9. Parks, trees and animals",
+    "name": "Parks, trees and animals",
+    "about": "Dogs, fireworks, public trees, overgrown grass, park rules, littering",
+    "first": 412,
+    "last": 498,
+    "sections": 65
+   },
+   {
+    "key": "11",
+    "file": "11-business-licenses-and-registration.md",
+    "label": "Title 11. Business licenses and registration",
+    "name": "Business licenses and registration",
+    "about": "Transient merchant registration, alcohol license quotas, amusement arcades, cable",
+    "first": 501,
+    "last": 542,
+    "sections": 28
+   },
+   {
+    "key": "13",
+    "file": "13-public-peace-offenses.md",
+    "label": "Title 13. Public peace offenses",
+    "name": "Public peace offenses",
+    "about": "Firearms, tobacco, curfew, noise, loitering, open containers, truancy",
+    "first": 550,
+    "last": 574,
+    "sections": 23
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-zoning-and-subdivisions-1.md",
+    "label": "Title 15. Buildings, zoning and subdivisions (part 1 of 4)",
+    "name": "Buildings, zoning and subdivisions",
+    "about": "Building permits, dwelling inspections, historic structure designation, key lock boxes",
+    "part": 1,
+    "parts": 4,
+    "first": 586,
+    "last": 675,
+    "sections": 75
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-zoning-and-subdivisions-2.md",
+    "label": "Title 15. Buildings, zoning and subdivisions (part 2 of 4)",
+    "name": "Buildings, zoning and subdivisions",
+    "about": "Floodplain permits, watercourse alterations, campgrounds, floodway and floodfringe",
+    "part": 2,
+    "parts": 4,
+    "first": 686,
+    "last": 739,
+    "sections": 53
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-zoning-and-subdivisions-3.md",
+    "label": "Title 15. Buildings, zoning and subdivisions (part 3 of 4)",
+    "name": "Buildings, zoning and subdivisions",
+    "about": "Subdivision plats, street design, parking space counts, landscaping, shoreland setbacks",
+    "part": 3,
+    "parts": 4,
+    "first": 741,
+    "last": 803,
+    "sections": 49
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-zoning-and-subdivisions-4.md",
+    "label": "Title 15. Buildings, zoning and subdivisions (part 4 of 4)",
+    "name": "Buildings, zoning and subdivisions",
+    "about": "Zoning permits, conditional uses, manufactured homes, plumbing, electrical, signs",
+    "part": 4,
+    "parts": 4,
+    "first": 804,
+    "last": 835,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over 5 months need a city license, due April 1 or within 30 days of acquiring the dog. Off the owner's property, dogs must be leashed.",
+    "sections": [
+     424,
+     422,
+     483
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 9.2.12",
+      "file": "09-parks-trees-and-animals.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 9.2.10",
+      "file": "09-parks-trees-and-animals.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 9.7.07",
+      "file": "09-parks-trees-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to 4 adult chickens per residence, plus chicks under 3 weeks. Banned in mobile home parks and R-3 zones; vacant lots only if the permit holder lives next door.",
+    "sections": [
+     425
+    ],
+    "cites": [
+     {
+      "n": 425,
+      "name": "§ 9.2.15",
+      "file": "09-parks-trees-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes out in clear plastic bags, 30 gallons or less and 50 pounds max, no sooner than 24 hours before pickup. It may not stay at the curb more than 12 hours after pickup.",
+    "sections": [
+     218,
+     195,
+     199
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "§ 5.2.65",
+      "file": "05-utilities-waste-and-streets-1.md"
+     },
+     {
+      "n": 195,
+      "name": "§ 5.2.42",
+      "file": "05-utilities-waste-and-streets-1.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 5.2.46",
+      "file": "05-utilities-waste-and-streets-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and brush over 1 foot must be mowed, since they can cause hay fever, odors or litter. Undeveloped wooded property is exempt.",
+    "sections": [
+     474
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "§ 9.6.11",
+      "file": "09-parks-trees-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "No one may make noise that unreasonably disturbs neighbors, including loud radios or pets. Amplified sound in public needs a written permit from the police chief.",
+    "sections": [
+     556
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 13.1.07",
+      "file": "13-public-peace-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open and refuse burning are banned unless the fire chief issues a permit. Trash, garbage, plastic, painted wood and tires may not be burned without state approval.",
+    "sections": [
+     224,
+     229,
+     225
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 5.2.78",
+      "file": "05-utilities-waste-and-streets-1.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 5.2.83",
+      "file": "05-utilities-waste-and-streets-1.md"
+     },
+     {
+      "n": 225,
+      "name": "§ 5.2.79",
+      "file": "05-utilities-waste-and-streets-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks sales are banned. Use needs a Common Council user's permit, for events in certain industrial or commercial zones, filed 45 days ahead, with a $100 to $150 fee.",
+    "sections": [
+     454
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 9.4.46",
+      "file": "09-parks-trees-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 17s may not be on streets or public places 12 a.m. to 5 a.m. Under 13s face a 10 p.m. to 6 a.m. limit. Parent-accompanied trips are exempt.",
+    "sections": [
+     557
+    ],
+    "cites": [
+     {
+      "n": 557,
+      "name": "§ 13.1.08",
+      "file": "13-public-peace-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may run only on designated city roads, by drivers with a valid license, with working brakes, night lights and a slow-moving emblem. Not allowed on sidewalks or parks.",
+    "sections": [
+     401,
+     402
+    ],
+    "cites": [
+     {
+      "n": 401,
+      "name": "§ 7.4.52",
+      "file": "07-traffic-and-parking.md"
+     },
+     {
+      "n": 402,
+      "name": "§ 7.4.53",
+      "file": "07-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motor vehicles may not park on city streets or city property over 24 hours without a permit. City lots bar parking 2 a.m. to 6 a.m. unless you hold an overnight permit.",
+    "sections": [
+     354,
+     358
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 7.3.01",
+      "file": "07-traffic-and-parking.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 7.3.05",
+      "file": "07-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle left unattended over 48 hours without the property owner's permission is deemed abandoned, unless it is out of ordinary public view.",
+    "sections": [
+     413,
+     459
+    ],
+    "cites": [
+     {
+      "n": 413,
+      "name": "§ 9.1.02",
+      "file": "09-parks-trees-and-animals.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 9.5.01",
+      "file": "09-parks-trees-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and lessees must clear snow and ice from abutting sidewalks: downtown by 9 a.m. and midnight daily, elsewhere within 24 hours after accumulation.",
+    "sections": [
+     306
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 5.6.14",
+      "file": "05-utilities-waste-and-streets-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, plumbing and electrical work need a city permit. One- and two-family homes also need a building permit, with 3 sets of plans. Starting work first doubles the fees.",
+    "sections": [
+     586,
+     605,
+     607
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 15.1.001",
+      "file": "15-buildings-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 605,
+      "name": "§ 15.1.041",
+      "file": "15-buildings-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 607,
+      "name": "§ 15.1.043",
+      "file": "15-buildings-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers must register with the Clerk at least 3 days ahead. No calls 9 p.m. to 9 a.m., or where No Peddlers or No Solicitors signs are posted.",
+    "sections": [
+     504,
+     507
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 11.1.04",
+      "file": "11-business-licenses-and-registration.md"
+     },
+     {
+      "n": 507,
+      "name": "§ 11.1.07",
+      "file": "11-business-licenses-and-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "At city-owned park campsites, parking a vehicle or trailer requires the set fee. Stays over 14 consecutive days in a 21-day span need City Coordinator permission.",
+    "sections": [
+     487
+    ],
+    "cites": [
+     {
+      "n": 487,
+      "name": "§ 9.7.11",
+      "file": "09-parks-trees-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, vaping and tobacco or nicotine use are banned on all Medford Area school property. Under-18s may not buy or possess these products.",
+    "sections": [
+     553,
+     552
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 13.1.04",
+      "file": "13-public-peace-offenses.md"
+     },
+     {
+      "n": 552,
+      "name": "§ 13.1.03",
+      "file": "13-public-peace-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "On shoreland annexed after May 7, 1982, accessory buildings like sheds and detached garages skip the 50-foot shoreline setback but not the vegetative buffer zone.",
+    "sections": [
+     802
+    ],
+    "cites": [
+     {
+      "n": 802,
+      "name": "§ 15.7.013",
+      "file": "15-buildings-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unfit dwelling is placarded by the Health Officer or Building Inspector and must be vacated within 60 days. It cannot be reoccupied until the placard is removed.",
+    "sections": [
+     637,
+     630
+    ],
+    "cites": [
+     {
+      "n": 637,
+      "name": "§ 15.1.097",
+      "file": "15-buildings-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 630,
+      "name": "§ 15.1.090",
+      "file": "15-buildings-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Rules with no set penalty carry a $50 to $500 forfeiture plus costs. Each day is a separate violation. Unpaid forfeitures can lead to jail up to 90 days.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 1.1.99",
+      "file": "01-code-rules-and-definitions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "Wisconsin traffic laws, Wis. Stat. chapters 340 to 348, are adopted by reference in § 7.1.01, so the rules of the road are not spelled out here.",
+   "Wisconsin Uniform Dwelling Code, the building code for 1- and 2-family homes, is enforced under § 15.1.043, so its construction details are not here."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 15,
+   "noise": 3,
+   "trash-and-burning": 52,
+   "parking-and-vehicles": 30,
+   "traffic": 49,
+   "streets-and-sidewalks": 53,
+   "building-and-permits": 63,
+   "zoning": 70,
+   "housing-and-rentals": 29,
+   "nuisances": 22,
+   "business-licenses": 36,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 33,
+   "signs": 5,
+   "utilities": 58,
+   "taxes-and-fees": 51,
+   "parks-and-public-property": 20,
+   "public-offenses": 35,
+   "health": 12,
+   "emergencies": 53,
+   "enforcement": 63,
+   "government": 134
+  }
+ }
+}

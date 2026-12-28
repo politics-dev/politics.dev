@@ -1,0 +1,566 @@
+{
+ "us-wy-newcastle/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 491,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Title, code adoption, historical outline, county clerk and election certificates",
+    "first": 59,
+    "last": 82,
+    "sections": 10
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citations, definitions, catchlines, severability, repealing ordinances",
+    "first": 84,
+    "last": 97,
+    "sections": 7
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Council meetings, quorum, rules of conduct, salaries, city engineer, state law application",
+    "first": 98,
+    "last": 144,
+    "sections": 42
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-licenses-and-permits.md",
+    "label": "Chapter 3. Alcohol licenses and permits",
+    "name": "Alcohol licenses and permits",
+    "about": "Drunkenness, public drinking, selling to minors, license fees, dispensing hours, inspections",
+    "first": 148,
+    "last": 158,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-pets.md",
+    "label": "Chapter 4. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Pets, dog and cat licenses, rabies vaccines, impoundment, vicious dogs, feeding wildlife",
+    "first": 163,
+    "last": 184,
+    "sections": 22
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-permits.md",
+    "label": "Chapter 6. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Fire zones, mobile home dwelling rules, building permits, dangerous buildings code",
+    "first": 192,
+    "last": 205,
+    "sections": 12
+   },
+   {
+    "key": "8",
+    "file": "08-penalties-and-court-costs.md",
+    "label": "Chapter 8. Penalties and court costs",
+    "name": "Penalties and court costs",
+    "about": "General penalties, jail commitments, bail bonds, judgment collection, court costs, surcharges",
+    "first": 212,
+    "last": 256,
+    "sections": 43
+   },
+   {
+    "key": "9",
+    "file": "09-electrician-licenses.md",
+    "label": "Chapter 9. Electrician licenses",
+    "name": "Electrician licenses",
+    "about": "Electrician licenses, apprentice registration, exams, renewals, transfers, bonds",
+    "first": 260,
+    "last": 276,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-city-treasurer-and-taxes.md",
+    "label": "Chapter 10. City treasurer and taxes",
+    "name": "City treasurer and taxes",
+    "about": "Treasurer duties, warrants, tax installments, interest, delinquent assessments, property sales",
+    "first": 281,
+    "last": 304,
+    "sections": 22
+   },
+   {
+    "key": "11",
+    "file": "11-volunteer-fire-department.md",
+    "label": "Chapter 11. Volunteer fire department",
+    "name": "Volunteer fire department",
+    "about": "Fire department, false alarms, police at fires, monthly reports, fire lines",
+    "first": 308,
+    "last": 322,
+    "sections": 14
+   },
+   {
+    "key": "12",
+    "file": "12-fire-code-rules.md",
+    "label": "Chapter 12. Fire code rules",
+    "name": "Fire code rules",
+    "about": "Uniform fire code adoption, open fire bans, penalties",
+    "first": 324,
+    "last": 326,
+    "sections": 3
+   },
+   {
+    "key": "12A",
+    "file": "12a-fund-account.md",
+    "label": "Chapter 12A. Fund account",
+    "name": "Fund account",
+    "about": "Account established, deposits, accumulated funds, disbursements, expenditures",
+    "first": 328,
+    "last": 333,
+    "sections": 5
+   },
+   {
+    "key": "13",
+    "file": "13-garbage-collection.md",
+    "label": "Chapter 13. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage and refuse collection, city service charges, landfill charges, scavenging, burning waste",
+    "first": 335,
+    "last": 351,
+    "sections": 16
+   },
+   {
+    "key": "14",
+    "file": "14-cemetery.md",
+    "label": "Chapter 14. Cemetery",
+    "name": "Cemetery",
+    "about": "Cemetery records, plots, interments, funeral rules, monuments, burial plot prices, visitor conduct",
+    "first": 357,
+    "last": 413,
+    "sections": 55
+   },
+   {
+    "key": "15",
+    "file": "15-business-licenses-and-permits.md",
+    "label": "Chapter 15. Business licenses and permits",
+    "name": "Business licenses and permits",
+    "about": "License terms, revocation, quarterly tax statements, inspections, stolen article rules, prohibited practices",
+    "first": 421,
+    "last": 451,
+    "sections": 30
+   },
+   {
+    "key": "16",
+    "file": "16-traffic-and-parking.md",
+    "label": "Chapter 16. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, truck routes, angle and time-limit parking, disabled parking, snowmobiles",
+    "first": 459,
+    "last": 506,
+    "sections": 42
+   },
+   {
+    "key": "17",
+    "file": "17-crimes-and-public-order.md",
+    "label": "Chapter 17. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "Curfew, fireworks, nuisances, weeds, trespassing, weapons, drug paraphernalia, junk vehicles",
+    "first": 507,
+    "last": 541,
+    "sections": 35
+   },
+   {
+    "key": "18",
+    "file": "18-plumbing-licenses-and-codes.md",
+    "label": "Chapter 18. Plumbing licenses and codes",
+    "name": "Plumbing licenses and codes",
+    "about": "Plumbing and gas codes, plumber licenses, contractor licenses, permit fees",
+    "first": 543,
+    "last": 555,
+    "sections": 13
+   },
+   {
+    "key": "19",
+    "file": "19-police-department.md",
+    "label": "Chapter 19. Police department",
+    "name": "Police department",
+    "about": "Police chief duties, arrests, badges, resisting officers, impersonating police, special officers",
+    "first": 559,
+    "last": 568,
+    "sections": 10
+   },
+   {
+    "key": "22",
+    "file": "22-streets-sidewalks-and-trees.md",
+    "label": "Chapter 22. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Street obstructions, sidewalk construction orders, address numbering, tree board, street trees, gutters",
+    "first": 578,
+    "last": 628,
+    "sections": 48
+   },
+   {
+    "key": "25A",
+    "file": "25a-voting-wards.md",
+    "label": "Chapter 25A. Voting wards",
+    "name": "Voting wards",
+    "about": "City wards, ward boundaries, polling places, council election districts",
+    "first": 634,
+    "last": 641,
+    "sections": 8
+   },
+   {
+    "key": "26",
+    "file": "26-water-and-sewer.md",
+    "label": "Chapter 26. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer service rules, deposits, rates, connections, drought restrictions, sewer use",
+    "first": 645,
+    "last": 674,
+    "sections": 30
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A city permit is needed for commercial and residential construction, additions, alterations, renovations and demolition, inside or out. Plumbing work over three hundred dollars needs one too.",
+    "sections": [
+     198,
+     551
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 6-7",
+      "file": "06-building-codes-and-permits.md"
+     },
+     {
+      "n": 551,
+      "name": "§ 18-6",
+      "file": "18-plumbing-licenses-and-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes in city cans with closed lids. Hard items over six inches, like lumber or concrete, can't go in cans. A 95-gallon can is twenty dollars and ten cents monthly for weekly pickup.",
+    "sections": [
+     341,
+     344
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 13-6",
+      "file": "13-garbage-collection.md"
+     },
+     {
+      "n": 344,
+      "name": "§ 13-9",
+      "file": "13-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over three months need a city tag, which requires a rabies certificate. They must be leashed, enclosed, tied or kept indoors at all times.",
+    "sections": [
+     181,
+     174
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 4-18",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 174,
+      "name": "§ 4-11",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be on streets or in parks from 11 p.m. to 5 a.m., unless with a parent or guardian, or within 30 minutes of leaving work or school.",
+    "sections": [
+     507
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "§ 17-5",
+      "file": "17-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as fowl. You may keep them only where the zoning rules allow, including by variance, or if the use existed before June 27, 1985.",
+    "sections": [
+     164,
+     163
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 4-2",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 163,
+      "name": "§ 4-1",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked or inoperable vehicles may not be stored outside a garage or fence where they're visible from the street. One fully covered by a commercial car cover is allowed.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 17-37",
+      "file": "17-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must not let snow or ice collect and remain on the sidewalk in front of their property. The council can order adjoining owners to repair sidewalks.",
+    "sections": [
+     589,
+     594
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "§ 22-9",
+      "file": "22-streets-sidewalks-and-trees.md"
+     },
+     {
+      "n": 594,
+      "name": "§ 22-12.1",
+      "file": "22-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are allowed noon to midnight on July 4, and noon December 31 to 1 a.m. January 1, unless council resolution changes those times. Fines run from twenty-five to two hundred fifty dollars.",
+    "sections": [
+     512
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 17-7.4",
+      "file": "17-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs and trailers may not park on public streets September 15 to May 15, except for two hours of temporary parking. Unlicensed or inoperable vehicles are barred year-round.",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 16-35.1",
+      "file": "16-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No set height appears here. Overgrown grass or weeds become a nuisance only after a city order, and the owner has 72 hours to cut them.",
+    "sections": [
+     519
+    ],
+    "cites": [
+     {
+      "n": 519,
+      "name": "§ 17-13.1",
+      "file": "17-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that bites or attempts to bite, or acts aggressively toward someone in town, is a misdemeanor unless caged, muzzled, fenced or indoors. These sections do not address breeds.",
+    "sections": [
+     176
+    ],
+    "cites": [
+     {
+      "n": 176,
+      "name": "§ 4-13",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, debris, junk or waste needs written permission from the fire chief. Open fires outside a building are banned except a barbecue or a contained fire pit.",
+    "sections": [
+     351,
+     325
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 13-16",
+      "file": "13-garbage-collection.md"
+     },
+     {
+      "n": 325,
+      "name": "§ 12-2",
+      "file": "12-fire-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are misdemeanors fined up to seven hundred fifty dollars, up to six months in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 8-1",
+      "file": "08-penalties-and-court-costs.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping in any city park is banned, with a fine up to one hundred fifty dollars. These sections don't address sleeping in a parked vehicle.",
+    "sections": [
+     538
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 17-35",
+      "file": "17-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are handled under the 1997 Uniform Code for the Abatement of Dangerous Buildings, which the town adopts by reference. A copy is kept at the city clerk's office.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 6-9",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Driving that causes unnecessary engine noise or tire squeal, or simulates a race, is exhibition driving, fined up to seven hundred fifty dollars. These sections don't address other noise.",
+    "sections": [
+     472
+    ],
+    "cites": [
+     {
+      "n": 472,
+      "name": "§ 16-11.1",
+      "file": "16-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers may not enter private homes uninvited to sell; doing so is a misdemeanor nuisance. These sections don't mention a license.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 17-21",
+      "file": "17-crimes-and-public-order.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning regulations, which decide where livestock, fowl and other uses may go: the code refers to them in § 4-2.",
+   "Building codes, the 2015 International Building Code and International Residential Code: adopted in § 6-7.",
+   "Uniform Code for the Abatement of Dangerous Buildings, 1997 edition: adopted in § 6-9.",
+   "2015 International Mechanical Code and International Fuel Gas Code, used for plumbing permit fees: adopted in § 18-7."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 17,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 20,
+   "traffic": 26,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 21,
+   "zoning": 14,
+   "housing-and-rentals": 3,
+   "nuisances": 15,
+   "business-licenses": 50,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 26,
+   "utilities": 41,
+   "taxes-and-fees": 48,
+   "parks-and-public-property": 59,
+   "public-offenses": 66,
+   "health": 9,
+   "emergencies": 2,
+   "enforcement": 70,
+   "government": 118
+  }
+ }
+}

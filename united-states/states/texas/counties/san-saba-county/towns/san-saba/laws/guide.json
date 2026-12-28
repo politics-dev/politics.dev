@@ -1,0 +1,787 @@
+{
+ "us-tx-san-saba/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 801,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-city-administration-and-ethics.md",
+    "label": "Title 1. City administration and ethics",
+    "name": "City administration and ethics",
+    "about": "Bad check collection, records officer, conflicts of interest, board members, fair housing",
+    "first": 4,
+    "last": 83,
+    "sections": 69
+   },
+   {
+    "key": "2",
+    "file": "02-animals-and-pets.md",
+    "label": "Title 2. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dangerous animals, restraint, impoundment, rabies vaccination, bites, feral cat colonies",
+    "first": 85,
+    "last": 111,
+    "sections": 27
+   },
+   {
+    "key": "3",
+    "file": "03-building-signs-and-utilities-1.md",
+    "label": "Title 3. Building, signs and utilities (part 1 of 3)",
+    "name": "Building, signs and utilities",
+    "about": "Plumbing and electrical contractors, electrical inspections, permits, dwelling receptacles, repairs",
+    "part": 1,
+    "parts": 3,
+    "first": 115,
+    "last": 181,
+    "sections": 63
+   },
+   {
+    "key": "3",
+    "file": "03-building-signs-and-utilities-2.md",
+    "label": "Title 3. Building, signs and utilities (part 2 of 3)",
+    "name": "Building, signs and utilities",
+    "about": "Right-of-way permits, dangerous buildings, securing buildings, appeals, wind energy systems",
+    "part": 2,
+    "parts": 3,
+    "first": 185,
+    "last": 232,
+    "sections": 46
+   },
+   {
+    "key": "3",
+    "file": "03-building-signs-and-utilities-3.md",
+    "label": "Title 3. Building, signs and utilities (part 3 of 3)",
+    "name": "Building, signs and utilities",
+    "about": "Sign permits, locations, nonconforming signs, fees, structural requirements, penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 233,
+    "last": 281,
+    "sections": 49
+   },
+   {
+    "key": "4",
+    "file": "04-carnivals-and-mobile-vendors.md",
+    "label": "Title 4. Carnivals and mobile vendors",
+    "name": "Carnivals and mobile vendors",
+    "about": "Carnival permits, soliciting, bonds, explicit film permits, mobile food courts, occupation tax",
+    "first": 284,
+    "last": 352,
+    "sections": 65
+   },
+   {
+    "key": "5",
+    "file": "05.md",
+    "label": "Title 5",
+    "name": "",
+    "about": "Possession, sale, transport and manufacture bans, discharge ban, penalties",
+    "first": 355,
+    "last": 358,
+    "sections": 4
+   },
+   {
+    "key": "6",
+    "file": "06-health-certificates-and-nuisances.md",
+    "label": "Title 6. Health certificates and nuisances",
+    "name": "Health certificates and nuisances",
+    "about": "Health certificates, stagnant water, weeds and rubbish, restricted smoking material sales, paraphernalia",
+    "first": 363,
+    "last": 383,
+    "sections": 21
+   },
+   {
+    "key": "7",
+    "file": "07-court-technology-fund.md",
+    "label": "Title 7. Court technology fund",
+    "name": "Court technology fund",
+    "about": "Municipal court technology fund and account rules",
+    "first": 386,
+    "last": 386,
+    "sections": 1
+   },
+   {
+    "key": "8",
+    "file": "08-signs-vehicles-and-firearms.md",
+    "label": "Title 8. Signs, vehicles and firearms",
+    "name": "Signs, vehicles and firearms",
+    "about": "Signs on poles, vehicle removal, nuisance abatement, firearm and air gun discharge",
+    "first": 389,
+    "last": 416,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09.md",
+    "label": "Title 9",
+    "name": "",
+    "about": "Health benefits coverage, special police force members, training, compensation, penalties",
+    "first": 418,
+    "last": 433,
+    "sections": 11
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivisions-and-plats.md",
+    "label": "Title 1 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Subdivision purpose, short title, authority, jurisdiction, definitions",
+    "first": 434,
+    "last": 438,
+    "sections": 5
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivisions-and-plats.md",
+    "label": "Title 2 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Variances, amendments, violations and penalties, review procedures, submittal schedule",
+    "first": 439,
+    "last": 450,
+    "sections": 12
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivisions-and-plats.md",
+    "label": "Title 3 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat descriptions, preliminary and final plats, replats, corrected plats, plat vacation, fees",
+    "first": 451,
+    "last": 458,
+    "sections": 8
+   },
+   {
+    "key": "b4",
+    "file": "b04-subdivisions-and-plats.md",
+    "label": "Title 4 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Planning commission and city council plat action and authority",
+    "first": 459,
+    "last": 462,
+    "sections": 4
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivisions-and-plats.md",
+    "label": "Title 6 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Street plans, right-of-way widths, street names, grades, intersections, cul-de-sacs, alleys, lots",
+    "first": 463,
+    "last": 478,
+    "sections": 15
+   },
+   {
+    "key": "b11",
+    "file": "b11-local-taxes.md",
+    "label": "Title 11 (second numbering). Local taxes",
+    "name": "Local taxes",
+    "about": "Bingo, sales, telecom, utility and hotel room taxes, late penalties",
+    "first": 480,
+    "last": 499,
+    "sections": 20
+   },
+   {
+    "key": "b12",
+    "file": "b12-traffic-and-parking.md",
+    "label": "Title 12 (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Engine brakes, hand-held phones, loading zones, handicapped and overtime parking, signs",
+    "first": 504,
+    "last": 521,
+    "sections": 16
+   },
+   {
+    "key": "b13",
+    "file": "b13-utilities-and-waste-1.md",
+    "label": "Title 13 (second numbering). Utilities and waste (part 1 of 3)",
+    "name": "Utilities and waste",
+    "about": "Utility service applications, disputed charges, disconnection, metering, residential and industrial service, liability",
+    "part": 1,
+    "parts": 3,
+    "first": 529,
+    "last": 591,
+    "sections": 58
+   },
+   {
+    "key": "b13",
+    "file": "b13-utilities-and-waste-2.md",
+    "label": "Title 13 (second numbering). Utilities and waste (part 2 of 3)",
+    "name": "Utilities and waste",
+    "about": "Water and sewer connections, backflow devices, sewer traps, prohibited discharges, waste containers, hazardous materials",
+    "part": 2,
+    "parts": 3,
+    "first": 592,
+    "last": 657,
+    "sections": 63
+   },
+   {
+    "key": "b13",
+    "file": "b13-utilities-and-waste-3.md",
+    "label": "Title 13 (second numbering). Utilities and waste (part 3 of 3)",
+    "name": "Utilities and waste",
+    "about": "Drought response stages, water conservation, public involvement, discharge permits, enforcement penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 658,
+    "last": 710,
+    "sections": 50
+   },
+   {
+    "key": "b14",
+    "file": "b14-zoning-and-airport-rules.md",
+    "label": "Title 14 (second numbering). Zoning and airport rules",
+    "name": "Zoning and airport rules",
+    "about": "Zoning change fee, joint airport zoning board, airport hazard zoning",
+    "first": 712,
+    "last": 720,
+    "sections": 5
+   },
+   {
+    "key": "c1",
+    "file": "c01-zoning-and-land-use.md",
+    "label": "Title 1 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Comprehensive zoning ordinance title and purpose, Ordinance 1991-13",
+    "first": 721,
+    "last": 722,
+    "sections": 2
+   },
+   {
+    "key": "c2",
+    "file": "c02-zoning-and-land-use.md",
+    "label": "Title 2 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "General definitions and amendments to definitions",
+    "first": 723,
+    "last": 724,
+    "sections": 2
+   },
+   {
+    "key": "c3",
+    "file": "c03-zoning-and-land-use.md",
+    "label": "Title 3 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Zoning district classifications, district boundaries, interpretation, conditional use permits",
+    "first": 725,
+    "last": 728,
+    "sections": 4
+   },
+   {
+    "key": "c4",
+    "file": "c04-zoning-and-land-use.md",
+    "label": "Title 4 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Nonconforming uses and structures, residential lots, street access, height and density, utilities",
+    "first": 729,
+    "last": 745,
+    "sections": 17
+   },
+   {
+    "key": "c5",
+    "file": "c05-zoning-and-land-use.md",
+    "label": "Title 5 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, minimum lot size, maximum coverage, yard rules, signs and billboards",
+    "first": 746,
+    "last": 754,
+    "sections": 9
+   },
+   {
+    "key": "c6",
+    "file": "c06-zoning-and-land-use.md",
+    "label": "Title 6 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, lot size, coverage, yard and height limits, off-street parking, signs",
+    "first": 755,
+    "last": 763,
+    "sections": 9
+   },
+   {
+    "key": "c7",
+    "file": "c07-zoning-and-land-use.md",
+    "label": "Title 7 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, lot size, coverage, yard and height limits, off-street parking, signs",
+    "first": 764,
+    "last": 772,
+    "sections": 9
+   },
+   {
+    "key": "c8",
+    "file": "c08-zoning-and-land-use.md",
+    "label": "Title 8 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, lot size, coverage, yard and height limits, off-street parking, signs",
+    "first": 773,
+    "last": 781,
+    "sections": 9
+   },
+   {
+    "key": "c9",
+    "file": "c09-zoning-and-land-use.md",
+    "label": "Title 9 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Permitted uses, lot size, coverage, yard and height limits, parking, signs",
+    "first": 782,
+    "last": 791,
+    "sections": 10
+   },
+   {
+    "key": "c10",
+    "file": "c10-zoning-and-land-use.md",
+    "label": "Title 10 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Manufactured home definition, density, yard rules, screening, parking, site plans",
+    "first": 792,
+    "last": 801,
+    "sections": 10
+   },
+   {
+    "key": "c11",
+    "file": "c11-zoning-and-land-use.md",
+    "label": "Title 11 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Canopies and awnings, architectural and masonry standards, lot size, coverage, height",
+    "first": 802,
+    "last": 811,
+    "sections": 10
+   },
+   {
+    "key": "c12",
+    "file": "c12-zoning-and-land-use.md",
+    "label": "Title 12 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Screening, architectural and masonry standards, lot size, coverage, yard and height rules",
+    "first": 812,
+    "last": 821,
+    "sections": 10
+   },
+   {
+    "key": "c13",
+    "file": "c13-zoning-and-land-use.md",
+    "label": "Title 13 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Standards, screening, lot size, coverage, yard and height limits, parking, signs",
+    "first": 822,
+    "last": 831,
+    "sections": 10
+   },
+   {
+    "key": "c14",
+    "file": "c14-zoning-and-land-use.md",
+    "label": "Title 14 (third numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Standards, screening, lot size, coverage, yard and height limits, parking, signs",
+    "first": 832,
+    "last": 844,
+    "sections": 11
+   },
+   {
+    "key": "c17",
+    "file": "c17-off-street-parking.md",
+    "label": "Title 17 (third numbering). Off-street parking",
+    "name": "Off-street parking",
+    "about": "Off-street parking quantities, unclassified uses, handicapped spaces, fire lanes, loading",
+    "first": 845,
+    "last": 851,
+    "sections": 6
+   },
+   {
+    "key": "c18",
+    "file": "c18-zoning-administration-and-appeals-1.md",
+    "label": "Title 18 (third numbering). Zoning administration and appeals (part 1 of 2)",
+    "name": "Zoning administration and appeals",
+    "about": "Zoning enforcement, zone change applications, board of adjustment, airport hazard zones",
+    "part": 1,
+    "parts": 2,
+    "first": 852,
+    "last": 886,
+    "sections": 32
+   },
+   {
+    "key": "c18",
+    "file": "c18-zoning-administration-and-appeals-2.md",
+    "label": "Title 18 (third numbering). Zoning administration and appeals (part 2 of 2)",
+    "name": "Zoning administration and appeals",
+    "about": "Electrical usage fees, residential and small general service charges",
+    "part": 2,
+    "parts": 2,
+    "first": 888,
+    "last": 890,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be restrained in a secure enclosure or on a tether, and leashed off premises. Adopted or redeemed dogs: vaccination and registration within 120 hours.",
+    "sections": [
+     90,
+     85,
+     91
+    ],
+    "cites": [
+     {
+      "n": 90,
+      "name": "§ 2.01.006",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 85,
+      "name": "§ 2.01.001",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 91,
+      "name": "§ 2.01.007",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Domestic fowl such as chickens must be securely penned or tethered on the owner's property, not roam free. Keep the lot clean to avoid an odor nuisance.",
+    "sections": [
+     93
+    ],
+    "cites": [
+     {
+      "n": 93,
+      "name": "§ 2.01.009",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set containers and bags at the curb, as close to the road as practical. Collection: Mondays and Thursdays north of Highway 190, Tuesdays and Fridays south.",
+    "sections": [
+     634,
+     632
+    ],
+    "cites": [
+     {
+      "n": 634,
+      "name": "§ 13.02.506",
+      "file": "b13-utilities-and-waste-2.md"
+     },
+     {
+      "n": 632,
+      "name": "(a) Residential sanitation service",
+      "file": "b13-utilities-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked cars are wrecked or inoperable (30 days private, 72 hours public) with an expired or no plate. Owners may request a hearing within 10 days of notice.",
+    "sections": [
+     395,
+     400
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 8.04.001",
+      "file": "08-signs-vehicles-and-firearms.md"
+     },
+     {
+      "n": 400,
+      "name": "§ 8.04.006",
+      "file": "08-signs-vehicles-and-firearms.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that distresses nearby people is a nuisance. Loud radios, horns and yelling that disturb homes are named, especially 10 p.m. to 7 a.m..",
+    "sections": [
+     393,
+     394
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 8.03.003",
+      "file": "08-signs-vehicles-and-firearms.md"
+     },
+     {
+      "n": 394,
+      "name": "§ 8.03.004",
+      "file": "08-signs-vehicles-and-firearms.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Within city limits, combustible fireworks of any kind may not be possessed, sold or set off.",
+    "sections": [
+     357,
+     358
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 5.03.002",
+      "file": "05.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 5.03.003",
+      "file": "05.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, trash, grass or other refuse within city limits is prohibited, unless in a fire-marshal-approved incinerator with a state permit. Lawn trimmings may be composted.",
+    "sections": [
+     641
+    ],
+    "cites": [
+     {
+      "n": 641,
+      "name": "§ 13.02.513",
+      "file": "b13-utilities-and-waste-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty applies, fines run up to $500, or $2,000 for fire, zoning, health or refuse rules. Each day a violation continues is a separate offense.",
+    "sections": [
+     13
+    ],
+    "cites": [
+     {
+      "n": 13,
+      "name": "§ 1.01.009",
+      "file": "01-city-administration-and-ethics.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds over 48 inches that are an immediate danger may be cut by the city without notice. Owners get notice and may request a hearing within 30 days.",
+    "sections": [
+     374
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "§ 6.03.006",
+      "file": "06-health-certificates-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Storage buildings need an active city permit and must meet zone setbacks, and cannot be living quarters. Cargo containers are barred on residential property.",
+    "sections": [
+     271
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 3.09.003",
+      "file": "03-building-signs-and-utilities-3.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales need a permit. Signs up to 4 square feet may go up the day before and must come down the day after, never in the right-of-way.",
+    "sections": [
+     293,
+     295
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 4.03.007",
+      "file": "04-carnivals-and-mobile-vendors.md"
+     },
+     {
+      "n": 295,
+      "name": "§ 4.04.001",
+      "file": "04-carnivals-and-mobile-vendors.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "No one may enter Mill Pond, LCRA Nature, Risien or West Side parks 9 p.m. to 5 a.m. without city permission (10 p.m. in daylight time).",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "§ 1.08.003",
+      "file": "01-city-administration-and-ethics.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In residential zones, trucks, buses and trailers over one ton may not park on streets, except to load. Commercial vehicles may not stay overnight on public streets.",
+    "sections": [
+     514
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "§ 12.03.004",
+      "file": "b12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are required for wind energy systems and for moving a building over city streets.",
+    "sections": [
+     229,
+     174
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 3.07.004",
+      "file": "03-building-signs-and-utilities-2.md"
+     },
+     {
+      "n": 174,
+      "name": "§ 3.03.004",
+      "file": "03-building-signs-and-utilities-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named in these sections. Wild or prohibited animals may not be kept as pets. Dangerous animals follow state law, with $100,000 liability insurance.",
+    "sections": [
+     92,
+     89
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 2.01.008",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 89,
+      "name": "§ 2.01.005",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dangerous building gets written notice to each responsible party and a hearing before the board of adjustments and appeals, 10 days ahead unless an immediate threat.",
+    "sections": [
+     214
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 3.06.004",
+      "file": "03-building-signs-and-utilities-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Only for mobile home parks in the MH district: screen all sides with a solid six-foot wall fence or screen planting 3 to 6 feet tall.",
+    "sections": [
+     797
+    ],
+    "cites": [
+     {
+      "n": 797,
+      "name": "§ 10.7",
+      "file": "c10-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can door-to-door sellers come to my home?",
+    "a": "Where a weatherproof \"no peddlers allowed\" or \"no solicitations allowed\" card is posted at the main entrance, sellers must leave without knocking.",
+    "sections": [
+     298
+    ],
+    "cites": [
+     {
+      "n": 298,
+      "name": "§ 4.04.004",
+      "file": "04-carnivals-and-mobile-vendors.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "International Building Code, 2015 edition, adopted by reference (§ 3.02.051).",
+   "International One- and Two-Family Dwelling Code, 2015 edition, adopted by reference (§ 3.02.101).",
+   "National Electrical Code, 2017 edition, adopted by reference (§ 3.02.381).",
+   "International Swimming Pool Code, 2015 edition, adopted by reference (§ 3.02.601).",
+   "International Property Maintenance Code, 2015 edition, adopted by reference (§ 3.02.551)."
+  ],
+  "topics": {
+   "pets-and-animals": 28,
+   "yards-and-weeds": 4,
+   "fences": 4,
+   "noise": 5,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 35,
+   "traffic": 18,
+   "streets-and-sidewalks": 50,
+   "building-and-permits": 89,
+   "zoning": 219,
+   "housing-and-rentals": 34,
+   "nuisances": 44,
+   "home-business": 9,
+   "business-licenses": 70,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 7,
+   "signs": 49,
+   "utilities": 162,
+   "taxes-and-fees": 48,
+   "parks-and-public-property": 13,
+   "public-offenses": 32,
+   "health": 34,
+   "emergencies": 43,
+   "enforcement": 93,
+   "government": 102
+  }
+ }
+}

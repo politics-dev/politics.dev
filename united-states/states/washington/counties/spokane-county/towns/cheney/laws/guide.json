@@ -1,0 +1,654 @@
+{
+ "us-wa-cheney/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1855,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code layout, title and section numbering, statutory references",
+    "first": 39,
+    "last": 44,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, civil infraction notices, penalty schedules, hearings, severability",
+    "first": 63,
+    "last": 148,
+    "sections": 83
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Council meetings, departments, prosecutor, public defender, police officers, library board",
+    "part": 1,
+    "parts": 2,
+    "first": 164,
+    "last": 264,
+    "sections": 99
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Municipal court, judges, ethics code, surplus property sales, contracts, hotel tax",
+    "part": 2,
+    "parts": 2,
+    "first": 265,
+    "last": 341,
+    "sections": 75
+   },
+   {
+    "key": "3",
+    "file": "03-city-money-and-taxes.md",
+    "label": "Title 3. City money and taxes",
+    "name": "City money and taxes",
+    "about": "Reserve funds, tax rates, penalties, exemptions, credit card purchases",
+    "first": 347,
+    "last": 486,
+    "sections": 140
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "Peddler permits, amusement devices, utility tax, obscenity, license fees",
+    "first": 492,
+    "last": 584,
+    "sections": 93
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-and-recycling.md",
+    "label": "Title 8. Garbage and recycling",
+    "name": "Garbage and recycling",
+    "about": "Garbage and recycling service, commercial containers, rates, yard waste, penalties",
+    "first": 594,
+    "last": 690,
+    "sections": 94
+   },
+   {
+    "key": "9",
+    "file": "09-appeals-commission.md",
+    "label": "Title 9. Appeals commission",
+    "name": "Appeals commission",
+    "about": "Appeals commission powers, rules, petitions, reviews and final orders",
+    "first": 693,
+    "last": 698,
+    "sections": 6
+   },
+   {
+    "key": "9A",
+    "file": "09a-criminal-offenses.md",
+    "label": "Title 9A. Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "Harassment, weapons, public nuisance, minors, parking infractions, penalties",
+    "first": 710,
+    "last": 754,
+    "sections": 45
+   },
+   {
+    "key": "10",
+    "file": "10-environmental-review.md",
+    "label": "Title 10. Environmental review",
+    "name": "Environmental review",
+    "about": "Environmental impact statements, checklists, appeals, critical areas, fees",
+    "first": 756,
+    "last": 788,
+    "sections": 31
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Title 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking rules, snow removal, traffic control, commute trip reduction, golf carts",
+    "first": 795,
+    "last": 850,
+    "sections": 55
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-trees-1.md",
+    "label": "Title 12. Streets and trees (part 1 of 2)",
+    "name": "Streets and trees",
+    "about": "Local improvement districts, curbs, sidewalks, street work permits, debris hauling",
+    "part": 1,
+    "parts": 2,
+    "first": 865,
+    "last": 972,
+    "sections": 108
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-trees-2.md",
+    "label": "Title 12. Streets and trees (part 2 of 2)",
+    "name": "Streets and trees",
+    "about": "Street vacations, park and heritage trees, tree account, fire apparatus access",
+    "part": 2,
+    "parts": 2,
+    "first": 973,
+    "last": 1032,
+    "sections": 60
+   },
+   {
+    "key": "14",
+    "file": "14-electric-utility.md",
+    "label": "Title 14. Electric utility",
+    "name": "Electric utility",
+    "about": "Electric service contracts, rates, meters, connections, make-ready work, utility tax",
+    "first": 1038,
+    "last": 1123,
+    "sections": 84
+   },
+   {
+    "key": "15",
+    "file": "15-sewer-and-wastewater.md",
+    "label": "Title 15. Sewer and wastewater",
+    "name": "Sewer and wastewater",
+    "about": "Sewer discharge rules, pretreatment, monitoring, penalties, sewer charges, liens",
+    "first": 1128,
+    "last": 1186,
+    "sections": 51
+   },
+   {
+    "key": "16",
+    "file": "16-water-service.md",
+    "label": "Title 16. Water service",
+    "name": "Water service",
+    "about": "Water connections, meters, rates, liens, hydrants, mains, stealing water",
+    "first": 1191,
+    "last": 1264,
+    "sections": 74
+   },
+   {
+    "key": "17",
+    "file": "17-property-maintenance-and-nuisances.md",
+    "label": "Title 17. Property maintenance and nuisances",
+    "name": "Property maintenance and nuisances",
+    "about": "Property maintenance, junk vehicles, foreclosed property registry, abatement, penalties",
+    "first": 1272,
+    "last": 1315,
+    "sections": 44
+   },
+   {
+    "key": "18",
+    "file": "18-fire-code-and-fireworks.md",
+    "label": "Title 18. Fire code and fireworks",
+    "name": "Fire code and fireworks",
+    "about": "Fire code permits, fireworks sales and use, false alarms, fees, cost recovery",
+    "first": 1320,
+    "last": 1345,
+    "sections": 26
+   },
+   {
+    "key": "19",
+    "file": "19-street-names-and-addresses.md",
+    "label": "Title 19. Street names and addresses",
+    "name": "Street names and addresses",
+    "about": "Street naming, street signs, address numbers, permits, fees, historic property register",
+    "first": 1353,
+    "last": 1429,
+    "sections": 75
+   },
+   {
+    "key": "20",
+    "file": "20-manufactured-home-parks.md",
+    "label": "Title 20. Manufactured home parks",
+    "name": "Manufactured home parks",
+    "about": "Manufactured home park standards, lots, design, water, sewer, refuse, parking",
+    "first": 1439,
+    "last": 1507,
+    "sections": 69
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-1.md",
+    "label": "Title 21. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Plan amendments, zoning map, measuring heights and lot widths, density, penalties",
+    "part": 1,
+    "parts": 5,
+    "first": 1513,
+    "last": 1579,
+    "sections": 65
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-2.md",
+    "label": "Title 21. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Permitted uses, marijuana overlay zone, landscaping, parking, fences, signs",
+    "part": 2,
+    "parts": 5,
+    "first": 1580,
+    "last": 1659,
+    "sections": 77
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-3.md",
+    "label": "Title 21. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Setbacks, heights, signs, adult entertainment locations, residential density, open space",
+    "part": 3,
+    "parts": 5,
+    "first": 1661,
+    "last": 1733,
+    "sections": 67
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-4.md",
+    "label": "Title 21. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Bicycle parking, plant materials, conditional uses, home occupations, residential signs, monopoles",
+    "part": 4,
+    "parts": 5,
+    "first": 1734,
+    "last": 1836,
+    "sections": 94
+   },
+   {
+    "key": "21",
+    "file": "21-zoning-5.md",
+    "label": "Title 21. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Critical areas: wetlands, wildlife habitat, buffers, mitigation, urban poultry",
+    "part": 5,
+    "parts": 5,
+    "first": 1838,
+    "last": 1910,
+    "sections": 71
+   },
+   {
+    "key": "22",
+    "file": "22-subdivisions.md",
+    "label": "Title 22. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision approval, street and utility improvements, lots, vacations, surveys",
+    "first": 1923,
+    "last": 2013,
+    "sections": 91
+   },
+   {
+    "key": "23",
+    "file": "23-impact-fees.md",
+    "label": "Title 23. Impact fees",
+    "name": "Impact fees",
+    "about": "Impact fee amounts, assessments, refunds, credits, annual adjustments, appeals",
+    "first": 2023,
+    "last": 2234,
+    "sections": 75
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers must be out by 6 a.m. on collection day, or 5 a.m. in the early-day area near Eastern Washington University. Return them by 9 p.m. that day.",
+    "sections": [
+     639,
+     602
+    ],
+    "cites": [
+     {
+      "n": 639,
+      "name": "§ 8.12.310",
+      "file": "08-garbage-and-recycling.md"
+     },
+     {
+      "n": 602,
+      "name": "§ 8.12.106",
+      "file": "08-garbage-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Six small fowl on lots up to 10,000 sq ft; more on larger lots, max 20. No roosters or geese. Coops in rear yard, 10 feet from property lines.",
+    "sections": [
+     1908,
+     1907
+    ],
+    "cites": [
+     {
+      "n": 1908,
+      "name": "§ 21.72.030",
+      "file": "21-zoning-5.md"
+     },
+     {
+      "n": 1907,
+      "name": "§ 21.72.020",
+      "file": "21-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In R-1 and R-2 zones, fences may reach 8 feet. Over 4 feet, they must sit 15 feet back from the front curb and 7½ feet from the side curb.",
+    "sections": [
+     1623
+    ],
+    "cites": [
+     {
+      "n": 1623,
+      "name": "J. Fences",
+      "file": "21-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In CALR and R-3 zones, accessory structures under 15 feet tall and 120 sq ft need 2-foot side and rear setbacks; taller ones need 5-foot. Detached garages max 20 feet.",
+    "sections": [
+     1607,
+     1633
+    ],
+    "cites": [
+     {
+      "n": 1607,
+      "name": "§ 21.17.060",
+      "file": "21-zoning-2.md"
+     },
+     {
+      "n": 1633,
+      "name": "§ 21.24.050",
+      "file": "21-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed in any residential zone if it meets standards: at most one nonresident employee, two customer vehicles at once, and no outside storage. Restaurants, kennels, animal hospitals are banned.",
+    "sections": [
+     1824,
+     1825,
+     1827
+    ],
+    "cites": [
+     {
+      "n": 1824,
+      "name": "§ 21.59.020",
+      "file": "21-zoning-4.md"
+     },
+     {
+      "n": 1825,
+      "name": "§ 21.59.030",
+      "file": "21-zoning-4.md"
+     },
+     {
+      "n": 1827,
+      "name": "§ 21.59.040",
+      "file": "21-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles meet 3 of 4 tests (inoperable, 3+ years old, extensively damaged, scrap value) and are nuisances once an officer certifies them. Removal is due in 30 days.",
+    "sections": [
+     1297,
+     1308,
+     1310
+    ],
+    "cites": [
+     {
+      "n": 1297,
+      "name": "§ 17.18.020",
+      "file": "17-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 1308,
+      "name": "§ 17.18.130",
+      "file": "17-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 1310,
+      "name": "§ 17.18.150",
+      "file": "17-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddling or soliciting needs a city clerk license, carried on you. Exempt: nonprofits, candidates, farmers selling their own produce. Homes posted 'No Peddlers or Solicitors' may not be approached.",
+    "sections": [
+     506,
+     509,
+     508
+    ],
+    "cites": [
+     {
+      "n": 506,
+      "name": "§ 5.02.060",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 509,
+      "name": "§ 5.02.090",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 508,
+      "name": "§ 5.02.080",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Not all work needs one. Stormwater work needs a permit unless it adds or replaces under 5,000 sq ft of impervious surface. Manufactured home park construction always needs one.",
+    "sections": [
+     1387,
+     1442
+    ],
+    "cites": [
+     {
+      "n": 1387,
+      "name": "§ 19.12.050",
+      "file": "19-street-names-and-addresses.md"
+     },
+     {
+      "n": 1442,
+      "name": "§ 20.05.040",
+      "file": "20-manufactured-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that is a public disturbance is unlawful. Examples: frequent car horns, and animal noise that unreasonably disturbs neighbors. Livestock noise is exempt.",
+    "sections": [
+     724
+    ],
+    "cites": [
+     {
+      "n": 724,
+      "name": "§ 9A.10.010",
+      "file": "09a-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Common fireworks may not be set off in city limits unless a city permit is issued. Retail sale of common fireworks is banned in city limits.",
+    "sections": [
+     1338,
+     1337
+    ],
+    "cites": [
+     {
+      "n": 1338,
+      "name": "§ 18.08.074",
+      "file": "18-fire-code-and-fireworks.md"
+     },
+     {
+      "n": 1337,
+      "name": "§ 18.08.073",
+      "file": "18-fire-code-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use only signed golf cart zones (25 mph limit or less) after police inspection and written approval. Operators must be 16 or older.",
+    "sections": [
+     848,
+     846
+    ],
+    "cites": [
+     {
+      "n": 848,
+      "name": "§ 11.90.030",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 846,
+      "name": "§ 11.90.010",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On property you own and occupy, one unoccupied travel trailer or motor home up to 32 feet may be stored.",
+    "sections": [
+     1500,
+     1473
+    ],
+    "cites": [
+     {
+      "n": 1500,
+      "name": "§ 20.30.060",
+      "file": "20-manufactured-home-parks.md"
+     },
+     {
+      "n": 1473,
+      "name": "§ 20.10.260",
+      "file": "20-manufactured-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners of substandard, unfit or abandoned buildings can be charged the city's costs, including securing the building, a hearing fee and yearly monitoring fee. Council sets amounts by resolution.",
+    "sections": [
+     1280
+    ],
+    "cites": [
+     {
+      "n": 1280,
+      "name": "§ 17.06.090",
+      "file": "17-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned at city transit stations except designated spots.",
+    "sections": [
+     743
+    ],
+    "cites": [
+     {
+      "n": 743,
+      "name": "§ 9A.20.020",
+      "file": "09a-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Misdemeanors: up to 90 days jail or $1,000. Gross misdemeanors: up to one year or $5,000. Unclassified violations are gross misdemeanors. Another section caps some misdemeanor fines at $500.",
+    "sections": [
+     70,
+     741
+    ],
+    "cites": [
+     {
+      "n": 70,
+      "name": "§ 1.01.080",
+      "file": "01-general-provisions.md"
+     },
+     {
+      "n": 741,
+      "name": "§ 9A.14.091",
+      "file": "09a-criminal-offenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Washington vehicle code (RCW title 46), which the golf cart rules use for undefined terms: § 11.90.010.",
+   "State civil infraction law (RCW ch. 7.80), adopted by reference: § 1.26.010."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 50,
+   "fences": 9,
+   "noise": 3,
+   "trash-and-burning": 95,
+   "parking-and-vehicles": 61,
+   "traffic": 85,
+   "streets-and-sidewalks": 196,
+   "building-and-permits": 163,
+   "zoning": 462,
+   "housing-and-rentals": 116,
+   "nuisances": 48,
+   "home-business": 6,
+   "business-licenses": 79,
+   "alcohol-and-tobacco": 35,
+   "fire-and-fireworks": 47,
+   "signs": 29,
+   "utilities": 273,
+   "taxes-and-fees": 185,
+   "parks-and-public-property": 35,
+   "public-offenses": 69,
+   "health": 33,
+   "emergencies": 42,
+   "enforcement": 210,
+   "government": 370
+  }
+ }
+}

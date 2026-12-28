@@ -1,0 +1,636 @@
+{
+ "us-wi-oxford-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 610,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, repeal of older ordinances, penalties, amending the code",
+    "first": 12,
+    "last": 13,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, definitions, severability, general penalty, citations, cash deposits, amendments",
+    "first": 20,
+    "last": 43,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-village-government.md",
+    "label": "Chapter 2. Village government",
+    "name": "Village government",
+    "about": "Meetings, officers, conflicts of interest, budget, claims, purchasing, special assessments, liens",
+    "first": 58,
+    "last": 138,
+    "sections": 78
+   },
+   {
+    "key": "6",
+    "file": "06-building-construction.md",
+    "label": "Chapter 6. Building construction",
+    "name": "Building construction",
+    "about": "Building permits, inspections, occupancy, plan approval, razing and moving buildings, excavations",
+    "first": 142,
+    "last": 157,
+    "sections": 16
+   },
+   {
+    "key": "10",
+    "file": "10-floodplains.md",
+    "label": "Chapter 10. Floodplains",
+    "name": "Floodplains",
+    "about": "Floodplain districts, floodfringe and general standards, administration, amendments, definitions",
+    "first": 159,
+    "last": 188,
+    "sections": 30
+   },
+   {
+    "key": "14",
+    "file": "14-nuisances-lawns-and-sewers.md",
+    "label": "Chapter 14. Nuisances, lawns and sewers",
+    "name": "Nuisances, lawns and sewers",
+    "about": "Objectionable deposits, lawn length, sewer connection, renewal denial for unpaid taxes",
+    "first": 191,
+    "last": 214,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-licenses-and-animals.md",
+    "label": "Chapter 18. Licenses and animals",
+    "name": "Licenses and animals",
+    "about": "Liquor licenses, closing hours, animal rules, impoundment, cruelty, wild animals, registration",
+    "first": 216,
+    "last": 280,
+    "sections": 64
+   },
+   {
+    "key": "22",
+    "file": "22-crimes-and-nuisances.md",
+    "label": "Chapter 22. Crimes and nuisances",
+    "name": "Crimes and nuisances",
+    "about": "Weapons, disorderly conduct, alcohol possession, truancy, marijuana, cemetery rules, parking, nuisances",
+    "first": 287,
+    "last": 345,
+    "sections": 58
+   },
+   {
+    "key": "26",
+    "file": "26-parks-and-recreation.md",
+    "label": "Chapter 26. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, turf protection, toy rules, reservations, Neenah Lake slow zone",
+    "first": 347,
+    "last": 353,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-fire-safety-and-burning.md",
+    "label": "Chapter 30. Fire safety and burning",
+    "name": "Fire safety and burning",
+    "about": "Open burning, fire danger fireworks, fire equipment, hazardous spill costs, police rules",
+    "first": 358,
+    "last": 368,
+    "sections": 11
+   },
+   {
+    "key": "34",
+    "file": "34-recycling-and-garbage.md",
+    "label": "Chapter 34. Recycling and garbage",
+    "name": "Recycling and garbage",
+    "about": "Separating recyclables, yard waste, batteries, appliances, collection, disposal, waste refusal",
+    "first": 372,
+    "last": 388,
+    "sections": 17
+   },
+   {
+    "key": "38",
+    "file": "38-streets-sidewalks-and-trees.md",
+    "label": "Chapter 38. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalks, excavations, snow removal, curbs, street permits, tree planting and trimming",
+    "first": 396,
+    "last": 433,
+    "sections": 38
+   },
+   {
+    "key": "42",
+    "file": "42-room-tax.md",
+    "label": "Chapter 42. Room tax",
+    "name": "Room tax",
+    "about": "Room tax imposition, collection, returns, audits, penalties, confidentiality, exemptions",
+    "first": 437,
+    "last": 456,
+    "sections": 20
+   },
+   {
+    "key": "46",
+    "file": "46-parking-and-vehicles.md",
+    "label": "Chapter 46. Parking and vehicles",
+    "name": "Parking and vehicles",
+    "about": "Parking violations, heavy traffic, abandoned and junked vehicles, bicycles, skateboards, snowmobiles, ATVs",
+    "first": 469,
+    "last": 517,
+    "sections": 48
+   },
+   {
+    "key": "50",
+    "file": "50-zoning-and-subdivisions-1.md",
+    "label": "Chapter 50. Zoning and subdivisions (part 1 of 4)",
+    "name": "Zoning and subdivisions",
+    "about": "Comprehensive plan, erosion and stormwater control, occupancy permits, parks, site planning, plumbing",
+    "part": 1,
+    "parts": 4,
+    "first": 544,
+    "last": 590,
+    "sections": 44
+   },
+   {
+    "key": "50",
+    "file": "50-zoning-and-subdivisions-2.md",
+    "label": "Chapter 50. Zoning and subdivisions (part 2 of 4)",
+    "name": "Zoning and subdivisions",
+    "about": "Stormwater plans, financial guarantees, fees, preliminary plats, minor subdivisions, street names",
+    "part": 2,
+    "parts": 4,
+    "first": 591,
+    "last": 628,
+    "sections": 38
+   },
+   {
+    "key": "50",
+    "file": "50-zoning-and-subdivisions-3.md",
+    "label": "Chapter 50. Zoning and subdivisions (part 3 of 4)",
+    "name": "Zoning and subdivisions",
+    "about": "Drainage, public improvements, street and sewer construction, easements, building permits, variances",
+    "part": 3,
+    "parts": 4,
+    "first": 629,
+    "last": 681,
+    "sections": 50
+   },
+   {
+    "key": "50",
+    "file": "50-zoning-and-subdivisions-4.md",
+    "label": "Chapter 50. Zoning and subdivisions (part 4 of 4)",
+    "name": "Zoning and subdivisions",
+    "about": "Zoning districts, zoning map, lot sizes, setbacks, height, visibility, antennas, nonconforming lots",
+    "part": 4,
+    "parts": 4,
+    "first": 682,
+    "last": 736,
+    "sections": 54
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Keeping chickens, ducks, geese, turkeys or other domesticated fowl within village limits is unlawful. Exceptions cover veterinary treatment, agricultural fairs, judging displays and traveling shows.",
+    "sections": [
+     250
+    ],
+    "cites": [
+     {
+      "n": 250,
+      "name": "Licenses",
+      "file": "18-licenses-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that disturbs a reasonable person is banned. Music or radios audible at the property line 10 p.m. to 7 a.m. are evidence of a violation. Construction noise is limited to weekdays, 7 a.m. to 10 p.m.",
+    "sections": [
+     295
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "§ 22-30",
+      "file": "22-crimes-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over five months need a yearly license and tag. Dogs and cats may not run at large. Leashed to ten feet or less under control, or on their owner's property, they are not at large.",
+    "sections": [
+     234,
+     238
+    ],
+    "cites": [
+     {
+      "n": 234,
+      "name": "§ 18-107",
+      "file": "18-licenses-and-animals.md"
+     },
+     {
+      "n": 238,
+      "name": "Licenses",
+      "file": "18-licenses-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls, chows, rottweilers, wolf hybrids and their mixes may not be kept unless registered when the rule was published. A dog that bites two or more people in 12 months off its owner's premises is vicious.",
+    "sections": [
+     238,
+     237
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "Licenses",
+      "file": "18-licenses-and-animals.md"
+     },
+     {
+      "n": 237,
+      "name": "§ 18-109",
+      "file": "18-licenses-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor fires are banned except cooking in a device made for it. Burning wood, grass or rubbish needs a permit from the fire warden or fire chief. Nothing may be burned on streets.",
+    "sections": [
+     363
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "§ 30-24",
+      "file": "30-fire-safety-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks follow the state fireworks law, adopted here by reference. During a declared burning emergency they may be banned, except at village-authorized displays.",
+    "sections": [
+     265,
+     364
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 18-216",
+      "file": "18-licenses-and-animals.md"
+     },
+     {
+      "n": 364,
+      "name": "§ 30-25",
+      "file": "30-fire-safety-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners must clear abutting sidewalks of snow and ice within 24 hours after snow stops, four feet wide. Pushing snow onto streets or sidewalks is barred, with limited exceptions.",
+    "sections": [
+     412
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 38-52",
+      "file": "38-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Generally yes. A building permit from the building inspector is needed before erecting, enlarging, altering, moving or razing a building. Detached sheds and garages over 65 square feet need one too.",
+    "sections": [
+     145,
+     717
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 6-22",
+      "file": "06-building-construction.md"
+     },
+     {
+      "n": 717,
+      "name": "§ 50-444",
+      "file": "50-zoning-and-subdivisions-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Single-family lots under half an acre may have up to 720 square feet of detached sheds or garages; over half an acre, up to 1,200. Sheds over 65 square feet need a building permit.",
+    "sections": [
+     717
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 50-444",
+      "file": "50-zoning-and-subdivisions-4.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, fences may be six feet in side and back yards and four feet in front yards, with permits. Nonresidential security fences may reach ten feet.",
+    "sections": [
+     718,
+     651
+    ],
+    "cites": [
+     {
+      "n": 718,
+      "name": "§ 50-445",
+      "file": "50-zoning-and-subdivisions-4.md"
+     },
+     {
+      "n": 651,
+      "name": "§ 50-231",
+      "file": "50-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on nonagricultural lots may not exceed 12 inches, unless in a floodplain or wetland or an approved natural lawn. Longer growth is a public nuisance.",
+    "sections": [
+     196,
+     193
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 14-4",
+      "file": "14-nuisances-lawns-and-sewers.md"
+     },
+     {
+      "n": 193,
+      "name": "(a) Definitions",
+      "file": "14-nuisances-lawns-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks, trailers, boats and RVs over 12,000 pounds, 16 feet long, or 8 feet high may not park on streets in predominantly residential areas. Loading and unloading is allowed.",
+    "sections": [
+     482
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 46-63",
+      "file": "46-parking-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On private residential land, inoperable, unlicensed or junked vehicles may not sit unenclosed for more than 30 days. Junked cars on streets must be moved within 24 hours of a tag.",
+    "sections": [
+     496,
+     481
+    ],
+    "cites": [
+     {
+      "n": 496,
+      "name": "§ 46-114",
+      "file": "46-parking-and-vehicles.md"
+     },
+     {
+      "n": 481,
+      "name": "§ 46-62",
+      "file": "46-parking-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Recycling from single-family homes and buildings up to four units must be rinsed, bagged in clear bags or bundled, and set curbside on collection day.",
+    "sections": [
+     383
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 34-30",
+      "file": "34-recycling-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A first violation costs $25 to $1,000 plus court costs; a repeat within one year costs $50 to $1,000. Each day a violation continues is a separate offense.",
+    "sections": [
+     32
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "§ 1-12",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "No one under 18 may be in public places from 10 p.m. to 6 a.m. without a parent or guardian, unless there is a reasonable necessity such as work or errands.",
+    "sections": [
+     335,
+     337
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "(1)",
+      "file": "22-crimes-and-nuisances.md"
+     },
+     {
+      "n": 337,
+      "name": "(1)",
+      "file": "22-crimes-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Rummage (garage) sales in residential districts may last up to four days, four times a year. Signs go up after 6 p.m. the day before and come down within an hour after.",
+    "sections": [
+     717,
+     720
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 50-444",
+      "file": "50-zoning-and-subdivisions-4.md"
+     },
+     {
+      "n": 720,
+      "name": "§ 50-447",
+      "file": "50-zoning-and-subdivisions-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are allowed in residential districts if the home stays a dwelling, with no outside display or storage and one sign up to three square feet.",
+    "sections": [
+     717
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 50-444",
+      "file": "50-zoning-and-subdivisions-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private swimming pools are allowed in the rear yard, at least 10 feet from the house and 5 feet from side and rear lot lines, with permits.",
+    "sections": [
+     717
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 50-444",
+      "file": "50-zoning-and-subdivisions-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Transient merchants must register with the village clerk-treasurer and pay a fee set by resolution. Registration lasts one year. No calls 9 p.m. to 8 a.m., or at homes posting no-solicitor signs.",
+    "sections": [
+     273,
+     276
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "Licenses",
+      "file": "18-licenses-and-animals.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 18-267",
+      "file": "18-licenses-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dilapidated building unfit for human use, or unsafe, is a public nuisance. Razing a building needs a village board permit, and the permit lapses if work does not start within six months.",
+    "sections": [
+     344,
+     154
+    ],
+    "cites": [
+     {
+      "n": 344,
+      "name": "§ 22-171",
+      "file": "22-crimes-and-nuisances.md"
+     },
+     {
+      "n": 154,
+      "name": "§ 6-26",
+      "file": "06-building-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Minibikes, go-karts, ATVs and other vehicles made mainly for off-highway use may not run on village streets, alleys, parks or sidewalks unless authorized. Golf carts are not named.",
+    "sections": [
+     517
+    ],
+    "cites": [
+     {
+      "n": 517,
+      "name": "§ 46-201",
+      "file": "46-parking-and-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The state building code, including the Uniform Building Code, is adopted by reference in § 6-19.",
+   "Wis. Stats. § 167.10 on fireworks is adopted by reference in § 18-216.",
+   "Wis. Stats. chs. 340 to 349 on vehicles and traffic are adopted by reference in § 46-2.",
+   "Wis. Stats. § 23.33 and the state all-terrain vehicle rules are adopted by reference in § 46-198."
+  ],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 18,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 28,
+   "traffic": 37,
+   "streets-and-sidewalks": 67,
+   "building-and-permits": 51,
+   "zoning": 141,
+   "housing-and-rentals": 24,
+   "nuisances": 33,
+   "home-business": 2,
+   "business-licenses": 35,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 12,
+   "signs": 3,
+   "utilities": 38,
+   "taxes-and-fees": 60,
+   "parks-and-public-property": 23,
+   "public-offenses": 40,
+   "health": 11,
+   "emergencies": 29,
+   "enforcement": 76,
+   "government": 107
+  }
+ }
+}

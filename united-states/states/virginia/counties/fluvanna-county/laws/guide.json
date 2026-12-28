@@ -1,0 +1,600 @@
+{
+ "us-va-fluvanna-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1063,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system explanation, adoption of code",
+    "first": 13,
+    "last": 15,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, severability, corporate liability, common law, supplementation, penalties",
+    "first": 24,
+    "last": 37,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-election-districts-and-fees.md",
+    "label": "Title 2. Election districts and fees",
+    "name": "Election districts and fees",
+    "about": "Magisterial and election districts, polling places, fees, investing funds, agricultural districts",
+    "first": 46,
+    "last": 96,
+    "sections": 46
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-pets.md",
+    "label": "Title 4. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Fence law, dog licenses, dangerous dogs, rabies inoculation, animal burial",
+    "first": 99,
+    "last": 114,
+    "sections": 15
+   },
+   {
+    "key": "5",
+    "file": "05-buildings-and-dangerous-structures.md",
+    "label": "Title 5. Buildings and dangerous structures",
+    "name": "Buildings and dangerous structures",
+    "about": "Building code adoption, building fees, dangerous buildings removal, shrink-swell soils, easement program",
+    "first": 116,
+    "last": 140,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-erosion-and-sediment-control.md",
+    "label": "Title 6. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion and sediment control program, land-disturbing permits, plan contents, inspections, penalties, appeals",
+    "first": 143,
+    "last": 154,
+    "sections": 12
+   },
+   {
+    "key": "7",
+    "file": "07-entertainment-permits-and-license-tax.md",
+    "label": "Title 7. Entertainment permits and license tax",
+    "name": "Entertainment permits and license tax",
+    "about": "Special entertainment permits, minors, hours of operation, license tax, exempt organizations",
+    "first": 159,
+    "last": 173,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-emergency-services.md",
+    "label": "Title 8. Emergency services",
+    "name": "Emergency services",
+    "about": "Emergency services department, fire trucks, firefighter certification, EMS transport fees, off-duty deputies",
+    "first": 176,
+    "last": 197,
+    "sections": 21
+   },
+   {
+    "key": "9",
+    "file": "09-water-and-sewer-service.md",
+    "label": "Title 9. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Sewer and water connections, prohibited discharges, billing, meter deposits, late charges, disconnections",
+    "first": 201,
+    "last": 231,
+    "sections": 31
+   },
+   {
+    "key": "10",
+    "file": "10-trash-debris-and-tires.md",
+    "label": "Title 10. Trash, debris and tires",
+    "name": "Trash, debris and tires",
+    "about": "Removing accumulations, liens, construction debris, tire stockpiles, solid waste",
+    "first": 235,
+    "last": 246,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-industrial-development-authority.md",
+    "label": "Title 12. Industrial development authority",
+    "name": "Industrial development authority",
+    "about": "Creation of the industrial development authority, its name",
+    "first": 250,
+    "last": 251,
+    "sections": 2
+   },
+   {
+    "key": "13",
+    "file": "13-peddlers-and-secondhand-dealers.md",
+    "label": "Title 13. Peddlers and secondhand dealers",
+    "name": "Peddlers and secondhand dealers",
+    "about": "Dealer permits, seller identification, bills of sale, purchase records, minors",
+    "first": 254,
+    "last": 267,
+    "sections": 14
+   },
+   {
+    "key": "14",
+    "file": "14-public-conduct.md",
+    "label": "Title 14. Public conduct",
+    "name": "Public conduct",
+    "about": "Ball playing, hunting near schools, litter, alcohol, open containers",
+    "first": 269,
+    "last": 274,
+    "sections": 6
+   },
+   {
+    "key": "15",
+    "file": "15-vehicle-fees-and-noise.md",
+    "label": "Title 15. Vehicle fees and noise",
+    "name": "Vehicle fees and noise",
+    "about": "Motor vehicle license fee, exemptions, prohibited noise, complaints, penalties",
+    "first": 277,
+    "last": 297,
+    "sections": 17
+   },
+   {
+    "key": "16",
+    "file": "16-obscene-materials.md",
+    "label": "Title 16. Obscene materials",
+    "name": "Obscene materials",
+    "about": "Obscene items, exhibitions, advertising, placards, production, sale",
+    "first": 299,
+    "last": 307,
+    "sections": 9
+   },
+   {
+    "key": "17",
+    "file": "17-county-employee-rules.md",
+    "label": "Title 17. County employee rules",
+    "name": "County employee rules",
+    "about": "Retirement system, grievance procedure, personnel system, background checks",
+    "first": 309,
+    "last": 311,
+    "sections": 3
+   },
+   {
+    "key": "18",
+    "file": "18-street-names-and-roads.md",
+    "label": "Title 18. Street names and roads",
+    "name": "Street names and roads",
+    "about": "Lake Monticello roads designated for enforcement, street naming, definitions",
+    "first": 314,
+    "last": 317,
+    "sections": 3
+   },
+   {
+    "key": "19",
+    "file": "19-subdivision-rules.md",
+    "label": "Title 19. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plats, streets, lot layout, riparian protection, fire protection, recreation, appeals",
+    "first": 325,
+    "last": 396,
+    "sections": 71
+   },
+   {
+    "key": "20",
+    "file": "20-local-taxes-1.md",
+    "label": "Title 20. Local taxes (part 1 of 2)",
+    "name": "Local taxes",
+    "about": "Personal property returns, tax installments, exemptions, tax relief, delinquent interest, refunds",
+    "part": 1,
+    "parts": 2,
+    "first": 406,
+    "last": 489,
+    "sections": 80
+   },
+   {
+    "key": "20",
+    "file": "20-local-taxes-2.md",
+    "label": "Title 20. Local taxes (part 2 of 2)",
+    "name": "Local taxes",
+    "about": "Retail dealer duties, food and beverage tax, penalties, records",
+    "part": 2,
+    "parts": 2,
+    "first": 490,
+    "last": 534,
+    "sections": 45
+   },
+   {
+    "key": "21",
+    "file": "21-water-sewer-and-septic-1.md",
+    "label": "Title 21. Water, sewer and septic (part 1 of 3)",
+    "name": "Water, sewer and septic",
+    "about": "Water charges, billing, meters, cross-connections, well standards, liens",
+    "part": 1,
+    "parts": 3,
+    "first": 563,
+    "last": 630,
+    "sections": 66
+   },
+   {
+    "key": "21",
+    "file": "21-water-sewer-and-septic-2.md",
+    "label": "Title 21. Water, sewer and septic (part 2 of 3)",
+    "name": "Water, sewer and septic",
+    "about": "Sewer connections, fees, pretreatment permits, grease traps, violations",
+    "part": 2,
+    "parts": 3,
+    "first": 632,
+    "last": 688,
+    "sections": 54
+   },
+   {
+    "key": "21",
+    "file": "21-water-sewer-and-septic-3.md",
+    "label": "Title 21. Water, sewer and septic (part 3 of 3)",
+    "name": "Water, sewer and septic",
+    "about": "Septic tanks, drainfields, biosolids, sewage permits, enforcement",
+    "part": 3,
+    "parts": 3,
+    "first": 689,
+    "last": 716,
+    "sections": 27
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-1.md",
+    "label": "Title 22. Zoning (part 1 of 6)",
+    "name": "Zoning",
+    "about": "Use regulations, sign rules, setbacks, parking, residential and industrial uses",
+    "part": 1,
+    "parts": 6,
+    "first": 741,
+    "last": 915,
+    "sections": 141
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-2.md",
+    "label": "Title 22. Zoning (part 2 of 6)",
+    "name": "Zoning",
+    "about": "Zoning permits, special use permits, fees, area and yard rules, utilities",
+    "part": 2,
+    "parts": 6,
+    "first": 916,
+    "last": 1004,
+    "sections": 83
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-3.md",
+    "label": "Title 22. Zoning (part 3 of 6)",
+    "name": "Zoning",
+    "about": "Overlay districts, manufactured homes, floodplain rules, home occupations, short-term rentals, variances",
+    "part": 3,
+    "parts": 6,
+    "first": 1005,
+    "last": 1074,
+    "sections": 63
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-4.md",
+    "label": "Title 22. Zoning (part 4 of 6)",
+    "name": "Zoning",
+    "about": "Site plans, landscape specifications, plan termination, minimum standards",
+    "part": 4,
+    "parts": 6,
+    "first": 1075,
+    "last": 1113,
+    "sections": 39
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-5.md",
+    "label": "Title 22. Zoning (part 5 of 6)",
+    "name": "Zoning",
+    "about": "Screening, tree protection, lighting, off-street parking, telecommunication towers",
+    "part": 5,
+    "parts": 6,
+    "first": 1114,
+    "last": 1186,
+    "sections": 72
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-6.md",
+    "label": "Title 22. Zoning (part 6 of 6)",
+    "name": "Zoning",
+    "about": "Solar generation facilities, security fencing, wildlife corridors, decommissioning, special use permits",
+    "part": 6,
+    "parts": 6,
+    "first": 1187,
+    "last": 1264,
+    "sections": 77
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months need a $10 County license, valid while owner lives here and rabies shots are current. Dogs may not roam off their owner's land out of control.",
+    "sections": [
+     101,
+     105
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "§ 4-2-1",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 105,
+      "name": "§ 4-2-2",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound heard inside a neighbor's home with windows closed is prohibited. Construction 6 a.m. to 11 p.m. and yard work are exempt. Horns over 20 seconds are banned.",
+    "sections": [
+     292,
+     294,
+     293
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "§ 15.2-5",
+      "file": "15-vehicle-fees-and-noise.md"
+     },
+     {
+      "n": 294,
+      "name": "§ 15.2-7",
+      "file": "15-vehicle-fees-and-noise.md"
+     },
+     {
+      "n": 293,
+      "name": "§ 15.2-6",
+      "file": "15-vehicle-fees-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Owners must file an application and fee with Planning and Zoning for each rented dwelling. Townhouses, attached and two-family homes must be the owner's primary residence.",
+    "sections": [
+     1049
+    ],
+    "cites": [
+     {
+      "n": 1049,
+      "name": "§ 22-17-20",
+      "file": "22-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses may use up to 25 percent of the home's finished floor area. Outside storage and hazardous materials are barred. One non-resident employee, A-1 district only.",
+    "sections": [
+     1047
+    ],
+    "cites": [
+     {
+      "n": 1047,
+      "name": "§ 22-17-19",
+      "file": "22-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable cars (not running, disassembled 90 days, or lacking valid plates or inspection) may be removed by the County after notice. Owners actively restoring a screened car may keep it.",
+    "sections": [
+     284
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "(A) Definitions",
+      "file": "15-vehicle-fees-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dumping trash on public or others' land without consent is a misdemeanor. Trash pickup within 100 yards of homes is banned 9 p.m. to 6 a.m.",
+    "sections": [
+     271,
+     293
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 14-3",
+      "file": "14-public-conduct.md"
+     },
+     {
+      "n": 293,
+      "name": "§ 15.2-6",
+      "file": "15-vehicle-fees-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees are charged by square foot. Ordinary repairs and farm-use buildings are listed at no charge. Residential storage buildings: .15 per square foot, $90 minimum.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 5-2-2",
+      "file": "05-buildings-and-dangerous-structures.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Within 15 feet of a property line, a shed or garage may be only one story and shorter than the main building. Structures generally may rise to 35 feet.",
+    "sections": [
+     754,
+     779
+    ],
+    "cites": [
+     {
+      "n": 754,
+      "name": "§ 22-3-4",
+      "file": "22-zoning-1.md"
+     },
+     {
+      "n": 779,
+      "name": "§ 22-4-8",
+      "file": "22-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must remove, repair or secure a building the Board of Supervisors finds dangerous. If the owner fails after written notice, the County may do so itself.",
+    "sections": [
+     122,
+     123
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 5-3-1",
+      "file": "05-buildings-and-dangerous-structures.md"
+     },
+     {
+      "n": 123,
+      "name": "§ 5-3-2",
+      "file": "05-buildings-and-dangerous-structures.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations without a set penalty are class 1 misdemeanors, and each day a violation continues is a separate offense. Sewer chapter violations can draw fines up to $2,500 a day.",
+    "sections": [
+     35,
+     565
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 1-10",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 565,
+      "name": "§ 21-1-2",
+      "file": "21-water-sewer-and-septic-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog has killed or seriously injured a person, or repeated behavior a court found dangerous after notice. Dangerous-dog owners must document spay or neuter within 30 days.",
+    "sections": [
+     112,
+     108
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "§ 4-2-3.6",
+      "file": "04-animals-and-pets.md"
+     },
+     {
+      "n": 108,
+      "name": "§ 4-2-3.2",
+      "file": "04-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Only retail businesses' going-out-of-business and special sales are covered here. They need a County permit, and sold goods must match the filed inventory.",
+    "sections": [
+     970
+    ],
+    "cites": [
+     {
+      "n": 970,
+      "name": "§ 22-15-4.1",
+      "file": "22-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia motor vehicle code, Title 46.2 of the Code of Virginia, covering vehicles and traffic (§ 15-1-1).",
+   "Virginia Uniform Statewide Building Code, the state building code, which the County applies to signs (§ 22-15-4)."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 24,
+   "fences": 3,
+   "noise": 24,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 26,
+   "traffic": 4,
+   "streets-and-sidewalks": 28,
+   "building-and-permits": 60,
+   "zoning": 447,
+   "housing-and-rentals": 31,
+   "nuisances": 24,
+   "home-business": 6,
+   "business-licenses": 37,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 1,
+   "signs": 21,
+   "utilities": 231,
+   "taxes-and-fees": 161,
+   "parks-and-public-property": 17,
+   "public-offenses": 37,
+   "health": 48,
+   "emergencies": 68,
+   "enforcement": 76,
+   "government": 135
+  }
+ }
+}

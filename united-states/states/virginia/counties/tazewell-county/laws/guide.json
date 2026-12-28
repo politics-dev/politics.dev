@@ -1,0 +1,648 @@
+{
+ "us-va-tazewell-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 937,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Board of supervisors form of government, code adoption, adopting ordinance",
+    "first": 67,
+    "last": 73,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, severability, penalties, fines and costs, supplements",
+    "first": 83,
+    "last": 92,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "Purchasing act adoption, disability grievance procedure, board elections, group insurance, payroll deductions",
+    "first": 96,
+    "last": 164,
+    "sections": 52
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-dog-licenses.md",
+    "label": "Chapter 3. Animals and dog licenses",
+    "name": "Animals and dog licenses",
+    "about": "Dog licenses and tags, dog pound, rabid animals, livestock killings, dog fund",
+    "first": 175,
+    "last": 204,
+    "sections": 26
+   },
+   {
+    "key": "4",
+    "file": "04-unsafe-buildings-and-trades.md",
+    "label": "Chapter 4. Unsafe buildings and trades",
+    "name": "Unsafe buildings and trades",
+    "about": "Unsafe structure removal, building code, maintenance code, plumber and electrician certificates, fees",
+    "first": 209,
+    "last": 245,
+    "sections": 37
+   },
+   {
+    "key": "5",
+    "file": "05-court-costs-and-fees.md",
+    "label": "Chapter 5. Court costs and fees",
+    "name": "Court costs and fees",
+    "about": "Law library, courthouse and jail construction, criminal and traffic costs",
+    "first": 248,
+    "last": 251,
+    "sections": 4
+   },
+   {
+    "key": "6",
+    "file": "06-erosion-and-sediment-control.md",
+    "label": "Chapter 6. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion and sediment control permits, plans, monitoring, inspections, penalties, appeals",
+    "first": 253,
+    "last": 272,
+    "sections": 15
+   },
+   {
+    "key": "7",
+    "file": "07-fire-lanes-and-emergencies.md",
+    "label": "Chapter 7. Fire lanes and emergencies",
+    "name": "Fire lanes and emergencies",
+    "about": "Emergency services committee, fire lane markings, parking near fire lanes, violation penalties",
+    "first": 273,
+    "last": 281,
+    "sections": 8
+   },
+   {
+    "key": "8",
+    "file": "08-floodplain-zoning.md",
+    "label": "Chapter 8. Floodplain zoning",
+    "name": "Floodplain zoning",
+    "about": "Floodplain districts, permits, flood technical data, variances, floodway standards, subdivision flood rules",
+    "first": 284,
+    "last": 314,
+    "sections": 26
+   },
+   {
+    "key": "9",
+    "file": "09-fair-housing.md",
+    "label": "Chapter 9. Fair housing",
+    "name": "Fair housing",
+    "about": "Virginia Fair Housing Law adoption, housing rights",
+    "first": 316,
+    "last": 339,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-licenses-taxes-and-cable-tv-1.md",
+    "label": "Chapter 10. Licenses, taxes and cable TV (part 1 of 4)",
+    "name": "Licenses, taxes and cable TV",
+    "about": "Bingo permits and reports, gas and oil taxes, road funds, tax appeals",
+    "part": 1,
+    "parts": 4,
+    "first": 341,
+    "last": 404,
+    "sections": 59
+   },
+   {
+    "key": "10",
+    "file": "10-licenses-taxes-and-cable-tv-2.md",
+    "label": "Chapter 10. Licenses, taxes and cable TV (part 2 of 4)",
+    "name": "Licenses, taxes and cable TV",
+    "about": "Cable franchise grant, rates and fees, customer bills, insurance, enforcement, franchise agreement terms",
+    "part": 2,
+    "parts": 4,
+    "first": 405,
+    "last": 476,
+    "sections": 70
+   },
+   {
+    "key": "10",
+    "file": "10-licenses-taxes-and-cable-tv-3.md",
+    "label": "Chapter 10. Licenses, taxes and cable TV (part 3 of 4)",
+    "name": "Licenses, taxes and cable TV",
+    "about": "Cable competitive equity, signal and safety rules, franchise transfers, rates, facility removal",
+    "part": 3,
+    "parts": 4,
+    "first": 477,
+    "last": 554,
+    "sections": 77
+   },
+   {
+    "key": "10",
+    "file": "10-licenses-taxes-and-cable-tv-4.md",
+    "label": "Chapter 10. Licenses, taxes and cable TV (part 4 of 4)",
+    "name": "Licenses, taxes and cable TV",
+    "about": "Cable service rules, customer standards, privacy, enforcement, roadside vending, peddler licenses",
+    "part": 4,
+    "parts": 4,
+    "first": 555,
+    "last": 591,
+    "sections": 35
+   },
+   {
+    "key": "11",
+    "file": "11-mobile-home-parks.md",
+    "label": "Chapter 11. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Mobile home park rules, lots, water and sewer, stands, permits, variances",
+    "first": 594,
+    "last": 651,
+    "sections": 57
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-and-parking.md",
+    "label": "Chapter 12. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Vehicle license tax, parking limits, vehicle removal and auctions, loitering on highways, speed limits",
+    "first": 666,
+    "last": 736,
+    "sections": 56
+   },
+   {
+    "key": "13",
+    "file": "13-street-names-and-property-upkeep.md",
+    "label": "Chapter 13. Street names and property upkeep",
+    "name": "Street names and property upkeep",
+    "about": "Street naming, address numbering, property maintenance, standing water, nuisance abatement, road acceptance",
+    "first": 750,
+    "last": 792,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "Definitions, purpose, administration, penalties, prohibited acts",
+    "first": 797,
+    "last": 803,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-development-authorities-and-zones-1.md",
+    "label": "Chapter 15. Development authorities and zones (part 1 of 2)",
+    "name": "Development authorities and zones",
+    "about": "Recreation and industrial authorities, airport zones, enterprise zone incentives, public-private proposals, permits",
+    "part": 1,
+    "parts": 2,
+    "first": 814,
+    "last": 862,
+    "sections": 46
+   },
+   {
+    "key": "15",
+    "file": "15-development-authorities-and-zones-2.md",
+    "label": "Chapter 15. Development authorities and zones (part 2 of 2)",
+    "name": "Development authorities and zones",
+    "about": "Variances and appeals, tourism zone, solar facility permits, decommissioning, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 863,
+    "last": 902,
+    "sections": 40
+   },
+   {
+    "key": "16",
+    "file": "16-sewer-use-rules.md",
+    "label": "Chapter 16. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Sewer use rules, separate connections, restricted discharges, monitoring, industrial cost recovery, violations",
+    "first": 905,
+    "last": 961,
+    "sections": 53
+   },
+   {
+    "key": "17",
+    "file": "17-solid-waste-and-littering.md",
+    "label": "Chapter 17. Solid waste and littering",
+    "name": "Solid waste and littering",
+    "about": "Solid waste containers, collection licenses, littering, private haulers, hazardous waste permits",
+    "first": 968,
+    "last": 1043,
+    "sections": 55
+   },
+   {
+    "key": "18",
+    "file": "18-local-taxes-1.md",
+    "label": "Chapter 18. Local taxes (part 1 of 2)",
+    "name": "Local taxes",
+    "about": "Tax interest, veteran exemptions, electric service tax, E911 telephone tax, reports",
+    "part": 1,
+    "parts": 2,
+    "first": 1062,
+    "last": 1156,
+    "sections": 86
+   },
+   {
+    "key": "18",
+    "file": "18-local-taxes-2.md",
+    "label": "Chapter 18. Local taxes (part 2 of 2)",
+    "name": "Local taxes",
+    "about": "Tax stamps, registration certificates, tax reports, penalties and interest",
+    "part": 2,
+    "parts": 2,
+    "first": 1157,
+    "last": 1197,
+    "sections": 39
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-regulations.md",
+    "label": "Chapter 1 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision title, purpose, administration, plat procedure, definitions",
+    "first": 1198,
+    "last": 1203,
+    "sections": 6
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-regulations.md",
+    "label": "Chapter 3 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Notice on deeds for special assessments on subdivision plats",
+    "first": 1204,
+    "last": 1204,
+    "sections": 1
+   },
+   {
+    "key": "b4",
+    "file": "b04-subdivision-regulations.md",
+    "label": "Chapter 4 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Mutual responsibility, land suitability, monuments, concrete locations",
+    "first": 1205,
+    "last": 1208,
+    "sections": 4
+   },
+   {
+    "key": "b5",
+    "file": "b05-subdivision-regulations.md",
+    "label": "Chapter 5 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Preliminary sketches, preliminary plats, final plats, approval before sale, surveys, appeals",
+    "first": 1209,
+    "last": 1233,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs four months or older must be licensed: $4 for one year if under age one, $10 for three years if older. Rabies emergency orders may require leashing or confinement.",
+    "sections": [
+     177,
+     179,
+     189
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 3-28",
+      "file": "03-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 179,
+      "name": "§ 3-30",
+      "file": "03-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 189,
+      "name": "§ 3-41",
+      "file": "03-animals-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage goes in bags or boxes. Cans hold 20 gallons max, with a lid. Tree trimmings: 36 inches or less, 6-inch diameter, 40 pounds max, stacked at collection points.",
+    "sections": [
+     988,
+     989
+    ],
+    "cites": [
+     {
+      "n": 988,
+      "name": "(a) Preparation of refuse",
+      "file": "17-solid-waste-and-littering.md"
+     },
+     {
+      "n": 989,
+      "name": "(b) Solid waste containers",
+      "file": "17-solid-waste-and-littering.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Mobile home additions need a permit. No permit issues for construction in an unapproved subdivision. Starting work before a permit doubles the fees.",
+    "sections": [
+     614,
+     230,
+     228
+    ],
+    "cites": [
+     {
+      "n": 614,
+      "name": "§ 11-92",
+      "file": "11-mobile-home-parks.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 4-31",
+      "file": "04-unsafe-buildings-and-trades.md"
+     },
+     {
+      "n": 228,
+      "name": "Buildings",
+      "file": "04-unsafe-buildings-and-trades.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must repair, remove or secure buildings endangering public safety. If they fail after notice, the county may act and bill them, with the unpaid charge a lien like taxes.",
+    "sections": [
+     209,
+     210,
+     212
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 4-1",
+      "file": "04-unsafe-buildings-and-trades.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 4-2",
+      "file": "04-unsafe-buildings-and-trades.md"
+     },
+     {
+      "n": 212,
+      "name": "§ 4-4",
+      "file": "04-unsafe-buildings-and-trades.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves from a home may be burned only 9 a.m. to 5 p.m., never unattended, and at least 100 feet from occupied buildings unless the occupant consents in writing.",
+    "sections": [
+     272
+    ],
+    "cites": [
+     {
+      "n": 272,
+      "name": "Title",
+      "file": "06-erosion-and-sediment-control.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard or garage sales running under four consecutive days and under ten days a month need no county license. Those rules don't apply within incorporated towns.",
+    "sections": [
+     589,
+     583
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "§ 10-507",
+      "file": "10-licenses-taxes-and-cable-tv-4.md"
+     },
+     {
+      "n": 583,
+      "name": "§ 10-501",
+      "file": "10-licenses-taxes-and-cable-tv-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Outside incorporated towns, peddlers selling goods over $150 need a county license (fee up to $500, valid up to 12 months). Farm produce, charities and handmade crafts by the maker are exempt.",
+    "sections": [
+     584,
+     589
+    ],
+    "cites": [
+     {
+      "n": 584,
+      "name": "§ 10-502",
+      "file": "10-licenses-taxes-and-cable-tv-4.md"
+     },
+     {
+      "n": 589,
+      "name": "§ 10-507",
+      "file": "10-licenses-taxes-and-cable-tv-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are punished as state misdemeanors: up to $250 (Class 4) to $2,500 (Class 1). Chapter 12 traffic violations: up to $100.",
+    "sections": [
+     88,
+     668
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "§ 1-6",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 668,
+      "name": "§ 12-2",
+      "file": "12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Mobile home parks only: sheds and garages go at the home's end farthest from the street, at least 5 feet from the lot line and the home.",
+    "sections": [
+     613
+    ],
+    "cites": [
+     {
+      "n": 613,
+      "name": "§ 11-91",
+      "file": "11-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Only in mobile home parks: fences and walls may not exceed four feet, and must sit 18 inches from rights-of-way, driveways, parking and walks.",
+    "sections": [
+     636
+    ],
+    "cites": [
+     {
+      "n": 636,
+      "name": "§ 11-202",
+      "file": "11-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Mosquito rule only: standing water, including an improperly maintained pool, is unlawful in a platted subdivision or within 150 feet of an occupied home.",
+    "sections": [
+     786
+    ],
+    "cites": [
+     {
+      "n": 786,
+      "name": "§ 13-134",
+      "file": "13-street-names-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "In county parks, fireworks and firecrackers may not be discharged without the administrator's written consent. Only park rules appear here.",
+    "sections": [
+     803
+    ],
+    "cites": [
+     {
+      "n": 803,
+      "name": "§ 14-32",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or lodging is unlawful in county parks. Motor homes and travel trailers are allowed in a mobile home park only if occupied 30 days or more.",
+    "sections": [
+     803,
+     617
+    ],
+    "cites": [
+     {
+      "n": 803,
+      "name": "§ 14-32",
+      "file": "14.md"
+     },
+     {
+      "n": 617,
+      "name": "§ 11-95",
+      "file": "11-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable car left unattended on public property over 48 hours is abandoned. More than five inoperable vehicles exposed to weather make a lot an automobile graveyard.",
+    "sections": [
+     709,
+     403
+    ],
+    "cites": [
+     {
+      "n": 709,
+      "name": "§ 12-121",
+      "file": "12-traffic-and-parking.md"
+     },
+     {
+      "n": 403,
+      "name": "§ 10-181",
+      "file": "10-licenses-taxes-and-cable-tv-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs may use listed state routes, such as Pocahontas Trail, under a permit. Riders must be 16 or older and wear a helmet. This rule does not cover golf carts.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 12-3",
+      "file": "12-traffic-and-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "noise",
+   "rv-parking",
+   "snow",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, which mobile home anchors must follow (§ 11-201)."
+  ],
+  "topics": {
+   "pets-and-animals": 26,
+   "yards-and-weeds": 12,
+   "fences": 2,
+   "trash-and-burning": 34,
+   "parking-and-vehicles": 43,
+   "traffic": 30,
+   "streets-and-sidewalks": 51,
+   "building-and-permits": 78,
+   "zoning": 114,
+   "housing-and-rentals": 59,
+   "nuisances": 34,
+   "home-business": 2,
+   "business-licenses": 54,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 7,
+   "signs": 2,
+   "utilities": 239,
+   "taxes-and-fees": 211,
+   "parks-and-public-property": 12,
+   "public-offenses": 28,
+   "health": 56,
+   "emergencies": 33,
+   "enforcement": 129,
+   "government": 206
+  }
+ }
+}

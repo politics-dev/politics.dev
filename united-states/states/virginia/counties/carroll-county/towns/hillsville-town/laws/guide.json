@@ -1,0 +1,834 @@
+{
+ "us-va-hillsville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 679,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter articles, eminent domain, fiscal year, ordinance continuation, legislative procedure",
+    "first": 2,
+    "last": 9,
+    "sections": 8
+   },
+   {
+    "key": "1",
+    "file": "001-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code adoption, definitions, severability, amendments, penalties, code book sales, effective dates",
+    "first": 12,
+    "last": 27,
+    "sections": 16
+   },
+   {
+    "key": "3",
+    "file": "003-council-meetings-and-boards.md",
+    "label": "Chapter 3. Council, meetings and boards",
+    "name": "Council, meetings and boards",
+    "about": "Council powers, meeting times, board membership, employees, health law enforcement",
+    "first": 31,
+    "last": 39,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "008-grievances-and-complaints.md",
+    "label": "Chapter 8. Grievances and complaints",
+    "name": "Grievances and complaints",
+    "about": "Appeals to Mayor and Council, grievance procedure, complaints against officers, time limits",
+    "first": 43,
+    "last": 51,
+    "sections": 9
+   },
+   {
+    "key": "22",
+    "file": "022-town-officers-and-police.md",
+    "label": "Chapter 22. Town officers and police",
+    "name": "Town officers and police",
+    "about": "Officer terms, court representation, bonds, police chief duties, patrolman duties",
+    "first": 57,
+    "last": 70,
+    "sections": 11
+   },
+   {
+    "key": "38",
+    "file": "038-minors-and-loitering.md",
+    "label": "Chapter 38. Minors and loitering",
+    "name": "Minors and loitering",
+    "about": "Minors' presence limits, loitering ban, violations and penalties",
+    "first": 75,
+    "last": 77,
+    "sections": 3
+   },
+   {
+    "key": "42",
+    "file": "042-animals-and-fowl.md",
+    "label": "Chapter 42. Animals and fowl",
+    "name": "Animals and fowl",
+    "about": "Dogs at large, rabies shots, hogs, noisy animals, dead animals, cruelty",
+    "first": 79,
+    "last": 87,
+    "sections": 9
+   },
+   {
+    "key": "48",
+    "file": "048-building-and-property-codes.md",
+    "label": "Chapter 48. Building and property codes",
+    "name": "Building and property codes",
+    "about": "Building standards adoption, permits, dangerous buildings, property maintenance",
+    "first": 90,
+    "last": 93,
+    "sections": 4
+   },
+   {
+    "key": "52",
+    "file": "052-building-address-numbers.md",
+    "label": "Chapter 52. Building address numbers",
+    "name": "Building address numbers",
+    "about": "Building identification numbers, number size and placement, numbering promotion",
+    "first": 95,
+    "last": 97,
+    "sections": 3
+   },
+   {
+    "key": "56",
+    "file": "056-burning-rules.md",
+    "label": "Chapter 56. Burning rules",
+    "name": "Burning rules",
+    "about": "Rubbish burning ban, leaf and brush burning, fire season limits, street burning",
+    "first": 100,
+    "last": 103,
+    "sections": 4
+   },
+   {
+    "key": "60",
+    "file": "060-returned-check-fees.md",
+    "label": "Chapter 60. Returned check fees",
+    "name": "Returned check fees",
+    "about": "Maximum statutory check fee, check amount and fee, town fee setting",
+    "first": 106,
+    "last": 108,
+    "sections": 3
+   },
+   {
+    "key": "66",
+    "file": "066-curfew.md",
+    "label": "Chapter 66. Curfew",
+    "name": "Curfew",
+    "about": "Curfew hours, parent responsibility, trick-or-treating ages, special hours",
+    "first": 111,
+    "last": 115,
+    "sections": 4
+   },
+   {
+    "key": "70",
+    "file": "070-driveway-culverts-and-runoff.md",
+    "label": "Chapter 70. Driveway culverts and runoff",
+    "name": "Driveway culverts and runoff",
+    "about": "Culverts under driveways, violations and penalties, runoff channeling",
+    "first": 119,
+    "last": 123,
+    "sections": 4
+   },
+   {
+    "key": "73",
+    "file": "073-erosion-and-sediment-control.md",
+    "label": "Chapter 73. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Title, purpose and authority of the erosion and sediment control ordinance",
+    "first": 125,
+    "last": 125,
+    "sections": 1
+   },
+   {
+    "key": "76",
+    "file": "076-fire-protection.md",
+    "label": "Chapter 76. Fire protection",
+    "name": "Fire protection",
+    "about": "Fire protection services, use of fire equipment outside town",
+    "first": 129,
+    "last": 130,
+    "sections": 2
+   },
+   {
+    "key": "80",
+    "file": "080-utility-poles.md",
+    "label": "Chapter 80. Utility poles",
+    "name": "Utility poles",
+    "about": "Utility pole installation, location, joint use, abandonment, franchise revocation",
+    "first": 134,
+    "last": 140,
+    "sections": 7
+   },
+   {
+    "key": "88",
+    "file": "088-litter-and-handbills.md",
+    "label": "Chapter 88. Litter and handbills",
+    "name": "Litter and handbills",
+    "about": "Litter rules, handbills, vehicle littering, private premises, vacant lots, penalties",
+    "first": 142,
+    "last": 160,
+    "sections": 19
+   },
+   {
+    "key": "93",
+    "file": "093-nuclear-and-hazardous-waste.md",
+    "label": "Chapter 93. Nuclear and hazardous waste",
+    "name": "Nuclear and hazardous waste",
+    "about": "Nuclear waste, hazardous toxic waste, transporting waste through town, civil penalties",
+    "first": 162,
+    "last": 169,
+    "sections": 8
+   },
+   {
+    "key": "97",
+    "file": "097-nuisances.md",
+    "label": "Chapter 97. Nuisances",
+    "name": "Nuisances",
+    "about": "Nuisance definitions, property owner duties, inspections, entry, abatement notices, arrests",
+    "first": 172,
+    "last": 180,
+    "sections": 9
+   },
+   {
+    "key": "101",
+    "file": "101-parades-and-demonstrations.md",
+    "label": "Chapter 101. Parades and demonstrations",
+    "name": "Parades and demonstrations",
+    "about": "Parade permits, spontaneous demonstrations, permit denial standards, revocation, commercial parades",
+    "first": 182,
+    "last": 193,
+    "sections": 12
+   },
+   {
+    "key": "104",
+    "file": "104-parking.md",
+    "label": "Chapter 104. Parking",
+    "name": "Parking",
+    "about": "Nonmetered zones, prohibited areas, handicapped spaces, loading zones, illegal parking",
+    "first": 196,
+    "last": 202,
+    "sections": 7
+   },
+   {
+    "key": "108",
+    "file": "108-public-offenses.md",
+    "label": "Chapter 108. Public offenses",
+    "name": "Public offenses",
+    "about": "Assault, begging, disorderly conduct, fireworks, gambling, masks, petit larceny, public drunkenness, weapons",
+    "first": 204,
+    "last": 223,
+    "sections": 20
+   },
+   {
+    "key": "112",
+    "file": "112-peddlers-and-solicitors.md",
+    "label": "Chapter 112. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler registration, permits, display, application fees, prohibited sales, revocation",
+    "first": 225,
+    "last": 233,
+    "sections": 9
+   },
+   {
+    "key": "115",
+    "file": "115-precious-metal-and-gem-dealers.md",
+    "label": "Chapter 115. Precious metal and gem dealers",
+    "name": "Precious metal and gem dealers",
+    "about": "Gem and metal dealers, seller credentials, prohibited purchases, retention time, bonds",
+    "first": 235,
+    "last": 242,
+    "sections": 8
+   },
+   {
+    "key": "121",
+    "file": "121-garage-and-yard-sales.md",
+    "label": "Chapter 121. Garage and yard sales",
+    "name": "Garage and yard sales",
+    "about": "Two-day garage sales, multifamily yard sales",
+    "first": 247,
+    "last": 248,
+    "sections": 2
+   },
+   {
+    "key": "128",
+    "file": "128-trash-and-brush-pickup.md",
+    "label": "Chapter 128. Trash and brush pickup",
+    "name": "Trash and brush pickup",
+    "about": "Property trash duty, special pickups, brush removal, containers, refuse charges, liens, penalties",
+    "first": 252,
+    "last": 261,
+    "sections": 9
+   },
+   {
+    "key": "132",
+    "file": "132-vendor-licenses.md",
+    "label": "Chapter 132. Vendor licenses",
+    "name": "Vendor licenses",
+    "about": "Vendor fees, landowner rules, animal sales, yard sales, temporary food, suspension",
+    "first": 263,
+    "last": 273,
+    "sections": 11
+   },
+   {
+    "key": "136",
+    "file": "136-sidewalks-driveways-and-streets.md",
+    "label": "Chapter 136. Sidewalks, driveways and streets",
+    "name": "Sidewalks, driveways and streets",
+    "about": "Sidewalk and driveway construction, street banners, skating, street obstruction permits, snow clearing",
+    "first": 277,
+    "last": 288,
+    "sections": 11
+   },
+   {
+    "key": "140",
+    "file": "140-subdivision-plats.md",
+    "label": "Chapter 140. Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Plat approval, engineering drawings, easements, street layout, lot rules, planned developments",
+    "first": 292,
+    "last": 337,
+    "sections": 46
+   },
+   {
+    "key": "142",
+    "file": "142-tattoo-parlors.md",
+    "label": "Chapter 142. Tattoo parlors",
+    "name": "Tattoo parlors",
+    "about": "Tattoo artist health rules, parlor facilities, minors, prohibited designs, permits, sterilizing",
+    "first": 339,
+    "last": 359,
+    "sections": 21
+   },
+   {
+    "key": "144",
+    "file": "144-taxes-and-tax-bills.md",
+    "label": "Chapter 144. Taxes and tax bills",
+    "name": "Taxes and tax bills",
+    "about": "Property assessment, tax bills, bank franchise tax, electric utility tax, penalties, audits",
+    "first": 364,
+    "last": 423,
+    "sections": 51
+   },
+   {
+    "key": "153",
+    "file": "153-utility-accounts-and-rates.md",
+    "label": "Chapter 153. Utility accounts and rates",
+    "name": "Utility accounts and rates",
+    "about": "Delinquent utility accounts, deposits, disputes, service termination, reinstatement, rates",
+    "first": 425,
+    "last": 441,
+    "sections": 15
+   },
+   {
+    "key": "157",
+    "file": "157-traffic-and-vehicle-rules.md",
+    "label": "Chapter 157. Traffic and vehicle rules",
+    "name": "Traffic and vehicle rules",
+    "about": "Vehicle stops, funeral processions, unlawful riding, towing, snow tires, license plates",
+    "first": 442,
+    "last": 456,
+    "sections": 14
+   },
+   {
+    "key": "160",
+    "file": "160-junk-vehicles.md",
+    "label": "Chapter 160. Junk vehicles",
+    "name": "Junk vehicles",
+    "about": "Junk vehicle control, exceptions, removal and disposal",
+    "first": 461,
+    "last": 463,
+    "sections": 3
+   },
+   {
+    "key": "163",
+    "file": "163-vehicle-license-fee.md",
+    "label": "Chapter 163. Vehicle license fee",
+    "name": "Vehicle license fee",
+    "about": "Vehicle license fee, payment rules, personal property tax, DMV agreement, penalties",
+    "first": 466,
+    "last": 474,
+    "sections": 9
+   },
+   {
+    "key": "167",
+    "file": "167-sewer-connections-and-water-lines-1.md",
+    "label": "Chapter 167. Sewer connections and water lines (part 1 of 2)",
+    "name": "Sewer connections and water lines",
+    "about": "Sewer connections, private systems, backfilling, traps, pretreatment permits, compliance orders, discharge rules",
+    "part": 1,
+    "parts": 2,
+    "first": 478,
+    "last": 574,
+    "sections": 94
+   },
+   {
+    "key": "167",
+    "file": "167-sewer-connections-and-water-lines-2.md",
+    "label": "Chapter 167. Sewer connections and water lines (part 2 of 2)",
+    "name": "Sewer connections and water lines",
+    "about": "Water standards, inspections, service denial, potable water protection, emergency restrictions",
+    "part": 2,
+    "parts": 2,
+    "first": 576,
+    "last": 586,
+    "sections": 10
+   },
+   {
+    "key": "170",
+    "file": "170-wind-energy-systems.md",
+    "label": "Chapter 170. Wind energy systems",
+    "name": "Wind energy systems",
+    "about": "Wind energy siting, setbacks, administrative review, removal of defective systems, liens",
+    "first": 588,
+    "last": 596,
+    "sections": 9
+   },
+   {
+    "key": "171",
+    "file": "171-zoning-ordinance-1.md",
+    "label": "Chapter 171. Zoning ordinance (part 1 of 3)",
+    "name": "Zoning ordinance",
+    "about": "Zoning title, administrator duties, certificates of occupancy, violations, zoning map, districts, floodplains",
+    "part": 1,
+    "parts": 3,
+    "first": 606,
+    "last": 653,
+    "sections": 48
+   },
+   {
+    "key": "171",
+    "file": "171-zoning-ordinance-2.md",
+    "label": "Chapter 171. Zoning ordinance (part 2 of 3)",
+    "name": "Zoning ordinance",
+    "about": "Bulk requirements table, mobile homes, site plans, off-street parking, signs, nonconforming uses",
+    "part": 2,
+    "parts": 3,
+    "first": 654,
+    "last": 712,
+    "sections": 57
+   },
+   {
+    "key": "171",
+    "file": "171-zoning-ordinance-3.md",
+    "label": "Chapter 171. Zoning ordinance (part 3 of 3)",
+    "name": "Zoning ordinance",
+    "about": "Conditional use permits, appeals, special exception permits, security, insurance, periodic review",
+    "part": 3,
+    "parts": 3,
+    "first": 713,
+    "last": 794,
+    "sections": 80
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go at the street edge, no earlier than noon the day before pickup. Max 32 gallons with tight lids. A second early setout draws a $25 civil penalty.",
+    "sections": [
+     259,
+     258
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 128-6",
+      "file": "128-trash-and-brush-pickup.md"
+     },
+     {
+      "n": 258,
+      "name": "§ 128-5",
+      "file": "128-trash-and-brush-pickup.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or brush over 8 inches tall are unlawful within 100 feet of a street, dwelling or commercial building. Certified-mail notice gives 7 days to cut.",
+    "sections": [
+     254
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 128-3",
+      "file": "128-trash-and-brush-pickup.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls: 4 feet maximum in front yards, 6 feet in side and rear yards, with exceptions for posts and screening. Corner lots need clear sight lines.",
+    "sections": [
+     655
+    ],
+    "cites": [
+     {
+      "n": 655,
+      "name": "§ 171-43",
+      "file": "171-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed or inoperative vehicles, trailers or semitrailers may not stay on residential, commercial or farm property unless inside a building or screened from view, such as a full, purpose-made cover.",
+    "sections": [
+     461
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 160-1",
+      "file": "160-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Each person has the duty to clear snow from town sidewalks within 24 hours after snow stops falling.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 136-9",
+      "file": "136-sidewalks-driveways-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "No frequent, long-lasting or unreasonable noise that disturbs people nearby. Animals or fowl causing such noise may be ordered quiet, and ignoring the order is unlawful.",
+    "sections": [
+     220,
+     85
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 108-17",
+      "file": "108-public-offenses.md"
+     },
+     {
+      "n": 85,
+      "name": "§ 42-7",
+      "file": "042-animals-and-fowl.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months old must have rabies shots. Owners may not let a dog run at large, meaning off their property and not under immediate control.",
+    "sections": [
+     82,
+     81
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 42-4",
+      "file": "042-animals-and-fowl.md"
+     },
+     {
+      "n": 81,
+      "name": "§ 42-3",
+      "file": "042-animals-and-fowl.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard debris may be burned in the open if piled 15 feet from structures, attended, and not on windy days. Other rubbish burns only in a stove, furnace, incinerator or fireplace.",
+    "sections": [
+     101,
+     100
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "§ 56-2",
+      "file": "056-burning-rules.md"
+     },
+     {
+      "n": 100,
+      "name": "§ 56-1",
+      "file": "056-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit must come first. The building official issues a building permit only after town and county certificates on water, sewer, septic and taxes. The state building code applies.",
+    "sections": [
+     91,
+     631,
+     628
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 48-2",
+      "file": "048-building-and-property-codes.md"
+     },
+     {
+      "n": 631,
+      "name": "§ 171-21",
+      "file": "171-zoning-ordinance-1.md"
+     },
+     {
+      "n": 628,
+      "name": "§ 171-19",
+      "file": "171-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Town residents get two free two-day yard sales a year with a town permit; later sales cost $5 each. Yard sales are single-family only, and no vendor may sell at them.",
+    "sections": [
+     247,
+     270
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 121-1",
+      "file": "121-garage-and-yard-sales.md"
+     },
+     {
+      "n": 270,
+      "name": "§ 132-8",
+      "file": "132-vendor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 16s may not be in public places midnight to 5 a.m. without a parent or guardian or written permission. Parents may not allow it. Halloween: 10 p.m. curfew.",
+    "sections": [
+     111,
+     112,
+     115
+    ],
+    "cites": [
+     {
+      "n": 111,
+      "name": "§ 66-1",
+      "file": "066-curfew.md"
+     },
+     {
+      "n": 112,
+      "name": "§ 66-2",
+      "file": "066-curfew.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 66-4",
+      "file": "066-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings must be 5 feet from other buildings, 10 feet from property lines, and outside the required front yard. A lot may have no more than three accessory buildings.",
+    "sections": [
+     655
+    ],
+    "cites": [
+     {
+      "n": 655,
+      "name": "§ 171-43",
+      "file": "171-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home-based business needs a town business license, since a home counts as a business location. Residential districts bar commercial uses except allowed home occupations.",
+    "sections": [
+     417,
+     645
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "§ 144-44",
+      "file": "144-taxes-and-tax-bills.md"
+     },
+     {
+      "n": 645,
+      "name": "§ 171-35",
+      "file": "171-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants need a town license: $25 a day, $500 a year maximum. Door-to-door solicitors must first register with the Town Manager.",
+    "sections": [
+     417,
+     423,
+     227
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "§ 144-44",
+      "file": "144-taxes-and-tax-bills.md"
+     },
+     {
+      "n": 423,
+      "name": "§ 144-50",
+      "file": "144-taxes-and-tax-bills.md"
+     },
+     {
+      "n": 227,
+      "name": "§ 112-3",
+      "file": "112-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must repair, secure or remove buildings that endanger public safety. If they don't, the Town may act after certified-mail and newspaper notice, waiting 30 days, then bill the owner.",
+    "sections": [
+     92,
+     174
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 48-3",
+      "file": "048-building-and-property-codes.md"
+     },
+     {
+      "n": 174,
+      "name": "§ 97-3",
+      "file": "097-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks requires a license issued by the Mayor. Selling, storing or possessing fireworks of any kind in town is unlawful.",
+    "sections": [
+     208,
+     209
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 108-5",
+      "file": "108-public-offenses.md"
+     },
+     {
+      "n": 209,
+      "name": "§ 108-6",
+      "file": "108-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In a water emergency, filling pools is voluntarily restricted in Stage I and banned in Stage II. Pool drainage may not enter the sewer unless the Town specifically authorizes it.",
+    "sections": [
+     585,
+     506
+    ],
+    "cites": [
+     {
+      "n": 585,
+      "name": "§ 167-40",
+      "file": "167-sewer-connections-and-water-lines-2.md"
+     },
+     {
+      "n": 506,
+      "name": "§ 167-26",
+      "file": "167-sewer-connections-and-water-lines-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Chapter 157 violations: first conviction $10 to $100, or 1 to 10 days in jail, or both. Repeats within a year cost more.",
+    "sections": [
+     451
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 157-16",
+      "file": "157-traffic-and-vehicle-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "rv-parking",
+   "golf-carts",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Virginia Uniform Statewide Building Code, 2015 editions (Parts I to III): adopted by § 48-1.",
+   "Virginia Department of Health temporary event food facility policy: adopted by § 132-9."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 33,
+   "parking-and-vehicles": 24,
+   "traffic": 21,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 30,
+   "zoning": 209,
+   "housing-and-rentals": 8,
+   "nuisances": 36,
+   "home-business": 3,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 7,
+   "signs": 27,
+   "utilities": 128,
+   "taxes-and-fees": 77,
+   "parks-and-public-property": 6,
+   "public-offenses": 32,
+   "health": 35,
+   "emergencies": 9,
+   "enforcement": 82,
+   "government": 92
+  }
+ }
+}

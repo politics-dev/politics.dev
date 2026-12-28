@@ -1,0 +1,432 @@
+{
+ "us-va-floyd-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 396,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system explanation, chapter and section numbers",
+    "first": 3,
+    "last": 3,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, catchlines, amendments, supplementation, severability, general penalty",
+    "first": 17,
+    "last": 32,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-unclaimed-property-and-procurement.md",
+    "label": "Chapter 2. Unclaimed property and procurement",
+    "name": "Unclaimed property and procurement",
+    "about": "Unclaimed property sales, owner claims, sheriff retention, proceeds, procurement",
+    "first": 41,
+    "last": 51,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-music-permits.md",
+    "label": "Chapter 6. Music permits",
+    "name": "Music permits",
+    "about": "Music permits, permit conditions, music hours, inspections, bonds, fees, penalties",
+    "first": 57,
+    "last": 68,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-animals-and-pets.md",
+    "label": "Chapter 10. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Hunting near highways, animal control officer, running at large, dog licenses, dangerous dogs, livestock damage claims",
+    "first": 76,
+    "last": 123,
+    "sections": 43
+   },
+   {
+    "key": "14",
+    "file": "14-secondhand-dealers.md",
+    "label": "Chapter 14. Secondhand dealers",
+    "name": "Secondhand dealers",
+    "about": "Dealer records, seller credentials, prohibited purchases, bonds, police inspection, penalties",
+    "first": 127,
+    "last": 140,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-court-fees.md",
+    "label": "Chapter 18. Court fees",
+    "name": "Court fees",
+    "about": "Courthouse construction assessments, law library costs, jail processing fee, courthouse security fee",
+    "first": 144,
+    "last": 147,
+    "sections": 4
+   },
+   {
+    "key": "22",
+    "file": "22-elections-and-voting-precincts.md",
+    "label": "Chapter 22. Elections and voting precincts",
+    "name": "Elections and voting precincts",
+    "about": "Board of supervisors election, district boundaries, polling places, voting precincts",
+    "first": 153,
+    "last": 159,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-noise-and-nuisances.md",
+    "label": "Chapter 26. Noise and nuisances",
+    "name": "Noise and nuisances",
+    "about": "Loud and disturbing noise, prohibited acts enumerated, penalties",
+    "first": 165,
+    "last": 167,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-fireworks.md",
+    "label": "Chapter 30. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks transport, sales ban, display permits, illegal fireworks seizure, insurance, penalties",
+    "first": 176,
+    "last": 189,
+    "sections": 13
+   },
+   {
+    "key": "34",
+    "file": "34-food-sales-supervision.md",
+    "label": "Chapter 34. Food sales supervision",
+    "name": "Food sales supervision",
+    "about": "Food sales supervision, definitions, exemptions",
+    "first": 195,
+    "last": 198,
+    "sections": 4
+   },
+   {
+    "key": "38",
+    "file": "38-mobile-home-parks.md",
+    "label": "Chapter 38. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Mobile home requirements, park setbacks, stand and lighting standards, site plans, permits, fees",
+    "first": 203,
+    "last": 221,
+    "sections": 19
+   },
+   {
+    "key": "42",
+    "file": "42-trash-and-waste-collection.md",
+    "label": "Chapter 42. Trash and waste collection",
+    "name": "Trash and waste collection",
+    "about": "Solid waste disposal, landfill use, hazardous waste transport, tipping fees, siting certificates, penalties",
+    "first": 228,
+    "last": 265,
+    "sections": 35
+   },
+   {
+    "key": "46",
+    "file": "46-land-use-taxes.md",
+    "label": "Chapter 46. Land use taxes",
+    "name": "Land use taxes",
+    "about": "Use-value assessments, roll-back taxes, tax returns, penalties, collection, license transfers",
+    "first": 284,
+    "last": 374,
+    "sections": 82
+   },
+   {
+    "key": "50",
+    "file": "50-emergency-vehicle-access.md",
+    "label": "Chapter 50. Emergency vehicle access",
+    "name": "Emergency vehicle access",
+    "about": "Emergency vehicle access in multifamily developments, compliance penalties, state fire code adoption",
+    "first": 378,
+    "last": 380,
+    "sections": 3
+   },
+   {
+    "key": "54",
+    "file": "54-erosion-and-sediment-control.md",
+    "label": "Chapter 54. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion plans, land-disturbing permits, bonding, inspections, appeals, penalties",
+    "first": 385,
+    "last": 393,
+    "sections": 9
+   },
+   {
+    "key": "58",
+    "file": "58-floodplain-management.md",
+    "label": "Chapter 58. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain delineation, floodplain use, facility design, existing structures, fees, violations",
+    "first": 397,
+    "last": 417,
+    "sections": 21
+   },
+   {
+    "key": "62",
+    "file": "62-streets-and-building-numbers.md",
+    "label": "Chapter 62. Streets and building numbers",
+    "name": "Streets and building numbers",
+    "about": "Sight distance, setbacks, street name changes, building numbers, private streets",
+    "first": 426,
+    "last": 434,
+    "sections": 8
+   },
+   {
+    "key": "66",
+    "file": "66-subdivision-of-land.md",
+    "label": "Chapter 66. Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Subdivision plats, schedule of fees, land suitability, lot standards, preliminary and final plats, recordation",
+    "first": 451,
+    "last": 560,
+    "sections": 93
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs four months or older need a yearly county license tax, due by January 31. No running loose on school or recreation authority property.",
+    "sections": [
+     97,
+     91
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "§ 10-53",
+      "file": "10-animals-and-pets.md"
+     },
+     {
+      "n": 91,
+      "name": "§ 10-31",
+      "file": "10-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste must go to an approved bulk container or county facility. Green boxes are for county residents and landowners, not tires, furniture or brush.",
+    "sections": [
+     234,
+     242
+    ],
+    "cites": [
+     {
+      "n": 234,
+      "name": "§ 42-7",
+      "file": "42-trash-and-waste-collection.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 42-31",
+      "file": "42-trash-and-waste-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned. Sound over 70 dBA at 50 feet is banned 11 p.m. to 7 a.m.. No music midnight to 8 a.m..",
+    "sections": [
+     165,
+     166,
+     61
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "§ 26-31",
+      "file": "26-noise-and-nuisances.md"
+     },
+     {
+      "n": 166,
+      "name": "§ 26-32",
+      "file": "26-noise-and-nuisances.md"
+     },
+     {
+      "n": 61,
+      "name": "§ 6-35",
+      "file": "06-music-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is not dangerous or vicious solely because of its breed. Dangerous dog owners must be 18 or older, get a certificate within ten days, and carry $50,000 bite insurance.",
+    "sections": [
+     107,
+     108,
+     109
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 10-79",
+      "file": "10-animals-and-pets.md"
+     },
+     {
+      "n": 108,
+      "name": "§ 10-80",
+      "file": "10-animals-and-pets.md"
+     },
+     {
+      "n": 109,
+      "name": "Animals",
+      "file": "10-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be sold, stored or set off within 1,000 feet of gas stations or explosives. Public displays need a county permit applied for 15 days ahead.",
+    "sections": [
+     188,
+     185
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 30-85",
+      "file": "30-fireworks.md"
+     },
+     {
+      "n": 185,
+      "name": "§ 30-82",
+      "file": "30-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "No building permit for a lot created in violation of the subdivision chapter. Land-disturbing work needs a permit, an erosion plan, a fee and a bond.",
+    "sections": [
+     467,
+     390
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 66-74",
+      "file": "66-subdivision-of-land.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 54-33",
+      "file": "54-erosion-and-sediment-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools count as structures, so none may be built within 35 feet of a road or highway. The setback does not apply within the Town of Floyd.",
+    "sections": [
+     426
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 62-31",
+      "file": "62-streets-and-building-numbers.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage is a building, so it may not sit within 35 feet of a road or highway. The setback does not apply within the Town of Floyd.",
+    "sections": [
+     426
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 62-31",
+      "file": "62-streets-and-building-numbers.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are class 1 misdemeanors: up to 12 months in jail and a $2,500 fine. Each day a violation continues is a separate offense.",
+    "sections": [
+     31
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "§ 1-15",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Traffic and motor vehicle rules: Code of Virginia title 46.2, adopted by reference in § 50-3."
+  ],
+  "topics": {
+   "pets-and-animals": 43,
+   "yards-and-weeds": 1,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 34,
+   "parking-and-vehicles": 12,
+   "traffic": 5,
+   "streets-and-sidewalks": 22,
+   "building-and-permits": 19,
+   "zoning": 109,
+   "housing-and-rentals": 23,
+   "nuisances": 3,
+   "business-licenses": 22,
+   "fire-and-fireworks": 13,
+   "utilities": 23,
+   "taxes-and-fees": 106,
+   "parks-and-public-property": 3,
+   "public-offenses": 10,
+   "health": 13,
+   "emergencies": 28,
+   "enforcement": 47,
+   "government": 62
+  }
+ }
+}

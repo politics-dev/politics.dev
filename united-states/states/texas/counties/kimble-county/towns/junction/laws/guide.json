@@ -1,0 +1,550 @@
+{
+ "us-tx-junction/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 401,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, penalties, records management, youth baseball, limitations",
+    "first": 3,
+    "last": 47,
+    "sections": 42
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Title 2. Animal control",
+    "name": "Animal control",
+    "about": "Licenses, rabies vaccination, impoundment, dangerous dogs, fowl and livestock, noise",
+    "first": 50,
+    "last": 70,
+    "sections": 21
+   },
+   {
+    "key": "3",
+    "file": "03-building-permits-and-flood-rules.md",
+    "label": "Title 3. Building permits and flood rules",
+    "name": "Building permits and flood rules",
+    "about": "Permits, repairs and construction, city permission, flood damage prevention, floodplain administrator, variances",
+    "first": 74,
+    "last": 115,
+    "sections": 39
+   },
+   {
+    "key": "4",
+    "file": "04-games-licenses-and-fair-housing.md",
+    "label": "Title 4. Games, licenses and fair housing",
+    "name": "Games, licenses and fair housing",
+    "about": "Game licenses, franchise permits, game taxes, signage, housing discrimination",
+    "first": 119,
+    "last": 173,
+    "sections": 55
+   },
+   {
+    "key": "5",
+    "file": "05-outdoor-burning.md",
+    "label": "Title 5. Outdoor burning",
+    "name": "Outdoor burning",
+    "about": "Burning bans, exceptions for training, recreation, disposal, prescribed burns, discharge rules",
+    "first": 177,
+    "last": 190,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-trash-and-nuisance-cleanup.md",
+    "label": "Title 6. Trash and nuisance cleanup",
+    "name": "Trash and nuisance cleanup",
+    "about": "Improper disposal, nuisance abatement, notices, cleanup costs, liens, penalties",
+    "first": 193,
+    "last": 202,
+    "sections": 10
+   },
+   {
+    "key": "7",
+    "file": "07-clerk-costs-and-fines.md",
+    "label": "Title 7. Clerk, costs and fines",
+    "name": "Clerk, costs and fines",
+    "about": "Clerk appointment, duties, term, pay, court costs, fines, general fund",
+    "first": 204,
+    "last": 210,
+    "sections": 7
+   },
+   {
+    "key": "8",
+    "file": "08-junked-vehicles.md",
+    "label": "Title 8. Junked vehicles",
+    "name": "Junked vehicles",
+    "about": "Vehicle nuisances, impoundment, vehicle sales, tree damage, street lights, discharge bans",
+    "first": 214,
+    "last": 250,
+    "sections": 37
+   },
+   {
+    "key": "9",
+    "file": "09-officers-pay-and-police.md",
+    "label": "Title 9. Officers, pay and police",
+    "name": "Officers, pay and police",
+    "about": "Mayor and council pay, officer appointments, participation rules, police force, reserves",
+    "first": 256,
+    "last": 276,
+    "sections": 21
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions.md",
+    "label": "Title 10. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision authority, preliminary and final plats, design standards, variances, appeals, penalties",
+    "first": 280,
+    "last": 294,
+    "sections": 15
+   },
+   {
+    "key": "11",
+    "file": "11-local-taxes.md",
+    "label": "Title 11. Local taxes",
+    "name": "Local taxes",
+    "about": "Tax rate, reporting and payment, exemptions, use of funds, automobile tax, goods in transit",
+    "first": 297,
+    "last": 308,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-and-golf-carts.md",
+    "label": "Title 12. Traffic and golf carts",
+    "name": "Traffic and golf carts",
+    "about": "Speed limits, traffic signs, commercial vehicles, golf cart equipment, filing fees",
+    "first": 314,
+    "last": 351,
+    "sections": 37
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Title 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water connections, rates, late charges, discharge limits, sampling, receipts report",
+    "first": 356,
+    "last": 435,
+    "sections": 72
+   },
+   {
+    "key": "14",
+    "file": "14-zoning.md",
+    "label": "Title 14. Zoning",
+    "name": "Zoning",
+    "about": "Zones, height limits, nonconforming uses, variances, hazard lighting, board of adjustment",
+    "first": 438,
+    "last": 457,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Homes with water, wastewater or power service must use the city's contracted garbage pickup: curbside once a week, containers out by 7 a.m. on pickup day.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 13.02.111",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors may not be in public 11 p.m. to 6 a.m. Sunday through Thursday, or midnight to 6 a.m. Friday, Saturday and holidays, with exceptions.",
+    "sections": [
+     224,
+     225,
+     226
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 8.06.001",
+      "file": "08-junked-vehicles.md"
+     },
+     {
+      "n": 225,
+      "name": "§ 8.06.002",
+      "file": "08-junked-vehicles.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 8.06.003",
+      "file": "08-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs nearby people is a nuisance. Loud music or amplifiers are covered especially 10 p.m. to 8 a.m..",
+    "sections": [
+     245,
+     246
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 8.08.001",
+      "file": "08-junked-vehicles.md"
+     },
+     {
+      "n": 246,
+      "name": "§ 8.08.002",
+      "file": "08-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over 4 months must be licensed by the city. A dog off its owner's property, not under a competent person's control, is at large and can be impounded.",
+    "sections": [
+     52,
+     50,
+     57
+    ],
+    "cites": [
+     {
+      "n": 52,
+      "name": "§ 2.02.001",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 50,
+      "name": "§ 2.01.001",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 57,
+      "name": "§ 2.02.006",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Allowed with limits: up to ten fowl in a pen 20 feet from neighbors' homes, 25 at 50 feet, or 100 on half an acre at one hundred fifty feet. Permit: $25 a year.",
+    "sections": [
+     68,
+     52
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 2.03.005",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 52,
+      "name": "§ 2.02.001",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Growth over 12 inches tall counts as weeds, and weeds on residential or commercial property are a public nuisance. Unsanitary weeds count at any height.",
+    "sections": [
+     195,
+     196
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 6.03.001",
+      "file": "06-trash-and-nuisance-cleanup.md"
+     },
+     {
+      "n": 196,
+      "name": "§ 6.03.002",
+      "file": "06-trash-and-nuisance-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves, grass and brush from your own property may be burned if no practical alternative exists, with notice to the code official. Residential trash may not be burned.",
+    "sections": [
+     185,
+     387
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 5.04.005",
+      "file": "05-outdoor-burning.md"
+     },
+     {
+      "n": 387,
+      "name": "§ 13.02.111",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be set off in city limits or its extraterritorial jurisdiction, except civic group displays with a council permit. Selling them is also unlawful.",
+    "sections": [
+     178,
+     177
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 5.02.002",
+      "file": "05-outdoor-burning.md"
+     },
+     {
+      "n": 177,
+      "name": "§ 5.02.001",
+      "file": "05-outdoor-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "For golf carts on city streets: yearly registration each October for $50, and headlamps, tail lamps, reflectors, a parking brake, mirrors and a slow-moving emblem.",
+    "sections": [
+     347,
+     345
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 12.08.004",
+      "file": "12-traffic-and-golf-carts.md"
+     },
+     {
+      "n": 345,
+      "name": "§ 12.08.002",
+      "file": "12-traffic-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked vehicle lacks an unexpired plate or valid inspection and is wrecked, or inoperable over 30 days on private land. Owners get 10 days' notice and may request a hearing.",
+    "sections": [
+     230,
+     233
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 8.07.002",
+      "file": "08-junked-vehicles.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 8.07.005",
+      "file": "08-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residential property may host two garage sales per calendar year, each up to three days. Up to five people may combine items at one sale.",
+    "sections": [
+     155,
+     156
+    ],
+    "cites": [
+     {
+      "n": 155,
+      "name": "§ 4.06.001",
+      "file": "04-games-licenses-and-fair-housing.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 4.06.002",
+      "file": "04-games-licenses-and-fair-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "On abandoned, unoccupied property, a swimming pool must have a fence at least four feet high with a child-proof latched gate, or a child-proof cover.",
+    "sections": [
+     196
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 6.03.002",
+      "file": "06-trash-and-nuisance-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building that is unsafe, dilapidated or abandoned is a public nuisance within city limits or its extraterritorial area. The city may summarily abate a designated nuisance.",
+    "sections": [
+     196,
+     11
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 6.03.002",
+      "file": "06-trash-and-nuisance-cleanup.md"
+     },
+     {
+      "n": 11,
+      "name": "§ 1.01.009",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that bites or attacks a person or animal without provocation within city limits is dangerous. One prior bite or attack is proof. It must stay in a building or secure enclosure, muzzled outside.",
+    "sections": [
+     50,
+     66
+    ],
+    "cites": [
+     {
+      "n": 50,
+      "name": "§ 2.01.001",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 66,
+      "name": "§ 2.03.003",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Moving a building on city streets needs a mayor's permit ($10, no skids). The mayor grants construction permits after checking plans.",
+    "sections": [
+     83,
+     76
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "§ 3.05.001",
+      "file": "03-building-permits-and-flood-rules.md"
+     },
+     {
+      "n": 76,
+      "name": "§ 3.02.003",
+      "file": "03-building-permits-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Itinerant merchants and vendors need a city license: $30 a year, plus $10 per agent or employee. Licenses end each December 31.",
+    "sections": [
+     131,
+     123
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 4.03.006",
+      "file": "04-games-licenses-and-fair-housing.md"
+     },
+     {
+      "n": 123,
+      "name": "§ 4.02.005",
+      "file": "04-games-licenses-and-fair-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $500. Fire, zoning, health and refuse violations carry up to $2,000. Each day a violation continues is a separate offense.",
+    "sections": [
+     11
+    ],
+    "cites": [
+     {
+      "n": 11,
+      "name": "§ 1.01.009",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "sheds",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building and plumbing rules: the 2003 Uniform Plumbing Code is adopted by reference (§ 3.08.001).",
+   "Floodplain rules: the FEMA flood insurance study for the city is adopted by reference (§ 3.09.007)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 1,
+   "noise": 7,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 14,
+   "traffic": 30,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 22,
+   "zoning": 42,
+   "housing-and-rentals": 15,
+   "nuisances": 20,
+   "home-business": 7,
+   "business-licenses": 18,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 5,
+   "signs": 1,
+   "utilities": 72,
+   "taxes-and-fees": 40,
+   "parks-and-public-property": 12,
+   "public-offenses": 25,
+   "health": 15,
+   "emergencies": 36,
+   "enforcement": 70,
+   "government": 77
+  }
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "us-tx-pineland/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 592,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Chapter 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, general penalties, budget, purchasing, records retention, emergency management",
+    "first": 5,
+    "last": 59,
+    "sections": 54
+   },
+   {
+    "key": "2",
+    "file": "02-animals-and-pets.md",
+    "label": "Chapter 2. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dogs, livestock, vaccinations, dangerous dogs, animal bites, cruelty, bees",
+    "first": 62,
+    "last": 80,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-housing-codes.md",
+    "label": "Chapter 3. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Building, plumbing, gas, electrical codes, unfit buildings, mobile home parks, floodplains",
+    "first": 82,
+    "last": 145,
+    "sections": 62
+   },
+   {
+    "key": "4",
+    "file": "04-cable-tv-and-adult-theaters.md",
+    "label": "Chapter 4. Cable TV and adult theaters",
+    "name": "Cable TV and adult theaters",
+    "about": "Cable rates and refunds, adult theater licenses, sexually explicit films, housing finance discrimination",
+    "first": 146,
+    "last": 207,
+    "sections": 62
+   },
+   {
+    "key": "5",
+    "file": "05-fireworks.md",
+    "label": "Chapter 5. Fireworks",
+    "name": "Fireworks",
+    "about": "Discharge times, sales, display permits, flammable liquid storage, penalties",
+    "first": 209,
+    "last": 223,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-garbage-and-trash.md",
+    "label": "Chapter 6. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Refuse collection franchise, fees, dead animals, landfill rules, illegal dumping",
+    "first": 226,
+    "last": 245,
+    "sections": 20
+   },
+   {
+    "key": "7",
+    "file": "07.md",
+    "label": "Chapter 7",
+    "name": "",
+    "about": "Job summary, organizational relationships, essential duties, physical capabilities",
+    "first": 247,
+    "last": 257,
+    "sections": 8
+   },
+   {
+    "key": "8",
+    "file": "08-noise-and-junked-vehicles.md",
+    "label": "Chapter 8. Noise and junked vehicles",
+    "name": "Noise and junked vehicles",
+    "about": "Loud noises, vehicle sound systems, jake brakes, junked vehicles, nuisance abatement",
+    "first": 258,
+    "last": 271,
+    "sections": 14
+   },
+   {
+    "key": "9",
+    "file": "09-city-government-and-staff-1.md",
+    "label": "Chapter 9. City government and staff (part 1 of 2)",
+    "name": "City government and staff",
+    "about": "Council rules, housing authority, library, police chief, staff jobs, retirement credits",
+    "part": 1,
+    "parts": 2,
+    "first": 275,
+    "last": 342,
+    "sections": 64
+   },
+   {
+    "key": "9",
+    "file": "09-city-government-and-staff-2.md",
+    "label": "Chapter 9. City government and staff (part 2 of 2)",
+    "name": "City government and staff",
+    "about": "High-speed pursuits, police uniforms, personnel manual, plat and street rules",
+    "part": 2,
+    "parts": 2,
+    "first": 343,
+    "last": 421,
+    "sections": 75
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-rules.md",
+    "label": "Chapter 1 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plat requirements, rules scope, severability, sewerage facilities, on-site septic systems",
+    "first": 423,
+    "last": 435,
+    "sections": 13
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivision-rules.md",
+    "label": "Chapter 2 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Sludge disposal, setbacks, number of dwellings per lot",
+    "first": 436,
+    "last": 438,
+    "sections": 3
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-rules.md",
+    "label": "Chapter 3 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plat applications, engineering reports, improvement guarantees, final plat review, time extensions",
+    "first": 439,
+    "last": 446,
+    "sections": 8
+   },
+   {
+    "key": "b11",
+    "file": "b11-local-taxes.md",
+    "label": "Chapter 11 (second numbering). Local taxes",
+    "name": "Local taxes",
+    "about": "One percent tax, gas and electricity tax, property tax procedures, goods in transit",
+    "first": 448,
+    "last": 457,
+    "sections": 6
+   },
+   {
+    "key": "b12",
+    "file": "b12-traffic-and-parking.md",
+    "label": "Chapter 12 (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, speed limits, parking bans, towing, sidewalk trees, vehicle advertising",
+    "first": 458,
+    "last": 505,
+    "sections": 48
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-sewer-and-gas-1.md",
+    "label": "Chapter 13 (second numbering). Water, sewer and gas (part 1 of 2)",
+    "name": "Water, sewer and gas",
+    "about": "Sewer rates, tap fees, utility billing, discharge rules, storm water, propane tanks",
+    "part": 1,
+    "parts": 2,
+    "first": 508,
+    "last": 579,
+    "sections": 66
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-sewer-and-gas-2.md",
+    "label": "Chapter 13 (second numbering). Water, sewer and gas (part 2 of 2)",
+    "name": "Water, sewer and gas",
+    "about": "Yard rules, district rules, salvage yards, permits, board of adjustment, amendments, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 580,
+    "last": 615,
+    "sections": 36
+   },
+   {
+    "key": "c1",
+    "file": "c01-animal-license-fees.md",
+    "label": "Chapter 1 (third numbering). Animal license fees",
+    "name": "Animal license fees",
+    "about": "Wild or exotic animal license fee, impoundment fees, livestock and poultry licenses",
+    "first": 617,
+    "last": 619,
+    "sections": 3
+   },
+   {
+    "key": "c2",
+    "file": "c02-permit-and-license-fees.md",
+    "label": "Chapter 2 (third numbering). Permit and license fees",
+    "name": "Permit and license fees",
+    "about": "Building, electrician, driveway and street permit fees, mobile home park fees",
+    "first": 620,
+    "last": 626,
+    "sections": 7
+   },
+   {
+    "key": "c3",
+    "file": "c03-adult-business-fees.md",
+    "label": "Chapter 3 (third numbering). Adult business fees",
+    "name": "Adult business fees",
+    "about": "Annual license fee of one thousand dollars, enforcement cost reports",
+    "first": 628,
+    "last": 629,
+    "sections": 2
+   },
+   {
+    "key": "c6",
+    "file": "c06-water-sewer-and-gas.md",
+    "label": "Chapter 6 (third numbering). Water, sewer and gas",
+    "name": "Water, sewer and gas",
+    "about": "Sewer rates, tap fees, meter deposits, reconnection fees, returned checks, deceased customers",
+    "first": 631,
+    "last": 638,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens are farm animals and poultry. No farm animals, chickens included, on lots under two acres or within 100 feet of another person's home. On larger lots, poultry needs a city license.",
+    "sections": [
+     78,
+     79
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "§ 2.117",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 79,
+      "name": "§ 2.118",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large. A dog is not at large if confined by a building, wall or fence, on a leash or held, under direct supervision, or on the owner's property.",
+    "sections": [
+     67,
+     62
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "§ 2.106",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 62,
+      "name": "§ 2.101",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls up to 6 feet are allowed in required yards. On corner lots, the fence limit in the 25-foot corner triangle is 3 feet above street level.",
+    "sections": [
+     580,
+     497
+    ],
+    "cites": [
+     {
+      "n": 580,
+      "name": "§ 8-600",
+      "file": "b13-water-sewer-and-gas-2.md"
+     },
+     {
+      "n": 497,
+      "name": "§ 12.707",
+      "file": "b12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds averaging over 12 inches, or growing in rank profusion, are unlawful on any city lot, occupied or vacant, including the strip to the curb.",
+    "sections": [
+     244
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "Article 6.600",
+      "file": "06-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs nearby people of ordinary sensibilities is a nuisance. Examples include loud music or TV in homes and car sound systems plainly audible 50 feet away.",
+    "sections": [
+     258,
+     259,
+     260
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 8.401",
+      "file": "08-noise-and-junked-vehicles.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 8.402",
+      "file": "08-noise-and-junked-vehicles.md"
+     },
+     {
+      "n": 260,
+      "name": "§ 8.403",
+      "file": "08-noise-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "City garbage pickup is required. Hauling your own trash in a vehicle rated under one ton needs no permit. Landfill open Wednesdays and Saturdays, 9 a.m. to noon.",
+    "sections": [
+     227,
+     233,
+     234
+    ],
+    "cites": [
+     {
+      "n": 227,
+      "name": "§ 6.102",
+      "file": "06-garbage-and-trash.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 6.108",
+      "file": "06-garbage-and-trash.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 6.109",
+      "file": "06-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may be set off within city limits only from 10 a.m. to 10 p.m., and on state-set dates. Small rockets under 4 grams of propellant are excluded.",
+    "sections": [
+     210,
+     209
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 5.102",
+      "file": "05-fireworks.md"
+     },
+     {
+      "n": 209,
+      "name": "§ 5.101",
+      "file": "05-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts on permitted streets need state registration, a plate, and a $20 city permit expiring December 31 of the next year. Operators need a driver's license. ATVs don't qualify.",
+    "sections": [
+     500,
+     502,
+     504
+    ],
+    "cites": [
+     {
+      "n": 500,
+      "name": "§ 12.801",
+      "file": "b12-traffic-and-parking.md"
+     },
+     {
+      "n": 502,
+      "name": "§ 12.803",
+      "file": "b12-traffic-and-parking.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 12.805",
+      "file": "b12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car that won't run is junked after 72 hours on public property or 30 consecutive days on private property. Junked vehicles visible from public places are public nuisances.",
+    "sections": [
+     263,
+     264
+    ],
+    "cites": [
+     {
+      "n": 263,
+      "name": "§ 8.501",
+      "file": "08-noise-and-junked-vehicles.md"
+     },
+     {
+      "n": 264,
+      "name": "§ 8.502",
+      "file": "08-noise-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs follow the Texas Health and Safety Code 822.041 definition. Vicious dogs may not be kept in public places, streets or alleys.",
+    "sections": [
+     72,
+     71
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "§ 2.111",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 71,
+      "name": "§ 2.110",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Leaving under 10 feet of roadway free for traffic is unlawful. Parking is barred 8 a.m. to 6 p.m. on designated streets, Sundays and holidays excepted.",
+    "sections": [
+     477,
+     478
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 12.406",
+      "file": "b12-traffic-and-parking.md"
+     },
+     {
+      "n": 478,
+      "name": "§ 12.407",
+      "file": "b12-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees start at $2 per $1,000 of estimated cost up to $20,000, plus $1 per $1,000 from $20,000 to $100,000. No fee if cost is $200 or less.",
+    "sections": [
+     620,
+     82
+    ],
+    "cites": [
+     {
+      "n": 620,
+      "name": "§ 2.100",
+      "file": "c02-permit-and-license-fees.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 3.101",
+      "file": "03-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-1 districts, private sheds, tool rooms, garden houses and garages are accessory uses. An accessory building can't be used as a dwelling and must follow its district's rules.",
+    "sections": [
+     586,
+     579
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 11-200",
+      "file": "b13-water-sewer-and-gas-2.md"
+     },
+     {
+      "n": 579,
+      "name": "§ 8-500",
+      "file": "b13-water-sewer-and-gas-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private swimming pools are listed as accessory uses in R-1 residential districts.",
+    "sections": [
+     586
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 11-200",
+      "file": "b13-water-sewer-and-gas-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Some home occupations need a city council special permit after a public hearing, with one outside worker at most, one 2-square-foot flat sign, and no outside storage or display.",
+    "sections": [
+     599
+    ],
+    "cites": [
+     {
+      "n": 599,
+      "name": "§ 13-100",
+      "file": "b13-water-sewer-and-gas-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Going door to door to sell or take orders requires a license from the city secretary. You must carry the license while soliciting.",
+    "sections": [
+     144
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "Article 4.100",
+      "file": "03-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Deteriorated or unsafe buildings are declared substandard and public nuisances when they threaten health or safety. In emergencies, the city may order them vacated, repaired or demolished.",
+    "sections": [
+     102,
+     103,
+     106
+    ],
+    "cites": [
+     {
+      "n": 102,
+      "name": "§ 3.501",
+      "file": "03-building-and-housing-codes.md"
+     },
+     {
+      "n": 103,
+      "name": "§ 3.502",
+      "file": "03-building-and-housing-codes.md"
+     },
+     {
+      "n": 106,
+      "name": "§ 3.505",
+      "file": "03-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are fined up to $500, or up to $2,000 for fire safety, zoning, health or refuse rules. Each day a violation continues is a separate offense.",
+    "sections": [
+     13,
+     221
+    ],
+    "cites": [
+     {
+      "n": 13,
+      "name": "§ 1.109",
+      "file": "01-general-provisions.md"
+     },
+     {
+      "n": 221,
+      "name": "§ 5.208",
+      "file": "05-fireworks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Standard Building, Plumbing and Gas Codes (1997 editions), the building code, adopted by § 3.101.",
+   "National Electrical Code (2001 edition), the electrical standard, adopted by § 3.201.",
+   "FEMA flood insurance rate maps for special flood hazard areas, adopted by § 3.807."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 5,
+   "fences": 3,
+   "noise": 7,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 20,
+   "traffic": 52,
+   "streets-and-sidewalks": 19,
+   "building-and-permits": 31,
+   "zoning": 116,
+   "housing-and-rentals": 35,
+   "nuisances": 29,
+   "business-licenses": 46,
+   "alcohol-and-tobacco": 7,
+   "fire-and-fireworks": 18,
+   "signs": 7,
+   "utilities": 100,
+   "taxes-and-fees": 31,
+   "parks-and-public-property": 9,
+   "public-offenses": 25,
+   "health": 26,
+   "emergencies": 36,
+   "enforcement": 55,
+   "government": 158
+  }
+ }
+}

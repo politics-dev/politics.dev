@@ -1,0 +1,524 @@
+{
+ "us-tx-stanton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 455,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-and-fair-housing.md",
+    "label": "Title 1. General code and fair housing",
+    "name": "General code and fair housing",
+    "about": "Code citation, general penalty, housing discrimination, fair housing administrator, complaints",
+    "first": 3,
+    "last": 27,
+    "sections": 23
+   },
+   {
+    "key": "2",
+    "file": "02-city-finance-and-ethics.md",
+    "label": "Title 2. City finance and ethics",
+    "name": "City finance and ethics",
+    "about": "Fiscal year, depository, officer financial interests, investment policy, delinquent taxes",
+    "first": 30,
+    "last": 78,
+    "sections": 38
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Title 3. Animal control",
+    "name": "Animal control",
+    "about": "Running at large, impoundment, barking dogs, vaccination, dangerous dogs, livestock limits",
+    "first": 80,
+    "last": 101,
+    "sections": 22
+   },
+   {
+    "key": "4",
+    "file": "04-building-codes-and-flood-rules.md",
+    "label": "Title 4. Building codes and flood rules",
+    "name": "Building codes and flood rules",
+    "about": "Building official, plumbing and electrical inspectors, permits, flood hazard rules, drilling bonds",
+    "first": 104,
+    "last": 179,
+    "sections": 70
+   },
+   {
+    "key": "5",
+    "file": "05-drilling-licenses-and-cable-rates.md",
+    "label": "Title 5. Drilling, licenses and cable rates",
+    "name": "Drilling, licenses and cable rates",
+    "about": "Drilling permits and equipment, salt water disposal, adult motel rules, cable rates",
+    "first": 184,
+    "last": 253,
+    "sections": 70
+   },
+   {
+    "key": "6",
+    "file": "06-fireworks-and-arson.md",
+    "label": "Title 6. Fireworks and arson",
+    "name": "Fireworks and arson",
+    "about": "Arson reward, fireworks prohibitions, nuisance discharges, public display exception, penalty",
+    "first": 256,
+    "last": 266,
+    "sections": 11
+   },
+   {
+    "key": "7",
+    "file": "07-food-and-health-inspections.md",
+    "label": "Title 7. Food and health inspections",
+    "name": "Food and health inspections",
+    "about": "Food permits, condemnation of food, infection procedures, prohibited conditions, city expense liens",
+    "first": 269,
+    "last": 283,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-public-conduct-and-noise.md",
+    "label": "Title 8. Public conduct and noise",
+    "name": "Public conduct and noise",
+    "about": "Alcohol in public places, unlawful noise, firearm discharge, permits, penalties",
+    "first": 285,
+    "last": 292,
+    "sections": 8
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-subdivision-rules-1.md",
+    "label": "Title 9. Zoning and subdivision rules (part 1 of 2)",
+    "name": "Zoning and subdivision rules",
+    "about": "Airport zoning, subdivision plats and improvements, zoning districts, lot area and yards",
+    "part": 1,
+    "parts": 2,
+    "first": 298,
+    "last": 351,
+    "sections": 50
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-and-subdivision-rules-2.md",
+    "label": "Title 9. Zoning and subdivision rules (part 2 of 2)",
+    "name": "Zoning and subdivision rules",
+    "about": "Accessory buildings, home occupations, signs, specific use permits, zoning commission, amendments, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 352,
+    "last": 364,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-park-hours-and-utility-rights-of-way.md",
+    "label": "Title 10. Park hours and utility rights-of-way",
+    "name": "Park hours and utility rights-of-way",
+    "about": "Park hours, right-of-way occupancy, utility facility permits, insurance, indemnity, relocation",
+    "first": 367,
+    "last": 392,
+    "sections": 26
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking.md",
+    "label": "Title 11. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, stop signs, junked vehicles, truck routes, trailer parking, residential parking",
+    "first": 395,
+    "last": 442,
+    "sections": 48
+   },
+   {
+    "key": "12",
+    "file": "12-water-sewer-and-sanitation.md",
+    "label": "Title 12. Water, sewer and sanitation",
+    "name": "Water, sewer and sanitation",
+    "about": "Sanitation rates, water and sewer fees, backflow, drought rationing, identity theft",
+    "first": 445,
+    "last": 510,
+    "sections": 61
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six chickens or ducks combined, no roosters, wings clipped, with a coop in a fenced enclosure over 20 feet from the side property line.",
+    "sections": [
+     95
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "§ 3.04.001",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need a city license tag, shown with proof of rabies vaccination. Running at large is banned, except a licensed pet on a leash.",
+    "sections": [
+     91,
+     82
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 3.03.003",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 3.02.002",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Single-Family-1 zones: front yard fences max 3 feet in front of the setback line; back yard fences max 8 feet. Electric fences are prohibited.",
+    "sections": [
+     341
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 9.04.007",
+      "file": "09-zoning-and-subdivision-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds 12 inches or taller on a lot are deemed unsightly, objectionable and unsanitary, and the owner may not let them grow.",
+    "sections": [
+     277
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 7.03.002",
+      "file": "07-food-and-health-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable cars with no current plate or inspection are junked after 30 days on private land (72 hours public). Visible ones are nuisances; fully enclosed ones are exempt.",
+    "sections": [
+     419,
+     421,
+     425
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 11.04.001",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 421,
+      "name": "§ 11.04.003",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 425,
+      "name": "§ 11.04.007",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Connected homes pay the garbage fee, with no exemption for private hauling. Ashes, trees, concrete, tires, batteries and waste oil may not go in dumpsters.",
+    "sections": [
+     461,
+     462
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 12.04.001",
+      "file": "12-water-sewer-and-sanitation.md"
+     },
+     {
+      "n": 462,
+      "name": "§ 12.04.002",
+      "file": "12-water-sewer-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplifying a sound device on public streets is unlawful, as is any device making loud, excessive or unusual noise that carries to streets or neighbors.",
+    "sections": [
+     287
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 8.02.002",
+      "file": "08-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using or discharging any fireworks within city limits is a nuisance and a violation. The only exception is a state-law public display with a firewatch standby permit.",
+    "sections": [
+     264,
+     266
+    ],
+    "cites": [
+     {
+      "n": 264,
+      "name": "§ 6.03.002",
+      "file": "06-fireworks-and-arson.md"
+     },
+     {
+      "n": 266,
+      "name": "§ 6.03.004",
+      "file": "06-fireworks-and-arson.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boat trailers, stock trailers, RVs and other vehicles that cannot run under their own power may not park on a public street over 24 hours.",
+    "sections": [
+     429,
+     430
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 11.04.011",
+      "file": "11-traffic-and-parking.md"
+     },
+     {
+      "n": 430,
+      "name": "§ 11.04.012",
+      "file": "11-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In Single-Family-1 zones, a back yard accessory building (detached, not used commercially) may be up to 12 feet tall to the roof peak.",
+    "sections": [
+     341,
+     340
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 9.04.007",
+      "file": "09-zoning-and-subdivision-rules-1.md"
+     },
+     {
+      "n": 340,
+      "name": "§ 9.04.006",
+      "file": "09-zoning-and-subdivision-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales are allowed as a customary home occupation in Single-Family-1 and -2 zones, up to 3 days a month.",
+    "sections": [
+     354
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 9.04.017",
+      "file": "09-zoning-and-subdivision-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In Single-Family-1 and -2 zones, bookkeeping, tax prep, babysitting and tutoring are allowed home businesses. Beauty shops, barbershops and gift shops are not.",
+    "sections": [
+     354
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 9.04.017",
+      "file": "09-zoning-and-subdivision-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Plumbing work needs a permit from the plumbing inspector before it starts. A homeowner may do plumbing in their own occupied single-family home.",
+    "sections": [
+     115
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 4.02.154",
+      "file": "04-building-codes-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous if it unprovoked injures someone outside its secure enclosure. Registering one needs insurance, rabies proof, a secure enclosure and an annual fee.",
+    "sections": [
+     96,
+     99
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 3.05.001",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 99,
+      "name": "§ 3.05.004",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Commercial solicitors and peddlers need a city license. Uninvited home visits run 8 a.m. to 6 p.m., Monday to Saturday, even for charities.",
+    "sections": [
+     184,
+     187,
+     189
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 5.02.001",
+      "file": "05-drilling-licenses-and-cable-rates.md"
+     },
+     {
+      "n": 187,
+      "name": "§ 5.02.004",
+      "file": "05-drilling-licenses-and-cable-rates.md"
+     },
+     {
+      "n": 189,
+      "name": "§ 5.02.006",
+      "file": "05-drilling-licenses-and-cable-rates.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Single-Family-2 zones bar living or sleeping in any unit except a mobile home, on private land outside parks. Living-use RVs: 72 hours max on streets.",
+    "sections": [
+     342
+    ],
+    "cites": [
+     {
+      "n": 342,
+      "name": "§ 9.04.008",
+      "file": "09-zoning-and-subdivision-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Decayed, falling, fire-menace or unsanitary buildings are public nuisances and unlawful. Violations are misdemeanors.",
+    "sections": [
+     132,
+     135
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 4.03.001",
+      "file": "04-building-codes-and-flood-rules.md"
+     },
+     {
+      "n": 135,
+      "name": "§ 4.03.004",
+      "file": "04-building-codes-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "No-set-penalty violations: fines up to $500. Fire, zoning and health violations: up to $2,000. Refuse dumping: up to $4,000.",
+    "sections": [
+     11
+    ],
+    "cites": [
+     {
+      "n": 11,
+      "name": "§ 1.01.009",
+      "file": "01-general-code-and-fair-housing.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "International Building Code, 2006 edition, which governs construction and alterations: adopted by § 4.02.031.",
+   "International Residential Code, 2006 edition, which governs homes: adopted by § 4.02.061."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 5,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 19,
+   "traffic": 33,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 44,
+   "zoning": 69,
+   "housing-and-rentals": 27,
+   "nuisances": 21,
+   "home-business": 1,
+   "business-licenses": 44,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 12,
+   "signs": 2,
+   "utilities": 129,
+   "taxes-and-fees": 42,
+   "parks-and-public-property": 4,
+   "public-offenses": 19,
+   "health": 21,
+   "emergencies": 28,
+   "enforcement": 71,
+   "government": 82
+  }
+ }
+}

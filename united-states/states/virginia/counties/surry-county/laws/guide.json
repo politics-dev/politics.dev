@@ -1,0 +1,602 @@
+{
+ "us-va-surry-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 804,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, numbering system, code adopting ordinance",
+    "first": 19,
+    "last": 26,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, repeal effects, supplements, general penalty, severability",
+    "first": 36,
+    "last": 46,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "Records, property inventories, officer bonds and pay, retirement, purchasing, board of directors",
+    "first": 55,
+    "last": 76,
+    "sections": 16
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-dog-licenses.md",
+    "label": "Chapter 4. Animals and dog licenses",
+    "name": "Animals and dog licenses",
+    "about": "Dog licenses, dangerous dogs, rabies reports, impoundment, livestock at large, kennels",
+    "first": 88,
+    "last": 130,
+    "sections": 42
+   },
+   {
+    "key": "6",
+    "file": "06-courthouse-and-court-fees.md",
+    "label": "Chapter 6. Courthouse and court fees",
+    "name": "Courthouse and court fees",
+    "about": "Courthouse construction assessment, courthouse security fee, electronic summons fee",
+    "first": 133,
+    "last": 135,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-election-districts.md",
+    "label": "Chapter 8. Election districts",
+    "name": "Election districts",
+    "about": "One supervisor per district, district names, precinct boundaries, polling places, absentee precinct",
+    "first": 138,
+    "last": 168,
+    "sections": 22
+   },
+   {
+    "key": "10",
+    "file": "10-septic-systems-and-privies.md",
+    "label": "Chapter 10. Septic systems and privies",
+    "name": "Septic systems and privies",
+    "about": "Septic tank and privy permits, nonconforming structures, land application of waste, testing, complaints",
+    "first": 170,
+    "last": 182,
+    "sections": 13
+   },
+   {
+    "key": "12",
+    "file": "12-ambulance-and-bad-check-fees.md",
+    "label": "Chapter 12. Ambulance and bad check fees",
+    "name": "Ambulance and bad check fees",
+    "about": "Ambulance transport fees, bad check fee, courts, licenses and taxes, building construction",
+    "first": 186,
+    "last": 193,
+    "sections": 6
+   },
+   {
+    "key": "14",
+    "file": "14-fire-and-burning-rules.md",
+    "label": "Chapter 14. Fire and burning rules",
+    "name": "Fire and burning rules",
+    "about": "Junior firefighters, outdoor burning, bonfires, smoking limits, fireworks displays and storage",
+    "first": 198,
+    "last": 212,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-business-licenses-and-taxes-1.md",
+    "label": "Chapter 16. Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Business license taxes, personal property assessments, amusements, hotels, repair services",
+    "part": 1,
+    "parts": 2,
+    "first": 246,
+    "last": 315,
+    "sections": 64
+   },
+   {
+    "key": "16",
+    "file": "16-business-licenses-and-taxes-2.md",
+    "label": "Chapter 16. Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Telephone company taxes, water and sewage licenses, retailer rules, medicine vendors, abandoned vehicles",
+    "part": 2,
+    "parts": 2,
+    "first": 316,
+    "last": 387,
+    "sections": 67
+   },
+   {
+    "key": "18",
+    "file": "18-nuisance-abatement.md",
+    "label": "Chapter 18. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance declarations, stagnant water, premises inspections, cease and desist notices, owner duties",
+    "first": 391,
+    "last": 402,
+    "sections": 12
+   },
+   {
+    "key": "20",
+    "file": "20-public-order-and-noise.md",
+    "label": "Chapter 20. Public order and noise",
+    "name": "Public order and noise",
+    "about": "Disorderly conduct, hunting limits, firearm discharge, loud noise, interference with officers",
+    "first": 413,
+    "last": 444,
+    "sections": 22
+   },
+   {
+    "key": "22",
+    "file": "22-solid-waste-disposal.md",
+    "label": "Chapter 22. Solid waste disposal",
+    "name": "Solid waste disposal",
+    "about": "Waste disposal limits, waste on others' property, convenience center disposal, residential pickup",
+    "first": 448,
+    "last": 451,
+    "sections": 4
+   },
+   {
+    "key": "24",
+    "file": "24-street-names-and-addresses.md",
+    "label": "Chapter 24. Street names and addresses",
+    "name": "Street names and addresses",
+    "about": "Street naming guidelines, road suffixes, address numbering, number size and placement, sign standards",
+    "first": 456,
+    "last": 464,
+    "sections": 9
+   },
+   {
+    "key": "26",
+    "file": "26-vehicles-and-traffic.md",
+    "label": "Chapter 26. Vehicles and traffic",
+    "name": "Vehicles and traffic",
+    "about": "Vehicle violations, abandoned vehicle removal, blocked intersections, parking, inoperable vehicles on residential property",
+    "first": 470,
+    "last": 494,
+    "sections": 24
+   },
+   {
+    "key": "28",
+    "file": "28-sewer-and-wastewater.md",
+    "label": "Chapter 28. Sewer and wastewater",
+    "name": "Sewer and wastewater",
+    "about": "Wastewater connections, discharge restrictions, pretreatment permits, violations, sewer service charges",
+    "first": 509,
+    "last": 562,
+    "sections": 52
+   },
+   {
+    "key": "101",
+    "file": "101-code-general-provisions.md",
+    "label": "Chapter 101. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Chapter 1 general rules apply to this part, status",
+    "first": 564,
+    "last": 565,
+    "sections": 2
+   },
+   {
+    "key": "102",
+    "file": "102-building-and-blight-rules.md",
+    "label": "Chapter 102. Building and blight rules",
+    "name": "Building and blight rules",
+    "about": "Building official, unsafe buildings, erosion permits, trailer camp licenses, blight liens",
+    "first": 574,
+    "last": 620,
+    "sections": 45
+   },
+   {
+    "key": "b1",
+    "file": "b01-zoning-ordinance.md",
+    "label": "Chapter 1 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning permits, special exceptions, conditional uses, nonconforming buildings, vested rights, penalties",
+    "first": 649,
+    "last": 705,
+    "sections": 55
+   },
+   {
+    "key": "b2",
+    "file": "b02-zoning-ordinance.md",
+    "label": "Chapter 2 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning definitions, rules of construction, use type descriptions, residential, commercial, industrial uses",
+    "first": 706,
+    "last": 713,
+    "sections": 8
+   },
+   {
+    "key": "b3",
+    "file": "b03-zoning-ordinance-1.md",
+    "label": "Chapter 3 (second numbering). Zoning ordinance (part 1 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Zoning districts, setbacks, lot requirements, height rules, civic and industrial uses",
+    "part": 1,
+    "parts": 2,
+    "first": 714,
+    "last": 812,
+    "sections": 92
+   },
+   {
+    "key": "b3",
+    "file": "b03-zoning-ordinance-2.md",
+    "label": "Chapter 3 (second numbering). Zoning ordinance (part 2 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Resource protection areas, bonding, exceptions, floodplain administration, flood maps, flood permits, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 813,
+    "last": 846,
+    "sections": 34
+   },
+   {
+    "key": "b4",
+    "file": "b04-zoning-ordinance-1.md",
+    "label": "Chapter 4 (second numbering). Zoning ordinance (part 1 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Use standards for accessory apartments, kennels, sawmills, manufactured homes, camps, clubs",
+    "part": 1,
+    "parts": 2,
+    "first": 849,
+    "last": 902,
+    "sections": 54
+   },
+   {
+    "key": "b4",
+    "file": "b04-zoning-ordinance-2.md",
+    "label": "Chapter 4 (second numbering). Zoning ordinance (part 2 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Standards for gas stations, marinas, auto repair, mining, scrap yards, shooting ranges",
+    "part": 2,
+    "parts": 2,
+    "first": 903,
+    "last": 935,
+    "sections": 31
+   },
+   {
+    "key": "b5",
+    "file": "b05-site-plans-and-subdivisions-1.md",
+    "label": "Chapter 5 (second numbering). Site plans and subdivisions (part 1 of 2)",
+    "name": "Site plans and subdivisions",
+    "about": "Site plan review, parking design, loading rules, drive-through stacking, signs, outdoor lighting",
+    "part": 1,
+    "parts": 2,
+    "first": 937,
+    "last": 987,
+    "sections": 36
+   },
+   {
+    "key": "b5",
+    "file": "b05-site-plans-and-subdivisions-2.md",
+    "label": "Chapter 5 (second numbering). Site plans and subdivisions (part 2 of 2)",
+    "name": "Site plans and subdivisions",
+    "about": "Subdivision approval, plats, plat review limits, bonded improvements, water and sewer, blocks",
+    "part": 2,
+    "parts": 2,
+    "first": 988,
+    "last": 1055,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed or under direct control, so they cannot roam. Owners must pay the dog license tax before February 1 or face a class 4 misdemeanor.",
+    "sections": [
+     99,
+     89
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 4-47",
+      "file": "04-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 89,
+      "name": "§ 4-2",
+      "file": "04-animals-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound plainly audible inside another home, or 50 feet away, is unlawful, as is plainly audible lawn care or trash collection in residential areas from 10 p.m. to 6 a.m.",
+    "sections": [
+     439
+    ],
+    "cites": [
+     {
+      "n": 439,
+      "name": "§ 20-166",
+      "file": "20-public-order-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning brush, leaves or grass within 300 feet of woodland is banned February 15 to April 30, except 4 p.m. to midnight. Owners must first clear fuel to prevent spread.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 14-3",
+      "file": "14-fire-and-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is banned, and no dog is dangerous for its breed alone. A dangerous dog must be registered within ten days, kept secured, and muzzled off property.",
+    "sections": [
+     114,
+     115,
+     118
+    ],
+    "cites": [
+     {
+      "n": 114,
+      "name": "§ 4-103",
+      "file": "04-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 4-104",
+      "file": "04-animals-and-dog-licenses.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 4-107",
+      "file": "04-animals-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must stay subordinate to the home: no outside storage, no firearm sales, no hazardous materials, and no commercial deliveries beyond USPS, FedEx and UPS.",
+    "sections": [
+     882
+    ],
+    "cites": [
+     {
+      "n": 882,
+      "name": "§ 4-506",
+      "file": "b04-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit is required before erecting, moving, adding to or altering a structure. Patios, fences, streets and utility lines are exempt. Building permits follow the state building code.",
+    "sections": [
+     662,
+     576
+    ],
+    "cites": [
+     {
+      "n": 662,
+      "name": "§ 1-203",
+      "file": "b01-zoning-ordinance.md"
+     },
+     {
+      "n": 576,
+      "name": "§ 102-21",
+      "file": "102-building-and-blight-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings cannot project past a required yard line on any street. Rear yard placement must meet the district rules. A zoning permit is needed to erect one.",
+    "sections": [
+     856,
+     662
+    ],
+    "cites": [
+     {
+      "n": 856,
+      "name": "§ 4-108",
+      "file": "b04-zoning-ordinance-1.md"
+     },
+     {
+      "n": 662,
+      "name": "§ 1-203",
+      "file": "b01-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Unenclosed pools may sit in rear or side yards, 6 feet from the rear lot line and 10 feet from an interior side line. A 3-foot walk space from fences.",
+    "sections": [
+     856
+    ],
+    "cites": [
+     {
+      "n": 856,
+      "name": "§ 4-108",
+      "file": "b04-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard or garage sales are allowed on a residential lot, but not on the same lot more than three days in any 30-day period.",
+    "sections": [
+     863
+    ],
+    "cites": [
+     {
+      "n": 863,
+      "name": "§ 4-205",
+      "file": "b04-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles may not be kept outside on residential or agricultural land unless enclosed. Two vehicles being restored may stay if screened from view. Remove within 30 days of notice.",
+    "sections": [
+     485
+    ],
+    "cites": [
+     {
+      "n": 485,
+      "name": "§ 26-42",
+      "file": "26-vehicles-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners may be ordered to remove, repair or secure a dangerous building, get notice and 30 days to act, then the county may act and bill them.",
+    "sections": [
+     620,
+     581
+    ],
+    "cites": [
+     {
+      "n": 620,
+      "name": "§ 102-161",
+      "file": "102-building-and-blight-rules.md"
+     },
+     {
+      "n": 581,
+      "name": "§ 102-26",
+      "file": "102-building-and-blight-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "A county permit is required to display fireworks. Apply in writing to the county administrator; approval starts a 30-day window for displays.",
+    "sections": [
+     209,
+     210
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 14-57",
+      "file": "14-fire-and-burning-rules.md"
+     },
+     {
+      "n": 210,
+      "name": "§ 14-58",
+      "file": "14-fire-and-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Where smoking is a hazard, the sheriff may order No Smoking signs posted at piers, warehouses, plants and places storing combustibles. Smoking where posted is unlawful.",
+    "sections": [
+     203
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "§ 14-6",
+      "file": "14-fire-and-burning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating chapter 26 carries a first-offense fine of $10 to $100. Building article 102 violations are misdemeanors fined up to $2,500, each day a separate offense.",
+    "sections": [
+     470,
+     597
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 26-1",
+      "file": "26-vehicles-and-traffic.md"
+     },
+     {
+      "n": 597,
+      "name": "§ 102-72",
+      "file": "102-building-and-blight-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code, which sets construction and building permit rules, is adopted by reference in § 102-21.",
+   "Virginia motor vehicle law (Code of Virginia, title 46.2) is adopted by reference in § 26-2, so traffic and vehicle rules sit there."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "yards-and-weeds": 4,
+   "fences": 5,
+   "noise": 4,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 35,
+   "traffic": 17,
+   "streets-and-sidewalks": 23,
+   "building-and-permits": 56,
+   "zoning": 331,
+   "housing-and-rentals": 50,
+   "nuisances": 35,
+   "home-business": 3,
+   "business-licenses": 106,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 16,
+   "signs": 9,
+   "utilities": 84,
+   "taxes-and-fees": 88,
+   "parks-and-public-property": 14,
+   "public-offenses": 21,
+   "health": 33,
+   "emergencies": 27,
+   "enforcement": 76,
+   "government": 109
+  }
+ }
+}

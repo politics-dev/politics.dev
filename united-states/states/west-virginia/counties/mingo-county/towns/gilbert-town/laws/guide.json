@@ -1,0 +1,600 @@
+{
+ "us-wv-gilbert-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 611,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-rules.md",
+    "label": "Chapter 10. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, definitions, construction rules, severability, general penalty",
+    "first": 5,
+    "last": 13,
+    "sections": 9
+   },
+   {
+    "key": "30",
+    "file": "30-town-meetings-and-rules.md",
+    "label": "Chapter 30. Town meetings and rules",
+    "name": "Town meetings and rules",
+    "about": "Meeting times, order of business, rules of order, town contracts",
+    "first": 18,
+    "last": 23,
+    "sections": 6
+   },
+   {
+    "key": "31",
+    "file": "31-town-employees.md",
+    "label": "Chapter 31. Town employees",
+    "name": "Town employees",
+    "about": "Vacation leave, discipline, dismissal, evaluations, secondary jobs, strikes",
+    "first": 25,
+    "last": 59,
+    "sections": 35
+   },
+   {
+    "key": "32",
+    "file": "32-town-commissions.md",
+    "label": "Chapter 32. Town commissions",
+    "name": "Town commissions",
+    "about": "Commission creation, membership, finance, contracts, reports, powers",
+    "first": 64,
+    "last": 80,
+    "sections": 16
+   },
+   {
+    "key": "33",
+    "file": "33-town-court.md",
+    "label": "Chapter 33. Town court",
+    "name": "Town court",
+    "about": "Town judge, docket, warrants, summonses, trials, appearance bonds, fines",
+    "first": 82,
+    "last": 95,
+    "sections": 14
+   },
+   {
+    "key": "34",
+    "file": "34-police-department.md",
+    "label": "Chapter 34. Police department",
+    "name": "Police department",
+    "about": "Chief's duties, arrests, police records, certification, training, equipment, penalty",
+    "first": 98,
+    "last": 114,
+    "sections": 17
+   },
+   {
+    "key": "35",
+    "file": "35-hotel-and-business-taxes.md",
+    "label": "Chapter 35. Hotel and business taxes",
+    "name": "Hotel and business taxes",
+    "about": "Hotel tax, dog head tax, business privilege tax, returns, assessments, liens, refunds",
+    "first": 118,
+    "last": 153,
+    "sections": 35
+   },
+   {
+    "key": "50",
+    "file": "50-town-utility-board.md",
+    "label": "Chapter 50. Town utility board",
+    "name": "Town utility board",
+    "about": "Board creation, membership, waterworks and sewer supervision, administration",
+    "first": 157,
+    "last": 159,
+    "sections": 3
+   },
+   {
+    "key": "51",
+    "file": "51-sewer-discharge-rules.md",
+    "label": "Chapter 51. Sewer discharge rules",
+    "name": "Sewer discharge rules",
+    "about": "Discharge prohibitions, pretreatment, monitoring, permits, violations, show cause hearings",
+    "first": 161,
+    "last": 191,
+    "sections": 30
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-definitions-and-authority.md",
+    "label": "Chapter 70. Traffic definitions and authority",
+    "name": "Traffic definitions and authority",
+    "about": "Traffic definitions, police authority, emergency vehicles, impounding, property owner rights",
+    "first": 195,
+    "last": 220,
+    "sections": 25
+   },
+   {
+    "key": "71",
+    "file": "71-traffic-signals-and-street-use.md",
+    "label": "Chapter 71. Traffic signals and street use",
+    "name": "Traffic signals and street use",
+    "about": "Traffic signals, play streets, parades, toy vehicles, construction zone violations",
+    "first": 226,
+    "last": 244,
+    "sections": 18
+   },
+   {
+    "key": "72",
+    "file": "72-vehicle-operation-rules-1.md",
+    "label": "Chapter 72. Vehicle operation rules (part 1 of 2)",
+    "name": "Vehicle operation rules",
+    "about": "Crash duties, reckless driving, speed, passing, turns, signals, crossings, lights",
+    "part": 1,
+    "parts": 2,
+    "first": 249,
+    "last": 343,
+    "sections": 90
+   },
+   {
+    "key": "72",
+    "file": "72-vehicle-operation-rules-2.md",
+    "label": "Chapter 72. Vehicle operation rules (part 2 of 2)",
+    "name": "Vehicle operation rules",
+    "about": "Motorcycle gear, child seats, backing, distracted driving, plates, licenses, alcohol concentration",
+    "part": 2,
+    "parts": 2,
+    "first": 344,
+    "last": 409,
+    "sections": 63
+   },
+   {
+    "key": "73",
+    "file": "73-street-parking-rules.md",
+    "label": "Chapter 73. Street parking rules",
+    "name": "Street parking rules",
+    "about": "Parking bans, police removal, accessible parking, abandoned vehicles, loading zones, bus stops",
+    "first": 411,
+    "last": 427,
+    "sections": 17
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-and-pedestrian-rules.md",
+    "label": "Chapter 74. Traffic and pedestrian rules",
+    "name": "Traffic and pedestrian rules",
+    "about": "Right-of-way, crosswalks, bicycle helmets, e-bikes, riding rules, penalties",
+    "first": 432,
+    "last": 452,
+    "sections": 20
+   },
+   {
+    "key": "90",
+    "file": "90-noise-and-property-nuisances.md",
+    "label": "Chapter 90. Noise and property nuisances",
+    "name": "Noise and property nuisances",
+    "about": "Loud noise limits, exemptions, toxic spills, garbage, derelict cars, notices",
+    "first": 457,
+    "last": 473,
+    "sections": 17
+   },
+   {
+    "key": "91",
+    "file": "91-animals-and-dogs.md",
+    "label": "Chapter 91. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dogs at large, vicious dogs, dog bites, pens, muzzling, dog fights",
+    "first": 477,
+    "last": 487,
+    "sections": 11
+   },
+   {
+    "key": "92",
+    "file": "92-all-terrain-vehicles.md",
+    "label": "Chapter 92. All-terrain vehicles",
+    "name": "All-terrain vehicles",
+    "about": "All-terrain vehicle definitions, prohibited acts, penalty",
+    "first": 489,
+    "last": 491,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses-and-fees.md",
+    "label": "Chapter 110. Business licenses and fees",
+    "name": "Business licenses and fees",
+    "about": "License requirements, fees, applications, revocation, tax collection, hearings, penalties",
+    "first": 494,
+    "last": 518,
+    "sections": 25
+   },
+   {
+    "key": "111",
+    "file": "111-alcohol-sales-tax-and-licenses.md",
+    "label": "Chapter 111. Alcohol sales tax and licenses",
+    "name": "Alcohol sales tax and licenses",
+    "about": "Annual alcohol licenses, license fees, holder duties, records, penalties",
+    "first": 525,
+    "last": 538,
+    "sections": 13
+   },
+   {
+    "key": "112",
+    "file": "112-license-tax.md",
+    "label": "Chapter 112. License tax",
+    "name": "License tax",
+    "about": "Definitions, license required, exemptions, annual tax, half-year tax, renewal",
+    "first": 540,
+    "last": 544,
+    "sections": 5
+   },
+   {
+    "key": "113",
+    "file": "113-business-license.md",
+    "label": "Chapter 113. Business license",
+    "name": "Business license",
+    "about": "Definitions, exemptions, annual license fee, penalty",
+    "first": 546,
+    "last": 550,
+    "sections": 5
+   },
+   {
+    "key": "130",
+    "file": "130-crimes-and-public-order-1.md",
+    "label": "Chapter 130. Crimes and public order (part 1 of 2)",
+    "name": "Crimes and public order",
+    "about": "Obstructing officers, false reports, dog barking, gambling, prostitution, liquor sales",
+    "part": 1,
+    "parts": 2,
+    "first": 562,
+    "last": 607,
+    "sections": 46
+   },
+   {
+    "key": "130",
+    "file": "130-crimes-and-public-order-2.md",
+    "label": "Chapter 130. Crimes and public order (part 2 of 2)",
+    "name": "Crimes and public order",
+    "about": "Wine and cider sales, cruelty to children, shoplifting, theft, weapons, fireworks, littering",
+    "part": 2,
+    "parts": 2,
+    "first": 608,
+    "last": 649,
+    "sections": 41
+   },
+   {
+    "key": "150",
+    "file": "150-billboards-and-construction-codes.md",
+    "label": "Chapter 150. Billboards and construction codes",
+    "name": "Billboards and construction codes",
+    "about": "Billboard construction, code adoption, appeals to fire chief, permits for new materials",
+    "first": 654,
+    "last": 662,
+    "sections": 9
+   },
+   {
+    "key": "151",
+    "file": "151-flood-hazard-areas.md",
+    "label": "Chapter 151. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Floodway and floodplain maps, development permits, administrator, appeals, fees",
+    "first": 671,
+    "last": 711,
+    "sections": 38
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Can my dog run loose in town?",
+    "a": "No dog may run loose in town at any time, whether or not it wears a license tag. A loose dog can be impounded.",
+    "sections": [
+     482
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 91.20",
+      "file": "91-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens, ducks, geese and other fowl may not run at large in streets, alleys or unenclosed lots in town. Any pen or coop must be kept clean and sanitary at all times.",
+    "sections": [
+     477,
+     479
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 91.01",
+      "file": "91-animals-and-dogs.md"
+     },
+     {
+      "n": 479,
+      "name": "§ 91.03",
+      "file": "91-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "No loud, unnecessary or disturbing noise in town. Named examples include non-commercial loudspeakers used from 10 p.m. to 8 a.m. that disturb across a residential boundary.",
+    "sections": [
+     459,
+     460
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 90.03",
+      "file": "90-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 460,
+      "name": "§ 90.04",
+      "file": "90-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Peddlers, hawkers and itinerant vendors need a town business license before selling in town. The fee is $25.50 on foot or with a half-ton vehicle; bigger vehicles pay more.",
+    "sections": [
+     546,
+     549
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 113.01",
+      "file": "113-business-license.md"
+     },
+     {
+      "n": 549,
+      "name": "§ 113.04",
+      "file": "113-business-license.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be sold, possessed or set off in town except at a supervised display with a permit from the State Fire Marshal, approved by the Police and Fire Chiefs.",
+    "sections": [
+     646
+    ],
+    "cites": [
+     {
+      "n": 646,
+      "name": "§ 130.194",
+      "file": "130-crimes-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dumping trash in someone else's dumpster without authorization is barred. Passing a stopped curbside garbage truck that is signaling workers, drivers must slow to 15 mph, except on multi-lane roads.",
+    "sections": [
+     633,
+     275
+    ],
+    "cites": [
+     {
+      "n": 633,
+      "name": "§ 130.158",
+      "file": "130-crimes-and-public-order-2.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 72.055",
+      "file": "72-vehicle-operation-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Outside business and residence districts, vehicles may not park on the paved part of a street when they can park off it, and need 200 feet of clear view.",
+    "sections": [
+     411,
+     413
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "§ 73.01",
+      "file": "73-street-parking-rules.md"
+     },
+     {
+      "n": 413,
+      "name": "§ 73.03",
+      "file": "73-street-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "No derelict, inoperable or junked car may be kept, stored or possessed in town. The council may order a citation, or give the owner 30 days to remedy it.",
+    "sections": [
+     470,
+     418
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 90.22",
+      "file": "90-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 418,
+      "name": "Abandoned motor vehicle",
+      "file": "73-street-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Adults 18 and older may not smoke or hold a lit tobacco product in a vehicle with anyone 16 or younger aboard. Police enforce it only after stopping the driver for another violation.",
+    "sections": [
+     618
+    ],
+    "cites": [
+     {
+      "n": 618,
+      "name": "§ 130.120",
+      "file": "130-crimes-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and UTVs may use town streets only to reach trails or businesses, with a Hatfield-McCoy permit. Solo riders must be 16 or older and licensed.",
+    "sections": [
+     490,
+     489
+    ],
+    "cites": [
+     {
+      "n": 490,
+      "name": "§ 92.02",
+      "file": "92-all-terrain-vehicles.md"
+     },
+     {
+      "n": 489,
+      "name": "§ 92.01",
+      "file": "92-all-terrain-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The rule turns on behavior: a dog known to be vicious or dangerous, or in the habit of biting people, may not be kept. Wardens or police may impound it after proof.",
+    "sections": [
+     483
+    ],
+    "cites": [
+     {
+      "n": 483,
+      "name": "§ 91.21",
+      "file": "91-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned basements, cellars, wells or cisterns must be filled to ground level. Open excavations or unfinished work must be barricaded and lit at night.",
+    "sections": [
+     632
+    ],
+    "cites": [
+     {
+      "n": 632,
+      "name": "§ 130.157",
+      "file": "130-crimes-and-public-order-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In the flood hazard area, permanent construction needs a permit first, and only work meeting state and town codes is approved. Contractors need a state license where one applies.",
+    "sections": [
+     699,
+     678
+    ],
+    "cites": [
+     {
+      "n": 699,
+      "name": "§ 151.097",
+      "file": "151-flood-hazard-areas.md"
+     },
+     {
+      "n": 678,
+      "name": "§ 151.021",
+      "file": "151-flood-hazard-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "Are sheds or garages covered by the flood rules?",
+    "a": "In the flood hazard area, sheds and garages not used as dwellings are excluded from permanent construction, the work that needs a permit first.",
+    "sections": [
+     678
+    ],
+    "cites": [
+     {
+      "n": 678,
+      "name": "§ 151.021",
+      "file": "151-flood-hazard-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties depend on the rule. Wastewater violations cost $100 to $1,000 per offense, each day counting separately. Some listed offenses carry up to $500 or 30 days in jail.",
+    "sections": [
+     191,
+     649
+    ],
+    "cites": [
+     {
+      "n": 191,
+      "name": "§ 51.999",
+      "file": "51-sewer-discharge-rules.md"
+     },
+     {
+      "n": 649,
+      "name": "§ 130.999",
+      "file": "130-crimes-and-public-order-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "burning",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Zoning and land use: W. Va. Code Chapter 8A, adopted by reference (§ 32.42).",
+   "Building code: a construction code adopted by reference (§ 150.15).",
+   "Fire code: the State Fire Code, adopted by reference (§ 150.30)."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "noise": 14,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 35,
+   "traffic": 203,
+   "streets-and-sidewalks": 21,
+   "building-and-permits": 18,
+   "zoning": 9,
+   "nuisances": 10,
+   "business-licenses": 43,
+   "alcohol-and-tobacco": 41,
+   "fire-and-fireworks": 13,
+   "signs": 2,
+   "utilities": 31,
+   "taxes-and-fees": 56,
+   "public-offenses": 78,
+   "health": 8,
+   "emergencies": 30,
+   "enforcement": 61,
+   "government": 83
+  }
+ }
+}

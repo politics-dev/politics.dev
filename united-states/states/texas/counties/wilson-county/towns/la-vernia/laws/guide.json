@@ -1,0 +1,691 @@
+{
+ "us-tx-la-vernia/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 801,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, numbering system, adopting ordinance",
+    "first": 7,
+    "last": 14,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-rules.md",
+    "label": "Chapter 1. Code general rules",
+    "name": "Code general rules",
+    "about": "Code citation, definitions, catchlines, amendments, supplementation, severability, general penalty",
+    "first": 23,
+    "last": 31,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Chapter 2. City administration",
+    "name": "City administration",
+    "about": "Commission powers, salaries, bylaws and meetings, officers, fiscal year, liability claims",
+    "first": 45,
+    "last": 72,
+    "sections": 21
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous animals, vaccinations, quarantine, noise, impoundment, cruelty, nuisance animals",
+    "first": 80,
+    "last": 165,
+    "sections": 70
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-property-codes-1.md",
+    "label": "Chapter 6. Building and property codes (part 1 of 2)",
+    "name": "Building and property codes",
+    "about": "Property maintenance, unsafe structures, pools, sanitation, heating, plumbing, electrical",
+    "part": 1,
+    "parts": 2,
+    "first": 177,
+    "last": 245,
+    "sections": 61
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-property-codes-2.md",
+    "label": "Chapter 6. Building and property codes (part 2 of 2)",
+    "name": "Building and property codes",
+    "about": "Building, fire and mechanical codes, building permits, floodplain permits, demolition and repair",
+    "part": 2,
+    "parts": 2,
+    "first": 248,
+    "last": 298,
+    "sections": 50
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Business permits, hours, fencing, fees, denials, appeals, solicitation locations",
+    "first": 306,
+    "last": 370,
+    "sections": 65
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-management.md",
+    "label": "Chapter 10. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency director and council, warning sirens, NIMS adoption, obstruction rules, oaths",
+    "first": 374,
+    "last": 387,
+    "sections": 14
+   },
+   {
+    "key": "14",
+    "file": "14-fire-prevention.md",
+    "label": "Chapter 14. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Arson reward, nuisance prohibitions, exceptions, public displays, seizure and disposal",
+    "first": 393,
+    "last": 400,
+    "sections": 8
+   },
+   {
+    "key": "16",
+    "file": "16-nuisances-weeds-and-garbage.md",
+    "label": "Chapter 16. Nuisances, weeds and garbage",
+    "name": "Nuisances, weeds and garbage",
+    "about": "Weed height limits, nuisance property, abatement liens, garbage and yard waste, burning",
+    "first": 410,
+    "last": 449,
+    "sections": 38
+   },
+   {
+    "key": "18",
+    "file": "18-police-department.md",
+    "label": "Chapter 18. Police department",
+    "name": "Police department",
+    "about": "Chief of police office, city marshal office abolished",
+    "first": 453,
+    "last": 454,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20-municipal-court.md",
+    "label": "Chapter 20. Municipal court",
+    "name": "Municipal court",
+    "about": "Court judge appointments, oaths, court technology and building security funds, firearm discharge",
+    "first": 458,
+    "last": 469,
+    "sections": 8
+   },
+   {
+    "key": "22",
+    "file": "22-juvenile-curfew.md",
+    "label": "Chapter 22. Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Curfew hours for minors under 17, offenses, defenses, police duties, penalties",
+    "first": 470,
+    "last": 475,
+    "sections": 6
+   },
+   {
+    "key": "24",
+    "file": "24-garage-sales.md",
+    "label": "Chapter 24. Garage sales",
+    "name": "Garage sales",
+    "about": "Garage sale permits, sale limits, application fees, operating hours, display rules, exemptions",
+    "first": 481,
+    "last": 493,
+    "sections": 13
+   },
+   {
+    "key": "26",
+    "file": "26-sign-regulations.md",
+    "label": "Chapter 26. Sign regulations",
+    "name": "Sign regulations",
+    "about": "Sign permits, exempt signs, temporary residential signs, prohibited signs, variances, sign board",
+    "first": 497,
+    "last": 521,
+    "sections": 25
+   },
+   {
+    "key": "28",
+    "file": "28-right-of-way-construction.md",
+    "label": "Chapter 28. Right-of-way construction",
+    "name": "Right-of-way construction",
+    "about": "Construction permits, construction standards, improperly installed facilities, property restoration, permit revocation",
+    "first": 527,
+    "last": 535,
+    "sections": 9
+   },
+   {
+    "key": "30",
+    "file": "30-subdivisions-and-platting-1.md",
+    "label": "Chapter 30. Subdivisions and platting (part 1 of 3)",
+    "name": "Subdivisions and platting",
+    "about": "Subdivision definitions, development agreements, infrastructure cost appeals, plats, replatting",
+    "part": 1,
+    "parts": 3,
+    "first": 551,
+    "last": 593,
+    "sections": 41
+   },
+   {
+    "key": "30",
+    "file": "30-subdivisions-and-platting-2.md",
+    "label": "Chapter 30. Subdivisions and platting (part 2 of 3)",
+    "name": "Subdivisions and platting",
+    "about": "Minor plats, street design standards, pavement, wastewater design flows, building permits",
+    "part": 2,
+    "parts": 3,
+    "first": 594,
+    "last": 654,
+    "sections": 60
+   },
+   {
+    "key": "30",
+    "file": "30-subdivisions-and-platting-3.md",
+    "label": "Chapter 30. Subdivisions and platting (part 3 of 3)",
+    "name": "Subdivisions and platting",
+    "about": "Sidewalk and driveway standards, drainage, stormwater detention, water pipes and valves",
+    "part": 3,
+    "parts": 3,
+    "first": 655,
+    "last": 718,
+    "sections": 61
+   },
+   {
+    "key": "32",
+    "file": "32-local-taxes.md",
+    "label": "Chapter 32. Local taxes",
+    "name": "Local taxes",
+    "about": "Tax increase elections, gas and electricity tax, tax collection, revenue use, penalties",
+    "first": 724,
+    "last": 733,
+    "sections": 10
+   },
+   {
+    "key": "34",
+    "file": "34-wireless-device-use.md",
+    "label": "Chapter 34. Wireless device use",
+    "name": "Wireless device use",
+    "about": "State wireless device law, prohibitions, notices, permits, appeals",
+    "first": 738,
+    "last": 744,
+    "sections": 7
+   },
+   {
+    "key": "36",
+    "file": "36-water-and-sewer-service-1.md",
+    "label": "Chapter 36. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Drought plan, water service discontinuance, returned checks, tap permits, tampering, inspection fees",
+    "part": 1,
+    "parts": 2,
+    "first": 748,
+    "last": 849,
+    "sections": 84
+   },
+   {
+    "key": "36",
+    "file": "36-water-and-sewer-service-2.md",
+    "label": "Chapter 36. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Grit traps, impact fees, service areas, improvement plans, relief procedures",
+    "part": 2,
+    "parts": 2,
+    "first": 850,
+    "last": 889,
+    "sections": 39
+   },
+   {
+    "key": "38",
+    "file": "38-zoning-code-1.md",
+    "label": "Chapter 38. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Zoning administration, planning commission, amendments, occupancy certificates, PD districts, zoning map",
+    "part": 1,
+    "parts": 2,
+    "first": 896,
+    "last": 940,
+    "sections": 45
+   },
+   {
+    "key": "38",
+    "file": "38-zoning-code-2.md",
+    "label": "Chapter 38. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Dimensional standards, use charts, landscaping, dumpster screening, manufactured homes, wind systems",
+    "part": 2,
+    "parts": 2,
+    "first": 941,
+    "last": 993,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Kitchen garbage goes in a tight-lidded can of 5 to 30 gallons. Trash goes in receptacles weighing 50 pounds or less, inside the curbline for city pickup.",
+    "sections": [
+     431,
+     834
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "§ 16-602",
+      "file": "16-nuisances-weeds-and-garbage.md"
+     },
+     {
+      "n": 834,
+      "name": "Utilities",
+      "file": "36-water-and-sewer-service-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Children under 17 may not be in public without a parent during curfew: under 12, 9 p.m. Sun-Thu and 11 p.m. Fri-Sat; ages 12 to under 17, 11 p.m. Sun-Thu; until 6 a.m.",
+    "sections": [
+     470,
+     472
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 470,
+      "name": "§ 22-201",
+      "file": "22-juvenile-curfew.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 22-202",
+      "file": "22-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and vegetation may not grow over 12 inches on any property in the city, including parkways and rights-of-way. Natural areas protected from cutting by law are exempt.",
+    "sections": [
+     413
+    ],
+    "cites": [
+     {
+      "n": 413,
+      "name": "§ 16-301",
+      "file": "16-nuisances-weeds-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. Homeowners need a permit to erect, enlarge, alter, repair or demolish any building or structure; substantial repairs need one, with no fee. Fences need one too.",
+    "sections": [
+     259,
+     298
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 6-305",
+      "file": "06-building-and-property-codes-2.md"
+     },
+     {
+      "n": 298,
+      "name": "§ 6-603",
+      "file": "06-building-and-property-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog off my property?",
+    "a": "Off its owner's property, a dog must be leashed or otherwise restrained, unless it stays right beside and obeys its owner. Working and herding dogs on duty are exempt.",
+    "sections": [
+     89
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "§ 4-201",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking banned?",
+    "a": "Smoking is banned in many public places, including restaurants (except patio dining), bars, retail stores, workplaces, public restrooms, and within 8 feet of their doors and operable windows.",
+    "sections": [
+     444,
+     410
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 16-702",
+      "file": "16-nuisances-weeds-and-garbage.md"
+     },
+     {
+      "n": 410,
+      "name": "§ 16-201",
+      "file": "16-nuisances-weeds-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Animals that bark or howl excessively and disturb a reasonable person are an offense; fixing it within 24 hours of a citation is a defense. Industrial uses have decibel limits.",
+    "sections": [
+     94,
+     978
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "§ 4-206",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 978,
+      "name": "§ 38-409",
+      "file": "38-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each garage sale needs its own city permit, displayed visibly six feet from the curb. Each residence may hold four a calendar year, no more than one per quarter.",
+    "sections": [
+     485,
+     489
+    ],
+    "cites": [
+     {
+      "n": 485,
+      "name": "§ 24-205",
+      "file": "24-garage-sales.md"
+     },
+     {
+      "n": 489,
+      "name": "§ 24-209",
+      "file": "24-garage-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed if they use no more than 20 percent of the home's floor area, have no business sign, and sell on-site only goods made there.",
+    "sections": [
+     968,
+     903
+    ],
+    "cites": [
+     {
+      "n": 968,
+      "name": "§ 38-405",
+      "file": "38-zoning-code-2.md"
+     },
+     {
+      "n": 903,
+      "name": "Zoning",
+      "file": "38-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Lodging for seven consecutive days or less is defined as a bed and breakfast: owner-occupied, with eight or fewer guestrooms. Where it's allowed depends on the zone's use chart.",
+    "sections": [
+     900,
+     943
+    ],
+    "cites": [
+     {
+      "n": 900,
+      "name": "Zoning",
+      "file": "38-zoning-code-1.md"
+     },
+     {
+      "n": 943,
+      "name": "§ 38-302",
+      "file": "38-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds may go in side or rear yards at least 5 feet from property lines. Portable sheds under 120 sq ft off a permanent foundation are allowed, two per lot.",
+    "sections": [
+     980
+    ],
+    "cites": [
+     {
+      "n": 980,
+      "name": "§ 38-410",
+      "file": "38-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools and spas over 24 inches deep need a fence or barrier at least 48 inches high, with self-closing, self-latching gates. Kept clean and in good repair.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 6-237",
+      "file": "06-building-and-property-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Door-to-door sellers need a solicitor's registration, with a separate application for each solicitor, showing ID, the goods sold and the hours and places.",
+    "sections": [
+     350,
+     358
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 8-401",
+      "file": "08.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 8-409",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $500. Fire, safety, zoning, health, sanitation, litter and vegetation violations: up to $2,000 each. Each day is a separate offense.",
+    "sections": [
+     31
+    ],
+    "cites": [
+     {
+      "n": 31,
+      "name": "§ 1-109",
+      "file": "01-code-general-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building the code official finds unsafe or unfit can be ordered repaired, removed or demolished. Grounds include collapse risk, code violations, fire or wind damage, and poor ventilation.",
+    "sections": [
+     194,
+     288
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "§ 6-228",
+      "file": "06-building-and-property-codes-1.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 6-507",
+      "file": "06-building-and-property-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What rules apply to a dog the city deems dangerous?",
+    "a": "The city adopts the state's dangerous-dog remedies. A dangerous dog must be kept in a locked, clearly marked enclosure that keeps out children and the public and prevents escape.",
+    "sections": [
+     115,
+     82
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 4-402",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 82,
+      "name": "Animals",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can junk or dismantled vehicle parts stay on my property?",
+    "a": "Junk, scrap metal, tires, appliances and dismantled vehicle parts left to accumulate on a property are public nuisances, even in the adjoining right-of-way.",
+    "sections": [
+     414
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 16-302",
+      "file": "16-nuisances-weeds-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I store a trailer on my property long term?",
+    "a": "In listed zones such as R-2 and MH, a trailer may not be used for permanent storage. Storage over 180 days in any 12 months counts as permanent.",
+    "sections": [
+     972
+    ],
+    "cites": [
+     {
+      "n": 972,
+      "name": "(b) Trailers and other mobile transport vehicles",
+      "file": "38-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I hold a public fireworks display?",
+    "a": "Public fireworks displays need a police chief permit filed at least 14 days ahead. Each show is limited to 45 minutes, two per 24 hours.",
+    "sections": [
+     398
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 14-205",
+      "file": "14-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn trash or household garbage?",
+    "a": "Burning kitchen garbage, trash or rubbish is prohibited within city limits.",
+    "sections": [
+     436
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 16-607",
+      "file": "16-nuisances-weeds-and-garbage.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "camping"
+  ],
+  "missing": [
+   "Fire: NFPA 1123, Code for Fireworks Display, supplies the fireworks terms this code uses, adopted by § 14-201.",
+   "Flood: the FEMA Flood Insurance Study for Wilson County, Texas (Nov. 26, 2010), which sets flood hazard areas, is adopted by § 6-406."
+  ],
+  "topics": {
+   "pets-and-animals": 70,
+   "yards-and-weeds": 16,
+   "fences": 4,
+   "noise": 3,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 9,
+   "traffic": 18,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 85,
+   "zoning": 167,
+   "housing-and-rentals": 36,
+   "nuisances": 42,
+   "home-business": 16,
+   "business-licenses": 77,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 21,
+   "signs": 28,
+   "utilities": 190,
+   "taxes-and-fees": 67,
+   "parks-and-public-property": 5,
+   "public-offenses": 33,
+   "health": 55,
+   "emergencies": 39,
+   "enforcement": 103,
+   "government": 75
+  }
+ }
+}

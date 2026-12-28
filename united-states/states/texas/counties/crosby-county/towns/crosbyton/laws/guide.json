@@ -1,0 +1,534 @@
+{
+ "us-tx-crosbyton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 494,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-city-code-and-records.md",
+    "label": "Title 1. City code and records",
+    "name": "City code and records",
+    "about": "Code amendments, council meetings, elections, public records, brokerage discrimination complaints",
+    "first": 4,
+    "last": 89,
+    "sections": 79
+   },
+   {
+    "key": "2",
+    "file": "02-animal-control.md",
+    "label": "Title 2. Animal control",
+    "name": "Animal control",
+    "about": "Pet limits, licenses, rabies vaccines, dogs at large, vicious dogs, livestock",
+    "first": 91,
+    "last": 131,
+    "sections": 41
+   },
+   {
+    "key": "3",
+    "file": "03-unsafe-buildings-and-floodplains.md",
+    "label": "Title 3. Unsafe buildings and floodplains",
+    "name": "Unsafe buildings and floodplains",
+    "about": "Unsafe building orders, hearings, city repairs, liens, utility service, floodplain permits",
+    "first": 143,
+    "last": 216,
+    "sections": 64
+   },
+   {
+    "key": "4",
+    "file": "04-peddlers-and-solicitors.md",
+    "label": "Title 4. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Solicitor permits, fees, no-solicitor signs, beer and wine sales, food time limits",
+    "first": 221,
+    "last": 300,
+    "sections": 75
+   },
+   {
+    "key": "5",
+    "file": "05-fire-prevention.md",
+    "label": "Title 5. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Open burning, fire investigations, fire hazard inspections, penalties, fireworks sales and discharge",
+    "first": 302,
+    "last": 321,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-nuisances-and-weeds.md",
+    "label": "Title 6. Nuisances and weeds",
+    "name": "Nuisances and weeds",
+    "about": "Dangerous weeds, rubbish and junk, stagnant water, abatement notices, city cleanup liens",
+    "first": 323,
+    "last": 349,
+    "sections": 23
+   },
+   {
+    "key": "7",
+    "file": "07-collection-and-court-fees.md",
+    "label": "Title 7. Collection and court fees",
+    "name": "Collection and court fees",
+    "about": "Fee for collecting delinquent debts, technology fund, building security fund",
+    "first": 352,
+    "last": 354,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-public-conduct-and-nuisances.md",
+    "label": "Title 8. Public conduct and nuisances",
+    "name": "Public conduct and nuisances",
+    "about": "Public alcohol, obstructions, handbills, noise, event permits, airguns, vehicle removal",
+    "first": 358,
+    "last": 395,
+    "sections": 34
+   },
+   {
+    "key": "9",
+    "file": "09-police-department.md",
+    "label": "Title 9. Police department",
+    "name": "Police department",
+    "about": "Police chief appointment, officer qualifications, oath, badges, departmental policies, reserve members",
+    "first": 399,
+    "last": 420,
+    "sections": 19
+   },
+   {
+    "key": "11",
+    "file": "11-telecom-and-utility-taxes.md",
+    "label": "Title 11. Telecom and utility taxes",
+    "name": "Telecom and utility taxes",
+    "about": "Telecommunications tax, residential gas and electricity exemption, tax collection, reports, penalties",
+    "first": 424,
+    "last": 432,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-traffic-and-vehicles.md",
+    "label": "Title 12. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Speed limits, school zones, parking, bicycles and scooters, emergency vehicles, registration",
+    "first": 434,
+    "last": 455,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-utility.md",
+    "label": "Title 13. Water and sewer utility",
+    "name": "Water and sewer utility",
+    "about": "Water and sewer service, utility rates, rate regulation, water rationing, illegal connections",
+    "first": 462,
+    "last": 532,
+    "sections": 69
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-and-historic-preservation.md",
+    "label": "Title 14. Zoning and historic preservation",
+    "name": "Zoning and historic preservation",
+    "about": "Zoning districts, nonconforming uses, board of adjustment, historic landmarks, demolition rules",
+    "first": 535,
+    "last": 572,
+    "sections": 38
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a yearly license, with its tag on the collar. Dogs may not run at large: keep them in an enclosure on your property or on a leash you hold.",
+    "sections": [
+     99,
+     107
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 2.02.003",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 107,
+      "name": "§ 2.04.001",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping living chickens, turkeys, ducks, guinea fowl or pheasants inside city limits is banned. After written notice, owners have 24 hours to remove the birds. Violations are misdemeanors.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 2.07.007",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds averaging over 12 inches on any occupied or vacant property in the city is a nuisance. Grass or debris posing a health or fire hazard is unlawful.",
+    "sections": [
+     334,
+     343
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 6.02.061",
+      "file": "06-nuisances-and-weeds.md"
+     },
+     {
+      "n": 343,
+      "name": "§ 6.02.092",
+      "file": "06-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable car on private property becomes a junked vehicle after 30 consecutive days (72 hours on public property), which the council can order removed. Fully enclosed cars are exempt.",
+    "sections": [
+     384,
+     389,
+     395
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 8.06.001",
+      "file": "08-public-conduct-and-nuisances.md"
+     },
+     {
+      "n": 389,
+      "name": "§ 8.06.006",
+      "file": "08-public-conduct-and-nuisances.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 8.06.012",
+      "file": "08-public-conduct-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound on a public street that disturbs the peace or offends nearby occupants is unlawful. A dog whose barking disturbs neighbors may be ordered removed from the city after a court hearing.",
+    "sections": [
+     364,
+     115
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 8.02.032",
+      "file": "08-public-conduct-and-nuisances.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 2.05.002",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, paper, brush, leaves, grass or yard waste openly within city limits is a violation. A separate older rule requires refuse burning in a wire-netting receptacle.",
+    "sections": [
+     470,
+     302
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 13.03.005",
+      "file": "13-water-and-sewer-utility.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 5.01.001",
+      "file": "05-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks within city limits is unlawful unless the city council authorizes it. Selling, storing or transporting fireworks for sale in the city is also unlawful.",
+    "sections": [
+     321,
+     320
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 5.05.003",
+      "file": "05-fire-prevention.md"
+     },
+     {
+      "n": 320,
+      "name": "§ 5.05.002",
+      "file": "05-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Registered golf carts (top speed 25 mph or less) may use the city's authorized streets with a valid driver's license, a city decal and liability insurance. ATVs, mules and gators are excluded.",
+    "sections": [
+     447,
+     450,
+     455
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 12.04.001",
+      "file": "12-traffic-and-vehicles.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 12.04.004",
+      "file": "12-traffic-and-vehicles.md"
+     },
+     {
+      "n": 455,
+      "name": "§ 12.04.009",
+      "file": "12-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A separate permit is needed before erecting, enlarging, altering, repairing, moving, converting or demolishing a regulated building or structure. Alterations must meet the code for the new work.",
+    "sections": [
+     162,
+     156
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 3.03.061",
+      "file": "03-unsafe-buildings-and-floodplains.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 3.03.004",
+      "file": "03-unsafe-buildings-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone who canvasses or sells door to door in the city needs a permit, applied for in writing to the city administrator. Visits to homes are allowed only 9 a.m. to 10 p.m., unless invited.",
+    "sections": [
+     243,
+     235
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 4.03.032",
+      "file": "04-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 235,
+      "name": "§ 4.03.003",
+      "file": "04-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The council may order an unsafe or dilapidated building vacated, secured, repaired or demolished. Owners generally get 30 days, and no more than 90 days unless exceptions apply.",
+    "sections": [
+     178,
+     169
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 3.03.182",
+      "file": "03-unsafe-buildings-and-floodplains.md"
+     },
+     {
+      "n": 169,
+      "name": "§ 3.03.121",
+      "file": "03-unsafe-buildings-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Yard waste may not go in city dumpsters. Bag it for the weekly yard-waste pickup, free unless you generate more than normal. Tires, paint, oil and appliances are prohibited waste.",
+    "sections": [
+     469,
+     466
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 13.03.004",
+      "file": "13-water-and-sewer-utility.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 13.03.001",
+      "file": "13-water-and-sewer-utility.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Living in a camper, trailer, RV, other wheeled vehicle or tiny house is an offense outside a trailer camp or RV park.",
+    "sections": [
+     544
+    ],
+    "cites": [
+     {
+      "n": 544,
+      "name": "§ 14",
+      "file": "14-zoning-and-historic-preservation.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the GR general residence district, sheds and other accessory buildings may cover no more than 30 percent of the required rear yard.",
+    "sections": [
+     540,
+     553
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 10",
+      "file": "14-zoning-and-historic-preservation.md"
+     },
+     {
+      "n": 553,
+      "name": "§ 23",
+      "file": "14-zoning-and-historic-preservation.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No general fence height appears in these sections. In RS retail districts backing residential lots, a solid fence of four to six feet can replace a 60-foot rear yard.",
+    "sections": [
+     541,
+     116
+    ],
+    "cites": [
+     {
+      "n": 541,
+      "name": "§ 11",
+      "file": "14-zoning-and-historic-preservation.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 2.06.001",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breed and do not define vicious dog. A declared vicious dog must be enclosed, muzzled outside, and insured for $100,000; contest within five working days.",
+    "sections": [
+     119,
+     122
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "§ 2.06.004",
+      "file": "02-animal-control.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 2.06.007",
+      "file": "02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $500. Fire, zoning and public health violations can reach $2,000, and refuse dumping up to $4,000. Some sections set their own penalties.",
+    "sections": [
+     12
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 1.01.009",
+      "file": "01-city-code-and-records.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "International Fire Code, 2012 edition, adopted by reference (§ 5.04.002).",
+   "Flood hazard boundary map #4810159A, adopted by reference (§ 3.04.006)."
+  ],
+  "topics": {
+   "pets-and-animals": 41,
+   "yards-and-weeds": 9,
+   "noise": 7,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 11,
+   "traffic": 20,
+   "streets-and-sidewalks": 7,
+   "building-and-permits": 28,
+   "zoning": 44,
+   "housing-and-rentals": 22,
+   "nuisances": 53,
+   "business-licenses": 61,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 21,
+   "signs": 2,
+   "utilities": 66,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 7,
+   "public-offenses": 36,
+   "health": 30,
+   "emergencies": 27,
+   "enforcement": 102,
+   "government": 146
+  }
+ }
+}

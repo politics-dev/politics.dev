@@ -1,0 +1,671 @@
+{
+ "us-ut-moab/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1315,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, severability, misdemeanors, technical codes, annexation petitions, procedure",
+    "first": 3,
+    "last": 44,
+    "sections": 32
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 2)",
+    "name": "City government",
+    "about": "Officer appointments, salaries, meetings, deputies, procurement, sealed bids, debarment",
+    "part": 1,
+    "parts": 2,
+    "first": 48,
+    "last": 145,
+    "sections": 82
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 2)",
+    "name": "City government",
+    "about": "Boards and committees, public records access, record fees, displacement strategy, council powers",
+    "part": 2,
+    "parts": 2,
+    "first": 147,
+    "last": 224,
+    "sections": 60
+   },
+   {
+    "key": "3",
+    "file": "03-city-finances-and-fees.md",
+    "label": "Title 3. City finances and fees",
+    "name": "City finances and fees",
+    "about": "Sales tax, parks and arts tax, budgets, special event permits, planning fees",
+    "first": 228,
+    "last": 338,
+    "sections": 77
+   },
+   {
+    "key": "4",
+    "file": "04-special-events.md",
+    "label": "Title 4. Special events",
+    "name": "Special events",
+    "about": "Special event permits, fees and deposits, operating rules, denials, revocation, appeals",
+    "first": 342,
+    "last": 380,
+    "sections": 26
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, denials, renewals, revocation, prohibited practices, display, transfers, criminal convictions",
+    "first": 384,
+    "last": 459,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Title 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog and cat licenses, rabies vaccination, impoundment, dangerous dogs, livestock at large",
+    "first": 463,
+    "last": 521,
+    "sections": 59
+   },
+   {
+    "key": "8",
+    "file": "08-trash-and-nuisances.md",
+    "label": "Title 8. Trash and nuisances",
+    "name": "Trash and nuisances",
+    "about": "Garbage rates, plastic bag ban, burning, nuisance abatement, camping, muffler rules",
+    "first": 527,
+    "last": 588,
+    "sections": 55
+   },
+   {
+    "key": "9",
+    "file": "09-crimes-and-public-order.md",
+    "label": "Title 9. Crimes and public order",
+    "name": "Crimes and public order",
+    "about": "False reports, gambling, prostitution, marijuana, obscenity, riots, housing and employment practices",
+    "first": 592,
+    "last": 684,
+    "sections": 83
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic code, speed limits, stop and yield intersections, parking, U-turns, cycle dealer records",
+    "first": 689,
+    "last": 736,
+    "sections": 43
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-trees.md",
+    "label": "Title 12. Streets and trees",
+    "name": "Streets and trees",
+    "about": "Sidewalks, curbs, street permits, tree pruning and removal, smoke-free outdoor places",
+    "first": 740,
+    "last": 811,
+    "sections": 65
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Title 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water connections, fees, service lines, fire hydrants, impact fees, unpaid charges",
+    "first": 814,
+    "last": 940,
+    "sections": 110
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-floodplains.md",
+    "label": "Title 15. Buildings and floodplains",
+    "name": "Buildings and floodplains",
+    "about": "Building code adoption, plan approval, performance guarantees, floodplain permits, variances, shallow flooding",
+    "first": 944,
+    "last": 1029,
+    "sections": 65
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions.md",
+    "label": "Title 16. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Preliminary and final plats, improvement plans, sewers, storm drainage, performance bonds",
+    "first": 1034,
+    "last": 1079,
+    "sections": 34
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-1.md",
+    "label": "Title 17. Zoning (part 1 of 8)",
+    "name": "Zoning",
+    "about": "Zoning amendments, map changes, public hearings, appeals, definitions, yards, outdoor lighting",
+    "part": 1,
+    "parts": 8,
+    "first": 1083,
+    "last": 1118,
+    "sections": 30
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-2.md",
+    "label": "Title 17. Zoning (part 2 of 8)",
+    "name": "Zoning",
+    "about": "Outdoor lighting, off-street parking, EV parking, landscaping, accessory uses, manufactured homes",
+    "part": 2,
+    "parts": 8,
+    "first": 1119,
+    "last": 1226,
+    "sections": 79
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-3.md",
+    "label": "Title 17. Zoning (part 3 of 8)",
+    "name": "Zoning",
+    "about": "Special exceptions, nonconforming uses, mobile homes, annexations, height limits, residential area rules",
+    "part": 3,
+    "parts": 8,
+    "first": 1229,
+    "last": 1289,
+    "sections": 49
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-4.md",
+    "label": "Title 17. Zoning (part 4 of 8)",
+    "name": "Zoning",
+    "about": "Use regulations, area and width requirements, supplementary provisions, enforcement and penalties, definitions",
+    "part": 4,
+    "parts": 8,
+    "first": 1292,
+    "last": 1360,
+    "sections": 56
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-5.md",
+    "label": "Title 17. Zoning (part 5 of 8)",
+    "name": "Zoning",
+    "about": "Master planned developments, slope rules, open space, restoration bonds, development agreements, appeals",
+    "part": 5,
+    "parts": 8,
+    "first": 1363,
+    "last": 1428,
+    "sections": 58
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-6.md",
+    "label": "Title 17. Zoning (part 6 of 8)",
+    "name": "Zoning",
+    "about": "Small planned developments, design standards, site plans, performance guarantees, affordable housing",
+    "part": 6,
+    "parts": 8,
+    "first": 1431,
+    "last": 1480,
+    "sections": 47
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-7.md",
+    "label": "Title 17. Zoning (part 7 of 8)",
+    "name": "Zoning",
+    "about": "Accessory dwelling units, guest apartments, radio facilities, condominium conversions, variances, appeals",
+    "part": 7,
+    "parts": 8,
+    "first": 1482,
+    "last": 1572,
+    "sections": 81
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-8.md",
+    "label": "Title 17. Zoning (part 8 of 8)",
+    "name": "Zoning",
+    "about": "Signs, historic structure designations, historic review, flags, off-premises signs, violations",
+    "part": 8,
+    "parts": 8,
+    "first": 1574,
+    "last": 1645,
+    "sections": 66
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, up to twelve hens with a City permit, renewed every two years, in R-1 to R-4 zones, RA-zone planned developments and commercial-zone single-household homes. No roosters in those areas.",
+    "sections": [
+     1364,
+     1368,
+     1365
+    ],
+    "cites": [
+     {
+      "n": 1364,
+      "name": "§ 17.52.020",
+      "file": "17-zoning-5.md"
+     },
+     {
+      "n": 1368,
+      "name": "§ 17.52.060",
+      "file": "17-zoning-5.md"
+     },
+     {
+      "n": 1365,
+      "name": "§ 17.52.030",
+      "file": "17-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in city limits. Unspayed or unneutered dogs need a $25 annual license; spayed or neutered dogs have a $0 lifetime license.",
+    "sections": [
+     493,
+     337
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "§ 6.04.310",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 337,
+      "name": "§ 3.50.250",
+      "file": "03-city-finances-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set out trash in approved containers at the curb of a public street or alley, no more than 24 hours before pickup. Empty cans must be removed within 24 hours after.",
+    "sections": [
+     531,
+     530
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 8.04.050",
+      "file": "08-trash-and-nuisances.md"
+     },
+     {
+      "n": 530,
+      "name": "§ 8.04.040",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise pollution is banned. Amplified sound from radios, speakers and vehicle systems may not be plainly audible 50 feet away, 10 p.m. to 7 a.m. Monday to Saturday.",
+    "sections": [
+     582,
+     583
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 8.24.040",
+      "file": "08-trash-and-nuisances.md"
+     },
+     {
+      "n": 583,
+      "name": "§ 8.24.050",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 16: 11 p.m. to 6 a.m. Ages 16-17: 11 p.m. to 6 a.m. Sun-Thu, midnight to 6 a.m. Fri-Sat. Exceptions: parent escort or Police Chief permit.",
+    "sections": [
+     645,
+     646
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 9.24.010",
+      "file": "09-crimes-and-public-order.md"
+     },
+     {
+      "n": 646,
+      "name": "§ 9.24.020",
+      "file": "09-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals of 30 days or less are banned in listed zones, such as R-2 to R-4 and RA-1, unless a bed-and-breakfast or guest apartment meets Chapter 17.70 or 17.71.",
+    "sections": [
+     1200
+    ],
+    "cites": [
+     {
+      "n": 1200,
+      "name": "§ 17.09.700",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, with a City business license for home occupations. Auto repair, restaurants, clinics and on-site retail sales are barred. No more than two customers on site at once.",
+    "sections": [
+     454,
+     458,
+     457
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 5.80.020",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 458,
+      "name": "§ 5.80.060",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 457,
+      "name": "§ 5.80.050",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A Zoning Administrator permit is needed to build, alter, or move a structure or change land use. Slopes over 15 percent also need a City Council hillside permit.",
+    "sections": [
+     1511,
+     1388
+    ],
+    "cites": [
+     {
+      "n": 1511,
+      "name": "§ 17.72.010",
+      "file": "17-zoning-7.md"
+     },
+     {
+      "n": 1388,
+      "name": "§ 17.55.060",
+      "file": "17-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages need a building permit and site plan. In listed zones, accessory buildings max 20 feet or the main building's height, whichever is less.",
+    "sections": [
+     1189
+    ],
+    "cites": [
+     {
+      "n": 1189,
+      "name": "§ 17.09.560",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls in a required front or side yard that fronts a street may be 4 feet high, or 6 feet in agricultural zones.",
+    "sections": [
+     1131
+    ],
+    "cites": [
+     {
+      "n": 1131,
+      "name": "§ 17.09.120",
+      "file": "17-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Residential yards may not be used to store junk, debris or inoperable vehicles, except where the code permits. Inoperable vehicles may not park on City streets over four hours.",
+    "sections": [
+     1129,
+     769
+    ],
+    "cites": [
+     {
+      "n": 1129,
+      "name": "§ 17.09.100",
+      "file": "17-zoning-2.md"
+     },
+     {
+      "n": 769,
+      "name": "§ 12.16.020",
+      "file": "12-streets-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Unlicensed or wrecked RVs, boats and trailers may not park on City streets over four consecutive hours. Operable commercial vehicles may stay 48 hours for deliveries and permitted construction.",
+    "sections": [
+     769,
+     711
+    ],
+    "cites": [
+     {
+      "n": 769,
+      "name": "§ 12.16.020",
+      "file": "12-streets-and-trees.md"
+     },
+     {
+      "n": 711,
+      "name": "A. Definitions. As used in this section",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting property owners, occupants or lessees must clear paved sidewalks within one hour after snow stops; storms from 5 p.m. to 6 a.m. by 8 a.m.",
+    "sections": [
+     749
+    ],
+    "cites": [
+     {
+      "n": 749,
+      "name": "§ 12.04.100",
+      "file": "12-streets-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in public parks and within 50 feet of mass gatherings. Designated employee smoking areas are exempt. Selling tobacco to under-18s is banned.",
+    "sections": [
+     780,
+     647
+    ],
+    "cites": [
+     {
+      "n": 780,
+      "name": "§ 12.20.050",
+      "file": "12-streets-and-trees.md"
+     },
+     {
+      "n": 647,
+      "name": "§ 9.24.030",
+      "file": "09-crimes-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on public streets, parks or land is an infraction 11 p.m. to 6 a.m., outside designated campgrounds. Equipment may be impounded.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 8.20.020",
+      "file": "08-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Peddlers and solicitors need a City business license in their own or employer's name, plus a background check before residential work. Qualified charity and school fundraisers are not peddlers.",
+    "sections": [
+     418,
+     417
+    ],
+    "cites": [
+     {
+      "n": 418,
+      "name": "§ 5.64.020",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 417,
+      "name": "§ 5.64.010",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog declared dangerous after unprovoked attacks or intimidation of people or animals may not be kept in city limits. Removal or appeal is due within five days.",
+    "sections": [
+     499
+    ],
+    "cites": [
+     {
+      "n": 499,
+      "name": "§ 6.04.370",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning is prohibited per the penalty schedule: $500 per day per infraction.",
+    "sections": [
+     329
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 3.50.180",
+      "file": "03-city-finances-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Only large-scale retail sites that close for 12 months, or whose owner declares closure, need a reuse plan within 90 days. The City may maintain them and bill the owner.",
+    "sections": [
+     1583
+    ],
+    "cites": [
+     {
+      "n": 1583,
+      "name": "§ 17.80.100",
+      "file": "17-zoning-8.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by violation: zoning violations up to $1,000 each, noise $650 per day, nuisances $500 per day. The City may abate nuisances and charge owner costs plus 10%.",
+    "sections": [
+     329
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 3.50.180",
+      "file": "03-city-finances-and-fees.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "pools",
+   "garage-sales"
+  ],
+  "missing": [
+   "Building and property-maintenance technical codes, adopted by reference in § 1.16.010 (the text is cut off here).",
+   "Utah motor vehicle and traffic statutes (Utah Code Title 41), adopted in § 10.04.010.",
+   "The FEMA Flood Insurance Study for Grand County and floodplain maps, adopted in § 15.40.070."
+  ],
+  "topics": {
+   "pets-and-animals": 72,
+   "yards-and-weeds": 51,
+   "fences": 5,
+   "noise": 9,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 45,
+   "traffic": 28,
+   "streets-and-sidewalks": 56,
+   "building-and-permits": 106,
+   "zoning": 412,
+   "housing-and-rentals": 159,
+   "nuisances": 53,
+   "home-business": 7,
+   "business-licenses": 91,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 8,
+   "signs": 47,
+   "utilities": 137,
+   "taxes-and-fees": 119,
+   "parks-and-public-property": 49,
+   "public-offenses": 61,
+   "health": 42,
+   "emergencies": 38,
+   "enforcement": 145,
+   "government": 239
+  }
+ }
+}

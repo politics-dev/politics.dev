@@ -1,0 +1,793 @@
+{
+ "us-tx-hillsboro/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 975,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-incorporation-and-boundaries.md",
+    "label": "Chapter 1. Incorporation and boundaries",
+    "name": "Incorporation and boundaries",
+    "about": "Incorporation, form of government, boundary extension, contraction",
+    "first": 4,
+    "last": 8,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-city-powers.md",
+    "label": "Chapter 2. City powers",
+    "name": "City powers",
+    "about": "General powers, eminent domain, zoning in general",
+    "first": 9,
+    "last": 12,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "03-city-council.md",
+    "label": "Chapter 3. City council",
+    "name": "City council",
+    "about": "Council composition, qualifications, pay, meetings, ordinances, vacancies, prohibitions",
+    "first": 13,
+    "last": 28,
+    "sections": 16
+   },
+   {
+    "key": "4",
+    "file": "04-city-manager.md",
+    "label": "Chapter 4. City manager",
+    "name": "City manager",
+    "about": "City manager, administrative departments, municipal court, city attorney, city secretary",
+    "first": 29,
+    "last": 33,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-city-elections.md",
+    "label": "Chapter 5. City elections",
+    "name": "City elections",
+    "about": "Filing for office, ballots, canvassing, plurality rule, tie votes",
+    "first": 34,
+    "last": 39,
+    "sections": 6
+   },
+   {
+    "key": "6",
+    "file": "06-recall-elections.md",
+    "label": "Chapter 6. Recall elections",
+    "name": "Recall elections",
+    "about": "Recall petitions, hearings, ballots, results, restrictions",
+    "first": 40,
+    "last": 51,
+    "sections": 12
+   },
+   {
+    "key": "7",
+    "file": "07-petitions-and-referendums.md",
+    "label": "Chapter 7. Petitions and referendums",
+    "name": "Petitions and referendums",
+    "about": "Referendum and initiative petitions, sufficiency, suspended ordinances, ballots, results",
+    "first": 52,
+    "last": 59,
+    "sections": 8
+   },
+   {
+    "key": "8",
+    "file": "08-city-budget-and-finance.md",
+    "label": "Chapter 8. City budget and finance",
+    "name": "City budget and finance",
+    "about": "Fiscal year, annual budget, public records, borrowing, depository, purchasing, audits",
+    "first": 60,
+    "last": 68,
+    "sections": 9
+   },
+   {
+    "key": "9",
+    "file": "09-borrowing-and-bonds.md",
+    "label": "Chapter 9. Borrowing and bonds",
+    "name": "Borrowing and bonds",
+    "about": "Borrowing power, general obligation bonds, certificates of obligation",
+    "first": 69,
+    "last": 69,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-property-taxes.md",
+    "label": "Chapter 10. Property taxes",
+    "name": "Property taxes",
+    "about": "Tax due dates, tax liens, property assessment, unrendered property, equalization board",
+    "first": 70,
+    "last": 79,
+    "sections": 10
+   },
+   {
+    "key": "11",
+    "file": "11-franchises.md",
+    "label": "Chapter 11. Franchises",
+    "name": "Franchises",
+    "about": "Utility franchises, regulation, rates, consent of property owners, franchise records",
+    "first": 80,
+    "last": 88,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-boards-and-commissions.md",
+    "label": "Chapter 12. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "City boards and commissions, their authority and duties",
+    "first": 89,
+    "last": 89,
+    "sections": 1
+   },
+   {
+    "key": "13",
+    "file": "13-public-records-and-ethics.md",
+    "label": "Chapter 13. Public records and ethics",
+    "name": "Public records and ethics",
+    "about": "Public records, nepotism, personal financial interests, claims, fire limits, charter amendments",
+    "first": 90,
+    "last": 105,
+    "sections": 16
+   },
+   {
+    "key": "14",
+    "file": "14-city-charter-schedule.md",
+    "label": "Chapter 14. City charter schedule",
+    "name": "City charter schedule",
+    "about": "Charter schedule, officers and employees, effect on existing law, pending matters",
+    "first": 106,
+    "last": 109,
+    "sections": 4
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-and-historic-preservation-1.md",
+    "label": "Chapter 1 (second numbering). Code and historic preservation (part 1 of 2)",
+    "name": "Code and historic preservation",
+    "about": "Code adoption, penalties, historic districts, appropriateness certificates, demolition by neglect",
+    "part": 1,
+    "parts": 2,
+    "first": 112,
+    "last": 183,
+    "sections": 72
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-and-historic-preservation-2.md",
+    "label": "Chapter 1 (second numbering). Code and historic preservation (part 2 of 2)",
+    "name": "Code and historic preservation",
+    "about": "Historic commission members, water rates, wastewater charges, department services",
+    "part": 2,
+    "parts": 2,
+    "first": 185,
+    "last": 224,
+    "sections": 26
+   },
+   {
+    "key": "b2",
+    "file": "b02-animal-control.md",
+    "label": "Chapter 2 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, swine, nuisances, dangerous dogs, vaccination, rabies, impound fees",
+    "first": 226,
+    "last": 256,
+    "sections": 31
+   },
+   {
+    "key": "b3",
+    "file": "b03-building-codes-1.md",
+    "label": "Chapter 3 (second numbering). Building codes (part 1 of 3)",
+    "name": "Building codes",
+    "about": "Electrical work permits, inspections, licenses, flood hazard standards, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 260,
+    "last": 348,
+    "sections": 81
+   },
+   {
+    "key": "b3",
+    "file": "b03-building-codes-2.md",
+    "label": "Chapter 3 (second numbering). Building codes (part 2 of 3)",
+    "name": "Building codes",
+    "about": "Swimming pools, water supply, sewage disposal, plumbing bonds, construction permits, dangerous buildings",
+    "part": 2,
+    "parts": 3,
+    "first": 349,
+    "last": 448,
+    "sections": 92
+   },
+   {
+    "key": "b3",
+    "file": "b03-building-codes-3.md",
+    "label": "Chapter 3 (second numbering). Building codes (part 3 of 3)",
+    "name": "Building codes",
+    "about": "Backflow prevention, customer water inspections, fence standards, pool fences, fence materials, maintenance",
+    "part": 3,
+    "parts": 3,
+    "first": 449,
+    "last": 482,
+    "sections": 34
+   },
+   {
+    "key": "b4",
+    "file": "b04-business-permits-and-licenses-1.md",
+    "label": "Chapter 4 (second numbering). Business permits and licenses (part 1 of 3)",
+    "name": "Business permits and licenses",
+    "about": "Beer and wine sales hours, consumption on streets, garage sales, solicitation, permit fees",
+    "part": 1,
+    "parts": 3,
+    "first": 489,
+    "last": 561,
+    "sections": 69
+   },
+   {
+    "key": "b4",
+    "file": "b04-business-permits-and-licenses-2.md",
+    "label": "Chapter 4 (second numbering). Business permits and licenses (part 2 of 3)",
+    "name": "Business permits and licenses",
+    "about": "Taxicab franchises, dispatch, sexually explicit businesses, nude studios, transport rules, fees",
+    "part": 2,
+    "parts": 3,
+    "first": 563,
+    "last": 650,
+    "sections": 83
+   },
+   {
+    "key": "b4",
+    "file": "b04-business-permits-and-licenses-3.md",
+    "label": "Chapter 4 (second numbering). Business permits and licenses (part 3 of 3)",
+    "name": "Business permits and licenses",
+    "about": "Wrecker permits, police tow pulls, filming, bed and breakfast licenses, cable rates",
+    "part": 3,
+    "parts": 3,
+    "first": 652,
+    "last": 714,
+    "sections": 59
+   },
+   {
+    "key": "b5",
+    "file": "b05-fire-department.md",
+    "label": "Chapter 5 (second numbering). Fire department",
+    "name": "Fire department",
+    "about": "Fire investigations, arson, fire records, fireworks permits, firefighter pension, alarm tampering",
+    "first": 716,
+    "last": 760,
+    "sections": 45
+   },
+   {
+    "key": "b6",
+    "file": "b06-garbage-and-junk.md",
+    "label": "Chapter 6 (second numbering). Garbage and junk",
+    "name": "Garbage and junk",
+    "about": "Food service sanitation, refuse collection, containers, junked vehicles, weeds, junk",
+    "first": 763,
+    "last": 819,
+    "sections": 53
+   },
+   {
+    "key": "b7",
+    "file": "b07-municipal-court.md",
+    "label": "Chapter 7 (second numbering). Municipal court",
+    "name": "Municipal court",
+    "about": "Court jurisdiction, judge appointment, clerks, building security fund, technology fund",
+    "first": 821,
+    "last": 830,
+    "sections": 10
+   },
+   {
+    "key": "b8",
+    "file": "b08-abandoned-vehicles-and-noise.md",
+    "label": "Chapter 8 (second numbering). Abandoned vehicles and noise",
+    "name": "Abandoned vehicles and noise",
+    "about": "Abandoned and junked vehicles, auctions, firearm discharge, loud noise nuisances, penalties",
+    "first": 832,
+    "last": 852,
+    "sections": 21
+   },
+   {
+    "key": "b9",
+    "file": "b09.md",
+    "label": "Chapter 9 (second numbering)",
+    "name": "",
+    "about": "TMRS retirement participation, airport zoning board, special police force, training, standards",
+    "first": 855,
+    "last": 876,
+    "sections": 22
+   },
+   {
+    "key": "b10",
+    "file": "b10-subdivisions.md",
+    "label": "Chapter 10 (second numbering). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision regulations adopted by reference, on file with city secretary",
+    "first": 879,
+    "last": 879,
+    "sections": 1
+   },
+   {
+    "key": "b11",
+    "file": "b11-taxes.md",
+    "label": "Chapter 11 (second numbering). Taxes",
+    "name": "Taxes",
+    "about": "Sales, hotel, bingo and telecom taxes, freeport goods, senior and disabled tax limits",
+    "first": 881,
+    "last": 902,
+    "sections": 21
+   },
+   {
+    "key": "b12",
+    "file": "b12-traffic-and-streets.md",
+    "label": "Chapter 12 (second numbering). Traffic and streets",
+    "name": "Traffic and streets",
+    "about": "Railroad crossings, parking limits, stop signs, skating bans, hazardous loads, parades",
+    "first": 906,
+    "last": 973,
+    "sections": 68
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer-1.md",
+    "label": "Chapter 13 (second numbering). Water and sewer (part 1 of 2)",
+    "name": "Water and sewer",
+    "about": "Water service applications, deposits, usage rates, unlawful connections, sewer use rules, inspections",
+    "part": 1,
+    "parts": 2,
+    "first": 981,
+    "last": 1036,
+    "sections": 54
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer-2.md",
+    "label": "Chapter 13 (second numbering). Water and sewer (part 2 of 2)",
+    "name": "Water and sewer",
+    "about": "Water conservation targets, drought stages, metering, identity theft red flags program",
+    "part": 2,
+    "parts": 2,
+    "first": 1037,
+    "last": 1063,
+    "sections": 25
+   },
+   {
+    "key": "b14",
+    "file": "b14-zoning.md",
+    "label": "Chapter 14 (second numbering). Zoning",
+    "name": "Zoning",
+    "about": "Zoning ordinance adopted by reference, airport zoning",
+    "first": 1065,
+    "last": 1066,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Over six adult chickens on a residential lot under half an acre, or over ten on a larger lot, is a nuisance. So is more than one rooster in a residential area.",
+    "sections": [
+     232,
+     228
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "§ 2.206",
+      "file": "b02-animal-control.md"
+     },
+     {
+      "n": 228,
+      "name": "§ 2.202",
+      "file": "b02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Up to 8 feet, or 12 for junkyards. On residential lots, front-yard fences are banned except see-through decorative ones up to 36 inches. A fence permit is required.",
+    "sections": [
+     473,
+     476
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 3.2204",
+      "file": "b03-building-codes-3.md"
+     },
+     {
+      "n": 476,
+      "name": "§ 3.2207",
+      "file": "b03-building-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches are banned on any lot in the city. Grazing pasture is a defense. Without notice, the city may cut them at 48 inches.",
+    "sections": [
+     803,
+     809
+    ],
+    "cites": [
+     {
+      "n": 803,
+      "name": "§ 6.303",
+      "file": "b06-garbage-and-junk.md"
+     },
+     {
+      "n": 809,
+      "name": "§ 6.309",
+      "file": "b06-garbage-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unreasonable noise that materially disturbs nearby people is a nuisance. An owner whose animal's noise disturbs neighbors commits a misdemeanor.",
+    "sections": [
+     849,
+     231
+    ],
+    "cites": [
+     {
+      "n": 849,
+      "name": "§ 8.401",
+      "file": "b08-abandoned-vehicles-and-noise.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 2.205",
+      "file": "b02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog in the city must be kept securely on its owner's premises or on a leash strong enough to control it.",
+    "sections": [
+     234
+    ],
+    "cites": [
+     {
+      "n": 234,
+      "name": "§ 2.301",
+      "file": "b02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog is defined by Texas Health and Safety Code section 822.041. Such dogs may not run at large in the city.",
+    "sections": [
+     236,
+     235
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 2.303",
+      "file": "b02-animal-control.md"
+     },
+     {
+      "n": 235,
+      "name": "§ 2.302",
+      "file": "b02-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in the city and within 2,000 feet of its limits, except as the article allows. Toy guns and paper-cap toys are not fireworks.",
+    "sections": [
+     756,
+     754
+    ],
+    "cites": [
+     {
+      "n": 756,
+      "name": "§ 5.603",
+      "file": "b05-fire-department.md"
+     },
+     {
+      "n": 754,
+      "name": "§ 5.601",
+      "file": "b05-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In zones SF-5, SF-7, SF-9, MF-12 and MF-29, RVs, boats and trailers may not park on the street at any time.",
+    "sections": [
+     955
+    ],
+    "cites": [
+     {
+      "n": 955,
+      "name": "§ 12.1201",
+      "file": "b12-traffic-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car inoperable over 30 consecutive days on private property counts as junked. Junked cars visible from public places are nuisances, but ones fully inside a building are exempt.",
+    "sections": [
+     832,
+     838,
+     839
+    ],
+    "cites": [
+     {
+      "n": 832,
+      "name": "§ 8.101",
+      "file": "b08-abandoned-vehicles-and-noise.md"
+     },
+     {
+      "n": 838,
+      "name": "§ 8.107",
+      "file": "b08-abandoned-vehicles-and-noise.md"
+     },
+     {
+      "n": 839,
+      "name": "§ 8.108",
+      "file": "b08-abandoned-vehicles-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Electrical work needs a permit, except lamp or fuse swaps and small master-electrician repairs. Pools and fences need permits too.",
+    "sections": [
+     302,
+     382,
+     473
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 3.571",
+      "file": "b03-building-codes-1.md"
+     },
+     {
+      "n": 382,
+      "name": "§ 3.1102",
+      "file": "b03-building-codes-2.md"
+     },
+     {
+      "n": 473,
+      "name": "§ 3.2204",
+      "file": "b03-building-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools over 24 inches deep or 200 square feet need a permit and a barrier at least six feet high, inspected before filling.",
+    "sections": [
+     381,
+     382,
+     474
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 3.1101",
+      "file": "b03-building-codes-2.md"
+     },
+     {
+      "n": 382,
+      "name": "§ 3.1102",
+      "file": "b03-building-codes-2.md"
+     },
+     {
+      "n": 474,
+      "name": "§ 3.2205",
+      "file": "b03-building-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each sale needs a paid permit from the building inspection department. Residents get two permits a year, each up to three days, and sales must stay in the garage, porch or patio.",
+    "sections": [
+     536,
+     535
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 4.602",
+      "file": "b04-business-permits-and-licenses-1.md"
+     },
+     {
+      "n": 535,
+      "name": "§ 4.601",
+      "file": "b04-business-permits-and-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals need a city license, plus any zoning permit required. Occupancy is capped at two adults per bedroom plus two per unit.",
+    "sections": [
+     703,
+     708
+    ],
+    "cites": [
+     {
+      "n": 703,
+      "name": "§ 4.1403",
+      "file": "b04-business-permits-and-licenses-3.md"
+     },
+     {
+      "n": 708,
+      "name": "§ 4.1408",
+      "file": "b04-business-permits-and-licenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors (under 17) may not be in public 11 p.m. to 6 a.m. Sunday through Thursday, midnight to 6 a.m. Friday and Saturday, and midnight to 6 a.m. nightly June 1 to August 15.",
+    "sections": [
+     844,
+     843
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 844,
+      "name": "§ 8.202",
+      "file": "b08-abandoned-vehicles-and-noise.md"
+     },
+     {
+      "n": 843,
+      "name": "§ 8.201",
+      "file": "b08-abandoned-vehicles-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Bags go out from 5 a.m. on collection day, or from 5 p.m. the night before in an animal-proof container. Use covered containers or tied bags, no paper grocery sacks.",
+    "sections": [
+     776,
+     774
+    ],
+    "cites": [
+     {
+      "n": 776,
+      "name": "§ 6.214",
+      "file": "b06-garbage-and-junk.md"
+     },
+     {
+      "n": 774,
+      "name": "§ 6.212",
+      "file": "b06-garbage-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Substandard buildings get 30 days to repair, up to 90 days, longer only with a detailed plan. The fire marshal can also order fire hazards removed.",
+    "sections": [
+     443,
+     734
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 3.1511",
+      "file": "b03-building-codes-2.md"
+     },
+     {
+      "n": 734,
+      "name": "§ 5.215",
+      "file": "b05-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoke shops and tobacco stores must bar smoking on their premises at all times. These sections cover no other places.",
+    "sections": [
+     713
+    ],
+    "cites": [
+     {
+      "n": 713,
+      "name": "§ 4.1503",
+      "file": "b04-business-permits-and-licenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $500. Fire, zoning, health and dumping rules carry up to $2,000. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     120
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 1.109",
+      "file": "b01-code-and-historic-preservation-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "home-business",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "Texas Health and Safety Code Chapter 826, rabies control, adopted by § 2.401.",
+   "Texas Health and Safety Code Chapter 822, Subchapter D, dangerous dogs, adopted by § 2.303.",
+   "FEMA Flood Insurance Study for Hill County (2019), the floodplain basis, adopted by § 3.607.",
+   "Texas Local Government Code Chapter 54, Subchapter C and Chapter 214, Subchapter A, for enforcing the substandard building article, adopted by § 3.1505."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 13,
+   "fences": 16,
+   "noise": 8,
+   "trash-and-burning": 36,
+   "parking-and-vehicles": 44,
+   "traffic": 51,
+   "streets-and-sidewalks": 56,
+   "building-and-permits": 104,
+   "zoning": 58,
+   "housing-and-rentals": 38,
+   "nuisances": 42,
+   "home-business": 7,
+   "business-licenses": 171,
+   "alcohol-and-tobacco": 22,
+   "fire-and-fireworks": 46,
+   "signs": 7,
+   "utilities": 129,
+   "taxes-and-fees": 101,
+   "parks-and-public-property": 53,
+   "public-offenses": 56,
+   "health": 49,
+   "emergencies": 45,
+   "enforcement": 108,
+   "government": 218
+  }
+ }
+}

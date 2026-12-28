@@ -1,0 +1,617 @@
+{
+ "us-va-st-paul-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 712,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Town incorporation, boundaries, powers, council terms, eminent domain, fiscal year",
+    "first": 6,
+    "last": 37,
+    "sections": 16
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, rules of construction, definitions, severability, supplementation, general penalty",
+    "first": 40,
+    "last": 48,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-conflicts-of-interest-and-officers.md",
+    "label": "Chapter 2. Conflicts of interest and officers",
+    "name": "Conflicts of interest and officers",
+    "about": "Conflict of interest rules, financial disclosures, council meetings, officer duties, tax liens",
+    "first": 60,
+    "last": 100,
+    "sections": 36
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Poultry and dogs at large, cruelty, keeping hogs, noisy animals, bird protection",
+    "first": 104,
+    "last": 128,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-permits.md",
+    "label": "Chapter 6. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Building permits, fees, occupancy, dangerous structures, code appeals, weeds, inoperable vehicles",
+    "first": 129,
+    "last": 148,
+    "sections": 19
+   },
+   {
+    "key": "8",
+    "file": "08-business-license-taxes.md",
+    "label": "Chapter 8. Business license taxes",
+    "name": "Business license taxes",
+    "about": "License requirements, gross receipts, tax limitations, appeals, recordkeeping, audits",
+    "first": 152,
+    "last": 160,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "10-fire-and-fireworks.md",
+    "label": "Chapter 10. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire lines, out-of-town fire calls, blasting, fireworks sales, special displays",
+    "first": 166,
+    "last": 173,
+    "sections": 7
+   },
+   {
+    "key": "12",
+    "file": "12-police-department.md",
+    "label": "Chapter 12. Police department",
+    "name": "Police department",
+    "about": "Police chief appointment and duties, off-duty police employment",
+    "first": 177,
+    "last": 178,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "Noise limits, nuisance abatement, charitable fundraising rules, peddling from vehicles, fishing rules",
+    "first": 191,
+    "last": 238,
+    "sections": 45
+   },
+   {
+    "key": "16",
+    "file": "16-garbage-and-trash-collection.md",
+    "label": "Chapter 16. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Garbage containers, collection schedules, yard waste, weed cutting, mandatory collection fees",
+    "first": 251,
+    "last": 271,
+    "sections": 17
+   },
+   {
+    "key": "18",
+    "file": "18-streets-and-sidewalks.md",
+    "label": "Chapter 18. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Snow removal, sidewalk obstructions, street permits, projecting awnings, building numbers",
+    "first": 275,
+    "last": 298,
+    "sections": 24
+   },
+   {
+    "key": "20",
+    "file": "20-local-taxes.md",
+    "label": "Chapter 20. Local taxes",
+    "name": "Local taxes",
+    "about": "Property tax exemptions, natural gas utility tax, cigarette stamps, tax penalties, discounts",
+    "first": 309,
+    "last": 361,
+    "sections": 50
+   },
+   {
+    "key": "22",
+    "file": "22-traffic-and-parking.md",
+    "label": "Chapter 22. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking rules, parking tickets, handicapped spaces, parking lots, traffic signs",
+    "first": 367,
+    "last": 398,
+    "sections": 31
+   },
+   {
+    "key": "24",
+    "file": "24-water-and-sewer-service-1.md",
+    "label": "Chapter 24. Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Wastewater discharge permits, pretreatment reports, violation notices, administrative fines",
+    "part": 1,
+    "parts": 2,
+    "first": 414,
+    "last": 497,
+    "sections": 68
+   },
+   {
+    "key": "24",
+    "file": "24-water-and-sewer-service-2.md",
+    "label": "Chapter 24. Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water supply, water meters, backflow preventers, water charges, service shutoffs",
+    "part": 2,
+    "parts": 2,
+    "first": 498,
+    "last": 558,
+    "sections": 58
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-site-plans-1.md",
+    "label": "Chapter 26. Zoning and site plans (part 1 of 2)",
+    "name": "Zoning and site plans",
+    "about": "Zoning definitions, site plan review, accessory uses, signs, open space, bonds",
+    "part": 1,
+    "parts": 2,
+    "first": 562,
+    "last": 675,
+    "sections": 82
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-and-site-plans-2.md",
+    "label": "Chapter 26. Zoning and site plans (part 2 of 2)",
+    "name": "Zoning and site plans",
+    "about": "Zoning districts, setbacks, lot coverage, zoning board, public hearings, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 677,
+    "last": 812,
+    "sections": 129
+   },
+   {
+    "key": "b1",
+    "file": "b01-subdivision-regulations.md",
+    "label": "Chapter 1 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision purpose, title, adoption, definitions, standards",
+    "first": 821,
+    "last": 824,
+    "sections": 4
+   },
+   {
+    "key": "b2",
+    "file": "b02-subdivision-regulations.md",
+    "label": "Chapter 2 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision terms, surveyors, private well water, public water supply",
+    "first": 825,
+    "last": 828,
+    "sections": 4
+   },
+   {
+    "key": "b3",
+    "file": "b03-subdivision-regulations.md",
+    "label": "Chapter 3 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Administration, duties, exceptions, amendments, penalties, advertising standards",
+    "first": 830,
+    "last": 840,
+    "sections": 11
+   },
+   {
+    "key": "b4",
+    "file": "b04-family-subdivisions.md",
+    "label": "Chapter 4 (second numbering). Family subdivisions",
+    "name": "Family subdivisions",
+    "about": "Single family land division for sale or gift to relatives",
+    "first": 841,
+    "last": 841,
+    "sections": 1
+   },
+   {
+    "key": "b5",
+    "file": "b05-subdivision-regulations.md",
+    "label": "Chapter 5 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat procedures, preliminary sketches, approvals, final plats, fees, vacations",
+    "first": 842,
+    "last": 853,
+    "sections": 12
+   },
+   {
+    "key": "b6",
+    "file": "b06-subdivision-regulations.md",
+    "label": "Chapter 6 (second numbering). Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Street alignment, cul-de-sacs, lot standards, sidewalks, drainage, parkland dedication",
+    "first": 854,
+    "last": 889,
+    "sections": 36
+   },
+   {
+    "key": "b8",
+    "file": "b08-floodplains-and-bonds.md",
+    "label": "Chapter 8 (second numbering). Floodplains and bonds",
+    "name": "Floodplains and bonds",
+    "about": "Subdivision bond release, floodplain districts, floodway standards, variances",
+    "first": 890,
+    "last": 922,
+    "sections": 27
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Unleashed dogs may not run at large off their owner's property, and fines run $100 to $500 per violation.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 4-2",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise disturbing neighbors is barred, including amplified sound and animals. Construction noise audible across a property line is barred 7 p.m. to 7 a.m. on weekdays.",
+    "sections": [
+     211,
+     111
+    ],
+    "cites": [
+     {
+      "n": 211,
+      "name": "§ 14-417",
+      "file": "14.md"
+     },
+     {
+      "n": 111,
+      "name": "(2) Prohibited acts",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage containers must be watertight, covered, handled and no larger than 100 gallons. Liquids are banned from them. Loose garbage removed by the town costs $25 per pickup.",
+    "sections": [
+     257,
+     260,
+     262
+    ],
+    "cites": [
+     {
+      "n": 257,
+      "name": "§ 16-48",
+      "file": "16-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 260,
+      "name": "§ 16-51",
+      "file": "16-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 262,
+      "name": "§ 16-77",
+      "file": "16-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants or owners must clear snow and ice from curbed or paved sidewalks within 8 daylight hours after it stops. Pushing snow onto sidewalks or streets is unlawful.",
+    "sections": [
+     277,
+     278
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 18-3",
+      "file": "18-streets-and-sidewalks.md"
+     },
+     {
+      "n": 278,
+      "name": "§ 18-4",
+      "file": "18-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 4 feet are allowed. Behind the setback, rear and side fences may reach 8 feet. Residential corner lots: nothing over 3 feet in the sight triangle.",
+    "sections": [
+     769
+    ],
+    "cites": [
+     {
+      "n": 769,
+      "name": "§ 14.7",
+      "file": "26-zoning-and-site-plans-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and plant growth over 12 inches are prohibited on all premises. Cultivated flowers, gardens and ornamental grasses are excluded.",
+    "sections": [
+     144
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "§ 6-84",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative or unlicensed vehicles may not be parked or stored on any premises, or dismantled. Major overhaul or body work must be done inside.",
+    "sections": [
+     145
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 6-85",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Owners may not let chickens or other poultry roam at large in town. These sections don't say whether keeping them is allowed.",
+    "sections": [
+     104
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "§ 4-1",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are Class 1 misdemeanors: up to 12 months in jail and a $2,500 fine. Each day is a separate offense.",
+    "sections": [
+     47
+    ],
+    "cites": [
+     {
+      "n": 47,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants with no fixed place of business here must apply for a town business license before starting, unless exempt by law.",
+    "sections": [
+     155
+    ],
+    "cites": [
+     {
+      "n": 155,
+      "name": "§ 8-3",
+      "file": "08-business-license-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, buying, using or igniting fireworks is unlawful in town. Only displays the mayor orders, run by qualified people, are allowed.",
+    "sections": [
+     171,
+     172
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 10-26",
+      "file": "10-fire-and-fireworks.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 10-27",
+      "file": "10-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must remove, repair or secure unsafe or unsanitary buildings after notice from the building inspector. If they fail, the town may do the work.",
+    "sections": [
+     204,
+     136
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 14-383",
+      "file": "14.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 6-31",
+      "file": "06-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations need a Special Use Permit in R-1 and are allowed in historic C-3. A business based at a home needs a town license.",
+    "sections": [
+     693,
+     745,
+     155
+    ],
+    "cites": [
+     {
+      "n": 693,
+      "name": "§ 100.1",
+      "file": "26-zoning-and-site-plans-2.md"
+     },
+     {
+      "n": 745,
+      "name": "§ 501.1",
+      "file": "26-zoning-and-site-plans-2.md"
+     },
+     {
+      "n": 155,
+      "name": "§ 8-3",
+      "file": "08-business-license-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "An accessory structure within 20 feet of an adjoining owner's lot line may be only one story. All accessory structures must be shorter than the main building.",
+    "sections": [
+     704
+    ],
+    "cites": [
+     {
+      "n": 704,
+      "name": "§ 100.12",
+      "file": "26-zoning-and-site-plans-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools are listed only as accessory uses on the same residential lot, beside garages and playhouses.",
+    "sections": [
+     663
+    ],
+    "cites": [
+     {
+      "n": 663,
+      "name": "§ 7.2",
+      "file": "26-zoning-and-site-plans-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "At a home, garage or yard sales are allowed on up to seven days in any two-month period.",
+    "sections": [
+     663,
+     693
+    ],
+    "cites": [
+     {
+      "n": 663,
+      "name": "§ 7.2",
+      "file": "26-zoning-and-site-plans-1.md"
+     },
+     {
+      "n": 693,
+      "name": "§ 100.1",
+      "file": "26-zoning-and-site-plans-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "The building official issues permits. A zoning permit must be obtained before a building or structure is started, reconstructed, enlarged or altered.",
+    "sections": [
+     128,
+     768
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "Article ii. building official",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 768,
+      "name": "Division 14. zoning permits and certificates of…",
+      "file": "26-zoning-and-site-plans-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Code of Virginia title 46.2, the Motor Vehicle Code (state traffic and vehicle rules), adopted by § 22-1."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 6,
+   "fences": 3,
+   "noise": 26,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 35,
+   "traffic": 25,
+   "streets-and-sidewalks": 58,
+   "building-and-permits": 47,
+   "zoning": 231,
+   "housing-and-rentals": 23,
+   "nuisances": 15,
+   "home-business": 2,
+   "business-licenses": 50,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 5,
+   "signs": 4,
+   "utilities": 146,
+   "taxes-and-fees": 78,
+   "parks-and-public-property": 7,
+   "public-offenses": 17,
+   "health": 16,
+   "emergencies": 27,
+   "enforcement": 85,
+   "government": 116
+  }
+ }
+}

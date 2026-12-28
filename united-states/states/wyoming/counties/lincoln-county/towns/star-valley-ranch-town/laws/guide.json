@@ -1,0 +1,751 @@
+{
+ "us-wy-star-valley-ranch-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 489,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Water fund budget, officials and employees, regular holidays, ordinances",
+    "first": 3,
+    "last": 7,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, severability, reference rules, repeal of sections, limitation periods, general penalty",
+    "first": 10,
+    "last": 27,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-utility-franchise-fees.md",
+    "label": "Chapter 30. Utility franchise fees",
+    "name": "Utility franchise fees",
+    "about": "Franchise fees for utilities using town right-of-way, general administration",
+    "first": 30,
+    "last": 31,
+    "sections": 2
+   },
+   {
+    "key": "31",
+    "file": "31-town-elections.md",
+    "label": "Chapter 31. Town elections",
+    "name": "Town elections",
+    "about": "Concurrent elections, nominations, general municipal election, offices and terms, special elections",
+    "first": 33,
+    "last": 40,
+    "sections": 8
+   },
+   {
+    "key": "32",
+    "file": "32-town-officials-and-administration.md",
+    "label": "Chapter 32. Town officials and administration",
+    "name": "Town officials and administration",
+    "about": "Mayor and council duties, vacancies, municipal judge, town administrator, clerk, treasurer",
+    "first": 42,
+    "last": 66,
+    "sections": 22
+   },
+   {
+    "key": "33",
+    "file": "33.md",
+    "label": "Chapter 33",
+    "name": "",
+    "about": "Creation, appointments, organization, minutes, open meetings, objectives, vacancies, quorum",
+    "first": 68,
+    "last": 114,
+    "sections": 46
+   },
+   {
+    "key": "34",
+    "file": "34-reserve-funds-and-investments.md",
+    "label": "Chapter 34. Reserve funds and investments",
+    "name": "Reserve funds and investments",
+    "about": "Road and capital reserves, withdrawals, investment rules, authorized banks, annual reports, audit",
+    "first": 118,
+    "last": 140,
+    "sections": 22
+   },
+   {
+    "key": "35",
+    "file": "35-bond-schedule-and-court-dates.md",
+    "label": "Chapter 35. Bond schedule and court dates",
+    "name": "Bond schedule and court dates",
+    "about": "Fines under town bond schedule, mandatory court appearances, citation penalties",
+    "first": 142,
+    "last": 142,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-water-billing-and-service.md",
+    "label": "Chapter 50. Water billing and service",
+    "name": "Water billing and service",
+    "about": "Water billing, late payments, liens, tampering, shutoffs, rationing, fire suppression fees",
+    "first": 145,
+    "last": 183,
+    "sections": 39
+   },
+   {
+    "key": "51",
+    "file": "51-water-shortage-plan.md",
+    "label": "Chapter 51. Water shortage plan",
+    "name": "Water shortage plan",
+    "about": "Water shortage classifications, drought preparedness, public education, enforcement, fines",
+    "first": 185,
+    "last": 191,
+    "sections": 7
+   },
+   {
+    "key": "52",
+    "file": "52-water-reserve-funds.md",
+    "label": "Chapter 52. Water reserve funds",
+    "name": "Water reserve funds",
+    "about": "Sinking fund, loan repayment, plant investment, capital equipment, facilities reserves",
+    "first": 193,
+    "last": 200,
+    "sections": 8
+   },
+   {
+    "key": "53",
+    "file": "53-water-service-lines-and-fees.md",
+    "label": "Chapter 53. Water service lines and fees",
+    "name": "Water service lines and fees",
+    "about": "Service lines, service areas, base fee, fire suppression fees, connection fee",
+    "first": 202,
+    "last": 216,
+    "sections": 15
+   },
+   {
+    "key": "54",
+    "file": "54-water-rates.md",
+    "label": "Chapter 54. Water rates",
+    "name": "Water rates",
+    "about": "Water rates set by governing body resolution, reviewed annually",
+    "first": 218,
+    "last": 218,
+    "sections": 1
+   },
+   {
+    "key": "70",
+    "file": "70-roads-and-traffic-rules.md",
+    "label": "Chapter 70. Roads and traffic rules",
+    "name": "Roads and traffic rules",
+    "about": "Road construction standards, traffic act, open streets, off-road vehicles, golf carts",
+    "first": 223,
+    "last": 229,
+    "sections": 7
+   },
+   {
+    "key": "71",
+    "file": "71-streets-right-of-way-and-parking.md",
+    "label": "Chapter 71. Streets, right-of-way and parking",
+    "name": "Streets, right-of-way and parking",
+    "about": "Right-of-way work, restricted vehicles, abandoned vehicles, parking restrictions, street fines and fees",
+    "first": 231,
+    "last": 237,
+    "sections": 7
+   },
+   {
+    "key": "72",
+    "file": "72-snow-removal-and-right-of-way.md",
+    "label": "Chapter 72. Snow removal and right-of-way",
+    "name": "Snow removal and right-of-way",
+    "about": "Right-of-way property, snow removal near homes, violations",
+    "first": 239,
+    "last": 243,
+    "sections": 5
+   },
+   {
+    "key": "90",
+    "file": "90-dog-licensing-and-leash-rules.md",
+    "label": "Chapter 90. Dog licensing and leash rules",
+    "name": "Dog licensing and leash rules",
+    "about": "Dog licenses, vaccination, off-leash dog park rules, public nuisance, penalties, probation",
+    "first": 248,
+    "last": 263,
+    "sections": 16
+   },
+   {
+    "key": "91",
+    "file": "91-parks-and-pathways.md",
+    "label": "Chapter 91. Parks and pathways",
+    "name": "Parks and pathways",
+    "about": "Park and pathway uses, restrictions and penalties",
+    "first": 265,
+    "last": 269,
+    "sections": 5
+   },
+   {
+    "key": "92",
+    "file": "92-fireworks-and-open-fires.md",
+    "label": "Chapter 92. Fireworks and open fires",
+    "name": "Fireworks and open fires",
+    "about": "Fireworks discharge, recreational fires, open burning, violations, municipal court bond schedule",
+    "first": 271,
+    "last": 277,
+    "sections": 7
+   },
+   {
+    "key": "93",
+    "file": "93-town-property-protection.md",
+    "label": "Chapter 93. Town property protection",
+    "name": "Town property protection",
+    "about": "Protecting trees, streets, streetlights and other town property from damage, posted regulations",
+    "first": 279,
+    "last": 279,
+    "sections": 1
+   },
+   {
+    "key": "94",
+    "file": "94-nuisance-abatement.md",
+    "label": "Chapter 94. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance conditions, notices to abate, hearings, removal and disposal costs, search warrants",
+    "first": 281,
+    "last": 288,
+    "sections": 8
+   },
+   {
+    "key": "95",
+    "file": "95-noxious-weeds.md",
+    "label": "Chapter 95. Noxious weeds",
+    "name": "Noxious weeds",
+    "about": "Noxious weeds, private property prohibition, right of entry",
+    "first": 290,
+    "last": 292,
+    "sections": 3
+   },
+   {
+    "key": "96",
+    "file": "96-unsafe-buildings.md",
+    "label": "Chapter 96. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Unsafe structures, placarding, vacant building closure, utility disconnection, abatement, penalties, ownership transfers",
+    "first": 294,
+    "last": 319,
+    "sections": 26
+   },
+   {
+    "key": "97",
+    "file": "97.md",
+    "label": "Chapter 97",
+    "name": "",
+    "about": "Permit application, review, inspection, completion, emergency repair, warranty, site conditions",
+    "first": 321,
+    "last": 328,
+    "sections": 8
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "License requirements, fees, transfers, display, renewal, suspension and revocation",
+    "first": 331,
+    "last": 340,
+    "sections": 10
+   },
+   {
+    "key": "111",
+    "file": "111-liquor-licensing.md",
+    "label": "Chapter 111. Liquor licensing",
+    "name": "Liquor licensing",
+    "about": "Alcohol laws, hours of sale, place restrictions, license applications, fees, revocation",
+    "first": 342,
+    "last": 356,
+    "sections": 15
+   },
+   {
+    "key": "112",
+    "file": "112.md",
+    "label": "Chapter 112",
+    "name": "",
+    "about": "Registration requirements, application fees, insurance, notice of place of business, suspension, penalties",
+    "first": 358,
+    "last": 365,
+    "sections": 8
+   },
+   {
+    "key": "113",
+    "file": "113.md",
+    "label": "Chapter 113",
+    "name": "",
+    "about": "Intent, requirements and prohibitions, standards, issuance, penalties, fraud and misrepresentation",
+    "first": 367,
+    "last": 373,
+    "sections": 7
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building permits, inspections, manufactured homes, fees, stop work orders, occupancy certificates",
+    "first": 380,
+    "last": 409,
+    "sections": 30
+   },
+   {
+    "key": "151",
+    "file": "151-subdivisions-and-annexation.md",
+    "label": "Chapter 151. Subdivisions and annexation",
+    "name": "Subdivisions and annexation",
+    "about": "Annexation findings, subdivision fees, right-of-way dedication, improvements, land donation, plat contents, surveys",
+    "first": 411,
+    "last": 428,
+    "sections": 18
+   },
+   {
+    "key": "152",
+    "file": "152-subdivision-standards.md",
+    "label": "Chapter 152. Subdivision standards",
+    "name": "Subdivision standards",
+    "about": "Streets, alleys, septic and sewer, stormwater, buffering, open space, impact fees",
+    "first": 430,
+    "last": 451,
+    "sections": 22
+   },
+   {
+    "key": "153",
+    "file": "153-flood-hazard-rules.md",
+    "label": "Chapter 153. Flood hazard rules",
+    "name": "Flood hazard rules",
+    "about": "Flood hazard reduction, definitions, floodplain administration, penalties",
+    "first": 453,
+    "last": 458,
+    "sections": 6
+   },
+   {
+    "key": "154",
+    "file": "154-zoning-code-1.md",
+    "label": "Chapter 154. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Zoning districts, conditional use permits, rezoning, fences, parking, driveways, outside lighting, variances",
+    "part": 1,
+    "parts": 2,
+    "first": 464,
+    "last": 510,
+    "sections": 43
+   },
+   {
+    "key": "154",
+    "file": "154-zoning-code-2.md",
+    "label": "Chapter 154. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Single-family design standards, building types, home occupations, plat amendments, fees",
+    "part": 2,
+    "parts": 2,
+    "first": 511,
+    "last": 557,
+    "sections": 44
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over six months old must be licensed within 30 days of moving in, renewed by December 31 yearly. Outside the dog park, dogs must be leashed.",
+    "sections": [
+     251,
+     254
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "(A) Generally",
+      "file": "90-dog-licensing-and-leash-rules.md"
+     },
+     {
+      "n": 254,
+      "name": "§ 90.06",
+      "file": "90-dog-licensing-and-leash-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off fireworks in town is unlawful from April 1 through November 30, or whenever the Mayor declares it with two Council members. First offense bond: $750.",
+    "sections": [
+     273,
+     142
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 92.03",
+      "file": "92-fireworks-and-open-fires.md"
+     },
+     {
+      "n": 142,
+      "name": "§ 35.01",
+      "file": "35-bond-schedule-and-court-dates.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of trash, tree trimmings or leaf and grass rakings is prohibited. Recreational fires are unlawful April 1 through November 30 unless in a qualifying pit or grill.",
+    "sections": [
+     275,
+     274
+    ],
+    "cites": [
+     {
+      "n": 275,
+      "name": "§ 92.05",
+      "file": "92-fireworks-and-open-fires.md"
+     },
+     {
+      "n": 274,
+      "name": "§ 92.04",
+      "file": "92-fireworks-and-open-fires.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in the front yard max three and one-half feet; fences within setbacks max six feet. Chain link, barbed, electric and plain wire fences are prohibited unless your zoning district allows them.",
+    "sections": [
+     488
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 154.066",
+      "file": "154-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are needed for new structures over 200 square feet, fences, decks over 30 inches or attached to a home, driveways onto roads, and retaining walls over four feet.",
+    "sections": [
+     385,
+     358
+    ],
+    "cites": [
+     {
+      "n": 385,
+      "name": "§ 150.019",
+      "file": "150-building-permits-and-inspections.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 112.01",
+      "file": "112.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Unoccupied trailers, motor homes, RVs and boats may not be parked or stored on a street or right-of-way. Stored RVs and boats need a lot with a principal dwelling.",
+    "sections": [
+     497
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 154.075",
+      "file": "154-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a dwelling for less than a calendar month needs a town permit. Overlapping bookings are not allowed, and rentals are not permitted in tents, RVs or sheds.",
+    "sections": [
+     368,
+     369
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 113.02",
+      "file": "113.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 113.03",
+      "file": "113.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are allowed inside a dwelling if all business activity happens indoors, retail sales are incidental, and vehicles are passenger cars or light trucks.",
+    "sections": [
+     469,
+     530
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 154.006",
+      "file": "154-zoning-code-1.md"
+     },
+     {
+      "n": 530,
+      "name": "§ 154.164",
+      "file": "154-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Single-family lots need a 576-square-foot garage or larger. One accessory building of 600 square feet or more per lot needs a permit. Storage containers are not allowed.",
+    "sections": [
+     515,
+     514
+    ],
+    "cites": [
+     {
+      "n": 515,
+      "name": "§ 154.118",
+      "file": "154-zoning-code-2.md"
+     },
+     {
+      "n": 514,
+      "name": "§ 154.117",
+      "file": "154-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and ATVs are off-road recreational vehicles. They may use only streets the Council designates as open streets, between a home and a destination.",
+    "sections": [
+     229,
+     227
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 70.20",
+      "file": "70-roads-and-traffic-rules.md"
+     },
+     {
+      "n": 227,
+      "name": "§ 70.18",
+      "file": "70-roads-and-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed, wrecked, dismantled or inoperative vehicles on private property are declared nuisances. Vehicles kept inside a secure building are exempt.",
+    "sections": [
+     282
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 94.02",
+      "file": "94-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Construction noise from building work is limited to 7 a.m. to 8 p.m. Short-term rental guests who make noise or disturb neighbors break the town code.",
+    "sections": [
+     401,
+     372
+    ],
+    "cites": [
+     {
+      "n": 401,
+      "name": "§ 150.060",
+      "file": "150-building-permits-and-inspections.md"
+     },
+     {
+      "n": 372,
+      "name": "§ 113.06",
+      "file": "113.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Property owners must maintain or replace sidewalks. Snow cleared from driveways or property may not be pushed onto the roadway or right-of-way.",
+    "sections": [
+     492,
+     241
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "§ 154.070",
+      "file": "154-zoning-code-1.md"
+     },
+     {
+      "n": 241,
+      "name": "§ 72.03",
+      "file": "72-snow-removal-and-right-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners may not keep a dog that, without provocation, endangers others by aggressive behavior. An unprovoked bite or attack on a person or animal is evidence it is vicious.",
+    "sections": [
+     253
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 90.05",
+      "file": "90-dog-licensing-and-leash-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage may not be placed or deposited on road rights-of-way. Short-term rentals must provide trash containers and store trash so wildlife cannot reach it.",
+    "sections": [
+     236,
+     371
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 71.06",
+      "file": "71-streets-right-of-way-and-parking.md"
+     },
+     {
+      "n": 371,
+      "name": "§ 113.05",
+      "file": "113.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A vacant building unfit for habitation, and not in danger of collapse, can be posted as condemned and ordered closed. Closing costs become a lien on the property.",
+    "sections": [
+     300,
+     295
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 96.07",
+      "file": "96-unsafe-buildings.md"
+     },
+     {
+      "n": 295,
+      "name": "§ 96.02",
+      "file": "96-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set, fines reach $2,500 for a first violation and $7,500 later (traffic and parking aside). Some violations carry up to $750. Each day counts separately.",
+    "sections": [
+     27,
+     311
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 96.18",
+      "file": "96-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Using a motor home or trailer as a principal or seasonal home on any lot is banned. Short-term rental guests may not camp, sleep outdoors or occupy a camper or RV.",
+    "sections": [
+     497,
+     369
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 154.075",
+      "file": "154-zoning-code-1.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 113.03",
+      "file": "113.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "International Building, Residential, Mechanical, Plumbing, Fuel Gas, Fire and Existing Building Codes (2021 editions), the building and fire rules: adopted in § 150.075 to § 150.082."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 6,
+   "fences": 4,
+   "noise": 2,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 8,
+   "traffic": 13,
+   "streets-and-sidewalks": 42,
+   "building-and-permits": 60,
+   "zoning": 129,
+   "housing-and-rentals": 27,
+   "nuisances": 23,
+   "home-business": 3,
+   "business-licenses": 28,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 9,
+   "signs": 2,
+   "utilities": 87,
+   "taxes-and-fees": 77,
+   "parks-and-public-property": 11,
+   "public-offenses": 5,
+   "health": 2,
+   "emergencies": 16,
+   "enforcement": 60,
+   "government": 139
+  }
+ }
+}

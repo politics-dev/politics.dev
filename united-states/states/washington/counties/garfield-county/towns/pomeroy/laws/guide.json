@@ -1,0 +1,479 @@
+{
+ "us-wa-pomeroy/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 915,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-basics-and-claims.md",
+    "label": "Title 1. Code basics and claims",
+    "name": "Code basics and claims",
+    "about": "Code adoption, definitions, legal representation, claims, insurance conflicts, public records index",
+    "first": 2,
+    "last": 33,
+    "sections": 32
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-cemetery.md",
+    "label": "Title 2. City officers and cemetery",
+    "name": "City officers and cemetery",
+    "about": "Clerk and police chief positions, cemetery lots, interments, endowment care, hours",
+    "first": 36,
+    "last": 94,
+    "sections": 57
+   },
+   {
+    "key": "3",
+    "file": "03-business-and-utility-taxes.md",
+    "label": "Title 3. Business and utility taxes",
+    "name": "Business and utility taxes",
+    "about": "Telephone and cable business taxes, exemptions, late penalties, records",
+    "first": 97,
+    "last": 141,
+    "sections": 45
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, renewals, denials, revocations, dance hall licenses, chaperones",
+    "first": 146,
+    "last": 175,
+    "sections": 30
+   },
+   {
+    "key": "7",
+    "file": "07-animals-and-pets.md",
+    "label": "Title 7. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog and cat licenses, dog bites, running at large, dangerous animals, rabies control, manure",
+    "first": 179,
+    "last": 236,
+    "sections": 56
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-abatement.md",
+    "label": "Title 8. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Vegetation removal, junk vehicles, camping, nuisance abatement, animal noise",
+    "first": 239,
+    "last": 302,
+    "sections": 63
+   },
+   {
+    "key": "9",
+    "file": "09-alcohol-in-public-places.md",
+    "label": "Title 9. Alcohol in public places",
+    "name": "Alcohol in public places",
+    "about": "Public drinking, intoxication, alcohol sales limits, liquor possession, nuisances",
+    "first": 311,
+    "last": 342,
+    "sections": 31
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Stop and yield signs, lanes, roller skates, vehicle impoundment, tow company rules",
+    "first": 353,
+    "last": 461,
+    "sections": 108
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-sidewalks.md",
+    "label": "Title 12. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street construction standards, performance bonds, insurance, sidewalk specs, traffic protection, surface restoration",
+    "first": 464,
+    "last": 513,
+    "sections": 50
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-utilities.md",
+    "label": "Title 13. Water and sewer utilities",
+    "name": "Water and sewer utilities",
+    "about": "Water connections, utility billing, backflow prevention, sewer connections, discharge limits, interceptors",
+    "first": 516,
+    "last": 594,
+    "sections": 78
+   },
+   {
+    "key": "16",
+    "file": "16-land-use-and-zoning-1.md",
+    "label": "Title 16. Land use and zoning (part 1 of 6)",
+    "name": "Land use and zoning",
+    "about": "Project permit procedures, hearings, appeals, planning commission, comprehensive plan amendments",
+    "part": 1,
+    "parts": 6,
+    "first": 614,
+    "last": 684,
+    "sections": 68
+   },
+   {
+    "key": "16",
+    "file": "16-land-use-and-zoning-2.md",
+    "label": "Title 16. Land use and zoning (part 2 of 6)",
+    "name": "Land use and zoning",
+    "about": "Subdivisions, short plats, variances, final plat approval, phased development, concurrency",
+    "part": 2,
+    "parts": 6,
+    "first": 686,
+    "last": 746,
+    "sections": 61
+   },
+   {
+    "key": "16",
+    "file": "16-land-use-and-zoning-3.md",
+    "label": "Title 16. Land use and zoning (part 3 of 6)",
+    "name": "Land use and zoning",
+    "about": "SEPA environmental review, categorical exemptions, threshold determinations, planned actions, fees",
+    "part": 3,
+    "parts": 6,
+    "first": 747,
+    "last": 805,
+    "sections": 50
+   },
+   {
+    "key": "16",
+    "file": "16-land-use-and-zoning-4.md",
+    "label": "Title 16. Land use and zoning (part 4 of 6)",
+    "name": "Land use and zoning",
+    "about": "Flood damage prevention, drainage control, stormwater maintenance, prohibited discharges, violations",
+    "part": 4,
+    "parts": 6,
+    "first": 807,
+    "last": 851,
+    "sections": 44
+   },
+   {
+    "key": "16",
+    "file": "16-land-use-and-zoning-5.md",
+    "label": "Title 16. Land use and zoning (part 5 of 6)",
+    "name": "Land use and zoning",
+    "about": "Zoning map, parking, fences, performance standards, historic district, building permits, occupancy",
+    "part": 5,
+    "parts": 6,
+    "first": 852,
+    "last": 943,
+    "sections": 90
+   },
+   {
+    "key": "16",
+    "file": "16-land-use-and-zoning-6.md",
+    "label": "Title 16. Land use and zoning (part 6 of 6)",
+    "name": "Land use and zoning",
+    "about": "Sign rules, wireless facilities, historic register, civil penalties, sanitary sewer",
+    "part": 6,
+    "parts": 6,
+    "first": 944,
+    "last": 995,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to license or leash my dog?",
+    "a": "Dog licenses expire each December 31 and are sold in December; fees are set by council resolution. Off your premises, dogs must be leashed, except in vehicles or leash-optional areas.",
+    "sections": [
+     189,
+     199
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "§ 7.04.040",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 7.04.115",
+      "file": "07-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry counts as livestock, kept within city limits in an enclosure at least 100 feet from the nearest residence. Hogs are excluded.",
+    "sections": [
+     232,
+     229
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "§ 7.08.040",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 7.08.010",
+      "file": "07-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds visible from a public road, sidewalk or alley must be kept to an average height under twelve inches, except on undeveloped parts of a property.",
+    "sections": [
+     259
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 8.16.030",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle, stationary over 14 days or unable to move 20 feet, is a nuisance unless kept in an enclosed building or hidden by a 100% sight-blocking fence.",
+    "sections": [
+     283,
+     280
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "§ 8.18.065",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 280,
+      "name": "§ 8.18.030",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before building, enlarging, altering, moving or demolishing a structure, changing its occupancy, or altering electrical, gas, mechanical or plumbing systems.",
+    "sections": [
+     911
+    ],
+    "cites": [
+     {
+      "n": 911,
+      "name": "§ 16.24.120",
+      "file": "16-land-use-and-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sounds that unreasonably disturb neighbors are banned when two separate households complain. In residential areas, 10 p.m. to 7 a.m., music, voices, construction and power tools also count when complained of.",
+    "sections": [
+     272,
+     273
+    ],
+    "cites": [
+     {
+      "n": 272,
+      "name": "§ 8.17.010",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 273,
+      "name": "§ 8.17.020",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts: streets posted 25 mph or less, operators 16+ with driver training or experience. ATVs: valid driver's license. Both barred on SR12 and Main Street except crossing.",
+    "sections": [
+     436,
+     441
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 10.54.020",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 441,
+      "name": "§ 10.54.070",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named as banned. A dangerous animal bites or attacks unprovoked, or is kept for fighting. Owners need a certificate, $50,000 bond or insurance, enclosure and warning signs.",
+    "sections": [
+     213,
+     214
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 7.04.140",
+      "file": "07-animals-and-pets.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 7.04.141",
+      "file": "07-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner of the directly abutting property must maintain, clean and repair the sidewalk. The public works director notifies owners of defects. Snow is not named.",
+    "sections": [
+     472,
+     473
+    ],
+    "cites": [
+     {
+      "n": 472,
+      "name": "§ 12.04.130",
+      "file": "12-streets-and-sidewalks.md"
+     },
+     {
+      "n": 473,
+      "name": "§ 12.04.140",
+      "file": "12-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home business in a residential zone may not have exterior display or storage, extra exterior signs, or noise, smoke, odor, dust or gas nuisances.",
+    "sections": [
+     869
+    ],
+    "cites": [
+     {
+      "n": 869,
+      "name": "§ 16.22.340",
+      "file": "16-land-use-and-zoning-5.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No camping on public streets, sidewalks, alleys, parks or under bridges unless the mayor allows it. No sleeping on public sidewalks, streets or alleys. Parked cars aren't addressed.",
+    "sections": [
+     297,
+     296
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 8.23.030",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 296,
+      "name": "§ 8.23.020",
+      "file": "08-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Nuisance violations (ch. 8.16): $100 fine, then $250 if not fixed in 14 days, then a misdemeanor up to $500 or 30 days jail. Critical-area violations cost $250 a day.",
+    "sections": [
+     268,
+     805
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 8.16.110",
+      "file": "08-nuisances-and-abatement.md"
+     },
+     {
+      "n": 805,
+      "name": "§ 16.16.190",
+      "file": "16-land-use-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Can I sell door to door?",
+    "a": "Going into private homes uninvited to sell or take orders is a nuisance, punishable as a misdemeanor. No sales license appears in these sections.",
+    "sections": [
+     318
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 9.52.010",
+      "file": "09-alcohol-in-public-places.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "International Building Code (permit exemptions, IBC 105.2), referred to in § 16.24.120.",
+   "Washington Model Traffic Ordinance, ch. 308-330 WAC, adopted by § 10.58.010."
+  ],
+  "topics": {
+   "pets-and-animals": 53,
+   "yards-and-weeds": 9,
+   "fences": 7,
+   "noise": 9,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 47,
+   "traffic": 83,
+   "streets-and-sidewalks": 84,
+   "building-and-permits": 66,
+   "zoning": 249,
+   "housing-and-rentals": 4,
+   "nuisances": 31,
+   "home-business": 1,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 1,
+   "signs": 25,
+   "utilities": 117,
+   "taxes-and-fees": 77,
+   "parks-and-public-property": 29,
+   "public-offenses": 42,
+   "health": 30,
+   "emergencies": 23,
+   "enforcement": 135,
+   "government": 156
+  }
+ }
+}

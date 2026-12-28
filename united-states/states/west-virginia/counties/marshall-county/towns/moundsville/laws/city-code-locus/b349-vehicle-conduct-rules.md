@@ -1,0 +1,427 @@
+---
+code: us-wv-moundsville/code
+place: us-wv-moundsville
+chapter: "Chapter 349 (second numbering). Vehicle conduct rules"
+sections: "499-521"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_011d21c07e36776daba99e58"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 349 (second numbering). Vehicle conduct rules
+
+[United States](../../../../../../../../README.md) › [West Virginia](../../../../../../README.md) › [Marshall County, WV](../../../../README.md) › [Moundsville, WV](../../README.md) › [All chapters](README.md) › **Chapter 349 (second numbering). Vehicle conduct rules**
+
+Backing, riding rules, emergency vehicles, funeral processions, sidewalk driving, littering
+
+23 sections. The law starts [below the list](#499): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 349.02 Backing a vehicle](#499) | Drivers may back a vehicle only when it can be done safely without interfering with other traffic. |
+| [§ 349.03 Drivers’ view and control to be unobstructed by loador persons](#500) | Loads or passengers may not block a driver's view ahead or sides or interfere with driving controls. |
+| [§ 349.04 Passengers in seat with operator](#501) | No more than three people, including the driver, may ride in the front seat, except in trucks designed for four. |
+| [§ 349.05 Passengers on running board](#502) | Passengers may not ride on the running boards of a vehicle on city streets or highways. |
+| [§ 349.06 Following authorized emergency vehicles](#503) | Drivers may not follow an emergency vehicle answering a fire alarm closer than 500 feet, or park within its block. |
+| [§ 349.061 Approaching authorized emergency vehicles](#504) | Drivers near stopped emergency vehicles with flashing lights must move over or slow to fifteen miles per hour. |
+| [§ 349.07 Driving over fire hose](#505) | No vehicle may drive over an unprotected fire hose on a street or driveway without the fire official's consent. |
+| [(a) Definitions](#506) | Defines funeral procession, lead vehicle, escort and funeral director for the procession rules. |
+| [(b) Funeral Procession Right-Of-Way](#507) | Drivers and pedestrians must yield to funeral processions led by a funeral escort or lead vehicle, regardless of signals. |
+| [§ 349.09 Opening door of vehicle on traffic side](#508) | Car doors can't be opened into moving traffic unless it is safe, or left open longer than needed. |
+| [§ 349.10 Boarding or alighting from vehicle](#509) | No one may get on or off a vehicle while it is moving. |
+| [§ 349.11 Unlawful riding](#510) | Nobody may ride on a moving vehicle outside the parts meant for passengers, except employees and truck-body cargo. |
+| [§ 349.12 Squealing tires, cracking exhaust noises](#511) | No one may rev a motor needlessly, or peel out so tires squeal or leave marks, except in an emergency. |
+| [§ 349.13 Injuring or tampering with vehicle](#512) | Tampering with another's vehicle, or moving an unattended one to commit a crime, is prohibited. |
+| [§ 349.14 Driving on sidewalk prohibited](#513) | Drivers may not drive on a sidewalk except at a driveway. |
+| [§ 349.15 Shortcutting; avoiding traffic control devices](#514) | Drivers can't cut across private or public property to bypass a No Through Traffic sign or a traffic signal. |
+| [§ 349.16 Coasting prohibited](#515) | Drivers may not coast downhill with gears in neutral. |
+| [§ 349.17 Driving through safety zone](#516) | Drivers may not drive over or through a safety zone on a street. |
+| [§ 349.18 Driving upon street posted as closed for repair](#517) | Driving on a street closed for construction or repair is barred; barriers across its entrance and exit show closure. |
+| [§ 349.19 Obstruction of traffic](#518) | Vehicles may not stop or park on streets or alleys in a way that blocks traffic. |
+| [§ 349.20 Vehicle security](#519) | Owners must keep auto liability security required by state law, and driving without it is a violation. |
+| [§ 349.21 Littering from a motor vehicle](#520) | Littering from a vehicle onto roads, property or state waters, or within 100 feet of waters, is unlawful. |
+| [§ 349.22 Electronically distracted driving](#521) | Drivers may not use electronic devices that distract from safe driving; school bus drivers may not use phones while loading. |
+
+<!-- section us-wv-moundsville/code/499 -->
+<a name="499"></a>
+
+## 349.02 BACKING A VEHICLE.
+
+<sub>[us-wv-moundsville/code/499](#499)</sub>
+
+The driver of a vehicle shall not back the same unless such movement can be made with reasonable safety and without interfering with other traffic.
+(WVaC 17C-14-2)
+
+---
+
+<!-- section us-wv-moundsville/code/500 -->
+<a name="500"></a>
+
+## 349.03 DRIVERS’ VIEW AND CONTROL TO BE UNOBSTRUCTED BY LOADOR PERSONS.
+
+<sub>[us-wv-moundsville/code/500](#500)</sub>
+
+(a) No person shall drive a vehicle when it is so loaded as to obstruct the view of the driver to the front or sides of the vehicle or as to interfere with the driver’s control over the driving mechanism of the vehicle.
+
+(b) No passenger in a vehicle shall ride in such position as to interfere with the driver’s view ahead or to the sides, or to interfere with his control over the driving mechanism of the vehicle. (WVaC 17C-14-4)
+
+---
+
+<!-- section us-wv-moundsville/code/501 -->
+<a name="501"></a>
+
+## 349.04 PASSENGERS IN SEAT WITH OPERATOR.
+
+<sub>[us-wv-moundsville/code/501](#501)</sub>
+
+No more than three persons including the operator shall ride or be permitted by such operator to ride in the seat with the operator of any motor vehicle while such motor vehicle is being operated on the streets or highways of this Municipality: provided, however, that the limitation of this section shall not apply to a truck cab or truck crew compartment properly designed for the occupancy of four persons including the operator, and so designated on the registration card by the Department of Motor Vehicles.
+(WVaC 17C-14-5)
+
+---
+
+<!-- section us-wv-moundsville/code/502 -->
+<a name="502"></a>
+
+## 349.05 PASSENGERS ON RUNNING BOARD.
+
+<sub>[us-wv-moundsville/code/502](#502)</sub>
+
+No passenger shall ride nor shall the operator permit any passenger to ride on the running boards of any motor vehicle while such vehicle is being operated on the streets or highways of this Municipality. (WVaC 17C-14-6)
+
+---
+
+<!-- section us-wv-moundsville/code/503 -->
+<a name="503"></a>
+
+## 349.06 FOLLOWING AUTHORIZED EMERGENCY VEHICLES.
+
+<sub>[us-wv-moundsville/code/503](#503)</sub>
+
+The driver of any vehicle other than one on official business may not follow any authorized emergency vehicle traveling in response to a fire alarm or other emergency closer than 500 feet or drive into or park such vehicle within the block where such authorized emergency vehicle has stopped in answer to a fire alarm or other emergency.
+(WVaC 17C-14-9)
+
+---
+
+<!-- section us-wv-moundsville/code/504 -->
+<a name="504"></a>
+
+## 349.061 APPROACHING AUTHORIZED EMERGENCY VEHICLES.
+
+<sub>[us-wv-moundsville/code/504](#504)</sub>
+
+The driver of any vehicle approaching a stationary authorized emergency vehicle, when the authorized emergency vehicle is giving a signal by displaying alternately flashing red, red and white, blue, or red and blue lights or amber or yellow warning lights, shall:
+
+(a) Proceed with due caution, yield the right-of-way by making a lane change not adjacent to that of the authorized emergency vehicle, if possible with regard to safety and traffic conditions, if on a highway having at least four lanes with not less than two lanes proceeding in the same direction as the approaching vehicle and reduce speed to a safe level for road conditions; or
+
+(b) Proceed with due caution, reduce the speed of the vehicle, maintaining a safe speed not to exceed fifteen miles per hour on any nondivided highway or street and twenty-five miles per hour on any divided highway depending on road conditions, if changing lanes would be impossible or unsafe.
+
+(WVaC 17C-14-9a)
+
+---
+
+<!-- section us-wv-moundsville/code/505 -->
+<a name="505"></a>
+
+## 349.07 DRIVING OVER FIRE HOSE.
+
+<sub>[us-wv-moundsville/code/505](#505)</sub>
+
+No vehicle shall be driven over any unprotected hose of the Fire Department when laid down on any street or private driveway to be used at any fire or alarm of fire, without the consent of the Fire Department official in command.
+(WVaC 17C-14-10)
+
+---
+
+<!-- section us-wv-moundsville/code/506 -->
+<a name="506"></a>
+
+## (a) Definitions.
+
+<sub>[us-wv-moundsville/code/506](#506)</sub>
+
+(1) “Funeral director” and “funeral establishment” have the same meaning as set forth in West Virginia Code 30-6-4.
+
+(2) “Funeral procession” means two or more vehicles accompanying the body of a deceased person, or traveling to the church, chapel, cemetery, or other location at which the funeral service or final disposition is to be held, including a funeral lead vehicle or a funeral escort vehicle.
+
+(3) “Funeral lead vehicle” means any authorized law enforcement or nonlaw-enforcement motor vehicle or a funeral escort vehicle being used to lead and facilitate the movement of a funeral procession. A funeral hearse may serve as a funeral lead vehicle.
+
+(4) “Funeral escort” means a person or entity that provides escort services for funeral processions, including law-enforcement personnel and agencies.
+
+(5) “Funeral escort vehicle” means any motor vehicle that escorts a funeral procession.
+
+<!-- section us-wv-moundsville/code/507 -->
+<a name="507"></a>
+
+## (b) Funeral Procession Right-Of-Way.
+
+<sub>[us-wv-moundsville/code/507](#507)</sub>
+
+(1) Regardless of any traffic control device or right-of-way provisions prescribed by state or local ordinance, pedestrians and operators of all vehicles, except as stated in subsection (b)(3) of this section, shall yield the right-of-way to any vehicle which is part of a funeral procession being led by a funeral escort vehicle or a funeral lead vehicle.
+
+(2) When the funeral lead vehicle lawfully enters an intersection, either by reason of a traffic control device or at the direction of law-enforcement personnel, the remaining vehicles in the funeral procession may follow through the intersection regardless of any traffic control devices or right-of-way provisions prescribed by state or local law.
+(3) Funeral processions have the right-of-way at intersections regardless of traffic control devices subject to the following conditions and exceptions:
+
+A. Operators of vehicles in a funeral procession shall yield the right-of-way to an approaching emergency vehicle giving an audible or visible signal;
+
+B. Operators of vehicles in a funeral procession shall yield the right-of-way when directed to do so by a police officer; and
+
+C. Operators of vehicles in a funeral procession must exercise due care when participating in a funeral procession.
+
+(c) Driving in Procession.
+
+(1) All vehicles comprising a funeral procession shall follow the preceding vehicle in the funeral procession as closely as is practical and safe.
+
+(2) Any ordinance, law or rule stating that motor vehicles shall be operated to allow sufficient space enabling any other vehicle to enter and occupy such space without danger is not applicable to vehicles in a funeral procession.
+
+(d) Liability. Liability for any death, personal injury or property damage suffered on or after the first day of July, one thousand nine hundred ninety-nine, by any person in a funeral procession may not be imposed upon a funeral director or funeral establishment or their employees or agents unless the death, personal injury or property damage is proximately caused by the negligent or intentional act of a funeral director or funeral establishment or their employees or agents.
+
+(e) Equipment. All nonlaw-enforcement funeral escort vehicles and funeral lead vehicles may be equipped with at least one lighted circulation flashing lamp exhibiting an amber or purple light or lens. Flashing amber or purple lights may be used when such vehicles are used in a funeral procession. (WVaC Art. 17C-23)
+
+<!-- section us-wv-moundsville/code/508 -->
+<a name="508"></a>
+
+## 349.09 OPENING DOOR OF VEHICLE ON TRAFFIC SIDE.
+
+<sub>[us-wv-moundsville/code/508](#508)</sub>
+
+No person shall open the door of a motor vehicle on the side available to moving traffic unless and until it is reasonably safe to do so, nor shall any person leave a door open on the side of a motor vehicle available to moving traffic for a period of time longer than is necessary to load or unload passengers.
+
+<!-- section us-wv-moundsville/code/509 -->
+<a name="509"></a>
+
+## 349.10 BOARDING OR ALIGHTING FROM VEHICLE..
+
+<sub>[us-wv-moundsville/code/509](#509)</sub>
+
+No person shall board or alight from any vehicle while such vehicle is in motion.
+
+<!-- section us-wv-moundsville/code/510 -->
+<a name="510"></a>
+
+## 349.11 UNLAWFUL RIDING.
+
+<sub>[us-wv-moundsville/code/510](#510)</sub>
+
+No person shall ride on any vehicle upon any portion thereof not designated or intended for the use of passengers when the vehicle is in motion. This provision shall not apply to an employee engaged in the necessary discharge of a duty or to persons riding within truck bodies in space intended for merchandise.
+
+<!-- section us-wv-moundsville/code/511 -->
+<a name="511"></a>
+
+## 349.12 SQUEALING TIRES, CRACKING EXHAUST NOISES.
+
+<sub>[us-wv-moundsville/code/511](#511)</sub>
+
+No person shall unnecessarily race the motor of any vehicle and no person shall operate any motor vehicle, except in an emergency, in such a manner that the vehicle is so rapidly accelerated or started from a stopped position that the exhaust system emits a loud, cracking or chattering noise unusual to its normal operation, or whereby the tires of such vehicle squeal or leave tire marks on the roadway, commonly called "peeling".
+
+<!-- section us-wv-moundsville/code/512 -->
+<a name="512"></a>
+
+## 349.13 INJURING OR TAMPERING WITH VEHICLE.
+
+<sub>[us-wv-moundsville/code/512](#512)</sub>
+
+No person either individually or in association with one or more persons shall willfully injure or tamper with any vehicle or break or remove any part or parts of or from a vehicle without the consent of the owner.
+
+No person with intent to commit any malicious mischief, injury or other crime shall climb into or upon a vehicle whether it is in motion or at rest or with like intent attempt to manipulate any of the levers, starting mechanism, brakes or other mechanism or device of a vehicle while the same is at rest and unattended or with like intent set in motion any vehicle while the same is at rest and unattended.
+
+(WVaC 17A-8-6)
+
+<!-- section us-wv-moundsville/code/513 -->
+<a name="513"></a>
+
+## 349.14 DRIVING ON SIDEWALK PROHIBITED.
+
+<sub>[us-wv-moundsville/code/513](#513)</sub>
+
+The driver of a vehicle shall not drive within any sidewalk area except at a permanent or temporary driveway.
+
+<!-- section us-wv-moundsville/code/514 -->
+<a name="514"></a>
+
+## 349.15 SHORTCUTTING; AVOIDING TRAFFIC CONTROL DEVICES.
+
+<sub>[us-wv-moundsville/code/514](#514)</sub>
+
+(a) No person shall operate a motor vehicle across public or private property marked with signs "No Through Traffic" or words of similar import for the purpose of passing from one roadway to another.
+
+(b) No person shall operate a motor vehicle across public or private property for the purpose of avoiding compliance with a traffic control device.
+
+(c) It shall be prima-facie evidence of a violation of this section for the operator of a motor vehicle to cross public or private property as provided herein without using the service of such property, stopping the engine or both.
+
+<!-- section us-wv-moundsville/code/515 -->
+<a name="515"></a>
+
+## 349.16 COASTING PROHIBITED.
+
+<sub>[us-wv-moundsville/code/515](#515)</sub>
+
+The operator of any motor vehicle when traveling on a down grade on any street, alley or highway shall not coast with the gears of such vehicle in neutral.
+
+<!-- section us-wv-moundsville/code/516 -->
+<a name="516"></a>
+
+## 349.17 DRIVING THROUGH SAFETY ZONE.
+
+<sub>[us-wv-moundsville/code/516](#516)</sub>
+
+No operator of a vehicle shall drive the same over or through a safety zone.
+
+<!-- section us-wv-moundsville/code/517 -->
+<a name="517"></a>
+
+## 349.18 DRIVING UPON STREET POSTED AS CLOSED FOR REPAIR.
+
+<sub>[us-wv-moundsville/code/517](#517)</sub>
+
+No person shall drive upon, along or across a street or highway, or any part thereof, which has been closed in the process of its construction, reconstruction or repair, and it shall be sufficient evidence that such street or highway is closed when barriers have been erected across the entrance and exit thereof.
+
+<!-- section us-wv-moundsville/code/518 -->
+<a name="518"></a>
+
+## 349.19 OBSTRUCTION OF TRAFFIC.
+
+<sub>[us-wv-moundsville/code/518](#518)</sub>
+
+No person shall operate, stop, stand or park any motor vehicle on any street or alley within the Municipality so as to obstruct or hinder the free flow of motor vehicle traffic except in compliance with a lawful order of a police officer or in compliance with a traffic control sign, signal or marking.
+
+<!-- section us-wv-moundsville/code/519 -->
+<a name="519"></a>
+
+## 349.20 VEHICLE SECURITY.
+
+<sub>[us-wv-moundsville/code/519](#519)</sub>
+
+Every owner or registrant of a motor vehicle shall maintain security upon such vehicle as required by West Virginia Code Article 17D-2A, and no person shall knowingly drive or operate on any street within the Municipality any motor vehicle upon which security is required by such Article unless the security is provided, and violation of any of the provisions of West Virginia Code Article 17D-2A including failure to have a certificate of insurance, if required, shall constitute a violation under this section.
+
+<!-- section us-wv-moundsville/code/520 -->
+<a name="520"></a>
+
+## 349.21 LITTERING FROM A MOTOR VEHICLE.
+
+<sub>[us-wv-moundsville/code/520](#520)</sub>
+
+(a) It is unlawful for any driver or passenger of a motor vehicle or other conveyance to place, deposit, dump, throw or cause to be placed, deposited, dumped or thrown, any litter from a motor vehicle or other conveyance in or upon any public or private highway, road, street or alley; any private property; any public property; or the waters of the State or within one hundred feet of the waters of this State, except in a proper litter or other solid waste receptacle.
+
+(b) For purposes of this section, “litter” means all waste material including, but not limited to, any garbage, refuse, trash, disposable package, container, can, bottle, paper, ashes, cigarette or cigar butt, carcass of any dead animal or any part thereof, or any other offensive or unsightly matter, but not including the wastes of primary processes of mining, logging, sawmilling, farming or manufacturing.
+
+(c) When there is more than one occupant in a motor vehicle or other conveyance and it can not be determined which occupant is responsible for violating this section, the driver shall be presumed to be responsible for the violation.
+
+(WVaC 17C-14-14)
+
+<!-- section us-wv-moundsville/code/521 -->
+<a name="521"></a>
+
+## 349.22 ELECTRONICALLY DISTRACTED DRIVING.
+
+<sub>[us-wv-moundsville/code/521](#521)</sub>
+
+(a) Definitions. As used in this section:
+
+(1) “Smartwatch” means a wearable computer that provides a local touchscreen for daily use, associated with applications, and connected to a cellular or Wi-Fi network;
+
+(2) “Stand-alone electronic device” means a portable device other than a wireless telecommunications device which stores audio or video data files to be retrieved on demand by a user;
+
+(3) “Utility services” means and includes electric, natural gas, water, wastewater, cable, telephone or telecommunications services, or the repair, location, relocation, improvement, or maintenance of utility poles, transmission structures, pipes, wires, fibers, cables, easements, rights-of-way or associated infrastructure;
+
+(4) “Wireless telecommunications device” means one of the following portable devices:
+
+A. A cellular telephone;
+
+B. A portable telephone;
+
+C. A text-messaging device;
+
+D. A personal digital assistant;
+
+E. A stand-alone computer including, but not limited to, a tablet, laptop or notebook computer;
+
+F. A handheld global positioning system receiver;
+
+G. A device capable of displaying a video, movie, broadcast television image or visual image;
+
+H. Any substantially similar portable wireless device that is used to initiate or receive communication, information or data;
+
+I. “Wireless telecommunications device” does not include a smartwatch, any type of radio including but not limited to, radios used by first responders or school bus operators; citizens band radio or radio hybrid; commercial two-way radio communication device or its functional equivalent, subscription-based emergency communication device; prescribed medical device; amateur or ham radio device, or any built-in vehicle equipment for security, navigation, communications or remote diagnostics; and
+
+(5) “Voice-operated or hands-free feature or function” means a feature or function that allows a person to use a wireless telecommunications device without the use of either hand, except to activate, deactivate, or initiate the feature or function with a single touch or single swipe.
+
+(b) The driver of a school bus shall not use or operate a wireless telecommunications device or two-way radio while loading or unloading passengers.
+
+(c) The driver of a school bus shall not use or operate a wireless telecommunications device while the bus is in motion nor while stationary in traffic nor at a traffic control signal, unless that device is being used in a similar manner as a two-way radio to allow live communication between the driver and school officials or public safety officials.
+
+(d) A driver shall exercise due care in operating a motor vehicle on the highways of this state and shall not engage in any actions involving any stand-alone electronic device or wireless telecommunications device that distracts such driver from the safe operation of the vehicle.
+
+(e) While operating a motor vehicle on any street, highway, or property open to the public for vehicular traffic in this state, no driver may:
+
+(1) Physically hold or support, with any part of his or her body, a wireless communication device or stand-alone electronic device: provided, that such prohibition shall not apply to the wearing of a smartwatch;
+
+(2) Write, send or read any text-based communication including, but not limited to, a text message, instant message, e-mail, or social media interaction on a wireless telecommunications device or stand-alone electronic device: provided, that such prohibition shall not apply to a voice-operated or hands-free communication feature which is automatically converted by such device to be sent as a message in a written form;
+
+(3) Make any communication involving a wireless telecommunications device, including a phone call, voice message, or one-way voice communication: provided, that, such prohibition shall not apply to a voice operated or hands-free communication feature or function;
+
+(4) Engage in any form of electronic data retrieval or electronic data communication on a wireless telecommunications device or stand-alone electronic device;
+
+(5) Manually enter letters, numbers or symbols into any website, search engine, or application on a wireless telecommunications device or stand-alone electronic device;
+
+(6) Watch a video or movie on a wireless telecommunications device or standalone electronic device other than watching data related to the navigation of such vehicle;
+
+(7) Record, post, send, or broadcast video, including a video conference on a wireless telecommunications device or stand-alone electronic device: provided, that such prohibition does not apply to electronic devices used for the sole purpose of continuously recording or broadcasting video within or outside of the motor vehicle; or
+
+(8) Actively play any game on a wireless telecommunications device or stand-alone electronic device.
+
+(f) While operating a commercial motor vehicle on any highway of this state, no driver may:
+
+(1) Use more than a single button on a wireless telecommunications device to initiate or terminate a voice communication; or
+
+(2) Reach for a wireless telecommunications device or stand-alone electronic device in such a manner that requires the driver to:
+
+A. No longer be in a seated driving position; or
+
+B. No longer be properly restrained by a safety belt.
+
+(g) Each violation of this section shall constitute a separate offense.
+
+(h) It is a misdemeanor for any driver to violate any of the provisions of this section. Every driver convicted of a misdemeanor for a
+violation of any of the provisions of this section shall be punished as follows:
+
+(1) For a first conviction with no prior conviction of and no plea of no contest accepted to a charge of violating this section within the previous 24-month period, as measured from the date of any prior conviction or plea, a fine of not more than one hundred dollars ($100.00);
+
+(2) For a second conviction within a 24-month period, as measured from the date of any prior conviction or plea, a fine of not more than two hundred dollars ($200.00);
+
+(3) For a third or subsequent conviction within a 24-month period, as measured from the date of any prior conviction or plea:
+
+A. A fine of not more than three hundred fifty dollars ($350.00);
+
+B. Three points on the driver’s record maintained by the Division of Motor Vehicles; and
+
+C. At the court’s discretion, suspension of the driver’s license for a period of ninety days;
+
+(4) Any driver who causes physical harm to property as the proximate result of committing a violation of this section is guilty of a misdemeanor punishable up to thirty days in jail or a fine not less than one hundred dollars ($100.00) and not more than five hundred dollars ($500.00);
+
+(5) Any driver who causes serious physical harm to another person as the proximate result of committing a violation of this section shall be punished in accordance with West Virginia Code 17C-14-15(h)(5).
+
+(6) Any driver who causes the death of another as the proximate result of committing a violation of this section is guilty of negligent homicide and shall be punished in accordance with West Virginia Code 17C-5-1.
+
+(i) The Department of Transportation shall cause to be erected signs upon any highway entering the state of West Virginia on which a welcome to West Virginia sign is posted, and any other highway where the Division of Highways deems appropriate, posted at a distance of not more than one mile from each border crossing, each sign to bear an inscription clearly communicating to motorists entering the state that texting, or the use of a wireless communication device without hands-free equipment, is illegal within this state.
+
+(j) Nothing contained in this section shall be construed to authorize seizure of a cell phone or electronic device by any law-enforcement agency.
+
+(k) No policy providing liability coverage for personal lines insurance shall contain a provision which may be used to deny coverage or exclude payment of any legal damages recoverable by law for injuries proximately caused by a violation of this section, as long as such amounts are within the coverage limits of the insured.
+
+(l) This section shall not apply to:
+
+(1) Drivers reporting to state, county, or local authorities a traffic accident, medical emergency, fire, an actual or potential criminal or delinquent act, or a road condition that causes an immediate and serious traffic or safety hazard;
+
+(2) An employee or contractor of a utility services provider acting within the scope of his or her employment while responding to a utility emergency;
+
+(3) A driver operating a commercial vehicle while using a mobile data terminal that transmits and receives data;
+
+(4) A law-enforcement officer, firefighter, emergency medical services personnel, ambulance driver, or other similarly employed public safety first responder during the performance of his or her official duties; or
+
+(5) While in a motor vehicle that is lawfully parked.
+
+(m) This section does not supersede the provisions of West Virginia Code 17B-2-3a or any more restrictive provisions for drivers of commercial motor vehicles prescribed either by the provisions of West Virginia Code 17E-1-1 et seq. or by federal law or rule.
+
+(WVaC 17C-14-15)

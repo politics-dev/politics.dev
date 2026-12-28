@@ -1,0 +1,634 @@
+{
+ "us-va-chesterfield-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 871,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter transition, county administrator, budget, departments, planning and zoning boards",
+    "first": 92,
+    "last": 156,
+    "sections": 43
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, definitions, severability, section titles, general penalty, fines and costs",
+    "first": 160,
+    "last": 165,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02-county-property-and-purchasing.md",
+    "label": "Chapter 2. County property and purchasing",
+    "name": "County property and purchasing",
+    "about": "Procurement methods, bids, county property, pay plan, personnel appeals, unclaimed property",
+    "first": 174,
+    "last": 214,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-amusement-and-gaming-permits.md",
+    "label": "Chapter 3. Amusement and gaming permits",
+    "name": "Amusement and gaming permits",
+    "about": "Minors' access, permits, police deposits, bonds, illegal gambling, charitable gaming",
+    "first": 219,
+    "last": 250,
+    "sections": 31
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control-and-dog-licenses.md",
+    "label": "Chapter 4. Animal control and dog licenses",
+    "name": "Animal control and dog licenses",
+    "about": "Dead animals, running at large, dog licenses, vaccinations, rabies, animal bites",
+    "first": 256,
+    "last": 286,
+    "sections": 28
+   },
+   {
+    "key": "5",
+    "file": "05-building-code-and-blight.md",
+    "label": "Chapter 5. Building code and blight",
+    "name": "Building code and blight",
+    "about": "Building permits, unsafe structures, blight abatement, land bank, appeals, trade certifications",
+    "first": 289,
+    "last": 308,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-business-license-tax.md",
+    "label": "Chapter 6. Business license tax",
+    "name": "Business license tax",
+    "about": "License taxes by business type, due dates, enterprise zone relief, peddlers, fortune-tellers",
+    "first": 312,
+    "last": 363,
+    "sections": 51
+   },
+   {
+    "key": "7",
+    "file": "07-voting-precincts-and-polling-places.md",
+    "label": "Chapter 7. Voting precincts and polling places",
+    "name": "Voting precincts and polling places",
+    "about": "Central absentee precinct, precinct boundaries, polling places, satellite absentee voting",
+    "first": 366,
+    "last": 380,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-stormwater-management-and-fees.md",
+    "label": "Chapter 8. Stormwater management and fees",
+    "name": "Stormwater management and fees",
+    "about": "Stormwater permits, management plans, land-disturbance permits, utility fee, performance bond",
+    "first": 388,
+    "last": 419,
+    "sections": 32
+   },
+   {
+    "key": "9",
+    "file": "09-taxes-and-tax-exemptions-1.md",
+    "label": "Chapter 9. Taxes and tax exemptions (part 1 of 2)",
+    "name": "Taxes and tax exemptions",
+    "about": "Real estate tax exemptions, historic rehab, veterans, vehicle tax relief, machinery rebates",
+    "part": 1,
+    "parts": 2,
+    "first": 454,
+    "last": 521,
+    "sections": 65
+   },
+   {
+    "key": "9",
+    "file": "09-taxes-and-tax-exemptions-2.md",
+    "label": "Chapter 9. Taxes and tax exemptions (part 2 of 2)",
+    "name": "Taxes and tax exemptions",
+    "about": "Local sales tax, collection rules, jail fees, service districts, lodging business closing",
+    "part": 2,
+    "parts": 2,
+    "first": 522,
+    "last": 621,
+    "sections": 97
+   },
+   {
+    "key": "10",
+    "file": "10-fire-prevention-code.md",
+    "label": "Chapter 10. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire code amendments, open burning, protection systems, propane, ambulance fees, hazardous materials",
+    "first": 624,
+    "last": 651,
+    "sections": 28
+   },
+   {
+    "key": "11",
+    "file": "11-landfills-litter-and-weeds.md",
+    "label": "Chapter 11. Landfills, litter and weeds",
+    "name": "Landfills, litter and weeds",
+    "about": "Landfill siting approval, litter, vehicle covers, weeds and grass, leaf pickup, recycling",
+    "first": 660,
+    "last": 705,
+    "sections": 45
+   },
+   {
+    "key": "12",
+    "file": "12-sewage-and-private-wells.md",
+    "label": "Chapter 12. Sewage and private wells",
+    "name": "Sewage and private wells",
+    "about": "Approved sewage methods, onsite sewage systems, private wells, unlawful discharges, home-prepared food",
+    "first": 712,
+    "last": 728,
+    "sections": 17
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-and-vehicle-rules.md",
+    "label": "Chapter 13. Traffic and vehicle rules",
+    "name": "Traffic and vehicle rules",
+    "about": "Motor vehicle law, parking rules, vehicle license fees, inoperable and abandoned vehicles",
+    "first": 738,
+    "last": 774,
+    "sections": 31
+   },
+   {
+    "key": "14",
+    "file": "14-public-offenses-and-conduct.md",
+    "label": "Chapter 14. Public offenses and conduct",
+    "name": "Public offenses and conduct",
+    "about": "Bad checks, firearms, pneumatic guns, minors' curfew, loud noise, public indecency",
+    "first": 776,
+    "last": 812,
+    "sections": 33
+   },
+   {
+    "key": "15",
+    "file": "15-regulated-businesses-and-alarms-1.md",
+    "label": "Chapter 15. Regulated businesses and alarms (part 1 of 2)",
+    "name": "Regulated businesses and alarms",
+    "about": "False alarm fees, cable franchises, massage therapists, clinic facilities, massage hours, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 835,
+    "last": 907,
+    "sections": 70
+   },
+   {
+    "key": "15",
+    "file": "15-regulated-businesses-and-alarms-2.md",
+    "label": "Chapter 15. Regulated businesses and alarms (part 2 of 2)",
+    "name": "Regulated businesses and alarms",
+    "about": "Adult business permits, public indecency, dealer bonds, taxicab permits, dress code",
+    "part": 2,
+    "parts": 2,
+    "first": 908,
+    "last": 992,
+    "sections": 82
+   },
+   {
+    "key": "16",
+    "file": "16-street-names-and-house-numbers.md",
+    "label": "Chapter 16. Street names and house numbers",
+    "name": "Street names and house numbers",
+    "about": "Street naming standards, street signs, building numbering, number placement, fees",
+    "first": 996,
+    "last": 1009,
+    "sections": 14
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-wastewater-utility-1.md",
+    "label": "Chapter 18. Water and wastewater utility (part 1 of 2)",
+    "name": "Water and wastewater utility",
+    "about": "Utility connections, water conservation, billing liens, oversized facility refunds, pretreatment standards",
+    "part": 1,
+    "parts": 2,
+    "first": 1023,
+    "last": 1080,
+    "sections": 58
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-wastewater-utility-2.md",
+    "label": "Chapter 18. Water and wastewater utility (part 2 of 2)",
+    "name": "Water and wastewater utility",
+    "about": "Industrial waste permits, grease interceptors, compliance reports, backflow, water emergency restrictions, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1081,
+    "last": 1121,
+    "sections": 41
+   },
+   {
+    "key": "20",
+    "file": "20-parks-and-recreation.md",
+    "label": "Chapter 20. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, amplified sound, fires, vehicles, wildlife, park penalties",
+    "first": 1124,
+    "last": 1156,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a $10 license tax, and the tag lasts only while rabies shots are current. Dogs may not run loose, and on county land they need a leash.",
+    "sections": [
+     278,
+     273,
+     266
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 4-36",
+      "file": "04-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 273,
+      "name": "§ 4-31",
+      "file": "04-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 266,
+      "name": "§ 4-23",
+      "file": "04-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash must go in receptacles provided for it or in authorized facilities, not left where it endangers health. Motels, apartments and shopping centers must supply covered, leak-proof containers and collection.",
+    "sections": [
+     677,
+     665
+    ],
+    "cites": [
+     {
+      "n": 677,
+      "name": "§ 11-31",
+      "file": "11-landfills-litter-and-weeds.md"
+     },
+     {
+      "n": 665,
+      "name": "§ 11-6",
+      "file": "11-landfills-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Occupied residential lawns under half an acre: 12 inches maximum. Other occupied or vacant lots in subdivisions or non-farm zones: 18 inches maximum. Pastures and farmland are excepted.",
+    "sections": [
+     678
+    ],
+    "cites": [
+     {
+      "n": 678,
+      "name": "§ 11-32",
+      "file": "11-landfills-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Anyone under 18 may not be on county streets or public places from 11 p.m. to daylight without a parent or adult in charge. Work, school, religious and civic events are excepted.",
+    "sections": [
+     795
+    ],
+    "cites": [
+     {
+      "n": 795,
+      "name": "§ 14-19",
+      "file": "14-public-offenses-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "From 11:01 p.m. to 7 a.m., no sound from a device may be plainly audible inside another person's home or 50 feet off the property. Gatherings of ten or more are held to this limit too.",
+    "sections": [
+     804
+    ],
+    "cites": [
+     {
+      "n": 804,
+      "name": "§ 14-27",
+      "file": "14-public-offenses-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens are poultry. Poultry may not run at large beyond the land where it is kept, and that land's boundary line counts as the fence.",
+    "sections": [
+     257,
+     264
+    ],
+    "cites": [
+     {
+      "n": 257,
+      "name": "§ 4-2",
+      "file": "04-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 264,
+      "name": "§ 4-21",
+      "file": "04-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals where at least 80% of receipts come from stays of 92 days or less must register yearly by January 31 with the commissioner of the revenue.",
+    "sections": [
+     553,
+     558
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 9-183",
+      "file": "09-taxes-and-tax-exemptions-2.md"
+     },
+     {
+      "n": 558,
+      "name": "§ 9-188",
+      "file": "09-taxes-and-tax-exemptions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official can order an owner to remove, repair or secure a building that endangers safety or has a visible defacement, with at least 30 days to act.",
+    "sections": [
+     294,
+     298
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 5-6",
+      "file": "05-building-code-and-blight.md"
+     },
+     {
+      "n": 298,
+      "name": "§ 5-7.3",
+      "file": "05-building-code-and-blight.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit fees are set in Sec. 5-5 under the state building code, and work under $500 may be exempt from the fee. No building permit issues unless the land complies with Chapter 8.",
+    "sections": [
+     293,
+     410
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 5-5",
+      "file": "05-building-code-and-blight.md"
+     },
+     {
+      "n": 410,
+      "name": "§ 8-58",
+      "file": "08-stormwater-management-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning tree and garden trimmings on your property needs a written permit valid 30 days, from Fire & EMS, applied for 15 days ahead (Fire Code 307.2.2). Debris burning needs a permit too (Fire Code 307.2.3).",
+    "sections": [
+     634,
+     635
+    ],
+    "cites": [
+     {
+      "n": 634,
+      "name": "§ 307.2.2",
+      "file": "10-fire-prevention-code.md"
+     },
+     {
+      "n": 635,
+      "name": "§ 307.2.3",
+      "file": "10-fire-prevention-code.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Permissible fireworks may not be possessed, stored, sold or used in the county (Fire Code 5601.1.3.1). Displays need a permit, applied for at least 15 days ahead (Fire Code 5608.2).",
+    "sections": [
+     638
+    ],
+    "cites": [
+     {
+      "n": 638,
+      "name": "§ 901.6.4",
+      "file": "10-fire-prevention-code.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may be driven only on the roads the county lists for Lucy Corr Village, such as Arbor Spring Drive.",
+    "sections": [
+     752
+    ],
+    "cites": [
+     {
+      "n": 752,
+      "name": "§ 13-22",
+      "file": "13-traffic-and-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles must be kept inside or screened from ground-level view on agricultural, residential, office or commercial land. A vehicle being actively restored may stay if screened.",
+    "sections": [
+     770
+    ],
+    "cites": [
+     {
+      "n": 770,
+      "name": "§ 13-62",
+      "file": "13-traffic-and-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds are accessory structures. Those built after June 22, 2016 near a private well need 50 feet of setback, or 10 feet without soil-based termite treatment.",
+    "sections": [
+     728,
+     719
+    ],
+    "cites": [
+     {
+      "n": 728,
+      "name": "§ 12-53",
+      "file": "12-sewage-and-private-wells.md"
+     },
+     {
+      "n": 719,
+      "name": "§ 12-11",
+      "file": "12-sewage-and-private-wells.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Residential well users may use well water to fill pools, but may not connect the well to county water.",
+    "sections": [
+     1039
+    ],
+    "cites": [
+     {
+      "n": 1039,
+      "name": "§ 18-24",
+      "file": "18-water-and-wastewater-utility-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A business with a place of business in the county needs a county license for each business and location. Home-based massage must also meet home-occupation rules.",
+    "sections": [
+     313,
+     892
+    ],
+    "cites": [
+     {
+      "n": 313,
+      "name": "§ 6-2",
+      "file": "06-business-license-tax.md"
+     },
+     {
+      "n": 892,
+      "name": "§ 15-94",
+      "file": "15-regulated-businesses-and-alarms-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers selling goods need a $250 license per license tax year, unless they sell only items they grew or produced, such as eggs or vegetables.",
+    "sections": [
+     361,
+     313
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 6-48",
+      "file": "06-business-license-tax.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 6-2",
+      "file": "06-business-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A canine or crossbreed is dangerous if it bit, attacked or injured a person or a non-dog pet, or killed any companion animal. The test is conduct, not breed.",
+    "sections": [
+     264
+    ],
+    "cites": [
+     {
+      "n": 264,
+      "name": "§ 4-21",
+      "file": "04-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "For a county rule with no set penalty: a fine up to $2,500, up to 30 days in jail, or both. Each day the violation continues counts as a separate offense.",
+    "sections": [
+     164
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 1-5",
+      "file": "01-code-rules-and-penalties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Virginia Uniform Statewide Building Code, which governs building permits and violations: adopted in § 5-5.",
+   "The state stormwater management regulations, which govern land-disturbing work: adopted in § 8-46."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 12,
+   "noise": 5,
+   "trash-and-burning": 51,
+   "parking-and-vehicles": 31,
+   "traffic": 61,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 52,
+   "zoning": 32,
+   "housing-and-rentals": 20,
+   "nuisances": 19,
+   "home-business": 2,
+   "business-licenses": 210,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 26,
+   "utilities": 168,
+   "taxes-and-fees": 203,
+   "parks-and-public-property": 35,
+   "public-offenses": 94,
+   "health": 55,
+   "emergencies": 6,
+   "enforcement": 107,
+   "government": 180
+  }
+ }
+}

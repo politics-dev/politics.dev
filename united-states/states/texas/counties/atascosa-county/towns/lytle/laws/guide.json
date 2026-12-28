@@ -1,0 +1,628 @@
+{
+ "us-tx-lytle/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 958,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, numbering system, Ordinance 349",
+    "first": 13,
+    "last": 20,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "How the code is cited, definitions, repeals, severability, general penalty",
+    "first": 29,
+    "last": 45,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-and-records.md",
+    "label": "Chapter 2. City administration and records",
+    "name": "City administration and records",
+    "about": "Officers and boards, police disciplinary rules, contracts, governmental immunity, records",
+    "first": 65,
+    "last": 113,
+    "sections": 39
+   },
+   {
+    "key": "4",
+    "file": "04.md",
+    "label": "Chapter 4",
+    "name": "",
+    "about": "Location restrictions, required fee, collection, punishment, extended hours",
+    "first": 120,
+    "last": 125,
+    "sections": 5
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal control officer, impoundment, rabies procedures, running at large, permits",
+    "first": 131,
+    "last": 149,
+    "sections": 17
+   },
+   {
+    "key": "8",
+    "file": "08-building-codes-and-repairs.md",
+    "label": "Chapter 8. Building codes and repairs",
+    "name": "Building codes and repairs",
+    "about": "Chemical toilets at construction sites, residential and existing building codes, asbestos surveys, hearings",
+    "first": 169,
+    "last": 219,
+    "sections": 45
+   },
+   {
+    "key": "10",
+    "file": "10-solicitors-and-adult-businesses.md",
+    "label": "Chapter 10. Solicitors and adult businesses",
+    "name": "Solicitors and adult businesses",
+    "about": "Solicitor permits, adult business licenses, nude model studios, adult motels",
+    "first": 229,
+    "last": 283,
+    "sections": 53
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "National Incident Management System, emergency plan, director duties, liability, funds",
+    "first": 289,
+    "last": 297,
+    "sections": 9
+   },
+   {
+    "key": "14",
+    "file": "14-elections.md",
+    "label": "Chapter 14. Elections",
+    "name": "Elections",
+    "about": "Mayor and council elections, ballot boxes, early voting, polling places, voting machines",
+    "first": 301,
+    "last": 314,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-weeds-trash-and-nuisances.md",
+    "label": "Chapter 16. Weeds, trash and nuisances",
+    "name": "Weeds, trash and nuisances",
+    "about": "Weed and trash abatement, junked vehicles, noise limits, nuisance notices",
+    "first": 326,
+    "last": 363,
+    "sections": 36
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "Fire marshal, certificate of occupancy denial, payment and award notices, penalties",
+    "first": 371,
+    "last": 385,
+    "sections": 14
+   },
+   {
+    "key": "20",
+    "file": "20-flood-damage-prevention.md",
+    "label": "Chapter 20. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, variances, floodways, subdivision standards, penalties",
+    "first": 395,
+    "last": 426,
+    "sections": 30
+   },
+   {
+    "key": "22",
+    "file": "22-fair-housing.md",
+    "label": "Chapter 22. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination rules, financing, brokerage, intimidation, complaints, penalties",
+    "first": 431,
+    "last": 445,
+    "sections": 14
+   },
+   {
+    "key": "24",
+    "file": "24.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Commission duties, guidelines, permits, hearings, standards, maintenance, removal",
+    "first": 454,
+    "last": 475,
+    "sections": 20
+   },
+   {
+    "key": "26",
+    "file": "26-vandalism-graffiti-and-firearms.md",
+    "label": "Chapter 26. Vandalism, graffiti and firearms",
+    "name": "Vandalism, graffiti and firearms",
+    "about": "Vandalism rewards, graffiti removal and liens, discharge of firearms, loaded shotguns",
+    "first": 483,
+    "last": 502,
+    "sections": 18
+   },
+   {
+    "key": "28",
+    "file": "28-municipal-court.md",
+    "label": "Chapter 28. Municipal court",
+    "name": "Municipal court",
+    "about": "Court creation, judge and clerk, collection fees, court funds, related offenses",
+    "first": 512,
+    "last": 534,
+    "sections": 21
+   },
+   {
+    "key": "30",
+    "file": "30-city-park-rules.md",
+    "label": "Chapter 30. City park rules",
+    "name": "City park rules",
+    "about": "Park hours, glass ban, horses, tennis courts, pavilion rules, liability",
+    "first": 540,
+    "last": 551,
+    "sections": 10
+   },
+   {
+    "key": "32",
+    "file": "32-garbage-and-trash.md",
+    "label": "Chapter 32. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Collection requirements, containers, charges, brush, dumping, accumulation of waste",
+    "first": 555,
+    "last": 568,
+    "sections": 13
+   },
+   {
+    "key": "34",
+    "file": "34-street-work-and-addresses.md",
+    "label": "Chapter 34. Street work and addresses",
+    "name": "Street work and addresses",
+    "about": "Trench permits, house numbers, drain trash ban, network nodes, insurance",
+    "first": 590,
+    "last": 665,
+    "sections": 65
+   },
+   {
+    "key": "36",
+    "file": "36-subdivisions-and-plats.md",
+    "label": "Chapter 36. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat submission, street and curb specs, easements, driveways, performance bonds",
+    "first": 689,
+    "last": 773,
+    "sections": 73
+   },
+   {
+    "key": "38",
+    "file": "38-utility-taxes-and-impact-fees.md",
+    "label": "Chapter 38. Utility taxes and impact fees",
+    "name": "Utility taxes and impact fees",
+    "about": "Gas and electric taxes, tax collector, impact fee calculations, credits, refunds",
+    "first": 782,
+    "last": 831,
+    "sections": 49
+   },
+   {
+    "key": "40",
+    "file": "40-traffic-and-parking.md",
+    "label": "Chapter 40. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, school zones, stop signs, no-parking streets, golf carts, heavy trucks",
+    "first": 847,
+    "last": 933,
+    "sections": 77
+   },
+   {
+    "key": "42",
+    "file": "42-fences-water-and-utilities.md",
+    "label": "Chapter 42. Fences, water and utilities",
+    "name": "Fences, water and utilities",
+    "about": "Fence rules, water drilling permits, emergency water reduction, utility rates, franchise",
+    "first": 962,
+    "last": 1052,
+    "sections": 90
+   },
+   {
+    "key": "44",
+    "file": "44-tree-preservation.md",
+    "label": "Chapter 44. Tree preservation",
+    "name": "Tree preservation",
+    "about": "Tree permits, preservation plans, planting standards, mitigation fund, root protection",
+    "first": 1057,
+    "last": 1085,
+    "sections": 29
+   },
+   {
+    "key": "46",
+    "file": "46-1.md",
+    "label": "Chapter 46 (part 1 of 2)",
+    "name": "",
+    "about": "Definitions, membership, rezoning procedure, boundaries, height, parking, area rules, annual fee",
+    "part": 1,
+    "parts": 2,
+    "first": 1103,
+    "last": 1204,
+    "sections": 90
+   },
+   {
+    "key": "46",
+    "file": "46-2.md",
+    "label": "Chapter 46 (part 2 of 2)",
+    "name": "",
+    "about": "Bulky and unacceptable waste, collection rates, audits, service continuity, insurance",
+    "part": 2,
+    "parts": 2,
+    "first": 1205,
+    "last": 1313,
+    "sections": 108
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as domestic fowl. Domestic fowl may not be allowed to run at large inside city limits; violating this is a misdemeanor. The sections shown do not say whether keeping them is allowed.",
+    "sections": [
+     132,
+     148
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 6-2",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 6-90",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, high grass, trash and debris on any lot, vacant or built on, are public nuisances. Owners and tenants of lots abutting an alley may not let weeds grow past 12 inches to the alley centerline.",
+    "sections": [
+     326,
+     328
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "§ 16-19",
+      "file": "16-weeds-trash-and-nuisances.md"
+     },
+     {
+      "n": 328,
+      "name": "§ 16-21",
+      "file": "16-weeds-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is banned. Sound over 90 dBA continuous from 7 a.m. to 10 p.m., or over 65 dBA from 10 p.m. to 7 a.m., is presumed a violation, measured at the point of annoyance.",
+    "sections": [
+     334,
+     335
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 16-55",
+      "file": "16-weeds-trash-and-nuisances.md"
+     },
+     {
+      "n": 335,
+      "name": "§ 16-56",
+      "file": "16-weeds-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On a street or public place, motor homes, campers, boats and unattached trailers may not stay over 48 hours or be parked for storage, washing or repair.",
+    "sections": [
+     890
+    ],
+    "cites": [
+     {
+      "n": 890,
+      "name": "§ 40-235",
+      "file": "40-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use streets posted 35 mph or less if the driver is licensed, the cart has lights, mirrors and brakes, and it stays off sidewalks.",
+    "sections": [
+     856
+    ],
+    "cites": [
+     {
+      "n": 856,
+      "name": "§ 40-3",
+      "file": "40-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle with no current plate or inspection that is wrecked or inoperable for 30 days on private property is a junked vehicle. After notice, the owner has 10 days to remove it or request a hearing.",
+    "sections": [
+     344,
+     348
+    ],
+    "cites": [
+     {
+      "n": 344,
+      "name": "§ 16-101",
+      "file": "16-weeds-trash-and-nuisances.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 16-104",
+      "file": "16-weeds-trash-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before building, moving in, or altering a structure. This covers sheds, garages, fences, decks, carports, hot tubs and pools. Pools under 24 inches deep are exempt. Impact fees must be paid first.",
+    "sections": [
+     173,
+     809
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 8-48",
+      "file": "08-building-codes-and-repairs.md"
+     },
+     {
+      "n": 809,
+      "name": "§ 38-123",
+      "file": "38-utility-taxes-and-impact-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage needs a building permit before it is built, moved in or structurally altered. Moving a prebuilt structure into city limits needs a moving permit from the city secretary.",
+    "sections": [
+     173
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 8-48",
+      "file": "08-building-codes-and-repairs.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Building an in-ground or above-ground pool needs a building permit. Pools under 24 inches deep are exempt. In drought stages, pools must be covered when not in use, and filling new pools is restricted.",
+    "sections": [
+     173,
+     1016,
+     1018
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 8-48",
+      "file": "08-building-codes-and-repairs.md"
+     },
+     {
+      "n": 1016,
+      "name": "Demand reduction measures",
+      "file": "42-fences-water-and-utilities.md"
+     },
+     {
+      "n": 1018,
+      "name": "Stage IV Restrictions",
+      "file": "42-fences-water-and-utilities.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1 single-family districts, customary home occupations are a permitted use. One unlighted sign up to three square feet, attached flat to the building, is allowed. Other districts and the full definition are not in the text shown.",
+    "sections": [
+     1139
+    ],
+    "cites": [
+     {
+      "n": 1139,
+      "name": "§ 46-188",
+      "file": "46-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a permit to sell door to door?",
+    "a": "Yes. Solicitors, canvassers and peddlers need a valid city permit to go onto private residences. They may not visit before 9 a.m., after 8:30 p.m., or on Sundays, unless the occupant asked them to come.",
+    "sections": [
+     241,
+     242
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "§ 10-91",
+      "file": "10-solicitors-and-adult-businesses.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 10-92",
+      "file": "10-solicitors-and-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Texas law now bars cities and counties from enforcing a curfew for anyone under 18, except in an emergency. This code still lists one: Minors under 17 may not be in public from 11 p.m. to 6 a.m. Sunday to Thursday, or 11:59 p.m. to 6 a.m. Friday and Saturday.",
+    "sections": [
+     492,
+     493,
+     494
+    ],
+    "cites": [
+     {
+      "n": "370.008",
+      "name": "Tex. Local Gov't Code § 370.008",
+      "file": "../../../../../../laws/statutes/LG/370.md"
+     },
+     {
+      "n": 492,
+      "name": "§ 26-104",
+      "file": "26-vandalism-graffiti-and-firearms.md"
+     },
+     {
+      "n": 493,
+      "name": "§ 26-105",
+      "file": "26-vandalism-graffiti-and-firearms.md"
+     },
+     {
+      "n": 494,
+      "name": "§ 26-106",
+      "file": "26-vandalism-graffiti-and-firearms.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings with deteriorated supports, fire or wind damage, parts that may fall, or no clear exit to ground level are unfit for habitation.",
+    "sections": [
+     204
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 8-331",
+      "file": "08-building-codes-and-repairs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents must use city trash collection and pay its charges. Bulky waste up to four cubic yards is collected monthly if placed within three feet of the curb.",
+    "sections": [
+     558,
+     560,
+     1255
+    ],
+    "cites": [
+     {
+      "n": 558,
+      "name": "§ 32-22",
+      "file": "32-garbage-and-trash.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 32-24",
+      "file": "32-garbage-and-trash.md"
+     },
+     {
+      "n": 1255,
+      "name": "(b) Bulky Waste Collection",
+      "file": "46-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines for fire safety, zoning, health or refuse dumping violations can reach $2,000. Other violations can be fined up to $500. Each day a violation continues is a separate offense. Municipal court hears these cases.",
+    "sections": [
+     41,
+     513
+    ],
+    "cites": [
+     {
+      "n": 41,
+      "name": "§ 1-13",
+      "file": "01-general-code-rules.md"
+     },
+     {
+      "n": 513,
+      "name": "§ 28-2",
+      "file": "28-municipal-court.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Flood Insurance Study (FEMA, 1977) that sets the city's flood hazard areas, adopted by reference in § 20-25."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 39,
+   "fences": 3,
+   "noise": 8,
+   "trash-and-burning": 58,
+   "parking-and-vehicles": 45,
+   "traffic": 46,
+   "streets-and-sidewalks": 108,
+   "building-and-permits": 95,
+   "zoning": 129,
+   "housing-and-rentals": 40,
+   "nuisances": 41,
+   "home-business": 1,
+   "business-licenses": 59,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 14,
+   "signs": 7,
+   "utilities": 227,
+   "taxes-and-fees": 94,
+   "parks-and-public-property": 27,
+   "public-offenses": 32,
+   "health": 38,
+   "emergencies": 59,
+   "enforcement": 110,
+   "government": 158
+  }
+ }
+}

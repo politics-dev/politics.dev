@@ -1,0 +1,720 @@
+{
+ "us-va-caroline-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 695,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, effective date, repealer, legislation saved from repeal, severability",
+    "first": 15,
+    "last": 19,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-voting-precincts.md",
+    "label": "Chapter 5. Voting precincts",
+    "name": "Voting precincts",
+    "about": "Election districts, voting precincts, polling places, precinct boundaries",
+    "first": 24,
+    "last": 33,
+    "sections": 10
+   },
+   {
+    "key": "7",
+    "file": "07-emergency-management.md",
+    "label": "Chapter 7. Emergency management",
+    "name": "Emergency management",
+    "about": "Organization of county emergency services and management",
+    "first": 35,
+    "last": 35,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-industrial-development-authority.md",
+    "label": "Chapter 10. Industrial development authority",
+    "name": "Industrial development authority",
+    "about": "Creation of industrial development authority, powers under state bond act",
+    "first": 38,
+    "last": 39,
+    "sections": 2
+   },
+   {
+    "key": "13",
+    "file": "13-planning-commission.md",
+    "label": "Chapter 13. Planning commission",
+    "name": "Planning commission",
+    "about": "Commission creation, six members, appointments, powers and duties",
+    "first": 42,
+    "last": 43,
+    "sections": 2
+   },
+   {
+    "key": "15",
+    "file": "15-fire-and-rescue-services.md",
+    "label": "Chapter 15. Fire and rescue services",
+    "name": "Fire and rescue services",
+    "about": "Fire and rescue department, volunteers, junior firefighters, DUI response costs",
+    "first": 47,
+    "last": 60,
+    "sections": 14
+   },
+   {
+    "key": "21",
+    "file": "21-animal-control.md",
+    "label": "Chapter 21. Animal control",
+    "name": "Animal control",
+    "about": "Dog licenses, dogs killing livestock, rabid dogs, exotic animals, dehorning",
+    "first": 68,
+    "last": 115,
+    "sections": 45
+   },
+   {
+    "key": "25",
+    "file": "25.md",
+    "label": "Chapter 25",
+    "name": "",
+    "about": "Permit fees, applicant investigation, permit revocation, financial reports, audit fees",
+    "first": 118,
+    "last": 124,
+    "sections": 7
+   },
+   {
+    "key": "29",
+    "file": "29-building-permit-fees.md",
+    "label": "Chapter 29. Building permit fees",
+    "name": "Building permit fees",
+    "about": "Fee schedule for homes, accessory structures, reinspections, refunds, permit cancellation",
+    "first": 128,
+    "last": 135,
+    "sections": 7
+   },
+   {
+    "key": "34",
+    "file": "34-bad-check-fee.md",
+    "label": "Chapter 34. Bad check fee",
+    "name": "Bad check fee",
+    "about": "Fee for bad checks and drafts paid to county",
+    "first": 140,
+    "last": 140,
+    "sections": 1
+   },
+   {
+    "key": "37",
+    "file": "37-court-fees-and-assessments.md",
+    "label": "Chapter 37. Court fees and assessments",
+    "name": "Court fees and assessments",
+    "about": "Processing fees, security fees, electronic summons costs, criminal and traffic cases",
+    "first": 143,
+    "last": 149,
+    "sections": 7
+   },
+   {
+    "key": "45",
+    "file": "45-erosion-and-floodplain-rules.md",
+    "label": "Chapter 45. Erosion and floodplain rules",
+    "name": "Erosion and floodplain rules",
+    "about": "Erosion plans, floodplain districts, flood elevation standards, floodplain permits, penalties",
+    "first": 152,
+    "last": 184,
+    "sections": 32
+   },
+   {
+    "key": "49",
+    "file": "49.md",
+    "label": "Chapter 49",
+    "name": "",
+    "about": "Permit required, hours, persons under 18, property permission, penalties",
+    "first": 187,
+    "last": 195,
+    "sections": 9
+   },
+   {
+    "key": "50",
+    "file": "50-fireworks-rules.md",
+    "label": "Chapter 50. Fireworks rules",
+    "name": "Fireworks rules",
+    "about": "Fireworks use ban, display permits, exemptions, violations and penalties",
+    "first": 198,
+    "last": 205,
+    "sections": 7
+   },
+   {
+    "key": "51",
+    "file": "51-ambulance-service-fees.md",
+    "label": "Chapter 51. Ambulance service fees",
+    "name": "Ambulance service fees",
+    "about": "Fees for emergency medical services and ambulance transport",
+    "first": 207,
+    "last": 207,
+    "sections": 1
+   },
+   {
+    "key": "52",
+    "file": "52-handgun-permit-charge.md",
+    "label": "Chapter 52. Handgun permit charge",
+    "name": "Handgun permit charge",
+    "about": "Charge on handgun permit applications under state code",
+    "first": 209,
+    "last": 209,
+    "sections": 1
+   },
+   {
+    "key": "53",
+    "file": "53-hazardous-material-cleanup-costs.md",
+    "label": "Chapter 53. Hazardous material cleanup costs",
+    "name": "Hazardous material cleanup costs",
+    "about": "Billing for cleanup costs after hazardous materials incidents",
+    "first": 211,
+    "last": 211,
+    "sections": 1
+   },
+   {
+    "key": "56",
+    "file": "56-hunting-and-firearm-discharge.md",
+    "label": "Chapter 56. Hunting and firearm discharge",
+    "name": "Hunting and firearm discharge",
+    "about": "Hunting rules, firearm discharge limits, exemptions, violations and penalties",
+    "first": 214,
+    "last": 215,
+    "sections": 2
+   },
+   {
+    "key": "62",
+    "file": "62-civil-case-assessment.md",
+    "label": "Chapter 62. Civil case assessment",
+    "name": "Civil case assessment",
+    "about": "Assessment added to civil court fees, use of funds",
+    "first": 219,
+    "last": 221,
+    "sections": 3
+   },
+   {
+    "key": "68",
+    "file": "68-noise-rules.md",
+    "label": "Chapter 68. Noise rules",
+    "name": "Noise rules",
+    "about": "Noise limits, vehicle noise, entertainment venues, aircraft, hardship permits, penalties",
+    "first": 224,
+    "last": 238,
+    "sections": 15
+   },
+   {
+    "key": "72",
+    "file": "72-open-burning.md",
+    "label": "Chapter 72. Open burning",
+    "name": "Open burning",
+    "about": "Open burning bans, exemptions, permitted burning, burn permits, penalties",
+    "first": 241,
+    "last": 248,
+    "sections": 8
+   },
+   {
+    "key": "74",
+    "file": "74-parks-and-recreation.md",
+    "label": "Chapter 74. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park damage, animal protection, vehicle parking, park hours, fires, picnic pavilions",
+    "first": 251,
+    "last": 266,
+    "sections": 16
+   },
+   {
+    "key": "77",
+    "file": "77-property-cleanup-and-adult-businesses.md",
+    "label": "Chapter 77. Property cleanup and adult businesses",
+    "name": "Property cleanup and adult businesses",
+    "about": "Cleanup liens, sheriff permits, escort agencies, public nudity, children's access",
+    "first": 275,
+    "last": 314,
+    "sections": 40
+   },
+   {
+    "key": "80",
+    "file": "80-county-purchasing-rules.md",
+    "label": "Chapter 80. County purchasing rules",
+    "name": "County purchasing rules",
+    "about": "Competitive bidding, small purchases, contract bonds, debarment, bid protests, ethics",
+    "first": 317,
+    "last": 343,
+    "sections": 27
+   },
+   {
+    "key": "85",
+    "file": "85-road-names-and-addresses.md",
+    "label": "Chapter 85. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming, road name signs, address numbers, grid system, base lines",
+    "first": 346,
+    "last": 360,
+    "sections": 15
+   },
+   {
+    "key": "89",
+    "file": "89-prohibited-acts-and-exemptions.md",
+    "label": "Chapter 89. Prohibited acts and exemptions",
+    "name": "Prohibited acts and exemptions",
+    "about": "Prohibited acts, exemptions, violations and penalties, statutory authority",
+    "first": 364,
+    "last": 366,
+    "sections": 3
+   },
+   {
+    "key": "92",
+    "file": "92-sewer-system-1.md",
+    "label": "Chapter 92. Sewer system (part 1 of 2)",
+    "name": "Sewer system",
+    "about": "Sewer connection fees, septic systems, connection permits, service shutoffs, late charges",
+    "part": 1,
+    "parts": 2,
+    "first": 382,
+    "last": 447,
+    "sections": 64
+   },
+   {
+    "key": "92",
+    "file": "92-sewer-system-2.md",
+    "label": "Chapter 92. Sewer system (part 2 of 2)",
+    "name": "Sewer system",
+    "about": "Pretreatment rules, wastewater discharge permits, enforcement, surcharges, search warrants",
+    "part": 2,
+    "parts": 2,
+    "first": 448,
+    "last": 500,
+    "sections": 52
+   },
+   {
+    "key": "95",
+    "file": "95-solid-waste-and-recycling.md",
+    "label": "Chapter 95. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Transfer station rules, disposal fees, collection permits, unlawful dumping, penalties",
+    "first": 503,
+    "last": 516,
+    "sections": 12
+   },
+   {
+    "key": "100",
+    "file": "100-special-service-district.md",
+    "label": "Chapter 100. Special service district",
+    "name": "Special service district",
+    "about": "District boundaries, board powers, tax levy, facilities, construction, benefits",
+    "first": 520,
+    "last": 524,
+    "sections": 5
+   },
+   {
+    "key": "103",
+    "file": "103-property-taxes-1.md",
+    "label": "Chapter 103. Property taxes (part 1 of 2)",
+    "name": "Property taxes",
+    "about": "Tax imposition, exemptions, return deadlines, vehicle tax proration, reassessment notices",
+    "part": 1,
+    "parts": 2,
+    "first": 541,
+    "last": 634,
+    "sections": 93
+   },
+   {
+    "key": "103",
+    "file": "103-property-taxes-2.md",
+    "label": "Chapter 103. Property taxes (part 2 of 2)",
+    "name": "Property taxes",
+    "about": "Gratuities, advertising limits, discounts, treasurer duties, penalties, business incentives",
+    "part": 2,
+    "parts": 2,
+    "first": 635,
+    "last": 707,
+    "sections": 71
+   },
+   {
+    "key": "108",
+    "file": "108-private-roads-and-golf-carts.md",
+    "label": "Chapter 108. Private roads and golf carts",
+    "name": "Private roads and golf carts",
+    "about": "Private roads, golf carts, parking limits, fire lanes, parking fines",
+    "first": 715,
+    "last": 738,
+    "sections": 22
+   },
+   {
+    "key": "112",
+    "file": "112-water-and-sewer-service.md",
+    "label": "Chapter 112. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Connections, meters, deposits, charges, liens, construction standards",
+    "first": 752,
+    "last": 821,
+    "sections": 69
+   },
+   {
+    "key": "115",
+    "file": "115.md",
+    "label": "Chapter 115",
+    "name": "",
+    "about": "Filling covers, cable television franchise articles, eminent domain",
+    "first": 824,
+    "last": 856,
+    "sections": 26
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog, and must it be leashed?",
+    "a": "Dogs four months or older need a County license ($10, or $5 if spayed or neutered), tagged on the collar. Dogs may not roam off the owner's property uncontrolled.",
+    "sections": [
+     74,
+     82
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ 21-2",
+      "file": "21-animal-control.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 21-8",
+      "file": "21-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits for work that disturbs land need an approved erosion and sediment control plan submitted with the application. Land disturbances under 2,500 square feet are exempt.",
+    "sections": [
+     156,
+     153
+    ],
+    "cites": [
+     {
+      "n": 156,
+      "name": "§ 45-5",
+      "file": "45-erosion-and-floodplain-rules.md"
+     },
+     {
+      "n": 153,
+      "name": "§ 45-2",
+      "file": "45-erosion-and-floodplain-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Only permitted commercial haulers may collect and dispose of trash, garbage or sludge in the County. Each needs a permit and vehicle decal.",
+    "sections": [
+     508
+    ],
+    "cites": [
+     {
+      "n": 508,
+      "name": "§ 95-6",
+      "file": "95-solid-waste-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds in platted subdivisions or residential, business or industrial zones must be kept down. At 15 inches or taller, the County may order cutting and bill the owner.",
+    "sections": [
+     281,
+     282
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 77-7",
+      "file": "77-property-cleanup-and-adult-businesses.md"
+     },
+     {
+      "n": 282,
+      "name": "§ 77-8",
+      "file": "77-property-cleanup-and-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound projecting from one property into another can't exceed the Table I limits or the ambient level by more than 3 decibels. Festival music: 8 hours in 24 maximum.",
+    "sections": [
+     227,
+     191
+    ],
+    "cites": [
+     {
+      "n": 227,
+      "name": "§ 68-3",
+      "file": "68-noise-rules.md"
+     },
+     {
+      "n": 191,
+      "name": "§ 49-5",
+      "file": "49.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves and yard trimmings may be burned on your property at least 300 feet from occupied buildings, after notifying County Communications. Garbage and rubber or petroleum materials are banned.",
+    "sections": [
+     246,
+     244
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 72-6",
+      "file": "72-open-burning.md"
+     },
+     {
+      "n": 244,
+      "name": "§ 72-4",
+      "file": "72-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks displays need a permit and run only 8 a.m. to 11 p.m. (Dec 31: midnight to 12:15 a.m. too). Maximum four per parcel a year.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "C. Fireworks displays permitted pursuant to…",
+      "file": "50-fireworks-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts only on designated highways posted 25 mph or less, by drivers 18 or older with a valid license, and with a slow-moving emblem.",
+    "sections": [
+     728,
+     730
+    ],
+    "cites": [
+     {
+      "n": 728,
+      "name": "§ 108-14",
+      "file": "108-private-roads-and-golf-carts.md"
+     },
+     {
+      "n": 730,
+      "name": "§ 108-16",
+      "file": "108-private-roads-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle must stay inside a fully enclosed building on residential, agricultural or commercial land. One may stay outside if covered or screened from view.",
+    "sections": [
+     284,
+     286
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 77-10",
+      "file": "77-property-cleanup-and-adult-businesses.md"
+     },
+     {
+      "n": 286,
+      "name": "§ 77-12",
+      "file": "77-property-cleanup-and-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is banned; breed alone never makes a dog dangerous. A dog that bites or injures a person, dog or cat, or kills one, is dangerous, subject to exceptions.",
+    "sections": [
+     92,
+     93
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 21-15.1",
+      "file": "21-animal-control.md"
+     },
+     {
+      "n": 93,
+      "name": "Animals",
+      "file": "21-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds, detached garages and workshops need a permit: $0.08 per square foot, $50 minimum.",
+    "sections": [
+     130
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "(b) Accessory structures (storage sheds,…",
+      "file": "29-building-permit-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home-based businesses must apply for a County license; without another office, the home counts as the place of business.",
+    "sections": [
+     642
+    ],
+    "cites": [
+     {
+      "n": 642,
+      "name": "§ 103-94",
+      "file": "103-property-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, who sell and deliver goods without a regular place of business, must apply for a County business license.",
+    "sections": [
+     642,
+     664
+    ],
+    "cites": [
+     {
+      "n": 642,
+      "name": "§ 103-94",
+      "file": "103-property-taxes-2.md"
+     },
+     {
+      "n": 664,
+      "name": "§ 103-108",
+      "file": "103-property-taxes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "In unincorporated areas, the Building Official investigates; the Board may order repair, demolition or removal after notice. A structure not continuously occupied for 30 days, if unsecured, is deemed unsafe.",
+    "sections": [
+     276,
+     288
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 77-2",
+      "file": "77-property-cleanup-and-adult-businesses.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 77-14",
+      "file": "77-property-cleanup-and-adult-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking a commercial vehicle, trailer or semi-trailer is banned on listed residential streets, such as Travers Street and Gallant Fox Way.",
+    "sections": [
+     737
+    ],
+    "cites": [
+     {
+      "n": 737,
+      "name": "§ 108-23",
+      "file": "108-private-roads-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of chapter 85 carry up to $2,500 or 12 months jail. Erosion violations are Class 3 misdemeanors, fined up to $500.",
+    "sections": [
+     360,
+     183
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 85-15",
+      "file": "85-road-names-and-addresses.md"
+     },
+     {
+      "n": 183,
+      "name": "§ 45-28",
+      "file": "45-erosion-and-floodplain-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Part III (Virginia Maintenance Code) of the Uniform Statewide Building Code: adopted by reference in § 77-35.",
+   "Code of Virginia, title 46.2 (motor vehicles and traffic law): adopted by reference in § 108-10."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 6,
+   "fences": 1,
+   "noise": 18,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 29,
+   "traffic": 20,
+   "streets-and-sidewalks": 20,
+   "building-and-permits": 53,
+   "zoning": 21,
+   "housing-and-rentals": 2,
+   "nuisances": 25,
+   "home-business": 1,
+   "business-licenses": 68,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 11,
+   "signs": 1,
+   "utilities": 211,
+   "taxes-and-fees": 206,
+   "parks-and-public-property": 16,
+   "public-offenses": 33,
+   "health": 45,
+   "emergencies": 47,
+   "enforcement": 92,
+   "government": 112
+  }
+ }
+}

@@ -1,0 +1,680 @@
+{
+ "us-va-king-george-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1130,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Explanation of chapter and section numbering system",
+    "first": 17,
+    "last": 17,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, definitions, catchlines, severability, prior ordinances, amendments, penalties",
+    "first": 34,
+    "last": 45,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-purchasing-and-fees.md",
+    "label": "Chapter 2. County purchasing and fees",
+    "name": "County purchasing and fees",
+    "about": "Safety agencies, officer bonuses, court and jail fees, purchasing, surplus property, ethics",
+    "first": 51,
+    "last": 106,
+    "sections": 53
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control-and-dog-licenses.md",
+    "label": "Chapter 3. Animal control and dog licenses",
+    "name": "Animal control and dog licenses",
+    "about": "Animal control officers, pound, impoundment, dangerous dogs, livestock damage, tags, pets",
+    "first": 114,
+    "last": 157,
+    "sections": 42
+   },
+   {
+    "key": "4",
+    "file": "04-building-inspection-and-permits.md",
+    "label": "Chapter 4. Building inspection and permits",
+    "name": "Building inspection and permits",
+    "about": "Contractor registration, building, electrical, plumbing permits, demolition, nuisance abatement, board of appeals",
+    "first": 162,
+    "last": 184,
+    "sections": 21
+   },
+   {
+    "key": "5",
+    "file": "05-1.md",
+    "label": "Chapter 5 (part 1 of 2)",
+    "name": "",
+    "about": "Supervisor districts, elections, elected school board, permit hearings, violations, injunctions",
+    "part": 1,
+    "parts": 2,
+    "first": 192,
+    "last": 234,
+    "sections": 37
+   },
+   {
+    "key": "5",
+    "file": "05-2.md",
+    "label": "Chapter 5 (part 2 of 2)",
+    "name": "",
+    "about": "Stormwater management program, erosion and sediment plans, permits, fees, performance bonds",
+    "part": 2,
+    "parts": 2,
+    "first": 235,
+    "last": 306,
+    "sections": 63
+   },
+   {
+    "key": "7",
+    "file": "07.md",
+    "label": "Chapter 7",
+    "name": "",
+    "about": "Board creation, member appointment and terms, meetings, investment duties, budgeting, salary",
+    "first": 316,
+    "last": 327,
+    "sections": 12
+   },
+   {
+    "key": "8",
+    "file": "08-business-license-tax.md",
+    "label": "Chapter 8. Business license tax",
+    "name": "Business license tax",
+    "about": "License requirement, gross receipts, assessments, appeals, recordkeeping, license fees",
+    "first": 331,
+    "last": 352,
+    "sections": 22
+   },
+   {
+    "key": "9",
+    "file": "09-towing-and-vehicle-fees.md",
+    "label": "Chapter 9. Towing and vehicle fees",
+    "name": "Towing and vehicle fees",
+    "about": "Authorized tow operators, rotation system, towing board, insurance, load escape, appeals",
+    "first": 358,
+    "last": 396,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-firearms-noise-and-nuisances.md",
+    "label": "Chapter 10. Firearms, noise and nuisances",
+    "name": "Firearms, noise and nuisances",
+    "about": "Firearms, hunting seasons, noise ordinance, nuisances, no-wake zone, property disposition and sales",
+    "first": 401,
+    "last": 420,
+    "sections": 20
+   },
+   {
+    "key": "11",
+    "file": "11.md",
+    "label": "Chapter 11",
+    "name": "",
+    "about": "Prohibited hours, overnight parking, equipment tampering, intoxicants, trash disposal, fireworks",
+    "first": 424,
+    "last": 432,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-precious-metal-and-coin-dealers.md",
+    "label": "Chapter 12. Precious metal and coin dealers",
+    "name": "Precious metal and coin dealers",
+    "about": "Dealer licenses, purchase and sales records, seller identification, prohibited purchases, bonds",
+    "first": 436,
+    "last": 456,
+    "sections": 21
+   },
+   {
+    "key": "13",
+    "file": "13-solid-waste-and-road-names.md",
+    "label": "Chapter 13. Solid waste and road names",
+    "name": "Solid waste and road names",
+    "about": "Refuse containers, separation, fees, golf carts, road names, property numbering",
+    "first": 461,
+    "last": 537,
+    "sections": 61
+   },
+   {
+    "key": "14",
+    "file": "14-local-taxes-and-incentives-1.md",
+    "label": "Chapter 14. Local taxes and incentives (part 1 of 2)",
+    "name": "Local taxes and incentives",
+    "about": "Household goods exemption, nonprofit real estate exemption, surplus tax refunds, penalties, interest",
+    "part": 1,
+    "parts": 2,
+    "first": 551,
+    "last": 641,
+    "sections": 82
+   },
+   {
+    "key": "14",
+    "file": "14-local-taxes-and-incentives-2.md",
+    "label": "Chapter 14. Local taxes and incentives (part 2 of 2)",
+    "name": "Local taxes and incentives",
+    "about": "Cigarette tax stamps, vending machine sales, technology business incentives, performance agreements",
+    "part": 2,
+    "parts": 2,
+    "first": 642,
+    "last": 711,
+    "sections": 66
+   },
+   {
+    "key": "15",
+    "file": "15-grease-control-and-water-shortages.md",
+    "label": "Chapter 15. Grease control and water shortages",
+    "name": "Grease control and water shortages",
+    "about": "Grease control devices, discharge limits, water shortage declarations, installer licenses",
+    "first": 717,
+    "last": 748,
+    "sections": 31
+   },
+   {
+    "key": "b1",
+    "file": "b01-zoning-general-rules.md",
+    "label": "Chapter 1 (second numbering). Zoning general rules",
+    "name": "Zoning general rules",
+    "about": "Zoning purpose, applicability, district boundaries, nonconformities, vested rights, effective date",
+    "first": 821,
+    "last": 838,
+    "sections": 18
+   },
+   {
+    "key": "b2",
+    "file": "b02-planning-commission-and-enforcement.md",
+    "label": "Chapter 2 (second numbering). Planning commission and enforcement",
+    "name": "Planning commission and enforcement",
+    "about": "Planning commission membership and powers, meetings, complaints, violation notices, penalties, fees",
+    "first": 839,
+    "last": 852,
+    "sections": 13
+   },
+   {
+    "key": "b3",
+    "file": "b03-zoning-procedures-and-site-plans.md",
+    "label": "Chapter 3 (second numbering). Zoning procedures and site plans",
+    "name": "Zoning procedures and site plans",
+    "about": "Hearings and notice, conditional zoning, site plan requirements, appeals, reconsiderations, approval validity",
+    "first": 854,
+    "last": 902,
+    "sections": 45
+   },
+   {
+    "key": "b4",
+    "file": "b04-zoning-districts.md",
+    "label": "Chapter 4 (second numbering). Zoning districts",
+    "name": "Zoning districts",
+    "about": "Agricultural district names, height rules, setbacks, dimensional standards, planned developments",
+    "first": 903,
+    "last": 936,
+    "sections": 33
+   },
+   {
+    "key": "b5",
+    "file": "b05-overlay-districts-and-uses-1.md",
+    "label": "Chapter 5 (second numbering). Overlay districts and uses (part 1 of 2)",
+    "name": "Overlay districts and uses",
+    "about": "Resource protection areas, lot size, floodplain overlay, flood maps, elevation standards",
+    "part": 1,
+    "parts": 2,
+    "first": 938,
+    "last": 972,
+    "sections": 35
+   },
+   {
+    "key": "b5",
+    "file": "b05-overlay-districts-and-uses-2.md",
+    "label": "Chapter 5 (second numbering). Overlay districts and uses (part 2 of 2)",
+    "name": "Overlay districts and uses",
+    "about": "Highway corridor overlay, military compatibility overlay, noise limits, utility design, use matrix",
+    "part": 2,
+    "parts": 2,
+    "first": 973,
+    "last": 995,
+    "sections": 22
+   },
+   {
+    "key": "b7",
+    "file": "b07-specific-use-standards-1.md",
+    "label": "Chapter 7 (second numbering). Specific use standards (part 1 of 3)",
+    "name": "Specific use standards",
+    "about": "Agriculture, residential dwellings, home occupations, campgrounds, stables, minor utilities",
+    "part": 1,
+    "parts": 3,
+    "first": 996,
+    "last": 1056,
+    "sections": 59
+   },
+   {
+    "key": "b7",
+    "file": "b07-specific-use-standards-2.md",
+    "label": "Chapter 7 (second numbering). Specific use standards (part 2 of 3)",
+    "name": "Specific use standards",
+    "about": "Adult uses, EV charging, battery storage, data centers, vehicle sales, drive-through stacking",
+    "part": 2,
+    "parts": 3,
+    "first": 1057,
+    "last": 1107,
+    "sections": 51
+   },
+   {
+    "key": "b7",
+    "file": "b07-specific-use-standards-3.md",
+    "label": "Chapter 7 (second numbering). Specific use standards (part 3 of 3)",
+    "name": "Specific use standards",
+    "about": "Small-scale solar energy rules, height limits, screening, inspections, decommissioning, lighting",
+    "part": 3,
+    "parts": 3,
+    "first": 1108,
+    "last": 1119,
+    "sections": 10
+   },
+   {
+    "key": "b8",
+    "file": "b08-buffers-parking-and-signs.md",
+    "label": "Chapter 8 (second numbering). Buffers, parking and signs",
+    "name": "Buffers, parking and signs",
+    "about": "Transitional buffers, parking reductions, loading design, sign permits and exemptions, industrial noise",
+    "first": 1120,
+    "last": 1213,
+    "sections": 89
+   },
+   {
+    "key": "b9",
+    "file": "b09-nonconforming-uses-and-structures.md",
+    "label": "Chapter 9 (second numbering). Nonconforming uses and structures",
+    "name": "Nonconforming uses and structures",
+    "about": "Nonconforming lots of record, structures, buildings, improvements, repairs and maintenance",
+    "first": 1214,
+    "last": 1216,
+    "sections": 3
+   },
+   {
+    "key": "b10",
+    "file": "b10-subdivision-rules.md",
+    "label": "Chapter 10 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Lot shape, access, alleys, sidewalks, homeowners associations, plat review, fees",
+    "first": 1217,
+    "last": 1286,
+    "sections": 70
+   },
+   {
+    "key": "b11",
+    "file": "b11-1.md",
+    "label": "Chapter 11 (second numbering) (part 1 of 2)",
+    "name": "",
+    "about": "Zoning abbreviations, overlay terms, land use categories, definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 1287,
+    "last": 1311,
+    "sections": 17
+   },
+   {
+    "key": "b11",
+    "file": "b11-2.md",
+    "label": "Chapter 11 (second numbering) (part 2 of 2)",
+    "name": "",
+    "about": "Cable franchise terms, public access channels, system construction, performance bond, forfeiture",
+    "part": 2,
+    "parts": 2,
+    "first": 1312,
+    "last": 1388,
+    "sections": 74
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Hosts must register yearly with the county unless licensed as real estate, hotel or B&B operator. Limits: 2 people per bedroom, stays of one night to 30 consecutive days.",
+    "sections": [
+     1027,
+     1028
+    ],
+    "cites": [
+     {
+      "n": 1027,
+      "name": "(B) Registration and other requirements",
+      "file": "b07-specific-use-standards-1.md"
+     },
+     {
+      "n": 1028,
+      "name": "(C) Use regulations",
+      "file": "b07-specific-use-standards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping chickens on land with a home is residential agriculture, allowed by right in R-1 and R-2 zones. The excerpts shown give no flock limit or permit.",
+    "sections": [
+     1297,
+     995
+    ],
+    "cites": [
+     {
+      "n": 1297,
+      "name": "§ 11-4-1",
+      "file": "b11-1.md"
+     },
+     {
+      "n": 995,
+      "name": "Division 3. use matrix",
+      "file": "b05-overlay-districts-and-uses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog has killed or seriously injured a person, or kept up behavior already found dangerous. Court-found dangerous dogs need a $50 certificate and collar tag within 10 days.",
+    "sections": [
+     129,
+     132
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "Animals",
+      "file": "03-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 132,
+      "name": "Animals",
+      "file": "03-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Can my dog run loose?",
+    "a": "Dogs may not run loose April through July, or year-round in listed zones, major subdivisions, parks and school grounds. Fines: $50, $100, then $150.",
+    "sections": [
+     130,
+     129
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 3-47",
+      "file": "03-animal-control-and-dog-licenses.md"
+     },
+     {
+      "n": 129,
+      "name": "Animals",
+      "file": "03-animal-control-and-dog-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is barred within 1,000 feet of a school in session without written fire official approval. All open burning is banned during a declared drought.",
+    "sections": [
+     300,
+     302
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 6.5-14",
+      "file": "05-2.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 6.5-16",
+      "file": "05-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be sold, stored, used or possessed, except at a permitted public display. Setting them off at Dahlgren Wayside Recreational Area is a Class 1 misdemeanor.",
+    "sections": [
+     303,
+     432
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 6.5-17",
+      "file": "05-2.md"
+     },
+     {
+      "n": 432,
+      "name": "§ 11-29",
+      "file": "11.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts and utility vehicles may drive only on designated roads posted 25 mph or less, with a licensed driver, a slow-moving emblem and working lights after dark.",
+    "sections": [
+     500,
+     501
+    ],
+    "cites": [
+     {
+      "n": 500,
+      "name": "§ 13.5-32",
+      "file": "13-solid-waste-and-road-names.md"
+     },
+     {
+      "n": 501,
+      "name": "§ 13.5-33",
+      "file": "13-solid-waste-and-road-names.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Class B home businesses: up to 500 sq. ft. or 40% of the home, whichever is greater; 2 outside workers; 10 customers at once. Class C needs 5 acres.",
+    "sections": [
+     1026,
+     1025
+    ],
+    "cites": [
+     {
+      "n": 1026,
+      "name": "§ 7-3-10",
+      "file": "b07-specific-use-standards-1.md"
+     },
+     {
+      "n": 1025,
+      "name": "(C) Hours of Operation",
+      "file": "b07-specific-use-standards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit to construct or alter a structure carries a fee based on construction cost. Signs need a sign permit before they are installed or altered.",
+    "sections": [
+     173,
+     1161
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 4-44",
+      "file": "04-building-inspection-and-permits.md"
+     },
+     {
+      "n": 1161,
+      "name": "(1) Sign Permit Required",
+      "file": "b08-buffers-parking-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations with no set penalty are Class 1 misdemeanors: up to 12 months in jail and a $2,500 fine. Each day a violation continues is a separate offense.",
+    "sections": [
+     45
+    ],
+    "cites": [
+     {
+      "n": 45,
+      "name": "§ 1-12",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants must apply for a county license and pay $500 a year. Every license carries a $25 minimum fee.",
+    "sections": [
+     336,
+     351
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 8-3",
+      "file": "08-business-license-tax.md"
+     },
+     {
+      "n": 351,
+      "name": "§ 8-9",
+      "file": "08-business-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe or abandoned buildings and mobile homes count as public nuisances. The county can remove an immediate threat, or sue the owner to fix or remove it.",
+    "sections": [
+     181,
+     411
+    ],
+    "cites": [
+     {
+      "n": 181,
+      "name": "§ 4-52",
+      "file": "04-building-inspection-and-permits.md"
+     },
+     {
+      "n": 411,
+      "name": "§ 10-10",
+      "file": "10-firearms-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "The noise ordinance exempts sounds such as church bells and sporting events. Non-hunting gunfire from 10 p.m. to 6 a.m. is capped at 65 dBA.",
+    "sections": [
+     406
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 10-8",
+      "file": "10-firearms-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What is the permit fee for a swimming pool?",
+    "a": "Pool permit fees are based on the water surface plus any walkway around the pool.",
+    "sections": [
+     176
+    ],
+    "cites": [
+     {
+      "n": 176,
+      "name": "§ 4-47",
+      "file": "04-building-inspection-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Only recreational vehicle storage lots are covered: grass parking areas must be kept at 6 inches or less.",
+    "sections": [
+     1070
+    ],
+    "cites": [
+     {
+      "n": 1070,
+      "name": "§ 7-5-12",
+      "file": "b07-specific-use-standards-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The Virginia Construction Code, the state building code, is adopted by reference in § 4-21.",
+   "Code of Virginia, title 46.2 (motor vehicle and traffic law), is adopted by reference in § 9-43."
+  ],
+  "topics": {
+   "pets-and-animals": 58,
+   "yards-and-weeds": 7,
+   "fences": 13,
+   "noise": 14,
+   "trash-and-burning": 33,
+   "parking-and-vehicles": 61,
+   "traffic": 23,
+   "streets-and-sidewalks": 54,
+   "building-and-permits": 63,
+   "zoning": 394,
+   "housing-and-rentals": 24,
+   "nuisances": 18,
+   "home-business": 6,
+   "business-licenses": 109,
+   "alcohol-and-tobacco": 34,
+   "fire-and-fireworks": 27,
+   "signs": 30,
+   "utilities": 131,
+   "taxes-and-fees": 173,
+   "parks-and-public-property": 21,
+   "public-offenses": 32,
+   "health": 35,
+   "emergencies": 60,
+   "enforcement": 122,
+   "government": 166
+  }
+ }
+}

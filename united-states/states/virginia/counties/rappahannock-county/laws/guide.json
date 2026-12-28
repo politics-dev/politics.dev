@@ -1,0 +1,741 @@
+{
+ "us-va-rappahannock-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 634,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code adoption, severability, general penalty, legislative findings, public hearings",
+    "first": 3,
+    "last": 11,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-workforce-program.md",
+    "label": "Chapter 4. Workforce program",
+    "name": "Workforce program",
+    "about": "Workforce program creation, participation, limited work authorization",
+    "first": 14,
+    "last": 16,
+    "sections": 3
+   },
+   {
+    "key": "5",
+    "file": "05-court-services-program.md",
+    "label": "Chapter 5. Court services program",
+    "name": "Court services program",
+    "about": "Program creation, policy board, budget, participation, Rappahannock-Rapidan court division",
+    "first": 18,
+    "last": 19,
+    "sections": 2
+   },
+   {
+    "key": "15",
+    "file": "15-election-districts.md",
+    "label": "Chapter 15. Election districts",
+    "name": "Election districts",
+    "about": "Reapportionment, district boundaries, magisterial districts, precincts, number of officers",
+    "first": 23,
+    "last": 34,
+    "sections": 11
+   },
+   {
+    "key": "16",
+    "file": "16-school-board-elections.md",
+    "label": "Chapter 16. School board elections",
+    "name": "School board elections",
+    "about": "Election district selection for staggered school board terms",
+    "first": 37,
+    "last": 40,
+    "sections": 4
+   },
+   {
+    "key": "18",
+    "file": "18-emergency-management.md",
+    "label": "Chapter 18. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency operations plan, county emergency services, appointments",
+    "first": 44,
+    "last": 46,
+    "sections": 2
+   },
+   {
+    "key": "22",
+    "file": "22-member-benefits-and-taxes.md",
+    "label": "Chapter 22. Member benefits and taxes",
+    "name": "Member benefits and taxes",
+    "about": "Benefit entitlement, participation, sovereign immunity, member vehicle and personal property tax rates",
+    "first": 49,
+    "last": 60,
+    "sections": 9
+   },
+   {
+    "key": "30",
+    "file": "30-board-meetings-and-procedure.md",
+    "label": "Chapter 30. Board meetings and procedure",
+    "name": "Board meetings and procedure",
+    "about": "Meeting agendas, public hearing conduct, motions, bringing matters before the board",
+    "first": 63,
+    "last": 66,
+    "sections": 4
+   },
+   {
+    "key": "36",
+    "file": "36-employee-retirement-plans.md",
+    "label": "Chapter 36. Employee retirement plans",
+    "name": "Employee retirement plans",
+    "about": "Deferred compensation plan, retirement trust, plan administrator, contributions, eligibility, participation",
+    "first": 70,
+    "last": 95,
+    "sections": 23
+   },
+   {
+    "key": "40",
+    "file": "40-social-services-board.md",
+    "label": "Chapter 40. Social services board",
+    "name": "Social services board",
+    "about": "Board membership, five members, county residency requirements",
+    "first": 97,
+    "last": 97,
+    "sections": 1
+   },
+   {
+    "key": "43",
+    "file": "43-purchasing-and-bidding.md",
+    "label": "Chapter 43. Purchasing and bidding",
+    "name": "Purchasing and bidding",
+    "about": "Purchasing procedures, purchasing agent, posting copies, ethics provisions",
+    "first": 99,
+    "last": 105,
+    "sections": 7
+   },
+   {
+    "key": "47",
+    "file": "47-authority-board-and-powers.md",
+    "label": "Chapter 47. Authority board and powers",
+    "name": "Authority board and powers",
+    "about": "Authority establishment, board membership, meetings, quorum, powers, financial audits, purposes",
+    "first": 107,
+    "last": 114,
+    "sections": 8
+   },
+   {
+    "key": "49",
+    "file": "49-school-board.md",
+    "label": "Chapter 49. School board",
+    "name": "School board",
+    "about": "School board authority, composition, term of office, election timing",
+    "first": 118,
+    "last": 121,
+    "sections": 4
+   },
+   {
+    "key": "57",
+    "file": "57-authority-articles-and-purpose.md",
+    "label": "Chapter 57. Authority articles and purpose",
+    "name": "Authority articles and purpose",
+    "about": "Authority creation, articles of incorporation, certificate of amendment, existence period, succeeding members",
+    "first": 124,
+    "last": 129,
+    "sections": 6
+   },
+   {
+    "key": "65",
+    "file": "65-animals-and-dogs.md",
+    "label": "Chapter 65. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Livestock protection, dog vaccination, dog tax, kennels, dangerous dogs, penalties",
+    "first": 133,
+    "last": 168,
+    "sections": 28
+   },
+   {
+    "key": "68",
+    "file": "68-site-monitoring-and-disclosures.md",
+    "label": "Chapter 68. Site monitoring and disclosures",
+    "name": "Site monitoring and disclosures",
+    "about": "Prohibitions, site monitoring, public notice, complaints, financial responsibility, reimbursement, rezoning disclosures",
+    "first": 171,
+    "last": 185,
+    "sections": 15
+   },
+   {
+    "key": "71",
+    "file": "71-building-code-and-permits.md",
+    "label": "Chapter 71. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building official powers, permit fees, code appeals board",
+    "first": 190,
+    "last": 192,
+    "sections": 3
+   },
+   {
+    "key": "74",
+    "file": "74-unsafe-buildings-and-upkeep.md",
+    "label": "Chapter 74. Unsafe buildings and upkeep",
+    "name": "Unsafe buildings and upkeep",
+    "about": "Owner maintenance duties, complaints, hearings, county repairs and securing buildings, liens, penalties",
+    "first": 195,
+    "last": 202,
+    "sections": 8
+   },
+   {
+    "key": "78",
+    "file": "78-cable-television-franchises.md",
+    "label": "Chapter 78. Cable television franchises",
+    "name": "Cable television franchises",
+    "about": "Nonrefundable cable television franchise application fee, renewals, transfers",
+    "first": 204,
+    "last": 204,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "90-compliance-and-complaints.md",
+    "label": "Chapter 90. Compliance and complaints",
+    "name": "Compliance and complaints",
+    "about": "Policy, required proof, complaint procedure, investigations, compliance officer",
+    "first": 208,
+    "last": 215,
+    "sections": 7
+   },
+   {
+    "key": "94",
+    "file": "94-fireworks-and-open-burning.md",
+    "label": "Chapter 94. Fireworks and open burning",
+    "name": "Fireworks and open burning",
+    "about": "Fireworks bans, burn permits, inspections, extinguishment authority, violations and penalties",
+    "first": 218,
+    "last": 231,
+    "sections": 12
+   },
+   {
+    "key": "95",
+    "file": "95-restitution-and-liability-fees.md",
+    "label": "Chapter 95. Restitution and liability fees",
+    "name": "Restitution and liability fees",
+    "about": "Statutory violations subject to restitution, personal liability fee, additional remedies",
+    "first": 237,
+    "last": 238,
+    "sections": 2
+   },
+   {
+    "key": "98",
+    "file": "98-erosion-and-sediment-control.md",
+    "label": "Chapter 98. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion control program, land-disturbing plans, permits, fees, inspections, violations, appeals",
+    "first": 242,
+    "last": 258,
+    "sections": 16
+   },
+   {
+    "key": "103",
+    "file": "103-fee-schedule.md",
+    "label": "Chapter 103. Fee schedule",
+    "name": "Fee schedule",
+    "about": "Fee assessment, collection, use of funds, amended fee amounts",
+    "first": 262,
+    "last": 276,
+    "sections": 11
+   },
+   {
+    "key": "109",
+    "file": "109-concealed-handgun-permits.md",
+    "label": "Chapter 109. Concealed handgun permits",
+    "name": "Concealed handgun permits",
+    "about": "Concealed handgun permit applications, circuit court clerk, state code section",
+    "first": 281,
+    "last": 281,
+    "sections": 1
+   },
+   {
+    "key": "111",
+    "file": "111-septic-systems-and-health-hazards.md",
+    "label": "Chapter 111. Septic systems and health hazards",
+    "name": "Septic systems and health hazards",
+    "about": "Alternative septic systems, maintenance and monitoring plans, abating health or safety menaces",
+    "first": 286,
+    "last": 289,
+    "sections": 4
+   },
+   {
+    "key": "117",
+    "file": "117-hunting-near-highways.md",
+    "label": "Chapter 117. Hunting near highways",
+    "name": "Hunting near highways",
+    "about": "Hunting near highways prohibited, definitions, violations and penalties",
+    "first": 292,
+    "last": 293,
+    "sections": 2
+   },
+   {
+    "key": "123",
+    "file": "123-county-library.md",
+    "label": "Chapter 123. County library",
+    "name": "County library",
+    "about": "Library system, library board, trustee powers, terms, library tax",
+    "first": 297,
+    "last": 301,
+    "sections": 4
+   },
+   {
+    "key": "143",
+    "file": "143-trash-and-solid-waste.md",
+    "label": "Chapter 143. Trash and solid waste",
+    "name": "Trash and solid waste",
+    "about": "Solid waste removal, inoperable vehicles, disposal places, prohibited waste, recycling, penalties",
+    "first": 304,
+    "last": 315,
+    "sections": 12
+   },
+   {
+    "key": "147",
+    "file": "147-subdivision-of-land.md",
+    "label": "Chapter 147. Subdivision of land",
+    "name": "Subdivision of land",
+    "about": "Plat approval, road construction, utility easements, lot size and yard rules, penalties",
+    "first": 318,
+    "last": 394,
+    "sections": 75
+   },
+   {
+    "key": "151",
+    "file": "151-local-taxes-1.md",
+    "label": "Chapter 151. Local taxes (part 1 of 2)",
+    "name": "Local taxes",
+    "about": "Recordation tax, agricultural and forestal district valuation, tax relief income tests, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 400,
+    "last": 505,
+    "sections": 88
+   },
+   {
+    "key": "151",
+    "file": "151-local-taxes-2.md",
+    "label": "Chapter 151. Local taxes (part 2 of 2)",
+    "name": "Local taxes",
+    "about": "Solar equipment tax exemption, late penalties, interest, retail dealer rules, contraband seizures",
+    "part": 2,
+    "parts": 2,
+    "first": 506,
+    "last": 542,
+    "sections": 34
+   },
+   {
+    "key": "155",
+    "file": "155-certificate-requirements.md",
+    "label": "Chapter 155. Certificate requirements",
+    "name": "Certificate requirements",
+    "about": "Certificate required, fees, appeals, exemptions, temporary certification, violations and penalties",
+    "first": 544,
+    "last": 553,
+    "sections": 10
+   },
+   {
+    "key": "162",
+    "file": "162-traffic-and-parking.md",
+    "label": "Chapter 162. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "State traffic law, highway designations, parking violations, towing, penalties",
+    "first": 556,
+    "last": 562,
+    "sections": 7
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-ordinance-1.md",
+    "label": "Chapter 170. Zoning ordinance (part 1 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Zoning districts, map, use limits, lot sizes, maximum density, open space",
+    "part": 1,
+    "parts": 6,
+    "first": 568,
+    "last": 596,
+    "sections": 28
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-ordinance-2.md",
+    "label": "Chapter 170. Zoning ordinance (part 2 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Yard and height rules, district uses, family subdivisions, temporary mobile homes, floodplain",
+    "part": 2,
+    "parts": 6,
+    "first": 597,
+    "last": 629,
+    "sections": 32
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-ordinance-3.md",
+    "label": "Chapter 170. Zoning ordinance (part 3 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Overlay districts, special use conditions, permit time limits, renewals, revocation",
+    "part": 3,
+    "parts": 6,
+    "first": 630,
+    "last": 659,
+    "sections": 30
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-ordinance-4.md",
+    "label": "Chapter 170. Zoning ordinance (part 4 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Accessory uses, home occupations, nonconforming lots, sign permits, design standards",
+    "part": 4,
+    "parts": 6,
+    "first": 660,
+    "last": 707,
+    "sections": 46
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-ordinance-5.md",
+    "label": "Chapter 170. Zoning ordinance (part 5 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Cell tower permits and standards, facility removal, noise and vibration limits, appeals",
+    "part": 5,
+    "parts": 6,
+    "first": 709,
+    "last": 749,
+    "sections": 39
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-ordinance-6.md",
+    "label": "Chapter 170. Zoning ordinance (part 6 of 6)",
+    "name": "Zoning ordinance",
+    "about": "Site development plans, zoning enforcement, appeals, variances, zoning permits, violations",
+    "part": 6,
+    "parts": 6,
+    "first": 750,
+    "last": 776,
+    "sections": 26
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a county license tag and a current rabies vaccination to run off their owner's property. Dangerous dogs must be leashed and muzzled off property.",
+    "sections": [
+     134,
+     148,
+     161
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 65-2",
+      "file": "65-animals-and-dogs.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 65-16",
+      "file": "65-animals-and-dogs.md"
+     },
+     {
+      "n": 161,
+      "name": "§ 65-29",
+      "file": "65-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals register yearly with the Commissioner of the Revenue by January 31, or within 30 days of starting. Real estate licensees are exempt. Unregistered rentals face a $500 fine.",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 151-84",
+      "file": "151-local-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are allowed in the home or an accessory building if they fit listed uses and limits. Gift shops, restaurants, kennels, medical clinics and motor vehicle uses are not allowed.",
+    "sections": [
+     663,
+     613
+    ],
+    "cites": [
+     {
+      "n": 663,
+      "name": "§ 170-71",
+      "file": "170-zoning-ordinance-4.md"
+     },
+     {
+      "n": 613,
+      "name": "Zoning District",
+      "file": "170-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Impact noise may not exceed 80 decibels at a residential lot line, or 90 at a nonresidential one, and 5 decibels less from 8 p.m. to 7 a.m.",
+    "sections": [
+     740,
+     741
+    ],
+    "cites": [
+     {
+      "n": 740,
+      "name": "§ 170-117",
+      "file": "170-zoning-ordinance-5.md"
+     },
+     {
+      "n": 741,
+      "name": "Maximum Permitted Impact Noise Levels",
+      "file": "170-zoning-ordinance-5.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning must be 50 feet from any structure, or 15 feet in an approved container. Fires must be attended, with an extinguisher on hand. Recreational fires may not burn rubbish.",
+    "sections": [
+     228,
+     230
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "A. Definitions. As used in this article, the…",
+      "file": "94-fireworks-and-open-burning.md"
+     },
+     {
+      "n": 230,
+      "name": "C. Extinguishment authority. Where open burning…",
+      "file": "94-fireworks-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks that explode or fly are banned, except those the code allows. Displays by groups need a permit from the County Administrator, applied for 45 days ahead.",
+    "sections": [
+     219,
+     221
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 94-2",
+      "file": "94-fireworks-and-open-burning.md"
+     },
+     {
+      "n": 221,
+      "name": "A. Issuance of permits; application",
+      "file": "94-fireworks-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Lots under half an acre must keep junk or inoperable cars in an enclosed building. Larger lots may keep a limited number outside, upright and out of required yards.",
+    "sections": [
+     605,
+     306
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 170-31",
+      "file": "170-zoning-ordinance-2.md"
+     },
+     {
+      "n": 306,
+      "name": "§ 143-3",
+      "file": "143-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages are accessory buildings, allowed in any zoning district on the same lot as a permitted main use. Farm barns need at least two acres.",
+    "sections": [
+     661,
+     576
+    ],
+    "cites": [
+     {
+      "n": 661,
+      "name": "§ 170-70",
+      "file": "170-zoning-ordinance-4.md"
+     },
+     {
+      "n": 576,
+      "name": "§ 170-69B",
+      "file": "170-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on my residential lot?",
+    "a": "Subject to limits, boats, trailers and motorhomes may be parked on a residential lot, but not used for living or sleeping there.",
+    "sections": [
+     661
+    ],
+    "cites": [
+     {
+      "n": 661,
+      "name": "§ 170-70",
+      "file": "170-zoning-ordinance-4.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I sleep in an RV or trailer parked on my lot?",
+    "a": "No. Recreational equipment parked on a residential lot may not be used for living, sleeping or other occupancy there.",
+    "sections": [
+     661
+    ],
+    "cites": [
+     {
+      "n": 661,
+      "name": "§ 170-70",
+      "file": "170-zoning-ordinance-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is banned, and a dog is not dangerous for its breed alone. Attacks on someone committing a crime, trespassing or provoking the dog don't count.",
+    "sections": [
+     157,
+     156
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 65-25",
+      "file": "65-animals-and-dogs.md"
+     },
+     {
+      "n": 156,
+      "name": "§ 65-24",
+      "file": "65-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "If a building endangers public safety, the County may repair, secure or remove it after notice to the owner and lienholder and a 30-day wait.",
+    "sections": [
+     198
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 74-4",
+      "file": "74-unsafe-buildings-and-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Raising poultry counts as agriculture only on tracts of five acres or more.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 170-69B",
+      "file": "170-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations are misdemeanors fined $10 to $1,000, with $100 to $1,500 per ten-day period for ongoing ones. Dog license violations carry a $150 civil fine.",
+    "sections": [
+     773,
+     153
+    ],
+    "cites": [
+     {
+      "n": 773,
+      "name": "§ 170-138",
+      "file": "170-zoning-ordinance-6.md"
+     },
+     {
+      "n": 153,
+      "name": "§ 65-21",
+      "file": "65-animals-and-dogs.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "smoking",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 2,
+   "fences": 1,
+   "noise": 9,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 30,
+   "traffic": 10,
+   "streets-and-sidewalks": 31,
+   "building-and-permits": 43,
+   "zoning": 237,
+   "housing-and-rentals": 18,
+   "nuisances": 27,
+   "home-business": 1,
+   "business-licenses": 11,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 11,
+   "signs": 22,
+   "utilities": 52,
+   "taxes-and-fees": 150,
+   "parks-and-public-property": 14,
+   "public-offenses": 7,
+   "health": 28,
+   "emergencies": 22,
+   "enforcement": 70,
+   "government": 152
+  }
+ }
+}

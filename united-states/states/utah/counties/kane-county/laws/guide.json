@@ -1,0 +1,531 @@
+{
+ "us-ut-kane-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 501,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code supplement, which ordinances it includes",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Title 2. County government",
+    "name": "County government",
+    "about": "County organization, responsibilities, programs, personnel, budget and audit",
+    "first": 5,
+    "last": 11,
+    "sections": 7
+   },
+   {
+    "key": "1",
+    "file": "01-county-government-and-purchasing-1.md",
+    "label": "Title 1. County government and purchasing (part 1 of 2)",
+    "name": "County government and purchasing",
+    "about": "Code general provisions, penalties, county offices, oaths, commission succession, tax sale rules",
+    "part": 1,
+    "parts": 2,
+    "first": 12,
+    "last": 62,
+    "sections": 45
+   },
+   {
+    "key": "1",
+    "file": "01-county-government-and-purchasing-2.md",
+    "label": "Title 1. County government and purchasing (part 2 of 2)",
+    "name": "County government and purchasing",
+    "about": "Surplus property, fiscal rules, cost recovery, procurement methods, sealed bids, sole source",
+    "part": 2,
+    "parts": 2,
+    "first": 63,
+    "last": 106,
+    "sections": 40
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-boards-and-agencies.md",
+    "label": "Title 2 (second numbering). County boards and agencies",
+    "name": "County boards and agencies",
+    "about": "Committee organization, agency board, member training, vacancies, treasurer fees, hearing officer, appeals",
+    "first": 108,
+    "last": 166,
+    "sections": 51
+   },
+   {
+    "key": "b3",
+    "file": "b03-business-licenses.md",
+    "label": "Title 3 (second numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, renewals, display, separate licenses, revocation, inspections, qualifications, highway sales tax",
+    "first": 167,
+    "last": 223,
+    "sections": 50
+   },
+   {
+    "key": "b4",
+    "file": "b04-nuisances-fires-and-curfew.md",
+    "label": "Title 4 (second numbering). Nuisances, fires and curfew",
+    "name": "Nuisances, fires and curfew",
+    "about": "Burn permits, nuisance abatement, citations, minor daytime curfew, night predator hunting",
+    "first": 226,
+    "last": 253,
+    "sections": 25
+   },
+   {
+    "key": "b5",
+    "file": "b05-roads-and-vehicles.md",
+    "label": "Title 5 (second numbering). Roads and vehicles",
+    "name": "Roads and vehicles",
+    "about": "Designated roads, vehicle operation, registration, required equipment, prohibited uses, private lands",
+    "first": 255,
+    "last": 264,
+    "sections": 10
+   },
+   {
+    "key": "b6",
+    "file": "b06-road-work-and-excavations.md",
+    "label": "Title 6 (second numbering). Road work and excavations",
+    "name": "Road work and excavations",
+    "about": "Excavation permits, surface restoration, utility relocation, road maintenance priorities, HOA road cooperation",
+    "first": 265,
+    "last": 283,
+    "sections": 19
+   },
+   {
+    "key": "b7",
+    "file": "b07-sewer-use-rules.md",
+    "label": "Title 7 (second numbering). Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Public sewer use, sewer connections, damaging sewers, inspector powers, penalties",
+    "first": 285,
+    "last": 291,
+    "sections": 7
+   },
+   {
+    "key": "b8",
+    "file": "b08-building-codes-and-addresses.md",
+    "label": "Title 8 (second numbering). Building codes and addresses",
+    "name": "Building codes and addresses",
+    "about": "Building codes, building permits, fences, addressing system, address signs, new routes",
+    "first": 293,
+    "last": 307,
+    "sections": 13
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-subdivisions-1.md",
+    "label": "Title 9 (second numbering). Zoning and subdivisions (part 1 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Appeals, zone establishment, zoning map amendments, height and setbacks, uses table",
+    "part": 1,
+    "parts": 5,
+    "first": 308,
+    "last": 364,
+    "sections": 53
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-subdivisions-2.md",
+    "label": "Title 9 (second numbering). Zoning and subdivisions (part 2 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Commercial zone, solar energy, parking spaces and lots, temporary use permits, batch plants",
+    "part": 2,
+    "parts": 5,
+    "first": 366,
+    "last": 435,
+    "sections": 66
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-subdivisions-3.md",
+    "label": "Title 9 (second numbering). Zoning and subdivisions (part 3 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Outdoor advertising, mobile home parks, campgrounds, planned unit developments, preliminary plats",
+    "part": 3,
+    "parts": 5,
+    "first": 437,
+    "last": 473,
+    "sections": 32
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-subdivisions-4.md",
+    "label": "Title 9 (second numbering). Zoning and subdivisions (part 4 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Street acceptance, final plats, improvement guarantees, escrow, geologic reports, agricultural divisions, appeals",
+    "part": 4,
+    "parts": 5,
+    "first": 474,
+    "last": 547,
+    "sections": 63
+   },
+   {
+    "key": "b9",
+    "file": "b09-zoning-and-subdivisions-5.md",
+    "label": "Title 9 (second numbering). Zoning and subdivisions (part 5 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Drinking water source protection zones, prohibited uses, grazing management plans, conditional uses",
+    "part": 5,
+    "parts": 5,
+    "first": 548,
+    "last": 565,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Yes, in residential zones, if a single-family home has a county business license, state registration, one unit per property, up to ten guests and four off-street parking spaces. Lodges differ.",
+    "sections": [
+     368,
+     369
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 9-6D-3",
+      "file": "b09-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 9-6D-4",
+      "file": "b09-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction that state law or county ordinance covers needs a permit first. Permits last 180 days unless extended for a $15 fee. Subdivisions have extra conditions.",
+    "sections": [
+     295,
+     470
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "§ 8-1-3",
+      "file": "b08-building-codes-and-addresses.md"
+     },
+     {
+      "n": 470,
+      "name": "§ 9-21B-4",
+      "file": "b09-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to vaccinate, register or leash my dog?",
+    "a": "Dogs over six months need rabies and parvo shots from a licensed vet, with a certificate. A dog off its owner's property and not leashed or controlled is at large.",
+    "sections": [
+     226,
+     235
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 4-1-1",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 235,
+      "name": "§ 4-3-2",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed ban appears here. A dog that bites or attacks a person or pet without provocation off its owner's property is presumed dangerous; a court must make the finding.",
+    "sections": [
+     226,
+     227
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 4-1-1",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 227,
+      "name": "§ 4-1-2",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in a required front, rear or side yard need a building permit. Height follows the Building Code. Fences may not block traffic view.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "Chapter 10",
+      "file": "b09-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Barking dogs heard on another's property are a class C misdemeanor, with overnight limits: five minutes continuous or fifteen intermittent. Assemblies with music past 11 p.m. need a noise permit.",
+    "sections": [
+     226,
+     218
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 4-1-1",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 218,
+      "name": "§ 3-4-4",
+      "file": "b03-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires need a county permit during the open fire season, March 1 to May 30 and November 1 to 15, in unincorporated areas. Trash, tires, plastics and building products can never be burned.",
+    "sections": [
+     229,
+     230,
+     231
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 4-2-4",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 4-2-5",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 4-2-6",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "How many RVs can I keep on my residential lot?",
+    "a": "No more than two RVs may be kept on one residential property, occupied or not. More needs a temporary permit, on a lot of an acre or more. Unoccupied RVs must be winterized and road-ready.",
+    "sections": [
+     370
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 9-6E-4",
+      "file": "b09-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business run for private profit, including a home business, needs a county license. The home business fee is set by county commission resolution.",
+    "sections": [
+     169,
+     168
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 3-1-3",
+      "file": "b03-business-licenses.md"
+     },
+     {
+      "n": 168,
+      "name": "§ 3-1-2",
+      "file": "b03-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A county business license is needed for any business run for private profit, which the code defines to include all kinds of vocations. Apply in writing to the County Clerk.",
+    "sections": [
+     168,
+     169
+    ],
+    "cites": [
+     {
+      "n": 168,
+      "name": "§ 3-1-2",
+      "file": "b03-business-licenses.md"
+     },
+     {
+      "n": 169,
+      "name": "§ 3-1-3",
+      "file": "b03-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping, including e-cigarettes, are banned on all county property and within 25 feet of county building entrances and windows.",
+    "sections": [
+     244
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "Chapter 4",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and other off-highway vehicles may use only streets designated open to them, except to cross, load or in emergencies.",
+    "sections": [
+     259,
+     260
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 5-1-5",
+      "file": "b05-roads-and-vehicles.md"
+     },
+     {
+      "n": 260,
+      "name": "§ 5-1-6",
+      "file": "b05-roads-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The sections shown set a daytime rule only: minors subject to compulsory education may not loiter in public places in unincorporated areas during school hours.",
+    "sections": [
+     246,
+     247
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 4-5-1",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 247,
+      "name": "A. Minors Subject To Compulsory Or Alternative…",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Nuisance conditions must be abated by the responsible person by a completion date set by the building inspector, sheriff or land use administrator. Emergencies allow immediate action.",
+    "sections": [
+     235,
+     237
+    ],
+    "cites": [
+     {
+      "n": 235,
+      "name": "§ 4-3-2",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     },
+     {
+      "n": 237,
+      "name": "A. General Definitions Of Nuisance: Any…",
+      "file": "b04-nuisances-fires-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a county ordinance can bring a fine, jail, or both, up to the class B misdemeanor maximum. Subdivision violations cost $50 a day from the ninetieth day after notice, up to $3,000.",
+    "sections": [
+     22,
+     468
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "A. Penalty For Violation Of Ordinance",
+      "file": "01-county-government-and-purchasing-1.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 9-21A-5",
+      "file": "b09-zoning-and-subdivisions-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fireworks",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "Building Code: the fence height limit and permit rules point to it, but its text is not in these sections (adopted by reference in § 9-10-5)."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "fences": 3,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 12,
+   "traffic": 15,
+   "streets-and-sidewalks": 45,
+   "building-and-permits": 21,
+   "zoning": 177,
+   "housing-and-rentals": 16,
+   "nuisances": 19,
+   "home-business": 4,
+   "business-licenses": 19,
+   "alcohol-and-tobacco": 18,
+   "fire-and-fireworks": 5,
+   "signs": 8,
+   "utilities": 24,
+   "taxes-and-fees": 33,
+   "parks-and-public-property": 5,
+   "public-offenses": 25,
+   "health": 19,
+   "emergencies": 23,
+   "enforcement": 52,
+   "government": 152
+  }
+ }
+}
