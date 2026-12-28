@@ -1,0 +1,575 @@
+{
+ "us-fl-gilchrist-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 391,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, adopting ordinance",
+    "first": 35,
+    "last": 41,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, repeals, amendments, severability, general penalty",
+    "first": 48,
+    "last": 59,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Records management, official language, audit committee, legal counsel, hearing officers, code enforcement",
+    "first": 75,
+    "last": 126,
+    "sections": 42
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sale-hours.md",
+    "label": "Chapter 6. Alcohol sale hours",
+    "name": "Alcohol sale hours",
+    "about": "Alcohol sale hours in unincorporated areas, licensed places, Friday and Saturday limits",
+    "first": 128,
+    "last": 128,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control.md",
+    "label": "Chapter 14. Animal control",
+    "name": "Animal control",
+    "about": "Rabies vaccination, nuisance animals, feral cats, impoundment, dangerous dogs, adoption, quarantine",
+    "first": 140,
+    "last": 163,
+    "sections": 24
+   },
+   {
+    "key": "18",
+    "file": "18-building-permits-and-contractors.md",
+    "label": "Chapter 18. Building permits and contractors",
+    "name": "Building permits and contractors",
+    "about": "Move-on permits, wind speed, contractor certificates, examinations, insurance, revocation, abatement procedures",
+    "first": 179,
+    "last": 218,
+    "sections": 34
+   },
+   {
+    "key": "19",
+    "file": "19-tobacco-product-display.md",
+    "label": "Chapter 19. Tobacco product display",
+    "name": "Tobacco product display",
+    "about": "Candy-flavored tobacco display rules, general definitions",
+    "first": 224,
+    "last": 226,
+    "sections": 3
+   },
+   {
+    "key": "22",
+    "file": "22-cemeteries.md",
+    "label": "Chapter 22. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery plat filing, definitions, cemetery regulation scope, state law incorporation",
+    "first": 229,
+    "last": 230,
+    "sections": 2
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-declarations.md",
+    "label": "Chapter 26. Emergency declarations",
+    "name": "Emergency declarations",
+    "about": "Emergency declaration authority, effects, emergency measures, housing emergency declarations, violations",
+    "first": 235,
+    "last": 246,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30-law-enforcement-fees.md",
+    "label": "Chapter 30. Law enforcement fees",
+    "name": "Law enforcement fees",
+    "about": "Law enforcement education fee, traffic surcharges, court costs, advisory board",
+    "first": 252,
+    "last": 259,
+    "sections": 5
+   },
+   {
+    "key": "34",
+    "file": "34.md",
+    "label": "Chapter 34",
+    "name": "",
+    "about": "Regulated matters and related definitions",
+    "first": 261,
+    "last": 261,
+    "sections": 1
+   },
+   {
+    "key": "38",
+    "file": "38-nuisances-noise-and-fertilizer.md",
+    "label": "Chapter 38. Nuisances, noise and fertilizer",
+    "name": "Nuisances, noise and fertilizer",
+    "about": "Abandoned airtight containers, property cleanup liens, noise prohibitions, fertilizer-free zones, applicator licenses",
+    "first": 268,
+    "last": 310,
+    "sections": 42
+   },
+   {
+    "key": "42",
+    "file": "42-fireworks-permits.md",
+    "label": "Chapter 42. Fireworks permits",
+    "name": "Fireworks permits",
+    "about": "Fireworks display permits, enforcement, general administration",
+    "first": 318,
+    "last": 322,
+    "sections": 5
+   },
+   {
+    "key": "46",
+    "file": "46-fee-collection-and-moratorium.md",
+    "label": "Chapter 46. Fee collection and moratorium",
+    "name": "Fee collection and moratorium",
+    "about": "Fee purposes and definitions, moratorium, penalties, jurisdiction and geographic area covered",
+    "first": 325,
+    "last": 331,
+    "sections": 6
+   },
+   {
+    "key": "47",
+    "file": "47-affordable-housing-assistance.md",
+    "label": "Chapter 47. Affordable housing assistance",
+    "name": "Affordable housing assistance",
+    "about": "Local housing partnership, trust fund, assistance program, administration responsibilities",
+    "first": 333,
+    "last": 339,
+    "sections": 6
+   },
+   {
+    "key": "50",
+    "file": "50-fair-housing-rules.md",
+    "label": "Chapter 50. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Housing discrimination in sale, rental, financing, brokerage, complaints, hearings",
+    "first": 344,
+    "last": 354,
+    "sections": 11
+   },
+   {
+    "key": "58",
+    "file": "58-correctional-gain-time.md",
+    "label": "Chapter 58. Correctional gain time",
+    "name": "Correctional gain time",
+    "about": "Chief correctional officer, gain time awards, forfeiture, rules, violations",
+    "first": 358,
+    "last": 369,
+    "sections": 8
+   },
+   {
+    "key": "62",
+    "file": "62-survey-markers-and-nudity-rules.md",
+    "label": "Chapter 62. Survey markers and nudity rules",
+    "name": "Survey markers and nudity rules",
+    "about": "Survey monuments and markers, nudity in alcohol establishments, public nudity prohibited",
+    "first": 370,
+    "last": 377,
+    "sections": 6
+   },
+   {
+    "key": "64",
+    "file": "64-parks-camping-and-diving.md",
+    "label": "Chapter 64. Parks, camping and diving",
+    "name": "Parks, camping and diving",
+    "about": "Park entry, camping and RVs, vehicles, enforcement, diving advisory board, diving plans",
+    "first": 382,
+    "last": 393,
+    "sections": 12
+   },
+   {
+    "key": "66",
+    "file": "66-road-addressing-and-driveways.md",
+    "label": "Chapter 66. Road addressing and driveways",
+    "name": "Road addressing and driveways",
+    "about": "Quadrant numbering, displayed numbers, right-of-way permits, tourist signs, driveway standards, bridge ban",
+    "first": 405,
+    "last": 422,
+    "sections": 17
+   },
+   {
+    "key": "70",
+    "file": "70-special-assessments-and-districts.md",
+    "label": "Chapter 70. Special assessments and districts",
+    "name": "Special assessments and districts",
+    "about": "Annual special assessments, service rolls, rate resolutions, hardship waivers, collection methods",
+    "first": 434,
+    "last": 491,
+    "sections": 56
+   },
+   {
+    "key": "78",
+    "file": "78-local-taxes-and-exemptions.md",
+    "label": "Chapter 78. Local taxes and exemptions",
+    "name": "Local taxes and exemptions",
+    "about": "Tax deeds, sales surtax, communications tax, gas tax, tourist development, economic exemptions",
+    "first": 506,
+    "last": 533,
+    "sections": 26
+   },
+   {
+    "key": "82",
+    "file": "82-traffic-and-auto-theft.md",
+    "label": "Chapter 82. Traffic and auto theft",
+    "name": "Traffic and auto theft",
+    "about": "Auto theft program, speed limits, weight limits, all-terrain vehicles on county roads",
+    "first": 536,
+    "last": 539,
+    "sections": 4
+   },
+   {
+    "key": "86",
+    "file": "86-septic-tank-services.md",
+    "label": "Chapter 86. Septic tank services",
+    "name": "Septic tank services",
+    "about": "Septic tank permits, service provisions, sellers and purchasers",
+    "first": 541,
+    "last": 541,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "90-boat-ramp-log-harvesting-rules.md",
+    "label": "Chapter 90. Boat ramp log harvesting rules",
+    "name": "Boat ramp log harvesting rules",
+    "about": "Boat ramp log harvesting rules, speed limits, regulated water areas, slow zones",
+    "first": 545,
+    "last": 560,
+    "sections": 16
+   },
+   {
+    "key": "b1",
+    "file": "b01-county-property-and-agencies.md",
+    "label": "Chapter 1 (second numbering). County property and agencies",
+    "name": "County property and agencies",
+    "about": "Federal property sales and leases, agricultural commodity purchases, Suwannee River Authority land use",
+    "first": 567,
+    "last": 569,
+    "sections": 3
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-pay-and-budgets.md",
+    "label": "Chapter 2 (second numbering). County pay and budgets",
+    "name": "County pay and budgets",
+    "about": "Compensation, budgets, salary payments, fees and commissions, invalidity",
+    "first": 570,
+    "last": 574,
+    "sections": 5
+   },
+   {
+    "key": "b3",
+    "file": "b03-racetrack-revenue-allocation.md",
+    "label": "Chapter 3 (second numbering). Racetrack revenue allocation",
+    "name": "Racetrack revenue allocation",
+    "about": "Racetrack and jai alai revenue allocation, earmarked purposes, payments to Suwannee River Authority",
+    "first": 575,
+    "last": 576,
+    "sections": 2
+   },
+   {
+    "key": "b4",
+    "file": "b04-suwannee-river-authority.md",
+    "label": "Chapter 4 (second numbering). Suwannee River Authority",
+    "name": "Suwannee River Authority",
+    "about": "Authority creation, membership, powers, contracts, audits, debt limits",
+    "first": 577,
+    "last": 589,
+    "sections": 13
+   },
+   {
+    "key": "b5",
+    "file": "b05-livestock-at-large.md",
+    "label": "Chapter 5 (second numbering). Livestock at large",
+    "name": "Livestock at large",
+    "about": "Running at large ban, impoundment, sale of livestock, owner liability, penalties",
+    "first": 590,
+    "last": 603,
+    "sections": 14
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large without the owner's consent. Off the owner's property, they must stay under direct control. Hunting and police dogs need an ID tag there.",
+    "sections": [
+     150
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "§ 14-41",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud radios, stereos, instruments and off-road vehicles violate the code if plainly audible 100 feet or more away and across a residential property line.",
+    "sections": [
+     294
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 38-123",
+      "file": "38-nuisances-noise-and-fertilizer.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not park on county roadways. Trailers may not park on county rights-of-way, attached or not, and no vehicle may stay over 12 hours there. County roads only.",
+    "sections": [
+     412
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 66-66",
+      "file": "66-road-addressing-and-driveways.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A county building permit is required in unincorporated areas, unless exempt. Owners may work on accessory buildings up to 800 sq ft without one. Exemptions don't apply in mapped flood hazard areas.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 18-1",
+      "file": "18-building-permits-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Prefab accessory or storage buildings and carports up to 800 sq ft need no county building permit, unless in a mapped flood hazard area.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 18-1",
+      "file": "18-building-permits-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing unserviceable vehicles on private land is a public nuisance, unless at a lawfully established junkyard, waste disposal site or sanitary landfill.",
+    "sections": [
+     275
+    ],
+    "cites": [
+     {
+      "n": 275,
+      "name": "§ 38-62",
+      "file": "38-nuisances-noise-and-fertilizer.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "In unincorporated areas, fireworks are banned unless a county permit covers them or state law (F.S. ch. 791) exempts them. Public displays need a single-event permit.",
+    "sections": [
+     320,
+     321
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 42-51",
+      "file": "42-fireworks-permits.md"
+     },
+     {
+      "n": 321,
+      "name": "§ 42-52",
+      "file": "42-fireworks-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In county parks, fires are allowed only in designated above-ground fire rings, and not when weather makes burning unsafe.",
+    "sections": [
+     385
+    ],
+    "cites": [
+     {
+      "n": 385,
+      "name": "§ 64-4",
+      "file": "64-parks-camping-and-diving.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog counts as dangerous if county records show it aggressively bit, attacked or endangered a person, or caused severe injury. Owners get a hearing. The definition is based on the dog's record, not its breed.",
+    "sections": [
+     140,
+     162
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "§ 14-31",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 14-121",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs, as state law defines them, may not be driven on any county road or right-of-way.",
+    "sections": [
+     539
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 82-4",
+      "file": "82-traffic-and-auto-theft.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In county parks, camping is allowed only in designated areas after paying required fees. RV site stays are limited to 120 consecutive days unless extended in writing.",
+    "sections": [
+     386
+    ],
+    "cites": [
+     {
+      "n": 386,
+      "name": "§ 64-5",
+      "file": "64-parks-camping-and-diving.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is prohibited inside any county park building, unless the division authorizes it in writing.",
+    "sections": [
+     385
+    ],
+    "cites": [
+     {
+      "n": 385,
+      "name": "§ 64-4",
+      "file": "64-parks-camping-and-diving.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building can be hazardous if it is seriously damaged, unsafe, unsanitary, or vacant and not secured against trespassers.",
+    "sections": [
+     215
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 18-241",
+      "file": "18-building-permits-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation can bring a fine up to $500, up to 60 days in jail, or both. Each day of a continuing violation counts as a separate offense.",
+    "sections": [
+     55
+    ],
+    "cites": [
+     {
+      "n": 55,
+      "name": "§ 1-8",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 38,
+   "yards-and-weeds": 14,
+   "noise": 7,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 4,
+   "traffic": 21,
+   "streets-and-sidewalks": 41,
+   "building-and-permits": 20,
+   "zoning": 8,
+   "housing-and-rentals": 27,
+   "nuisances": 14,
+   "business-licenses": 31,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 5,
+   "signs": 1,
+   "utilities": 6,
+   "taxes-and-fees": 94,
+   "parks-and-public-property": 32,
+   "public-offenses": 14,
+   "health": 9,
+   "emergencies": 23,
+   "enforcement": 63,
+   "government": 126
+  }
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "us-ga-glascock-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 183,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Composition, vacancies, compensation, roads superintendent, purchases, salaries, elections",
+    "first": 5,
+    "last": 67,
+    "sections": 47
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, amendments, supplementation, general penalty, severability",
+    "first": 71,
+    "last": 82,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-meetings-and-ethics.md",
+    "label": "Chapter 2. Meetings and ethics",
+    "name": "Meetings and ethics",
+    "about": "Committees, open meetings, quorum, agendas, minutes, conflict of interest, complaints, penalties",
+    "first": 85,
+    "last": 117,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-occupation-tax-and-businesses.md",
+    "label": "Chapter 6. Occupation tax and businesses",
+    "name": "Occupation tax and businesses",
+    "about": "Occupation tax rules, shooting ranges, animal feeding operations, enforcement",
+    "first": 124,
+    "last": 140,
+    "sections": 17
+   },
+   {
+    "key": "10",
+    "file": "10-registration-and-permits.md",
+    "label": "Chapter 10. Registration and permits",
+    "name": "Registration and permits",
+    "about": "Registration requirements, exclusions, general provisions, permits",
+    "first": 144,
+    "last": 149,
+    "sections": 6
+   },
+   {
+    "key": "14",
+    "file": "14-erosion-control-and-nuisances.md",
+    "label": "Chapter 14. Erosion control and nuisances",
+    "name": "Erosion control and nuisances",
+    "about": "Erosion control permits, inspections, penalties, nuisance abatement, owner duties",
+    "first": 154,
+    "last": 185,
+    "sections": 31
+   },
+   {
+    "key": "18",
+    "file": "18-manufactured-homes.md",
+    "label": "Chapter 18. Manufactured homes",
+    "name": "Manufactured homes",
+    "about": "Lot sizes, manufactured home standards, moving permits, electricity hookups, penalties",
+    "first": 193,
+    "last": 199,
+    "sections": 7
+   },
+   {
+    "key": "22",
+    "file": "22-disorderly-conduct.md",
+    "label": "Chapter 22. Disorderly conduct",
+    "name": "Disorderly conduct",
+    "about": "Violent or tumultuous acts toward others in unincorporated areas",
+    "first": 201,
+    "last": 201,
+    "sections": 1
+   },
+   {
+    "key": "26",
+    "file": "26-firearms-and-parks.md",
+    "label": "Chapter 26. Firearms and parks",
+    "name": "Firearms and parks",
+    "about": "Firearm definitions, rules extended to parks, prohibited conduct",
+    "first": 203,
+    "last": 205,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-timber-operations.md",
+    "label": "Chapter 30. Timber operations",
+    "name": "Timber operations",
+    "about": "Timber operations, county road access, utility installation, permits",
+    "first": 211,
+    "last": 215,
+    "sections": 4
+   },
+   {
+    "key": "34",
+    "file": "34-commercial-solid-waste.md",
+    "label": "Chapter 34. Commercial solid waste",
+    "name": "Commercial solid waste",
+    "about": "Commercial solid waste definitions, prohibitions",
+    "first": 221,
+    "last": 222,
+    "sections": 2
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-parades.md",
+    "label": "Chapter 38. Traffic and parades",
+    "name": "Traffic and parades",
+    "about": "Speed zones, truck limits, bicycles, all-terrain vehicles, parade permits",
+    "first": 228,
+    "last": 240,
+    "sections": 13
+   },
+   {
+    "key": "39",
+    "file": "39-permit-application-review.md",
+    "label": "Chapter 39. Permit application review",
+    "name": "Permit application review",
+    "about": "Single contact, application completeness, approval notices, related fees",
+    "first": 242,
+    "last": 249,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass or plants over 12 inches tall are banned anywhere in the county. Garden plants, crops, ornamental shrubs, trees, fallow farm and pasture land, and stream-buffer growth are exempt.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "Environment",
+      "file": "14-erosion-control-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An unsafe, inoperable vehicle kept outside an enclosed building counts as unsecured, unless the property is a legally run business where the vehicle is necessary to its activity.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "Environment",
+      "file": "14-erosion-control-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sounds, animals or things that interfere with others' peace or comfort are listed as county nuisances.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "Environment",
+      "file": "14-erosion-control-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open-air burning needs prior notice and a permit from the state Department of Natural Resources or Georgia Forestry Commission. Without them, it is a nuisance.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 14-40",
+      "file": "14-erosion-control-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage or refuse kept where it is offensive or harmful to health is a nuisance.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 14-40",
+      "file": "14-erosion-control-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motor homes and camper trailers may not park on public rights-of-way, except to load or unload for up to 12 hours.",
+    "sections": [
+     199
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 18-77",
+      "file": "18-manufactured-homes.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Motor homes and camper trailers may not serve as a residence for over 28 consecutive days or 60 days a year. County parks bar overnight parking.",
+    "sections": [
+     199,
+     205
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 18-77",
+      "file": "18-manufactured-homes.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 26-3",
+      "file": "26-firearms-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A county officer may inspect unfit or unsafe property. A court can order repair, closing or demolition, and abatement costs become a lien on the land.",
+    "sections": [
+     175,
+     182,
+     183
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 14-37",
+      "file": "14-erosion-control-and-nuisances.md"
+     },
+     {
+      "n": 182,
+      "name": "Environment",
+      "file": "14-erosion-control-and-nuisances.md"
+     },
+     {
+      "n": 183,
+      "name": "Environment",
+      "file": "14-erosion-control-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Animals must be on a leash in county parks and kept off ball fields. These sections do not cover dog registration.",
+    "sections": [
+     205,
+     203
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 26-3",
+      "file": "26-firearms-and-parks.md"
+     },
+     {
+      "n": 203,
+      "name": "§ 26-1",
+      "file": "26-firearms-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Three- and four-wheel ATVs follow the state bicycle rules the county adopts. Racing, donuts or figure eights are disorderly conduct.",
+    "sections": [
+     233
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 38-3",
+      "file": "38-traffic-and-parades.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks, explosives and firecrackers are banned in county parks unless the county board of commissioners gives special permission.",
+    "sections": [
+     205
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 26-3",
+      "file": "26-firearms-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Lighted tobacco is barred in county parks except in designated smoking areas.",
+    "sections": [
+     205,
+     203
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 26-3",
+      "file": "26-firearms-and-parks.md"
+     },
+     {
+      "n": 203,
+      "name": "§ 26-1",
+      "file": "26-firearms-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations carry a fine up to $1,000, up to 60 days in jail, or both. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "State bicycle and traffic statutes, O.C.G.A. § 40-6-291 et seq., adopted for bicycles and ATVs by § 38-3.",
+   "Federal HUD Code for manufactured homes, which the county requires homes to meet by § 18-41."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 3,
+   "traffic": 7,
+   "streets-and-sidewalks": 11,
+   "building-and-permits": 18,
+   "zoning": 8,
+   "housing-and-rentals": 6,
+   "nuisances": 12,
+   "business-licenses": 7,
+   "utilities": 13,
+   "taxes-and-fees": 19,
+   "parks-and-public-property": 3,
+   "public-offenses": 6,
+   "enforcement": 18,
+   "government": 87
+  }
+ }
+}

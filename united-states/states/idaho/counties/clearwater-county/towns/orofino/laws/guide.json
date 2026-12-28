@@ -1,0 +1,577 @@
+{
+ "us-id-orofino/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 503,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code scope, ordinances through 821, later ordinances control",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "Interpretation, penalties, contracts, committees, city attorney, records, elections, precincts",
+    "first": 5,
+    "last": 59,
+    "sections": 51
+   },
+   {
+    "key": "2",
+    "file": "02-planning-and-zoning.md",
+    "label": "Title 2. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Planning commission duties, comprehensive plan, expenditures, conflicts of interest",
+    "first": 60,
+    "last": 64,
+    "sections": 4
+   },
+   {
+    "key": "3",
+    "file": "03-fire-department.md",
+    "label": "Title 3. Fire department",
+    "name": "Fire department",
+    "about": "Fire chief and personnel, fire prevention, volunteer members",
+    "first": 67,
+    "last": 70,
+    "sections": 4
+   },
+   {
+    "key": "4",
+    "file": "04-building-codes-and-contractors.md",
+    "label": "Title 4. Building codes and contractors",
+    "name": "Building codes and contractors",
+    "about": "Building codes, contractor licenses, building permit fees, awnings, anchoring, nuisances",
+    "first": 73,
+    "last": 126,
+    "sections": 49
+   },
+   {
+    "key": "5",
+    "file": "05-business-permits.md",
+    "label": "Title 5. Business permits",
+    "name": "Business permits",
+    "about": "Business permits, restrictions, billposting, child care staff ratios, records of transactions",
+    "first": 127,
+    "last": 216,
+    "sections": 86
+   },
+   {
+    "key": "6",
+    "file": "06-public-order-and-crimes-1.md",
+    "label": "Title 6. Public order and crimes (part 1 of 2)",
+    "name": "Public order and crimes",
+    "about": "Battery, disorderly conduct, tobacco sales to minors, impounded animals, rabies, concealed weapons",
+    "part": 1,
+    "parts": 2,
+    "first": 217,
+    "last": 293,
+    "sections": 73
+   },
+   {
+    "key": "6",
+    "file": "06-public-order-and-crimes-2.md",
+    "label": "Title 6. Public order and crimes (part 2 of 2)",
+    "name": "Public order and crimes",
+    "about": "Nuisances, automotive hobby projects, litter, sidewalks, noise, alarm systems, river rules",
+    "part": 2,
+    "parts": 2,
+    "first": 294,
+    "last": 332,
+    "sections": 36
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-litter-and-sewer.md",
+    "label": "Title 8. Garbage, litter and sewer",
+    "name": "Garbage, litter and sewer",
+    "about": "Refuse collection fees, litter rules, sewer connections, side sewer permits, lift stations",
+    "first": 334,
+    "last": 416,
+    "sections": 80
+   },
+   {
+    "key": "9",
+    "file": "09-utilities-franchises-and-trees-1.md",
+    "label": "Title 9. Utilities, franchises and trees (part 1 of 2)",
+    "name": "Utilities, franchises and trees",
+    "about": "Public trees, municipal airport permits, aircraft seizure, franchise terms, water system property",
+    "part": 1,
+    "parts": 2,
+    "first": 417,
+    "last": 449,
+    "sections": 32
+   },
+   {
+    "key": "9",
+    "file": "09-utilities-franchises-and-trees-2.md",
+    "label": "Title 9. Utilities, franchises and trees (part 2 of 2)",
+    "name": "Utilities, franchises and trees",
+    "about": "Water service connections, sprinkler systems, franchise grants, tree trimming, excavation, relocation",
+    "part": 2,
+    "parts": 2,
+    "first": 450,
+    "last": 472,
+    "sections": 21
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, emergency vehicles, impounding, disabled parking, abandoned vehicles, trailers, parking notices",
+    "first": 474,
+    "last": 498,
+    "sections": 25
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-land-use.md",
+    "label": "Title 11. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Single-family district rules, accessory uses, fences, variances, special use permits",
+    "first": 500,
+    "last": 540,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over 16 weeks need a city license: yearly, valid through December 31, or a one-time lifetime license. Dogs may not run loose on streets or others' property unless leashed.",
+    "sections": [
+     265
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 6-2-13",
+      "file": "06-public-order-and-crimes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and tenants must clear snow and ice from the adjoining sidewalk. After notice and 24 hours, the city may clear it and charge the property (9-2-1 to 9-2-3).",
+    "sections": [
+     415
+    ],
+    "cites": [
+     {
+      "n": 415,
+      "name": "Chapter 2",
+      "file": "08-garbage-litter-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in lidded metal cans of 10 to 32 gallons, up to 75 pounds. Where there's no alley, cans go at the curb on collection days.",
+    "sections": [
+     339
+    ],
+    "cites": [
+     {
+      "n": 339,
+      "name": "§ 8-1-6",
+      "file": "08-garbage-litter-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places, vehicles or establishments from midnight to 5 a.m. unless an exception applies, such as a parent, emergency or work.",
+    "sections": [
+     293
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "Chapter 6",
+      "file": "06-public-order-and-crimes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound (stereo, radio, PA system) is unlawful if plainly audible inside another home, or 100 feet or more away on a street.",
+    "sections": [
+     319
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 6-13-3",
+      "file": "06-public-order-and-crimes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning of refuse needs a permit, $1 each. Rubbish burning in vacant lots needs a Fire Department permit. Home barbecues and residential fireplaces are exempt.",
+    "sections": [
+     332,
+     338
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "Chapter 5",
+      "file": "06-public-order-and-crimes-2.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 8-1-5",
+      "file": "08-garbage-litter-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In the R-2 zone, fences may be 6 feet, or 3 feet if solid in front and street-side yards. Another section allows 8 feet.",
+    "sections": [
+     501,
+     518
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 11-2-4",
+      "file": "11-zoning-and-land-use.md"
+     },
+     {
+      "n": 518,
+      "name": "H. Fences; Permits Required",
+      "file": "11-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-2 zones, accessory buildings and garages sit 5 feet from side and rear lot lines and hold up to four vehicles.",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 11-2-4",
+      "file": "11-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "These sections set no grass height. Rank vegetation and noxious weeds must be controlled. After notice and 10 days, the city may abate, bill the owner and cite.",
+    "sections": [
+     421,
+     424
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 9-4-2",
+      "file": "09-utilities-franchises-and-trees-1.md"
+     },
+     {
+      "n": 424,
+      "name": "§ 9-4-5",
+      "file": "09-utilities-franchises-and-trees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A residential car hobby site may hold up to four inoperable or unregistered vehicles, in the rear yard, screened if more than two. Junked vehicles can be impounded.",
+    "sections": [
+     296,
+     483
+    ],
+    "cites": [
+     {
+      "n": 296,
+      "name": "§ 6-7-4-1",
+      "file": "06-public-order-and-crimes-2.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 10-2-6",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vehicle that needs state registration can't park or be stored on a city street, alley or sidewalk without a current tag. It may be towed without notice.",
+    "sections": [
+     493
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "§ 10-5-26",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sale items may not be displayed or advertised for more than four consecutive days, and sales are limited to two non-consecutive events a month.",
+    "sections": [
+     127
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 5-1-3",
+      "file": "05-business-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are permitted in R-2 and R-3 zones, with one family member, no employees, one or two rooms, no outside signs, and no stock for sale on site.",
+    "sections": [
+     501,
+     126
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 11-2-4",
+      "file": "11-zoning-and-land-use.md"
+     },
+     {
+      "n": 126,
+      "name": "Chapter 1",
+      "file": "04-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door canvassers, solicitors and peddlers need a business permit at $35 a week, $50 a month or $200 a year.",
+    "sections": [
+     128,
+     126
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 5-1-4",
+      "file": "05-business-permits.md"
+     },
+     {
+      "n": 126,
+      "name": "Chapter 1",
+      "file": "04-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Idaho's state fireworks law is adopted (Idaho Code 39-2601 to 39-2614). Fireworks are barred on public land within 70 feet of the Clearwater River.",
+    "sections": [
+     329,
+     314
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "Fireworks",
+      "file": "06-public-order-and-crimes-2.md"
+     },
+     {
+      "n": 314,
+      "name": "§ 6-10-6",
+      "file": "06-public-order-and-crimes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog attacks unprovoked, has a known tendency to attack, or is trained to fight. Vicious dogs need $500,000 liability insurance to be licensed. Breeds aren't named.",
+    "sections": [
+     258,
+     262
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 6-2-1",
+      "file": "06-public-order-and-crimes-1.md"
+     },
+     {
+      "n": 262,
+      "name": "§ 6-2-5",
+      "file": "06-public-order-and-crimes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Building Inspector can declare a building dangerous. Owners are ordered to repair, vacate or demolish it within a reasonable time, up to 30 days.",
+    "sections": [
+     88,
+     86
+    ],
+    "cites": [
+     {
+      "n": 88,
+      "name": "§ 4-4-4",
+      "file": "04-building-codes-and-contractors.md"
+     },
+     {
+      "n": 86,
+      "name": "Chapter 4",
+      "file": "04-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Without a set penalty, each day of violation is a separate offense. Animal control rules with no fixed fine carry up to $300 or six months in jail.",
+    "sections": [
+     7,
+     276
+    ],
+    "cites": [
+     {
+      "n": 7,
+      "name": "§ 1-1-8",
+      "file": "01-city-government.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 6-2-33",
+      "file": "06-public-order-and-crimes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "City lots: no overnight parking or camping, and a 12-hour limit. No camping in the Clearwater River area.",
+    "sections": [
+     486,
+     314
+    ],
+    "cites": [
+     {
+      "n": 486,
+      "name": "Chapter 5",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 314,
+      "name": "§ 6-10-6",
+      "file": "06-public-order-and-crimes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A sewer permit is required before constructing, repairing or extending a side sewer. A site permit from the Building Official is needed before a mobile home is occupied.",
+    "sections": [
+     386,
+     116
+    ],
+    "cites": [
+     {
+      "n": 386,
+      "name": "§ 8-2-18",
+      "file": "08-garbage-litter-and-sewer.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 4-6-14",
+      "file": "04-building-codes-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "City pool dates and hours are set by Council. Animals may not enter the pool, and people with contagious diseases are barred.",
+    "sections": [
+     425
+    ],
+    "cites": [
+     {
+      "n": 425,
+      "name": "Chapter 5",
+      "file": "09-utilities-franchises-and-trees-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Idaho rules of the road, adopted as the city traffic ordinance (§ 10-1-1).",
+   "Idaho Fireworks Law, Idaho Code 39-2601 to 39-2614, adopted by reference (§ 7-2-1).",
+   "Federal Insurance flood hazard maps and study, which set the special flood hazard areas (§ 11-5-3)."
+  ],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 8,
+   "fences": 3,
+   "noise": 10,
+   "trash-and-burning": 42,
+   "parking-and-vehicles": 20,
+   "traffic": 21,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 36,
+   "zoning": 52,
+   "housing-and-rentals": 28,
+   "nuisances": 24,
+   "home-business": 3,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 41,
+   "fire-and-fireworks": 14,
+   "signs": 14,
+   "utilities": 100,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 19,
+   "public-offenses": 63,
+   "health": 10,
+   "emergencies": 4,
+   "enforcement": 52,
+   "government": 74
+  }
+ }
+}

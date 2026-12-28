@@ -1,0 +1,473 @@
+{
+ "us-id-bannock-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 544,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the county code",
+    "first": 9,
+    "last": 11,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-ballot-initiatives-and-referendums.md",
+    "label": "Title 1. Ballot initiatives and referendums",
+    "name": "Ballot initiatives and referendums",
+    "about": "County seal, initiative petitions, signature checks, special elections, referendum petitions",
+    "first": 31,
+    "last": 45,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-county-meetings-and-records.md",
+    "label": "Title 2. County meetings and records",
+    "name": "County meetings and records",
+    "about": "Commission meeting schedule, records management, records disposal, disaster resources, officer training",
+    "first": 49,
+    "last": 75,
+    "sections": 25
+   },
+   {
+    "key": "5",
+    "file": "05-liquor-licenses-and-pawnbrokers.md",
+    "label": "Title 5. Liquor licenses and pawnbrokers",
+    "name": "Liquor licenses and pawnbrokers",
+    "about": "Alcohol sale hours, liquor license fees, keg permits, pawnbroker licenses and records",
+    "first": 81,
+    "last": 119,
+    "sections": 36
+   },
+   {
+    "key": "6",
+    "file": "06-dangerous-animals.md",
+    "label": "Title 6. Dangerous animals",
+    "name": "Dangerous animals",
+    "about": "Dangerous animal control board, permits, confinement, microchips, violations",
+    "first": 122,
+    "last": 132,
+    "sections": 11
+   },
+   {
+    "key": "671",
+    "file": "671-wild-animal-permits.md",
+    "label": "Title 671. Wild animal permits",
+    "name": "Wild animal permits",
+    "about": "Wild animal permits, caging standards, transport rules, wild release, inspections",
+    "first": 133,
+    "last": 157,
+    "sections": 24
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-hauling-and-burning.md",
+    "label": "Title 8. Garbage hauling and burning",
+    "name": "Garbage hauling and burning",
+    "about": "County garbage collection, hauling rules, fees, nuisances, burning permits, recreational fires",
+    "first": 161,
+    "last": 228,
+    "sections": 63
+   },
+   {
+    "key": "9",
+    "file": "09-cable-tv-systems.md",
+    "label": "Title 9. Cable TV systems",
+    "name": "Cable TV systems",
+    "about": "Cable television systems, definitions, exceptions, purpose",
+    "first": 232,
+    "last": 238,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-motor-vehicle-traffic.md",
+    "label": "Title 10. Motor vehicle traffic",
+    "name": "Motor vehicle traffic",
+    "about": "County motor vehicle traffic ordinance, short title and adoption",
+    "first": 241,
+    "last": 242,
+    "sections": 2
+   },
+   {
+    "key": "12",
+    "file": "12-road-names-and-addresses.md",
+    "label": "Title 12. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Address assignment, road naming, road standards, seasonal roads, nuisance and recreation rules",
+    "first": 246,
+    "last": 286,
+    "sections": 38
+   },
+   {
+    "key": "13",
+    "file": "13-ambulance-service-fees.md",
+    "label": "Title 13. Ambulance service fees",
+    "name": "Ambulance service fees",
+    "about": "Ambulance treatment and transport fees, county residents, additional charges",
+    "first": 290,
+    "last": 291,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14-floodplain-management.md",
+    "label": "Title 14. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood hazard areas, floodplain permits, standards, floodways, shallow flooding, penalties",
+    "first": 300,
+    "last": 327,
+    "sections": 28
+   },
+   {
+    "key": "15",
+    "file": "15-building-codes-and-permits.md",
+    "label": "Title 15. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Manufactured home installation, prebuilt structures, bonding, fees, appeals, 2018 codes",
+    "first": 332,
+    "last": 354,
+    "sections": 23
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions-and-land-division.md",
+    "label": "Title 16. Subdivisions and land division",
+    "name": "Subdivisions and land division",
+    "about": "Divisions of land, plat approval, open space subdivisions, blocks, drainage, stormwater, buffers",
+    "first": 358,
+    "last": 419,
+    "sections": 56
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-1.md",
+    "label": "Title 17. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, agricultural and suburban rules, building bulk standards, performance requirements",
+    "part": 1,
+    "parts": 3,
+    "first": 422,
+    "last": 502,
+    "sections": 70
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-2.md",
+    "label": "Title 17. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Use regulations, accessory uses, parking standards, screening, substandard lots, junkyards",
+    "part": 2,
+    "parts": 3,
+    "first": 504,
+    "last": 563,
+    "sections": 58
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-3.md",
+    "label": "Title 17. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Billboards, signs, sight triangles, site plans, conditional uses, zoning changes, appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 564,
+    "last": 662,
+    "sections": 86
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Before building, altering, repairing or removing any structure, get a written permit from the county building official. New structures also need one before electric service.",
+    "sections": [
+     595,
+     597
+    ],
+    "cites": [
+     {
+      "n": 595,
+      "name": "§ 17.56.060",
+      "file": "17-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 597,
+      "name": "§ 17.56.080",
+      "file": "17-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in approved sanitary containers set at or near the street line, never inside street or alley right-of-way. Ashes must be cold.",
+    "sections": [
+     184
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 8.08.170",
+      "file": "08-garbage-hauling-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Outside agricultural zones, solid fences over 3 feet are barred from the front setback and corner sight triangles. Some corner layouts allow 7 feet.",
+    "sections": [
+     547,
+     549
+    ],
+    "cites": [
+     {
+      "n": 547,
+      "name": "§ 17.52.280",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 549,
+      "name": "§ 17.52.300",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burns need a permit (not recreational fires), kept over 50 feet from structures. Covered 55-gallon burn barrels need no permit, daytime only. Garbage burning on private land is unlawful.",
+    "sections": [
+     215,
+     214,
+     192
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 8.16.050",
+      "file": "08-garbage-hauling-and-burning.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 8.16.040",
+      "file": "08-garbage-hauling-and-burning.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 8.08.250",
+      "file": "08-garbage-hauling-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In RR, RS, MU and REC zones, an inoperative or unlicensed car kept outdoors must sit behind the front wall of the main building and be screened from neighbors.",
+    "sections": [
+     562
+    ],
+    "cites": [
+     {
+      "n": 562,
+      "name": "§ 17.52.420",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In multiple use zones, residential accessory structures must sit 30 feet from local roads, 50 from arterials, and 10 feet (or their height, if greater) from rear and side lines.",
+    "sections": [
+     475
+    ],
+    "cites": [
+     {
+      "n": 475,
+      "name": "§ 17.28.060",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools must be fenced or otherwise protected against intrusion, and pool aprons, walls and equipment can't reach into setbacks. Pools can't run as businesses or clubs unless permitted.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 17.52.060",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In RR, RS and REC zones, home businesses use up to 600 square feet or 20 percent of the home, whichever is less, and run 8 a.m. to 9 p.m.",
+    "sections": [
+     546
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 17.52.270",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Dangerous fireworks are banned countywide. Safe and sane fireworks are sold only from temporary stands, which can't be erected before June 10.",
+    "sections": [
+     202,
+     208,
+     203
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 8.12.030",
+      "file": "08-garbage-hauling-and-burning.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 8.12.090",
+      "file": "08-garbage-hauling-and-burning.md"
+     },
+     {
+      "n": 203,
+      "name": "§ 8.12.040",
+      "file": "08-garbage-hauling-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "At county facilities, pets must be leashed and waste removed: the Portneuf Wellness Complex (designated areas), Events Center and Downey Fairgrounds.",
+    "sections": [
+     278
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 12.20.050",
+      "file": "12-road-names-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal control board drafts rules for keeping and licensing dangerous animals; commissioners approve them.",
+    "sections": [
+     125
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "§ 6.04.040",
+      "file": "06-dangerous-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At the Portneuf Wellness Complex, smoking, vaping and tobacco are allowed only in designated areas.",
+    "sections": [
+     282
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 12.20.090",
+      "file": "12-road-names-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Solid-waste violations are infractions, $75 for a first offense. Building-code violators may first get a chance to fix problems voluntarily, unless repeat offenders.",
+    "sections": [
+     175,
+     349
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 8.08.080",
+      "file": "08-garbage-hauling-and-burning.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 15.04.160",
+      "file": "15-building-codes-and-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "noise",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The International Residential Code, 2018 edition, sets the county's building rules (§ 15.04.200).",
+   "The International Energy Conservation Code, 2018 edition, sets the county's energy rules (§ 15.04.210).",
+   "The Uniform Fire Code, which the burning rules follow (§ 8.16.050).",
+   "The 2020 flood insurance study that maps flood areas (§ 14.04.080)."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 4,
+   "fences": 8,
+   "trash-and-burning": 34,
+   "parking-and-vehicles": 11,
+   "traffic": 20,
+   "streets-and-sidewalks": 16,
+   "building-and-permits": 54,
+   "zoning": 254,
+   "housing-and-rentals": 14,
+   "nuisances": 9,
+   "home-business": 5,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 27,
+   "signs": 4,
+   "utilities": 11,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 23,
+   "public-offenses": 14,
+   "health": 6,
+   "emergencies": 40,
+   "enforcement": 46,
+   "government": 110
+  }
+ }
+}

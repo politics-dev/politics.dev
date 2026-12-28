@@ -1,0 +1,649 @@
+{
+ "us-fl-hendry-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1272,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new code, repeal of older ordinances, amendment process, severability",
+    "first": 81,
+    "last": 81,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-1.md",
+    "label": "Title 1. General county ordinances (part 1 of 17)",
+    "name": "General county ordinances",
+    "about": "Code citation, county powers, municipal service units, emergency declarations, price gouging, surtax",
+    "part": 1,
+    "parts": 17,
+    "first": 89,
+    "last": 191,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-2.md",
+    "label": "Title 1. General county ordinances (part 2 of 17)",
+    "name": "General county ordinances",
+    "about": "Tax exemption applications, tourist development tax, vendor suspension, surplus property disposal",
+    "part": 2,
+    "parts": 17,
+    "first": 192,
+    "last": 264,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-3.md",
+    "label": "Title 1. General county ordinances (part 3 of 17)",
+    "name": "General county ordinances",
+    "about": "Impact fees for transportation, law enforcement, correctional facilities, schools, hotel licenses, open containers",
+    "part": 3,
+    "parts": 17,
+    "first": 265,
+    "last": 324,
+    "sections": 54
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-4.md",
+    "label": "Title 1. General county ordinances (part 4 of 17)",
+    "name": "General county ordinances",
+    "about": "Animal control, rabies, dangerous dogs, boat ramps, canal structures, burial lots",
+    "part": 4,
+    "parts": 17,
+    "first": 327,
+    "last": 389,
+    "sections": 49
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-5.md",
+    "label": "Title 1. General county ordinances (part 5 of 17)",
+    "name": "General county ordinances",
+    "about": "Fertilizer timing, solid waste fund surcharges, nuisances, housing program, service units",
+    "part": 5,
+    "parts": 17,
+    "first": 390,
+    "last": 493,
+    "sections": 76
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-6.md",
+    "label": "Title 1. General county ordinances (part 6 of 17)",
+    "name": "General county ordinances",
+    "about": "Delinquent assessment liens, litter cleanup costs, circuses, gambling ban, penalties",
+    "part": 6,
+    "parts": 17,
+    "first": 494,
+    "last": 616,
+    "sections": 104
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-7.md",
+    "label": "Title 1. General county ordinances (part 7 of 17)",
+    "name": "General county ordinances",
+    "about": "Towing rates and complaints, golf carts, noise disturbances, call boxes, liability insurance",
+    "part": 7,
+    "parts": 17,
+    "first": 617,
+    "last": 725,
+    "sections": 92
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-8.md",
+    "label": "Title 1. General county ordinances (part 8 of 17)",
+    "name": "General county ordinances",
+    "about": "Minors and alcohol, public safety acts, right-of-way use, permit applications, assessment notices",
+    "part": 8,
+    "parts": 17,
+    "first": 726,
+    "last": 796,
+    "sections": 55
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-9.md",
+    "label": "Title 1. General county ordinances (part 9 of 17)",
+    "name": "General county ordinances",
+    "about": "Hearing officers, utility rates, water and sewer charges, franchise fees, hookup fees",
+    "part": 9,
+    "parts": 17,
+    "first": 797,
+    "last": 845,
+    "sections": 45
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-10.md",
+    "label": "Title 1. General county ordinances (part 10 of 17)",
+    "name": "General county ordinances",
+    "about": "Zoning board, code enforcement, nonconforming uses, zoning map and districts",
+    "part": 10,
+    "parts": 17,
+    "first": 848,
+    "last": 886,
+    "sections": 34
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-11.md",
+    "label": "Title 1. General county ordinances (part 11 of 17)",
+    "name": "General county ordinances",
+    "about": "Lot dimensions, density, planned unit development types, agriculture, notices",
+    "part": 11,
+    "parts": 17,
+    "first": 887,
+    "last": 894,
+    "sections": 8
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-12.md",
+    "label": "Title 1. General county ordinances (part 12 of 17)",
+    "name": "General county ordinances",
+    "about": "Airport permit criteria, airport height surfaces, environmental resource permits",
+    "part": 12,
+    "parts": 17,
+    "first": 895,
+    "last": 898,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-13.md",
+    "label": "Title 1. General county ordinances (part 13 of 17)",
+    "name": "General county ordinances",
+    "about": "Subdivision plats, DSAP district, easements, lots, utilities, pavement, monuments",
+    "part": 13,
+    "parts": 17,
+    "first": 899,
+    "last": 971,
+    "sections": 63
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-14.md",
+    "label": "Title 1. General county ordinances (part 14 of 17)",
+    "name": "General county ordinances",
+    "about": "Flood hazard permits, variances, fill limits, elevation, floodway fences, stormwater plans",
+    "part": 14,
+    "parts": 17,
+    "first": 989,
+    "last": 1077,
+    "sections": 88
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-15.md",
+    "label": "Title 1. General county ordinances (part 15 of 17)",
+    "name": "General county ordinances",
+    "about": "Sign rules, off-premise signs, landscaping buffers, concurrency review, permit appeals",
+    "part": 15,
+    "parts": 17,
+    "first": 1080,
+    "last": 1149,
+    "sections": 48
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-16.md",
+    "label": "Title 1. General county ordinances (part 16 of 17)",
+    "name": "General county ordinances",
+    "about": "Site plan review, building orders, civil penalties, well contractors, code officer training",
+    "part": 16,
+    "parts": 17,
+    "first": 1150,
+    "last": 1217,
+    "sections": 62
+   },
+   {
+    "key": "1",
+    "file": "01-general-county-ordinances-17.md",
+    "label": "Title 1. General county ordinances (part 17 of 17)",
+    "name": "General county ordinances",
+    "about": "Contractor discipline, licensing certificates, impact fee credits, proportionate fair-share agreements",
+    "part": 17,
+    "parts": 17,
+    "first": 1218,
+    "last": 1252,
+    "sections": 32
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-1.md",
+    "label": "Title 2. Special districts (part 1 of 3)",
+    "name": "Special districts",
+    "about": "Boundaries, district board, special powers, taxes, warrants, revenue certificates",
+    "part": 1,
+    "parts": 3,
+    "first": 1262,
+    "last": 1338,
+    "sections": 46
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-2.md",
+    "label": "Title 2. Special districts (part 2 of 3)",
+    "name": "Special districts",
+    "about": "District bonds, special maintenance tax, contracts, board membership, district boundaries",
+    "part": 2,
+    "parts": 3,
+    "first": 1339,
+    "last": 1384,
+    "sections": 46
+   },
+   {
+    "key": "2",
+    "file": "02-special-districts-3.md",
+    "label": "Title 2. Special districts (part 3 of 3)",
+    "name": "Special districts",
+    "about": "Landowner meetings, supervisor elections, acreage tax, water control, benefits assessed",
+    "part": 3,
+    "parts": 3,
+    "first": 1385,
+    "last": 1434,
+    "sections": 50
+   },
+   {
+    "key": "32",
+    "file": "32.md",
+    "label": "Title 32",
+    "name": "",
+    "about": "Land descriptions of sections 32 through 36, township 44 south",
+    "first": 1435,
+    "last": 1458,
+    "sections": 18
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Title 10",
+    "name": "",
+    "about": "Land descriptions of sections 10 through 18, state road 82 right-of-way",
+    "first": 1459,
+    "last": 1459,
+    "sections": 1
+   },
+   {
+    "key": "b2",
+    "file": "b02-special-districts-1.md",
+    "label": "Title 2 (second numbering). Special districts (part 1 of 3)",
+    "name": "Special districts",
+    "about": "Installment assessments, board elections, community facilities, taxes, water control, state lands",
+    "part": 1,
+    "parts": 3,
+    "first": 1460,
+    "last": 1527,
+    "sections": 67
+   },
+   {
+    "key": "b2",
+    "file": "b02-special-districts-2.md",
+    "label": "Title 2 (second numbering). Special districts (part 2 of 3)",
+    "name": "Special districts",
+    "about": "Everglades agricultural environmental district, special assessments, revenue bonds, fees",
+    "part": 2,
+    "parts": 3,
+    "first": 1534,
+    "last": 1612,
+    "sections": 63
+   },
+   {
+    "key": "b2",
+    "file": "b02-special-districts-3.md",
+    "label": "Title 2 (second numbering). Special districts (part 3 of 3)",
+    "name": "Special districts",
+    "about": "Zoning board, appeals, penalties, assessment liens, certificates of indebtedness, utilities",
+    "part": 3,
+    "parts": 3,
+    "first": 1616,
+    "last": 1657,
+    "sections": 34
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In unincorporated areas, noise over 65 dB(A) from 7:01 a.m. to 10 p.m., or 60 dB(A) overnight, at the property line, is a disturbance. Constant sounds: 5 dB(A) lower.",
+    "sections": [
+     702,
+     701
+    ],
+    "cites": [
+     {
+      "n": 702,
+      "name": "§ 1-14.5-2",
+      "file": "01-general-county-ordinances-7.md"
+     },
+     {
+      "n": 701,
+      "name": "§ 1-14.5-1",
+      "file": "01-general-county-ordinances-7.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential trash goes at the curb within six feet, in sealed bags or recycling bins, no bag over 40 pounds. Tied bundles max four feet long.",
+    "sections": [
+     495
+    ],
+    "cites": [
+     {
+      "n": 495,
+      "name": "§ 1-10-96",
+      "file": "01-general-county-ordinances-6.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In RR-F districts, up to 15 fowl or poultry on parcels of 1.25 acres or less, 30 on larger parcels, unless a special permit allows more. Elsewhere, only household pets.",
+    "sections": [
+     886,
+     895
+    ],
+    "cites": [
+     {
+      "n": 886,
+      "name": "§ 1-53-3",
+      "file": "01-general-county-ordinances-10.md"
+     },
+     {
+      "n": 895,
+      "name": "(2) Criteria for granting or denial of permit",
+      "file": "01-general-county-ordinances-12.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "In unincorporated areas, golf carts may use only county roads the board designates by resolution, never sidewalks, and only sunrise to sunset unless designated for night use.",
+    "sections": [
+     685
+    ],
+    "cites": [
+     {
+      "n": 685,
+      "name": "§ 1-14-103",
+      "file": "01-general-county-ordinances-7.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places 11 p.m. to 5 a.m. Sunday through Thursday, or 12:01 to 6 a.m. Saturdays and Sundays, unless school is closed.",
+    "sections": [
+     730,
+     736
+    ],
+    "cites": [
+     {
+      "n": 730,
+      "name": "§ 1-14.7-75",
+      "file": "01-general-county-ordinances-8.md"
+     },
+     {
+      "n": 736,
+      "name": "§ 1-14.7-81",
+      "file": "01-general-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences and walls max six feet, commercial or industrial eight feet, unless a variance is granted. Height is measured from finished grade. Fences need a permit.",
+    "sections": [
+     892
+    ],
+    "cites": [
+     {
+      "n": 892,
+      "name": "§ 1-53-6",
+      "file": "01-general-county-ordinances-11.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in all county-owned public parks, except unfiltered cigars. Smokeless tobacco is banned at county parks during youth league activities.",
+    "sections": [
+     744
+    ],
+    "cites": [
+     {
+      "n": 744,
+      "name": "§ 1-15-6",
+      "file": "01-general-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations with no set penalty: fine up to $500, up to 60 days in county jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 1-1-8",
+      "file": "01-general-county-ordinances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building official may declare a building unsafe, such as one likely to collapse. The owner must start repairs within 60 days, or vacate within 60 days for demolition.",
+    "sections": [
+     1125,
+     1171
+    ],
+    "cites": [
+     {
+      "n": 1125,
+      "name": "§ 1-58-4",
+      "file": "01-general-county-ordinances-15.md"
+     },
+     {
+      "n": 1171,
+      "name": "§ 1-58-109",
+      "file": "01-general-county-ordinances-16.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Classification follows an animal control investigation and a sworn affidavit. Dangerous dogs stay in a secure enclosure; outside it they must be muzzled and leashed.",
+    "sections": [
+     336
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 1-5-10",
+      "file": "01-general-county-ordinances-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Over three inoperable vehicles makes a junkyard. A non-profit classic car restorer may keep three same-model vehicles in a fully enclosed building or fully fenced back yard.",
+    "sections": [
+     885
+    ],
+    "cites": [
+     {
+      "n": 885,
+      "name": "§ 1-53-2.1",
+      "file": "01-general-county-ordinances-10.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and other accessory structures (detached buildings on the same lot as the main building) must be structurally sound, kept in good repair, and secured to the manufacturer's requirements.",
+    "sections": [
+     1160,
+     260
+    ],
+    "cites": [
+     {
+      "n": 1160,
+      "name": "§ 1-58-94",
+      "file": "01-general-county-ordinances-16.md"
+     },
+     {
+      "n": 260,
+      "name": "§ 1-2-333",
+      "file": "01-general-county-ordinances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In the Port LaBelle and LaBelle utility areas, no building permit issues until utility hook-up fees are paid or arranged. Work in county right-of-way needs a county construction permit first.",
+    "sections": [
+     546,
+     822,
+     776
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 1-12-17",
+      "file": "01-general-county-ordinances-6.md"
+     },
+     {
+      "n": 822,
+      "name": "§ 1-20-56",
+      "file": "01-general-county-ordinances-9.md"
+     },
+     {
+      "n": 776,
+      "name": "§ 1-17-106",
+      "file": "01-general-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales held on fewer than ten weekends a year at any one site are exempt from the secondhand goods chapter.",
+    "sections": [
+     641
+    ],
+    "cites": [
+     {
+      "n": 641,
+      "name": "§ 1-12-203",
+      "file": "01-general-county-ordinances-7.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed as an accessory use in any residential dwelling, if the general conditions for home occupations are met.",
+    "sections": [
+     892
+    ],
+    "cites": [
+     {
+      "n": 892,
+      "name": "§ 1-53-6",
+      "file": "01-general-county-ordinances-11.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "On county burial lots, the county may mow grass or weeds over six inches. Sec. 1-10-39 makes junk and weeds a nuisance on covered land, with no height set.",
+    "sections": [
+     389,
+     468
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "Cemeteries",
+      "file": "01-general-county-ordinances-4.md"
+     },
+     {
+      "n": 468,
+      "name": "§ 1-10-39",
+      "file": "01-general-county-ordinances-5.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "pools",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "Florida Building Code, the state construction code that sets building standards: adopted by reference in § 1-58-5."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 13,
+   "fences": 6,
+   "noise": 6,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 22,
+   "traffic": 49,
+   "streets-and-sidewalks": 63,
+   "building-and-permits": 75,
+   "zoning": 190,
+   "housing-and-rentals": 33,
+   "nuisances": 47,
+   "home-business": 3,
+   "business-licenses": 177,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 5,
+   "signs": 20,
+   "utilities": 209,
+   "taxes-and-fees": 238,
+   "parks-and-public-property": 40,
+   "public-offenses": 50,
+   "health": 33,
+   "emergencies": 116,
+   "enforcement": 134,
+   "government": 376
+  }
+ }
+}

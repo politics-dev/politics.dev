@@ -1,0 +1,980 @@
+{
+ "us-fl-charlotte-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 2472,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Home rule charter, county commission, county powers, charter amendments",
+    "first": 186,
+    "last": 230,
+    "sections": 28
+   },
+   {
+    "key": "1",
+    "file": "01-county-general-rules-1.md",
+    "label": "Title 1. County general rules (part 1 of 6)",
+    "name": "County general rules",
+    "about": "Code citation, purchasing rules, deferred compensation, employee awards, open containers",
+    "part": 1,
+    "parts": 6,
+    "first": 235,
+    "last": 339,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-county-general-rules-2.md",
+    "label": "Title 1. County general rules (part 2 of 6)",
+    "name": "County general rules",
+    "about": "Animal control, cemetery lots, teen court costs, library fund, hunting limits",
+    "part": 2,
+    "parts": 6,
+    "first": 351,
+    "last": 403,
+    "sections": 47
+   },
+   {
+    "key": "1",
+    "file": "01-county-general-rules-3.md",
+    "label": "Title 1. County general rules (part 3 of 6)",
+    "name": "County general rules",
+    "about": "Surplus investments, fuel tax, economic development tax exemption, housing assistance",
+    "part": 3,
+    "parts": 6,
+    "first": 415,
+    "last": 492,
+    "sections": 61
+   },
+   {
+    "key": "1",
+    "file": "01-county-general-rules-4.md",
+    "label": "Title 1. County general rules (part 4 of 6)",
+    "name": "County general rules",
+    "about": "Local business tax, coin-operated machines, license renewals, complaints, penalties",
+    "part": 4,
+    "parts": 6,
+    "first": 494,
+    "last": 586,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-county-general-rules-5.md",
+    "label": "Title 1. County general rules (part 5 of 6)",
+    "name": "County general rules",
+    "about": "Sexually oriented business licenses, massage establishments, peddling, garage sales, hearing officers",
+    "part": 5,
+    "parts": 6,
+    "first": 587,
+    "last": 682,
+    "sections": 81
+   },
+   {
+    "key": "1",
+    "file": "01-county-general-rules-6.md",
+    "label": "Title 1. County general rules (part 6 of 6)",
+    "name": "County general rules",
+    "about": "Park rules, overnight camping, wildlife protection, abandoned property, refuse dumping",
+    "part": 6,
+    "parts": 6,
+    "first": 684,
+    "last": 787,
+    "sections": 79
+   },
+   {
+    "key": "2",
+    "file": "02-public-safety-and-emergencies-1.md",
+    "label": "Title 2. Public safety and emergencies (part 1 of 3)",
+    "name": "Public safety and emergencies",
+    "about": "911 fees, emergency management, food handling certificates, EMS rules, false alarm fines",
+    "part": 1,
+    "parts": 3,
+    "first": 794,
+    "last": 880,
+    "sections": 61
+   },
+   {
+    "key": "2",
+    "file": "02-public-safety-and-emergencies-2.md",
+    "label": "Title 2. Public safety and emergencies (part 2 of 3)",
+    "name": "Public safety and emergencies",
+    "about": "Ambulance permits, driver education funding, parking zones, speed laws, special event parking",
+    "part": 2,
+    "parts": 3,
+    "first": 881,
+    "last": 965,
+    "sections": 70
+   },
+   {
+    "key": "2",
+    "file": "02-public-safety-and-emergencies-3.md",
+    "label": "Title 2. Public safety and emergencies (part 3 of 3)",
+    "name": "Public safety and emergencies",
+    "about": "Panhandling, public nuisances, security alarm rules, synthetic drug sales, drug paraphernalia",
+    "part": 3,
+    "parts": 3,
+    "first": 978,
+    "last": 1027,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-1.md",
+    "label": "Title 3. Building and zoning rules (part 1 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Boating and canal rules, contractor certificates, construction licensing board",
+    "part": 1,
+    "parts": 22,
+    "first": 1033,
+    "last": 1105,
+    "sections": 34
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-2.md",
+    "label": "Title 3. Building and zoning rules (part 2 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Condo inspections, property maintenance code, street numbers, electrical fees, permits",
+    "part": 2,
+    "parts": 22,
+    "first": 1106,
+    "last": 1204,
+    "sections": 89
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-3.md",
+    "label": "Title 3. Building and zoning rules (part 3 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Flood rules, fire hydrants, building plan review, construction liens, definitions",
+    "part": 3,
+    "parts": 22,
+    "first": 1205,
+    "last": 1294,
+    "sections": 71
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-4.md",
+    "label": "Title 3. Building and zoning rules (part 4 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Special master hearings, piers and anchors, board of appeals, plat approval",
+    "part": 4,
+    "parts": 22,
+    "first": 1295,
+    "last": 1413,
+    "sections": 69
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-5.md",
+    "label": "Title 3. Building and zoning rules (part 5 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Stormwater plans, illicit discharges, topsoil, historic demolition by neglect, nesting zones",
+    "part": 5,
+    "parts": 22,
+    "first": 1414,
+    "last": 1498,
+    "sections": 79
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-6.md",
+    "label": "Title 3. Building and zoning rules (part 6 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Concurrency, vested rights, environmentally sensitive land purchases, public access, penalties",
+    "part": 6,
+    "parts": 22,
+    "first": 1499,
+    "last": 1545,
+    "sections": 45
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-7.md",
+    "label": "Title 3. Building and zoning rules (part 7 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Earthmoving permits, building orientation and materials, parking, lighting, approval procedure",
+    "part": 7,
+    "parts": 22,
+    "first": 1546,
+    "last": 1606,
+    "sections": 53
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-8.md",
+    "label": "Title 3. Building and zoning rules (part 8 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Right-of-way permits, newsracks, communications facilities, surety bonds, bridge use",
+    "part": 8,
+    "parts": 22,
+    "first": 1607,
+    "last": 1675,
+    "sections": 55
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-9.md",
+    "label": "Title 3. Building and zoning rules (part 9 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Subdivision plats, road standards, traffic impact statements, grading, monuments",
+    "part": 9,
+    "parts": 22,
+    "first": 1676,
+    "last": 1780,
+    "sections": 75
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-10.md",
+    "label": "Title 3. Building and zoning rules (part 10 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Plat infrastructure bonds, letters of credit, plat certificates, road detail drawings",
+    "part": 10,
+    "parts": 22,
+    "first": 1781,
+    "last": 1936,
+    "sections": 98
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-11.md",
+    "label": "Title 3. Building and zoning rules (part 11 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Sewer connections, utility agreements, water conservation, pretreatment, discharge permits",
+    "part": 11,
+    "parts": 22,
+    "first": 1952,
+    "last": 2039,
+    "sections": 59
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-12.md",
+    "label": "Title 3. Building and zoning rules (part 12 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Utility rates and fees, meter rules, discharge monitoring, septage haulers, service interruptions",
+    "part": 12,
+    "parts": 22,
+    "first": 2040,
+    "last": 2111,
+    "sections": 65
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-13.md",
+    "label": "Title 3. Building and zoning rules (part 13 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Zoning board appeals, special exceptions, affordable housing permits, moved structures, yard exceptions",
+    "part": 13,
+    "parts": 22,
+    "first": 2115,
+    "last": 2149,
+    "sections": 35
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-14.md",
+    "label": "Title 3. Building and zoning rules (part 14 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Zoning districts, use tables, nonconforming uses, agricultural and environmental districts",
+    "part": 14,
+    "parts": 22,
+    "first": 2150,
+    "last": 2192,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-15.md",
+    "label": "Title 3. Building and zoning rules (part 15 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Residential, commercial and industrial zoning district standards, planned development",
+    "part": 15,
+    "parts": 22,
+    "first": 2193,
+    "last": 2238,
+    "sections": 45
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-16.md",
+    "label": "Title 3. Building and zoning rules (part 16 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Planned development open space, mixed-use density, parking, outdoor seating, harbor overlay",
+    "part": 16,
+    "parts": 22,
+    "first": 2240,
+    "last": 2282,
+    "sections": 42
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-17.md",
+    "label": "Title 3. Building and zoning rules (part 17 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Roof and entrance design, redevelopment trust fund, Manasota overlay districts",
+    "part": 17,
+    "parts": 22,
+    "first": 2283,
+    "last": 2319,
+    "sections": 37
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-18.md",
+    "label": "Title 3. Building and zoning rules (part 18 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Babcock and island overlay zones, parking standards, landscaping, airport land use limits",
+    "part": 18,
+    "parts": 22,
+    "first": 2320,
+    "last": 2366,
+    "sections": 45
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-19.md",
+    "label": "Title 3. Building and zoning rules (part 19 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Alcohol rules, houseboats, barrier island rules, cluster housing, home occupations",
+    "part": 19,
+    "parts": 22,
+    "first": 2367,
+    "last": 2406,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-20.md",
+    "label": "Title 3. Building and zoning rules (part 20 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Junk conditions, manufactured homes, signs and billboards, pain clinics, adult businesses",
+    "part": 20,
+    "parts": 22,
+    "first": 2407,
+    "last": 2464,
+    "sections": 58
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-21.md",
+    "label": "Title 3. Building and zoning rules (part 21 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Buffers, tree requirements, landscaping, parking lot screening, farmers markets",
+    "part": 21,
+    "parts": 22,
+    "first": 2465,
+    "last": 2516,
+    "sections": 42
+   },
+   {
+    "key": "3",
+    "file": "03-building-and-zoning-rules-22.md",
+    "label": "Title 3. Building and zoning rules (part 22 of 22)",
+    "name": "Building and zoning rules",
+    "about": "Density transfers, comprehensive plan elements, housing, transportation, coastal planning",
+    "part": 22,
+    "parts": 22,
+    "first": 2517,
+    "last": 2542,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-1.md",
+    "label": "Title 4. Special taxing districts (part 1 of 9)",
+    "name": "Special taxing districts",
+    "about": "Special district creation, assessments, budgets, hearings, collection",
+    "part": 1,
+    "parts": 9,
+    "first": 2545,
+    "last": 2619,
+    "sections": 40
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-2.md",
+    "label": "Title 4. Special taxing districts (part 2 of 9)",
+    "name": "Special taxing districts",
+    "about": "District boards, audits, impact fees, boundary expansion, budgets, assessment payments",
+    "part": 2,
+    "parts": 9,
+    "first": 2620,
+    "last": 2773,
+    "sections": 112
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-3.md",
+    "label": "Title 4. Special taxing districts (part 3 of 9)",
+    "name": "Special taxing districts",
+    "about": "District boundaries, supervisors, maintenance assessments, fiscal year, customer collection",
+    "part": 3,
+    "parts": 9,
+    "first": 2774,
+    "last": 2893,
+    "sections": 75
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-4.md",
+    "label": "Title 4. Special taxing districts (part 4 of 9)",
+    "name": "Special taxing districts",
+    "about": "Maintenance and capital assessments, bonds, budgets, debt, district formation, taxes",
+    "part": 4,
+    "parts": 9,
+    "first": 2894,
+    "last": 3013,
+    "sections": 38
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-5.md",
+    "label": "Title 4. Special taxing districts (part 5 of 9)",
+    "name": "Special taxing districts",
+    "about": "Assessment collection, debt issuance, budgets, equalization board, improvement plans",
+    "part": 5,
+    "parts": 9,
+    "first": 3017,
+    "last": 3089,
+    "sections": 64
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-6.md",
+    "label": "Title 4. Special taxing districts (part 6 of 9)",
+    "name": "Special taxing districts",
+    "about": "Governing board, assessment rolls, street lighting plans, debt issuance",
+    "part": 6,
+    "parts": 9,
+    "first": 3090,
+    "last": 3235,
+    "sections": 126
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-7.md",
+    "label": "Title 4. Special taxing districts (part 7 of 9)",
+    "name": "Special taxing districts",
+    "about": "Street, drainage and lighting districts, maintenance assessments, capital project assessments, budgets",
+    "part": 7,
+    "parts": 9,
+    "first": 3237,
+    "last": 3325,
+    "sections": 82
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-8.md",
+    "label": "Title 4. Special taxing districts (part 8 of 9)",
+    "name": "Special taxing districts",
+    "about": "District borrowing, improvements, officer meetings, assessment levies, debt",
+    "part": 8,
+    "parts": 9,
+    "first": 3369,
+    "last": 3451,
+    "sections": 74
+   },
+   {
+    "key": "4",
+    "file": "04-special-taxing-districts-9.md",
+    "label": "Title 4. Special taxing districts (part 9 of 9)",
+    "name": "Special taxing districts",
+    "about": "Capital project assessments, district membership, procedures, sunshine and records laws",
+    "part": 9,
+    "parts": 9,
+    "first": 3452,
+    "last": 3657,
+    "sections": 62
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs, cats and ferrets 4 months or older need a yearly county license tag, issued after rabies shots. Dogs may not run loose unless leashed or in a posted park.",
+    "sections": [
+     356,
+     361
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 1-4-28",
+      "file": "01-county-general-rules-2.md"
+     },
+     {
+      "n": 361,
+      "name": "§ 1-4-31",
+      "file": "01-county-general-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that disturbs neighbors, like amplified music or yelling, is prohibited. In residential areas, construction and power tools audible at a property line are barred 8 p.m. to 6 a.m.",
+    "sections": [
+     999,
+     1116
+    ],
+    "cites": [
+     {
+      "n": 999,
+      "name": "§ 2-5-131",
+      "file": "02-public-safety-and-emergencies-3.md"
+     },
+     {
+      "n": 1116,
+      "name": "§ 3-2-73",
+      "file": "03-building-and-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Carts go curbside no more than 24 hours before pickup and come in within 24 hours after. Bulky waste up to 4 cubic yards weekly. Tires capped at 6 per fiscal year.",
+    "sections": [
+     2819,
+     2820
+    ],
+    "cites": [
+     {
+      "n": 2819,
+      "name": "§ 4-4-26",
+      "file": "04-special-taxing-districts-3.md"
+     },
+     {
+      "n": 2820,
+      "name": "§ 4-4-27",
+      "file": "04-special-taxing-districts-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: 6 feet max behind the front setback; 3 feet solid or 4 feet open in front. Taller fences need full setbacks. Waterfront lots: 4 feet max.",
+    "sections": [
+     2396
+    ],
+    "cites": [
+     {
+      "n": 2396,
+      "name": "§ 3-9-72",
+      "file": "03-building-and-zoning-rules-19.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for building, altering, moving, demolishing or repairing a structure, or electrical, plumbing or mechanical work. Some structures are exempt. Primary signs need a permit first.",
+    "sections": [
+     1096,
+     2439
+    ],
+    "cites": [
+     {
+      "n": 1096,
+      "name": "§ 3-2-27",
+      "file": "03-building-and-zoning-rules-1.md"
+     },
+     {
+      "n": 2439,
+      "name": "B. Sign permit required",
+      "file": "03-building-and-zoning-rules-20.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Under zoning conditions, chicken owners must register the birds' location with the county and complete a UF/IFAS backyard chicken course. Unwanted chickens can't go to animal control or be released.",
+    "sections": [
+     2383
+    ],
+    "cites": [
+     {
+      "n": 2383,
+      "name": "Zoning",
+      "file": "03-building-and-zoning-rules-19.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 12 inches covering half or more of a cleared, mowable lot count as excessive growth; farm use is excluded. Owners also mow the adjacent right-of-way.",
+    "sections": [
+     993,
+     1647
+    ],
+    "cites": [
+     {
+      "n": 993,
+      "name": "§ 2-5-71",
+      "file": "02-public-safety-and-emergencies-3.md"
+     },
+     {
+      "n": 1647,
+      "name": "§ 3-6-35.8",
+      "file": "03-building-and-zoning-rules-8.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk, including abandoned vehicles, can't sit on a lot unless enclosed or in an allowed use. One unlicensed car that looks operable may stay in a developed lot's driveway.",
+    "sections": [
+     2407
+    ],
+    "cites": [
+     {
+      "n": 2407,
+      "name": "§ 3-9-76",
+      "file": "03-building-and-zoning-rules-20.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks and trailers with tandem axles or dual rear wheels can't park on private residential property, except pickups with two rear wheels per side.",
+    "sections": [
+     2424
+    ],
+    "cites": [
+     {
+      "n": 2424,
+      "name": "§ 3-9-79.1",
+      "file": "03-building-and-zoning-rules-20.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts (20 mph max) may use only county roads designated for them. After dark they need headlights, brake lights, turn signals and a windshield. Drivers must be 14+.",
+    "sections": [
+     932
+    ],
+    "cites": [
+     {
+      "n": 932,
+      "name": "§ 2-4-10",
+      "file": "02-public-safety-and-emergencies-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must sit behind the leading edge of the living area in residential zones except AG and EM, and 15 feet from waterways. Overlay districts bar above-ground pools.",
+    "sections": [
+     2454,
+     2324
+    ],
+    "cites": [
+     {
+      "n": 2454,
+      "name": "§ 3-9-86",
+      "file": "03-building-and-zoning-rules-20.md"
+     },
+     {
+      "n": 2324,
+      "name": "Zoning",
+      "file": "03-building-and-zoning-rules-18.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In MHC districts, sheds and garages are permitted. Detached ones of 250 to 400 square feet must meet Florida Building Code, with pitched roofs. Setbacks follow the zoning district.",
+    "sections": [
+     2208,
+     2319
+    ],
+    "cites": [
+     {
+      "n": 2208,
+      "name": "§ 3-9-37",
+      "file": "03-building-and-zoning-rules-15.md"
+     },
+     {
+      "n": 2319,
+      "name": "Zoning",
+      "file": "03-building-and-zoning-rules-17.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Residents may run businesses using up to 20% of floor area, with no on-site retail or vehicle repair. Minor ones register and have no visiting clients or outside staff.",
+    "sections": [
+     2402,
+     2403
+    ],
+    "cites": [
+     {
+      "n": 2402,
+      "name": "§ 3-9-74",
+      "file": "03-building-and-zoning-rules-19.md"
+     },
+     {
+      "n": 2403,
+      "name": "Zoning",
+      "file": "03-building-and-zoning-rules-19.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Door-to-door selling requires a home solicitation permit from the circuit clerk's office. Certain sellers, such as students selling school items, are exempt from the business tax.",
+    "sections": [
+     556,
+     541
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 1-10-77",
+      "file": "01-county-general-rules-4.md"
+     },
+     {
+      "n": 541,
+      "name": "§ 1-10-22",
+      "file": "01-county-general-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard or garage sales by residents are exempt from the local business tax rules if they last 3 days or less and happen no more than twice a calendar year.",
+    "sections": [
+     635
+    ],
+    "cites": [
+     {
+      "n": 635,
+      "name": "§ 1-10-291",
+      "file": "01-county-general-rules-5.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping and vessel mooring are prohibited unless the county community services director approves them. Sleeping or camping is barred in county regulated parking zones.",
+    "sections": [
+     718,
+     954
+    ],
+    "cites": [
+     {
+      "n": 718,
+      "name": "§ 1-11-44",
+      "file": "01-county-general-rules-6.md"
+     },
+     {
+      "n": 954,
+      "name": "§ 2-4-93",
+      "file": "02-public-safety-and-emergencies-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of land-clearing debris is allowed only as state rules permit, using material from the same site, on a temporary basis.",
+    "sections": [
+     2386
+    ],
+    "cites": [
+     {
+      "n": 2386,
+      "name": "Zoning",
+      "file": "03-building-and-zoning-rules-19.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Public fireworks displays need a fire marshal permit and must follow the NFPA 1123 display standard.",
+    "sections": [
+     1274,
+     1003
+    ],
+    "cites": [
+     {
+      "n": 1274,
+      "name": "§ 3-3-8",
+      "file": "03-building-and-zoning-rules-3.md"
+     },
+     {
+      "n": 1003,
+      "name": "§ 2-5-135",
+      "file": "02-public-safety-and-emergencies-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Animals are sorted as threatening, dangerous or vicious. Repeatedly loose or noisy animals count as public nuisances.",
+    "sections": [
+     272,
+     353
+    ],
+    "cites": [
+     {
+      "n": 272,
+      "name": "§ 1-2-9",
+      "file": "01-county-general-rules-1.md"
+     },
+     {
+      "n": 353,
+      "name": "§ 1-4-25",
+      "file": "01-county-general-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only during a declared local emergency can the county set a curfew, countywide or in an area, to restrict travel.",
+    "sections": [
+     813
+    ],
+    "cites": [
+     {
+      "n": 813,
+      "name": "§ 2-1-43",
+      "file": "02-public-safety-and-emergencies-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "On environmentally sensitive lands, smoking is barred on trails; signs may allow it in other designated areas.",
+    "sections": [
+     892,
+     893,
+     1547
+    ],
+    "cites": [
+     {
+      "n": 892,
+      "name": "§ 2-3-92",
+      "file": "02-public-safety-and-emergencies-2.md"
+     },
+     {
+      "n": 893,
+      "name": "Health",
+      "file": "02-public-safety-and-emergencies-2.md"
+     },
+     {
+      "n": 1547,
+      "name": "§ 3-5-390",
+      "file": "03-building-and-zoning-rules-7.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The code official can order an owner of an unsafe, dilapidated building to repair, board it up or demolish it.",
+    "sections": [
+     1119,
+     1133
+    ],
+    "cites": [
+     {
+      "n": 1119,
+      "name": "§ 3-2-76",
+      "file": "03-building-and-zoning-rules-2.md"
+     },
+     {
+      "n": 1133,
+      "name": "§ 3-2-113",
+      "file": "03-building-and-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are prosecuted as misdemeanors: up to $500 fine, up to 60 days jail, or both. Each day is a separate offense. Some sections set their own fines.",
+    "sections": [
+     242,
+     1022
+    ],
+    "cites": [
+     {
+      "n": 242,
+      "name": "§ 1-1-8",
+      "file": "01-county-general-rules-1.md"
+     },
+     {
+      "n": 1022,
+      "name": "§ 2-5-159",
+      "file": "02-public-safety-and-emergencies-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "snow",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "International Property Maintenance Code, the county's upkeep rules for unsafe buildings (§ 3-2-76)",
+   "NFPA 1123, the fireworks display standard (§ 3-3-8)"
+  ],
+  "topics": {
+   "pets-and-animals": 39,
+   "yards-and-weeds": 58,
+   "fences": 15,
+   "noise": 8,
+   "trash-and-burning": 56,
+   "parking-and-vehicles": 61,
+   "traffic": 61,
+   "streets-and-sidewalks": 302,
+   "building-and-permits": 176,
+   "zoning": 647,
+   "housing-and-rentals": 77,
+   "nuisances": 35,
+   "home-business": 9,
+   "business-licenses": 180,
+   "alcohol-and-tobacco": 36,
+   "fire-and-fireworks": 39,
+   "signs": 38,
+   "utilities": 344,
+   "taxes-and-fees": 500,
+   "parks-and-public-property": 118,
+   "public-offenses": 64,
+   "health": 86,
+   "emergencies": 131,
+   "enforcement": 215,
+   "government": 498
+  }
+ }
+}

@@ -1,0 +1,421 @@
+---
+code: us-ga-polk-county/code
+place: us-ga-polk-county
+chapter: "Chapter 50. Solid waste and litter"
+sections: "701-722"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_5ea4a2a2420979f33e1f08bc"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 50. Solid waste and litter
+
+[United States](../../../../../../README.md) › [Georgia](../../../../README.md) › [Polk County, GA](../../README.md) › [All chapters](README.md) › **Chapter 50. Solid waste and litter**
+
+Container tampering, scavenging, hazardous waste, collection vehicles, licenses, convenience centers, penalties
+
+21 sections. The law starts [below the list](#701): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 50-1 Tampering with containers](#701) | Leaving non-household waste in or within 100 feet of a roadside dumpster is an unauthorized use. |
+| [§ 50-2 Covering waste during transport](#702) | Haulers of trash for hire must cover or enclose vehicles so waste cannot fall out, with fines up to $1,000.00. |
+| [§ 50-25 Definitions](#703) | Defines commercial hauler and convenience center for the county solid waste article. |
+| [§ 50-26 Administration](#704) | The county manager runs solid waste collection and inspects private collectors, and appeals must be filed within ten days. |
+| [§ 50-27 Pre-collection](#705) | Trash must stay in proper containers, and piles not removed within two weeks of notice are violations. |
+| [§ 50-28 Scavenging](#706) | Digging through or taking items from waste containers before dumping is banned except for owners and collectors. |
+| [§ 50-29 Hazardous waste](#707) | Placing any hazardous waste in a container or bundle for county disposal is a violation. |
+| [§ 50-30 Collection vehicles](#708) | Waste trucks must be kept in good repair, prevent spills, and show owner name, phone number and load capacity. |
+| [§ 50-31 Condition of vehicles](#709) | Defective collection trucks get four days to be fixed before officials can bar them from the landfill. |
+| [§ 50-32 Private contractors](#710) | Anyone other than county employees who collects, hauls or disposes of solid waste for pay needs a county license. |
+| [§ 50-33 License applications](#711) | Trash hauler license applications list owners, vehicles, customers, waste types and disposal permits, and are reviewed within two weeks. |
+| [§ 50-34 License fee](#712) | Private waste contractors pay the license fee listed in the county fee schedule at Section 1-17. |
+| [§ 50-35 Records of use of disposal sites; billing; payment](#713) | Each dump visit is recorded and billed monthly, with payment due by day 15 of the billing month. |
+| [§ 50-36 Convenience centers](#714) | Convenience centers serve county residents for household waste and recyclables; violations carry fines up to $1,000.00 or 30 days jail. |
+| [§ 50-37 Disposal of routine household waste](#715) | Household waste is accepted only at county convenience centers, and others dumping at the landfill pay disposal fees. |
+| [§ 50-38 Enforcement](#716) | Violators receive a citation to appear before magistrate court, with fines up to $1,000.00 or six months in jail. |
+| [§ 50-61 Definitions](#718) | Defines egregious litter, litter and public or private property for the county litter rules. |
+| [§ 50-62 Unlawful activities](#719) | Littering public or private property or state waters is unlawful unless a designated area or container is used. |
+| [§ 50-63 Litter dumped from vehicle or other conveyance; trier of fact; discretion](#720) | A court may infer a vehicle operator broke the law when litter is thrown from the vehicle. |
+| [§ 50-64 Enforcement](#721) | All state and local law enforcement officers are directed to enforce the county litter rules. |
+| [§ 50-65 Penalties and fines](#722) | Litter violators may be ordered to pick up litter up to one mile and face fines up to $1,000.00. |
+
+<!-- section us-ga-polk-county/code/701 -->
+<a name="701"></a>
+
+## Sec. 50-1. Tampering with containers.
+
+<sub>[us-ga-polk-county/code/701](#701)</sub>
+
+(a) The following words, terms and phrases, when used in this section, shall have the meanings ascribed to them in this subsection, except where the context clearly indicates a different meaning:
+
+*Authorized persons* means those persons, firms, corporations, organizations or other entity designated by the governing authority of the county, or its designees as being in charge of removing household refuse from, or repairing or replacing, the dumpsters and other such repositories used for the collection of refuse or garbage located upon, along or adjacent to the rights of way of the public roads system of the county.
+
+*Household refuse* means waste materials as are usually generated by a household as a result of day to day living. "Household refuse" does not and shall not include any furniture, appliances, building materials, leaves, grass clippings, limbs, trees, machinery and automobile parts or the materials from which they are made or manufactured.
+
+*Unauthorized use* means leaving, dumping, or placing any refuse or garbage other than household refuse in or within 100 feet of any dumpster or other such repository located upon, along or adjacent to the rights-of-way of the public roads system of the county.
+
+(b) It shall be unlawful for any person, firm, corporation, organization or other entity to:
+
+(1) Get into, on top of, or inside of, any dumpster or other repository used for the collection of refuse or garbage located upon, along or adjacent to the rights-of-way of the public roads system of the county.
+
+(2) Set fire to the contents of, remove or alter the position of, any dumpster or other such repository located upon, along or adjacent to the rights-of-way of the public roads system of the county.
+
+This shall not apply to authorized persons as defined in subsection (a) of this section.
+
+The punishment imposed for any violation of this Code section shall not exceed a fine of $1,000.00 or six months' imprisonment or both. See fines as referenced in Subpart A; Chapter 1, Section 1-18, Fine Schedule.
+
+(Ord. of 6-4-1985, §§ I—III; Ord. No. 2019-01, § 1, 2-5-2019)
+
+<!-- section us-ga-polk-county/code/702 -->
+<a name="702"></a>
+
+## Sec. 50-2. Covering waste during transport.
+
+<sub>[us-ga-polk-county/code/702](#702)</sub>
+
+(a) It shall be unlawful for any person, firm or corporation which collects, hauls or transports trash, refuse, garbage or other waste materials for hire or in connection with any commercial endeavor, or for any employee of any municipality who collects, hauls or transports trash, refuse, garbage or other waste material, to haul or transport any such material in the county, in any vehicle unless said vehicle is enclosed or covered by a tarpaulin or other cover to prevent such materials from falling out of said vehicle.
+POLK COUNTY CODE
+
+(b) The punishment imposed for any violation of this Code section shall not exceed a fine of $1,000.00 or six months’ imprisonment or both. See fines as referenced in Subpart A; Chapter 1, Section 1-18, Fine Schedule.
+
+(Ord. of 4-6-1982; Ord. No. 2019-01, § 1, 2-5-2019)
+
+**State law reference—**Vehicles scattering loads, O.C.G.A. § 40-6-254.
+
+Secs. 50-3—50-24. Reserved.
+
+---
+
+<!-- section us-ga-polk-county/code/703 -->
+<a name="703"></a>
+
+## Sec. 50-25. Definitions.
+
+<sub>[us-ga-polk-county/code/703](#703)</sub>
+
+The following words, terms and phrases, when used in this article, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+*Commercial hauler* means any person, as herein defined, who collects and/or transports solid waste for a fee, as a business, or as an adjunct to a business.
+
+*Convenience center* means a specific location designated by the county commission to accept household waste generated by county residents. The commission has the right to designate locations, hours of operation, and establish operational procedures. The commission may also designate some centers to accept non household waste items such as brush, furniture and electronics.
+
+*Commercial waste* means any garbage, debris, by-products, furniture, or waste of any kind generated, produced, or abandoned from a commercial or industrial operation or from any profit making venture, including rental ventures, and as well, any waste from commercial haulers. Any waste or debris related to construction including treated wood products shall be considered as commercial waste.
+
+*Disposal facility* means any facility or location where any treatment, utilization, processing or disposition of solid waste occurs.
+
+*Disposal site* means the location where the final disposition of solid waste occurs.
+
+*Governing body* means the board of commissioners of Polk County, Georgia.
+
+*Hazardous waste* means solid waste, or combination of solid wastes, which because of its quantity, concentration, or physical, chemical, or infectious characteristics may:
+
+(1) Cause or significantly contribute to an increase in mortality or an increase in serious irreversible or incapacitating reversible illness; or
+
+(2) Pose a substantial present or potential hazard to human health or the environment when improperly treated, stored, transported, disposed of, or otherwise managed.
+*Household waste* means waste or garbage routinely generated in the normal operation of a citizen's household. Specifically excluded from the definition are tree branches, yard clippings, furniture, tires, appliances, electronics, dead animals, sewage sludge, waste from commercial haulers, waste generated by commercial ventures, and construction debris.
+
+*Litter* means garbage, trash, commercial wastes and other wastes as defined herein which is scattered about or accumulated in an untidy manner.
+
+*Magistrate court* means the magistrate court of the county.
+
+*Nuisance* means anything which:
+
+(1) Meets that definition of the term as defined by O.C.G.A. § 41-1-1; and
+
+(2) Occurs during, or as the result of, the handling or disposing of solid waste.
+
+*Other waste* means animal, fowl and fish excrement, entrails, bones, carcasses, in whole or in part, and dead animals.
+
+*Person* means the state or any agency or institution thereof, and any municipality, political subdivision, public or private corporation, special district empowered to engage in solid waste management activities, individual, partnership, association, or other entity. This term also includes any officer or governing or managing body of any municipality, political subdivision, special district empowered to engage in solid waste management activities, or public or private corporation.
+
+*Private collector* means any person, as herein defined, who collects and/or transports solid waste for a fee or as a part of such person's business. This definition shall include any person who clears land, hauls and/or disposes of solid waste, when in the generation of such solid waste, any fee or consideration is paid.
+
+*Scavenger* means any person who salvages or collects for resale or use, any garbage, paper, cardboard, boxes, crates or other wastes which are being disposed of.
+
+*Solid waste* means putrescible and nonputrescible wastes, except water-carried body waste, and shall include garbage, rubbish (paper, cartons, boxes, wood, tree branches, yard trimmings, stumps, tires, furniture and appliances, metal, tin cans, glass, crockery, or dunnage), ashes, street refuse, dead animals, sewage sludges, animal manures, industrial wastes (waste materials generated in industrial operations), residue from incineration, food processing wastes, demolition wastes, abandoned automobiles, dredging wastes, construction wastes, and any other waste material in a solid or semisolid state not otherwise defined in this article.
+
+*Solid waste handling* means the storage collection, transportation, treatment, utilization, processing, or disposal of solid wastes, or any combination of such activities.
+
+*Stump* means the lower portion of the trunk of a tree or shrub six inches in diameter, or larger, and including portions of the root system.
+*Tire* means any tire or tire carcass that has not been shredded, or cut into portions less than half its original size.
+
+(Ord. of 12-2-1986, art. I; Ord. of 5-5-1987, § 1; Ord. of 2-7-2012)
+
+<!-- section us-ga-polk-county/code/704 -->
+<a name="704"></a>
+
+## Sec. 50-26. Administration.
+
+<sub>[us-ga-polk-county/code/704](#704)</sub>
+
+The county manager or his designee of the county is authorized and directed to administer and enforce the provisions of this article. He shall have control of solid waste facilities, equipment and personnel and shall organize and operate a publicly owned solid waste collection, transportation and disposal system; he shall inspect and regulate the operations of private collectors and private transportation and disposal systems to the end that such operations shall be in compliance with this article. All actions of the county manager or his designee shall be subject to the review of the board of commissioners of the county. Any person aggrieved by any action taken by the county manager or his designee pursuant to this article shall have the right to appeal to the board of commissioners of the county which may, upon hearing, confirm, modify or revoke such action. Notice of an appeal shall be filed with the board of commissioners within ten days following the date such action was taken by the county manager or his designee and a hearing shall be held within 30 days after the date of filing the notice of appeal.
+
+(Ord. of 12-2-1986, art. II; Ord. of 9-9-2014)
+
+<!-- section us-ga-polk-county/code/705 -->
+<a name="705"></a>
+
+## Sec. 50-27. Pre-collection.
+
+<sub>[us-ga-polk-county/code/705](#705)</sub>
+
+No person shall keep or store solid waste of any type outside of any residence or building within the county, except it may be in proper containers for collection or otherwise prepared as set forth herein. Any unauthorized accumulation of solid waste is hereby declared to be a nuisance and is prohibited. The Code Enforcement Official shall by written notice notify the owner or occupant of any premises with such solid waste accumulation to remove same. Failure to remove such accumulation within two weeks of the date of such written notice to do so shall be deemed a violation of this article and subject to penalties hereinafter set forth and each day's failure to remove such accumulation shall be a separate violation.
+
+(Ord. of 12-2-1986, art. III; Amd. of 9-9-14; Ord. No. 2019-01, § 1, 2-5-2019)
+
+<!-- section us-ga-polk-county/code/706 -->
+<a name="706"></a>
+
+## Sec. 50-28. Scavenging.
+
+<sub>[us-ga-polk-county/code/706](#706)</sub>
+
+Prior to depositing solid waste into a convenience center or disposal facility, no person other than the owner or authorized collection personnel shall sift the contents of or remove anything from containers, boxes or bundles prepared or maintained for the storage and collection of solid waste.
+
+(Ord. of 12-2-1986, art. IV; Amd. of 9-9-14)
+
+<!-- section us-ga-polk-county/code/707 -->
+<a name="707"></a>
+
+## Sec. 50-29. Hazardous waste.
+
+<sub>[us-ga-polk-county/code/707](#707)</sub>
+
+It shall be a violation of this article to place or cause to be placed in any container, box or bundle, or otherwise for disposal in the county, any hazardous waste of any kind.
+
+(Ord. of 12-2-1986, art. V)
+
+<!-- section us-ga-polk-county/code/708 -->
+<a name="708"></a>
+
+## Sec. 50-30. Collection vehicles.
+
+<sub>[us-ga-polk-county/code/708](#708)</sub>
+
+Vehicles used for collection and transportation of solid waste shall be kept in good repair. They shall be constructed in such manner that the contents thereof cannot be spilled, leaked or blown from the vehicle. They shall be readily identifiable by letters painted on the door of the vehicle cab or in any equally conspicuous place, showing the owner's name, telephone number, truck number, truck permit number, and rated load capacity in cubic yards. The rated load capacity shall be specified by the county manager or his designee following his measurement of the load-carrying portion of the truck body.
+
+(Ord. of 12-2-1986, art. VI; Amd. of 9-9-14)
+
+<!-- section us-ga-polk-county/code/709 -->
+<a name="709"></a>
+
+## Sec. 50-31. Condition of vehicles.
+
+<sub>[us-ga-polk-county/code/709](#709)</sub>
+
+All collection vehicles shall at all times be subject to inspection by the county manager or his designee, the chief of police, or their duly authorized representatives. If in their judgment a vehicle is found to be defective or unfit for use, the owner or operator shall be notified of such defects and shall have four calendar days to correct the same. Thereafter, should such defects remain, the superintendent or police chief is empowered to prevent the use of said defective vehicle within the landfill area until put in proper condition to comply with the terms of this article.
+
+(Ord. of 12-2-1986, art. VII; Amd. of 9-9-14)
+
+<!-- section us-ga-polk-county/code/710 -->
+<a name="710"></a>
+
+## Sec. 50-32. Private contractors.
+
+<sub>[us-ga-polk-county/code/710](#710)</sub>
+
+No person other than employees of the county shall collect, transport or dispose of solid waste for pay in the county without having first applied for and received a license to engage in such business from the board of commissioners of the county.
+
+(Ord. of 12-2-1986, art. VIII)
+
+<!-- section us-ga-polk-county/code/711 -->
+<a name="711"></a>
+
+## Sec. 50-33. License applications.
+
+<sub>[us-ga-polk-county/code/711](#711)</sub>
+
+License applications shall be filed with the county clerk. Applications shall include the following information: the name of the applicant; the principal owners; their residence addresses and business addresses; the number, type and size of waste collection vehicles to be used; the name and location of commercial and industrial establishments and the number of residences to be served; the types of waste to be collected; the state permit number of each disposal site to be used; and such other information as may be requested by the superintendent of public works. Applications shall be reviewed and considered by the superintendent of public works within two weeks after the date of filing. The superintendent of public works may either approve or deny said application based upon the following considerations: accuracy of data submitted on application; applicant's ability to perform the proposed solid waste disposal operation within the provisions of this article; applicant's ability to perform in a satisfactory manner. The county manager or his designee shall notify the applicant of the action taken and the reasons therefor. If the application is approved, a license shall be issued upon the payment of the annual license fee in an amount to be established by the board of commissioners of the county. See fees as referenced in Subpart A,
+Chapter 1, Section 1-17 - Fee Schedule. Such license may be renewed upon the payment of the annual fee on or before January 1 of each succeeding year. Licenses issued pursuant to this article may be suspended or revoked for violation of this article. A license holder shall be given notice of a proposed suspension or revocation and an opportunity for a hearing before the county manager or his designee prior to such suspension or revocation. Such notice shall state the reasons for such proposed suspension or revocation and the date and time of the hearing and shall be served personally or by registered or certified mail, on the license holder.
+
+(Ord. of 12-2-1986, art. IX; Amd. of 9-9-14; Ord. No. 2019-04, § 1, 2-5-2019)
+
+<!-- section us-ga-polk-county/code/712 -->
+<a name="712"></a>
+
+## Sec. 50-34. License fee.
+
+<sub>[us-ga-polk-county/code/712](#712)</sub>
+
+The license fee for private waste contractors shall be as referenced in Subpart A, Chapter 1, Section 1-17 - Fee Schedule.
+
+(Ord. of 9-9-2014; Ord. No. 2019-01, § 1, 2-5-2019; Ord. No. 2019-04, § 1, 2-5-2019)
+
+<!-- section us-ga-polk-county/code/713 -->
+<a name="713"></a>
+
+## Sec. 50-35. Records of use of disposal sites; billing; payment.
+
+<sub>[us-ga-polk-county/code/713](#713)</sub>
+
+For use of disposal sites, the attendant shall make in duplicate, a record of each time a vehicle discharges waste at the site. Such record shall show the date, the time of day, the vehicle owner's name, the truck number and its rated load capacity in cubic yards. The record shall be signed by the driver of the truck and by the site attendant. One copy of the record shall be given to the driver and the original copy shall be retained by the attendant and filed daily with the county manager or his designee. Such records shall be tabulated and charges assessed and billed monthly. Payment must be received no later than day 15 of the billing month. The county manager or his designee may deny use of disposal sites to any person failing to make timely payment as provided herein. A five percent penalty shall be added for each month a balance remains unpaid.
+
+(Ord. of 12-2-1986, art. XI; Amd. of 9-9-14)
+
+Editor’s note—An ordinance adopted Sept. 9, 2014, renumbered the former § 50-34 as § 50-35 and enacted a new § 50-34 as set out herein. The historical notation has been retained with the amended provisions for reference purposes.
+
+<!-- section us-ga-polk-county/code/714 -->
+<a name="714"></a>
+
+## Sec. 50-36. Convenience centers.
+
+<sub>[us-ga-polk-county/code/714](#714)</sub>
+
+(a) Convenience centers shall be operated to provide convenient dumpster locations for Polk County residents and non-resident Polk County property owners by obtaining a non-resident permit to dispose of routine household waste and designated recyclables. Certain centers may be designated to accept other items such as old furniture, old electronics, or tree limbs six inches in diameter or smaller and noncommercial residential yard clippings and underbrush. Postings at each center shall inform citizens of any acceptable items in addition to household waste. Failure to abide by such postings shall constitute a violation of this section.
+(b) Non-resident Polk County property owners may use the county's convenience centers only after obtaining a non-resident permit. Application for a non-resident permit shall be made in writing on forms provided by the Polk County clerk' office. Applicants must provide proof of property ownership within Polk County. The permit shall only be valid for up to three vehicles. The non-resident permit fee for one calendar year or any part thereof shall be as referenced in Subpart A, Chapter 1, Section 1-17 - Fee Schedule. No permit fee shall be prorated or refunded. The non-resident permit authorizes the use of convenience centers only.
+
+(c) Scavenging, entering dumpsters, removing items from dumpsters, or entering a convenience center anytime other than normal business hours shall constitute a violation of this section.
+
+(d) Any person who violates subsections (a), (b) or (c) of this section shall be subject to a fine not to exceed $1,000.00 and/or confinement in the county jail for 30 days.
+
+(Ord. of 2-7-2012; Amd. of 9-9-14; Ord. No. 2016-02, § 1; Ord. No. 2019-01, § 1, 2-5-2019; Ord. No. 2019-04, § 1, 2-5-2019)
+
+**Note—See editor's note to § 50-35.**
+
+<!-- section us-ga-polk-county/code/715 -->
+<a name="715"></a>
+
+## Sec. 50-37. Disposal of routine household waste.
+
+<sub>[us-ga-polk-county/code/715](#715)</sub>
+
+Routine household waste, for which the disposal fee is paid by the county, shall only be accepted at county operated convenience centers. Any person or entity depositing routine household waste or any other accepted waste directly in the Polk County Land Fill shall be responsible for paying the disposal fee(s) established at the present time.
+
+(Ord. of 9-9-2014)
+
+<!-- section us-ga-polk-county/code/716 -->
+<a name="716"></a>
+
+## Sec. 50-38. Enforcement.
+
+<sub>[us-ga-polk-county/code/716](#716)</sub>
+
+(a) Upon information made known to the chief of police, or his authorized representative, that any person is in violation of this article, the chief or his authorized representative shall cause a citation to be issued requiring said person to appear before the judge of the magistrate court on a day and time certain, then and there to stand trial for violation of the article.
+
+(b) Citations issued hereunder shall be pursuant to O.C.G.A. § 15-10-63 and shall be personally served upon the person accused. Each citation shall state the time and place at which the accused is to appear for trial.
+
+(c) The punishment imposed for any violation of this article section shall not exceed a fine of $1,000.00 or six months' imprisonment or both. See fines as referenced in Subpart A; Chapter 1, Section 1-18, Fine Schedule.
+
+(Ord. of 12-2-1986, art. XII; Ord. of 2-7-2012; Ord. No. 2019-01, § 1, 2-5-2019)
+
+**Note—See editor's note to § 50-35**
+
+<!-- section us-ga-polk-county/code/718 -->
+<a name="718"></a>
+
+## Sec. 50-61. Definitions.
+
+<sub>[us-ga-polk-county/code/718](#718)</sub>
+
+The following words, terms and phrases, when used in this article, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+*Egregious litter* means litter that exceeds ten pounds in weight or 15 cubic feet in volume; or any amount of biomedical waste, hazardous waste, or hazardous substance; or any amount dumped for commercial purposes.
+
+*Litter* means any discarded or abandoned: refuse, rubbish, junk, or other waste material; or dead animals that are not subject to the provisions of O.C.G.A. § 4-5-4.
+
+*Public or private property* means the right-of-way of any road or highway; any body of water or watercourse or the shores or beaches thereof; any park, playground, building, refuge, or conservation or recreation area; and residential or farm properties, timberlands, or forests; or any commercial or industrial property.
+
+(Ord. of 8-7-2007, § 1)
+
+State law reference—Similar provisions, O.C.G.A. § 16-7-42.
+
+<!-- section us-ga-polk-county/code/719 -->
+<a name="719"></a>
+
+## Sec. 50-62. Unlawful activities.
+
+<sub>[us-ga-polk-county/code/719](#719)</sub>
+
+(a) It shall be unlawful for any person or persons to dump, deposit, throw, or leave or to cause or permit the dumping, depositing, placing, throwing, or leaving of litter on any public or private property in this state or any waters in this state, unless:
+
+(1) The area is designated by the state or by any of its agencies or political subdivisions for the disposal of litter and the person is authorized by the proper public authority to so use such area;
+
+(2) The litter is placed into a non-disposable litter receptacle or container designed for the temporary storage of litter and located in an area designated by the owner or tenant in lawful possession of the property; or
+
+(3) The person is the owner or tenant in lawful possession of such property or has first obtained consent of the owner or tenant in lawful possession or unless the act is done under the personal direction of the owner or tenant, all in a manner consistent with the public welfare.
+
+(b) It is unlawful to intentionally dump egregious litter (unless authorized to do so by law or permit) on any public highway, road, street, alley, thoroughfare, or other public land, in or on any freshwater or tidal or coastal water of the state, or on any private property unless consent of the owner has been given and there is no adverse effect on the public health.
+
+*Editor’s note—An ordinance adopted Aug. 7, 2007, amended Art. III in its entirety to read as set out herein. The former Art. III, §§ 50-61—60-63, pertained to similar subject matter and derived from §§ 2—4 of an ordinance adopted Oct. 7, 1995.
+(c) The court may publish the names of persona convicted of violating subsection (a) of this Code section.
+
+(d) Any county, municipality, consolidated government, or law enforcement agency thereof of this state which is empowered by O.C.G.A. § 16-7-45 or other law to enforce the provisions of this Code section or local littering ordinances may, in its discretion, appoint any person who is a citizen of the United States, is of good moral character, and has not previously been convicted of a felony to enforce the provisions of this Code section or local littering ordinances within the county, municipality, or consolidated government in which the appointing agency exercises jurisdiction. Each person appointed pursuant to this Code section shall take and subscribe an oath of office as prescribed by the appointing authority. Any person appointed and sworn pursuant to this subsection shall be authorized to enforce the provisions of this Code section or local littering ordinances in the same manner as an employee or law enforcement officer of this state or any county, municipality, or consolidated government of this state subject to the limitations provided in subsections (e) and (f) of this Code section.
+
+(f) No person appointed pursuant to subsection (d) of this Code section shall be deemed a peace officer under the laws of this state; or
+
+(1) Be deemed to be an employee of or receive any compensation from the state, county, municipality, consolidated government, or appointing law enforcement agency;
+
+(2) Be required to complete any training or be certified pursuant to the requirements of Chapter 8 of Title 35
+
+(3) Have the power or duty to enforce any traffic or other criminal laws of the state, county, municipality, or consolidated government;
+
+(4) Have the power to possess and carry firearms and other weapons for the purpose of enforcing the litter laws; or
+
+(5) Be entitled to any indemnification from state, county, municipality, or consolidated government for any injury or property damage sustained by such person as a result of attempting to enforce the litter laws of this state or any local government.
+
+(g) Notwithstanding any law to the contrary, neither the state nor any county, municipality, or consolidated government of this state or any department, agency, board, or officer of this state or any county, municipality, or consolidated government of this state shall be liable or accountable for or on account of any act or omission of any person appointed pursuant to this Code section in connection with such person's enforcement of the provisions of this Code section or local littering ordinances.
+(h) It shall be unlawful for any person willfully to obstruct, resist, impede, or interfere with any person appointed pursuant to this Code section in connection with such person's enforcement of this Code section or local littering ordinances or to retaliate or discriminate in any manner against such person as a reprisal for any act or omission of such person. Any violation of this subsection shall be punishable as a misdemeanor.
+
+**State law reference—Litter Control Law § 16-7-43**
+
+(Ord. of 8-7-2007, § 2; Ord. of 9-1-2015; Ord. No. 2019-01, § 1, 2-5-2019)
+
+---
+
+<!-- section us-ga-polk-county/code/720 -->
+<a name="720"></a>
+
+## Sec. 50-63. Litter dumped from vehicle or other conveyance; trier of fact; discretion.
+
+<sub>[us-ga-polk-county/code/720](#720)</sub>
+
+(a) Whenever litter is thrown, deposited, dropped, or dumped from any motor vehicle, boat airplane, or other conveyance in violation of:
+
+(1) O.C.G.A. § 16-7-43, the trier of fact may in its discretion and in consideration of the totality of the circumstances infer that the operator of the conveyance has violated this part.
+
+(b) Except as provided in subsection (a) of this section, whenever any litter which is dumped, deposited, thrown, or left on public or private property in violation of O.C.G.A. § 16-7-43 is discovered to contain any article or articles, including but not limited to letters, bills, publications, or other writings which display the name of a person thereon in such a manner as to indicate that the article belongs or belonged to such person, the trier of fact may in its discretion and in consideration of the totality of the circumstances infer that such person has violated this part.
+
+(Ord. of 8-7-2007, § 3)
+
+**State law reference—Similar provisions, O.C.G.A. § 16-7-44.**
+
+---
+
+<!-- section us-ga-polk-county/code/721 -->
+<a name="721"></a>
+
+## Sec. 50-64. Enforcement.
+
+<sub>[us-ga-polk-county/code/721](#721)</sub>
+
+All law enforcement agencies, officers, and officials of this state or any political subdivision thereof or any enforcement agency, officer, or any official of any commission or authority of this state or any political subdivision thereof is authorized, empowered, and directed to enforce compliance with this part.
+
+(Ord. of 8-7-2007, § 4)
+
+**State law reference—Similar provisions, O.C.G.A. § 16-7-45.**
+
+---
+
+<!-- section us-ga-polk-county/code/722 -->
+<a name="722"></a>
+
+## Sec. 50-65. Penalties and fines.
+
+<sub>[us-ga-polk-county/code/722](#722)</sub>
+
+Any person who violates any Code section of this article shall be guilty of a misdemeanor and therefore subject to the following fines and penalties.
+
+(1) In the sound discretion of a court, the person may be directed to pick up and remove from any public street or highway or public right-of-way for a distance not to exceed one mile, any litter the person has deposited and any and all litter deposited thereon by anyone else prior to the date of execution of sentence; or
+(2) In the sound discretion of the judge of the court, the person may be directed to pick up and remove from any public park, private right-of-way, or, with the prior permission of the legal owner or tenant in lawful possession of such property, any private property upon which it can be established by competent evidence that the person has deposited litter, any and all litter deposited thereon by anyone prior to the date of execution of sentence.
+
+(3) In addition to items (1) and (2) above, the person shall be fined a maximum of $1,000.00 or six months' imprisonment or both. See fines as referenced in Subpart A; Chapter 1, Ssection 1-18, fine Schedule.
+
+(Ord. of 9-1-2015; Ord. No. 2019-01, § 1, 2-5-2019)
+
+Chapters 51—53
+
+**RESERVED**

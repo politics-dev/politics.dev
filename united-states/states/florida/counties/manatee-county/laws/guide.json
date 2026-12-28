@@ -1,0 +1,649 @@
+{
+ "us-fl-manatee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1435,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, repeal of old ordinances, amending the code",
+    "first": 49,
+    "last": 50,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-air-pollution-and-land-clearing.md",
+    "label": "Title 1. Air pollution and land clearing",
+    "name": "Air pollution and land clearing",
+    "about": "Air permits, emission limits, gasoline vapor control, inspections, weed and debris liens",
+    "first": 84,
+    "last": 114,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-1.md",
+    "label": "Title 2. County ordinances (part 1 of 24)",
+    "name": "County ordinances",
+    "about": "Code citation, general penalty, employee awards, county attorney office, special assessment bonds",
+    "part": 1,
+    "parts": 24,
+    "first": 126,
+    "last": 237,
+    "sections": 83
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-2.md",
+    "label": "Title 2. County ordinances (part 2 of 24)",
+    "name": "County ordinances",
+    "about": "Hearing officers, historic markers, county liability and workers compensation coverage",
+    "part": 2,
+    "parts": 24,
+    "first": 238,
+    "last": 308,
+    "sections": 68
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-3.md",
+    "label": "Title 2. County ordinances (part 3 of 24)",
+    "name": "County ordinances",
+    "about": "License issuance, expiration, revocation hearings, hours, penalties, open alcohol containers",
+    "part": 3,
+    "parts": 24,
+    "first": 309,
+    "last": 379,
+    "sections": 63
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-4.md",
+    "label": "Title 2. County ordinances (part 4 of 24)",
+    "name": "County ordinances",
+    "about": "Animal rules, rabies vaccines, animal bites, dangerous dogs, community cats, chickens",
+    "part": 4,
+    "parts": 24,
+    "first": 389,
+    "last": 450,
+    "sections": 62
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-5.md",
+    "label": "Title 2. County ordinances (part 5 of 24)",
+    "name": "County ordinances",
+    "about": "Building code adoption, special magistrate hearings, code liens, appeals, penalty schedule",
+    "part": 5,
+    "parts": 24,
+    "first": 456,
+    "last": 535,
+    "sections": 62
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-6.md",
+    "label": "Title 2. County ordinances (part 6 of 24)",
+    "name": "County ordinances",
+    "about": "Community development districts, Lakewood Ranch and Heritage Harbour",
+    "part": 6,
+    "parts": 24,
+    "first": 547,
+    "last": 610,
+    "sections": 50
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-7.md",
+    "label": "Title 2. County ordinances (part 7 of 24)",
+    "name": "County ordinances",
+    "about": "Community development districts, nuisance abatement board, property maintenance standards, burial rights",
+    "part": 7,
+    "parts": 24,
+    "first": 611,
+    "last": 689,
+    "sections": 65
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-8.md",
+    "label": "Title 2. County ordinances (part 8 of 24)",
+    "name": "County ordinances",
+    "about": "Accessory structures, commercial vehicle limits, civic center authority, building code amendments",
+    "part": 8,
+    "parts": 24,
+    "first": 690,
+    "last": 740,
+    "sections": 32
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-9.md",
+    "label": "Title 2. County ordinances (part 9 of 24)",
+    "name": "County ordinances",
+    "about": "Stormwater assessments and fund, EMS ambulance permits, hazardous material costs, fertilizer-free zones",
+    "part": 9,
+    "parts": 24,
+    "first": 741,
+    "last": 835,
+    "sections": 77
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-10.md",
+    "label": "Title 2. County ordinances (part 10 of 24)",
+    "name": "County ordinances",
+    "about": "Solid waste collection, franchise agreements, recyclables, tipping fees, franchise fees",
+    "part": 10,
+    "parts": 24,
+    "first": 845,
+    "last": 927,
+    "sections": 77
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-11.md",
+    "label": "Title 2. County ordinances (part 11 of 24)",
+    "name": "County ordinances",
+    "about": "Housing assistance program, secondhand dealers, ice cream trucks, inspections, penalties",
+    "part": 11,
+    "parts": 24,
+    "first": 928,
+    "last": 1013,
+    "sections": 65
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-12.md",
+    "label": "Title 2. County ordinances (part 12 of 24)",
+    "name": "County ordinances",
+    "about": "Film permits, tobacco sales, mining permits, posting of billing rates",
+    "part": 12,
+    "parts": 24,
+    "first": 1014,
+    "last": 1075,
+    "sections": 51
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-13.md",
+    "label": "Title 2. County ordinances (part 13 of 24)",
+    "name": "County ordinances",
+    "about": "Permit appeals, noise disturbances, donation boxes, alarm registration, impoundment",
+    "part": 13,
+    "parts": 24,
+    "first": 1076,
+    "last": 1177,
+    "sections": 76
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-14.md",
+    "label": "Title 2. County ordinances (part 14 of 24)",
+    "name": "County ordinances",
+    "about": "Nudity ban, traffic infractions, parking tickets, speed zones, golf cart roads",
+    "part": 14,
+    "parts": 24,
+    "first": 1178,
+    "last": 1206,
+    "sections": 20
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-15.md",
+    "label": "Title 2. County ordinances (part 15 of 24)",
+    "name": "County ordinances",
+    "about": "Bridge limits, school zone cameras, no-parking zones, disabled parking, special districts",
+    "part": 15,
+    "parts": 24,
+    "first": 1207,
+    "last": 1274,
+    "sections": 53
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-16.md",
+    "label": "Title 2. County ordinances (part 16 of 24)",
+    "name": "County ordinances",
+    "about": "Parks and recreation, concessions, code enforcement officers, land development code, environmental lands",
+    "part": 16,
+    "parts": 24,
+    "first": 1287,
+    "last": 1365,
+    "sections": 64
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-17.md",
+    "label": "Title 2. County ordinances (part 17 of 24)",
+    "name": "County ordinances",
+    "about": "Purchasing rules, local vendor preference, minority business, debarment, street numbering",
+    "part": 17,
+    "parts": 24,
+    "first": 1377,
+    "last": 1429,
+    "sections": 43
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-18.md",
+    "label": "Title 2. County ordinances (part 18 of 24)",
+    "name": "County ordinances",
+    "about": "Permits, bonding, working hours, restoration and cleanup, moving boats or homes",
+    "part": 18,
+    "parts": 24,
+    "first": 1430,
+    "last": 1501,
+    "sections": 48
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-19.md",
+    "label": "Title 2. County ordinances (part 19 of 24)",
+    "name": "County ordinances",
+    "about": "Tourist development tax, fuel tax, school impact fees, economic development tax exemption",
+    "part": 19,
+    "parts": 24,
+    "first": 1502,
+    "last": 1581,
+    "sections": 73
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-20.md",
+    "label": "Title 2. County ordinances (part 20 of 24)",
+    "name": "County ordinances",
+    "about": "Sales surtax, historic tax exemptions, sewer rules, septic tanks, grease traps",
+    "part": 20,
+    "parts": 24,
+    "first": 1582,
+    "last": 1655,
+    "sections": 41
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-21.md",
+    "label": "Title 2. County ordinances (part 21 of 24)",
+    "name": "County ordinances",
+    "about": "Wastewater discharge permits, reporting, penalties, sewer overflows, cost recovery",
+    "part": 21,
+    "parts": 24,
+    "first": 1656,
+    "last": 1693,
+    "sections": 37
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-22.md",
+    "label": "Title 2. County ordinances (part 22 of 24)",
+    "name": "County ordinances",
+    "about": "Utility bonds, meters, service rules, landspreading permits, stormwater and solid waste systems",
+    "part": 22,
+    "parts": 24,
+    "first": 1694,
+    "last": 1770,
+    "sections": 76
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-23.md",
+    "label": "Title 2. County ordinances (part 23 of 24)",
+    "name": "County ordinances",
+    "about": "Utility connection fees, monthly retail rates, customer classes, affordable housing, annual review",
+    "part": 23,
+    "parts": 24,
+    "first": 1771,
+    "last": 1827,
+    "sections": 57
+   },
+   {
+    "key": "2",
+    "file": "02-county-ordinances-24.md",
+    "label": "Title 2. County ordinances (part 24 of 24)",
+    "name": "County ordinances",
+    "about": "Utility bond covenants, boat wake rules, reckless boating, abandoned vessels, burn permits",
+    "part": 24,
+    "parts": 24,
+    "first": 1828,
+    "last": 1903,
+    "sections": 66
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to four hens on residential property, meaning an occupied single-family home in an RSF or PDR zone. No roosters.",
+    "sections": [
+     423,
+     393
+    ],
+    "cites": [
+     {
+      "n": 423,
+      "name": "§ 2-4-24",
+      "file": "02-county-ordinances-4.md"
+     },
+     {
+      "n": 393,
+      "name": "Animals",
+      "file": "02-county-ordinances-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not be at large on streets, sidewalks, public land, or others' property without consent. Registration means filing a county license certificate for the animal.",
+    "sections": [
+     409,
+     393
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 2-4-12",
+      "file": "02-county-ordinances-4.md"
+     },
+     {
+      "n": 393,
+      "name": "Animals",
+      "file": "02-county-ordinances-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set carts curbside, within three feet of the curb, after sunset the day before pickup and by 6 a.m. Remove them by sunset on pickup day.",
+    "sections": [
+     865,
+     864
+    ],
+    "cites": [
+     {
+      "n": 865,
+      "name": "§ 2-16-34",
+      "file": "02-county-ordinances-10.md"
+     },
+     {
+      "n": 864,
+      "name": "§ 2-16-33",
+      "file": "02-county-ordinances-10.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Lawns, grass, vegetation or weeds taller than 16 inches are overgrown under the property maintenance rules.",
+    "sections": [
+     685,
+     687
+    ],
+    "cites": [
+     {
+      "n": 685,
+      "name": "§ 2-9-103",
+      "file": "02-county-ordinances-7.md"
+     },
+     {
+      "n": 687,
+      "name": "§ 2-9-105",
+      "file": "02-county-ordinances-7.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burns need a county permit, except exempt fires such as barbecue grill fires. Residential yard-trash burns need a permit valid three months.",
+    "sections": [
+     1897,
+     1900,
+     1899
+    ],
+    "cites": [
+     {
+      "n": 1897,
+      "name": "§ 3.06",
+      "file": "02-county-ordinances-24.md"
+     },
+     {
+      "n": 1900,
+      "name": "§ 3.08",
+      "file": "02-county-ordinances-24.md"
+     },
+     {
+      "n": 1899,
+      "name": "TABLE 2. Categories of Open Burning-County…",
+      "file": "02-county-ordinances-24.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work covered by the Florida Building Code needs a permit in unincorporated areas. Flood-zone work may need a floodplain permit. Chicken enclosures under the size limits need none.",
+    "sections": [
+     471,
+     733,
+     425
+    ],
+    "cites": [
+     {
+      "n": 471,
+      "name": "§ 2-6-1",
+      "file": "02-county-ordinances-5.md"
+     },
+     {
+      "n": 733,
+      "name": "(a) General",
+      "file": "02-county-ordinances-8.md"
+     },
+     {
+      "n": 425,
+      "name": "(b) Requirements for enclosures and fenced areas",
+      "file": "02-county-ordinances-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Every pool, hot tub or spa must be completely surrounded by a barrier or fence that meets the building code and Florida Chapter 515.",
+    "sections": [
+     690
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 2-9-107",
+      "file": "02-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and detached garages must be kept structurally sound and in good condition. Only one portable carport may sit in the front yard.",
+    "sections": [
+     690
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 2-9-107",
+      "file": "02-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle may not be parked or stored on any property, public land or right-of-way unless fully enclosed in a garage, structure or building.",
+    "sections": [
+     692
+    ],
+    "cites": [
+     {
+      "n": 692,
+      "name": "(b) Restricted vehicles",
+      "file": "02-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Unprovoked biting, attacking or injuring a person, domestic animal or livestock violates Sec. 2-4-10. Owners aren't found in violation for injuries to trespassers or teasers. Florida Chapter 767 applies.",
+    "sections": [
+     406,
+     407
+    ],
+    "cites": [
+     {
+      "n": 406,
+      "name": "§ 2-4-10",
+      "file": "02-county-ordinances-4.md"
+     },
+     {
+      "n": 407,
+      "name": "Animals",
+      "file": "02-county-ordinances-4.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use the county roads listed in Sec. 2-22-9, plus designated crossings, in unincorporated areas.",
+    "sections": [
+     1202,
+     1201
+    ],
+    "cites": [
+     {
+      "n": 1202,
+      "name": "§ 2-22-9",
+      "file": "02-county-ordinances-14.md"
+     },
+     {
+      "n": 1201,
+      "name": "§ 2-22-8",
+      "file": "02-county-ordinances-14.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Florida's juvenile curfew statutes, sections 877.20 to 877.25, are adopted as the county curfew for unincorporated areas. Their hours appear in those state sections.",
+    "sections": [
+     1105
+    ],
+    "cites": [
+     {
+      "n": 1105,
+      "name": "§ 2-21-1",
+      "file": "02-county-ordinances-13.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant buildings must be kept safe and secured against entry. Demolition of unsafe structures follows chapter 2-6, article II.",
+    "sections": [
+     477,
+     688,
+     693
+    ],
+    "cites": [
+     {
+      "n": 477,
+      "name": "§ 2-6-19",
+      "file": "02-county-ordinances-5.md"
+     },
+     {
+      "n": 688,
+      "name": "§ 2-9-106",
+      "file": "02-county-ordinances-7.md"
+     },
+     {
+      "n": 693,
+      "name": "§ 2-9-109",
+      "file": "02-county-ordinances-8.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where a rule sets no penalty, violations face a fine up to $500, up to 60 days in jail, or both. Each day is a separate offense.",
+    "sections": [
+     132
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 2-1-6",
+      "file": "02-county-ordinances-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "noise",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning: the Land Development Code, which sets districts and setbacks, is referenced for definitions (§ 2-9-103).",
+   "Building: the Florida Building Code, which sets construction and permit standards, is adopted (§ 2-6-1).",
+   "Open burning: Florida Chapter 62-256 F.A.C. burn rules apply to permitted burns (§ 3.06).",
+   "Pools: Florida Statutes Chapter 515 pool barrier rules are referenced in the pool section (§ 2-9-107)."
+  ],
+  "topics": {
+   "pets-and-animals": 66,
+   "yards-and-weeds": 22,
+   "fences": 2,
+   "noise": 20,
+   "trash-and-burning": 54,
+   "parking-and-vehicles": 33,
+   "traffic": 75,
+   "streets-and-sidewalks": 54,
+   "building-and-permits": 61,
+   "zoning": 51,
+   "housing-and-rentals": 57,
+   "nuisances": 53,
+   "business-licenses": 152,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 10,
+   "signs": 3,
+   "utilities": 186,
+   "taxes-and-fees": 313,
+   "parks-and-public-property": 106,
+   "public-offenses": 69,
+   "health": 104,
+   "emergencies": 50,
+   "enforcement": 206,
+   "government": 558
+  }
+ }
+}

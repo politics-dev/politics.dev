@@ -1,0 +1,749 @@
+{
+ "us-ga-columbia-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1222,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, ordinance number 01-7",
+    "first": 45,
+    "last": 51,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-county-government-1.md",
+    "label": "Chapter 1. County government (part 1 of 2)",
+    "name": "County government",
+    "about": "Commissioners, county salaries, officer compensation, fee collection, bonds, reports, magistrate court",
+    "part": 1,
+    "parts": 2,
+    "first": 71,
+    "last": 157,
+    "sections": 85
+   },
+   {
+    "key": "1",
+    "file": "01-county-government-2.md",
+    "label": "Chapter 1. County government (part 2 of 2)",
+    "name": "County government",
+    "about": "Citations, prosecuting attorney, constables, law library fees, airport authority, airport bonds, severability",
+    "part": 2,
+    "parts": 2,
+    "first": 158,
+    "last": 255,
+    "sections": 92
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Board meetings, agendas, ordinance procedure, conflicts of interest, human resources, surplus property",
+    "first": 279,
+    "last": 374,
+    "sections": 91
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol sale licenses, public notice, suspensions, package sales, wholesale purchases, audits",
+    "first": 379,
+    "last": 447,
+    "sections": 60
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control.md",
+    "label": "Chapter 14. Animal control",
+    "name": "Animal control",
+    "about": "Animal services, impoundment, surrender, nuisance animals, biting animals, vaccinations, cruelty",
+    "first": 451,
+    "last": 482,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18-building-and-telecom-rules-1.md",
+    "label": "Chapter 18. Building and telecom rules (part 1 of 2)",
+    "name": "Building and telecom rules",
+    "about": "Plumber self-inspection, contractor registration, inspector qualifications, complaints, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 499,
+    "last": 572,
+    "sections": 51
+   },
+   {
+    "key": "18",
+    "file": "18-building-and-telecom-rules-2.md",
+    "label": "Chapter 18. Building and telecom rules (part 2 of 2)",
+    "name": "Building and telecom rules",
+    "about": "Wireless telecommunications facilities, shared towers, security, applications, inspections, revocation, camouflaging",
+    "part": 2,
+    "parts": 2,
+    "first": 573,
+    "last": 639,
+    "sections": 67
+   },
+   {
+    "key": "22",
+    "file": "22-arcade-and-lodging-rules-1.md",
+    "label": "Chapter 22. Arcade and lodging rules (part 1 of 2)",
+    "name": "Arcade and lodging rules",
+    "about": "Arcade licenses, applications, public notice, revocation, fees, supervision, reports, forfeiture",
+    "part": 1,
+    "parts": 2,
+    "first": 650,
+    "last": 702,
+    "sections": 52
+   },
+   {
+    "key": "22",
+    "file": "22-arcade-and-lodging-rules-2.md",
+    "label": "Chapter 22. Arcade and lodging rules (part 2 of 2)",
+    "name": "Arcade and lodging rules",
+    "about": "Daily electronic reporting, held goods, minors, unlawful activities, guestrooms, length of stay",
+    "part": 2,
+    "parts": 2,
+    "first": 703,
+    "last": 783,
+    "sections": 81
+   },
+   {
+    "key": "26",
+    "file": "26-cable-tv-franchises.md",
+    "label": "Chapter 26. Cable TV franchises",
+    "name": "Cable TV franchises",
+    "about": "Cable franchise terms, street use, poles, subscriber charges, county payments, cancellation",
+    "first": 787,
+    "last": 805,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-emergency-and-contractor-rules.md",
+    "label": "Chapter 30. Emergency and contractor rules",
+    "name": "Emergency and contractor rules",
+    "about": "Emergency curfews, temporary dwellings, contractor registration, certification, revocation, recovery charges",
+    "first": 819,
+    "last": 850,
+    "sections": 30
+   },
+   {
+    "key": "34",
+    "file": "34-stormwater-and-grading-1.md",
+    "label": "Chapter 34. Stormwater and grading (part 1 of 2)",
+    "name": "Stormwater and grading",
+    "about": "Major site grading, erosion and sediment control, land disturbance permits, inspections, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 856,
+    "last": 871,
+    "sections": 16
+   },
+   {
+    "key": "34",
+    "file": "34-stormwater-and-grading-2.md",
+    "label": "Chapter 34. Stormwater and grading (part 2 of 2)",
+    "name": "Stormwater and grading",
+    "about": "Stormwater utility charges, credits, prohibited discharges, permits, design manual, property owner liability",
+    "part": 2,
+    "parts": 2,
+    "first": 873,
+    "last": 908,
+    "sections": 36
+   },
+   {
+    "key": "38",
+    "file": "38-fire-prevention.md",
+    "label": "Chapter 38. Fire prevention",
+    "name": "Fire prevention",
+    "about": "Fire code, inspections, stop work orders, fees, open burning rules, penalties",
+    "first": 912,
+    "last": 921,
+    "sections": 9
+   },
+   {
+    "key": "42",
+    "file": "42-flood-damage-prevention.md",
+    "label": "Chapter 42. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, subdivision and critical facility standards, variances, penalties",
+    "first": 925,
+    "last": 944,
+    "sections": 20
+   },
+   {
+    "key": "46",
+    "file": "46-food-service-and-body-art.md",
+    "label": "Chapter 46. Food service and body art",
+    "name": "Food service and body art",
+    "about": "Food service rules, smoking restrictions, body art license, piercing, infection control, penalties",
+    "first": 951,
+    "last": 1006,
+    "sections": 56
+   },
+   {
+    "key": "50",
+    "file": "50-library-property.md",
+    "label": "Chapter 50. Library property",
+    "name": "Library property",
+    "about": "Failing to return borrowed library property, violations, penalties",
+    "first": 1008,
+    "last": 1008,
+    "sections": 1
+   },
+   {
+    "key": "54",
+    "file": "54-mobile-homes-and-parks.md",
+    "label": "Chapter 54. Mobile homes and parks",
+    "name": "Mobile homes and parks",
+    "about": "Mobile home parks, lot sizes, water and sewer, mobile offices, decals, permits",
+    "first": 1019,
+    "last": 1093,
+    "sections": 73
+   },
+   {
+    "key": "58",
+    "file": "58-public-order-offenses.md",
+    "label": "Chapter 58. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Diving from bridges, disrupting meetings, loitering, public drunkenness, obscene clothing, tobacco, panhandling",
+    "first": 1097,
+    "last": 1105,
+    "sections": 9
+   },
+   {
+    "key": "62",
+    "file": "62-parks-and-recreation.md",
+    "label": "Chapter 62. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, alcohol ban in parks, recreation board, director, reports, park rules",
+    "first": 1109,
+    "last": 1125,
+    "sections": 15
+   },
+   {
+    "key": "66",
+    "file": "66-utility-relocation-and-roads.md",
+    "label": "Chapter 66. Utility relocation and roads",
+    "name": "Utility relocation and roads",
+    "about": "Utility facility removal, relocation costs, right-of-way, road classification standards, regulations",
+    "first": 1128,
+    "last": 1138,
+    "sections": 11
+   },
+   {
+    "key": "68",
+    "file": "68-sister-city-program.md",
+    "label": "Chapter 68. Sister city program",
+    "name": "Sister city program",
+    "about": "Sister city advisory board, members, vacancies, officers, meetings, reports",
+    "first": 1142,
+    "last": 1149,
+    "sections": 8
+   },
+   {
+    "key": "70",
+    "file": "70-solid-waste-and-recycling.md",
+    "label": "Chapter 70. Solid waste and recycling",
+    "name": "Solid waste and recycling",
+    "about": "Waste disposal, containers, transporting, accumulation, recycling, enforcement, civil remedies, penalties",
+    "first": 1153,
+    "last": 1165,
+    "sections": 13
+   },
+   {
+    "key": "74",
+    "file": "74-subdivision-regulations.md",
+    "label": "Chapter 74. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, street design, lots, blocks, drainage, performance bonds, variances",
+    "first": 1172,
+    "last": 1202,
+    "sections": 30
+   },
+   {
+    "key": "78",
+    "file": "78-occupation-and-energy-taxes.md",
+    "label": "Chapter 78. Occupation and energy taxes",
+    "name": "Occupation and energy taxes",
+    "about": "Occupation taxes, insurance premium taxes, penalties, unpaid tax liens, energy excise tax",
+    "first": 1217,
+    "last": 1278,
+    "sections": 61
+   },
+   {
+    "key": "82",
+    "file": "82-roads-parking-and-towing.md",
+    "label": "Chapter 82. Roads, parking and towing",
+    "name": "Roads, parking and towing",
+    "about": "Road rules, disabled parking plates, school zone parking, towing permits, parades",
+    "first": 1290,
+    "last": 1346,
+    "sections": 50
+   },
+   {
+    "key": "86",
+    "file": "86-sewer-and-wastewater-1.md",
+    "label": "Chapter 86. Sewer and wastewater (part 1 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Sewer fees, connections, septic systems, watering schedule, pool fills, hauled wastewater",
+    "part": 1,
+    "parts": 2,
+    "first": 1352,
+    "last": 1388,
+    "sections": 30
+   },
+   {
+    "key": "86",
+    "file": "86-sewer-and-wastewater-2.md",
+    "label": "Chapter 86. Sewer and wastewater (part 2 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Wastewater discharge permits, pretreatment, compliance reports, fines, show cause hearings, civil penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1389,
+    "last": 1436,
+    "sections": 48
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-rules-1.md",
+    "label": "Chapter 90. Zoning rules (part 1 of 5)",
+    "name": "Zoning rules",
+    "about": "Zoning districts, official map, residential and commercial districts, lot requirements, planned developments",
+    "part": 1,
+    "parts": 5,
+    "first": 1438,
+    "last": 1474,
+    "sections": 36
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-rules-2.md",
+    "label": "Chapter 90. Zoning rules (part 2 of 5)",
+    "name": "Zoning rules",
+    "about": "Lot requirements, corridor and node overlays, data center district, nonconforming uses, parking",
+    "part": 2,
+    "parts": 5,
+    "first": 1476,
+    "last": 1482,
+    "sections": 7
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-rules-3.md",
+    "label": "Chapter 90. Zoning rules (part 3 of 5)",
+    "name": "Zoning rules",
+    "about": "Signs, junkyards, adult businesses, buffers and screening, tree protection, home occupations",
+    "part": 3,
+    "parts": 5,
+    "first": 1484,
+    "last": 1496,
+    "sections": 13
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-rules-4.md",
+    "label": "Chapter 90. Zoning rules (part 4 of 5)",
+    "name": "Zoning rules",
+    "about": "Building placement, recommended trees, S-1 outdoor firearm district, use provisions",
+    "part": 4,
+    "parts": 5,
+    "first": 1497,
+    "last": 1501,
+    "sections": 5
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-rules-5.md",
+    "label": "Chapter 90. Zoning rules (part 5 of 5)",
+    "name": "Zoning rules",
+    "about": "Zoning enforcement, hearings and appeals, amendments, filing fees, complaints, violations, penalties",
+    "part": 5,
+    "parts": 5,
+    "first": 1502,
+    "last": 1515,
+    "sections": 14
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping chickens is a nuisance unless housing is well drained, clean and odor-free, and the health officer approves manure disposal. No flock limit appears here.",
+    "sections": [
+     858
+    ],
+    "cites": [
+     {
+      "n": 858,
+      "name": "§ 34-32",
+      "file": "34-stormwater-and-grading-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in unincorporated areas. Off your property, a dog must stay under restraint and control; a leashed dog is not at large.",
+    "sections": [
+     456,
+     451
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 14-6",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 14-1",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In R-1A, R-2, R-3, R-3A and PRD districts, fences on collector or arterial streets may not exceed eight feet or block intersection visibility.",
+    "sections": [
+     1497
+    ],
+    "cites": [
+     {
+      "n": 1497,
+      "name": "§ 90-144",
+      "file": "90-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings of 400 square feet or less must sit at least five feet from any property line. Larger ones must meet the main building's setbacks for their zoning district.",
+    "sections": [
+     1497
+    ],
+    "cites": [
+     {
+      "n": 1497,
+      "name": "§ 90-144",
+      "file": "90-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive, unnecessary or unusually loud noise that is prolonged and detrimental to public health, comfort or welfare is unlawful for any person in the county. Standards are cut off here.",
+    "sections": [
+     858
+    ],
+    "cites": [
+     {
+      "n": 858,
+      "name": "§ 34-32",
+      "file": "34-stormwater-and-grading-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning must follow state air quality rules and the Georgia Forest Fire Protection Act, including its permit rules. The county fire marshal enforces this.",
+    "sections": [
+     918,
+     919
+    ],
+    "cites": [
+     {
+      "n": 918,
+      "name": "§ 38-33",
+      "file": "38-fire-prevention.md"
+     },
+     {
+      "n": 919,
+      "name": "§ 38-34",
+      "file": "38-fire-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous and vicious dogs are handled under Georgia state law (title 4, chapter 8), with appeals to the animal services advisory board. These sections name no banned breeds.",
+    "sections": [
+     464,
+     451
+    ],
+    "cites": [
+     {
+      "n": 464,
+      "name": "§ 14-14",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 451,
+      "name": "§ 14-1",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, camper trailers, motor homes and trailers may not be parked or stored on public rights-of-way, except for occasional loading and unloading. These sections don't address private property.",
+    "sections": [
+     1321
+    ],
+    "cites": [
+     {
+      "n": 1321,
+      "name": "§ 82-142",
+      "file": "82-roads-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative vehicles may not be kept overnight in residential areas. One owned by a resident may stay if tagged, repaired in an enclosed structure, and operational within 60 days.",
+    "sections": [
+     1321,
+     1320
+    ],
+    "cites": [
+     {
+      "n": 1321,
+      "name": "§ 82-142",
+      "file": "82-roads-parking-and-towing.md"
+     },
+     {
+      "n": 1320,
+      "name": "§ 82-141",
+      "file": "82-roads-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before placing a mobile home, mobile office, tiny house or travel trailer on a lot.",
+    "sections": [
+     1023
+    ],
+    "cites": [
+     {
+      "n": 1023,
+      "name": "§ 54-5",
+      "file": "54-mobile-homes-and-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "While a water conservation plan is in effect, filling a pool over 200 gallons from the county water system requires a county permit.",
+    "sections": [
+     1374
+    ],
+    "cites": [
+     {
+      "n": 1374,
+      "name": "§ 86-91",
+      "file": "86-sewer-and-wastewater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a resident operator, no exterior change, at most one commercial vehicle, and under 20 percent of floor area unless personal or day care. Massage businesses aren't permitted.",
+    "sections": [
+     1493,
+     682
+    ],
+    "cites": [
+     {
+      "n": 1493,
+      "name": "§ 90-142",
+      "file": "90-zoning-rules-3.md"
+     },
+     {
+      "n": 682,
+      "name": "§ 22-79",
+      "file": "22-arcade-and-lodging-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Operating as a peddler in the county requires a county license, and subscription solicitors need a permit. Applications list dates, hours, vehicles and business details.",
+    "sections": [
+     733,
+     734
+    ],
+    "cites": [
+     {
+      "n": 733,
+      "name": "§ 22-130",
+      "file": "22-arcade-and-lodging-rules-2.md"
+     },
+     {
+      "n": 734,
+      "name": "§ 22-131",
+      "file": "22-arcade-and-lodging-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Motor homes or campers may not be a residence over 14 days a calendar year unless chapter 54 allows. Parks close 8 p.m. to 6 a.m., except designated camping areas.",
+    "sections": [
+     1321,
+     1109
+    ],
+    "cites": [
+     {
+      "n": 1321,
+      "name": "§ 82-142",
+      "file": "82-roads-parking-and-towing.md"
+     },
+     {
+      "n": 1109,
+      "name": "§ 62-1",
+      "file": "62-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in public places in unincorporated areas, including restaurants, banks, retail stores and elevators. Private homes, designated hotel rooms and outdoor work areas are exempt. Vaping isn't named.",
+    "sections": [
+     960,
+     963
+    ],
+    "cites": [
+     {
+      "n": 960,
+      "name": "§ 46-82",
+      "file": "46-food-service-and-body-art.md"
+     },
+     {
+      "n": 963,
+      "name": "§ 46-85",
+      "file": "46-food-service-and-body-art.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings that owners don't repair or demolish after an order may be repaired, closed or demolished by the county, under the International Property Maintenance Code.",
+    "sections": [
+     861
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 34-35",
+      "file": "34-stormwater-and-grading-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "These sections set no standing curfew; the board may set one by resolution during an emergency or disaster, covering unincorporated areas, with dates and hours.",
+    "sections": [
+     829
+    ],
+    "cites": [
+     {
+      "n": 829,
+      "name": "§ 30-88",
+      "file": "30-emergency-and-contractor-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring up to 60 days in jail and a fine up to $1,000, and each day is a separate offense. A 1984 local act caps ordinance fines at $500.",
+    "sections": [
+     255,
+     90
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 1-9",
+      "file": "01-county-government-2.md"
+     },
+     {
+      "n": 90,
+      "name": "§ 1-2-53",
+      "file": "01-county-government-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "trash"
+  ],
+  "missing": [
+   "The International Building Code and state-adopted codes, including the property maintenance code, are adopted by reference in § 14-101(b) and (c).",
+   "Georgia Rules for Air Quality Control, chapter 391-3-1, governing open burning, are adopted by reference in § 38-33.",
+   "Georgia Uniform Rules of the Road and the Manual of Uniform Traffic Control Devices are adopted by reference in § 82-1."
+  ],
+  "topics": {
+   "pets-and-animals": 32,
+   "yards-and-weeds": 8,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 34,
+   "traffic": 14,
+   "streets-and-sidewalks": 65,
+   "building-and-permits": 63,
+   "zoning": 162,
+   "housing-and-rentals": 92,
+   "nuisances": 13,
+   "home-business": 2,
+   "business-licenses": 189,
+   "alcohol-and-tobacco": 67,
+   "fire-and-fireworks": 8,
+   "signs": 4,
+   "utilities": 225,
+   "taxes-and-fees": 130,
+   "parks-and-public-property": 35,
+   "public-offenses": 52,
+   "health": 88,
+   "emergencies": 43,
+   "enforcement": 178,
+   "government": 332
+  }
+ }
+}

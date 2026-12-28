@@ -1,0 +1,574 @@
+{
+ "us-fl-washington-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 784,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system explanation",
+    "first": 25,
+    "last": 31,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, rules of construction, severability, supplementation, injunctive relief",
+    "first": 38,
+    "last": 48,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "Commission membership, officers, compensation, vacancies, investments, court costs, filing fee surcharges",
+    "first": 61,
+    "last": 90,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-and-distance-rules.md",
+    "label": "Chapter 6. Alcohol sales and distance rules",
+    "name": "Alcohol sales and distance rules",
+    "about": "Hours of sale, distance from churches and homes, bottle clubs, permits",
+    "first": 94,
+    "last": 107,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-music-festival-permits.md",
+    "label": "Chapter 10. Music festival permits",
+    "name": "Music festival permits",
+    "about": "Festival definition, permit procedure, permit fee, cleanup bond, penalties",
+    "first": 111,
+    "last": 118,
+    "sections": 8
+   },
+   {
+    "key": "12",
+    "file": "12-animal-control.md",
+    "label": "Chapter 12. Animal control",
+    "name": "Animal control",
+    "about": "Running at large, nuisance and dangerous dogs, rabies, impoundment, hunting dogs, fees",
+    "first": 123,
+    "last": 138,
+    "sections": 16
+   },
+   {
+    "key": "14",
+    "file": "14-electrical-wiring-rules.md",
+    "label": "Chapter 14. Electrical wiring rules",
+    "name": "Electrical wiring rules",
+    "about": "Electric service connections, meter tampering, dwelling wiring, pool bonding, condemnation proceedings",
+    "first": 152,
+    "last": 210,
+    "sections": 52
+   },
+   {
+    "key": "18",
+    "file": "18-motor-vehicle-title-loans.md",
+    "label": "Chapter 18. Motor vehicle title loans",
+    "name": "Motor vehicle title loans",
+    "about": "Title loan certificates, maximum interest rate, default rules, security, civil fines",
+    "first": 217,
+    "last": 236,
+    "sections": 18
+   },
+   {
+    "key": "22",
+    "file": "22.md",
+    "label": "Chapter 22",
+    "name": "",
+    "about": "Tax imposed, collection, remittance to county, proceeds, billing, administration",
+    "first": 242,
+    "last": 249,
+    "sections": 8
+   },
+   {
+    "key": "26",
+    "file": "26-litter-control.md",
+    "label": "Chapter 26. Litter control",
+    "name": "Litter control",
+    "about": "Litter violations, loads on vehicles, litter storage, enforcement, penalties",
+    "first": 253,
+    "last": 266,
+    "sections": 14
+   },
+   {
+    "key": "30",
+    "file": "30-building-codes-and-inspections.md",
+    "label": "Chapter 30. Building codes and inspections",
+    "name": "Building codes and inspections",
+    "about": "Adopted codes, enforcement, inspections, fees, liability, appeals",
+    "first": 270,
+    "last": 277,
+    "sections": 8
+   },
+   {
+    "key": "34",
+    "file": "34-fair-housing.md",
+    "label": "Chapter 34. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination, sales and rentals, financing, brokerage, exemptions, penalties",
+    "first": 283,
+    "last": 297,
+    "sections": 15
+   },
+   {
+    "key": "35",
+    "file": "35-impact-fees.md",
+    "label": "Chapter 35. Impact fees",
+    "name": "Impact fees",
+    "about": "Emergency medical, fire and road impact fees, payments, review hearings",
+    "first": 305,
+    "last": 348,
+    "sections": 42
+   },
+   {
+    "key": "38",
+    "file": "38-public-conduct-rules.md",
+    "label": "Chapter 38. Public conduct rules",
+    "name": "Public conduct rules",
+    "about": "Gambling ads, sex offender residency, nudity rules, early intervention, penalties",
+    "first": 352,
+    "last": 370,
+    "sections": 19
+   },
+   {
+    "key": "42",
+    "file": "42-county-parks.md",
+    "label": "Chapter 42. County parks",
+    "name": "County parks",
+    "about": "Parks committee, park rules, standards, prohibitions, registration permits, penalties",
+    "first": 375,
+    "last": 382,
+    "sections": 8
+   },
+   {
+    "key": "46",
+    "file": "46-planning-commission.md",
+    "label": "Chapter 46. Planning commission",
+    "name": "Planning commission",
+    "about": "Local planning agency, procedures, redevelopment trust fund",
+    "first": 388,
+    "last": 394,
+    "sections": 7
+   },
+   {
+    "key": "50",
+    "file": "50-dumping-and-waste-disposal.md",
+    "label": "Chapter 50. Dumping and waste disposal",
+    "name": "Dumping and waste disposal",
+    "about": "Dumping, disposal permits, construction debris, hazardous waste, nuisance property, penalties",
+    "first": 403,
+    "last": 439,
+    "sections": 33
+   },
+   {
+    "key": "54",
+    "file": "54-solid-waste-assessments.md",
+    "label": "Chapter 54. Solid waste assessments",
+    "name": "Solid waste assessments",
+    "about": "Sunny Hills and Oak Hill unit, assessment rolls, liens, notices, annual assessments",
+    "first": 448,
+    "last": 507,
+    "sections": 59
+   },
+   {
+    "key": "58",
+    "file": "58-road-rights-of-way-and-numbering.md",
+    "label": "Chapter 58. Road rights-of-way and numbering",
+    "name": "Road rights-of-way and numbering",
+    "about": "Obstructions, memorial markers, road closing, road naming, building numbers, penalties",
+    "first": 514,
+    "last": 539,
+    "sections": 26
+   },
+   {
+    "key": "62",
+    "file": "62-homestead-property-tax-breaks.md",
+    "label": "Chapter 62. Homestead property tax breaks",
+    "name": "Homestead property tax breaks",
+    "about": "Homestead tax reduction for construction, income limits, proceeds, exemptions, $25,000 homestead exemption",
+    "first": 543,
+    "last": 561,
+    "sections": 18
+   },
+   {
+    "key": "66",
+    "file": "66-traffic-surcharges-and-junk-vehicles.md",
+    "label": "Chapter 66. Traffic surcharges and junk vehicles",
+    "name": "Traffic surcharges and junk vehicles",
+    "about": "Traffic surcharges, handicap parking fines, derelict vehicles, vehicle disposition, enforcement, penalties",
+    "first": 565,
+    "last": 585,
+    "sections": 21
+   },
+   {
+    "key": "70",
+    "file": "70-septic-tank-permits.md",
+    "label": "Chapter 70. Septic tank permits",
+    "name": "Septic tank permits",
+    "about": "Sewage dumping, septic tank permits, building and electrical permit links, exceptions",
+    "first": 593,
+    "last": 598,
+    "sections": 5
+   },
+   {
+    "key": "74",
+    "file": "74-land-development-code-1.md",
+    "label": "Chapter 74. Land development code (part 1 of 6)",
+    "name": "Land development code",
+    "about": "Boat Lake boating rules, permits, definitions, land use districts",
+    "part": 1,
+    "parts": 6,
+    "first": 601,
+    "last": 645,
+    "sections": 25
+   },
+   {
+    "key": "74",
+    "file": "74-land-development-code-2.md",
+    "label": "Chapter 74. Land development code (part 2 of 6)",
+    "name": "Land development code",
+    "about": "Solar farms, accessory dwellings, pools, buffers, RVs, concurrency, proportionate fair share",
+    "part": 2,
+    "parts": 6,
+    "first": 646,
+    "last": 714,
+    "sections": 52
+   },
+   {
+    "key": "74",
+    "file": "74-land-development-code-3.md",
+    "label": "Chapter 74. Land development code (part 3 of 6)",
+    "name": "Land development code",
+    "about": "Wellfield protection, hazardous waste, drought rules, parking, septic systems, soil erosion",
+    "part": 3,
+    "parts": 6,
+    "first": 715,
+    "last": 785,
+    "sections": 53
+   },
+   {
+    "key": "74",
+    "file": "74-land-development-code-4.md",
+    "label": "Chapter 74. Land development code (part 4 of 6)",
+    "name": "Land development code",
+    "about": "General provisions, road construction, drainage, permits and fees, inspections, sign rules, billboards",
+    "part": 4,
+    "parts": 6,
+    "first": 787,
+    "last": 864,
+    "sections": 63
+   },
+   {
+    "key": "74",
+    "file": "74-land-development-code-5.md",
+    "label": "Chapter 74. Land development code (part 5 of 6)",
+    "name": "Land development code",
+    "about": "Nonconforming development, development administrator, planning agency, public hearings, phasing, water access",
+    "part": 5,
+    "parts": 6,
+    "first": 866,
+    "last": 945,
+    "sections": 63
+   },
+   {
+    "key": "74",
+    "file": "74-land-development-code-6.md",
+    "label": "Chapter 74. Land development code (part 6 of 6)",
+    "name": "Land development code",
+    "about": "Driveway permits, floodplain management, flood variances, permits, manufactured homes, subdivisions",
+    "part": 6,
+    "parts": 6,
+    "first": 946,
+    "last": 1046,
+    "sections": 101
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, dogs must stay under direct control, except hunting, service and on-duty government animals. In county parks, trail dogs need voice command or a leash.",
+    "sections": [
+     126,
+     381
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 12-29",
+      "file": "12-animal-control.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 42-54",
+      "file": "42-county-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs are classified, confiscated and destroyed under state procedure, with hearings before a county designee.",
+    "sections": [
+     128
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 12-31",
+      "file": "12-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Untended grass or weeds taller than one foot six inches are an accumulation of overgrowth, a nuisance the county can act on.",
+    "sections": [
+     426,
+     433
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 50-164",
+      "file": "50-dumping-and-waste-disposal.md"
+     },
+     {
+      "n": 433,
+      "name": "§ 50-171",
+      "file": "50-dumping-and-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard waste such as trees, branches, limbs and grass may be burned without a permit. Household garbage may not be burned. Other burning needs a Florida Forestry Service burn permit.",
+    "sections": [
+     431
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "§ 50-169",
+      "file": "50-dumping-and-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Two non-running or unregistered vehicles per parcel may stay past 30 days if hidden or indoors. Derelict vehicles get five days on property unless enclosed or at a licensed business.",
+    "sections": [
+     579,
+     578,
+     580
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 66-66",
+      "file": "66-traffic-surcharges-and-junk-vehicles.md"
+     },
+     {
+      "n": 578,
+      "name": "§ 66-65",
+      "file": "66-traffic-surcharges-and-junk-vehicles.md"
+     },
+     {
+      "n": 580,
+      "name": "§ 66-67",
+      "file": "66-traffic-surcharges-and-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Household garbage may not be burned. It must go through the contracted waste disposal company or an approved landfill.",
+    "sections": [
+     431
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "§ 50-169",
+      "file": "50-dumping-and-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Commercial buildings need a state stormwater permit before the county will issue a building or electrical permit. Non-residential farm buildings on bona fide farms need no building permit.",
+    "sections": [
+     210,
+     659
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 14-376",
+      "file": "14-electrical-wiring-rules.md"
+     },
+     {
+      "n": 659,
+      "name": "§ 2.04.03",
+      "file": "74-land-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds, garages and other accessory buildings follow setbacks by land use in Table 2.02.06, and sit at least 10 feet from other structures. Vehicles, trailers, RVs may not serve as storage buildings.",
+    "sections": [
+     659
+    ],
+    "cites": [
+     {
+      "n": 659,
+      "name": "§ 2.04.03",
+      "file": "74-land-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must be 10 feet or more from any structure, with setbacks by land use measured from the water's edge. Steel reinforcement must be bonded to a ground wire.",
+    "sections": [
+     660,
+     181
+    ],
+    "cites": [
+     {
+      "n": 660,
+      "name": "§ 2.04.04",
+      "file": "74-land-development-code-2.md"
+     },
+     {
+      "n": 181,
+      "name": "§ 14-89",
+      "file": "14-electrical-wiring-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed by right in homes in residential land use areas, with up to two outside employees or contractors and no more parking than a typical home.",
+    "sections": [
+     646
+    ],
+    "cites": [
+     {
+      "n": 646,
+      "name": "§ 553.5041",
+      "file": "74-land-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that hurt neighbors' values and have broken windows or doors, or boarded ones for three months, are blighted. The county may declare nuisance property and order abatement.",
+    "sections": [
+     426,
+     433
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 50-164",
+      "file": "50-dumping-and-waste-disposal.md"
+     },
+     {
+      "n": 433,
+      "name": "§ 50-171",
+      "file": "50-dumping-and-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the Land Development Code is a misdemeanor, punishable by fine or jail as state law provides. The county may also sue to stop or correct a violation.",
+    "sections": [
+     969
+    ],
+    "cites": [
+     {
+      "n": 969,
+      "name": "§ 10.11.03",
+      "file": "74-land-development-code-6.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Washington County Comprehensive Plan, which sets the land use categories that setbacks and other rules depend on, is adopted by reference (§ 1.03.01).",
+   "The flood insurance study and maps that set the floodplain rules are adopted by reference (§ 102.3)."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 7,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 52,
+   "parking-and-vehicles": 21,
+   "traffic": 17,
+   "streets-and-sidewalks": 64,
+   "building-and-permits": 119,
+   "zoning": 204,
+   "housing-and-rentals": 45,
+   "nuisances": 17,
+   "home-business": 1,
+   "business-licenses": 33,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 19,
+   "signs": 47,
+   "utilities": 47,
+   "taxes-and-fees": 125,
+   "parks-and-public-property": 20,
+   "public-offenses": 22,
+   "health": 21,
+   "emergencies": 91,
+   "enforcement": 78,
+   "government": 139
+  }
+ }
+}

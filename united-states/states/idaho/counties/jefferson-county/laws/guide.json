@@ -1,0 +1,515 @@
+{
+ "us-id-jefferson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 352,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system explanation, county code introduction",
+    "first": 4,
+    "last": 9,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "How code is cited, definitions, amendments, supplementation, general penalty, severability",
+    "first": 19,
+    "last": 33,
+    "sections": 15
+   },
+   {
+    "key": "4",
+    "file": "04-liquor-licenses.md",
+    "label": "Chapter 4. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Beer, wine and liquor licenses, renewals, location limits, transfers, suspensions",
+    "first": 38,
+    "last": 55,
+    "sections": 18
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-management.md",
+    "label": "Chapter 6. Emergency management",
+    "name": "Emergency management",
+    "about": "Local emergency planning committee, director powers, burning restrictions, immunity",
+    "first": 61,
+    "last": 75,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-fire-code.md",
+    "label": "Chapter 8. Fire code",
+    "name": "Fire code",
+    "about": "2018 International Fire Code adopted by reference",
+    "first": 79,
+    "last": 79,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-jail-and-inmate-rules.md",
+    "label": "Chapter 10. Jail and inmate rules",
+    "name": "Jail and inmate rules",
+    "about": "Unlawful communication with jail inmates or prisoners",
+    "first": 82,
+    "last": 82,
+    "sections": 1
+   },
+   {
+    "key": "12",
+    "file": "12-mobile-homes-and-junk-dealers.md",
+    "label": "Chapter 12. Mobile homes and junk dealers",
+    "name": "Mobile homes and junk dealers",
+    "about": "Mobile home reports, junk car dealer licenses, property tax exemption minimum",
+    "first": 86,
+    "last": 88,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-public-nuisances.md",
+    "label": "Chapter 14. Public nuisances",
+    "name": "Public nuisances",
+    "about": "Nuisance declarations, enforcement, compliance agreements, vexatious complainants, abatement, penalties",
+    "first": 92,
+    "last": 104,
+    "sections": 13
+   },
+   {
+    "key": "16",
+    "file": "16-recreation-areas-and-boat-docks.md",
+    "label": "Chapter 16. Recreation areas and boat docks",
+    "name": "Recreation areas and boat docks",
+    "about": "Alcohol at boat docks, county lake, bike path, parking violations",
+    "first": 108,
+    "last": 118,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-vehicle-registration-and-impounds.md",
+    "label": "Chapter 18. Vehicle registration and impounds",
+    "name": "Vehicle registration and impounds",
+    "about": "Impounding unregistered vehicles, registration fee, winter road closure, air brake restrictions",
+    "first": 122,
+    "last": 125,
+    "sections": 4
+   },
+   {
+    "key": "51",
+    "file": "51.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Application of chapter 1 general provisions to this part",
+    "first": 127,
+    "last": 127,
+    "sections": 1
+   },
+   {
+    "key": "53",
+    "file": "53-road-use-and-addresses.md",
+    "label": "Chapter 53. Road use and addresses",
+    "name": "Road use and addresses",
+    "about": "Right-of-way use, road and bridge standards, approach widths, address display, bonds, appeals",
+    "first": 135,
+    "last": 174,
+    "sections": 40
+   },
+   {
+    "key": "55",
+    "file": "55-refuse-and-waste-tires.md",
+    "label": "Chapter 55. Refuse and waste tires",
+    "name": "Refuse and waste tires",
+    "about": "Refuse collection, containers, burning and dumping, waste tire facilities, hauler registration",
+    "first": 179,
+    "last": 204,
+    "sections": 25
+   },
+   {
+    "key": "101",
+    "file": "101.md",
+    "label": "Chapter 101",
+    "name": "",
+    "about": "Applies chapter 1 general provisions to this part",
+    "first": 206,
+    "last": 206,
+    "sections": 1
+   },
+   {
+    "key": "102",
+    "file": "102-zoning-rules.md",
+    "label": "Chapter 102. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Zones and maps, height and use limits, airport zoning, permits, appeals",
+    "first": 212,
+    "last": 228,
+    "sections": 17
+   },
+   {
+    "key": "104",
+    "file": "104-building-codes.md",
+    "label": "Chapter 104. Building codes",
+    "name": "Building codes",
+    "about": "Agricultural building exemption, 2018 building code, power permits, manufactured homes, appeals",
+    "first": 233,
+    "last": 253,
+    "sections": 17
+   },
+   {
+    "key": "106",
+    "file": "106-flood-damage-prevention.md",
+    "label": "Chapter 106. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain definitions, construction and post-construction stages, flood hazard reduction, variances, penalties",
+    "first": 254,
+    "last": 261,
+    "sections": 8
+   },
+   {
+    "key": "108",
+    "file": "108-fire-district-impact-fees.md",
+    "label": "Chapter 108. Fire district impact fees",
+    "name": "Fire district impact fees",
+    "about": "Fire impact fee collection, service areas, developer credits, refunds, appeals",
+    "first": 267,
+    "last": 305,
+    "sections": 38
+   },
+   {
+    "key": "110",
+    "file": "110-subdivisions-and-land-division-1.md",
+    "label": "Chapter 110. Subdivisions and land division (part 1 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Plat types, lot line adjustments, preliminary and final plats, community wells",
+    "part": 1,
+    "parts": 2,
+    "first": 321,
+    "last": 366,
+    "sections": 46
+   },
+   {
+    "key": "110",
+    "file": "110-subdivisions-and-land-division-2.md",
+    "label": "Chapter 110. Subdivisions and land division (part 2 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Easements, improvement guarantees, floodplain subdivisions, planned unit developments, conflicts and severability",
+    "part": 2,
+    "parts": 2,
+    "first": 367,
+    "last": 447,
+    "sections": 64
+   },
+   {
+    "key": "11",
+    "file": "11-roads-and-public-improvements.md",
+    "label": "Chapter 11. Roads and public improvements",
+    "name": "Roads and public improvements",
+    "about": "Bridges, streets and alleys, street layout, private roads, geotextile fabric, modifications",
+    "first": 448,
+    "last": 462,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that maliciously breaks the peace is an infraction, fined $125 plus court costs. Amplified sound 10 p.m. to 7 a.m. audible in homes counts. Farming is exempt.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "§ 14-12",
+      "file": "14-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable car that is also unlicensed or unregistered is a nuisance, even on private land. Cars driven on county roads without valid registration or plates are impounded.",
+    "sections": [
+     96,
+     122
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 14-5",
+      "file": "14-public-nuisances.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 18-1",
+      "file": "18-vehicle-registration-and-impounds.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On county rights-of-way and easements, parking or placing anything is unlawful, except utility, emergency and county vehicles. Inoperable, unlicensed RVs, trailers and boats are declared nuisances.",
+    "sections": [
+     145,
+     96
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 53-55",
+      "file": "53-road-use-and-addresses.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 14-5",
+      "file": "14-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Rubbish and garbage may not be dumped except as the code allows, or thrown on streets, alleys or vacant land. Paid refuse pickup needs a county permit or contract.",
+    "sections": [
+     186,
+     183
+    ],
+    "cites": [
+     {
+      "n": 186,
+      "name": "§ 55-26",
+      "file": "55-refuse-and-waste-tires.md"
+     },
+     {
+      "n": 183,
+      "name": "§ 55-23",
+      "file": "55-refuse-and-waste-tires.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "During extreme fire conditions, the county commissioners may ban open burning of agricultural debris, vegetation and recreational or cooking fires. Bans are by resolution, with an expiration date.",
+    "sections": [
+     71,
+     186
+    ],
+    "cites": [
+     {
+      "n": 71,
+      "name": "§ 6-29",
+      "file": "06-emergency-management.md"
+     },
+     {
+      "n": 186,
+      "name": "§ 55-26",
+      "file": "55-refuse-and-waste-tires.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass that become a fire, sight or health hazard are a public nuisance. Owners must abate nuisances without delay; the county can send written notice to abate.",
+    "sections": [
+     94,
+     102
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "§ 14-3",
+      "file": "14-public-nuisances.md"
+     },
+     {
+      "n": 102,
+      "name": "§ 14-11",
+      "file": "14-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Burned, unfinished or unsafe structures are public nuisances. If the county does the work, unpaid costs plus eight percent interest become a lien after 30 days' written notice.",
+    "sections": [
+     96,
+     102
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 14-5",
+      "file": "14-public-nuisances.md"
+     },
+     {
+      "n": 102,
+      "name": "§ 14-11",
+      "file": "14-public-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits cover foundations, new construction and additions. Utilities may not connect power without a valid county permit. Certain farm buildings on five acres or more are exempt from building codes.",
+    "sections": [
+     289,
+     234,
+     233
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 108-102",
+      "file": "108-fire-district-impact-fees.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 104-2",
+      "file": "104-building-codes.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 104-1",
+      "file": "104-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Farm sheds on five acres or more are exempt from building codes. In flood zones, accessory structures up to 200 square feet may get elevation relief if not lived in.",
+    "sections": [
+     233,
+     259
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 104-1",
+      "file": "104-building-codes.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 106-5",
+      "file": "106-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Where county parks, boat ramps or lakes allow camping, no one may occupy a public facility more than 120 consecutive hours. A 24-hour absence is needed before reoccupying.",
+    "sections": [
+     116
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 16-27",
+      "file": "16-recreation-areas-and-boat-docks.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "At the Jefferson County Lake, dogs must be leashed and tended unless in a designated off-leash area. Dog licensing is not in the sections shown.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "§ 16-24",
+      "file": "16-recreation-areas-and-boat-docks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations: fine up to $1,000, up to six months' jail, or both, unless another penalty applies. Infractions: up to $300, no jail. Each day of a continuing violation is separate.",
+    "sections": [
+     29,
+     386
+    ],
+    "cites": [
+     {
+      "n": 29,
+      "name": "§ 1-7",
+      "file": "01-code-rules-and-penalties.md"
+     },
+     {
+      "n": 386,
+      "name": "§ 110-165",
+      "file": "110-subdivisions-and-land-division-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "International Fire Code, 2018 edition: adopted by reference in § 8-1.",
+   "International Building Code and International Residential Code, 2018 editions: adopted in § 104-23.",
+   "County Weed and Public Works Ordinances: the code refers to them for weeds (§ 14-3), but they are not in these sections.",
+   "Zoning ordinance: the code refers to it for what uses are allowed (§ 106-3), but it is not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 3,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 8,
+   "traffic": 8,
+   "streets-and-sidewalks": 73,
+   "building-and-permits": 24,
+   "zoning": 126,
+   "housing-and-rentals": 7,
+   "nuisances": 16,
+   "business-licenses": 16,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 21,
+   "signs": 1,
+   "utilities": 14,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 11,
+   "public-offenses": 5,
+   "health": 4,
+   "emergencies": 32,
+   "enforcement": 42,
+   "government": 77
+  }
+ }
+}

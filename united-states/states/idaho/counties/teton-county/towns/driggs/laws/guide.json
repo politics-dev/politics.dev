@@ -1,0 +1,513 @@
+{
+ "us-id-driggs/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 386,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system explanation",
+    "first": 9,
+    "last": 9,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "Citations, fines, appeals, hearing officers, administrator and treasurer duties, misdemeanor penalties",
+    "first": 36,
+    "last": 83,
+    "sections": 47
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-commissions.md",
+    "label": "Title 2. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Planning and zoning commission, airport rules, appointments, joint county planning commission",
+    "first": 89,
+    "last": 106,
+    "sections": 18
+   },
+   {
+    "key": "3",
+    "file": "03-licenses-and-registration.md",
+    "label": "Title 3. Licenses and registration",
+    "name": "Licenses and registration",
+    "about": "Registration, license fees, hours of sale, consumption on premises, tax payments",
+    "first": 114,
+    "last": 199,
+    "sections": 86
+   },
+   {
+    "key": "4",
+    "file": "04-burning-and-nuisances.md",
+    "label": "Title 4. Burning and nuisances",
+    "name": "Burning and nuisances",
+    "about": "Open burning, fire permits, junked vehicles, refuse containers, solid waste",
+    "first": 203,
+    "last": 222,
+    "sections": 20
+   },
+   {
+    "key": "5",
+    "file": "05-public-offenses-and-property.md",
+    "label": "Title 5. Public offenses and property",
+    "name": "Public offenses and property",
+    "about": "Disturbing the peace, begging, open containers, property damage, discharging firearms, trash",
+    "first": 230,
+    "last": 280,
+    "sections": 51
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-and-parking.md",
+    "label": "Title 6. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, engine brakes, wireless device use, parking, disabled parking penalties",
+    "first": 283,
+    "last": 311,
+    "sections": 21
+   },
+   {
+    "key": "7",
+    "file": "07-utilities-trees-and-conduct-1.md",
+    "label": "Title 7. Utilities, trees and conduct (part 1 of 2)",
+    "name": "Utilities, trees and conduct",
+    "about": "Tree permits and service licenses, sewer and water charges, meters, backflow",
+    "part": 1,
+    "parts": 2,
+    "first": 312,
+    "last": 358,
+    "sections": 47
+   },
+   {
+    "key": "7",
+    "file": "07-utilities-trees-and-conduct-2.md",
+    "label": "Title 7. Utilities, trees and conduct (part 2 of 2)",
+    "name": "Utilities, trees and conduct",
+    "about": "Wastewater discharge permits, enforcement remedies, grease controls, noise, animals, firearms, intoxicants",
+    "part": 2,
+    "parts": 2,
+    "first": 359,
+    "last": 402,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-building-permits-and-addresses.md",
+    "label": "Title 8. Building permits and addresses",
+    "name": "Building permits and addresses",
+    "about": "Building code, permit fees, manufactured home installs, address numbering, signs",
+    "first": 408,
+    "last": 461,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be licensed, with proof of rabies immunity. Dogs may not be at large off premises, except in designated off-leash areas. Parks require a leash six feet or less.",
+    "sections": [
+     252,
+     253,
+     394
+    ],
+    "cites": [
+     {
+      "n": 252,
+      "name": "§ 5-3-2",
+      "file": "05-public-offenses-and-property.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 5-3-4",
+      "file": "05-public-offenses-and-property.md"
+     },
+     {
+      "n": 394,
+      "name": "§ 7-4-5",
+      "file": "07-utilities-trees-and-conduct-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud and raucous noise is banned. Disturbing neighbors with loud or unusual noise is a misdemeanor. Barking dogs audible off their property for over 30 minutes violate the code.",
+    "sections": [
+     233,
+     232,
+     253
+    ],
+    "cites": [
+     {
+      "n": 233,
+      "name": "§ 5-1-4",
+      "file": "05-public-offenses-and-property.md"
+     },
+     {
+      "n": 232,
+      "name": "§ 5-1-3",
+      "file": "05-public-offenses-and-property.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 5-3-4",
+      "file": "05-public-offenses-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Nonoperating or junked vehicles may not stay on your property more than 14 days, unless in an enclosed building or not visible from public places or neighboring property.",
+    "sections": [
+     216,
+     214
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 4-2-3",
+      "file": "04-burning-and-nuisances.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 4-2-1",
+      "file": "04-burning-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Do not leave litter or garbage around another's container without consent, or household garbage in city containers. Penalty on conviction: $300 to $1,000 civil fine.",
+    "sections": [
+     218,
+     248
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "§ 4-3-1",
+      "file": "04-burning-and-nuisances.md"
+     },
+     {
+      "n": 248,
+      "name": "§ 5-1A-6",
+      "file": "05-public-offenses-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep adjacent sidewalks free of snow and debris, which must not remain more than 24 hours after it falls.",
+    "sections": [
+     311
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "Chapter 1. streets, sidewalks and public ways",
+      "file": "06-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A city short-term rental permit is required before renting, offering or occupying a dwelling for short stays. Permit number must be posted online. Garbage service is required.",
+    "sections": [
+     188,
+     192
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 3-5-3",
+      "file": "03-licenses-and-registration.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 3",
+      "file": "03-licenses-and-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, plastics, tires or burn barrels is banned at any time. Leaves and trimmings need a fire marshal permit when mulching is impractical. Burn hours: 7 a.m. to sunset.",
+    "sections": [
+     210,
+     211,
+     212
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 4-1-3",
+      "file": "04-burning-and-nuisances.md"
+     },
+     {
+      "n": 211,
+      "name": "§ 4-1-4",
+      "file": "04-burning-and-nuisances.md"
+     },
+     {
+      "n": 212,
+      "name": "§ 4-1-5",
+      "file": "04-burning-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles, boats and trailers may not stay parked on a street over 48 hours. Moving one and reparking on the same block within 24 hours still counts as one parking.",
+    "sections": [
+     296
+    ],
+    "cites": [
+     {
+      "n": 296,
+      "name": "B. Definitions",
+      "file": "06-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Every business in the city must register before operating, unless exempt. The code lists exemptions, including some home occupations. Each location needs its own registration.",
+    "sections": [
+     119
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "A. Registration required",
+      "file": "03-licenses-and-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Uninvited door-to-door sales visits to homes are a misdemeanor nuisance. Any business in the city must first register.",
+    "sections": [
+     185,
+     119,
+     118
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 3-4-2",
+      "file": "03-licenses-and-registration.md"
+     },
+     {
+      "n": 119,
+      "name": "A. Registration required",
+      "file": "03-licenses-and-registration.md"
+     },
+     {
+      "n": 118,
+      "name": "Driggs city code",
+      "file": "03-licenses-and-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Misdemeanors and infractions are fined under the city fee and fine schedule. Operating a business without registration is an infraction, fined at least $250 unless council sets another amount.",
+    "sections": [
+     49,
+     126
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 1-4A-1",
+      "file": "01-city-government.md"
+     },
+     {
+      "n": 126,
+      "name": "§ 3-1-14",
+      "file": "03-licenses-and-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners get a notice to correct first. After a hearing, the council can order a dangerous building fixed or demolished. Unpaid city costs become a charge against the property.",
+    "sections": [
+     460,
+     352,
+     457
+    ],
+    "cites": [
+     {
+      "n": 460,
+      "name": "§ 8-5-5",
+      "file": "08-building-permits-and-addresses.md"
+     },
+     {
+      "n": 352,
+      "name": "§ 7-3-13",
+      "file": "07-utilities-trees-and-conduct-1.md"
+     },
+     {
+      "n": 457,
+      "name": "§ 8-5-2",
+      "file": "08-building-permits-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be sold only from noon June 15 to midnight July 25. Their use must follow Idaho Code title 39, chapter 26. This covers sales dates only.",
+    "sections": [
+     261,
+     256
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "E. Sales of fireworks",
+      "file": "05-public-offenses-and-property.md"
+     },
+     {
+      "n": 256,
+      "name": "§ 5-4-1",
+      "file": "05-public-offenses-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Parks are open 5 a.m. to 11:30 p.m. Being in a park when closed is unlawful for anyone, minors included. Minors may not enter pool halls.",
+    "sections": [
+     392,
+     249
+    ],
+    "cites": [
+     {
+      "n": 392,
+      "name": "§ 7-4-1",
+      "file": "07-utilities-trees-and-conduct-2.md"
+     },
+     {
+      "n": 249,
+      "name": "Chapter 2. minors",
+      "file": "05-public-offenses-and-property.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is banned along the Driggs trails and pathways. Parks are closed to the public from 11:30 p.m. to 5 a.m. This covers trails and parks only.",
+    "sections": [
+     396,
+     392
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "§ 7-5-2",
+      "file": "07-utilities-trees-and-conduct-2.md"
+     },
+     {
+      "n": 392,
+      "name": "§ 7-4-1",
+      "file": "07-utilities-trees-and-conduct-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Any vehicle driven on city streets must be registered under Idaho law and show two valid plates. Golf carts and ATVs are not named in this rule.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 6-1-3",
+      "file": "06-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Placing a mobile or manufactured home requires an installation permit from the building official, with a fee set by council resolution. This covers only those homes.",
+    "sections": [
+     412
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 8-1-5",
+      "file": "08-building-permits-and-addresses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "smoking"
+  ],
+  "missing": [
+   "Idaho air pollution rules, IDAPA 16.01.01, which limit open burning (§ 4-1-4)."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 24,
+   "noise": 7,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 18,
+   "traffic": 15,
+   "streets-and-sidewalks": 14,
+   "building-and-permits": 39,
+   "zoning": 11,
+   "housing-and-rentals": 20,
+   "nuisances": 15,
+   "business-licenses": 28,
+   "alcohol-and-tobacco": 38,
+   "fire-and-fireworks": 20,
+   "signs": 1,
+   "utilities": 60,
+   "taxes-and-fees": 51,
+   "parks-and-public-property": 32,
+   "public-offenses": 35,
+   "health": 18,
+   "emergencies": 1,
+   "enforcement": 66,
+   "government": 75
+  }
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "us-ga-elbert-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 817,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "County commissioners, county administrator, development authority, revenue bonds, judge salary",
+    "part": 1,
+    "parts": 2,
+    "first": 7,
+    "last": 78,
+    "sections": 47
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Sheriff, court clerk, jurors, judgments, appeals, fees, probate judge elections",
+    "part": 2,
+    "parts": 2,
+    "first": 79,
+    "last": 169,
+    "sections": 84
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-rules.md",
+    "label": "Chapter 1. Code adoption and rules",
+    "name": "Code adoption and rules",
+    "about": "Code citation, definitions, amendments, supplementation, penalties, severability",
+    "first": 173,
+    "last": 188,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-purchasing.md",
+    "label": "Chapter 2. Administration and purchasing",
+    "name": "Administration and purchasing",
+    "about": "Official defense, purchasing policy, property sales, meetings, citizens committees",
+    "first": 199,
+    "last": 256,
+    "sections": 53
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "License background checks, fees, hours, days of sale, advertising, suspensions, audits",
+    "first": 263,
+    "last": 292,
+    "sections": 29
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog owner duties, impoundment, animal abuse, kennel licenses, rabies, animal attacks",
+    "first": 297,
+    "last": 320,
+    "sections": 24
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-septic-permits.md",
+    "label": "Chapter 8. Building and septic permits",
+    "name": "Building and septic permits",
+    "about": "On-site sewage systems, building permits, certificates, unfit buildings, demolition liens",
+    "first": 330,
+    "last": 360,
+    "sections": 28
+   },
+   {
+    "key": "10",
+    "file": "10-gun-clubs-and-secondhand-dealers.md",
+    "label": "Chapter 10. Gun clubs and secondhand dealers",
+    "name": "Gun clubs and secondhand dealers",
+    "about": "Gun club permits, firing hours, dealer permits, records, police reports",
+    "first": 368,
+    "last": 395,
+    "sections": 28
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency office, emergency agency, emergency powers, volunteers, penalties",
+    "first": 402,
+    "last": 407,
+    "sections": 6
+   },
+   {
+    "key": "14",
+    "file": "14-probation-department.md",
+    "label": "Chapter 14. Probation department",
+    "name": "Probation department",
+    "about": "County probation system, court payment collection, courthouse use",
+    "first": 410,
+    "last": 412,
+    "sections": 3
+   },
+   {
+    "key": "16",
+    "file": "16-rescue-and-fire-services.md",
+    "label": "Chapter 16. Rescue and fire services",
+    "name": "Rescue and fire services",
+    "about": "Rescue unit, first responders, dive team, 911 wireless charge, fire board",
+    "first": 418,
+    "last": 445,
+    "sections": 26
+   },
+   {
+    "key": "18",
+    "file": "18-environmental-protection.md",
+    "label": "Chapter 18. Environmental protection",
+    "name": "Environmental protection",
+    "about": "Erosion and sediment control, screening, nuisance abatement, variances, septage disposal sites",
+    "first": 457,
+    "last": 522,
+    "sections": 64
+   },
+   {
+    "key": "20",
+    "file": "20-flood-damage-prevention.md",
+    "label": "Chapter 20. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood development permits, flood standards, subdivisions, administrator duties, variances",
+    "first": 531,
+    "last": 557,
+    "sections": 26
+   },
+   {
+    "key": "22",
+    "file": "22-disorderly-conduct-and-hunting.md",
+    "label": "Chapter 22. Disorderly conduct and hunting",
+    "name": "Disorderly conduct and hunting",
+    "about": "Violent or tumultuous conduct, property damage, hunting in subdivisions",
+    "first": 560,
+    "last": 561,
+    "sections": 2
+   },
+   {
+    "key": "24",
+    "file": "24-public-drunkenness.md",
+    "label": "Chapter 24. Public drunkenness",
+    "name": "Public drunkenness",
+    "about": "Public drunkenness ban, park definitions, penalties",
+    "first": 568,
+    "last": 570,
+    "sections": 3
+   },
+   {
+    "key": "26",
+    "file": "26-county-roads-and-addresses.md",
+    "label": "Chapter 26. County roads and addresses",
+    "name": "County roads and addresses",
+    "about": "Fishing from bridges, gravel policy, roadway camping, address numbers, truck traffic",
+    "first": 577,
+    "last": 593,
+    "sections": 16
+   },
+   {
+    "key": "28",
+    "file": "28-garbage-and-litter.md",
+    "label": "Chapter 28. Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Garbage collection, dumping fees, convenience centers, illegal dumping, yard trimmings, recycling",
+    "first": 599,
+    "last": 625,
+    "sections": 27
+   },
+   {
+    "key": "30",
+    "file": "30-property-taxes.md",
+    "label": "Chapter 30. Property taxes",
+    "name": "Property taxes",
+    "about": "Due dates, tax sales of delinquent taxes, levy, minimum tax, tax returns",
+    "first": 632,
+    "last": 646,
+    "sections": 12
+   },
+   {
+    "key": "32",
+    "file": "32-traffic-and-parking.md",
+    "label": "Chapter 32. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Road rules, speed detection, no-parking zones, disabled parking, fire lanes",
+    "first": 652,
+    "last": 663,
+    "sections": 11
+   },
+   {
+    "key": "34",
+    "file": "34-on-site-sewage-rules.md",
+    "label": "Chapter 34. On-site sewage rules",
+    "name": "On-site sewage rules",
+    "about": "Health board sewage rules adopted as county ordinance, violations, penalties",
+    "first": 669,
+    "last": 670,
+    "sections": 2
+   },
+   {
+    "key": "38",
+    "file": "38-mobile-homes-and-trailer-parks.md",
+    "label": "Chapter 38. Mobile homes and trailer parks",
+    "name": "Mobile homes and trailer parks",
+    "about": "Mobile home setbacks, parks, subdivisions, building permits, decals, solar energy systems",
+    "first": 698,
+    "last": 742,
+    "sections": 41
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-1.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 1 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Plat approval, street standards, lot sizes, setbacks, drainage, improvement bonds",
+    "part": 1,
+    "parts": 5,
+    "first": 743,
+    "last": 799,
+    "sections": 53
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-2.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 2 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Zoning districts and map, building heights, yards, permitted uses, residential zones",
+    "part": 2,
+    "parts": 5,
+    "first": 800,
+    "last": 823,
+    "sections": 22
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-3.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 3 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Nonconforming uses, parking, curb cuts, landscaping, wetlands, river corridor, variances",
+    "part": 3,
+    "parts": 5,
+    "first": 824,
+    "last": 879,
+    "sections": 54
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-4.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 4 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Groundwater recharge, septic lot sizes, impervious surfaces, airport zone, home occupations",
+    "part": 4,
+    "parts": 5,
+    "first": 880,
+    "last": 928,
+    "sections": 48
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-5.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 5 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Gas station permits, signs, public hearings, rezoning standards, financial interest disclosure",
+    "part": 5,
+    "parts": 5,
+    "first": 929,
+    "last": 997,
+    "sections": 67
+   },
+   {
+    "key": "b22",
+    "file": "b22-cable-tv-franchise.md",
+    "label": "Chapter 22 (second numbering). Cable TV franchise",
+    "name": "Cable TV franchise",
+    "about": "Franchise grant, franchise fees, rights-of-way, construction schedule, complaints, school connections",
+    "first": 1001,
+    "last": 1025,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers marked household garbage only take only household garbage. No burning material, large items like appliances, mattresses or tires, or dead animals.",
+    "sections": [
+     608,
+     617
+    ],
+    "cites": [
+     {
+      "n": 608,
+      "name": "§ 28-32",
+      "file": "28-garbage-and-litter.md"
+     },
+     {
+      "n": 617,
+      "name": "§ 28-62",
+      "file": "28-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction in the unincorporated county needs a building permit, except listed cases such as a prefab building adding $500 or less. Demolition, moving a building or new driveway also need one.",
+    "sections": [
+     333,
+     723
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 8-24",
+      "file": "08-building-and-septic-permits.md"
+     },
+     {
+      "n": 723,
+      "name": "§ 38-40",
+      "file": "38-mobile-homes-and-trailer-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds go behind the rear building line. In residential areas, accessory floor area is capped at 50% of the house footprint on lots up to two acres, or 40% of the lot above that.",
+    "sections": [
+     810,
+     816
+    ],
+    "cites": [
+     {
+      "n": 810,
+      "name": "§ 5.04",
+      "file": "66-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 816,
+      "name": "§ 6.03",
+      "file": "66-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential lots, RVs and hauling or boat trailers must be parked or stored behind the front yard building height. RVs must also show a current DMV tag.",
+    "sections": [
+     849
+    ],
+    "cites": [
+     {
+      "n": 849,
+      "name": "§ 7.10",
+      "file": "66-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In residential districts, abandoned, wrecked or junked vehicles may not be parked or stored. A vehicle without a current state license counts as abandoned.",
+    "sections": [
+     849
+    ],
+    "cites": [
+     {
+      "n": 849,
+      "name": "§ 7.10",
+      "file": "66-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In unincorporated areas, litter or waste may not be burned or buried without prior permission from the applicable regulatory agency. Leaves aren't named in this section.",
+    "sections": [
+     618
+    ],
+    "cites": [
+     {
+      "n": 618,
+      "name": "§ 28-63",
+      "file": "28-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making any unreasonably loud and unnecessary noise is disorderly conduct under the county code.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 22-1",
+      "file": "22-disorderly-conduct-and-hunting.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Classified dogs owe an annual registration fee the county commissioners set. Owners of more than four dogs six months or older need a yearly kennel license.",
+    "sections": [
+     307,
+     302
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 6-34",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 6-6",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Nuisance dogs are defined by behavior, not breed: damaging others' property, attacking people or pets off the owner's land without provocation, repeated growling at people, or excessive disturbing noise.",
+    "sections": [
+     297
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Where allowed, home businesses cannot have outside signs or retail sales beyond goods made on site. Auto repair, contracting, bed and breakfasts and veterinary care are banned at home.",
+    "sections": [
+     912,
+     914
+    ],
+    "cites": [
+     {
+      "n": 912,
+      "name": "§ 9.03",
+      "file": "66-zoning-and-subdivisions-4.md"
+     },
+     {
+      "n": 914,
+      "name": "M. Prohibited residential HOME OCCUPATIONS",
+      "file": "66-zoning-and-subdivisions-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private swimming pools are a permitted use in districts A, R-1, R-2, RR and GB. Setback, fence and other pool rules aren't in the cited sections.",
+    "sections": [
+     817
+    ],
+    "cites": [
+     {
+      "n": 817,
+      "name": "§ 6.04.01",
+      "file": "66-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Knowingly camping on state highway or county roads, or on county or state transportation property, is unlawful, including tents, bedding and cooking. Rest areas and designated campgrounds are excepted.",
+    "sections": [
+     580
+    ],
+    "cites": [
+     {
+      "n": 580,
+      "name": "§ 26-4",
+      "file": "26-county-roads-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "In unincorporated areas, an officer inspects unfit buildings after a request from a public authority or at least five residents. A magistrate court can order repair or demolition.",
+    "sections": [
+     349,
+     350,
+     352
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 8-115",
+      "file": "08-building-and-septic-permits.md"
+     },
+     {
+      "n": 350,
+      "name": "§ 8-116",
+      "file": "08-building-and-septic-permits.md"
+     },
+     {
+      "n": 352,
+      "name": "§ 8-118",
+      "file": "08-building-and-septic-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set, violations carry a fine up to $1,000, up to 60 days' jail or community service, or both. Each day is a separate offense.",
+    "sections": [
+     184
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 1-12",
+      "file": "01-code-adoption-and-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Building codes: the state minimum standard construction codes, adopted by reference (§ 8-74).",
+   "Septic and on-site sewage rules from the county health board, adopted by reference (§ 34-19)."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 8,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 26,
+   "traffic": 16,
+   "streets-and-sidewalks": 52,
+   "building-and-permits": 59,
+   "zoning": 221,
+   "housing-and-rentals": 40,
+   "nuisances": 33,
+   "home-business": 4,
+   "business-licenses": 63,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 6,
+   "signs": 14,
+   "utilities": 84,
+   "taxes-and-fees": 59,
+   "parks-and-public-property": 23,
+   "public-offenses": 32,
+   "health": 28,
+   "emergencies": 53,
+   "enforcement": 135,
+   "government": 189
+  }
+ }
+}

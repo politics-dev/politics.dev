@@ -1,0 +1,754 @@
+{
+ "us-ga-butts-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1411,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, county commission, county manager, recall, bond financing, authority rules",
+    "first": 18,
+    "last": 105,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code adoption, definitions, amendments, supplementation, general penalty, liability for violations",
+    "first": 110,
+    "last": 130,
+    "sections": 21
+   },
+   {
+    "key": "2",
+    "file": "02-meetings-budget-and-purchasing-1.md",
+    "label": "Chapter 2. Meetings, budget and purchasing (part 1 of 2)",
+    "name": "Meetings, budget and purchasing",
+    "about": "Meeting rules, agendas, ordinance adoption, budget format, bid bonds, receipts",
+    "part": 1,
+    "parts": 2,
+    "first": 147,
+    "last": 222,
+    "sections": 73
+   },
+   {
+    "key": "2",
+    "file": "02-meetings-budget-and-purchasing-2.md",
+    "label": "Chapter 2. Meetings, budget and purchasing (part 2 of 2)",
+    "name": "Meetings, budget and purchasing",
+    "about": "Reserve, capital, debt and investment policies, formal purchasing, sole source buys, proposals",
+    "part": 2,
+    "parts": 2,
+    "first": 223,
+    "last": 265,
+    "sections": 43
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol licenses, residency, fees, suspension, sales to intoxicated persons, excise tax",
+    "first": 271,
+    "last": 315,
+    "sections": 42
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Animal control department, impounding, vaccination and licensing, dangerous animal rules, kennels",
+    "first": 319,
+    "last": 350,
+    "sections": 32
+   },
+   {
+    "key": "14",
+    "file": "14-construction-and-plumbing.md",
+    "label": "Chapter 14. Construction and plumbing",
+    "name": "Construction and plumbing",
+    "about": "Plumbing self-inspection, construction dumpsters, building codes, demolition permits, fees",
+    "first": 357,
+    "last": 397,
+    "sections": 40
+   },
+   {
+    "key": "15",
+    "file": "15-vacant-property-registry.md",
+    "label": "Chapter 15. Vacant property registry",
+    "name": "Vacant property registry",
+    "about": "Vacant and foreclosed property registration, administrative fees, appeals, securing vacant structures",
+    "first": 401,
+    "last": 413,
+    "sections": 13
+   },
+   {
+    "key": "16",
+    "file": "16-unsafe-buildings.md",
+    "label": "Chapter 16. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Unfit housing, unsafe premises, owner duties, service of orders, penalties",
+    "first": 415,
+    "last": 423,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-cemeteries-and-burial-grounds.md",
+    "label": "Chapter 18. Cemeteries and burial grounds",
+    "name": "Cemeteries and burial grounds",
+    "about": "Burial ground disclosure, cemetery review and grants, disturbance notices, penalties, superior court",
+    "first": 430,
+    "last": 468,
+    "sections": 32
+   },
+   {
+    "key": "22",
+    "file": "22-emergency-management.md",
+    "label": "Chapter 22. Emergency management",
+    "name": "Emergency management",
+    "about": "Curfews, overcharging ban, emergency director duties, contractor registration, fees, revocation",
+    "first": 469,
+    "last": 487,
+    "sections": 18
+   },
+   {
+    "key": "26",
+    "file": "26-jail-fund-penalties.md",
+    "label": "Chapter 26. Jail fund penalties",
+    "name": "Jail fund penalties",
+    "about": "Ten percent penalties on court fines and forfeited bonds, jail fund deposits",
+    "first": 493,
+    "last": 498,
+    "sections": 6
+   },
+   {
+    "key": "30",
+    "file": "30-wiring-permits-and-911-fee.md",
+    "label": "Chapter 30. Wiring permits and 911 fee",
+    "name": "Wiring permits and 911 fee",
+    "about": "Low-voltage wiring permit and fee, continuation of 911 charge",
+    "first": 501,
+    "last": 502,
+    "sections": 2
+   },
+   {
+    "key": "34",
+    "file": "34-nuisances-and-noise.md",
+    "label": "Chapter 34. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Noise, junked cars, weeds, mosquito breeding water, yard sales, abatement",
+    "first": 516,
+    "last": 569,
+    "sections": 51
+   },
+   {
+    "key": "38",
+    "file": "38-fire-protection.md",
+    "label": "Chapter 38. Fire protection",
+    "name": "Fire protection",
+    "about": "Fire authority, hydrants, water mains, fire code, sprinklers, key boxes, appeals",
+    "first": 575,
+    "last": 616,
+    "sections": 41
+   },
+   {
+    "key": "46",
+    "file": "46-wells-and-water-supply.md",
+    "label": "Chapter 46. Wells and water supply",
+    "name": "Wells and water supply",
+    "about": "Well drilling permits, licensed drillers, well distances, disinfection, abandoned wells, privies",
+    "first": 624,
+    "last": 648,
+    "sections": 24
+   },
+   {
+    "key": "50",
+    "file": "50-police-department.md",
+    "label": "Chapter 50. Police department",
+    "name": "Police department",
+    "about": "Officer duties, qualifications, number of officers, bonds, salaries, chief rules",
+    "first": 653,
+    "last": 659,
+    "sections": 7
+   },
+   {
+    "key": "52",
+    "file": "52-body-art-and-adult-businesses.md",
+    "label": "Chapter 52. Body art and adult businesses",
+    "name": "Body art and adult businesses",
+    "about": "Body art studio permits, sterilization, client records, adult entertainment employees, minors",
+    "first": 667,
+    "last": 745,
+    "sections": 76
+   },
+   {
+    "key": "53",
+    "file": "53.md",
+    "label": "Chapter 53",
+    "name": "",
+    "about": "Permits, application, special conditions, final approval, permit fees, exemptions, penalties",
+    "first": 747,
+    "last": 755,
+    "sections": 9
+   },
+   {
+    "key": "54",
+    "file": "54-moving-mobile-homes.md",
+    "label": "Chapter 54. Moving mobile homes",
+    "name": "Moving mobile homes",
+    "about": "Moving mobile homes, temporary hardship permits, special exception permits, reporting, penalties",
+    "first": 768,
+    "last": 797,
+    "sections": 27
+   },
+   {
+    "key": "58",
+    "file": "58.md",
+    "label": "Chapter 58",
+    "name": "",
+    "about": "Definitions, prohibited acts, specific unlawful acts, penalties, continued conduct",
+    "first": 803,
+    "last": 809,
+    "sections": 7
+   },
+   {
+    "key": "62",
+    "file": "62-parks-and-recreation.md",
+    "label": "Chapter 62. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Prohibited acts in parks, recreation board, membership, terms, meetings, quorum",
+    "first": 814,
+    "last": 822,
+    "sections": 9
+   },
+   {
+    "key": "66",
+    "file": "66.md",
+    "label": "Chapter 66",
+    "name": "",
+    "about": "Finding of necessity, authority, board composition, appointments, compensation, bylaws, meetings",
+    "first": 828,
+    "last": 838,
+    "sections": 10
+   },
+   {
+    "key": "70",
+    "file": "70-roads-and-rights-of-way.md",
+    "label": "Chapter 70. Roads and rights-of-way",
+    "name": "Roads and rights-of-way",
+    "about": "Road use permits, surety bonds, roadside trees, utility relocation, street lighting districts",
+    "first": 856,
+    "last": 910,
+    "sections": 50
+   },
+   {
+    "key": "78",
+    "file": "78-garbage-and-litter.md",
+    "label": "Chapter 78. Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Dumpsters, litter control, landfills, waste containers, yard trimmings, scavenging, collection permits",
+    "first": 926,
+    "last": 986,
+    "sections": 58
+   },
+   {
+    "key": "82",
+    "file": "82-business-occupation-tax.md",
+    "label": "Chapter 82. Business occupation tax",
+    "name": "Business occupation tax",
+    "about": "Occupation tax, insurer taxes, license posting, penalties, temporary permits, due dates",
+    "first": 992,
+    "last": 1054,
+    "sections": 62
+   },
+   {
+    "key": "86",
+    "file": "86-traffic-rules.md",
+    "label": "Chapter 86. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Rules of the road, speed zones, speed detection devices, covered loads, enforcement",
+    "first": 1058,
+    "last": 1067,
+    "sections": 10
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-1.md",
+    "label": "Chapter 90. Zoning and land development (part 1 of 10)",
+    "name": "Zoning and land development",
+    "about": "Utility theft, sewer capital recovery fees, wastewater surcharges, bill payment policy",
+    "part": 1,
+    "parts": 10,
+    "first": 1088,
+    "last": 1167,
+    "sections": 74
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-2.md",
+    "label": "Chapter 90. Zoning and land development (part 2 of 10)",
+    "name": "Zoning and land development",
+    "about": "Sewer connections, discharge limits, pretreatment, zoning administration, district rules",
+    "part": 2,
+    "parts": 10,
+    "first": 1168,
+    "last": 1257,
+    "sections": 79
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-3.md",
+    "label": "Chapter 90. Zoning and land development (part 3 of 10)",
+    "name": "Zoning and land development",
+    "about": "Flood standards, watershed districts, impervious surface limits, septic drainfields, erosion control",
+    "part": 3,
+    "parts": 10,
+    "first": 1258,
+    "last": 1341,
+    "sections": 74
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-4.md",
+    "label": "Chapter 90. Zoning and land development (part 4 of 10)",
+    "name": "Zoning and land development",
+    "about": "Wetlands protection, permits, timber lands, development standards, design standards",
+    "part": 4,
+    "parts": 10,
+    "first": 1343,
+    "last": 1418,
+    "sections": 64
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-5.md",
+    "label": "Chapter 90. Zoning and land development (part 5 of 10)",
+    "name": "Zoning and land development",
+    "about": "Overlay districts, architectural review, pedestrian paths, signs, bed and breakfasts, RV parks",
+    "part": 5,
+    "parts": 10,
+    "first": 1420,
+    "last": 1467,
+    "sections": 44
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-6.md",
+    "label": "Chapter 90. Zoning and land development (part 6 of 10)",
+    "name": "Zoning and land development",
+    "about": "Standards for garages, landfills, golf courses, marinas, day cares, conservation subdivisions",
+    "part": 6,
+    "parts": 10,
+    "first": 1468,
+    "last": 1519,
+    "sections": 48
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-7.md",
+    "label": "Chapter 90. Zoning and land development (part 7 of 10)",
+    "name": "Zoning and land development",
+    "about": "Landscaping, buffers, home occupations, RVs, outside storage, mobile food, signs",
+    "part": 7,
+    "parts": 10,
+    "first": 1521,
+    "last": 1571,
+    "sections": 46
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-8.md",
+    "label": "Chapter 90. Zoning and land development (part 8 of 10)",
+    "name": "Zoning and land development",
+    "about": "Cell tower permits, street design, road names, sewer, water, drainage",
+    "part": 8,
+    "parts": 10,
+    "first": 1573,
+    "last": 1610,
+    "sections": 32
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-9.md",
+    "label": "Chapter 90. Zoning and land development (part 9 of 10)",
+    "name": "Zoning and land development",
+    "about": "Impact fees, refunds, appeals, variances, special use permits, subdivision plats",
+    "part": 9,
+    "parts": 10,
+    "first": 1612,
+    "last": 1672,
+    "sections": 49
+   },
+   {
+    "key": "90",
+    "file": "90-zoning-and-land-development-10.md",
+    "label": "Chapter 90. Zoning and land development (part 10 of 10)",
+    "name": "Zoning and land development",
+    "about": "Final plat procedures, landscape plans, zoning hearings, mixed-use standards, parking, signs, penalties",
+    "part": 10,
+    "parts": 10,
+    "first": 1673,
+    "last": 1748,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must stay on the owner's property, or on a leash of six feet or less, or be fenced or tethered. Dangerous animals must register each year.",
+    "sections": [
+     331,
+     348,
+     337
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "Animals",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 10-49",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 337,
+      "name": "Schedule of Fees",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches tall are a nuisance on subdivided lots and original county lots, not undeveloped unsubdivided land. Gardens, crops, flowers and shrubs are exempt.",
+    "sections": [
+     546,
+     547
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 34-101",
+      "file": "34-nuisances-and-noise.md"
+     },
+     {
+      "n": 547,
+      "name": "§ 34-102",
+      "file": "34-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable or unplated junked vehicle on any unincorporated lot is a public nuisance. Exempt: one fully hidden from view on residential land while being repaired, and licensed repair shops.",
+    "sections": [
+     567,
+     926
+    ],
+    "cites": [
+     {
+      "n": 567,
+      "name": "§ 34-175",
+      "file": "34-nuisances-and-noise.md"
+     },
+     {
+      "n": 926,
+      "name": "§ 78-1",
+      "file": "78-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or annoying noise is unlawful in the county. A sound device plainly audible 50 feet away from 9 p.m. to 7 a.m. is presumed a violation.",
+    "sections": [
+     516,
+     517
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 34-31",
+      "file": "34-nuisances-and-noise.md"
+     },
+     {
+      "n": 517,
+      "name": "§ 34-32",
+      "file": "34-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "No more than four yard sales per year per address or lot, and none may last longer than three consecutive days.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 34-138",
+      "file": "34-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed to excavate a lot, erect, move or enlarge a building, install a manufactured home, or do work adding $500 or more to assessed value.",
+    "sections": [
+     1661
+    ],
+    "cites": [
+     {
+      "n": 1661,
+      "name": "§ 10.02.01",
+      "file": "90-zoning-and-land-development-9.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Minor home businesses in certain residential zones: no outside employees, no visible outside storage, no more than 25 percent of the home's floor area. Larger ones are special uses.",
+    "sections": [
+     1544,
+     1545
+    ],
+    "cites": [
+     {
+      "n": 1544,
+      "name": "§ 5.01.02",
+      "file": "90-zoning-and-land-development-7.md"
+     },
+     {
+      "n": 1545,
+      "name": "§ 5.01.03",
+      "file": "90-zoning-and-land-development-7.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Residential and agricultural lots may have a garage for up to three cars, equipment storage, and a greenhouse or garden structure up to eight feet tall. Setbacks vary by district.",
+    "sections": [
+     1547,
+     1260
+    ],
+    "cites": [
+     {
+      "n": 1547,
+      "name": "§ 5.02.01",
+      "file": "90-zoning-and-land-development-7.md"
+     },
+     {
+      "n": 1260,
+      "name": "§ 2.02.03",
+      "file": "90-zoning-and-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools at least three feet deep in residential and agricultural zones must be fully enclosed by a fence that meets the state minimum building code.",
+    "sections": [
+     1547
+    ],
+    "cites": [
+     {
+      "n": 1547,
+      "name": "§ 5.02.01",
+      "file": "90-zoning-and-land-development-7.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Potentially dangerous animals attack or bite people without provocation, or menacingly chase them. Barking or growling alone is not enough to be dangerous. Dangerous animals need yearly registration.",
+    "sections": [
+     331,
+     329,
+     348
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "Animals",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 329,
+      "name": "Cruelty to animals",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 348,
+      "name": "§ 10-49",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are public nuisances that must be repaired, demolished or removed. Vacant or foreclosed property must be registered within 90 days and secured.",
+    "sections": [
+     594,
+     404,
+     412
+    ],
+    "cites": [
+     {
+      "n": 594,
+      "name": "§ 38-50",
+      "file": "38-fire-protection.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 15-4",
+      "file": "15-vacant-property-registry.md"
+     },
+     {
+      "n": 412,
+      "name": "§ 15-12",
+      "file": "15-vacant-property-registry.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A county violation can bring a fine up to $1,000, up to 180 days in jail or work labor, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     129,
+     397
+    ],
+    "cites": [
+     {
+      "n": 129,
+      "name": "§ 1-19",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 397,
+      "name": "§ 14-135",
+      "file": "14-construction-and-plumbing.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in county parks unless the board of commissioners approves them. A fireworks permit fee is $100 under the fire fee schedule.",
+    "sections": [
+     814,
+     608
+    ],
+    "cites": [
+     {
+      "n": 814,
+      "name": "§ 62-1",
+      "file": "62-parks-and-recreation.md"
+     },
+     {
+      "n": 608,
+      "name": "§ 38-84",
+      "file": "38-fire-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Leaving trash, garbage, furniture or rubbish on public or private property where it threatens public health or safety is unlawful.",
+    "sections": [
+     527
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "Environment",
+      "file": "34-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only when the county adopts one by resolution during an emergency or disaster, with set dates and hours. It covers everyone not exempt, minors included.",
+    "sections": [
+     469
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 22-2",
+      "file": "22-emergency-management.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Georgia state minimum standard building codes, latest editions, adopted by reference (§ 14-36).",
+   "Fire and life safety standards, adopted by reference (§ 38-81)."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 37,
+   "fences": 6,
+   "noise": 11,
+   "trash-and-burning": 64,
+   "parking-and-vehicles": 46,
+   "traffic": 26,
+   "streets-and-sidewalks": 98,
+   "building-and-permits": 151,
+   "zoning": 282,
+   "housing-and-rentals": 48,
+   "nuisances": 55,
+   "home-business": 9,
+   "business-licenses": 126,
+   "alcohol-and-tobacco": 47,
+   "fire-and-fireworks": 40,
+   "signs": 12,
+   "utilities": 291,
+   "taxes-and-fees": 156,
+   "parks-and-public-property": 44,
+   "public-offenses": 33,
+   "health": 121,
+   "emergencies": 47,
+   "enforcement": 203,
+   "government": 317
+  }
+ }
+}

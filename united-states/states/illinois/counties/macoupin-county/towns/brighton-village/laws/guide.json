@@ -1,0 +1,724 @@
+{
+ "us-il-brighton-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 519,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Table of amending ordinances, dates and code sections changed",
+    "first": 4,
+    "last": 4,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, definitions, rules of construction, repeals, severability, general penalty",
+    "first": 6,
+    "last": 24,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-mayor-and-board.md",
+    "label": "Chapter 30. Mayor and board",
+    "name": "Mayor and board",
+    "about": "Mayor election, terms, meetings, oath, bond, duties, pay, committees",
+    "first": 27,
+    "last": 33,
+    "sections": 7
+   },
+   {
+    "key": "31",
+    "file": "31-zoning-board-and-records.md",
+    "label": "Chapter 31. Zoning board and records",
+    "name": "Zoning board and records",
+    "about": "Zoning board and inspector pay, plan commission, FOIA request form, village records",
+    "first": 38,
+    "last": 59,
+    "sections": 22
+   },
+   {
+    "key": "32",
+    "file": "32-police-and-emergency-management.md",
+    "label": "Chapter 32. Police and emergency management",
+    "name": "Police and emergency management",
+    "about": "Police department setup, emergency plan, mutual aid, part-time police, penalties",
+    "first": 63,
+    "last": 100,
+    "sections": 37
+   },
+   {
+    "key": "33",
+    "file": "33-employee-policies.md",
+    "label": "Chapter 33. Employee policies",
+    "name": "Employee policies",
+    "about": "Employee pay policies, Social Security, retirement fund, equal employment, harassment policy",
+    "first": 101,
+    "last": 105,
+    "sections": 5
+   },
+   {
+    "key": "34",
+    "file": "34-ethics-and-gift-ban.md",
+    "label": "Chapter 34. Ethics and gift ban",
+    "name": "Ethics and gift ban",
+    "about": "Prohibited political activity, gift ban, ethics advisor and commission, penalties",
+    "first": 107,
+    "last": 115,
+    "sections": 8
+   },
+   {
+    "key": "35",
+    "file": "35-village-finance-and-taxes.md",
+    "label": "Chapter 35. Village finance and taxes",
+    "name": "Village finance and taxes",
+    "about": "Online bill payment, investment policy, hall reservations, late payments, audits, cannabis tax",
+    "first": 117,
+    "last": 158,
+    "sections": 42
+   },
+   {
+    "key": "50",
+    "file": "50-water-and-sewer-service.md",
+    "label": "Chapter 50. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer connections, deposits, line extensions, billing, delinquencies, violations",
+    "first": 165,
+    "last": 210,
+    "sections": 45
+   },
+   {
+    "key": "51",
+    "file": "51-cable-and-video-fee.md",
+    "label": "Chapter 51. Cable and video fee",
+    "name": "Cable and video fee",
+    "about": "Cable and video provider fee, 5 percent of gross revenue, quarterly payments",
+    "first": 212,
+    "last": 214,
+    "sections": 3
+   },
+   {
+    "key": "70",
+    "file": "70-vehicle-code.md",
+    "label": "Chapter 70. Vehicle code",
+    "name": "Vehicle code",
+    "about": "State vehicle code, careless driving, street sign tampering, abandoned vehicles, penalties",
+    "first": 217,
+    "last": 221,
+    "sections": 5
+   },
+   {
+    "key": "71",
+    "file": "71-parking-rules.md",
+    "label": "Chapter 71. Parking rules",
+    "name": "Parking rules",
+    "about": "Prohibited parking areas, alley parking, load limits, snow emergency parking, penalties",
+    "first": 223,
+    "last": 228,
+    "sections": 6
+   },
+   {
+    "key": "72",
+    "file": "72-non-highway-vehicle-rules.md",
+    "label": "Chapter 72. Non-highway vehicle rules",
+    "name": "Non-highway vehicle rules",
+    "about": "Non-highway vehicle permits, insurance, inspections, prohibited locations, stop intersections, snow routes",
+    "first": 231,
+    "last": 246,
+    "sections": 15
+   },
+   {
+    "key": "90",
+    "file": "90-fireworks-and-dumpsters.md",
+    "label": "Chapter 90. Fireworks and dumpsters",
+    "name": "Fireworks and dumpsters",
+    "about": "Fireworks storage and discharge rules, hydrant maintenance schedule, dumpsters, penalties",
+    "first": 248,
+    "last": 251,
+    "sections": 4
+   },
+   {
+    "key": "91",
+    "file": "91-nuisances-weeds-and-junk.md",
+    "label": "Chapter 91. Nuisances, weeds and junk",
+    "name": "Nuisances, weeds and junk",
+    "about": "Garbage burning, stagnant pools, weeds, junk on property, littering, noise, clogged drains",
+    "first": 253,
+    "last": 266,
+    "sections": 14
+   },
+   {
+    "key": "92",
+    "file": "92-junk-storage.md",
+    "label": "Chapter 92. Junk storage",
+    "name": "Junk storage",
+    "about": "Junk storage ban, nuisance notices, citizen complaints, compliance checks, penalties",
+    "first": 268,
+    "last": 276,
+    "sections": 9
+   },
+   {
+    "key": "93",
+    "file": "93-equal-opportunity-policy.md",
+    "label": "Chapter 93. Equal opportunity policy",
+    "name": "Equal opportunity policy",
+    "about": "Equal opportunity policy, definitions, prohibited acts, penalties",
+    "first": 278,
+    "last": 281,
+    "sections": 4
+   },
+   {
+    "key": "94",
+    "file": "94-animal-control.md",
+    "label": "Chapter 94. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, impoundment, dangerous dogs, rabies tags, cruelty, feral cat colonies",
+    "first": 283,
+    "last": 317,
+    "sections": 35
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "Business license applications, fees, investigations, revocations, building rules, raffle license form",
+    "first": 319,
+    "last": 333,
+    "sections": 15
+   },
+   {
+    "key": "111",
+    "file": "111-amusement-and-video-gaming.md",
+    "label": "Chapter 111. Amusement and video gaming",
+    "name": "Amusement and video gaming",
+    "about": "Mechanical amusement devices, video gaming machines, video game terminals, penalties",
+    "first": 335,
+    "last": 339,
+    "sections": 5
+   },
+   {
+    "key": "112",
+    "file": "112-liquor-tobacco-and-drugs.md",
+    "label": "Chapter 112. Liquor, tobacco and drugs",
+    "name": "Liquor, tobacco and drugs",
+    "about": "Liquor licenses, closing hours, minors, tobacco sales, illegal drugs, paraphernalia",
+    "first": 341,
+    "last": 363,
+    "sections": 22
+   },
+   {
+    "key": "113",
+    "file": "113-peddlers-and-solicitors.md",
+    "label": "Chapter 113. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddler and solicitor permits, fees, hours, no-knock registry, revocations",
+    "first": 365,
+    "last": 373,
+    "sections": 9
+   },
+   {
+    "key": "130",
+    "file": "130-criminal-code-and-curfew.md",
+    "label": "Chapter 130. Criminal code and curfew",
+    "name": "Criminal code and curfew",
+    "about": "State criminal code, curfew, barbed wire fences, public camping, storage rules, penalties",
+    "first": 377,
+    "last": 388,
+    "sections": 12
+   },
+   {
+    "key": "150",
+    "file": "150-comprehensive-plan.md",
+    "label": "Chapter 150. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Adopted 2016 comprehensive plan update with land use and major street maps",
+    "first": 391,
+    "last": 391,
+    "sections": 1
+   },
+   {
+    "key": "151",
+    "file": "151-building-and-property-rules.md",
+    "label": "Chapter 151. Building and property rules",
+    "name": "Building and property rules",
+    "about": "Building permits, occupancy, pools and fences, solar panels, storage containers, inspections",
+    "first": 397,
+    "last": 412,
+    "sections": 16
+   },
+   {
+    "key": "152",
+    "file": "152-street-work-permits.md",
+    "label": "Chapter 152. Street work permits",
+    "name": "Street work permits",
+    "about": "Street barriers, obstruction permits, restoration deposits, boring under streets, JULIE authorization",
+    "first": 418,
+    "last": 435,
+    "sections": 16
+   },
+   {
+    "key": "153",
+    "file": "153-floodplain-development.md",
+    "label": "Chapter 153. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Floodplain development permits, reviews, water and sewer systems, variances, penalty",
+    "first": 437,
+    "last": 451,
+    "sections": 15
+   },
+   {
+    "key": "154",
+    "file": "154-subdivision-rules.md",
+    "label": "Chapter 154. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Lot and street design, blocks, sewers, drainage, completion assurances, plat certificates, vacations",
+    "first": 456,
+    "last": 507,
+    "sections": 52
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-code.md",
+    "label": "Chapter 155. Zoning code",
+    "name": "Zoning code",
+    "about": "Zoning map, yard and lot standards, home occupations, billboards, special use permits",
+    "first": 509,
+    "last": 588,
+    "sections": 76
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, with a $25 yearly village permit: up to six fowl, no roosters, and up to ten rabbits, at single-family homes. Coops and runs go in the rear yard.",
+    "sections": [
+     310,
+     317
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 94.28",
+      "file": "94-animal-control.md"
+     },
+     {
+      "n": 317,
+      "name": "Appendix b: application for permit to own fowl…",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yards: 4 feet max. Rear and side yards: 8 feet max. Barbed wire and sharp points are barred in residential areas, and electric fences everywhere.",
+    "sections": [
+     534,
+     379
+    ],
+    "cites": [
+     {
+      "n": 534,
+      "name": "§ 155.047",
+      "file": "155-zoning-code.md"
+     },
+     {
+      "n": 379,
+      "name": "§ 130.03",
+      "file": "130-criminal-code-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be cut before seeding or once over 10 inches tall, whichever comes first. Ignoring a five-day abatement order lets the village cut and lien the property.",
+    "sections": [
+     259
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 91.07",
+      "file": "91-nuisances-weeds-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 17 may not be in public 12:01 to 6 a.m. Saturday and Sunday, or 11 p.m. to 6 a.m. Sunday through Thursday nights, unless accompanied by a parent.",
+    "sections": [
+     382
+    ],
+    "cites": [
+     {
+      "n": 382,
+      "name": "§ 130.06",
+      "file": "130-criminal-code-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must stay on their owner's property unless under restraint: a leash of six feet or less held by a competent person over 15.",
+    "sections": [
+     287,
+     284
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 94.05",
+      "file": "94-animal-control.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 94.02",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious dogs are not classed by breed. A dog that bites or injures, or is found dangerous twice, may be declared vicious, impounded, and possibly euthanized.",
+    "sections": [
+     302,
+     303,
+     284
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 94.20",
+      "file": "94-animal-control.md"
+     },
+     {
+      "n": 303,
+      "name": "§ 94.21",
+      "file": "94-animal-control.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 94.02",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools 2 feet or deeper need a 4-foot fence or wall with a locked gate. In-ground pools need a barrier at least 48 inches tall. Spas need lockable safety covers.",
+    "sections": [
+     540,
+     402,
+     403
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 155.053",
+      "file": "155-zoning-code.md"
+     },
+     {
+      "n": 402,
+      "name": "§ 151.16",
+      "file": "151-building-and-property-rules.md"
+     },
+     {
+      "n": 403,
+      "name": "§ 151.17",
+      "file": "151-building-and-property-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning and building permit is needed before construction starts. Residential solar panels need one too, $100. Coops over 120 square feet need one.",
+    "sections": [
+     576,
+     404,
+     310
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "Appendix a: application for zoning/building…",
+      "file": "155-zoning-code.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 151.20",
+      "file": "151-building-and-property-rules.md"
+     },
+     {
+      "n": 310,
+      "name": "§ 94.28",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need village approval as special uses; retail sales are excluded. No unrelated employees or outdoor storage. Use is capped at 25% of floor area or 300 square feet.",
+    "sections": [
+     536
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 155.049",
+      "file": "155-zoning-code.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A lot with three or more inoperable or unlicensed vehicles is a junkyard, barred here. Unregistered vehicles on private property may be removed by the village after 30 days.",
+    "sections": [
+     538,
+     220
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 155.051",
+      "file": "155-zoning-code.md"
+     },
+     {
+      "n": 220,
+      "name": "§ 70.04",
+      "file": "70-vehicle-code.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and refuse must be in covered containers and cannot blow away. Dumpsters up to two cubic yards are collected weekly; construction dumpsters every 30 days.",
+    "sections": [
+     254,
+     250
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 91.02",
+      "file": "91-nuisances-weeds-and-junk.md"
+     },
+     {
+      "n": 250,
+      "name": "§ 90.03",
+      "file": "90-fireworks-and-dumpsters.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, RVs, and trailers may not park in a front yard or a side yard abutting a street, except on a driveway.",
+    "sections": [
+     533
+    ],
+    "cites": [
+     {
+      "n": 533,
+      "name": "§ 155.046",
+      "file": "155-zoning-code.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Machines or devices that make sound audible 75 feet from the source are banned. No one may make noise that substantially disturbs neighbors, especially 10 p.m. to 8 a.m.",
+    "sections": [
+     265
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 91.13",
+      "file": "91-nuisances-weeds-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Refuse, including leaves and yard trimmings, may be burned only after 6 a.m. and before 7 p.m. or sundown. Garbage may never be burned within village limits.",
+    "sections": [
+     253,
+     254
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 91.01",
+      "file": "91-nuisances-weeds-and-junk.md"
+     },
+     {
+      "n": 254,
+      "name": "§ 91.02",
+      "file": "91-nuisances-weeds-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be stored, sold at retail, or set off in the village. Only a public display ordered by the Mayor, run by qualified people, is allowed.",
+    "sections": [
+     248
+    ],
+    "cites": [
+     {
+      "n": 248,
+      "name": "§ 90.01",
+      "file": "90-fireworks-and-dumpsters.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need an individual peddler permit: $60 a day or $250 a year. Homes on the No-Knock registry with the Clerk are off limits.",
+    "sections": [
+     372,
+     370
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "Appendix a: peddler/solicitor permit application",
+      "file": "113-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 370,
+      "name": "§ 113.06",
+      "file": "113-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings may be demolished, repaired, or enclosed under state law 65 ILCS 5/11-31-1 after the Mayor and Board declare them unsafe. Dangerous buildings are nuisances.",
+    "sections": [
+     398,
+     256
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 151.02",
+      "file": "151-building-and-property-rules.md"
+     },
+     {
+      "n": 256,
+      "name": "§ 91.04",
+      "file": "91-nuisances-weeds-and-junk.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping, or storing personal property, is unlawful on streets, bridges, parks, or other public property. Officers must give a verbal and written warning first. Seized property is held seven days.",
+    "sections": [
+     385,
+     386
+    ],
+    "cites": [
+     {
+      "n": 385,
+      "name": "§ 130.22",
+      "file": "130-criminal-code-and-curfew.md"
+     },
+     {
+      "n": 386,
+      "name": "§ 130.23",
+      "file": "130-criminal-code-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations: fine up to $750, and each day counts as a separate offense. Curfew and camping violations: first up to $100; repeat within a year up to $750.",
+    "sections": [
+     24,
+     387
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     },
+     {
+      "n": 387,
+      "name": "§ 130.24",
+      "file": "130-criminal-code-and-curfew.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Technical building codes the village adopts by reference, so those codes are not in this text (§ 10.16).",
+   "State Vehicle Code, which the village adopts for traffic and parking rules (§ 70.01)."
+  ],
+  "topics": {
+   "pets-and-animals": 37,
+   "yards-and-weeds": 3,
+   "fences": 7,
+   "noise": 1,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 17,
+   "traffic": 21,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 27,
+   "zoning": 121,
+   "housing-and-rentals": 15,
+   "nuisances": 28,
+   "home-business": 1,
+   "business-licenses": 38,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 4,
+   "signs": 7,
+   "utilities": 65,
+   "taxes-and-fees": 45,
+   "parks-and-public-property": 10,
+   "public-offenses": 27,
+   "health": 22,
+   "emergencies": 39,
+   "enforcement": 60,
+   "government": 127
+  }
+ }
+}

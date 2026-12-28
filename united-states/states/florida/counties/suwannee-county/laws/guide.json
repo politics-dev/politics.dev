@@ -1,0 +1,480 @@
+{
+ "us-fl-suwannee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 523,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system explained, county ordinance 99-08",
+    "first": 21,
+    "last": 27,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Chapter 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code designation, rules of construction, definitions, repeal effects, penalties, severability",
+    "first": 41,
+    "last": 53,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-ethics.md",
+    "label": "Chapter 2. County government and ethics",
+    "name": "County government and ethics",
+    "about": "Surplus property, code enforcement, fines, conflicts of interest, purchasing, board terms",
+    "first": 62,
+    "last": 98,
+    "sections": 33
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-rules.md",
+    "label": "Chapter 6. Alcohol sales rules",
+    "name": "Alcohol sales rules",
+    "about": "Alcohol definitions, permitted sale hours, enforcement and penalties",
+    "first": 101,
+    "last": 103,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-simulated-gambling-devices.md",
+    "label": "Chapter 10. Simulated gambling devices",
+    "name": "Simulated gambling devices",
+    "about": "Permits, cleanup bonds, exemptions, penalties, conflicts with state law",
+    "first": 109,
+    "last": 126,
+    "sections": 18
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control.md",
+    "label": "Chapter 14. Animal control",
+    "name": "Animal control",
+    "about": "Vaccination, dangerous and nuisance animals, animal bites, rabies quarantine, impoundment, fees",
+    "first": 132,
+    "last": 151,
+    "sections": 20
+   },
+   {
+    "key": "18",
+    "file": "18-utility-hookups-and-permits.md",
+    "label": "Chapter 18. Utility hookups and permits",
+    "name": "Utility hookups and permits",
+    "about": "Utility hookups, affidavit-based building permits, fee schedule, enforcement, energy devices",
+    "first": 156,
+    "last": 169,
+    "sections": 14
+   },
+   {
+    "key": "22",
+    "file": "22-title-loans-and-contractor-licenses.md",
+    "label": "Chapter 22. Title loans and contractor licenses",
+    "name": "Title loans and contractor licenses",
+    "about": "Title loan interest caps, default rules, contractor licensing board, competency cards, discipline",
+    "first": 173,
+    "last": 206,
+    "sections": 34
+   },
+   {
+    "key": "26",
+    "file": "26-court-costs-and-fees.md",
+    "label": "Chapter 26. Court costs and fees",
+    "name": "Court costs and fees",
+    "about": "Court costs, service charges, facility surcharge, drug abuse trust fund, weapons ban",
+    "first": 209,
+    "last": 218,
+    "sections": 9
+   },
+   {
+    "key": "30",
+    "file": "30-911-fee-and-hazmat-costs.md",
+    "label": "Chapter 30. 911 fee and hazmat costs",
+    "name": "911 fee and hazmat costs",
+    "about": "911 telephone fee, 911 fund, hazardous materials cost recovery, indemnification",
+    "first": 224,
+    "last": 239,
+    "sections": 16
+   },
+   {
+    "key": "38",
+    "file": "38-unclaimed-remains-and-fees.md",
+    "label": "Chapter 38. Unclaimed remains and fees",
+    "name": "Unclaimed remains and fees",
+    "about": "Unclaimed remains disposal, fee schedule, payment of fees, use of fees, penalties",
+    "first": 254,
+    "last": 263,
+    "sections": 9
+   },
+   {
+    "key": "42",
+    "file": "42-fair-housing-and-affordable-housing.md",
+    "label": "Chapter 42. Fair housing and affordable housing",
+    "name": "Fair housing and affordable housing",
+    "about": "Housing discrimination, complaints, housing partnership, trust fund, incentive plan, state program funds",
+    "first": 272,
+    "last": 300,
+    "sections": 28
+   },
+   {
+    "key": "46",
+    "file": "46-rewards-for-county-property-tips.md",
+    "label": "Chapter 46. Rewards for county property tips",
+    "name": "Rewards for county property tips",
+    "about": "Tips on destroyed county property, discretionary surfee schedule, county fund",
+    "first": 305,
+    "last": 308,
+    "sections": 3
+   },
+   {
+    "key": "50",
+    "file": "50-building-permits-and-inspections.md",
+    "label": "Chapter 50. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building regulation compliance, inspections, fee schedule, certificate of occupancy",
+    "first": 313,
+    "last": 317,
+    "sections": 5
+   },
+   {
+    "key": "52",
+    "file": "52-public-nudity-rules.md",
+    "label": "Chapter 52. Public nudity rules",
+    "name": "Public nudity rules",
+    "about": "Nudity in public places, nudity at alcohol establishments, exemptions, penalties, injunctions",
+    "first": 323,
+    "last": 332,
+    "sections": 10
+   },
+   {
+    "key": "54",
+    "file": "54-parks-and-recreation.md",
+    "label": "Chapter 54. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park rules, food concession franchises, facility rentals, nondiscrimination, civil enforcement, penalties",
+    "first": 336,
+    "last": 344,
+    "sections": 9
+   },
+   {
+    "key": "58",
+    "file": "58-county-personnel-rules.md",
+    "label": "Chapter 58. County personnel rules",
+    "name": "County personnel rules",
+    "about": "Personnel rules, constitutional officers, drug-free workplace policy",
+    "first": 351,
+    "last": 355,
+    "sections": 5
+   },
+   {
+    "key": "60",
+    "file": "60-sexual-offender-restrictions.md",
+    "label": "Chapter 60. Sexual offender restrictions",
+    "name": "Sexual offender restrictions",
+    "about": "Sexual offender and predator rules, findings, penalties, enforcement",
+    "first": 358,
+    "last": 363,
+    "sections": 6
+   },
+   {
+    "key": "62",
+    "file": "62-garbage-and-solid-waste.md",
+    "label": "Chapter 62. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Household garbage, yard trash, hazardous materials, collection service, transfer station fees, tires",
+    "first": 382,
+    "last": 444,
+    "sections": 60
+   },
+   {
+    "key": "66",
+    "file": "66-roads-and-street-numbering.md",
+    "label": "Chapter 66. Roads and street numbering",
+    "name": "Roads and street numbering",
+    "about": "Right-of-way obstructions, street names, building numbers, renaming and removal bans",
+    "first": 450,
+    "last": 469,
+    "sections": 20
+   },
+   {
+    "key": "67",
+    "file": "67-utility-rights-of-way.md",
+    "label": "Chapter 67. Utility rights-of-way",
+    "name": "Utility rights-of-way",
+    "about": "Utility permits in rights-of-way, relocation expenses, enforcement, homestead exemption",
+    "first": 472,
+    "last": 506,
+    "sections": 6
+   },
+   {
+    "key": "70",
+    "file": "70-tourist-tax-and-special-assessments-1.md",
+    "label": "Chapter 70. Tourist tax and special assessments (part 1 of 2)",
+    "name": "Tourist tax and special assessments",
+    "about": "Tourist development council, tourist tax, trust fund, liens, district services, powers",
+    "part": 1,
+    "parts": 2,
+    "first": 508,
+    "last": 574,
+    "sections": 62
+   },
+   {
+    "key": "70",
+    "file": "70-tourist-tax-and-special-assessments-2.md",
+    "label": "Chapter 70. Tourist tax and special assessments (part 2 of 2)",
+    "name": "Tourist tax and special assessments",
+    "about": "Special assessment rolls, collections, adjustment board, school building assessments, homestead abeyance",
+    "part": 2,
+    "parts": 2,
+    "first": 575,
+    "last": 629,
+    "sections": 52
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-parking-and-golf-carts.md",
+    "label": "Chapter 74. Traffic, parking and golf carts",
+    "name": "Traffic, parking and golf carts",
+    "about": "Parking limits, weight limits, golf cart roads, truck routes and bans",
+    "first": 634,
+    "last": 654,
+    "sections": 21
+   },
+   {
+    "key": "76",
+    "file": "76-water-and-sewer-utility.md",
+    "label": "Chapter 76. Water and sewer utility",
+    "name": "Water and sewer utility",
+    "about": "Utility service area, connections, rates and charges, code enforcement, Public Service Commission",
+    "first": 660,
+    "last": 682,
+    "sections": 23
+   },
+   {
+    "key": "78",
+    "file": "78-boating-and-fertilizer-rules.md",
+    "label": "Chapter 78. Boating and fertilizer rules",
+    "name": "Boating and fertilizer rules",
+    "about": "Boat speed rules, waterway markers, fertilizer-free zones, application rates, applicator licenses",
+    "first": 691,
+    "last": 732,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste goes only to a county-designated facility. Trash may not be dumped where it can blow onto streets or other land. Yard trash can't go in regular bins.",
+    "sections": [
+     398,
+     401
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 62-137",
+      "file": "62-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 401,
+      "name": "§ 62-140",
+      "file": "62-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code can bring a fine up to $500, up to 60 days in jail, or both. Continuing violations count daily. Some chapters set other penalties.",
+    "sections": [
+     53,
+     27
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 1-13",
+      "file": "01-code-rules-and-definitions.md"
+     },
+     {
+      "n": 27,
+      "name": "Ordinance no. 99-08",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building code work needs a permit from the building official, issued on application and fee payment. Electrical work with no building permit needs its own electrical permit.",
+    "sections": [
+     161,
+     167
+    ],
+    "cites": [
+     {
+      "n": 161,
+      "name": "§ 18-38",
+      "file": "18-utility-hookups-and-permits.md"
+     },
+     {
+      "n": 167,
+      "name": "§ 18-74",
+      "file": "18-utility-hookups-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Status turns on conduct, not breed: unprovoked bites of people off the owner's property, repeated injuries to animals off it, dog-fighting. Owners need a $100 permit, renewed by January 31.",
+    "sections": [
+     133,
+     142
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "§ 14-32",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 142,
+      "name": "§ 14-36",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motor vehicles may not park in a parking area over 24 hours, or 74 hours in any seven days. State-defined recreational vehicles are exempt. Boats and trailers aren't addressed.",
+    "sections": [
+     641,
+     653
+    ],
+    "cites": [
+     {
+      "n": 641,
+      "name": "§ 74-35",
+      "file": "74-traffic-parking-and-golf-carts.md"
+     },
+     {
+      "n": 653,
+      "name": "§ 74-74",
+      "file": "74-traffic-parking-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use designated county roads, sunrise to sunset only. Required: brakes, steering, tires, mirror, red reflectors. No one under 14 may drive them on public roads.",
+    "sections": [
+     645,
+     646
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 74-52",
+      "file": "74-traffic-parking-and-golf-carts.md"
+     },
+     {
+      "n": 646,
+      "name": "§ 74-53",
+      "file": "74-traffic-parking-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In county parks, playgrounds and recreation areas, loud noises disruptive to others are prohibited.",
+    "sections": [
+     338
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 54-3",
+      "file": "54-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In county parks, playgrounds and recreation areas, camping is prohibited except in designated areas.",
+    "sections": [
+     338
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 54-3",
+      "file": "54-parks-and-recreation.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Florida Building Code, the state building code the county amends for residential work (§ 117.1).",
+   "Florida Statutes chapter 489, state rules on contractor licensing and trades (§ 22-31)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 17,
+   "noise": 10,
+   "trash-and-burning": 41,
+   "parking-and-vehicles": 9,
+   "traffic": 31,
+   "streets-and-sidewalks": 29,
+   "building-and-permits": 23,
+   "zoning": 12,
+   "housing-and-rentals": 41,
+   "nuisances": 2,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 9,
+   "utilities": 46,
+   "taxes-and-fees": 138,
+   "parks-and-public-property": 31,
+   "public-offenses": 30,
+   "health": 19,
+   "emergencies": 16,
+   "enforcement": 81,
+   "government": 162
+  }
+ }
+}

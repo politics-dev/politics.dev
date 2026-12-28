@@ -1,0 +1,354 @@
+---
+code: us-fl-sarasota-county/code
+place: us-fl-sarasota-county
+chapter: "Chapter 70. Impact and mobility fees (part 5 of 5)"
+sections: "1760-1774"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_ad1f3c6920202a545da56123"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 70. Impact and mobility fees (part 5 of 5)
+
+[United States](../../../../../../README.md) › [Florida](../../../../README.md) › [Sarasota County, FL](../../README.md) › [All chapters](README.md) › **Chapter 70. Impact and mobility fees (part 5 of 5)**
+
+Mobility fee mitigation, eligibility, financing, agreements, administrative fees
+
+15 sections. The law starts [below the list](#1760): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 70-600 Short title](#1760) | Titles this article the Sarasota County Mobility Fee Mitigation Ordinance. |
+| [§ 70-601 Authority](#1761) | Authority for the mobility fee mitigation program comes from county home rule powers and the state constitution. |
+| [§ 70-602 Findings](#1762) | Finds that economic development and diversifying the county's economic base are valid government functions. |
+| [§ 70-603 Definitions](#1763) | Defines terms for the mitigation program, including average wage, capital investment and quality jobs. |
+| [§ 70-604 Eligibility criteria](#1764) | Public service projects qualify for mobility fee mitigation, while other projects must be in targeted industries. |
+| [§ 70-605 Calculation of mobility fee mitigation amount](#1765) | Mitigation pays $1,000 per new qualifying job, capped at half the mobility fee, plus 20 percent for quality jobs. |
+| [§ 70-606 Limitations on mitigation](#1766) | Applying for mobility fee mitigation creates no right to it, and the county's payment depends on available funds. |
+| [§ 70-607 Mitigation agreement](#1767) | Developers must sign a mitigation agreement with the county before receiving mitigation, after site plan approval. |
+| [§ 70-608 Mitigation financing](#1768) | Mobility fees due at certificate of occupancy must be paid, and mitigation is then posted to the fund. |
+| [§ 70-609 Administration](#1769) | Mitigation applications are due within 60 days before or after a certificate of occupancy, unless the board waives it. |
+| [§ 70-610 Mitigation as an independent program](#1770) | Mitigation is separate from other rules, and combined credits and mitigation can't exceed the mobility fees due. |
+| [§ 70-611 Administrative fee](#1771) | The board may set an administrative fee by resolution, and applications are not accepted without it. |
+| [§ 70-612 Liberal construction](#1772) | Mitigation article is to be read broadly for public health, safety, welfare and convenience. |
+| [§ 70-613 Applicability](#1773) | The mitigation program applies only to projects whose application is filed after the article took effect. |
+| [§ 70-614 Severability. Should](#1774) | If a court strikes part of the mitigation article, the rest of it stays in effect. |
+
+<!-- section us-fl-sarasota-county/code/1760 -->
+<a name="1760"></a>
+
+## Sec. 70-600. Short title.
+
+<sub>[us-fl-sarasota-county/code/1760](#1760)</sub>
+
+This article shall be known and cited as the "Sarasota County Mobility Fee Mitigation Ordinance."
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1761 -->
+<a name="1761"></a>
+
+## Sec. 70-601. Authority.
+
+<sub>[us-fl-sarasota-county/code/1761](#1761)</sub>
+
+The establishment of the mobility fee mitigation program is pursuant to Sarasota County's Charter home rule powers and its local authority pursuant to Article VIII, Section 1(g) of the Florida Constitution.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1762 -->
+<a name="1762"></a>
+
+## Sec. 70-602. Findings.
+
+<sub>[us-fl-sarasota-county/code/1762](#1762)</sub>
+
+(a) It is a recognized function of local government to promote economic development and be a positive force in balancing and diversifying Sarasota County's economic base.
+
+(b) By encouraging economic development in Sarasota County through the mobility fee mitigation program, the Board of County Commissioners (the "Board") is furthering the goals, objectives and policies of the Sarasota County Comprehensive Plan and improving the quality of life in Sarasota County
+
+[The next page is CD70:135]
+
+Comprehensive Plan and improving the quality of life in Sarasota County through the realization of those goals, objectives and policies.
+
+(c) The Board has, through the adoption of Ordinance No. 2015-051 (Chapter 70, Article XII, of the County Code), established a system of mobility fees to be imposed on new development that is proportional to the cost to provide for the mobility needs generated by such development.
+
+(d) The mobility fee mitigation program will promote the interests of Sarasota County in fostering economic development by encouraging the expansion and attraction of certain businesses and industries that primarily benefit the residents of Sarasota County while maintaining funding for transportation facilities.
+
+(e) The Board acknowledges that the provision of County transportation facilities funded by mobility fees must not be impeded by the establishment of the mobility fee mitigation program and that the County must pay any mitigated amounts into the appropriate mobility fee fund.
+
+(f) The mobility fee mitigation program established in this article will encourage and attract development that will provide substantial public benefit by, including but not limited to: diversifying the local economy, providing additional employment opportunities within Sarasota County, providing quality employment opportunities within the County, and strengthening the local economy through the export of goods and services to regional, national and/or international markets. Any incidental benefit to private persons, corporations, associations or partnerships that may result from the mobility fee mitigation program is insignificant compared to the broad, significant public benefits of the mitigation program. The Board has determined that the mitigation program established in this article is necessary and will primarily benefit the public health, safety and welfare of Sarasota County.
+
+(g) The Board, sitting as the Land Development Regulation Commission, has reviewed the proposed ordinance codified in this article and has found such ordinance consistent with the Sarasota County Comprehensive Plan.
+
+(h) It is the intent of the Board to maintain the integrity of the mobility fee program and as such allow the mitigation program to take full advantage of the significant investment in upgrading the County’s transportation facilities from newly instituted funding sources that are addressing factors beyond those funding levels covered by mobility fee collections.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1763 -->
+<a name="1763"></a>
+
+## Sec. 70-603. Definitions.
+
+<sub>[us-fl-sarasota-county/code/1763](#1763)</sub>
+
+As applied in this article, the following words and terms shall have the following meanings, unless another meaning is plainly intended:
+
+**Average Wage.** The annual mean wage for all industries in the North Port-Sarasota-Bradenton Metropolitan Statistical Area (MSA) as published annually by the U.S. Department of Labor, Bureau of Labor Statistics.
+
+**Board.** The Board of County Commissioners of Sarasota County, Florida.
+
+**Capital Investment.** The cost of site development, construction of the buildings/structures, construction of the site and fixed equipment for the Project applying for mitigation.
+
+**Certificate of Occupancy.** A Certificate of Occupancy issued pursuant to the County building code or applicable city or town code in the City of North Port, the City of Venice or the Town of Longboat Key. If no Certificate of Occupancy is required for the construction or occupancy of a structure, then the term shall be deemed to include the building permit or other form of final County/city approval for the construction or occupancy of a structure.
+
+**Component Export Sales.** The Total Sales by the Occupant Business/Industry of constituent parts or subassembly of marketable products which are sold to purchasers located outside the boundaries of Sarasota County.
+
+**Comprehensive Plan.** The plan adopted by the Board of County Commissioners and filed with the Clerk of said Board pursuant to Ordinance No. 89-18, as amended.
+SARASOTA COUNTY CODE
+
+County. The County of Sarasota, Florida, a geographical area and a political subdivision of the State of Florida.
+
+Designated Mitigation Areas. Those areas to be used in determining eligibility of Projects, as defined in this article, for mobility fee mitigation. Such areas may include MECs, IROPs and other appropriate areas within the unincorporated area of Sarasota County, the City of Venice, the City of North Port or the Town of Longboat Key. Designated Mitigation Areas shall be defined by resolution of the Board.
+
+Export Element. That portion of the mitigation calculation that is based on the export of products and services outside the County by the Occupant Business/Industry.
+
+Health Insurance Cost. Employer paid portion of health insurance premiums for individual coverage for all full-time employees.
+
+Interstate Regional Office Park (IROP). Those areas within Sarasota County designated as such on the future land use plan map of the Comprehensive Plan and as further defined by adopted zoning, specific plans and DRIs.
+
+Local Jobs. Those job vacancies created in Sarasota County for bona fide, full-time employees of the Occupant Business/Industry.
+
+Major Employment Centers (MEC). Those areas within Sarasota County designated as such on the future land use plan map of the Comprehensive Plan and as specifically established by adopted zoning, specific plans and DRIs.
+
+Occupant Business Industry. Those businesses or organizations to occupy the Project upon issuance of a Certificate of Occupancy. Such occupancy may be established for purposes of this article by submittal of evidence of ownership, lease, contract or other legal instrument.
+
+Owner /Developer. The person, persons or legal entities with ownership of the land and/or improvements comprising the Project as defined in this article.
+
+Project. The development Project subject to mobility fees and for which an application for mobility fee mitigation is submitted by Owner/Developer.
+
+Public Service Construction. Land development that is constructed by the private sector for the purpose of providing services that are essentially governmental in nature pursuant to a contractual agreement with a local government. Such developments include developments that provide potable water, sanitary sewer, and solid waste collection and recycling services to the community.
+
+Qualified Mitigation. The amount of additional mitigation that may be received by an Owner/Developer as calculated pursuant to Section 70-605(2).
+
+Qualifying Jobs. Job vacancies created and filled in Sarasota County for bona fide, full-time employees of the Occupant Business/Industry, which jobs have an Average Wage that equals or exceeds the Average Wage as defined by this article.
+
+Quality Jobs. Local jobs, as defined in this article, provided by the Occupant Business/Industry that:
+
+(1) Have an average company wage that equals or exceeds the Average Wage, as defined in this article;
+
+(2) Provides full-time, year round employment for 90 percent or more of the total salary and wages of the company;
+
+(3) Provides a Safe Work Environment, as defined in this article; and
+
+(4) Provides a contribution equal to or exceeding 50 percent of Health Insurance Cost, as defined in this article.
+
+Safe Work Environment. The provision of a place of employment which is free from recognized hazards that are causing or are likely to cause death or serious physical harm to the employees of the Occupant Business/Industry. Compliance with all applicable State and federal regulations regarding work safety, including, but not limited to, the Occupational Safety and Health Act, 29 USC 651, F.S. § 440.56, and F.S. ch. 442, shall be
+deemed to constitute fulfillment of this criterion for purposes of the mobility fee mitigation program. Additional criteria may be provided in the administrative provisions authorized under Section 70-609.
+
+**Total Jobs.** The total number of bona fide, full-time employees of the Occupant Business/Industry.
+
+**Total Sales.** The Total Sales of products or services by the Occupant Business/Industry.
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1764 -->
+<a name="1764"></a>
+
+## Sec. 70-604. Eligibility criteria.
+
+<sub>[us-fl-sarasota-county/code/1764](#1764)</sub>
+
+The following criteria will be used in determining the eligibility for mobility fee mitigation.
+
+(1) A Project that qualifies as Public Service Construction as defined in this article is eligible for mitigation and the location of such Public Service Construction within a Designated Mitigation Area is not required. Mitigation for Public Service Construction shall be calculated pursuant to Section 70-605(4).
+
+(2) A Project that does not qualify as Public Service Construction must fulfill the following criteria to be eligible for mobility fee mitigation:
+
+a. The Project must fall within the industries identified by Enterprise Florida or County Resolution as Qualified Targeted Industries.
+
+b. The Project must be located within a Designated Mitigation Area.
+
+c. A minimum of ten new jobs (having an Average Wage equal to or exceeding the average annual wage for all industries in the North Port-Sarasota-Bradenton Metropolitan Statistical Area; and/or an existing business in Sarasota County which is operating as of the date of the mitigation application.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1765 -->
+<a name="1765"></a>
+
+## Sec. 70-605. Calculation of mobility fee mitigation amount
+
+<sub>[us-fl-sarasota-county/code/1765](#1765)</sub>
+
+If a project is eligible for mobility fee mitigation under in Section 70-604 then the amount of mitigation is calculated as follows:
+
+(1) **Maximum mitigation amount.** The maximum mitigation amount is the maximum mitigation which the Project can receive, except as otherwise limited in this article. The maximum mitigation for each individual mitigation element is listed below.
+
+(2) **Qualified Mitigation calculation.** The Qualified Mitigation calculation determines the amount of eligible mitigation by examining the following elements: the provision of job vacancies within Sarasota County (job creation element), the provision of Quality Jobs within Sarasota County (Quality Job element), the investment in capital improvement (Capital Investment element), and provisions for the care of employees’ children (child care element). The County shall base the Qualified Mitigation calculation on competent and substantial evidence provided in the mitigation program application. The submittal of such data shall be the responsibility of the Owner/Developer and shall include a sworn, certified statement by the chief executive officer, or equivalent, of the business or industry and other information as required under adopted mitigation program administrative guidelines.
+
+a. **Job creation element calculation.** The County shall calculate the job creation element based on the Project’s impact on local employment as measured by the number of new Qualifying Jobs, as defined in this article, created by the Occupant Business/Industry for a period of one year following the issuance of a Certificate of Occupancy or for a period extending from one year prior to submittal of a mitigation application to one year following the issuance of a Certificate of Occupancy. The job creation element shall be calculated by the County as follows:
+
+i. Determining the number of new Qualifying Jobs;
+
+ii. Multiply the number of new Qualifying Jobs times $1,000.00;
+
+iii. Determine the dollar value of 50 percent of the mobility fee;
+
+iv. The job creation element mitigation amount shall equal either the amount calculated in subsection (2)a.ii. of this section or 50 percent of the total mobility fees due on the Project, whichever amount is less.
+
+b. Job quality element calculation. The County shall calculate the job quality element based on the Project’s impact on the quality of local quality employment opportunities, as identified by the provision of Quality Jobs, as defined in this article, by the Occupant Business/Industry at the time of application for mitigation and maintained for a period of one year following the issuance of a Certificate of Occupancy. The job quality element shall be determined as follows:
+
+i. Determine if the business/industry meets the criteria for Quality Jobs, as defined in this article.
+
+ii. If the business/industry meets the criteria for Quality Jobs, the Quality Job element mitigation amount shall equal 20 percent of the total mobility fees due on the Project.
+
+iii. If the business/industry does not meet the criteria for Quality Jobs, no mitigation will be provided under the job quality element.
+
+c. Capital Investment. The County shall calculate the Capital Investment element based on the following criteria:
+
+i. Determine the total mobility fees due on the Project.
+
+ii. For Capital Investment of less than $3,000,000.00: multiply (2)c.i. by 15 percent to obtain the mitigation amount; or
+
+iii. For Capital Investment of $3,000,000.00 or more: multiply (2)c.ii. by 25 percent to obtain the mitigation amount.
+
+d. Child care element calculation. The County encourages businesses to assist employees in locating child care facilities. A plan adopted and implemented by the business must be provided to the County as a part of the documentation provided for mobility fee mitigation. Said child care plan must consist of one of the following:
+
+i. Provide on-site or off-site care through local child care providers; or
+
+ii. Establish a referral/locator service to assist employees in finding satisfactory child care providers. This may be done by establishing an in-house referral/locator service or utilizing a local service.
+
+As an incentive, a five percent mitigation of the mobility fee will be given if a child care plan is provided for all employees needing the service.
+
+e. Qualified Mitigation amount. The County shall calculate the Qualified Mitigation amount by adding the job creation element calculated in subsection (2)a of this section, the job quality element calculated in subsection (2)b of this section, the Capital Investment element calculated in subsection (2)c of this
+section and the child care element calculated in subsection (2)d of this section.
+
+(3) Total mitigation. The Owner/Developer shall, except as otherwise limited in this article, be eligible for total mitigation equal to the Qualified Mitigation amount as calculated in subsection (2)e of this section or equal to the total mobility fees due on the Project, whichever amount is less. In no event shall the total mitigation amount exceed the total mobility fees due on the Project. The Owner/Developer remains responsible for paying the difference between the total mobility fees due on the Project and the total mitigation amount at time of Certificate of Occupancy issuance.
+
+(4) Public Service Construction mitigation calculation.
+
+a. If a Project qualifies as Public Service Construction, the amount of mitigation shall be calculated as follows:
+
+i. Determining total revenue, the total revenue or sales of the new Occupant Business/Industry for a period equal in length to the term of the Occupant Business/Industry’s contract with the local government;
+
+ii. Determining the amount of public service revenue, the Total Sales and/or cost reductions gained under or as a result of the contract with local government over the term of the contract;
+
+iii. Dividing the total revenue by the public service revenue to arrive at the public service percentage;
+
+iv. Multiplying the public service percentage by the total mobility fees due on the Project.
+
+b. The County shall base the public service mitigation calculation on competent and substantial evidence provided in the mitigation program application. The submittal of such data shall be the responsibility of the Owner/Developer and shall include a sworn, certified statement by the chief executive officer, or equivalent, of the business or industry and other information as required under adopted mitigation program administrative guidelines.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1766 -->
+<a name="1766"></a>
+
+## Sec. 70-606. Limitations on mitigation.
+
+<sub>[us-fl-sarasota-county/code/1766](#1766)</sub>
+
+The submittal or approval of a mitigation program application does not establish any right or entitlement to the receipt of mitigation. The actual amount of mitigation funds granted by the County shall be limited by the availability of funds and reduced by the amount of credit or other offsets against mobility fees that may be due on the Project.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1767 -->
+<a name="1767"></a>
+
+## Sec. 70-607. Mitigation agreement.
+
+<sub>[us-fl-sarasota-county/code/1767](#1767)</sub>
+
+Prior to receiving mitigation, the Owner/Developer and the County shall enter into a mitigation agreement which shall provide for the following, including but not limited to: (1) the obligations and responsibilities of Owner/Developer, including but not limited to indemnification of the County, mitigation adjustment through repayment to the County of all or a portion of the mitigation amount upon failure of Owner/Developer to fulfill the mitigation conditions, and identification of any credits or other offsets against mobility fees that may be due on the Project; (2) the obligations and responsibilities of the County; and (3) the amount of mitigation to be provided by the County. The County Administrator, or designee, is authorized to execute mitigation agreements on behalf of the County. Mitigation agreements shall not be executed by the County prior to approval of the site and development plan for the Project which has applied for mitigation under this article.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1768 -->
+<a name="1768"></a>
+
+## Sec. 70-608. Mitigation financing.
+
+<sub>[us-fl-sarasota-county/code/1768](#1768)</sub>
+
+In order to ensure the integrity of the County’s mobility program, all mobility fees that are due and payable at time of Certificate of Occupancy issuance must be paid. Upon issuance of a Certificate of Occupancy for a Project receiving mitigation under this article, the County shall ensure that revenue equal to the total mitigation amount applicable to the Project is posted to the mobility fee special revenue fund for the appropriate mobility fee facility service district.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1769 -->
+<a name="1769"></a>
+
+## Sec. 70-609. Administration.
+
+<sub>[us-fl-sarasota-county/code/1769](#1769)</sub>
+
+Following the adoption of this article, the Board may adopt by resolution specific provisions for the administration of this article. Such provisions, if adopted, must be in conformance with the following:
+
+(1) **Application for mitigation.** The Owner/Developer must submit the appropriate completed application forms and supporting documentation to the County no sooner than 60 days prior to the anticipated date of issuance of Certificate of Occupancy, but no later than 60 days after the date of issuance of Certificate of Occupancy, as defined in this article, for the Project, unless this requirement is waived by the Board.
+
+(2) **Post-mitigation report.** No later than 90 days after one year following the issuance of the Certificate of Occupancy for the Project, the Owner/Developer must submit a certified post-mitigation report that provides data indicating that the Occupant Business/industry has maintained compliance with the job quality criteria, child care element, and that the actual job creation element and Capital Investment element percentages are equal to or greater than the percentages calculated in Section 70-605 and as incorporated into the mitigation agreement. The Owner/Developer is responsible for obtaining the information and data required for the post-mitigation report. Such data and information shall include, but is not limited to, a sworn, certified statement by the chief executive officer, or equivalent, of the business or industry and other information as may be requested by the County or as required under adopted mitigation program administrative guidelines.
+
+(3) **Mitigation adjustment.** If, following the submittal of the post-mitigation report, the County determines that compliance with the job quality criteria and child care element was not maintained and/or that the actual jobs element and Capital Investment element percentages were less than the amounts incorporated into the mitigation agreement, then the County may recalculate the total mitigation amount and demand payment for the difference between the amount mitigated at time of Certificate of Occupancy issuance and the amount as recalculated.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1770 -->
+<a name="1770"></a>
+
+## Sec. 70-610. Mitigation as an independent program.
+
+<sub>[us-fl-sarasota-county/code/1770](#1770)</sub>
+
+The mobility fee mitigation program is separate and independent from any other regulation or requirements imposed by the County or municipalities on the Owner/Developer receiving mitigation under this Article. However, in no case shall the combination of the provision of mobility fee mitigation, mobility fee credits or other requirements or obligations related to the provision of public facilities operate to provide a Developer with credit or mitigation that exceeds the total amount of mobility fees due. Except as provided in this article, the mitigation of mobility fees shall not affect, in any manner, the permissible use of property, density of development, design and improvement standards and requirements, or any other aspect of the development of land or provision of public improvements subject to the zoning and subdivision regulations or other regulations of the County, which shall be operative and remain in full force and effect without limitation with respect to all such development.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1771 -->
+<a name="1771"></a>
+
+## Sec. 70-611. Administrative fee.
+
+<sub>[us-fl-sarasota-county/code/1771](#1771)</sub>
+
+The Board may, by resolution, establish an administrative fee for expenses associated with the establishment and administration of the mitigation program. Upon establishment of an administrative fee, no mitigation program application shall be accepted unless accompanied by payment of the applicable administrative fee.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1772 -->
+<a name="1772"></a>
+
+## Sec. 70-612. Liberal construction.
+
+<sub>[us-fl-sarasota-county/code/1772](#1772)</sub>
+
+The provisions of this article shall be liberally construed to carry out effectively its purposes in the interest of public health, safety, welfare and convenience.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1773 -->
+<a name="1773"></a>
+
+## Sec. 70-613. Applicability.
+
+<sub>[us-fl-sarasota-county/code/1773](#1773)</sub>
+
+This article is only applicable to Certificates of Occupancy on Projects for which a mitigation program application is submitted after the effective date of this Article.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+<!-- section us-fl-sarasota-county/code/1774 -->
+<a name="1774"></a>
+
+## Sec. 70-614. Severability. Should
+
+<sub>[us-fl-sarasota-county/code/1774](#1774)</sub>
+
+any sentence, clause, part or provision of this article be declared by a court of competent jurisdiction to be invalid, the same shall not affect the validity of this article as a whole, or any part thereof other than the part declared to be invalid.
+
+(Ord. No. 2017-005, § 2, 5-23-2017)
+
+Chapters 71—73
+
+**RESERVED**
+.

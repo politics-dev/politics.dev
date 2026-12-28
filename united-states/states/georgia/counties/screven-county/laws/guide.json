@@ -1,0 +1,577 @@
+{
+ "us-ga-screven-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 743,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Commissioner districts, elections, airport authority, property tax exemption, county code",
+    "first": 26,
+    "last": 71,
+    "sections": 29
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, severability, repeal effects, general penalty",
+    "first": 74,
+    "last": 85,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-meetings-and-county-officers.md",
+    "label": "Chapter 2. Meetings and county officers",
+    "name": "Meetings and county officers",
+    "about": "Board meetings, agendas, officer appointments, bonds, compensation, fiscal year",
+    "first": 99,
+    "last": 111,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-and-licenses.md",
+    "label": "Chapter 6. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol licenses, beer and wine sales, farm wineries, application fees, suspensions",
+    "first": 117,
+    "last": 136,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-adult-entertainment-licenses.md",
+    "label": "Chapter 10. Adult entertainment licenses",
+    "name": "Adult entertainment licenses",
+    "about": "Adult entertainment licensing, location distances, employee rules, hearings, penalties",
+    "first": 142,
+    "last": 176,
+    "sections": 35
+   },
+   {
+    "key": "11",
+    "file": "11-animal-control.md",
+    "label": "Chapter 11. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous dogs, pets, livestock operations, vaccinations, animal bites, impound fees",
+    "first": 181,
+    "last": 228,
+    "sections": 45
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-construction-codes.md",
+    "label": "Chapter 14. Building and construction codes",
+    "name": "Building and construction codes",
+    "about": "State building codes, building official duties, permits, construction board, penalties",
+    "first": 240,
+    "last": 274,
+    "sections": 34
+   },
+   {
+    "key": "18",
+    "file": "18-business-occupation-taxes.md",
+    "label": "Chapter 18. Business occupation taxes",
+    "name": "Business occupation taxes",
+    "about": "Occupation tax registration, professionals, out of state businesses, liens, penalties",
+    "first": 280,
+    "last": 317,
+    "sections": 36
+   },
+   {
+    "key": "22",
+    "file": "22-building-contractor-licenses.md",
+    "label": "Chapter 22. Building contractor licenses",
+    "name": "Building contractor licenses",
+    "about": "Contractor license required, registration, license fees, display, revocation, penalties",
+    "first": 325,
+    "last": 337,
+    "sections": 12
+   },
+   {
+    "key": "24",
+    "file": "24-ambulance-and-emergency-services.md",
+    "label": "Chapter 24. Ambulance and emergency services",
+    "name": "Ambulance and emergency services",
+    "about": "Emergency medical department, regulations, fees, private ambulance business licenses",
+    "first": 341,
+    "last": 346,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-groundwater-protection.md",
+    "label": "Chapter 26. Groundwater protection",
+    "name": "Groundwater protection",
+    "about": "Pollution susceptibility, soil groupings, lot size tables, use limits, monitoring, enforcement",
+    "first": 359,
+    "last": 422,
+    "sections": 64
+   },
+   {
+    "key": "30",
+    "file": "30-fire-protection.md",
+    "label": "Chapter 30. Fire protection",
+    "name": "Fire protection",
+    "about": "County fire department, fire protection special district, assessments, millage",
+    "first": 425,
+    "last": 430,
+    "sections": 6
+   },
+   {
+    "key": "34",
+    "file": "34-flood-damage-prevention.md",
+    "label": "Chapter 34. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, flood standards, subdivisions, variances, penalties",
+    "first": 444,
+    "last": 479,
+    "sections": 35
+   },
+   {
+    "key": "38",
+    "file": "38-public-nuisances-and-weeds.md",
+    "label": "Chapter 38. Public nuisances and weeds",
+    "name": "Public nuisances and weeds",
+    "about": "Public nuisances, rubbish on vacant lots, weeds, complaints, abatement orders",
+    "first": 490,
+    "last": 510,
+    "sections": 19
+   },
+   {
+    "key": "42",
+    "file": "42-manufactured-homes.md",
+    "label": "Chapter 42. Manufactured homes",
+    "name": "Manufactured homes",
+    "about": "Placement permits, tax decals, park standards, pre-owned home health rules, variances, appeals",
+    "first": 513,
+    "last": 535,
+    "sections": 23
+   },
+   {
+    "key": "46",
+    "file": "46-trespass-and-disorderly-conduct.md",
+    "label": "Chapter 46. Trespass and disorderly conduct",
+    "name": "Trespass and disorderly conduct",
+    "about": "Damaging county signs, trespass on public property, disorderly conduct, loitering, penalties",
+    "first": 540,
+    "last": 550,
+    "sections": 9
+   },
+   {
+    "key": "50",
+    "file": "50-recreation-department.md",
+    "label": "Chapter 50. Recreation department",
+    "name": "Recreation department",
+    "about": "Recreation department creation, director duties, recreation advisory committee",
+    "first": 556,
+    "last": 559,
+    "sections": 4
+   },
+   {
+    "key": "54",
+    "file": "54-planning-work-program.md",
+    "label": "Chapter 54. Planning work program",
+    "name": "Planning work program",
+    "about": "Five-year work program, short-term work program, repeal savings",
+    "first": 562,
+    "last": 563,
+    "sections": 2
+   },
+   {
+    "key": "58",
+    "file": "58-road-access-and-load-limits.md",
+    "label": "Chapter 58. Road access and load limits",
+    "name": "Road access and load limits",
+    "about": "Logging access permits, harvesting operations, road load limits, commercial truck bans, penalties",
+    "first": 574,
+    "last": 588,
+    "sections": 14
+   },
+   {
+    "key": "62",
+    "file": "62-solid-waste-and-dumpsters.md",
+    "label": "Chapter 62. Solid waste and dumpsters",
+    "name": "Solid waste and dumpsters",
+    "about": "Solid waste collection, dumpster rules, scavenging bans, landfill permits, mitigation fund, penalties",
+    "first": 594,
+    "last": 640,
+    "sections": 43
+   },
+   {
+    "key": "66",
+    "file": "66-subdivisions-and-land-division-1.md",
+    "label": "Chapter 66. Subdivisions and land division (part 1 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Subdivision rules, monuments, property markers, improvements, performance bonds",
+    "part": 1,
+    "parts": 2,
+    "first": 655,
+    "last": 704,
+    "sections": 48
+   },
+   {
+    "key": "66",
+    "file": "66-subdivisions-and-land-division-2.md",
+    "label": "Chapter 66. Subdivisions and land division (part 2 of 2)",
+    "name": "Subdivisions and land division",
+    "about": "Street standards, dedications, private streets, lot rules, filing fees, street names",
+    "part": 2,
+    "parts": 2,
+    "first": 705,
+    "last": 753,
+    "sections": 45
+   },
+   {
+    "key": "70",
+    "file": "70-local-sales-and-excise-taxes.md",
+    "label": "Chapter 70. Local sales and excise taxes",
+    "name": "Local sales and excise taxes",
+    "about": "One percent sales tax, energy excise tax, business license tax, proceeds spending",
+    "first": 765,
+    "last": 787,
+    "sections": 20
+   },
+   {
+    "key": "74",
+    "file": "74-zoning-ordinance-1.md",
+    "label": "Chapter 74. Zoning ordinance (part 1 of 3)",
+    "name": "Zoning ordinance",
+    "about": "Traffic rules, vehicle impounding, title rules, zoning districts, variances, conditional uses",
+    "part": 1,
+    "parts": 3,
+    "first": 789,
+    "last": 866,
+    "sections": 54
+   },
+   {
+    "key": "74",
+    "file": "74-zoning-ordinance-2.md",
+    "label": "Chapter 74. Zoning ordinance (part 2 of 3)",
+    "name": "Zoning ordinance",
+    "about": "Zoning penalties, residential standards, planned developments, mobile home parks, water and sewer",
+    "part": 2,
+    "parts": 3,
+    "first": 867,
+    "last": 894,
+    "sections": 28
+   },
+   {
+    "key": "74",
+    "file": "74-zoning-ordinance-3.md",
+    "label": "Chapter 74. Zoning ordinance (part 3 of 3)",
+    "name": "Zoning ordinance",
+    "about": "Commercial and industrial zoning, cell tower rules, conditional uses, abandoned towers, removal",
+    "part": 3,
+    "parts": 3,
+    "first": 895,
+    "last": 932,
+    "sections": 38
+   },
+   {
+    "key": "3",
+    "file": "03-sign-regulations.md",
+    "label": "Chapter 3. Sign regulations",
+    "name": "Sign regulations",
+    "about": "Sign permits, master signage plans, banners, sign area, setbacks, prohibited signs, variances",
+    "first": 933,
+    "last": 985,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Allowed only under conditions: a clean, well drained, odor-free pen, with manure disposed of as the health officer approves. Flocks over 50 fowl must meet a 1,000-foot distance rule.",
+    "sections": [
+     192
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 11-12",
+      "file": "11-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential zoning districts, a fence or wall in a required setback can be at most 6 feet tall, unless it is required screening, which must be 6 to 8 feet tall.",
+    "sections": [
+     852,
+     855
+    ],
+    "cites": [
+     {
+      "n": 852,
+      "name": "§ 404",
+      "file": "74-zoning-ordinance-1.md"
+     },
+     {
+      "n": 855,
+      "name": "§ 407",
+      "file": "74-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats must be enclosed or tethered, except dogs where rabies confinement rules do not apply. Known vicious dogs must be leashed and muzzled to leave the property.",
+    "sections": [
+     192,
+     190
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 11-12",
+      "file": "11-animal-control.md"
+     },
+     {
+      "n": 190,
+      "name": "§ 11-10",
+      "file": "11-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The state dangerous dog act applies. Guard dogs are trained or known to attack and used for security. Known vicious animals must be leashed and muzzled to leave property.",
+    "sections": [
+     197,
+     181,
+     190
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 11-17",
+      "file": "11-animal-control.md"
+     },
+     {
+      "n": 181,
+      "name": "§ 11-1",
+      "file": "11-animal-control.md"
+     },
+     {
+      "n": 190,
+      "name": "§ 11-10",
+      "file": "11-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for excavating or filling a lot for a building, or erecting, moving, enlarging or installing a manufactured home. Apply to the building official.",
+    "sections": [
+     857
+    ],
+    "cites": [
+     {
+      "n": 857,
+      "name": "§ 408",
+      "file": "74-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing more than two inoperable vehicles makes a salvage yard. Those must sit 350 feet from any property line, behind an opaque wall or fence at least eight feet tall.",
+    "sections": [
+     722
+    ],
+    "cites": [
+     {
+      "n": 722,
+      "name": "Subdivisions",
+      "file": "66-subdivisions-and-land-division-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Household garbage must not go in recycling containers unless permitted. The county solid waste director sets pickup frequency, container types and locations.",
+    "sections": [
+     613,
+     602
+    ],
+    "cites": [
+     {
+      "n": 613,
+      "name": "§ 62-76",
+      "file": "62-solid-waste-and-dumpsters.md"
+     },
+     {
+      "n": 602,
+      "name": "§ 62-34",
+      "file": "62-solid-waste-and-dumpsters.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making loud, boisterous and unreasonable noise that annoys nearby people, or breaks the public peace, is disorderly conduct in a public place.",
+    "sections": [
+     545
+    ],
+    "cites": [
+     {
+      "n": 545,
+      "name": "§ 46-32",
+      "file": "46-trespass-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations: fine up to $1,000, up to 60 days jail, or both, unless state law sets otherwise. Each day a violation continues counts separately.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 1-11",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In R-2 districts, a private swimming pool and bathhouse or cabana is an allowed accessory use if it meets the Standard Swimming Pool Code (SBCCI).",
+    "sections": [
+     873
+    ],
+    "cites": [
+     {
+      "n": 873,
+      "name": "§ 602",
+      "file": "74-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-2 districts, a private garage or carport and a structure for storing house and yard equipment are allowed accessory uses.",
+    "sections": [
+     873
+    ],
+    "cites": [
+     {
+      "n": 873,
+      "name": "§ 602",
+      "file": "74-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Occupying county streets, parks or county-owned land without the commissioners' permission is unlawful, except at times and for purposes set for public use.",
+    "sections": [
+     541
+    ],
+    "cites": [
+     {
+      "n": 541,
+      "name": "§ 46-2",
+      "file": "46-trespass-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking any tobacco product is banned in county-owned or county-occupied buildings, including the courthouse, jail, road department and health department.",
+    "sections": [
+     490
+    ],
+    "cites": [
+     {
+      "n": 490,
+      "name": "§ 38-31",
+      "file": "38-public-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official enforces the construction codes and can act on buildings that are unsafe, unsanitary or a fire hazard.",
+    "sections": [
+     256
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "§ 14-68",
+      "file": "14-building-and-construction-codes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "The state minimum standard building codes and their appendices, which govern construction, are adopted by reference (§ 14-32).",
+   "The Georgia Food Act and state food regulations are adopted by reference for food businesses (§ 38-130)."
+  ],
+  "topics": {
+   "pets-and-animals": 46,
+   "yards-and-weeds": 5,
+   "fences": 5,
+   "noise": 2,
+   "trash-and-burning": 43,
+   "parking-and-vehicles": 21,
+   "traffic": 16,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 70,
+   "zoning": 243,
+   "housing-and-rentals": 31,
+   "nuisances": 25,
+   "business-licenses": 72,
+   "alcohol-and-tobacco": 22,
+   "fire-and-fireworks": 9,
+   "signs": 39,
+   "utilities": 74,
+   "taxes-and-fees": 73,
+   "parks-and-public-property": 16,
+   "public-offenses": 25,
+   "health": 33,
+   "emergencies": 48,
+   "enforcement": 85,
+   "government": 142
+  }
+ }
+}

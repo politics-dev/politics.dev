@@ -1,0 +1,588 @@
+{
+ "us-ga-charlton-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 547,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, board membership, vacancies, quorum, revenue bonds, fire district, elections",
+    "first": 11,
+    "last": 115,
+    "sections": 78
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, severability, repeals, general penalties",
+    "first": 119,
+    "last": 139,
+    "sections": 21
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Recreation board, purchasing, records, cable franchise, personnel, workers compensation, budget",
+    "first": 149,
+    "last": 176,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Liquor license applications, fees, renewals, church and school distances, minors, revocation",
+    "first": 181,
+    "last": 221,
+    "sections": 41
+   },
+   {
+    "key": "6",
+    "file": "06-dog-control.md",
+    "label": "Chapter 6. Dog control",
+    "name": "Dog control",
+    "about": "Dog control officer, possession requirements, confiscation, vicious dogs, exemptions",
+    "first": 228,
+    "last": 238,
+    "sections": 10
+   },
+   {
+    "key": "8",
+    "file": "08-business-licensing.md",
+    "label": "Chapter 8. Business licensing",
+    "name": "Business licensing",
+    "about": "Business licenses, applications, renewals, adult entertainment rules, revocation, appeals",
+    "first": 246,
+    "last": 290,
+    "sections": 44
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-management.md",
+    "label": "Chapter 10. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency agency, volunteers, emergency powers, state assistance, curfews, building repair registration",
+    "first": 294,
+    "last": 309,
+    "sections": 16
+   },
+   {
+    "key": "11",
+    "file": "11-open-burning.md",
+    "label": "Chapter 11. Open burning",
+    "name": "Open burning",
+    "about": "Open burning limits, bonfires, recreational fires, firefighter training fires",
+    "first": 312,
+    "last": 312,
+    "sections": 1
+   },
+   {
+    "key": "12",
+    "file": "12-tattoo-and-body-piercing.md",
+    "label": "Chapter 12. Tattoo and body piercing",
+    "name": "Tattoo and body piercing",
+    "about": "Tattooing and body piercing acts, incorporated rules, enforcement, penalties",
+    "first": 315,
+    "last": 319,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14-nuisances-and-property-upkeep.md",
+    "label": "Chapter 14. Nuisances and property upkeep",
+    "name": "Nuisances and property upkeep",
+    "about": "Public health nuisances, premises maintenance, junk or building materials, citations, penalties",
+    "first": 325,
+    "last": 335,
+    "sections": 11
+   },
+   {
+    "key": "16",
+    "file": "16-public-conduct-and-property.md",
+    "label": "Chapter 16. Public conduct and property",
+    "name": "Public conduct and property",
+    "about": "Alcohol, noise, disorderly conduct, ditch debris, hunting, boat ramps",
+    "first": 339,
+    "last": 347,
+    "sections": 9
+   },
+   {
+    "key": "18",
+    "file": "18-county-parks-and-lands.md",
+    "label": "Chapter 18. County parks and lands",
+    "name": "County parks and lands",
+    "about": "County land and event areas, authorized activities, injury reports, alcohol, camping limits",
+    "first": 351,
+    "last": 356,
+    "sections": 6
+   },
+   {
+    "key": "20",
+    "file": "20-road-and-utility-work.md",
+    "label": "Chapter 20. Road and utility work",
+    "name": "Road and utility work",
+    "about": "Driveway drainage pipes, utility locations, road cuts, repairs, permit applications, revocation",
+    "first": 361,
+    "last": 375,
+    "sections": 15
+   },
+   {
+    "key": "22",
+    "file": "22-garbage-and-yard-waste.md",
+    "label": "Chapter 22. Garbage and yard waste",
+    "name": "Garbage and yard waste",
+    "about": "Waste disposal, nuisances, bulk containers, landfill, tire dumping, yard trimmings, penalties",
+    "first": 380,
+    "last": 398,
+    "sections": 16
+   },
+   {
+    "key": "24",
+    "file": "24-occupation-and-sales-taxes.md",
+    "label": "Chapter 24. Occupation and sales taxes",
+    "name": "Occupation and sales taxes",
+    "about": "Freeport exemption, local sales tax, occupation tax, prepaid wireless 911 charge",
+    "first": 408,
+    "last": 461,
+    "sections": 46
+   },
+   {
+    "key": "25",
+    "file": "25-telecommunications-permits.md",
+    "label": "Chapter 25. Telecommunications permits",
+    "name": "Telecommunications permits",
+    "about": "Telecommunications permits, single point of contact, application completeness review",
+    "first": 462,
+    "last": 463,
+    "sections": 2
+   },
+   {
+    "key": "26",
+    "file": "26-traffic-rules.md",
+    "label": "Chapter 26. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Uniform rules of the road, traffic regulations, violation penalties, posted speed limits",
+    "first": 466,
+    "last": 469,
+    "sections": 4
+   },
+   {
+    "key": "101",
+    "file": "101-land-development-code.md",
+    "label": "Chapter 101. Land development code",
+    "name": "Land development code",
+    "about": "Land development code title, applicability, fee requirements",
+    "first": 471,
+    "last": 473,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-building-permits-and-inspections.md",
+    "label": "Chapter 110. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Multifamily dwellings, residential lot size, technical codes, building permits, inspections, solar farms",
+    "first": 490,
+    "last": 533,
+    "sections": 35
+   },
+   {
+    "key": "120",
+    "file": "120-housing-authority.md",
+    "label": "Chapter 120. Housing authority",
+    "name": "Housing authority",
+    "about": "Housing authority findings, commissioners, powers and duties, compensation, residency requirements",
+    "first": 539,
+    "last": 545,
+    "sections": 7
+   },
+   {
+    "key": "130",
+    "file": "130-environmental-protection.md",
+    "label": "Chapter 130. Environmental protection",
+    "name": "Environmental protection",
+    "about": "Erosion and sediment control, river corridor, groundwater recharge, wetlands protection, site plans",
+    "first": 556,
+    "last": 611,
+    "sections": 55
+   },
+   {
+    "key": "140",
+    "file": "140-flood-damage-prevention.md",
+    "label": "Chapter 140. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard permits, floodplain standards, administrator, penalties, subdivisions, critical facilities",
+    "first": 616,
+    "last": 647,
+    "sections": 32
+   },
+   {
+    "key": "150",
+    "file": "150-mobile-homes-and-parks.md",
+    "label": "Chapter 150. Mobile homes and parks",
+    "name": "Mobile homes and parks",
+    "about": "Mobile home moves, tax stickers, park setbacks, street layout, sewer, penalties",
+    "first": 654,
+    "last": 680,
+    "sections": 26
+   },
+   {
+    "key": "160",
+    "file": "160-subdivision-regulations.md",
+    "label": "Chapter 160. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, lot and block design, utilities, construction plans, paving exemptions, fees",
+    "first": 688,
+    "last": 779,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dangerous and potentially dangerous dogs need a county registration certificate, renewed annually, and vicious dogs must be muzzled in public places.",
+    "sections": [
+     235,
+     238
+    ],
+    "cites": [
+     {
+      "n": 235,
+      "name": "§ 6-48",
+      "file": "06-dog-control.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 6-50",
+      "file": "06-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The sections shown name no breeds. Potentially dangerous: a dog that bites a person without provocation, or menaces people away from its owner's property. The dog control officer classifies dogs.",
+    "sections": [
+     232,
+     228,
+     233
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "Animals",
+      "file": "06-dog-control.md"
+     },
+     {
+      "n": 228,
+      "name": "§ 6-1",
+      "file": "06-dog-control.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 6-46",
+      "file": "06-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No set height. Keep weeds and plant growth at a reasonable height for the neighborhood; flowers and gardens are excluded. Enforced after a notice of violation.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 110-131",
+      "file": "110-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise audible across a residential property line from 9 p.m. to 7 a.m. is presumed a violation. Reasonable farm noise is exempt.",
+    "sections": [
+     334,
+     335
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "§ 14-70",
+      "file": "14-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 335,
+      "name": "Nuisances",
+      "file": "14-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Residential yard trash and leaves may be burned in one pile up to 6x6x5 feet, sunrise to sunset, 30 feet from structures, with an adult present.",
+    "sections": [
+     312
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 11-1",
+      "file": "11-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A wrecked or inoperative car counts as junk, and keeping it is not a violation only if it is fully enclosed or in a screened area.",
+    "sections": [
+     330,
+     325,
+     326
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "§ 14-44",
+      "file": "14-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 325,
+      "name": "§ 14-40",
+      "file": "14-nuisances-and-property-upkeep.md"
+     },
+     {
+      "n": 326,
+      "name": "§ 14-41",
+      "file": "14-nuisances-and-property-upkeep.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits become void if construction hasn't started within 90 days of issue. In a declared emergency, repairs need county registration and a posted permit.",
+    "sections": [
+     518,
+     308
+    ],
+    "cites": [
+     {
+      "n": 518,
+      "name": "§ 110-184",
+      "file": "110-building-permits-and-inspections.md"
+     },
+     {
+      "n": 308,
+      "name": "§ 10-12",
+      "file": "10-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Manufactured home communities allow one storage building up to 120 square feet per lot, within two feet of the rear line. Sheds are exempt from detailed site plans.",
+    "sections": [
+     676,
+     601
+    ],
+    "cites": [
+     {
+      "n": 676,
+      "name": "§ 150-115",
+      "file": "150-mobile-homes-and-parks.md"
+     },
+     {
+      "n": 601,
+      "name": "(c) Exemptions to site plan requirements",
+      "file": "130-environmental-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools follow Appendix G of the CABO One and Two Family Dwelling Code, the county's standard pool code. Public pools follow state health rules.",
+    "sections": [
+     501,
+     315
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 110-79",
+      "file": "110-building-permits-and-inspections.md"
+     },
+     {
+      "n": 315,
+      "name": "§ 12-1",
+      "file": "12-tattoo-and-body-piercing.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Businesses with a location or office in the unincorporated county pay a flat occupation tax set by the board. Starting after July 1 means half the tax.",
+    "sections": [
+     427
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "§ 24-118",
+      "file": "24-occupation-and-sales-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone going door to door to sell or ask for donations for charity or politics needs a county license and must wear an ID badge.",
+    "sections": [
+     254,
+     257,
+     253
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 8-43",
+      "file": "08-business-licensing.md"
+     },
+     {
+      "n": 257,
+      "name": "§ 8-46",
+      "file": "08-business-licensing.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 8-42",
+      "file": "08-business-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only during a declared emergency, the chairperson may set hours when no one may travel, loiter or stroll on public streets or vacant lots. Essential workers exempt.",
+    "sections": [
+     309
+    ],
+    "cites": [
+     {
+      "n": 309,
+      "name": "§ 10-13",
+      "file": "10-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or residing on county public land is limited to seven days at a time and three occasions a year. Traders Hill Recreation Area is excepted.",
+    "sections": [
+     356
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 18-6",
+      "file": "18-county-parks-and-lands.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Debris must be sorted and set within five feet of the access point. Clearing or construction piles over five cubic yards aren't picked up.",
+    "sections": [
+     395
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 22-58",
+      "file": "22-garbage-and-yard-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section says otherwise, a violation carries a fine up to $1,000, up to six months jail, or both. Each day is a separate offense.",
+    "sections": [
+     131
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 1-13",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Building, fire, plumbing, mechanical and electrical codes (International Building, Residential and Fire codes, National Electrical Code): § 110-79.",
+   "Board of Health rules for food, drinking water, public pools and solid waste: § 12-1.",
+   "Uniform Rules of the Road, the state traffic laws: § 26-1."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 5,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 3,
+   "traffic": 7,
+   "streets-and-sidewalks": 32,
+   "building-and-permits": 53,
+   "zoning": 87,
+   "housing-and-rentals": 33,
+   "nuisances": 14,
+   "business-licenses": 84,
+   "alcohol-and-tobacco": 43,
+   "fire-and-fireworks": 9,
+   "signs": 3,
+   "utilities": 65,
+   "taxes-and-fees": 58,
+   "parks-and-public-property": 24,
+   "public-offenses": 15,
+   "health": 11,
+   "emergencies": 47,
+   "enforcement": 69,
+   "government": 143
+  }
+ }
+}

@@ -1,0 +1,597 @@
+{
+ "us-fl-baker-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 622,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, adopting ordinance",
+    "first": 7,
+    "last": 13,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Definitions, amendments, severability, general penalty, continuing violations, repeals",
+    "first": 22,
+    "last": 32,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Commissioner districts, group insurance, land planning agency, powers, hearings",
+    "first": 41,
+    "last": 48,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-drinking.md",
+    "label": "Chapter 4. Alcohol sales and drinking",
+    "name": "Alcohol sales and drinking",
+    "about": "Distances from churches and schools, sale hours, open containers, public drinking",
+    "first": 53,
+    "last": 65,
+    "sections": 13
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog vaccinations, animals at large, dangerous dogs, impoundment, animal noise, quarantine",
+    "first": 71,
+    "last": 96,
+    "sections": 26
+   },
+   {
+    "key": "8",
+    "file": "08-street-numbers-and-mobile-homes.md",
+    "label": "Chapter 8. Street numbers and mobile homes",
+    "name": "Street numbers and mobile homes",
+    "about": "Mobile home moving rules, street numbering, address signs, private roads, penalties",
+    "first": 102,
+    "last": 127,
+    "sections": 24
+   },
+   {
+    "key": "10",
+    "file": "10-temporary-sales-permits.md",
+    "label": "Chapter 10. Temporary sales permits",
+    "name": "Temporary sales permits",
+    "about": "Produce and yard sales, tents, sale periods, signage, permit fees, appeals",
+    "first": 133,
+    "last": 150,
+    "sections": 17
+   },
+   {
+    "key": "12",
+    "file": "12-code-enforcement-board.md",
+    "label": "Chapter 12. Code enforcement board",
+    "name": "Code enforcement board",
+    "about": "Board membership, meetings, enforcement procedure, fines, liens, appeals",
+    "first": 157,
+    "last": 168,
+    "sections": 12
+   },
+   {
+    "key": "14",
+    "file": "14-court-surcharges.md",
+    "label": "Chapter 14. Court surcharges",
+    "name": "Court surcharges",
+    "about": "Court facility surcharges, traffic infractions, driver education, teen court costs",
+    "first": 172,
+    "last": 178,
+    "sections": 7
+   },
+   {
+    "key": "16",
+    "file": "16-fire-rescue-and-emergencies.md",
+    "label": "Chapter 16. Fire, rescue and emergencies",
+    "name": "Fire, rescue and emergencies",
+    "about": "Fire and rescue charges, emergency powers, ambulance certificates, false alarms",
+    "first": 184,
+    "last": 209,
+    "sections": 24
+   },
+   {
+    "key": "18",
+    "file": "18-health-services-and-fees.md",
+    "label": "Chapter 18. Health services and fees",
+    "name": "Health services and fees",
+    "about": "Health department services and fees, utility service for septic tank premises",
+    "first": 213,
+    "last": 214,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20-fair-housing.md",
+    "label": "Chapter 20. Fair housing",
+    "name": "Fair housing",
+    "about": "Unlawful housing practices, exemptions, complaints, remedies, public education",
+    "first": 220,
+    "last": 230,
+    "sections": 11
+   },
+   {
+    "key": "22",
+    "file": "22-school-impact-fees.md",
+    "label": "Chapter 22. School impact fees",
+    "name": "School impact fees",
+    "about": "Fee rates, payment, credits, school impact fee funds, refunds, impact study",
+    "first": 238,
+    "last": 249,
+    "sections": 12
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-1.md",
+    "label": "Chapter 24. Zoning and land use (part 1 of 7)",
+    "name": "Zoning and land use",
+    "about": "Purpose, floodplain and environmental protection, stormwater, parking, development permits",
+    "part": 1,
+    "parts": 7,
+    "first": 275,
+    "last": 289,
+    "sections": 15
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-2.md",
+    "label": "Chapter 24. Zoning and land use (part 2 of 7)",
+    "name": "Zoning and land use",
+    "about": "Enforcement, definitions, interpretation, legal status, existing violations, pending permits",
+    "part": 2,
+    "parts": 7,
+    "first": 290,
+    "last": 299,
+    "sections": 9
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-3.md",
+    "label": "Chapter 24. Zoning and land use (part 3 of 7)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, accessory structures, mobile homes, home businesses, animals, vehicle storage",
+    "part": 3,
+    "parts": 7,
+    "first": 300,
+    "last": 351,
+    "sections": 51
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-4.md",
+    "label": "Chapter 24. Zoning and land use (part 4 of 7)",
+    "name": "Zoning and land use",
+    "about": "Multifamily, commercial, industrial, conservation districts, wireless towers, nonconforming uses",
+    "part": 4,
+    "parts": 7,
+    "first": 352,
+    "last": 392,
+    "sections": 41
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-5.md",
+    "label": "Chapter 24. Zoning and land use (part 5 of 7)",
+    "name": "Zoning and land use",
+    "about": "Wetlands, wellheads, habitats, floodplains, road design, parking design, easements",
+    "part": 5,
+    "parts": 7,
+    "first": 393,
+    "last": 410,
+    "sections": 18
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-6.md",
+    "label": "Chapter 24. Zoning and land use (part 6 of 7)",
+    "name": "Zoning and land use",
+    "about": "Drainage design: hydrology, channels, pipe sizes, trenches, buffers, definitions",
+    "part": 6,
+    "parts": 7,
+    "first": 411,
+    "last": 436,
+    "sections": 26
+   },
+   {
+    "key": "24",
+    "file": "24-zoning-and-land-use-7.md",
+    "label": "Chapter 24. Zoning and land use (part 7 of 7)",
+    "name": "Zoning and land use",
+    "about": "Development review, subdivisions, planning department, appeals, vested rights, development agreements",
+    "part": 7,
+    "parts": 7,
+    "first": 437,
+    "last": 476,
+    "sections": 37
+   },
+   {
+    "key": "26",
+    "file": "26-video-gaming.md",
+    "label": "Chapter 26. Video gaming",
+    "name": "Video gaming",
+    "about": "Prohibition, exemptions, civil penalties, injunctive relief",
+    "first": 477,
+    "last": 480,
+    "sections": 4
+   },
+   {
+    "key": "28",
+    "file": "28-parks-rules-and-use-fees.md",
+    "label": "Chapter 28. Parks rules and use fees",
+    "name": "Parks rules and use fees",
+    "about": "Park conduct rules, St. Mary's Shoals use fees, park plan review",
+    "first": 483,
+    "last": 493,
+    "sections": 8
+   },
+   {
+    "key": "30",
+    "file": "30-driveway-permits.md",
+    "label": "Chapter 30. Driveway permits",
+    "name": "Driveway permits",
+    "about": "Driveway specifications, culverts, permit rules, county building department",
+    "first": 494,
+    "last": 494,
+    "sections": 1
+   },
+   {
+    "key": "32",
+    "file": "32-affordable-housing.md",
+    "label": "Chapter 32. Affordable housing",
+    "name": "Affordable housing",
+    "about": "Housing trust fund, housing partnership, advisory committee, incentive plan",
+    "first": 500,
+    "last": 507,
+    "sections": 8
+   },
+   {
+    "key": "34",
+    "file": "34-waste-disposal.md",
+    "label": "Chapter 34. Waste disposal",
+    "name": "Waste disposal",
+    "about": "Unlawful disposal, landfill tipping fees, biosolids land application",
+    "first": 511,
+    "last": 513,
+    "sections": 3
+   },
+   {
+    "key": "36",
+    "file": "36-special-assessments.md",
+    "label": "Chapter 36. Special assessments",
+    "name": "Special assessments",
+    "about": "Imposing assessments, collection procedures, delinquent payments, exemptions, notices",
+    "first": 522,
+    "last": 587,
+    "sections": 61
+   },
+   {
+    "key": "38",
+    "file": "38-taxes-and-business-licenses.md",
+    "label": "Chapter 38. Taxes and business licenses",
+    "name": "Taxes and business licenses",
+    "about": "Sales surtax, gas taxes, business tax receipts, tourist council, telemarketing rules",
+    "first": 588,
+    "last": 633,
+    "sections": 42
+   },
+   {
+    "key": "40",
+    "file": "40.md",
+    "label": "Chapter 40",
+    "name": "",
+    "about": "Registration, information, rotational call list, qualifications, calling method, enforcement",
+    "first": 639,
+    "last": 646,
+    "sections": 8
+   },
+   {
+    "key": "42",
+    "file": "42-utility-rules-and-cable-franchises-1.md",
+    "label": "Chapter 42. Utility rules and cable franchises (part 1 of 2)",
+    "name": "Utility rules and cable franchises",
+    "about": "Water utility standards, rates, franchises, fees, hearings, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 650,
+    "last": 676,
+    "sections": 26
+   },
+   {
+    "key": "42",
+    "file": "42-utility-rules-and-cable-franchises-2.md",
+    "label": "Chapter 42. Utility rules and cable franchises (part 2 of 2)",
+    "name": "Utility rules and cable franchises",
+    "about": "Appellate review, cable franchise terms, indemnification, renewal, franchise fees",
+    "part": 2,
+    "parts": 2,
+    "first": 677,
+    "last": 781,
+    "sections": 95
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences may reach 4 feet in front yards and 6 feet in side and rear yards. Commercial, agricultural and industrial fences may add 18 inches of barbed wire.",
+    "sections": [
+     308
+    ],
+    "cites": [
+     {
+      "n": 308,
+      "name": "(2) Swimming pools, hot tubs, and similar…",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and storage buildings must sit at least 3 feet from a side lot line and 10 feet from a rear lot line, in side or rear yards only.",
+    "sections": [
+     307,
+     342
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "(1) Storage buildings, utility buildings,…",
+      "file": "24-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 342,
+      "name": "§ 24-193",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools go only in side or rear yards and must be enclosed by a fence, wall or screen at least 4 feet high. Gates must accept a locking device.",
+    "sections": [
+     308
+    ],
+    "cites": [
+     {
+      "n": 308,
+      "name": "(2) Swimming pools, hot tubs, and similar…",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle inoperable 30 days or more must be stored inside a building or at a licensed junkyard. Two may sit behind an occupied home if registered by affidavit.",
+    "sections": [
+     332
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "§ 24-156",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, in agricultural and residential districts, with administrative approval renewed every two years. No warehousing or nuisances. AG 10 and AG 7.5 may have up to five nonresident employees.",
+    "sections": [
+     318
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 24-144",
+      "file": "24-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise at a property line may not exceed the hour's usual traffic-noise level. Owners may not let animals make excessive noise that is a public nuisance, except on agricultural land.",
+    "sections": [
+     302,
+     83
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 24-135",
+      "file": "24-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 83,
+      "name": "§ 6-28",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation can bring a fine up to $500, up to 60 days in jail, or both. Each day a continuing violation lasts counts as a separate offense.",
+    "sections": [
+     28
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-7",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Animal control classifies a dog as dangerous after investigating. Owners must register it within 14 days, with rabies proof and a secure enclosure.",
+    "sections": [
+     92,
+     93
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "§ 6-56",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 93,
+      "name": "§ 6-57",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Owners may not let a dog run at large on public property or on others' private property. The sections shown don't set out the dog registration rule itself.",
+    "sections": [
+     82
+    ],
+    "cites": [
+     {
+      "n": 82,
+      "name": "§ 6-27",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keeping or dumping trash on private property so it causes a sanitary nuisance is unlawful. Loads may not leak, blow or fall from vehicles.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 34-1",
+      "file": "34-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning follows state air rules, F.A.C. chapters 62-204 to 62-295. Tampering with or burning at a county solid-waste disposal area is unlawful.",
+    "sections": [
+     302,
+     511
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 24-135",
+      "file": "24-zoning-and-land-use-3.md"
+     },
+     {
+      "n": 511,
+      "name": "§ 34-1",
+      "file": "34-waste-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Code enforcement can fine a violator up to $250 a day for a first violation, $500 a day for a repeat, or up to $5,000 if irreparable.",
+    "sections": [
+     165
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "§ 12-27",
+      "file": "12-code-enforcement-board.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales and seasonal fruit stands are exempt from the county's peddler and solicitor rules.",
+    "sections": [
+     134
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 10-20",
+      "file": "10-temporary-sales-permits.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Florida Building Code, adopted by reference and amended for wind loads (§ 8-22).",
+   "State fire marshal rules for fire and explosion hazards, which apply in every district (§ 24-135).",
+   "State air-quality rules, F.A.C. chapters 62-204 to 62-295, for smoke and open burning (§ 24-135)."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 2,
+   "fences": 4,
+   "noise": 2,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 20,
+   "traffic": 17,
+   "streets-and-sidewalks": 37,
+   "building-and-permits": 21,
+   "zoning": 174,
+   "housing-and-rentals": 48,
+   "nuisances": 5,
+   "home-business": 3,
+   "business-licenses": 75,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 6,
+   "signs": 5,
+   "utilities": 126,
+   "taxes-and-fees": 106,
+   "parks-and-public-property": 11,
+   "public-offenses": 23,
+   "health": 23,
+   "emergencies": 17,
+   "enforcement": 72,
+   "government": 154
+  }
+ }
+}

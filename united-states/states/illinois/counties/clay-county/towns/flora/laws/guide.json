@@ -1,0 +1,647 @@
+{
+ "us-il-flora/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 815,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, adopting ordinance, supplements through ordinance 24-3390",
+    "first": 2,
+    "last": 3,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-officers-1.md",
+    "label": "Title 1. City government and officers (part 1 of 2)",
+    "name": "City government and officers",
+    "about": "Definitions, penalties, city departments, council meetings, officers, ethics, elections",
+    "part": 1,
+    "parts": 2,
+    "first": 4,
+    "last": 54,
+    "sections": 48
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-officers-2.md",
+    "label": "Title 1. City government and officers (part 2 of 2)",
+    "name": "City government and officers",
+    "about": "Travel expenses, prevailing wage, bonds, code hearings, fines, public records requests",
+    "part": 2,
+    "parts": 2,
+    "first": 55,
+    "last": 106,
+    "sections": 47
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-emergency-management.md",
+    "label": "Title 2. Boards and emergency management",
+    "name": "Boards and emergency management",
+    "about": "Fire and police commission, police pension board, emergency management, disaster declarations",
+    "first": 110,
+    "last": 145,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-taxes-1.md",
+    "label": "Title 3. Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "License fees, liquor commissioner, cigarette vending, sales to minors, occupation taxes, revocation",
+    "part": 1,
+    "parts": 2,
+    "first": 146,
+    "last": 224,
+    "sections": 78
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-taxes-2.md",
+    "label": "Title 3. Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Driver and cabstand licenses, adult use limits, entertainment, raffles, alcohol sales, revocations",
+    "part": 2,
+    "parts": 2,
+    "first": 226,
+    "last": 355,
+    "sections": 122
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-utility-permits-1.md",
+    "label": "Title 4. Building and utility permits (part 1 of 2)",
+    "name": "Building and utility permits",
+    "about": "Building permits, mobile homes, erosion control, gas service, flood rules, street numbers",
+    "part": 1,
+    "parts": 2,
+    "first": 356,
+    "last": 419,
+    "sections": 57
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-utility-permits-2.md",
+    "label": "Title 4. Building and utility permits (part 2 of 2)",
+    "name": "Building and utility permits",
+    "about": "Water connections, meters, cross-connections, towers, solar farms, manufactured home permits",
+    "part": 2,
+    "parts": 2,
+    "first": 420,
+    "last": 481,
+    "sections": 59
+   },
+   {
+    "key": "5",
+    "file": "05-fire-department.md",
+    "label": "Title 5. Fire department",
+    "name": "Fire department",
+    "about": "Fire chief duties, apparatus, treasurer, funds, audits, hazardous materials cleanup",
+    "first": 483,
+    "last": 513,
+    "sections": 29
+   },
+   {
+    "key": "6",
+    "file": "06-police-and-public-order.md",
+    "label": "Title 6. Police and public order",
+    "name": "Police and public order",
+    "about": "Police supervision, disturbing funerals, false alarms, firearms, rioting, vagrancy, harboring animals, cannabis",
+    "first": 514,
+    "last": 592,
+    "sections": 73
+   },
+   {
+    "key": "7",
+    "file": "07-nuisances-and-sewers-1.md",
+    "label": "Title 7. Nuisances and sewers (part 1 of 2)",
+    "name": "Nuisances and sewers",
+    "about": "Nuisance rules, rooming houses, air contamination, sewer types, private sewage, wastewater charges",
+    "part": 1,
+    "parts": 2,
+    "first": 593,
+    "last": 651,
+    "sections": 52
+   },
+   {
+    "key": "7",
+    "file": "07-nuisances-and-sewers-2.md",
+    "label": "Title 7. Nuisances and sewers (part 2 of 2)",
+    "name": "Nuisances and sewers",
+    "about": "Wastewater discharge limits, sewer permits, haulers, disconnection, penalties, groundwater use ban",
+    "part": 2,
+    "parts": 2,
+    "first": 652,
+    "last": 709,
+    "sections": 54
+   },
+   {
+    "key": "8",
+    "file": "08-streets-and-public-property-1.md",
+    "label": "Title 8. Streets and public property (part 1 of 2)",
+    "name": "Streets and public property",
+    "about": "Sidewalk obstructions, excavations, cemetery lots, burials, water and gas rates",
+    "part": 1,
+    "parts": 2,
+    "first": 711,
+    "last": 764,
+    "sections": 49
+   },
+   {
+    "key": "8",
+    "file": "08-streets-and-public-property-2.md",
+    "label": "Title 8. Streets and public property (part 2 of 2)",
+    "name": "Streets and public property",
+    "about": "Encroachments, tree permits and removal, Charley Brown Lake, tennis courts, wireless facilities",
+    "part": 2,
+    "parts": 2,
+    "first": 765,
+    "last": 799,
+    "sections": 31
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-rules.md",
+    "label": "Title 9. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Reckless driving, one-way streets, turns, parking zones, handicapped parking, bicycles, semi-truck limits",
+    "first": 800,
+    "last": 862,
+    "sections": 59
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-subdivisions-and-signs.md",
+    "label": "Title 10. Zoning, subdivisions and signs",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Zoning and subdivision rules, sign permits, prohibited signs, flags, annexations",
+    "first": 863,
+    "last": 888,
+    "sections": 23
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six hens per household in city limits; no roosters or crowing hens. Eggs only, no slaughter. Coops must be clean, odor-free and wire-screened.",
+    "sections": [
+     570
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 6-4-9",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at large. A dog off its owner's property must be on a leash on any street, alley, sidewalk or public place.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 6-4-2",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 8 inches are a nuisance citywide, except native prairie on A-1 or A-2 agricultural lots of 2+ acres. Owners also mow the public right of way.",
+    "sections": [
+     676,
+     730
+    ],
+    "cites": [
+     {
+      "n": 676,
+      "name": "§ 7-6-1",
+      "file": "07-nuisances-and-sewers-2.md"
+     },
+     {
+      "n": 730,
+      "name": "§ 8-1-20",
+      "file": "08-streets-and-public-property-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable motor vehicles may not be left or parked on public or private property in the city. Such vehicles are declared a nuisance.",
+    "sections": [
+     571,
+     572
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 6-5-4",
+      "file": "06-police-and-public-order.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 6-5-5",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep the sidewalks along their property free of snow and other obstructions.",
+    "sections": [
+     717
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 8-1-7",
+      "file": "08-streets-and-public-property-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city collects garbage weekly from all premises in code-compliant containers. In-city single-family homes pay $19.17 a month, rising 3% each year after April 30.",
+    "sections": [
+     614,
+     613
+    ],
+    "cites": [
+     {
+      "n": 614,
+      "name": "§ 7-3-7",
+      "file": "07-nuisances-and-sewers-1.md"
+     },
+     {
+      "n": 613,
+      "name": "§ 7-3-6",
+      "file": "07-nuisances-and-sewers-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building official's permit is required to build, alter, remove or demolish structures, except utility and railway work. Fences cost $25; small storage buildings $50.",
+    "sections": [
+     360,
+     361
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 4-1-6",
+      "file": "04-building-and-utility-permits-1.md"
+     },
+     {
+      "n": 361,
+      "name": "§ 4-1-7",
+      "file": "04-building-and-utility-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 17 may not be in public places 11 p.m. to 6 a.m. Sunday through Thursday nights, or 12:01 to 6 a.m. Saturday and Sunday.",
+    "sections": [
+     579,
+     580
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 6-7-1",
+      "file": "06-police-and-public-order.md"
+     },
+     {
+      "n": 580,
+      "name": "§ 6-7-2",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Willfully loud noise that disturbs the peace is an offense. Sound trucks and attention-getting noise on streets are banned, except school games and public-meeting addresses.",
+    "sections": [
+     537,
+     547
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "§ 6-3-12",
+      "file": "06-police-and-public-order.md"
+     },
+     {
+      "n": 547,
+      "name": "§ 6-3-22",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Garbage, refuse and ashes may be burned only in an indoor stove, furnace or incinerator. Leaves may burn on the ground while attended, sunrise to 5 p.m. Nov-Apr, 7 p.m. May-Oct.",
+    "sections": [
+     618
+    ],
+    "cites": [
+     {
+      "n": 618,
+      "name": "§ 7-3-11",
+      "file": "07-nuisances-and-sewers-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, using or exploding fireworks anywhere in the city is unlawful and a petty offense. Sparklers, snake pellets, party poppers and toy caps are not fireworks under this section.",
+    "sections": [
+     543
+    ],
+    "cites": [
+     {
+      "n": 543,
+      "name": "§ 6-3-18",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts are banned from listed city streets and Illinois Route 45 or 50. Operators must be 18 with a driver's license. All-terrain vehicles are barred from the city and its streets.",
+    "sections": [
+     860,
+     858,
+     850
+    ],
+    "cites": [
+     {
+      "n": 860,
+      "name": "§ 9-6-4",
+      "file": "09-traffic-rules.md"
+     },
+     {
+      "n": 858,
+      "name": "§ 9-6-2",
+      "file": "09-traffic-rules.md"
+     },
+     {
+      "n": 850,
+      "name": "§ 9-5-1",
+      "file": "09-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog off its owner's property, unleashed or unattended, that a reasonable person believes poses a serious threat is deemed threatening. Repeat violations are dangerous dog incidents.",
+    "sections": [
+     565
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 6-4-3",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Only named streets: no parking on the streets listed in 9-3-4, and parking on one alley and Railroad Street is limited to loading.",
+    "sections": [
+     829,
+     828
+    ],
+    "cites": [
+     {
+      "n": 829,
+      "name": "§ 9-3-4",
+      "file": "09-traffic-rules.md"
+     },
+     {
+      "n": 828,
+      "name": "§ 9-3-3",
+      "file": "09-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "The hotel/motel tax covers living quarters rented to the public for pay; rentals only to permanent residents are exempt. Only the tax is covered here.",
+    "sections": [
+     194
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "§ 3-6-7",
+      "file": "03-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales need no license. Yard sale signs may go up 24 hours before and come down 12 hours after, not on poles or trees.",
+    "sections": [
+     216,
+     877
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 3-8-2",
+      "file": "03-business-licenses-and-taxes-1.md"
+     },
+     {
+      "n": 877,
+      "name": "§ 10-4-11",
+      "file": "10-zoning-subdivisions-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and canvassers who call at homes without the occupant's prior consent must first register with the city clerk. Government officials on official business are exempt.",
+    "sections": [
+     223
+    ],
+    "cites": [
+     {
+      "n": 223,
+      "name": "§ 3-8-9",
+      "file": "03-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Building permits cover structures: $50 for a small storage building, $25 for a portable one. A manufactured home park site may have one garage or storage building.",
+    "sections": [
+     361,
+     470
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 4-1-7",
+      "file": "04-building-and-utility-permits-1.md"
+     },
+     {
+      "n": 470,
+      "name": "§ 4-11-11",
+      "file": "04-building-and-utility-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "This covers permit fees only: $10 for an above-ground pool and $100 for an in-ground pool.",
+    "sections": [
+     361
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 4-1-7",
+      "file": "04-building-and-utility-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Tent camping is banned at Charley Brown Park unless the tent is attached to a paid trailer or camper. Sleeping-only vehicles may not be occupied in manufactured home developments.",
+    "sections": [
+     770,
+     463
+    ],
+    "cites": [
+     {
+      "n": 770,
+      "name": "§ 8-5-1",
+      "file": "08-streets-and-public-property-2.md"
+     },
+     {
+      "n": 463,
+      "name": "§ 4-11-4",
+      "file": "04-building-and-utility-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco use may be banned only on city-owned or leased property the council designates, with posted signs. Fines up to $750.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 6-3-36",
+      "file": "06-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official may inspect and declare buildings unsafe. Owners may not keep a dangerous building, and imminent danger can lead to demolition.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 4-1-11",
+      "file": "04-building-and-utility-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry fines of $50 to $750. A repeat within 12 months is $150 to $750; a third within 12 months is at least $750.",
+    "sections": [
+     13
+    ],
+    "cites": [
+     {
+      "n": 13,
+      "name": "§ 1-4-1",
+      "file": "01-city-government-and-officers-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "home-business"
+  ],
+  "missing": [
+   "Plumbing: the Illinois state plumbing code (§ 4-2-2).",
+   "Electrical: the 2023 National Electrical Code (§ 4-3-2).",
+   "Cross-connection control rules in the city policy manual (§ 7-7-7).",
+   "Zoning and property ordinances, which set districts and setbacks (§ 1-11-12)."
+  ],
+  "topics": {
+   "pets-and-animals": 8,
+   "yards-and-weeds": 18,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 28,
+   "parking-and-vehicles": 14,
+   "traffic": 61,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 71,
+   "zoning": 62,
+   "housing-and-rentals": 44,
+   "nuisances": 29,
+   "business-licenses": 110,
+   "alcohol-and-tobacco": 45,
+   "fire-and-fireworks": 27,
+   "signs": 21,
+   "utilities": 138,
+   "taxes-and-fees": 84,
+   "parks-and-public-property": 29,
+   "public-offenses": 94,
+   "health": 21,
+   "emergencies": 35,
+   "enforcement": 118,
+   "government": 131
+  }
+ }
+}

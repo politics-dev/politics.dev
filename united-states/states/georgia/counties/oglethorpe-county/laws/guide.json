@@ -1,0 +1,378 @@
+{
+ "us-ga-oglethorpe-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 332,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, copyright notice",
+    "first": 13,
+    "last": 16,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "How the code is cited, definitions, amendments, severability, general penalties",
+    "first": 26,
+    "last": 41,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Records retention, meetings, county administrator, budgets, purchasing and contracts",
+    "first": 44,
+    "last": 88,
+    "sections": 41
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Dog control, rabies vaccination, impounded dogs, animal bites, abandonment, penalties",
+    "first": 94,
+    "last": 124,
+    "sections": 28
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-property-codes.md",
+    "label": "Chapter 6. Building and property codes",
+    "name": "Building and property codes",
+    "about": "Construction codes, erosion control, unfit buildings, liens, manufactured homes, flood standards",
+    "first": 138,
+    "last": 184,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-business-and-alcohol-licenses.md",
+    "label": "Chapter 8. Business and alcohol licenses",
+    "name": "Business and alcohol licenses",
+    "about": "Business license fees, hours, alcohol retail and consumption licenses, appeals",
+    "first": 200,
+    "last": 305,
+    "sections": 100
+   },
+   {
+    "key": "12",
+    "file": "12-fire-and-ambulance-services.md",
+    "label": "Chapter 12. Fire and ambulance services",
+    "name": "Fire and ambulance services",
+    "about": "Fire department creation, false alarm citations, non-transport ambulance fee",
+    "first": 317,
+    "last": 324,
+    "sections": 7
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-entry-onto-property.md",
+    "label": "Chapter 16. Emergency entry onto property",
+    "name": "Emergency entry onto property",
+    "about": "County entry onto private property to bury animals or close open wells",
+    "first": 332,
+    "last": 332,
+    "sections": 1
+   },
+   {
+    "key": "20",
+    "file": "20-public-conduct-offenses.md",
+    "label": "Chapter 20. Public conduct offenses",
+    "name": "Public conduct offenses",
+    "about": "Alcohol on county property, disorderly conduct, firearm discharge, trespass, burning, marijuana",
+    "first": 338,
+    "last": 362,
+    "sections": 21
+   },
+   {
+    "key": "24",
+    "file": "24-road-construction-and-permits.md",
+    "label": "Chapter 24. Road construction and permits",
+    "name": "Road construction and permits",
+    "about": "Road inspection, right-of-way widths, paving standards, road permits, surety bonds",
+    "first": 373,
+    "last": 416,
+    "sections": 41
+   },
+   {
+    "key": "26",
+    "file": "26-garbage-and-litter.md",
+    "label": "Chapter 26. Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Garbage containers, litter transport, yard trimmings, recycling, nuisance abatement",
+    "first": 421,
+    "last": 432,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30-taxes-and-911-charges.md",
+    "label": "Chapter 30. Taxes and 911 charges",
+    "name": "Taxes and 911 charges",
+    "about": "Ad valorem tax, 911 charges on monthly services, premiums tax, use of proceeds",
+    "first": 439,
+    "last": 445,
+    "sections": 7
+   },
+   {
+    "key": "32",
+    "file": "32-traffic-rules.md",
+    "label": "Chapter 32. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Road rules, traffic signs, covered loads, truck traffic, engine braking, speed zones",
+    "first": 450,
+    "last": 459,
+    "sections": 9
+   },
+   {
+    "key": "34",
+    "file": "34.md",
+    "label": "Chapter 34",
+    "name": "",
+    "about": "Single point of contact, application procedures, approvals and denials, utilities, related fees",
+    "first": 464,
+    "last": 471,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Driveways onto county roads need a permit from the building inspection department. Manufactured homes need building, electrical and mechanical permits.",
+    "sections": [
+     393,
+     158
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 24-82",
+      "file": "24-road-construction-and-permits.md"
+     },
+     {
+      "n": 158,
+      "name": "§ 6-111",
+      "file": "06-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep containers sanitary. Don't put in burning material, dead animals, tires, mattresses, stoves or flammables, and don't scavenge. Yard trimmings can't go in trash.",
+    "sections": [
+     424,
+     430
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 26-4",
+      "file": "26-garbage-and-litter.md"
+     },
+     {
+      "n": 430,
+      "name": "§ 26-10",
+      "file": "26-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Businesses with a place of business in unincorporated county must register each year by December 31. New businesses have 30 days to register. Some businesses are exempt.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 8-1",
+      "file": "08-business-and-alcohol-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a county permit, which is a license to solicit. Weekdays 9:30 a.m. to 6 p.m., skipping 11:30 a.m. to 1:30 p.m. Weekends 10 a.m. to 5 p.m. Never after sunset.",
+    "sections": [
+     303,
+     297
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 8-281",
+      "file": "08-business-and-alcohol-licenses.md"
+     },
+     {
+      "n": 297,
+      "name": "§ 8-277",
+      "file": "08-business-and-alcohol-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Engine braking audible 100 feet away is banned on unincorporated county roads except in emergencies. Fine up to $1,000 per offense.",
+    "sections": [
+     456,
+     357
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 32-7",
+      "file": "32-traffic-rules.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 20-25",
+      "file": "20-public-conduct-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning on others' land without permission, or brush or debris without precautions to stop spread, is unlawful. Leaf piles and pasture burns need only prior notice to the forest ranger.",
+    "sections": [
+     345,
+     350
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 20-8",
+      "file": "20-public-conduct-offenses.md"
+     },
+     {
+      "n": 350,
+      "name": "(b) Exclusions",
+      "file": "20-public-conduct-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unfit or unsafe buildings can be ordered repaired, secured or demolished after a complaint and hearing. If the owner ignores the order, the county can act within 270 days of the deadline.",
+    "sections": [
+     145,
+     148,
+     149
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 6-60",
+      "file": "06-building-and-property-codes.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 6-63",
+      "file": "06-building-and-property-codes.md"
+     },
+     {
+      "n": 149,
+      "name": "§ 6-64",
+      "file": "06-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools follow the ICC International Swimming Pool and Spa Code, 2012 edition with 2014 Georgia amendments.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 6-1",
+      "file": "06-building-and-property-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a county rule that sets no penalty: fine up to $1,000 plus costs, up to six months in jail, or both. Some rules set their own penalties.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 1-9",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building, fire and swimming pool codes: the state minimum standards codes and ICC codes, adopted in § 6-1.",
+   "Flood hazard maps: the FEMA flood insurance study dated December 17, 2010, adopted in § 6-132."
+  ],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 7,
+   "noise": 7,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 1,
+   "traffic": 10,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 26,
+   "zoning": 11,
+   "housing-and-rentals": 8,
+   "nuisances": 21,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 90,
+   "fire-and-fireworks": 3,
+   "signs": 3,
+   "utilities": 11,
+   "taxes-and-fees": 31,
+   "parks-and-public-property": 6,
+   "public-offenses": 16,
+   "health": 12,
+   "emergencies": 27,
+   "enforcement": 51,
+   "government": 73
+  }
+ }
+}

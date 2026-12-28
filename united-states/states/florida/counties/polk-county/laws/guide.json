@@ -1,0 +1,659 @@
+{
+ "us-fl-polk-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1237,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface and numbering system",
+    "first": 69,
+    "last": 70,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-general-rules.md",
+    "label": "Chapter 1. Code citation and general rules",
+    "name": "Code citation and general rules",
+    "about": "Code citation, definitions, severability, general penalty, injunctions, officer liability",
+    "first": 78,
+    "last": 87,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-boards-1.md",
+    "label": "Chapter 2. County administration and boards (part 1 of 2)",
+    "name": "County administration and boards",
+    "about": "Commission pay, legal notices, code enforcement board, nuisance abatement, claims settlement",
+    "part": 1,
+    "parts": 2,
+    "first": 104,
+    "last": 199,
+    "sections": 79
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-boards-2.md",
+    "label": "Chapter 2. County administration and boards (part 2 of 2)",
+    "name": "County administration and boards",
+    "about": "Teen court, court costs, building code citations, emergency powers, bidding, debarment",
+    "part": 2,
+    "parts": 2,
+    "first": 200,
+    "last": 254,
+    "sections": 53
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-and-nudity-rules.md",
+    "label": "Chapter 3. Alcohol and nudity rules",
+    "name": "Alcohol and nudity rules",
+    "about": "Bar nudity, hours of sale, bottle clubs, church-school distances, certificate applications",
+    "first": 256,
+    "last": 267,
+    "sections": 12
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-cable-franchise.md",
+    "label": "Chapter 4. Animals and cable franchise",
+    "name": "Animals and cable franchise",
+    "about": "Dangerous dogs, animal holding periods, guard dogs, at-large animals, cable franchise terms",
+    "first": 269,
+    "last": 371,
+    "sections": 82
+   },
+   {
+    "key": "5",
+    "file": "05-contractor-licensing-and-advertising-1.md",
+    "label": "Chapter 5. Contractor licensing and advertising (part 1 of 2)",
+    "name": "Contractor licensing and advertising",
+    "about": "Contractor advertising, permits, pool inspections, unsafe pools, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 376,
+    "last": 420,
+    "sections": 39
+   },
+   {
+    "key": "5",
+    "file": "05-contractor-licensing-and-advertising-2.md",
+    "label": "Chapter 5. Contractor licensing and advertising (part 2 of 2)",
+    "name": "Contractor licensing and advertising",
+    "about": "Certificates of competency, renewal, fees, unlicensed work, construction board",
+    "part": 2,
+    "parts": 2,
+    "first": 421,
+    "last": 456,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-historic-preservation.md",
+    "label": "Chapter 6. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic site designation, advisory board, resources database, alteration rules, penalties",
+    "first": 460,
+    "last": 468,
+    "sections": 9
+   },
+   {
+    "key": "7",
+    "file": "07-fire-protection-and-fireworks.md",
+    "label": "Chapter 7. Fire protection and fireworks",
+    "name": "Fire protection and fireworks",
+    "about": "Fire assessments, fire district, hydrants, inspection fees, fireworks, penalties",
+    "first": 473,
+    "last": 513,
+    "sections": 39
+   },
+   {
+    "key": "8",
+    "file": "08-health-housing-and-impact-fees-1.md",
+    "label": "Chapter 8. Health, housing and impact fees (part 1 of 4)",
+    "name": "Health, housing and impact fees",
+    "about": "Mosquito control, water system testing, permits, abatement notices, penalties",
+    "part": 1,
+    "parts": 4,
+    "first": 518,
+    "last": 619,
+    "sections": 85
+   },
+   {
+    "key": "8",
+    "file": "08-health-housing-and-impact-fees-2.md",
+    "label": "Chapter 8. Health, housing and impact fees (part 2 of 4)",
+    "name": "Health, housing and impact fees",
+    "about": "Housing standards, plumbing, electrical, demolition, housing discrimination, impact fee studies",
+    "part": 2,
+    "parts": 4,
+    "first": 620,
+    "last": 671,
+    "sections": 37
+   },
+   {
+    "key": "8",
+    "file": "08-health-housing-and-impact-fees-3.md",
+    "label": "Chapter 8. Health, housing and impact fees (part 3 of 4)",
+    "name": "Health, housing and impact fees",
+    "about": "Impact fee exemptions, refunds, transportation, emergency medical, correctional and educational fees",
+    "part": 3,
+    "parts": 4,
+    "first": 673,
+    "last": 700,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-health-housing-and-impact-fees-4.md",
+    "label": "Chapter 8. Health, housing and impact fees (part 4 of 4)",
+    "name": "Health, housing and impact fees",
+    "about": "Library, park, fire rescue, law enforcement impact fees, assessment rolls, phase rates",
+    "part": 4,
+    "parts": 4,
+    "first": 701,
+    "last": 761,
+    "sections": 60
+   },
+   {
+    "key": "9",
+    "file": "09-business-tax-and-licenses.md",
+    "label": "Chapter 9. Business tax and licenses",
+    "name": "Business tax and licenses",
+    "about": "911 phone alarms, bingo permits, title loans, interest caps, business tax classes",
+    "first": 769,
+    "last": 808,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-1.md",
+    "label": "Chapter 10 (part 1 of 5)",
+    "name": "",
+    "about": "Operating permits, dams and containment works, setbacks, air contamination, annual progress reports",
+    "part": 1,
+    "parts": 5,
+    "first": 828,
+    "last": 924,
+    "sections": 88
+   },
+   {
+    "key": "10",
+    "file": "10-2.md",
+    "label": "Chapter 10 (part 2 of 5)",
+    "name": "",
+    "about": "Adult businesses, adult theater licenses, telephone alarm devices, vehicle noise, auto theft",
+    "part": 2,
+    "parts": 5,
+    "first": 940,
+    "last": 1020,
+    "sections": 65
+   },
+   {
+    "key": "10",
+    "file": "10-3.md",
+    "label": "Chapter 10 (part 3 of 5)",
+    "name": "",
+    "about": "Adult use permits, prohibited adult operations, false alarms, trespass warnings, penalties",
+    "part": 3,
+    "parts": 5,
+    "first": 1021,
+    "last": 1112,
+    "sections": 88
+   },
+   {
+    "key": "10",
+    "file": "10-4.md",
+    "label": "Chapter 10 (part 4 of 5)",
+    "name": "",
+    "about": "Park smoking and vaping ban, special use permits, land planning, recording, assessments",
+    "part": 4,
+    "parts": 5,
+    "first": 1121,
+    "last": 1201,
+    "sections": 50
+   },
+   {
+    "key": "10",
+    "file": "10-5.md",
+    "label": "Chapter 10 (part 5 of 5)",
+    "name": "",
+    "about": "Street lighting assessments, assessment resolutions, government property, trust funds, temporary obligations",
+    "part": 5,
+    "parts": 5,
+    "first": 1202,
+    "last": 1274,
+    "sections": 70
+   },
+   {
+    "key": "11",
+    "file": "11-1.md",
+    "label": "Chapter 11 (part 1 of 3)",
+    "name": "",
+    "about": "Solid waste rules, garbage franchises, disposal fees, illegal dumping, recycling collection",
+    "part": 1,
+    "parts": 3,
+    "first": 1285,
+    "last": 1330,
+    "sections": 45
+   },
+   {
+    "key": "11",
+    "file": "11-2.md",
+    "label": "Chapter 11 (part 2 of 3)",
+    "name": "",
+    "about": "Bulk waste removal, roadway naming, building numbering, trailers, equipment permits, violations",
+    "part": 2,
+    "parts": 3,
+    "first": 1331,
+    "last": 1411,
+    "sections": 71
+   },
+   {
+    "key": "11",
+    "file": "11-3.md",
+    "label": "Chapter 11 (part 3 of 3)",
+    "name": "",
+    "about": "Gas tax, homestead reduction, tourist tax, indigent care surtax, convenience certificates",
+    "part": 3,
+    "parts": 3,
+    "first": 1412,
+    "last": 1477,
+    "sections": 60
+   },
+   {
+    "key": "12",
+    "file": "12-utilities-and-water-rules-1.md",
+    "label": "Chapter 12. Utilities and water rules (part 1 of 2)",
+    "name": "Utilities and water rules",
+    "about": "Utility franchises, service standards, fees, bonds, developer reimbursement, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 1481,
+    "last": 1529,
+    "sections": 45
+   },
+   {
+    "key": "12",
+    "file": "12-utilities-and-water-rules-2.md",
+    "label": "Chapter 12. Utilities and water rules (part 2 of 2)",
+    "name": "Utilities and water rules",
+    "about": "Water shortage rules, stormwater discharges, fertilizer-free zones, grass clippings, applicator certification",
+    "part": 2,
+    "parts": 2,
+    "first": 1530,
+    "last": 1584,
+    "sections": 51
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound audible 50 feet away, or unreasonably loud, is a noise disturbance. Barking dogs (10+ minutes, 9 p.m. to 6 a.m.) and car stereos audible 50 feet away are specific violations.",
+    "sections": [
+     966,
+     969,
+     974
+    ],
+    "cites": [
+     {
+      "n": 966,
+      "name": "§ 10.5-52",
+      "file": "10-2.md"
+     },
+     {
+      "n": 969,
+      "name": "§ 10.5-55",
+      "file": "10-2.md"
+     },
+     {
+      "n": 974,
+      "name": "§ 10.5-60",
+      "file": "10-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage and rubbish go in county-supplied containers, set out by 6 a.m. on collection day, holding that property's waste. Where trucks can't reach, waste goes to the nearest approved road.",
+    "sections": [
+     1300
+    ],
+    "cites": [
+     {
+      "n": 1300,
+      "name": "§ 11-35",
+      "file": "11-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not top 18 inches on over 10% of a lot two acres or less, or within 200 feet of buildings on larger lots. Farms differ.",
+    "sections": [
+     593
+    ],
+    "cites": [
+     {
+      "n": 593,
+      "name": "§ 8-155",
+      "file": "08-health-housing-and-impact-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Distressed or abandoned vehicles may not be parked or stored on residential property unless fully enclosed. One rear-yard vehicle is allowed, 5 feet from boundary lines and screened.",
+    "sections": [
+     593
+    ],
+    "cites": [
+     {
+      "n": 593,
+      "name": "§ 8-155",
+      "file": "08-health-housing-and-impact-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed or under direct control on public property or another's land. Hunting dogs in authorized areas are exempt.",
+    "sections": [
+     281,
+     280
+    ],
+    "cites": [
+     {
+      "n": 281,
+      "name": "§ 4-27",
+      "file": "04-animals-and-cable-franchise.md"
+     },
+     {
+      "n": 280,
+      "name": "§ 4-26",
+      "file": "04-animals-and-cable-franchise.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs are those classified under Florida Chapter 767, adopted here. Owners must get a yearly certificate of registration within 14 days, plus a secure enclosure and warning sign.",
+    "sections": [
+     292
+    ],
+    "cites": [
+     {
+      "n": 292,
+      "name": "§ 4-38",
+      "file": "04-animals-and-cable-franchise.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 17 may not be in public places 11 p.m. to 6 a.m. Sunday-Thursday, or midnight to 6 a.m. Friday and Saturday. At 17, midnight to 6 a.m. daily.",
+    "sections": [
+     1061
+    ],
+    "cites": [
+     {
+      "n": 1061,
+      "name": "§ 10.5-167",
+      "file": "10-3.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning yard or household trash is an open fire, banned during a burn ban unless state-permitted. Burn bans also cover recreational fires.",
+    "sections": [
+     509,
+     510
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 7-72",
+      "file": "07-fire-protection-and-fireworks.md"
+     },
+     {
+      "n": 510,
+      "name": "§ 7-73",
+      "file": "07-fire-protection-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using or exploding fireworks in Polk County is unlawful except as Florida law allows (F.S. 791.02, 791.04, 791.07). Public fireworks displays need a county permit applied for 15 days ahead.",
+    "sections": [
+     504,
+     505
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 7-65",
+      "file": "07-fire-protection-and-fireworks.md"
+     },
+     {
+      "n": 505,
+      "name": "§ 7-66",
+      "file": "07-fire-protection-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is banned on public property and on residential property without the owner's consent. Public lodging sites with rules are exempt.",
+    "sections": [
+     1274,
+     1273
+    ],
+    "cites": [
+     {
+      "n": 1274,
+      "name": "§ 10.8-152",
+      "file": "10-5.md"
+     },
+     {
+      "n": 1273,
+      "name": "§ 10.8-152",
+      "file": "10-5.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in Polk County parks designated no-smoking or vaping by the county manager, as are other tobacco products.",
+    "sections": [
+     1121
+    ],
+    "cites": [
+     {
+      "n": 1121,
+      "name": "§ 10.6-1",
+      "file": "10-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A code violation is a civil infraction, with a maximum $500 penalty each; repeats move up the fine schedule. Some articles are misdemeanors, up to $500 or six months' jail.",
+    "sections": [
+     225,
+     333
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 2-226",
+      "file": "02-county-administration-and-boards-2.md"
+     },
+     {
+      "n": 333,
+      "name": "§ 4.2-51",
+      "file": "04-animals-and-cable-franchise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Contractors may not start work needing a state-code building permit without one. Owners may pull a permit to build a residential swimming pool they will occupy, once per three years.",
+    "sections": [
+     379,
+     414
+    ],
+    "cites": [
+     {
+      "n": 379,
+      "name": "§ 5-13",
+      "file": "05-contractor-licensing-and-advertising-1.md"
+     },
+     {
+      "n": 414,
+      "name": "§ 5-287",
+      "file": "05-contractor-licensing-and-advertising-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools deeper than 24 inches need a barrier at least 4 feet high, with self-closing, self-latching gates. The building official can order unsafe or abandoned pools repaired, demolished or secured.",
+    "sections": [
+     593,
+     410
+    ],
+    "cites": [
+     {
+      "n": 593,
+      "name": "§ 8-155",
+      "file": "08-health-housing-and-impact-fees-1.md"
+     },
+     {
+      "n": 410,
+      "name": "§ 5-284",
+      "file": "05-contractor-licensing-and-advertising-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official can condemn unsafe or unfit structures, and order dilapidated ones repaired or demolished. Construction stalled over two years must be revived or removed.",
+    "sections": [
+     623,
+     624
+    ],
+    "cites": [
+     {
+      "n": 623,
+      "name": "§ 8.5-34",
+      "file": "08-health-housing-and-impact-fees-2.md"
+     },
+     {
+      "n": 624,
+      "name": "§ 8.5-35",
+      "file": "08-health-housing-and-impact-fees-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Each nonadjacent business location needs its own county business tax receipt. Class B receipts apply to state-regulated businesses, professions, and occupations.",
+    "sections": [
+     801
+    ],
+    "cites": [
+     {
+      "n": 801,
+      "name": "§ 9-137",
+      "file": "09-business-tax-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings are detached and on the main building's lot. Expanding one that adds no dwelling units or usable square footage is exempt from impact fees.",
+    "sections": [
+     664,
+     673
+    ],
+    "cites": [
+     {
+      "n": 664,
+      "name": "§ 8.7-2",
+      "file": "08-health-housing-and-impact-fees-2.md"
+     },
+     {
+      "n": 673,
+      "name": "§ 8.7-16",
+      "file": "08-health-housing-and-impact-fees-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door"
+  ],
+  "missing": [
+   "The Polk County Standard Swimming Pool Code (1985 edition), which sets pool construction standards: adopted by § 5-281."
+  ],
+  "topics": {
+   "pets-and-animals": 26,
+   "yards-and-weeds": 7,
+   "fences": 3,
+   "noise": 15,
+   "trash-and-burning": 58,
+   "parking-and-vehicles": 21,
+   "traffic": 45,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 87,
+   "zoning": 126,
+   "housing-and-rentals": 55,
+   "nuisances": 41,
+   "business-licenses": 166,
+   "alcohol-and-tobacco": 17,
+   "fire-and-fireworks": 23,
+   "utilities": 147,
+   "taxes-and-fees": 289,
+   "parks-and-public-property": 71,
+   "public-offenses": 110,
+   "health": 73,
+   "emergencies": 44,
+   "enforcement": 165,
+   "government": 256
+  }
+ }
+}

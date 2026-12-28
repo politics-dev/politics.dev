@@ -1,0 +1,787 @@
+{
+ "us-fl-wakulla-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1290,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, numbering system, home rule charter, preamble",
+    "first": 36,
+    "last": 58,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-charter-government-powers.md",
+    "label": "Chapter 1. Charter government powers",
+    "name": "Charter government powers",
+    "about": "County boundaries, purposes, transfer of powers, separation of powers, ordinance conflicts",
+    "first": 59,
+    "last": 68,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-county-commission.md",
+    "label": "Chapter 2. County commission",
+    "name": "County commission",
+    "about": "Commissioner elections, redistricting, terms, pay, vacancies, impact fee studies, pedestrian safety",
+    "first": 69,
+    "last": 79,
+    "sections": 11
+   },
+   {
+    "key": "3",
+    "file": "03-county-administrator.md",
+    "label": "Chapter 3. County administrator",
+    "name": "County administrator",
+    "about": "Administrator pay and duties, commission noninterference, temporary absence",
+    "first": 80,
+    "last": 84,
+    "sections": 5
+   },
+   {
+    "key": "4",
+    "file": "04-county-attorney.md",
+    "label": "Chapter 4. County attorney",
+    "name": "County attorney",
+    "about": "Appointment and termination of county attorney, reporting to the board",
+    "first": 85,
+    "last": 86,
+    "sections": 2
+   },
+   {
+    "key": "5",
+    "file": "05-county-elected-officers.md",
+    "label": "Chapter 5. County elected officers",
+    "name": "County elected officers",
+    "about": "Sheriff, property appraiser, tax collector, clerk, supervisor of elections",
+    "first": 87,
+    "last": 87,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "06-initiative-and-recall.md",
+    "label": "Chapter 6. Initiative and recall",
+    "name": "Initiative and recall",
+    "about": "Citizen initiative petitions, board consideration, recall procedures",
+    "first": 88,
+    "last": 92,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-land-development-code-1.md",
+    "label": "Chapter 7. Land development code (part 1 of 6)",
+    "name": "Land development code",
+    "about": "Charter amendments, debt and fund balance policies, code authority, public notice rules",
+    "part": 1,
+    "parts": 6,
+    "first": 93,
+    "last": 135,
+    "sections": 36
+   },
+   {
+    "key": "7",
+    "file": "07-land-development-code-2.md",
+    "label": "Chapter 7. Land development code (part 2 of 6)",
+    "name": "Land development code",
+    "about": "Rezonings, variances, site plans, zoning districts, conditional uses, setbacks",
+    "part": 2,
+    "parts": 6,
+    "first": 136,
+    "last": 186,
+    "sections": 43
+   },
+   {
+    "key": "7",
+    "file": "07-land-development-code-3.md",
+    "label": "Chapter 7. Land development code (part 3 of 6)",
+    "name": "Land development code",
+    "about": "Residential, commercial and industrial districts, townhouses, mobile homes, Crawfordville overlay",
+    "part": 3,
+    "parts": 6,
+    "first": 187,
+    "last": 240,
+    "sections": 48
+   },
+   {
+    "key": "7",
+    "file": "07-land-development-code-4.md",
+    "label": "Chapter 7. Land development code (part 4 of 6)",
+    "name": "Land development code",
+    "about": "Crawfordville districts, accessory uses, service stations, fences, flood rules, parking, landscaping, signs",
+    "part": 4,
+    "parts": 6,
+    "first": 241,
+    "last": 275,
+    "sections": 30
+   },
+   {
+    "key": "7",
+    "file": "07-land-development-code-5.md",
+    "label": "Chapter 7. Land development code (part 5 of 6)",
+    "name": "Land development code",
+    "about": "Vehicle storage, swimming pools, solar energy, antennas, travel trailers, subdivision approval",
+    "part": 5,
+    "parts": 6,
+    "first": 276,
+    "last": 334,
+    "sections": 47
+   },
+   {
+    "key": "7",
+    "file": "07-land-development-code-6.md",
+    "label": "Chapter 7. Land development code (part 6 of 6)",
+    "name": "Land development code",
+    "about": "Final plats, street and lot design, flood fill, utility easements, manufactured homes",
+    "part": 6,
+    "parts": 6,
+    "first": 335,
+    "last": 418,
+    "sections": 61
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-rules-and-definitions.md",
+    "label": "Chapter 1 (second numbering). Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code citation, rules of construction, repeal effects, jurisdiction, general penalty, severability",
+    "first": 421,
+    "last": 430,
+    "sections": 10
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-government-operations-1.md",
+    "label": "Chapter 2 (second numbering). County government operations (part 1 of 2)",
+    "name": "County government operations",
+    "about": "Criminal history checks, industrial development authority, historic preservation, marine advisory committee",
+    "part": 1,
+    "parts": 2,
+    "first": 458,
+    "last": 523,
+    "sections": 59
+   },
+   {
+    "key": "b2",
+    "file": "b02-county-government-operations-2.md",
+    "label": "Chapter 2 (second numbering). County government operations (part 2 of 2)",
+    "name": "County government operations",
+    "about": "Purchasing rules, requests for proposals, conflicts of interest, grants, surplus property, disposal",
+    "part": 2,
+    "parts": 2,
+    "first": 524,
+    "last": 581,
+    "sections": 56
+   },
+   {
+    "key": "b3",
+    "file": "b03-adult-businesses-and-gambling.md",
+    "label": "Chapter 3 (second numbering). Adult businesses and gambling",
+    "name": "Adult businesses and gambling",
+    "about": "Nudity and lap dancing, bottle clubs, simulated gambling, signage, security requirements",
+    "first": 586,
+    "last": 610,
+    "sections": 24
+   },
+   {
+    "key": "b4",
+    "file": "b04-airport-zoning.md",
+    "label": "Chapter 4 (second numbering). Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport height limits, noise zones, land use, drone flights, structure lighting",
+    "first": 617,
+    "last": 635,
+    "sections": 19
+   },
+   {
+    "key": "b5",
+    "file": "b05-alcohol-sales-rules.md",
+    "label": "Chapter 5 (second numbering). Alcohol sales rules",
+    "name": "Alcohol sales rules",
+    "about": "Alcohol licenses, sale hours, sale locations, buyer limits, street drinking, county property",
+    "first": 638,
+    "last": 645,
+    "sections": 8
+   },
+   {
+    "key": "b6",
+    "file": "b06-animal-and-livestock-control.md",
+    "label": "Chapter 6 (second numbering). Animal and livestock control",
+    "name": "Animal and livestock control",
+    "about": "Livestock impoundment, rabies vaccination, nuisance animals, abandonment, fighting bans, dangerous dog fees",
+    "first": 652,
+    "last": 702,
+    "sections": 49
+   },
+   {
+    "key": "b7",
+    "file": "b07-boating-and-fishing-rules.md",
+    "label": "Chapter 7 (second numbering). Boating and fishing rules",
+    "name": "Boating and fishing rules",
+    "about": "Fishing from bridges, boat ramps, airboats, vehicle limits, manatee protection areas, markers",
+    "first": 711,
+    "last": 733,
+    "sections": 18
+   },
+   {
+    "key": "b8",
+    "file": "b08-property-maintenance-and-code-enforcement.md",
+    "label": "Chapter 8 (second numbering). Property maintenance and code enforcement",
+    "name": "Property maintenance and code enforcement",
+    "about": "Exterior upkeep, pest control, plumbing, dangerous structures, nuisance accumulations, code board",
+    "first": 740,
+    "last": 777,
+    "sections": 37
+   },
+   {
+    "key": "b9",
+    "file": "b09-court-costs-and-surcharges.md",
+    "label": "Chapter 9 (second numbering). Court costs and surcharges",
+    "name": "Court costs and surcharges",
+    "about": "Legal aid surcharges, law library charges, traffic court costs, family law assistance",
+    "first": 778,
+    "last": 783,
+    "sections": 6
+   },
+   {
+    "key": "b11",
+    "file": "b11-flooding-emergencies-and-ambulances.md",
+    "label": "Chapter 11 (second numbering). Flooding, emergencies and ambulances",
+    "name": "Flooding, emergencies and ambulances",
+    "about": "Floodplain permits, manufactured homes, emergency declarations, emergency management, ambulance certificates",
+    "first": 791,
+    "last": 854,
+    "sections": 57
+   },
+   {
+    "key": "b12",
+    "file": "b12-volunteer-fire-department.md",
+    "label": "Chapter 12 (second numbering). Volunteer fire department",
+    "name": "Volunteer fire department",
+    "about": "Volunteer fire area of obligation, response duties, firefighter benefits, bylaws",
+    "first": 861,
+    "last": 864,
+    "sections": 4
+   },
+   {
+    "key": "b13",
+    "file": "b13-fertilizer-and-housing-assistance.md",
+    "label": "Chapter 13 (second numbering). Fertilizer and housing assistance",
+    "name": "Fertilizer and housing assistance",
+    "about": "Housing assistance trust fund, affordable housing plan, fertilizer-free zones, applicator licenses",
+    "first": 868,
+    "last": 891,
+    "sections": 20
+   },
+   {
+    "key": "b14",
+    "file": "b14-fair-housing.md",
+    "label": "Chapter 14 (second numbering). Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination ban, block busting, complaints, confidentiality, exemptions, referrals",
+    "first": 898,
+    "last": 918,
+    "sections": 20
+   },
+   {
+    "key": "b15",
+    "file": "b15-special-assessment-areas.md",
+    "label": "Chapter 15 (second numbering). Special assessment areas",
+    "name": "Special assessment areas",
+    "about": "Assessment areas, assessment liens, vacant property refunds, collection, bond obligations",
+    "first": 929,
+    "last": 976,
+    "sections": 46
+   },
+   {
+    "key": "b17",
+    "file": "b17-county-library-board.md",
+    "label": "Chapter 17 (second numbering). County library board",
+    "name": "County library board",
+    "about": "Library board members, librarian, gifts and bequests, board duties, operating rules",
+    "first": 981,
+    "last": 991,
+    "sections": 11
+   },
+   {
+    "key": "b20",
+    "file": "b20-license-penalties.md",
+    "label": "Chapter 20 (second numbering). License penalties",
+    "name": "License penalties",
+    "about": "Penalty timing, partial-year licenses, legal advertisement proof, license documentation",
+    "first": 994,
+    "last": 999,
+    "sections": 6
+   },
+   {
+    "key": "b21",
+    "file": "b21.md",
+    "label": "Chapter 21 (second numbering)",
+    "name": "",
+    "about": "Bow discharge and hunting, title loans, noise, tobacco sales to minors, fees",
+    "first": 1006,
+    "last": 1042,
+    "sections": 32
+   },
+   {
+    "key": "b23",
+    "file": "b23-county-parks-and-facilities.md",
+    "label": "Chapter 23 (second numbering). County parks and facilities",
+    "name": "County parks and facilities",
+    "about": "Park hours, alcohol ban, event permits, park fees, swimming, Lake Ellen access",
+    "first": 1050,
+    "last": 1083,
+    "sections": 15
+   },
+   {
+    "key": "b24",
+    "file": "b24-planning-and-impact-fees-1.md",
+    "label": "Chapter 24 (second numbering). Planning and impact fees (part 1 of 2)",
+    "name": "Planning and impact fees",
+    "about": "Planning agency, redevelopment trust fund, fire and correctional impact fees",
+    "part": 1,
+    "parts": 2,
+    "first": 1084,
+    "last": 1151,
+    "sections": 64
+   },
+   {
+    "key": "b24",
+    "file": "b24-planning-and-impact-fees-2.md",
+    "label": "Chapter 24 (second numbering). Planning and impact fees (part 2 of 2)",
+    "name": "Planning and impact fees",
+    "about": "Library impact fees, development fee credits, concurrency review, proportionate share mitigation, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 1152,
+    "last": 1196,
+    "sections": 43
+   },
+   {
+    "key": "b25",
+    "file": "b25-street-names-and-addresses.md",
+    "label": "Chapter 25 (second numbering). Street names and addresses",
+    "name": "Street names and addresses",
+    "about": "Road damage, street naming, address numbers, posting, penalties",
+    "first": 1201,
+    "last": 1216,
+    "sections": 15
+   },
+   {
+    "key": "b26",
+    "file": "b26-dealer-transaction-records.md",
+    "label": "Chapter 26 (second numbering). Dealer transaction records",
+    "name": "Dealer transaction records",
+    "about": "Transaction register, 15-day hold, dealings with minors, sheriff access, stock inspection",
+    "first": 1221,
+    "last": 1226,
+    "sections": 6
+   },
+   {
+    "key": "b27",
+    "file": "b27-solid-waste-and-litter.md",
+    "label": "Chapter 27 (second numbering). Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Garbage disposal, transfer containers, recycling drop-offs, hazardous waste, litter, collection contracts",
+    "first": 1233,
+    "last": 1268,
+    "sections": 31
+   },
+   {
+    "key": "b29",
+    "file": "b29-local-taxes-and-funds.md",
+    "label": "Chapter 29 (second numbering). Local taxes and funds",
+    "name": "Local taxes and funds",
+    "about": "Property tax collection, fuel tax, Crawfordville trust fund, tax exemptions, infrastructure surtax",
+    "first": 1280,
+    "last": 1346,
+    "sections": 62
+   },
+   {
+    "key": "b30",
+    "file": "b30-traffic-parking-and-golf-carts.md",
+    "label": "Chapter 30 (second numbering). Traffic, parking and golf carts",
+    "name": "Traffic, parking and golf carts",
+    "about": "Traffic surcharges, through-traffic roads, golf cart rules, no-parking zones, tow-away zones",
+    "first": 1350,
+    "last": 1369,
+    "sections": 19
+   },
+   {
+    "key": "b31",
+    "file": "b31-sewer-and-comprehensive-plan-1.md",
+    "label": "Chapter 31 (second numbering). Sewer and comprehensive plan (part 1 of 6)",
+    "name": "Sewer and comprehensive plan",
+    "about": "Sewer agreements, repairs, tap fees, delinquent bills, service cutoffs, pretreatment rules",
+    "part": 1,
+    "parts": 6,
+    "first": 1386,
+    "last": 1447,
+    "sections": 61
+   },
+   {
+    "key": "b31",
+    "file": "b31-sewer-and-comprehensive-plan-2.md",
+    "label": "Chapter 31 (second numbering). Sewer and comprehensive plan (part 2 of 6)",
+    "name": "Sewer and comprehensive plan",
+    "about": "Wastewater discharge permits, pretreatment monitoring, enforcement, sewer fees, food service",
+    "part": 2,
+    "parts": 6,
+    "first": 1448,
+    "last": 1492,
+    "sections": 45
+   },
+   {
+    "key": "b31",
+    "file": "b31-sewer-and-comprehensive-plan-3.md",
+    "label": "Chapter 31 (second numbering). Sewer and comprehensive plan (part 3 of 6)",
+    "name": "Sewer and comprehensive plan",
+    "about": "Entry and inspections, land use policies, district uses and densities, special area plans",
+    "part": 3,
+    "parts": 6,
+    "first": 1493,
+    "last": 1556,
+    "sections": 56
+   },
+   {
+    "key": "b31",
+    "file": "b31-sewer-and-comprehensive-plan-4.md",
+    "label": "Chapter 31 (second numbering). Sewer and comprehensive plan (part 4 of 6)",
+    "name": "Sewer and comprehensive plan",
+    "about": "Concurrency, housing, infrastructure, transportation, wildlife policies",
+    "part": 4,
+    "parts": 6,
+    "first": 1557,
+    "last": 1590,
+    "sections": 32
+   },
+   {
+    "key": "b31",
+    "file": "b31-sewer-and-comprehensive-plan-5.md",
+    "label": "Chapter 31 (second numbering). Sewer and comprehensive plan (part 5 of 6)",
+    "name": "Sewer and comprehensive plan",
+    "about": "Coastal, air, water, floodplain, wetland, wildlife and energy conservation policies",
+    "part": 5,
+    "parts": 6,
+    "first": 1591,
+    "last": 1609,
+    "sections": 18
+   },
+   {
+    "key": "b31",
+    "file": "b31-sewer-and-comprehensive-plan-6.md",
+    "label": "Chapter 31 (second numbering). Sewer and comprehensive plan (part 6 of 6)",
+    "name": "Sewer and comprehensive plan",
+    "about": "Recreation standards, level of service, drainage, potable water, schools, concurrency policies",
+    "part": 6,
+    "parts": 6,
+    "first": 1610,
+    "last": 1649,
+    "sections": 37
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise on a property may not exceed 65 dB(A) at neighboring homes from 7 a.m. to 9 p.m., or 55 dB(A) from 9:01 p.m. to 6:59 a.m..",
+    "sections": [
+     1031
+    ],
+    "cites": [
+     {
+      "n": 1031,
+      "name": "§ 21.064",
+      "file": "b21.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in public places. Every dog must be kept on its owner's property by fence or enclosure.",
+    "sections": [
+     680,
+     684
+    ],
+    "cites": [
+     {
+      "n": 680,
+      "name": "§ 6.077",
+      "file": "b06-animal-and-livestock-control.md"
+     },
+     {
+      "n": 684,
+      "name": "§ 6.081",
+      "file": "b06-animal-and-livestock-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls may not exceed eight feet in residential districts. Barbed wire is barred on residential lots under one acre.",
+    "sections": [
+     256
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "§ 6-6",
+      "file": "07-land-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Only household garbage may go in county transfer containers. Yard trash, appliances, tires and construction debris are illegal unless the solid waste department authorizes them.",
+    "sections": [
+     1236
+    ],
+    "cites": [
+     {
+      "n": 1236,
+      "name": "§ 27.004",
+      "file": "b27-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building work may not start until the permit is issued and its card is posted on site. Starting without a permit costs twice the regular fee.",
+    "sections": [
+     370
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 8-2",
+      "file": "07-land-development-code-6.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A code violation can bring a fine up to $500, up to 60 days in jail, or both. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     426
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 1.006",
+      "file": "b01-code-rules-and-definitions.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle in major disrepair may not sit in the open over 30 days. Junked or inoperable vehicles may not be kept on or near homes.",
+    "sections": [
+     758,
+     276
+    ],
+    "cites": [
+     {
+      "n": 758,
+      "name": "§ 8.043",
+      "file": "b08-property-maintenance-and-code-enforcement.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 6-19",
+      "file": "07-land-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Home pools need a barrier at least four feet high, with a self-closing, self-latching gate. Commercial or government pools need six-foot barriers.",
+    "sections": [
+     277
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 6-20",
+      "file": "07-land-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Residential home businesses may use up to 25 percent of the dwelling, must operate inside the house, not a shed or garage, and may employ only resident family.",
+    "sections": [
+     260
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 6-10",
+      "file": "07-land-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use only county roads the board designates by resolution. They need brakes, a mirror and a five-foot neon flag.",
+    "sections": [
+     1356,
+     1358
+    ],
+    "cites": [
+     {
+      "n": 1356,
+      "name": "§ 30.024",
+      "file": "b30-traffic-parking-and-golf-carts.md"
+     },
+     {
+      "n": 1358,
+      "name": "§ 30.026",
+      "file": "b30-traffic-parking-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In residential districts, travel, boat and hauling trailers may be parked only behind the front setback line and never lived in.",
+    "sections": [
+     276
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 6-19",
+      "file": "07-land-development-code-5.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Private garages, carports, gazebos and playhouses up to 100 square feet are allowed accessory uses. Multifamily garages may hold no more than two vehicles.",
+    "sections": [
+     251
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 6-1",
+      "file": "07-land-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs are classed as dangerous after an investigation and sworn affidavit under state law F.S. 767.12. Owners must keep them muzzled and leashed outside their enclosure.",
+    "sections": [
+     684
+    ],
+    "cites": [
+     {
+      "n": 684,
+      "name": "§ 6.081",
+      "file": "b06-animal-and-livestock-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "RV parks are allowed in CTTP travel trailer park zones, and county parks close at posted hours. Staying after closing is unlawful.",
+    "sections": [
+     206,
+     1053
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 5-36",
+      "file": "07-land-development-code-3.md"
+     },
+     {
+      "n": 1053,
+      "name": "§ 23.004",
+      "file": "b23-county-parks-and-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Code officials may condemn a structure found unsafe or unfit for occupancy, and it must then be demolished or repaired.",
+    "sections": [
+     759
+    ],
+    "cites": [
+     {
+      "n": 759,
+      "name": "§ 8.051",
+      "file": "b08-property-maintenance-and-code-enforcement.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "The Florida Building Code, adopted by reference in § 8-1, which sets the building permit and construction rules."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 5,
+   "fences": 3,
+   "noise": 9,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 15,
+   "traffic": 43,
+   "streets-and-sidewalks": 64,
+   "building-and-permits": 80,
+   "zoning": 358,
+   "housing-and-rentals": 64,
+   "nuisances": 33,
+   "home-business": 1,
+   "business-licenses": 63,
+   "alcohol-and-tobacco": 25,
+   "fire-and-fireworks": 5,
+   "signs": 9,
+   "utilities": 181,
+   "taxes-and-fees": 205,
+   "parks-and-public-property": 65,
+   "public-offenses": 50,
+   "health": 65,
+   "emergencies": 77,
+   "enforcement": 133,
+   "government": 391
+  }
+ }
+}

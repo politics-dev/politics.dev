@@ -1,0 +1,430 @@
+{
+ "us-ga-echols-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 390,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Commissioners, roads superintendent, water authority, revenue bonds, salaries",
+    "first": 24,
+    "last": 96,
+    "sections": 68
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-rules.md",
+    "label": "Chapter 1. Code adoption and rules",
+    "name": "Code adoption and rules",
+    "about": "Code citation, definitions, amendments, supplementation, penalties, severability",
+    "first": 100,
+    "last": 120,
+    "sections": 21
+   },
+   {
+    "key": "2",
+    "file": "02-government-and-meetings.md",
+    "label": "Chapter 2. Government and meetings",
+    "name": "Government and meetings",
+    "about": "Meetings, agendas, minutes, ordinances, purchasing, approved vendors",
+    "first": 138,
+    "last": 192,
+    "sections": 50
+   },
+   {
+    "key": "6",
+    "file": "06-adult-business-licenses.md",
+    "label": "Chapter 6. Adult business licenses",
+    "name": "Adult business licenses",
+    "about": "Licenses, minors, location limits, gross receipts, viewing rules, stage rules",
+    "first": 202,
+    "last": 244,
+    "sections": 43
+   },
+   {
+    "key": "10",
+    "file": "10-animals-and-dogs.md",
+    "label": "Chapter 10. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dog abandonment, restraint rules, vaccinations, impoundment, nuisance animals",
+    "first": 255,
+    "last": 288,
+    "sections": 34
+   },
+   {
+    "key": "14",
+    "file": "14-plumbing-and-tower-permits.md",
+    "label": "Chapter 14. Plumbing and tower permits",
+    "name": "Plumbing and tower permits",
+    "about": "Plumbing self-inspection, permit fees, utility connections, abandoned towers, tower sharing, landscaping",
+    "first": 297,
+    "last": 341,
+    "sections": 42
+   },
+   {
+    "key": "18",
+    "file": "18-emergency-management.md",
+    "label": "Chapter 18. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency declarations, emergency powers, curfews, volunteers, overcharging, contractor registration",
+    "first": 347,
+    "last": 369,
+    "sections": 19
+   },
+   {
+    "key": "22",
+    "file": "22-noise-control.md",
+    "label": "Chapter 22. Noise control",
+    "name": "Noise control",
+    "about": "Noise limits, horns, loudspeakers, construction, sound trucks, junked automobiles",
+    "first": 378,
+    "last": 414,
+    "sections": 36
+   },
+   {
+    "key": "26",
+    "file": "26-health-and-sanitation-rules.md",
+    "label": "Chapter 26. Health and sanitation rules",
+    "name": "Health and sanitation rules",
+    "about": "On-site sewage, food service rules, tourist court rules, penalties, citations",
+    "first": 420,
+    "last": 422,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-minimum-housing-standards.md",
+    "label": "Chapter 30. Minimum housing standards",
+    "name": "Minimum housing standards",
+    "about": "Housing permits, inspections, plumbing, heating, smoke detectors, ventilation, electrical, roofs",
+    "first": 428,
+    "last": 456,
+    "sections": 26
+   },
+   {
+    "key": "32",
+    "file": "32-disorderly-conduct.md",
+    "label": "Chapter 32. Disorderly conduct",
+    "name": "Disorderly conduct",
+    "about": "Violent or tumultuous conduct, placing others in fear, disorderly acts",
+    "first": 459,
+    "last": 459,
+    "sections": 1
+   },
+   {
+    "key": "34",
+    "file": "34-housing-authority.md",
+    "label": "Chapter 34. Housing authority",
+    "name": "Housing authority",
+    "about": "Creation, membership, terms, powers and duties, joint authority, plan amendment",
+    "first": 465,
+    "last": 479,
+    "sections": 13
+   },
+   {
+    "key": "38",
+    "file": "38-land-disturbance-permits.md",
+    "label": "Chapter 38. Land disturbance permits",
+    "name": "Land disturbance permits",
+    "about": "Land disturbing permits, site inspections, loading sites, ditches, debris removal, penalties",
+    "first": 485,
+    "last": 502,
+    "sections": 17
+   },
+   {
+    "key": "42",
+    "file": "42-litter-and-garbage.md",
+    "label": "Chapter 42. Litter and garbage",
+    "name": "Litter and garbage",
+    "about": "Solid waste plan, littering, waste disposal, transporting litter, containers, scavenging",
+    "first": 507,
+    "last": 514,
+    "sections": 7
+   },
+   {
+    "key": "46",
+    "file": "46-traffic-and-speed-rules.md",
+    "label": "Chapter 46. Traffic and speed rules",
+    "name": "Traffic and speed rules",
+    "about": "Open alcohol, speed limits, speed detection, covered loads, parking lanes",
+    "first": 518,
+    "last": 527,
+    "sections": 10
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dangerous and potentially dangerous dogs only: both must be registered. Outside a proper enclosure, they need a substantial chain or leash and a responsible person; dangerous dogs need a muzzle.",
+    "sections": [
+     270,
+     271
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 10-68",
+      "file": "10-animals-and-dogs.md"
+     },
+     {
+      "n": 271,
+      "name": "§ 10-69",
+      "file": "10-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary or unusual noise that unreasonably annoys others is unlawful, except county vehicles, night street work and noncommercial public address amplifiers. Disturbing sound devices also violate it.",
+    "sections": [
+     378,
+     381
+    ],
+    "cites": [
+     {
+      "n": 378,
+      "name": "§ 22-31",
+      "file": "22-noise-control.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 22-34",
+      "file": "22-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put authorized garbage in the container. Don't add burning material, dead animals, flammables, or large items like stoves, refrigerators, tires or tree limbs. Keep containers sanitary.",
+    "sections": [
+     512,
+     402
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 42-94",
+      "file": "42-litter-and-garbage.md"
+     },
+     {
+      "n": 402,
+      "name": "§ 22-82",
+      "file": "22-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving an unsheltered car not in safe running order for 30 days or more is a nuisance, except in licensed junkyards. Missing plate or registration is evidence of junk.",
+    "sections": [
+     407,
+     403
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 22-86",
+      "file": "22-noise-control.md"
+     },
+     {
+      "n": 403,
+      "name": "Environment",
+      "file": "22-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for a new building, or an addition or alteration costing more than $999, from the county inspection officer. Placing or moving a house or mobile home needs a permit from the county commissioners' office.",
+    "sections": [
+     306,
+     428
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 14-71",
+      "file": "14-plumbing-and-tower-permits.md"
+     },
+     {
+      "n": 428,
+      "name": "§ 30-1",
+      "file": "30-minimum-housing-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews apply only during an emergency, by county resolution setting dates and hours. They cover unincorporated areas for anyone not exempt, unless the resolution says otherwise.",
+    "sections": [
+     369
+    ],
+    "cites": [
+     {
+      "n": 369,
+      "name": "§ 18-114",
+      "file": "18-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring a fine up to $1,000, up to 180 days in jail or labor, or both. Each day it continues is a separate offense.",
+    "sections": [
+     119,
+     487
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "§ 1-19",
+      "file": "01-code-adoption-and-rules.md"
+     },
+     {
+      "n": 487,
+      "name": "§ 38-33",
+      "file": "38-land-disturbance-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Dense smoke from any fire that disturbs the public is a nuisance. Smoke is dense at Ringelmann chart number 3 or darker for more than six minutes an hour.",
+    "sections": [
+     402
+    ],
+    "cites": [
+     {
+      "n": 402,
+      "name": "§ 22-82",
+      "file": "22-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous: severely injures someone without provocation, or aggressively bites or endangers people after a potentially dangerous classification. Potentially dangerous: bites someone without provocation. Only incidents after March 31, 1989 count.",
+    "sections": [
+     260,
+     261
+    ],
+    "cites": [
+     {
+      "n": 260,
+      "name": "§ 10-61",
+      "file": "10-animals-and-dogs.md"
+     },
+     {
+      "n": 261,
+      "name": "Animals",
+      "file": "10-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Building and repair contractors working in unincorporated Echols County must register the business and pay a $50 yearly fee.",
+    "sections": [
+     367
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "§ 18-112",
+      "file": "18-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motor vehicles and trailers, including RVs, may not park in deceleration or acceleration lanes beside highways. This covers only those lanes.",
+    "sections": [
+     527
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "§ 46-36",
+      "file": "46-traffic-and-speed-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unoccupied buildings not properly whitewashed or cleansed are nuisances, as are buildings violating county fire and safety rules.",
+    "sections": [
+     402
+    ],
+    "cites": [
+     {
+      "n": 402,
+      "name": "§ 22-82",
+      "file": "22-noise-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Echols County Solid Waste Management Plan, on file with the county clerk, covering trash disposal: adopted by § 42-1."
+  ],
+  "topics": {
+   "pets-and-animals": 35,
+   "yards-and-weeds": 5,
+   "fences": 3,
+   "noise": 22,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 10,
+   "traffic": 17,
+   "streets-and-sidewalks": 18,
+   "building-and-permits": 41,
+   "zoning": 25,
+   "housing-and-rentals": 21,
+   "nuisances": 20,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 1,
+   "signs": 3,
+   "utilities": 32,
+   "taxes-and-fees": 14,
+   "parks-and-public-property": 1,
+   "public-offenses": 11,
+   "health": 10,
+   "emergencies": 19,
+   "enforcement": 29,
+   "government": 150
+  }
+ }
+}

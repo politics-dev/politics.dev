@@ -1,0 +1,533 @@
+{
+ "us-ga-sandersville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 718,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City council, elections, property tax, budget, procurement, municipal court",
+    "first": 17,
+    "last": 102,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Title 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, rules of construction, repeal effects, amendments, general penalty",
+    "first": 105,
+    "last": 112,
+    "sections": 8
+   },
+   {
+    "key": "2",
+    "file": "02-government-administration-and-personnel.md",
+    "label": "Title 2. Government administration and personnel",
+    "name": "Government administration and personnel",
+    "about": "Council meetings, elections, records, personnel rules, ethics standards",
+    "first": 120,
+    "last": 163,
+    "sections": 34
+   },
+   {
+    "key": "3",
+    "file": "03-finance-purchasing-and-taxes.md",
+    "label": "Title 3. Finance, purchasing and taxes",
+    "name": "Finance, purchasing and taxes",
+    "about": "Purchasing bids, property sales, occupation taxes, gross receipts tax, hotel tax",
+    "first": 166,
+    "last": 242,
+    "sections": 72
+   },
+   {
+    "key": "4",
+    "file": "04-police-and-fire-departments.md",
+    "label": "Title 4. Police and fire departments",
+    "name": "Police and fire departments",
+    "about": "Police and fire staffing, duties, fire prevention code, emergency powers, penalties",
+    "first": 246,
+    "last": 278,
+    "sections": 29
+   },
+   {
+    "key": "5",
+    "file": "05-streets-and-sidewalks.md",
+    "label": "Title 5. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street obstructions, sidewalk repairs, shade trees, solid waste, utility pole permits",
+    "first": 281,
+    "last": 334,
+    "sections": 51
+   },
+   {
+    "key": "6",
+    "file": "06-water-sewer-and-utilities.md",
+    "label": "Title 6. Water, sewer and utilities",
+    "name": "Water, sewer and utilities",
+    "about": "Utility connections, bills, late fees, backflow prevention, sewer permits, identity theft rules",
+    "first": 337,
+    "last": 379,
+    "sections": 41
+   },
+   {
+    "key": "7",
+    "file": "07-tree-board-and-facilities.md",
+    "label": "Title 7. Tree board and facilities",
+    "name": "Tree board and facilities",
+    "about": "Tree City USA board, group use of facilities, board duties, council review",
+    "first": 382,
+    "last": 390,
+    "sections": 8
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-zoning-codes-1.md",
+    "label": "Title 8. Building and zoning codes (part 1 of 4)",
+    "name": "Building and zoning codes",
+    "about": "Building board, unsafe buildings, building permits, gas and mechanical codes, flood rules",
+    "part": 1,
+    "parts": 4,
+    "first": 394,
+    "last": 477,
+    "sections": 74
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-zoning-codes-2.md",
+    "label": "Title 8. Building and zoning codes (part 2 of 4)",
+    "name": "Building and zoning codes",
+    "about": "Lot and yard rules, home occupations, parking, loading spaces, permitted signs",
+    "part": 2,
+    "parts": 4,
+    "first": 484,
+    "last": 545,
+    "sections": 60
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-zoning-codes-3.md",
+    "label": "Title 8. Building and zoning codes (part 3 of 4)",
+    "name": "Building and zoning codes",
+    "about": "Sign permits, nonconforming lots, zoning enforcement, appeals, landscaping, site plans, penalties",
+    "part": 3,
+    "parts": 4,
+    "first": 546,
+    "last": 607,
+    "sections": 61
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-zoning-codes-4.md",
+    "label": "Title 8. Building and zoning codes (part 4 of 4)",
+    "name": "Building and zoning codes",
+    "about": "Wetland protection, groundwater recharge rules, development permits, penalties, appeals",
+    "part": 4,
+    "parts": 4,
+    "first": 611,
+    "last": 649,
+    "sections": 36
+   },
+   {
+    "key": "9",
+    "file": "09-business-licenses.md",
+    "label": "Title 9. Business licenses",
+    "name": "Business licenses",
+    "about": "Liquor licenses, sale hours, taxicab drivers, insurance agency fees, license fees",
+    "first": 653,
+    "last": 772,
+    "sections": 104
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parades.md",
+    "label": "Title 10. Traffic and parades",
+    "name": "Traffic and parades",
+    "about": "Rules of the road, speed and parking zones, impounding vehicles, parade permits, penalties",
+    "first": 775,
+    "last": 796,
+    "sections": 21
+   },
+   {
+    "key": "11",
+    "file": "11-public-order-and-nuisances.md",
+    "label": "Title 11. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Disorderly conduct, junked vehicles, animals at large, dangerous dogs, bees, open containers",
+    "first": 799,
+    "last": 861,
+    "sections": 53
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Homes get garbage pickup twice weekly, trash at least twice weekly. Rubbish must be in containers or bundles of 50 pounds or less.",
+    "sections": [
+     298,
+     296
+    ],
+    "cites": [
+     {
+      "n": 298,
+      "name": "§ 5-2-8",
+      "file": "05-streets-and-sidewalks.md"
+     },
+     {
+      "n": 296,
+      "name": "§ 5-2-3",
+      "file": "05-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds averaging over 12 inches are a public nuisance to be abated, after at least 15 days' notice.",
+    "sections": [
+     811
+    ],
+    "cites": [
+     {
+      "n": 811,
+      "name": "§ 11-2-2",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unseemly noise near businesses or public streets is unlawful, including racing motors and disruptive horns or radios. Noise that annoys the public is a nuisance.",
+    "sections": [
+     844,
+     810
+    ],
+    "cites": [
+     {
+      "n": 844,
+      "name": "§ 11-4-1",
+      "file": "11-public-order-and-nuisances.md"
+     },
+     {
+      "n": 810,
+      "name": "§ 11-2-1",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "A dog must be leashed or in the owner's immediate control, or on the owner's property.",
+    "sections": [
+     823
+    ],
+    "cites": [
+     {
+      "n": 823,
+      "name": "§ 11-3-23",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The Animal Control Officer classifies dangerous animals after a report and mails notice. Owners need a registration certificate, a $15,000 insurance policy or bond, a proper enclosure and warning sign.",
+    "sections": [
+     841
+    ],
+    "cites": [
+     {
+      "n": 841,
+      "name": "§ 11-3-41",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked, inoperative or abandoned vehicles may not stay on private property over 30 days, unless fully inside a permanent structure or at a licensed repair or salvage business.",
+    "sections": [
+     805
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 11-1-7",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit from the zoning administrator is required before building, moving or altering any building, structure or sign. Signs over 4 square feet also need one.",
+    "sections": [
+     566,
+     548
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 8-4-117",
+      "file": "08-building-and-zoning-codes-3.md"
+     },
+     {
+      "n": 548,
+      "name": "§ 8-4-88",
+      "file": "08-building-and-zoning-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 6 feet are exempt from the building code. Outside C-1, nothing two and one-half to 10 feet may block view within 30 feet of an intersection or driveway.",
+    "sections": [
+     420,
+     506
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 8-2-15",
+      "file": "08-building-and-zoning-codes-1.md"
+     },
+     {
+      "n": 506,
+      "name": "§ 8-4-23",
+      "file": "08-building-and-zoning-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A one-story tool or storage shed up to 120 square feet is exempt from the building code. Other buildings and structures need a permit before construction.",
+    "sections": [
+     420,
+     566
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 8-2-15",
+      "file": "08-building-and-zoning-codes-1.md"
+     },
+     {
+      "n": 566,
+      "name": "§ 8-4-117",
+      "file": "08-building-and-zoning-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Residential pools must be fully enclosed by a four-foot wall or fence. Commercial pools must sit at least 20 feet from any property line.",
+    "sections": [
+     514
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "§ 8-4-31",
+      "file": "08-building-and-zoning-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Only residents may run a home business, using up to 25% of one floor, with one non-lit sign up to 2 square feet, and no outside storage or accessory buildings.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 8-4-51",
+      "file": "08-building-and-zoning-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 16 and under may not loiter in public places from 11 p.m. to 6 a.m. (midnight Fridays and Saturdays), unless with an adult or on listed errands.",
+    "sections": [
+     808
+    ],
+    "cites": [
+     {
+      "n": 808,
+      "name": "§ 11-1-10",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, refuse, trash, rubbish or other waste within city limits is unlawful. Leaves are not named.",
+    "sections": [
+     301
+    ],
+    "cites": [
+     {
+      "n": 301,
+      "name": "§ 5-2-11",
+      "file": "05-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking tobacco or other products is banned inside city-owned buildings and structures, including offices and warehouses.",
+    "sections": [
+     858
+    ],
+    "cites": [
+     {
+      "n": 858,
+      "name": "§ 11-6-1",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Occupants of improved property and owners of vacant property must keep paved sidewalks in front clean and passable, by sweeping and scraping. Snow is not named.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 5-1-5",
+      "file": "05-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings must be repaired or demolished under the Standard Unsafe Building Abatement Code. Abandoned buildings not secured against unauthorized entry are declared nuisances.",
+    "sections": [
+     416,
+     810
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 8-2-11",
+      "file": "08-building-and-zoning-codes-1.md"
+     },
+     {
+      "n": 810,
+      "name": "§ 11-2-1",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the code carry a fine up to $1,000, up to 180 days in jail or public works, or both.",
+    "sections": [
+     112
+    ],
+    "cites": [
+     {
+      "n": 112,
+      "name": "§ 1-1-8",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Motor vehicles left unattended on a public street over 24 hours are abandoned and may not stay on public property over 3 days. Boats and trailers count only if junked.",
+    "sections": [
+     805
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 11-1-7",
+      "file": "11-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Temporary sellers of goods count as transient merchants under the city code. Exempt: farm-produce sellers, individual yard sales, and certain charity solicitors.",
+    "sections": [
+     732
+    ],
+    "cites": [
+     {
+      "n": 732,
+      "name": "§ 9-4-1",
+      "file": "09-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "golf-carts",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Standard Unsafe Building Abatement Code, applied to unsafe buildings (§ 8-2-11).",
+   "FEMA Flood Insurance Study dated July 22, 2010, with its flood maps, for the floodplain rules (§ 8-3-6).",
+   "2017 Utility Accommodation Policy and Standards, for work in public rights-of-way (§ 5-4-17)."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 17,
+   "fences": 6,
+   "noise": 1,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 19,
+   "traffic": 28,
+   "streets-and-sidewalks": 48,
+   "building-and-permits": 79,
+   "zoning": 99,
+   "housing-and-rentals": 25,
+   "nuisances": 18,
+   "home-business": 1,
+   "business-licenses": 87,
+   "alcohol-and-tobacco": 67,
+   "fire-and-fireworks": 12,
+   "signs": 17,
+   "utilities": 80,
+   "taxes-and-fees": 91,
+   "parks-and-public-property": 24,
+   "public-offenses": 30,
+   "health": 19,
+   "emergencies": 33,
+   "enforcement": 85,
+   "government": 205
+  }
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "us-ga-lincolnton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 903,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, city council structure, ordinance procedure, mayor veto, budget, eminent domain",
+    "first": 22,
+    "last": 120,
+    "sections": 83
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code designation, definitions, amendments, supplementation, severability, general penalty",
+    "first": 125,
+    "last": 139,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-city-council-and-administration.md",
+    "label": "Chapter 2. City council and administration",
+    "name": "City council and administration",
+    "about": "Council election, meetings, rules, mayor powers, department duties, annual budget",
+    "first": 154,
+    "last": 192,
+    "sections": 37
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses-and-sales.md",
+    "label": "Chapter 4. Alcohol licenses and sales",
+    "name": "Alcohol licenses and sales",
+    "about": "License classes, applicant morals, annual fees, transfers, suspension, sales to minors",
+    "first": 198,
+    "last": 237,
+    "sections": 40
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, cruelty, exotic animals, dog vaccination, impoundment, redemption, fees",
+    "first": 243,
+    "last": 276,
+    "sections": 31
+   },
+   {
+    "key": "8",
+    "file": "08-building-codes-and-permits.md",
+    "label": "Chapter 8. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Fire limits, state building codes, inspections, building permits, house numbers, encroachments",
+    "first": 281,
+    "last": 300,
+    "sections": 18
+   },
+   {
+    "key": "10",
+    "file": "10-business-licenses-and-taxes.md",
+    "label": "Chapter 10. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Business license applications, renewals, employee-based occupation tax, daily licenses",
+    "first": 313,
+    "last": 371,
+    "sections": 54
+   },
+   {
+    "key": "14",
+    "file": "14-elections.md",
+    "label": "Chapter 14. Elections",
+    "name": "Elections",
+    "about": "Election officials, polling places, voter registration deadline, candidacy notices, qualifying fees",
+    "first": 379,
+    "last": 383,
+    "sections": 5
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-management.md",
+    "label": "Chapter 16. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency powers, curfews, overcharging rules, temporary dwellings, contractor registration, fees",
+    "first": 392,
+    "last": 419,
+    "sections": 25
+   },
+   {
+    "key": "18",
+    "file": "18-flood-damage-prevention.md",
+    "label": "Chapter 18. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood development permits, standards, critical facilities, site plans, stop-work orders, penalties",
+    "first": 441,
+    "last": 516,
+    "sections": 73
+   },
+   {
+    "key": "20",
+    "file": "20-fire-department-and-code.md",
+    "label": "Chapter 20. Fire department and code",
+    "name": "Fire department and code",
+    "about": "Fire chief appointment, inspectors, annual report, fire code enforcement, alarm tampering, appeals",
+    "first": 522,
+    "last": 537,
+    "sections": 15
+   },
+   {
+    "key": "24",
+    "file": "24-historic-preservation.md",
+    "label": "Chapter 24. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic district designation, commission powers, approval certificates, alterations, maintenance",
+    "first": 547,
+    "last": 590,
+    "sections": 40
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-subdivisions-and-signs-1.md",
+    "label": "Chapter 26. Zoning, subdivisions and signs (part 1 of 3)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Zoning districts, permitted uses, parking, plantings, berms, design standards, street access",
+    "part": 1,
+    "parts": 3,
+    "first": 660,
+    "last": 741,
+    "sections": 78
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-subdivisions-and-signs-2.md",
+    "label": "Chapter 26. Zoning, subdivisions and signs (part 2 of 3)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Building permits, setbacks, plat approval, public improvements, streets, drainage easements",
+    "part": 2,
+    "parts": 3,
+    "first": 743,
+    "last": 838,
+    "sections": 90
+   },
+   {
+    "key": "26",
+    "file": "26-zoning-subdivisions-and-signs-3.md",
+    "label": "Chapter 26. Zoning, subdivisions and signs (part 3 of 3)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Sign permits, real estate and vehicle signs, setbacks, zoning appeals, variances, hearings",
+    "part": 3,
+    "parts": 3,
+    "first": 839,
+    "last": 964,
+    "sections": 116
+   },
+   {
+    "key": "28",
+    "file": "28-police-department.md",
+    "label": "Chapter 28. Police department",
+    "name": "Police department",
+    "about": "Stolen and impounded property, wrecker call list, police chief, operations manual",
+    "first": 968,
+    "last": 975,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-public-order-and-nuisances.md",
+    "label": "Chapter 30. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Disorderly conduct, noise, weapons discharge, marijuana, nuisance abatement, curfew hours, property upkeep",
+    "first": 982,
+    "last": 1013,
+    "sections": 31
+   },
+   {
+    "key": "32",
+    "file": "32-clubhouse-use.md",
+    "label": "Chapter 32. Clubhouse use",
+    "name": "Clubhouse use",
+    "about": "Use of the clubhouse, rental rules, renter responsibilities",
+    "first": 1021,
+    "last": 1021,
+    "sections": 1
+   },
+   {
+    "key": "34",
+    "file": "34-downtown-development-authority.md",
+    "label": "Chapter 34. Downtown development authority",
+    "name": "Downtown development authority",
+    "about": "Declaration of need, activation, membership, organization, downtown development area",
+    "first": 1026,
+    "last": 1030,
+    "sections": 5
+   },
+   {
+    "key": "38",
+    "file": "38-garbage-and-refuse-collection.md",
+    "label": "Chapter 38. Garbage and refuse collection",
+    "name": "Garbage and refuse collection",
+    "about": "Refuse collection, roll carts, bulky items, unlawful burning, service charges, appeals",
+    "first": 1037,
+    "last": 1056,
+    "sections": 20
+   },
+   {
+    "key": "40",
+    "file": "40-streets-and-sidewalks.md",
+    "label": "Chapter 40. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk construction permits, street damage, street openings, parades, indemnification, warning devices",
+    "first": 1061,
+    "last": 1075,
+    "sections": 14
+   },
+   {
+    "key": "44",
+    "file": "44-local-taxes.md",
+    "label": "Chapter 44. Local taxes",
+    "name": "Local taxes",
+    "about": "Tax rate, due dates, delinquent collections, late penalties, dealers' fee, records",
+    "first": 1083,
+    "last": 1092,
+    "sections": 10
+   },
+   {
+    "key": "46",
+    "file": "46-traffic-and-parking.md",
+    "label": "Chapter 46. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Tracked vehicles, speed limits, speed detection, parking zones, load covers, traffic signs",
+    "first": 1097,
+    "last": 1126,
+    "sections": 22
+   },
+   {
+    "key": "48",
+    "file": "48-water-and-sewer-service.md",
+    "label": "Chapter 48. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Service disconnection, meter tampering, water and sewer rates, sewer connections, discharge limits",
+    "first": 1151,
+    "last": 1229,
+    "sections": 73
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Refuse must stay in city-approved containers, and dumping trash is banned. Collection refuse goes within 100 feet of the property line abutting the main street.",
+    "sections": [
+     1042,
+     1044
+    ],
+    "cites": [
+     {
+      "n": 1042,
+      "name": "§ 38-29",
+      "file": "38-garbage-and-refuse-collection.md"
+     },
+     {
+      "n": 1044,
+      "name": "§ 38-31",
+      "file": "38-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing or unnecessary noise is prohibited. Loud music, yelling or whistling that disturbs others is listed, especially from midnight to 7 a.m.",
+    "sections": [
+     984
+    ],
+    "cites": [
+     {
+      "n": 984,
+      "name": "§ 30-3",
+      "file": "30-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Unsupervised minors aged 16 and under may not be in public places 11 p.m. to 5 a.m. on weekdays, or midnight to 5 a.m. Fridays and Saturdays. Accompanied minors are exempt.",
+    "sections": [
+     1000
+    ],
+    "cites": [
+     {
+      "n": 1000,
+      "name": "§ 30-90",
+      "file": "30-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large at any time, and a loose dog can be impounded. These sections do not cover dog registration or leashing.",
+    "sections": [
+     270
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 6-105",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that bites or attacks a person or animal without provocation is vicious, and must be muzzled in public or on another's land. No breed ban appears in these sections.",
+    "sections": [
+     265
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "§ 6-71",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, fences and walls in required setback areas may be up to 6 feet tall above grade, except retaining walls and required screening.",
+    "sections": [
+     701,
+     704
+    ],
+    "cites": [
+     {
+      "n": 701,
+      "name": "§ 26-229",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     },
+     {
+      "n": 704,
+      "name": "§ 26-232",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass and other vegetation left so the property is unsightly, unhealthful or hazardous is a nuisance. No set height is given in these sections.",
+    "sections": [
+     1012
+    ],
+    "cites": [
+     {
+      "n": 1012,
+      "name": "§ 30-110",
+      "file": "30-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning construction or demolition debris is banned even with owner permission, and burning solid waste is banned in any manner.",
+    "sections": [
+     1050
+    ],
+    "cites": [
+     {
+      "n": 1050,
+      "name": "§ 38-37",
+      "file": "38-garbage-and-refuse-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Before construction, excavation, moving or alteration, a building permit must be posted on the property during the work. Manufactured homes need one from city hall.",
+    "sections": [
+     674,
+     751
+    ],
+    "cites": [
+     {
+      "n": 674,
+      "name": "§ 26-54",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     },
+     {
+      "n": 751,
+      "name": "§ 26-466",
+      "file": "26-zoning-subdivisions-and-signs-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Family members may run a business entirely inside the home, such as a barbershop or beauty shop run by up to two residents, or teaching up to three pupils.",
+    "sections": [
+     717,
+     716
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "§ 26-322",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     },
+     {
+      "n": 716,
+      "name": "§ 26-321",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned, unfit or unsafe buildings are declared public nuisances. The municipal court can order the owner to repair or demolish within a set time.",
+    "sections": [
+     1005,
+     1007
+    ],
+    "cites": [
+     {
+      "n": 1005,
+      "name": "§ 30-103",
+      "file": "30-public-order-and-nuisances.md"
+     },
+     {
+      "n": 1007,
+      "name": "§ 30-105",
+      "file": "30-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations may bring a fine up to $1,000, up to 90 days in jail or street work, or both. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 1-13",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Anyone who peddles, solicits or canvasses in the city must pay a registration fee set by council and get an identification card from the police chief.",
+    "sections": [
+     369
+    ],
+    "cites": [
+     {
+      "n": 369,
+      "name": "§ 10-192",
+      "file": "10-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales are banned for a home above a first-floor business in C-1 or C-2 districts.",
+    "sections": [
+     692
+    ],
+    "cites": [
+     {
+      "n": 692,
+      "name": "§ 26-171",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Above a first-floor business in C-1 or C-2 districts, daily or weekly boarding rooms are banned; only full-time renter or owner-occupied units are allowed.",
+    "sections": [
+     692
+    ],
+    "cites": [
+     {
+      "n": 692,
+      "name": "§ 26-171",
+      "file": "26-zoning-subdivisions-and-signs-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "FEMA flood insurance study and maps, adopted by reference (§ 18-25).",
+   "State Department of Transportation street standards for accepting new streets, adopted by reference (§ 40-6)."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 9,
+   "fences": 6,
+   "noise": 1,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 22,
+   "traffic": 23,
+   "streets-and-sidewalks": 55,
+   "building-and-permits": 101,
+   "zoning": 225,
+   "housing-and-rentals": 33,
+   "nuisances": 23,
+   "home-business": 6,
+   "business-licenses": 65,
+   "alcohol-and-tobacco": 43,
+   "fire-and-fireworks": 18,
+   "signs": 54,
+   "utilities": 121,
+   "taxes-and-fees": 75,
+   "parks-and-public-property": 6,
+   "public-offenses": 28,
+   "health": 18,
+   "emergencies": 65,
+   "enforcement": 101,
+   "government": 179
+  }
+ }
+}

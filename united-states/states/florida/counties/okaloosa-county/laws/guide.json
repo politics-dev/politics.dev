@@ -1,0 +1,758 @@
+{
+ "us-fl-okaloosa-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1963,
+  "filter": false,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, original 1991 publication, numbering system",
+    "first": 31,
+    "last": 33,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions-and-penalties.md",
+    "label": "Chapter 1. General provisions and penalties",
+    "name": "General provisions and penalties",
+    "about": "Code citation, rules of construction, severability, general penalty, camping ban",
+    "first": 45,
+    "last": 63,
+    "sections": 19
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-buildings.md",
+    "label": "Chapter 2. County government and buildings",
+    "name": "County government and buildings",
+    "about": "Public building conduct, property acquisition, corrections department, voluntary separation incentive program",
+    "first": 75,
+    "last": 109,
+    "sections": 33
+   },
+   {
+    "key": "3",
+    "file": "03-airport-rules-and-fees.md",
+    "label": "Chapter 3. Airport rules and fees",
+    "name": "Airport rules and fees",
+    "about": "Airport conduct, aircraft operations, gates, fueling, landing fees, customer facility charges",
+    "first": 119,
+    "last": 155,
+    "sections": 33
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales.md",
+    "label": "Chapter 4. Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcoholic beverage definitions and times of sale",
+    "first": 158,
+    "last": 159,
+    "sections": 2
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Pet rules, rabies vaccination, animal bites, feeding birds, lighting standards",
+    "first": 165,
+    "last": 234,
+    "sections": 47
+   },
+   {
+    "key": "6",
+    "file": "06-building-code-and-permits-1.md",
+    "label": "Chapter 6. Building code and permits (part 1 of 3)",
+    "name": "Building code and permits",
+    "about": "Wind-borne debris rules, building permits, manufactured buildings, termite certificates, submittal documents",
+    "part": 1,
+    "parts": 3,
+    "first": 235,
+    "last": 299,
+    "sections": 56
+   },
+   {
+    "key": "6",
+    "file": "06-building-code-and-permits-2.md",
+    "label": "Chapter 6. Building code and permits (part 2 of 3)",
+    "name": "Building code and permits",
+    "about": "Building fees, inspections, certificates of occupancy, appeals board, unsafe buildings, contractor certificates",
+    "part": 2,
+    "parts": 3,
+    "first": 300,
+    "last": 352,
+    "sections": 50
+   },
+   {
+    "key": "6",
+    "file": "06-building-code-and-permits-3.md",
+    "label": "Chapter 6. Building code and permits (part 3 of 3)",
+    "name": "Building code and permits",
+    "about": "Contractor discipline, business tax receipts, building board, flood zone construction, insurance",
+    "part": 3,
+    "parts": 3,
+    "first": 353,
+    "last": 415,
+    "sections": 57
+   },
+   {
+    "key": "8",
+    "file": "08-stormwater-utility.md",
+    "label": "Chapter 8. Stormwater utility",
+    "name": "Stormwater utility",
+    "about": "Utility fees, bonds, illegal connections, discharge bans, spill reporting, penalties",
+    "first": 425,
+    "last": 461,
+    "sections": 37
+   },
+   {
+    "key": "9",
+    "file": "09-emergencies-and-price-gouging.md",
+    "label": "Chapter 9. Emergencies and price gouging",
+    "name": "Emergencies and price gouging",
+    "about": "Local emergencies, price gouging ban, water use limits, curfews",
+    "first": 466,
+    "last": 481,
+    "sections": 15
+   },
+   {
+    "key": "10",
+    "file": "10-fire-prevention-and-inspections.md",
+    "label": "Chapter 10. Fire prevention and inspections",
+    "name": "Fire prevention and inspections",
+    "about": "Fire codes, inspections and fees, hydrants, construction fire protection, beach fires, permits",
+    "first": 486,
+    "last": 499,
+    "sections": 11
+   },
+   {
+    "key": "11",
+    "file": "11-nuisances-and-solid-waste-1.md",
+    "label": "Chapter 11. Nuisances and solid waste (part 1 of 2)",
+    "name": "Nuisances and solid waste",
+    "about": "Nuisance abatement, noise measurement, loads on vehicles, residential trash collection, registration",
+    "part": 1,
+    "parts": 2,
+    "first": 530,
+    "last": 613,
+    "sections": 77
+   },
+   {
+    "key": "11",
+    "file": "11-nuisances-and-solid-waste-2.md",
+    "label": "Chapter 11. Nuisances and solid waste (part 2 of 2)",
+    "name": "Nuisances and solid waste",
+    "about": "Code enforcement liens, biosolids disposal, assessment rolls, housing trust fund",
+    "part": 2,
+    "parts": 2,
+    "first": 614,
+    "last": 687,
+    "sections": 67
+   },
+   {
+    "key": "12",
+    "file": "12-business-licenses-and-permits-1.md",
+    "label": "Chapter 12. Business licenses and permits (part 1 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Business licenses, adult establishment rules, vendors on public land, minors, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 702,
+    "last": 788,
+    "sections": 80
+   },
+   {
+    "key": "12",
+    "file": "12-business-licenses-and-permits-2.md",
+    "label": "Chapter 12. Business licenses and permits (part 2 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Vehicle towing, immobilizing, tow fees, boat rental permits, insurance",
+    "part": 2,
+    "parts": 2,
+    "first": 789,
+    "last": 810,
+    "sections": 22
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Obscene material, convenience store security, tattooing and body piercing, telephone certificates, false alarms",
+    "first": 820,
+    "last": 852,
+    "sections": 29
+   },
+   {
+    "key": "16",
+    "file": "16-beaches-parks-and-waterways.md",
+    "label": "Chapter 16. Beaches, parks and waterways",
+    "name": "Beaches, parks and waterways",
+    "about": "No-wake zones, beach vehicles, beach vendors, special events, weddings, park hours",
+    "first": 857,
+    "last": 874,
+    "sections": 17
+   },
+   {
+    "key": "17",
+    "file": "17.md",
+    "label": "Chapter 17",
+    "name": "",
+    "about": "Underground utilities, local planning agency, street names, building numbering, advisory committees, funding",
+    "first": 888,
+    "last": 923,
+    "sections": 33
+   },
+   {
+    "key": "18",
+    "file": "18-surplus-county-property.md",
+    "label": "Chapter 18. Surplus county property",
+    "name": "Surplus county property",
+    "about": "Selling surplus property, disposal methods, appraisals, real estate acquisition, eminent domain",
+    "first": 927,
+    "last": 937,
+    "sections": 11
+   },
+   {
+    "key": "19",
+    "file": "19.md",
+    "label": "Chapter 19",
+    "name": "",
+    "about": "Road damage, road bonds, vessel exclusion zones, floating structures, boating-restricted areas",
+    "first": 944,
+    "last": 972,
+    "sections": 28
+   },
+   {
+    "key": "20",
+    "file": "20-local-taxes-and-exemptions.md",
+    "label": "Chapter 20. Local taxes and exemptions",
+    "name": "Local taxes and exemptions",
+    "about": "Senior homestead exemption, tourist tax, gas tax, transportation fund, economic exemption",
+    "first": 1000,
+    "last": 1074,
+    "sections": 70
+   },
+   {
+    "key": "21",
+    "file": "21-parking-and-abandoned-vehicles.md",
+    "label": "Chapter 21. Parking and abandoned vehicles",
+    "name": "Parking and abandoned vehicles",
+    "about": "Parking limits, towing, fines, golf cart use, abandoned and nuisance vehicle removal",
+    "first": 1080,
+    "last": 1112,
+    "sections": 32
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-1.md",
+    "label": "Chapter 24. Land development and utilities (part 1 of 14)",
+    "name": "Land development and utilities",
+    "about": "Water and sewer rates, customer deposits, late charges, reclaimed water, fire hydrant meters",
+    "part": 1,
+    "parts": 14,
+    "first": 1140,
+    "last": 1180,
+    "sections": 40
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-2.md",
+    "label": "Chapter 24. Land development and utilities (part 2 of 14)",
+    "name": "Land development and utilities",
+    "about": "Sewer discharge limits, industrial users, interceptors, unauthorized connections, sewer construction standards",
+    "part": 2,
+    "parts": 14,
+    "first": 1182,
+    "last": 1235,
+    "sections": 53
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-3.md",
+    "label": "Chapter 24. Land development and utilities (part 3 of 14)",
+    "name": "Land development and utilities",
+    "about": "Fire district boards, elections, funding, fire marshal, air gap criteria",
+    "part": 3,
+    "parts": 14,
+    "first": 1236,
+    "last": 1407,
+    "sections": 100
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-4.md",
+    "label": "Chapter 24. Land development and utilities (part 4 of 14)",
+    "name": "Land development and utilities",
+    "about": "Benefit unit assessments in Mathis Lane, Lake Pippin and Sylvania Heights",
+    "part": 4,
+    "parts": 14,
+    "first": 1412,
+    "last": 1570,
+    "sections": 118
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-5.md",
+    "label": "Chapter 24. Land development and utilities (part 5 of 14)",
+    "name": "Land development and utilities",
+    "about": "Special district boards, officers, meetings, powers, audits, penalties",
+    "part": 5,
+    "parts": 14,
+    "first": 1572,
+    "last": 1727,
+    "sections": 113
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-6.md",
+    "label": "Chapter 24. Land development and utilities (part 6 of 14)",
+    "name": "Land development and utilities",
+    "about": "Special district services, annual assessments, public hearings, assessment rolls, collection methods",
+    "part": 6,
+    "parts": 14,
+    "first": 1728,
+    "last": 1850,
+    "sections": 122
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-7.md",
+    "label": "Chapter 24. Land development and utilities (part 7 of 14)",
+    "name": "Land development and utilities",
+    "about": "Development orders, planned unit developments, review procedures, permit revocation, setback adjustments",
+    "part": 7,
+    "parts": 14,
+    "first": 1851,
+    "last": 1933,
+    "sections": 78
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-8.md",
+    "label": "Chapter 24. Land development and utilities (part 8 of 14)",
+    "name": "Land development and utilities",
+    "about": "Zoning districts, permitted uses, special exceptions, bulk rules, cluster subdivisions",
+    "part": 8,
+    "parts": 14,
+    "first": 1934,
+    "last": 2050,
+    "sections": 108
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-9.md",
+    "label": "Chapter 24. Land development and utilities (part 9 of 14)",
+    "name": "Land development and utilities",
+    "about": "Alcohol and medical marijuana rules, cemeteries, airports, tall structures, landfills",
+    "part": 9,
+    "parts": 14,
+    "first": 2052,
+    "last": 2127,
+    "sections": 72
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-10.md",
+    "label": "Chapter 24. Land development and utilities (part 10 of 14)",
+    "name": "Land development and utilities",
+    "about": "Coastal flood zones, fill and grading, tanks, wellhead protection, phased construction",
+    "part": 10,
+    "parts": 14,
+    "first": 2128,
+    "last": 2184,
+    "sections": 56
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-11.md",
+    "label": "Chapter 24. Land development and utilities (part 11 of 14)",
+    "name": "Land development and utilities",
+    "about": "Subdivision plats, road design, private streets, driveway permits, parking, concurrency",
+    "part": 11,
+    "parts": 14,
+    "first": 2185,
+    "last": 2257,
+    "sections": 65
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-12.md",
+    "label": "Chapter 24. Land development and utilities (part 12 of 14)",
+    "name": "Land development and utilities",
+    "about": "Parking, landscaping, protected trees, screening, stormwater, erosion control, drainage, fees",
+    "part": 12,
+    "parts": 14,
+    "first": 2258,
+    "last": 2333,
+    "sections": 75
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-13.md",
+    "label": "Chapter 24. Land development and utilities (part 13 of 14)",
+    "name": "Land development and utilities",
+    "about": "Temporary use permits, mines and borrow pits, on-site signs, noise limits",
+    "part": 13,
+    "parts": 14,
+    "first": 2334,
+    "last": 2410,
+    "sections": 72
+   },
+   {
+    "key": "24",
+    "file": "24-land-development-and-utilities-14.md",
+    "label": "Chapter 24. Land development and utilities (part 14 of 14)",
+    "name": "Land development and utilities",
+    "about": "Litter rules, planning commission, board of adjustment appeals, nonconforming uses, nepotism",
+    "part": 14,
+    "parts": 14,
+    "first": 2412,
+    "last": 2480,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, on single-family lots of at least one-fifth acre: up to four chickens, plus three per extra fifth acre. No roosters outside AA and RR districts. Birds stay in an enclosed coop at night.",
+    "sections": [
+     2078
+    ],
+    "cites": [
+     {
+      "n": 2078,
+      "name": "§ 2.21.05",
+      "file": "24-land-development-and-utilities-9.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, dogs and cats must be leashed by a competent person, kept under a responsible person's control, or kept in a vehicle, enclosure or carrier.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 5-28",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud, disturbing noise is barred. From 10 p.m. to 7 a.m., playing music or other sound that disturbs others is barred, as is such sound on public property, except permitted county events.",
+    "sections": [
+     2407,
+     2406
+    ],
+    "cites": [
+     {
+      "n": 2407,
+      "name": "§ 2",
+      "file": "24-land-development-and-utilities-13.md"
+     },
+     {
+      "n": 2406,
+      "name": "§ 1",
+      "file": "24-land-development-and-utilities-13.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences may be up to eight feet tall in any zoning district. Barbed wire, razor wire and chicken wire are banned in residential districts.",
+    "sections": [
+     2078
+    ],
+    "cites": [
+     {
+      "n": 2078,
+      "name": "§ 2.21.05",
+      "file": "24-land-development-and-utilities-9.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Storage sheds are allowed in all districts. In residential districts they must sit in the side or rear yard. Vehicles, RVs, mobile homes and truck trailers cannot be used as sheds.",
+    "sections": [
+     2078
+    ],
+    "cites": [
+     {
+      "n": 2078,
+      "name": "§ 2.21.05",
+      "file": "24-land-development-and-utilities-9.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is needed before building, enlarging, altering, moving or demolishing a structure, or doing regulated electrical, gas, mechanical or plumbing work. Starting first adds a 100 percent fee.",
+    "sections": [
+     324,
+     272
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "§ 6-134",
+      "file": "06-building-code-and-permits-2.md"
+     },
+     {
+      "n": 272,
+      "name": "§ 105",
+      "file": "06-building-code-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Single-family curbside carts are collected twice a week, and yard trash once a week. Carts go within three feet of the pavement edge and cannot exceed 250 pounds with contents.",
+    "sections": [
+     587
+    ],
+    "cites": [
+     {
+      "n": 587,
+      "name": "§ 11-191",
+      "file": "11-nuisances-and-solid-waste-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses may have up to two non-resident workers, must stay secondary to the home, show at most one flat sign of two square feet, and need county planning approval first.",
+    "sections": [
+     2078,
+     2470
+    ],
+    "cites": [
+     {
+      "n": 2078,
+      "name": "§ 2.21.05",
+      "file": "24-land-development-and-utilities-9.md"
+     },
+     {
+      "n": 2470,
+      "name": "F",
+      "file": "24-land-development-and-utilities-14.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools are allowed in any zoning district. They must comply with Florida Statute chapter 515, the Florida Building Code and the Standard Swimming Pool Code.",
+    "sections": [
+     2078,
+     2221
+    ],
+    "cites": [
+     {
+      "n": 2078,
+      "name": "§ 2.21.05",
+      "file": "24-land-development-and-utilities-9.md"
+     },
+     {
+      "n": 2221,
+      "name": "§ 6.02.01",
+      "file": "24-land-development-and-utilities-11.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On private property, a vehicle visible from a road that lacks a current tag or looks inoperable is barred unless garaged, behind a six-foot opaque fence, or specifically covered.",
+    "sections": [
+     1102
+    ],
+    "cites": [
+     {
+      "n": 1102,
+      "name": "(1) Location on private property",
+      "file": "21-parking-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use only designated county roads in Lake Lorraine, Shalimar and parts of Fort Walton Beach, in daylight, on roads posted 25 mph or less.",
+    "sections": [
+     1093,
+     1094
+    ],
+    "cites": [
+     {
+      "n": 1093,
+      "name": "§ 21-60.1",
+      "file": "21-parking-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 1094,
+      "name": "§ 21-60.2",
+      "file": "21-parking-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping or sleeping outdoors on county streets, sidewalks or rights-of-way is barred unless the county designates the area. A registered, insured car lawfully parked is excluded.",
+    "sections": [
+     945
+    ],
+    "cites": [
+     {
+      "n": 945,
+      "name": "§ 19-2",
+      "file": "19.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in county parks, beaches and other recreation areas in unincorporated Okaloosa County.",
+    "sections": [
+     861
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 16-43",
+      "file": "16-beaches-parks-and-waterways.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog classified as dangerous under Florida law pays a $100 yearly registration and must stay in a secure enclosure. An unprovoked bite brings a $100 fine.",
+    "sections": [
+     171,
+     170
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 5-27",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 170,
+      "name": "§ 5-26",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are abated under the 2006 International Property Maintenance Code, as amended by the county.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 116",
+      "file": "06-building-code-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews are set only during a declared local state of emergency, by the county board or its designee with the sheriff. They may restrict movement, standing and parking.",
+    "sections": [
+     480
+    ],
+    "cites": [
+     {
+      "n": 480,
+      "name": "§ 9-46",
+      "file": "09-emergencies-and-price-gouging.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section sets its own penalty, violators face a fine up to $500, up to 60 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     54
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "§ 1-10",
+      "file": "01-general-provisions-and-penalties.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Okaloosa County Land Development Code, which sets zoning districts, setbacks and bulk rules: referred to in § 6.10.05.",
+   "Florida Building Code and National Electrical Code, with county amendments: adopted in § 6-135."
+  ],
+  "topics": {
+   "pets-and-animals": 44,
+   "yards-and-weeds": 60,
+   "fences": 8,
+   "noise": 28,
+   "trash-and-burning": 51,
+   "parking-and-vehicles": 43,
+   "traffic": 78,
+   "streets-and-sidewalks": 81,
+   "building-and-permits": 214,
+   "zoning": 406,
+   "housing-and-rentals": 69,
+   "nuisances": 42,
+   "home-business": 3,
+   "business-licenses": 167,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 79,
+   "signs": 25,
+   "utilities": 340,
+   "taxes-and-fees": 409,
+   "parks-and-public-property": 117,
+   "public-offenses": 45,
+   "health": 50,
+   "emergencies": 68,
+   "enforcement": 202,
+   "government": 509
+  }
+ }
+}

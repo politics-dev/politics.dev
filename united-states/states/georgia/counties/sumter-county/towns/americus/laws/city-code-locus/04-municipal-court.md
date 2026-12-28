@@ -1,0 +1,129 @@
+---
+code: us-ga-americus/code
+place: us-ga-americus
+chapter: "Chapter 4. Municipal court"
+sections: "98-104"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_7435bf7143087e4c30d5e6f9"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 4. Municipal court
+
+[United States](../../../../../../../../README.md) › [Georgia](../../../../../../README.md) › [Sumter County, GA](../../../../README.md) › [Americus, GA](../../README.md) › [All chapters](README.md) › **Chapter 4. Municipal court**
+
+Court creation, judge, convening, jurisdiction, certiorari, court rules
+
+7 sections. The law starts [below the list](#98): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 4-101 Municipal court creation; name](#98) | Creates the Municipal Court of the City of Americus. |
+| [§ 4-102 Judge of municipal court](#99) | Municipal judges must be 21, Georgia bar members with two years of practice, appointed yearly and removable by council. |
+| [Charter](#100) | Judges are appointed each year starting January 1, are paid by ordinance, and take an oath before the mayor. |
+| [§ 4-103 Convening](#101) | The municipal court meets at regular intervals set by its chief judge. |
+| [§ 4-104 Jurisdiction; powers](#102) | Municipal court punishes violations of the charter and city ordinances, with fines up to $1,000.00 or six months imprisonment. |
+| [§ 4-105 Certiorari](#103) | Municipal court criminal and ordinance rulings can be reviewed by a Sumter County Superior Court judge through certiorari. |
+| [§ 4-106 Rules for court](#104) | The municipal judge may make court rules, filed with the city clerk and open to public inspection. |
+
+<!-- section us-ga-americus/code/98 -->
+<a name="98"></a>
+
+## Sec. 4-101. Municipal court creation; name.
+
+<sub>[us-ga-americus/code/98](#98)</sub>
+
+There shall be a court to be known as the Municipal Court of the City of Americus.
+
+<!-- section us-ga-americus/code/99 -->
+<a name="99"></a>
+
+## Sec. 4-102. Judge of municipal court.
+
+<sub>[us-ga-americus/code/99](#99)</sub>
+
+(a) Municipal court shall be presided over by a chief judge and such part-time, full-time, or stand-by judges as shall be provided by ordinance. The method of selection and terms of such judge or judges shall be provided by this Charter.
+
+(b) No person shall be qualified or eligible to serve as a judge on the municipal court unless he or she shall have attained the age of 21 years, shall be a member of the State Bar of Georgia, and shall have been engaged in the practice of law for at least two years prior to the date of
+
+<!-- section us-ga-americus/code/100 -->
+<a name="100"></a>
+
+## CHARTER
+
+<sub>[us-ga-americus/code/100](#100)</sub>
+
+appointment. All judges shall be appointed by the city council annually for a term beginning on January 1 of each year. Such judge or judges may be appointed to succeed themselves in the discretion of the mayor and city council.
+
+(c) The compensation of the judge or judges shall be fixed by ordinance.
+
+(d) Any judge or judges shall serve at the pleasure of the city council and may be removed by a majority vote of the members of the city council.
+
+(e) Before assuming office, each judge shall take an oath, given by the mayor, that he will honestly and faithfully discharge the duties of his office to the best of his ability and without fear, favor, or partiality. The oath shall be entered upon the minutes of the city council as provided in this Charter.
+
+<!-- section us-ga-americus/code/101 -->
+<a name="101"></a>
+
+## Sec. 4-103. Convening.
+
+<sub>[us-ga-americus/code/101](#101)</sub>
+
+The municipal court shall be convened at regular intervals as may be established by order of the chief judge thereof.
+
+<!-- section us-ga-americus/code/102 -->
+<a name="102"></a>
+
+## Sec. 4-104. Jurisdiction; powers.
+
+<sub>[us-ga-americus/code/102](#102)</sub>
+
+(a) The municipal court shall try and punish violations of this Charter, all city ordinances, and such other violations as provided by law.
+
+(b) The municipal court shall have the authority to punish those in its presence for contempt, provided that such punishment shall not exceed a fine of $200.00 or ten days in jail.
+
+(c) The municipal court may fix punishment for offenses within its jurisdiction not exceeding a fine of $1,000.00 or imprisonment for six months or both such fine and imprisonment or may fix punishment by fine, imprisonment, or alternative sentencing as now or hereafter provided by law.
+
+(d) The municipal court shall have authority to establish a schedule of fees to defray the cost of operation and the city shall be entitled to reimbursement of the actual cost of meals, transportation, and caretaking of prisoners bound over to superior courts for violation of state law.
+
+(e) The municipal court shall have authority to establish bail and recognizances to ensure the presence of those charged with violations before said court and shall have discretionary authority to accept cash or personal or real property as surety for the appearance of persons charged with violations. Whenever any person shall give bail for his appearance and shall fail to appear at the time fixed for trial, his bond shall be forfeited by the judge presiding at such time and an execution shall be issued thereon by serving the defendant and his sureties with a rule nisi at least two days before a hearing on the rule nisi. In the event that cash or property is accepted in lieu of bond for security for the appearance of a defendant at trial, and if such defendant fails to appear at the time and place fixed for trial, the cash so deposited shall be on
+
+order of the judge declared forfeited to the city, or the property so deposited shall have a lien against it for the value forfeited, which lien shall be enforceable in the same manner and to the same extent as a lien for city property taxes.
+
+(f) The municipal court shall have the same authority as superior courts to compel the production of evidence in the possession of any party; to enforce obedience to its orders, judgments, and sentences; and to administer such oaths as are necessary.
+
+(g) The municipal court may compel the presence of all parties necessary to a proper disposal of each case by the issuance of summonses, subpoenas, and warrants which may be served as executed by any officer as authorized by this Charter or by law.
+
+(h) Each judge of the municipal court shall be authorized to issue warrants for the arrest of persons charged with offenses against any ordinance of the city, and each judge of the municipal court shall have the same authority as a magistrate of the state to issue warrants for offenses against state laws committed within the city.
+
+(i) The municipal court is specifically vested with all the jurisdiction and powers throughout the geographic area of this city granted by law to municipal courts and particularly by such laws as authorize the abatement of nuisances and prosecution of traffic violations.
+
+(j) Wherever, upon the trial of any case in the municipal court, it is determined by the judge that any pistol, shotgun, rifle, or other firearm has been used by the owner thereof, or with the owner's consent, illegally, and that the firearm is not needed as evidence in any other court, the judge is authorized and empowered, in his or her sole discretion, either to order the firearm impounded for a definite or indefinite time, as he or she may prescribe, or to adjudge the firearm to be a nuisance and to condemn it as such, as being opposed to the peace, good order, and safety of the city and its citizens. All firearms which are ordered impounded by the judge shall be held in safekeeping by the city police department to await the further order of the judge. In all cases in which firearms are condemned by the judge, the judge is authorized to dispose of the firearms in any manner authorized by ordinance.
+
+(k) Whenever, upon the trial of any case in the municipal court, it is determined by the judge that moneys or other things of value have been used, or were intended to be used, for illegal gambling purposes, then the judge of municipal court shall have the power and authority, and it shall be the judge's duty, to forfeit such moneys or things of value as being used contrary to the peace, order, and good morals of the city and shall order the same to be vested in the city, and such shall be paid to the finance director of the city by the chief of police to be placed in the general fund of the city.
+
+(l) A judge of the municipal court shall have the power and authority to revoke or suspend any privileged license as provided in the license and tax ordinance of the city, whenever, upon the trial of any case in the municipal court, it is determined by the judge of the court that a violation of any regulation or ordinance of the city has occurred.
+
+(Ord. No. O-04-12-33, 12-16-2004)
+
+<!-- section us-ga-americus/code/103 -->
+<a name="103"></a>
+
+## Sec. 4-105. Certiorari.
+
+<sub>[us-ga-americus/code/103](#103)</sub>
+
+The right of certiorari from the decision and judgment of the municipal court shall exist in all criminal cases and ordinance violation cases, and such certiorari shall be obtained under the sanction of a judge of the Superior Court of Sumter County, under the laws of the State of Georgia regulating the granting and issuance of writs of certiorari.
+
+<!-- section us-ga-americus/code/104 -->
+<a name="104"></a>
+
+## Sec. 4-106. Rules for court.
+
+<sub>[us-ga-americus/code/104](#104)</sub>
+
+The judge shall have full power and authority to make reasonable rules and regulations necessary and proper to secure the efficient and successful administration of the municipal court; provided, however, that the city council may adopt in part or in toto the rules and regulations applicable to superior courts. The rules and regulations made or adopted shall be filed with the city clerk, shall be available for public inspection, and, upon request, a copy shall be furnished to all defendants in municipal court proceedings.
+
+---

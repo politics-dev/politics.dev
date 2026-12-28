@@ -1,0 +1,1028 @@
+{
+ "us-fl-hernando-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 2956,
+  "filter": false,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code adoption ordinances, port authority, law libraries, salt water fishing",
+    "first": 90,
+    "last": 141,
+    "sections": 29
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, rules of construction, repeal, jurisdiction, general penalty, supplementation",
+    "first": 147,
+    "last": 158,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-purchasing-1.md",
+    "label": "Chapter 2. Administration and purchasing (part 1 of 2)",
+    "name": "Administration and purchasing",
+    "about": "Clerk duties, civil penalties, enforcement procedures, special master hearings, notices to appear",
+    "part": 1,
+    "parts": 2,
+    "first": 182,
+    "last": 234,
+    "sections": 51
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-purchasing-2.md",
+    "label": "Chapter 2. Administration and purchasing (part 2 of 2)",
+    "name": "Administration and purchasing",
+    "about": "Chief procurement officer, bidding rules, county property sales, local preference, protests",
+    "part": 2,
+    "parts": 2,
+    "first": 235,
+    "last": 268,
+    "sections": 32
+   },
+   {
+    "key": "3",
+    "file": "03-airport-rules-1.md",
+    "label": "Chapter 3. Airport rules (part 1 of 2)",
+    "name": "Airport rules",
+    "about": "Airport leases, minimum operating standards, flying clubs, aircraft sales, enforcement",
+    "part": 1,
+    "parts": 2,
+    "first": 285,
+    "last": 330,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-airport-rules-2.md",
+    "label": "Chapter 3. Airport rules (part 2 of 2)",
+    "name": "Airport rules",
+    "about": "Airport conduct, fire safety, hazardous materials, ground traffic, fees and penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 331,
+    "last": 339,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-possession.md",
+    "label": "Chapter 4. Alcohol sales and possession",
+    "name": "Alcohol sales and possession",
+    "about": "Weeki Wachee River possession ban, sale hours, open containers",
+    "first": 343,
+    "last": 346,
+    "sections": 3
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Rabies vaccination, animal bites, dangerous dog registry, cruelty, impoundment, trap-neuter program",
+    "first": 366,
+    "last": 415,
+    "sections": 48
+   },
+   {
+    "key": "7",
+    "file": "07-boats-and-waterways.md",
+    "label": "Chapter 7. Boats and waterways",
+    "name": "Boats and waterways",
+    "about": "Restricted speed zones, mooring rules, vessel operation, unlawful discharges, nuisance vessels",
+    "first": 429,
+    "last": 478,
+    "sections": 48
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-and-contractors-1.md",
+    "label": "Chapter 8. Building code and contractors (part 1 of 4)",
+    "name": "Building code and contractors",
+    "about": "Contractor licensing, registration, building permits, fees, citations, special master hearings",
+    "part": 1,
+    "parts": 4,
+    "first": 483,
+    "last": 529,
+    "sections": 24
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-and-contractors-2.md",
+    "label": "Chapter 8. Building code and contractors (part 2 of 4)",
+    "name": "Building code and contractors",
+    "about": "Contractor certificates, appeals, building code adoption, mechanical and fire codes, existing structures",
+    "part": 2,
+    "parts": 4,
+    "first": 530,
+    "last": 587,
+    "sections": 55
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-and-contractors-3.md",
+    "label": "Chapter 8. Building code and contractors (part 3 of 4)",
+    "name": "Building code and contractors",
+    "about": "Manufactured building relocation, permits, construction documents, asbestos, termite notices, temporary power",
+    "part": 3,
+    "parts": 4,
+    "first": 588,
+    "last": 660,
+    "sections": 69
+   },
+   {
+    "key": "8",
+    "file": "08-building-code-and-contractors-4.md",
+    "label": "Chapter 8. Building code and contractors (part 4 of 4)",
+    "name": "Building code and contractors",
+    "about": "Inspections, flood hazard areas, unsafe structures, sinkhole permits, docks and boat slips",
+    "part": 4,
+    "parts": 4,
+    "first": 661,
+    "last": 725,
+    "sections": 54
+   },
+   {
+    "key": "9",
+    "file": "09-debt-collection.md",
+    "label": "Chapter 9. Debt collection",
+    "name": "Debt collection",
+    "about": "Debt collection agencies, compromising delinquencies, collection cost recovery and fees",
+    "first": 732,
+    "last": 734,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-trees-landscaping-and-districts-1.md",
+    "label": "Chapter 10. Trees, landscaping and districts (part 1 of 2)",
+    "name": "Trees, landscaping and districts",
+    "about": "Landscaping rules, land clearing permits, tree preservation, planting, buffers",
+    "part": 1,
+    "parts": 2,
+    "first": 740,
+    "last": 800,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-trees-landscaping-and-districts-2.md",
+    "label": "Chapter 10. Trees, landscaping and districts (part 2 of 2)",
+    "name": "Trees, landscaping and districts",
+    "about": "Spring Ridge district boundaries, board of supervisors, district powers, financing",
+    "part": 2,
+    "parts": 2,
+    "first": 801,
+    "last": 895,
+    "sections": 91
+   },
+   {
+    "key": "11",
+    "file": "11-court-costs-and-surcharges.md",
+    "label": "Chapter 11. Court costs and surcharges",
+    "name": "Court costs and surcharges",
+    "about": "Law enforcement training costs, teen court and drug court costs, traffic surcharges",
+    "first": 897,
+    "last": 931,
+    "sections": 29
+   },
+   {
+    "key": "12",
+    "file": "12-fire-prevention-code.md",
+    "label": "Chapter 12. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire code adoption, fire hazard abatement, open burning, fire service assessments and liens",
+    "first": 959,
+    "last": 1038,
+    "sections": 61
+   },
+   {
+    "key": "13",
+    "file": "13-floodplain-management.md",
+    "label": "Chapter 13. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain rules, variances, coastal construction, fill limits, retaining walls, decks",
+    "first": 1054,
+    "last": 1142,
+    "sections": 88
+   },
+   {
+    "key": "14",
+    "file": "14-solid-waste-and-garbage-1.md",
+    "label": "Chapter 14. Solid waste and garbage (part 1 of 2)",
+    "name": "Solid waste and garbage",
+    "about": "Garbage collection franchises, commercial licenses, disposal assessments, special waste, liens",
+    "part": 1,
+    "parts": 2,
+    "first": 1155,
+    "last": 1208,
+    "sections": 53
+   },
+   {
+    "key": "14",
+    "file": "14-solid-waste-and-garbage-2.md",
+    "label": "Chapter 14. Solid waste and garbage (part 2 of 2)",
+    "name": "Solid waste and garbage",
+    "about": "Interim collection assessments, unit creation, acts prohibited, penalties, lien provisions",
+    "part": 2,
+    "parts": 2,
+    "first": 1209,
+    "last": 1231,
+    "sections": 22
+   },
+   {
+    "key": "15",
+    "file": "15-assessments-and-enforcement.md",
+    "label": "Chapter 15. Assessments and enforcement",
+    "name": "Assessments and enforcement",
+    "about": "Assessment rolls, surcharges, public convenience certificates, property enforcement, mortgagee registry",
+    "first": 1250,
+    "last": 1335,
+    "sections": 81
+   },
+   {
+    "key": "16",
+    "file": "16-housing-finance-and-fair-housing.md",
+    "label": "Chapter 16. Housing finance and fair housing",
+    "name": "Housing finance and fair housing",
+    "about": "Housing finance authority, bonds, county housing assistance program, fair housing complaints",
+    "first": 1344,
+    "last": 1393,
+    "sections": 49
+   },
+   {
+    "key": "17",
+    "file": "17-public-library-rules.md",
+    "label": "Chapter 17. Public library rules",
+    "name": "Public library rules",
+    "about": "Library fines, damaged property, library cards, county library system, advisory committee",
+    "first": 1395,
+    "last": 1404,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-adult-businesses-and-pawnbrokers-1.md",
+    "label": "Chapter 18. Adult businesses and pawnbrokers (part 1 of 2)",
+    "name": "Adult businesses and pawnbrokers",
+    "about": "Adult business registration, license fees, inspections, revocation, appeals, adult motels",
+    "part": 1,
+    "parts": 2,
+    "first": 1418,
+    "last": 1450,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18-adult-businesses-and-pawnbrokers-2.md",
+    "label": "Chapter 18. Adult businesses and pawnbrokers (part 2 of 2)",
+    "name": "Adult businesses and pawnbrokers",
+    "about": "Nude model studios, public nudity, explicit films, pawnshop records, stolen goods",
+    "part": 2,
+    "parts": 2,
+    "first": 1451,
+    "last": 1488,
+    "sections": 37
+   },
+   {
+    "key": "19",
+    "file": "19-mining-operations.md",
+    "label": "Chapter 19. Mining operations",
+    "name": "Mining operations",
+    "about": "Mining plan approvals, setbacks and buffers, blasting limits, inspections, penalties, appeals",
+    "first": 1491,
+    "last": 1515,
+    "sections": 25
+   },
+   {
+    "key": "20",
+    "file": "20-parking-and-vehicles.md",
+    "label": "Chapter 20. Parking and vehicles",
+    "name": "Parking and vehicles",
+    "about": "Abandoned vehicle removal, parking enforcement, disabled parking, truck routes, civil penalties",
+    "first": 1526,
+    "last": 1562,
+    "sections": 34
+   },
+   {
+    "key": "21",
+    "file": "21-public-conduct-and-noise-1.md",
+    "label": "Chapter 21. Public conduct and noise (part 1 of 2)",
+    "name": "Public conduct and noise",
+    "about": "Canal fishing, garage sales, bus benches, newspaper boxes, nudity in bars",
+    "part": 1,
+    "parts": 2,
+    "first": 1579,
+    "last": 1628,
+    "sections": 43
+   },
+   {
+    "key": "21",
+    "file": "21-public-conduct-and-noise-2.md",
+    "label": "Chapter 21. Public conduct and noise (part 2 of 2)",
+    "name": "Public conduct and noise",
+    "about": "Sound level limits, vehicle noise, cleanup costs, hurricane evacuation, sex offender limits",
+    "part": 2,
+    "parts": 2,
+    "first": 1629,
+    "last": 1670,
+    "sections": 39
+   },
+   {
+    "key": "22",
+    "file": "22-county-parks-rules.md",
+    "label": "Chapter 22. County parks rules",
+    "name": "County parks rules",
+    "about": "Park conduct, boating and docks, camping, horseback riding, pets, vending, firearms, fishing",
+    "first": 1676,
+    "last": 1730,
+    "sections": 52
+   },
+   {
+    "key": "23",
+    "file": "23-impact-fees-and-growth-rules-1.md",
+    "label": "Chapter 23. Impact fees and growth rules (part 1 of 4)",
+    "name": "Impact fees and growth rules",
+    "about": "Fire, EMS and school impact fees, payment, exemptions, appeals",
+    "part": 1,
+    "parts": 4,
+    "first": 1733,
+    "last": 1810,
+    "sections": 69
+   },
+   {
+    "key": "23",
+    "file": "23-impact-fees-and-growth-rules-2.md",
+    "label": "Chapter 23. Impact fees and growth rules (part 2 of 4)",
+    "name": "Impact fees and growth rules",
+    "about": "Parks and roads impact fees, fee districts, refunds, exemptions, surcharge",
+    "part": 2,
+    "parts": 4,
+    "first": 1811,
+    "last": 1867,
+    "sections": 55
+   },
+   {
+    "key": "23",
+    "file": "23-impact-fees-and-growth-rules-3.md",
+    "label": "Chapter 23. Impact fees and growth rules (part 3 of 4)",
+    "name": "Impact fees and growth rules",
+    "about": "I-75 corridor rules, addresses and street names, tree protection, buffers, concurrency certificates",
+    "part": 3,
+    "parts": 4,
+    "first": 1868,
+    "last": 1939,
+    "sections": 70
+   },
+   {
+    "key": "23",
+    "file": "23-impact-fees-and-growth-rules-4.md",
+    "label": "Chapter 23. Impact fees and growth rules (part 4 of 4)",
+    "name": "Impact fees and growth rules",
+    "about": "Concurrency requirements, available capacity, moratorium, enforcement, special magistrate hearings",
+    "part": 4,
+    "parts": 4,
+    "first": 1940,
+    "last": 2018,
+    "sections": 75
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-1.md",
+    "label": "Chapter 24. Road paving assessments (part 1 of 10)",
+    "name": "Road paving assessments",
+    "about": "Frontage roads, right-of-way signs, road improvement contracts, unit creation, assessments",
+    "part": 1,
+    "parts": 10,
+    "first": 2293,
+    "last": 2364,
+    "sections": 68
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-2.md",
+    "label": "Chapter 24. Road paving assessments (part 2 of 10)",
+    "name": "Road paving assessments",
+    "about": "Findings, administration, governing body, unit creation, assessment liens",
+    "part": 2,
+    "parts": 10,
+    "first": 2365,
+    "last": 2466,
+    "sections": 97
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-3.md",
+    "label": "Chapter 24. Road paving assessments (part 3 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, unit creation, findings, administration",
+    "part": 3,
+    "parts": 10,
+    "first": 2467,
+    "last": 2568,
+    "sections": 95
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-4.md",
+    "label": "Chapter 24. Road paving assessments (part 4 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, unit creation, findings, administration",
+    "part": 4,
+    "parts": 10,
+    "first": 2569,
+    "last": 2669,
+    "sections": 95
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-5.md",
+    "label": "Chapter 24. Road paving assessments (part 5 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, unit creation, findings, budget and millage",
+    "part": 5,
+    "parts": 10,
+    "first": 2670,
+    "last": 2766,
+    "sections": 96
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-6.md",
+    "label": "Chapter 24. Road paving assessments (part 6 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, unit creation, findings, administration",
+    "part": 6,
+    "parts": 10,
+    "first": 2767,
+    "last": 2884,
+    "sections": 96
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-7.md",
+    "label": "Chapter 24. Road paving assessments (part 7 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, unit creation, findings, administration",
+    "part": 7,
+    "parts": 10,
+    "first": 2885,
+    "last": 3004,
+    "sections": 96
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-8.md",
+    "label": "Chapter 24. Road paving assessments (part 8 of 10)",
+    "name": "Road paving assessments",
+    "about": "Hancock Lake Road and Eider Avenue paving units, assessment liens, governing body",
+    "part": 8,
+    "parts": 10,
+    "first": 3005,
+    "last": 3124,
+    "sections": 96
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-9.md",
+    "label": "Chapter 24. Road paving assessments (part 9 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, findings, unit creation, administration",
+    "part": 9,
+    "parts": 10,
+    "first": 3125,
+    "last": 3215,
+    "sections": 85
+   },
+   {
+    "key": "24",
+    "file": "24-road-paving-assessments-10.md",
+    "label": "Chapter 24. Road paving assessments (part 10 of 10)",
+    "name": "Road paving assessments",
+    "about": "Assessment liens, governing body, roads and bridges, unit creation, administration",
+    "part": 10,
+    "parts": 10,
+    "first": 3216,
+    "last": 3288,
+    "sections": 68
+   },
+   {
+    "key": "25",
+    "file": "25-sign-rules.md",
+    "label": "Chapter 25. Sign rules",
+    "name": "Sign rules",
+    "about": "Sign permits, illumination, billboards, temporary and election signs, home occupation signs",
+    "first": 3290,
+    "last": 3322,
+    "sections": 33
+   },
+   {
+    "key": "26",
+    "file": "26-subdivision-plats.md",
+    "label": "Chapter 26. Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Plat approval, blocks, stormwater, homeowners associations, water and sewer systems, neighborhood parks",
+    "first": 3333,
+    "last": 3383,
+    "sections": 47
+   },
+   {
+    "key": "27",
+    "file": "27-local-taxes.md",
+    "label": "Chapter 27. Local taxes",
+    "name": "Local taxes",
+    "about": "Local option gas taxes, communications services tax, infrastructure sales surtax",
+    "first": 3395,
+    "last": 3447,
+    "sections": 48
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-1.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 1 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Septage receiving, water supply facilities, water connections, utility enforcement, penalties",
+    "part": 1,
+    "parts": 8,
+    "first": 3485,
+    "last": 3578,
+    "sections": 86
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-2.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 2 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Water meters, water and sewer rates, wellhead protection, sinkholes, pollution registration",
+    "part": 2,
+    "parts": 8,
+    "first": 3579,
+    "last": 3633,
+    "sections": 54
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-3.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 3 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Utility rates, stormwater management program, illicit discharges, inspections, structural controls",
+    "part": 3,
+    "parts": 8,
+    "first": 3634,
+    "last": 3692,
+    "sections": 55
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-4.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 4 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Water conservation, fertilizer timing, reclaimed water rates, cross-connection control, liability",
+    "part": 4,
+    "parts": 8,
+    "first": 3693,
+    "last": 3753,
+    "sections": 59
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-5.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 5 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Zoning definitions, land use classes, nonconforming uses, communication towers, performance bonds",
+    "part": 5,
+    "parts": 8,
+    "first": 3754,
+    "last": 3775,
+    "sections": 21
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-6.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 6 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Parking ratios, driveways, environmental standards, sexually oriented business rules, signs",
+    "part": 6,
+    "parts": 8,
+    "first": 3776,
+    "last": 3793,
+    "sections": 16
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-7.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 7 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Zoning district uses, lot dimensions, commercial, industrial and planned development districts",
+    "part": 7,
+    "parts": 8,
+    "first": 3794,
+    "last": 3823,
+    "sections": 27
+   },
+   {
+    "key": "28",
+    "file": "28-utilities-zoning-and-stormwater-8.md",
+    "label": "Chapter 28. Utilities, zoning and stormwater (part 8 of 8)",
+    "name": "Utilities, zoning and stormwater",
+    "about": "Zoning permits, certificates of use, variances, appeals, special exceptions, board of adjustment",
+    "part": 8,
+    "parts": 8,
+    "first": 3824,
+    "last": 3861,
+    "sections": 38
+   },
+   {
+    "key": "b21",
+    "file": "b21-zoning-amendments-and-airports.md",
+    "label": "Chapter 21 (second numbering). Zoning amendments and airports",
+    "name": "Zoning amendments and airports",
+    "about": "Zoning amendment petitions, public notices, planned developments, airport height rules, enforcement",
+    "first": 3862,
+    "last": 4080,
+    "sections": 56
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside containers go out after 6 p.m. the day before pickup, by 6 a.m. on pickup day, within 6 feet of the road. Up to 45 gallons each, with close-fitting lids.",
+    "sections": [
+     1177
+    ],
+    "cites": [
+     {
+      "n": 1177,
+      "name": "(2) Placement of solid waste containers",
+      "file": "14-solid-waste-and-garbage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: 4 feet max in front yards, 8 in side and rear. Rear fences on waterfront, golf or common areas: 4 feet. Front fences must be 25% open.",
+    "sections": [
+     765
+    ],
+    "cites": [
+     {
+      "n": 765,
+      "name": "§ 10-55",
+      "file": "10-trees-landscaping-and-districts-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats 4 months or older need a county license. Off the owner's property, dogs must wear a current tag and be leashed under direct control.",
+    "sections": [
+     379,
+     381
+    ],
+    "cites": [
+     {
+      "n": 379,
+      "name": "§ 6-22",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 6-24",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned or inoperable vehicles on private property must be hidden from the road and neighbors, or be at a licensed repair business. A missing plate or registration is evidence of abandonment.",
+    "sections": [
+     1532,
+     1534
+    ],
+    "cites": [
+     {
+      "n": 1532,
+      "name": "§ 20-18",
+      "file": "20-parking-and-vehicles.md"
+     },
+     {
+      "n": 1534,
+      "name": "§ 20-20",
+      "file": "20-parking-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs Florida Forest Service approval. Campfires of yard debris or untreated wood are allowed if attended and smothered. Burning trash or garbage is banned; leaves need a burning permit.",
+    "sections": [
+     969,
+     1161
+    ],
+    "cites": [
+     {
+      "n": 969,
+      "name": "§ 12-24",
+      "file": "12-fire-prevention-code.md"
+     },
+     {
+      "n": 1161,
+      "name": "§ 14-20",
+      "file": "14-solid-waste-and-garbage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales in unincorporated residential areas may run 4 times a year, up to 3 days each, 8 a.m. to 4 p.m. Up to four families may share one sale.",
+    "sections": [
+     1580
+    ],
+    "cites": [
+     {
+      "n": 1580,
+      "name": "§ 21-2",
+      "file": "21-public-conduct-and-noise-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Backyard chickens: residential districts except multifamily, with a permit. Four chickens max, no roosters or ducks; predator-proof coop, no free range. Coops over 100 square feet need a building permit.",
+    "sections": [
+     3853
+    ],
+    "cites": [
+     {
+      "n": 3853,
+      "name": "C. Conditional use permits allowable with…",
+      "file": "28-utilities-zoning-and-stormwater-8.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In residential districts, accessory buildings sit 5 feet from side and rear lot lines. One detached building per parcel, plus one site-built garage; over 200 square feet, max 400.",
+    "sections": [
+     3797,
+     3806
+    ],
+    "cites": [
+     {
+      "n": 3797,
+      "name": "(4) Dimension and area regulations. The…",
+      "file": "28-utilities-zoning-and-stormwater-7.md"
+     },
+     {
+      "n": 3806,
+      "name": "(b) Minimum lot width at building line: The…",
+      "file": "28-utilities-zoning-and-stormwater-7.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits follow the county code and the Florida Building Code. Work in a flood hazard area needs a floodplain permit. Request a final inspection within 10 days of finishing.",
+    "sections": [
+     516,
+     1076
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 8-35",
+      "file": "08-building-code-and-contractors-1.md"
+     },
+     {
+      "n": 1076,
+      "name": "§ 13-23",
+      "file": "13-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In R-4 districts, pools and screened enclosures in side or rear yards must sit at least 5 feet from side and rear property lines. Only R-4 rules are shown here.",
+    "sections": [
+     3807
+    ],
+    "cites": [
+     {
+      "n": 3807,
+      "name": "H. R-4 Residential District",
+      "file": "28-utilities-zoning-and-stormwater-7.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation is a special exception use in residential zones, so it needs county approval. One unlit sign up to 6 square feet is allowed.",
+    "sections": [
+     3315,
+     3807
+    ],
+    "cites": [
+     {
+      "n": 3315,
+      "name": "§ 25.5-17",
+      "file": "25-sign-rules.md"
+     },
+     {
+      "n": 3807,
+      "name": "H. R-4 Residential District",
+      "file": "28-utilities-zoning-and-stormwater-7.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Parks: no unreasonably loud noise and no amplified sound unless a special events permit allows it. Vehicle stereos on private property may not be plainly audible 100 feet away.",
+    "sections": [
+     1688,
+     1632
+    ],
+    "cites": [
+     {
+      "n": 1688,
+      "name": "§ 22-13",
+      "file": "22-county-parks-rules.md"
+     },
+     {
+      "n": 1632,
+      "name": "§ 21-137",
+      "file": "21-public-conduct-and-noise-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in county parks and on adjacent public lands or highways unless the county administrator approves in writing. Public displays need a permit from the zoning department.",
+    "sections": [
+     1696,
+     1464
+    ],
+    "cites": [
+     {
+      "n": 1696,
+      "name": "§ 22-21",
+      "file": "22-county-parks-rules.md"
+     },
+     {
+      "n": 1464,
+      "name": "§ 18-124",
+      "file": "18-adult-businesses-and-pawnbrokers-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs follow Florida's statute. Animal control investigates reported incidents and interviews the owner before classifying a dog. Owners must license it, microchip or tattoo it, and report bites.",
+    "sections": [
+     400,
+     402
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 6-51",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 402,
+      "name": "§ 6-53",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The county adopts a code to eliminate unsafe buildings, and its building official issues notices ordering violations to stop. Noncompliance can lead to court action and a misdemeanor.",
+    "sections": [
+     700,
+     701
+    ],
+    "cites": [
+     {
+      "n": 700,
+      "name": "§ 8-136",
+      "file": "08-building-code-and-contractors-4.md"
+     },
+     {
+      "n": 701,
+      "name": "§ 8-137",
+      "file": "08-building-code-and-contractors-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Under several chapters, violations are misdemeanors: fines up to $500, up to 60 days jail, or both. Each incident or day counts as a separate offense.",
+    "sections": [
+     438,
+     1604,
+     459
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "§ 7-24",
+      "file": "07-boats-and-waterways.md"
+     },
+     {
+      "n": 1604,
+      "name": "§ 21-39",
+      "file": "21-public-conduct-and-noise-1.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 7-99",
+      "file": "07-boats-and-waterways.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The only curfew shown: during a declared local emergency, the county may bar persons from public streets, parks and places. It covers everyone, not just minors.",
+    "sections": [
+     1647
+    ],
+    "cites": [
+     {
+      "n": 1647,
+      "name": "§ 21-204",
+      "file": "21-public-conduct-and-noise-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Florida Building Code, which sets when a building permit is needed: adopted by § 8-35.",
+   "Florida Administrative Code chapters 51-2 and 62-256 on open burning: adopted by § 12-24."
+  ],
+  "topics": {
+   "pets-and-animals": 59,
+   "yards-and-weeds": 64,
+   "fences": 10,
+   "noise": 16,
+   "trash-and-burning": 71,
+   "parking-and-vehicles": 43,
+   "traffic": 57,
+   "streets-and-sidewalks": 534,
+   "building-and-permits": 252,
+   "zoning": 377,
+   "housing-and-rentals": 82,
+   "nuisances": 56,
+   "home-business": 4,
+   "business-licenses": 180,
+   "alcohol-and-tobacco": 22,
+   "fire-and-fireworks": 70,
+   "signs": 40,
+   "utilities": 495,
+   "taxes-and-fees": 712,
+   "parks-and-public-property": 183,
+   "public-offenses": 62,
+   "health": 130,
+   "emergencies": 133,
+   "enforcement": 301,
+   "government": 1049
+  }
+ }
+}

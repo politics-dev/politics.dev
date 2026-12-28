@@ -1,0 +1,846 @@
+{
+ "us-ga-hall-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1673,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Title, chapter and section numbering, adopting resolution",
+    "first": 49,
+    "last": 55,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, interpretation, computation of time, violations and penalties, magistrate authority",
+    "first": 66,
+    "last": 87,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-1.md",
+    "label": "Title 2. County administration (part 1 of 2)",
+    "name": "County administration",
+    "about": "Parks and facility rules, emergency management, volunteers, affirmative action, harassment complaints",
+    "part": 1,
+    "parts": 2,
+    "first": 90,
+    "last": 189,
+    "sections": 92
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-2.md",
+    "label": "Title 2. County administration (part 2 of 2)",
+    "name": "County administration",
+    "about": "Ethics board, land bank, elections board, insurance defense, disclosure rules",
+    "part": 2,
+    "parts": 2,
+    "first": 193,
+    "last": 246,
+    "sections": 49
+   },
+   {
+    "key": "3",
+    "file": "03-purchasing-taxes-and-impact-fees-1.md",
+    "label": "Title 3. Purchasing, taxes and impact fees (part 1 of 2)",
+    "name": "Purchasing, taxes and impact fees",
+    "about": "Procurement rules, source selection, contracts, specifications, public tax hearings, tax collection",
+    "part": 1,
+    "parts": 2,
+    "first": 250,
+    "last": 299,
+    "sections": 47
+   },
+   {
+    "key": "3",
+    "file": "03-purchasing-taxes-and-impact-fees-2.md",
+    "label": "Title 3. Purchasing, taxes and impact fees (part 2 of 2)",
+    "name": "Purchasing, taxes and impact fees",
+    "about": "Development impact fees, fee calculation, credits, refunds, appeals, violations",
+    "part": 2,
+    "parts": 2,
+    "first": 300,
+    "last": 365,
+    "sections": 57
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Title 4. Animal control",
+    "name": "Animal control",
+    "about": "Dog control officer, rabies vaccination, dangerous animals, animal abuse, sterilization, livestock impoundment",
+    "first": 369,
+    "last": 429,
+    "sections": 61
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes-1.md",
+    "label": "Title 5. Business licenses and taxes (part 1 of 4)",
+    "name": "Business licenses and taxes",
+    "about": "Occupation tax, regulatory fees, license applications, revocation, background checks",
+    "part": 1,
+    "parts": 4,
+    "first": 433,
+    "last": 492,
+    "sections": 56
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes-2.md",
+    "label": "Title 5. Business licenses and taxes (part 2 of 4)",
+    "name": "Business licenses and taxes",
+    "about": "Adult establishment licenses, fees, suspension and revocation, hours, lighting, prohibited conduct",
+    "part": 2,
+    "parts": 4,
+    "first": 495,
+    "last": 531,
+    "sections": 36
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes-3.md",
+    "label": "Title 5. Business licenses and taxes (part 3 of 4)",
+    "name": "Business licenses and taxes",
+    "about": "Alcohol license rules, wine tastings, brew pubs, excise taxes, brown bagging",
+    "part": 3,
+    "parts": 4,
+    "first": 532,
+    "last": 575,
+    "sections": 39
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-taxes-4.md",
+    "label": "Title 5. Business licenses and taxes (part 4 of 4)",
+    "name": "Business licenses and taxes",
+    "about": "Peddler and solicitation permits, zones for establishments, minors, regulatory fees, appeals",
+    "part": 4,
+    "parts": 4,
+    "first": 576,
+    "last": 648,
+    "sections": 69
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-1.md",
+    "label": "Title 8. Health and sanitation (part 1 of 3)",
+    "name": "Health and sanitation",
+    "about": "Solid waste landfill rules, sanitary contractor licenses, haulers, tire disposal, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 653,
+    "last": 751,
+    "sections": 88
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-2.md",
+    "label": "Title 8. Health and sanitation (part 2 of 3)",
+    "name": "Health and sanitation",
+    "about": "Biomedical waste, loud noises, fireworks licenses, smoking limits, in rem property complaints",
+    "part": 2,
+    "parts": 3,
+    "first": 753,
+    "last": 831,
+    "sections": 72
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation-3.md",
+    "label": "Title 8. Health and sanitation (part 3 of 3)",
+    "name": "Health and sanitation",
+    "about": "Litter bans, construction site litter, sewage lot sizes, false alarm rules",
+    "part": 3,
+    "parts": 3,
+    "first": 833,
+    "last": 866,
+    "sections": 30
+   },
+   {
+    "key": "9",
+    "file": "09-open-containers-in-vehicles.md",
+    "label": "Title 9. Open containers in vehicles",
+    "name": "Open containers in vehicles",
+    "about": "Open container possession, operator and passenger rules, exemptions, penalties",
+    "first": 869,
+    "last": 874,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-speed-zones-and-traffic.md",
+    "label": "Title 10. Speed zones and traffic",
+    "name": "Speed zones and traffic",
+    "about": "Speed zones, truck routes, road signs, bridge jumping ban, towing, penalties",
+    "first": 877,
+    "last": 981,
+    "sections": 87
+   },
+   {
+    "key": "12",
+    "file": "12-roads-driveways-and-utilities.md",
+    "label": "Title 12. Roads, driveways and utilities",
+    "name": "Roads, driveways and utilities",
+    "about": "Structure numbers, road abandonment, road design standards, common driveways, utility permits",
+    "first": 985,
+    "last": 1068,
+    "sections": 78
+   },
+   {
+    "key": "13",
+    "file": "13-sewers-and-wastewater-1.md",
+    "label": "Title 13. Sewers and wastewater (part 1 of 3)",
+    "name": "Sewers and wastewater",
+    "about": "Sewer connections, industrial discharge limits, pretreatment, wastewater permits, sampling, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 1072,
+    "last": 1107,
+    "sections": 33
+   },
+   {
+    "key": "13",
+    "file": "13-sewers-and-wastewater-2.md",
+    "label": "Title 13. Sewers and wastewater (part 2 of 3)",
+    "name": "Sewers and wastewater",
+    "about": "Wastewater charges, tapping and connection fees, user charges, industrial enforcement, penalties",
+    "part": 2,
+    "parts": 3,
+    "first": 1108,
+    "last": 1146,
+    "sections": 34
+   },
+   {
+    "key": "13",
+    "file": "13-sewers-and-wastewater-3.md",
+    "label": "Title 13. Sewers and wastewater (part 3 of 3)",
+    "name": "Sewers and wastewater",
+    "about": "Reuse system design, outdoor watering limits, private wastewater, franchise applications",
+    "part": 3,
+    "parts": 3,
+    "first": 1147,
+    "last": 1182,
+    "sections": 33
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-housing-codes.md",
+    "label": "Title 15. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Building and fire codes, manufactured homes, housing code, vacant property registry",
+    "first": 1186,
+    "last": 1223,
+    "sections": 34
+   },
+   {
+    "key": "b1",
+    "file": "b01-zoning-ordinance.md",
+    "label": "Title 1 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning authority, official zoning map, district establishment, transition rules, prior approvals",
+    "first": 1234,
+    "last": 1247,
+    "sections": 13
+   },
+   {
+    "key": "b2",
+    "file": "b02-zoning-ordinance.md",
+    "label": "Title 2 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Density and frontage measurements, lot standards, yards, floor area, building height",
+    "first": 1248,
+    "last": 1258,
+    "sections": 10
+   },
+   {
+    "key": "b3",
+    "file": "b03-zoning-ordinance.md",
+    "label": "Title 3 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Agricultural districts, intent, uses, dimensional standards, overlay compliance",
+    "first": 1259,
+    "last": 1269,
+    "sections": 9
+   },
+   {
+    "key": "b4",
+    "file": "b04-zoning-ordinance.md",
+    "label": "Title 4 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Residential districts, multifamily, manufactured home parks, open space, site design",
+    "first": 1270,
+    "last": 1322,
+    "sections": 31
+   },
+   {
+    "key": "b5",
+    "file": "b05-zoning-ordinance.md",
+    "label": "Title 5 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Mixed-use, business and industrial district standards",
+    "first": 1323,
+    "last": 1367,
+    "sections": 22
+   },
+   {
+    "key": "b6",
+    "file": "b06-zoning-ordinance.md",
+    "label": "Title 6 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Planned residential development rezoning, applications, architecture, signs, site standards, groundwater",
+    "first": 1368,
+    "last": 1410,
+    "sections": 38
+   },
+   {
+    "key": "b7",
+    "file": "b07-zoning-ordinance-1.md",
+    "label": "Title 7 (second numbering). Zoning ordinance (part 1 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Use tables, accessory and temporary uses, household living, parks, utilities, telecom towers",
+    "part": 1,
+    "parts": 2,
+    "first": 1412,
+    "last": 1438,
+    "sections": 24
+   },
+   {
+    "key": "b7",
+    "file": "b07-zoning-ordinance-2.md",
+    "label": "Title 7 (second numbering). Zoning ordinance (part 2 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Adult establishments, event facilities, light industry, farm wineries, swimming pools, food trucks",
+    "part": 2,
+    "parts": 2,
+    "first": 1440,
+    "last": 1507,
+    "sections": 64
+   },
+   {
+    "key": "b8",
+    "file": "b08-zoning-ordinance.md",
+    "label": "Title 8 (second numbering). Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Parking standards, fences and walls, buffers, signs, tree replacement, fuel sales",
+    "first": 1508,
+    "last": 1600,
+    "sections": 83
+   },
+   {
+    "key": "b9",
+    "file": "b09-subdivision-and-street-design.md",
+    "label": "Title 9 (second numbering). Subdivision and street design",
+    "name": "Subdivision and street design",
+    "about": "Street design, pavement width, curbs and gutters, utilities, road maintenance acceptance",
+    "first": 1601,
+    "last": 1725,
+    "sections": 122
+   },
+   {
+    "key": "b10",
+    "file": "b10-flood-and-stormwater-rules-1.md",
+    "label": "Title 10 (second numbering). Flood and stormwater rules (part 1 of 2)",
+    "name": "Flood and stormwater rules",
+    "about": "Floodplain permits, inspections, penalties, boundaries, management plans",
+    "part": 1,
+    "parts": 2,
+    "first": 1726,
+    "last": 1740,
+    "sections": 15
+   },
+   {
+    "key": "b10",
+    "file": "b10-flood-and-stormwater-rules-2.md",
+    "label": "Title 10 (second numbering). Flood and stormwater rules (part 2 of 2)",
+    "name": "Flood and stormwater rules",
+    "about": "Flood hazard reduction, stormwater permits, stream buffers, spill notices, maintenance agreements",
+    "part": 2,
+    "parts": 2,
+    "first": 1741,
+    "last": 1794,
+    "sections": 52
+   },
+   {
+    "key": "b11",
+    "file": "b11-zoning-administration-and-appeals.md",
+    "label": "Title 11 (second numbering). Zoning administration and appeals",
+    "name": "Zoning administration and appeals",
+    "about": "Planning commission, zoning and subdivision fees, nonconforming uses, appeals, violations, penalties",
+    "first": 1795,
+    "last": 1819,
+    "sections": 23
+   },
+   {
+    "key": "b12",
+    "file": "b12-zoning-definitions.md",
+    "label": "Title 12 (second numbering). Zoning definitions",
+    "name": "Zoning definitions",
+    "about": "Rules of interpretation, defined zoning terms, customary meanings, tense rules",
+    "first": 1820,
+    "last": 1821,
+    "sections": 2
+   },
+   {
+    "key": "b200",
+    "file": "b200-sanitary-sewer-board.md",
+    "label": "Title 200 (second numbering). Sanitary sewer board",
+    "name": "Sanitary sewer board",
+    "about": "Board creation, terms, sewer jurisdiction, police powers, revenue bonds, tax-exempt properties",
+    "first": 1825,
+    "last": 1902,
+    "sections": 68
+   },
+   {
+    "key": "b300",
+    "file": "b300-unincorporated-business-taxes.md",
+    "label": "Title 300 (second numbering). Unincorporated business taxes",
+    "name": "Unincorporated business taxes",
+    "about": "Business and occupational license taxes, fees, exemptions for unincorporated businesses",
+    "first": 1905,
+    "last": 1905,
+    "sections": 1
+   },
+   {
+    "key": "b400",
+    "file": "b400-referendum-procedures.md",
+    "label": "Title 400 (second numbering). Referendum procedures",
+    "name": "Referendum procedures",
+    "about": "How referendums are called, notice, conduct, cost",
+    "first": 1908,
+    "last": 1933,
+    "sections": 25
+   },
+   {
+    "key": "b500",
+    "file": "b500-state-tax-apportionment.md",
+    "label": "Title 500 (second numbering). State tax apportionment",
+    "name": "State tax apportionment",
+    "about": "State taxes due semiannually, apportionment, tax book dates, severability",
+    "first": 1936,
+    "last": 1943,
+    "sections": 7
+   },
+   {
+    "key": "b600",
+    "file": "b600-development-authority.md",
+    "label": "Title 600 (second numbering). Development authority",
+    "name": "Development authority",
+    "about": "Authority creation, contracts, general powers, notes and bonds, debts, annual audit",
+    "first": 1948,
+    "last": 1960,
+    "sections": 13
+   },
+   {
+    "key": "b700",
+    "file": "b700-revenue-bond-authority.md",
+    "label": "Title 700 (second numbering). Revenue bond authority",
+    "name": "Revenue bond authority",
+    "about": "Authority powers, revenue bonds, sinking fund, rates and charges, tort immunity, validation",
+    "first": 1963,
+    "last": 1994,
+    "sections": 29
+   },
+   {
+    "key": "b800",
+    "file": "b800-vehicle-registration.md",
+    "label": "Title 800 (second numbering). Vehicle registration",
+    "name": "Vehicle registration",
+    "about": "Vehicle registration and licensing periods, state code reference",
+    "first": 1997,
+    "last": 1997,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The county provides household garbage containers. Tires, yard trimmings, liquid waste and waste from outside the county may not be dumped at county landfills or compactor sites.",
+    "sections": [
+     714,
+     737
+    ],
+    "cites": [
+     {
+      "n": 714,
+      "name": "§ 8.60.040",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 737,
+      "name": "§ 8.60.300",
+      "file": "08-health-and-sanitation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary noise heard more than 100 feet away is unlawful. A radio played loudly 11 p.m. to 7 a.m., audible 100 feet away, is evidence of a violation.",
+    "sections": [
+     765,
+     766
+    ],
+    "cites": [
+     {
+      "n": 765,
+      "name": "§ 8.80.010",
+      "file": "08-health-and-sanitation-2.md"
+     },
+     {
+      "n": 766,
+      "name": "§ 8.80.020",
+      "file": "08-health-and-sanitation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences: up to 7 feet in side and rear yards and 6 feet in yards along a street, unless the zoning code allows otherwise. Walls: 4 feet max.",
+    "sections": [
+     1518
+    ],
+    "cites": [
+     {
+      "n": 1518,
+      "name": "§ 8.2.2",
+      "file": "b08-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Inside the GCOD property maintenance area, grass and weeds over 8 inches must be cut on developed lots, and over 12 inches on vacant lots.",
+    "sections": [
+     1383
+    ],
+    "cites": [
+     {
+      "n": 1383,
+      "name": "§ 6.2.8",
+      "file": "b06-zoning-ordinance.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Non-running cars may not be kept outdoors on any land, except in a permitted junk yard or public disposal area. Residential property may not store inoperable vehicles in the open.",
+    "sections": [
+     737,
+     1208
+    ],
+    "cites": [
+     {
+      "n": 737,
+      "name": "§ 8.60.300",
+      "file": "08-health-and-sanitation-1.md"
+     },
+     {
+      "n": 1208,
+      "name": "§ 15.90.190",
+      "file": "15-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard and garage sales at home are allowed in most rural and residential zones. Up to four a year, three days each, own goods only; exempt from county fees.",
+    "sections": [
+     434,
+     1420
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 5.10.020",
+      "file": "05-business-licenses-and-taxes-1.md"
+     },
+     {
+      "n": 1420,
+      "name": "§ 7.2.1",
+      "file": "b07-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a business license and a resident operator. No customers, non-family employees or signs; space capped at 500 sq ft or 25% of floor, whichever is less.",
+    "sections": [
+     1487
+    ],
+    "cites": [
+     {
+      "n": 1487,
+      "name": "§ 2",
+      "file": "b07-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals of 2 to 30 consecutive nights need a separate county business license for each home and pay excise tax. A license is denied if covenants restrict rentals.",
+    "sections": [
+     1496,
+     643
+    ],
+    "cites": [
+     {
+      "n": 1496,
+      "name": "§ 7.8.17",
+      "file": "b07-zoning-ordinance-2.md"
+     },
+     {
+      "n": 643,
+      "name": "§ 5.100.060",
+      "file": "05-business-licenses-and-taxes-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "In unincorporated areas, door-to-door sellers need a permit and business license. Calls are allowed 9 a.m. to 5 p.m., not Sundays or holidays; sellers must leave when asked.",
+    "sections": [
+     610,
+     618
+    ],
+    "cites": [
+     {
+      "n": 610,
+      "name": "§ 5.80.040",
+      "file": "05-business-licenses-and-taxes-4.md"
+     },
+     {
+      "n": 618,
+      "name": "§ 5.80.120",
+      "file": "05-business-licenses-and-taxes-4.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaf, limb and weed burning is allowed where disposal isn't reasonably available. Open fires need a permit, an attendant, and 50 feet from structures unless in an approved burner.",
+    "sections": [
+     787,
+     790
+    ],
+    "cites": [
+     {
+      "n": 787,
+      "name": "§ 8.110.020",
+      "file": "08-health-and-sanitation-2.md"
+     },
+     {
+      "n": 790,
+      "name": "§ 8.110.050",
+      "file": "08-health-and-sanitation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in all public places, including workplaces, and in kitchens, health-care facilities, elevators, stairwells, indoor theaters and licensed child care. These rules don't mention vaping.",
+    "sections": [
+     798,
+     796
+    ],
+    "cites": [
+     {
+      "n": 798,
+      "name": "§ 8.120.060",
+      "file": "08-health-and-sanitation-2.md"
+     },
+     {
+      "n": 796,
+      "name": "§ 8.120.040",
+      "file": "08-health-and-sanitation-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools not built in-ground, hot tubs and spas must meet the district setbacks; in-ground pools are excepted. Pergolas, cabanas and equipment housing must also meet setbacks.",
+    "sections": [
+     1497
+    ],
+    "cites": [
+     {
+      "n": 1497,
+      "name": "§ 7.8.18",
+      "file": "b07-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, a rule violation can bring a fine up to $1,000, up to six months in jail, or both. Each day counts separately.",
+    "sections": [
+     86,
+     55
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "§ 1.50.020",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 55,
+      "name": "Adopting resolution",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners of residential property must remove stored junk, weeds, dead trees and trash when the building official gives notice. Dwellings with listed defects can be condemned as unfit and placarded.",
+    "sections": [
+     1208
+    ],
+    "cites": [
+     {
+      "n": 1208,
+      "name": "§ 15.90.190",
+      "file": "15-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners of dangerous or potentially dangerous animals need a registration certificate after posting premises and meeting enclosure rules. Felons may not own them.",
+    "sections": [
+     414,
+     424
+    ],
+    "cites": [
+     {
+      "n": 414,
+      "name": "§ 4.10.570",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 424,
+      "name": "§ 4.10.670",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "The county bans using consumer fireworks except as its fireworks chapter or Georgia law (O.C.G.A. § 25-10-2) allows. In county parks and recreation facilities they need a Fire Services permit.",
+    "sections": [
+     778,
+     113
+    ],
+    "cites": [
+     {
+      "n": 778,
+      "name": "§ 8.100.030",
+      "file": "08-health-and-sanitation-2.md"
+     },
+     {
+      "n": 113,
+      "name": "§ 2.50.091",
+      "file": "02-county-administration-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A driveway or curb cut on a county road right-of-way needs a permit from the building official. For new construction it is part of the building permit.",
+    "sections": [
+     1017
+    ],
+    "cites": [
+     {
+      "n": 1017,
+      "name": "§ 12.40.040",
+      "file": "12-roads-driveways-and-utilities.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The only curfew shown: after a governor-declared emergency, the board chairman may impose emergency curfew rules.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 2.70.050",
+      "file": "02-county-administration-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "camping"
+  ],
+  "missing": [
+   "The 1994 Standard Housing Code, the dwelling code the county amends and enforces (§ 15.90.190).",
+   "Georgia Department of Public Health rules, which the county adopts (§ 8.190.020)."
+  ],
+  "topics": {
+   "pets-and-animals": 66,
+   "yards-and-weeds": 26,
+   "fences": 4,
+   "noise": 5,
+   "trash-and-burning": 58,
+   "parking-and-vehicles": 50,
+   "traffic": 82,
+   "streets-and-sidewalks": 141,
+   "building-and-permits": 80,
+   "zoning": 332,
+   "housing-and-rentals": 86,
+   "nuisances": 47,
+   "home-business": 7,
+   "business-licenses": 170,
+   "alcohol-and-tobacco": 77,
+   "fire-and-fireworks": 14,
+   "signs": 42,
+   "utilities": 237,
+   "taxes-and-fees": 194,
+   "parks-and-public-property": 42,
+   "public-offenses": 41,
+   "health": 92,
+   "emergencies": 46,
+   "enforcement": 227,
+   "government": 356
+  }
+ }
+}

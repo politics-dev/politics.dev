@@ -1,0 +1,517 @@
+{
+ "us-id-shoshone/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 289,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code adoption, general chapters 1.04 to 1.28, city council",
+    "first": 2,
+    "last": 13,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-city-council.md",
+    "label": "Title 2. City council",
+    "name": "City council",
+    "about": "Council meetings, officer appointments, public works duties, water charge collection, boards and commissions",
+    "first": 14,
+    "last": 42,
+    "sections": 27
+   },
+   {
+    "key": "5",
+    "file": "05-registrations-and-fees.md",
+    "label": "Title 5. Registrations and fees",
+    "name": "Registrations and fees",
+    "about": "Registration applications, fees, issuance, restrictions, nuisance abatement, suspension, penalties",
+    "first": 46,
+    "last": 70,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-livestock.md",
+    "label": "Title 6. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Animal licenses, running at large, rabies rules, poundmaster, livestock, pig restrictions, slaughtering",
+    "first": 73,
+    "last": 92,
+    "sections": 18
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-noise.md",
+    "label": "Title 8. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Nuisance abatement, noise limits, vehicle sound limits, public smoking ban, disorderly conduct",
+    "first": 93,
+    "last": 115,
+    "sections": 22
+   },
+   {
+    "key": "9",
+    "file": "09-rules-for-minors.md",
+    "label": "Title 9. Rules for minors",
+    "name": "Rules for minors",
+    "about": "Minors rules, parental responsibility, establishment duties, vehicle owner duties, enforcement, penalties",
+    "first": 116,
+    "last": 129,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-safety-belt-policy.md",
+    "label": "Title 10. Safety belt policy",
+    "name": "Safety belt policy",
+    "about": "Safety belt rules for city vehicles and on-duty private vehicles, procedure",
+    "first": 132,
+    "last": 133,
+    "sections": 2
+   },
+   {
+    "key": "12",
+    "file": "12-concrete-work.md",
+    "label": "Title 12. Concrete work",
+    "name": "Concrete work",
+    "about": "Concrete materials, dimensions, foundations, mixing and laying, wearing surface, protection",
+    "first": 136,
+    "last": 147,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer.md",
+    "label": "Title 13. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water meters and rates, sewer system, pretreatment, connections, service charges, extensions, deposits",
+    "first": 148,
+    "last": 231,
+    "sections": 80
+   },
+   {
+    "key": "15",
+    "file": "15-definitions-and-administration.md",
+    "label": "Title 15. Definitions and administration",
+    "name": "Definitions and administration",
+    "about": "Definitions of terms, accessory structures, administration of the code",
+    "first": 232,
+    "last": 233,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-1.md",
+    "label": "Title 16. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning districts, map, conditional use permits, commercial and industrial uses, nonconforming lots",
+    "part": 1,
+    "parts": 2,
+    "first": 235,
+    "last": 261,
+    "sections": 22
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-2.md",
+    "label": "Title 16. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Planned developments, public sites, zoning signs, variances, appeals, zoning amendments, council action",
+    "part": 2,
+    "parts": 2,
+    "first": 262,
+    "last": 322,
+    "sections": 59
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs 6 months and older need a yearly license ($5 spayed or neutered, $10 otherwise). Dogs may not run at large; a leash, chain or fence keeps them confined.",
+    "sections": [
+     75,
+     76,
+     74
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "§ 6.04.030",
+      "file": "06-animals-and-livestock.md"
+     },
+     {
+      "n": 76,
+      "name": "§ 6.04.050",
+      "file": "06-animals-and-livestock.md"
+     },
+     {
+      "n": 74,
+      "name": "§ 6.04.020",
+      "file": "06-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is banned. From 11 p.m. to 7 a.m., loud music, speakers or power tools may not disturb neighbors across a property line.",
+    "sections": [
+     101
+    ],
+    "cites": [
+     {
+      "n": 101,
+      "name": "§ 8.20.060",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes only in the city's 65 or 95 gallon container, lid shut. Concrete, tires and hazardous materials are not collected. Garbage may not be left in streets or alleys.",
+    "sections": [
+     89,
+     24
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "Chapter 8.04",
+      "file": "06-animals-and-livestock.md"
+     },
+     {
+      "n": 24,
+      "name": "§ 2.24.050",
+      "file": "02-city-council.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned on city property, including parks, and within 50 feet of city building entrances, exits, windows or air intakes. Violation: $100 plus court costs.",
+    "sections": [
+     108,
+     106,
+     109
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 8.24.050",
+      "file": "08-nuisances-and-noise.md"
+     },
+     {
+      "n": 106,
+      "name": "§ 8.24.030",
+      "file": "08-nuisances-and-noise.md"
+     },
+     {
+      "n": 109,
+      "name": "§ 8.24.060",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Property owners, tenants and occupants must not let ice or snow stay on a concrete sidewalk next to their property longer than 24 hours.",
+    "sections": [
+     145
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 12.04.100",
+      "file": "12-concrete-work.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a permit from the city and rural fire district. Cooking fires need none. Permitted burns run 6 a.m. to 5 p.m.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 8.16.055",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to two hen chickens need no permit; more than two need a city permit, expiring each March 31. Roosters are banned. Section 6.08.010 says over five is unlawful.",
+    "sections": [
+     81,
+     79
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "§ 6.08.080",
+      "file": "06-animals-and-livestock.md"
+     },
+     {
+      "n": 79,
+      "name": "Chapter 6.08",
+      "file": "06-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for any new building or any alteration that changes its dimensions. Apply to the city clerk with a $20 permit fee. Agricultural buildings are exempt from the building codes.",
+    "sections": [
+     229
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "Chapter 15.04",
+      "file": "13-water-and-sewer.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings like sheds may not sit in a required front yard. They must be 7 feet from side lot lines and 5 feet from rear lot lines.",
+    "sections": [
+     259,
+     243
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 16.36.050",
+      "file": "16-zoning-1.md"
+     },
+     {
+      "n": 243,
+      "name": "§ 16.04.020",
+      "file": "16-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In a required front yard, a fence, wall or landscaping that blocks vision above three feet is not permitted.",
+    "sections": [
+     256
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "Chapter 16.36",
+      "file": "16-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Two garage or yard sales a year are allowed, each up to three days. Resale items don't qualify. Goods may be offered no more than five consecutive days.",
+    "sections": [
+     59,
+     96
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "§ 5.20.040",
+      "file": "05-registrations-and-fees.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 8.16.055",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses may use up to 25% of the home's floor area, with one flat sign up to 4 square feet. Vehicle repair, adult entertainment and hazardous materials are prohibited.",
+    "sections": [
+     259,
+     243
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 16.36.050",
+      "file": "16-zoning-1.md"
+     },
+     {
+      "n": 243,
+      "name": "§ 16.04.020",
+      "file": "16-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places, vehicles or businesses midnight to 5 a.m. unless an exception applies. Violation: $100 fine plus court costs.",
+    "sections": [
+     116,
+     115
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 9.16.020",
+      "file": "09-rules-for-minors.md"
+     },
+     {
+      "n": 115,
+      "name": "Chapter 9.16",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked, abandoned or partly dismantled vehicles are a nuisance anywhere in the city without a permit, licensed or not. Repair shops and wrecking yards allowed by zoning are excepted.",
+    "sections": [
+     92
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "Chapter 8.16",
+      "file": "06-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a city ordinance can bring a fine up to 300 and up to 30 days in jail, plus court costs. Each day a violation continues is a separate offense.",
+    "sections": [
+     10
+    ],
+    "cites": [
+     {
+      "n": 10,
+      "name": "Chapter 1.24",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Going onto private property uninvited to sell or take orders is a nuisance. Vendors and peddlers pay registration fees under 5.20.060.",
+    "sections": [
+     64,
+     61
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "§ 5.20.090",
+      "file": "05-registrations-and-fees.md"
+     },
+     {
+      "n": 61,
+      "name": "§ 5.20.060",
+      "file": "05-registrations-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Premises injurious to health or safety, including unprotected cellars and open trap doors, are nuisances, and the city can issue violation citations.",
+    "sections": [
+     92,
+     96
+    ],
+    "cites": [
+     {
+      "n": 92,
+      "name": "Chapter 8.16",
+      "file": "06-animals-and-livestock.md"
+     },
+     {
+      "n": 96,
+      "name": "§ 8.16.055",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog is one that has bitten, clawed or harmed people, animals or property, or threatened them without provocation. Definitions depend on behavior, not breed.",
+    "sections": [
+     74
+    ],
+    "cites": [
+     {
+      "n": 74,
+      "name": "§ 6.04.020",
+      "file": "06-animals-and-livestock.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "The building codes, including the International Building Code (2018 edition), which the city adopts by reference (§ 15.04.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 14,
+   "yards-and-weeds": 1,
+   "noise": 7,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 6,
+   "traffic": 9,
+   "streets-and-sidewalks": 15,
+   "building-and-permits": 14,
+   "zoning": 81,
+   "housing-and-rentals": 4,
+   "nuisances": 9,
+   "home-business": 2,
+   "business-licenses": 20,
+   "alcohol-and-tobacco": 9,
+   "signs": 4,
+   "utilities": 88,
+   "taxes-and-fees": 17,
+   "parks-and-public-property": 5,
+   "public-offenses": 12,
+   "health": 13,
+   "emergencies": 4,
+   "enforcement": 29,
+   "government": 47
+  }
+ }
+}

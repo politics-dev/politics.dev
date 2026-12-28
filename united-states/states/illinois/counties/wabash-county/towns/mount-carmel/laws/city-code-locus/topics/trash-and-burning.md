@@ -1,0 +1,81 @@
+# Trash and burning: Mount Carmel, IL
+
+[United States](../../../../../../../../../README.md) › [Illinois](../../../../../../../README.md) › [Wabash County, IL](../../../../../README.md) › [Mount Carmel, IL](../../../README.md) › [All chapters](../README.md) › **Trash and burning**
+
+36 sections about collection, bins, dumping, recycling, open burning. AI-written guide, not the law: open a section for its exact words. If a rule isn't here, it may still exist: under another topic, in a rule book the town adopts by reference, or in county, state or federal law.
+
+## Mount Carmel, IL
+
+### [Chapter 9. Fire department](../09-fire-department.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 9-25 Definitions](../09-fire-department.md#584) | Defines garbage, refuse and open burning, meaning burning whose fumes go into the open air outside permitted equipment. |
+| [§ 9-26 Open burning prohibited; exceptions](../09-fire-department.md#585) | Open burning is banned inside city limits, except the activities listed in sections 9-28 through 9-30. |
+| [§ 9-27 Burning of refuse in chamber or apparatus](../09-fire-department.md#586) | Refuse may be burned only in a chamber or apparatus designed for that class of waste. |
+| [§ 9-28 Activities exempted](../09-fire-department.md#587) | Campfires, cooking fires and fireplaces are exempt if no garbage burns, but burning leaves is prohibited. |
+| [§ 9-29 Permits](../09-fire-department.md#588) | Certain open burns, such as fire training or vegetation removal, need a state EPA permit shown to the clerk. |
+| [§ 9-30 Explosive waste](../09-fire-department.md#589) | Burning waste that could explode requires proof of a state variance shown to the city clerk. |
+
+### [Chapter 10. Food sanitation and garbage](../10-food-sanitation-and-garbage.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 10-9 Disposal of garbage and waste](../10-food-sanitation-and-garbage.md#635) | Garbage must be kept in closed containers and removed often enough to avoid unsanitary conditions. |
+| [Sec. 10½-11. System established](../10-food-sanitation-and-garbage.md#648) | The city runs a garbage and refuse collection and disposal system as a governmental function. |
+| [Sec. 10½-12. System director](../10-food-sanitation-and-garbage.md#649) | The public health and safety commissioner runs city garbage collection, unless the council contracts it out. |
+| [Sec. 10½-13. Rules, regulations](../10-food-sanitation-and-garbage.md#650) | The council may adopt, by resolution, rules for garbage and refuse collection and disposal. |
+| [Sec. 10½-14. Garbage tax](../10-food-sanitation-and-garbage.md#651) | The city levies a yearly property tax to cover garbage and refuse collection, up to the legal maximum rate. |
+| [Sec. 10½-15. Charges](../10-food-sanitation-and-garbage.md#652) | Garbage service charges may not exceed the cost of operation, maintenance and depreciation; the rate schedule follows. |
+| [Schedule a. pickup and disposal](../10-food-sanitation-and-garbage.md#653) | City homes pay $19.00 a month for garbage pickup; apartments without individual water bills and businesses need separate agreements. |
+| [Sec. $ 10\\frac{1}{2}$-16. Billing](../10-food-sanitation-and-garbage.md#654) | Garbage charges are billed monthly, and the water department may list them on the water and sewer bill postcard. |
+| [Sec. $10\\frac{1}{2}$ -17. Containers](../10-food-sanitation-and-garbage.md#655) | Garbage must sit in covered containers of 30 gallons or less, put out no more than 48 hours before pickup. |
+| [Sec. 10½-19. Dumping prohibited](../10-food-sanitation-and-garbage.md#657) | Dumping garbage, trash, ashes, or junked appliances or vehicles on any property in city limits is unlawful. |
+| [Sec. 10½-20. Penalty; presumption of violation](../10-food-sanitation-and-garbage.md#658) | Dumping violations draw $50 to $200 fines per offense, each day counts, and occupants are presumed responsible. |
+| [Sec. 10½-21. Copy of charges to be furnished on request](../10-food-sanitation-and-garbage.md#659) | Garbage customers can request a copy of the rate schedule. |
+| [Sec. 10½-22. Placing yard and landscape waste in or among other waste materials prohibited](../10-food-sanitation-and-garbage.md#661) | Since July 1, 1990, yard and landscape waste cannot be mixed in with other garbage set out for collection. |
+| [Sec. 10½-23. Yard and landscape waste defined](../10-food-sanitation-and-garbage.md#662) | Yard waste means grass, leaves, twigs and weeds suitable for the city compost site, excluding tree limbs and brush. |
+| [Sec. 10½-24. Containers](../10-food-sanitation-and-garbage.md#663) | Yard waste goes in bags or containers of 32 gallons or less; fall leaves are collected free at curbs. |
+| [Sec. 10½-28. Tree limbs, brush and other woody material-Disposal](../10-food-sanitation-and-garbage.md#664) | Tree limbs, brush and woody material must be set at the regular pickup spot, not mixed with other garbage. |
+| [Sec. 10½-29. Same-Generated by private contractors](../10-food-sanitation-and-garbage.md#665) | Tree limbs and brush from paid contractors are their responsibility; the city won't haul them. |
+| [Sec. 10½-41. Definitions](../10-food-sanitation-and-garbage.md#667) | Defines the authorized recycling scavenger, the city, and recyclable materials such as newspapers, cardboard, glass, plastics and cans. |
+| [Sec. 10½-42. Recyclable materials property of the city](../10-food-sanitation-and-garbage.md#668) | Once set out for collection, recyclables become the city's or its scavenger's property, and unauthorized pickup is an offense. |
+| [Sec. 10½-43. Unlawful removal of recyclable materials](../10-food-sanitation-and-garbage.md#669) | Taking, collecting or disturbing recyclables set out for collection is unlawful for anyone. |
+| [Sec. 10½-44. Penalty](../10-food-sanitation-and-garbage.md#670) | Recycling violations are fined $50 to $500 for each offense. |
+| [Sec. 10½-45. Prohibited](../10-food-sanitation-and-garbage.md#671) | Taking or interfering with garbage disposal in the city without a written city contract is unlawful. |
+| [Sec. 10½-46. Penalty](../10-food-sanitation-and-garbage.md#672) | Unauthorized hauling is fined $50 to $500 per offense; each day a dumpster stays in the city is separate. |
+
+### [Chapter 11. Nuisances and weeds](../11-nuisances-and-weeds.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 11-1 Uncovered garbage, refuse prohibited; declared nuisance](../11-nuisances-and-weeds.md#677) | Piles of uncovered garbage or decaying material are unlawful and count as a nuisance, except leaves or grass. |
+
+### [Chapter 12. Housing code](../12-housing-code.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 12-45 Garbage disposal or storage facilities](../12-housing-code.md#724) | Each dwelling unit needs adequate garbage disposal or storage containers that meet the code's type and location rules. |
+| [§ 12-46 Rubbish storage facilities](../12-housing-code.md#725) | Each dwelling unit must have adequate rubbish storage facilities that meet the code's location and type rules. |
+| [§ 12-100 Garbage and rubbish disposal](../12-housing-code.md#752) | Occupants must dispose of rubbish, garbage and other food waste that attracts rodents in a clean, sanitary way. |
+
+### [Chapter 16. Offenses and gas permits (part 1 of 2)](../16-offenses-and-gas-permits-1.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 16-142 Prohibited on public property](../16-offenses-and-gas-permits-1.md#1110) | Throwing litter, trash, junk or waste on any public street, park, sidewalk or water is banned except in city receptacles or landfill. |
+| [§ 16-143 When prohibited on private property](../16-offenses-and-gas-permits-1.md#1111) | Litter on private land is banned if it is likely to blow or drain onto public property. |
+
+### [Chapter 19. Streets and sidewalks](../19-streets-and-sidewalks.md)
+
+| Section | What it says |
+| --- | --- |
+| [§ 19-10 Depositing or scattering garbage, dirt, refuse or other material on streets](../19-streets-and-sidewalks.md#1226) | Dumping litter, garbage or dirt on streets or alleys is banned, and hauled loads must be covered so nothing spills. |
+
+## Above this town
+
+- **Wabash County, IL:** none in this repo
+- **Illinois:** [Illinois Compiled Statutes](../../../../../../../laws/statutes/README.md)
+- **United States:** no pointer on this topic yet; see [all federal law](../../../../../../../../../README.md)
+
+The same topic in other places: [Trash and burning across Illinois](../../../../../../../topics/trash-and-burning.md).

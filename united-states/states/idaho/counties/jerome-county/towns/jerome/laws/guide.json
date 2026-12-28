@@ -1,0 +1,626 @@
+{
+ "us-id-jerome/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 615,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, ordinance 1240 franchise terms, grant of authority, insurance, forfeiture",
+    "first": 2,
+    "last": 23,
+    "sections": 21
+   },
+   {
+    "key": "15",
+    "file": "15-building-permits.md",
+    "label": "Title 15. Building permits",
+    "name": "Building permits",
+    "about": "Permit fees, flood hazard construction rules, electrical, plumbing and HVAC installation",
+    "first": 24,
+    "last": 31,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "Ordinance passage and veto, effective dates, election officers, computation of time",
+    "first": 32,
+    "last": 74,
+    "sections": 40
+   },
+   {
+    "key": "3",
+    "file": "03-local-improvement-fund.md",
+    "label": "Title 3. Local improvement fund",
+    "name": "Local improvement fund",
+    "about": "Local improvement assessments, warrant payments, tax levies to replenish fund, fund termination",
+    "first": 75,
+    "last": 91,
+    "sections": 16
+   },
+   {
+    "key": "4",
+    "file": "04-board-and-commission-rules.md",
+    "label": "Title 4. Board and commission rules",
+    "name": "Board and commission rules",
+    "about": "Board membership, vacancies, removal, chairman, meetings, quorum, conflicts of interest",
+    "first": 92,
+    "last": 101,
+    "sections": 10
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-taxi-licenses.md",
+    "label": "Title 5. Business and taxi licenses",
+    "name": "Business and taxi licenses",
+    "about": "Hours of sale, minors on premises, taxicab license fees, liability insurance, revocation",
+    "first": 105,
+    "last": 165,
+    "sections": 56
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-dogs.md",
+    "label": "Title 6. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dog licenses, running at large, vicious dogs, barking, adoption",
+    "first": 167,
+    "last": 180,
+    "sections": 12
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-safety.md",
+    "label": "Title 8. Health and safety",
+    "name": "Health and safety",
+    "about": "Garbage collection, fire hazards, open burning, fireworks, public drunkenness",
+    "first": 184,
+    "last": 237,
+    "sections": 46
+   },
+   {
+    "key": "9",
+    "file": "09-offenses-and-defenses.md",
+    "label": "Title 9. Offenses and defenses",
+    "name": "Offenses and defenses",
+    "about": "Definitions, offenses, defenses, and numbered offense chapters",
+    "first": 239,
+    "last": 251,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking zones, disabled parking, bicycle licenses, sidewalk riding, racing",
+    "first": 252,
+    "last": 283,
+    "sections": 29
+   },
+   {
+    "key": "12",
+    "file": "12-streets-sidewalks-and-trees.md",
+    "label": "Title 12. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk and curb construction, street excavation permits, trees, hedges",
+    "first": 286,
+    "last": 317,
+    "sections": 28
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-water-service-1.md",
+    "label": "Title 13. Sewer and water service (part 1 of 3)",
+    "name": "Sewer and water service",
+    "about": "Industrial wastewater limits, pretreatment permits, enforcement",
+    "part": 1,
+    "parts": 3,
+    "first": 324,
+    "last": 371,
+    "sections": 48
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-water-service-2.md",
+    "label": "Title 13. Sewer and water service (part 2 of 3)",
+    "name": "Sewer and water service",
+    "about": "Sewer and water charges, billing, liens, disconnection for nonpayment",
+    "part": 2,
+    "parts": 3,
+    "first": 372,
+    "last": 395,
+    "sections": 20
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-water-service-3.md",
+    "label": "Title 13. Sewer and water service (part 3 of 3)",
+    "name": "Sewer and water service",
+    "about": "Water service rules, meters, pressure valves, discontinuance, irrigation, deposits",
+    "part": 3,
+    "parts": 3,
+    "first": 396,
+    "last": 448,
+    "sections": 50
+   },
+   {
+    "key": "b15",
+    "file": "b15-plumbing-and-mobile-home-parks.md",
+    "label": "Title 15 (second numbering). Plumbing and mobile home parks",
+    "name": "Plumbing and mobile home parks",
+    "about": "Plumber licenses, plumbing permits, mobile home park layout and safety",
+    "first": 449,
+    "last": 479,
+    "sections": 28
+   },
+   {
+    "key": "b16",
+    "file": "b16-subdivisions-and-plats.md",
+    "label": "Title 16 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plats, lot and street standards, sewer and water mains, sidewalks, stormwater",
+    "first": 480,
+    "last": 502,
+    "sections": 23
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-and-land-use-1.md",
+    "label": "Title 17 (second numbering). Zoning and land use (part 1 of 4)",
+    "name": "Zoning and land use",
+    "about": "Permitted uses by district, home occupations, signs, parking facilities, accessory uses",
+    "part": 1,
+    "parts": 4,
+    "first": 504,
+    "last": 582,
+    "sections": 77
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-and-land-use-2.md",
+    "label": "Title 17 (second numbering). Zoning and land use (part 2 of 4)",
+    "name": "Zoning and land use",
+    "about": "Temporary uses, cell towers and antennas, parking spaces, site lighting, access",
+    "part": 2,
+    "parts": 4,
+    "first": 583,
+    "last": 603,
+    "sections": 20
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-and-land-use-3.md",
+    "label": "Title 17 (second numbering). Zoning and land use (part 3 of 4)",
+    "name": "Zoning and land use",
+    "about": "Nonconforming uses, site plans, exempt signs, planned unit developments, overlays",
+    "part": 3,
+    "parts": 4,
+    "first": 604,
+    "last": 642,
+    "sections": 37
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-and-land-use-4.md",
+    "label": "Title 17 (second numbering). Zoning and land use (part 4 of 4)",
+    "name": "Zoning and land use",
+    "about": "Zoning permits, occupancy certificates, special use permits, rezoning, development agreements",
+    "part": 4,
+    "parts": 4,
+    "first": 643,
+    "last": 677,
+    "sections": 35
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage containers may not sit on streets, alleys or sidewalks, except at homes with no alley, for up to two hours before pickup. Residents must use the city's service.",
+    "sections": [
+     192,
+     188
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 8.04.090",
+      "file": "08-health-and-safety.md"
+     },
+     {
+      "n": 188,
+      "name": "§ 8.04.050",
+      "file": "08-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "All dogs, service dogs included, must be licensed and registered. On city rights of way, dogs need a leash, cord, chain or electronic device; voice commands don't count.",
+    "sections": [
+     171,
+     168
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 6.08.040",
+      "file": "06-animals-and-dogs.md"
+     },
+     {
+      "n": 168,
+      "name": "§ 6.08.020",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Wrecked, abandoned or junked vehicles may not sit on private property over 30 days unless housed in a building or fence out of view, or lawfully stored for a business.",
+    "sections": [
+     209,
+     205
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 8.10.055",
+      "file": "08-health-and-safety.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 8.08.010",
+      "file": "08-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six chickens, poultry or fowl per household or parcel. No roosters, and none in the front yard. Keep them on site or fenced. Needs administrative approval.",
+    "sections": [
+     584
+    ],
+    "cites": [
+     {
+      "n": 584,
+      "name": "Temporary Uses",
+      "file": "b17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Mobile home lots: fences and windbreaks max eight feet; over 42 inches must be five feet from a mobile home.",
+    "sections": [
+     472
+    ],
+    "cites": [
+     {
+      "n": 472,
+      "name": "§ 15.24.150",
+      "file": "b15-plumbing-and-mobile-home-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Only loud amplification devices are covered: their sound may not be plainly audible inside another's home, or from 100 feet on a public street. Emergency responders are exempt.",
+    "sections": [
+     245
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "Chapter 9.32",
+      "file": "09-offenses-and-defenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Safe and sane fireworks may be used June 23 to July 5 and December 26 to January 1, 8 a.m. to midnight; December 31 until 1 a.m.",
+    "sections": [
+     226
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 8.24.050",
+      "file": "08-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Refuse, garbage and yard waste may not be openly burned. Dry, clean tree leaves may be burned under a city permit where other disposal is impracticable.",
+    "sections": [
+     219,
+     220
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 8.22.040",
+      "file": "08-health-and-safety.md"
+     },
+     {
+      "n": 220,
+      "name": "§ 8.22.050",
+      "file": "08-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants may not leave snow or ice on the public sidewalk next to their property. Code enforcement issues a notice; five calendar days to abate.",
+    "sections": [
+     205
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 8.08.010",
+      "file": "08-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning permit is required before erecting, moving, adding to or structurally altering a building or changing a land use. Permanent signs need a building official permit.",
+    "sections": [
+     643,
+     610
+    ],
+    "cites": [
+     {
+      "n": 643,
+      "name": "§ 17.50.020",
+      "file": "b17-zoning-and-land-use-4.md"
+     },
+     {
+      "n": 610,
+      "name": "§ 17.32.030",
+      "file": "b17-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A zoning permit is required before any building or structure, such as a shed or garage, is erected or moved.",
+    "sections": [
+     643
+    ],
+    "cites": [
+     {
+      "n": 643,
+      "name": "§ 17.50.020",
+      "file": "b17-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation must be conducted entirely inside a dwelling or accessory structure and stay clearly incidental to the home. Bed and breakfasts: owner-occupied, up to 12 guests.",
+    "sections": [
+     522,
+     517
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 17.03.320",
+      "file": "b17-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 517,
+      "name": "§ 17.03.065",
+      "file": "b17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales run up to three consecutive days in any seven, and up to six per home each calendar year. Remove all evidence of the sale from street view afterward.",
+    "sections": [
+     568
+    ],
+    "cites": [
+     {
+      "n": 568,
+      "name": "§ 17.03.730",
+      "file": "b17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers, motor homes and boat transporters may not stay in a street more than 72 consecutive hours. Law enforcement speed trailers and similar devices are excepted.",
+    "sections": [
+     303
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 12.20.020",
+      "file": "12-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 17 and under may not be in public places or establishments 10 p.m. to 6 a.m. Sunday to Thursday, or 11 p.m. to 6 a.m. Friday and Saturday.",
+    "sections": [
+     239,
+     240,
+     241
+    ],
+    "cites": [
+     {
+      "n": 239,
+      "name": "§ 9.20.010",
+      "file": "09-offenses-and-defenses.md"
+     },
+     {
+      "n": 240,
+      "name": "§ 9.20.020",
+      "file": "09-offenses-and-defenses.md"
+     },
+     {
+      "n": 241,
+      "name": "§ 9.20.030",
+      "file": "09-offenses-and-defenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping, including sleeping in a vehicle, is banned on city streets and city property. First violation: infraction, fine up to $100.",
+    "sections": [
+     250
+    ],
+    "cites": [
+     {
+      "n": 250,
+      "name": "Chapter 9.60",
+      "file": "09-offenses-and-defenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog has bitten, clawed or harmed someone, is a physical threat, or endangers people or animals without provocation. Owning one is a violation. These sections name no breeds.",
+    "sections": [
+     167,
+     169
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 6.08.010",
+      "file": "06-animals-and-dogs.md"
+     },
+     {
+      "n": 169,
+      "name": "§ 6.08.030",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Plant growth over eight inches tall can be a nuisance weed the city may abate. Cultivated grasses and pastures are excluded.",
+    "sections": [
+     205
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 8.08.010",
+      "file": "08-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors, vendors and temporary merchants need a city license before working in Jerome. The license costs $100 and lasts six months, renewable for $100. A bond is also required.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 5.08.010",
+      "file": "05-business-and-taxi-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by chapter. Most dog-code violations: $72 infraction, or misdemeanor on repeats within 24 or 36 months; vicious-dog violations up to $300 and/or 90 days.",
+    "sections": [
+     178,
+     259
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 6.08.170",
+      "file": "06-animals-and-dogs.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 10.04.060",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "pools",
+   "short-term-rentals",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Jerome County's zoning ordinance (JCZO) and zoning map, which govern land in the area of city impact, are adopted by reference (§ 17.110.030).",
+   "The international building code, which building permits follow, is adopted by reference (§ 17.50.020)."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 9,
+   "fences": 3,
+   "noise": 3,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 26,
+   "traffic": 26,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 39,
+   "zoning": 185,
+   "housing-and-rentals": 32,
+   "nuisances": 19,
+   "home-business": 5,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 39,
+   "fire-and-fireworks": 18,
+   "signs": 14,
+   "utilities": 156,
+   "taxes-and-fees": 40,
+   "parks-and-public-property": 14,
+   "public-offenses": 26,
+   "health": 27,
+   "emergencies": 7,
+   "enforcement": 57,
+   "government": 87
+  }
+ }
+}

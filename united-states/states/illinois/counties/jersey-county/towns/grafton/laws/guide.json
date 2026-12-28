@@ -1,0 +1,583 @@
+{
+ "us-il-grafton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 586,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, adopting ordinance, supplement and ordinance history",
+    "first": 2,
+    "last": 5,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-officials.md",
+    "label": "Title 1. City government and officials",
+    "name": "City government and officials",
+    "about": "Mayor and officer duties, ethics officer, public records requests, harassment policy",
+    "first": 6,
+    "last": 74,
+    "sections": 63
+   },
+   {
+    "key": "2",
+    "file": "02-city-finances-and-taxes.md",
+    "label": "Title 2. City finances and taxes",
+    "name": "City finances and taxes",
+    "about": "Claims, bidding, investments, telecommunications tax, amusement tax, business district tax",
+    "first": 76,
+    "last": 154,
+    "sections": 74
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-1.md",
+    "label": "Title 3. Business licenses and permits (part 1 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Business license rules, liquor hours and sales, insurance, raffles, license appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 157,
+    "last": 214,
+    "sections": 56
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-2.md",
+    "label": "Title 3. Business licenses and permits (part 2 of 2)",
+    "name": "Business licenses and permits",
+    "about": "Solicitor and peddler permits, hours, loitering and lighting rules, franchises",
+    "part": 2,
+    "parts": 2,
+    "first": 216,
+    "last": 269,
+    "sections": 49
+   },
+   {
+    "key": "4",
+    "file": "04-nuisances-burning-and-noise.md",
+    "label": "Title 4. Nuisances, burning and noise",
+    "name": "Nuisances, burning and noise",
+    "about": "Nuisance abatement, liens, open burning permits, noise limits, public camping",
+    "first": 272,
+    "last": 303,
+    "sections": 27
+   },
+   {
+    "key": "5",
+    "file": "05-police-and-public-offenses.md",
+    "label": "Title 5. Police and public offenses",
+    "name": "Police and public offenses",
+    "about": "Police department, emergencies, dogs and cats, noise, weapons, tobacco sales",
+    "first": 305,
+    "last": 373,
+    "sections": 64
+   },
+   {
+    "key": "6",
+    "file": "06-traffic-parking-and-vehicles.md",
+    "label": "Title 6. Traffic, parking and vehicles",
+    "name": "Traffic, parking and vehicles",
+    "about": "Speed, parking, truck and disabled parking, towing, golf carts, neighborhood vehicles",
+    "first": 375,
+    "last": 409,
+    "sections": 33
+   },
+   {
+    "key": "7",
+    "file": "07-public-works-and-parks.md",
+    "label": "Title 7. Public works and parks",
+    "name": "Public works and parks",
+    "about": "Street trees, curbs, culverts, utility poles, park rules, littering, wireless collocation",
+    "first": 411,
+    "last": 468,
+    "sections": 51
+   },
+   {
+    "key": "8",
+    "file": "08-buildings-signs-and-drainage-1.md",
+    "label": "Title 8. Buildings, signs and drainage (part 1 of 2)",
+    "name": "Buildings, signs and drainage",
+    "about": "Fire and property maintenance codes, moving buildings, sign rules, street graphic permits",
+    "part": 1,
+    "parts": 2,
+    "first": 473,
+    "last": 532,
+    "sections": 49
+   },
+   {
+    "key": "8",
+    "file": "08-buildings-signs-and-drainage-2.md",
+    "label": "Title 8. Buildings, signs and drainage (part 2 of 2)",
+    "name": "Buildings, signs and drainage",
+    "about": "Stormwater runoff, detention design, fee in lieu of detention, flood control",
+    "part": 2,
+    "parts": 2,
+    "first": 534,
+    "last": 553,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-rules-1.md",
+    "label": "Title 9. Zoning rules (part 1 of 2)",
+    "name": "Zoning rules",
+    "about": "Zoning districts, map, planned developments, setbacks, home occupations, swimming pools",
+    "part": 1,
+    "parts": 2,
+    "first": 554,
+    "last": 595,
+    "sections": 38
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-rules-2.md",
+    "label": "Title 9. Zoning rules (part 2 of 2)",
+    "name": "Zoning rules",
+    "about": "Parking standards, nonconforming uses, special use permits, variances, zoning appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 597,
+    "last": 635,
+    "sections": 35
+   },
+   {
+    "key": "10",
+    "file": "10-subdivision-rules.md",
+    "label": "Title 10. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Plat approval, lot and block design, streets, sidewalks, streetlights, drainage",
+    "first": 637,
+    "last": 665,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 8 inches, except trees, shrubs, flowers, vegetable and fruit plants, woods and undeveloped land. The strip up to the street: 6 inches.",
+    "sections": [
+     172,
+     177
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 3-1-15",
+      "file": "03-business-licenses-and-permits-1.md"
+     },
+     {
+      "n": 177,
+      "name": "§ 3-2-4",
+      "file": "03-business-licenses-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be restrained, and may leave the owner's property only under complete control. Loose or unlicensed dogs may be impounded, and their owners cited.",
+    "sections": [
+     350
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 5-3A-4",
+      "file": "05-police-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools need a 4-foot fence or wall with a locked gate when unused. Above-ground pools 4 feet or higher need no fence if the ladder is removed.",
+    "sections": [
+     591
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "§ 9-4-7",
+      "file": "09-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or raucous noise is banned. Officials weigh nearby sleeping space, time of day, duration and whether the noise is needed for lawful activity.",
+    "sections": [
+     293
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 4-6-3",
+      "file": "04-nuisances-burning-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard waste (leaves, brush, trimmings) may be burned on the property where produced, only Wednesdays and Saturdays, sunrise to sunset. Other open burning is generally banned.",
+    "sections": [
+     285,
+     284
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 4-5-3",
+      "file": "04-nuisances-burning-and-noise.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 4-5-2",
+      "file": "04-nuisances-burning-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Generally no. Chickens, ducks, geese, turkeys, rabbits and other livestock are prohibited within city limits except in areas zoned agricultural. Police can bar animals posing health hazards.",
+    "sections": [
+     345
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 5-3-11",
+      "file": "05-police-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable cars in public view are nuisances. After notice, owners get 7 days before towing. Cars kept indoors, and operable historic cars over 25 years, are exempt.",
+    "sections": [
+     298,
+     299
+    ],
+    "cites": [
+     {
+      "n": 298,
+      "name": "§ 4-7-1",
+      "file": "04-nuisances-burning-and-noise.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 4-7-2",
+      "file": "04-nuisances-burning-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yard fences max 4 feet; rear and side yards 6 feet; side yards facing a street 4 feet. Barbed wire and electric fences are banned.",
+    "sections": [
+     587
+    ],
+    "cites": [
+     {
+      "n": 587,
+      "name": "Chapter 4: supplementary zoning regulations",
+      "file": "09-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales need a City Clerk permit with a $2 fee. Each property may have two sales a year, each up to 72 continuous hours.",
+    "sections": [
+     232,
+     234
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "Chapter 7: auctions and garage sales",
+      "file": "03-business-licenses-and-permits-2.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 3-7-6",
+      "file": "03-business-licenses-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not stay in public places or establishments from 9 p.m. to 6 a.m.. Being with a parent or guardian is a defense.",
+    "sections": [
+     369
+    ],
+    "cites": [
+     {
+      "n": 369,
+      "name": "Chapter 5: minors",
+      "file": "05-police-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog found vicious must stay in an enclosure except for vet care or a court order. The owner may request a council hearing within five days.",
+    "sections": [
+     352
+    ],
+    "cites": [
+     {
+      "n": 352,
+      "name": "§ 5-3A-8-2",
+      "file": "05-police-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts, NEVs and UTVs may use city streets and alleys if equipped as required. Not Main or Market Street without state approval.",
+    "sections": [
+     404
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "§ 6-7-7",
+      "file": "06-traffic-parking-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need special-use approval and a city business license. No employees or outdoor storage, and use capped at 300 square feet or 25% of floor space, whichever is less.",
+    "sections": [
+     589
+    ],
+    "cites": [
+     {
+      "n": 589,
+      "name": "§ 9-4-5",
+      "file": "09-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling goods door to door needs a peddler license. Soliciting needs a registration certificate. No soliciting before 10 a.m., after 5 p.m., or on Sundays and holidays.",
+    "sections": [
+     225,
+     221,
+     217
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 3-5-2",
+      "file": "03-business-licenses-and-permits-2.md"
+     },
+     {
+      "n": 221,
+      "name": "§ 3-4-7",
+      "file": "03-business-licenses-and-permits-2.md"
+     },
+     {
+      "n": 217,
+      "name": "§ 3-4-2",
+      "file": "03-business-licenses-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Campers, RVs and similar vehicles may not park in a front yard except on a driveway. Sidewalk and intersection parking is banned for all vehicles.",
+    "sections": [
+     587,
+     386
+    ],
+    "cites": [
+     {
+      "n": 587,
+      "name": "Chapter 4: supplementary zoning regulations",
+      "file": "09-zoning-rules-1.md"
+     },
+     {
+      "n": 386,
+      "name": "§ 6-4-1",
+      "file": "06-traffic-parking-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings like sheds and garages may not be used as dwellings. Setbacks, height and lot coverage depend on the zoning district.",
+    "sections": [
+     579,
+     565
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 9-3-15",
+      "file": "09-zoning-rules-1.md"
+     },
+     {
+      "n": 565,
+      "name": "§ 9-3-2",
+      "file": "09-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Moving a building needs a house moving permit from the Planning Commission. Land disturbance over 2,500 square feet needs a site development permit.",
+    "sections": [
+     489,
+     532
+    ],
+    "cites": [
+     {
+      "n": 489,
+      "name": "Chapter 10: moving buildings",
+      "file": "08-buildings-signs-and-drainage-1.md"
+     },
+     {
+      "n": 532,
+      "name": "§ 8-12-5",
+      "file": "08-buildings-signs-and-drainage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are fined $75 to $750 per offense unless another section sets a penalty. Each day counts as a new offense. Chapter 9-7 violations: up to $500.",
+    "sections": [
+     16,
+     615
+    ],
+    "cites": [
+     {
+      "n": 16,
+      "name": "Chapter 4: general penalty",
+      "file": "01-city-government-and-officials.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 9-7-12",
+      "file": "09-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that fail the listed structural tests are dangerous and unsafe. After notice, owners have 60 days to make them safe.",
+    "sections": [
+     488
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "Chapter 9: dangerous, unsafe buildings",
+      "file": "08-buildings-signs-and-drainage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Tents, campers, RVs or similar shelters are barred for camping on public property. Officers must warn before citing.",
+    "sections": [
+     300,
+     302
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "Chapter 8: camping on public property",
+      "file": "04-nuisances-burning-and-noise.md"
+     },
+     {
+      "n": 302,
+      "name": "§ 4-8-4",
+      "file": "04-nuisances-burning-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Businesses must keep refuse in covered standard containers of 20 to 32 gallons, for storage between collections.",
+    "sections": [
+     167
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 3-1-11",
+      "file": "03-business-licenses-and-permits-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "snow",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Zoning Code, with permitted uses, setbacks and area rules by district, adopted as in effect at the code's effective date (§ 9-3-2-3)."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 18,
+   "fences": 1,
+   "noise": 9,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 17,
+   "traffic": 28,
+   "streets-and-sidewalks": 50,
+   "building-and-permits": 45,
+   "zoning": 106,
+   "housing-and-rentals": 4,
+   "nuisances": 27,
+   "home-business": 9,
+   "business-licenses": 75,
+   "alcohol-and-tobacco": 33,
+   "fire-and-fireworks": 5,
+   "signs": 26,
+   "utilities": 63,
+   "taxes-and-fees": 65,
+   "parks-and-public-property": 19,
+   "public-offenses": 46,
+   "health": 6,
+   "emergencies": 32,
+   "enforcement": 70,
+   "government": 142
+  }
+ }
+}

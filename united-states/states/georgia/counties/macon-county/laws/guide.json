@@ -1,0 +1,399 @@
+{
+ "us-ga-macon-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 673,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Commission sessions, commissioner pay, chairman, clerk duties, election board",
+    "first": 4,
+    "last": 56,
+    "sections": 30
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, amendments, supplementation, severability, general penalty",
+    "first": 60,
+    "last": 75,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-county-personnel-and-purchasing-1.md",
+    "label": "Chapter 2. County personnel and purchasing (part 1 of 2)",
+    "name": "County personnel and purchasing",
+    "about": "Employee categories, hiring, discipline, grievances, holidays, overtime, sick and jury leave",
+    "part": 1,
+    "parts": 2,
+    "first": 121,
+    "last": 199,
+    "sections": 77
+   },
+   {
+    "key": "2",
+    "file": "02-county-personnel-and-purchasing-2.md",
+    "label": "Chapter 2. County personnel and purchasing (part 2 of 2)",
+    "name": "County personnel and purchasing",
+    "about": "Salary reductions, layoffs, safety committee, purchase quotes, vendor bans, ethics, fixed assets",
+    "part": 2,
+    "parts": 2,
+    "first": 201,
+    "last": 291,
+    "sections": 86
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "License fees, applications, distances from uses, wine and liquor taxes, hours, signs",
+    "first": 301,
+    "last": 344,
+    "sections": 43
+   },
+   {
+    "key": "10",
+    "file": "10-building-codes-and-permits.md",
+    "label": "Chapter 10. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Adopted technical codes, building permits, inspections, demolition, certificates of occupancy, stop-work orders",
+    "first": 347,
+    "last": 376,
+    "sections": 29
+   },
+   {
+    "key": "14",
+    "file": "14-wetland-protection.md",
+    "label": "Chapter 14. Wetland protection",
+    "name": "Wetland protection",
+    "about": "Wetland map, development permits, removal orders, penalties, groundwater, pollution susceptibility",
+    "first": 396,
+    "last": 481,
+    "sections": 79
+   },
+   {
+    "key": "18",
+    "file": "18-flood-damage-prevention.md",
+    "label": "Chapter 18. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, standards for subdivisions and critical facilities",
+    "first": 482,
+    "last": 509,
+    "sections": 27
+   },
+   {
+    "key": "22",
+    "file": "22-manufactured-home-standards.md",
+    "label": "Chapter 22. Manufactured home standards",
+    "name": "Manufactured home standards",
+    "about": "Health and safety standards, permits, certificates of occupancy, enforcement, penalties",
+    "first": 512,
+    "last": 518,
+    "sections": 7
+   },
+   {
+    "key": "26",
+    "file": "26-property-nuisances-and-noise.md",
+    "label": "Chapter 26. Property nuisances and noise",
+    "name": "Property nuisances and noise",
+    "about": "Unfit buildings, deteriorated premises, correction orders, eminent domain, loud noise, special permits",
+    "first": 523,
+    "last": 542,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-road-names-and-address-numbers.md",
+    "label": "Chapter 30. Road names and address numbers",
+    "name": "Road names and address numbers",
+    "about": "Address numbers, new road names, exempt structures, numbering future lots",
+    "first": 549,
+    "last": 559,
+    "sections": 11
+   },
+   {
+    "key": "34",
+    "file": "34-solid-waste-fees.md",
+    "label": "Chapter 34. Solid waste fees",
+    "name": "Solid waste fees",
+    "about": "Solid waste tax amounts, fee collection, storage and collection rules, violations",
+    "first": 562,
+    "last": 565,
+    "sections": 4
+   },
+   {
+    "key": "38",
+    "file": "38-business-occupation-taxes.md",
+    "label": "Chapter 38. Business occupation taxes",
+    "name": "Business occupation taxes",
+    "about": "Occupation tax levy, business registration, professionals, 911 prepaid charge, road districts",
+    "first": 569,
+    "last": 625,
+    "sections": 50
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-rules-1.md",
+    "label": "Chapter 42. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "Cell towers, antenna collocation, tall structure permits, home occupations, lot frontage",
+    "part": 1,
+    "parts": 3,
+    "first": 633,
+    "last": 707,
+    "sections": 59
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-rules-2.md",
+    "label": "Chapter 42. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Zoning map, permitted uses, farm animal operations, river protection, mobile home parks",
+    "part": 2,
+    "parts": 3,
+    "first": 708,
+    "last": 773,
+    "sections": 62
+   },
+   {
+    "key": "42",
+    "file": "42-zoning-rules-3.md",
+    "label": "Chapter 42. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Nonresidential standards, visual compatibility, signs, conditional uses, variances, violations",
+    "part": 3,
+    "parts": 3,
+    "first": 775,
+    "last": 848,
+    "sections": 73
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go at the curb by 7:00 a.m. on collection day, then move back to the side or rear within 24 hours. Use plastic bags or county-supplied containers. Unincorporated areas.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 34-3",
+      "file": "34-solid-waste-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive, unnecessary or unusually loud noise that annoys others is unlawful in unincorporated areas. Building work is limited to 7:00 a.m. to 6:00 p.m., except emergencies with a permit.",
+    "sections": [
+     538,
+     539
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 26-48",
+      "file": "26-property-nuisances-and-noise.md"
+     },
+     {
+      "n": 539,
+      "name": "Nuisances",
+      "file": "26-property-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are needed before building, altering or repairing structures. Ordinary repairs to a single-family home costing $500 or less, and several minor items, are exempt.",
+    "sections": [
+     356,
+     351
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 10-10",
+      "file": "10-building-codes-and-permits.md"
+     },
+     {
+      "n": 351,
+      "name": "§ 10-5",
+      "file": "10-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no specific penalty is set, a violation can bring a fine up to $1,000, up to one year in jail, or both. Each day counts as a separate offense.",
+    "sections": [
+     75
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "§ 1-15",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a county license, up to two outside employees, no more than 25% of the home's floor area, and no on-site signs. Childcare and restaurants don't qualify.",
+    "sections": [
+     691
+    ],
+    "cites": [
+     {
+      "n": 691,
+      "name": "§ 5",
+      "file": "42-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings over 200 sq ft must be at least 10 feet from side and rear lot lines, and can't be built before the main building, except farm buildings.",
+    "sections": [
+     688
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 2",
+      "file": "42-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In recreational vehicle parks only, open fires are barred except in facilities built for them, and no burning may cause odors or dense smoke.",
+    "sections": [
+     771
+    ],
+    "cites": [
+     {
+      "n": 771,
+      "name": "§ 4",
+      "file": "42-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings must be repaired or removed. The building official serves the owner a written notice setting repairs or a demolition deadline. A public officer can declare a building unfit.",
+    "sections": [
+     368,
+     531
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 10-22",
+      "file": "10-building-codes-and-permits.md"
+     },
+     {
+      "n": 531,
+      "name": "§ 26-27",
+      "file": "26-property-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Prefabricated above-ground pools under 24 inches deep, installed entirely above ground, are exempt from the building permit rule.",
+    "sections": [
+     356
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 10-10",
+      "file": "10-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned motor vehicles on a property can be a listed condition a public officer may find dangerous, supporting an unfit-property finding.",
+    "sections": [
+     531
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 26-27",
+      "file": "26-property-nuisances-and-noise.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The state minimum building codes, adopted by reference under § 10-1, are not in these sections.",
+   "The county zoning ordinance, which sets districts, uses and setbacks, is separate from this code and is not here (see § 14-56).",
+   "The flood insurance study and maps, adopted by reference under § 18-7, are not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 12,
+   "fences": 9,
+   "noise": 7,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 3,
+   "traffic": 5,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 57,
+   "zoning": 219,
+   "housing-and-rentals": 48,
+   "nuisances": 23,
+   "home-business": 2,
+   "business-licenses": 30,
+   "alcohol-and-tobacco": 48,
+   "signs": 7,
+   "utilities": 37,
+   "taxes-and-fees": 72,
+   "public-offenses": 4,
+   "health": 8,
+   "emergencies": 38,
+   "enforcement": 90,
+   "government": 269
+  }
+ }
+}

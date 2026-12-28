@@ -1,0 +1,780 @@
+{
+ "us-ga-bryan-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1172,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "County board, commissioner districts, treasurer, clerk and sheriff offices, fee system, repealer",
+    "part": 1,
+    "parts": 2,
+    "first": 25,
+    "last": 121,
+    "sections": 67
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Board of elections, water and sewer authority, revenue bonds, project rules, referendum",
+    "part": 2,
+    "parts": 2,
+    "first": 122,
+    "last": 175,
+    "sections": 48
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, amendments, supplementation, severability, penalties, prior offenses",
+    "first": 180,
+    "last": 192,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Meeting rules, chairman duties, county administrator, county attorney, clerk, employee conduct",
+    "first": 208,
+    "last": 228,
+    "sections": 20
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-licenses.md",
+    "label": "Chapter 4. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol license rules, hours, excise tax, brewpubs, farm wineries, Sunday sales",
+    "first": 235,
+    "last": 277,
+    "sections": 37
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Pet licensing, kennel licenses, bird sanctuary, quarantine, impoundment, tethering dogs, cruelty",
+    "first": 285,
+    "last": 330,
+    "sections": 39
+   },
+   {
+    "key": "7",
+    "file": "07-permit-applications.md",
+    "label": "Chapter 7. Permit applications",
+    "name": "Permit applications",
+    "about": "Application completeness review, incomplete notices, approval notices, related fees, single contact",
+    "first": 332,
+    "last": 340,
+    "sections": 9
+   },
+   {
+    "key": "b6",
+    "file": "b06-animal-control.md",
+    "label": "Chapter 6 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Dog registration certificates, owner duties, confiscation, immediate impoundment, euthanasia, violations",
+    "first": 341,
+    "last": 349,
+    "sections": 9
+   },
+   {
+    "key": "b8",
+    "file": "b08-pawnshops-and-secondhand-dealers.md",
+    "label": "Chapter 8 (second numbering). Pawnshops and secondhand dealers",
+    "name": "Pawnshops and secondhand dealers",
+    "about": "Licenses, ten-day holds on pledged goods, police record access, minors ban",
+    "first": 355,
+    "last": 365,
+    "sections": 11
+   },
+   {
+    "key": "b10",
+    "file": "b10-emergency-management-and-addresses.md",
+    "label": "Chapter 10 (second numbering). Emergency management and addresses",
+    "name": "Emergency management and addresses",
+    "about": "EMS fees, emergency declarations, price gouging, curfews, building address numbers, street names",
+    "first": 371,
+    "last": 395,
+    "sections": 23
+   },
+   {
+    "key": "b12",
+    "file": "b12.md",
+    "label": "Chapter 12 (second numbering)",
+    "name": "",
+    "about": "Hazardous materials fees, well construction, well disinfection, water demand estimates",
+    "first": 404,
+    "last": 440,
+    "sections": 34
+   },
+   {
+    "key": "b14",
+    "file": "b14-cable-television-franchise.md",
+    "label": "Chapter 14 (second numbering). Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Franchise terms, renewals, poles and transmission, indemnification, county revenue, privacy, forfeiture",
+    "first": 445,
+    "last": 474,
+    "sections": 30
+   },
+   {
+    "key": "b16",
+    "file": "b16-tattoo-and-piercing-rules.md",
+    "label": "Chapter 16 (second numbering). Tattoo and piercing rules",
+    "name": "Tattoo and piercing rules",
+    "about": "Tattoo establishment permits, training, inspections, health board, records, appeals, tattoo removal",
+    "first": 483,
+    "last": 501,
+    "sections": 19
+   },
+   {
+    "key": "b18",
+    "file": "b18-weapons-and-county-property.md",
+    "label": "Chapter 18 (second numbering). Weapons and county property",
+    "name": "Weapons and county property",
+    "about": "County property use limits, weapons firing in residential areas, breach of peace",
+    "first": 504,
+    "last": 506,
+    "sections": 3
+   },
+   {
+    "key": "b22",
+    "file": "b22-solid-waste-and-litter.md",
+    "label": "Chapter 22 (second numbering). Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Dumpsters, private collection, litter control, burning, composting, recycling, batteries, biomedical waste",
+    "first": 514,
+    "last": 551,
+    "sections": 38
+   },
+   {
+    "key": "b24",
+    "file": "b24-fire-fees-and-road-districts.md",
+    "label": "Chapter 24 (second numbering). Fire fees and road districts",
+    "name": "Fire fees and road districts",
+    "about": "Special fire assessment, billing, collection, road pavement tax districts, petitions",
+    "first": 557,
+    "last": 581,
+    "sections": 20
+   },
+   {
+    "key": "b26",
+    "file": "b26-occupation-tax.md",
+    "label": "Chapter 26 (second numbering). Occupation tax",
+    "name": "Occupation tax",
+    "about": "Occupation tax payment, business registration, exemptions, tax filing, violations",
+    "first": 582,
+    "last": 624,
+    "sections": 38
+   },
+   {
+    "key": "b30",
+    "file": "b30-water-and-sewer-service-1.md",
+    "label": "Chapter 30 (second numbering). Water and sewer service (part 1 of 2)",
+    "name": "Water and sewer service",
+    "about": "Water service rules, billing, shutoffs, disputes, sewer use rules",
+    "part": 1,
+    "parts": 2,
+    "first": 630,
+    "last": 685,
+    "sections": 50
+   },
+   {
+    "key": "b30",
+    "file": "b30-water-and-sewer-service-2.md",
+    "label": "Chapter 30 (second numbering). Water and sewer service (part 2 of 2)",
+    "name": "Water and sewer service",
+    "about": "Wastewater pretreatment, sewer connections, discharge permits, monitoring, service areas",
+    "part": 2,
+    "parts": 2,
+    "first": 686,
+    "last": 721,
+    "sections": 33
+   },
+   {
+    "key": "b101",
+    "file": "b101-burial-places.md",
+    "label": "Chapter 101 (second numbering). Burial places",
+    "name": "Burial places",
+    "about": "Permits to disturb burial places during land development",
+    "first": 724,
+    "last": 725,
+    "sections": 2
+   },
+   {
+    "key": "b102",
+    "file": "b102-property-maintenance-code.md",
+    "label": "Chapter 102 (second numbering). Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Adopts International Property Maintenance Code, revisions, conflicting provisions",
+    "first": 730,
+    "last": 732,
+    "sections": 3
+   },
+   {
+    "key": "b103",
+    "file": "b103-building-permits-and-fees.md",
+    "label": "Chapter 103 (second numbering). Building permits and fees",
+    "name": "Building permits and fees",
+    "about": "Building permits, fees, certificates of occupancy, unsafe buildings, appeals",
+    "first": 739,
+    "last": 777,
+    "sections": 37
+   },
+   {
+    "key": "b104",
+    "file": "b104-public-nuisance-properties.md",
+    "label": "Chapter 104 (second numbering). Public nuisance properties",
+    "name": "Public nuisance properties",
+    "about": "Owner duties, nuisance declarations, court complaints, liens, service of orders",
+    "first": 781,
+    "last": 788,
+    "sections": 8
+   },
+   {
+    "key": "b105",
+    "file": "b105-flood-damage-prevention.md",
+    "label": "Chapter 105 (second numbering). Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, construction standards, variances, coastal flood zones",
+    "first": 792,
+    "last": 818,
+    "sections": 27
+   },
+   {
+    "key": "b107",
+    "file": "b107-minimum-housing-standards.md",
+    "label": "Chapter 107 (second numbering). Minimum housing standards",
+    "name": "Minimum housing standards",
+    "about": "Health and safety standards, permits, occupancy certificates, structure conversion, enforcement",
+    "first": 824,
+    "last": 829,
+    "sections": 6
+   },
+   {
+    "key": "b111",
+    "file": "b111-erosion-and-sediment-control.md",
+    "label": "Chapter 111 (second numbering). Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion and sedimentation rules, permits, inspections, enforcement, penalties, appeals",
+    "first": 835,
+    "last": 844,
+    "sections": 10
+   },
+   {
+    "key": "b113",
+    "file": "b113-cell-towers-and-antennas.md",
+    "label": "Chapter 113 (second numbering). Cell towers and antennas",
+    "name": "Cell towers and antennas",
+    "about": "Tower height limits, co-location, aesthetics, fencing, landscaping, removal, permits",
+    "first": 852,
+    "last": 889,
+    "sections": 37
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-1.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 1 of 8)",
+    "name": "Zoning and development",
+    "about": "Enforcement, application procedures, hearings, approvals, zoning map and text amendments",
+    "part": 1,
+    "parts": 8,
+    "first": 916,
+    "last": 1008,
+    "sections": 77
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-2.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 2 of 8)",
+    "name": "Zoning and development",
+    "about": "Subdivision approvals, final and minor plats, board hearings, consent agreements",
+    "part": 2,
+    "parts": 8,
+    "first": 1009,
+    "last": 1087,
+    "sections": 77
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-3.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 3 of 8)",
+    "name": "Zoning and development",
+    "about": "Tree permits, home occupations, traffic impact studies, zoning districts, use tables",
+    "part": 3,
+    "parts": 8,
+    "first": 1088,
+    "last": 1133,
+    "sections": 45
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-4.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 4 of 8)",
+    "name": "Zoning and development",
+    "about": "Lot sizes, density, open space, design guidelines, parking, bicycle parking, buffers",
+    "part": 4,
+    "parts": 8,
+    "first": 1134,
+    "last": 1207,
+    "sections": 70
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-5.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 5 of 8)",
+    "name": "Zoning and development",
+    "about": "Parking lot landscaping, tree protection, open space, recreation areas, sign rules",
+    "part": 5,
+    "parts": 8,
+    "first": 1209,
+    "last": 1256,
+    "sections": 45
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-6.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 6 of 8)",
+    "name": "Zoning and development",
+    "about": "Sign rules, accessory dwellings, day care, drive-throughs, bars, group homes, shooting ranges",
+    "part": 6,
+    "parts": 8,
+    "first": 1257,
+    "last": 1321,
+    "sections": 62
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-7.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 7 of 8)",
+    "name": "Zoning and development",
+    "about": "Shooting ranges, telecommunications, truck stops, junkyards, roads, stormwater, utilities",
+    "part": 7,
+    "parts": 8,
+    "first": 1322,
+    "last": 1388,
+    "sections": 64
+   },
+   {
+    "key": "b114",
+    "file": "b114-zoning-and-development-8.md",
+    "label": "Chapter 114 (second numbering). Zoning and development (part 8 of 8)",
+    "name": "Zoning and development",
+    "about": "Definitions, rules of construction, zoning and landscape submittal requirements",
+    "part": 8,
+    "parts": 8,
+    "first": 1390,
+    "last": 1401,
+    "sections": 11
+   },
+   {
+    "key": "b115",
+    "file": "b115-development-impact-fees.md",
+    "label": "Chapter 115 (second numbering). Development impact fees",
+    "name": "Development impact fees",
+    "about": "Impact fee calculation, exemptions, credits, refunds, annual reports, appeals",
+    "first": 1411,
+    "last": 1460,
+    "sections": 50
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In A-5 zoning, poultry count as small farm animals. Needs at least one acre; 20 animals max on 1 to 2.5 acres, up to 50 on larger lots. No commercial use; enclosures 50 feet from lot lines.",
+    "sections": [
+     1114
+    ],
+    "cites": [
+     {
+      "n": 1114,
+      "name": "§ 114-508",
+      "file": "b114-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Classified dogs need a $100 registration renewed yearly, and must stay enclosed or on a strong leash. Domestic animals may not run loose in R-15, R-M, R-MH or PUD zones.",
+    "sections": [
+     341,
+     342,
+     298
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 6-43",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 342,
+      "name": "Animals",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 298,
+      "name": "§ 6-30",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs classified as dangerous or vicious must be registered yearly and kept enclosed. Owners must report escapes, attacks or deaths within 24 hours. Vicious dogs can't be transferred or sold.",
+    "sections": [
+     341,
+     342,
+     285
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 6-43",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 342,
+      "name": "Animals",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 285,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in RR, R and PD zones: 8 feet max, 4 feet in front yards. Other zones: 10 feet max. Fences generally need a fence permit, except pool fences.",
+    "sections": [
+     1172,
+     763
+    ],
+    "cites": [
+     {
+      "n": 1172,
+      "name": "§ 114-610",
+      "file": "b114-zoning-and-development-4.md"
+     },
+     {
+      "n": 763,
+      "name": "(1) Building size requirements",
+      "file": "b103-building-permits-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Buildings of 200 square feet or more need a building permit, and so do smaller ones on permanent foundations. Get a 911 address before the permit is issued.",
+    "sections": [
+     763,
+     394
+    ],
+    "cites": [
+     {
+      "n": 763,
+      "name": "(1) Building size requirements",
+      "file": "b103-building-permits-and-fees.md"
+     },
+     {
+      "n": 394,
+      "name": "§ 10-80",
+      "file": "b10-emergency-management-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages of 200 square feet or more need a building permit. Smaller ones don't, unless attached to a permanent foundation.",
+    "sections": [
+     763
+    ],
+    "cites": [
+     {
+      "n": 763,
+      "name": "(1) Building size requirements",
+      "file": "b103-building-permits-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools in A-5, RR or R zones need a four-foot barrier, self-closing gates and accessory setbacks. Other pools sit 100 feet from property lines, with a five-foot barrier.",
+    "sections": [
+     1326
+    ],
+    "cites": [
+     {
+      "n": 1326,
+      "name": "§ 114-745",
+      "file": "b114-zoning-and-development-7.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home offices are allowed by right. On-site customers or retail sales need a conditional use permit. Only residents may work there, within 25 percent of floor area.",
+    "sections": [
+     1276,
+     1091
+    ],
+    "cites": [
+     {
+      "n": 1276,
+      "name": "§ 114-707",
+      "file": "b114-zoning-and-development-6.md"
+     },
+     {
+      "n": 1091,
+      "name": "§ 114-423",
+      "file": "b114-zoning-and-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Uncut grass or weeds are unlawful when they breed pests or create a fire hazard. The height limit comes from the property maintenance code, IPMC 302.4.",
+    "sections": [
+     546
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 22-46",
+      "file": "b22-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Animal owners must stop persistent noise or conduct that disturbs the peace. Outdoor restaurant amplification needs a special events permit.",
+    "sections": [
+     298,
+     1278
+    ],
+    "cites": [
+     {
+      "n": 298,
+      "name": "§ 6-30",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 1278,
+      "name": "§ 114-709",
+      "file": "b114-zoning-and-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers need tight lids and garbage must be bagged. Leaving trash on the ground beside a dumpster is unlawful. Non-residents may not deposit trash in county dumpsters.",
+    "sections": [
+     527,
+     518
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "§ 22-27",
+      "file": "b22-solid-waste-and-litter.md"
+     },
+     {
+      "n": 518,
+      "name": "§ 22-23",
+      "file": "b22-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers and RVs may not stay on public right-of-way over 24 hours, and storing them there is prohibited. In RR-1 and R-15 zones, front-yard storage over seven days is barred.",
+    "sections": [
+     1282
+    ],
+    "cites": [
+     {
+      "n": 1282,
+      "name": "(a) Major recreational equipment",
+      "file": "b114-zoning-and-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle left on your property 30 days after a violation notice is presumed abandoned. The county may remove it and charge the owner for the cost.",
+    "sections": [
+     527
+    ],
+    "cites": [
+     {
+      "n": 527,
+      "name": "§ 22-27",
+      "file": "b22-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings must be repaired or demolished. Vacant or abandoned properties can be declared public nuisances. Five or more residents may file a complaint with the public officer.",
+    "sections": [
+     757,
+     784,
+     786
+    ],
+    "cites": [
+     {
+      "n": 757,
+      "name": "§ 103-55",
+      "file": "b103-building-permits-and-fees.md"
+     },
+     {
+      "n": 784,
+      "name": "§ 104-4",
+      "file": "b104-public-nuisance-properties.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 104-6",
+      "file": "b104-public-nuisance-properties.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Trash and garbage may not be burned for disposal. Leaves and trimmings may be burned only with a burn permit from the state forestry commission.",
+    "sections": [
+     538
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 22-38",
+      "file": "b22-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only in an emergency or disaster, when the county adopts a resolution naming its dates and hours. It covers unincorporated areas unless the resolution says otherwise.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 10-50",
+      "file": "b10-emergency-management-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Motorhomes, trailers and boats may not be used for living or sleeping outside an approved campground or park. This rule covers recreational equipment only.",
+    "sections": [
+     1282
+    ],
+    "cites": [
+     {
+      "n": 1282,
+      "name": "(a) Major recreational equipment",
+      "file": "b114-zoning-and-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations carry a fine up to $1,000, up to 60 days in jail, or both. Each day of a continuing violation is a separate offense. Floodplain violations carry up to $500.",
+    "sections": [
+     188,
+     793
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 1-8",
+      "file": "01-how-the-code-works.md"
+     },
+     {
+      "n": 793,
+      "name": "§ 105-2",
+      "file": "b105-flood-damage-prevention.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Building and property maintenance codes, including the IPMC, are adopted by reference: § 103-21.",
+   "FEMA flood insurance maps, which set flood zones, are adopted by reference: § 105-9."
+  ],
+  "topics": {
+   "pets-and-animals": 52,
+   "yards-and-weeds": 30,
+   "fences": 6,
+   "noise": 3,
+   "trash-and-burning": 34,
+   "parking-and-vehicles": 27,
+   "traffic": 14,
+   "streets-and-sidewalks": 50,
+   "building-and-permits": 102,
+   "zoning": 419,
+   "housing-and-rentals": 39,
+   "nuisances": 28,
+   "home-business": 3,
+   "business-licenses": 115,
+   "alcohol-and-tobacco": 42,
+   "fire-and-fireworks": 9,
+   "signs": 29,
+   "utilities": 167,
+   "taxes-and-fees": 145,
+   "parks-and-public-property": 15,
+   "public-offenses": 18,
+   "health": 64,
+   "emergencies": 53,
+   "enforcement": 96,
+   "government": 263
+  }
+ }
+}

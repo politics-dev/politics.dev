@@ -1,0 +1,497 @@
+{
+ "us-ga-early-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 847,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "County officers, nepotism, debts, court costs, liens, probate judge fees, personnel, audits",
+    "first": 5,
+    "last": 125,
+    "sections": 97
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, catchlines, amendments, severability, repeals, supplements, penalties",
+    "first": 128,
+    "last": 142,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "County administrator, capital budget, purchasing rules, contracts, emergency purchases, surplus",
+    "first": 159,
+    "last": 235,
+    "sections": 71
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol licenses, premises consumption, entertainment limits, excise tax, brown bagging",
+    "first": 243,
+    "last": 269,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06.md",
+    "label": "Chapter 6",
+    "name": "",
+    "about": "Definitions, prohibitions, exceptions, notices, penalties, injunctions",
+    "first": 274,
+    "last": 279,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "08-airport.md",
+    "label": "Chapter 8. Airport",
+    "name": "Airport",
+    "about": "Airspace zones, height limits, hazard lighting, runway and taxiway vehicles, parking",
+    "first": 286,
+    "last": 308,
+    "sections": 23
+   },
+   {
+    "key": "10",
+    "file": "10-building-permits-and-inspections.md",
+    "label": "Chapter 10. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building official, contractor rules, permit fees, inspections, multifamily developments, density",
+    "first": 332,
+    "last": 428,
+    "sections": 91
+   },
+   {
+    "key": "12",
+    "file": "12-junk-yards.md",
+    "label": "Chapter 12. Junk yards",
+    "name": "Junk yards",
+    "about": "Junk yard licenses, locations, fencing, surety bonds, violations, multi-tract operators",
+    "first": 434,
+    "last": 456,
+    "sections": 22
+   },
+   {
+    "key": "14",
+    "file": "14-emergency-services-and-addresses.md",
+    "label": "Chapter 14. Emergency services and addresses",
+    "name": "Emergency services and addresses",
+    "about": "Emergency powers, volunteers, 911 charge, structure numbers, road names, utility compliance",
+    "first": 468,
+    "last": 491,
+    "sections": 21
+   },
+   {
+    "key": "16",
+    "file": "16-wetlands-protection.md",
+    "label": "Chapter 16. Wetlands protection",
+    "name": "Wetlands protection",
+    "about": "Wetland protection district, prohibited uses, variances, inspections, vehicles, penalties",
+    "first": 509,
+    "last": 576,
+    "sections": 64
+   },
+   {
+    "key": "18",
+    "file": "18-flood-damage-prevention.md",
+    "label": "Chapter 18. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, permits, general and specific standards, subdivisions, penalties",
+    "first": 583,
+    "last": 613,
+    "sections": 31
+   },
+   {
+    "key": "20",
+    "file": "20-water-sewage-and-smoking-rules.md",
+    "label": "Chapter 20. Water, sewage and smoking rules",
+    "name": "Water, sewage and smoking rules",
+    "about": "On-site water supplies, sewage disposal, no-smoking signs, employee policy notices, penalties",
+    "first": 619,
+    "last": 623,
+    "sections": 5
+   },
+   {
+    "key": "22",
+    "file": "22-subdivisions-and-home-parks.md",
+    "label": "Chapter 22. Subdivisions and home parks",
+    "name": "Subdivisions and home parks",
+    "about": "Lot sizes, soil review, final plats, manufactured home lots, hunting camps",
+    "first": 650,
+    "last": 740,
+    "sections": 82
+   },
+   {
+    "key": "23",
+    "file": "23.md",
+    "label": "Chapter 23",
+    "name": "",
+    "about": "Site plans, setbacks, buffers, water and sewage, restrooms, tenant registry, inspections",
+    "first": 748,
+    "last": 778,
+    "sections": 28
+   },
+   {
+    "key": "24",
+    "file": "24.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Definitions, prohibited acts by parents or guardians, first offense, affirmative defense",
+    "first": 783,
+    "last": 787,
+    "sections": 5
+   },
+   {
+    "key": "26",
+    "file": "26-benefits-for-officials.md",
+    "label": "Chapter 26. Benefits for officials",
+    "name": "Benefits for officials",
+    "about": "Workers' compensation for elected officials, deferred compensation plan",
+    "first": 791,
+    "last": 792,
+    "sections": 2
+   },
+   {
+    "key": "28",
+    "file": "28-planning-commission.md",
+    "label": "Chapter 28. Planning commission",
+    "name": "Planning commission",
+    "about": "Commission members, terms, officers, meetings, hearings, conflicts, records, staff, powers",
+    "first": 798,
+    "last": 812,
+    "sections": 15
+   },
+   {
+    "key": "30",
+    "file": "30-sign-tampering.md",
+    "label": "Chapter 30. Sign tampering",
+    "name": "Sign tampering",
+    "about": "Tampering with, removing or destroying signs, penalties",
+    "first": 816,
+    "last": 817,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-litter-control.md",
+    "label": "Chapter 32. Litter control",
+    "name": "Litter control",
+    "about": "Dumping and littering on public or private property, receptacles, rewards, penalties",
+    "first": 823,
+    "last": 834,
+    "sections": 12
+   },
+   {
+    "key": "34",
+    "file": "34-subdivisions.md",
+    "label": "Chapter 34. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Sketch plans, plats, street and utility standards, monuments, buffers, fees",
+    "first": 866,
+    "last": 1000,
+    "sections": 127
+   },
+   {
+    "key": "36",
+    "file": "36-property-and-energy-taxes.md",
+    "label": "Chapter 36. Property and energy taxes",
+    "name": "Property and energy taxes",
+    "about": "Minimum tax, tax filing, property exemptions, tax foreclosures, energy excise tax",
+    "first": 1009,
+    "last": 1027,
+    "sections": 17
+   },
+   {
+    "key": "38",
+    "file": "38-telecommunications-and-towers-1.md",
+    "label": "Chapter 38. Telecommunications and towers (part 1 of 2)",
+    "name": "Telecommunications and towers",
+    "about": "Telecom franchises, service standards, indemnity bonds, public service duties, tall structure permits",
+    "part": 1,
+    "parts": 2,
+    "first": 1034,
+    "last": 1081,
+    "sections": 48
+   },
+   {
+    "key": "38",
+    "file": "38-telecommunications-and-towers-2.md",
+    "label": "Chapter 38. Telecommunications and towers (part 2 of 2)",
+    "name": "Telecommunications and towers",
+    "about": "Wireless tower locations, height limits, visibility, security, signage, insurance, fines, revocation",
+    "part": 2,
+    "parts": 2,
+    "first": 1082,
+    "last": 1110,
+    "sections": 29
+   },
+   {
+    "key": "40",
+    "file": "40-traffic-rules.md",
+    "label": "Chapter 40. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Uniform road rules, speed zones, speed limit signs, penalties",
+    "first": 1116,
+    "last": 1126,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No set height is given. Owners and occupants must keep yards, lawns and vacant lots free of excessive weeds or grass.",
+    "sections": [
+     553
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 16-182",
+      "file": "16-wetlands-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "No. A vehicle whose engine no longer runs is deemed junk and a nuisance, and owners may not keep it on their premises or on adjoining county land.",
+    "sections": [
+     552,
+     551
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "§ 16-181",
+      "file": "16-wetlands-protection.md"
+     },
+     {
+      "n": 551,
+      "name": "§ 16-180",
+      "file": "16-wetlands-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned. Noise audible in a neighboring home with windows shut is a violation from 9 p.m. to 7 a.m. Sunday to Thursday, and 11 p.m. to 7 a.m. Friday and Saturday.",
+    "sections": [
+     567
+    ],
+    "cites": [
+     {
+      "n": 567,
+      "name": "§ 16-214",
+      "file": "16-wetlands-protection.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before building, altering, repairing, moving or demolishing a building, pool, manufactured home or structure. Electrical, gas, mechanical and plumbing work also need permits.",
+    "sections": [
+     375
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "§ 10-209",
+      "file": "10-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A swimming pool needs a building permit. Inspections are required before concrete goes in and after the pool and its security fence are finished.",
+    "sections": [
+     375,
+     356
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "§ 10-209",
+      "file": "10-building-permits-and-inspections.md"
+     },
+     {
+      "n": 356,
+      "name": "(3) Gas",
+      "file": "10-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep yards free of rubbish and garbage. Dumping trash on roads or private property is unlawful. Multifamily rental developments need garbage pickup at least twice a week.",
+    "sections": [
+     553,
+     831,
+     424
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 16-182",
+      "file": "16-wetlands-protection.md"
+     },
+     {
+      "n": 831,
+      "name": "§ 32-55",
+      "file": "32-litter-control.md"
+     },
+     {
+      "n": 424,
+      "name": "§ 10-481",
+      "file": "10-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Property owners may burn leaves and vegetative matter on their own land if they follow state air-quality burning rules.",
+    "sections": [
+     831
+    ],
+    "cites": [
+     {
+      "n": 831,
+      "name": "§ 32-55",
+      "file": "32-litter-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be out in public places from 11 p.m. to 6 a.m., or midnight to 6 a.m. Friday and Saturday. Exceptions include being with an adult 21 or older.",
+    "sections": [
+     784,
+     785
+    ],
+    "cites": [
+     {
+      "n": 784,
+      "name": "§ 24-20",
+      "file": "24.md"
+     },
+     {
+      "n": 785,
+      "name": "§ 24-21",
+      "file": "24.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking tobacco is banned in all county-owned or county-occupied facilities, and those spaces must be posted with no-smoking signs.",
+    "sections": [
+     621,
+     620
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 20-22",
+      "file": "20-water-sewage-and-smoking-rules.md"
+     },
+     {
+      "n": 620,
+      "name": "§ 20-21",
+      "file": "20-water-sewage-and-smoking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can bring a fine up to $1,000, up to 60 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     142,
+     11
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 1-14",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 11,
+      "name": "Ordinance no. _____",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Flood zones: the FEMA flood insurance study and maps are adopted by reference (§ 18-25).",
+   "Speed limits: the state DOT on-system speed zone orders are adopted by reference (§ 40-23).",
+   "Board of Health rules, including rabies control and public pools, are adopted by reference in Appendix A."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 7,
+   "fences": 4,
+   "noise": 5,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 6,
+   "traffic": 12,
+   "streets-and-sidewalks": 70,
+   "building-and-permits": 67,
+   "zoning": 278,
+   "housing-and-rentals": 103,
+   "nuisances": 31,
+   "business-licenses": 55,
+   "alcohol-and-tobacco": 29,
+   "signs": 2,
+   "utilities": 60,
+   "taxes-and-fees": 53,
+   "parks-and-public-property": 13,
+   "public-offenses": 12,
+   "health": 19,
+   "emergencies": 52,
+   "enforcement": 114,
+   "government": 230
+  }
+ }
+}

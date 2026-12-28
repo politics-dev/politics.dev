@@ -1,0 +1,143 @@
+---
+code: us-ga-tallapoosa/code
+place: us-ga-tallapoosa
+chapter: "Chapter 66. Parks and museum"
+sections: "760-765"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_8b64e6fa0c00bfb1cd30c874"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 66. Parks and museum
+
+[United States](../../../../../../../../README.md) › [Georgia](../../../../../../README.md) › [Haralson County, GA](../../../../README.md) › [Tallapoosa, GA](../../README.md) › [All chapters](README.md) › **Chapter 66. Parks and museum**
+
+Helton Howland City Park, museum department, museum advisory board
+
+4 sections. The law starts [below the list](#760): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 66-19 Generally](#760) | The city manager sets park rules and hours, sent to council two weeks before taking effect unless council disapproves. |
+| [§ 66-20 Helton Howland City Park](#761) | Helton Howland park limits speed to 15 miles per hour, bans alcohol and sand-beach pets, and charges $2.00 per vehicle. |
+| [§ 66-75 Museum department established](#764) | Creates a city department called the museum department. |
+| [§ 66-76 Museum advisory board](#765) | The museum department has an advisory board of the mayor and seven resident members, appointed by council and unpaid. |
+
+<!-- section us-ga-tallapoosa/code/760 -->
+<a name="760"></a>
+
+## Sec. 66-19. Generally.
+
+<sub>[us-ga-tallapoosa/code/760](#760)</sub>
+
+The city manager shall have the authority to establish reasonable rules and regulations covering the operation of the city's recreation and park facilities. This authority shall include the establishment of the hours the facilities shall be open for use by authorized persons. All proposed regulations shall be transmitted to the mayor and city council for review two weeks before becoming effective, and shall be implemented unless a council vote disapproves such regulations. When the rules and regulations are posted or displayed on the facility involved, such rules and regulations shall have the force and effect of law, and any person committing any action in violation thereof shall be deemed to have violated this section and shall be punished as provided by section 1-7.
+
+(Code 2005, § 66-31; Ord. No. 01238, § 1(7-1-1), 3-10-2003)
+
+<!-- section us-ga-tallapoosa/code/761 -->
+<a name="761"></a>
+
+## Sec. 66-20. Helton Howland City Park.
+
+<sub>[us-ga-tallapoosa/code/761](#761)</sub>
+
+(a) *Miscellaneous regulations.* The following regulations are hereby formulated for the city park known as "Helton Howland." Once properly posted at all entrances and on the beach at the main entrance near the paved road, any person found to violate these regulations shall be punished as provided by section 1-7. The regulations are as follows:
+
+(1) Swimmers swim at the beach at their own risk. No lifeguards are on duty. All swimmers must remain in the swim area, as marked off.
+
+(2) All rafters, unless they stay within the marked swim area, must wear flotation devices.
+
+(3) All boaters/canoeists must wear flotation devices. Boats and canoes are prohibited from entering the marked swim area.
+
+(4) No one under the age of 16 is permitted without being accompanied by a parent or guardian. The guardian must be over the age of 18.
+
+(5) Helton Howland Park closes at dusk. No overnight accommodations are provided unless the guest gains a special permit from the city.
+
+(6) Motorists must comply with all traffic flow directional signs, park speed limit signs and no parking signs. Parking is limited to designated marked parking areas. The speed limit in the park is 15 miles per hour.
+
+(7) Alcoholic beverages are prohibited.
+
+(8) All vehicles are prohibited off the road. No all-terrain vehicles are permitted.
+TALLAPOOSA CODE
+
+(9) No hunting is permitted.
+
+(10) Fishing is permitted by permit only. Permits are available at the city police department, 6:00 a.m. through 6:00 p.m. No fishing is allowed in the swim area or from any point on the beach.
+
+(11) Pets are allowed on a leash only. Pets are prohibited on the sand beach at all times. Pets must be under the owner's control at all times.
+
+(12) No littering is permitted. See O.C.G.A. § 16-7-48 and section 62-9.
+
+(13) No obscene language, gestures or actions are permitted.
+
+(b) Parking fee. All citizens entering Helton Howland Park and intending to stay, visit, or utilize the park in any way (except for quick, drive-through, get-acquainted tours and passenger drop-offs) are hereby required to pay a parking fee. Such fee is established at $2.00 per vehicle and is adjustable from time to time by the mayor and city council by resolution. The revenue generated by this fee is to be used for the upkeep and improvement of Helton Howland Park only. Failure to pay this fee and obtain a daily ticket shall expose the driver of the vehicle to a fine in accordance with section 1-7. Annual passes may be obtained from the department of planning at city hall. The fee for an annual pass shall be $25.00 and the pass shall be provided to the purchaser and the purchaser's vehicle only.
+
+(c) Exemptions and suspension of regulations.
+
+(1) Periods of regulation suspension, and specific provisions which shall be suspended during that period, are as follows:
+
+a. During the following scheduled, known and established community events, the mandatory parking fee and subsection (a)(8) of this section shall be suspended for that day only:
+
+1. Annual July 4 celebrations.
+
+2. Annual Haralson County Veterans Association's Car Show and Barbeque.
+
+3. Annual Dogwood Arts and Crafts Fair sponsored by the Tallapoosa Historical Society.
+
+b. If future annual civic city-wide events and/or festivals are proposed to be created and desire to be exempt from the daily parking fee and subsection (a)(8) of this section, then they must submit an application available from the department of planning to the mayor and city council, for their approval, at least 15 days prior to the regularly scheduled council meeting. Upon approval of the mayor and city council, such suspension shall remain in effect until the event has been cancelled for two consecutive years.
+(2) The following types of activity are exempt from the requirement of having to purchase a daily or annual parking permit:
+
+a. Any and all citizens and faculty associated with the GED program which occurs on a reoccurring, scheduled basis at the old nutrition building at Helton Howland Park are exempt. This exemption applies only to the persons who are operating the GED program or are attending the offered classes, during the period when the classes are being conducted or the graduation celebration occurs. All those who are attending the graduation celebration shall also be exempt from paying the parking fee during the celebration period.
+
+b. Any individual reserving the pavilion or renting the old nutrition building shall not be charged an extra, separate fee for parking. Any and all parking fees shall be included in the rental fee charged. The fee for the rental and all associated parking shall be set and updated from time to time by the mayor and city council through resolution.
+
+(Code 2005, § 66-32; Ord. No. 01238, § 1(7-1-2), 3-10-2003)
+
+Secs. 66-21—66-43. Reserved.
+
+<!-- section us-ga-tallapoosa/code/764 -->
+<a name="764"></a>
+
+## Sec. 66-75. Museum department established.
+
+<sub>[us-ga-tallapoosa/code/764](#764)</sub>
+
+There is hereby created a department of the city to be known as the "museum department."
+
+(Code 2005, § 66-81; Res. No. 05422, § 1, 10-8-1990)
+
+<!-- section us-ga-tallapoosa/code/765 -->
+<a name="765"></a>
+
+## Sec. 66-76. Museum advisory board.
+
+<sub>[us-ga-tallapoosa/code/765](#765)</sub>
+
+(a) The museum department shall be run and operated by the city with input and advice of a museum advisory board under the supervision of the mayor and city council. The members of the board shall serve without compensation at the pleasure of the mayor and city council.
+
+*Charter reference—Authority of city to administer department, § 3.10.
+
+Cross reference—Boards and commissions, ch. 2, art. V.
+TALLAPOOSA CODE
+
+(b) The members of the board shall consist of the mayor and seven members, who shall be residents of county and who shall be appointed by the mayor and city council. The mayor and city council shall initially appoint two members for a term of two years each, two members for terms of four years each, and three members for terms of six years each. After expiration of the initial terms, the terms of all members shall be six years. If, at the end of any term of office of any member, a successor to such member has not been appointed, the member whose term of office has expired shall continue to hold office until a successor is appointed. A majority of the board shall constitute a quorum. Any member of the board may be selected and appointed to succeed himself. Immediately after such appointments, the members of the board shall enter upon their duties.
+
+(c) Any vacancy on the board shall be filled in the same manner as was the original appointment of the member whose termination of membership resulted in such vacancy, and the person so elected and appointed shall serve for the remainder of the unexpired term.
+
+(d) The board shall elect one of its members as chairperson, a member as vice-chairperson, a member as secretary, a member as treasurer and other subcommittees as needed.
+
+(e) The members of the board shall be reimbursed for all actual expenses incurred in the performance of their duties out of the funds of the city.
+
+(f) Any member of the board may be removed from office by a majority vote of the mayor and city council. Any board position so vacated shall be filled within 60 days by appointment of the mayor and city council. The new appointee shall serve the remainder of the unexpired term to which he is appointed.
+
+(g) The chairperson of the museum advisory board shall be selected by a majority vote of the members sitting on the board.
+
+(h) The responsibilities and duties of the board are as follows: to seek out, accept, evaluate and display appropriate exhibits for the museum in keeping with the purposes and goals of the museum; to adopt a name for the museum; to develop and maintain a schedule of hours during which the museum will be open to the public; to staff and operate the museum with volunteer, non-city-employee help during the hours it is open to the public for special festivals and events when the city museum staff needs additional help; to perform other necessary and appropriate administrative and curative work on a volunteer basis during appropriate times; and other such responsibilities and duties as the mayor and city council shall from time to time direct and require.
+
+(Code 2005, § 66-82; Res. No. 05422, §§ 2, 4, 5, 10-8-1990)
+Chapters 67—69
+
+**RESERVED**

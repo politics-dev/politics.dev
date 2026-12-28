@@ -1,0 +1,522 @@
+{
+ "us-id-mountain-home/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 416,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, ordinance adoption, official code, saving clause, definitions",
+    "first": 2,
+    "last": 8,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "Officer duties, council, financial rules, initiative and referendum, economic incentives",
+    "first": 9,
+    "last": 45,
+    "sections": 35
+   },
+   {
+    "key": "2",
+    "file": "02-departments-and-boards.md",
+    "label": "Title 2. Departments and boards",
+    "name": "Departments and boards",
+    "about": "Police, fire and recreation departments, board terms, meetings, salaries, vacancies",
+    "first": 46,
+    "last": 61,
+    "sections": 14
+   },
+   {
+    "key": "3",
+    "file": "03-parks-and-recreation.md",
+    "label": "Title 3. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, reservations, sanitation, prohibited conduct, dogs, beer rules",
+    "first": 63,
+    "last": 72,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-permits-and-licenses.md",
+    "label": "Title 4. Permits and licenses",
+    "name": "Permits and licenses",
+    "about": "Permit rules, insurance, surety bonds, rates, services, identification cards, mobile food concessions",
+    "first": 74,
+    "last": 161,
+    "sections": 80
+   },
+   {
+    "key": "5",
+    "file": "05-building-code-and-permits.md",
+    "label": "Title 5. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building permit fees, frost depth, junk storage, plumbing, electrical, flood rules",
+    "first": 162,
+    "last": 194,
+    "sections": 28
+   },
+   {
+    "key": "6",
+    "file": "06-public-safety-and-animals.md",
+    "label": "Title 6. Public safety and animals",
+    "name": "Public safety and animals",
+    "about": "General offenses, curfew, animal control, dangerous animals, fireworks permits and dates",
+    "first": 196,
+    "last": 251,
+    "sections": 53
+   },
+   {
+    "key": "7",
+    "file": "07-utilities-and-public-works-1.md",
+    "label": "Title 7. Utilities and public works (part 1 of 2)",
+    "name": "Utilities and public works",
+    "about": "Water rates, service lines, backflow devices, wastewater rates, refuse burning, noise, trees",
+    "part": 1,
+    "parts": 2,
+    "first": 254,
+    "last": 294,
+    "sections": 37
+   },
+   {
+    "key": "7",
+    "file": "07-utilities-and-public-works-2.md",
+    "label": "Title 7. Utilities and public works (part 2 of 2)",
+    "name": "Utilities and public works",
+    "about": "Property abatement, assessments and appeals, sidewalks, street numbers, snow removal, excavations",
+    "part": 2,
+    "parts": 2,
+    "first": 295,
+    "last": 306,
+    "sections": 11
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Title 8",
+    "name": "",
+    "about": "Airport business licenses and fees, library, railroads, tree ordinance",
+    "first": 307,
+    "last": 319,
+    "sections": 13
+   },
+   {
+    "key": "9",
+    "file": "09-land-use-and-development-1.md",
+    "label": "Title 9. Land use and development (part 1 of 5)",
+    "name": "Land use and development",
+    "about": "Impact fees, zoning amendments, annexation, lot splits, development agreements, variances",
+    "part": 1,
+    "parts": 5,
+    "first": 321,
+    "last": 349,
+    "sections": 27
+   },
+   {
+    "key": "9",
+    "file": "09-land-use-and-development-2.md",
+    "label": "Title 9. Land use and development (part 2 of 5)",
+    "name": "Land use and development",
+    "about": "Land use chart, bulk controls, home occupations, stormwater, antennas, trash areas",
+    "part": 2,
+    "parts": 5,
+    "first": 350,
+    "last": 385,
+    "sections": 35
+   },
+   {
+    "key": "9",
+    "file": "09-land-use-and-development-3.md",
+    "label": "Title 9. Land use and development (part 3 of 5)",
+    "name": "Land use and development",
+    "about": "Kennels, mining, salvage yards, stables, temporary uses, wind energy, landscaping, parking",
+    "part": 3,
+    "parts": 5,
+    "first": 386,
+    "last": 410,
+    "sections": 23
+   },
+   {
+    "key": "9",
+    "file": "09-land-use-and-development-4.md",
+    "label": "Title 9. Land use and development (part 4 of 5)",
+    "name": "Land use and development",
+    "about": "Manufactured homes, subdivisions, final plats, planned unit developments, conditional use permits",
+    "part": 4,
+    "parts": 5,
+    "first": 411,
+    "last": 426,
+    "sections": 15
+   },
+   {
+    "key": "9",
+    "file": "09-land-use-and-development-5.md",
+    "label": "Title 9. Land use and development (part 5 of 5)",
+    "name": "Land use and development",
+    "about": "Front yards, common spaces, parking lot landscaping, lighting, trash screening, roof pitch",
+    "part": 5,
+    "parts": 5,
+    "first": 428,
+    "last": 440,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-fiber-optic-network.md",
+    "label": "Title 10. Fiber-optic network",
+    "name": "Fiber-optic network",
+    "about": "City fiber-optic system, ownership, billing, rights of way, service interruptions, violations",
+    "first": 442,
+    "last": 459,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over six months need a city license, a rabies certificate and a collar tag. Dogs must be controlled at all times, and leashed off your property.",
+    "sections": [
+     215,
+     223
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 6-6-4",
+      "file": "06-public-safety-and-animals.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 6-6-13",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to three hens are allowed per parcel. Other poultry is banned in city limits, and livestock only if kept there before November 4, 2009.",
+    "sections": [
+     227
+    ],
+    "cites": [
+     {
+      "n": 227,
+      "name": "§ 6-6-17",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound reaching a neighbor's property may not exceed the 7-7-4 levels, which are 15 dBA lower 10 p.m. to 8 a.m. Lawn mowers and power tools used normally are exempt 8 a.m. to 10 p.m.",
+    "sections": [
+     293
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "Noise control regulations",
+      "file": "07-utilities-and-public-works-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and residents must clear snow and ice from the abutting sidewalk. After notice, they have 24 hours before the city clears it and bills the property.",
+    "sections": [
+     302
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "Removal of snow and/or ice",
+      "file": "07-utilities-and-public-works-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents pay a monthly service charge set by council resolution. Oversized pickups may be charged extra, and carryout service costs more.",
+    "sections": [
+     289
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 7-3-8",
+      "file": "07-utilities-and-public-works-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, utility trailers and boat trailers may stay on a public street up to 72 hours. Commercial vehicles and pole trailers may not park there, apart from listed exceptions.",
+    "sections": [
+     208
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 6-4-3",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed or inoperable vehicles kept on any lot over 30 days must be enclosed out of public view. Inoperable, abandoned or unregistered cars may not park on streets.",
+    "sections": [
+     389,
+     207
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 9-9-20",
+      "file": "09-land-use-and-development-3.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 6-4-2",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Safe-and-sane fireworks may be used on July 4 at Legacy Park if you have no other allowed location. Aerial and dangerous fireworks need a city permit.",
+    "sections": [
+     245
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 6-7B-14",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places or vehicles from midnight to 5 a.m., unless with a parent or adult, or on an allowed errand or activity.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 6-5-1",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most violations are misdemeanors, fined up to $1,000 with no jail except some listed sections. Infractions cost $150, then $300 for repeats. Unpaid infractions within 30 days become misdemeanors.",
+    "sections": [
+     12
+    ],
+    "cites": [
+     {
+      "n": 12,
+      "name": "§ 1-4-1",
+      "file": "01-city-government.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home business must stay inside the home or attached garage, use at most 25% of floor area, and leave the exterior unchanged. Noise, fumes, extra traffic and signs are limited.",
+    "sections": [
+     382
+    ],
+    "cites": [
+     {
+      "n": 382,
+      "name": "B. Home Occupation Criteria",
+      "file": "09-land-use-and-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors must apply to the city clerk for a license, with photos and fingerprints for a background check. The clerk may refuse certain applicants.",
+    "sections": [
+     125,
+     128
+    ],
+    "cites": [
+     {
+      "n": 125,
+      "name": "§ 4-6-3",
+      "file": "04-permits-and-licenses.md"
+     },
+     {
+      "n": 128,
+      "name": "§ 4-6-6",
+      "file": "04-permits-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In city parks and public property, overnight camping needs written approval from the parks or recreation superintendent. Street parking rules do not authorize sleeping in an RV.",
+    "sections": [
+     68,
+     208
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 3-4-6",
+      "file": "03-parks-and-recreation.md"
+     },
+     {
+      "n": 208,
+      "name": "§ 6-4-3",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous if it severely injures a person without provocation, or kills or maims domestic animals off its property. Such dogs need a locked fence.",
+    "sections": [
+     221,
+     222
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "C. Dangerous Dogs or Other Animals: A dangerous…",
+      "file": "06-public-safety-and-animals.md"
+     },
+     {
+      "n": 222,
+      "name": "D. Confinement of Dangerous Dogs or Other…",
+      "file": "06-public-safety-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Backflow prevention devices need city and state permits. Fees for accessory buildings, roofs, pools, decks and alterations depend on the work's value.",
+    "sections": [
+     270,
+     164
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 7-1C-11",
+      "file": "07-utilities-and-public-works-1.md"
+     },
+     {
+      "n": 164,
+      "name": "§ 5-1-4",
+      "file": "05-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In flood hazard areas only, sheds and detached garages used just for parking or storage need elevation or floodproofing certification and anchoring. They can't be used to live in.",
+    "sections": [
+     190
+    ],
+    "cites": [
+     {
+      "n": 190,
+      "name": "B. Specific Standards",
+      "file": "05-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant, abandoned, unsafe or poorly kept buildings can be public nuisances. The city may abate them, without notice if in immediate danger.",
+    "sections": [
+     294
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "Chapter 8",
+      "file": "07-utilities-and-public-works-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "burning",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Plumbing code: the uniform plumbing code is adopted by reference in § 5-2-1.",
+   "Electrical code: the National Electrical Code is adopted by reference in § 5-3-1.",
+   "Fire code: the International Fire Code is adopted by reference in § 6-7A-1.",
+   "Sign code: the uniform sign code is adopted by reference in § 5-4-1."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 8,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 14,
+   "traffic": 7,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 35,
+   "zoning": 103,
+   "housing-and-rentals": 17,
+   "nuisances": 22,
+   "home-business": 6,
+   "business-licenses": 71,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 26,
+   "signs": 2,
+   "utilities": 89,
+   "taxes-and-fees": 40,
+   "parks-and-public-property": 27,
+   "public-offenses": 18,
+   "health": 15,
+   "emergencies": 11,
+   "enforcement": 39,
+   "government": 71
+  }
+ }
+}

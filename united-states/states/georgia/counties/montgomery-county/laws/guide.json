@@ -1,0 +1,425 @@
+{
+ "us-ga-montgomery-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 381,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Board of commissioners, meetings, road funds, purchases, elections, election supervisor, terms",
+    "first": 11,
+    "last": 106,
+    "sections": 80
+   },
+   {
+    "key": "1",
+    "file": "01-code-citation-and-rules.md",
+    "label": "Chapter 1. Code citation and rules",
+    "name": "Code citation and rules",
+    "about": "Code citation, definitions, amendments, fees, general penalty, citations",
+    "first": 117,
+    "last": 133,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "County manager duties, budget, capital plans, purchases, senior center fees",
+    "first": 141,
+    "last": 173,
+    "sections": 31
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-and-licenses.md",
+    "label": "Chapter 4. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Retail and wholesale licenses, fees, sales hours, minors, reapplication rules",
+    "first": 180,
+    "last": 191,
+    "sections": 10
+   },
+   {
+    "key": "6",
+    "file": "06-building-permits.md",
+    "label": "Chapter 6. Building permits",
+    "name": "Building permits",
+    "about": "Building permit requirement, owner responsibility, penalties, collections",
+    "first": 195,
+    "last": 199,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-timber-harvest-notices.md",
+    "label": "Chapter 8. Timber harvest notices",
+    "name": "Timber harvest notices",
+    "about": "Harvest notices, surety bonds, damage claims, state notification website, violation penalties",
+    "first": 205,
+    "last": 220,
+    "sections": 16
+   },
+   {
+    "key": "10",
+    "file": "10-bailiff-pay-and-warrant-fees.md",
+    "label": "Chapter 10. Bailiff pay and warrant fees",
+    "name": "Bailiff pay and warrant fees",
+    "about": "Bailiff pay, criminal warrant fees, good behavior warrant fees",
+    "first": 224,
+    "last": 226,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-emergencies-911-and-addresses.md",
+    "label": "Chapter 12. Emergencies, 911 and addresses",
+    "name": "Emergencies, 911 and addresses",
+    "about": "Emergency declarations, curfews, repair registration, 911 charges, address number display",
+    "first": 236,
+    "last": 266,
+    "sections": 28
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Chapter 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, development standards, critical facilities, variances, penalties",
+    "first": 272,
+    "last": 297,
+    "sections": 24
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Moving permits, installer registration, tax decals, building permits, final inspections, fees, violations",
+    "first": 305,
+    "last": 340,
+    "sections": 34
+   },
+   {
+    "key": "18",
+    "file": "18-nuisances.md",
+    "label": "Chapter 18. Nuisances",
+    "name": "Nuisances",
+    "about": "Nuisance definitions, examples, notices to abate, penalties",
+    "first": 344,
+    "last": 354,
+    "sections": 11
+   },
+   {
+    "key": "19",
+    "file": "19-parks-and-recreation.md",
+    "label": "Chapter 19. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, alcohol ban in parks, recreation board, director, meetings, penalties",
+    "first": 357,
+    "last": 368,
+    "sections": 11
+   },
+   {
+    "key": "20",
+    "file": "20-roads-addresses-and-driveways.md",
+    "label": "Chapter 20. Roads, addresses and driveways",
+    "name": "Roads, addresses and driveways",
+    "about": "Driveway pipes, speed limits, street names and numbers, commercial truck bans, penalties",
+    "first": 374,
+    "last": 396,
+    "sections": 19
+   },
+   {
+    "key": "22",
+    "file": "22-erosion-and-sediment-control.md",
+    "label": "Chapter 22. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Land-disturbing permits, site plan data, inspections, penalties, appeals",
+    "first": 400,
+    "last": 411,
+    "sections": 12
+   },
+   {
+    "key": "24",
+    "file": "24-solid-waste-and-litter.md",
+    "label": "Chapter 24. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Dumpsters, yard trimmings, litter containers, violations, groundwater and river corridor protection",
+    "first": 419,
+    "last": 455,
+    "sections": 35
+   },
+   {
+    "key": "26",
+    "file": "26-subdivision-regulations.md",
+    "label": "Chapter 26. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat and plan approval, street acceptance, easements, variances, street names",
+    "first": 470,
+    "last": 511,
+    "sections": 41
+   },
+   {
+    "key": "28",
+    "file": "28-freeport-tax-and-assessors.md",
+    "label": "Chapter 28. Freeport tax and assessors",
+    "name": "Freeport tax and assessors",
+    "about": "Freeport tax exemption, tax assessors board, taxpayers bill of rights",
+    "first": 514,
+    "last": 563,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs on public roads must be under a leash, collar or chain. Owners must keep a secure enclosure, and no dog may run loose on another's property without permission.",
+    "sections": [
+     351,
+     346
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 18-7",
+      "file": "18-nuisances.md"
+     },
+     {
+      "n": 346,
+      "name": "§ 18-3",
+      "file": "18-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens count as domestic fowl. Keep them in an enclosure secured from the ground so they cannot escape, kept clean, and not running at large on public roads or others' land.",
+    "sections": [
+     351
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 18-7",
+      "file": "18-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed before building or changing the footprint of a residential or commercial building, or installing a pool, tower or accessory building. Apply with the Chief Tax Appraiser.",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 6-1",
+      "file": "06-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use only authorized waste in containers. No burning or smoldering material, no scrap tires unless the owner allows, and no yard trimmings mixed with regular trash.",
+    "sections": [
+     450,
+     442
+    ],
+    "cites": [
+     {
+      "n": 450,
+      "name": "§ 24-115",
+      "file": "24-solid-waste-and-litter.md"
+     },
+     {
+      "n": 442,
+      "name": "§ 24-82",
+      "file": "24-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise audible 200 feet away is barred 7 a.m.-11 p.m. Sun-Thu and 7 a.m.-midnight Fri-Sat. From 11 p.m. to 7 a.m. (midnight weekends), noise audible past your property line is barred.",
+    "sections": [
+     351,
+     352
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 18-7",
+      "file": "18-nuisances.md"
+     },
+     {
+      "n": 352,
+      "name": "Nuisances",
+      "file": "18-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "In a declared emergency, the Chair may set hours when no one, not just minors, may loiter or travel on public streets or places. Essential workers are exempt.",
+    "sections": [
+     244
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "§ 12-6",
+      "file": "12-emergencies-911-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations face a fine up to $1,000, up to 60 days, or both; each day of a continuing violation counts separately. Floodplain violations: up to $500 or 30 days.",
+    "sections": [
+     131,
+     284
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 1-14",
+      "file": "01-code-citation-and-rules.md"
+     },
+     {
+      "n": 284,
+      "name": "§ 14-13",
+      "file": "14-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Installing a pool needs a building permit first, applied for with the Chief Tax Appraiser or agent. Permit fees follow the county fee schedule.",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 6-1",
+      "file": "06-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed, garage or other accessory building needs a building permit first, from the Chief Tax Appraiser. Accessory buildings are secondary to the main building.",
+    "sections": [
+     195,
+     475
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 6-1",
+      "file": "06-building-permits.md"
+     },
+     {
+      "n": 475,
+      "name": "§ 26-6",
+      "file": "26-subdivision-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Accumulating junk, abandoned materials or metals is a public nuisance that must be abated. Cars aren't named in the list.",
+    "sections": [
+     346
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 18-3",
+      "file": "18-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building that is dilapidated, unfit for habitation, unsanitary, or a fire hazard is a public nuisance that must be abated.",
+    "sections": [
+     346
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 18-3",
+      "file": "18-nuisances.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Flood maps: FEMA's Flood Insurance Study and maps, adopted by reference (§ 14-7).",
+   "Manufactured home installation: Georgia's Installation of Manufactured and Mobile Homes Rules (§ 16-94).",
+   "Road construction: the state DOT and county road specifications (§ 26-106).",
+   "Septic systems: the Georgia Department of Human Resources on-site sewage manual (§ 24-27)."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 11,
+   "noise": 2,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 1,
+   "traffic": 11,
+   "streets-and-sidewalks": 30,
+   "building-and-permits": 18,
+   "zoning": 50,
+   "housing-and-rentals": 32,
+   "nuisances": 9,
+   "business-licenses": 7,
+   "alcohol-and-tobacco": 12,
+   "signs": 1,
+   "utilities": 27,
+   "taxes-and-fees": 26,
+   "parks-and-public-property": 8,
+   "public-offenses": 5,
+   "health": 15,
+   "emergencies": 51,
+   "enforcement": 46,
+   "government": 168
+  }
+ }
+}

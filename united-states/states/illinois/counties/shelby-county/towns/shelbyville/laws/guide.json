@@ -1,0 +1,519 @@
+{
+ "us-il-shelbyville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 634,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Title, chapter and section numbering system",
+    "first": 8,
+    "last": 8,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-city-administration.md",
+    "label": "Title 1. City administration",
+    "name": "City administration",
+    "about": "Rules of construction, council meetings, officer duties, salaries, bonds, special assessments, collective bargaining",
+    "first": 35,
+    "last": 118,
+    "sections": 84
+   },
+   {
+    "key": "2",
+    "file": "02-public-library.md",
+    "label": "Title 2. Public library",
+    "name": "Public library",
+    "about": "Library board, trustees, officers, meetings, donations, overdue books, tax levy, trust funds",
+    "first": 128,
+    "last": 188,
+    "sections": 58
+   },
+   {
+    "key": "3",
+    "file": "03-building-inspection.md",
+    "label": "Title 3. Building inspection",
+    "name": "Building inspection",
+    "about": "Building official duties, plumbing inspector duties, right of entry, enforcement, appeals, penalty",
+    "first": 193,
+    "last": 211,
+    "sections": 19
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-taxes-1.md",
+    "label": "Title 4. Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Retailers' occupation tax, liquor license limits, vending machines, solicitors, raffles, purchasing bids",
+    "part": 1,
+    "parts": 2,
+    "first": 234,
+    "last": 331,
+    "sections": 98
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-taxes-2.md",
+    "label": "Title 4. Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Franchise grants, cable and telecom technical standards, obscenity sales, unwanted peddling, ambulance licenses",
+    "part": 2,
+    "parts": 2,
+    "first": 332,
+    "last": 397,
+    "sections": 65
+   },
+   {
+    "key": "5",
+    "file": "05-sewers-refuse-and-nuisances-1.md",
+    "label": "Title 5. Sewers, refuse and nuisances (part 1 of 2)",
+    "name": "Sewers, refuse and nuisances",
+    "about": "Public sewer use, sewer rates and surcharges, harmful wastes, backflow prevention, service applications",
+    "part": 1,
+    "parts": 2,
+    "first": 414,
+    "last": 448,
+    "sections": 35
+   },
+   {
+    "key": "5",
+    "file": "05-sewers-refuse-and-nuisances-2.md",
+    "label": "Title 5. Sewers, refuse and nuisances (part 2 of 2)",
+    "name": "Sewers, refuse and nuisances",
+    "about": "Refuse and lid rates, weed nuisances, lien foreclosure, burning and fireworks bans, camp removal",
+    "part": 2,
+    "parts": 2,
+    "first": 449,
+    "last": 507,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-police-department.md",
+    "label": "Title 6. Police department",
+    "name": "Police department",
+    "about": "Police commissioner duties, reserve police, conduct standards, gifts, misconduct investigations, discipline",
+    "first": 511,
+    "last": 566,
+    "sections": 56
+   },
+   {
+    "key": "7",
+    "file": "07-streets-and-sidewalks.md",
+    "label": "Title 7. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street numbering, construction specifications, sidewalk bonds and permits, drains, encroachments, curb cuts",
+    "first": 573,
+    "last": 619,
+    "sections": 47
+   },
+   {
+    "key": "8",
+    "file": "08-traffic-and-vehicle-rules.md",
+    "label": "Title 8. Traffic and vehicle rules",
+    "name": "Traffic and vehicle rules",
+    "about": "Vehicle classes, traffic signs, parking locations, abandoned vehicles, required equipment, city license",
+    "first": 629,
+    "last": 700,
+    "sections": 69
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-code-1.md",
+    "label": "Title 9. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Permitted uses, nonconforming uses, small wireless facilities, building permits, variances, business uses",
+    "part": 1,
+    "parts": 2,
+    "first": 705,
+    "last": 724,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-code-2.md",
+    "label": "Title 9. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Special exceptions, planned residential developments, signs, wind energy systems, subdivision design and drainage",
+    "part": 2,
+    "parts": 2,
+    "first": 725,
+    "last": 748,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage may not be put in streets, alleys or public ways, or where wind can scatter it. Unsanitary disposal of waste on any property is also unlawful.",
+    "sections": [
+     455,
+     421
+    ],
+    "cites": [
+     {
+      "n": 455,
+      "name": "§ 5-5-1",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     },
+     {
+      "n": 421,
+      "name": "§ 5-2-2",
+      "file": "05-sewers-refuse-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Any act that continues long enough to substantially annoy the public's comfort, health or repose is a public nuisance and prohibited.",
+    "sections": [
+     479
+    ],
+    "cites": [
+     {
+      "n": 479,
+      "name": "Chapter 11. nuisances",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Garbage, rubber and odorous materials may never be burned. Other refuse, paper or brush in open areas may be burned only from sunup to 3:30 p.m. Burning leaves is exempt.",
+    "sections": [
+     470,
+     469
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "§ 5-8-4",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     },
+     {
+      "n": 469,
+      "name": "§ 5-8-3",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential front yard fences may be up to 3 feet tall and at least 70 percent open. Side and rear yard fences and walls may be up to 7 feet.",
+    "sections": [
+     722
+    ],
+    "cites": [
+     {
+      "n": 722,
+      "name": "§ 9-2-1",
+      "file": "09-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow taller than 12 inches anywhere in the city. Trees, bushes, flowers and ornamental plants are exempt.",
+    "sections": [
+     462
+    ],
+    "cites": [
+     {
+      "n": 462,
+      "name": "§ 5-7-2",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "These rules cover only vicious dogs and dogs that bite. Vicious dogs must be securely leashed and muzzled or otherwise restrained. Biting dogs must be enclosed for two weeks.",
+    "sections": [
+     237
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "Business",
+      "file": "04-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl such as chickens may not run at large within city limits. Owners pay the cost of catching, impounding and feeding them.",
+    "sections": [
+     236
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "§ 4-2-1",
+      "file": "04-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the general code may be fined up to $500 per offense. Camping violations cost $75 first, rising to $750 for the fifth within 24 months.",
+    "sections": [
+     43,
+     507
+    ],
+    "cites": [
+     {
+      "n": 43,
+      "name": "§ 1-3-1",
+      "file": "01-city-administration.md"
+     },
+     {
+      "n": 507,
+      "name": "§ 5-16-9",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be used, displayed or set off anywhere in the city. Only organizations granted a mayor's permit may use them, with a licensed operator and insurance.",
+    "sections": [
+     473
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 5-9-1",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No one may sleep or camp on public streets, sidewalks, parks or city property. Parking a vehicle overnight in the city to sleep in it is also banned.",
+    "sections": [
+     503,
+     501
+    ],
+    "cites": [
+     {
+      "n": 503,
+      "name": "§ 5-16-5",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     },
+     {
+      "n": 501,
+      "name": "§ 5-16-3",
+      "file": "05-sewers-refuse-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers who are transient merchants or itinerant vendors need a city license plus a state certificate of registration. Solicitors need a city certificate of registration.",
+    "sections": [
+     371,
+     296
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 4-16-8",
+      "file": "04-business-licenses-and-taxes-2.md"
+     },
+     {
+      "n": 296,
+      "name": "§ 4-8-7",
+      "file": "04-business-licenses-and-taxes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A tourist home or bed and breakfast, the closest listed use, is a contingent use in R-2, B-1 and B-2 districts.",
+    "sections": [
+     744
+    ],
+    "cites": [
+     {
+      "n": 744,
+      "name": "Figure 7. contingent uses and requirements",
+      "file": "09-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Neighborhood electric and off-highway vehicles may use city streets and alleys, but not Illinois Routes 128 or 16 except at authorized safe crossings.",
+    "sections": [
+     688,
+     694
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 8-9-2",
+      "file": "08-traffic-and-vehicle-rules.md"
+     },
+     {
+      "n": 694,
+      "name": "§ 8-9-8",
+      "file": "08-traffic-and-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Snow emergencies only: once snow reaches two inches, no one may leave a vehicle parked on designated snow routes until the streets are cleared.",
+    "sections": [
+     684
+    ],
+    "cites": [
+     {
+      "n": 684,
+      "name": "§ 8-8-1",
+      "file": "08-traffic-and-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage is an accessory building and needs a building permit. Residential accessory buildings cost a $100 permit fee.",
+    "sections": [
+     715,
+     718,
+     707
+    ],
+    "cites": [
+     {
+      "n": 715,
+      "name": "(1) Within the Jurisdictional Area a structure…",
+      "file": "09-zoning-code-1.md"
+     },
+     {
+      "n": 718,
+      "name": "(5) Site plans so furnished to the building…",
+      "file": "09-zoning-code-1.md"
+     },
+     {
+      "n": 707,
+      "name": "§ 9-1-3",
+      "file": "09-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private swimming pools need a building permit before they are built or changed. Pools count as accessory buildings under the code's definitions.",
+    "sections": [
+     715,
+     707
+    ],
+    "cites": [
+     {
+      "n": 715,
+      "name": "(1) Within the Jurisdictional Area a structure…",
+      "file": "09-zoning-code-1.md"
+     },
+     {
+      "n": 707,
+      "name": "§ 9-1-3",
+      "file": "09-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required to build or enlarge a building, accessory building, fence or private pool in the city's jurisdictional area. Roof, window, door and siding replacement need none.",
+    "sections": [
+     715
+    ],
+    "cites": [
+     {
+      "n": 715,
+      "name": "(1) Within the Jurisdictional Area a structure…",
+      "file": "09-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious dogs must be confined on the owner's premises. The sections here name no banned breeds.",
+    "sections": [
+     237
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "Business",
+      "file": "04-business-licenses-and-taxes-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Illinois Vehicle Code, which governs vehicles on city streets (§ 8-9-8).",
+   "Illinois Plumbing Code, 77 Ill. Adm. Code 890, which governs plumbing and water connections (§ 5-4-9).",
+   "State fireworks law, 425 ILCS 35, which defines the fireworks the city regulates (§ 5-9-1)."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 8,
+   "noise": 1,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 32,
+   "traffic": 51,
+   "streets-and-sidewalks": 65,
+   "building-and-permits": 30,
+   "zoning": 52,
+   "housing-and-rentals": 7,
+   "nuisances": 23,
+   "home-business": 5,
+   "business-licenses": 96,
+   "alcohol-and-tobacco": 29,
+   "fire-and-fireworks": 10,
+   "signs": 4,
+   "utilities": 77,
+   "taxes-and-fees": 46,
+   "parks-and-public-property": 38,
+   "public-offenses": 38,
+   "health": 34,
+   "enforcement": 75,
+   "government": 210
+  }
+ }
+}

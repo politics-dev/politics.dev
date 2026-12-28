@@ -1,0 +1,554 @@
+{
+ "us-ga-hiawassee/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 699,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, city powers, eminent domain, charter, budget, special assessments",
+    "first": 16,
+    "last": 120,
+    "sections": 84
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Citation, definitions, amendments, supplementation, severability, general penalty",
+    "first": 125,
+    "last": 138,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-personnel.md",
+    "label": "Chapter 2. Administration and personnel",
+    "name": "Administration and personnel",
+    "about": "Fiscal year, police procedures, ethics board, tree board, personnel policy, records retention",
+    "first": 150,
+    "last": 222,
+    "sections": 69
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses-and-permits.md",
+    "label": "Chapter 4. Alcohol licenses and permits",
+    "name": "Alcohol licenses and permits",
+    "about": "Brewery, distillery, retail package, caterer, event permits, open containers, excise taxes",
+    "first": 227,
+    "last": 263,
+    "sections": 37
+   },
+   {
+    "key": "8",
+    "file": "08-nuisance-properties-and-cleanup.md",
+    "label": "Chapter 8. Nuisance properties and cleanup",
+    "name": "Nuisance properties and cleanup",
+    "about": "Property owner duties, nuisances, city complaints, court liens, cleanliness, disorderly houses",
+    "first": 272,
+    "last": 286,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-business-and-insurer-licenses.md",
+    "label": "Chapter 10. Business and insurer licenses",
+    "name": "Business and insurer licenses",
+    "about": "License fees, insurer premium taxes, certificate display, address and ownership changes",
+    "first": 292,
+    "last": 304,
+    "sections": 13
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management agency, emergency powers, volunteers, state of emergency, penalties",
+    "first": 308,
+    "last": 315,
+    "sections": 8
+   },
+   {
+    "key": "14",
+    "file": "14-environmental-protection-1.md",
+    "label": "Chapter 14. Environmental protection (part 1 of 2)",
+    "name": "Environmental protection",
+    "about": "Outdoor watering limits, hazardous waste, mining, water supply, commercial improvements",
+    "part": 1,
+    "parts": 2,
+    "first": 332,
+    "last": 382,
+    "sections": 49
+   },
+   {
+    "key": "14",
+    "file": "14-environmental-protection-2.md",
+    "label": "Chapter 14. Environmental protection (part 2 of 2)",
+    "name": "Environmental protection",
+    "about": "Protected mountains, stormwater rules, wetlands, tree care, dead tree removal",
+    "part": 2,
+    "parts": 2,
+    "first": 383,
+    "last": 423,
+    "sections": 41
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, permits, building standards, critical facilities, variance appeals",
+    "first": 432,
+    "last": 462,
+    "sections": 31
+   },
+   {
+    "key": "18",
+    "file": "18-franchise-agreements.md",
+    "label": "Chapter 18. Franchise agreements",
+    "name": "Franchise agreements",
+    "about": "Nonexclusive franchise grants, terms and conditions, notices, approval, payment",
+    "first": 468,
+    "last": 475,
+    "sections": 8
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Prohibited acts, definitions, purpose, violations and penalties",
+    "first": 481,
+    "last": 485,
+    "sections": 5
+   },
+   {
+    "key": "22",
+    "file": "22-municipal-court.md",
+    "label": "Chapter 22. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge qualifications, clerk, court dates, fine schedule",
+    "first": 488,
+    "last": 492,
+    "sections": 5
+   },
+   {
+    "key": "24",
+    "file": "24-police-and-public-order.md",
+    "label": "Chapter 24. Police and public order",
+    "name": "Police and public order",
+    "about": "Patrol powers, littering, trespass, loitering, public intoxication, weapons, false alarms",
+    "first": 504,
+    "last": 542,
+    "sections": 37
+   },
+   {
+    "key": "26",
+    "file": "26-land-development-1.md",
+    "label": "Chapter 26. Land development (part 1 of 3)",
+    "name": "Land development",
+    "about": "Purpose, procedures, enforcement, appeals, application and site plan content",
+    "part": 1,
+    "parts": 3,
+    "first": 556,
+    "last": 602,
+    "sections": 47
+   },
+   {
+    "key": "26",
+    "file": "26-land-development-2.md",
+    "label": "Chapter 26. Land development (part 2 of 3)",
+    "name": "Land development",
+    "about": "Plat approval, blocks and lots, easements, streets, curb cuts, guarantees",
+    "part": 2,
+    "parts": 3,
+    "first": 603,
+    "last": 654,
+    "sections": 48
+   },
+   {
+    "key": "26",
+    "file": "26-land-development-3.md",
+    "label": "Chapter 26. Land development (part 3 of 3)",
+    "name": "Land development",
+    "about": "Drainage, water, sewer, noise nuisances, fences, manufactured homes, trailers",
+    "part": 3,
+    "parts": 3,
+    "first": 655,
+    "last": 718,
+    "sections": 60
+   },
+   {
+    "key": "28",
+    "file": "28-signs.md",
+    "label": "Chapter 28. Signs",
+    "name": "Signs",
+    "about": "Sign permits, size and location, prohibited signs, residential entrance signs, variances",
+    "first": 722,
+    "last": 746,
+    "sections": 25
+   },
+   {
+    "key": "32",
+    "file": "32-lodging-and-blight-taxes.md",
+    "label": "Chapter 32. Lodging and blight taxes",
+    "name": "Lodging and blight taxes",
+    "about": "Blighted property tax, lodging operator tax, registration, returns, penalties, records",
+    "first": 757,
+    "last": 795,
+    "sections": 37
+   },
+   {
+    "key": "33",
+    "file": "33-telecommunications-facilities.md",
+    "label": "Chapter 33. Telecommunications facilities",
+    "name": "Telecommunications facilities",
+    "about": "Applications, fees, pole collocation, removal, right-of-way limits, historic districts",
+    "first": 807,
+    "last": 849,
+    "sections": 42
+   },
+   {
+    "key": "34",
+    "file": "34-traffic-rules.md",
+    "label": "Chapter 34. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Violation penalties, uniform rules of the road, engine brake limits",
+    "first": 854,
+    "last": 858,
+    "sections": 3
+   },
+   {
+    "key": "36",
+    "file": "36-water-and-sewer-service.md",
+    "label": "Chapter 36. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Service rules, connections, rates and fees, shutoffs, liability, sewer force main",
+    "first": 862,
+    "last": 884,
+    "sections": 22
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass averaging over 12 inches tall, or dead brush that harbors vermin, are a public nuisance that must be abated, on occupied or unoccupied land.",
+    "sections": [
+     666
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 26-141",
+      "file": "26-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places from 11 p.m. to 6 a.m. Sunday through Thursday, or midnight to 6 a.m. Friday and Saturday. Parents who knowingly allow it break the law.",
+    "sections": [
+     520,
+     521
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 24-93",
+      "file": "24-police-and-public-order.md"
+     },
+     {
+      "n": 521,
+      "name": "§ 24-94",
+      "file": "24-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Domestic animals may not run loose on city streets or sidewalks unless leashed, collared or chained. Owners must enclose yards so the animal cannot escape. This covers leashing, not registration.",
+    "sections": [
+     671
+    ],
+    "cites": [
+     {
+      "n": 671,
+      "name": "§ 26-145",
+      "file": "26-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage, yard and rummage sales lasting up to 72 consecutive hours, held no more than once in any 90 days, need no land use permit.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 26-23",
+      "file": "26-land-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, tobacco use and vaping are banned in enclosed areas of City Hall and in all city parks, including the City Square. Nicotine patches, gum and prescribed medicine are exempt.",
+    "sections": [
+     524
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 24-97",
+      "file": "24-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise plainly audible 100 feet away in residential areas, or 200 feet in commercial areas on state highways, is unlawful. Music from 11 p.m. to 8 a.m. is barred unless indoors and inaudible outside.",
+    "sections": [
+     673
+    ],
+    "cites": [
+     {
+      "n": 673,
+      "name": "§ 26-146",
+      "file": "26-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dumping litter, including trash, garbage and rubbish, on public or private property is unlawful unless you own it, have consent, or use a designated disposal site. This covers dumping, not pickup.",
+    "sections": [
+     509
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 24-52",
+      "file": "24-police-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An RV, boat or trailer left unattended outside a parking space on a street for 48 hours counts as abandoned. So does one in public view, inoperable or untagged for over 30 days.",
+    "sections": [
+     665
+    ],
+    "cites": [
+     {
+      "n": 665,
+      "name": "§ 26-140",
+      "file": "26-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable or untagged vehicle may not be parked or stored on a lot visible from a street or abutting property, unless a six-foot opaque fence or approved screen hides it.",
+    "sections": [
+     690,
+     665
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 26-173",
+      "file": "26-land-development-3.md"
+     },
+     {
+      "n": 665,
+      "name": "§ 26-140",
+      "file": "26-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residential areas, one home business per lot, needing a land use permit and city license. Maximum two clients at once; no visits 9 p.m. to 6 a.m.; no machinery audible beyond the lot.",
+    "sections": [
+     688,
+     689
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 26-172",
+      "file": "26-land-development-3.md"
+     },
+     {
+      "n": 689,
+      "name": "Planning",
+      "file": "26-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "This covers only the rental tax: operators file the city return by the 20th of each month, or quarterly or yearly if state rules allow, even with zero rentals.",
+    "sections": [
+     785
+    ],
+    "cites": [
+     {
+      "n": 785,
+      "name": "§ 32-129",
+      "file": "32-lodging-and-blight-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A land use permit is needed before grading, land disturbance or a new use, except for unattached structures under 150 square feet. Protected mountain areas need a mountain protection permit.",
+    "sections": [
+     558,
+     561,
+     385
+    ],
+    "cites": [
+     {
+      "n": 558,
+      "name": "§ 26-21",
+      "file": "26-land-development-1.md"
+     },
+     {
+      "n": 561,
+      "name": "§ 26-23",
+      "file": "26-land-development-1.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 14-138",
+      "file": "14-environmental-protection-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Unattached structures under 150 square feet need no land use permit. Sheds and garages are exempt from the flood article, though a structure in a flood zone should be anchored.",
+    "sections": [
+     561,
+     432
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 26-23",
+      "file": "26-land-development-1.md"
+     },
+     {
+      "n": 432,
+      "name": "§ 16-19",
+      "file": "16-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned, unfit or unsafe buildings are public nuisances. A request from a public authority or five residents starts an inspection, and municipal court can order the owner to repair.",
+    "sections": [
+     279,
+     281
+    ],
+    "cites": [
+     {
+      "n": 279,
+      "name": "§ 8-104",
+      "file": "08-nuisance-properties-and-cleanup.md"
+     },
+     {
+      "n": 281,
+      "name": "§ 8-106",
+      "file": "08-nuisance-properties-and-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations generally carry a fine up to $1,000, up to six months in jail, or both, unless a section sets another penalty. Each day a violation continues is a separate offense.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 1-13",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The building, fire and other technical codes the city adopts by reference (§ 8-19).",
+   "FEMA flood insurance study and maps, adopted by reference in § 16-44."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 22,
+   "fences": 1,
+   "noise": 4,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 7,
+   "traffic": 11,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 94,
+   "zoning": 117,
+   "housing-and-rentals": 29,
+   "nuisances": 31,
+   "home-business": 2,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 42,
+   "fire-and-fireworks": 7,
+   "signs": 26,
+   "utilities": 168,
+   "taxes-and-fees": 83,
+   "parks-and-public-property": 10,
+   "public-offenses": 61,
+   "health": 7,
+   "emergencies": 39,
+   "enforcement": 93,
+   "government": 164
+  }
+ }
+}

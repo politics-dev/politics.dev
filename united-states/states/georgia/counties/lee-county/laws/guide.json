@@ -1,0 +1,690 @@
+{
+ "us-ga-lee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1341,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Numbering system, Utilities Authority powers, bonds, rates, validation, oath of office",
+    "part": 1,
+    "parts": 2,
+    "first": 41,
+    "last": 127,
+    "sections": 58
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Utilities Authority bonds, election nominees, sheriff salary, county compensation",
+    "part": 2,
+    "parts": 2,
+    "first": 128,
+    "last": 198,
+    "sections": 71
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, supplementation, severability, general penalty",
+    "first": 202,
+    "last": 213,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Office hours, board meetings, purchasing, planning commission, indigent burials, facility signs",
+    "first": 238,
+    "last": 343,
+    "sections": 96
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses-and-sales.md",
+    "label": "Chapter 6. Alcohol licenses and sales",
+    "name": "Alcohol licenses and sales",
+    "about": "Alcohol license issuance, sale hours, underage sales, package sales, sexually oriented entertainment",
+    "first": 360,
+    "last": 418,
+    "sections": 56
+   },
+   {
+    "key": "10",
+    "file": "10-adult-entertainment-businesses.md",
+    "label": "Chapter 10. Adult entertainment businesses",
+    "name": "Adult entertainment businesses",
+    "about": "Operator and employee permits, minors barred, location standards, alcohol ban, appeals",
+    "first": 424,
+    "last": 447,
+    "sections": 24
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control-and-rabies.md",
+    "label": "Chapter 14. Animal control and rabies",
+    "name": "Animal control and rabies",
+    "about": "Animal shelter fees, rabies quarantine, bite reports, dangerous animals, livestock, euthanasia",
+    "first": 459,
+    "last": 544,
+    "sections": 83
+   },
+   {
+    "key": "18",
+    "file": "18-street-addresses-and-numbering.md",
+    "label": "Chapter 18. Street addresses and numbering",
+    "name": "Street addresses and numbering",
+    "about": "Address display standards, street naming, penalties, prohibited construction, permit fee waivers",
+    "first": 550,
+    "last": 565,
+    "sections": 15
+   },
+   {
+    "key": "22",
+    "file": "22-occupation-tax-and-short-term-rentals.md",
+    "label": "Chapter 22. Occupation tax and short-term rentals",
+    "name": "Occupation tax and short-term rentals",
+    "about": "Business occupation tax, event centers, permits, insurance, short-term rental host licenses",
+    "first": 577,
+    "last": 652,
+    "sections": 75
+   },
+   {
+    "key": "24",
+    "file": "24.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Certificate requirement, procedure, power and utility connection, penalties",
+    "first": 656,
+    "last": 661,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-management.md",
+    "label": "Chapter 26. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency operations plan, curfews, closed areas, local emergency declaration, repairs",
+    "first": 663,
+    "last": 673,
+    "sections": 11
+   },
+   {
+    "key": "28",
+    "file": "28-telecommunications-towers-and-leases.md",
+    "label": "Chapter 28. Telecommunications towers and leases",
+    "name": "Telecommunications towers and leases",
+    "about": "Tower development rules, facility leases, renewals, 9-1-1 prepaid wireless charge",
+    "first": 681,
+    "last": 714,
+    "sections": 34
+   },
+   {
+    "key": "29",
+    "file": "29-development-impact-fees.md",
+    "label": "Chapter 29. Development impact fees",
+    "name": "Development impact fees",
+    "about": "Impact fee imposition, exemptions, refunds, credits, appeals, periodic review, enforcement",
+    "first": 717,
+    "last": 734,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-fire-and-emergency-services.md",
+    "label": "Chapter 30. Fire and emergency services",
+    "name": "Fire and emergency services",
+    "about": "Fire and emergency services department, budget, chief duties, E-911 response department",
+    "first": 741,
+    "last": 749,
+    "sections": 9
+   },
+   {
+    "key": "34",
+    "file": "34-nuisances-and-flood-rules-1.md",
+    "label": "Chapter 34. Nuisances and flood rules (part 1 of 2)",
+    "name": "Nuisances and flood rules",
+    "about": "Nuisance definitions, abatement orders, unfit dwellings, hearings, cost liens, noise",
+    "part": 1,
+    "parts": 2,
+    "first": 763,
+    "last": 845,
+    "sections": 67
+   },
+   {
+    "key": "34",
+    "file": "34-nuisances-and-flood-rules-2.md",
+    "label": "Chapter 34. Nuisances and flood rules (part 2 of 2)",
+    "name": "Nuisances and flood rules",
+    "about": "Flood permits and standards, buffers, sewage sludge, watering exceptions, tobacco products",
+    "part": 2,
+    "parts": 2,
+    "first": 846,
+    "last": 902,
+    "sections": 54
+   },
+   {
+    "key": "38",
+    "file": "38-site-development-standards-1.md",
+    "label": "Chapter 38. Site development standards (part 1 of 4)",
+    "name": "Site development standards",
+    "about": "Erosion and sediment permits, grading plans, roadway design, dust control, explosives",
+    "part": 1,
+    "parts": 4,
+    "first": 938,
+    "last": 1009,
+    "sections": 68
+   },
+   {
+    "key": "38",
+    "file": "38-site-development-standards-2.md",
+    "label": "Chapter 38. Site development standards (part 2 of 4)",
+    "name": "Site development standards",
+    "about": "Route clearing, roadway grading, pipe construction, grassing, illicit discharges, inspections",
+    "part": 2,
+    "parts": 4,
+    "first": 1010,
+    "last": 1043,
+    "sections": 34
+   },
+   {
+    "key": "38",
+    "file": "38-site-development-standards-3.md",
+    "label": "Chapter 38. Site development standards (part 3 of 4)",
+    "name": "Site development standards",
+    "about": "Stormwater design criteria, performance bonds, dam design, maintenance inspections, violation notices",
+    "part": 3,
+    "parts": 4,
+    "first": 1044,
+    "last": 1109,
+    "sections": 64
+   },
+   {
+    "key": "38",
+    "file": "38-site-development-standards-4.md",
+    "label": "Chapter 38. Site development standards (part 4 of 4)",
+    "name": "Site development standards",
+    "about": "Curbs, pavement, driveways, parking, fire lanes, dumpsters, water and sewer design",
+    "part": 4,
+    "parts": 4,
+    "first": 1110,
+    "last": 1170,
+    "sections": 60
+   },
+   {
+    "key": "42",
+    "file": "42-manufactured-home-and-rv-parks.md",
+    "label": "Chapter 42. Manufactured home and RV parks",
+    "name": "Manufactured home and RV parks",
+    "about": "Park design standards, utilities, home sites, RV parks, use restrictions",
+    "first": 1177,
+    "last": 1197,
+    "sections": 19
+   },
+   {
+    "key": "46",
+    "file": "46-public-order-and-conduct.md",
+    "label": "Chapter 46. Public order and conduct",
+    "name": "Public order and conduct",
+    "about": "Loitering, underage drinking, disorderly conduct, public drunkenness, firearms, inhalants",
+    "first": 1200,
+    "last": 1208,
+    "sections": 9
+   },
+   {
+    "key": "50",
+    "file": "50-timber-harvesting-notices.md",
+    "label": "Chapter 50. Timber harvesting notices",
+    "name": "Timber harvesting notices",
+    "about": "Harvest notices, surety bonds, letters of credit, damage repairs, penalties",
+    "first": 1213,
+    "last": 1230,
+    "sections": 18
+   },
+   {
+    "key": "54",
+    "file": "54-garbage-and-trash-collection.md",
+    "label": "Chapter 54. Garbage and trash collection",
+    "name": "Garbage and trash collection",
+    "about": "Collection fees, receptacles, yard waste, appliances, hazardous waste, drainageways, scavenging",
+    "first": 1238,
+    "last": 1276,
+    "sections": 38
+   },
+   {
+    "key": "58",
+    "file": "58-subdivisions-and-plats-1.md",
+    "label": "Chapter 58. Subdivisions and plats (part 1 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Plat recording, preliminary and final approval, variances, duplexes, private subdivision conditions",
+    "part": 1,
+    "parts": 2,
+    "first": 1286,
+    "last": 1332,
+    "sections": 47
+   },
+   {
+    "key": "58",
+    "file": "58-subdivisions-and-plats-2.md",
+    "label": "Chapter 58. Subdivisions and plats (part 2 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Final approval, road acceptance, building permits, occupancy, installation, monthly billing",
+    "part": 2,
+    "parts": 2,
+    "first": 1333,
+    "last": 1358,
+    "sections": 26
+   },
+   {
+    "key": "62",
+    "file": "62-taxes-and-tax-foreclosures.md",
+    "label": "Chapter 62. Taxes and tax foreclosures",
+    "name": "Taxes and tax foreclosures",
+    "about": "Delinquent property tax foreclosure, business licenses, occupation tax, operator registration, deficiency determinations",
+    "first": 1374,
+    "last": 1443,
+    "sections": 66
+   },
+   {
+    "key": "66",
+    "file": "66-truck-routes-and-traffic-rules.md",
+    "label": "Chapter 66. Truck routes and traffic rules",
+    "name": "Truck routes and traffic rules",
+    "about": "Uniform Rules of the Road adoption, truck routes, penalty",
+    "first": 1451,
+    "last": 1454,
+    "sections": 4
+   },
+   {
+    "key": "70",
+    "file": "70-zoning-and-land-use-1.md",
+    "label": "Chapter 70. Zoning and land use (part 1 of 3)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, accessory buildings, tree preservation, residential animals, site plans, fences",
+    "part": 1,
+    "parts": 3,
+    "first": 1491,
+    "last": 1545,
+    "sections": 51
+   },
+   {
+    "key": "70",
+    "file": "70-zoning-and-land-use-2.md",
+    "label": "Chapter 70. Zoning and land use (part 2 of 3)",
+    "name": "Zoning and land use",
+    "about": "Conditional and permitted uses, access, height and setbacks, screening, off-street parking",
+    "part": 2,
+    "parts": 3,
+    "first": 1546,
+    "last": 1646,
+    "sections": 97
+   },
+   {
+    "key": "70",
+    "file": "70-zoning-and-land-use-3.md",
+    "label": "Chapter 70. Zoning and land use (part 3 of 3)",
+    "name": "Zoning and land use",
+    "about": "Parking spaces, sign rules, solar energy systems, conditional use review, public hearings",
+    "part": 3,
+    "parts": 3,
+    "first": 1647,
+    "last": 1701,
+    "sections": 51
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals in unincorporated Lee County need a yearly, nontransferable host license, expiring December 31. Hosts need a 24-hour contact who answers complaints within two hours.",
+    "sections": [
+     645,
+     650
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 22-223",
+      "file": "22-occupation-tax-and-short-term-rentals.md"
+     },
+     {
+      "n": 650,
+      "name": "§ 22-226",
+      "file": "22-occupation-tax-and-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Unincorporated homes and businesses use county collection. Put containers curbside by 7:00 a.m. on pickup day; return them by 7:00 p.m. Containers need utility billing director approval.",
+    "sections": [
+     1246,
+     1250
+    ],
+    "cites": [
+     {
+      "n": 1246,
+      "name": "§ 54-38",
+      "file": "54-garbage-and-trash-collection.md"
+     },
+     {
+      "n": 1250,
+      "name": "§ 54-41",
+      "file": "54-garbage-and-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds or plants over 12 inches tall on residential or commercial property in the unincorporated county are a public nuisance. Trees, bushes, flowers and ornamental plants are exempt.",
+    "sections": [
+     782
+    ],
+    "cites": [
+     {
+      "n": 782,
+      "name": "§ 34-34",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: eight feet max in side and rear yards, four feet in front. Electric and barbed wire are barred in residential districts, except on livestock-sized lots, rear yard only.",
+    "sections": [
+     1543
+    ],
+    "cites": [
+     {
+      "n": 1543,
+      "name": "§ 70-97",
+      "file": "70-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unnecessary noise that annoys or disturbs others is unlawful in unincorporated areas. Daytime is 6 a.m. to 9 p.m. weekdays, 8 a.m. to 11 p.m. weekends and holidays.",
+    "sections": [
+     827,
+     825
+    ],
+    "cites": [
+     {
+      "n": 827,
+      "name": "§ 34-106",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     },
+     {
+      "n": 825,
+      "name": "§ 34-83",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Animals in residential districts are allowed only where a home already stands on the lot. Chickens may need a conditional use permit in some zones; the rest of the rule is cut off.",
+    "sections": [
+     1532
+    ],
+    "cites": [
+     {
+      "n": 1532,
+      "name": "§ 70-87",
+      "file": "70-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "If no specific penalty applies, a violation can bring a fine up to $1,000, jail up to 60 days, or both. Each day it continues is a separate offense.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 1-12",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction regulated under the county land development rules needs a county permit before work starts, including land clearing. Starting without one adds a 50 percent penalty to the permit fee.",
+    "sections": [
+     951
+    ],
+    "cites": [
+     {
+      "n": 951,
+      "name": "§ 38-81",
+      "file": "38-site-development-standards-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds: no front yard, and 10 feet from side and rear lot lines. Residential lots up to 21,780 sq ft: 600 sq ft total for up to three buildings.",
+    "sections": [
+     1524
+    ],
+    "cites": [
+     {
+      "n": 1524,
+      "name": "§ 70-84",
+      "file": "70-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking, chewing tobacco and vaping are banned in or on property owned or operated by Lee County, including county facilities.",
+    "sections": [
+     900,
+     338
+    ],
+    "cites": [
+     {
+      "n": 900,
+      "name": "§ 34-602",
+      "file": "34-nuisances-and-flood-rules-2.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 2-472",
+      "file": "02-county-administration.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home business is limited to one per home, with no business vehicles or materials stored outside the house. Kennels, restaurants, auto repair, taxi and wrecker services are barred.",
+    "sections": [
+     1502
+    ],
+    "cites": [
+     {
+      "n": 1502,
+      "name": "Zoning",
+      "file": "70-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A county public officer can declare a building unfit if it has dangerous defects, such as fire hazards or decay. Five residents or a public authority can petition for an inspection.",
+    "sections": [
+     795,
+     797
+    ],
+    "cites": [
+     {
+      "n": 795,
+      "name": "§ 34-54",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     },
+     {
+      "n": 797,
+      "name": "§ 34-56",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A potentially dangerous dog has a known tendency to attack unprovoked, or chases a person in a vicious manner or attempts to attack.",
+    "sections": [
+     465
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "Animals",
+      "file": "14-animal-control-and-rabies.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Animals running at large or not securely confined, where required, violate county rules. Missing displayed rabies proof, where required, is also a violation.",
+    "sections": [
+     465
+    ],
+    "cites": [
+     {
+      "n": 465,
+      "name": "Animals",
+      "file": "14-animal-control-and-rabies.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews apply only in a declared emergency, to everyone, not just minors. The EMA director sets hours for a designated area, and emergency workers are exempt.",
+    "sections": [
+     671
+    ],
+    "cites": [
+     {
+      "n": 671,
+      "name": "§ 26-6",
+      "file": "26-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddling or selling door to door without a county, state or business license or permit is disorderly conduct. Local nonprofit fundraisers are exempt.",
+    "sections": [
+     1202
+    ],
+    "cites": [
+     {
+      "n": 1202,
+      "name": "§ 46-3",
+      "file": "46-public-order-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "On county nature recreational facility property, fireworks, explosives and fires are prohibited.",
+    "sections": [
+     834
+    ],
+    "cites": [
+     {
+      "n": 834,
+      "name": "Environment",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked vehicle lacks a current tag and decal, or is wrecked, inoperative, abandoned or discarded.",
+    "sections": [
+     808
+    ],
+    "cites": [
+     {
+      "n": 808,
+      "name": "§ 34-65",
+      "file": "34-nuisances-and-flood-rules-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "camping"
+  ],
+  "missing": [
+   "Technical building and construction codes, with their appendices: adopted by reference in § 18-31.",
+   "FEMA flood insurance study and maps for flood areas: adopted by reference in § 34-228."
+  ],
+  "topics": {
+   "pets-and-animals": 84,
+   "yards-and-weeds": 42,
+   "fences": 4,
+   "noise": 17,
+   "trash-and-burning": 38,
+   "parking-and-vehicles": 47,
+   "traffic": 24,
+   "streets-and-sidewalks": 127,
+   "building-and-permits": 114,
+   "zoning": 318,
+   "housing-and-rentals": 63,
+   "nuisances": 65,
+   "home-business": 1,
+   "business-licenses": 167,
+   "alcohol-and-tobacco": 68,
+   "fire-and-fireworks": 5,
+   "signs": 27,
+   "utilities": 186,
+   "taxes-and-fees": 152,
+   "parks-and-public-property": 48,
+   "public-offenses": 27,
+   "health": 48,
+   "emergencies": 66,
+   "enforcement": 165,
+   "government": 300
+  }
+ }
+}

@@ -1,0 +1,1431 @@
+{
+ "us-il-naperville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 696,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting municipal code, existing ordinances, chapters 2 to 5, meetings",
+    "first": 60,
+    "last": 77,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-city-council-meetings.md",
+    "label": "Title 4. City council meetings",
+    "name": "City council meetings",
+    "about": "City Manager polling council members",
+    "first": 78,
+    "last": 78,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "05-city-council-meetings.md",
+    "label": "Title 5. City council meetings",
+    "name": "City council meetings",
+    "about": "Emergency council meetings, meeting calls, agendas, city manager duties",
+    "first": 79,
+    "last": 80,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-city-council-meetings.md",
+    "label": "Title 7. City council meetings",
+    "name": "City council meetings",
+    "about": "Council workshop topics, agendas, public participation, Open Meetings Act",
+    "first": 81,
+    "last": 84,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-city-council-meetings.md",
+    "label": "Title 1. City council meetings",
+    "name": "City council meetings",
+    "about": "Disorderly conduct that disrupts council meetings",
+    "first": 85,
+    "last": 85,
+    "sections": 1
+   },
+   {
+    "key": "b4",
+    "file": "b04-council-meeting-motions.md",
+    "label": "Title 4 (second numbering). Council meeting motions",
+    "name": "Council meeting motions",
+    "about": "Motions to adjourn, recess, reconsider, close a session, remove items",
+    "first": 86,
+    "last": 110,
+    "sections": 19
+   },
+   {
+    "key": "b1",
+    "file": "b01-city-government-and-officers-1.md",
+    "label": "Title 1 (second numbering). City government and officers (part 1 of 2)",
+    "name": "City government and officers",
+    "about": "City manager and clerk duties, finance and legal departments, appointments, council motions",
+    "part": 1,
+    "parts": 2,
+    "first": 112,
+    "last": 141,
+    "sections": 25
+   },
+   {
+    "key": "b1",
+    "file": "b01-city-government-and-officers-2.md",
+    "label": "Title 1 (second numbering). City government and officers (part 2 of 2)",
+    "name": "City government and officers",
+    "about": "Appropriations, expenditure approvals, contract limits, delinquent accounts, bidding",
+    "part": 2,
+    "parts": 2,
+    "first": 142,
+    "last": 151,
+    "sections": 8
+   },
+   {
+    "key": "b2",
+    "file": "b02-bonds-contracts-and-annexation.md",
+    "label": "Title 2 (second numbering). Bonds, contracts and annexation",
+    "name": "Bonds, contracts and annexation",
+    "about": "Change orders, bond procedures, annexation fees, 911 surcharge, board appointments",
+    "first": 152,
+    "last": 166,
+    "sections": 11
+   },
+   {
+    "key": "b3",
+    "file": "b03-remote-meeting-attendance.md",
+    "label": "Title 3 (second numbering). Remote meeting attendance",
+    "name": "Remote meeting attendance",
+    "about": "Quorum rules, board members attending by video or audio",
+    "first": 168,
+    "last": 168,
+    "sections": 1
+   },
+   {
+    "key": "b6",
+    "file": "b06.md",
+    "label": "Title 6 (second numbering)",
+    "name": "",
+    "about": "Personnel costs of operating the system",
+    "first": 170,
+    "last": 170,
+    "sections": 1
+   },
+   {
+    "key": "c1",
+    "file": "c01-boards-commissions-and-taxes-1.md",
+    "label": "Title 1 (third numbering). Boards, commissions and taxes (part 1 of 2)",
+    "name": "Boards, commissions and taxes",
+    "about": "Planning and zoning, building review, human rights, library, riverwalk boards",
+    "part": 1,
+    "parts": 2,
+    "first": 172,
+    "last": 200,
+    "sections": 25
+   },
+   {
+    "key": "c1",
+    "file": "c01-boards-commissions-and-taxes-2.md",
+    "label": "Title 1 (third numbering). Boards, commissions and taxes (part 2 of 2)",
+    "name": "Boards, commissions and taxes",
+    "about": "Pension boards, historic preservation, disabilities, liquor commission, use tax, electric use tax",
+    "part": 2,
+    "parts": 2,
+    "first": 202,
+    "last": 213,
+    "sections": 9
+   },
+   {
+    "key": "c2",
+    "file": "c02-electricity-use-tax.md",
+    "label": "Title 2 (third numbering). Electricity use tax",
+    "name": "Electricity use tax",
+    "about": "Tax on electricity used above twenty million",
+    "first": 214,
+    "last": 214,
+    "sections": 1
+   },
+   {
+    "key": "c3",
+    "file": "c03-electricity-use-tax.md",
+    "label": "Title 3 (third numbering). Electricity use tax",
+    "name": "Electricity use tax",
+    "about": "First tax bill date, state utility act section 16-104",
+    "first": 216,
+    "last": 216,
+    "sections": 1
+   },
+   {
+    "key": "c4",
+    "file": "c04.md",
+    "label": "Title 4 (third numbering)",
+    "name": "",
+    "about": "Provisos on charges that are later collected",
+    "first": 217,
+    "last": 217,
+    "sections": 1
+   },
+   {
+    "key": "c6",
+    "file": "c06-tax-applications-and-resales.md",
+    "label": "Title 6 (third numbering). Tax applications and resales",
+    "name": "Tax applications and resales",
+    "about": "Applicant information, discontinued resales, Finance Department requests",
+    "first": 219,
+    "last": 223,
+    "sections": 3
+   },
+   {
+    "key": "c8",
+    "file": "c08-property-deed-transfers.md",
+    "label": "Title 8 (third numbering). Property deed transfers",
+    "name": "Property deed transfers",
+    "about": "Deeds confirming or correcting titles, deeds of partition",
+    "first": 225,
+    "last": 226,
+    "sections": 2
+   },
+   {
+    "key": "d3",
+    "file": "d03-liquor-licenses.md",
+    "label": "Title 3 (numbering 4). Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "License applicants, license contents, investigations, on-premises liquor sales",
+    "first": 227,
+    "last": 238,
+    "sections": 11
+   },
+   {
+    "key": "d8",
+    "file": "d08-liquor-licenses.md",
+    "label": "Title 8 (numbering 4). Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor display areas and liquor tastings",
+    "first": 239,
+    "last": 240,
+    "sections": 2
+   },
+   {
+    "key": "d9",
+    "file": "d09-business-licenses-and-permits.md",
+    "label": "Title 9 (numbering 4). Business licenses and permits",
+    "name": "Business licenses and permits",
+    "about": "Amusements, special event permits, video gaming, electrical contractors, liquor exceptions",
+    "first": 241,
+    "last": 252,
+    "sections": 9
+   },
+   {
+    "key": "d1",
+    "file": "d01-business-licenses-1.md",
+    "label": "Title 1 (numbering 4). Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "Driver and vehicle eligibility, passenger services, taxes, accidents, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 253,
+    "last": 290,
+    "sections": 30
+   },
+   {
+    "key": "d1",
+    "file": "d01-business-licenses-2.md",
+    "label": "Title 1 (numbering 4). Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Short-term rental ban, massage establishments, definitions, purpose",
+    "part": 2,
+    "parts": 2,
+    "first": 293,
+    "last": 302,
+    "sections": 9
+   },
+   {
+    "key": "d5",
+    "file": "d05-property-maintenance-and-building-codes.md",
+    "label": "Title 5 (numbering 4). Property maintenance and building codes",
+    "name": "Property maintenance and building codes",
+    "about": "Nuisance waste, heating rules, body art records, building code adoption, energy code",
+    "first": 304,
+    "last": 351,
+    "sections": 38
+   },
+   {
+    "key": "d507",
+    "file": "d507-fire-hydrant-placement.md",
+    "label": "Title 507 (numbering 4). Fire hydrant placement",
+    "name": "Fire hydrant placement",
+    "about": "Fire hydrant distance from buildings, fire apparatus access roads",
+    "first": 352,
+    "last": 356,
+    "sections": 5
+   },
+   {
+    "key": "d103",
+    "file": "d103-code-administration.md",
+    "label": "Title 103 (numbering 4). Code administration",
+    "name": "Code administration",
+    "about": "City manager authority to enforce code, designees, definitions",
+    "first": 357,
+    "last": 358,
+    "sections": 2
+   },
+   {
+    "key": "d105",
+    "file": "d105-code-variances.md",
+    "label": "Title 105 (numbering 4). Code variances",
+    "name": "Code variances",
+    "about": "Applications to modify or vary code provisions",
+    "first": 359,
+    "last": 359,
+    "sections": 1
+   },
+   {
+    "key": "d111",
+    "file": "d111-code-appeals.md",
+    "label": "Title 111 (numbering 4). Code appeals",
+    "name": "Code appeals",
+    "about": "Appeals of city manager or designee decisions",
+    "first": 360,
+    "last": 360,
+    "sections": 1
+   },
+   {
+    "key": "d308",
+    "file": "d308-dumpsters.md",
+    "label": "Title 308 (numbering 4). Dumpsters",
+    "name": "Dumpsters",
+    "about": "Dumpsters on certain properties, definitions",
+    "first": 361,
+    "last": 362,
+    "sections": 2
+   },
+   {
+    "key": "d2",
+    "file": "d02.md",
+    "label": "Title 2 (numbering 4)",
+    "name": "",
+    "about": "Rules when adjoining lots are occupied",
+    "first": 363,
+    "last": 363,
+    "sections": 1
+   },
+   {
+    "key": "d4",
+    "file": "d04-building-permits-and-codes.md",
+    "label": "Title 4 (numbering 4). Building permits and codes",
+    "name": "Building permits and codes",
+    "about": "Mechanical code, building permit expiration, lot grading certificates, variance applications",
+    "first": 364,
+    "last": 373,
+    "sections": 9
+   },
+   {
+    "key": "e2",
+    "file": "e02-site-grading-and-landscaping.md",
+    "label": "Title 2 (numbering 5). Site grading and landscaping",
+    "name": "Site grading and landscaping",
+    "about": "Landscaping and screening details, general construction provisions, lot grading plans",
+    "first": 374,
+    "last": 376,
+    "sections": 3
+   },
+   {
+    "key": "e3",
+    "file": "e03-buildings-parking-and-landscaping.md",
+    "label": "Title 3 (numbering 5). Buildings, parking and landscaping",
+    "name": "Buildings, parking and landscaping",
+    "about": "Encroachments, fire prevention, storm runoff, parking standards, parkway trees",
+    "first": 377,
+    "last": 406,
+    "sections": 21
+   },
+   {
+    "key": "e5",
+    "file": "e05-landscaping-rules.md",
+    "label": "Title 5 (numbering 5). Landscaping rules",
+    "name": "Landscaping rules",
+    "about": "Thorny plant ban, front and side yard landscaping, landscape plans",
+    "first": 407,
+    "last": 411,
+    "sections": 4
+   },
+   {
+    "key": "e1",
+    "file": "e01-tree-preservation.md",
+    "label": "Title 1 (numbering 5). Tree preservation",
+    "name": "Tree preservation",
+    "about": "Site plan contents, tree preservation",
+    "first": 412,
+    "last": 413,
+    "sections": 2
+   },
+   {
+    "key": "f2",
+    "file": "f02-tree-removal-permits.md",
+    "label": "Title 2 (numbering 6). Tree removal permits",
+    "name": "Tree removal permits",
+    "about": "Reasons for tree removal, diseased trees, approved landscape plans",
+    "first": 414,
+    "last": 416,
+    "sections": 3
+   },
+   {
+    "key": "f3",
+    "file": "f03-tree-removal-permits.md",
+    "label": "Title 3 (numbering 6). Tree removal permits",
+    "name": "Tree removal permits",
+    "about": "Marking trees to be removed by permit applicants",
+    "first": 417,
+    "last": 417,
+    "sections": 1
+   },
+   {
+    "key": "f5",
+    "file": "f05-zoning-and-tree-rules.md",
+    "label": "Title 5 (numbering 6). Zoning and tree rules",
+    "name": "Zoning and tree rules",
+    "about": "Tree trunk size, condominiums, home occupations, accessory buildings, fences",
+    "first": 418,
+    "last": 433,
+    "sections": 13
+   },
+   {
+    "key": "f1",
+    "file": "f01-fence-clearance-rules.md",
+    "label": "Title 1 (numbering 6). Fence clearance rules",
+    "name": "Fence clearance rules",
+    "about": "Five-foot clearance between fences and structures, existing buildings",
+    "first": 434,
+    "last": 435,
+    "sections": 2
+   },
+   {
+    "key": "g3",
+    "file": "g03-downtown-redevelopment-zones.md",
+    "label": "Title 3 (numbering 7). Downtown redevelopment zones",
+    "name": "Downtown redevelopment zones",
+    "about": "Vehicle residency rule, Water Street redevelopment, North downtown overlay district",
+    "first": 437,
+    "last": 440,
+    "sections": 4
+   },
+   {
+    "key": "g2",
+    "file": "g02-planning-and-zoning-review.md",
+    "label": "Title 2 (numbering 7). Planning and zoning review",
+    "name": "Planning and zoning review",
+    "about": "Council referrals of modifications to planning and zoning commission",
+    "first": 441,
+    "last": 441,
+    "sections": 1
+   },
+   {
+    "key": "g4",
+    "file": "g04-public-notice-and-adjustments.md",
+    "label": "Title 4 (numbering 7). Public notice and adjustments",
+    "name": "Public notice and adjustments",
+    "about": "Administrative zoning adjustments, notice sign size and lettering, written notices",
+    "first": 442,
+    "last": 446,
+    "sections": 5
+   },
+   {
+    "key": "g5",
+    "file": "g05-conditional-use-rules.md",
+    "label": "Title 5 (numbering 7). Conditional use rules",
+    "name": "Conditional use rules",
+    "about": "Changes to conditional use conditions, design standards, purpose",
+    "first": 447,
+    "last": 451,
+    "sections": 4
+   },
+   {
+    "key": "h3",
+    "file": "h03-open-space-requirements.md",
+    "label": "Title 3 (numbering 8). Open space requirements",
+    "name": "Open space requirements",
+    "about": "Open space percentages, greenbelts, plazas, boulevards, stormwater areas",
+    "first": 452,
+    "last": 461,
+    "sections": 9
+   },
+   {
+    "key": "h11",
+    "file": "h11-development-incentives.md",
+    "label": "Title 11 (numbering 8). Development incentives",
+    "name": "Development incentives",
+    "about": "Transit-supportive design, superior site design, attainable housing, other features",
+    "first": 462,
+    "last": 466,
+    "sections": 4
+   },
+   {
+    "key": "h12",
+    "file": "h12-zoning-deviations.md",
+    "label": "Title 12 (numbering 8). Zoning deviations",
+    "name": "Zoning deviations",
+    "about": "Use deviation criteria, unique circumstances, detriment, harmony with zoning intent",
+    "first": 468,
+    "last": 472,
+    "sections": 5
+   },
+   {
+    "key": "h1",
+    "file": "h01-zoning-districts-and-planned-developments-1.md",
+    "label": "Title 1 (numbering 8). Zoning districts and planned developments (part 1 of 2)",
+    "name": "Zoning districts and planned developments",
+    "about": "Planned unit development plans, zoning district map, residential district rules",
+    "part": 1,
+    "parts": 2,
+    "first": 474,
+    "last": 492,
+    "sections": 17
+   },
+   {
+    "key": "h1",
+    "file": "h01-zoning-districts-and-planned-developments-2.md",
+    "label": "Title 1 (numbering 8). Zoning districts and planned developments (part 2 of 2)",
+    "name": "Zoning districts and planned developments",
+    "about": "Estate, agricultural, business and downtown districts, office district",
+    "part": 2,
+    "parts": 2,
+    "first": 493,
+    "last": 504,
+    "sections": 11
+   },
+   {
+    "key": "h2",
+    "file": "h02-parking-and-transitional-districts.md",
+    "label": "Title 2 (numbering 8). Parking and transitional districts",
+    "name": "Parking and transitional districts",
+    "about": "Parking rules, transitional use district, college area and lot requirements",
+    "first": 506,
+    "last": 509,
+    "sections": 4
+   },
+   {
+    "key": "h6",
+    "file": "h06-parking-and-research-districts.md",
+    "label": "Title 6 (numbering 8). Parking and research districts",
+    "name": "Parking and research districts",
+    "about": "Parking study requirements, research and development district, office research district",
+    "first": 510,
+    "last": 512,
+    "sections": 3
+   },
+   {
+    "key": "i1",
+    "file": "i01-industrial-districts.md",
+    "label": "Title 1 (numbering 9). Industrial districts",
+    "name": "Industrial districts",
+    "about": "Industrial district article, visibility from thoroughfares, existing uses",
+    "first": 513,
+    "last": 525,
+    "sections": 7
+   },
+   {
+    "key": "i4",
+    "file": "i04-parking-and-loading.md",
+    "label": "Title 4 (numbering 9). Parking and loading",
+    "name": "Parking and loading",
+    "about": "Parking and loading locations, loading facility limits, loading schedules",
+    "first": 526,
+    "last": 531,
+    "sections": 6
+   },
+   {
+    "key": "i2",
+    "file": "i02-drive-through-and-nonconforming-uses.md",
+    "label": "Title 2 (numbering 9). Drive-through and nonconforming uses",
+    "name": "Drive-through and nonconforming uses",
+    "about": "Drive-through stacking lanes, bicycle racks, nonconforming use limits",
+    "first": 532,
+    "last": 543,
+    "sections": 9
+   },
+   {
+    "key": "j4",
+    "file": "j04-historic-preservation.md",
+    "label": "Title 4 (numbering 10). Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic district designation, certificates of appropriateness, demolitions, posted notices",
+    "first": 544,
+    "last": 558,
+    "sections": 12
+   },
+   {
+    "key": "j2",
+    "file": "j02-violation-penalties.md",
+    "label": "Title 2 (numbering 10). Violation penalties",
+    "name": "Violation penalties",
+    "about": "Fines for violations, minimum and maximum amounts",
+    "first": 559,
+    "last": 559,
+    "sections": 1
+   },
+   {
+    "key": "j3",
+    "file": "j03-outdoor-lighting-rules.md",
+    "label": "Title 3 (numbering 10). Outdoor lighting rules",
+    "name": "Outdoor lighting rules",
+    "about": "Outdoor lighting standards, glare controls, foot-candle limits, seasonal lights, fines",
+    "first": 560,
+    "last": 576,
+    "sections": 16
+   },
+   {
+    "key": "j1",
+    "file": "j01-small-wind-energy-systems.md",
+    "label": "Title 1 (numbering 10). Small wind energy systems",
+    "name": "Small wind energy systems",
+    "about": "Ground-mounted small wind energy conditional uses",
+    "first": 577,
+    "last": 579,
+    "sections": 3
+   },
+   {
+    "key": "k2",
+    "file": "k02-small-wind-energy-systems.md",
+    "label": "Title 2 (numbering 11). Small wind energy systems",
+    "name": "Small wind energy systems",
+    "about": "Roof-mounted wind system height limit, ten feet above roof",
+    "first": 580,
+    "last": 585,
+    "sections": 6
+   },
+   {
+    "key": "k3",
+    "file": "k03-small-wind-energy-systems.md",
+    "label": "Title 3 (numbering 11). Small wind energy systems",
+    "name": "Small wind energy systems",
+    "about": "Five-foot setbacks for wind energy systems",
+    "first": 586,
+    "last": 586,
+    "sections": 1
+   },
+   {
+    "key": "k1",
+    "file": "k01-solar-energy-systems.md",
+    "label": "Title 1 (numbering 11). Solar energy systems",
+    "name": "Solar energy systems",
+    "about": "Building and ground-mounted solar systems, sign height limits",
+    "first": 587,
+    "last": 590,
+    "sections": 3
+   },
+   {
+    "key": "l2",
+    "file": "l02-sign-regulations.md",
+    "label": "Title 2 (numbering 12). Sign regulations",
+    "name": "Sign regulations",
+    "about": "Sign area and setbacks, wall signs, illumination, address signs, tollway property",
+    "first": 592,
+    "last": 608,
+    "sections": 16
+   },
+   {
+    "key": "l3",
+    "file": "l03-subdivision-and-campus-signs.md",
+    "label": "Title 3 (numbering 12). Subdivision and campus signs",
+    "name": "Subdivision and campus signs",
+    "about": "Entrance sign number, height, placement, sign area, illumination",
+    "first": 610,
+    "last": 626,
+    "sections": 16
+   },
+   {
+    "key": "l4",
+    "file": "l04-sign-regulations.md",
+    "label": "Title 4 (numbering 12). Sign regulations",
+    "name": "Sign regulations",
+    "about": "Maximum sign area, electronic message boards banned, general sign provisions",
+    "first": 629,
+    "last": 634,
+    "sections": 4
+   },
+   {
+    "key": "m2",
+    "file": "m02-subdivision-plats.md",
+    "label": "Title 2 (numbering 13). Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Subdivision deviation criteria, plat sheet size and lettering, plat procedures",
+    "first": 635,
+    "last": 641,
+    "sections": 6
+   },
+   {
+    "key": "m3",
+    "file": "m03-subdivision-plats.md",
+    "label": "Title 3 (numbering 13). Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Boundary survey data, storm water runoff control, public utilities",
+    "first": 642,
+    "last": 645,
+    "sections": 3
+   },
+   {
+    "key": "m1",
+    "file": "m01-site-soils-and-parks.md",
+    "label": "Title 1 (numbering 13). Site soils and parks",
+    "name": "Site soils and parks",
+    "about": "Soil maps, septic and well locations, park generation rates",
+    "first": 646,
+    "last": 653,
+    "sections": 5
+   },
+   {
+    "key": "m12",
+    "file": "m12-dedications-streets-and-electric-rates.md",
+    "label": "Title 12 (numbering 13). Dedications, streets and electric rates",
+    "name": "Dedications, streets and electric rates",
+    "about": "Land cash dedication, street design, encroachments, subdivision names, electric rates",
+    "first": 654,
+    "last": 669,
+    "sections": 13
+   },
+   {
+    "key": "m14",
+    "file": "m14-utility-billing-errors.md",
+    "label": "Title 14 (numbering 13). Utility billing errors",
+    "name": "Utility billing errors",
+    "about": "Corrections for overbilled and underbilled customers, clerical fees",
+    "first": 670,
+    "last": 673,
+    "sections": 4
+   },
+   {
+    "key": "m23",
+    "file": "m23-utility-billing-errors.md",
+    "label": "Title 23 (numbering 13). Utility billing errors",
+    "name": "Utility billing errors",
+    "about": "Clerical expense charges for billing corrections",
+    "first": 674,
+    "last": 674,
+    "sections": 1
+   },
+   {
+    "key": "m6",
+    "file": "m06-electric-rate-schedules.md",
+    "label": "Title 6 (numbering 13). Electric rate schedules",
+    "name": "Electric rate schedules",
+    "about": "Minimum bills, ancillary meter service rates",
+    "first": 675,
+    "last": 676,
+    "sections": 2
+   },
+   {
+    "key": "m8",
+    "file": "m08-electric-rate-schedules.md",
+    "label": "Title 8 (numbering 13). Electric rate schedules",
+    "name": "Electric rate schedules",
+    "about": "Flat general service rates, minimum charges, rate schedule two",
+    "first": 677,
+    "last": 679,
+    "sections": 3
+   },
+   {
+    "key": "m9",
+    "file": "m09-electric-rate-schedules.md",
+    "label": "Title 9 (numbering 13). Electric rate schedules",
+    "name": "Electric rate schedules",
+    "about": "Minimum electric bills by rate schedule",
+    "first": 680,
+    "last": 680,
+    "sections": 1
+   },
+   {
+    "key": "m10",
+    "file": "m10-electric-rate-schedules.md",
+    "label": "Title 10 (numbering 13). Electric rate schedules",
+    "name": "Electric rate schedules",
+    "about": "Minimum charges, flat transmission metering rates, rate schedule six",
+    "first": 681,
+    "last": 682,
+    "sections": 2
+   },
+   {
+    "key": "m13",
+    "file": "m13-electric-rate-schedules.md",
+    "label": "Title 13 (numbering 13). Electric rate schedules",
+    "name": "Electric rate schedules",
+    "about": "Minimum charges, outdoor metered lighting rates",
+    "first": 683,
+    "last": 687,
+    "sections": 5
+   },
+   {
+    "key": "n14",
+    "file": "n14-self-supply-electric-generation.md",
+    "label": "Title 14 (numbering 14). Self-supply electric generation",
+    "name": "Self-supply electric generation",
+    "about": "Renewable energy interconnection, energy credits, self-supply customers",
+    "first": 688,
+    "last": 690,
+    "sections": 3
+   },
+   {
+    "key": "n5",
+    "file": "n05.md",
+    "label": "Title 5 (numbering 14)",
+    "name": "",
+    "about": "Nonresidential IAC amounts set individually by DPU-E",
+    "first": 691,
+    "last": 691,
+    "sections": 1
+   },
+   {
+    "key": "n6",
+    "file": "n06.md",
+    "label": "Title 6 (numbering 14)",
+    "name": "",
+    "about": "IAC payment in full, nonresidential IAC for new construction",
+    "first": 692,
+    "last": 695,
+    "sections": 4
+   },
+   {
+    "key": "n8",
+    "file": "n08-water-backflow-prevention.md",
+    "label": "Title 8 (numbering 14). Water backflow prevention",
+    "name": "Water backflow prevention",
+    "about": "Cross-connection and emergency water connection rules",
+    "first": 697,
+    "last": 697,
+    "sections": 1
+   },
+   {
+    "key": "n12",
+    "file": "n12-water-backflow-prevention.md",
+    "label": "Title 12 (numbering 14). Water backflow prevention",
+    "name": "Water backflow prevention",
+    "about": "Backflow preventer installation, bypasses, reduced pressure preventers",
+    "first": 698,
+    "last": 700,
+    "sections": 3
+   },
+   {
+    "key": "n13",
+    "file": "n13-water-backflow-prevention.md",
+    "label": "Title 13 (numbering 14). Water backflow prevention",
+    "name": "Water backflow prevention",
+    "about": "Backflow device maintenance logs and records",
+    "first": 702,
+    "last": 702,
+    "sections": 1
+   },
+   {
+    "key": "n2",
+    "file": "n02-water-main-taps.md",
+    "label": "Title 2 (numbering 14). Water main taps",
+    "name": "Water main taps",
+    "about": "Water main tap distances from hubs, minimum tap size, standards",
+    "first": 703,
+    "last": 708,
+    "sections": 6
+   },
+   {
+    "key": "n3",
+    "file": "n03-water-and-sewer-rates.md",
+    "label": "Title 3 (numbering 14). Water and sewer rates",
+    "name": "Water and sewer rates",
+    "about": "Water and sewer rates, connection charges",
+    "first": 709,
+    "last": 712,
+    "sections": 4
+   },
+   {
+    "key": "o2",
+    "file": "o02-work-in-public-streets.md",
+    "label": "Title 2 (numbering 15). Work in public streets",
+    "name": "Work in public streets",
+    "about": "Barricades, pavement injury, street openings, guy wires, height limits, liability insurance",
+    "first": 713,
+    "last": 736,
+    "sections": 20
+   },
+   {
+    "key": "o1",
+    "file": "o01-streets-and-public-ways-1.md",
+    "label": "Title 1 (numbering 15). Streets and public ways (part 1 of 2)",
+    "name": "Streets and public ways",
+    "about": "Cable franchises, street and sidewalk permits, driveways, excavations, building moves",
+    "part": 1,
+    "parts": 2,
+    "first": 737,
+    "last": 749,
+    "sections": 10
+   },
+   {
+    "key": "o1",
+    "file": "o01-streets-and-public-ways-2.md",
+    "label": "Title 1 (numbering 15). Streets and public ways (part 2 of 2)",
+    "name": "Streets and public ways",
+    "about": "Street numbering, tree permits, truancy, parental responsibility, animal control",
+    "part": 2,
+    "parts": 2,
+    "first": 751,
+    "last": 775,
+    "sections": 21
+   },
+   {
+    "key": "p2",
+    "file": "p02-beekeeping-rules.md",
+    "label": "Title 2 (numbering 16). Beekeeping rules",
+    "name": "Beekeeping rules",
+    "about": "Beekeeping, complaints from neighboring households",
+    "first": 777,
+    "last": 778,
+    "sections": 2
+   },
+   {
+    "key": "p3",
+    "file": "p03-beekeeping-rules.md",
+    "label": "Title 3 (numbering 16). Beekeeping rules",
+    "name": "Beekeeping rules",
+    "about": "Hive limits for small and large lots",
+    "first": 779,
+    "last": 780,
+    "sections": 2
+   },
+   {
+    "key": "p1",
+    "file": "p01-traffic-and-vehicle-rules-1.md",
+    "label": "Title 1 (numbering 16). Traffic and vehicle rules (part 1 of 6)",
+    "name": "Traffic and vehicle rules",
+    "about": "Security and fire alarm rules, fireworks, explosives, vehicle code adoption",
+    "part": 1,
+    "parts": 6,
+    "first": 781,
+    "last": 804,
+    "sections": 19
+   },
+   {
+    "key": "p1",
+    "file": "p01-traffic-and-vehicle-rules-2.md",
+    "label": "Title 1 (numbering 16). Traffic and vehicle rules (part 2 of 6)",
+    "name": "Traffic and vehicle rules",
+    "about": "Fines for violations of traffic title and petty offenses",
+    "part": 2,
+    "parts": 6,
+    "first": 805,
+    "last": 805,
+    "sections": 1
+   },
+   {
+    "key": "p1",
+    "file": "p01-traffic-and-vehicle-rules-3.md",
+    "label": "Title 1 (numbering 16). Traffic and vehicle rules (part 3 of 6)",
+    "name": "Traffic and vehicle rules",
+    "about": "Table of one-way stop streets, stop directions and ordinance numbers",
+    "part": 3,
+    "parts": 6,
+    "first": 808,
+    "last": 808,
+    "sections": 1
+   },
+   {
+    "key": "p1",
+    "file": "p01-traffic-and-vehicle-rules-4.md",
+    "label": "Title 1 (numbering 16). Traffic and vehicle rules (part 4 of 6)",
+    "name": "Traffic and vehicle rules",
+    "about": "Speed limit schedule by street and restricted area",
+    "part": 4,
+    "parts": 6,
+    "first": 810,
+    "last": 810,
+    "sections": 1
+   },
+   {
+    "key": "p1",
+    "file": "p01-traffic-and-vehicle-rules-5.md",
+    "label": "Title 1 (numbering 16). Traffic and vehicle rules (part 5 of 6)",
+    "name": "Traffic and vehicle rules",
+    "about": "No-parking zones, limited parking, fee parking zones",
+    "part": 5,
+    "parts": 6,
+    "first": 811,
+    "last": 816,
+    "sections": 6
+   },
+   {
+    "key": "p1",
+    "file": "p01-traffic-and-vehicle-rules-6.md",
+    "label": "Title 1 (numbering 16). Traffic and vehicle rules (part 6 of 6)",
+    "name": "Traffic and vehicle rules",
+    "about": "Tow-away, loading, bus stop, turn and U-turn limits, traffic calming, red-light notices",
+    "part": 6,
+    "parts": 6,
+    "first": 817,
+    "last": 838,
+    "sections": 18
+   },
+   {
+    "key": "q3",
+    "file": "q03-parking-tickets-and-hearings.md",
+    "label": "Title 3 (numbering 17). Parking tickets and hearings",
+    "name": "Parking tickets and hearings",
+    "about": "Administrative parking hearings, ticket notices, parking time limits, Water Street garage",
+    "first": 839,
+    "last": 849,
+    "sections": 9
+   },
+   {
+    "key": "q4",
+    "file": "q04-parking-permits.md",
+    "label": "Title 4 (numbering 17). Parking permits",
+    "name": "Parking permits",
+    "about": "Permit parking hours, disability spaces, fire stations, applicant contact information",
+    "first": 851,
+    "last": 858,
+    "sections": 6
+   },
+   {
+    "key": "q2",
+    "file": "q02-towing-valet-and-vehicle-rules.md",
+    "label": "Title 2 (numbering 17). Towing, valet and vehicle rules",
+    "name": "Towing, valet and vehicle rules",
+    "about": "Valet parking, weight limits, bicycle limits, rental and dealer rules, police towing",
+    "first": 860,
+    "last": 874,
+    "sections": 10
+   },
+   {
+    "key": "q1",
+    "file": "q01-towing-licenses.md",
+    "label": "Title 1 (numbering 17). Towing licenses",
+    "name": "Towing licenses",
+    "about": "Towing license disqualifications, sex offender and criminal record rules",
+    "first": 875,
+    "last": 876,
+    "sections": 2
+   },
+   {
+    "key": "r4",
+    "file": "r04-towing-and-impoundment.md",
+    "label": "Title 4 (numbering 18). Towing and impoundment",
+    "name": "Towing and impoundment",
+    "about": "Post-tow hearings, towing service rules, unlawful vehicle towing, impoundment",
+    "first": 877,
+    "last": 888,
+    "sections": 11
+   },
+   {
+    "key": "r1",
+    "file": "r01-neighborhood-traffic-circles.md",
+    "label": "Title 1 (numbering 18). Neighborhood traffic circles",
+    "name": "Neighborhood traffic circles",
+    "about": "Traffic circle applications, neighborhood plans, homeowner association requests",
+    "first": 889,
+    "last": 891,
+    "sections": 3
+   },
+   {
+    "key": "r2",
+    "file": "r02-neighborhood-traffic-circles.md",
+    "label": "Title 2 (numbering 18). Neighborhood traffic circles",
+    "name": "Neighborhood traffic circles",
+    "about": "Traffic circle design considerations, preliminary neighborhood plans",
+    "first": 892,
+    "last": 898,
+    "sections": 7
+   },
+   {
+    "key": "s1",
+    "file": "s01-traffic-circles-and-rentals.md",
+    "label": "Title 1 (numbering 19). Traffic circles and rentals",
+    "name": "Traffic circles and rentals",
+    "about": "Circle design criteria, petitions, landscaping, discrimination, accessibility, rental rules, hearings",
+    "first": 900,
+    "last": 923,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to eight fowl per property, no roosters. Get a city permit before building or changing a coop or pen. Keep it 30 feet from other homes.",
+    "sections": [
+     777
+    ],
+    "cites": [
+     {
+      "n": 777,
+      "name": "§ 2.2.2",
+      "file": "p02-beekeeping-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog and cat in city limits needs a city license; new residents have 30 days. Dogs on streets, sidewalks or other public places must be on a leash.",
+    "sections": [
+     775
+    ],
+    "cites": [
+     {
+      "n": 775,
+      "name": "Animal control",
+      "file": "o01-streets-and-public-ways-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous by its behavior: it threatens harm, menaces people or pets in public, or bites without great bodily harm. Such dogs must be leashed and registered.",
+    "sections": [
+     775,
+     777
+    ],
+    "cites": [
+     {
+      "n": 775,
+      "name": "Animal control",
+      "file": "o01-streets-and-public-ways-2.md"
+     },
+     {
+      "n": 777,
+      "name": "§ 2.2.2",
+      "file": "p02-beekeeping-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential: 3 feet max up front, 4 feet if open at the front lot line, 6 feet behind the corner side yard line. Over 3 feet needs a fee permit.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 6-2-12",
+      "file": "f05-zoning-and-tree-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over eight inches are a nuisance citywide, except in designated natural landscape areas, medians and naturally landscaped private lots. Flowers in parkways may reach 18 inches.",
+    "sections": [
+     302
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "Chapter 3",
+      "file": "d01-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable cars must be removed within 7 days of notice, unless restored: at least 10 hours of work in the last 30 days. No current plate means presumed inoperable.",
+    "sections": [
+     307,
+     309
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 4-5-1",
+      "file": "d05-property-maintenance-and-building-codes.md"
+     },
+     {
+      "n": 309,
+      "name": "§ 4-5-3",
+      "file": "d05-property-maintenance-and-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be sold, stored, possessed or set off in the city, except at a permitted public display. Permit fee: $86.",
+    "sections": [
+     793
+    ],
+    "cites": [
+     {
+      "n": 793,
+      "name": "§ 10-7-1",
+      "file": "p01-traffic-and-vehicle-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts, ATVs and similar motorized devices may not run on city streets, sidewalks or paths unless titled and registered as motor vehicles and used under state law.",
+    "sections": [
+     873
+    ],
+    "cites": [
+     {
+      "n": 873,
+      "name": "§ 11-4-5",
+      "file": "q02-towing-valet-and-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a home for 30 days or less is unlawful in Naperville unless an exception applies.",
+    "sections": [
+     295,
+     293
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "§ 3-18-3",
+      "file": "d01-business-licenses-2.md"
+     },
+     {
+      "n": 293,
+      "name": "§ 3-18-1",
+      "file": "d01-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses stay inside the home or accessory building, take no more than 25% of floor area, have a resident employee, and keep trips within 125% of a typical home's.",
+    "sections": [
+     428,
+     429
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "Home occupation regulations",
+      "file": "f05-zoning-and-tree-rules.md"
+     },
+     {
+      "n": 429,
+      "name": "§ 5.3.6",
+      "file": "f05-zoning-and-tree-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds and garages: not within 5 feet of rear or interior side lot lines, and not in the required corner side yard. Zoning height limits also apply.",
+    "sections": [
+     431
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "Accessory buildings, structures and uses of land",
+      "file": "f05-zoning-and-tree-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner of property next to a public sidewalk must clear snow and ice when snow exceeds 2 inches or ice forms, within 48 hours of the storm.",
+    "sections": [
+     745
+    ],
+    "cites": [
+     {
+      "n": 745,
+      "name": "Chapter 1",
+      "file": "o01-streets-and-public-ways-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 17s may not be in public 12:01 to 6 a.m. Saturday or Sunday, or 11 p.m. to 6 a.m. Sunday through Thursday nights, unless accompanied by a parent or approved adult.",
+    "sections": [
+     770
+    ],
+    "cites": [
+     {
+      "n": 770,
+      "name": "Chapter 3",
+      "file": "o01-streets-and-public-ways-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "Do I need a permit to use loudspeakers or amplifiers?",
+    "a": "Amplified sound heard on public streets or places needs a city permit. Nonresidential permits run 9 a.m. to 9 p.m. Sunday through Thursday and to 10 p.m. Friday or Saturday.",
+    "sections": [
+     265
+    ],
+    "cites": [
+     {
+      "n": 265,
+      "name": "Chapter 9",
+      "file": "d01-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV on my driveway?",
+    "a": "An RV may park on the driveway in the front or corner side yard setback if used daily as its owner's main vehicle and no longer than 25 feet.",
+    "sections": [
+     426,
+     427
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "Chapter 2",
+      "file": "f05-zoning-and-tree-rules.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 2.2.3",
+      "file": "f05-zoning-and-tree-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves or branches is unlawful and a nuisance citywide. Smoke at Ringelmann No. 3 or denser for over six minutes an hour is a nuisance.",
+    "sections": [
+     299
+    ],
+    "cites": [
+     {
+      "n": 299,
+      "name": "Chapter 1",
+      "file": "d01-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a permit to sell door to door?",
+    "a": "Peddlers and solicitors need a city permit: $100 monthly (30 days) or $300 quarterly (90 days), per person, with an ID badge.",
+    "sections": [
+     261
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 3-7-2",
+      "file": "d01-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and other water vessels need barriers that restrict access to prevent drowning. Spas or hot tubs with a lockable ASTM F 1346 safety cover are an exception.",
+    "sections": [
+     367
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "§ 105.5.3",
+      "file": "d04-building-permits-and-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "The city adopts the state Smoke Free Illinois Act within city limits, to the extent the law allows.",
+    "sections": [
+     325
+    ],
+    "cites": [
+     {
+      "n": 325,
+      "name": "§ 4-9-1",
+      "file": "d05-property-maintenance-and-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties depend on the rule. Traffic violations under Title 11: $75 to $1,000 per offense. Curfew violations: $50 to $500, or $100 to $1,000 for a repeat within a year.",
+    "sections": [
+     805,
+     770
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 11-1-2",
+      "file": "p01-traffic-and-vehicle-rules-2.md"
+     },
+     {
+      "n": 770,
+      "name": "Chapter 3",
+      "file": "o01-streets-and-public-ways-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "building-permit",
+   "garage-sales",
+   "camping",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "Illinois Vehicle Code, which governs most traffic and vehicle rules: adopted by reference in § 11-1-1.",
+   "Building codes, including the 2018 building code and the existing building code: adopted by reference in § 5-1A-1 and § 5-1K-1.",
+   "Smoke Free Illinois Act, the state law on smoking places: adopted by reference in § 4-9-1, so its text is not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 28,
+   "fences": 5,
+   "noise": 5,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 64,
+   "traffic": 54,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 63,
+   "zoning": 182,
+   "housing-and-rentals": 26,
+   "nuisances": 25,
+   "home-business": 7,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 10,
+   "signs": 38,
+   "utilities": 88,
+   "taxes-and-fees": 45,
+   "parks-and-public-property": 22,
+   "public-offenses": 17,
+   "health": 25,
+   "emergencies": 11,
+   "enforcement": 51,
+   "government": 121
+  }
+ }
+}

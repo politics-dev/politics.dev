@@ -1,0 +1,456 @@
+---
+code: us-ga-webster-county-unified-government/code
+place: us-ga-webster-county-unified-government
+chapter: "Chapter 12 (second numbering). Emergency management"
+sections: "465-481"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_ac114a04e4790d94b972fa74"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 12 (second numbering). Emergency management
+
+[United States](../../../../../../README.md) › [Georgia](../../../../README.md) › [Webster County unified government, GA](../../README.md) › [All chapters](README.md) › **Chapter 12 (second numbering). Emergency management**
+
+Emergency powers, curfews, volunteers, agency, building repair registration
+
+17 sections. The law starts [below the list](#465): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 12-1 National Incident Management System](#465) | The county adopts the National Incident Management System and the Unified Command System for preparing for and responding to disasters. |
+| [§ 12-2 Unlawful acts during emergencies](#466) | During an emergency it is unlawful to obstruct emergency management officials, act against emergency rules, or wear unauthorized emergency markings. |
+| [§ 12-3 Definitions](#467) | Defines disaster, emergency and emergency management, covering natural and man-made events that trigger a declaration. |
+| [§ 12-3 Webster County unified government code](#468) | Emergency management covers firefighting, police, medical, rescue, engineering and communications work for disasters like fire, flood, storm and epidemic. |
+| [§ 12-4 Local organization for emergency management](#469) | The board chairperson nominates the county emergency management director, who serves at the pleasure of the chairperson or board. |
+| [§ 12-5 County emergency management agency](#470) | The emergency management agency builds on existing county and city departments, assigning transportation, communications, firefighting and other roles. |
+| [§ 12-6 Volunteers](#471) | Volunteers performing emergency functions get the same immunity as county officers, except for willful misconduct, gross negligence or bad faith. |
+| [§ 12-7 Liberality of construction](#472) | The emergency chapter is to be read liberally to carry out its purpose. |
+| [§ 12-8 Regulations continued in effect](#473) | Existing civil defense, emergency and disaster relief orders not in conflict with this chapter remain in effect and are on file with the commissioners. |
+| [(1) Grant of authority](#474) | Chairperson may declare a local emergency for disasters that overwhelm county resources and need extra federal, state and local help. |
+| [(2) Request for state assistance](#475) | Local emergencies last up to 30 days unless renewed, and the chairperson may request state assistance. |
+| [Declaration of local emergency](#476) | Model form for declaring a county emergency, with blanks for the event, date and location, including household pets. |
+| [§ 12-10 Enforcement and remedies](#477) | Sheriff enforces emergency orders; violators face a misdemeanor fine up to $1,000 or 60 days, per violation. |
+| [§ 12-11 Authority to waive procedures and fee structures](#478) | In a declared emergency, county business may move elsewhere, and temporary permits last no more than six months. |
+| [§ 12-12 Registration of building and repair services](#479) | Anyone repairing property in a declared disaster area must register and post a building permit at the site. |
+| [§ 12-13 Closed or restricted areas and curfews during emergency](#480) | During a declared emergency, travel or loitering in public places is banned during curfew hours set by the chairperson. |
+| [§ 12-14 Regulations continued in effect](#481) | Existing civil defense and disaster ordinances that do not conflict stay in effect, filed with the county clerk. |
+
+<!-- section us-ga-webster-county-unified-government/code/465 -->
+<a name="465"></a>
+
+## Sec. 12-1. National Incident Management System.
+
+<sub>[us-ga-webster-county-unified-government/code/465](#465)</sub>
+
+The board of commissioners hereby adopts the National Incident Management System (NIMS) as established under HSPD 5 and the Unified Command System as established under O.C.G.A. § 38-3-57 as its system of preparing for and responding to disaster incidents.
+
+(Res. of 2-14-2006)
+
+<!-- section us-ga-webster-county-unified-government/code/466 -->
+<a name="466"></a>
+
+## Sec. 12-2. Unlawful acts during emergencies.
+
+<sub>[us-ga-webster-county-unified-government/code/466](#466)</sub>
+
+It shall be unlawful for any person to commit any of the following acts during an emergency:
+
+(1) Willfully obstruct, hinder or delay any member of the emergency management agency in the enforcement of any lawful rule or regulation issued pursuant to this chapter or in the performance of any duty imposed by virtue of this chapter.
+
+(2) Do any act forbidden by any lawful rules or regulations issued pursuant to this chapter if such act is of such a nature as to give assistance to the enemy; imperil the life or property of any inhabitant of the county; or prevent, hinder or delay the defense or protection of the county.
+
+(3) Wear, carry or display without authority any mark or identification specified by the emergency management agency.
+
+(Code 2003, § 18-32)
+
+<!-- section us-ga-webster-county-unified-government/code/467 -->
+<a name="467"></a>
+
+## Sec. 12-3. Definitions.
+
+<sub>[us-ga-webster-county-unified-government/code/467](#467)</sub>
+
+The following words, terms and phrases, when used in this chapter, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+*Disaster* means any natural, technological, civil emergency or threat thereof that causes or has the potential to cause damage of sufficient severity and magnitude to result in a declaration of a state of emergency declared by a county, the governor or the President of the United States.
+
+*Emergency* means any natural or manmade event requiring the activation of the local emergency operations plan.
+
+*Emergency management* means the preparation for the carrying out of all emergency functions other than functions for which military forces are primarily responsible to prevent, minimize, and repair injury and damage
+
+<!-- section us-ga-webster-county-unified-government/code/468 -->
+<a name="468"></a>
+
+## § 12-3 WEBSTER COUNTY UNIFIED GOVERNMENT CODE
+
+<sub>[us-ga-webster-county-unified-government/code/468](#468)</sub>
+
+resulting from emergencies, energy emergencies, disasters, or the imminent threat thereof, of manmade or natural origin caused by enemy attack, sabotage, acts of domestic or international terrorism, civil disturbance, fire, flood, earthquake, wind, storm, wave action, oil spill or other water contamination requiring emergency action to avert danger or damage, epidemic, air contamination, blight, drought, infestation, explosion, riot or other hostile action, radiological action, or other causes. These functions include, without limitation, firefighting services; police services (public safety); medical and health services; rescue; engineering; warning services; communications; defense from radiological, chemical, and other special weapons; evacuation of persons from stricken areas; emergency welfare services; emergency transportation; nuclear power plant protection; temporary restoration of public service utility services; and other functions related to civilian protection, together with all other activities necessary or incidental to the preparation for and carrying out of the foregoing functions.
+
+*Local emergency management director* means the person nominated by the local governments and appointed by the state emergency management director to implement the local emergency operations plan.
+
+*State emergency management director* means the person appointed by the governor to head the state emergency management agency.
+
+(Res. of 3-10-2009, § I)
+
+<!-- section us-ga-webster-county-unified-government/code/469 -->
+<a name="469"></a>
+
+## Sec. 12-4. Local organization for emergency management.
+
+<sub>[us-ga-webster-county-unified-government/code/469](#469)</sub>
+
+The chairperson of the board of county commissioners shall nominate, for appointment by the state emergency management director, a director of the county emergency management agency. Upon appointment, the local emergency management agency director shall have direct responsibility for the organization, administration, and operations of the local organization for emergency management, subject to the direction and control of the chairperson or board of commissioners and shall serve at the pleasure of such chairperson or board of commissioners. When appointed, the local emergency management director is charged with the following duties:
+
+(1) Represent the governing officials of the city on matters pertaining to emergency management.
+
+(2) Assist city officials in organizing city departments for emergency operations.
+(3) Develop, in conjunction with city and county departments, the county emergency operations plan for emergency functions. Such plan will be in consonance with the state emergency operations plan and shall be submitted to the governing officials of the county and the cities within the county for approval, and thence to the state emergency management agency for approval.
+
+(4) Maintain the emergency management agency and carry out the day-to-day administration of the county emergency management program, including the submission of required reports, to the state emergency management agency.
+
+(5) Submit reports as required by governmental officials in keeping with good management practices (e.g., financial, daily activities, etc.).
+
+(6) Obtain, with the authority of governing officials, a facility to be used as the county emergency operations center.
+
+(7) Coordinate the activities of the county emergency operating staff during periods of emergency, and under the supervision of county governing officials.
+
+(Res. of 3-10-2009, § II)
+
+<!-- section us-ga-webster-county-unified-government/code/470 -->
+<a name="470"></a>
+
+## Sec. 12-5. County emergency management agency.
+
+<sub>[us-ga-webster-county-unified-government/code/470](#470)</sub>
+
+(a) The county emergency management agency shall be established around existing city and county departments. The emergency support functions (ESFs) and department/agency assignments are as follows:
+
+Emergency Support Function (ESF) |
+Department/Agency* |
+
+Transportation |
+(P) Webster County BOE |
+
+Communications |
+(P) Middle-Flint 911 Center, Ellaville, Ga. |
+
+|
+(S) Webster County sheriff’s office |
+
+Public works and engineering |
+(P) County road dept./public works |
+
+Firefighting |
+(P) County fire department |
+
+|
+(S) Mutual-aid fire department |
+
+Emergency management |
+(P) County emergency management agency |
+
+|
+(S) Unified Government of Webster County |
+
+Mass care, housing and human services |
+(P) County DFACS |
+
+|
+(S) Red Cross chapter |
+
+Emergency Support Function (ESF) |
+Department/Agency* |
+
+Resource support |
+(P) County emergency management
+(S) Unified Government of Webster County |
+
+Public health and medical services |
+(P) County public health
+(S) Local hospitals |
+
+Search and rescue |
+(P) County Fire I Rescue
+(S) Mutual-Aid Fire I Rescue |
+
+Hazardous materials |
+(P) County fire department
+(S) Mutual-aid fire department |
+
+Agriculture and natural resources |
+(P) County extension agent
+(S) County emergency management agency |
+
+Energy |
+(P) County emergency management agency
+(S) Local utilities |
+
+Public safety and security services |
+(P) County sheriff
+(S) Mutual-aid law enforcement department |
+
+Long-term recovery and mitigation |
+(P) Emergency management agency
+(S) Unified Government of Webster County |
+
+External affairs |
+(P) Unified Government of Webster County (PIO) |
+
+*As appropriate to the local organization, these functions can be assigned to existing departments or may be separate. Functions should be assigned consistent with the local emergency operations plan.
+
+Department/agency assignment listed above is an example only. It is the responsibility of local governments to make assignments based upon local capabilities.
+
+(b) Heads of county departments listed in subsection (a) of this section are responsible for developing appropriate annexes and standard operating procedures (SOPs) to the emergency operations plan (EOP) for their assigned emergency functions. Such annexes and/or SOPs will be submitted to the emergency management director for inclusion in the local EOP for submission to appropriate local officials for approval.
+
+(Res. of 3-10-2009, § III)
+
+<!-- section us-ga-webster-county-unified-government/code/471 -->
+<a name="471"></a>
+
+## Sec. 12-6. Volunteers.
+
+<sub>[us-ga-webster-county-unified-government/code/471](#471)</sub>
+
+All persons, other than officers and employees of the county, performing emergency functions pursuant to this chapter, shall serve with or without
+compensation. While engaged in such emergency functions, duly assigned volunteers shall have the same immunities as county officers and employees. Immunity does not apply in cases of willful misconduct, gross negligence or bad faith.
+
+(Res. of 3-10-2009, § V)
+
+<!-- section us-ga-webster-county-unified-government/code/472 -->
+<a name="472"></a>
+
+## Sec. 12-7. Liberality of construction.
+
+<sub>[us-ga-webster-county-unified-government/code/472](#472)</sub>
+
+This chapter shall be construed liberally in order to effectuate its purpose.
+
+(Res. of 3-10-2009, § VII)
+
+<!-- section us-ga-webster-county-unified-government/code/473 -->
+<a name="473"></a>
+
+## Sec. 12-8. Regulations continued in effect.
+
+<sub>[us-ga-webster-county-unified-government/code/473](#473)</sub>
+
+All ordinances, resolutions, motions and orders pertaining to civil defense, emergency management and disaster relief, which are not in conflict with this chapter, are continued in full force and effect. Such ordinances, etc., are on file in the office of the board of commissioners.
+
+(Res. of 2-14-2012, § 1)
+
+<!-- section us-ga-webster-county-unified-government/code/474 -->
+<a name="474"></a>
+
+## (1) Grant of authority.
+
+<sub>[us-ga-webster-county-unified-government/code/474](#474)</sub>
+
+In the event of an actual or threatened occurrence of a disaster or emergency, which may result in the large-scale loss of life, injury, property damage or destruction or in the major disruption of routine community affairs, business or governmental operations in the county and which is of sufficient severity and magnitude to warrant extraordinary assistance by federal, state and local departments and agencies to supplement the efforts of available public and private resources, the chairperson of the board of commissioners may declare a local emergency for the county. The form of the declaration shall be similar to that provided in subsection (b) of this section.
+
+<!-- section us-ga-webster-county-unified-government/code/475 -->
+<a name="475"></a>
+
+## (2) Request for state assistance.
+
+<sub>[us-ga-webster-county-unified-government/code/475](#475)</sub>
+
+Consistent with a declaration of a local emergency, the chairperson may request the governor to provide assistance, provided that the disaster or emergency is beyond the capacity of the county to meet adequately and state assistance is necessary to supplement local efforts to save lives and protect property, public health and safety, or to avert or lessen the threat of a disaster.
+(3) *Continuance.* The declaration of local emergency shall continue until the chairperson finds that emergency conditions no longer exist, at which time the chairperson shall execute and file with the county clerk a document marking the end of the state of emergency. No state of local emergency shall continue for longer than 30 days, unless renewed by the chairperson. The board of commissioners may, by resolution, end a state of local emergency at any time.
+
+(4) *Effect of declaration of emergency.*
+
+a. *Activation of emergency operations plan.* A declaration of emergency by the governor or a declaration of local emergency by the chairperson shall automatically activate the county emergency operations plan and shall be the authority for deployment of personnel and use of any forces to which the plan applies and for use or distribution of any supplies, equipment, materials, and facilities assembled, stockpiled or arranged to be made available pursuant to the Georgia Emergency Management Act or any other laws applicable to emergencies or disasters.
+
+1. The county emergency management agency (EMA) director shall have the legal authority to exercise the powers and discharge the duties conferred upon the emergency management agency, including the implementation of the emergency operations plan, coordination of the emergency responses of public and private agencies and organizations, coordination of recovery efforts with state and federal officials, and inspection of emergency or disaster sites.
+
+2. In responding and conducting necessary and appropriate investigations, the director or his designee is authorized to enter at a reasonable time upon any property, public or private, for the purpose of investigating and inspecting sites involved with emergency management functions. The director is authorized to execute a right of entry and/or agreement to use property for these purposes on behalf of the county; however, any such document shall be later presented for ratification at a meeting of the board of commissioners.
+
+3. No person shall refuse entry or access to any authorized representative or agent of the county who requests entry for
+purposes of inspection, and who presents appropriate credentials. Nor shall any person obstruct, hamper or interfere with any such representative while that individual is in the process of carrying out his official duties.
+
+b. *Emergency powers.* Following a declaration of emergency and during the continuance of such state of emergency, the chair is authorized to implement local emergency measures to protect life and property or to bring the emergency situation under control. In exercising this authority, the chair may cause to become effective any of the following sections of this chapter as appropriate: section 12-12 (registration of building and repair services) to become effective if the governor declares a state of emergency; and section 12-13 (closed or restricted areas and curfews). If any of these sections are included in a declaration of local emergency, the same shall be filed in the office of the clerk of the board of commissioners and shall be in effect until the declaration of local emergency has terminated.
+
+c. *Authority to waive procedures and fees.* Pursuant to a declaration of emergency, the board of commissioners is authorized to cause to be effective any of the subsections of section 12-11 as appropriate. The implementation of such subsections shall be filed in the office of the clerk of the board of commissioners.
+
+d. *Additional emergency powers.* The chairperson of the board of commissioners shall have, and may exercise for such period as the declared emergency exists or continues, the following additional emergency powers:
+
+1. To direct and compel the evacuation of all or part of the population from any stricken or threatened area, for the preservation of life or other disaster mitigation, response or recovery;
+
+2. To prescribe routes, modes of transportation and destinations in connection with evacuation;
+
+3. To suspend or limit the sale, dispensing or transportation of alcoholic beverages, firearms, explosives and flammable liquids and substances;
+4. To make provision for the availability and use of temporary emergency housing, emergency shelters and/or emergency medical shelters;
+
+5. To transfer the direction, personnel or functions of any county departments and agencies or units thereof for the purpose of performing or facilitating emergency services;
+
+6. To utilize all available resources of the county and subordinate agencies over which the county has budgetary control as reasonably necessary to cope with the emergency or disaster;
+
+7. To utilize public property when necessary to cope with the emergency or disaster or when there is compelling necessity for the protection of lives, health and welfare; and/or the property of citizens;
+
+8. To suspend any law, code provision or regulation prescribing the procedures for conduct of county business, or the orders, rules or regulations of any county agency, if strict compliance with any ordinance, resolution, order, rule or regulation would in any way prevent, hinder or delay necessary action in coping with the emergency or disaster, provided that such suspension shall provide for the minimum deviation from the requirements under the circumstances, and further provided that, when practicable, specialists shall be assigned to avoid adverse effects resulting from such suspension;
+
+9. To provide benefits to citizens upon execution of an intergovernmental agreement for grants to meet disaster-related necessary expenses or serious needs of individuals or families adversely affected by an emergency or disaster in cases where the individuals or families are unable to meet the expenses or needs from other means, provided that such grants are authorized only when matching state or federal funds are available for such purposes; and
+
+10. To perform and exercise such other functions, powers and duties as may be deemed necessary to promote and secure the safety and protection of the civilian population, including individuals with household pets and service animals prior to, during and following a major disaster or emergency.
+(b) Form of declaration of local emergency. Upon the declaration of local emergency, an official "Declaration of Local Emergency," in substantially the same form set forth in this subsection, shall be signed and filed in the office of the county clerk and shall be communicated to the citizens of the affected area using the most effective and efficient means available. The declaration shall state the nature of the emergency or disaster, the conditions that require the declaration and any sections of this chapter which shall be in effect.
+
+<!-- section us-ga-webster-county-unified-government/code/476 -->
+<a name="476"></a>
+
+## DECLARATION OF LOCAL EMERGENCY
+
+<sub>[us-ga-webster-county-unified-government/code/476](#476)</sub>
+
+WHEREAS, Webster County, Georgia, has experienced an event of critical significance as a result of [description of event] on [date]; and
+
+WHEREAS, in the judgment of the chair of the Webster County Board of Commissioners, with advice from the Webster County Emergency Management Agency, there exist emergency circumstances located in [describe geographic location] requiring extraordinary and immediate corrective actions for the protection of the health, safety and welfare of the citizens of Webster County, including individuals with household pets and service animals; and
+
+WHEREAS, to prevent or minimize injury to people and damage to property resulting from this event.
+
+NOW, THEREFORE, pursuant to the authority vested in me by local and state law;
+
+IT IS HEREBY DECLARED that a local state of emergency exists and shall continue until the conditions requiring this declaration are abated.
+
+THEREFORE, IT IS ORDERED:
+
+(1) That the Webster County Emergency Management Agency activates the Emergency Operations Plan;
+
+(2) That the following sections of the Webster County Code be implemented: [If deemed appropriate, choose from the following: Section 12-12, Registration of Building and Repair Services to be effective only if the Governor has declared a state of emergency; and/or Section 12-13, Closed or Restricted Areas and Curfews]; and
+(3) That the following measures also be implemented: [If deemed appropriate, select items from Section 12-9(a)(4)c. or d. or such other measures as appropriate.]
+
+ENTERED at [time] on [date].
+
+[Signed]
+
+Chair, ______________________ County Board of Commissioners
+
+(Res. of 2-14-2012, § 2)
+
+<!-- section us-ga-webster-county-unified-government/code/477 -->
+<a name="477"></a>
+
+## Sec. 12-10. Enforcement and remedies.
+
+<sub>[us-ga-webster-county-unified-government/code/477](#477)</sub>
+
+(a) Law enforcement. In accordance with O.C.G.A. § 38-3-4, the county sheriff’s office shall be authorized to enforce the orders, rules and regulations contained in this chapter and/or implemented by the chairperson or local governing authority during a declared emergency.
+
+(b) Penalties. Failure to comply with any of the requirements or provisions of the regulations contained in this chapter, or with any Code section, order, rule or regulation made effective by the chair or local governing authority upon or after the declaration of an emergency shall constitute a violation of the provisions of this chapter. Any person who violates any provision in this chapter shall, upon conviction thereof, be guilty of a misdemeanor punishable by a fine not exceeding $1,000.00, imprisonment for a term not exceeding 60 days, or both such fine and imprisonment, for each violation. Each person assisting in the commission of a violation shall be guilty of separate offenses. Each day during which a violation or failure to comply continues shall constitute a separate violation.
+
+(c) Injunctive relief. In accordance with O.C.G.A. § 38-3-5, in addition to the remedies prescribed in this section, the EMA director is authorized to obtain an injunction to restrain violation of laws, code sections, orders, rules and regulations which are contained in the Georgia Emergency Management Act and/or this chapter, and/or which are implemented by the local governing authority during a declared emergency.
+
+(d) Enforcement. Except as otherwise provided in this chapter, this chapter may be enforced by the sheriff’s office, the EMA director and the chairperson of the board of commissioners.
+
+(Res. of 2-14-2012, § 3)
+
+<!-- section us-ga-webster-county-unified-government/code/478 -->
+<a name="478"></a>
+
+## Sec. 12-11. Authority to waive procedures and fee structures.
+
+<sub>[us-ga-webster-county-unified-government/code/478](#478)</sub>
+
+(a) *County business.* Upon declaration of an emergency or disaster by the governor or the chairperson of the board of commissioners, the affairs and business of the county may be conducted at places other than the regular or usual location, within or outside of the county, when it is not prudent, expedient or possible to conduct business at the regular location. When such meetings occur outside of the county, all actions taken by the board of commissioners shall be as valid and binding as if performed within the county. Such meetings may be called by the presiding officer or any two members of the governing body without regard to or compliance with time-consuming procedures and formalities otherwise required by law.
+
+(b) *Public works contracts.* Upon declaration of an emergency or disaster by the governor or the chairperson of the board of commissioners, the board of commissioners may contract for public works without letting such contract out to the lowest, responsible bidder and without advertising and posting notification of such contract for four weeks; provided, however, that the emergency must be of such nature that immediate action is required and that the action is necessary for the protection of the public health, safety and welfare. Any public works contract entered into pursuant to this subsection shall be entered on the minutes of the county as soon as practical and the nature of the emergency described therein in accordance with O.C.G.A. § 36-91-22(e).
+
+(c) *Purchasing.* Upon declaration of an emergency or disaster by the governor or the chairperson of the board of commissioners, the purchasing ordinances, regulations or policies may be suspended. County officials shall continue to seek to obtain the best prices during the state of local emergency.
+
+(d) *Code enforcement.* Upon declaration of a state of emergency or disaster by the governor or the chairperson of the board of commissioners, the board of commissioners may temporarily suspend the enforcement of the ordinances of the county, or any portion thereof, where the emergency is of such nature that immediate action outside the code is required, such suspension is consistent with the protection of the public health, safety and welfare, and such suspension is not inconsistent with any federal or state statutes or regulations.
+
+(e) *Fees.* Upon declaration of a state of emergency or disaster by the governor or the chairperson of the board of commissioners, the board of commissioners may temporarily reduce or suspend any permit fees, application fees or other rate structures as necessary to encourage the rebuilding of
+the areas impacted by the disaster or emergency. The term "fees" includes fees or rates charged by the county for building permits, land disturbance permits, zoning applications, special land use permits, temporary land use permits and other fees relating to the reconstruction, repair and cleanup of areas impacted by the disaster or emergency. The term "fees" does not include fees collected by the county on behalf of the state or federal government or fees charged by the county pursuant to a state or federal statute or regulation.
+
+(f) Temporary dwellings. Upon the declaration of a state of emergency or disaster by the governor or the chairperson of the board of commissioners, the board of commissioners or its designee may issue temporary mobile home, trailer, recreational vehicle or other temporary dwelling structures or parks in any zoning district, even though not otherwise permitted by the development code, while the primary dwelling is being repaired, provided that such temporary dwellings or parks are designed by an engineer and the plans are approved by the county health department and development services. The temporary permit shall not exceed six months in duration. In the case of a continuing hardship, and in the discretion of the board of commissioners or its designee, the permit may be extended for a period of up to an additional six months. Upon expiration of the temporary permit and/or extension, the temporary dwelling must be removed.
+
+(Res. of 2-14-2012, § 4)
+
+<!-- section us-ga-webster-county-unified-government/code/479 -->
+<a name="479"></a>
+
+## Sec. 12-12. Registration of building and repair services.
+
+<sub>[us-ga-webster-county-unified-government/code/479](#479)</sub>
+
+(a) In accordance with O.C.G.A. § 38-3-56, before building, constructing, repairing, renovating or making improvements to any real property, including dwellings, homes, buildings, structures or fixtures within an area in the unincorporated area of the county designated in a declared emergency or disaster, any person, firm, partnership, corporation or other entity must register with the county board of commissioners and secure a building permit that is posted at the work site. Each day any such entity does business in the incorporated areas of the county without complying with this chapter constitutes a separate offense.
+
+(b) The cost of registration fees in a declared emergency or disaster is as established by the board of commissioners from time to time. Registration is nontransferable. The cost of the emergency building permit shall be equal to the cost for a building permit under existing regulations. The permit shall only be authorized for repairs.
+(c) When registering, any person, partnership, corporation or other entity making application must, under oath, complete an application, providing the following information:
+
+(1) Name of applicant;
+
+(2) Permanent address and phone number of applicant;
+
+(3) Applicant's social security number or federal employer identification number;
+
+(4) If applicant is a corporation, the state and date of incorporation;
+
+(5) Tag registration information for each vehicle to be used in the business;
+
+(6) List of cities and/or counties where the applicant has conducted business within the past 12 months;
+
+(7) Georgia sales tax number or authorization;
+
+(8) Georgia business license number, if required;
+
+(9) Copy of license from the Secretary of State, if required.
+
+(d) This section shall become effective only upon a declaration of emergency by the governor and a local declaration stating this section is in effect. Unless otherwise specified in the declaration of emergency or otherwise extended by the board of commissioners, the provisions of this section shall remain in effect during the state of emergency and for a subsequent recovery period of three months.
+
+(Res. of 2-14-2012, § 5)
+
+<!-- section us-ga-webster-county-unified-government/code/480 -->
+<a name="480"></a>
+
+## Sec. 12-13. Closed or restricted areas and curfews during emergency.
+
+<sub>[us-ga-webster-county-unified-government/code/480](#480)</sub>
+
+(a) *Unlawful acts.* To preserve, protect or sustain the life, health, welfare or safety of persons, or their property, within a designated area under a declaration of emergency, it shall be unlawful for any person to travel, loiter, wander or stroll in or upon the public streets, highways, roads, lanes, parks or other public grounds, public places, public buildings, places of amusement, eating places, vacant lots or any other place during a declared emergency between hours specified by the chairperson until the curfew is lifted.
+
+(b) *Authority.* To promote order, protect lives, minimize the potential for looting and other crimes, and facilitate recovery operations during an emergency, the chairperson shall have discretion to impose reentry restrictions on
+certain areas. The chairperson shall exercise such discretion in accordance with the county emergency operations plan, which shall be followed during emergencies.
+
+(c) Exemptions. The provisions of this section shall not apply to persons acting in the following capacities:
+
+(1) Authorized and essential law enforcement personnel;
+
+(2) Authorized and essential health care providers;
+
+(3) Authorized and essential personnel of the county;
+
+(4) Authorized National Guard or federal military personnel;
+
+(5) Authorized and essential firefighters;
+
+(6) Authorized and essential emergency response personnel;
+
+(7) Authorized and essential personnel or volunteers working with or through the county emergency management agency (EMA);
+
+(8) Authorized and essential utility repair crews;
+
+(9) Citizens seeking to restore order to their homes or businesses while on their own properties or places of business;
+
+(10) Other authorized and essential persons as designated on a list compiled by the EMA, the director of public safety and/or the county sheriff.
+
+(d) Enforceability. This section shall be enforced by officers of the law enforcement personnel approved to provide aid and assistance during the emergency. Nothing contained in this section shall prohibit a law enforcement officer from bringing other charges under state law.
+
+(e) Effective date. This section shall become effective only upon the signing of a declaration of emergency, stating this section is in effect.
+
+(Res. of 2-14-2012, § 6)
+
+<!-- section us-ga-webster-county-unified-government/code/481 -->
+<a name="481"></a>
+
+## Sec. 12-14. Regulations continued in effect.
+
+<sub>[us-ga-webster-county-unified-government/code/481](#481)</sub>
+
+All ordinances, resolutions, motions and orders pertaining to civil defense, emergency management and disaster relief that are not in conflict with this chapter are continued in full force and effect. Such ordinances, etc., are on file in the office of the county clerk.
+
+(Res. of 2-14-2012, § 7)

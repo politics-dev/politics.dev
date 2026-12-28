@@ -1,0 +1,276 @@
+{
+ "us-id-owyhee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 231,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, Ordinance 10-01 and code supplement notice",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, amendments, severability, definitions, general penalty, historic preservation commission",
+    "first": 7,
+    "last": 30,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-planning-committee.md",
+    "label": "Title 2. Planning committee",
+    "name": "Planning committee",
+    "about": "Committee organization, membership, duties, cooperation, prior planning activities",
+    "first": 31,
+    "last": 43,
+    "sections": 11
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-licenses.md",
+    "label": "Title 3. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Beer, liquor and wine licenses, fees, renewals, transfers, revocation, underage persons",
+    "first": 46,
+    "last": 61,
+    "sections": 16
+   },
+   {
+    "key": "4",
+    "file": "04-solid-waste-disposal.md",
+    "label": "Title 4. Solid waste disposal",
+    "name": "Solid waste disposal",
+    "about": "Solid waste responsibility, violations, minors, restricted recreational activities",
+    "first": 64,
+    "last": 73,
+    "sections": 10
+   },
+   {
+    "key": "5",
+    "file": "05-fireworks.md",
+    "label": "Title 5. Fireworks",
+    "name": "Fireworks",
+    "about": "Public fireworks rules, authority, penalties",
+    "first": 76,
+    "last": 80,
+    "sections": 5
+   },
+   {
+    "key": "6",
+    "file": "06-roads-and-off-road-vehicles.md",
+    "label": "Title 6. Roads and off-road vehicles",
+    "name": "Roads and off-road vehicles",
+    "about": "Speed and weight limits, ATV licensing, road damage, dust control, rescue costs",
+    "first": 83,
+    "last": 112,
+    "sections": 27
+   },
+   {
+    "key": "7",
+    "file": "07-building-codes.md",
+    "label": "Title 7. Building codes",
+    "name": "Building codes",
+    "about": "Adopted codes, amendments, exceptions, uniform addressing system",
+    "first": 115,
+    "last": 119,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-planning-and-zoning-1.md",
+    "label": "Title 8. Planning and zoning (part 1 of 2)",
+    "name": "Planning and zoning",
+    "about": "Impact area, comprehensive plan, plat approval, subdivision bonds, monuments, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 121,
+    "last": 144,
+    "sections": 24
+   },
+   {
+    "key": "8",
+    "file": "08-planning-and-zoning-2.md",
+    "label": "Title 8. Planning and zoning (part 2 of 2)",
+    "name": "Planning and zoning",
+    "about": "Zoning districts, conditional use permits, variances, planned developments, nonconforming uses",
+    "part": 2,
+    "parts": 2,
+    "first": 145,
+    "last": 161,
+    "sections": 17
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-districts-1.md",
+    "label": "Title 9. Zoning districts (part 1 of 2)",
+    "name": "Zoning districts",
+    "about": "Variances, conditional uses, appeals, agricultural and residential districts, historic district, development rights",
+    "part": 1,
+    "parts": 2,
+    "first": 162,
+    "last": 197,
+    "sections": 32
+   },
+   {
+    "key": "9",
+    "file": "09-zoning-districts-2.md",
+    "label": "Title 9. Zoning districts (part 2 of 2)",
+    "name": "Zoning districts",
+    "about": "Solar energy systems, administrative permits, agricultural protection areas, power overlay zone",
+    "part": 2,
+    "parts": 2,
+    "first": 198,
+    "last": 215,
+    "sections": 15
+   },
+   {
+    "key": "10",
+    "file": "10-subdivisions-and-impact-fees.md",
+    "label": "Title 10. Subdivisions and impact fees",
+    "name": "Subdivisions and impact fees",
+    "about": "Subdivision approval, improvement standards, flood rules, impact fees, penalties",
+    "first": 216,
+    "last": 248,
+    "sections": 29
+   },
+   {
+    "key": "11",
+    "file": "11-impact-fee-credits.md",
+    "label": "Title 11. Impact fee credits",
+    "name": "Impact fee credits",
+    "about": "Developer credits, reimbursement, credit valuation, impact fee appeals, mediation, eminent domain limits",
+    "first": 251,
+    "last": 275,
+    "sections": 21
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set, a violation brings up to a $1,000 fine, six months in jail, or both. Offenses labeled infractions get up to $100, no jail.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "§ 1-4-1",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs, UTVs and motorbikes need Idaho licensing and registration to use county roads; roads in Appendix A are closed to them.",
+    "sections": [
+     108,
+     106
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 6-6-4",
+      "file": "06-roads-and-off-road-vehicles.md"
+     },
+     {
+      "n": 106,
+      "name": "§ 6-6-2",
+      "file": "06-roads-and-off-road-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Inside a subdivision, no building permit issues until the final plat is approved and improvements are installed and accepted, or a guarantee of 150 percent of their cost is filed.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 8-2B-8",
+      "file": "08-planning-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only the Owyhee County fairgrounds and public displays are covered: fireworks are barred there, and public displays need a written application to the sheriff or commissioners.",
+    "sections": [
+     79
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "§ 5-4-4",
+      "file": "05-fireworks.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "burning",
+   "rv-parking",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "The 2012 International Building Code and its county amendments set the general building permit rules: adopted by § 7-1-2."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 3,
+   "traffic": 25,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 16,
+   "zoning": 112,
+   "housing-and-rentals": 7,
+   "nuisances": 1,
+   "business-licenses": 5,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 5,
+   "utilities": 10,
+   "taxes-and-fees": 34,
+   "parks-and-public-property": 7,
+   "public-offenses": 4,
+   "health": 6,
+   "emergencies": 3,
+   "enforcement": 33,
+   "government": 52
+  }
+ }
+}

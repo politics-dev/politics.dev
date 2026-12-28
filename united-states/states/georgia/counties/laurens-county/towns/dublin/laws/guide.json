@@ -1,0 +1,574 @@
+{
+ "us-ga-dublin/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1167,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City charter powers, council meetings, city manager, taxes, franchises, revenue bonds, elections",
+    "first": 25,
+    "last": 108,
+    "sections": 66
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, rules of construction, penalties, catchlines, repeals, severability",
+    "first": 111,
+    "last": 124,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-city-officials-and-ethics.md",
+    "label": "Chapter 2. City officials and ethics",
+    "name": "City officials and ethics",
+    "about": "Officials' duties, board of ethics, prosecuting attorney, meetings, incident management",
+    "first": 126,
+    "last": 187,
+    "sections": 58
+   },
+   {
+    "key": "3",
+    "file": "03-signs.md",
+    "label": "Chapter 3. Signs",
+    "name": "Signs",
+    "about": "Sign permits, prohibited signs, zoning district sign rules, safety standards, variances, appeals",
+    "first": 191,
+    "last": 204,
+    "sections": 14
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol license applications, residency, sale hours, minors, distance rules, fines, taxes",
+    "first": 207,
+    "last": 273,
+    "sections": 67
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Vaccinations, cruelty, abandonment, hoarders, backyard breeders, dog off-premises limits",
+    "first": 275,
+    "last": 319,
+    "sections": 44
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-housing-codes.md",
+    "label": "Chapter 6. Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Unsafe buildings, permits and fees, contractor certification, demolition, gas code, housing code",
+    "first": 322,
+    "last": 407,
+    "sections": 80
+   },
+   {
+    "key": "7",
+    "file": "07-cemeteries.md",
+    "label": "Chapter 7. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery management, interment rules, plantings, monuments, visiting hours, lot sales",
+    "first": 409,
+    "last": 428,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-municipal-court.md",
+    "label": "Chapter 8. Municipal court",
+    "name": "Municipal court",
+    "about": "Bailiff duties, summons and subpoenas, arrest bonds, bond forfeiture, fine collection",
+    "first": 429,
+    "last": 439,
+    "sections": 11
+   },
+   {
+    "key": "9",
+    "file": "09-elections.md",
+    "label": "Chapter 9. Elections",
+    "name": "Elections",
+    "about": "Voter registration, absentee ballots, candidate filing, campaign finance disclosure, contested elections",
+    "first": 441,
+    "last": 456,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-fire-and-flood-rules.md",
+    "label": "Chapter 10. Fire and flood rules",
+    "name": "Fire and flood rules",
+    "about": "Hydrant tampering, fire chief duties, burning trash, fire rules, flood hazard areas",
+    "first": 459,
+    "last": 505,
+    "sections": 43
+   },
+   {
+    "key": "11",
+    "file": "11-garbage-and-trash.md",
+    "label": "Chapter 11. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Refuse collection, yard waste, construction waste, bulk containers, littering, nuisances",
+    "first": 507,
+    "last": 563,
+    "sections": 52
+   },
+   {
+    "key": "12",
+    "file": "12.md",
+    "label": "Chapter 12",
+    "name": "",
+    "about": "Vape shop licenses, operating rules, recovery residence distances, grandfathering",
+    "first": 564,
+    "last": 615,
+    "sections": 49
+   },
+   {
+    "key": "13",
+    "file": "13-nuisance-abatement.md",
+    "label": "Chapter 13. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Abandoned property, weed height, property liens, penalties, lot clearing",
+    "first": 617,
+    "last": 661,
+    "sections": 44
+   },
+   {
+    "key": "14",
+    "file": "14-public-conduct.md",
+    "label": "Chapter 14. Public conduct",
+    "name": "Public conduct",
+    "about": "Disorderly conduct, loitering, panhandling, firearms discharge, amusement rides, false alarms, tree board",
+    "first": 663,
+    "last": 695,
+    "sections": 33
+   },
+   {
+    "key": "15",
+    "file": "15-parks-and-recreation.md",
+    "label": "Chapter 15. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park rules, prohibited conduct, motor vehicles, lakes, animals, minors, park rentals, permits",
+    "first": 697,
+    "last": 724,
+    "sections": 28
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Selling near schools, blocking traffic, permit application, fingerprints, bonds, revocation",
+    "first": 726,
+    "last": 750,
+    "sections": 25
+   },
+   {
+    "key": "17",
+    "file": "17.md",
+    "label": "Chapter 17",
+    "name": "",
+    "about": "Licenses, seller photo ID, goods and record inspections, two-year records, penalties",
+    "first": 752,
+    "last": 782,
+    "sections": 29
+   },
+   {
+    "key": "18",
+    "file": "18-crossings-and-bridges.md",
+    "label": "Chapter 18. Crossings and bridges",
+    "name": "Crossings and bridges",
+    "about": "Blocking crossings, crossing and bridge maintenance, water conductors, violation responsibility",
+    "first": 783,
+    "last": 785,
+    "sections": 3
+   },
+   {
+    "key": "19",
+    "file": "19-school-board.md",
+    "label": "Chapter 19. School board",
+    "name": "School board",
+    "about": "Board membership, elections, education districts, superintendent, powers, penalties",
+    "first": 787,
+    "last": 804,
+    "sections": 15
+   },
+   {
+    "key": "20",
+    "file": "20-streets-and-sidewalks.md",
+    "label": "Chapter 20. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Driveway and encroachment permits, sidewalk cafes, sidewalk repairs, utility poles, bonds",
+    "first": 807,
+    "last": 887,
+    "sections": 77
+   },
+   {
+    "key": "21",
+    "file": "21-property-and-business-taxes.md",
+    "label": "Chapter 21. Property and business taxes",
+    "name": "Property and business taxes",
+    "about": "Property tax exemptions, installments, tax sales, redemption, occupation taxes, business records",
+    "first": 890,
+    "last": 956,
+    "sections": 67
+   },
+   {
+    "key": "22",
+    "file": "22-taxicabs.md",
+    "label": "Chapter 22. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxicab rates, driver solicitation, passenger limits, financial responsibility, licenses, fingerprints",
+    "first": 958,
+    "last": 979,
+    "sections": 22
+   },
+   {
+    "key": "23",
+    "file": "23-traffic-and-parking.md",
+    "label": "Chapter 23. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, U-turns, abandoned vehicles, overnight parking, unmetered parking, bicycle sidewalk rules",
+    "first": 981,
+    "last": 1012,
+    "sections": 30
+   },
+   {
+    "key": "24",
+    "file": "24-1.md",
+    "label": "Chapter 24 (part 1 of 3)",
+    "name": "",
+    "about": "Water and sewer service, meter charges, sewer permits, backflow prevention, discharge rules",
+    "part": 1,
+    "parts": 3,
+    "first": 1015,
+    "last": 1135,
+    "sections": 110
+   },
+   {
+    "key": "24",
+    "file": "24-2.md",
+    "label": "Chapter 24 (part 2 of 3)",
+    "name": "",
+    "about": "Identity theft prevention, zoning districts, yards, conditional uses, nonconforming uses, enforcement",
+    "part": 2,
+    "parts": 3,
+    "first": 1136,
+    "last": 1220,
+    "sections": 82
+   },
+   {
+    "key": "24",
+    "file": "24-3.md",
+    "label": "Chapter 24 (part 3 of 3)",
+    "name": "",
+    "about": "Zoning appeals, solar installations, development plans, plats, streets, sidewalks",
+    "part": 3,
+    "parts": 3,
+    "first": 1221,
+    "last": 1291,
+    "sections": 70
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in approved containers holding five days' waste; not 55-gallon drums. Yard waste goes in the swale out front, no earlier than five days before pickup.",
+    "sections": [
+     526,
+     527
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 11-35",
+      "file": "11-garbage-and-trash.md"
+     },
+     {
+      "n": 527,
+      "name": "§ 11-36",
+      "file": "11-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over eight inches on improved property is a nuisance, including the adjoining right-of-way. Garden plants and ornamental shrubs are exempt.",
+    "sections": [
+     656,
+     655
+    ],
+    "cites": [
+     {
+      "n": 656,
+      "name": "§ 13-61",
+      "file": "13-nuisance-abatement.md"
+     },
+     {
+      "n": 655,
+      "name": "§ 13-60",
+      "file": "13-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit issued in advance is required to build, move, add to or structurally alter any structure. It lasts six months, extended if half the work is done.",
+    "sections": [
+     1207
+    ],
+    "cites": [
+     {
+      "n": 1207,
+      "name": "§ 8.2",
+      "file": "24-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary loud noise that disturbs a neighborhood is unlawful. Listed examples include disturbing sound from 10 p.m. to 7 a.m. and construction in those hours without a permit.",
+    "sections": [
+     676,
+     677
+    ],
+    "cites": [
+     {
+      "n": 676,
+      "name": "§ 14-34",
+      "file": "14-public-conduct.md"
+     },
+     {
+      "n": 677,
+      "name": "§ 14-35",
+      "file": "14-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "In city parks, dogs must be on a leash unless in a designated off-leash area, and owners must clean up waste.",
+    "sections": [
+     709
+    ],
+    "cites": [
+     {
+      "n": 709,
+      "name": "§ 15-25",
+      "file": "15-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A wrecked, junked, inoperative or abandoned vehicle may not stay on private property more than 15 days unless it is fully inside a building or part of a licensed business.",
+    "sections": [
+     509,
+     510
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 11-88",
+      "file": "11-garbage-and-trash.md"
+     },
+     {
+      "n": 510,
+      "name": "§ 11-89",
+      "file": "11-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses in single-family zones may use 25% of the floor area, with one non-family employee, no outdoor storage, and a sign of 2 square feet or less.",
+    "sections": [
+     1158
+    ],
+    "cites": [
+     {
+      "n": 1158,
+      "name": "§ 5.1.1",
+      "file": "24-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings, including private garages, go in the rear yard at least five feet from the lot line in single-family zones.",
+    "sections": [
+     1158
+    ],
+    "cites": [
+     {
+      "n": 1158,
+      "name": "§ 5.1.1",
+      "file": "24-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog believed dangerous or vicious is investigated by a dog control officer, who mails the owner a notice within 72 hours, and the owner may request a hearing.",
+    "sections": [
+     312
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 5-102",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Setting fire to burn grass, leaves or trash is unlawful unless the fire chief gives written permission.",
+    "sections": [
+     474
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "§ 10-38",
+      "file": "10-fire-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can be fined up to $1,000, up to 12 months in jail, or both.",
+    "sections": [
+     120
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 1-10",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings or vacant lots found unfit or unsafe for habitation or use are investigated by the chief building inspector, who has enforcement powers.",
+    "sections": [
+     632,
+     636
+    ],
+    "cites": [
+     {
+      "n": 632,
+      "name": "§ 13-30",
+      "file": "13-nuisance-abatement.md"
+     },
+     {
+      "n": 636,
+      "name": "§ 13-33",
+      "file": "13-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In multifamily districts only, a pool may not sit within 150 feet of a single-family district unless a solid wall at least eight feet high separates them.",
+    "sections": [
+     1164
+    ],
+    "cites": [
+     {
+      "n": 1164,
+      "name": "§ 5.4.1",
+      "file": "24-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Using any public area in the city for camping or living accommodation is unlawful. Camping includes sleeping, storing belongings, or cooking there.",
+    "sections": [
+     691
+    ],
+    "cites": [
+     {
+      "n": 691,
+      "name": "§ 14-54",
+      "file": "14-public-conduct.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Fire code: the Standard Fire Prevention Code (1985) and Life Safety Code 101, with later updates, are adopted by reference (§ 10-36).",
+   "Zoning map: the Official Zoning Map of the City of Dublin is adopted by reference, so a parcel's district is not shown here (§ 2.2)."
+  ],
+  "topics": {
+   "pets-and-animals": 48,
+   "yards-and-weeds": 13,
+   "fences": 5,
+   "noise": 7,
+   "trash-and-burning": 48,
+   "parking-and-vehicles": 29,
+   "traffic": 31,
+   "streets-and-sidewalks": 96,
+   "building-and-permits": 115,
+   "zoning": 151,
+   "housing-and-rentals": 39,
+   "nuisances": 64,
+   "home-business": 2,
+   "business-licenses": 185,
+   "alcohol-and-tobacco": 64,
+   "fire-and-fireworks": 21,
+   "signs": 23,
+   "utilities": 188,
+   "taxes-and-fees": 142,
+   "parks-and-public-property": 55,
+   "public-offenses": 53,
+   "health": 33,
+   "emergencies": 27,
+   "enforcement": 169,
+   "government": 226
+  }
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "us-ga-emanuel-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 701,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Commission organization, meetings, elections, accounts, bonds, powers, taxes",
+    "part": 1,
+    "parts": 2,
+    "first": 7,
+    "last": 87,
+    "sections": 57
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Tax exemptions, authority bonds, sinking fund, tax commissioner, bank depositories",
+    "part": 2,
+    "parts": 2,
+    "first": 88,
+    "last": 156,
+    "sections": 68
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-rules.md",
+    "label": "Chapter 1. Code adoption and rules",
+    "name": "Code adoption and rules",
+    "about": "Code citation, definitions, amendments, supplementation, penalties, severability",
+    "first": 160,
+    "last": 176,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-county-meetings-and-rules.md",
+    "label": "Chapter 2. County meetings and rules",
+    "name": "County meetings and rules",
+    "about": "Meetings, executive sessions, ordinances, drug testing, searches, 911 charges",
+    "first": 193,
+    "last": 245,
+    "sections": 50
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "License classes, underage sales, operating hours, excise taxes, convenience stores",
+    "first": 248,
+    "last": 269,
+    "sections": 22
+   },
+   {
+    "key": "8",
+    "file": "08-animal-cruelty.md",
+    "label": "Chapter 8. Animal cruelty",
+    "name": "Animal cruelty",
+    "about": "Humane care rules, prohibited animal acts, investigations, violations",
+    "first": 276,
+    "last": 280,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-building-and-septic-permits.md",
+    "label": "Chapter 10. Building and septic permits",
+    "name": "Building and septic permits",
+    "about": "Well filling, plumbing self-inspection, building permits, mobile home sites, septic permits",
+    "first": 287,
+    "last": 325,
+    "sections": 38
+   },
+   {
+    "key": "12",
+    "file": "12-adult-business-licenses.md",
+    "label": "Chapter 12. Adult business licenses",
+    "name": "Adult business licenses",
+    "about": "Prohibited activities, minors, applications, hearings, violations, alcohol rules, sealing",
+    "first": 332,
+    "last": 374,
+    "sections": 43
+   },
+   {
+    "key": "14",
+    "file": "14-cable-tv-franchise.md",
+    "label": "Chapter 14. Cable TV franchise",
+    "name": "Cable TV franchise",
+    "about": "Franchise fees, territory, insurance, technical standards, street permits, complaint procedure, forfeiture",
+    "first": 378,
+    "last": 395,
+    "sections": 18
+   },
+   {
+    "key": "16",
+    "file": "16-emergency-management.md",
+    "label": "Chapter 16. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency powers, curfews, closed areas, overcharging, interim successors, enforcement",
+    "first": 398,
+    "last": 404,
+    "sections": 7
+   },
+   {
+    "key": "18",
+    "file": "18-nuisances-and-environment.md",
+    "label": "Chapter 18. Nuisances and environment",
+    "name": "Nuisances and environment",
+    "about": "Timber harvest notice, noise standards, nuisances, outdoor watering, river corridors",
+    "first": 422,
+    "last": 509,
+    "sections": 84
+   },
+   {
+    "key": "22",
+    "file": "22-volunteer-fire-departments.md",
+    "label": "Chapter 22. Volunteer fire departments",
+    "name": "Volunteer fire departments",
+    "about": "Rural volunteer fire department operation, workers' compensation",
+    "first": 512,
+    "last": 513,
+    "sections": 2
+   },
+   {
+    "key": "26",
+    "file": "26-septic-and-dead-animal-rules.md",
+    "label": "Chapter 26. Septic and dead animal rules",
+    "name": "Septic and dead animal rules",
+    "about": "Dead animal disposal, disposal system permits, inspection certificates, toilets, lot sizes",
+    "first": 520,
+    "last": 532,
+    "sections": 12
+   },
+   {
+    "key": "30",
+    "file": "30-public-library.md",
+    "label": "Chapter 30. Public library",
+    "name": "Public library",
+    "about": "Library board, librarian duties, financial records, membership, meetings, bylaws",
+    "first": 536,
+    "last": 545,
+    "sections": 10
+   },
+   {
+    "key": "34",
+    "file": "34-mobile-homes.md",
+    "label": "Chapter 34. Mobile homes",
+    "name": "Mobile homes",
+    "about": "Mobile home setbacks, permits, tax decals, installation inspections, penalties",
+    "first": 550,
+    "last": 588,
+    "sections": 37
+   },
+   {
+    "key": "38",
+    "file": "38-disorderly-conduct-and-roads.md",
+    "label": "Chapter 38. Disorderly conduct and roads",
+    "name": "Disorderly conduct and roads",
+    "about": "Disorderly conduct, logging debris on roads, damaging roads",
+    "first": 591,
+    "last": 592,
+    "sections": 2
+   },
+   {
+    "key": "42",
+    "file": "42-land-use-hearings.md",
+    "label": "Chapter 42. Land use hearings",
+    "name": "Land use hearings",
+    "about": "Hearing notices and procedures, land use standards, planning",
+    "first": 598,
+    "last": 602,
+    "sections": 5
+   },
+   {
+    "key": "46",
+    "file": "46-county-roads.md",
+    "label": "Chapter 46. County roads",
+    "name": "County roads",
+    "about": "Driveways, road paving, road abandonment, farm fence removal, water lines",
+    "first": 606,
+    "last": 614,
+    "sections": 9
+   },
+   {
+    "key": "50",
+    "file": "50-signs.md",
+    "label": "Chapter 50. Signs",
+    "name": "Signs",
+    "about": "Home occupation, construction, roof and wall, illuminated signs, prohibited signs",
+    "first": 617,
+    "last": 631,
+    "sections": 15
+   },
+   {
+    "key": "54",
+    "file": "54-solid-waste-and-litter.md",
+    "label": "Chapter 54. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Waste disposal fee, litter, dumpster misuse, containers, landfills, recycling centers",
+    "first": 635,
+    "last": 650,
+    "sections": 15
+   },
+   {
+    "key": "58",
+    "file": "58-business-and-occupation-taxes.md",
+    "label": "Chapter 58. Business and occupation taxes",
+    "name": "Business and occupation taxes",
+    "about": "Occupation tax, professional tax, charity exemptions, license fees, premium tax",
+    "first": 652,
+    "last": 709,
+    "sections": 46
+   },
+   {
+    "key": "60",
+    "file": "60-timber-harvesting.md",
+    "label": "Chapter 60. Timber harvesting",
+    "name": "Timber harvesting",
+    "about": "Timber harvest notices, bonds, damage cure procedures, penalties",
+    "first": 713,
+    "last": 720,
+    "sections": 8
+   },
+   {
+    "key": "62",
+    "file": "62-traffic-and-speed-rules.md",
+    "label": "Chapter 62. Traffic and speed rules",
+    "name": "Traffic and speed rules",
+    "about": "Road rules, speed zones, speed detection, covered loads, parking lanes",
+    "first": 724,
+    "last": 729,
+    "sections": 6
+   },
+   {
+    "key": "64",
+    "file": "64-subdivision-regulations-1.md",
+    "label": "Chapter 64. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Preliminary plats, vicinity maps, land division without road frontage, inspections, definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 736,
+    "last": 828,
+    "sections": 74
+   },
+   {
+    "key": "64",
+    "file": "64-subdivision-regulations-2.md",
+    "label": "Chapter 64. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Final plats, street standards and names, setbacks, soils, variances, inspections",
+    "part": 2,
+    "parts": 2,
+    "first": 829,
+    "last": 880,
+    "sections": 51
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow over 12 inches. Garden plants, crops and ornamental shrubs and trees are exempt. Applies to recorded subdivisions and original county lots, not undeveloped land.",
+    "sections": [
+     449,
+     450
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 18-111",
+      "file": "18-nuisances-and-environment.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 18-112",
+      "file": "18-nuisances-and-environment.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car not in safe running condition, left unsheltered 30 days or more, is a nuisance, except at licensed junkyards. Owners must move it indoors or out of the county.",
+    "sections": [
+     445,
+     441
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 18-86",
+      "file": "18-nuisances-and-environment.md"
+     },
+     {
+      "n": 441,
+      "name": "Environment",
+      "file": "18-nuisances-and-environment.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit to build a house?",
+    "a": "New houses, site-built, modular or manufactured, need a $75 permit from the tax assessor's office. Not needed in a city that requires its own similar permit.",
+    "sections": [
+     315
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 10-115",
+      "file": "10-building-and-septic-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Only county residents (and their guests) may use county waste containers, and only small household trash. Furniture, appliances, limbs and leaves are not allowed; tires only where marked.",
+    "sections": [
+     647,
+     646
+    ],
+    "cites": [
+     {
+      "n": 647,
+      "name": "§ 54-65",
+      "file": "54-solid-waste-and-litter.md"
+     },
+     {
+      "n": 646,
+      "name": "§ 54-64",
+      "file": "54-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound plainly audible 300 feet away is barred 7 a.m. to 11 p.m. Sunday through Thursday and 7 a.m. to midnight Friday and Saturday.",
+    "sections": [
+     427,
+     428
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "§ 18-33",
+      "file": "18-nuisances-and-environment.md"
+     },
+     {
+      "n": 428,
+      "name": "Environment",
+      "file": "18-nuisances-and-environment.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations go to magistrate court and may bring a fine or jail. Continuing violations are nuisances a court can stop. Trash-law violators face up to $500 or 60 days.",
+    "sections": [
+     173,
+     641
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 1-14",
+      "file": "01-code-adoption-and-rules.md"
+     },
+     {
+      "n": 641,
+      "name": "§ 54-40",
+      "file": "54-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "What sign can a home business have?",
+    "a": "One nonilluminated nameplate up to two square feet may be placed on the premises where a home occupation is conducted.",
+    "sections": [
+     617
+    ],
+    "cites": [
+     {
+      "n": 617,
+      "name": "§ 50-1",
+      "file": "50-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "If the building official has reason to believe a building is unsafe, it may inspect, first requesting entry. Appeals of its decisions are due within 30 days.",
+    "sections": [
+     297,
+     307
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 10-43",
+      "file": "10-building-and-septic-permits.md"
+     },
+     {
+      "n": 307,
+      "name": "§ 10-46",
+      "file": "10-building-and-septic-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Can the county set a curfew?",
+    "a": "The board chair may set a curfew for the whole county or set areas, by resolution with dates and hours, to protect life and safety. Authorized essential workers are exempt.",
+    "sections": [
+     400
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 16-3",
+      "file": "16-emergency-management.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Georgia Department of Public Health manual for on-site sewage systems, which sets minimum lot sizes, is adopted in § 18-297.",
+   "An erosion and sediment control manual, for land-disturbing plans, is adopted in § 18-208."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 10,
+   "fences": 3,
+   "noise": 12,
+   "trash-and-burning": 18,
+   "parking-and-vehicles": 5,
+   "traffic": 7,
+   "streets-and-sidewalks": 48,
+   "building-and-permits": 68,
+   "zoning": 103,
+   "housing-and-rentals": 42,
+   "nuisances": 22,
+   "home-business": 1,
+   "business-licenses": 92,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 5,
+   "signs": 15,
+   "utilities": 110,
+   "taxes-and-fees": 109,
+   "parks-and-public-property": 11,
+   "public-offenses": 16,
+   "health": 58,
+   "emergencies": 11,
+   "enforcement": 100,
+   "government": 247
+  }
+ }
+}

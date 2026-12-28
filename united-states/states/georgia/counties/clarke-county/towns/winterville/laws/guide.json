@@ -1,0 +1,572 @@
+{
+ "us-ga-winterville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 594,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, ordinance number, full title, charter, certiorari, court rules",
+    "first": 9,
+    "last": 43,
+    "sections": 21
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-rules.md",
+    "label": "Chapter 1. Code general rules",
+    "name": "Code general rules",
+    "about": "Code citation, construction, definitions, amendments, severability, penalties, state rules",
+    "first": 46,
+    "last": 63,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-officials.md",
+    "label": "Chapter 2. City government and officials",
+    "name": "City government and officials",
+    "about": "Ethics code, purchasing, elections, officer qualifications, meetings, planning commission",
+    "first": 72,
+    "last": 108,
+    "sections": 35
+   },
+   {
+    "key": "4",
+    "file": "04-noise-and-air-emissions.md",
+    "label": "Chapter 4. Noise and air emissions",
+    "name": "Noise and air emissions",
+    "about": "Odor and vapor emissions, loud noise, mufflers, special permits, abatement",
+    "first": 117,
+    "last": 122,
+    "sections": 6
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses-and-taxes.md",
+    "label": "Chapter 6. Alcohol licenses and taxes",
+    "name": "Alcohol licenses and taxes",
+    "about": "License classes and fees, applications, employment limits, excise taxes, revocation",
+    "first": 127,
+    "last": 154,
+    "sections": 28
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Chapter 8. Animal control",
+    "name": "Animal control",
+    "about": "County animal control provisions adopted by reference",
+    "first": 157,
+    "last": 157,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-state-codes-adopted.md",
+    "label": "Chapter 10. State codes adopted",
+    "name": "State codes adopted",
+    "about": "State codes adopted by reference, definitions, enforcement, copies on file",
+    "first": 161,
+    "last": 164,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-business-licenses-and-occupation-tax.md",
+    "label": "Chapter 12. Business licenses and occupation tax",
+    "name": "Business licenses and occupation tax",
+    "about": "Occupation tax schedule, exemptions, professionals, registration, payment penalties, peddlers, yard sales",
+    "first": 168,
+    "last": 199,
+    "sections": 31
+   },
+   {
+    "key": "14",
+    "file": "14-municipal-court.md",
+    "label": "Chapter 14. Municipal court",
+    "name": "Municipal court",
+    "about": "Court creation, judge, sessions, clerk, summons, witnesses, appearance bonds, court costs",
+    "first": 203,
+    "last": 226,
+    "sections": 24
+   },
+   {
+    "key": "16",
+    "file": "16-trees-and-tree-canopy-1.md",
+    "label": "Chapter 16. Trees and tree canopy (part 1 of 2)",
+    "name": "Trees and tree canopy",
+    "about": "Erosion control, tree commission, protected trees, street trees, tree removal permits",
+    "part": 1,
+    "parts": 2,
+    "first": 237,
+    "last": 273,
+    "sections": 36
+   },
+   {
+    "key": "16",
+    "file": "16-trees-and-tree-canopy-2.md",
+    "label": "Chapter 16. Trees and tree canopy (part 2 of 2)",
+    "name": "Trees and tree canopy",
+    "about": "Tree protection plans, site inspections, timber notices, penalties, variances, planting standards",
+    "part": 2,
+    "parts": 2,
+    "first": 274,
+    "last": 300,
+    "sections": 27
+   },
+   {
+    "key": "18",
+    "file": "18-stormwater-and-flood-hazards.md",
+    "label": "Chapter 18. Stormwater and flood hazards",
+    "name": "Stormwater and flood hazards",
+    "about": "Stormwater performance criteria, illegal connections, flood permits, flood standards, penalties",
+    "first": 309,
+    "last": 359,
+    "sections": 51
+   },
+   {
+    "key": "20",
+    "file": "20-historic-preservation.md",
+    "label": "Chapter 20. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic preservation commission, historic district designation, certificates of appropriateness, penalties",
+    "first": 362,
+    "last": 368,
+    "sections": 7
+   },
+   {
+    "key": "22",
+    "file": "22-cemeteries.md",
+    "label": "Chapter 22. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery lot sales, burial rules, use restrictions, city authority, private cemeteries",
+    "first": 371,
+    "last": 375,
+    "sections": 5
+   },
+   {
+    "key": "24",
+    "file": "24-nuisances-and-waste-disposal.md",
+    "label": "Chapter 24. Nuisances and waste disposal",
+    "name": "Nuisances and waste disposal",
+    "about": "Nuisance abatement, summary abatement, waste disposal liability, disposal sites",
+    "first": 380,
+    "last": 386,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-public-order-offenses.md",
+    "label": "Chapter 26. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Disorderly conduct, firearms, bonfires, public drinking, junk, abandoned vehicles, litter",
+    "first": 391,
+    "last": 406,
+    "sections": 15
+   },
+   {
+    "key": "28",
+    "file": "28-septic-and-sewage-systems.md",
+    "label": "Chapter 28. Septic and sewage systems",
+    "name": "Septic and sewage systems",
+    "about": "Private sewage systems, acceptable disposal methods, noncomplying buildings",
+    "first": 409,
+    "last": 411,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-streets-sidewalks-and-parades.md",
+    "label": "Chapter 30. Streets, sidewalks and parades",
+    "name": "Streets, sidewalks and parades",
+    "about": "Driveways and curbs, utility rights-of-way, heavy equipment, parade permits, indemnity bonds, penalties",
+    "first": 417,
+    "last": 445,
+    "sections": 28
+   },
+   {
+    "key": "32",
+    "file": "32-budget-bonds-and-taxes.md",
+    "label": "Chapter 32. Budget, bonds and taxes",
+    "name": "Budget, bonds and taxes",
+    "about": "Budgets, bonds, franchise tax, local option income tax, occupation tax",
+    "first": 456,
+    "last": 515,
+    "sections": 57
+   },
+   {
+    "key": "34",
+    "file": "34-telecommunications-franchises.md",
+    "label": "Chapter 34. Telecommunications franchises",
+    "name": "Telecommunications franchises",
+    "about": "Franchise applications, fees, evaluation criteria, revocable licenses, terms, existing providers",
+    "first": 517,
+    "last": 531,
+    "sections": 15
+   },
+   {
+    "key": "36",
+    "file": "36-traffic-and-truck-routes.md",
+    "label": "Chapter 36. Traffic and truck routes",
+    "name": "Traffic and truck routes",
+    "about": "Rules of the road, through truck bans, truck traffic restrictions",
+    "first": 538,
+    "last": 540,
+    "sections": 3
+   },
+   {
+    "key": "38",
+    "file": "38-land-development-and-zoning-1.md",
+    "label": "Chapter 38. Land development and zoning (part 1 of 3)",
+    "name": "Land development and zoning",
+    "about": "Sign rules, subdivision approval, minor subdivisions, variances, nonconforming signs, appeals",
+    "part": 1,
+    "parts": 3,
+    "first": 574,
+    "last": 609,
+    "sections": 36
+   },
+   {
+    "key": "38",
+    "file": "38-land-development-and-zoning-2.md",
+    "label": "Chapter 38. Land development and zoning (part 2 of 3)",
+    "name": "Land development and zoning",
+    "about": "Site plan review, grading, lot standards, fences, landscaping, parking, street classes",
+    "part": 2,
+    "parts": 3,
+    "first": 610,
+    "last": 688,
+    "sections": 74
+   },
+   {
+    "key": "38",
+    "file": "38-land-development-and-zoning-3.md",
+    "label": "Chapter 38. Land development and zoning (part 3 of 3)",
+    "name": "Land development and zoning",
+    "about": "Zoning district rules, height limits, junk vehicles, cemeteries, permits, hearings",
+    "part": 3,
+    "parts": 3,
+    "first": 690,
+    "last": 753,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on any city lot may not exceed 10 inches. Strip grass beside paved sidewalks must be mowed.",
+    "sections": [
+     398,
+     417
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 26-8",
+      "file": "26-public-order-offenses.md"
+     },
+     {
+      "n": 417,
+      "name": "§ 30-1",
+      "file": "30-streets-sidewalks-and-parades.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and walls in a yard can be up to 8 feet tall, but not in a street right-of-way. Residential front yards are limited to 4 feet.",
+    "sections": [
+     644
+    ],
+    "cites": [
+     {
+      "n": 644,
+      "name": "§ 38-254",
+      "file": "38-land-development-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required for structures erected, moved, added to, or structurally altered costing over $500.",
+    "sections": [
+     721
+    ],
+    "cites": [
+     {
+      "n": 721,
+      "name": "§ 38-512",
+      "file": "38-land-development-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Vehicles without a valid plate may not park on zoned property unless inside a building. Inoperative or junk cars have exceptions for lawful businesses and repair shops.",
+    "sections": [
+     708
+    ],
+    "cites": [
+     {
+      "n": 708,
+      "name": "§ 38-445",
+      "file": "38-land-development-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Allowed in residential districts (not commercial) with a yearly city license and $150 fee. Owners pay a $50 tax per rental.",
+    "sections": [
+     710,
+     697,
+     172
+    ],
+    "cites": [
+     {
+      "n": 710,
+      "name": "§ 38-447",
+      "file": "38-land-development-and-zoning-3.md"
+     },
+     {
+      "n": 697,
+      "name": "§ 38-388",
+      "file": "38-land-development-and-zoning-3.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 12-5",
+      "file": "12-business-licenses-and-occupation-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty applies, a fine up to $1,000, up to one year in jail, or both. Each day of a continuing violation counts separately.",
+    "sections": [
+     54
+    ],
+    "cites": [
+     {
+      "n": 54,
+      "name": "§ 1-9",
+      "file": "01-code-general-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Home pools in single-family districts must be 20 feet from any property line, enclosed by a wall or fence at least 4 feet high, with health department approval.",
+    "sections": [
+     690
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 38-381",
+      "file": "38-land-development-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds and garages in residential districts must sit at least 10 feet from the lot line, 20 feet from the main building, and not in front yards.",
+    "sections": [
+     703
+    ],
+    "cites": [
+     {
+      "n": 703,
+      "name": "§ 38-440",
+      "file": "38-land-development-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Where permitted, home businesses must be run by resident family members in no more than 25 percent of the main building, with parking at the rear.",
+    "sections": [
+     704
+    ],
+    "cites": [
+     {
+      "n": 704,
+      "name": "§ 38-441",
+      "file": "38-land-development-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of property with sidewalks must clear snow and ice from them within 12 hours after it stops falling, or sooner if police order.",
+    "sections": [
+     417
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "§ 30-1",
+      "file": "30-streets-sidewalks-and-parades.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary noise that unreasonably disturbs others is banned. Horns sounded over 60 seconds are banned, except as a danger warning.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 4-42",
+      "file": "04-noise-and-air-emissions.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, trailers and boats can't park in front of the main building unless in an enclosed garage. Living in a parked RV needs a special use permit.",
+    "sections": [
+     646,
+     674
+    ],
+    "cites": [
+     {
+      "n": 646,
+      "name": "§ 38-256",
+      "file": "38-land-development-and-zoning-2.md"
+     },
+     {
+      "n": 674,
+      "name": "§ 38-323",
+      "file": "38-land-development-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Anyone who holds yard or garage sales more than twice a year must first get a business license.",
+    "sections": [
+     198
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 12-54",
+      "file": "12-business-licenses-and-occupation-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant merchants need a city license from the clerk. Exempt are traveling salesmen and nonresident merchants covered by state law, and newsboys.",
+    "sections": [
+     196
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 12-52",
+      "file": "12-business-licenses-and-occupation-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens aren't named. Food animals for personal use are allowed in single-family districts on lots of two acres or more, in a barn or fence.",
+    "sections": [
+     690
+    ],
+    "cites": [
+     {
+      "n": 690,
+      "name": "§ 38-381",
+      "file": "38-land-development-and-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A structure declared unsafe by the building inspector or city attorney may be restored to safe condition if the section's requirements are met.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 38-318",
+      "file": "38-land-development-and-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "dangerous-dogs",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "State minimum building codes, including the International Building and Residential codes (2012 editions, Georgia amendments), adopted by § 10-1.",
+   "International Fire Code (2012 edition, Georgia amendments), adopted by § 10-1.",
+   "State Uniform Rules of the Road (O.C.G.A. §§ 40-6-1 to 40-6-395), adopted by § 36-19.",
+   "County animal control provisions (county code chapter 4-1), adopted by § 8-1."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 54,
+   "fences": 2,
+   "noise": 4,
+   "trash-and-burning": 4,
+   "parking-and-vehicles": 10,
+   "traffic": 7,
+   "streets-and-sidewalks": 53,
+   "building-and-permits": 62,
+   "zoning": 149,
+   "housing-and-rentals": 16,
+   "nuisances": 14,
+   "home-business": 3,
+   "business-licenses": 64,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 3,
+   "signs": 16,
+   "utilities": 68,
+   "taxes-and-fees": 79,
+   "parks-and-public-property": 10,
+   "public-offenses": 10,
+   "health": 7,
+   "emergencies": 28,
+   "enforcement": 81,
+   "government": 136
+  }
+ }
+}

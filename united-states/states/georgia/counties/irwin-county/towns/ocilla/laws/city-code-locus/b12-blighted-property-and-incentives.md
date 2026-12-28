@@ -1,0 +1,328 @@
+---
+code: us-ga-ocilla/code
+place: us-ga-ocilla
+chapter: "Chapter 12 (second numbering). Blighted property and incentives"
+sections: "358-372"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_cf4c51531300d896b3b32fdb"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 12 (second numbering). Blighted property and incentives
+
+[United States](../../../../../../../../README.md) › [Georgia](../../../../../../README.md) › [Irwin County, GA](../../../../README.md) › [Ocilla, GA](../../README.md) › [All chapters](README.md) › **Chapter 12 (second numbering). Blighted property and incentives**
+
+Blighted property identification, tax increase, redevelopment incentives, tax commissioner notice
+
+15 sections. The law starts [below the list](#358): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 12-19 Authority](#358) | The Council runs the city's enterprise zones and may grant incentives to qualifying businesses there. |
+| [§ 12-20 Exemptions](#359) | Qualifying enterprise zone manufacturers and warehouses may be exempt from city and state property taxes, except school taxes. |
+| [§ 12-21 Granting incentives; determining eligibility](#360) | The Council can negotiate case-by-case fee waivers for enterprise zone businesses, such as permit, sign, license and rezoning fees. |
+| [§ 12-22 Designated liaison](#361) | The City Manager is the designated contact for state agencies, businesses and developers on enterprise zone matters. |
+| [§ 12-23 Council powers](#362) | The Council may enforce the enterprise zone article, adopt rules by resolution and require businesses to report data. |
+| [§ 12-24 Contractual agreement](#363) | Businesses getting zone incentives must sign a contract letting the city take them back if terms are broken. |
+| [§ 12-52 Created](#364) | Designates the East Ocilla area, about 40 blocks, as an enterprise zone with boundaries listed in the ordinance. |
+| [§ 12-78 Short title](#365) | Short title: this article is called the Ocilla Blighted Property Ordinance. |
+| [§ 12-79 Violations; enforcement penalties](#366) | Explains that blighted property raises government service costs and says the city will enforce against it under state redevelopment law. |
+| [§ 12-80 Definitions](#367) | Defines blighted property as developed land with two or more problems, such as an unsafe or abandoned structure. |
+| [§ 12-81 Ad valorem tax increase on blighted property](#368) | Officially blighted property is taxed at 7.0 times the usual millage rate, except occupied primary homes. |
+| [§ 12-82 Identification of blighted property](#369) | Explains how property gets officially labeled blighted, including an inspection request by five residents and a 30-day hearing request. |
+| [§ 12-83 Remediation or redevelopment](#370) | An owner can ask the city to lift the designation after finishing an approved repair or redevelopment plan. |
+| [§ 12-84 Decrease of tax rate](#371) | Property whose blight designation is removed gets half the city millage rate starting with the next tax bill. |
+| [§ 12-85 Notice to Tax Commissioner](#372) | The public officer must notify the county Tax Commissioner in writing whenever a property is designated or undesignated. |
+
+<!-- section us-ga-ocilla/code/358 -->
+<a name="358"></a>
+
+## Sec. 12-19. Authority.
+
+<sub>[us-ga-ocilla/code/358](#358)</sub>
+
+The Council shall be the authorized agency to act in all matters pertaining to the enterprise zones and reserves the power to grant the incentives listed below to qualifying businesses or qualifying service enterprises in accordance with the authorization granted local governments in the administration of the enterprise zone in the Enterprise Zone Employment Act.
+
+(Code 2003, § 8-7001; Ord. of 4-26-2005, § 4)
+
+<!-- section us-ga-ocilla/code/359 -->
+<a name="359"></a>
+
+## Sec. 12-20. Exemptions.
+
+<sub>[us-ga-ocilla/code/359](#359)</sub>
+
+The Council shall exempt qualifying business enterprises that are engaged primarily in manufacturing, warehousing and distribution, processing, telecommunications, tourism, research and development industries, new residential construction and residential rehabilitation and qualifying service enterprises that are engaged primarily in finance insurance, and real estate activity or activities listed under the Standard Industrial Classification (SIC) Codes 60 through 67 according to the Federal Office of Management and Budget Standard Industrial Classification Manual from State and municipal ad valorem property taxes, excluding property taxes imposed by school districts, that would otherwise be levied on the qualifying business and service enterprises in accordance with the schedule as set forth in O.C.G.A. § 36-88-3 and meet the qualifying criteria outlined in O.C.G.A. § 36-88-4.
+
+(Code 2003, § 8-7002; Ord. of 4-26-2005, § 5)
+
+<!-- section us-ga-ocilla/code/360 -->
+<a name="360"></a>
+
+## Sec. 12-21. Granting incentives; determining eligibility.
+
+<sub>[us-ga-ocilla/code/360](#360)</sub>
+
+(a) *Granting incentives.* The Council may grant other incentives, as provided by O.C.G.A. §§ 36-88-7 and 36-88-9, and as may be subsequently amended from time to time. Such incentives will be negotiated by the Mayor and Council on a case-by-case basis and may include, but not be limited to, exemptions from any or all of the following:
+
+(1) Occupation taxes.
+
+(2) Building permit fees.
+
+(3) Sign permit fees.
+
+(4) Business license administrative fee.
+
+(5) Rezoning fees.
+
+(6) Engineering fees.
+
+(7) Other local fees authorized by Council, as may be applicable.
+
+(b) *Determining eligibility.* The Council may make determinations of eligibility for each business enterprise or service enterprise based on the quality and quantity of such additional economic stimulus as may be created within the City. Criteria for consideration may include, but not be limited to, the following:
+
+(1) The value of the business to the economic health and well-being of the City and its citizens;
+
+(2) Capital investment or reinvestment by the business equal to or greater than the amount of ad valorem tax abated over the first five years of the tax incentive;
+
+(3) Locating in a vacant or historic building;
+
+---
+
+*State law references—Enterprise zones, O.C.G.A. § 36-88-1 et seq.; local ordinances as to enterprise zones, O.C.G.A. § 36-88-7.
+$\S 12-21$
+
+OCILLA CODE
+
+(4) Demolishing an obsolete, abandoned and/or deteriorating pre-existing structure;
+
+(5) Enhancing the area by incorporating elements such as significant landscaping, area-compatible facade materials and exclusion of billboards on premises;
+
+(6) Assembling multiple tracts of land for one project;
+
+(7) Creating jobs above the State threshold; and
+
+(8) Creating jobs for residents of the enterprise zone and surrounding area.
+
+(Code 2003, § 8-7003; Ord. of 4-26-2005, § 6)
+
+<!-- section us-ga-ocilla/code/361 -->
+<a name="361"></a>
+
+## Sec. 12-22. Designated liaison.
+
+<sub>[us-ga-ocilla/code/361](#361)</sub>
+
+The Council further directs and designates its City Manager as liaison for communication with the State Department of Community Affairs; the State Department of Economic Development; the business community; and all others to oversee enterprise zone activities and administration, and communication with qualified businesses, qualified service enterprises and qualifying residential developments as outlined in this article.
+
+(Code 2003, § 8-7004; Ord. of 4-26-2005, § 7)
+
+<!-- section us-ga-ocilla/code/362 -->
+<a name="362"></a>
+
+## Sec. 12-23. Council powers.
+
+<sub>[us-ga-ocilla/code/362](#362)</sub>
+
+The Council has the power to administer, require, and enforce compliance with the provisions of this article and such administrative rules or regulations adopted hereinafter by way of resolution, including, but not limited to, reports and data information from businesses within the enterprise zone to verify compliance with this article and State law.
+
+(Code 2003, § 8-7005; Ord. of 4-26-2005, § 8)
+
+<!-- section us-ga-ocilla/code/363 -->
+<a name="363"></a>
+
+## Sec. 12-24. Contractual agreement.
+
+<sub>[us-ga-ocilla/code/363](#363)</sub>
+
+A qualifying business enterprise or service enterprise shall enter into a contractual agreement setting forth the incentives offered to such entity and including the guidelines for the recapture, revocation, or reimbursement of the incentives should the terms of the contract be violated by the target business.
+
+(Code 2003, § 8-7006; Ord. of 4-26-2005, § 9)
+
+Secs. 12-25—12-51. Reserved.
+
+<!-- section us-ga-ocilla/code/364 -->
+<a name="364"></a>
+
+## Sec. 12-52. Created.
+
+<sub>[us-ga-ocilla/code/364](#364)</sub>
+
+The Council hereby designates the East Ocilla area as an enterprise zone to be known as the "East Ocilla Enterprise Zone Development Area." The East Ocilla Enterprise Zone encompasses approximately 40 municipal blocks of land within the City. The boundaries are described as follows and are shown on the map attached to the ordinance from which this chapter derived:
+
+Beginning at the center point of the intersection of Irwin Avenue and First Street and proceed east along First Street to the center point of First Street and Oak Street; thence proceed north along Oak Street to the center point of the intersection of Oak Street and Fourth Street; thence proceed east along Fourth Street to the intersection of Fourth Street and McKinley Street; thence proceed north along McKinley Street to the center point of the intersection of McKinley Street and Eighth Street; thence proceed north and east along Eighth Street to the center point of the intersection of Eighth Street and Tenth Street; thence proceed west along Tenth Street to the center point of the intersection of Tenth Street and McKinley Street; thence proceed north along McKinley Street to the center point of the intersection of McKinley Street and Frank Road; thence proceed west along Frank Road to the center point of the intersection of Frank Road and North Carver
+Street; thence proceed south along North Carver Street to the center point of the intersection of North Carver Street and Tillman Street; thence proceed west along Tillman Street to the eastern edge of the intersection of Tillman Street and Tax Parcel OC10-44-10; thence south along that edge to the center point of the intersection of Cherry Street and Valdosta Avenue; thence south along Cherry Street to the center point of the intersection of Cherry Street and Fifth Street; thence west along Fifth Street to the center point of the intersection of Fifth Street and Irwin Avenue; thence south along Irwin Avenue to the center point of the intersection of Irwin Avenue and First Street, the point of beginning.
+
+(Code 2003, § 8-7011; Ord. of 4-26-2005, § 3, Ex. A)
+
+Secs. 12-53—12-77. Reserved.
+
+<!-- section us-ga-ocilla/code/365 -->
+<a name="365"></a>
+
+## Sec. 12-78. Short title.
+
+<sub>[us-ga-ocilla/code/365](#365)</sub>
+
+This article shall be known as the "Ocilla Blighted Property Ordinance."
+
+(Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/366 -->
+<a name="366"></a>
+
+## Sec. 12-79. Violations; enforcement penalties.
+
+<sub>[us-ga-ocilla/code/366](#366)</sub>
+
+(a) The existence of real property which is maintained in a blighted condition increases the burden of the State and local government by increasing the need for government services, including, but not limited to, social services, public safety services, and code enforcement services. Rehabilitation of blighted property decreases this need for such government services.
+
+(b) In furtherance of its objective to eradicate conditions of slum and blight within the City, the City Council, in exercise of the powers granted to municipal corporations in the Urban Redevelopment Law (O.C.G.A. § 36-61-1 et seq.), has designated those areas of the City where conditions of slum and blight are found or are likely to spread.
+
+(c) In recognition of the need for enhanced governmental services and in order to encourage private property owners to maintain their real property and the buildings, structures and improvement thereon in good condition and repair, and as an incentive to encourage community redevelopment, a community redevelopment tax incentive program is hereby established as authorized by Art. IX, Sec. II, ¶ VII(d) of the 1983 Constitution of the State.
+
+(Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/367 -->
+<a name="367"></a>
+
+## Sec. 12-80. Definitions.
+
+<sub>[us-ga-ocilla/code/367](#367)</sub>
+
+The following words, terms and phrases, when used in this article, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+*Blighted property, blighted, or blight* means any urbanized or developed property which:
+
+(1) Presents two or more of the following conditions:
+
+a. Uninhabitable, unsafe, or abandoned structure;
+
+b. Inadequate provisions for ventilation, light, air, or sanitation;
+
+c. An imminent harm to life or other property caused by fire, flood, hurricane, tornado, earthquake, storm, or other natural catastrophe respecting which the Governor has declared a state of emergency under the State law or has certified the need for disaster assistance under federal law; provided, however, this division shall not apply to property unless the relevant public agency has given notice in writing to the property owner regarding specific harm caused by the property and the owner has failed to take reasonable measures to remedy the harm;
+
+d. A site identified by the federal Environmental Protection Agency as a Superfund site pursuant to 42 USC 9601 et seq., or having environmental contamination to an extent that requires remedial investigation or a feasibility study;
+
+e. Repeated illegal activity on the individual property of which the property owner knew or should have known; or
+
+f. The maintenance of the property is below State, County, or municipal codes for at least one year after written notice of the code violation to its owner; and
+
+(2) Is conducive to ill health, transmission of disease, infant mortality, or crime in the immediate proximity of the property.
+
+Property shall not be deemed blighted solely because of aesthetic conditions.
+
+*Building inspector* means a certified inspector possessing the requisite qualifications to determine minimal code compliance.
+
+*Community redevelopment* means any activity, project, or service necessary or incidental to achieving the redevelopment or revitalization of a redevelopment area or portion thereof designated for redevelopment through an urban redevelopment plan or thorough local ordinances relating to the repair, closing, and demolition of buildings and structures unfit for human habitation.
+
+*Millage or millage rate* means the levy, in mills, which is established by the City Council for purposes of financing, in whole or in part, the levying jurisdiction's general fund expenses for the fiscal year.
+
+*Person* means such individuals, partnerships, corporations, business entities and associations which return real property for ad valorem taxation or who are chargeable by law for the taxes on the property.
+
+*Public officer* means the Mayor, or such officer or employee of the City as designated by the Mayor, to perform the duties and responsibilities hereafter set forth in this article.
+
+(Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/368 -->
+<a name="368"></a>
+
+## Sec. 12-81. Ad valorem tax increase on blighted property.
+
+<sub>[us-ga-ocilla/code/368](#368)</sub>
+
+(a) There is hereby levied on all real property within the City which has been officially identified as maintained in a blighted condition an increased ad valorem tax by applying a factor of 7.0 to the millage rate applied to the property, so that such property shall be taxed at a higher millage rate generally applied in the municipality, or otherwise provided by general law; provided, however, real property on which there is situated a dwelling house which is being occupied as the primary residence of one or more persons shall not be subject to official identification as maintained in a blighted condition and shall not be subject to increased taxation.
+
+(b) Such increased ad valorem tax shall be applied and reflected in the first tax bill rendered following official designation of a real property as blighted.
+
+(c) Revenues arising from the increased rate of ad valorem taxation shall, upon receipt, be segregated by the Mayor and used only for community redevelopment purposes, as identified in an approved urban redevelopment program, including defraying the cost of the City's program to close, repair, or demolish unfit building and structures. (Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/369 -->
+<a name="369"></a>
+
+## Sec. 12-82. Identification of blighted property.
+
+<sub>[us-ga-ocilla/code/369](#369)</sub>
+
+(a) In order for a parcel of real property to be officially designated as maintained in a blighted condition and subject to increased taxation, the following steps must be completed:
+
+(1) An inspection must be performed on the parcel of property. In order for an inspection to be performed:
+
+a. A request may be made by the public officer or by at least five residents of the City for inspection of a parcel of property, said inspection to be based on the criteria as delineated in ordinance; or
+
+b. The public officer may cause a survey of existing housing conditions to be performed, or may refer to any such survey conducted or finalized within the previous five years, to locate or identify any parcels which may be in a blighted condition and for which a full inspection should be conducted to determine if that parcel of property meets the criteria set out in this article for designation as being maintained in a blighted condition.
+
+(2) A written inspection report of the findings for any parcel of property inspected pursuant to Subsection (a)(1) of this section shall be prepared and submitted to the public officer. Where feasible, photographs of the conditions found to exist on the property on the date of inspection shall be made and supplement the inspection report. Where compliance with minimum construction, housing, occupancy, fire and life safety codes in effect within the City are in question, the inspection shall be conducted by a certified inspector possessing the requisite qualifications to determine minimal code compliance.
+
+(3) Following completion of the inspection report, the public officer shall make a determination, in writing, that a property is maintained in a blighted condition, as defined by this article, and is subject to increased taxation.
+
+(4) The public officer shall cause a written notice of his determination that the real property at issue is being maintained in a blighted condition to be served upon the person shown on the most recent tax digest of the County as responsible for payment of ad valorem taxes assessed thereon; provided, however, where through the existence of reasonable diligence it becomes known to the public officer that real property has been sold or conveyed since publication of the most recent tax digest, written notice shall be given to the person known or reasonably believed to then own the property or be chargeable with the payment of ad valorem taxes thereon, at the best address available. Service in the manner set forth at O.C.G.A. § 41-2-12 shall constitute sufficient notice to the property's owner or person chargeable with the payment of ad valorem taxes for purpose of this section, except that posting of the notice on the property will not be required.
+
+(b) The written notice given to the person chargeable with the payment of ad valorem taxes shall notify such person of the public officer's determination the real property is being maintained in a blighted condition and shall advise such person of the hours and location at which the
+person may inspect and copy the public officer's determination and any supporting documentation. Persons notified that real property of which the person is chargeable with the payment of ad valorem taxes shall have 30 days from the receipt of notice in which to request a hearing before the City's Municipal Court. Written request for hearing shall be filed with the public officer and shall be date stamped upon receipt. Upon receipt of a request for hearing, the public officer shall notify the Municipal Court and the Building Inspector or person who performed the inspection and prepared the inspection report.
+
+(c) Within 30 days of the receipt of a request for hearing, the Municipal Court Clerk shall set a date, time and location for the hearing and shall give at least ten business days' notice to the person requesting the hearing, the public officer and the Building Inspector or person who performed the inspection and prepared the inspection report. Notice of scheduled hearings shall be published as a legal advertisement in the Ocilla Star, or other designated legal organ in the County, at least five days prior to the hearing. Hearings may be continued by the Municipal Court Judge upon request of any party, for good cause.
+
+(d) At the hearing, the public officer shall have the burden of demonstrating by a preponderance of the evidence that the subject property is maintained in a blighted condition, as defined by this article. The Municipal Court Judge shall cause a record of the evidence submitted at the hearing to be maintained. Upon hearing from the public officer and/or their witnesses and the person requesting the hearing and/or their witnesses, the Judge of Municipal Court shall make a determination either affirming or reversing the determination of the public officer. The determination shall be in writing and copies thereof shall be served on the parties by certified mail or statutory overnight delivery. The determination by the Court shall be deemed final. A copy of such determination shall also be served upon the Tax Commissioner of the County, who shall include the increased tax on the next regular tax bill rendered on behalf of the City.
+
+(e) Persons aggrieved by the determination of the Court affirming the determination of the public officer may petition the Superior Court of the County for a writ of certiorari within 30 days of issuance of the Court's written determination. (Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/370 -->
+<a name="370"></a>
+
+## Sec. 12-83. Remediation or redevelopment.
+
+<sub>[us-ga-ocilla/code/370](#370)</sub>
+
+(a) A property owner or person who is chargeable with the payment of ad valorem taxes on real property which has been officially designated pursuant to this article as property maintained in a blighted condition may petition the public officer to lift the designation, upon proof of compliance with the following:
+
+(1) Completion of work required under a plan of remedial action or redevelopment approved by the City's Planning and Development Director which addresses the conditions of blight found to exist on or within the property, including compliance with all applicable minimum codes; or
+
+(2) Completion of work required under a court order entered in a proceeding brought pursuant to this article.
+
+(b) Before action on a petition to lift the designation, the public officer shall cause the property to be thoroughly inspected by a building inspector who, by written inspection report, shall certify that all requisite work has been performed to applicable code in a professional manner, in accordance with the specifications of the plan of remedial action or redevelopment, or applicable court order. Upon finding required work to be satisfactorily performed, the public officer shall issue a written determination that the real property is no longer maintained in a blighted condition. Copies
+of this determination shall be served upon the person chargeable with the payment of ad valorem taxes, and upon the Tax Commissioner of the County.
+
+(c) All plans for remedial action or redevelopment shall be in writing, signed by the person chargeable with the payment of ad valorem taxes on the real property and the Mayor, and contain the following:
+
+(1) The plan shall be consistent with the City’s Comprehensive Plan and all laws and ordinances governing the subject property, and shall conform to any urban redevelopment plan adopted for the area within which the property lies;
+
+(2) The plan shall set forth in reasonable detail the requirements for repair, closure, demolition, or restoration of existing structures, in accordance with minimal statewide codes; where structures are demolished, the plan shall include provisions for debris removal, stabilization and landscaping of the property;
+
+(3) On parcels of five acres or greater, the plan shall address the relationship to local objectives respecting land uses, improved traffic, public transportation, public utilities, recreational and community facilities, and other public improvements;
+
+(4) The plan shall contain verifiable funding sources which will be used to complete its requirements and show the feasibility thereof;
+
+(5) The plan shall contain a timetable for completion of required work; and
+
+(6) Any outstanding ad valorem taxes (State, school, County and City, including the increased tax pursuant to this article) and governmental liens due and payable on the property must be satisfied in full.
+
+(Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/371 -->
+<a name="371"></a>
+
+## Sec. 12-84. Decrease of tax rate.
+
+<sub>[us-ga-ocilla/code/371](#371)</sub>
+
+(a) Real property which has had its designation as maintained in a blighted condition removed by the public officer, as provided in Section 12-82, identification of blighted property, shall be eligible for a decrease in the rate of City ad valorem taxation by applying a factor of 0.5 to the City millage rate applied to the property, so that such property shall be taxed at a lower millage rate than the millage rate generally applied in the municipality or otherwise provided by general law; such decreased rate of taxation shall be applied beginning with the next tax bill rendered following removal of official designation of a real property as blighted. The decreased rate of taxation may be given in successive years, depending on the amount of cost expended by the person chargeable with payment of ad valorem taxes on the property to satisfy its remediation or redevelopment, with every $25,000.00 or portion thereof equaling one year of tax reduction; provided, however, that no property shall be entitled to reduction in City ad valorem taxes for more than four successive years.
+
+(b) In order to claim entitlement for a decreased rate of taxation, the person chargeable with payment of ad valorem taxes on the property shall submit a notarized affidavit to the public officer, supported by receipts or other evidence of payment, of the amount expended.
+
+(Ord. of 10-2-2018, § 2)
+
+<!-- section us-ga-ocilla/code/372 -->
+<a name="372"></a>
+
+## Sec. 12-85. Notice to Tax Commissioner.
+
+<sub>[us-ga-ocilla/code/372](#372)</sub>
+
+It shall be the duty of the public officer to notify the Tax Commissioner of the County in writing as to designation or removal of designation of a specific property as maintained in a blighted condition. Such notice shall identify the
+specific property by street address and tax map, block and parcel number, as assigned by the County Tax Assessor's office. The public officer shall co-operate with the Tax Commissioner to assure accurate tax billing of those properties subject to increased or reduced ad valorem taxation under this article.
+
+(Ord. of 10-2-2018, § 2)

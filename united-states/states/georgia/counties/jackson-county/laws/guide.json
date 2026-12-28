@@ -1,0 +1,701 @@
+{
+ "us-ga-jackson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1578,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Authority bonds, airport authority, board eligibility, salaries, minutes, revenue bonds, validation",
+    "first": 12,
+    "last": 134,
+    "sections": 100
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Citation, definitions, amendments, severability, supplementation, penalties, remedies",
+    "first": 137,
+    "last": 149,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "Meetings, decorum, procurement rules, ethics board, fiscal year, records, 911 charge",
+    "first": 162,
+    "last": 214,
+    "sections": 48
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Licenses, sale hours, minimum ages, distilled spirits, suspensions, excise taxes, temporary permits",
+    "first": 220,
+    "last": 245,
+    "sections": 26
+   },
+   {
+    "key": "6",
+    "file": "06-adult-entertainment-licenses.md",
+    "label": "Chapter 6. Adult entertainment licenses",
+    "name": "Adult entertainment licenses",
+    "about": "Annual licenses, employee permits, location limits, operating hours, physical layout, nuisance rules",
+    "first": 256,
+    "last": 303,
+    "sections": 45
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Chapter 8. Animal control",
+    "name": "Animal control",
+    "about": "Impoundment, rabies exposure, nuisance animals, prohibited animals, cruelty, fighting",
+    "first": 311,
+    "last": 366,
+    "sections": 55
+   },
+   {
+    "key": "10",
+    "file": "10-building-construction.md",
+    "label": "Chapter 10. Building construction",
+    "name": "Building construction",
+    "about": "Exemptions, enforcement and penalties, residential and commercial construction",
+    "first": 374,
+    "last": 379,
+    "sections": 6
+   },
+   {
+    "key": "12",
+    "file": "12-palmistry-and-tattoo-permits.md",
+    "label": "Chapter 12. Palmistry and tattoo permits",
+    "name": "Palmistry and tattoo permits",
+    "about": "Palmistry licenses, occupation tax, body tattoo and piercing permits, sanitation rules",
+    "first": 385,
+    "last": 455,
+    "sections": 69
+   },
+   {
+    "key": "14",
+    "file": "14-emergency-powers.md",
+    "label": "Chapter 14. Emergency powers",
+    "name": "Emergency powers",
+    "about": "Emergency declarations, operations plan, chairperson's emergency powers",
+    "first": 462,
+    "last": 463,
+    "sections": 2
+   },
+   {
+    "key": "22",
+    "file": "22-smoking-and-food-service.md",
+    "label": "Chapter 22. Smoking and food service",
+    "name": "Smoking and food service",
+    "about": "Smoking areas and signs, food service rules, prohibitions, penalties",
+    "first": 484,
+    "last": 494,
+    "sections": 10
+   },
+   {
+    "key": "24",
+    "file": "24-indigent-funeral-costs.md",
+    "label": "Chapter 24. Indigent funeral costs",
+    "name": "Indigent funeral costs",
+    "about": "County pays funeral costs up to $300 for indigent residents",
+    "first": 497,
+    "last": 497,
+    "sections": 1
+   },
+   {
+    "key": "26",
+    "file": "26-public-safety-and-nuisances.md",
+    "label": "Chapter 26. Public safety and nuisances",
+    "name": "Public safety and nuisances",
+    "about": "Alarm systems, noise, alcohol, timber harvest notices and bonds, theft of services",
+    "first": 505,
+    "last": 538,
+    "sections": 34
+   },
+   {
+    "key": "28",
+    "file": "28-parks-and-recreation.md",
+    "label": "Chapter 28. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park hours, entrance fees, boating, swimming, fishing, camping, fires, hunting",
+    "first": 544,
+    "last": 574,
+    "sections": 30
+   },
+   {
+    "key": "30",
+    "file": "30.md",
+    "label": "Chapter 30",
+    "name": "",
+    "about": "Protests and picketing limits, road names, numbering system, address changes, building permits",
+    "first": 587,
+    "last": 651,
+    "sections": 60
+   },
+   {
+    "key": "32",
+    "file": "32-garbage-and-trash.md",
+    "label": "Chapter 32. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Refuse disposal, scavenging, private collection, landfills, biomedical and asbestos waste, violations",
+    "first": 656,
+    "last": 688,
+    "sections": 26
+   },
+   {
+    "key": "34",
+    "file": "34.md",
+    "label": "Chapter 34",
+    "name": "",
+    "about": "Location permits, streetlight districts, operator tax collection, returns, exemptions, penalties",
+    "first": 699,
+    "last": 731,
+    "sections": 30
+   },
+   {
+    "key": "36",
+    "file": "36-traffic-and-truck-rules.md",
+    "label": "Chapter 36. Traffic and truck rules",
+    "name": "Traffic and truck rules",
+    "about": "Speed limits, through-truck bans, residential travel bans, overnight parking, immobilization devices",
+    "first": 736,
+    "last": 749,
+    "sections": 13
+   },
+   {
+    "key": "38",
+    "file": "38-water-use-and-restrictions.md",
+    "label": "Chapter 38. Water use and restrictions",
+    "name": "Water use and restrictions",
+    "about": "Unauthorized taps, outdoor watering limits, shortage steps, extreme cases, penalties",
+    "first": 754,
+    "last": 769,
+    "sections": 15
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-1.md",
+    "label": "Chapter 40. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Park impact fees, yards, building height, nonconforming uses, definitions, A-1 agricultural district",
+    "part": 1,
+    "parts": 2,
+    "first": 778,
+    "last": 1010,
+    "sections": 77
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-2.md",
+    "label": "Chapter 40. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Residential, multifamily, manufactured housing, retail, industrial zoning districts",
+    "part": 2,
+    "parts": 2,
+    "first": 1011,
+    "last": 1021,
+    "sections": 11
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-1.md",
+    "label": "Chapter 3. Development code (part 1 of 11)",
+    "name": "Development code",
+    "about": "Use definitions, accessory buildings, fences, group homes, kennels, manufactured home parks, mining",
+    "part": 1,
+    "parts": 11,
+    "first": 1023,
+    "last": 1110,
+    "sections": 71
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-2.md",
+    "label": "Chapter 3. Development code (part 2 of 11)",
+    "name": "Development code",
+    "about": "Outdoor display, race tracks, RV parks, salvage yards, shooting ranges, solar, variances",
+    "part": 2,
+    "parts": 11,
+    "first": 1112,
+    "last": 1214,
+    "sections": 90
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-3.md",
+    "label": "Chapter 3. Development code (part 3 of 11)",
+    "name": "Development code",
+    "about": "Commercial building size, streetscape, driveway access, river corridors, watersheds, overlays",
+    "part": 3,
+    "parts": 11,
+    "first": 1215,
+    "last": 1296,
+    "sections": 77
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-4.md",
+    "label": "Chapter 3. Development code (part 4 of 11)",
+    "name": "Development code",
+    "about": "Parking lots, loading spaces, sign size and permits, lighting, electronic signs",
+    "part": 4,
+    "parts": 11,
+    "first": 1297,
+    "last": 1369,
+    "sections": 65
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-5.md",
+    "label": "Chapter 3. Development code (part 5 of 11)",
+    "name": "Development code",
+    "about": "Development permits, state waters buffers, land disturbance, grading, utility encroachments, antennas",
+    "part": 5,
+    "parts": 11,
+    "first": 1370,
+    "last": 1436,
+    "sections": 67
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-6.md",
+    "label": "Chapter 3. Development code (part 6 of 11)",
+    "name": "Development code",
+    "about": "Flood permits, floodways, critical facilities, stormwater management plans, detention, water quality",
+    "part": 6,
+    "parts": 11,
+    "first": 1437,
+    "last": 1503,
+    "sections": 62
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-7.md",
+    "label": "Chapter 3. Development code (part 7 of 11)",
+    "name": "Development code",
+    "about": "Drainage design and materials, driveway culverts, tree protection, landscape plans, public hearings",
+    "part": 7,
+    "parts": 11,
+    "first": 1504,
+    "last": 1592,
+    "sections": 86
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-8.md",
+    "label": "Chapter 3. Development code (part 8 of 11)",
+    "name": "Development code",
+    "about": "Public hearing notices, variance decisions, plat exemptions, retracement surveys, preliminary plats",
+    "part": 8,
+    "parts": 11,
+    "first": 1593,
+    "last": 1698,
+    "sections": 97
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-9.md",
+    "label": "Chapter 3. Development code (part 9 of 11)",
+    "name": "Development code",
+    "about": "Plats, block and lot design, streets, sidewalks, street lighting, guarantees, unfit buildings",
+    "part": 9,
+    "parts": 11,
+    "first": 1699,
+    "last": 1790,
+    "sections": 87
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-10.md",
+    "label": "Chapter 3. Development code (part 10 of 11)",
+    "name": "Development code",
+    "about": "Building code, grading, stairways, unsafe buildings, repairs, building board, energy",
+    "part": 10,
+    "parts": 11,
+    "first": 1791,
+    "last": 1914,
+    "sections": 121
+   },
+   {
+    "key": "3",
+    "file": "03-development-code-11.md",
+    "label": "Chapter 3. Development code (part 11 of 11)",
+    "name": "Development code",
+    "about": "Third-party inspections, occupancy certificates, illicit discharges, violation remedies, street details",
+    "part": 11,
+    "parts": 11,
+    "first": 1915,
+    "last": 2005,
+    "sections": 84
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash must go in a receptacle or a designated site, never dumped on roads or others' property. Owners arrange hauling to a compliant facility or collector. Used tires go only to designated county landfill spots.",
+    "sections": [
+     669,
+     679
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 32-52",
+      "file": "32-garbage-and-trash.md"
+     },
+     {
+      "n": 679,
+      "name": "§ 32-92",
+      "file": "32-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run loose; owners must keep them under restraint and control. Only dogs classified as dangerous or vicious must be registered, renewed yearly with animal control.",
+    "sections": [
+     336,
+     357
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 8-72",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 8-124",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required to build, enlarge, alter or repair a structure, including any over 200 square feet, measured under the roof with overhangs. Unlicensed owners can get one only for a home they occupy.",
+    "sections": [
+     1879
+    ],
+    "cites": [
+     {
+      "n": 1879,
+      "name": "§ 2021",
+      "file": "03-development-code-10.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds go in side or rear yards, 10 feet from other buildings. In residential zones: 35 feet tall maximum, no larger than the house, and a special exception above 1,000 sq ft.",
+    "sections": [
+     1023,
+     1024
+    ],
+    "cites": [
+     {
+      "n": 1023,
+      "name": "§ 3-001",
+      "file": "03-development-code-1.md"
+     },
+     {
+      "n": 1024,
+      "name": "§ 3-002",
+      "file": "03-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must sit 15 feet from any property line, measured at the water's edge, and be enclosed by a fence or wall at least four feet tall with a locking gate.",
+    "sections": [
+     1148
+    ],
+    "cites": [
+     {
+      "n": 1148,
+      "name": "§ 3-122",
+      "file": "03-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, underbrush and weeds may not grow above 12 inches, except on agricultural land, county-designated green space, and undisturbed natural areas of residential land other than platted lots.",
+    "sections": [
+     1778
+    ],
+    "cites": [
+     {
+      "n": 1778,
+      "name": "§ 1806",
+      "file": "03-development-code-9.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of leaves, trash, brush or other refuse is banned in unincorporated areas. Exceptions include cooking fires and recreational fires approved in advance by the Georgia Forestry Commission.",
+    "sections": [
+     1779
+    ],
+    "cites": [
+     {
+      "n": 1779,
+      "name": "§ 1807",
+      "file": "03-development-code-9.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers and RVs may be parked or stored only in side or rear yards, carports or enclosed buildings, with 24 hours allowed for loading on residential premises. Not on vacant lots.",
+    "sections": [
+     1123
+    ],
+    "cites": [
+     {
+      "n": 1123,
+      "name": "§ 3-101",
+      "file": "03-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked or inoperable vehicles may not be parked or continuously stored outdoors, except at permitted salvage yards, wrecked-vehicle compounds or tow services with screening, or inside an enclosed building.",
+    "sections": [
+     1095,
+     1038
+    ],
+    "cites": [
+     {
+      "n": 1095,
+      "name": "§ 3-073",
+      "file": "03-development-code-1.md"
+     },
+     {
+      "n": 1038,
+      "name": "§ 3-016",
+      "file": "03-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that annoys the public is unlawful. Music plainly audible 300 feet away, 10 p.m. to 7 a.m. weekdays or 11 p.m. weekends, is evidence of a violation.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 26-63",
+      "file": "26-public-safety-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed where zoning permits, with county approval, up to two per home. Restaurants, salons, retail and auto repair are barred. Floor space capped at 1,000 sq ft or 25 percent of the home, whichever is greater.",
+    "sections": [
+     1090
+    ],
+    "cites": [
+     {
+      "n": 1090,
+      "name": "§ 3-068",
+      "file": "03-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Each lot may host up to four yard or garage sales a year, lasting no more than 72 hours in any seven-day period.",
+    "sections": [
+     1166
+    ],
+    "cites": [
+     {
+      "n": 1166,
+      "name": "§ 3-140",
+      "file": "03-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rental operators must register with the county finance director and display a certificate. The room tax does not apply to stays after the first 30 days of continuous occupancy.",
+    "sections": [
+     728,
+     729
+    ],
+    "cites": [
+     {
+      "n": 728,
+      "name": "§ 34-150",
+      "file": "34.md"
+     },
+     {
+      "n": 729,
+      "name": "§ 34-151",
+      "file": "34.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An abandoned, unsecured or neglected building can count as dangerous. The county can order the owner to repair, close or demolish an unfit structure.",
+    "sections": [
+     1833,
+     1841
+    ],
+    "cites": [
+     {
+      "n": 1833,
+      "name": "§ 1865",
+      "file": "03-development-code-10.md"
+     },
+     {
+      "n": 1841,
+      "name": "§ 1873",
+      "file": "03-development-code-10.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no penalty is set, a violation carries a fine up to $1,000, up to 60 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     148,
+     595
+    ],
+    "cites": [
+     {
+      "n": 148,
+      "name": "§ 1-12",
+      "file": "01-how-the-code-works.md"
+     },
+     {
+      "n": 595,
+      "name": "§ 30-22",
+      "file": "30.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs already classified as dangerous or vicious must be registered yearly, confined and posted with warning signs. The sections shown don't say what earns that label or cover breeds.",
+    "sections": [
+     357,
+     359
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 8-124",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 359,
+      "name": "§ 8-125",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "A recreational vehicle may be occupied only inside a designated RV park, and never as a permanent residence. RV park spaces may not be occupied for more than 30 days.",
+    "sections": [
+     1123,
+     1124
+    ],
+    "cites": [
+     {
+      "n": 1123,
+      "name": "§ 3-101",
+      "file": "03-development-code-2.md"
+     },
+     {
+      "n": 1124,
+      "name": "§ 3-102",
+      "file": "03-development-code-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "The building codes, including the International Existing Building Code and International Property Maintenance Code, are adopted by reference (§ 2003), so their text isn't here.",
+   "The state food service rules are adopted by reference (§ 22-54), so restaurant rules are not shown here.",
+   "The FEMA flood insurance study and flood maps are adopted by reference (§ 1007), so floodplain limits are not shown here."
+  ],
+  "topics": {
+   "pets-and-animals": 63,
+   "yards-and-weeds": 48,
+   "fences": 7,
+   "noise": 6,
+   "trash-and-burning": 36,
+   "parking-and-vehicles": 56,
+   "traffic": 41,
+   "streets-and-sidewalks": 179,
+   "building-and-permits": 194,
+   "zoning": 432,
+   "housing-and-rentals": 49,
+   "nuisances": 71,
+   "home-business": 4,
+   "business-licenses": 135,
+   "alcohol-and-tobacco": 34,
+   "fire-and-fireworks": 4,
+   "signs": 52,
+   "utilities": 193,
+   "taxes-and-fees": 117,
+   "parks-and-public-property": 63,
+   "public-offenses": 53,
+   "health": 79,
+   "emergencies": 43,
+   "enforcement": 154,
+   "government": 226
+  }
+ }
+}

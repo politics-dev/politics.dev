@@ -1,0 +1,408 @@
+{
+ "us-ga-jeff-davis-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 394,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Commissioner districts, board terms, oaths, vacancies, meetings, purchases, audits, conflicts of interest",
+    "first": 3,
+    "last": 34,
+    "sections": 17
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, amendments, supplementation, severability, general penalty",
+    "first": 41,
+    "last": 55,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-records-and-personnel.md",
+    "label": "Chapter 2. Records and personnel",
+    "name": "Records and personnel",
+    "about": "Records management program, personnel policies, fee schedule",
+    "first": 62,
+    "last": 66,
+    "sections": 3
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Licenses, fees, sales records, underage sales bans, sexually oriented entertainment, revocations",
+    "first": 75,
+    "last": 151,
+    "sections": 74
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous dog classification, registration, confinement rules, annual licenses, confiscation, penalties",
+    "first": 158,
+    "last": 178,
+    "sections": 19
+   },
+   {
+    "key": "8",
+    "file": "08-manufactured-homes.md",
+    "label": "Chapter 8. Manufactured homes",
+    "name": "Manufactured homes",
+    "about": "Electrical permits, moving homes, abandoned homes, mobile home parks, safety standards",
+    "first": 187,
+    "last": 200,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-county-road-work.md",
+    "label": "Chapter 10. County road work",
+    "name": "County road work",
+    "about": "Road department notices, surety bonds, culverts, warning signs, roadway safety, parking, noise",
+    "first": 207,
+    "last": 227,
+    "sections": 20
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency powers, volunteers, curfews, temporary dwellings, penalties, wireless and VoIP rules",
+    "first": 233,
+    "last": 270,
+    "sections": 28
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Chapter 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Permit fees and bonds, floodways, manufactured home anchoring, critical facilities, judicial review",
+    "first": 287,
+    "last": 367,
+    "sections": 80
+   },
+   {
+    "key": "18",
+    "file": "18-health-department-rules.md",
+    "label": "Chapter 18. Health department rules",
+    "name": "Health department rules",
+    "about": "Adopted health rules, enforcement, penalties, judicial enforcement",
+    "first": 373,
+    "last": 376,
+    "sections": 4
+   },
+   {
+    "key": "22",
+    "file": "22-unsafe-buildings.md",
+    "label": "Chapter 22. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Nuisance buildings, complaints and hearings, repair or demolition orders, liens, injunctions",
+    "first": 383,
+    "last": 399,
+    "sections": 17
+   },
+   {
+    "key": "24",
+    "file": "24-cable-television-theft.md",
+    "label": "Chapter 24. Cable television theft",
+    "name": "Cable television theft",
+    "about": "Unauthorized cable television connections, theft of service",
+    "first": 402,
+    "last": 402,
+    "sections": 1
+   },
+   {
+    "key": "28",
+    "file": "28-driveways-and-street-numbers.md",
+    "label": "Chapter 28. Driveways and street numbers",
+    "name": "Driveways and street numbers",
+    "about": "Driveway permits, construction standards, street number signs, culverts, road safety, timber notices",
+    "first": 414,
+    "last": 442,
+    "sections": 28
+   },
+   {
+    "key": "30",
+    "file": "30-garbage-and-trash.md",
+    "label": "Chapter 30. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Dumping bans, transfer station, disposal fees, collection permits, waste separation, penalties",
+    "first": 447,
+    "last": 465,
+    "sections": 18
+   },
+   {
+    "key": "32",
+    "file": "32-taxes-and-tourism.md",
+    "label": "Chapter 32. Taxes and tourism",
+    "name": "Taxes and tourism",
+    "about": "Tax foreclosures, conservation use exemption, lodging tax, tourism board",
+    "first": 470,
+    "last": 493,
+    "sections": 23
+   },
+   {
+    "key": "36",
+    "file": "36-utility-work-in-roads.md",
+    "label": "Chapter 36. Utility work in roads",
+    "name": "Utility work in roads",
+    "about": "Utility permits, pavement breaks, trench backfill, septic tanks, wetlands, groundwater rules",
+    "first": 504,
+    "last": 538,
+    "sections": 33
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. A county permit is needed before any building, mobile home or structure is erected, moved, altered or used. Electric service for a new purchaser also needs a permit.",
+    "sections": [
+     521,
+     190
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 36-104",
+      "file": "36-utility-work-in-roads.md"
+     },
+     {
+      "n": 190,
+      "name": "§ 8-43",
+      "file": "08-manufactured-homes.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog needs an annual county license, per animal. Dangerous dogs outside an enclosure need a chain or leash of six feet or less, or a locked crate.",
+    "sections": [
+     170,
+     175
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "§ 6-63",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 175,
+      "name": "§ 6-88",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breeds are named. A dog is dangerous for its conduct, such as a bite that punctures skin. Owners need an enclosure, warning signs, sterilization, microchip and $50,000 liability insurance.",
+    "sections": [
+     158,
+     172
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 6-85",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "People not in the hauling business may not deliver trash to the county transfer station. Only county, city and permitted private haulers may. Others must use designated collection sites.",
+    "sections": [
+     458,
+     465
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "§ 30-37",
+      "file": "30-garbage-and-trash.md"
+     },
+     {
+      "n": 465,
+      "name": "§ 30-71",
+      "file": "30-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height limit is shown. Weeds, trash or junk piled on private land can draw a complaint if they create a health hazard or nuisance.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 22-22",
+      "file": "22-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Public entertainment facilities within 1,000 feet of a home must keep exterior doors and windows shut while music plays. Home events without admission charges are exempt.",
+    "sections": [
+     222,
+     224
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 10-63",
+      "file": "10-county-road-work.md"
+     },
+     {
+      "n": 224,
+      "name": "§ 10-65",
+      "file": "10-county-road-work.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "In unincorporated areas, five or more residents or a public authority can complain about an unfit building. After a hearing, the county may order repair or demolition. Farm buildings are excluded.",
+    "sections": [
+     387,
+     388,
+     384
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 22-22",
+      "file": "22-unsafe-buildings.md"
+     },
+     {
+      "n": 388,
+      "name": "§ 22-23",
+      "file": "22-unsafe-buildings.md"
+     },
+     {
+      "n": 384,
+      "name": "§ 22-20",
+      "file": "22-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only when an emergency is declared. The county board may set one by resolution, with dates and hours. It covers everyone, not just minors.",
+    "sections": [
+     256,
+     257,
+     258
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "§ 12-103",
+      "file": "12-emergency-management.md"
+     },
+     {
+      "n": 257,
+      "name": "§ 12-104",
+      "file": "12-emergency-management.md"
+     },
+     {
+      "n": 258,
+      "name": "§ 12-105",
+      "file": "12-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations can bring up to $1,000 in fines, up to 90 days in jail or street work, or both, unless another rule sets its own. Each day counts separately.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 1-13",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Georgia Manual for Erosion and Sediment Control, adopted by reference in § 14-108.",
+   "County health department rules on food service, septic, water, solid waste and public pools, adopted in § 18-1.",
+   "Federal flood insurance study and maps for flood zones, adopted by reference in § 14-182."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 10,
+   "noise": 2,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 1,
+   "traffic": 6,
+   "streets-and-sidewalks": 47,
+   "building-and-permits": 43,
+   "zoning": 28,
+   "housing-and-rentals": 20,
+   "nuisances": 18,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 74,
+   "utilities": 67,
+   "taxes-and-fees": 46,
+   "public-offenses": 21,
+   "health": 18,
+   "emergencies": 62,
+   "enforcement": 66,
+   "government": 69
+  }
+ }
+}

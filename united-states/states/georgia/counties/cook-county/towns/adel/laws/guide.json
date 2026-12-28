@@ -1,0 +1,582 @@
+{
+ "us-ga-adel/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 763,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City charter, council and mayor, city manager, taxes, bonds",
+    "first": 27,
+    "last": 100,
+    "sections": 54
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, amendments, supplementation, general penalty",
+    "first": 105,
+    "last": 118,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-council-meetings.md",
+    "label": "Chapter 2. Council meetings",
+    "name": "Council meetings",
+    "about": "Open meetings, voting, minutes, public comment, city manager, personnel policy",
+    "first": 136,
+    "last": 203,
+    "sections": 56
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-and-licenses-1.md",
+    "label": "Chapter 6. Alcohol sales and licenses (part 1 of 2)",
+    "name": "Alcohol sales and licenses",
+    "about": "License required, fees, renewals, suspensions, revocations, underage consumption, open containers",
+    "part": 1,
+    "parts": 2,
+    "first": 204,
+    "last": 252,
+    "sections": 48
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-and-licenses-2.md",
+    "label": "Chapter 6. Alcohol sales and licenses (part 2 of 2)",
+    "name": "Alcohol sales and licenses",
+    "about": "Sale hours, advertising, premises rules, excise tax, monthly reports, penalties, hearings",
+    "part": 2,
+    "parts": 2,
+    "first": 253,
+    "last": 293,
+    "sections": 39
+   },
+   {
+    "key": "10",
+    "file": "10-game-rooms.md",
+    "label": "Chapter 10. Game rooms",
+    "name": "Game rooms",
+    "about": "Game room licenses, location limits, fees, inspections, hours, food permits",
+    "first": 305,
+    "last": 360,
+    "sections": 53
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control.md",
+    "label": "Chapter 14. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat bites, rabies quarantine, animal treatment, dangerous animals, neutering",
+    "first": 369,
+    "last": 442,
+    "sections": 72
+   },
+   {
+    "key": "18",
+    "file": "18-building-inspections.md",
+    "label": "Chapter 18. Building inspections",
+    "name": "Building inspections",
+    "about": "Building permits, inspection fees, residential and commercial rules, repairs, citations",
+    "first": 446,
+    "last": 456,
+    "sections": 10
+   },
+   {
+    "key": "22",
+    "file": "22.md",
+    "label": "Chapter 22",
+    "name": "",
+    "about": "Licenses, bonds, sale hours, machine rules, minimum distances, records, suspensions",
+    "first": 467,
+    "last": 505,
+    "sections": 37
+   },
+   {
+    "key": "26",
+    "file": "26-candidate-registration.md",
+    "label": "Chapter 26. Candidate registration",
+    "name": "Candidate registration",
+    "about": "Registration of candidates for city elections, general conduct rules",
+    "first": 508,
+    "last": 509,
+    "sections": 2
+   },
+   {
+    "key": "28",
+    "file": "28-curfew-and-registration.md",
+    "label": "Chapter 28. Curfew and registration",
+    "name": "Curfew and registration",
+    "about": "Curfew, registration fees, certificates, transfers, revocation, overcharging",
+    "first": 517,
+    "last": 535,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-nuisance-abatement.md",
+    "label": "Chapter 30. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Loud noise, junked cars, mosquito larvae, weeds, abatement costs, stormwater standards",
+    "first": 546,
+    "last": 621,
+    "sections": 73
+   },
+   {
+    "key": "34",
+    "file": "34-fire-department.md",
+    "label": "Chapter 34. Fire department",
+    "name": "Fire department",
+    "about": "Fire department fees, membership, fire chief, bylaws, unauthorized assistance",
+    "first": 626,
+    "last": 635,
+    "sections": 9
+   },
+   {
+    "key": "38",
+    "file": "38-floodplain-rules.md",
+    "label": "Chapter 38. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Flood hazard areas, development permits, variances, stream and subdivision standards",
+    "first": 640,
+    "last": 664,
+    "sections": 24
+   },
+   {
+    "key": "42",
+    "file": "42-disability-grievances.md",
+    "label": "Chapter 42. Disability grievances",
+    "name": "Disability grievances",
+    "about": "Committee on the handicapped, membership, informal and formal grievance procedures",
+    "first": 667,
+    "last": 672,
+    "sections": 5
+   },
+   {
+    "key": "46",
+    "file": "46-police-chief-duties.md",
+    "label": "Chapter 46. Police chief duties",
+    "name": "Police chief duties",
+    "about": "Chief oath and duties, arrests, evidence, fire duties, city marshal, penalties",
+    "first": 678,
+    "last": 685,
+    "sections": 7
+   },
+   {
+    "key": "50",
+    "file": "50-public-order-and-curfew.md",
+    "label": "Chapter 50. Public order and curfew",
+    "name": "Public order and curfew",
+    "about": "Firearms, disorderly conduct, loitering, public intoxication, juvenile curfew, parental responsibility",
+    "first": 689,
+    "last": 706,
+    "sections": 18
+   },
+   {
+    "key": "54",
+    "file": "54-trees-and-public-grounds.md",
+    "label": "Chapter 54. Trees and public grounds",
+    "name": "Trees and public grounds",
+    "about": "Planting and cutting trees, trespassing on grass plots, removing signs and notices",
+    "first": 709,
+    "last": 712,
+    "sections": 4
+   },
+   {
+    "key": "58",
+    "file": "58-zoning.md",
+    "label": "Chapter 58. Zoning",
+    "name": "Zoning",
+    "about": "Zoning ordinance and planning advisory commission",
+    "first": 715,
+    "last": 716,
+    "sections": 2
+   },
+   {
+    "key": "62",
+    "file": "62-pawnbrokers.md",
+    "label": "Chapter 62. Pawnbrokers",
+    "name": "Pawnbrokers",
+    "about": "Pawnbroker definitions and license rules",
+    "first": 722,
+    "last": 723,
+    "sections": 2
+   },
+   {
+    "key": "66",
+    "file": "66-streets-and-right-of-way.md",
+    "label": "Chapter 66. Streets and right-of-way",
+    "name": "Streets and right-of-way",
+    "about": "Street maintenance, excavations, debris, vending displays, house numbers, utility permits",
+    "first": 743,
+    "last": 791,
+    "sections": 44
+   },
+   {
+    "key": "70",
+    "file": "70-occupation-and-business-taxes.md",
+    "label": "Chapter 70. Occupation and business taxes",
+    "name": "Occupation and business taxes",
+    "about": "Property tax rate, occupation tax, financial institution tax, insurer license fees",
+    "first": 798,
+    "last": 849,
+    "sections": 50
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-and-parking.md",
+    "label": "Chapter 74. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Uniform traffic rules, speed limits, truck routes, large-vehicle parking, railroad blocking",
+    "first": 855,
+    "last": 878,
+    "sections": 24
+   },
+   {
+    "key": "78",
+    "file": "78-water-and-sewer-service.md",
+    "label": "Chapter 78. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water rates, use restrictions, cross-connections, industrial users, containers, penalties",
+    "first": 890,
+    "last": 990,
+    "sections": 95
+   },
+   {
+    "key": "82",
+    "file": "82-taxicabs.md",
+    "label": "Chapter 82. Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxicab identification, licenses, operator place of business",
+    "first": 994,
+    "last": 997,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Rubbish up to 50 pounds per container or bundle; limbs up to 4 feet long and 4 inches thick; yard waste bundled separately. Garbage drained. Larger items may cost extra.",
+    "sections": [
+     961
+    ],
+    "cites": [
+     {
+      "n": 961,
+      "name": "§ 78-217",
+      "file": "78-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds and other vegetation may not exceed 12 inches on lots in recorded subdivisions or original city lots. Gardens, crops, shrubs and trees are exempt.",
+    "sections": [
+     566,
+     567
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 30-116",
+      "file": "30-nuisance-abatement.md"
+     },
+     {
+      "n": 567,
+      "name": "§ 30-117",
+      "file": "30-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving a junked or not-running car unsheltered for 30 days or more is a nuisance, except in a licensed junkyard. Owners and occupants must enclose or remove it.",
+    "sections": [
+     553,
+     556
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "Environment",
+      "file": "30-nuisance-abatement.md"
+     },
+     {
+      "n": 556,
+      "name": "§ 30-71",
+      "file": "30-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs outside a secure enclosure must be leashed and held by a responsible person; tethers and invisible fences don't count. Dangerous, potentially dangerous and guard dogs pay registration fees.",
+    "sections": [
+     384,
+     426
+    ],
+    "cites": [
+     {
+      "n": 384,
+      "name": "§ 14-14",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 426,
+      "name": "§ 14-82",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary or unusual noise that unreasonably annoys others is unlawful. Playing a radio or similar device, 11 p.m. to 7 a.m., audible 50 feet away is presumed a violation.",
+    "sections": [
+     546,
+     547
+    ],
+    "cites": [
+     {
+      "n": 546,
+      "name": "§ 30-31",
+      "file": "30-nuisance-abatement.md"
+     },
+     {
+      "n": 547,
+      "name": "§ 30-32",
+      "file": "30-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Juveniles under 17 may not loiter in public or semi-public places 11 p.m. to 6 a.m. Sunday to Thursday, or midnight to 6 a.m. Saturday and Sunday mornings.",
+    "sections": [
+     699,
+     700
+    ],
+    "cites": [
+     {
+      "n": 699,
+      "name": "§ 50-22",
+      "file": "50-public-order-and-curfew.md"
+     },
+     {
+      "n": 700,
+      "name": "§ 50-23",
+      "file": "50-public-order-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous animal is one that injures a person or animal without provocation, or attacks or endangers others without provocation. No breed ban appears in these sections.",
+    "sections": [
+     370,
+     426
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 14-2",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 426,
+      "name": "§ 14-82",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Floodplain rules require a development permit, applied for with the planning and zoning administrator, before any development activity.",
+    "sections": [
+     656,
+     646
+    ],
+    "cites": [
+     {
+      "n": 656,
+      "name": "§ 38-32",
+      "file": "38-floodplain-rules.md"
+     },
+     {
+      "n": 646,
+      "name": "§ 38-7",
+      "file": "38-floodplain-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "When drought response level three is declared, filling installed swimming pools is banned unless needed for health care or structural integrity.",
+    "sections": [
+     915
+    ],
+    "cites": [
+     {
+      "n": 915,
+      "name": "§ 78-122",
+      "file": "78-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dwellings or buildings unfit for habitation or use, including vacant dilapidated ones used for drug crimes, are public nuisances that may be repaired, closed or demolished.",
+    "sections": [
+     572,
+     84
+    ],
+    "cites": [
+     {
+      "n": 572,
+      "name": "§ 30-124",
+      "file": "30-nuisance-abatement.md"
+     },
+     {
+      "n": 84,
+      "name": "Charter",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles and trucks may not use on-street parking, except in loading zones and only while loading or unloading. Boats and trailers are not named.",
+    "sections": [
+     869
+    ],
+    "cites": [
+     {
+      "n": 869,
+      "name": "§ 74-78",
+      "file": "74-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A business with an office or location in the city owes an occupation tax of 0.000375 to 0.001875 of gross receipts by profitability class; home-based work is not addressed.",
+    "sections": [
+     806,
+     825
+    ],
+    "cites": [
+     {
+      "n": 806,
+      "name": "§ 70-44",
+      "file": "70-occupation-and-business-taxes.md"
+     },
+     {
+      "n": 825,
+      "name": "§ 70-61",
+      "file": "70-occupation-and-business-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Dense smoke from any fire that disturbs the public is a nuisance: No. 3 or darker on the Ringelmann chart for over six minutes in an hour.",
+    "sections": [
+     552
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "§ 30-67",
+      "file": "30-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a city ordinance may bring a fine up to $1,000, up to 180 days in jail, or both; each day it continues is a separate offense.",
+    "sections": [
+     117,
+     456
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 1-13",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 456,
+      "name": "§ 18-76",
+      "file": "18-building-inspections.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The state building, mechanical, gas, plumbing and other codes the city enforces, adopted by reference in § 18-36.",
+   "Georgia's Uniform Rules of the Road (O.C.G.A. 40-6), the city's traffic rules, adopted by reference in § 74-1.",
+   "The FEMA flood insurance study maps dated September 11, 2009, which set the flood zones, adopted by reference in § 38-7."
+  ],
+  "topics": {
+   "pets-and-animals": 63,
+   "yards-and-weeds": 9,
+   "fences": 1,
+   "noise": 10,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 10,
+   "traffic": 26,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 37,
+   "zoning": 16,
+   "housing-and-rentals": 7,
+   "nuisances": 34,
+   "business-licenses": 126,
+   "alcohol-and-tobacco": 86,
+   "fire-and-fireworks": 12,
+   "signs": 3,
+   "utilities": 147,
+   "taxes-and-fees": 67,
+   "parks-and-public-property": 6,
+   "public-offenses": 55,
+   "health": 41,
+   "emergencies": 37,
+   "enforcement": 110,
+   "government": 182
+  }
+ }
+}

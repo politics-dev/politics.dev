@@ -1,0 +1,358 @@
+---
+code: us-fl-washington-county/code
+place: us-fl-washington-county
+chapter: "Chapter 66. Traffic surcharges and junk vehicles"
+sections: "565-585"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_720d59bb1b71fddde1d5317c"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 66. Traffic surcharges and junk vehicles
+
+[United States](../../../../../../README.md) › [Florida](../../../../README.md) › [Washington County, FL](../../README.md) › [All chapters](README.md) › **Chapter 66. Traffic surcharges and junk vehicles**
+
+Traffic surcharges, handicap parking fines, derelict vehicles, vehicle disposition, enforcement, penalties
+
+21 sections. The law starts [below the list](#565): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 66-1 Surcharge](#565) | Every moving traffic violation in the county carries a $12.50 surcharge that funds a county radio communication program. |
+| [§ 66-2 Handicap parking fine](#566) | Parking in a marked space without a valid disability permit is unlawful and carries a $250 fine. |
+| [§ 66-3 Additional penalty for civil traffic violations](#567) | An extra $5 is added to each civil traffic penalty, excluding parking tickets, to fund driver education. |
+| [§ 66-4 Mandatory surcharge on each non-criminal or criminal traffic violation](#568) | Every noncriminal or criminal traffic violation carries a $30 surcharge that helps fund state court facilities. |
+| [§ 66-31 Authority of county](#569) | The county may set speed limits lower than state law on its roads in unincorporated areas. |
+| [§ 66-32 Reasons for restrictions](#570) | Speed restrictions may be imposed for public safety, school transport, neighborhood requests, road condition, or other county-approved reasons. |
+| [§ 66-33 Compliance with state procedures](#571) | Speed restrictions should follow state transportation department procedures and sign placement rules where practical. |
+| [§ 66-34 Restrictions imposed by resolution](#572) | Speed restrictions take effect only when the county commission adopts them by resolution at a meeting. |
+| [§ 66-35 Penalty](#573) | Violating a county speed restriction is punished the same way as state traffic offenses. |
+| [§ 66-61 Short title](#574) | Titles this article the Washington County Inoperable and Unlicensed Vehicle Ordinance. |
+| [§ 66-62 Authority](#575) | The vehicle article rests on state law and the county commission's general police powers. |
+| [§ 66-63 Applicability](#576) | The inoperable vehicle rules apply to all unincorporated areas of Washington County. |
+| [§ 66-64 Definitions](#577) | Defines abandoned vehicle, derelict vehicle and law enforcement officer for the vehicle article. |
+| [§ 66-65 Regulation of abandoned or derelict vehicles](#578) | Abandoned or derelict vehicles can't sit on streets or property over five days unless enclosed or at a licensed business. |
+| [§ 66-66 Storage of inoperable and unlicensed vehicles](#579) | No more than two junked or non-running vehicles may sit visible on a parcel for over 30 days. |
+| [§ 66-67 Disposition of inoperable and unlicensed vehicles](#580) | Inoperable and unlicensed vehicles may be disposed of only at junkyards permitted under this article. |
+| [§ 66-68 Enforcement](#581) | Any law enforcement officer enforces the vehicle article. |
+| [§ 66-69 Enforcement procedures](#582) | Officers presume the titled owner placed a found vehicle, and property owners must correct violations on their land. |
+| [§ 66-70 Failure to comply with notice](#583) | Ignoring a served notice to correct a vehicle violation, on time, is itself a violation. |
+| [§ 66-71 Owners and generators responsibility](#584) | Anyone with inoperable or unlicensed vehicles must see they are stored, handled and disposed of properly under this article. |
+| [§ 66-72 Penalties](#585) | Violating the vehicle article is a second-degree misdemeanor, punishable by fine or imprisonment under state law. |
+
+<!-- section us-fl-washington-county/code/565 -->
+<a name="565"></a>
+
+## Sec. 66-1. Surcharge.
+
+<sub>[us-fl-washington-county/code/565](#565)</sub>
+
+(a) *Assessment of surcharge.* In addition to any other penalty provided for violation under the Uniform Traffic Control Law, pursuant to F.S. § 316.655(7), there shall be assessed a $12.50 surcharge for every moving traffic violation in the county.
+
+(b) *Receipt and disposition of funds.* The clerk of the circuit court of the county is authorized to collect the surcharge and to distribute such funds monthly to a special county fund created for funding the county’s participation in the intergovernment radio communication program.
+
+(c) *Use of funds.* The funds generated by the assessment under F.S. § 316.655(7) shall be used to fund the county’s participation in the intergovernment radio communication program approved by the state division of communications of the department of general services.
+
+(Ord. No. 92-7, §§ I—III, 10-15-1992)
+
+*State law reference—Authority to levy, F.S. § 316.655(7).*
+
+<!-- section us-fl-washington-county/code/566 -->
+<a name="566"></a>
+
+## Sec. 66-2. Handicap parking fine.
+
+<sub>[us-fl-washington-county/code/566](#566)</sub>
+
+(a) It shall be unlawful for any person to park a motor vehicle within any designated and marked parking space unless such motor vehicle displays a parking permit issued pursuant to F.S. §§ 316.1958, 320.084, 320.0842, 320.0843, or 320.0845, and such motor vehicle is transporting a person eligible for the parking permit.
+
+(b) The operator or other person in charge of the motor vehicle in violation of this section shall be fined $250.00 in accordance with F.S. § 316.004. Any person who is chauffeuring a disabled person shall be allowed, without need for an appropriate parking permit or special license plate, momentary parking in any such parking space, for the purpose of loading or unloading such disabled person. No penalty shall be imposed upon the driver for such momentary parking.
+
+(c) The owner of a motor vehicle shall be responsible and liable for payment of any parking ticket violation pursuant to this section unless the owner can furnish evidence that the vehicle was, at the time of the parking violation, in the care, custody, or control of another person. Such evidence will be provided in accordance with F.S. § 316.1967(1).
+
+(d) The sheriff of Washington County is hereby authorized to establish a parking enforcement specialist, as described in F.S. § 316.640(2)(c), for the purpose of enforcing this section.
+
+(Ord. No. 2001-3, §§ I—IV, 7-26-2001)
+
+<!-- section us-fl-washington-county/code/567 -->
+<a name="567"></a>
+
+## Sec. 66-3. Additional penalty for civil traffic violations.
+
+<sub>[us-fl-washington-county/code/567](#567)</sub>
+
+(a) Pursuant to Section 98 of Chapter 2002-20, Laws of Florida, the clerk of court is hereby directed to collect an additional $5.00 with each civil traffic penalty. Notwithstanding the aforegoing, this section shall not be construed to apply to parking violations.
+
+(b) Funds collected by the clerk pursuant to this section shall be forwarded to the county on a quarterly basis and deposited into a separate account to be used to financially assist driver education programs in the public and non-public schools. It is provided that such funds shall not be used to replace other funding sources. It is further provided that such funds shall be used for direct educational expenses and shall not be used for administration.
+
+(c) In order to receive funds from the driver education safety trust fund, programs shall be selected as program recipients on the basis of selection procedures which shall be developed by the county administrator and approved by resolution of the board of county commissioners. Final grant approvals shall be made by the board of county commissioners on an annual basis upon recommendation by the county administrator.
+
+(Ord. No. 2004-3, § 1, 4-22-2004; Ord. No. 2009-3, § 1, 6-16-2009)
+
+*Editor’s note—Ord. No. 2004-3, § 1, adopted April 22, 2004, amended the Code by adding provisions that were not specifically amendatory. At the editor’s discretion, said provisions were included herein as § 66-3.*
+
+<!-- section us-fl-washington-county/code/568 -->
+<a name="568"></a>
+
+## Sec. 66-4. Mandatory surcharge on each non-criminal or criminal traffic violation.
+
+<sub>[us-fl-washington-county/code/568](#568)</sub>
+
+Pursuant to F.S. § 318.18, as amended by Senate Bill 2962, an additional surcharge of $30.00
+WASHINGTON COUNTY CODE
+
+is hereby imposed on each noncriminal or criminal traffic violation, in Washington County, Florida. Said surcharge shall be collected by the clerk of the court and remitted to Washington County. The surcharge may not be waived by the court. The money derived from the surcharge and remitted to the county shall be used to help fund state court facilities.
+
+(Ord. No. 2004-6, §§ 1, 2, 7-22-2004; Ord. No. 2009-4, § 1, 7-23-2009)
+
+*Editor’s note—Ord. No. 2004-6, §§ 1, 2, adopted July 22, 2004, amended the Code by adding provisions that were not specifically amendatory. At the editor’s discretion, said provisions were included herein as § 66-4.*
+
+Secs. 66-5—66-30. Reserved.
+
+<!-- section us-fl-washington-county/code/569 -->
+<a name="569"></a>
+
+## Sec. 66-31. Authority of county.
+
+<sub>[us-fl-washington-county/code/569](#569)</sub>
+
+The board of county commissioners shall have the authority and power to adopt resolutions that impose speed limits that are more restrictive than the speed limits imposed by state law, on any county graded or maintained street or roadway, or on any paved secondary street or roadway, which streets or roadways lie within the unincorporated areas of the county.
+
+(Ord. No. 97-9, § 2, 6-19-1997)
+
+<!-- section us-fl-washington-county/code/570 -->
+<a name="570"></a>
+
+## Sec. 66-32. Reasons for restrictions.
+
+<sub>[us-fl-washington-county/code/570](#570)</sub>
+
+Any speed restrictions may be imposed for the following reasons:
+
+(1) To alleviate or eliminate danger to public safety upon any particular street or roadway or portion of any particular street or roadway.
+
+(2) To enhance the transportation of public schoolchildren upon any street or roadway, or portion of a street.
+
+(3) Upon the request of persons living within a particular neighborhood or community, if in the opinion of the board of county commissioners a possible safety hazard exists.
+
+(4) When the condition of the street or roadway necessitates a lower speed limit in order to preserve and protect the surface of the street or roadway.
+
+(5) For any other lawful reason deeded by the board of county commissioners to be in the best interests of the county.
+
+(Ord. No. 97-9, § 3, 6-19-1997)
+
+<!-- section us-fl-washington-county/code/571 -->
+<a name="571"></a>
+
+## Sec. 66-33. Compliance with state procedures.
+
+<sub>[us-fl-washington-county/code/571](#571)</sub>
+
+Any speed restrictions shall, whenever possible and practical, be imposed in accordance with the speed restriction policies and procedures promulgated by the state department of transportation (FDOT). Speed limit signs shall be placed on the affected street or roadway in accordance with FDOT procedures.
+
+(Ord. No. 97-9, § 4, 6-19-1997)
+
+<!-- section us-fl-washington-county/code/572 -->
+<a name="572"></a>
+
+## Sec. 66-34. Restrictions imposed by resolution.
+
+<sub>[us-fl-washington-county/code/572](#572)</sub>
+
+All such speed restrictions shall be imposed by the adoption of a resolution at any regular or special meeting of the board of county commissioners.
+
+(Ord. No. 97-9, § 5, 6-19-1997)
+
+<!-- section us-fl-washington-county/code/573 -->
+<a name="573"></a>
+
+## Sec. 66-35. Penalty.
+
+<sub>[us-fl-washington-county/code/573](#573)</sub>
+
+Any person found guilty of violating any speed restrictions, lawfully imposed hereunder, shall, upon conviction, be punished in the same manner provided for traffic offenses under Florida Statutes.
+
+(Ord. No. 97-9, § 6, 6-19-1997; Ord. No. 99-5, § 2, 5-27-1999)
+
+Secs. 66-36—66-60. Reserved.
+
+<!-- section us-fl-washington-county/code/574 -->
+<a name="574"></a>
+
+## Sec. 66-61. Short title.
+
+<sub>[us-fl-washington-county/code/574](#574)</sub>
+
+This article shall be known and may be cited as the "Washington County Inoperable and Unlicensed Vehicle Ordinance."
+
+(Ord. No. 2003-3, § 1, 10-23-2003)
+
+*State law reference—Speed limits, F.S. § 316.189.*
+
+<!-- section us-fl-washington-county/code/575 -->
+<a name="575"></a>
+
+## Sec. 66-62. Authority.
+
+<sub>[us-fl-washington-county/code/575](#575)</sub>
+
+This article is enacted under the statutory authority of the State of Florida and the general police powers of the county commissioners for Washington County, Florida.
+
+(Ord. No. 2003-3, § 2, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/576 -->
+<a name="576"></a>
+
+## Sec. 66-63. Applicability.
+
+<sub>[us-fl-washington-county/code/576](#576)</sub>
+
+This article shall apply to, and be enforced in, all of the unincorporated areas of Washington County, Florida.
+
+(Ord. No. 2003-3, § 3, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/577 -->
+<a name="577"></a>
+
+## Sec. 66-64. Definitions.
+
+<sub>[us-fl-washington-county/code/577](#577)</sub>
+
+The following words, phrases, or terms as used in this article, unless context indicates otherwise, shall have the following meanings:
+
+*Abandoned vehicle* means a vehicle that has been left without intending to return or a vehicle left sitting on any property which is non-operational and/or non-registered.
+
+*Derelict vehicle* means a vehicle that has been abandoned or left by the owner.
+
+*Law enforcement officer* means any officer of the Florida Highway Patrol, county sheriff’s departments, municipal law enforcement departments, law enforcement departments of any other political subdivision, Department of Natural Resources, and the Game and Fresh Water Fish Commission. In addition and solely for the purposes of this section, "law enforcement officer" means any employee of the county designated by the board of county commissioners as a code enforcement officer.
+
+*Person* means any natural person, partnership, firm, corporation, or company.
+
+*Written corrective notices* means a written statement issued to the violator of any of the provisions of this article, or his or her agent, identifying and specifying the violation, the date of issuance, the corrective measures to be taken and the date by which the correction is to be completed.
+
+(Ord. No. 2003-3, § 4, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/578 -->
+<a name="578"></a>
+
+## Sec. 66-65. Regulation of abandoned or derelict vehicles.
+
+<sub>[us-fl-washington-county/code/578](#578)</sub>
+
+(a) It shall be unlawful for any person to keep, dump, store, place or maintain any abandoned or derelict vehicle on any street or highway within the county, or upon any property, for longer than five days unless:
+
+(1) Within an enclosed building upon such property;
+
+(2) Upon the premises of a business enterprise lawfully situated and licensed when necessary to the operation of such business enterprise; or
+
+(3) In storage places maintained by the county as a depository for such vehicles.
+
+(b) The owner or tenant of any building, structure, premises or part thereof, or any architect, builder, contractor, agent or other person, who permits, participates in, assists in or maintains a violation my be found guilty of an offense.
+
+(Ord. No. 2003-3, § 5, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/579 -->
+<a name="579"></a>
+
+## Sec. 66-66. Storage of inoperable and unlicensed vehicles.
+
+<sub>[us-fl-washington-county/code/579](#579)</sub>
+
+No responsible party in possession or in control of property or remises (except junkyards permitted hereunder and licensed motor vehicle repair establishments) shall allow or permit more than two partially dismantled, wrecked, junked, discarded or otherwise non-operating or non-registered motor vehicles to remain on a parcel under single ownership longer than 30 days; except that this section shall not apply with regard to any vehicles in an enclosed building or otherwise so located upon the premises as not to be visible from any public place or from any surrounding private property. This article shall not apply with regard to a vehicle in appropriate storage or depository maintained in a lawful place and manner by the board of county commissioners or other public agency or entity.
+
+(Ord. No. 2003-3, § 6, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/580 -->
+<a name="580"></a>
+
+## Sec. 66-67. Disposition of inoperable and unlicensed vehicles.
+
+<sub>[us-fl-washington-county/code/580](#580)</sub>
+
+Inoperable and unlicensed vehicles can only be disposed of in junkyards permitted hereunder.
+
+(Ord. No. 2003-3, § 7, 10-23-2003)
+WASHINGTON COUNTY CODE
+
+---
+
+<!-- section us-fl-washington-county/code/581 -->
+<a name="581"></a>
+
+## Sec. 66-68. Enforcement.
+
+<sub>[us-fl-washington-county/code/581](#581)</sub>
+
+The enforcement of this article shall be the duty and responsibility of any law enforcement officer.
+
+(Ord. No. 2003-3, § 8, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/582 -->
+<a name="582"></a>
+
+## Sec. 66-69. Enforcement procedures.
+
+<sub>[us-fl-washington-county/code/582](#582)</sub>
+
+(a) Prosecution for a violation of this article shall be initiated by the enforcement agency officer who witnesses such offense or has sufficient probable cause. It shall be presumed that any vehicle so discovered is the property of such person whose name or address appears on the title or registration, and that said person, company, corporation, firm, business or institution placed or caused to be placed such vehicle; however, that such presumption shall be rebuttable by competent evidence. If the vehicle is discovered on a property owners parcel and the property owner does not own the vehicle, the property owner will be held responsible for correcting the violation.
+
+(b) Corrective written notices may be issued to violators of this article to correct an offense, in lieu of arrest, the notice shall state the date issued, nature of the offense committed, corrective measures to be taken and the date such corrections shall be made. All such notices issued shall be maintained by the issuing authority for public inspections during normal office hours. Notices will be mailed by certified mail, return receipt requested, mailed to the violator’s last known place of residence shall be deemed personal service upon the person, for the purpose of this article.
+
+(Ord. No. 2003-3, § 9, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/583 -->
+<a name="583"></a>
+
+## Sec. 66-70. Failure to comply with notice.
+
+<sub>[us-fl-washington-county/code/583](#583)</sub>
+
+Any person, corporation, company, firm, business, institution, owner, lessee, agent, tenant, or occupant who has been served such notice in accordance with the provisions of this article, and who shall neglect or shall fail to fully comply with corrective notices so ordered and/or within the time frame so ordered therein, shall be in violation of this article.
+
+(Ord. No. 2003-3, § 10, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/584 -->
+<a name="584"></a>
+
+## Sec. 66-71. Owners and generators responsibility.
+
+<sub>[us-fl-washington-county/code/584](#584)</sub>
+
+Any person, corporation, establishment, firm, business, owner or agent of property within Washington County who has inoperable and unlicensed vehicles shall be responsible for insuring such vehicles are managed, stored, handled, transported and disposed of in accordance with the provisions of this article.
+
+(Ord. No. 2003-3, § 11, 10-23-2003)
+
+---
+
+<!-- section us-fl-washington-county/code/585 -->
+<a name="585"></a>
+
+## Sec. 66-72. Penalties.
+
+<sub>[us-fl-washington-county/code/585](#585)</sub>
+
+Any person, corporation, company, firm, business, establishment, owner, agent, lessee or occupant who shall violate any provision of the article, or shall fail, neglect or refuse to fully comply with any order given in pursuance and by authority of this article shall be subject to prosecution for a misdemeanor of the second degree. Any person found guilty of any provisions of this article by a court in Washington County may be punished by fine or imprisonment or both in accordance with the provisions of Florida Statutes providing penalties for second degree misdemeanors.
+
+(Ord. No. 2003-3, § 12, 10-23-2003)
+Chapters 67—69
+
+**RESERVED**

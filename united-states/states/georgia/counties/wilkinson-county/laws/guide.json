@@ -1,0 +1,242 @@
+{
+ "us-ga-wilkinson-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 176,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code citation, rules of construction, definitions, amendments, severability",
+    "first": 9,
+    "last": 16,
+    "sections": 8
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-alcohol-licenses-1.md",
+    "label": "Chapter 2. County government and alcohol licenses (part 1 of 2)",
+    "name": "County government and alcohol licenses",
+    "about": "Board of commissioners, county manager, special event and festival licenses, definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 34,
+    "last": 72,
+    "sections": 36
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-alcohol-licenses-2.md",
+    "label": "Chapter 2. County government and alcohol licenses (part 2 of 2)",
+    "name": "County government and alcohol licenses",
+    "about": "Alcohol license renewals, event permits, distance limits, package sales, excise taxes, revocations",
+    "part": 2,
+    "parts": 2,
+    "first": 73,
+    "last": 102,
+    "sections": 30
+   },
+   {
+    "key": "3",
+    "file": "03-public-drunkenness-and-river-corridor.md",
+    "label": "Chapter 3. Public drunkenness and river corridor",
+    "name": "Public drunkenness and river corridor",
+    "about": "Public drunkenness restrictions, penalties, Oconee river corridor protection district, definitions",
+    "first": 103,
+    "last": 119,
+    "sections": 12
+   },
+   {
+    "key": "7",
+    "file": "07-erosion-control-and-occupation-tax.md",
+    "label": "Chapter 7. Erosion control and occupation tax",
+    "name": "Erosion control and occupation tax",
+    "about": "Soil erosion and sediment permits, occupation tax registration, penalties, enforcement",
+    "first": 120,
+    "last": 135,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-adult-entertainment-businesses.md",
+    "label": "Chapter 8. Adult entertainment businesses",
+    "name": "Adult entertainment businesses",
+    "about": "Adult business certificates, minors, hearings, alcohol prohibitions, restricted areas, railroad crossings",
+    "first": 136,
+    "last": 169,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-noise-and-disorderly-conduct.md",
+    "label": "Chapter 10. Noise and disorderly conduct",
+    "name": "Noise and disorderly conduct",
+    "about": "Excessive noise, disorderly conduct, permits, new home lot sizes, traffic signs, penalties",
+    "first": 170,
+    "last": 209,
+    "sections": 35
+   },
+   {
+    "key": "14",
+    "file": "14-911-and-timber-harvesting.md",
+    "label": "Chapter 14. 911 and timber harvesting",
+    "name": "911 and timber harvesting",
+    "about": "911 service, timber harvesting notices, bonds, damage, taxation",
+    "first": 210,
+    "last": 217,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dispose of garbage on your own property or at a sanitary landfill; littering is unlawful. Where the County provides bulk containers, no stoves, refrigerators, tires or burning material.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "B. provisions",
+      "file": "10-noise-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Creating unreasonably loud, disturbing or unnecessary noise is prohibited in unincorporated Wilkinson County. Late-night radios, yelling on public roads and needless horn use are listed as violations.",
+    "sections": [
+     170
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "§ 10-2",
+      "file": "10-noise-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Disposing of garbage or refuse in a way that creates a nuisance, especially by burning, is unlawful. Leaves and yard debris are not named in this text.",
+    "sections": [
+     180
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "B. provisions",
+      "file": "10-noise-and-disorderly-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is prohibited in public places, places of employment and county vehicles, except designated smoking areas. Fines run $10 to $100.",
+    "sections": [
+     169,
+     167
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "D. permitted areas",
+      "file": "08-adult-entertainment-businesses.md"
+     },
+     {
+      "n": 167,
+      "name": "B. purpose",
+      "file": "08-adult-entertainment-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Some county ordinances: first offense $100 to $1,000, up to 30 days, or both; repeats $750 to $1,000 or up to 60 days; each day is a new offense.",
+    "sections": [
+     203,
+     159
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "D. Violations and Penalties",
+      "file": "10-noise-and-disorderly-conduct.md"
+     },
+     {
+      "n": 159,
+      "name": "B. penalties",
+      "file": "08-adult-entertainment-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "For mobile or manufactured homes only: a location permit from the Tax Commissioner, after Health Board approval of water and sewage systems.",
+    "sections": [
+     183
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "B. permit required",
+      "file": "10-noise-and-disorderly-conduct.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [],
+  "topics": {
+   "noise": 2,
+   "trash-and-burning": 2,
+   "traffic": 9,
+   "streets-and-sidewalks": 14,
+   "building-and-permits": 5,
+   "zoning": 8,
+   "housing-and-rentals": 4,
+   "nuisances": 2,
+   "business-licenses": 40,
+   "alcohol-and-tobacco": 44,
+   "utilities": 9,
+   "taxes-and-fees": 16,
+   "parks-and-public-property": 4,
+   "public-offenses": 11,
+   "health": 7,
+   "emergencies": 1,
+   "enforcement": 23,
+   "government": 52
+  }
+ }
+}

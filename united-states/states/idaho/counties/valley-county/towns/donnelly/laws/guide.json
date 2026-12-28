@@ -1,0 +1,520 @@
+{
+ "us-id-donnelly/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 515,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-city-impact-area.md",
+    "label": "Title 1. City impact area",
+    "name": "City impact area",
+    "about": "Petitions, election timing, area of city impact map, official newspaper",
+    "first": 3,
+    "last": 12,
+    "sections": 10
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-departments.md",
+    "label": "Title 2. City officers and departments",
+    "name": "City officers and departments",
+    "about": "Clerk duties, police chief duties, volunteer fire department, oaths, salaries",
+    "first": 15,
+    "last": 55,
+    "sections": 41
+   },
+   {
+    "key": "3",
+    "file": "03-city-taxes-and-fees.md",
+    "label": "Title 3. City taxes and fees",
+    "name": "City taxes and fees",
+    "about": "Non-property tax rates, audits, refunds, collection, penalties, exemptions, confidentiality",
+    "first": 58,
+    "last": 83,
+    "sections": 26
+   },
+   {
+    "key": "4",
+    "file": "04-fire-impact-fee-committee.md",
+    "label": "Title 4. Fire impact fee committee",
+    "name": "Fire impact fee committee",
+    "about": "Standing advisory committee for fire district impact fees",
+    "first": 85,
+    "last": 85,
+    "sections": 1
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-amusement-licenses.md",
+    "label": "Title 5. Business and amusement licenses",
+    "name": "Business and amusement licenses",
+    "about": "License applications, fees, revocation, consumption restrictions, amusement device licenses",
+    "first": 94,
+    "last": 135,
+    "sections": 41
+   },
+   {
+    "key": "6",
+    "file": "06-dogs-and-animal-control.md",
+    "label": "Title 6. Dogs and animal control",
+    "name": "Dogs and animal control",
+    "about": "Dog licenses, rabies vaccination, running at large, biting dogs, kennels",
+    "first": 137,
+    "last": 154,
+    "sections": 18
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-refuse-and-trees.md",
+    "label": "Title 8. Nuisances, refuse and trees",
+    "name": "Nuisances, refuse and trees",
+    "about": "Mandatory refuse pickup, junk vehicle removal, snow removal, nuisance trees, landscaping",
+    "first": 158,
+    "last": 200,
+    "sections": 43
+   },
+   {
+    "key": "9",
+    "file": "09-runaways-and-street-alcohol.md",
+    "label": "Title 9. Runaways and street alcohol",
+    "name": "Runaways and street alcohol",
+    "about": "Running away, aiding runaways, alcohol on public streets, penalties",
+    "first": 202,
+    "last": 207,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-snowmobiles.md",
+    "label": "Title 10. Traffic and snowmobiles",
+    "name": "Traffic and snowmobiles",
+    "about": "Speed limits, snowmobile operation, driver age, parking rules, air brake limits",
+    "first": 210,
+    "last": 229,
+    "sections": 19
+   },
+   {
+    "key": "12",
+    "file": "12-street-names-and-rights-of-way.md",
+    "label": "Title 12. Street names and rights-of-way",
+    "name": "Street names and rights-of-way",
+    "about": "Street names and numbering, private roads, right-of-way permits, snow deposits, court rules",
+    "first": 233,
+    "last": 259,
+    "sections": 27
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service.md",
+    "label": "Title 13. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water rates, seasonal shutoffs, joint billing, sewer connections, backflow devices",
+    "first": 265,
+    "last": 319,
+    "sections": 55
+   },
+   {
+    "key": "14",
+    "file": "14-fire-district-impact-fees.md",
+    "label": "Title 14. Fire district impact fees",
+    "name": "Fire district impact fees",
+    "about": "Impact fee payment, exemptions, developer credits, refunds, appeals, fire district plan",
+    "first": 321,
+    "last": 376,
+    "sections": 56
+   },
+   {
+    "key": "15",
+    "file": "15-building-code-and-permits.md",
+    "label": "Title 15. Building code and permits",
+    "name": "Building code and permits",
+    "about": "International Building Code amendments, fire zones, road approaches, permits, violations",
+    "first": 378,
+    "last": 415,
+    "sections": 38
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-development-code-1.md",
+    "label": "Title 18. Zoning and development code (part 1 of 5)",
+    "name": "Zoning and development code",
+    "about": "Application submittals, public hearings, zoning permits, fees, appeals, violation penalties, mediation",
+    "part": 1,
+    "parts": 5,
+    "first": 440,
+    "last": 450,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-development-code-2.md",
+    "label": "Title 18. Zoning and development code (part 2 of 5)",
+    "name": "Zoning and development code",
+    "about": "Severability clause and zoning definitions",
+    "part": 2,
+    "parts": 5,
+    "first": 451,
+    "last": 452,
+    "sections": 2
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-development-code-3.md",
+    "label": "Title 18. Zoning and development code (part 3 of 5)",
+    "name": "Zoning and development code",
+    "about": "Zoning districts and map, height and lot rules, design, signs, towers",
+    "part": 3,
+    "parts": 5,
+    "first": 453,
+    "last": 497,
+    "sections": 45
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-development-code-4.md",
+    "label": "Title 18. Zoning and development code (part 4 of 5)",
+    "name": "Zoning and development code",
+    "about": "Parking spaces, bicycle parking, loading spaces, nonconforming uses, flood hazard rules",
+    "part": 4,
+    "parts": 5,
+    "first": 498,
+    "last": 520,
+    "sections": 23
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-development-code-5.md",
+    "label": "Title 18. Zoning and development code (part 5 of 5)",
+    "name": "Zoning and development code",
+    "about": "Conditional uses, development agreements, subdivision lots, sidewalks, storm drainage, lot splits",
+    "part": 5,
+    "parts": 5,
+    "first": 521,
+    "last": 574,
+    "sections": 53
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months need a city license: $5 if fixed, $15 if not, due April 10. Dogs may not run at large unless leashed to 10 feet or less.",
+    "sections": [
+     137,
+     139
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 6.05.010",
+      "file": "06-dogs-and-animal-control.md"
+     },
+     {
+      "n": 139,
+      "name": "§ 6.05.030",
+      "file": "06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals need a business license in residential zones. One unit per parcel, four people per bedroom (max 12), unless a conditional use permit. A 3% occupancy tax applies.",
+    "sections": [
+     572,
+     573,
+     62
+    ],
+    "cites": [
+     {
+      "n": 572,
+      "name": "§ 18.85.020",
+      "file": "18-zoning-and-development-code-5.md"
+     },
+     {
+      "n": 573,
+      "name": "§ 18.85.030",
+      "file": "18-zoning-and-development-code-5.md"
+     },
+     {
+      "n": 62,
+      "name": "§ 3.10.030",
+      "file": "03-city-taxes-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: 4 feet max in front setbacks, 6 feet in side and rear setbacks. Commercial and industrial: 8 feet. Barbed, sharp-pointed or electric fences need council approval.",
+    "sections": [
+     482
+    ],
+    "cites": [
+     {
+      "n": 482,
+      "name": "§ 18.20.040",
+      "file": "18-zoning-and-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and tenants must clear snow and ice from concrete sidewalks within 24 hours after a storm. Pushing snow onto sidewalks or streets is an infraction, up to $100.",
+    "sections": [
+     180,
+     182
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 8.15.010",
+      "file": "08-nuisances-refuse-and-trees.md"
+     },
+     {
+      "n": 182,
+      "name": "§ 8.15.030",
+      "file": "08-nuisances-refuse-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping a junk vehicle (wrecked, dismantled or inoperative) on any real property is a misdemeanor unless this chapter allows it. Officials may order removal after 10 days' notice.",
+    "sections": [
+     167,
+     165,
+     170
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 8.10.040",
+      "file": "08-nuisances-refuse-and-trees.md"
+     },
+     {
+      "n": 165,
+      "name": "§ 8.10.020",
+      "file": "08-nuisances-refuse-and-trees.md"
+     },
+     {
+      "n": 170,
+      "name": "§ 8.10.070",
+      "file": "08-nuisances-refuse-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "No sheds in front yards. Under 120 square feet and 7 feet tall, they fit in rear or interior side yards. Larger ones need setbacks and max 25 feet tall.",
+    "sections": [
+     487
+    ],
+    "cites": [
+     {
+      "n": 487,
+      "name": "§ 18.20.090",
+      "file": "18-zoning-and-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before any construction, alteration, extension or demolition of a building or structure under this chapter, including installing manufactured homes.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 15.05.120",
+      "file": "15-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales may not exceed three consecutive days in any seven, or two per residence per calendar year. Remove all sale evidence from public view. Violations are infractions up to $100.",
+    "sections": [
+     135
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "§ 5.25.010",
+      "file": "05-business-and-amusement-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash, garbage and rubbish may not pile up unsightly or as a nuisance on any property. Rubbish and weeds must be removed within 24 hours.",
+    "sections": [
+     159,
+     162
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 8.05.020",
+      "file": "08-nuisances-refuse-and-trees.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 8.05.050",
+      "file": "08-nuisances-refuse-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height is stated in these sections. Owners, tenants and occupants must remove weeds, rubbish, trash and dead trees from private property within 24 hours of the condition.",
+    "sections": [
+     162
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 8.05.050",
+      "file": "08-nuisances-refuse-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses may not change the residential character of the home. One sign up to six square feet is allowed. No outdoor storage, wholesale or retail sales, or significant traffic.",
+    "sections": [
+     491
+    ],
+    "cites": [
+     {
+      "n": 491,
+      "name": "§ 18.20.130",
+      "file": "18-zoning-and-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Designated infractions in the zoning title cost $50 for a first violation and $200 for a second. If not fixed after the second infraction, it becomes a misdemeanor.",
+    "sections": [
+     449
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 18.05.100",
+      "file": "18-zoning-and-development-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Short-term rentals must observe quiet hours, 10 p.m. to 7 a.m., and allow no outdoor amplified sound beyond household speakers. Excessive dog barking is a nuisance.",
+    "sections": [
+     573,
+     140
+    ],
+    "cites": [
+     {
+      "n": 573,
+      "name": "§ 18.85.030",
+      "file": "18-zoning-and-development-code-5.md"
+     },
+     {
+      "n": 140,
+      "name": "§ 6.05.040",
+      "file": "06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners of guard, fierce or dangerous dogs must let lawful visitors enter safely. Violations are misdemeanors, $25 to $100.",
+    "sections": [
+     140
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "§ 6.05.040",
+      "file": "06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers of goods, on foot or from a vehicle, owe a $10 per day license tax. These sections do not define peddler.",
+    "sections": [
+     133
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "§ 5.20.080",
+      "file": "05-business-and-amusement-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Idaho Central District Health requirements for short-term rental water and sewer, adopted by reference (§ 18.85.030).",
+   "FEMA Technical Bulletin 2, Flood Damage-Resistant Materials Requirements, adopted for flood hazard areas (§ 18.35.040)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 23,
+   "fences": 3,
+   "noise": 2,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 29,
+   "traffic": 18,
+   "streets-and-sidewalks": 47,
+   "building-and-permits": 62,
+   "zoning": 120,
+   "housing-and-rentals": 11,
+   "nuisances": 26,
+   "home-business": 2,
+   "business-licenses": 38,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 16,
+   "signs": 3,
+   "utilities": 73,
+   "taxes-and-fees": 117,
+   "parks-and-public-property": 12,
+   "public-offenses": 18,
+   "health": 10,
+   "emergencies": 13,
+   "enforcement": 81,
+   "government": 112
+  }
+ }
+}

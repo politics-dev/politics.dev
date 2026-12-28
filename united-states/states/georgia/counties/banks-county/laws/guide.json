@@ -1,0 +1,616 @@
+{
+ "us-ga-banks-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 886,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "County numbering, road foreman pay, oaths, purchasing, meetings, election board",
+    "first": 42,
+    "last": 109,
+    "sections": 43
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, amendments, provisions continued, severability, repeal, penalties",
+    "first": 113,
+    "last": 123,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration.md",
+    "label": "Chapter 2. County administration",
+    "name": "County administration",
+    "about": "Fiscal year, departments, records, workers' compensation, meetings, E-911 advisory board",
+    "first": 134,
+    "last": 163,
+    "sections": 27
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-and-licenses.md",
+    "label": "Chapter 6. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol licenses, consumption on premises, hours, minors, excise tax, revocation, penalties",
+    "first": 167,
+    "last": 217,
+    "sections": 49
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Chapter 10",
+    "name": "",
+    "about": "License required, fees, minors, zones, premises lighting, advertising, renewals, revocation",
+    "first": 224,
+    "last": 261,
+    "sections": 38
+   },
+   {
+    "key": "14",
+    "file": "14-dog-control.md",
+    "label": "Chapter 14. Dog control",
+    "name": "Dog control",
+    "about": "State law adoption, dog control officer, hearings, adult dog limits, confinement rules",
+    "first": 266,
+    "last": 268,
+    "sections": 3
+   },
+   {
+    "key": "18",
+    "file": "18-building-codes-and-permits.md",
+    "label": "Chapter 18. Building codes and permits",
+    "name": "Building codes and permits",
+    "about": "Grease traps, building code, appeals board, permit fees, contractor registration",
+    "first": 278,
+    "last": 340,
+    "sections": 62
+   },
+   {
+    "key": "22",
+    "file": "22-business-licenses-and-taxes.md",
+    "label": "Chapter 22. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Occupation tax, reflexology rules, peddlers and solicitors, business registration, appeals",
+    "first": 344,
+    "last": 461,
+    "sections": 112
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-management-and-911.md",
+    "label": "Chapter 26. Emergency management and 911",
+    "name": "Emergency management and 911",
+    "about": "Emergency powers, curfews, overcharging ban, 911 monthly and wireless charges, collection",
+    "first": 468,
+    "last": 490,
+    "sections": 21
+   },
+   {
+    "key": "30",
+    "file": "30-magistrate-court-and-truancy.md",
+    "label": "Chapter 30. Magistrate court and truancy",
+    "name": "Magistrate court and truancy",
+    "about": "Magistrate court jurisdiction, citations, truancy, penalties, county citation agents",
+    "first": 493,
+    "last": 496,
+    "sections": 4
+   },
+   {
+    "key": "34",
+    "file": "34-erosion-and-sediment-control.md",
+    "label": "Chapter 34. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion and sedimentation permits, inspections, penalties, Grove Creek reservoir, water connections",
+    "first": 505,
+    "last": 536,
+    "sections": 32
+   },
+   {
+    "key": "38",
+    "file": "38-fire-department-and-burning.md",
+    "label": "Chapter 38. Fire department and burning",
+    "name": "Fire department and burning",
+    "about": "Volunteer stations, prohibited and permitted burning, smoke, mutual aid",
+    "first": 543,
+    "last": 554,
+    "sections": 12
+   },
+   {
+    "key": "42",
+    "file": "42-flood-damage-prevention.md",
+    "label": "Chapter 42. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, permits, administrator duties, variances, AE and AO zone standards",
+    "first": 563,
+    "last": 594,
+    "sections": 31
+   },
+   {
+    "key": "46",
+    "file": "46-environmental-health-fees.md",
+    "label": "Chapter 46. Environmental health fees",
+    "name": "Environmental health fees",
+    "about": "Environmental fees collected by county board of health",
+    "first": 596,
+    "last": 596,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-manufactured-and-mobile-homes.md",
+    "label": "Chapter 50. Manufactured and mobile homes",
+    "name": "Manufactured and mobile homes",
+    "about": "Location disclosure, building permits, tax proof, construction standards, installation, inspections",
+    "first": 600,
+    "last": 608,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "05-zoning-administration.md",
+    "label": "Chapter 5. Zoning administration",
+    "name": "Zoning administration",
+    "about": "Planning commission and zoning administrator procedures",
+    "first": 609,
+    "last": 609,
+    "sections": 1
+   },
+   {
+    "key": "51",
+    "file": "51-mobile-home-and-rv-parks.md",
+    "label": "Chapter 51. Mobile home and RV parks",
+    "name": "Mobile home and RV parks",
+    "about": "Permanent RV occupancy, mobile home park rules, RV park rules, enforcement",
+    "first": 614,
+    "last": 617,
+    "sections": 4
+   },
+   {
+    "key": "54",
+    "file": "54-disorderly-conduct.md",
+    "label": "Chapter 54. Disorderly conduct",
+    "name": "Disorderly conduct",
+    "about": "Disorderly conduct offenses, violent or tumultuous acts toward others, endangering safety",
+    "first": 619,
+    "last": 619,
+    "sections": 1
+   },
+   {
+    "key": "58",
+    "file": "58-comprehensive-plan.md",
+    "label": "Chapter 58. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Adoption of the 2008-2018 comprehensive plan as a growth guide",
+    "first": 626,
+    "last": 626,
+    "sections": 1
+   },
+   {
+    "key": "62",
+    "file": "62-roads-and-street-names.md",
+    "label": "Chapter 62. Roads and street names",
+    "name": "Roads and street names",
+    "about": "Road injuries, forestry practices, road permits, street names, street numbers",
+    "first": 635,
+    "last": 647,
+    "sections": 12
+   },
+   {
+    "key": "66",
+    "file": "66-signs.md",
+    "label": "Chapter 66. Signs",
+    "name": "Signs",
+    "about": "Sign permits, fees, prohibited signs, district sign rules, maximum height, variances",
+    "first": 650,
+    "last": 668,
+    "sections": 19
+   },
+   {
+    "key": "70",
+    "file": "70-litter-and-trash.md",
+    "label": "Chapter 70. Litter and trash",
+    "name": "Litter and trash",
+    "about": "Litter dumping, enforcement, receptacles, transporting litter, scrap tires, civil remedies",
+    "first": 677,
+    "last": 693,
+    "sections": 16
+   },
+   {
+    "key": "74",
+    "file": "74-subdivision-regulations-1.md",
+    "label": "Chapter 74. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Platting, preliminary plats, street and lot standards, drainage, water supply",
+    "part": 1,
+    "parts": 2,
+    "first": 711,
+    "last": 786,
+    "sections": 73
+   },
+   {
+    "key": "74",
+    "file": "74-subdivision-regulations-2.md",
+    "label": "Chapter 74. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Minor subdivisions, hardship variances, hearings, appeals, penalties, septic forms",
+    "part": 2,
+    "parts": 2,
+    "first": 787,
+    "last": 818,
+    "sections": 30
+   },
+   {
+    "key": "78",
+    "file": "78-local-taxes.md",
+    "label": "Chapter 78. Local taxes",
+    "name": "Local taxes",
+    "about": "Insurance premium tax, property tax exemption, excise tax, guest tax, administration",
+    "first": 825,
+    "last": 848,
+    "sections": 17
+   },
+   {
+    "key": "82",
+    "file": "82-traffic-rules.md",
+    "label": "Chapter 82. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Uniform rules of the road, state traffic code adopted, truck load litter",
+    "first": 851,
+    "last": 852,
+    "sections": 2
+   },
+   {
+    "key": "86",
+    "file": "86-zoning-ordinance-1.md",
+    "label": "Chapter 86. Zoning ordinance (part 1 of 4)",
+    "name": "Zoning ordinance",
+    "about": "Water and sewer rules, height and area limits, roof structures, egress",
+    "part": 1,
+    "parts": 4,
+    "first": 856,
+    "last": 947,
+    "sections": 57
+   },
+   {
+    "key": "86",
+    "file": "86-zoning-ordinance-2.md",
+    "label": "Chapter 86. Zoning ordinance (part 2 of 4)",
+    "name": "Zoning ordinance",
+    "about": "Building use groups, home occupations, junked vehicles, noise, agricultural and residential districts",
+    "part": 2,
+    "parts": 4,
+    "first": 948,
+    "last": 994,
+    "sections": 45
+   },
+   {
+    "key": "86",
+    "file": "86-zoning-ordinance-3.md",
+    "label": "Chapter 86. Zoning ordinance (part 3 of 4)",
+    "name": "Zoning ordinance",
+    "about": "Amendments, variances, grading permits, wetlands and groundwater districts, conditional uses, hearings",
+    "part": 3,
+    "parts": 4,
+    "first": 995,
+    "last": 1056,
+    "sections": 60
+   },
+   {
+    "key": "86",
+    "file": "86-zoning-ordinance-4.md",
+    "label": "Chapter 86. Zoning ordinance (part 4 of 4)",
+    "name": "Zoning ordinance",
+    "about": "Off-street parking, loading, landscaping, site plans, business license, smoke detectors, density",
+    "part": 4,
+    "parts": 4,
+    "first": 1058,
+    "last": 1331,
+    "sections": 93
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is needed before building, enlarging, altering, moving or demolishing a structure. Exempt: portable heating, cooling or ventilation units, and minor repairs approved by the building official.",
+    "sections": [
+     1003,
+     304
+    ],
+    "cites": [
+     {
+      "n": 1003,
+      "name": "§ 1204",
+      "file": "86-zoning-ordinance-3.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 18-72",
+      "file": "18-building-codes-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a home or part of one for 7 days or less needs a one-year license, renewed yearly, with a $150 application fee. Some districts list them as conditional uses.",
+    "sections": [
+     969,
+     980
+    ],
+    "cites": [
+     {
+      "n": 969,
+      "name": "§ 421",
+      "file": "86-zoning-ordinance-2.md"
+     },
+     {
+      "n": 980,
+      "name": "§ 603",
+      "file": "86-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, if incidental to the home: one non-resident employee, one commercial vehicle, nothing stored or displayed in view of the street or neighbors. No business sign in R-1 or R-2.",
+    "sections": [
+     965
+    ],
+    "cites": [
+     {
+      "n": 965,
+      "name": "§ 417",
+      "file": "86-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "In unincorporated areas: a permit from planning and zoning and a business license (or work for a licensed firm). Hours: 9 a.m. to 5 p.m., no Sundays or holidays.",
+    "sections": [
+     447,
+     457
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 22-403",
+      "file": "22-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 457,
+      "name": "§ 22-411",
+      "file": "22-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable or junked cars may not be parked or stored where visible from a public street or neighbor's property, in any district. Enclosed storage is allowed if not for sale.",
+    "sections": [
+     967
+    ],
+    "cites": [
+     {
+      "n": 967,
+      "name": "§ 419",
+      "file": "86-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Activities may not exceed decibel limits by frequency band (65 dB at lowest, 40 dB at highest), measured at the nearest property line of an ARR or R-1 district.",
+    "sections": [
+     968
+    ],
+    "cites": [
+     {
+      "n": 968,
+      "name": "§ 420",
+      "file": "86-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves on the property and storm-damaged limbs may be burned when disposal isn't reasonably available. All open fires need a permit.",
+    "sections": [
+     549,
+     552
+    ],
+    "cites": [
+     {
+      "n": 549,
+      "name": "§ 38-37",
+      "file": "38-fire-department-and-burning.md"
+     },
+     {
+      "n": 552,
+      "name": "§ 38-40",
+      "file": "38-fire-department-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "No set penalty: a violation can bring a fine up to $1,000, up to 60 days in jail, or both. Each day it continues is a separate offense.",
+    "sections": [
+     123
+    ],
+    "cites": [
+     {
+      "n": 123,
+      "name": "§ 1-11",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A building permit is needed before a shed or garage is erected, moved or enlarged. Residences and accessory structures on 5 acres or less also need a site plan.",
+    "sections": [
+     1003
+    ],
+    "cites": [
+     {
+      "n": 1003,
+      "name": "§ 1204",
+      "file": "86-zoning-ordinance-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Residential pools: at least 10 feet from property lines and a fence at least 4 feet high (Section 602 zones). Mobile home park pools: 6-foot fence with a locking gate.",
+    "sections": [
+     979,
+     615
+    ],
+    "cites": [
+     {
+      "n": 979,
+      "name": "§ 602",
+      "file": "86-zoning-ordinance-2.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 51-32",
+      "file": "51-mobile-home-and-rv-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Where land is zoned CAD, poultry housing must sit 400 feet from a neighbor's dwelling and 200 feet from common property lines (100 if neighbor's land is CAD).",
+    "sections": [
+     970
+    ],
+    "cites": [
+     {
+      "n": 970,
+      "name": "Article v. cad, consolidated agricultural…",
+      "file": "86-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "In R-I and R-II districts, adult dogs must be confined and not allowed to roam free. In ARR and CAD districts, up to four adult dogs may roam.",
+    "sections": [
+     268
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 14-33",
+      "file": "14-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Not a standing one. The county may adopt a curfew resolution during an emergency, covering everyone not exempt, not only minors, with set dates and hours.",
+    "sections": [
+     480,
+     481
+    ],
+    "cites": [
+     {
+      "n": 480,
+      "name": "§ 26-40",
+      "file": "26-emergency-management-and-911.md"
+     },
+     {
+      "n": 481,
+      "name": "§ 26-41",
+      "file": "26-emergency-management-and-911.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Only household garbage may go in county containers marked 'household garbage only'. Setting fire to, scattering or vandalizing county containers is unlawful.",
+    "sections": [
+     686
+    ],
+    "cites": [
+     {
+      "n": 686,
+      "name": "§ 70-66",
+      "file": "70-litter-and-trash.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Official Zoning Map of unincorporated Banks County, adopted by reference, sets the district lines (§ 402).",
+   "Georgia rules for manufactured homes, adopted by reference for foundations and plumbing (§ 50-9)."
+  ],
+  "topics": {
+   "pets-and-animals": 5,
+   "yards-and-weeds": 7,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 26,
+   "parking-and-vehicles": 36,
+   "traffic": 14,
+   "streets-and-sidewalks": 54,
+   "building-and-permits": 128,
+   "zoning": 252,
+   "housing-and-rentals": 53,
+   "nuisances": 10,
+   "home-business": 3,
+   "business-licenses": 153,
+   "alcohol-and-tobacco": 49,
+   "fire-and-fireworks": 14,
+   "signs": 25,
+   "utilities": 94,
+   "taxes-and-fees": 81,
+   "parks-and-public-property": 15,
+   "public-offenses": 29,
+   "health": 40,
+   "emergencies": 59,
+   "enforcement": 94,
+   "government": 171
+  }
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "us-ga-georgetown-quitman-county-unified-government/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 788,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, ordinance adoption, section numbers",
+    "first": 22,
+    "last": 28,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-unified-government.md",
+    "label": "Chapter 1. Unified government",
+    "name": "Unified government",
+    "about": "Unification of county and city, boundaries, unified government powers, municipal status",
+    "first": 53,
+    "last": 56,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-governing-commission.md",
+    "label": "Chapter 2. Governing commission",
+    "name": "Governing commission",
+    "about": "Commission membership, terms, salaries, meetings, ordinances, conflicts of interest, removal of chairman",
+    "first": 57,
+    "last": 78,
+    "sections": 20
+   },
+   {
+    "key": "3",
+    "file": "03-county-officers-and-boards.md",
+    "label": "Chapter 3. County officers and boards",
+    "name": "County officers and boards",
+    "about": "Clerk, tax commissioner, coroner, department directors, merit system, elections board",
+    "first": 79,
+    "last": 91,
+    "sections": 12
+   },
+   {
+    "key": "5",
+    "file": "05-board-appointments.md",
+    "label": "Chapter 5. Board appointments",
+    "name": "Board appointments",
+    "about": "Appointment certification, vacancies, oaths, organization, meetings, funding",
+    "first": 92,
+    "last": 98,
+    "sections": 7
+   },
+   {
+    "key": "6",
+    "file": "06-taxes-and-budgets.md",
+    "label": "Chapter 6. Taxes and budgets",
+    "name": "Taxes and budgets",
+    "about": "Tax levies, fees, assessments, borrowing, budget preparation and adoption, property sales, contracting",
+    "first": 100,
+    "last": 109,
+    "sections": 10
+   },
+   {
+    "key": "7",
+    "file": "07-charter-and-general-powers.md",
+    "label": "Chapter 7. Charter and general powers",
+    "name": "Charter and general powers",
+    "about": "Claims limits, tort liability, competitive bidding, fidelity bonds, charter amendments, severability, repeals",
+    "first": 110,
+    "last": 123,
+    "sections": 14
+   },
+   {
+    "key": "8",
+    "file": "08-transition-and-first-officials.md",
+    "label": "Chapter 8. Transition and first officials",
+    "name": "Transition and first officials",
+    "about": "First officials and terms, charter referendum, existing ordinances, board powers, clerk, chairman",
+    "first": 124,
+    "last": 142,
+    "sections": 17
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-provisions.md",
+    "label": "Chapter 1 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, rules of construction, severability, penalties, amendments, repeal effects",
+    "first": 145,
+    "last": 170,
+    "sections": 25
+   },
+   {
+    "key": "b2",
+    "file": "b02-commission-meeting-and-ethics-rules.md",
+    "label": "Chapter 2 (second numbering). Commission meeting and ethics rules",
+    "name": "Commission meeting and ethics rules",
+    "about": "Meeting rules, executive sessions, consent agendas, confidential information, private interests, take-home vehicles",
+    "first": 186,
+    "last": 252,
+    "sections": 60
+   },
+   {
+    "key": "b6",
+    "file": "b06-alcohol-sales-licenses.md",
+    "label": "Chapter 6 (second numbering). Alcohol sales licenses",
+    "name": "Alcohol sales licenses",
+    "about": "Alcohol licenses, worker age limits, license fees, distance rules, revocation, excise tax",
+    "first": 270,
+    "last": 357,
+    "sections": 86
+   },
+   {
+    "key": "b10",
+    "file": "b10-animal-control.md",
+    "label": "Chapter 10 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty, control board, dangerous dog classification, dog restraint, confiscation",
+    "first": 361,
+    "last": 373,
+    "sections": 12
+   },
+   {
+    "key": "b14",
+    "file": "b14-building-codes-and-inspections.md",
+    "label": "Chapter 14 (second numbering). Building codes and inspections",
+    "name": "Building codes and inspections",
+    "about": "Adopted building codes, prohibited construction, unsafe conditions, public officer, permits, fees",
+    "first": 378,
+    "last": 393,
+    "sections": 16
+   },
+   {
+    "key": "b15",
+    "file": "b15.md",
+    "label": "Chapter 15 (second numbering)",
+    "name": "",
+    "about": "Water supply, plumbing, sewage, solid waste, fire protection, insurer license taxes",
+    "first": 399,
+    "last": 424,
+    "sections": 23
+   },
+   {
+    "key": "b18",
+    "file": "b18-regional-development-authority.md",
+    "label": "Chapter 18 (second numbering). Regional development authority",
+    "name": "Regional development authority",
+    "about": "Joint regional development authority, its activation, creation and board membership",
+    "first": 428,
+    "last": 430,
+    "sections": 3
+   },
+   {
+    "key": "b22",
+    "file": "b22-municipal-court.md",
+    "label": "Chapter 22 (second numbering). Municipal court",
+    "name": "Municipal court",
+    "about": "Court fines, bail and bond posting, traffic and criminal cases, court contract",
+    "first": 434,
+    "last": 436,
+    "sections": 3
+   },
+   {
+    "key": "b24",
+    "file": "b24-emergency-management.md",
+    "label": "Chapter 24 (second numbering). Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency powers, local emergency declarations, closed areas, curfews, building repair registration, enforcement",
+    "first": 441,
+    "last": 448,
+    "sections": 8
+   },
+   {
+    "key": "b26",
+    "file": "b26-wetlands-and-flood-protection-1.md",
+    "label": "Chapter 26 (second numbering). Wetlands and flood protection (part 1 of 2)",
+    "name": "Wetlands and flood protection",
+    "about": "Wetland protection district, permits, stop-work orders, water connections, harvesting notices, bonds",
+    "part": 1,
+    "parts": 2,
+    "first": 465,
+    "last": 525,
+    "sections": 58
+   },
+   {
+    "key": "b26",
+    "file": "b26-wetlands-and-flood-protection-2.md",
+    "label": "Chapter 26 (second numbering). Wetlands and flood protection (part 2 of 2)",
+    "name": "Wetlands and flood protection",
+    "about": "Flood administrator, permits, flood standards, subdivisions, critical facilities, variances, definitions",
+    "part": 2,
+    "parts": 2,
+    "first": 526,
+    "last": 539,
+    "sections": 13
+   },
+   {
+    "key": "b27",
+    "file": "b27-emergency-services-assessment.md",
+    "label": "Chapter 27 (second numbering). Emergency services assessment",
+    "name": "Emergency services assessment",
+    "about": "Emergency services district, assessments or millage, billing, collection, severability",
+    "first": 543,
+    "last": 548,
+    "sections": 6
+   },
+   {
+    "key": "b30",
+    "file": "b30-authority-and-board-appointments.md",
+    "label": "Chapter 30 (second numbering). Authority and board appointments",
+    "name": "Authority and board appointments",
+    "about": "Authority activation, board member appointments, agreements among participants, definitions",
+    "first": 552,
+    "last": 556,
+    "sections": 5
+   },
+   {
+    "key": "b33",
+    "file": "b33-nuisances-and-public-conduct.md",
+    "label": "Chapter 33 (second numbering). Nuisances and public conduct",
+    "name": "Nuisances and public conduct",
+    "about": "Nuisance complaints, county abatement, school disturbances, begging, junk and inoperable vehicles, penalties",
+    "first": 562,
+    "last": 569,
+    "sections": 8
+   },
+   {
+    "key": "b34",
+    "file": "b34-personnel-policy.md",
+    "label": "Chapter 34 (second numbering). Personnel policy",
+    "name": "Personnel policy",
+    "about": "Drug testing, probation, attendance, dress code, grievances, layoffs, maternity leave, gifts",
+    "first": 575,
+    "last": 638,
+    "sections": 64
+   },
+   {
+    "key": "b36",
+    "file": "b36-walking-trail-rules.md",
+    "label": "Chapter 36 (second numbering). Walking trail rules",
+    "name": "Walking trail rules",
+    "about": "Trail hours, littering, glass and food bans, child supervision, no horses",
+    "first": 644,
+    "last": 644,
+    "sections": 1
+   },
+   {
+    "key": "b38",
+    "file": "b38-road-naming-and-maps.md",
+    "label": "Chapter 38 (second numbering). Road naming and maps",
+    "name": "Road naming and maps",
+    "about": "Findings and purpose, naming county roads, official road list and map",
+    "first": 649,
+    "last": 651,
+    "sections": 3
+   },
+   {
+    "key": "b42",
+    "file": "b42-solid-waste-and-littering.md",
+    "label": "Chapter 42 (second numbering). Solid waste and littering",
+    "name": "Solid waste and littering",
+    "about": "Garbage collection, wheeled containers, fees, littering, abandoned vehicles, penalties",
+    "first": 661,
+    "last": 703,
+    "sections": 38
+   },
+   {
+    "key": "b44",
+    "file": "b44-occupation-and-energy-taxes.md",
+    "label": "Chapter 44 (second numbering). Occupation and energy taxes",
+    "name": "Occupation and energy taxes",
+    "about": "Occupation tax certificates, exemptions, filing returns, penalties, energy excise tax",
+    "first": 708,
+    "last": 728,
+    "sections": 21
+   },
+   {
+    "key": "b46",
+    "file": "b46-speed-limits-and-parking.md",
+    "label": "Chapter 46 (second numbering). Speed limits and parking",
+    "name": "Speed limits and parking",
+    "about": "Speed limits and zones, heavy trucks, impound fees, no-parking rules",
+    "first": 732,
+    "last": 739,
+    "sections": 8
+   },
+   {
+    "key": "b50",
+    "file": "b50-sewers-and-land-use-1.md",
+    "label": "Chapter 50 (second numbering). Sewers and land use (part 1 of 4)",
+    "name": "Sewers and land use",
+    "about": "Sewer connections, toxic discharges, sewer bonds, violations, penalties",
+    "part": 1,
+    "parts": 4,
+    "first": 745,
+    "last": 834,
+    "sections": 81
+   },
+   {
+    "key": "b50",
+    "file": "b50-sewers-and-land-use-2.md",
+    "label": "Chapter 50 (second numbering). Sewers and land use (part 2 of 4)",
+    "name": "Sewers and land use",
+    "about": "Subdivision plats, street and block design, lot frontage, vision clearance",
+    "part": 2,
+    "parts": 4,
+    "first": 835,
+    "last": 930,
+    "sections": 76
+   },
+   {
+    "key": "b50",
+    "file": "b50-sewers-and-land-use-3.md",
+    "label": "Chapter 50 (second numbering). Sewers and land use (part 3 of 4)",
+    "name": "Sewers and land use",
+    "about": "Zoning map, permitted uses, yards, parking, mobile home parks",
+    "part": 3,
+    "parts": 4,
+    "first": 931,
+    "last": 966,
+    "sections": 36
+   },
+   {
+    "key": "b50",
+    "file": "b50-sewers-and-land-use-4.md",
+    "label": "Chapter 50 (second numbering). Sewers and land use (part 4 of 4)",
+    "name": "Sewers and land use",
+    "about": "Sign types and standards, lighting, billboards, cell towers, zoning amendments, variances",
+    "part": 4,
+    "parts": 4,
+    "first": 967,
+    "last": 1012,
+    "sections": 46
+   },
+   {
+    "key": "c15",
+    "file": "c15.md",
+    "label": "Chapter 15 (third numbering)",
+    "name": "",
+    "about": "Trial procedure, trials upon citation",
+    "first": 1013,
+    "last": 1014,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In unincorporated areas, wheeled containers may be curbside only from 7:00 p.m. the day before pickup until 7:00 a.m. on pickup day. Return them within 24 hours of collection.",
+    "sections": [
+     668,
+     666
+    ],
+    "cites": [
+     {
+      "n": 668,
+      "name": "§ 42-36",
+      "file": "b42-solid-waste-and-littering.md"
+     },
+     {
+      "n": 666,
+      "name": "§ 42-34",
+      "file": "b42-solid-waste-and-littering.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before excavating, building, moving or altering any structure. Necessary repairs that don't affect external or party walls, chimneys, stairways or height are exempt.",
+    "sections": [
+     993,
+     994
+    ],
+    "cites": [
+     {
+      "n": 993,
+      "name": "§ 11.2",
+      "file": "b50-sewers-and-land-use-4.md"
+     },
+     {
+      "n": 994,
+      "name": "§ 11.3",
+      "file": "b50-sewers-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dangerous or potentially dangerous dogs need a certificate of registration and a $20.00 yearly fee, and must be leashed outside a proper enclosure, and dangerous dogs must be muzzled.",
+    "sections": [
+     370,
+     372
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 10-57",
+      "file": "b10-animal-control.md"
+     },
+     {
+      "n": 372,
+      "name": "§ 10-59",
+      "file": "b10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or grass over 12 inches tall on residential property can be declared a nuisance when they endanger health, welfare or the good order of the community.",
+    "sections": [
+     562
+    ],
+    "cites": [
+     {
+      "n": 562,
+      "name": "§ 33-31",
+      "file": "b33-nuisances-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Unattached sheds and garages go in the rear yard, cover up to 30% of it, and sit at least 10 feet from rear and side lot lines.",
+    "sections": [
+     947,
+     538
+    ],
+    "cites": [
+     {
+      "n": 947,
+      "name": "§ 7.6",
+      "file": "b50-sewers-and-land-use-3.md"
+     },
+     {
+      "n": 538,
+      "name": "§ 26-371",
+      "file": "b26-wetlands-and-flood-protection-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences or freestanding walls in a required yard may be up to eight feet tall, but not in a public right-of-way. Retaining walls are excluded. Corner lots have sight-line limits.",
+    "sections": [
+     940,
+     942
+    ],
+    "cites": [
+     {
+      "n": 940,
+      "name": "§ 7.1.4",
+      "file": "b50-sewers-and-land-use-3.md"
+     },
+     {
+      "n": 942,
+      "name": "§ 7.2",
+      "file": "b50-sewers-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools in farm and residential zones need a lockable fence four feet tall and can't extend into a required front yard. Commercial pools need Planning Commission approval.",
+    "sections": [
+     948
+    ],
+    "cites": [
+     {
+      "n": 948,
+      "name": "§ 7.7",
+      "file": "b50-sewers-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless another penalty applies, violations can bring up to $1,000 in fines, up to 60 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     164,
+     28
+    ],
+    "cites": [
+     {
+      "n": 164,
+      "name": "§ 1-9",
+      "file": "b01-code-general-provisions.md"
+     },
+     {
+      "n": 28,
+      "name": "Ordinance no. o-23-2006",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews apply only during a declared emergency, when the chairman sets hours. They apply to all persons, with exemptions for essential workers and people restoring order on their own property.",
+    "sections": [
+     447
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 24-36",
+      "file": "b24-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A public officer can investigate and order repair, closing or demolition of unfit, vacant or dilapidated buildings. Demolition needs repair costs above half the property's value.",
+    "sections": [
+     389,
+     388
+    ],
+    "cites": [
+     {
+      "n": 389,
+      "name": "§ 14-54",
+      "file": "b14-building-codes-and-inspections.md"
+     },
+     {
+      "n": 388,
+      "name": "§ 14-53",
+      "file": "b14-building-codes-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle left in one place over 72 hours is abandoned. A vehicle is inoperable if it can't be driven lawfully on public roads or moved under its own power.",
+    "sections": [
+     568
+    ],
+    "cites": [
+     {
+      "n": 568,
+      "name": "§ 33-37",
+      "file": "b33-nuisances-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unusual noise that is detrimental or annoying to the public can be declared a nuisance, including loud music around churches or multiple-family complexes.",
+    "sections": [
+     562
+    ],
+    "cites": [
+     {
+      "n": 562,
+      "name": "§ 33-31",
+      "file": "b33-nuisances-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of solid waste is prohibited.",
+    "sections": [
+     409
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 15-41",
+      "file": "b15.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog is one that, per an appropriate authority's records, inflicts a severe injury on a person without provocation after March 31, 1989.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "§ 10-51",
+      "file": "b10-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The building code: the CABO One- and Two-Family Dwellings Code is named in Section 7.8, and its text is not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 1,
+   "fences": 2,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 17,
+   "traffic": 11,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 51,
+   "zoning": 154,
+   "housing-and-rentals": 22,
+   "nuisances": 20,
+   "home-business": 2,
+   "business-licenses": 34,
+   "alcohol-and-tobacco": 93,
+   "fire-and-fireworks": 4,
+   "signs": 28,
+   "utilities": 95,
+   "taxes-and-fees": 70,
+   "parks-and-public-property": 4,
+   "public-offenses": 9,
+   "health": 43,
+   "emergencies": 38,
+   "enforcement": 80,
+   "government": 321
+  }
+ }
+}

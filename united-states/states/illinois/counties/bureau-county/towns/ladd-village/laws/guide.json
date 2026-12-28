@@ -1,0 +1,615 @@
+{
+ "us-il-ladd-village/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 772,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, title list, statutory references, sections",
+    "first": 57,
+    "last": 78,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Clerk as custodian, sidewalk grade intent, violation penalties, procedure",
+    "first": 81,
+    "last": 90,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02-village-officers-and-employees-1.md",
+    "label": "Title 2. Village officers and employees (part 1 of 2)",
+    "name": "Village officers and employees",
+    "about": "Officer duties, board meetings, police force, street commissioner, vacation and compensatory time",
+    "part": 1,
+    "parts": 2,
+    "first": 95,
+    "last": 207,
+    "sections": 95
+   },
+   {
+    "key": "2",
+    "file": "02-village-officers-and-employees-2.md",
+    "label": "Title 2. Village officers and employees (part 2 of 2)",
+    "name": "Village officers and employees",
+    "about": "Wage rates, payroll, probation, sexual harassment policy, internet and photocopy use, sick pay",
+    "part": 2,
+    "parts": 2,
+    "first": 209,
+    "last": 276,
+    "sections": 57
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-and-garbage-collection.md",
+    "label": "Title 3. Taxes and garbage collection",
+    "name": "Taxes and garbage collection",
+    "about": "Retailers' occupation tax, automobile renting tax, grocery tax, garbage pickup, bag limits",
+    "first": 280,
+    "last": 327,
+    "sections": 32
+   },
+   {
+    "key": "5",
+    "file": "05-licenses-raffles-and-contractors.md",
+    "label": "Title 5. Licenses, raffles and contractors",
+    "name": "Licenses, raffles and contractors",
+    "about": "Liquor license fees and terms, raffle licenses and conduct, contractor licenses, refunds",
+    "first": 334,
+    "last": 403,
+    "sections": 57
+   },
+   {
+    "key": "6",
+    "file": "06-dogs-and-animals.md",
+    "label": "Title 6. Dogs and animals",
+    "name": "Dogs and animals",
+    "about": "Dog license fees, vicious dogs, noisy dogs, prohibited animals, household pets",
+    "first": 406,
+    "last": 421,
+    "sections": 15
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-vehicles-and-fireworks.md",
+    "label": "Title 8. Nuisances, vehicles and fireworks",
+    "name": "Nuisances, vehicles and fireworks",
+    "about": "Abandoned vehicles, nuisance abatement, weed liens, synthetic cannabis, fireworks sales",
+    "first": 425,
+    "last": 469,
+    "sections": 31
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-curfew.md",
+    "label": "Title 9. Public conduct and curfew",
+    "name": "Public conduct and curfew",
+    "about": "Curfew, bows and arrows, urination, disorderly conduct, public camping, campsite removal",
+    "first": 472,
+    "last": 505,
+    "sections": 24
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Stop signs, Main Street parking, skateboards, towing, abandoned vehicles, impoundment",
+    "first": 509,
+    "last": 573,
+    "sections": 52
+   },
+   {
+    "key": "12",
+    "file": "12-sidewalks-and-street-cleanup.md",
+    "label": "Title 12. Sidewalks and street cleanup",
+    "name": "Sidewalks and street cleanup",
+    "about": "Sidewalk repair and grade, garbage in streets and alleys, deposit restrictions, penalties",
+    "first": 577,
+    "last": 589,
+    "sections": 9
+   },
+   {
+    "key": "13",
+    "file": "13-utility-services-and-rights-of-way-1.md",
+    "label": "Title 13. Utility services and rights-of-way (part 1 of 3)",
+    "name": "Utility services and rights-of-way",
+    "about": "Water service applications, meters, water rates, debt service charge, liens, cross-connection control",
+    "part": 1,
+    "parts": 3,
+    "first": 593,
+    "last": 692,
+    "sections": 83
+   },
+   {
+    "key": "13",
+    "file": "13-utility-services-and-rights-of-way-2.md",
+    "label": "Title 13. Utility services and rights-of-way (part 2 of 3)",
+    "name": "Utility services and rights-of-way",
+    "about": "Sewer connections, storm sewer fee, sewer discharge rules, electric rates, gas utility",
+    "part": 2,
+    "parts": 3,
+    "first": 700,
+    "last": 825,
+    "sections": 111
+   },
+   {
+    "key": "13",
+    "file": "13-utility-services-and-rights-of-way-3.md",
+    "label": "Title 13. Utility services and rights-of-way (part 3 of 3)",
+    "name": "Utility services and rights-of-way",
+    "about": "Right-of-way utility permits, annual registration, traffic control, construction methods, indemnification, security",
+    "part": 3,
+    "parts": 3,
+    "first": 827,
+    "last": 877,
+    "sections": 47
+   },
+   {
+    "key": "14",
+    "file": "14-wireless-facilities.md",
+    "label": "Title 14. Wireless facilities",
+    "name": "Wireless facilities",
+    "about": "Wireless facility permits, collocation, application fees, annual rates, abandonment, insurance",
+    "first": 880,
+    "last": 902,
+    "sections": 15
+   },
+   {
+    "key": "15",
+    "file": "15-building-maintenance-and-floodplains.md",
+    "label": "Title 15. Building maintenance and floodplains",
+    "name": "Building maintenance and floodplains",
+    "about": "Building maintenance, demolition liens, moving buildings, floodplain permits, variances, water supply",
+    "first": 905,
+    "last": 946,
+    "sections": 36
+   },
+   {
+    "key": "16",
+    "file": "16-subdivision-regulations.md",
+    "label": "Title 16. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Alley requirements, subdivider agreements, park and school sites, compliance",
+    "first": 949,
+    "last": 968,
+    "sections": 11
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-1.md",
+    "label": "Title 17. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, parking, planned developments, signs, service stations, shipping containers",
+    "part": 1,
+    "parts": 2,
+    "first": 974,
+    "last": 1040,
+    "sections": 52
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-land-use-2.md",
+    "label": "Title 17. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Highway access, manufacturing signs, planned development procedure, zoning board, amendments, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1043,
+    "last": 1091,
+    "sections": 35
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Ladd bans keeping chickens, ducks, turkeys, geese, guinea fowl or similar fowl anywhere within village limits.",
+    "sections": [
+     418
+    ],
+    "cites": [
+     {
+      "n": 418,
+      "name": "§ 6.24.020",
+      "file": "06-dogs-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must have the village dog tax paid and a valid license tag on their collar. Unlicensed dogs running at large are a public nuisance and may be destroyed.",
+    "sections": [
+     408,
+     411
+    ],
+    "cites": [
+     {
+      "n": 408,
+      "name": "§ 6.04.030",
+      "file": "06-dogs-and-animals.md"
+     },
+     {
+      "n": 411,
+      "name": "Vicious and dangerous dogs",
+      "file": "06-dogs-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping any vicious dog in the village is barred. A dangerous dog can seriously injure or kill people, or unprovoked chases or approaches someone menacingly.",
+    "sections": [
+     411
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "Vicious and dangerous dogs",
+      "file": "06-dogs-and-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over eight inches are a nuisance anywhere in the village. Trees, bushes, flowers and other ornamental plants are exempt.",
+    "sections": [
+     438
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "§ 8.20.020",
+      "file": "08-nuisances-vehicles-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or garbage is banned. Leaves and yard waste from your lot may burn 8 a.m. to 6 p.m. on Tuesdays, Thursdays and Saturdays, 20 feet from any structure.",
+    "sections": [
+     449
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 8.28.010",
+      "file": "08-nuisances-vehicles-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Empty campers, motorhomes, boats and trailers may not park on village streets, alleys or rights-of-way at any time. Lived-in motorhomes may park in authorized areas seven days a month.",
+    "sections": [
+     1043
+    ],
+    "cites": [
+     {
+      "n": 1043,
+      "name": "§ 17.64.140",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable vehicles in public view are a nuisance, removable 72 hours after a tow sticker on public land or 7 days on private land. Historic cars over 25 years are exempt.",
+    "sections": [
+     561
+    ],
+    "cites": [
+     {
+      "n": 561,
+      "name": "§ 10.40.050",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Any structure, including every shed, needs a village building permit before it is built, moved or altered. Fences and walls need one too. Permits expire in six months without substantial work.",
+    "sections": [
+     1061,
+     1032,
+     1063
+    ],
+    "cites": [
+     {
+      "n": 1061,
+      "name": "§ 17.84.010",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1032,
+      "name": "§ 17.58.010",
+      "file": "17-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 1063,
+      "name": "§ 17.84.030",
+      "file": "17-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, fences may not go in the front or corner-side yard. Side and rear fences may be up to 6 feet, fully opaque. Fences need a village building permit.",
+    "sections": [
+     1034,
+     1032
+    ],
+    "cites": [
+     {
+      "n": 1034,
+      "name": "§ 17.58.030",
+      "file": "17-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 1032,
+      "name": "§ 17.58.010",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Any shed, attached to the ground or not, needs a village building permit. In the agricultural district, private garages and greenhouses are allowed accessory uses.",
+    "sections": [
+     1061,
+     990
+    ],
+    "cites": [
+     {
+      "n": 1061,
+      "name": "§ 17.84.010",
+      "file": "17-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 990,
+      "name": "§ 17.20.030",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage, ashes, manure and rubbish must go in the receptacles provided, never on sidewalks, streets, alleys or parks. Receptacles sit outside at ground level, accessible.",
+    "sections": [
+     431
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "§ 8.08.010",
+      "file": "08-nuisances-vehicles-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Snow and ice from private property may not be pushed onto sidewalks, streets, alleys or fire hydrants. Snow windrowed by village street cleaning is allowed.",
+    "sections": [
+     588
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 12.12.020",
+      "file": "12-sidewalks-and-street-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicles making unusually loud or unnecessary noise are unlawful. Horns may sound only to warn of impending danger.",
+    "sections": [
+     544
+    ],
+    "cites": [
+     {
+      "n": 544,
+      "name": "§ 10.24.160",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In the agricultural district, a professional home office is allowed in a single-family home if incidental to the dwelling and used only by a resident.",
+    "sections": [
+     990
+    ],
+    "cites": [
+     {
+      "n": 990,
+      "name": "§ 17.20.030",
+      "file": "17-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, peddlers and transient merchants need a village license: a $50 application fee, valid 14 days. Sales hours are 9 a.m. to 5 p.m., Monday through Saturday.",
+    "sections": [
+     370,
+     369
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 5.28.040",
+      "file": "05-licenses-raffles-and-contractors.md"
+     },
+     {
+      "n": 369,
+      "name": "Sections",
+      "file": "05-licenses-raffles-and-contractors.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Section 9.04.010 sets a curfew. Parents may not knowingly let someone in their custody break it. The village president may order an emergency curfew.",
+    "sections": [
+     173,
+     473
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 2.52.030",
+      "file": "02-village-officers-and-employees-1.md"
+     },
+     {
+      "n": 473,
+      "name": "§ 9.04.020",
+      "file": "09-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Public camping is banned at all times on sidewalks, streets, parks, benches and under bridges. Sleeping in a vehicle parked overnight in the village is also banned.",
+    "sections": [
+     501
+    ],
+    "cites": [
+     {
+      "n": 501,
+      "name": "§ 9.24.050",
+      "file": "09-public-conduct-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The superintendent of public works may demolish or repair dangerous or abandoned buildings. Owners get notice to make them safe or start demolition within 15 days.",
+    "sections": [
+     913,
+     914
+    ],
+    "cites": [
+     {
+      "n": 913,
+      "name": "§ 15.16.090",
+      "file": "15-building-maintenance-and-floodplains.md"
+     },
+     {
+      "n": 914,
+      "name": "§ 15.16.030",
+      "file": "15-building-maintenance-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are misdemeanors: a $25 to $500 fine, up to six months jail, or both, each day a separate offense. Some first or second charges settle for $25 to $50 within five business days.",
+    "sections": [
+     89,
+     90
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "§ 1.16.010",
+      "file": "01-general-provisions.md"
+     },
+     {
+      "n": 90,
+      "name": "§ 1.16.020",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling or setting off fireworks is banned, except supervised public displays the village board approves. Sparklers and toy caps are not fireworks.",
+    "sections": [
+     547,
+     550
+    ],
+    "cites": [
+     {
+      "n": 547,
+      "name": "§ 10.32.010",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 550,
+      "name": "§ 10.36.010",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The Illinois Vehicle Code (625 ILCS 5/1-100 et seq.), adopted in full for traffic rules by § 10.04.005."
+  ],
+  "topics": {
+   "pets-and-animals": 14,
+   "yards-and-weeds": 11,
+   "fences": 9,
+   "noise": 2,
+   "trash-and-burning": 19,
+   "parking-and-vehicles": 36,
+   "traffic": 26,
+   "streets-and-sidewalks": 61,
+   "building-and-permits": 37,
+   "zoning": 87,
+   "housing-and-rentals": 14,
+   "nuisances": 25,
+   "home-business": 4,
+   "business-licenses": 40,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 9,
+   "signs": 8,
+   "utilities": 224,
+   "taxes-and-fees": 83,
+   "parks-and-public-property": 7,
+   "public-offenses": 44,
+   "health": 25,
+   "emergencies": 25,
+   "enforcement": 89,
+   "government": 205
+  }
+ }
+}

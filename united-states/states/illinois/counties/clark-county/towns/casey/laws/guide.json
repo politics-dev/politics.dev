@@ -1,0 +1,539 @@
+{
+ "us-il-casey/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 589,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How the code is organized, titles, sections, statutory references",
+    "first": 55,
+    "last": 74,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "General penalties, continuing violations, nuisances, definitions, ordinance procedure, right of entry",
+    "first": 75,
+    "last": 83,
+    "sections": 5
+   },
+   {
+    "key": "2",
+    "file": "02-city-council-and-officers.md",
+    "label": "Title 2. City council and officers",
+    "name": "City council and officers",
+    "about": "Council meetings, officers, emergency rules, enterprise zone, police fees",
+    "first": 85,
+    "last": 183,
+    "sections": 75
+   },
+   {
+    "key": "3",
+    "file": "03-money-taxes-and-bids.md",
+    "label": "Title 3. Money, taxes and bids",
+    "name": "Money, taxes and bids",
+    "about": "Borrowing, business grants, cannabis and car-rental taxes, bids, investments",
+    "first": 184,
+    "last": 243,
+    "sections": 46
+   },
+   {
+    "key": "4",
+    "file": "04-drug-and-alcohol-testing.md",
+    "label": "Title 4. Drug and alcohol testing",
+    "name": "Drug and alcohol testing",
+    "about": "Employee drug and alcohol testing, collection sites, medical review, return-to-work, laboratories, definitions",
+    "first": 246,
+    "last": 271,
+    "sections": 25
+   },
+   {
+    "key": "5",
+    "file": "05-liquor-and-adult-businesses-1.md",
+    "label": "Title 5. Liquor and adult businesses (part 1 of 2)",
+    "name": "Liquor and adult businesses",
+    "about": "Liquor license application, fees, revocation, hours, minors, premises views, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 275,
+    "last": 339,
+    "sections": 56
+   },
+   {
+    "key": "5",
+    "file": "05-liquor-and-adult-businesses-2.md",
+    "label": "Title 5. Liquor and adult businesses (part 2 of 2)",
+    "name": "Liquor and adult businesses",
+    "about": "Adult businesses, escort agencies, tattoo shops, gambling, mobile food vendor permits",
+    "part": 2,
+    "parts": 2,
+    "first": 340,
+    "last": 388,
+    "sections": 39
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog registration, barking animals, dangerous animals, rabies shots, impoundment, cruelty",
+    "first": 391,
+    "last": 422,
+    "sections": 29
+   },
+   {
+    "key": "8",
+    "file": "08-garbage-sidewalks-and-trees.md",
+    "label": "Title 8. Garbage, sidewalks and trees",
+    "name": "Garbage, sidewalks and trees",
+    "about": "Garbage charges, burning, sidewalk upkeep, demolition duties, liens, tree commission",
+    "first": 426,
+    "last": 530,
+    "sections": 95
+   },
+   {
+    "key": "9",
+    "file": "09-public-peace-and-conduct.md",
+    "label": "Title 9. Public peace and conduct",
+    "name": "Public peace and conduct",
+    "about": "False alarms, assault, battery, public intoxication, indecent exposure, alcohol and cannabis, paraphernalia",
+    "first": 537,
+    "last": 586,
+    "sections": 27
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking zones, street cleaning, weight and speed limits, towing, unclaimed vehicles",
+    "first": 589,
+    "last": 666,
+    "sections": 59
+   },
+   {
+    "key": "12",
+    "file": "12-street-work-and-utility-permits.md",
+    "label": "Title 12. Street work and utility permits",
+    "name": "Street work and utility permits",
+    "about": "Utility permits, pavement cuts, location records, monuments, permit fees",
+    "first": 670,
+    "last": 685,
+    "sections": 13
+   },
+   {
+    "key": "13",
+    "file": "13-utility-rates-and-billing-1.md",
+    "label": "Title 13. Utility rates and billing (part 1 of 2)",
+    "name": "Utility rates and billing",
+    "about": "Utility rates, disconnection for unpaid bills, deposits, natural gas rates, private sewage",
+    "part": 1,
+    "parts": 2,
+    "first": 688,
+    "last": 771,
+    "sections": 60
+   },
+   {
+    "key": "13",
+    "file": "13-utility-rates-and-billing-2.md",
+    "label": "Title 13. Utility rates and billing (part 2 of 2)",
+    "name": "Utility rates and billing",
+    "about": "Wastewater charges, industrial cost recovery, contamination cleanup, utility tax",
+    "part": 2,
+    "parts": 2,
+    "first": 772,
+    "last": 793,
+    "sections": 17
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-flood-rules.md",
+    "label": "Title 15. Building and flood rules",
+    "name": "Building and flood rules",
+    "about": "Building permits, mobile home parks, flood permits, water supply, variances, penalties",
+    "first": 797,
+    "last": 846,
+    "sections": 39
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register my dog?",
+    "a": "Yes. Each dog owner must register every dog four months or older with the city police chief, unless the dog is temporarily at a vet hospital, animal care facility or humane society.",
+    "sections": [
+     400,
+     414
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 6.01.085",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 414,
+      "name": "§ 6.02.080",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping fowl, including chickens, within city limits is listed as a nuisance. Horses, cattle, hogs, sheep and other livestock are listed too.",
+    "sections": [
+     508
+    ],
+    "cites": [
+     {
+      "n": 508,
+      "name": "§ 8.28.030",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making loud or unusual noise or a disturbance that annoys others is unlawful disorderly conduct. Allowing it on property you control is covered too.",
+    "sections": [
+     567
+    ],
+    "cites": [
+     {
+      "n": 567,
+      "name": "§ 9.40.010",
+      "file": "09-public-peace-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle may not sit on your property over 14 days unless it is in a garage. After city notice, remove it within 7 days. Each day counts as a separate offense.",
+    "sections": [
+     452,
+     453
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 8.08.180",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     },
+     {
+      "n": 453,
+      "name": "§ 8.08.190",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, trailers, and commercial or recreational vehicles may not park on city streets or public lots over 24 hours. They must show current state plates.",
+    "sections": [
+     666
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 10.48.010",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Waste containers may sit out only from 6 p.m. the day before collection until 10 a.m. the day after. They need tight lids and should be hidden from view where possible.",
+    "sections": [
+     457
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 8.12.020",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Dry leaves may burn on a driveway or mesh burner. Dry paper may burn in an approved incinerator, done by 9 p.m. Burning rubber or tires is unlawful.",
+    "sections": [
+     464
+    ],
+    "cites": [
+     {
+      "n": 464,
+      "name": "§ 8.12.090",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be sold or set off in the city. Displays need a fire chief's permit, applied for 15 days ahead, with a consumer operator and $1 million insurance.",
+    "sections": [
+     484,
+     487
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "§ 8.20.010",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     },
+     {
+      "n": 487,
+      "name": "§ 8.20.025",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow over six inches anywhere in the city. Trees, bushes, flowers and ornamental plants are exempt.",
+    "sections": [
+     475
+    ],
+    "cites": [
+     {
+      "n": 475,
+      "name": "§ 8.16.020",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and UTVs may drive on city streets with a permit, renewed each May 1 for $50 (since September 2020). Not allowed on U.S. 40, U.S. 49 or sidewalks.",
+    "sections": [
+     625,
+     637
+    ],
+    "cites": [
+     {
+      "n": 625,
+      "name": "§ 10.34.002",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 637,
+      "name": "§ 10.34.014",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Within the city's fire limits, a written permit is required before building, enlarging, altering, removing or demolishing any building or structure.",
+    "sections": [
+     804
+    ],
+    "cites": [
+     {
+      "n": 804,
+      "name": "§ 15.12.020",
+      "file": "15-building-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named. A dog becomes a found vicious dog after a written finding or circuit court order, and must then stay in an enclosure, with exceptions.",
+    "sections": [
+     417
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "§ 6.03.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A garage sale may run no more than three consecutive days, 8 a.m. to 6 p.m., and needs a lawfully issued permit. No signs on public right-of-way or loudspeakers.",
+    "sections": [
+     361,
+     360
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 5.40.040",
+      "file": "05-liquor-and-adult-businesses-2.md"
+     },
+     {
+      "n": 360,
+      "name": "§ 5.40.030",
+      "file": "05-liquor-and-adult-businesses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Ringing doorbells or knocking to solicit before 9 a.m. or after 5 p.m. is unlawful. Registered solicitors must carry their certificate while soliciting.",
+    "sections": [
+     318,
+     314
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 5.12.050",
+      "file": "05-liquor-and-adult-businesses-1.md"
+     },
+     {
+      "n": 314,
+      "name": "§ 5.12.010",
+      "file": "05-liquor-and-adult-businesses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After notice, a dangerous, unsafe, abandoned or unfit building's owner has 15 days to repair, demolish, enclose it or remove debris. Keeping it after that is unlawful.",
+    "sections": [
+     497,
+     496
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 8.24.050",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     },
+     {
+      "n": 496,
+      "name": "§ 8.24.040",
+      "file": "08-garbage-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Campers, RVs and boats may not be used as a dwelling or occupied on private property over 48 hours, except as a temporary construction office with a building permit.",
+    "sections": [
+     666
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 10.48.010",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At adult-use cannabis dispensaries, smoking or consuming cannabis is banned inside and on the property, and a posted sign must say so.",
+    "sections": [
+     278
+    ],
+    "cites": [
+     {
+      "n": 278,
+      "name": "§ 5.05.040",
+      "file": "05-liquor-and-adult-businesses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only after the mayor declares a local state of emergency, for the areas and hours he sets. It is a general curfew, not limited to minors.",
+    "sections": [
+     166
+    ],
+    "cites": [
+     {
+      "n": 166,
+      "name": "§ 2.52.130",
+      "file": "02-city-council-and-officers.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code is a misdemeanor: a fine of $50 to $750, up to six months in jail, or both. Each day of a continuing violation counts separately. Some sections set their own fines.",
+    "sections": [
+     75
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "§ 1.01.090",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "snow",
+   "sheds",
+   "pools",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "Electrical wiring: the National Electrical Code and National Electrical Safety Code, adopted by § 15.04.010.",
+   "Gas piping: the Natural Fuels Gas Code, adopted by § 15.08.010.",
+   "Mobile home parks: the Illinois Department of Public Health rules, adopted by § 15.16.060."
+  ],
+  "topics": {
+   "pets-and-animals": 30,
+   "yards-and-weeds": 18,
+   "fences": 3,
+   "noise": 5,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 45,
+   "traffic": 50,
+   "streets-and-sidewalks": 24,
+   "building-and-permits": 24,
+   "zoning": 20,
+   "housing-and-rentals": 21,
+   "nuisances": 28,
+   "home-business": 5,
+   "business-licenses": 70,
+   "alcohol-and-tobacco": 48,
+   "fire-and-fireworks": 18,
+   "signs": 1,
+   "utilities": 87,
+   "taxes-and-fees": 65,
+   "parks-and-public-property": 3,
+   "public-offenses": 51,
+   "health": 43,
+   "emergencies": 28,
+   "enforcement": 58,
+   "government": 155
+  }
+ }
+}

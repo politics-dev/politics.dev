@@ -1,0 +1,822 @@
+{
+ "us-fl-citrus-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1551,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system and ordinance adoption",
+    "first": 51,
+    "last": 57,
+    "sections": 2
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-and-finance.md",
+    "label": "Chapter 2. County administration and finance",
+    "name": "County administration and finance",
+    "about": "Commission pay and travel, community projects, borrowing, taxes, contracts, financial reports",
+    "first": 80,
+    "last": 116,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Special restaurant alcohol licenses, overriding county and state license limits",
+    "first": 118,
+    "last": 118,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-fishing-rules.md",
+    "label": "Chapter 10. Fishing rules",
+    "name": "Fishing rules",
+    "about": "Fishing license surcharge, commercial fishing, resident fishing rules",
+    "first": 124,
+    "last": 126,
+    "sections": 3
+   },
+   {
+    "key": "18",
+    "file": "18-special-assessments.md",
+    "label": "Chapter 18. Special assessments",
+    "name": "Special assessments",
+    "about": "Special assessment powers, improvement methods, road access for work",
+    "first": 132,
+    "last": 137,
+    "sections": 6
+   },
+   {
+    "key": "22",
+    "file": "22-special-district.md",
+    "label": "Chapter 22. Special district",
+    "name": "Special district",
+    "about": "District creation, board elections, bonds, property taxes, special assessments",
+    "first": 144,
+    "last": 177,
+    "sections": 34
+   },
+   {
+    "key": "26",
+    "file": "26-boating-and-waterways.md",
+    "label": "Chapter 26. Boating and waterways",
+    "name": "Boating and waterways",
+    "about": "Boat speed limits, water activity zones, waterway signs, enforcement",
+    "first": 187,
+    "last": 197,
+    "sections": 11
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, construction rules, amendments, severability, continuing ordinances",
+    "first": 201,
+    "last": 221,
+    "sections": 15
+   },
+   {
+    "key": "b2",
+    "file": "b02-meetings-ethics-and-lobbying.md",
+    "label": "Chapter 2 (second numbering). Meetings, ethics and lobbying",
+    "name": "Meetings, ethics and lobbying",
+    "about": "Commission meeting rules, lobbyist registration, workplace harassment, local preference",
+    "first": 231,
+    "last": 304,
+    "sections": 72
+   },
+   {
+    "key": "b6",
+    "file": "b06-alcohol-licenses.md",
+    "label": "Chapter 6 (second numbering). Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol license limits, hours of sale, public drinking, nuisance bars",
+    "first": 307,
+    "last": 313,
+    "sections": 7
+   },
+   {
+    "key": "b10",
+    "file": "b10-adult-entertainment-licenses.md",
+    "label": "Chapter 10 (second numbering). Adult entertainment licenses",
+    "name": "Adult entertainment licenses",
+    "about": "Adult business and massage licenses, distance limits, minors, prohibited activities, fees",
+    "first": 330,
+    "last": 401,
+    "sections": 71
+   },
+   {
+    "key": "b14",
+    "file": "b14-animal-control.md",
+    "label": "Chapter 14 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Impoundment, dangerous dogs, tethering limits, pet sales health rules, shelter euthanasia",
+    "first": 407,
+    "last": 472,
+    "sections": 64
+   },
+   {
+    "key": "b16",
+    "file": "b16-economic-development-incentives.md",
+    "label": "Chapter 16 (second numbering). Economic development incentives",
+    "name": "Economic development incentives",
+    "about": "Economic development incentive programs, applications, incentive agreements",
+    "first": 476,
+    "last": 480,
+    "sections": 5
+   },
+   {
+    "key": "b18",
+    "file": "b18-building-and-floodplain-rules-1.md",
+    "label": "Chapter 18 (second numbering). Building and floodplain rules (part 1 of 3)",
+    "name": "Building and floodplain rules",
+    "about": "Building code adoption, contractor licensing, citations, special master hearings, fines",
+    "part": 1,
+    "parts": 3,
+    "first": 490,
+    "last": 531,
+    "sections": 35
+   },
+   {
+    "key": "b18",
+    "file": "b18-building-and-floodplain-rules-2.md",
+    "label": "Chapter 18 (second numbering). Building and floodplain rules (part 2 of 3)",
+    "name": "Building and floodplain rules",
+    "about": "Local housing trust fund, affordable housing committee, design-build selection, floodplain administrator",
+    "part": 2,
+    "parts": 3,
+    "first": 532,
+    "last": 561,
+    "sections": 29
+   },
+   {
+    "key": "b18",
+    "file": "b18-building-and-floodplain-rules-3.md",
+    "label": "Chapter 18 (second numbering). Building and floodplain rules (part 3 of 3)",
+    "name": "Building and floodplain rules",
+    "about": "Post-disaster recovery and redevelopment, debris clearance, damage policy, moratoriums, inspections",
+    "part": 3,
+    "parts": 3,
+    "first": 562,
+    "last": 596,
+    "sections": 32
+   },
+   {
+    "key": "b19",
+    "file": "b19-abandoned-property-registration.md",
+    "label": "Chapter 19 (second numbering). Abandoned property registration",
+    "name": "Abandoned property registration",
+    "about": "Abandoned and vacant property registration, mortgagee duties, fines, liens, security requirements",
+    "first": 604,
+    "last": 649,
+    "sections": 44
+   },
+   {
+    "key": "b20",
+    "file": "b20-nuisance-abatement.md",
+    "label": "Chapter 20 (second numbering). Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance enforcement, abandoned vehicle towing, demolitions, solid waste removal, fines and costs",
+    "first": 658,
+    "last": 698,
+    "sections": 38
+   },
+   {
+    "key": "b21",
+    "file": "b21-noise-control.md",
+    "label": "Chapter 21 (second numbering). Noise control",
+    "name": "Noise control",
+    "about": "Noise limits, measurement, vehicle noise, mining noise, variances, penalties",
+    "first": 704,
+    "last": 731,
+    "sections": 25
+   },
+   {
+    "key": "b22",
+    "file": "b22-permits-alarms-and-secondhand-goods.md",
+    "label": "Chapter 22 (second numbering). Permits, alarms and secondhand goods",
+    "name": "Permits, alarms and secondhand goods",
+    "about": "Fortuneteller and security permits, false alarms, secondhand goods records, holding periods",
+    "first": 740,
+    "last": 809,
+    "sections": 70
+   },
+   {
+    "key": "b26",
+    "file": "b26-cable-television-franchise.md",
+    "label": "Chapter 26 (second numbering). Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Cable franchise terms, subscriber rates, service standards, complaints, access channels, forfeiture",
+    "first": 811,
+    "last": 848,
+    "sections": 38
+   },
+   {
+    "key": "b30",
+    "file": "b30-emergency-management.md",
+    "label": "Chapter 30 (second numbering). Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency declarations, curfews, price gouging, debris clearance, hazardous tree removal",
+    "first": 853,
+    "last": 874,
+    "sections": 22
+   },
+   {
+    "key": "b34",
+    "file": "b34-court-costs-and-surcharges.md",
+    "label": "Chapter 34 (second numbering). Court costs and surcharges",
+    "name": "Court costs and surcharges",
+    "about": "Teen court funding, driver education surcharge, criminal and traffic court costs",
+    "first": 883,
+    "last": 888,
+    "sections": 6
+   },
+   {
+    "key": "b38",
+    "file": "b38-e-911-and-ambulance-service.md",
+    "label": "Chapter 38 (second numbering). E-911 and ambulance service",
+    "name": "E-911 and ambulance service",
+    "about": "E-911 fee, addressing system, building numbers, ambulance permits and transport fees",
+    "first": 892,
+    "last": 903,
+    "sections": 11
+   },
+   {
+    "key": "b42",
+    "file": "b42-environment-and-wastewater.md",
+    "label": "Chapter 42 (second numbering). Environment and wastewater",
+    "name": "Environment and wastewater",
+    "about": "Septic and sewer rules, septage permits, hazardous response costs, mandatory connections",
+    "first": 912,
+    "last": 974,
+    "sections": 61
+   },
+   {
+    "key": "b46",
+    "file": "b46-fire-prevention-code.md",
+    "label": "Chapter 46 (second numbering). Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire code adoption, hydrant access, fire flow designs, false alarms, permit fees",
+    "first": 979,
+    "last": 996,
+    "sections": 18
+   },
+   {
+    "key": "b50",
+    "file": "b50-fair-housing.md",
+    "label": "Chapter 50 (second numbering). Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination in sales, rentals, financing, brokerage, complaints, hearings",
+    "first": 1001,
+    "last": 1015,
+    "sections": 14
+   },
+   {
+    "key": "b54",
+    "file": "b54-transportation-and-park-fees.md",
+    "label": "Chapter 54 (second numbering). Transportation and park fees",
+    "name": "Transportation and park fees",
+    "about": "Transportation and park fee credits, individual assessments, use of funds, refunds",
+    "first": 1019,
+    "last": 1034,
+    "sections": 16
+   },
+   {
+    "key": "b56",
+    "file": "b56-traffic-concurrency.md",
+    "label": "Chapter 56 (second numbering). Traffic concurrency",
+    "name": "Traffic concurrency",
+    "about": "Transportation concurrency mitigation, procedures, applicability",
+    "first": 1038,
+    "last": 1043,
+    "sections": 6
+   },
+   {
+    "key": "b58",
+    "file": "b58-jail-and-courthouse-security.md",
+    "label": "Chapter 58 (second numbering). Jail and courthouse security",
+    "name": "Jail and courthouse security",
+    "about": "Private jail operation, correctional standards, courthouse search and weapons rules, solicitation penalties",
+    "first": 1049,
+    "last": 1066,
+    "sections": 18
+   },
+   {
+    "key": "b62",
+    "file": "b62-public-library.md",
+    "label": "Chapter 62 (second numbering). Public library",
+    "name": "Public library",
+    "about": "Library committee, donations held in trust, library employee pay",
+    "first": 1070,
+    "last": 1072,
+    "sections": 3
+   },
+   {
+    "key": "b64",
+    "file": "b64-manatee-protection.md",
+    "label": "Chapter 64 (second numbering). Manatee protection",
+    "name": "Manatee protection",
+    "about": "Manatee protection zones, enforcement, exemptions, definitions",
+    "first": 1075,
+    "last": 1081,
+    "sections": 7
+   },
+   {
+    "key": "b66",
+    "file": "b66-water-conservation-and-fertilizer.md",
+    "label": "Chapter 66 (second numbering). Water conservation and fertilizer",
+    "name": "Water conservation and fertilizer",
+    "about": "Water use permits, year-round conservation, fertilizer-free zones, commercial applicator licenses, mining water",
+    "first": 1091,
+    "last": 1130,
+    "sections": 38
+   },
+   {
+    "key": "b70",
+    "file": "b70-sex-offender-residency.md",
+    "label": "Chapter 70 (second numbering). Sex offender residency",
+    "name": "Sex offender residency",
+    "about": "Sex offender residence limits, distance rules, exceptions, decals, penalties",
+    "first": 1137,
+    "last": 1149,
+    "sections": 13
+   },
+   {
+    "key": "b74",
+    "file": "b74-parks-and-waterways.md",
+    "label": "Chapter 74 (second numbering). Parks and waterways",
+    "name": "Parks and waterways",
+    "about": "Park permits, alcohol and animal rules, closing hours, rubbish, waterway activity limits",
+    "first": 1157,
+    "last": 1183,
+    "sections": 17
+   },
+   {
+    "key": "b82",
+    "file": "b82-solid-waste-collection.md",
+    "label": "Chapter 82 (second numbering). Solid waste collection",
+    "name": "Solid waste collection",
+    "about": "Garbage collector franchises, residential and commercial pickup, hazardous waste bans, mandatory collection",
+    "first": 1189,
+    "last": 1223,
+    "sections": 32
+   },
+   {
+    "key": "b86",
+    "file": "b86-special-assessments.md",
+    "label": "Chapter 86 (second numbering). Special assessments",
+    "name": "Special assessments",
+    "about": "Assessment areas, hardship exemptions, annual rolls, assessment liens, refunds",
+    "first": 1229,
+    "last": 1293,
+    "sections": 65
+   },
+   {
+    "key": "b90",
+    "file": "b90-service-benefit-units-1.md",
+    "label": "Chapter 90 (second numbering). Service benefit units (part 1 of 4)",
+    "name": "Service benefit units",
+    "about": "Creating benefit units, assessment rolls, liens, equalizing board, prorating assessments",
+    "part": 1,
+    "parts": 4,
+    "first": 1337,
+    "last": 1416,
+    "sections": 80
+   },
+   {
+    "key": "b90",
+    "file": "b90-service-benefit-units-2.md",
+    "label": "Chapter 90 (second numbering). Service benefit units (part 2 of 4)",
+    "name": "Service benefit units",
+    "about": "Unit services, assessment rolls, liens, equalizing board, legal proceedings",
+    "part": 2,
+    "parts": 4,
+    "first": 1417,
+    "last": 1488,
+    "sections": 72
+   },
+   {
+    "key": "b90",
+    "file": "b90-service-benefit-units-3.md",
+    "label": "Chapter 90 (second numbering). Service benefit units (part 3 of 4)",
+    "name": "Service benefit units",
+    "about": "Citrus Springs and Laguna Palms units, library tax, budgets, county advances",
+    "part": 3,
+    "parts": 4,
+    "first": 1489,
+    "last": 1562,
+    "sections": 72
+   },
+   {
+    "key": "b90",
+    "file": "b90-service-benefit-units-4.md",
+    "label": "Chapter 90 (second numbering). Service benefit units (part 4 of 4)",
+    "name": "Service benefit units",
+    "about": "Utility areas, Beverly Hills unit powers, budgets, liens, bond referendum, consolidation",
+    "part": 4,
+    "parts": 4,
+    "first": 1563,
+    "last": 1614,
+    "sections": 51
+   },
+   {
+    "key": "b94",
+    "file": "b94-gas-tax-and-business-taxes.md",
+    "label": "Chapter 94 (second numbering). Gas tax and business taxes",
+    "name": "Gas tax and business taxes",
+    "about": "Local gas tax, business tax receipts for pharmacies, pest control, taxicabs, telemarketing",
+    "first": 1620,
+    "last": 1663,
+    "sections": 39
+   },
+   {
+    "key": "b98",
+    "file": "b98-parking-and-towing.md",
+    "label": "Chapter 98 (second numbering). Parking and towing",
+    "name": "Parking and towing",
+    "about": "Towing fee caps, parking citations, disabled parking spaces, impounding, plate holds",
+    "first": 1669,
+    "last": 1693,
+    "sections": 24
+   },
+   {
+    "key": "b99",
+    "file": "b99-stormwater-utility.md",
+    "label": "Chapter 99 (second numbering). Stormwater utility",
+    "name": "Stormwater utility",
+    "about": "Stormwater charges, management areas, utility revenue, enterprise fund, collection",
+    "first": 1698,
+    "last": 1709,
+    "sections": 11
+   },
+   {
+    "key": "b101",
+    "file": "b101-historic-preservation.md",
+    "label": "Chapter 101 (second numbering). Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic register, designation criteria, construction review, preservation plan, penalties",
+    "first": 1713,
+    "last": 1726,
+    "sections": 13
+   },
+   {
+    "key": "b102",
+    "file": "b102-water-and-sewer-utilities-1.md",
+    "label": "Chapter 102 (second numbering). Water and sewer utilities (part 1 of 3)",
+    "name": "Water and sewer utilities",
+    "about": "Utility service rules, hydrant and standby power standards, billing, nonpayment shutoffs, meters",
+    "part": 1,
+    "parts": 3,
+    "first": 1741,
+    "last": 1811,
+    "sections": 70
+   },
+   {
+    "key": "b102",
+    "file": "b102-water-and-sewer-utilities-2.md",
+    "label": "Chapter 102 (second numbering). Water and sewer utilities (part 2 of 3)",
+    "name": "Water and sewer utilities",
+    "about": "Pretreatment rules, connection fees, utility franchises, extension policy, rates",
+    "part": 2,
+    "parts": 3,
+    "first": 1812,
+    "last": 1871,
+    "sections": 58
+   },
+   {
+    "key": "b102",
+    "file": "b102-water-and-sewer-utilities-3.md",
+    "label": "Chapter 102 (second numbering). Water and sewer utilities (part 3 of 3)",
+    "name": "Water and sewer utilities",
+    "about": "Interim utility rates, franchise transfers, rights-of-way for communications facilities, bonds",
+    "part": 3,
+    "parts": 3,
+    "first": 1872,
+    "last": 1927,
+    "sections": 56
+   },
+   {
+    "key": "b106",
+    "file": "b106-airboats-and-canal-use.md",
+    "label": "Chapter 106 (second numbering). Airboats and canal use",
+    "name": "Airboats and canal use",
+    "about": "Airboat rules, canal restrictions, speed limits, regulated water areas, launch fees",
+    "first": 1931,
+    "last": 2173,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs, cats and ferrets 4 months or older must be registered and tagged, with proof of rabies vaccination. Dogs on public streets or property need a leash. Visiting animals have exemptions.",
+    "sections": [
+     411,
+     413,
+     423
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "(a) Requirements",
+      "file": "b14-animal-control.md"
+     },
+     {
+      "n": 413,
+      "name": "§ 14-34",
+      "file": "b14-animal-control.md"
+     },
+     {
+      "n": 423,
+      "name": "§ 14-40",
+      "file": "b14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The collector picks up curbside garbage in receptacles up to 50 pounds each. No Sunday or county-holiday pickup, except in an emergency.",
+    "sections": [
+     1207
+    ],
+    "cites": [
+     {
+      "n": 1207,
+      "name": "§ 82-107",
+      "file": "b82-solid-waste-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass, weeds, brush or undergrowth over 18 inches is unlawful for anyone owning, leasing or controlling covered property.",
+    "sections": [
+     695
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 20-61",
+      "file": "b20-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound from radios, stereos or similar devices that disturbs a neighbor across a residential property line is banned 10 p.m. to 7 a.m. Emergency vehicles, and certain public events, are exempt.",
+    "sections": [
+     715,
+     705,
+     717
+    ],
+    "cites": [
+     {
+      "n": 715,
+      "name": "§ 21-26",
+      "file": "b21-noise-control.md"
+     },
+     {
+      "n": 705,
+      "name": "§ 21-11",
+      "file": "b21-noise-control.md"
+     },
+     {
+      "n": 717,
+      "name": "§ 21-28",
+      "file": "b21-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A nuisance inoperable or unlicensed vehicle on a road right-of-way gets 72 hours to move before towing at the owner's cost. Vehicles completely shielded or in an enclosed garage are exempt.",
+    "sections": [
+     682,
+     679
+    ],
+    "cites": [
+     {
+      "n": 682,
+      "name": "§ 20-45",
+      "file": "b20-nuisance-abatement.md"
+     },
+     {
+      "n": 679,
+      "name": "§ 20-42",
+      "file": "b20-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits are required to erect, alter, repair, move or demolish a building or structure covered by this code. Starting without one adds a penalty equal to double the permit fee.",
+    "sections": [
+     504
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 18-8",
+      "file": "b18-building-and-floodplain-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may run only on county roads designated by resolution, and at night only with headlights, brake lights, turn signals and a windshield. Owners must carry liability insurance.",
+    "sections": [
+     1693
+    ],
+    "cites": [
+     {
+      "n": 1693,
+      "name": "§ 98-72",
+      "file": "b98-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Discharging fireworks, flares, trick noisemakers or state-approved sparklers is prohibited. Supervised public fireworks displays by fair associations and other groups are exempt from the county noise rules.",
+    "sections": [
+     994,
+     717
+    ],
+    "cites": [
+     {
+      "n": 994,
+      "name": "§ 46-75",
+      "file": "b46-fire-prevention-code.md"
+     },
+     {
+      "n": 717,
+      "name": "§ 21-28",
+      "file": "b21-noise-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is dangerous for its conduct: an aggressive bite, repeated severe injury to pets, dog-fighting or a menacing chase. Dogs provoked or defending people are excluded. Breeds are not named.",
+    "sections": [
+     430,
+     435
+    ],
+    "cites": [
+     {
+      "n": 430,
+      "name": "(1) Dangerous dog",
+      "file": "b14-animal-control.md"
+     },
+     {
+      "n": 435,
+      "name": "(3)",
+      "file": "b14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the county code can bring a fine up to $500, up to 60 days in jail, or both. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 1-9",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe, unsanitary, vacant-and-unsecured or untended buildings can be declared blight by the certified building official, or slums by code compliance. Vacant commercial property must be locked and posted.",
+    "sections": [
+     686,
+     687,
+     648
+    ],
+    "cites": [
+     {
+      "n": 686,
+      "name": "§ 20-53",
+      "file": "b20-nuisance-abatement.md"
+     },
+     {
+      "n": 687,
+      "name": "Nuisances",
+      "file": "b20-nuisance-abatement.md"
+     },
+     {
+      "n": 648,
+      "name": "§ 19-86",
+      "file": "b19-abandoned-property-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A business that must hold a county business tax receipt needs to pay for and receive it before operating.",
+    "sections": [
+     1632,
+     1635
+    ],
+    "cites": [
+     {
+      "n": 1632,
+      "name": "§ 94-40",
+      "file": "b94-gas-tax-and-business-taxes.md"
+     },
+     {
+      "n": 1635,
+      "name": "§ 94-43",
+      "file": "b94-gas-tax-and-business-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "During a declared state of emergency, the county administrator may impose a curfew on travel and movement for everyone.",
+    "sections": [
+     860
+    ],
+    "cites": [
+     {
+      "n": 860,
+      "name": "§ 30-38",
+      "file": "b30-emergency-management.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "State animal bite quarantine rules, Fla. Admin. Code ch. 64D-3, adopted by § 14-38.",
+   "State air pollution, drinking water and septage rules (Fla. Admin. Code chs. 62-2 and 62-550), adopted by § 42-38."
+  ],
+  "topics": {
+   "pets-and-animals": 63,
+   "yards-and-weeds": 27,
+   "noise": 24,
+   "trash-and-burning": 39,
+   "parking-and-vehicles": 29,
+   "traffic": 58,
+   "streets-and-sidewalks": 160,
+   "building-and-permits": 68,
+   "zoning": 44,
+   "housing-and-rentals": 43,
+   "nuisances": 57,
+   "business-licenses": 232,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 25,
+   "signs": 1,
+   "utilities": 346,
+   "taxes-and-fees": 366,
+   "parks-and-public-property": 68,
+   "public-offenses": 103,
+   "health": 91,
+   "emergencies": 72,
+   "enforcement": 209,
+   "government": 331
+  }
+ }
+}

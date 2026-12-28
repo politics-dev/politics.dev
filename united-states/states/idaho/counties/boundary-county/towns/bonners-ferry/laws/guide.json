@@ -1,0 +1,553 @@
+{
+ "us-id-bonners-ferry/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 367,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, ordinance history, official city code",
+    "first": 2,
+    "last": 8,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-elections.md",
+    "label": "Title 1. City government and elections",
+    "name": "City government and elections",
+    "about": "Council meetings, city officers, election procedures, comprehensive plan, zoning ordinance, enforcement",
+    "first": 10,
+    "last": 42,
+    "sections": 32
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-commissions.md",
+    "label": "Title 2. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Board membership, terms, officers, meetings, duties, expenditures, county cooperation",
+    "first": 46,
+    "last": 65,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-taxes.md",
+    "label": "Title 3. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "License fees, applications, door-to-door solicitation, minors purchases, license transfers, penalties",
+    "first": 66,
+    "last": 142,
+    "sections": 69
+   },
+   {
+    "key": "4",
+    "file": "04-parking.md",
+    "label": "Title 4. Parking",
+    "name": "Parking",
+    "about": "Parking permits, recreational vehicle occupancy, violation penalties",
+    "first": 143,
+    "last": 147,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-animals-and-dogs.md",
+    "label": "Title 5. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dog licenses, running at large, vicious animals, rabies shots, curfew",
+    "first": 150,
+    "last": 179,
+    "sections": 29
+   },
+   {
+    "key": "6",
+    "file": "06-motor-vehicles-and-parking.md",
+    "label": "Title 6. Motor vehicles and parking",
+    "name": "Motor vehicles and parking",
+    "about": "Motor vehicle code, parking limits, human-powered vehicles, dismantled vehicles",
+    "first": 182,
+    "last": 191,
+    "sections": 9
+   },
+   {
+    "key": "7",
+    "file": "07.md",
+    "label": "Title 7",
+    "name": "",
+    "about": "Applicability, definitions, prohibitions, permit required, transportation",
+    "first": 194,
+    "last": 204,
+    "sections": 10
+   },
+   {
+    "key": "8",
+    "file": "08-trees-hedges-and-weeds.md",
+    "label": "Title 8. Trees, hedges and weeds",
+    "name": "Trees, hedges and weeds",
+    "about": "Tree trimming, hedges, shrubbery, noxious weeds, removal notices",
+    "first": 207,
+    "last": 218,
+    "sections": 9
+   },
+   {
+    "key": "9",
+    "file": "09-building-codes.md",
+    "label": "Title 9. Building codes",
+    "name": "Building codes",
+    "about": "Adopted building, plumbing and electrical codes, metal roofs",
+    "first": 220,
+    "last": 225,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-water-and-sewer-service.md",
+    "label": "Title 10. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water deposits, meters, rates, shutoffs, sewer connections, water shortage policy",
+    "first": 226,
+    "last": 318,
+    "sections": 89
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-land-use-1.md",
+    "label": "Title 11. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Manufactured homes, RV parks, daycare, junk yards, accessory dwellings, short-term rentals",
+    "part": 1,
+    "parts": 2,
+    "first": 319,
+    "last": 334,
+    "sections": 16
+   },
+   {
+    "key": "11",
+    "file": "11-zoning-and-land-use-2.md",
+    "label": "Title 11. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Hearings, appeals, permit fees, signs, parking spaces, site plan review, enforcement",
+    "part": 2,
+    "parts": 2,
+    "first": 335,
+    "last": 376,
+    "sections": 40
+   },
+   {
+    "key": "12",
+    "file": "12-subdivisions-and-land-division.md",
+    "label": "Title 12. Subdivisions and land division",
+    "name": "Subdivisions and land division",
+    "about": "Plat approval, lots, storm drainage, utilities, fire provisions, enforcement",
+    "first": 377,
+    "last": 393,
+    "sections": 17
+   },
+   {
+    "key": "13",
+    "file": "13-flood-damage-prevention.md",
+    "label": "Title 13. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain development permits, variances, flood loss reduction standards, definitions",
+    "first": 396,
+    "last": 409,
+    "sections": 12
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the Residential B zone, up to 12 hens and 6 rabbits are allowed regardless of acreage, but no roosters. Citywide, poultry must stay on your premises in enclosures.",
+    "sections": [
+     154,
+     323
+    ],
+    "cites": [
+     {
+      "n": 154,
+      "name": "§ 5-3A-2",
+      "file": "05-animals-and-dogs.md"
+     },
+     {
+      "n": 323,
+      "name": "Chapter 4",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes, each dog needs an annual city license due January 31. Late licenses double in cost. Each unlicensed dog carries a $50 fine. Dogs may not run at large.",
+    "sections": [
+     165,
+     169,
+     166
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "§ 5-3B-4",
+      "file": "05-animals-and-dogs.md"
+     },
+     {
+      "n": 169,
+      "name": "§ 5-3B-8",
+      "file": "05-animals-and-dogs.md"
+     },
+     {
+      "n": 166,
+      "name": "§ 5-3B-5",
+      "file": "05-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to 7 feet tall, measured from natural grade, may sit on the property line. Taller fences must meet setbacks. Entry gates or arbors may reach 9 feet.",
+    "sections": [
+     324
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "Chapter 5",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds or growth over 12 inches tall must be removed after the city gives notice. If not, the city cuts them and the cost becomes a lien on the property.",
+    "sections": [
+     216
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 8-6-4",
+      "file": "08-trees-hedges-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "No inoperable, wrecked or junked vehicle may sit on public or private property over 72 hours. Vehicles inside a building, antique collector cars and vehicles of licensed businesses are exempt.",
+    "sections": [
+     190
+    ],
+    "cites": [
+     {
+      "n": 190,
+      "name": "§ 6-3-3",
+      "file": "06-motor-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of buildings and vacant lots must clear sidewalks and gutters in front of their property by 9 a.m. while snow is on the ground. Fines: $100 first, then $300.",
+    "sections": [
+     204
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "Chapter 4",
+      "file": "07.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public without an adult from 10:30 p.m. to 4 a.m. Sunday through Thursday, midnight to 4 a.m. Friday and Saturday. Exceptions apply.",
+    "sections": [
+     178
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 5-4-1",
+      "file": "05-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Using loudspeakers, sound trucks, boom boxes or amplifiers that emit loud noise requires the police chief's permission. Unnecessary noise and annoying vibrations are a nuisance.",
+    "sections": [
+     151,
+     138
+    ],
+    "cites": [
+     {
+      "n": 151,
+      "name": "Chapter 2",
+      "file": "05-animals-and-dogs.md"
+     },
+     {
+      "n": 138,
+      "name": "Chapter 1",
+      "file": "03-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage or refuse is banned, except wastepaper, boxes, brush, grass, weeds and tree or garden cuttings. Setting fires from May 10 to October 20 needs a fire chief permit.",
+    "sections": [
+     139,
+     191
+    ],
+    "cites": [
+     {
+      "n": 139,
+      "name": "Chapter 2",
+      "file": "03-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 191,
+      "name": "Regulations",
+      "file": "06-motor-vehicles-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only Idaho's 'nonaerial common fireworks' may be possessed or set off in city limits. Discharge times follow the Idaho fireworks act, which this code adopts.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "Section",
+      "file": "07.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Boats, RVs and utility trailers may not be stored on streets or sidewalks over five days. Registered camper and RV owners may get two free 14-day permits per year.",
+    "sections": [
+     142,
+     144
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "Chapter 5",
+      "file": "03-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 144,
+      "name": "§ 4-5-5",
+      "file": "04-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home-based businesses need a special use permit. Home occupations may make no on-site sales, but internet and off-site sales are allowed. Up to two non-resident employees are allowed.",
+    "sections": [
+     329
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 11-6-5",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Landowners must register each short-term rental with the city clerk before operating.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 11-6-12",
+      "file": "11-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage or yard sales of your own household goods are exempt from the city's permit and fee rules if held no more than twice a calendar year.",
+    "sections": [
+     65
+    ],
+    "cites": [
+     {
+      "n": 65,
+      "name": "§ 2-3-6",
+      "file": "02-boards-and-commissions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door solicitors must register with the city and pass a background check first. Political and religious activity is exempt.",
+    "sections": [
+     97
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "Door to door solicitation",
+      "file": "03-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Signs (most), new sidewalks and development in flood hazard areas need a permit first.",
+    "sections": [
+     370,
+     201,
+     404
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "A. Permit Required",
+      "file": "11-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 201,
+      "name": "Chapter 1",
+      "file": "07.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 13-4-3",
+      "file": "13-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious animal bit or attacked a person twice in 48 months, or attacked someone in an unlawful activity causing death or substantial injury.",
+    "sections": [
+     163,
+     172
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "Article b. dogs",
+      "file": "05-animals-and-dogs.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 5-3B-11",
+      "file": "05-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Refuse or garbage that builds up beyond what the garbage company hauls away in a week is a public nuisance.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "Chapter 1",
+      "file": "03-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations are infractions or misdemeanors under Idaho law. For RV storage rules, a first violation is an infraction; each day counts as a separate offense.",
+    "sections": [
+     8,
+     146
+    ],
+    "cites": [
+     {
+      "n": 8,
+      "name": "Chapter 3",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 146,
+      "name": "§ 4-5-7",
+      "file": "04-parking.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "sheds",
+   "pools",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Idaho fireworks act, title 39, chapter 26 of the Idaho Code (fire rules and times): adopted by § 7-4-1.",
+   "Idaho Manufactured Home Installation Standard (building): adopted by § 13-5-2.",
+   "Manual on Uniform Traffic Control Devices, latest edition (traffic signs and signals): defined by § 12-2-1."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 9,
+   "fences": 4,
+   "noise": 1,
+   "trash-and-burning": 1,
+   "parking-and-vehicles": 13,
+   "traffic": 24,
+   "streets-and-sidewalks": 33,
+   "building-and-permits": 23,
+   "zoning": 84,
+   "housing-and-rentals": 7,
+   "nuisances": 8,
+   "home-business": 1,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 7,
+   "signs": 12,
+   "utilities": 79,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 9,
+   "public-offenses": 21,
+   "health": 8,
+   "emergencies": 20,
+   "enforcement": 29,
+   "government": 51
+  }
+ }
+}

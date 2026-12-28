@@ -1,0 +1,588 @@
+{
+ "us-ga-long-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 555,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "County creation, commissioner districts, board meetings, elections supervisor, purchasing, emergency powers",
+    "first": 4,
+    "last": 65,
+    "sections": 48
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code designation, definitions, effective dates, amendments, supplementation, severability, general penalty",
+    "first": 68,
+    "last": 82,
+    "sections": 15
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control-and-rabies.md",
+    "label": "Chapter 6. Animal control and rabies",
+    "name": "Animal control and rabies",
+    "about": "Dangerous dogs, rabies quarantine, bite reports, cruelty, dead animals, confiscation, euthanasia",
+    "first": 103,
+    "last": 141,
+    "sections": 37
+   },
+   {
+    "key": "10",
+    "file": "10-county-road-damage.md",
+    "label": "Chapter 10. County road damage",
+    "name": "County road damage",
+    "about": "Road damage notices, bond requirements, operational rules, enforcement, license",
+    "first": 146,
+    "last": 155,
+    "sections": 10
+   },
+   {
+    "key": "14",
+    "file": "14-address-display-rules.md",
+    "label": "Chapter 14. Address display rules",
+    "name": "Address display rules",
+    "about": "Address definitions, display method, number size and condition, owner duty, enforcement",
+    "first": 160,
+    "last": 166,
+    "sections": 7
+   },
+   {
+    "key": "18",
+    "file": "18-stormwater-and-drainage.md",
+    "label": "Chapter 18. Stormwater and drainage",
+    "name": "Stormwater and drainage",
+    "about": "Illicit discharges, plan permits, inspections, stop-work orders, bond forfeiture, penalties",
+    "first": 179,
+    "last": 209,
+    "sections": 30
+   },
+   {
+    "key": "22",
+    "file": "22-nuisance-abatement.md",
+    "label": "Chapter 22. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance definitions, prohibited acts, exemptions, notice to abate, imminent danger",
+    "first": 212,
+    "last": 217,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-firearm-discharge-limits.md",
+    "label": "Chapter 26. Firearm discharge limits",
+    "name": "Firearm discharge limits",
+    "about": "Firearm discharge in prohibited areas, night firing, exceptions, definitions, jurisdiction",
+    "first": 222,
+    "last": 226,
+    "sections": 5
+   },
+   {
+    "key": "30",
+    "file": "30-all-terrain-vehicles.md",
+    "label": "Chapter 30. All-terrain vehicles",
+    "name": "All-terrain vehicles",
+    "about": "All-terrain vehicle definitions, general regulations, violations and enforcement",
+    "first": 232,
+    "last": 234,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "34-garbage-and-solid-waste.md",
+    "label": "Chapter 34. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Solid waste drop-off sites, convenience centers, curbside collection franchises, prohibited acts, penalties",
+    "first": 238,
+    "last": 247,
+    "sections": 9
+   },
+   {
+    "key": "38",
+    "file": "38-driveway-culverts-and-drainage.md",
+    "label": "Chapter 38. Driveway culverts and drainage",
+    "name": "Driveway culverts and drainage",
+    "about": "Driveway culvert pipes, stormwater flow along roads, requirements, enforcement, penalties",
+    "first": 251,
+    "last": 255,
+    "sections": 5
+   },
+   {
+    "key": "42",
+    "file": "42.md",
+    "label": "Chapter 42",
+    "name": "",
+    "about": "Unlawful operation, age restrictions, organized events, exceptions, penalties",
+    "first": 260,
+    "last": 267,
+    "sections": 8
+   },
+   {
+    "key": "101",
+    "file": "101.md",
+    "label": "Chapter 101",
+    "name": "",
+    "about": "Chapter 1 applicability, status, definitions, title, jurisdiction, purpose, scope",
+    "first": 270,
+    "last": 277,
+    "sections": 8
+   },
+   {
+    "key": "102",
+    "file": "102-land-use-permits-and-hearings.md",
+    "label": "Chapter 102. Land use permits and hearings",
+    "name": "Land use permits and hearings",
+    "about": "Administrative appeals, land use permits, zoning hearings, criteria, permit longevity, notice signs",
+    "first": 284,
+    "last": 327,
+    "sections": 44
+   },
+   {
+    "key": "106",
+    "file": "106-building-permits-and-occupancy.md",
+    "label": "Chapter 106. Building permits and occupancy",
+    "name": "Building permits and occupancy",
+    "about": "Construction permits, occupancy, temporary occupancy, construction sites, appeals",
+    "first": 334,
+    "last": 354,
+    "sections": 19
+   },
+   {
+    "key": "110",
+    "file": "110-zoning-and-land-use.md",
+    "label": "Chapter 110. Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Kennels, seasonal housing, sign area, solar panels, nonconforming uses, off-street loading",
+    "first": 370,
+    "last": 451,
+    "sections": 68
+   },
+   {
+    "key": "114",
+    "file": "114-wetlands-protection.md",
+    "label": "Chapter 114. Wetlands protection",
+    "name": "Wetlands protection",
+    "about": "Jurisdictional wetlands definitions, permitting, design standards",
+    "first": 456,
+    "last": 458,
+    "sections": 3
+   },
+   {
+    "key": "118",
+    "file": "118-subdivisions-and-plats-1.md",
+    "label": "Chapter 118. Subdivisions and plats (part 1 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Subdivision intent, plat procedures, certification, floodprone areas, street names, enforcement",
+    "part": 1,
+    "parts": 2,
+    "first": 481,
+    "last": 539,
+    "sections": 53
+   },
+   {
+    "key": "118",
+    "file": "118-subdivisions-and-plats-2.md",
+    "label": "Chapter 118. Subdivisions and plats (part 2 of 2)",
+    "name": "Subdivisions and plats",
+    "about": "Sanitary sewer, streets, alleys, driveways, trees, drainage, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 540,
+    "last": 622,
+    "sections": 80
+   },
+   {
+    "key": "122",
+    "file": "122.md",
+    "label": "Chapter 122",
+    "name": "",
+    "about": "Septic tanks, lot sizes, residential occupancy length, towers, conditional use permits",
+    "first": 644,
+    "last": 720,
+    "sections": 72
+   },
+   {
+    "key": "126",
+    "file": "126-zoning-districts.md",
+    "label": "Chapter 126. Zoning districts",
+    "name": "Zoning districts",
+    "about": "Permitted uses table, official zoning map, residential, commercial and industrial districts",
+    "first": 723,
+    "last": 747,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at large on streets or others' land without consent. Dangerous or vicious dogs need a registration certificate in unincorporated areas, renewed by April 1.",
+    "sections": [
+     109,
+     132,
+     135
+    ],
+    "cites": [
+     {
+      "n": 109,
+      "name": "§ 6-6",
+      "file": "06-animal-control-and-rabies.md"
+     },
+     {
+      "n": 132,
+      "name": "§ 6-137",
+      "file": "06-animal-control-and-rabies.md"
+     },
+     {
+      "n": 135,
+      "name": "§ 6-139",
+      "file": "06-animal-control-and-rabies.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In county subdivisions, no pen, coop or enclosure for animals or fowl may be kept within 300 feet of a house or workplace. Household pets are exempt.",
+    "sections": [
+     108,
+     116
+    ],
+    "cites": [
+     {
+      "n": 108,
+      "name": "§ 6-5",
+      "file": "06-animal-control-and-rabies.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 6-41",
+      "file": "06-animal-control-and-rabies.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds averaging over 12 inches are a public nuisance that must be abated, as are dead weeds that shelter vermin.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 22-2",
+      "file": "22-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplifiers, loudspeakers or drums used to announce a show, sale or public address need a county code office permit, which sets hours and location.",
+    "sections": [
+     215,
+     213
+    ],
+    "cites": [
+     {
+      "n": 215,
+      "name": "§ 22-4",
+      "file": "22-nuisance-abatement.md"
+     },
+     {
+      "n": 213,
+      "name": "§ 22-2",
+      "file": "22-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A land use permit is required before building, moving or altering a structure or sign, unless exempt. Constructing, altering, repairing, removing or demolishing a building needs a building permit.",
+    "sections": [
+     291,
+     343
+    ],
+    "cites": [
+     {
+      "n": 291,
+      "name": "§ 102-8",
+      "file": "102-land-use-permits-and-hearings.md"
+     },
+     {
+      "n": 343,
+      "name": "§ 106-80",
+      "file": "106-building-permits-and-occupancy.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "If the county grants an exclusive franchise, unincorporated residents must subscribe to its curbside pickup. Dumpsters may not take hazardous refuse, combustible liquids, or ashes not wetted and cool.",
+    "sections": [
+     243,
+     245
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 34-26",
+      "file": "34-garbage-and-solid-waste.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 34-57",
+      "file": "34-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can draw a fine up to $500, up to 30 days' imprisonment, up to 60 days on a work gang, or a mix.",
+    "sections": [
+     77
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "§ 1-9",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog is dangerous for a substantial teeth puncture or an aggressive attack causing reasonable fear of serious injury. Off the owner's land, it must be muzzled and leashed or crated.",
+    "sections": [
+     104,
+     130,
+     136
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "§ 6-2",
+      "file": "06-animal-control-and-rabies.md"
+     },
+     {
+      "n": 130,
+      "name": "§ 6-136",
+      "file": "06-animal-control-and-rabies.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 6-140",
+      "file": "06-animal-control-and-rabies.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sales at a home are permitted in any district without a permit. Limit: three a year per address, one a month, and three consecutive days.",
+    "sections": [
+     388
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 110-58",
+      "file": "110-zoning-and-land-use.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In Rural Residential, accessory structures are permitted. Yard setbacks: 35 feet front, 10 side, 20 rear; maximum lot coverage 25 percent. Land use permit needed unless exempt.",
+    "sections": [
+     732,
+     291
+    ],
+    "cites": [
+     {
+      "n": 732,
+      "name": "Zoning",
+      "file": "126-zoning-districts.md"
+     },
+     {
+      "n": 291,
+      "name": "§ 102-8",
+      "file": "102-land-use-permits-and-hearings.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in Rural Residential and Manufactured Home Park districts, using up to 40 percent of the home's heated area. No sales beyond goods made or closely tied to the work.",
+    "sections": [
+     680,
+     732,
+     738
+    ],
+    "cites": [
+     {
+      "n": 680,
+      "name": "§ 122-236",
+      "file": "122.md"
+     },
+     {
+      "n": 732,
+      "name": "Zoning",
+      "file": "126-zoning-districts.md"
+     },
+     {
+      "n": 738,
+      "name": "§ 126-29",
+      "file": "126-zoning-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building unfit for habitation, or kept so unsanitary it threatens nearby residents' health, is a public nuisance that must be abated.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 22-2",
+      "file": "22-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping one or more abandoned vehicles in public view, or in a way inconsistent with the code, is a public nuisance that must be abated.",
+    "sections": [
+     213
+    ],
+    "cites": [
+     {
+      "n": 213,
+      "name": "§ 22-2",
+      "file": "22-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Travel trailers and motor homes may be placed only in park sites, recreation areas, or lots restricted to recreation. Past 60 days on a parcel, a current license tag is required.",
+    "sections": [
+     672,
+     673
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 122-180",
+      "file": "122.md"
+     },
+     {
+      "n": 673,
+      "name": "§ 122-181",
+      "file": "122.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Travel trailers and motor homes may be placed only in park sites, recreation areas, or lots restricted to recreation. County landings are available 5 a.m. to 11 p.m.",
+    "sections": [
+     672,
+     233
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 122-180",
+      "file": "122.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 30-21",
+      "file": "30-all-terrain-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A swimming pool needs a permit from the building official before it is built, altered, repaired or removed.",
+    "sections": [
+     343
+    ],
+    "cites": [
+     {
+      "n": 343,
+      "name": "§ 106-80",
+      "file": "106-building-permits-and-occupancy.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Erosion and sediment control: the Manual for Erosion and Sediment Control in Georgia, adopted for site plans (§ 18-105).",
+   "Building codes: the state minimum standard codes for stair construction in manufactured homes (§ 122-53).",
+   "Zoning maps: the Official Land Use Area Maps, adopted by reference (§ 101-4)."
+  ],
+  "topics": {
+   "pets-and-animals": 41,
+   "yards-and-weeds": 8,
+   "fences": 4,
+   "noise": 2,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 11,
+   "traffic": 34,
+   "streets-and-sidewalks": 68,
+   "building-and-permits": 90,
+   "zoning": 223,
+   "housing-and-rentals": 32,
+   "nuisances": 17,
+   "home-business": 3,
+   "business-licenses": 14,
+   "fire-and-fireworks": 1,
+   "signs": 22,
+   "utilities": 83,
+   "taxes-and-fees": 12,
+   "parks-and-public-property": 6,
+   "public-offenses": 8,
+   "health": 21,
+   "emergencies": 19,
+   "enforcement": 53,
+   "government": 110
+  }
+ }
+}

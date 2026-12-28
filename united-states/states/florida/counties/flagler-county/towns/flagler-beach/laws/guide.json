@@ -1,0 +1,822 @@
+{
+ "us-fl-flagler-beach/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1406,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City charter, government form, budgets, elections, referendum petitions, city manager",
+    "first": 38,
+    "last": 112,
+    "sections": 53
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, definitions, saved ordinances, repeals, supplementation, general penalty",
+    "first": 118,
+    "last": 130,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-1.md",
+    "label": "Chapter 2. City administration (part 1 of 4)",
+    "name": "City administration",
+    "about": "Redevelopment trust fund, commission rules, ethics code, code enforcement board, liens, firefighters retirement",
+    "part": 1,
+    "parts": 4,
+    "first": 170,
+    "last": 233,
+    "sections": 57
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-2.md",
+    "label": "Chapter 2. City administration (part 2 of 4)",
+    "name": "City administration",
+    "about": "Retirement plan distribution rules, accruals, forfeiture for false statements, military service credit",
+    "part": 2,
+    "parts": 4,
+    "first": 234,
+    "last": 248,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-3.md",
+    "label": "Chapter 2. City administration (part 3 of 4)",
+    "name": "City administration",
+    "about": "Police officers retirement system, contributions, normal retirement age, benefit limits, family leave",
+    "part": 3,
+    "parts": 4,
+    "first": 249,
+    "last": 276,
+    "sections": 28
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-4.md",
+    "label": "Chapter 2. City administration (part 4 of 4)",
+    "name": "City administration",
+    "about": "Investment and deposit rules, purchasing process, bid requirements, petty cash, local preference, claims",
+    "part": 4,
+    "parts": 4,
+    "first": 277,
+    "last": 353,
+    "sections": 71
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-and-public-conduct.md",
+    "label": "Chapter 3. Alcohol sales and public conduct",
+    "name": "Alcohol sales and public conduct",
+    "about": "Alcohol hours and locations, open containers, nonprofit permits, nudity in alcohol establishments, public nudity",
+    "first": 358,
+    "last": 376,
+    "sections": 18
+   },
+   {
+    "key": "4",
+    "file": "04-amusements-and-adult-businesses-1.md",
+    "label": "Chapter 4. Amusements and adult businesses (part 1 of 2)",
+    "name": "Amusements and adult businesses",
+    "about": "Amusement device code, license requirements, fees, suspension and revocation, escort services",
+    "part": 1,
+    "parts": 2,
+    "first": 378,
+    "last": 426,
+    "sections": 42
+   },
+   {
+    "key": "4",
+    "file": "04-amusements-and-adult-businesses-2.md",
+    "label": "Chapter 4. Amusements and adult businesses (part 2 of 2)",
+    "name": "Amusements and adult businesses",
+    "about": "Restroom use rules, itinerant vendors, special event permits, portable toilets, street closures, temporary signs",
+    "part": 2,
+    "parts": 2,
+    "first": 427,
+    "last": 482,
+    "sections": 55
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Animal impoundment, rabies vaccination, dangerous dogs, leash rules, feral cats, animal waste, fees",
+    "first": 487,
+    "last": 525,
+    "sections": 38
+   },
+   {
+    "key": "6",
+    "file": "06-beach-and-pier-rules.md",
+    "label": "Chapter 6. Beach and pier rules",
+    "name": "Beach and pier rules",
+    "about": "Pier and beach rules, vehicles, dogs, fishing, skate parks, admission tariffs, passes",
+    "first": 534,
+    "last": 567,
+    "sections": 31
+   },
+   {
+    "key": "7",
+    "file": "07-property-maintenance-and-unsafe-buildings.md",
+    "label": "Chapter 7. Property maintenance and unsafe buildings",
+    "name": "Property maintenance and unsafe buildings",
+    "about": "Property maintenance code, house numbers, unsafe structures, demolition, liens",
+    "first": 574,
+    "last": 587,
+    "sections": 13
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-play-facilities.md",
+    "label": "Chapter 8. Health and play facilities",
+    "name": "Health and play facilities",
+    "about": "Health examinations, indoor play spaces, facility licensing, licensing agency",
+    "first": 588,
+    "last": 591,
+    "sections": 4
+   },
+   {
+    "key": "9",
+    "file": "09-fire-prevention-code.md",
+    "label": "Chapter 9. Fire prevention code",
+    "name": "Fire prevention code",
+    "about": "Fire code adoption, fire inspections, permits, fireworks rules, open burning, wildfire mitigation, appeals",
+    "first": 594,
+    "last": 616,
+    "sections": 23
+   },
+   {
+    "key": "11",
+    "file": "11-trash-and-garbage-collection.md",
+    "label": "Chapter 11. Trash and garbage collection",
+    "name": "Trash and garbage collection",
+    "about": "Trash containers, collection fees, dumping, prohibited acts, penalties, fair housing complaints",
+    "first": 622,
+    "last": 651,
+    "sections": 27
+   },
+   {
+    "key": "12",
+    "file": "12-impact-fees.md",
+    "label": "Chapter 12. Impact fees",
+    "name": "Impact fees",
+    "about": "Impact fee study, water, wastewater, police, fire, library, parks and administrative fees",
+    "first": 653,
+    "last": 662,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-noise-and-nuisances.md",
+    "label": "Chapter 13. Noise and nuisances",
+    "name": "Noise and nuisances",
+    "about": "Nuisance abatement, noise limits, loudspeaker licenses, abandoned vehicles, penalties, hearings",
+    "first": 666,
+    "last": 701,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-public-safety-and-violations.md",
+    "label": "Chapter 14. Public safety and violations",
+    "name": "Public safety and violations",
+    "about": "Penalties, emergency response fees, minors' body piercing, sex offender residence limits, vegetation",
+    "first": 715,
+    "last": 765,
+    "sections": 37
+   },
+   {
+    "key": "16",
+    "file": "16-licenses-and-secondhand-dealers.md",
+    "label": "Chapter 16. Licenses and secondhand dealers",
+    "name": "Licenses and secondhand dealers",
+    "about": "Secondhand dealer licenses, gold and silver items, garage sales, pain clinics, herbal incense",
+    "first": 777,
+    "last": 814,
+    "sections": 36
+   },
+   {
+    "key": "18",
+    "file": "18-business-taxes-and-fees.md",
+    "label": "Chapter 18. Business taxes and fees",
+    "name": "Business taxes and fees",
+    "about": "Local communications tax, business and contractor taxes, electric and gas taxes, homestead exemption",
+    "first": 818,
+    "last": 887,
+    "sections": 67
+   },
+   {
+    "key": "19",
+    "file": "19-parking-and-traffic.md",
+    "label": "Chapter 19. Parking and traffic",
+    "name": "Parking and traffic",
+    "about": "Parking rules, handicapped spaces, impounds, golf cart streets, micromobility devices, truck restrictions",
+    "first": 899,
+    "last": 943,
+    "sections": 43
+   },
+   {
+    "key": "20",
+    "file": "20-communications-in-rights-of-way.md",
+    "label": "Chapter 20. Communications in rights-of-way",
+    "name": "Communications in rights-of-way",
+    "about": "Registration for communications facilities in public rights-of-way, bonds, insurance, indemnity, fees",
+    "first": 946,
+    "last": 964,
+    "sections": 19
+   },
+   {
+    "key": "21",
+    "file": "21-business-applications.md",
+    "label": "Chapter 21. Business applications",
+    "name": "Business applications",
+    "about": "Application to do business, revocation, suspension, notice and hearing",
+    "first": 969,
+    "last": 971,
+    "sections": 2
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-1.md",
+    "label": "Chapter 22. Land development code (part 1 of 10)",
+    "name": "Land development code",
+    "about": "No-wake zones, bulkheads and docks, vessel nuisances, zoning districts, sidewalks, parking",
+    "part": 1,
+    "parts": 10,
+    "first": 975,
+    "last": 1062,
+    "sections": 76
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-2.md",
+    "label": "Chapter 22. Land development code (part 2 of 10)",
+    "name": "Land development code",
+    "about": "Design guidelines, architectural styles, building facades, fenestration, awnings, roof treatment",
+    "part": 2,
+    "parts": 10,
+    "first": 1063,
+    "last": 1148,
+    "sections": 80
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-3.md",
+    "label": "Chapter 22. Land development code (part 3 of 10)",
+    "name": "Land development code",
+    "about": "Commercial and industrial uses, structures over water, off-street parking, marijuana businesses, multi-family design",
+    "part": 3,
+    "parts": 10,
+    "first": 1149,
+    "last": 1212,
+    "sections": 59
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-4.md",
+    "label": "Chapter 22. Land development code (part 4 of 10)",
+    "name": "Land development code",
+    "about": "Liveaboard vessels, floating structures, tree removal, downtown parking, planned unit developments",
+    "part": 4,
+    "parts": 10,
+    "first": 1213,
+    "last": 1263,
+    "sections": 48
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-5.md",
+    "label": "Chapter 22. Land development code (part 5 of 10)",
+    "name": "Land development code",
+    "about": "Mobile home parks, park rules, violations, recreation areas, communication towers, concurrency",
+    "part": 5,
+    "parts": 10,
+    "first": 1265,
+    "last": 1335,
+    "sections": 63
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-6.md",
+    "label": "Chapter 22. Land development code (part 6 of 10)",
+    "name": "Land development code",
+    "about": "Wetland protection, buffers, floodplain administration, lighting standards, gopher tortoise protection",
+    "part": 6,
+    "parts": 10,
+    "first": 1337,
+    "last": 1396,
+    "sections": 57
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-7.md",
+    "label": "Chapter 22. Land development code (part 7 of 10)",
+    "name": "Land development code",
+    "about": "Building codes, permits, water service rules, septic tanks, deferred water charges, stormwater utility fee",
+    "part": 7,
+    "parts": 10,
+    "first": 1398,
+    "last": 1516,
+    "sections": 95
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-8.md",
+    "label": "Chapter 22. Land development code (part 8 of 10)",
+    "name": "Land development code",
+    "about": "Landscaping and trees, buffers, soil and erosion control, right-of-way treatment, stormwater management",
+    "part": 8,
+    "parts": 10,
+    "first": 1517,
+    "last": 1589,
+    "sections": 64
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-9.md",
+    "label": "Chapter 22. Land development code (part 9 of 10)",
+    "name": "Land development code",
+    "about": "Sign standards, sign approvals, maintenance, unsafe sign removal, sandwich signs, passthrough fees",
+    "part": 9,
+    "parts": 10,
+    "first": 1590,
+    "last": 1666,
+    "sections": 69
+   },
+   {
+    "key": "22",
+    "file": "22-land-development-code-10.md",
+    "label": "Chapter 22. Land development code (part 10 of 10)",
+    "name": "Land development code",
+    "about": "Planning board membership, variances, site plans, paving and grading, utilities, erosion control",
+    "part": 10,
+    "parts": 10,
+    "first": 1668,
+    "last": 1735,
+    "sections": 60
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry such as chickens, livestock, horses, wild animals may not be kept in the city, except animals already there until they die or leave. No more than four domesticated animals.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "Animals",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a current rabies vaccination and a city registration or license. A dog without one can be impounded. Dogs are barred from the Atlantic beach between North and South Tenth Street.",
+    "sections": [
+     499,
+     511
+    ],
+    "cites": [
+     {
+      "n": 499,
+      "name": "(b) Redemption of impounded animals",
+      "file": "05-animal-control.md"
+     },
+     {
+      "n": 511,
+      "name": "Animals",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners of dogs classified dangerous under the adopted state law must confine them. They may appeal the classification within ten business days.",
+    "sections": [
+     504
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 5-12",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Untended grass and weeds 12 inches or taller on a parcel within 50 feet of improved property are a nuisance when they endanger neighbors. Natural vegetation is excluded.",
+    "sections": [
+     666
+    ],
+    "cites": [
+     {
+      "n": 666,
+      "name": "§ 13-1",
+      "file": "13-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yard fences, hedges and walls may not exceed 4 feet. Side and rear fences may not exceed 6 feet. Corner lots may not have fences within 50 feet of an intersection that block traffic view.",
+    "sections": [
+     1145,
+     1148
+    ],
+    "cites": [
+     {
+      "n": 1145,
+      "name": "(a) Location: All fences and all walls shall be…",
+      "file": "22-land-development-code-2.md"
+     },
+     {
+      "n": 1148,
+      "name": "(b) Fences or walls having a side with exposed…",
+      "file": "22-land-development-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that is excessive, unnatural, prolonged or unusual is unlawful. So is unreasonable use of a vehicle horn or signaling device.",
+    "sections": [
+     686
+    ],
+    "cites": [
+     {
+      "n": 686,
+      "name": "§ 13-29",
+      "file": "13-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of trash, garbage, lawn debris or clippings on residential, commercial or industrial property is prohibited in city limits. Listed exceptions need a permit from the fire inspector.",
+    "sections": [
+     615
+    ],
+    "cites": [
+     {
+      "n": 615,
+      "name": "§ 9-20",
+      "file": "09-fire-prevention-code.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing, storing, using or exploding fireworks or sparklers is unlawful. Only city-permitted public displays run by an approved professional operator are allowed. Discharge can bring a fine up to $500.",
+    "sections": [
+     611,
+     612
+    ],
+    "cites": [
+     {
+      "n": 611,
+      "name": "(b) Fireworks [regulated]",
+      "file": "09-fire-prevention-code.md"
+     },
+     {
+      "n": 612,
+      "name": "(c) [Authority to confiscate; penalty for…",
+      "file": "09-fire-prevention-code.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers and RVs may not park on A1A's west side from SR 100 to South Seventh Street. Overnight residential use of motor homes on city streets needs a city hall permit.",
+    "sections": [
+     917,
+     910
+    ],
+    "cites": [
+     {
+      "n": 917,
+      "name": "§ 19-37",
+      "file": "19-parking-and-traffic.md"
+     },
+     {
+      "n": 910,
+      "name": "§ 19-30",
+      "file": "19-parking-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may drive only on city streets the commission has designated by resolution and marked with signs. The driver needs a valid driver's license and liability insurance, and carts may not use sidewalks.",
+    "sections": [
+     930,
+     934
+    ],
+    "cites": [
+     {
+      "n": 930,
+      "name": "§ 19-58",
+      "file": "19-parking-and-traffic.md"
+     },
+     {
+      "n": 934,
+      "name": "§ 19-62",
+      "file": "19-parking-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A visibly dismantled, wrecked or inoperable vehicle may not stay on a property in the city longer than one week. Vehicles inside an enclosed building or at a lawful business are exempt.",
+    "sections": [
+     695
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 13-38",
+      "file": "13-noise-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A household sale at one address is limited to three per calendar year, each lasting no more than three days. Parking must not create a hazard or congestion. Violations can be fined up to $100 each.",
+    "sections": [
+     804
+    ],
+    "cites": [
+     {
+      "n": 804,
+      "name": "§ 16-71",
+      "file": "16-licenses-and-secondhand-dealers.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Low-impact home businesses are allowed in residential areas. A home may have no more than three business tax receipts, one extra employee per receipt, no displayed stock or on-site sales, and one commercial vehicle up to one ton.",
+    "sections": [
+     855,
+     839
+    ],
+    "cites": [
+     {
+      "n": 855,
+      "name": "§ 18-21",
+      "file": "18-business-taxes-and-fees.md"
+     },
+     {
+      "n": 839,
+      "name": "Home businesses",
+      "file": "18-business-taxes-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Resort dwellings and resort condominiums are not permitted uses in single-family, low-density, medium-density or planned unit development districts. Owners elsewhere need a business tax receipt and a resort rental permit.",
+    "sections": [
+     1228
+    ],
+    "cites": [
+     {
+      "n": 1228,
+      "name": "§ 2.06.12",
+      "file": "22-land-development-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and canvassers must show their permit or license to anyone who asks. The city may revoke a permit or license after notice and hearing for fraud, violations or conviction of certain crimes.",
+    "sections": [
+     783,
+     788
+    ],
+    "cites": [
+     {
+      "n": 783,
+      "name": "§ 16-21",
+      "file": "16-licenses-and-secondhand-dealers.md"
+     },
+     {
+      "n": 788,
+      "name": "§ 16-27",
+      "file": "16-licenses-and-secondhand-dealers.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping or occupying a motor home or vehicle on public streets from 10 p.m. to 7 a.m. for three hours counts as residential overnight use. It is barred without a city hall permit.",
+    "sections": [
+     910
+    ],
+    "cites": [
+     {
+      "n": 910,
+      "name": "§ 19-30",
+      "file": "19-parking-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The commission may declare a dilapidated or unsafe building on private property unfit by resolution. Such a structure is a public nuisance.",
+    "sections": [
+     581,
+     582
+    ],
+    "cites": [
+     {
+      "n": 581,
+      "name": "§ 7-75",
+      "file": "07-property-maintenance-and-unsafe-buildings.md"
+     },
+     {
+      "n": 582,
+      "name": "§ 7-76",
+      "file": "07-property-maintenance-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage needs a residential container or sealed plastic bag. Containers may sit at the street edge of your own lot only on pickup day or the evening before.",
+    "sections": [
+     626,
+     627
+    ],
+    "cites": [
+     {
+      "n": 626,
+      "name": "§ 11-5",
+      "file": "11-trash-and-garbage-collection.md"
+     },
+     {
+      "n": 627,
+      "name": "§ 11-6",
+      "file": "11-trash-and-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of code provisions with no set penalty carry a fine up to $500 or 60 days in jail. Each day a violation continues is a separate offense. Civil citations carry $50 first and $100 repeat penalties.",
+    "sections": [
+     130,
+     1554
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 1-11",
+      "file": "01-code-general-provisions.md"
+     },
+     {
+      "n": 1554,
+      "name": "§ 5.07.19",
+      "file": "22-land-development-code-8.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Signs built under the Florida Building Code need a city building permit. Buildings 3 stories or 20 feet high need extra plan review, except single- and two-family homes.",
+    "sections": [
+     1597,
+     1377,
+     1403
+    ],
+    "cites": [
+     {
+      "n": 1597,
+      "name": "§ 7.06.01",
+      "file": "22-land-development-code-9.md"
+     },
+     {
+      "n": 1377,
+      "name": "§ 4.07.04",
+      "file": "22-land-development-code-6.md"
+     },
+     {
+      "n": 1403,
+      "name": "§ 5.00.05",
+      "file": "22-land-development-code-7.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached accessory structures in single-family, low- and medium-density districts: 15 feet tall at most, covering no more than 30% of the rear yard, and 5 feet from side and rear lines.",
+    "sections": [
+     1150
+    ],
+    "cites": [
+     {
+      "n": 1150,
+      "name": "§ 2.05.05",
+      "file": "22-land-development-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In single-family, low- and medium-density districts, a pool attached to the house may sit 5 feet from the side lot line. Pool pumps and heaters are allowed in side and rear yards. Private pools are permitted accessory uses.",
+    "sections": [
+     1152,
+     1128
+    ],
+    "cites": [
+     {
+      "n": 1152,
+      "name": "§ 2.05.05.2",
+      "file": "22-land-development-code-3.md"
+     },
+     {
+      "n": 1128,
+      "name": "City of Flagler Beach",
+      "file": "22-land-development-code-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "snow",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Florida Building Code and other construction codes the city adopts by reference (§ 5.00.01).",
+   "State Uniform Traffic Control Law, which governs parking and traffic infractions (§ 19-21).",
+   "Flagler County parks and recreation rules, incorporated into city parks rules (§ 6-75).",
+   "Florida juvenile curfew statutes, F.S. 877.20 to 877.24, adopted by the city (§ 14-120)."
+  ],
+  "topics": {
+   "pets-and-animals": 55,
+   "yards-and-weeds": 36,
+   "fences": 8,
+   "noise": 21,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 51,
+   "traffic": 49,
+   "streets-and-sidewalks": 80,
+   "building-and-permits": 170,
+   "zoning": 362,
+   "housing-and-rentals": 94,
+   "nuisances": 71,
+   "home-business": 5,
+   "business-licenses": 156,
+   "alcohol-and-tobacco": 26,
+   "fire-and-fireworks": 29,
+   "signs": 50,
+   "utilities": 136,
+   "taxes-and-fees": 116,
+   "parks-and-public-property": 79,
+   "public-offenses": 66,
+   "health": 28,
+   "emergencies": 47,
+   "enforcement": 150,
+   "government": 316
+  }
+ }
+}

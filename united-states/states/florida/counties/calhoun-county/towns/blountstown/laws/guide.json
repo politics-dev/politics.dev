@@ -1,0 +1,636 @@
+{
+ "us-fl-blountstown/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 470,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City creation, charter, officer elections, mayor's powers, tax collection in arrears",
+    "first": 11,
+    "last": 66,
+    "sections": 17
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Definitions, amendments, severability, general penalty, continuing violations, right of entry",
+    "first": 70,
+    "last": 83,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-employees.md",
+    "label": "Chapter 2. City officers and employees",
+    "name": "City officers and employees",
+    "about": "Anti-drug program, officer duties, compensation, bonds, retirement, Social Security, records",
+    "first": 95,
+    "last": 132,
+    "sections": 35
+   },
+   {
+    "key": "4",
+    "file": "04-noise-handbills-and-street-banners.md",
+    "label": "Chapter 4. Noise, handbills and street banners",
+    "name": "Noise, handbills and street banners",
+    "about": "Sound trucks and loud noise, street banners, handbills, permits, revocation",
+    "first": 137,
+    "last": 157,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-and-drinking.md",
+    "label": "Chapter 6. Alcohol sales and drinking",
+    "name": "Alcohol sales and drinking",
+    "about": "Sale locations, distances from churches and schools, sale hours, possession, consumption",
+    "first": 162,
+    "last": 170,
+    "sections": 9
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Chapter 8. Animal control",
+    "name": "Animal control",
+    "about": "Dog tags, rabies control, vicious dogs, animal shelter, cruelty, impoundment",
+    "first": 174,
+    "last": 197,
+    "sections": 23
+   },
+   {
+    "key": "9",
+    "file": "09-business-licenses.md",
+    "label": "Chapter 9. Business licenses",
+    "name": "Business licenses",
+    "about": "Occupational license applications, fees, terms, posting, exemptions, records, inspections",
+    "first": 204,
+    "last": 222,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-septic-tanks-and-sewage.md",
+    "label": "Chapter 10. Septic tanks and sewage",
+    "name": "Septic tanks and sewage",
+    "about": "Septic tank and sewage rules, Florida Building Code, building permit fees",
+    "first": 227,
+    "last": 230,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-court-costs-for-violations.md",
+    "label": "Chapter 12. Court costs for violations",
+    "name": "Court costs for violations",
+    "about": "Court costs on violations, use of funds",
+    "first": 233,
+    "last": 233,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-elections-and-voter-registration.md",
+    "label": "Chapter 14. Elections and voter registration",
+    "name": "Elections and voter registration",
+    "about": "Permanent voter registration, election procedures, election day, supervisor of elections contract",
+    "first": 237,
+    "last": 240,
+    "sections": 4
+   },
+   {
+    "key": "16",
+    "file": "16-noise-and-property-nuisances.md",
+    "label": "Chapter 16. Noise and property nuisances",
+    "name": "Noise and property nuisances",
+    "about": "Noise limits, sound measurement, property nuisances, vehicles on private property, appeals",
+    "first": 252,
+    "last": 285,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18-fire-prevention-and-safety.md",
+    "label": "Chapter 18. Fire prevention and safety",
+    "name": "Fire prevention and safety",
+    "about": "Fire codes, inspections, emergency burn bans, outdoor burning",
+    "first": 289,
+    "last": 294,
+    "sections": 6
+   },
+   {
+    "key": "19",
+    "file": "19-flood-damage-prevention.md",
+    "label": "Chapter 19. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, inspections, variances, manufactured homes, recreational vehicles, tanks",
+    "first": 299,
+    "last": 325,
+    "sections": 27
+   },
+   {
+    "key": "20",
+    "file": "20-sanitation-and-public-health.md",
+    "label": "Chapter 20. Sanitation and public health",
+    "name": "Sanitation and public health",
+    "about": "Sanitary nuisances, stables, rat-proofing, human waste disposal, septic tanks, rates",
+    "first": 328,
+    "last": 342,
+    "sections": 15
+   },
+   {
+    "key": "22",
+    "file": "22-fair-housing.md",
+    "label": "Chapter 22. Fair housing",
+    "name": "Fair housing",
+    "about": "Unlawful housing practices, exemptions, complaints, remedies, public education",
+    "first": 349,
+    "last": 358,
+    "sections": 10
+   },
+   {
+    "key": "24",
+    "file": "24-police-department.md",
+    "label": "Chapter 24. Police department",
+    "name": "Police department",
+    "about": "Police force, special policemen, disturbances, enforcement, penalties, service fees",
+    "first": 363,
+    "last": 373,
+    "sections": 11
+   },
+   {
+    "key": "26",
+    "file": "26-public-conduct-and-property.md",
+    "label": "Chapter 26. Public conduct and property",
+    "name": "Public conduct and property",
+    "about": "Obstructing traffic, begging, defacing property, nudity, public indecency, pool hours",
+    "first": 378,
+    "last": 389,
+    "sections": 11
+   },
+   {
+    "key": "28",
+    "file": "28.md",
+    "label": "Chapter 28",
+    "name": "",
+    "about": "Permit requirements, investigations, moral character, bonds, appeals, revocation, sales property",
+    "first": 394,
+    "last": 411,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-comprehensive-plan.md",
+    "label": "Chapter 30. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Plan goals, objectives, policies, future conditions maps, planning, effective date",
+    "first": 417,
+    "last": 426,
+    "sections": 10
+   },
+   {
+    "key": "32",
+    "file": "32-garbage-collection.md",
+    "label": "Chapter 32. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage containers, depositing rules, inspections, city dump, collection fees",
+    "first": 430,
+    "last": 436,
+    "sections": 7
+   },
+   {
+    "key": "34",
+    "file": "34-streets-addresses-and-parks.md",
+    "label": "Chapter 34. Streets, addresses and parks",
+    "name": "Streets, addresses and parks",
+    "about": "Street construction permits, sidewalks, street numbering, city parks, assembly permits",
+    "first": 444,
+    "last": 476,
+    "sections": 31
+   },
+   {
+    "key": "36",
+    "file": "36-communications-and-sales-taxes.md",
+    "label": "Chapter 36. Communications and sales taxes",
+    "name": "Communications and sales taxes",
+    "about": "Communications services tax, sales tax collection, records, income-limit exemption claims",
+    "first": 483,
+    "last": 494,
+    "sections": 11
+   },
+   {
+    "key": "37",
+    "file": "37-wireless-towers-and-franchise.md",
+    "label": "Chapter 37. Wireless towers and franchise",
+    "name": "Wireless towers and franchise",
+    "about": "Tower permits, tower height, security, insurance, fees, franchise terms, revocation",
+    "first": 499,
+    "last": 562,
+    "sections": 61
+   },
+   {
+    "key": "38",
+    "file": "38-traffic-and-parking.md",
+    "label": "Chapter 38. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic law, turns, truck limits, parking rules, enforcement, parking tickets, fines",
+    "first": 565,
+    "last": 585,
+    "sections": 21
+   },
+   {
+    "key": "40",
+    "file": "40-water-sewer-and-utilities.md",
+    "label": "Chapter 40. Water, sewer and utilities",
+    "name": "Water, sewer and utilities",
+    "about": "Water meters, bills, sewer connections, backflow testers, deposits, rates, gas service",
+    "first": 600,
+    "last": 657,
+    "sections": 54
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers must be reachable by sanitation crews, on property you own or rent. Large items like furniture and big limbs are picked up at a time set with the city manager.",
+    "sections": [
+     432,
+     655
+    ],
+    "cites": [
+     {
+      "n": 432,
+      "name": "§ 32-3",
+      "file": "32-garbage-collection.md"
+     },
+     {
+      "n": 655,
+      "name": "Utilities",
+      "file": "40-water-sewer-and-utilities.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Residents may not run landscaping or power tools from sunset to 8 a.m. Sound trucks may not amplify within residential districts from 7 p.m. to 8 a.m.",
+    "sections": [
+     282,
+     144
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 16-121",
+      "file": "16-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 144,
+      "name": "§ 4-35",
+      "file": "04-noise-handbills-and-street-banners.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Yard waste may be burned in a pile up to 8 feet across, 25 feet from forests or structures, and 150 feet from occupied buildings other than your own.",
+    "sections": [
+     294
+    ],
+    "cites": [
+     {
+      "n": 294,
+      "name": "§ 18-5",
+      "file": "18-fire-prevention-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog off its owner's property without a competent person's physical control counts as running at large. Untagged adult dogs, lacking proof of vaccination and ID, may be impounded.",
+    "sections": [
+     175,
+     180
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 8-2",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 180,
+      "name": "§ 8-7",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens need written permission from owners or occupants of all property within 1,500 feet and from the city manager. Fowl kept since the ordinance's enactment are exempt.",
+    "sections": [
+     188,
+     187
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 8-42",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 187,
+      "name": "§ 8-41",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and occupants may not let weeds, underbrush or uncontrolled growth stay on their land, and must remove them. No inch height is set in the text shown.",
+    "sections": [
+     255,
+     256,
+     252
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 16-53",
+      "file": "16-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 256,
+      "name": "§ 16-54",
+      "file": "16-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 16-51",
+      "file": "16-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Disabled or abandoned vehicles may not stay on your property unless fully enclosed by a fence. After a citation, you have ten days to remove one.",
+    "sections": [
+     261,
+     266
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 16-81",
+      "file": "16-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 266,
+      "name": "Environment",
+      "file": "16-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Every home-based or mobile business must pay an annual occupational license fee of $25.00. A late renewal adds a 25 percent delinquency fee.",
+    "sections": [
+     204,
+     207
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 9-51",
+      "file": "09-business-licenses.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 9-54",
+      "file": "09-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residential yard sales: up to four a year per home, 90 days apart, Friday and Saturday only, under a permit. Signs come down within 24 hours.",
+    "sections": [
+     411,
+     408
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "(d) Maintaining order/traffic",
+      "file": "28.md"
+     },
+     {
+      "n": 408,
+      "name": "(a) Definitions",
+      "file": "28.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Any development in a flood hazard area needs a floodplain permit from the floodplain administrator, plus a building permit where applicable.",
+    "sections": [
+     304,
+     229
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 19-4",
+      "file": "19-flood-damage-prevention.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 10-31",
+      "file": "10-septic-tanks-and-sewage.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Home swimming pools need a pressure vacuum breaker backflow preventer where they connect to water. Pools in flood hazard areas also need a floodplain permit.",
+    "sections": [
+     636,
+     299,
+     304
+    ],
+    "cites": [
+     {
+      "n": 636,
+      "name": "Utilities",
+      "file": "40-water-sewer-and-utilities.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 19-1",
+      "file": "19-flood-damage-prevention.md"
+     },
+     {
+      "n": 304,
+      "name": "§ 19-4",
+      "file": "19-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Commercial vehicles of 10,000 lbs or more and truck tractors may not park over one hour on residential streets, or at all on no-trucks streets, except while loading.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 38-6",
+      "file": "38-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must keep buildings safe. A special master can order repairs or demolition and fine up to $250 a day ($500 for repeats).",
+    "sections": [
+     255,
+     253,
+     256
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 16-53",
+      "file": "16-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 16-52",
+      "file": "16-noise-and-property-nuisances.md"
+     },
+     {
+      "n": 256,
+      "name": "§ 16-54",
+      "file": "16-noise-and-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog has bitten or tried to bite a person, or is known to tend to bite. Owners must post a vicious dog sign on the premises.",
+    "sections": [
+     175,
+     180
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 8-2",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 180,
+      "name": "§ 8-7",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and canvassers operate under a city permit, which council may revoke after notice and hearing for fraud, certain convictions, or disorderly selling.",
+    "sections": [
+     407
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 28-41",
+      "file": "28.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code brings a fine up to $500, imprisonment up to 60 days, or both. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     77
+    ],
+    "cites": [
+     {
+      "n": 77,
+      "name": "§ 1-7",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Florida Building Code, adopted by reference in § 10-31.",
+   "Florida Fire Prevention Code and Life Safety Code, adopted by reference in § 18-1.",
+   "Florida Uniform Traffic Control Law, adopted by reference in § 38-1."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 2,
+   "noise": 33,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 19,
+   "traffic": 23,
+   "streets-and-sidewalks": 16,
+   "building-and-permits": 13,
+   "zoning": 52,
+   "housing-and-rentals": 13,
+   "nuisances": 18,
+   "home-business": 5,
+   "business-licenses": 58,
+   "alcohol-and-tobacco": 10,
+   "fire-and-fireworks": 6,
+   "signs": 2,
+   "utilities": 76,
+   "taxes-and-fees": 39,
+   "parks-and-public-property": 16,
+   "public-offenses": 29,
+   "health": 23,
+   "emergencies": 36,
+   "enforcement": 66,
+   "government": 106
+  }
+ }
+}

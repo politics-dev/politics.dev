@@ -1,0 +1,604 @@
+{
+ "us-il-savanna/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 670,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preamble, adopting the 1977 code, supplements through ordinance 2376",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-administration-1.md",
+    "label": "Title 1. City administration (part 1 of 3)",
+    "name": "City administration",
+    "about": "Council officers, veto reconsideration, warrants, accounting, police chief powers, bid openings",
+    "part": 1,
+    "parts": 3,
+    "first": 7,
+    "last": 78,
+    "sections": 67
+   },
+   {
+    "key": "1",
+    "file": "01-city-administration-2.md",
+    "label": "Title 1. City administration (part 2 of 3)",
+    "name": "City administration",
+    "about": "Job classes, workweek, seniority, promotions, holidays, sick leave, layoffs, jury duty, pensions",
+    "part": 2,
+    "parts": 3,
+    "first": 81,
+    "last": 103,
+    "sections": 23
+   },
+   {
+    "key": "1",
+    "file": "01-city-administration-3.md",
+    "label": "Title 1. City administration (part 3 of 3)",
+    "name": "City administration",
+    "about": "Sexual harassment prohibition and employee rights",
+    "part": 3,
+    "parts": 3,
+    "first": 104,
+    "last": 107,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-commissions.md",
+    "label": "Title 2. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Board membership, meetings, treasurer, planning and zoning powers, appeals, tree board",
+    "first": 108,
+    "last": 137,
+    "sections": 25
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-1.md",
+    "label": "Title 3. Business licenses (part 1 of 3)",
+    "name": "Business licenses",
+    "about": "License terms, fees, renewals, revocation, auctions, vehicle inspections, solicitor certificates",
+    "part": 1,
+    "parts": 3,
+    "first": 140,
+    "last": 242,
+    "sections": 95
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-2.md",
+    "label": "Title 3. Business licenses (part 2 of 3)",
+    "name": "Business licenses",
+    "about": "Liquor license changes, inspections, underage purchases, disorderly houses, vending locks, tax reporting",
+    "part": 2,
+    "parts": 3,
+    "first": 244,
+    "last": 309,
+    "sections": 65
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-3.md",
+    "label": "Title 3. Business licenses (part 3 of 3)",
+    "name": "Business licenses",
+    "about": "Adult entertainment restrictions, video viewing booths, business records, hours, event permits, insurance",
+    "part": 3,
+    "parts": 3,
+    "first": 311,
+    "last": 333,
+    "sections": 22
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-housing-codes-1.md",
+    "label": "Title 4. Building and housing codes (part 1 of 2)",
+    "name": "Building and housing codes",
+    "about": "Permit fees, occupancy standards, unfit dwellings, unsafe building demolition, owner duties, signs",
+    "part": 1,
+    "parts": 2,
+    "first": 336,
+    "last": 363,
+    "sections": 28
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-housing-codes-2.md",
+    "label": "Title 4. Building and housing codes (part 2 of 2)",
+    "name": "Building and housing codes",
+    "about": "Floodplain development rules, variances, historic structure rules, exterior paint program",
+    "part": 2,
+    "parts": 2,
+    "first": 364,
+    "last": 386,
+    "sections": 23
+   },
+   {
+    "key": "5",
+    "file": "05-structures-and-nuisances.md",
+    "label": "Title 5. Structures and nuisances",
+    "name": "Structures and nuisances",
+    "about": "Moving wooden buildings, damaged buildings, junkyards, false alarms, underground tank inspections",
+    "first": 387,
+    "last": 403,
+    "sections": 16
+   },
+   {
+    "key": "6",
+    "file": "06.md",
+    "label": "Title 6",
+    "name": "",
+    "about": "Animal bites, cats at large, feral cat feeding, vehicle impoundment, unknown owners, restitution",
+    "first": 405,
+    "last": 471,
+    "sections": 64
+   },
+   {
+    "key": "7",
+    "file": "07-nuisances-garbage-and-sewers.md",
+    "label": "Title 7. Nuisances, garbage and sewers",
+    "name": "Nuisances, garbage and sewers",
+    "about": "Graffiti abatement, garbage charges, sewer use, wastewater rates, water loss, lien foreclosure",
+    "first": 472,
+    "last": 523,
+    "sections": 49
+   },
+   {
+    "key": "8",
+    "file": "08-streets-trees-and-water-1.md",
+    "label": "Title 8. Streets, trees and water (part 1 of 2)",
+    "name": "Streets, trees and water",
+    "about": "Snow removal, sidewalk repairs, tree permits, water billing, service interruptions, hydrants, liens",
+    "part": 1,
+    "parts": 2,
+    "first": 524,
+    "last": 589,
+    "sections": 62
+   },
+   {
+    "key": "8",
+    "file": "08-streets-trees-and-water-2.md",
+    "label": "Title 8. Streets, trees and water (part 2 of 2)",
+    "name": "Streets, trees and water",
+    "about": "Driveway permits, right-of-way construction standards, traffic control, facility locations, permit suspension, insurance",
+    "part": 2,
+    "parts": 2,
+    "first": 591,
+    "last": 613,
+    "sections": 21
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-rules.md",
+    "label": "Title 9. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Loading zones, stop signs, parking time limits, speed, following distance, school buses",
+    "first": 614,
+    "last": 661,
+    "sections": 46
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-code-1.md",
+    "label": "Title 10. Zoning code (part 1 of 2)",
+    "name": "Zoning code",
+    "about": "Permitted land uses, accessory buildings, yards, district map, R-3 residence, commercial-recreation",
+    "part": 1,
+    "parts": 2,
+    "first": 662,
+    "last": 682,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-code-2.md",
+    "label": "Title 10. Zoning code (part 2 of 2)",
+    "name": "Zoning code",
+    "about": "Business districts, zoning certificates, occupancy certificates, plats, building inspector duties, amendments",
+    "part": 2,
+    "parts": 2,
+    "first": 683,
+    "last": 693,
+    "sections": 10
+   },
+   {
+    "key": "11",
+    "file": "11-subdivision-plats.md",
+    "label": "Title 11. Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Final plat certificates, design standards, grading, roadways, driveways, parkways, public use areas",
+    "first": 694,
+    "last": 725,
+    "sections": 29
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage is collected weekly: up to two 33-gallon containers a week, each 40 pounds or less, lids on. Recycling is collected on alternating weeks, on Mondays.",
+    "sections": [
+     483,
+     484
+    ],
+    "cites": [
+     {
+      "n": 483,
+      "name": "§ 7-3-3",
+      "file": "07-nuisances-garbage-and-sewers.md"
+     },
+     {
+      "n": 484,
+      "name": "§ 7-3-4",
+      "file": "07-nuisances-garbage-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In front yards, fences, walls and hedges may reach three and one-half feet (chain link 4 feet, if approved); corner-lot triangles are limited to two feet.",
+    "sections": [
+     365
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "Chapter 5",
+      "file": "04-building-and-housing-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds and garages stay 10 feet from the house and 5 feet from the rear lot line, and within front and side setbacks. Corner and through lots differ.",
+    "sections": [
+     672
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 10-2-8",
+      "file": "10-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds (not trees, bushes, flowers or ornamentals) cannot exceed 8 inches citywide. After notice, owners get five days before the city may cut and bill them.",
+    "sections": [
+     480
+    ],
+    "cites": [
+     {
+      "n": 480,
+      "name": "Chapter 2",
+      "file": "07-nuisances-garbage-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping an inoperable vehicle on any property is unlawful. Exceptions: vehicles kept inside a building, operable antiques, and wrecking businesses. Police may remove after seven days' notice.",
+    "sections": [
+     430
+    ],
+    "cites": [
+     {
+      "n": 430,
+      "name": "§ 6-7-2",
+      "file": "06.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Trash, garbage and burn barrels are banned. Yard waste may be burned only on second and fourth Fridays and following Saturdays, 9 a.m. to sunset, on site, when weather allows.",
+    "sections": [
+     402
+    ],
+    "cites": [
+     {
+      "n": 402,
+      "name": "Chapter 5",
+      "file": "05-structures-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, with a one-time permit ($75 fee). No roosters or slaughtering. Up to six hens on lots under one acre, ten on larger lots. Hens are coop-secured dusk to dawn.",
+    "sections": [
+     416
+    ],
+    "cites": [
+     {
+      "n": 416,
+      "name": "§ 6-2-20",
+      "file": "06.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Can my dog run loose?",
+    "a": "Dogs and other animals may not run at large in the city. A loose animal creating a public nuisance can be impounded.",
+    "sections": [
+     405
+    ],
+    "cites": [
+     {
+      "n": 405,
+      "name": "§ 6-2-1",
+      "file": "06.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes, for under-17s: no public places 11 p.m. to 6 a.m. Sunday through Thursday, or 12:01 to 6 a.m. Saturday and Sunday, unless with an adult (18+) or working.",
+    "sections": [
+     417
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "Chapter 3",
+      "file": "06.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or others in charge of property next to a public sidewalk must clear snow within the first two daylight hours after it falls.",
+    "sections": [
+     526,
+     525
+    ],
+    "cites": [
+     {
+      "n": 526,
+      "name": "§ 8-1-3",
+      "file": "08-streets-trees-and-water-1.md"
+     },
+     {
+      "n": 525,
+      "name": "§ 8-1-2",
+      "file": "08-streets-trees-and-water-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, to erect, alter, enlarge, repair, convert, move or demolish any building or structure. Skipping it brings a $500 fine and a stop-work order.",
+    "sections": [
+     337
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 4-1-2",
+      "file": "04-building-and-housing-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Any noise of such volume or nature that it annoys city residents is unlawful. Unreasonably loud horns and cutout mufflers are also prohibited.",
+    "sections": [
+     419
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "Chapter 4",
+      "file": "06.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned in city limits, including owning, using, displaying or selling them, unless state law allows. The council may permit public displays.",
+    "sections": [
+     394,
+     472
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "Chapter 3",
+      "file": "05-structures-and-nuisances.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 7-1-4",
+      "file": "07-nuisances-garbage-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in public places and workplaces, within 15 feet of their entrances, and in government vehicles. Private residences are excluded unless used for licensed childcare.",
+    "sections": [
+     300,
+     294
+    ],
+    "cites": [
+     {
+      "n": 300,
+      "name": "§ 3-9-8",
+      "file": "03-business-licenses-2.md"
+     },
+     {
+      "n": 294,
+      "name": "§ 3-9-2",
+      "file": "03-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools must be enclosed by a fence at least 4 feet high, with self-closing, self-latching gates. A self-contained pool wall plus fence must total 4 feet.",
+    "sections": [
+     364
+    ],
+    "cites": [
+     {
+      "n": 364,
+      "name": "Chapter 4",
+      "file": "04-building-and-housing-codes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Where can I park on the street?",
+    "a": "Vehicles may not park where signs prohibit or leave less than 18 feet of roadway (12 feet on narrow streets). Semitrailers, trucks and school buses are barred from residential districts.",
+    "sections": [
+     626
+    ],
+    "cites": [
+     {
+      "n": 626,
+      "name": "§ 9-1-26",
+      "file": "09-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I ride a golf cart or ATV on a bike path?",
+    "a": "Golf carts and ATVs may not be driven on bike paths. Exceptions: city maintenance, tour and emergency vehicles, and motorized wheelchairs for people with a disability.",
+    "sections": [
+     659
+    ],
+    "cites": [
+     {
+      "n": 659,
+      "name": "§ 9-3-24",
+      "file": "09-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Itinerant vendors and transient merchants need a city license, applied for in writing to the city clerk with an Illinois retailers' occupation tax registration.",
+    "sections": [
+     190,
+     167
+    ],
+    "cites": [
+     {
+      "n": 190,
+      "name": "§ 3-5-2-3",
+      "file": "03-business-licenses-1.md"
+     },
+     {
+      "n": 167,
+      "name": "§ 3-2-1",
+      "file": "03-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe, dilapidated or unsanitary buildings are public nuisances. The city may demolish, repair or enclose them under state law, and owners may apply for partial demolition cost reimbursement.",
+    "sections": [
+     357,
+     472
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 4-2-16",
+      "file": "04-building-and-housing-codes-1.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 7-1-4",
+      "file": "07-nuisances-garbage-and-sewers.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section says otherwise, fines run $100 to $500 per offense. You may plead guilty and pay $100 at the police department within 48 hours of the citation.",
+    "sections": [
+     15
+    ],
+    "cites": [
+     {
+      "n": 15,
+      "name": "Chapter 4",
+      "file": "01-city-administration-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Model building codes, adopted by reference in § 4-1-1, set the construction standards for buildings.",
+   "Dangerous animal rules: Illinois Compiled Statutes 510 ILCS 5/11, adopted by reference in § 6-2-15.",
+   "Zoning district map and district rules, adopted by reference in § 10-3-2.",
+   "Fire and fuel gas codes, adopted by reference in § 5-4-1."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 23,
+   "fences": 5,
+   "noise": 3,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 41,
+   "traffic": 48,
+   "streets-and-sidewalks": 68,
+   "building-and-permits": 48,
+   "zoning": 73,
+   "housing-and-rentals": 40,
+   "nuisances": 24,
+   "home-business": 3,
+   "business-licenses": 127,
+   "alcohol-and-tobacco": 52,
+   "fire-and-fireworks": 30,
+   "signs": 6,
+   "utilities": 76,
+   "taxes-and-fees": 70,
+   "parks-and-public-property": 17,
+   "public-offenses": 49,
+   "health": 33,
+   "emergencies": 22,
+   "enforcement": 78,
+   "government": 151
+  }
+ }
+}

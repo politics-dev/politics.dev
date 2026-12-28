@@ -1,0 +1,687 @@
+{
+ "us-il-monroe-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1438,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "County Board rules, meetings, officials, bidding, contracts, indemnification, closed sessions",
+    "first": 5,
+    "last": 106,
+    "sections": 97
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Title 3. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat control, impounding, rabies vaccination, dangerous dogs, fees",
+    "first": 112,
+    "last": 176,
+    "sections": 64
+   },
+   {
+    "key": "5",
+    "file": "05-board-of-health.md",
+    "label": "Title 5. Board of health",
+    "name": "Board of health",
+    "about": "Board of health structure, terms, meetings, budget, duties, mental health tax levy",
+    "first": 178,
+    "last": 235,
+    "sections": 57
+   },
+   {
+    "key": "6",
+    "file": "06-building-codes-and-inspections.md",
+    "label": "Title 6. Building codes and inspections",
+    "name": "Building codes and inspections",
+    "about": "Building, electrical, plumbing codes, inspections, electrical contractors, permits, penalties",
+    "first": 237,
+    "last": 258,
+    "sections": 22
+   },
+   {
+    "key": "7",
+    "file": "07-solicitors-raffles-and-fireworks.md",
+    "label": "Title 7. Solicitors, raffles and fireworks",
+    "name": "Solicitors, raffles and fireworks",
+    "about": "Door-to-door solicitation permits, raffles, poker runs, gambling, fireworks permits",
+    "first": 261,
+    "last": 343,
+    "sections": 82
+   },
+   {
+    "key": "9",
+    "file": "09-cable-tv-franchise.md",
+    "label": "Title 9. Cable TV franchise",
+    "name": "Cable TV franchise",
+    "about": "Cable franchise terms, rates, service, franchise fee, community programming, records",
+    "first": 345,
+    "last": 382,
+    "sections": 36
+   },
+   {
+    "key": "11",
+    "file": "11-county-employee-policies-1.md",
+    "label": "Title 11. County employee policies (part 1 of 2)",
+    "name": "County employee policies",
+    "about": "Employment categories, harassment, work hours, drug testing, dress code, safety",
+    "part": 1,
+    "parts": 2,
+    "first": 383,
+    "last": 415,
+    "sections": 33
+   },
+   {
+    "key": "11",
+    "file": "11-county-employee-policies-2.md",
+    "label": "Title 11. County employee policies (part 2 of 2)",
+    "name": "County employee policies",
+    "about": "Performance reviews, pay, overtime, insurance, leave, holidays, workers' compensation",
+    "part": 2,
+    "parts": 2,
+    "first": 416,
+    "last": 444,
+    "sections": 29
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Title 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, base flood elevation, subdivisions, variances, penalties",
+    "first": 446,
+    "last": 458,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-septic-and-sewage-systems.md",
+    "label": "Title 18. Septic and sewage systems",
+    "name": "Septic and sewage systems",
+    "about": "Septic system permits, installation standards, inspections, contractor registration, violations",
+    "first": 461,
+    "last": 555,
+    "sections": 91
+   },
+   {
+    "key": "21",
+    "file": "21-liquor-licenses.md",
+    "label": "Title 21. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor licenses, dramshop insurance, prohibited locations, inspections, revocation, appeals",
+    "first": 558,
+    "last": 629,
+    "sections": 72
+   },
+   {
+    "key": "22",
+    "file": "22-ethics-and-conduct-rules.md",
+    "label": "Title 22. Ethics and conduct rules",
+    "name": "Ethics and conduct rules",
+    "about": "Ethics commission, gifts, political activity, sexual harassment, identity red flags, penalties",
+    "first": 632,
+    "last": 710,
+    "sections": 78
+   },
+   {
+    "key": "23",
+    "file": "23-gis-office-and-fees.md",
+    "label": "Title 23. GIS office and fees",
+    "name": "GIS office and fees",
+    "about": "Required approval seal, GIS office duties, GIS fund, fees",
+    "first": 711,
+    "last": 715,
+    "sections": 5
+   },
+   {
+    "key": "24",
+    "file": "24-traffic-and-parking.md",
+    "label": "Title 24. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Rules of the road, parking, towing, abandoned vehicles, bicycles, electronic devices",
+    "first": 717,
+    "last": 780,
+    "sections": 63
+   },
+   {
+    "key": "25",
+    "file": "25-nuisance-abatement.md",
+    "label": "Title 25. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Health nuisances, notice to abate, liens, noxious weeds, inoperable vehicles",
+    "first": 782,
+    "last": 807,
+    "sections": 26
+   },
+   {
+    "key": "26",
+    "file": "26-nursing-home-rules.md",
+    "label": "Title 26. Nursing home rules",
+    "name": "Nursing home rules",
+    "about": "Nursing home regulations adopted by reference, kept on file",
+    "first": 810,
+    "last": 810,
+    "sections": 1
+   },
+   {
+    "key": "27",
+    "file": "27-public-offenses-1.md",
+    "label": "Title 27. Public offenses (part 1 of 2)",
+    "name": "Public offenses",
+    "about": "Offenses such as tobacco sales to minors, begging, littering, trespass, truancy, theft",
+    "part": 1,
+    "parts": 2,
+    "first": 817,
+    "last": 899,
+    "sections": 81
+   },
+   {
+    "key": "27",
+    "file": "27-public-offenses-2.md",
+    "label": "Title 27. Public offenses (part 2 of 2)",
+    "name": "Public offenses",
+    "about": "Burning, adult entertainment, cannabis, drug paraphernalia, weapons in county buildings, public places",
+    "part": 2,
+    "parts": 2,
+    "first": 900,
+    "last": 944,
+    "sections": 44
+   },
+   {
+    "key": "30",
+    "file": "30-emergency-management.md",
+    "label": "Title 30. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management agency, disaster declarations, mutual aid, ambulance service, fees",
+    "first": 946,
+    "last": 968,
+    "sections": 23
+   },
+   {
+    "key": "31",
+    "file": "31-licenses-and-site-approval.md",
+    "label": "Title 31. Licenses and site approval",
+    "name": "Licenses and site approval",
+    "about": "Vehicle licensing, license fees, inspections, fines, public hearings, site approval",
+    "first": 970,
+    "last": 992,
+    "sections": 23
+   },
+   {
+    "key": "32",
+    "file": "32-drainage-and-erosion-control.md",
+    "label": "Title 32. Drainage and erosion control",
+    "name": "Drainage and erosion control",
+    "about": "Improvement plans, drainage standards, erosion and sediment control, fees, penalties",
+    "first": 995,
+    "last": 1003,
+    "sections": 9
+   },
+   {
+    "key": "33",
+    "file": "33-road-right-of-way-permits.md",
+    "label": "Title 33. Road right-of-way permits",
+    "name": "Road right-of-way permits",
+    "about": "Right-of-way work permits, insurance, culverts, utilities, signs, driveways, numbering",
+    "first": 1005,
+    "last": 1053,
+    "sections": 49
+   },
+   {
+    "key": "34",
+    "file": "34-subdivision-and-plats.md",
+    "label": "Title 34. Subdivision and plats",
+    "name": "Subdivision and plats",
+    "about": "Subdivision plats, street planning, easements, drainage, water, trash collection, variances",
+    "first": 1055,
+    "last": 1151,
+    "sections": 96
+   },
+   {
+    "key": "36",
+    "file": "36-county-taxes-and-fees.md",
+    "label": "Title 36. County taxes and fees",
+    "name": "County taxes and fees",
+    "about": "Privilege tax, collections, senior reductions, delinquent interest, court fees, dealers",
+    "first": 1155,
+    "last": 1217,
+    "sections": 58
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-1.md",
+    "label": "Title 40. Zoning (part 1 of 4)",
+    "name": "Zoning",
+    "about": "Zoning districts, special uses, accessory uses, conditions of use, interpretation",
+    "part": 1,
+    "parts": 4,
+    "first": 1220,
+    "last": 1306,
+    "sections": 79
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-2.md",
+    "label": "Title 40. Zoning (part 2 of 4)",
+    "name": "Zoning",
+    "about": "Use restrictions, height, setbacks, grazing, landfills, mining, pools, oil drilling",
+    "part": 2,
+    "parts": 4,
+    "first": 1308,
+    "last": 1387,
+    "sections": 76
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-3.md",
+    "label": "Title 40. Zoning (part 3 of 4)",
+    "name": "Zoning",
+    "about": "Appearance, lighting, wetlands, stormwater, decommissioning, solar projects, parking, signs",
+    "part": 3,
+    "parts": 4,
+    "first": 1388,
+    "last": 1450,
+    "sections": 60
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-4.md",
+    "label": "Title 40. Zoning (part 4 of 4)",
+    "name": "Zoning",
+    "about": "Permit applications, public hearings, site plans, appeals, zoning compliance certificates",
+    "part": 4,
+    "parts": 4,
+    "first": 1451,
+    "last": 1528,
+    "sections": 71
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Nonagricultural buildings, additions and structural changes need a permit from the Administrator. Agricultural buildings over $500 or 100 square feet need one too, at no charge.",
+    "sections": [
+     1516
+    ],
+    "cites": [
+     {
+      "n": 1516,
+      "name": "§ 40-10-40",
+      "file": "40-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Corner lots: nothing over two feet high in the restricted triangle. Fences over six feet on a lot line must meet the district's yard setbacks.",
+    "sections": [
+     1340
+    ],
+    "cites": [
+     {
+      "n": 1340,
+      "name": "§ 40-4-4",
+      "file": "40-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off their owner's premises, dogs must be leashed or under control. Dogs lacking a current rabies tag are impounded. The Board may require registration by ordinance.",
+    "sections": [
+     124,
+     118
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 3-3-1",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 3-2-4",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Music audible beyond your property 10 p.m. to 7 a.m. Sunday-Thursday, or 11 p.m. to 7 a.m. Friday-Saturday, is evidence of a violation. Unreasonably loud noise is banned.",
+    "sections": [
+     857
+    ],
+    "cites": [
+     {
+      "n": 857,
+      "name": "§ 27-2-35",
+      "file": "27-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "One unoccupied RV or trailer up to 10 by 35 feet may sit in a side or rear yard or garage. One boat: rear yard only.",
+    "sections": [
+     1358,
+     1254
+    ],
+    "cites": [
+     {
+      "n": 1358,
+      "name": "§ 40-4-22",
+      "file": "40-zoning-2.md"
+     },
+     {
+      "n": 1254,
+      "name": "§ 40-2-29",
+      "file": "40-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Tool sheds, garages and carports are listed as permitted accessory uses. Nonagricultural sheds need a county building permit before construction.",
+    "sections": [
+     1254,
+     1516
+    ],
+    "cites": [
+     {
+      "n": 1254,
+      "name": "§ 40-2-29",
+      "file": "40-zoning-1.md"
+     },
+     {
+      "n": 1516,
+      "name": "§ 40-10-40",
+      "file": "40-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "No pool may sit in a setback or within 10 feet of a principal building. Pools over 3 feet deep need a 4-foot fence or wall with a gate.",
+    "sections": [
+     1357
+    ],
+    "cites": [
+     {
+      "n": 1357,
+      "name": "§ 40-4-21",
+      "file": "40-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses need a Zoning Administrator permit; at most one unrelated employee, two extra parking spaces, no outdoor storage. Accessory-building business: special use, A-1 or A-2 only.",
+    "sections": [
+     1343,
+     1344
+    ],
+    "cites": [
+     {
+      "n": 1343,
+      "name": "§ 40-4-7",
+      "file": "40-zoning-2.md"
+     },
+     {
+      "n": 1344,
+      "name": "§ 40-4-8",
+      "file": "40-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors register with the Sheriff for a Certificate of Registration. 'No Solicitors' signs bar all. Doorbell soliciting barred before 10 a.m., after 5 p.m. weekdays, and on Sundays and holidays.",
+    "sections": [
+     263,
+     268,
+     270
+    ],
+    "cites": [
+     {
+      "n": 263,
+      "name": "§ 7-1-3",
+      "file": "07-solicitors-raffles-and-fireworks.md"
+     },
+     {
+      "n": 268,
+      "name": "§ 7-1-8",
+      "file": "07-solicitors-raffles-and-fireworks.md"
+     },
+     {
+      "n": 270,
+      "name": "§ 7-1-10",
+      "file": "07-solicitors-raffles-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous or vicious dog?",
+    "a": "A vicious dog (as defined by state law) must stay in a locked enclosure at least six feet high, and be microchipped within 30 days of designation.",
+    "sections": [
+     144,
+     145
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "§ 3-5-4",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 145,
+      "name": "§ 3-5-5",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Landscape waste may be burned only on the premises where generated, in daylight, with an adult 18 or older present, and never on streets.",
+    "sections": [
+     902
+    ],
+    "cites": [
+     {
+      "n": 902,
+      "name": "§ 27-9-3",
+      "file": "27-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "On County land and parks, fireworks are allowed only in areas the District Fire Chief designates for July 4, from 9 a.m. to 11 p.m.",
+    "sections": [
+     337
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 7-7-13",
+      "file": "07-solicitors-raffles-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle (parts removed or damaged, 7+ days) must be removed within 7 days of a Sheriff's notice. Vehicles kept indoors and historic vehicles over 25 years are exempt.",
+    "sections": [
+     806,
+     807
+    ],
+    "cites": [
+     {
+      "n": 806,
+      "name": "§ 25-4-2",
+      "file": "25-nuisance-abatement.md"
+     },
+     {
+      "n": 807,
+      "name": "§ 25-4-3",
+      "file": "25-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Where can I put snow I clear?",
+    "a": "Snow and ice may not be deposited on fire hydrants, sidewalks or roadways. In business districts, snow may be windrowed on curbs while cleaning sidewalks.",
+    "sections": [
+     849
+    ],
+    "cites": [
+     {
+      "n": 849,
+      "name": "§ 27-2-30",
+      "file": "27-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places or establishments during curfew hours unless accompanied by a parent or going to work, school or religious events.",
+    "sections": [
+     895,
+     854
+    ],
+    "cites": [
+     {
+      "n": 895,
+      "name": "§ 27-8-2",
+      "file": "27-public-offenses-1.md"
+     },
+     {
+      "n": 854,
+      "name": "(5) MINOR - Means any person under eighteen…",
+      "file": "27-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in nearly all public places and workplaces under the state Smoke-Free Illinois Act. County employees' work areas and vehicles bar vaping. Owners may post outdoor no-smoking areas.",
+    "sections": [
+     407,
+     938
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 11-2-12",
+      "file": "11-county-employee-policies-1.md"
+     },
+     {
+      "n": 938,
+      "name": "§ 27-16-9",
+      "file": "27-public-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Authorized private receptacles must be watertight with a tight-fitting lid and handles, sized to hold litter between collections.",
+    "sections": [
+     873
+    ],
+    "cites": [
+     {
+      "n": 873,
+      "name": "§ 27-5-1",
+      "file": "27-public-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating any county code provision is a misdemeanor, fined up to $500. Each provision violated counts separately. Dog-control violations: $25 to $200 for a first or second offense.",
+    "sections": [
+     961,
+     176
+    ],
+    "cites": [
+     {
+      "n": 961,
+      "name": "§ 30-1-16",
+      "file": "30-emergency-management.md"
+     },
+     {
+      "n": 176,
+      "name": "§ 3-11-3",
+      "file": "03-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "golf-carts",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "County Building Code, which home businesses must follow, adopted by the County (§ 40-4-8).",
+   "Monroe County Health Code and the state food code it adopts, by reference (§ 18-2-1).",
+   "Bed and Breakfast Act (P.A. 85-0399), adopted by reference (§ 18-3-1)."
+  ],
+  "topics": {
+   "pets-and-animals": 70,
+   "yards-and-weeds": 14,
+   "fences": 4,
+   "noise": 14,
+   "trash-and-burning": 50,
+   "parking-and-vehicles": 45,
+   "traffic": 58,
+   "streets-and-sidewalks": 85,
+   "building-and-permits": 87,
+   "zoning": 306,
+   "housing-and-rentals": 48,
+   "nuisances": 56,
+   "home-business": 6,
+   "business-licenses": 101,
+   "alcohol-and-tobacco": 93,
+   "fire-and-fireworks": 28,
+   "signs": 34,
+   "utilities": 172,
+   "taxes-and-fees": 93,
+   "parks-and-public-property": 17,
+   "public-offenses": 127,
+   "health": 145,
+   "emergencies": 56,
+   "enforcement": 126,
+   "government": 434
+  }
+ }
+}

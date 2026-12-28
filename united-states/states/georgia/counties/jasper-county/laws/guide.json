@@ -1,0 +1,619 @@
+{
+ "us-ga-jasper-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 722,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Authority meetings, bonds, revenue bonds, tax exemptions, depositories, tax commissioner duties",
+    "first": 9,
+    "last": 107,
+    "sections": 80
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Citation, definitions, amendments, severability, penalties, rates and fees",
+    "first": 110,
+    "last": 124,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-county-government.md",
+    "label": "Chapter 2. County government",
+    "name": "County government",
+    "about": "Board meetings, agendas, county property, board terms, authority contracts, officers, budget",
+    "first": 141,
+    "last": 169,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "License fees, hours, applications, transfers, malt beverage and wine, excise taxes, suspensions",
+    "first": 176,
+    "last": 206,
+    "sections": 30
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animal care and control, at-large animals, prohibited animals, dangerous dog rules, impoundment",
+    "first": 210,
+    "last": 253,
+    "sections": 44
+   },
+   {
+    "key": "8",
+    "file": "08-business-occupation-tax.md",
+    "label": "Chapter 8. Business occupation tax",
+    "name": "Business occupation tax",
+    "about": "Occupation tax levy, professionals, filing returns, penalties, short-term vacation rentals, appeals",
+    "first": 257,
+    "last": 299,
+    "sections": 42
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-management.md",
+    "label": "Chapter 10. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management office, emergency powers, volunteers, penalties",
+    "first": 303,
+    "last": 308,
+    "sections": 6
+   },
+   {
+    "key": "12",
+    "file": "12-residential-property.md",
+    "label": "Chapter 12. Residential property",
+    "name": "Residential property",
+    "about": "Unlawful conditions on residential property, zoning standards, violations",
+    "first": 315,
+    "last": 316,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14-fire-department.md",
+    "label": "Chapter 14. Fire department",
+    "name": "Fire department",
+    "about": "Fire response fees, restrictions, safety precautions, controlled burns, penalties",
+    "first": 322,
+    "last": 327,
+    "sections": 5
+   },
+   {
+    "key": "16",
+    "file": "16-smoking-in-public-buildings.md",
+    "label": "Chapter 16. Smoking in public buildings",
+    "name": "Smoking in public buildings",
+    "about": "Smoke-free public buildings, designated outdoor smoking areas, smoke hazards",
+    "first": 330,
+    "last": 330,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-noise-and-disturbances.md",
+    "label": "Chapter 18. Noise and disturbances",
+    "name": "Noise and disturbances",
+    "about": "Noise limits, permits, citations, penalties, restitution, premises duties, dispersal orders",
+    "first": 339,
+    "last": 358,
+    "sections": 18
+   },
+   {
+    "key": "20",
+    "file": "20-roads-and-house-numbers.md",
+    "label": "Chapter 20. Roads and house numbers",
+    "name": "Roads and house numbers",
+    "about": "Road damage responsibility, house numbers, right-of-way, applications, fees, bonds",
+    "first": 369,
+    "last": 378,
+    "sections": 10
+   },
+   {
+    "key": "22",
+    "file": "22-garbage-and-trash.md",
+    "label": "Chapter 22. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Solid waste plan, disposal, trash containers, yard trimmings, recycling, curbside fees, penalties",
+    "first": 383,
+    "last": 402,
+    "sections": 19
+   },
+   {
+    "key": "24",
+    "file": "24-lodging-tax.md",
+    "label": "Chapter 24. Lodging tax",
+    "name": "Lodging tax",
+    "about": "Lodging tax rate, operator collection, registration, returns, exemptions, penalties",
+    "first": 417,
+    "last": 441,
+    "sections": 25
+   },
+   {
+    "key": "26",
+    "file": "26-traffic-and-truck-routes.md",
+    "label": "Chapter 26. Traffic and truck routes",
+    "name": "Traffic and truck routes",
+    "about": "Uniform traffic rules, truck routes, weight limits, prohibited parking, vehicle removal, citations",
+    "first": 451,
+    "last": 467,
+    "sections": 16
+   },
+   {
+    "key": "101",
+    "file": "101-code-adoption.md",
+    "label": "Chapter 101. Code adoption",
+    "name": "Code adoption",
+    "about": "Code chapter 1 application, status, short title, amendments, headings",
+    "first": 469,
+    "last": 473,
+    "sections": 5
+   },
+   {
+    "key": "103",
+    "file": "103-building-construction.md",
+    "label": "Chapter 103. Building construction",
+    "name": "Building construction",
+    "about": "Prohibited residential and commercial construction, exemptions, enforcement, penalties",
+    "first": 479,
+    "last": 486,
+    "sections": 7
+   },
+   {
+    "key": "105",
+    "file": "105-subdivision-regulations-1.md",
+    "label": "Chapter 105. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Preliminary and final plats, construction plans, street and utility standards, drainage, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 509,
+    "last": 547,
+    "sections": 37
+   },
+   {
+    "key": "105",
+    "file": "105-subdivision-regulations-2.md",
+    "label": "Chapter 105. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Conservation subdivisions, street construction, sidewalks, streetlights, grading, paving, entrances",
+    "part": 2,
+    "parts": 2,
+    "first": 548,
+    "last": 629,
+    "sections": 77
+   },
+   {
+    "key": "107",
+    "file": "107-flood-damage-prevention.md",
+    "label": "Chapter 107. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, variances, floodplain and AO zone standards, subdivisions",
+    "first": 634,
+    "last": 662,
+    "sections": 29
+   },
+   {
+    "key": "109",
+    "file": "109-planning-and-zoning.md",
+    "label": "Chapter 109. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Zoning amendments, planning commission membership, terms, pay, rules, appeals",
+    "first": 674,
+    "last": 689,
+    "sections": 15
+   },
+   {
+    "key": "111",
+    "file": "111-signs.md",
+    "label": "Chapter 111. Signs",
+    "name": "Signs",
+    "about": "Sign regulations, prohibited signs, nonconforming signs, exceptions",
+    "first": 693,
+    "last": 705,
+    "sections": 12
+   },
+   {
+    "key": "113",
+    "file": "113-erosion-and-stormwater.md",
+    "label": "Chapter 113. Erosion and stormwater",
+    "name": "Erosion and stormwater",
+    "about": "Land-disturbing permits, erosion control, inspections, stop-work orders, bonds, monetary penalties, appeals",
+    "first": 715,
+    "last": 739,
+    "sections": 25
+   },
+   {
+    "key": "115",
+    "file": "115-wireless-towers.md",
+    "label": "Chapter 115. Wireless towers",
+    "name": "Wireless towers",
+    "about": "Tower permits, locations, height limits, signage, inspections, indemnification, fines",
+    "first": 751,
+    "last": 810,
+    "sections": 59
+   },
+   {
+    "key": "117",
+    "file": "117-watershed-protection.md",
+    "label": "Chapter 117. Watershed protection",
+    "name": "Watershed protection",
+    "about": "Large water supply watershed ordinance, incorporated by reference",
+    "first": 819,
+    "last": 822,
+    "sections": 4
+   },
+   {
+    "key": "119",
+    "file": "119-zoning-1.md",
+    "label": "Chapter 119. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Overlay districts, land use plan, zoning districts, building height, permitted uses table",
+    "part": 1,
+    "parts": 2,
+    "first": 855,
+    "last": 914,
+    "sections": 52
+   },
+   {
+    "key": "119",
+    "file": "119-zoning-2.md",
+    "label": "Chapter 119. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Overlay districts, parking minimums, fences, personal care homes, towers, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 916,
+    "last": 1005,
+    "sections": 63
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unlawful in unincorporated areas: noise that disturbs others 10 p.m. to 7 a.m. when heard 100 feet away, or other hours if plainly audible 200 feet away. Farm noise on ag-zoned land is exempt.",
+    "sections": [
+     340,
+     351
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 18-20",
+      "file": "18-noise-and-disturbances.md"
+     },
+     {
+      "n": 351,
+      "name": "§ 18-56",
+      "file": "18-noise-and-disturbances.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register my dog?",
+    "a": "Dogs and cats must not wander off the owner's property. Animals lacking the state-required rabies tag can be impounded. Dangerous dogs need registration, a fee and a warning sign.",
+    "sections": [
+     232,
+     233,
+     245
+    ],
+    "cites": [
+     {
+      "n": 232,
+      "name": "§ 6-18",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 6-19",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 6-29",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Where are poultry houses allowed?",
+    "a": "The zoning table permits poultry houses on conforming lots in AG districts, with a special use permit in M. Domestic fowl may not run at large in the county.",
+    "sections": [
+     913,
+     251
+    ],
+    "cites": [
+     {
+      "n": 913,
+      "name": "Zoning",
+      "file": "119-zoning-1.md"
+     },
+     {
+      "n": 251,
+      "name": "§ 6-34",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In RES districts, fences go up to 4 feet in front yards and 8 feet in side or rear yards. No view-blocking fence within 20 feet of an intersection.",
+    "sections": [
+     938
+    ],
+    "cites": [
+     {
+      "n": 938,
+      "name": "§ 119-383",
+      "file": "119-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Rubbish or bonfires need a state forestry burn permit and notice to county communications. Brush, stumps or yard trimmings need that permit; burning litter or waste needs county written approval.",
+    "sections": [
+     324,
+     388
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "§ 14-21",
+      "file": "14-fire-department.md"
+     },
+     {
+      "n": 388,
+      "name": "§ 22-7",
+      "file": "22-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep containers sanitary; no burning material, dead animals or large non-compactable items in them; scrap tires only where designated. Occupied dwellings must pay the county curbside garbage fee.",
+    "sections": [
+     387,
+     395
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 22-5",
+      "file": "22-garbage-and-trash.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 22-14",
+      "file": "22-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On residential-zoned land, junk and inoperable or unregistered vehicles, boats or trailers are prohibited. Owners get 30 days to remove them after notice.",
+    "sections": [
+     315,
+     316
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 12-19",
+      "file": "12-residential-property.md"
+     },
+     {
+      "n": 316,
+      "name": "§ 12-20",
+      "file": "12-residential-property.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on a county road?",
+    "a": "On county road rights-of-way, no vehicle may park where it endangers or blocks traffic, on a sidewalk, in front of a driveway, or within 15 feet of a hydrant.",
+    "sections": [
+     460
+    ],
+    "cites": [
+     {
+      "n": 460,
+      "name": "§ 26-76",
+      "file": "26-traffic-and-truck-routes.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Residential districts: residents plus one full-time and four temporary employees may work from home. No visible product display or outside storage; a county business license is required.",
+    "sections": [
+     894
+    ],
+    "cites": [
+     {
+      "n": 894,
+      "name": "§ 119-130",
+      "file": "119-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Single-family rentals of 30 days or less need a license valid April 1 to March 31. Limit: 30 licenses, only for homes already rented before July 10, 2023.",
+    "sections": [
+     290,
+     292
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "§ 8-30",
+      "file": "08-business-occupation-tax.md"
+     },
+     {
+      "n": 292,
+      "name": "§ 8-31",
+      "file": "08-business-occupation-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "What does a building permit application need?",
+    "a": "Building permit applications need a scaled site plan and a registered surveyor's boundary survey. In subdivisions, no permit issues until access road and utilities are approved.",
+    "sections": [
+     972,
+     518
+    ],
+    "cites": [
+     {
+      "n": 972,
+      "name": "§ 119-468",
+      "file": "119-zoning-2.md"
+     },
+     {
+      "n": 518,
+      "name": "§ 105-84",
+      "file": "105-subdivision-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a storage shed?",
+    "a": "In new subdivision lots, one storage shed or utility building is allowed, and it must complement the main house.",
+    "sections": [
+     538
+    ],
+    "cites": [
+     {
+      "n": 538,
+      "name": "§ 105-127",
+      "file": "105-subdivision-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "The dog control officer classifies dogs as dangerous or potentially dangerous after a report. Owners get a magistrate court hearing. Dangerous dogs need registration, a fee and a warning sign.",
+    "sections": [
+     244,
+     245
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "§ 6-28",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 6-29",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking banned?",
+    "a": "All county public buildings are smoke-free, with no-smoking signs inside county offices. State law also bars smoking in public places.",
+    "sections": [
+     330
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "§ 16-1",
+      "file": "16-smoking-in-public-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $1,000, jail up to 180 days, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     120
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 1-11",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "State building and technical codes, latest edition as adopted by the state, are incorporated by reference (§ 103-1)."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 5,
+   "fences": 3,
+   "noise": 7,
+   "trash-and-burning": 23,
+   "parking-and-vehicles": 19,
+   "traffic": 9,
+   "streets-and-sidewalks": 55,
+   "building-and-permits": 44,
+   "zoning": 213,
+   "housing-and-rentals": 26,
+   "nuisances": 12,
+   "home-business": 4,
+   "business-licenses": 48,
+   "alcohol-and-tobacco": 31,
+   "fire-and-fireworks": 6,
+   "signs": 13,
+   "utilities": 129,
+   "taxes-and-fees": 79,
+   "parks-and-public-property": 1,
+   "public-offenses": 10,
+   "health": 13,
+   "emergencies": 39,
+   "enforcement": 94,
+   "government": 147
+  }
+ }
+}

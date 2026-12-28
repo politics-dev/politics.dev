@@ -1,0 +1,507 @@
+{
+ "us-ga-edison/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 544,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "City charter, council rules, boundaries, taxes, sewer charges, revenue bonds, budgets",
+    "first": 5,
+    "last": 105,
+    "sections": 79
+   },
+   {
+    "key": "1",
+    "file": "01-code-adoption-and-rules.md",
+    "label": "Chapter 1. Code adoption and rules",
+    "name": "Code adoption and rules",
+    "about": "Code citation, definitions, amendments, supplementation, severability, general penalty",
+    "first": 109,
+    "last": 120,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-budgets.md",
+    "label": "Chapter 2. Administration and budgets",
+    "name": "Administration and budgets",
+    "about": "Commissions, officer oaths, fees, budgets, quarterly reports, sealed bids",
+    "first": 128,
+    "last": 147,
+    "sections": 18
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Chapter 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Malt beverage licenses and tax, distance limits, package sales, police investigations",
+    "first": 159,
+    "last": 205,
+    "sections": 43
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Animals running loose, rabies vaccines, quarantine, hogs, nuisance animals",
+    "first": 214,
+    "last": 258,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-dangerous-buildings.md",
+    "label": "Chapter 8. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Unsafe building repairs, demolition, building codes, address numbers, water-saving plumbing exemptions",
+    "first": 263,
+    "last": 276,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-emergency-management.md",
+    "label": "Chapter 10. Emergency management",
+    "name": "Emergency management",
+    "about": "Local emergency organization, emergency agency, volunteers, penalties",
+    "first": 282,
+    "last": 286,
+    "sections": 5
+   },
+   {
+    "key": "12",
+    "file": "12-water-use-and-wellhead-protection.md",
+    "label": "Chapter 12. Water use and wellhead protection",
+    "name": "Water use and wellhead protection",
+    "about": "Outdoor water limits, wellhead zones, groundwater recharge, wetlands, variances, penalties",
+    "first": 292,
+    "last": 312,
+    "sections": 21
+   },
+   {
+    "key": "14",
+    "file": "14-fire-department.md",
+    "label": "Chapter 14. Fire department",
+    "name": "Fire department",
+    "about": "Fire chief, fire scene rules, blocking fire trucks, safe fire materials",
+    "first": 317,
+    "last": 321,
+    "sections": 5
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood standards, variances, subdivisions, zoning board appeals",
+    "first": 328,
+    "last": 359,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18.md",
+    "label": "Chapter 18",
+    "name": "",
+    "about": "Definitions, permit requirement, county health board as city agent",
+    "first": 364,
+    "last": 366,
+    "sections": 3
+   },
+   {
+    "key": "20",
+    "file": "20-police-department.md",
+    "label": "Chapter 20. Police department",
+    "name": "Police department",
+    "about": "Composition, officer oaths, chief bond, officer badges, duties",
+    "first": 371,
+    "last": 375,
+    "sections": 5
+   },
+   {
+    "key": "22",
+    "file": "22-business-licenses-and-taxes.md",
+    "label": "Chapter 22. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Property tax returns, business license fees, insurer fees, license revocation",
+    "first": 389,
+    "last": 423,
+    "sections": 30
+   },
+   {
+    "key": "24",
+    "file": "24-municipal-court.md",
+    "label": "Chapter 24. Municipal court",
+    "name": "Municipal court",
+    "about": "Court schedule, criminal procedure, indigent defense, summons, subpoenas, contempt, fines",
+    "first": 427,
+    "last": 433,
+    "sections": 7
+   },
+   {
+    "key": "26",
+    "file": "26-nuisances-and-junk-cars.md",
+    "label": "Chapter 26. Nuisances and junk cars",
+    "name": "Nuisances and junk cars",
+    "about": "Odors, vision obstructions, abatement, wrecked or nonoperating vehicles, impound sales",
+    "first": 444,
+    "last": 467,
+    "sections": 21
+   },
+   {
+    "key": "28",
+    "file": "28-public-order-and-curfew.md",
+    "label": "Chapter 28. Public order and curfew",
+    "name": "Public order and curfew",
+    "about": "Curfew for minors, firearms, fireworks, billposting, public drinking, noise, fighting",
+    "first": 475,
+    "last": 493,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-garbage-containers.md",
+    "label": "Chapter 30. Garbage containers",
+    "name": "Garbage containers",
+    "about": "Container standards, covers, disposal places, scattered contents, carcass litter",
+    "first": 498,
+    "last": 505,
+    "sections": 8
+   },
+   {
+    "key": "32",
+    "file": "32-streets-and-rights-of-way.md",
+    "label": "Chapter 32. Streets and rights-of-way",
+    "name": "Streets and rights-of-way",
+    "about": "Obstructions, rubbish on streets, right-of-way permits, telecom facilities, penalties",
+    "first": 511,
+    "last": 557,
+    "sections": 45
+   },
+   {
+    "key": "34",
+    "file": "34-telephone-franchise.md",
+    "label": "Chapter 34. Telephone franchise",
+    "name": "Telephone franchise",
+    "about": "Telephone company franchise grants, applications, evaluation criteria, franchise terms",
+    "first": 562,
+    "last": 577,
+    "sections": 15
+   },
+   {
+    "key": "36",
+    "file": "36-traffic-and-parking.md",
+    "label": "Chapter 36. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Rules of the road, traffic signs, sidewalk driving, parking limits, long vehicles",
+    "first": 583,
+    "last": 602,
+    "sections": 19
+   },
+   {
+    "key": "38",
+    "file": "38.md",
+    "label": "Chapter 38",
+    "name": "",
+    "about": "Water and sewer applications, connection fees, meter billing, disconnections, personnel policies",
+    "first": 609,
+    "last": 734,
+    "sections": 100
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage containers must be metal or plastic, under 41 gallons, with handles, a tight lid and no leaks. Only the collector may open a container's lid to empty it.",
+    "sections": [
+     500,
+     504
+    ],
+    "cites": [
+     {
+      "n": 500,
+      "name": "§ 30-21",
+      "file": "30-garbage-containers.md"
+     },
+     {
+      "n": 504,
+      "name": "§ 30-25",
+      "file": "30-garbage-containers.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds 12 inches or taller on a lot with a house are a nuisance. On a vacant residential lot, over 18 inches is one. Wooded areas are exempt, and flowers and landscaping are not weeds.",
+    "sections": [
+     455,
+     453
+    ],
+    "cites": [
+     {
+      "n": 455,
+      "name": "§ 26-99",
+      "file": "26-nuisances-and-junk-cars.md"
+     },
+     {
+      "n": 453,
+      "name": "§ 26-70",
+      "file": "26-nuisances-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Nonoperating, wrecked or junked vehicles may not stay on property over 15 days unless stored in an enclosed building or at a lawful business. Owners and tenants are both responsible.",
+    "sections": [
+     463
+    ],
+    "cites": [
+     {
+      "n": 463,
+      "name": "§ 26-161",
+      "file": "26-nuisances-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise is banned. Noise readily heard in another home also violates the code 9 p.m. to 7 a.m. Sunday through Thursday, and 11 p.m. to 9 a.m. on weekends.",
+    "sections": [
+     488
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 28-87",
+      "file": "28-public-order-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Setting off firecrackers, Roman candles, sparklers or other fireworks is unlawful without written council permission. The council may allow public shows by licensed, bonded festival operators.",
+    "sections": [
+     479
+    ],
+    "cites": [
+     {
+      "n": 479,
+      "name": "§ 28-51",
+      "file": "28-public-order-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A potentially dangerous dog bites a person without provocation, on any property, after January 1, 1999. Dogs that only chase, police dogs and dogs provoked by abuse are excluded.",
+    "sections": [
+     214,
+     257
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 6-1",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 257,
+      "name": "§ 6-180",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "On school days, minors aged 4 to 18 may not loiter or play unsupervised in public places from 8:30 a.m. to 2:30 p.m. Exemptions include being with an adult 21 or older.",
+    "sections": [
+     476
+    ],
+    "cites": [
+     {
+      "n": 476,
+      "name": "§ 28-2",
+      "file": "28-public-order-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code can bring a fine up to $1,000, up to six months in jail, or both. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     116
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 1-7",
+      "file": "01-code-adoption-and-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vehicle longer than 22 feet may not park on city streets without written council permission, unless police are directing traffic around it.",
+    "sections": [
+     601
+    ],
+    "cites": [
+     {
+      "n": 601,
+      "name": "§ 36-95",
+      "file": "36-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The police chief enforces state law letting the city repair, close or demolish buildings unfit for use from dilapidation, poor ventilation or light, or other unsafe conditions.",
+    "sections": [
+     264,
+     447
+    ],
+    "cites": [
+     {
+      "n": 264,
+      "name": "§ 8-2",
+      "file": "08-dangerous-buildings.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 26-44",
+      "file": "26-nuisances-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "These sections set no fence height. A fence that blocks drivers' view at an intersection, between 30 and 72 inches high, is a public nuisance.",
+    "sections": [
+     445
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 26-20",
+      "file": "26-nuisances-and-junk-cars.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers may not solicit door to door between 9 p.m. and 8 a.m. The sections shown do not say whether a license is needed to sell door to door.",
+    "sections": [
+     415
+    ],
+    "cites": [
+     {
+      "n": 415,
+      "name": "§ 22-145",
+      "file": "22-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In a floodplain, garages, carports, storage sheds and other accessory structures are not exempt from the flood article's requirements. The sections shown set no other shed rules.",
+    "sections": [
+     328,
+     330
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 16-19",
+      "file": "16-flood-damage-prevention.md"
+     },
+     {
+      "n": 330,
+      "name": "Floods",
+      "file": "16-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "The sections shown don't mention burning. Smoke or fumes that cause odor or annoyance to residents are a declared nuisance.",
+    "sections": [
+     447
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 26-44",
+      "file": "26-nuisances-and-junk-cars.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Traffic rules: the state rules of the road are adopted by reference (§ 36-2).",
+   "Flood maps: the federal flood study and maps are adopted by reference (§ 16-25)."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 5,
+   "fences": 5,
+   "noise": 2,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 14,
+   "traffic": 17,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 28,
+   "zoning": 30,
+   "housing-and-rentals": 4,
+   "nuisances": 29,
+   "business-licenses": 42,
+   "alcohol-and-tobacco": 51,
+   "fire-and-fireworks": 12,
+   "signs": 1,
+   "utilities": 74,
+   "taxes-and-fees": 54,
+   "parks-and-public-property": 2,
+   "public-offenses": 33,
+   "health": 26,
+   "emergencies": 47,
+   "enforcement": 73,
+   "government": 213
+  }
+ }
+}

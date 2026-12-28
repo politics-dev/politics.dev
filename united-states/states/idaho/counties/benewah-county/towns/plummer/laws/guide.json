@@ -1,0 +1,445 @@
+{
+ "us-id-plummer/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 394,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code supplement notice, ordinance 474 and Chapter 8",
+    "first": 2,
+    "last": 5,
+    "sections": 3
+   },
+   {
+    "key": "8",
+    "file": "08-zoning.md",
+    "label": "Title 8. Zoning",
+    "name": "Zoning",
+    "about": "Loading spaces, signs, special uses, saving clause, Ordinance 312",
+    "first": 6,
+    "last": 14,
+    "sections": 8
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "Mayor, council, officer salaries, meetings, ethics code, appointments, city attorney, elections",
+    "first": 15,
+    "last": 46,
+    "sections": 27
+   },
+   {
+    "key": "2",
+    "file": "02-alcohol-licenses.md",
+    "label": "Title 2. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "License applications, fees, revocation, hours of operation, beer rules, prohibited sales, inspections",
+    "first": 47,
+    "last": 75,
+    "sections": 29
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-pets.md",
+    "label": "Title 3. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog licenses, dogs at large, impounding, cruelty, prohibited animals, nuisance animals",
+    "first": 77,
+    "last": 110,
+    "sections": 31
+   },
+   {
+    "key": "4",
+    "file": "04-traffic-and-vehicles.md",
+    "label": "Title 4. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Motor vehicle code, speed limits, parking, impounded vehicles, winter streets, sidewalks, excavations",
+    "first": 113,
+    "last": 132,
+    "sections": 19
+   },
+   {
+    "key": "5",
+    "file": "05-parks-trees-and-cemetery.md",
+    "label": "Title 5. Parks, trees and cemetery",
+    "name": "Parks, trees and cemetery",
+    "about": "Park hours, public trees, cemetery plots and burials, driveway approach permits, traffic studies",
+    "first": 133,
+    "last": 194,
+    "sections": 61
+   },
+   {
+    "key": "6",
+    "file": "06-municipal-utilities.md",
+    "label": "Title 6. Municipal utilities",
+    "name": "Municipal utilities",
+    "about": "Garbage and sewer rates, service connections, delinquent accounts, disconnections, backflow devices",
+    "first": 195,
+    "last": 259,
+    "sections": 55
+   },
+   {
+    "key": "7",
+    "file": "07-building-codes-and-mobile-homes.md",
+    "label": "Title 7. Building codes and mobile homes",
+    "name": "Building codes and mobile homes",
+    "about": "Adopted codes, manufactured and tiny homes, commercial coaches, park permits, park rules, penalty",
+    "first": 260,
+    "last": 276,
+    "sections": 17
+   },
+   {
+    "key": "b8",
+    "file": "b08-zoning-1.md",
+    "label": "Title 8 (second numbering). Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Definitions, parking, signs, permitted and prohibited uses, setbacks, lot size",
+    "part": 1,
+    "parts": 2,
+    "first": 279,
+    "last": 309,
+    "sections": 29
+   },
+   {
+    "key": "b8",
+    "file": "b08-zoning-2.md",
+    "label": "Title 8 (second numbering). Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Loading spaces, special requirements, use restrictions, public hearings, council action, zoning on annexation",
+    "part": 2,
+    "parts": 2,
+    "first": 310,
+    "last": 372,
+    "sections": 58
+   },
+   {
+    "key": "b9",
+    "file": "b09-subdivision-and-development-rules.md",
+    "label": "Title 9 (second numbering). Subdivision and development rules",
+    "name": "Subdivision and development rules",
+    "about": "Enforcement penalties, performance guarantees, street specifications, street names, sewer, water, fire systems",
+    "first": 374,
+    "last": 436,
+    "sections": 57
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over three months need a city license each year, due before January 1. Off the owner's property, dogs must be leashed or under immediate control.",
+    "sections": [
+     79,
+     80
+    ],
+    "cites": [
+     {
+      "n": 79,
+      "name": "§ 3-1-3",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 80,
+      "name": "§ 3-1-4",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners, tenants and occupants must keep grass and weeds over six inches cut within city limits, May 31 to October 1, including the sidewalk and adjoining parking ground.",
+    "sections": [
+     107
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 3-6-1",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry is allowed within city limits and in the A-1 zone if kept sanitary, in fenced enclosures or buildings. Pigs, goats and sheep can be barred as nuisances.",
+    "sections": [
+     284,
+     85
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "Chapter 4",
+      "file": "b08-zoning-1.md"
+     },
+     {
+      "n": 85,
+      "name": "§ 3-1-9",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash that attracts pests or is fermenting or smelly is a nuisance. Garbage is not collected from premises over one month in arrears. Bundled items and special hauls cost extra.",
+    "sections": [
+     97,
+     104,
+     197
+    ],
+    "cites": [
+     {
+      "n": 97,
+      "name": "§ 3-4-2",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 104,
+      "name": "§ 3-5-8",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 197,
+      "name": "§ 6-1-2",
+      "file": "06-municipal-utilities.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "In residential districts, boats, trailers, RVs and campers may not stay parked or stored on a street or alley for more than 24 hours.",
+    "sections": [
+     301,
+     306
+    ],
+    "cites": [
+     {
+      "n": 301,
+      "name": "§ 8-6-7",
+      "file": "b08-zoning-1.md"
+     },
+     {
+      "n": 306,
+      "name": "§ 8-7-7",
+      "file": "b08-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperative or wrecked vehicles may not be left on public property past a set time. On private property, it may be removed if not fixed within 30 days of notice.",
+    "sections": [
+     119,
+     125
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "Chapter 2",
+      "file": "04-traffic-and-vehicles.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 4-2-9",
+      "file": "04-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the R-1 rural zone, accessory buildings sit 20 feet from the front, 15 from a flanking street, 10 from the rear and sides, and 5 from other buildings.",
+    "sections": [
+     290
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "§ 8-5-6",
+      "file": "b08-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In the A-1 agricultural zone, a home occupation needs a special use permit. Sale signs for a permitted home occupation may be up to six square feet per side.",
+    "sections": [
+     287,
+     286
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "§ 8-4-10",
+      "file": "b08-zoning-1.md"
+     },
+     {
+      "n": 286,
+      "name": "§ 8-4-9",
+      "file": "b08-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Making loud or unusual noise that maliciously and wilfully disturbs a neighborhood or person is an infraction. Each observed violation is a separate violation.",
+    "sections": [
+     90
+    ],
+    "cites": [
+     {
+      "n": 90,
+      "name": "§ 3-2-3",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Any dog that threatens people by temperament, action or disposition, or bites someone, is vicious. Loose vicious dogs may be impounded or killed if they cannot be safely caught.",
+    "sections": [
+     78,
+     82
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "§ 3-1-2",
+      "file": "03-animals-and-pets.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 3-1-6",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Each door-to-door peddler, solicitor or canvasser needs their own city license and must show it on request.",
+    "sections": [
+     65,
+     71
+    ],
+    "cites": [
+     {
+      "n": 65,
+      "name": "§ 2-5-3",
+      "file": "02-alcohol-licenses.md"
+     },
+     {
+      "n": 71,
+      "name": "§ 2-5-9",
+      "file": "02-alcohol-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Minors may not stay in public places or businesses during curfew hours, and a parent who knowingly allows it commits an offense.",
+    "sections": [
+     91
+    ],
+    "cites": [
+     {
+      "n": 91,
+      "name": "§ 3-3-3",
+      "file": "03-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits for construction, alteration or occupancy become void if work does not start within 180 days. Single-family homes need no occupancy permit.",
+    "sections": [
+     368
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 8-18-1",
+      "file": "b08-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section says otherwise, misdemeanors bring fines up to $1,000 and up to one year in jail. Infractions bring fines up to $300, no jail.",
+    "sections": [
+     21
+    ],
+    "cites": [
+     {
+      "n": 21,
+      "name": "Chapter 4",
+      "file": "01-city-government.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The building code: the International Building Code, 2018 edition with Idaho amendments, is adopted by reference (§ 7-1-3)."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 17,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 20,
+   "traffic": 9,
+   "streets-and-sidewalks": 60,
+   "building-and-permits": 28,
+   "zoning": 122,
+   "housing-and-rentals": 26,
+   "nuisances": 26,
+   "home-business": 6,
+   "business-licenses": 26,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 3,
+   "signs": 8,
+   "utilities": 67,
+   "taxes-and-fees": 23,
+   "parks-and-public-property": 28,
+   "public-offenses": 14,
+   "health": 13,
+   "emergencies": 5,
+   "enforcement": 61,
+   "government": 53
+  }
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "us-fl-liberty-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 387,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code citation, definitions, amendments, catchlines, severability, general penalty",
+    "first": 11,
+    "last": 26,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-county-offices-and-fees.md",
+    "label": "Chapter 2. County offices and fees",
+    "name": "County offices and fees",
+    "about": "Purchasing policy, correctional officer post, county fees, court costs, special magistrates",
+    "first": 44,
+    "last": 85,
+    "sections": 31
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-limits.md",
+    "label": "Chapter 4. Alcohol sales limits",
+    "name": "Alcohol sales limits",
+    "about": "Alcohol sales within 300 feet, consumption limits, penalties",
+    "first": 95,
+    "last": 100,
+    "sections": 5
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous dogs, running at large, trapping cages, rabies records, impound fees",
+    "first": 118,
+    "last": 168,
+    "sections": 45
+   },
+   {
+    "key": "8",
+    "file": "08-building-wind-zones.md",
+    "label": "Chapter 8. Building wind zones",
+    "name": "Building wind zones",
+    "about": "Wind speed zones, wind-borne debris regions, building wind zone ratings",
+    "first": 176,
+    "last": 179,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-pool-and-dance-halls.md",
+    "label": "Chapter 10. Pool and dance halls",
+    "name": "Pool and dance halls",
+    "about": "Pool and dance hall hours, permits, renewal fees, exemptions, violations",
+    "first": 184,
+    "last": 191,
+    "sections": 7
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Local emergency declarations, emergency management division, disaster activities, penalties",
+    "first": 196,
+    "last": 206,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14-weeds-and-overgrowth.md",
+    "label": "Chapter 14. Weeds and overgrowth",
+    "name": "Weeds and overgrowth",
+    "about": "Accumulated overgrowth, weeds, invasive plants, vegetation prohibitions",
+    "first": 212,
+    "last": 213,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, elevation rules, manufactured homes, variances, tanks, floodway limits",
+    "first": 244,
+    "last": 313,
+    "sections": 67
+   },
+   {
+    "key": "18",
+    "file": "18-fair-housing-and-addresses.md",
+    "label": "Chapter 18. Fair housing and addresses",
+    "name": "Fair housing and addresses",
+    "about": "Housing discrimination, complaints, penalties, street names, address numbering, record confidentiality",
+    "first": 322,
+    "last": 356,
+    "sections": 35
+   },
+   {
+    "key": "20",
+    "file": "20-sexual-offender-residence-limits.md",
+    "label": "Chapter 20. Sexual offender residence limits",
+    "name": "Sexual offender residence limits",
+    "about": "Sexual offender residence bans, landlord rental limits, disorderly conduct, exemptions, penalties",
+    "first": 365,
+    "last": 374,
+    "sections": 9
+   },
+   {
+    "key": "22",
+    "file": "22-public-conduct-rules.md",
+    "label": "Chapter 22. Public conduct rules",
+    "name": "Public conduct rules",
+    "about": "Rules of conduct for members of the public, penalties and enforcement",
+    "first": 381,
+    "last": 383,
+    "sections": 3
+   },
+   {
+    "key": "24",
+    "file": "24-litter-and-solid-waste.md",
+    "label": "Chapter 24. Litter and solid waste",
+    "name": "Litter and solid waste",
+    "about": "Dumping litter, hazardous waste, mandatory residential pickup, commercial collection, regulated haulers",
+    "first": 389,
+    "last": 404,
+    "sections": 14
+   },
+   {
+    "key": "26",
+    "file": "26.md",
+    "label": "Chapter 26",
+    "name": "",
+    "about": "Levy, allocation of proceeds, expiration, household income adjustments and statements",
+    "first": 414,
+    "last": 427,
+    "sections": 13
+   },
+   {
+    "key": "28",
+    "file": "28-driver-education-fund.md",
+    "label": "Chapter 28. Driver education fund",
+    "name": "Driver education fund",
+    "about": "Driver education trust fund and school program funding",
+    "first": 438,
+    "last": 439,
+    "sections": 2
+   },
+   {
+    "key": "30",
+    "file": "30-utilities-and-franchises.md",
+    "label": "Chapter 30. Utilities and franchises",
+    "name": "Utilities and franchises",
+    "about": "Utility requirements, water franchises, designated facilities, noncompliance penalties",
+    "first": 444,
+    "last": 462,
+    "sections": 19
+   },
+   {
+    "key": "101",
+    "file": "101-zoning-code.md",
+    "label": "Chapter 101. Zoning code",
+    "name": "Zoning code",
+    "about": "Zoning hearings, conditional use and variance applications, appeals, building official duties",
+    "first": 472,
+    "last": 495,
+    "sections": 22
+   },
+   {
+    "key": "103",
+    "file": "103-zoning-code.md",
+    "label": "Chapter 103. Zoning code",
+    "name": "Zoning code",
+    "about": "Land use districts, density, site plans, signs, parking, mobile home parks",
+    "first": 500,
+    "last": 533,
+    "sections": 30
+   },
+   {
+    "key": "105",
+    "file": "105-subdivision-plats.md",
+    "label": "Chapter 105. Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Plat approval, streets and roads, lots, access, improvement security, final plat certificates",
+    "first": 534,
+    "last": 542,
+    "sections": 9
+   },
+   {
+    "key": "107",
+    "file": "107-environmental-protection.md",
+    "label": "Chapter 107. Environmental protection",
+    "name": "Environmental protection",
+    "about": "Critical habitats, wellfield protection, natural features, historic sites, financial guarantees",
+    "first": 547,
+    "last": 560,
+    "sections": 14
+   },
+   {
+    "key": "109",
+    "file": "109-concurrency-management.md",
+    "label": "Chapter 109. Concurrency management",
+    "name": "Concurrency management",
+    "about": "Concurrency rules, level of service standards, vested projects, development permits",
+    "first": 563,
+    "last": 565,
+    "sections": 3
+   },
+   {
+    "key": "111",
+    "file": "111-cell-towers-and-antennas.md",
+    "label": "Chapter 111. Cell towers and antennas",
+    "name": "Cell towers and antennas",
+    "about": "Wireless facility permits, fees, public hearings, performance security, removal",
+    "first": 569,
+    "last": 578,
+    "sections": 10
+   },
+   {
+    "key": "113",
+    "file": "113-solid-waste-facilities.md",
+    "label": "Chapter 113. Solid waste facilities",
+    "name": "Solid waste facilities",
+    "about": "Solid waste facility permits, location, buffers, operations, recycling, trust fund, removal",
+    "first": 582,
+    "last": 597,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog may not run loose on public or private land without consent, or off its owner's land unless under direct control. Service, police, show and sport dogs are exempt.",
+    "sections": [
+     132,
+     119
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 6-80",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 119,
+      "name": "§ 6-2",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog that bit, attacked or severely injured someone, or menacingly chased one, may be classed dangerous after a sworn statement and investigation.",
+    "sections": [
+     119,
+     151
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "§ 6-2",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 6-203",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In unincorporated areas, loud, unreasonable noise that annoys nearby people in a public place is disorderly conduct when meant to, or likely to, cause public disorder.",
+    "sections": [
+     367
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "§ 20-42",
+      "file": "20-sexual-offender-residence-limits.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste must go in solid waste containers or in areas the county provides. Dumping, burying or burning it anywhere else is a violation.",
+    "sections": [
+     391
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 24-23",
+      "file": "24-litter-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning solid waste such as trash is a violation unless the county waste article allows it. Burning hazardous waste or sludge is banned outright.",
+    "sections": [
+     391,
+     393
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 24-23",
+      "file": "24-litter-and-solid-waste.md"
+     },
+     {
+      "n": 393,
+      "name": "§ 24-25",
+      "file": "24-litter-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A code violation with no set penalty can bring a fine up to $500, up to 60 days in jail, or both, and each day it continues is a separate offense.",
+    "sections": [
+     26
+    ],
+    "cites": [
+     {
+      "n": 26,
+      "name": "§ 1-15",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Untended grass, weeds or plants over one foot tall count as overgrowth. Excessive overgrowth on developed land that neighbors can see is a nuisance.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 14-19",
+      "file": "14-weeds-and-overgrowth.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A disabled or junk car seen from neighboring property, not inside a building, is a nuisance. Junk status covers more than one unregistered or inoperable vehicle.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 14-19",
+      "file": "14-weeds-and-overgrowth.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unsafe structure counts as a nuisance. The county may abate a nuisance as provided by law, and each day it continues is a separate offense.",
+    "sections": [
+     212,
+     26
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 14-19",
+      "file": "14-weeds-and-overgrowth.md"
+     },
+     {
+      "n": 26,
+      "name": "§ 1-15",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "No one may use tobacco products, including vapes and e-cigarettes, in county parks. County parks are county-owned land in the unincorporated area.",
+    "sections": [
+     381,
+     382
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 22-40",
+      "file": "22-public-conduct-rules.md"
+     },
+     {
+      "n": 382,
+      "name": "§ 22-41",
+      "file": "22-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "The county board may set curfews during a declared disaster emergency. Pool halls and dance halls may not operate from midnight to 7 a.m.",
+    "sections": [
+     204,
+     184
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 12-27",
+      "file": "12-emergency-management.md"
+     },
+     {
+      "n": 184,
+      "name": "§ 10-1",
+      "file": "10-pool-and-dance-halls.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupation permit applications go to the county clerk, who refers them to the local planning agency for review.",
+    "sections": [
+     489
+    ],
+    "cites": [
+     {
+      "n": 489,
+      "name": "§ 101-103",
+      "file": "101-zoning-code.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The Florida Building Code, which the flood article cites for defined terms (§ 16-22); building rules are not in these sections."
+  ],
+  "topics": {
+   "pets-and-animals": 47,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 4,
+   "traffic": 8,
+   "streets-and-sidewalks": 17,
+   "building-and-permits": 53,
+   "zoning": 101,
+   "housing-and-rentals": 37,
+   "nuisances": 3,
+   "business-licenses": 13,
+   "alcohol-and-tobacco": 8,
+   "signs": 1,
+   "utilities": 44,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 3,
+   "public-offenses": 16,
+   "health": 11,
+   "emergencies": 75,
+   "enforcement": 36,
+   "government": 80
+  }
+ }
+}

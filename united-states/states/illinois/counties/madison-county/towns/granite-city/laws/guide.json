@@ -1,0 +1,770 @@
+{
+ "us-il-granite-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 2097,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, its titles, chapters and sections",
+    "first": 37,
+    "last": 59,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions-and-tickets.md",
+    "label": "Title 1. General provisions and tickets",
+    "name": "General provisions and tickets",
+    "about": "Ward one boundaries, alternative ticket program, repeat offenders, parking tickets",
+    "first": 63,
+    "last": 75,
+    "sections": 8
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-departments-1.md",
+    "label": "Title 2. City government and departments (part 1 of 3)",
+    "name": "City government and departments",
+    "about": "Council meetings, voting rules, officer appointments, vacancies, city records",
+    "part": 1,
+    "parts": 3,
+    "first": 80,
+    "last": 253,
+    "sections": 146
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-departments-2.md",
+    "label": "Title 2. City government and departments (part 2 of 3)",
+    "name": "City government and departments",
+    "about": "Police and fire departments, officer pay and leave, fire marshal, inspections",
+    "part": 2,
+    "parts": 3,
+    "first": 255,
+    "last": 391,
+    "sections": 105
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-departments-3.md",
+    "label": "Title 2. City government and departments (part 3 of 3)",
+    "name": "City government and departments",
+    "about": "Intergovernmental agreements, emergency action, harassment training, cool cities committee, eligibility",
+    "part": 3,
+    "parts": 3,
+    "first": 392,
+    "last": 487,
+    "sections": 71
+   },
+   {
+    "key": "3",
+    "file": "03-budget-taxes-and-fees-1.md",
+    "label": "Title 3. Budget, taxes and fees (part 1 of 2)",
+    "name": "Budget, taxes and fees",
+    "about": "Annual budget, fee collection, tax levy, electronic payments, capital improvement fund, audits",
+    "part": 1,
+    "parts": 2,
+    "first": 491,
+    "last": 548,
+    "sections": 34
+   },
+   {
+    "key": "3",
+    "file": "03-budget-taxes-and-fees-2.md",
+    "label": "Title 3. Budget, taxes and fees (part 2 of 2)",
+    "name": "Budget, taxes and fees",
+    "about": "Use tax on auto rentals, service occupation tax, refunds, late payments, interest",
+    "part": 2,
+    "parts": 2,
+    "first": 549,
+    "last": 589,
+    "sections": 36
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-1.md",
+    "label": "Title 5. Business licenses and permits (part 1 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Liquor licenses, license fees and bonds, renewals, revocations, athletic exhibition licenses",
+    "part": 1,
+    "parts": 8,
+    "first": 598,
+    "last": 719,
+    "sections": 105
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-2.md",
+    "label": "Title 5. Business licenses and permits (part 2 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Raffles, pawnbrokers, rodeos, fuel storage tanks, stolen goods, licensed premises",
+    "part": 2,
+    "parts": 8,
+    "first": 721,
+    "last": 883,
+    "sections": 127
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-3.md",
+    "label": "Title 5. Business licenses and permits (part 3 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Health inspections, contractor licenses, garages, machine shops, taxicabs, refuse containers",
+    "part": 3,
+    "parts": 8,
+    "first": 885,
+    "last": 1070,
+    "sections": 155
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-4.md",
+    "label": "Title 5. Business licenses and permits (part 4 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Right-of-way permits, utility facility rules, traffic control, cleanup, vegetation control",
+    "part": 4,
+    "parts": 8,
+    "first": 1072,
+    "last": 1114,
+    "sections": 41
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-5.md",
+    "label": "Title 5. Business licenses and permits (part 5 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Engineer registration, tree trimmings disposal, milk and cream rules, toilet facilities, utensils",
+    "part": 5,
+    "parts": 8,
+    "first": 1117,
+    "last": 1252,
+    "sections": 120
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-6.md",
+    "label": "Title 5. Business licenses and permits (part 6 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Food and ice cream truck permits, cable service fees, audits",
+    "part": 6,
+    "parts": 8,
+    "first": 1257,
+    "last": 1294,
+    "sections": 29
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-7.md",
+    "label": "Title 5. Business licenses and permits (part 7 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Cable franchise terms, customer service, rate regulation, franchise fees, performance guarantees",
+    "part": 7,
+    "parts": 8,
+    "first": 1295,
+    "last": 1303,
+    "sections": 9
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-8.md",
+    "label": "Title 5. Business licenses and permits (part 8 of 8)",
+    "name": "Business licenses and permits",
+    "about": "Scrap metal dealer licenses, building contractor registration, loan businesses, appeals",
+    "part": 8,
+    "parts": 8,
+    "first": 1306,
+    "last": 1403,
+    "sections": 79
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control-and-pets.md",
+    "label": "Title 6. Animal control and pets",
+    "name": "Animal control and pets",
+    "about": "Animal limits, licenses, confinement, cruelty, wild animals, impoundment, strays",
+    "first": 1406,
+    "last": 1476,
+    "sections": 55
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-safety-rules-1.md",
+    "label": "Title 8. Health and safety rules (part 1 of 2)",
+    "name": "Health and safety rules",
+    "about": "Garbage containers, brush, abatement notices, air quality, discharge permits",
+    "part": 1,
+    "parts": 2,
+    "first": 1480,
+    "last": 1575,
+    "sections": 80
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-safety-rules-2.md",
+    "label": "Title 8. Health and safety rules (part 2 of 2)",
+    "name": "Health and safety rules",
+    "about": "Storage tanks, garage fire rules, exits, school attendance, offense penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 1577,
+    "last": 1689,
+    "sections": 91
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-offenses-1.md",
+    "label": "Title 9. Public order and offenses (part 1 of 2)",
+    "name": "Public order and offenses",
+    "about": "Assault, trespass, disorderly conduct, property damage, city events, alcohol for minors",
+    "part": 1,
+    "parts": 2,
+    "first": 1697,
+    "last": 1796,
+    "sections": 63
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-offenses-2.md",
+    "label": "Title 9. Public order and offenses (part 2 of 2)",
+    "name": "Public order and offenses",
+    "about": "Firearms, hunting, false alarms, electronic harassment, prowling, sexual misconduct reporting",
+    "part": 2,
+    "parts": 2,
+    "first": 1798,
+    "last": 1857,
+    "sections": 51
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-vehicle-rules-1.md",
+    "label": "Title 10. Traffic and vehicle rules (part 1 of 2)",
+    "name": "Traffic and vehicle rules",
+    "about": "Traffic signals, accident reports, drag racing, passing, turns, mufflers, mirrors",
+    "part": 1,
+    "parts": 2,
+    "first": 1861,
+    "last": 1994,
+    "sections": 112
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-vehicle-rules-2.md",
+    "label": "Title 10. Traffic and vehicle rules (part 2 of 2)",
+    "name": "Traffic and vehicle rules",
+    "about": "Parking meters and rates, truck routes, bus stops, towing, alcohol in vehicles",
+    "part": 2,
+    "parts": 2,
+    "first": 1997,
+    "last": 2127,
+    "sections": 106
+   },
+   {
+    "key": "12",
+    "file": "12-streets-utilities-and-trees.md",
+    "label": "Title 12. Streets, utilities and trees",
+    "name": "Streets, utilities and trees",
+    "about": "Street openings, utility construction permits, dumpsters, dangerous trees, house numbers",
+    "first": 2132,
+    "last": 2246,
+    "sections": 102
+   },
+   {
+    "key": "13",
+    "file": "13-sewers-and-wastewater-1.md",
+    "label": "Title 13. Sewers and wastewater (part 1 of 2)",
+    "name": "Sewers and wastewater",
+    "about": "Sewer connections, industrial discharge limits, wastewater permits, monitoring, hauled waste",
+    "part": 1,
+    "parts": 2,
+    "first": 2265,
+    "last": 2318,
+    "sections": 54
+   },
+   {
+    "key": "13",
+    "file": "13-sewers-and-wastewater-2.md",
+    "label": "Title 13. Sewers and wastewater (part 2 of 2)",
+    "name": "Sewers and wastewater",
+    "about": "Sewer fines, enforcement hearings, sewer service charges, liens, compliance reports",
+    "part": 2,
+    "parts": 2,
+    "first": 2319,
+    "last": 2400,
+    "sections": 74
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-1.md",
+    "label": "Title 15. Buildings and construction (part 1 of 3)",
+    "name": "Buildings and construction",
+    "about": "Building code, occupancy permits, housing sanitation, windows, plumbing fixtures, rubbish",
+    "part": 1,
+    "parts": 3,
+    "first": 2404,
+    "last": 2494,
+    "sections": 80
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-2.md",
+    "label": "Title 15. Buildings and construction (part 2 of 3)",
+    "name": "Buildings and construction",
+    "about": "Dangerous buildings, electrical and plumbing codes, mobile homes, electrical contractors, sign rules",
+    "part": 2,
+    "parts": 3,
+    "first": 2497,
+    "last": 2611,
+    "sections": 93
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-3.md",
+    "label": "Title 15. Buildings and construction (part 3 of 3)",
+    "name": "Buildings and construction",
+    "about": "Industrial district sign rules, billboards, sign permits, flood elevations, clothing drop boxes",
+    "part": 3,
+    "parts": 3,
+    "first": 2612,
+    "last": 2679,
+    "sections": 59
+   },
+   {
+    "key": "16",
+    "file": "16-subdivision-rules.md",
+    "label": "Title 16. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Preliminary plans, final plat approval, sanitary sewers, plat contents, penalties",
+    "first": 2680,
+    "last": 2703,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Keeping chickens, ducks, geese, guinea hens or pigeons is banned citywide, and so is keeping other farm animals.",
+    "sections": [
+     1441
+    ],
+    "cites": [
+     {
+      "n": 1441,
+      "name": "§ 6.24.070",
+      "file": "06-animal-control-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs found running loose can be impounded. Vicious or dangerous dogs need a $100 license and a leash under four feet with a muzzle.",
+    "sections": [
+     1462,
+     1422,
+     1428
+    ],
+    "cites": [
+     {
+      "n": 1462,
+      "name": "§ 6.40.010",
+      "file": "06-animal-control-and-pets.md"
+     },
+     {
+      "n": 1422,
+      "name": "§ 6.20.020",
+      "file": "06-animal-control-and-pets.md"
+     },
+     {
+      "n": 1428,
+      "name": "§ 6.20.080",
+      "file": "06-animal-control-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass or other plants over eight inches tall on any lot in the city are a nuisance. Sanitation can cut them and bill the owner and occupant.",
+    "sections": [
+     1483
+    ],
+    "cites": [
+     {
+      "n": 1483,
+      "name": "Sections",
+      "file": "08-health-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash containers may go out from 3 p.m. the day before pickup and must be back behind the front of the main building by 8 a.m. the day after.",
+    "sections": [
+     1502
+    ],
+    "cites": [
+     {
+      "n": 1502,
+      "name": "§ 8.36.030",
+      "file": "08-health-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Nonworking cars can't stay on a property over ten days unless closed inside or hidden from view. Businesses outside residential areas are exempt if needed for operations.",
+    "sections": [
+     1496
+    ],
+    "cites": [
+     {
+      "n": 1496,
+      "name": "§ 8.34.030",
+      "file": "08-health-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required for repairs costing over $800, and for plumbing, roofing, electrical and sewer work. New construction and additions need plan approval first.",
+    "sections": [
+     2409
+    ],
+    "cites": [
+     {
+      "n": 2409,
+      "name": "§ 15.04.080",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business within city limits needs an annual business license from the city clerk, displayed prominently while operating.",
+    "sections": [
+     600
+    ],
+    "cites": [
+     {
+      "n": 600,
+      "name": "§ 5.02.030",
+      "file": "05-business-licenses-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "A permit from the city clerk is needed for garage, yard, porch or basement sales. The rules aim at frequent sales, not a few household items.",
+    "sections": [
+     1028,
+     1027
+    ],
+    "cites": [
+     {
+      "n": 1028,
+      "name": "§ 5.96.020",
+      "file": "05-business-licenses-and-permits-3.md"
+     },
+     {
+      "n": 1027,
+      "name": "§ 5.96.010",
+      "file": "05-business-licenses-and-permits-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, storing or setting off fireworks is banned except at public displays with a permit from the mayor and council, secured 30 days ahead.",
+    "sections": [
+     1569
+    ],
+    "cites": [
+     {
+      "n": 1569,
+      "name": "§ 8.48.010",
+      "file": "08-health-and-safety-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places 12:01 to 6 a.m. Saturday and Sunday, or 11 p.m. to 6 a.m. Sunday through Thursday, unless supervised or working.",
+    "sections": [
+     1777
+    ],
+    "cites": [
+     {
+      "n": 1777,
+      "name": "Chapter 9.81",
+      "file": "09-public-order-and-offenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Playing music on Sunday from 2 a.m. to 12 p.m. is unlawful; dancing in those hours is barred where alcohol is sold. Vehicles with unusually loud noise are unlawful.",
+    "sections": [
+     645,
+     1987
+    ],
+    "cites": [
+     {
+      "n": 645,
+      "name": "§ 5.04.180",
+      "file": "05-business-licenses-and-permits-1.md"
+     },
+     {
+      "n": 1987,
+      "name": "§ 10.26.060",
+      "file": "10-traffic-and-vehicle-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs and watercraft may not park on public rights-of-way. On residential private property, parking is barred unless certain conditions are met; a fully enclosed, roofed space is allowed.",
+    "sections": [
+     2044
+    ],
+    "cites": [
+     {
+      "n": 2044,
+      "name": "§ 10.34.010",
+      "file": "10-traffic-and-vehicle-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred at City Council meetings from 6 p.m. until adjournment and where flammable liquids are stored. No one under 21 may buy or possess vapes.",
+    "sections": [
+     131,
+     1589,
+     1857
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 2.06.120",
+      "file": "02-city-government-and-departments-1.md"
+     },
+     {
+      "n": 1589,
+      "name": "§ 8.52.470",
+      "file": "08-health-and-safety-rules-2.md"
+     },
+     {
+      "n": 1857,
+      "name": "§ 9.101.010",
+      "file": "09-public-order-and-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Snow and ice may not be deposited on a fire hydrant, sidewalk, street or transit loading area, except windrows made while cleaning streets or business-district curbs.",
+    "sections": [
+     2101
+    ],
+    "cites": [
+     {
+      "n": 2101,
+      "name": "§ 10.44.120",
+      "file": "10-traffic-and-vehicle-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Canvassers, solicitors, peddlers and transient merchants need a city license. Peddlers and solicitors also need the annual business license.",
+    "sections": [
+     829,
+     600
+    ],
+    "cites": [
+     {
+      "n": 829,
+      "name": "§ 5.44.020",
+      "file": "05-business-licenses-and-permits-2.md"
+     },
+     {
+      "n": 600,
+      "name": "§ 5.02.030",
+      "file": "05-business-licenses-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Each rented residential unit needs its own yearly city business license, which requires inspections, a police seminar for lessors and no unpaid city judgments or liens. Short stays are not addressed.",
+    "sections": [
+     1329,
+     1330
+    ],
+    "cites": [
+     {
+      "n": 1329,
+      "name": "§ 5.142.020",
+      "file": "05-business-licenses-and-permits-8.md"
+     },
+     {
+      "n": 1330,
+      "name": "§ 5.142.030",
+      "file": "05-business-licenses-and-permits-8.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in tents, campers, RVs or with camp gear is unlawful on streets, bridges, parks and other public property. Police must warn first, verbally and in writing, before a citation.",
+    "sections": [
+     1687,
+     1688
+    ],
+    "cites": [
+     {
+      "n": 1687,
+      "name": "§ 8.106.030",
+      "file": "08-health-and-safety-rules-2.md"
+     },
+     {
+      "n": 1688,
+      "name": "§ 8.106.040",
+      "file": "08-health-and-safety-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Owners must register a vacant building with the building department within 30 days after it becomes vacant. Unsafe buildings, including fire hazards and collapse risks, are declared dangerous nuisances.",
+    "sections": [
+     2666,
+     2497
+    ],
+    "cites": [
+     {
+      "n": 2666,
+      "name": "Chapter 15.60",
+      "file": "15-buildings-and-construction-3.md"
+     },
+     {
+      "n": 2497,
+      "name": "§ 15.12.010",
+      "file": "15-buildings-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation of the city code is a misdemeanor: fine up to seven hundred fifty dollars, up to six months in jail, or both. Parking tickets are $20 if paid within 12 days, $50 later.",
+    "sections": [
+     59,
+     449
+    ],
+    "cites": [
+     {
+      "n": 59,
+      "name": "Sections",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 2.86.110",
+      "file": "02-city-government-and-departments-3.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves or rubbish on any asphalt-surfaced street in the city is unlawful.",
+    "sections": [
+     2154
+    ],
+    "cites": [
+     {
+      "n": 2154,
+      "name": "§ 12.04.230",
+      "file": "12-streets-utilities-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Any stagnant pool of water in the city is a nuisance. Letting one remain costs seventy-five to seven hundred fifty dollars per offense, each day a new offense.",
+    "sections": [
+     1646
+    ],
+    "cites": [
+     {
+      "n": 1646,
+      "name": "§ 8.80.020",
+      "file": "08-health-and-safety-rules-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "golf-carts",
+   "sheds"
+  ],
+  "missing": [
+   "Building code: the International Building, Residential and Property Maintenance codes, as amended, are adopted by reference (§ 15.04.010).",
+   "Plumbing standards issued by the Illinois Department of Public Health are adopted by reference (§ 15.20.020)."
+  ],
+  "topics": {
+   "pets-and-animals": 71,
+   "yards-and-weeds": 23,
+   "fences": 2,
+   "noise": 19,
+   "trash-and-burning": 47,
+   "parking-and-vehicles": 118,
+   "traffic": 192,
+   "streets-and-sidewalks": 184,
+   "building-and-permits": 162,
+   "zoning": 68,
+   "housing-and-rentals": 141,
+   "nuisances": 72,
+   "home-business": 8,
+   "business-licenses": 450,
+   "alcohol-and-tobacco": 87,
+   "fire-and-fireworks": 113,
+   "signs": 87,
+   "utilities": 199,
+   "taxes-and-fees": 164,
+   "parks-and-public-property": 16,
+   "public-offenses": 195,
+   "health": 180,
+   "emergencies": 44,
+   "enforcement": 333,
+   "government": 440
+  }
+ }
+}

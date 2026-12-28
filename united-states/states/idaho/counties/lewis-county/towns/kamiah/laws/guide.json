@@ -1,0 +1,578 @@
+{
+ "us-id-kamiah/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 403,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code scope, ordinances through 2020-06, later ordinances control",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions-and-elections.md",
+    "label": "Title 1. General provisions and elections",
+    "name": "General provisions and elections",
+    "about": "Code adoption, severability, effective date, elections, polling places, petitions",
+    "first": 5,
+    "last": 32,
+    "sections": 23
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-council.md",
+    "label": "Title 2. City officers and council",
+    "name": "City officers and council",
+    "about": "Mayor and council powers, appointments, officer bonds, fire chief, indemnification",
+    "first": 34,
+    "last": 79,
+    "sections": 39
+   },
+   {
+    "key": "5",
+    "file": "05-business-and-liquor-licenses.md",
+    "label": "Title 5. Business and liquor licenses",
+    "name": "Business and liquor licenses",
+    "about": "Liquor and wine licenses, pawnbrokers, secondhand dealers, street vendors, fees",
+    "first": 81,
+    "last": 103,
+    "sections": 21
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-dogs.md",
+    "label": "Title 6. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dog tags, dogs at large, dangerous dogs, impoundment, rabies vaccination, kennels",
+    "first": 104,
+    "last": 127,
+    "sections": 23
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-public-health.md",
+    "label": "Title 8. Nuisances and public health",
+    "name": "Nuisances and public health",
+    "about": "Weeds, hobby auto projects, open burning, rubbish, abandoned refrigerators, explosives",
+    "first": 128,
+    "last": 165,
+    "sections": 33
+   },
+   {
+    "key": "9",
+    "file": "09-weapons-and-parades.md",
+    "label": "Title 9. Weapons and parades",
+    "name": "Weapons and parades",
+    "about": "Concealed weapons, discharging firearms, parade permits, permit revocation",
+    "first": 167,
+    "last": 183,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, parking rules, accident reports, weight limits, impounded vehicle sales",
+    "first": 184,
+    "last": 241,
+    "sections": 46
+   },
+   {
+    "key": "12",
+    "file": "12-street-trees.md",
+    "label": "Title 12. Street trees",
+    "name": "Street trees",
+    "about": "Permits for tree maintenance and removal, penalties, other provisions",
+    "first": 242,
+    "last": 251,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service.md",
+    "label": "Title 13. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer rates, connections, backflow prevention, grease traps, sewer lines",
+    "first": 252,
+    "last": 304,
+    "sections": 50
+   },
+   {
+    "key": "15",
+    "file": "15-building-code-amendments.md",
+    "label": "Title 15. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Definitions, mobile and modular buildings, code amendments",
+    "first": 305,
+    "last": 306,
+    "sections": 2
+   },
+   {
+    "key": "101",
+    "file": "101-building-code-amendments.md",
+    "label": "Title 101. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Electrical rules, manufactured and modular buildings",
+    "first": 307,
+    "last": 308,
+    "sections": 2
+   },
+   {
+    "key": "110",
+    "file": "110-building-code-amendments.md",
+    "label": "Title 110. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Final agency approvals before certificates of occupancy",
+    "first": 309,
+    "last": 309,
+    "sections": 1
+   },
+   {
+    "key": "717",
+    "file": "717-building-code-amendments.md",
+    "label": "Title 717. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Group 4-1 and 4-2 exceptions, occupancy fire ratings",
+    "first": 310,
+    "last": 310,
+    "sections": 1
+   },
+   {
+    "key": "1019",
+    "file": "1019-building-code-amendments.md",
+    "label": "Title 1019. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Enclosures under stairways, exceptions added",
+    "first": 311,
+    "last": 311,
+    "sections": 1
+   },
+   {
+    "key": "1805",
+    "file": "1805-building-code-amendments.md",
+    "label": "Title 1805. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Frost protection, foundation depth, minimum reinforcement",
+    "first": 312,
+    "last": 312,
+    "sections": 1
+   },
+   {
+    "key": "303",
+    "file": "303-building-code-amendments.md",
+    "label": "Title 303. Building code amendments",
+    "name": "Building code amendments",
+    "about": "LPG appliances, walkout basements, separate mechanical rooms",
+    "first": 313,
+    "last": 313,
+    "sections": 1
+   },
+   {
+    "key": "401",
+    "file": "401-building-code-amendments.md",
+    "label": "Title 401. Building code amendments",
+    "name": "Building code amendments",
+    "about": "Minimum insulation and window values for conditioned spaces",
+    "first": 314,
+    "last": 314,
+    "sections": 1
+   },
+   {
+    "key": "b15",
+    "file": "b15-buildings-and-floodplains.md",
+    "label": "Title 15 (second numbering). Buildings and floodplains",
+    "name": "Buildings and floodplains",
+    "about": "Building administration, zoning, floodplain construction standards, nuisances, variances",
+    "first": 315,
+    "last": 362,
+    "sections": 48
+   },
+   {
+    "key": "b16",
+    "file": "b16-subdivisions-and-plats.md",
+    "label": "Title 16 (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Subdivision approval, simple subdivisions, final plats, lot and block rules, sidewalks, streets",
+    "first": 364,
+    "last": 399,
+    "sections": 29
+   },
+   {
+    "key": "b16A",
+    "file": "b16a-subdivisions-and-plats.md",
+    "label": "Title 16A (second numbering). Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Simple subdivision procedure, preliminary plats, water, sewer, utilities, streets",
+    "first": 400,
+    "last": 416,
+    "sections": 17
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-and-land-use.md",
+    "label": "Title 17 (second numbering). Zoning and land use",
+    "name": "Zoning and land use",
+    "about": "Building permits, conditional uses, approval standards, snow loads, airport zones, height limits",
+    "first": 418,
+    "last": 459,
+    "sections": 39
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep garbage and refuse in a portable container with a fly-proof lid at all times. Containers may hold no more than 32 gallons; use more than one if needed.",
+    "sections": [
+     133
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "§ 8.08.010",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, tenants and occupants must clear snow and ice from the adjoining sidewalk. If a city notice's 24-hour deadline passes, the city may clear it and bill the property.",
+    "sections": [
+     246
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "Chapter 12.20",
+      "file": "12-street-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on land in the city, including the right of way, may not grow over ten inches tall. Crops grown for income do not count as grass.",
+    "sections": [
+     128,
+     127
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 8.04.050",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 127,
+      "name": "Chapter 8.04",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license or leash my dog?",
+    "a": "Off the owner's premises a dog must be on a leash of six feet or less, unless confined in a vehicle. Dogs are licensed under this chapter.",
+    "sections": [
+     107,
+     116
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 6.08.090",
+      "file": "06-animals-and-dogs.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 6.08.180",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable cars are allowed only as noncommercial hobby projects on residential land: up to four, in the rear yard. Over two projects need a six-foot screen. Indoor storage is exempt.",
+    "sections": [
+     136
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 8.12.040.1",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive or unnecessary noise is a public nuisance, and noise over the decibel table limits is a violation. Home repair noise is exempt between 8 a.m. and 10 p.m.",
+    "sections": [
+     141,
+     144
+    ],
+    "cites": [
+     {
+      "n": 141,
+      "name": "Chapter 8.13",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 144,
+      "name": "§ 8.13.070",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, garbage, tires or plastics is always unlawful. Open burning is banned May 10 to October 5 within city limits. Recreational fires in fire rings are allowed then.",
+    "sections": [
+     153,
+     151
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 8.20.040",
+      "file": "08-nuisances-and-public-health.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 8.20.020",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential and commercial fences may not exceed six feet without a building permit, or four feet in front and street-side yards. Electric and barbed wire fences are unlawful.",
+    "sections": [
+     430,
+     245
+    ],
+    "cites": [
+     {
+      "n": 430,
+      "name": "Chapter 17.28",
+      "file": "b17-zoning-and-land-use.md"
+     },
+     {
+      "n": 245,
+      "name": "Chapter 12.16",
+      "file": "12-street-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry must be kept on the owner's own premises and in enclosures at all times. The sections shown set no flock limit.",
+    "sections": [
+     103
+    ],
+    "cites": [
+     {
+      "n": 103,
+      "name": "Chapter 6.04",
+      "file": "05-business-and-liquor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places from midnight to 6 a.m. unless with a parent's dated written permission, traveling to work, or at a public or sanctioned event.",
+    "sections": [
+     165
+    ],
+    "cites": [
+     {
+      "n": 165,
+      "name": "Chapter 9.24",
+      "file": "08-nuisances-and-public-health.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Towed trailers (not motor homes) may not park on city streets over 72 hours in one place; marshal permits last 21 days. Semitrucks, logging trucks: 48 hours max.",
+    "sections": [
+     217
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 10.48.160",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building inspector can inspect after complaints or police or fire reports and order a dangerous building repaired, vacated or demolished, with up to 30 days to comply.",
+    "sections": [
+     352,
+     350
+    ],
+    "cites": [
+     {
+      "n": 352,
+      "name": "§ 15.28.040",
+      "file": "b15-buildings-and-floodplains.md"
+     },
+     {
+      "n": 350,
+      "name": "Chapter 15.28",
+      "file": "b15-buildings-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of city ordinances are misdemeanors: up to $300, up to six months in jail, or both, unless a chapter sets its own penalty. Each day counts separately.",
+    "sections": [
+     32,
+     122
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "Chapter 1.20",
+      "file": "01-general-provisions-and-elections.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 6.08.240",
+      "file": "06-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in city parks is prohibited unless a special permit allows it, and no person or vehicle may be in a park after sunset. These rules cover city parks only.",
+    "sections": [
+     250
+    ],
+    "cites": [
+     {
+      "n": 250,
+      "name": "Chapter 12.36",
+      "file": "12-street-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits are required for most construction and installations in the city. Side sewer work needs its own sewer permit.",
+    "sections": [
+     421,
+     283
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 17.16.040",
+      "file": "b17-zoning-and-land-use.md"
+     },
+     {
+      "n": 283,
+      "name": "§ 13.12.180",
+      "file": "13-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Covers only the city pool: fees are set by council resolution, and private party rentals are normally 9 p.m. to midnight, Monday to Saturday.",
+    "sections": [
+     249
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "Chapter 12.32",
+      "file": "12-street-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation may employ no more than one person who is not a family member living on the premises.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 17.28.060",
+      "file": "b17-zoning-and-land-use.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fireworks",
+   "golf-carts",
+   "sheds",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "smoking"
+  ],
+  "missing": [
+   "Building code (construction standards and manufactured home installation), adopted by reference in § 15.04.010.",
+   "Flood hazard boundary maps for special flood hazard areas, adopted by reference in § 15.24.080."
+  ],
+  "topics": {
+   "pets-and-animals": 26,
+   "yards-and-weeds": 10,
+   "fences": 2,
+   "noise": 8,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 16,
+   "traffic": 40,
+   "streets-and-sidewalks": 20,
+   "building-and-permits": 37,
+   "zoning": 87,
+   "housing-and-rentals": 20,
+   "nuisances": 24,
+   "home-business": 2,
+   "business-licenses": 10,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 11,
+   "signs": 7,
+   "utilities": 60,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 17,
+   "public-offenses": 18,
+   "health": 11,
+   "emergencies": 21,
+   "enforcement": 38,
+   "government": 82
+  }
+ }
+}

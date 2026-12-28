@@ -1,0 +1,486 @@
+{
+ "us-id-weiser/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 338,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, code supplement through ordinance 1272, supersession note",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Penalties, police powers, meetings, council president, city clerk, library board, official newspaper",
+    "first": 6,
+    "last": 50,
+    "sections": 37
+   },
+   {
+    "key": "2",
+    "file": "02-boards-and-commissions.md",
+    "label": "Title 2. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Qualifications, terms of office, board rules, powers and duties, creation of boards",
+    "first": 51,
+    "last": 57,
+    "sections": 6
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-1.md",
+    "label": "Title 3. Business licenses (part 1 of 2)",
+    "name": "Business licenses",
+    "about": "Liquor license applications, fees, hours of sale, revocation, prohibited sales, nuisances",
+    "part": 1,
+    "parts": 2,
+    "first": 60,
+    "last": 109,
+    "sections": 46
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-2.md",
+    "label": "Title 3. Business licenses (part 2 of 2)",
+    "name": "Business licenses",
+    "about": "Secondhand dealer records, stolen property return, minors, intoxicated persons, RV park permits",
+    "part": 2,
+    "parts": 2,
+    "first": 110,
+    "last": 138,
+    "sections": 25
+   },
+   {
+    "key": "4",
+    "file": "04-floodplain-management.md",
+    "label": "Title 4. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood loss reduction, development permits, variances, anchoring, manufactured homes, shallow flooding",
+    "first": 139,
+    "last": 180,
+    "sections": 40
+   },
+   {
+    "key": "5",
+    "file": "05-fire-department.md",
+    "label": "Title 5. Fire department",
+    "name": "Fire department",
+    "about": "Firefighter duties, drills, mutual aid, vehicle accidents, fees, fireworks permits, sale periods",
+    "first": 181,
+    "last": 214,
+    "sections": 32
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Title 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog and cat licenses, running at large, rabies, poundmaster, graffiti removal",
+    "first": 217,
+    "last": 238,
+    "sections": 21
+   },
+   {
+    "key": "7",
+    "file": "07-sewer-and-wastewater-1.md",
+    "label": "Title 7. Sewer and wastewater (part 1 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Private septic systems, public sewer connections, charges, billing, wellhead protection zones",
+    "part": 1,
+    "parts": 2,
+    "first": 239,
+    "last": 256,
+    "sections": 17
+   },
+   {
+    "key": "7",
+    "file": "07-sewer-and-wastewater-2.md",
+    "label": "Title 7. Sewer and wastewater (part 2 of 2)",
+    "name": "Sewer and wastewater",
+    "about": "Right of entry, enforcement, administrative and civil penalties, cost recovery, records retention",
+    "part": 2,
+    "parts": 2,
+    "first": 257,
+    "last": 269,
+    "sections": 12
+   },
+   {
+    "key": "8",
+    "file": "08-streets-and-sidewalks.md",
+    "label": "Title 8. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk construction, street obstructions, digging permits, public tree care, park rules, airport",
+    "first": 270,
+    "last": 314,
+    "sections": 42
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-1.md",
+    "label": "Title 10. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Nonconforming structures, zoning districts, conditional uses, parking, commercial districts, amendments",
+    "part": 1,
+    "parts": 2,
+    "first": 315,
+    "last": 348,
+    "sections": 31
+   },
+   {
+    "key": "10",
+    "file": "10-zoning-2.md",
+    "label": "Title 10. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Landscape plans, irrigation, sight triangles, stormwater integration, micropath landscaping, alternative compliance",
+    "part": 2,
+    "parts": 2,
+    "first": 349,
+    "last": 363,
+    "sections": 11
+   },
+   {
+    "key": "11",
+    "file": "11-subdivisions.md",
+    "label": "Title 11. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Subdivision terms, preliminary plats, public improvements, completion guarantees, mobile home, cemetery subdivisions",
+    "first": 364,
+    "last": 381,
+    "sections": 17
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog needs a license and tag, expiring each December 31. Once warned, dogs on others' property must be leashed at 10 feet or less or kept in a vehicle.",
+    "sections": [
+     220,
+     222
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 6-2-4",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 222,
+      "name": "§ 6-2-6",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and occupants must keep weeds and grasses over 8 inches cut, including on adjoining public areas like curbs, sidewalks, parking areas and alley centers.",
+    "sections": [
+     195
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 5-3-1",
+      "file": "05-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences, hedges and walls may not exceed 3 feet in a corner's sight triangle, 40 feet along each road from the intersection.",
+    "sections": [
+     355,
+     321
+    ],
+    "cites": [
+     {
+      "n": 355,
+      "name": "§ 10-19-6",
+      "file": "10-zoning-2.md"
+     },
+     {
+      "n": 321,
+      "name": "§ 10-4-3",
+      "file": "10-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds and accessory buildings must sit at least 2 feet from side and rear lot lines, outside utility easements, and cover no more than 30% of the rear yard.",
+    "sections": [
+     321
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 10-4-3",
+      "file": "10-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Construction debris and industrial waste must not go in regular trash; owners dispose of it themselves.",
+    "sections": [
+     237
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "Refuse collection service regulations",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or other substances is banned inside city limits except during periods the city council sets. Campfires, cooking fires and recreational fires under control are allowed.",
+    "sections": [
+     237,
+     193
+    ],
+    "cites": [
+     {
+      "n": 237,
+      "name": "Refuse collection service regulations",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 193,
+      "name": "§ 5-1-16",
+      "file": "05-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a license: $25 a day for salespersons, $50 a day for managers. Own farm, orchard or garden produce from Idaho or Malheur County, Oregon is exempt.",
+    "sections": [
+     109,
+     110
+    ],
+    "cites": [
+     {
+      "n": 109,
+      "name": "Chapter 7",
+      "file": "03-business-licenses-1.md"
+     },
+     {
+      "n": 110,
+      "name": "§ 3-7-3",
+      "file": "03-business-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners and occupants must keep the sidewalk clear of snow and ice. If they miss the 24-hour deadline after notice, the city may clear it and charge the property.",
+    "sections": [
+     282
+    ],
+    "cites": [
+     {
+      "n": 282,
+      "name": "§ 8-3-9",
+      "file": "08-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty are misdemeanors: a fine up to $1,000, up to six months in jail, or both. Infractions carry a fine up to $100 and no jail.",
+    "sections": [
+     11
+    ],
+    "cites": [
+     {
+      "n": 11,
+      "name": "§ 1-4-1",
+      "file": "01-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound from a vehicle, audible 50 feet or more away on a public street, is unlawful. Hosting a party that disrupts the peace with loud music is an offense.",
+    "sections": [
+     230,
+     229
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "Chapter 7",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 229,
+      "name": "Chapter 6",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked vehicles, such as those without current plates, may not sit in public view on residential or business property over 30 days, unless enclosed.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "Chapter 4",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers, hitched or unhitched, such as camp, utility and horse trailers, may not be parked on city streets, sidewalks or parkings.",
+    "sections": [
+     283
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "§ 8-3-10",
+      "file": "08-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residential owners and occupants may hold three yard sales a year, each up to 72 hours, with goods cleared from public view within 72 hours of opening.",
+    "sections": [
+     229
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "Chapter 6",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Tents, RVs and similar shelters may not be occupied on any lot for more than 30 days in 365 outside an RV park, unless a temporary use permit applies.",
+    "sections": [
+     178
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "Recreational vehicles and temporary shelters",
+      "file": "04-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Temporary storage structures and containers need a permit from the building official, allowing up to two for 90 days a year.",
+    "sections": [
+     179
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "Temporary storage structures and containers",
+      "file": "04-floodplain-management.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Dangerous fireworks such as firecrackers, cherry bombs and rockets may not be sold, possessed or stored, except under a permit for a public display.",
+    "sections": [
+     200,
+     202
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 5-4-2",
+      "file": "05-fire-department.md"
+     },
+     {
+      "n": 202,
+      "name": "§ 5-4-4",
+      "file": "05-fire-department.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "golf-carts",
+   "pools",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Idaho Motor Vehicle Laws (Title 49, Idaho Code), the traffic rules: § 9-1-1.",
+   "International building, fire, mechanical and residential codes, and the Uniform Code for the Abatement of Dangerous Buildings: § 4-2-1.",
+   "Idaho health and sanitation statutes: § 7-1-1.",
+   "Idaho criminal laws (Title 18, Idaho Code): § 6-6-1."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 12,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 3,
+   "parking-and-vehicles": 13,
+   "traffic": 11,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 18,
+   "zoning": 79,
+   "housing-and-rentals": 20,
+   "nuisances": 11,
+   "home-business": 2,
+   "business-licenses": 58,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 16,
+   "signs": 1,
+   "utilities": 44,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 13,
+   "public-offenses": 18,
+   "health": 13,
+   "emergencies": 33,
+   "enforcement": 32,
+   "government": 72
+  }
+ }
+}

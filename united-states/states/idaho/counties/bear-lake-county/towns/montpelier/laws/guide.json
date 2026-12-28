@@ -1,0 +1,632 @@
+{
+ "us-id-montpelier/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 419,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the city code, repeals, emergency declaration",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code acceptance, amendments, saving clause, definitions, captions, severability, general penalty",
+    "first": 5,
+    "last": 19,
+    "sections": 15
+   },
+   {
+    "key": "30",
+    "file": "30-council-meetings-and-salary.md",
+    "label": "Chapter 30. Council meetings and salary",
+    "name": "Council meetings and salary",
+    "about": "Regular council meeting dates, time and place, council salary",
+    "first": 22,
+    "last": 23,
+    "sections": 2
+   },
+   {
+    "key": "31",
+    "file": "31-police-department.md",
+    "label": "Chapter 31. Police department",
+    "name": "Police department",
+    "about": "Police commission, management agreements, industrial development corporation",
+    "first": 25,
+    "last": 28,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-fee-schedules.md",
+    "label": "Chapter 32. Fee schedules",
+    "name": "Fee schedules",
+    "about": "Fingerprint, VIN inspection and police report fees",
+    "first": 30,
+    "last": 30,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-and-compost.md",
+    "label": "Chapter 50. Solid waste and compost",
+    "name": "Solid waste and compost",
+    "about": "Sanitary conditions, compost, storing and hauling solid waste, enforcement, penalties",
+    "first": 33,
+    "last": 39,
+    "sections": 7
+   },
+   {
+    "key": "51",
+    "file": "51-water-service-and-meters.md",
+    "label": "Chapter 51. Water service and meters",
+    "name": "Water service and meters",
+    "about": "Water service connections, pipe permits, meters, shutoffs, nonpayment liens, outside-city service",
+    "first": 41,
+    "last": 69,
+    "sections": 28
+   },
+   {
+    "key": "52",
+    "file": "52-drinking-water-protection.md",
+    "label": "Chapter 52. Drinking water protection",
+    "name": "Drinking water protection",
+    "about": "Drinking water protection districts, drilling restrictions, nonconforming uses, penalties",
+    "first": 71,
+    "last": 84,
+    "sections": 13
+   },
+   {
+    "key": "53",
+    "file": "53-sewer-service-and-rates.md",
+    "label": "Chapter 53. Sewer service and rates",
+    "name": "Sewer service and rates",
+    "about": "Sewer connections, discharge rules, grease traps, rates, delinquent accounts",
+    "first": 91,
+    "last": 128,
+    "sections": 37
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-and-vehicle-rules.md",
+    "label": "Chapter 70. Traffic and vehicle rules",
+    "name": "Traffic and vehicle rules",
+    "about": "State vehicle laws, U-turns, speed limits, braking devices, city land",
+    "first": 131,
+    "last": 136,
+    "sections": 6
+   },
+   {
+    "key": "71",
+    "file": "71-parking-and-vehicle-removal.md",
+    "label": "Chapter 71. Parking and vehicle removal",
+    "name": "Parking and vehicle removal",
+    "about": "Winter parking limits, unlawful parking, vehicle removal, impounding, liens, sales",
+    "first": 138,
+    "last": 146,
+    "sections": 9
+   },
+   {
+    "key": "72",
+    "file": "72.md",
+    "label": "Chapter 72",
+    "name": "",
+    "about": "Driver license, speed limits, stop rules, lights, school zones, snow access",
+    "first": 149,
+    "last": 163,
+    "sections": 14
+   },
+   {
+    "key": "90",
+    "file": "90-animals-and-dogs.md",
+    "label": "Chapter 90. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Dog licenses, dangerous dogs, rabies vaccination, barking, at-large dogs, impoundment",
+    "first": 165,
+    "last": 189,
+    "sections": 24
+   },
+   {
+    "key": "91",
+    "file": "91-property-maintenance.md",
+    "label": "Chapter 91. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Refuse dumping, unsanitary premises, exterior building and premises maintenance, inoperable vehicles",
+    "first": 191,
+    "last": 199,
+    "sections": 9
+   },
+   {
+    "key": "92",
+    "file": "92-fire-hazards-and-weeds.md",
+    "label": "Chapter 92. Fire hazards and weeds",
+    "name": "Fire hazards and weeds",
+    "about": "Weed and trash removal, open burning, occupancy limits, fire exits, smoking",
+    "first": 203,
+    "last": 211,
+    "sections": 9
+   },
+   {
+    "key": "93",
+    "file": "93-park-curfew.md",
+    "label": "Chapter 93. Park curfew",
+    "name": "Park curfew",
+    "about": "Park curfew hours, park facility fees, penalty",
+    "first": 213,
+    "last": 216,
+    "sections": 4
+   },
+   {
+    "key": "94",
+    "file": "94-cemetery.md",
+    "label": "Chapter 94. Cemetery",
+    "name": "Cemetery",
+    "about": "Cemetery design and map, lot sales, interments, fees, transfer limits, rules",
+    "first": 218,
+    "last": 228,
+    "sections": 11
+   },
+   {
+    "key": "95",
+    "file": "95.md",
+    "label": "Chapter 95",
+    "name": "",
+    "about": "Permit issuance, denials and revocations, appeals, fees, exemptions, insurance",
+    "first": 230,
+    "last": 236,
+    "sections": 7
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "Business license requirement, fees, applications, renewals, penalties",
+    "first": 238,
+    "last": 242,
+    "sections": 5
+   },
+   {
+    "key": "111",
+    "file": "111-liquor-licenses.md",
+    "label": "Chapter 111. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "Liquor license requirement, fees, state law adoption, on-premises hours, special permits",
+    "first": 244,
+    "last": 254,
+    "sections": 11
+   },
+   {
+    "key": "130",
+    "file": "130-public-offenses-and-curfew.md",
+    "label": "Chapter 130. Public offenses and curfew",
+    "name": "Public offenses and curfew",
+    "about": "Public intoxication, weapons, nudity, property damage, street obstructions, curfew",
+    "first": 260,
+    "last": 274,
+    "sections": 15
+   },
+   {
+    "key": "150",
+    "file": "150-building-codes.md",
+    "label": "Chapter 150. Building codes",
+    "name": "Building codes",
+    "about": "Building code adoption, manufactured home installation, building permits, foundations, roofs",
+    "first": 277,
+    "last": 290,
+    "sections": 13
+   },
+   {
+    "key": "151",
+    "file": "151-snow-trees-and-weeds.md",
+    "label": "Chapter 151. Snow, trees and weeds",
+    "name": "Snow, trees and weeds",
+    "about": "Snow removal, winter excavations, tree and hedge trimming, weeds, special assessments",
+    "first": 295,
+    "last": 308,
+    "sections": 14
+   },
+   {
+    "key": "152",
+    "file": "152-subdivisions.md",
+    "label": "Chapter 152. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plats, lot and street rules, pedestrian walkways, hillsides, floodplains, improvement guarantees",
+    "first": 314,
+    "last": 372,
+    "sections": 59
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-and-land-use-1.md",
+    "label": "Chapter 153. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, height and yard rules, commercial uses, planned unit developments",
+    "part": 1,
+    "parts": 2,
+    "first": 381,
+    "last": 439,
+    "sections": 55
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-and-land-use-2.md",
+    "label": "Chapter 153. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Nonconforming uses, parking spaces, variances, sign fees, zoning appeals, permits",
+    "part": 2,
+    "parts": 2,
+    "first": 440,
+    "last": 486,
+    "sections": 46
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Each dog needs its own license, renewed by January 15 yearly. Dogs may not run at large; off their owner's property they must stay under the owner's control.",
+    "sections": [
+     177,
+     181
+    ],
+    "cites": [
+     {
+      "n": 177,
+      "name": "§ 90.21",
+      "file": "90-animals-and-dogs.md"
+     },
+     {
+      "n": 181,
+      "name": "§ 90.25",
+      "file": "90-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits are required to erect, move, add to or structurally alter structures. Failing to get a required permit is a violation. Side sewer work needs a sewer permit first.",
+    "sections": [
+     388,
+     474,
+     106
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 153.021",
+      "file": "153-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 474,
+      "name": "§ 153.188",
+      "file": "153-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 106,
+      "name": "§ 53.037",
+      "file": "53-sewer-service-and-rates.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning is allowed only in daylight with winds under 10 mph, at least 10 feet from any building, and under constant supervision by someone 18 or older. Notify the police dispatcher first.",
+    "sections": [
+     204
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 92.02",
+      "file": "92-fire-hazards-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "This section sets no inch height. Lots must be kept free of weeds, dry grass and fire-hazard trash; after city notice, owners have ten days to clear them.",
+    "sections": [
+     203
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "§ 92.01",
+      "file": "92-fire-hazards-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle not in running condition may not be stored in open view in a residential area unless being actively restored. After written notice, owners have ten days to comply.",
+    "sections": [
+     198,
+     199
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 91.08",
+      "file": "91-property-maintenance.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 91.99",
+      "file": "91-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles may park on the owner's lot but not serve as housing beyond five consecutive days. In the right-of-way, only loading and unloading, up to 72 hours.",
+    "sections": [
+     404
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "(A) Parking and storage of certain vehicles",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached accessory buildings can't sit in a required front yard. They must be 10 feet from the main building, follow side yard rules, and the rear setback is five feet.",
+    "sections": [
+     396
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "(A) Accessory buildings, detached",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences need a permit first. Nonresidential uses next to homes need a four-to-eight-foot solid fence or a 15-foot planted strip.",
+    "sections": [
+     410,
+     401
+    ],
+    "cites": [
+     {
+      "n": 410,
+      "name": "§ 153.041",
+      "file": "153-zoning-and-land-use-1.md"
+     },
+     {
+      "n": 401,
+      "name": "(F) Side and rear yard requirements for…",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Juveniles under 18 may not stay in public places, like streets or parks, without an adult with custodial rights. Parks also bar camping and loitering 11 p.m. to 5 a.m.",
+    "sections": [
+     271,
+     214
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 130.40",
+      "file": "130-public-offenses-and-curfew.md"
+     },
+     {
+      "n": 214,
+      "name": "§ 93.02",
+      "file": "93-park-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in city parks, or placing a vehicle there to camp, is unlawful 11 p.m. to 5 a.m. Approved events and written Mayor consent are exempt.",
+    "sections": [
+     214,
+     140
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 93.02",
+      "file": "93-park-curfew.md"
+     },
+     {
+      "n": 140,
+      "name": "§ 71.03",
+      "file": "71-parking-and-vehicle-removal.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Accessory dwelling units can't be short-term rentals unless a city ordinance allows it. This section addresses ADUs only.",
+    "sections": [
+     371
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 152.089",
+      "file": "152-subdivisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous conduct: unprovoked approach in apparent attack, or biting without justifiable provocation. Dogs with known attack tendencies or attack training may not be kept. A second offense can bring destruction.",
+    "sections": [
+     185
+    ],
+    "cites": [
+     {
+      "n": 185,
+      "name": "§ 90.29",
+      "file": "90-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "For commercial and industrial uses, objectionable noise, judged by the Administrator by volume, frequency or beat, must be muffled or controlled.",
+    "sections": [
+     407
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 153.038",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to 25 hen chickens fall outside the large-animal rules. In mapped large-animal areas, 26 caged chickens count as one animal unit; lots there need 10,000 square feet.",
+    "sections": [
+     391
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 153.024",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can be fined up to $300. Sewer rule violations can also bring up to 30 days in jail, with each day a separate offense.",
+    "sections": [
+     19,
+     128
+    ],
+    "cites": [
+     {
+      "n": 19,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     },
+     {
+      "n": 128,
+      "name": "§ 53.999",
+      "file": "53-sewer-service-and-rates.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Business licenses are applied for at the City Clerk with a $25 fee and renewed yearly. These sections don't say whether door-to-door sellers need one.",
+    "sections": [
+     241
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "§ 110.04",
+      "file": "110-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in a theater building or room while the public occupies it or during an entertainment or meeting. The sections shown cover theaters only.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 92.20",
+      "file": "92-fire-hazards-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unsafe building may be strengthened or restored on an official's order. Ordinary repairs to nonconforming buildings are allowed without enlarging them.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 153.111",
+      "file": "153-zoning-and-land-use-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "trash"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 8,
+   "fences": 6,
+   "noise": 4,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 20,
+   "traffic": 21,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 35,
+   "zoning": 153,
+   "housing-and-rentals": 10,
+   "nuisances": 10,
+   "business-licenses": 8,
+   "alcohol-and-tobacco": 13,
+   "fire-and-fireworks": 14,
+   "signs": 8,
+   "utilities": 80,
+   "taxes-and-fees": 21,
+   "parks-and-public-property": 30,
+   "public-offenses": 19,
+   "health": 9,
+   "emergencies": 3,
+   "enforcement": 44,
+   "government": 38
+  }
+ }
+}

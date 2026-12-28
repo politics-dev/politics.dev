@@ -1,0 +1,466 @@
+{
+ "us-ga-marion-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 597,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Section numbering system, ordinance number",
+    "first": 7,
+    "last": 13,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption and name, definitions, severability, amendments, supplementation, general penalty",
+    "first": 23,
+    "last": 40,
+    "sections": 18
+   },
+   {
+    "key": "2",
+    "file": "02-county-commission-rules.md",
+    "label": "Chapter 2. County commission rules",
+    "name": "County commission rules",
+    "about": "Meetings, agendas, rules, surplus sales, conflicts of interest, lobbying, political activity, boards",
+    "first": 61,
+    "last": 150,
+    "sections": 86
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Malt beverage and wine licenses, retail qualifications, wholesale permits, fees, distances, training",
+    "first": 155,
+    "last": 164,
+    "sections": 10
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Vaccinations, animals running at large, female dogs, quarantine, animal control officer, penalties",
+    "first": 171,
+    "last": 186,
+    "sections": 16
+   },
+   {
+    "key": "14",
+    "file": "14-mobile-homes-and-addresses.md",
+    "label": "Chapter 14. Mobile homes and addresses",
+    "name": "Mobile homes and addresses",
+    "about": "Mobile home location permits, address numbering, construction rules, inspection fees, penalties",
+    "first": 191,
+    "last": 206,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-business-licenses-and-permits.md",
+    "label": "Chapter 18. Business licenses and permits",
+    "name": "Business licenses and permits",
+    "about": "Door-to-door sales, pawn shops, pool and video game licenses, tree harvest bonds",
+    "first": 212,
+    "last": 236,
+    "sections": 24
+   },
+   {
+    "key": "22",
+    "file": "22-emergency-management.md",
+    "label": "Chapter 22. Emergency management",
+    "name": "Emergency management",
+    "about": "NIMS adoption, civil defense director, emergency powers, volunteers, emergency plan",
+    "first": 238,
+    "last": 257,
+    "sections": 13
+   },
+   {
+    "key": "26",
+    "file": "26-water-and-wetland-protection.md",
+    "label": "Chapter 26. Water and wetland protection",
+    "name": "Water and wetland protection",
+    "about": "Groundwater recharge district, wetland protection, sludge rules, erosion control permits, penalties",
+    "first": 262,
+    "last": 310,
+    "sections": 48
+   },
+   {
+    "key": "28",
+    "file": "28-flood-damage-prevention.md",
+    "label": "Chapter 28. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, standards for subdivisions and critical facilities, variances",
+    "first": 320,
+    "last": 355,
+    "sections": 33
+   },
+   {
+    "key": "30",
+    "file": "30-septic-and-sewage-systems.md",
+    "label": "Chapter 30. Septic and sewage systems",
+    "name": "Septic and sewage systems",
+    "about": "On-site sewage systems, required standards, prohibited discharges, administration, land restoration",
+    "first": 361,
+    "last": 367,
+    "sections": 7
+   },
+   {
+    "key": "34",
+    "file": "34-mobile-home-parks.md",
+    "label": "Chapter 34. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park permits, space sizes, drainage, roads, signs, service buildings, inspections, decals",
+    "first": 372,
+    "last": 401,
+    "sections": 30
+   },
+   {
+    "key": "38",
+    "file": "38-jail-construction-penalty.md",
+    "label": "Chapter 38. Jail construction penalty",
+    "name": "Jail construction penalty",
+    "about": "Ten percent penalty on fines, funding jail construction and staffing",
+    "first": 403,
+    "last": 403,
+    "sections": 1
+   },
+   {
+    "key": "46",
+    "file": "46.md",
+    "label": "Chapter 46",
+    "name": "",
+    "about": "Permits, bonds, damage liability, loading sites, ditches, warning signs, roadway supervision",
+    "first": 409,
+    "last": 427,
+    "sections": 18
+   },
+   {
+    "key": "50",
+    "file": "50-garbage-and-solid-waste.md",
+    "label": "Chapter 50. Garbage and solid waste",
+    "name": "Garbage and solid waste",
+    "about": "Dumping bans, residential and commercial collection, dumpsters, scavenging, fees, penalties",
+    "first": 435,
+    "last": 463,
+    "sections": 29
+   },
+   {
+    "key": "54",
+    "file": "54-taxes-and-tax-assessors.md",
+    "label": "Chapter 54. Taxes and tax assessors",
+    "name": "Taxes and tax assessors",
+    "about": "Insurance premiums tax, road and water sales tax, tax assessors board",
+    "first": 465,
+    "last": 467,
+    "sections": 3
+   },
+   {
+    "key": "58",
+    "file": "58-telecommunications-towers.md",
+    "label": "Chapter 58. Telecommunications towers",
+    "name": "Telecommunications towers",
+    "about": "Tower franchise, special permits, collocation, lighting, buffers, removal, applications",
+    "first": 470,
+    "last": 488,
+    "sections": 19
+   },
+   {
+    "key": "62",
+    "file": "62-traffic-and-speed-rules.md",
+    "label": "Chapter 62. Traffic and speed rules",
+    "name": "Traffic and speed rules",
+    "about": "Road rules, speed zones, load covers, parking in lanes, speed detection devices",
+    "first": 492,
+    "last": 503,
+    "sections": 11
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-1.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 1 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Definitions, tap fees, subdivision plats, street specifications, buffer strips, front yards",
+    "part": 1,
+    "parts": 3,
+    "first": 509,
+    "last": 646,
+    "sections": 110
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-2.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 2 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Zoning districts, permitted uses, building height, variances, site plans, conditional uses",
+    "part": 2,
+    "parts": 3,
+    "first": 647,
+    "last": 697,
+    "sections": 50
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-3.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 3 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Lot areas, farm animal operations, recreation camps, setbacks, signs, billboards, fees",
+    "part": 3,
+    "parts": 3,
+    "first": 698,
+    "last": 753,
+    "sections": 54
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens for home use are allowed in the RR district if kept within the property. In R-1 and R-2 they need a conditional use permit. Keep fowl 25 feet from property lines.",
+    "sections": [
+     671,
+     689
+    ],
+    "cites": [
+     {
+      "n": 671,
+      "name": "§ 4.13",
+      "file": "66-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 689,
+      "name": "§ 8.02",
+      "file": "66-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over three months old need a rabies vaccination and a current rabies tag on a collar worn at all times, in the unincorporated area. This covers rabies tags, not leashing.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 10-32",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In the unincorporated area, bag trash in watertight plastic bags, put it in the county's 95-gallon container, and set it out by 7:00 a.m. on collection day.",
+    "sections": [
+     445
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 50-41",
+      "file": "50-garbage-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached accessory buildings such as sheds go in side or rear yards, 15 feet from the house, 10 feet from side and rear lot lines, one story and 14 feet max.",
+    "sections": [
+     667
+    ],
+    "cites": [
+     {
+      "n": 667,
+      "name": "§ 4.10",
+      "file": "66-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "In flood-hazard areas, a development permit is required before any work starts. The county enforces the state-adopted building codes.",
+    "sections": [
+     337,
+     194
+    ],
+    "cites": [
+     {
+      "n": 337,
+      "name": "§ 28-52",
+      "file": "28-flood-damage-prevention.md"
+     },
+     {
+      "n": 194,
+      "name": "§ 14-31",
+      "file": "14-mobile-homes-and-addresses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most county code violations: fine up to $1,000 and/or up to 180 days in jail or work, each day a separate offense. Zoning violations: up to $500 and/or 60 days.",
+    "sections": [
+     39,
+     750
+    ],
+    "cites": [
+     {
+      "n": 39,
+      "name": "§ 1-17",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 750,
+      "name": "§ 24.02",
+      "file": "66-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers of meat, groceries or other goods need a $50 license from the county clerk. Churches, charities, nonprofits and school-affiliated groups are exempt.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 18-1",
+      "file": "18-business-licenses-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are a permitted use in the RR district. Section 2.02 defines one as a use conducted within the dwelling.",
+    "sections": [
+     689,
+     653
+    ],
+    "cites": [
+     {
+      "n": 689,
+      "name": "§ 8.02",
+      "file": "66-zoning-and-subdivisions-2.md"
+     },
+     {
+      "n": 653,
+      "name": "§ 2.02",
+      "file": "66-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "For commercial land next to residential land, the line needs a privacy fence at least six feet tall or vegetation. This is a screening rule, not a general fence height limit.",
+    "sections": [
+     720
+    ],
+    "cites": [
+     {
+      "n": 720,
+      "name": "§ 12.04",
+      "file": "66-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Section 18-101 defines entertainment noise and exempts private social functions, school events, political rallies, and nonprofit or religious events. Noise limits are not in these excerpts.",
+    "sections": [
+     228
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 18-101",
+      "file": "18-business-licenses-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "The county enforces the International Swimming Pool and Spa Code, along with the building, electrical and other state-adopted codes.",
+    "sections": [
+     194
+    ],
+    "cites": [
+     {
+      "n": 194,
+      "name": "§ 14-31",
+      "file": "14-mobile-homes-and-addresses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Building, electrical, plumbing, mechanical, fuel gas, fire and energy codes, adopted by reference (§ 14-31).",
+   "FEMA Flood Insurance Study and flood maps for Marion County dated May 20, 2010, adopted by reference (§ 28-42).",
+   "The county zoning ordinance, which the code relies on for definitions and districts (§ 11.09)."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 7,
+   "fences": 6,
+   "noise": 3,
+   "trash-and-burning": 35,
+   "parking-and-vehicles": 9,
+   "traffic": 20,
+   "streets-and-sidewalks": 61,
+   "building-and-permits": 75,
+   "zoning": 222,
+   "housing-and-rentals": 53,
+   "nuisances": 5,
+   "home-business": 5,
+   "business-licenses": 41,
+   "alcohol-and-tobacco": 10,
+   "signs": 12,
+   "utilities": 54,
+   "taxes-and-fees": 28,
+   "parks-and-public-property": 9,
+   "public-offenses": 11,
+   "health": 36,
+   "emergencies": 48,
+   "enforcement": 54,
+   "government": 156
+  }
+ }
+}

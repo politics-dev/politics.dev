@@ -1,0 +1,667 @@
+{
+ "us-fl-taylor-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 882,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system explained, county ordinance 2003-1",
+    "first": 17,
+    "last": 23,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Chapter 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code designation, definitions, repeal effects, territorial reach, amendments, penalties",
+    "first": 30,
+    "last": 41,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-administration.md",
+    "label": "Chapter 2. County government administration",
+    "name": "County government administration",
+    "about": "Property conveyances, officials' bonds, administrator duties, budgets, civil infractions, local business preference",
+    "first": 57,
+    "last": 108,
+    "sections": 49
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-rules.md",
+    "label": "Chapter 6. Alcohol sales rules",
+    "name": "Alcohol sales rules",
+    "about": "Church and school distance, sale hours, closing times, parking lot drinking, minors",
+    "first": 111,
+    "last": 115,
+    "sections": 5
+   },
+   {
+    "key": "10",
+    "file": "10-amusement-ride-permits.md",
+    "label": "Chapter 10. Amusement ride permits",
+    "name": "Amusement ride permits",
+    "about": "Amusement ride licenses, conditions, security, fire protection, parking, drinking water",
+    "first": 124,
+    "last": 178,
+    "sections": 53
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control.md",
+    "label": "Chapter 14. Animal control",
+    "name": "Animal control",
+    "about": "Livestock and stray impoundment, rabies quarantine, dangerous animals, microchips, abandonment, fighting",
+    "first": 185,
+    "last": 240,
+    "sections": 51
+   },
+   {
+    "key": "18",
+    "file": "18-solicitors-and-business-licenses.md",
+    "label": "Chapter 18. Solicitors and business licenses",
+    "name": "Solicitors and business licenses",
+    "about": "Solicitors, state license checks, secondhand dealers, telemarketers, fees, penalties",
+    "first": 242,
+    "last": 314,
+    "sections": 55
+   },
+   {
+    "key": "22",
+    "file": "22-court-costs-and-surcharges.md",
+    "label": "Chapter 22. Court costs and surcharges",
+    "name": "Court costs and surcharges",
+    "about": "Justice education costs, traffic surcharges, mediation, teen court, legal program funding",
+    "first": 319,
+    "last": 325,
+    "sections": 7
+   },
+   {
+    "key": "26",
+    "file": "26-911-fee.md",
+    "label": "Chapter 26. 911 fee",
+    "name": "911 fee",
+    "about": "E 911 telephone fee per line, definitions, violations and penalties",
+    "first": 328,
+    "last": 331,
+    "sections": 3
+   },
+   {
+    "key": "30",
+    "file": "30-litter-noise-and-water-rules.md",
+    "label": "Chapter 30. Litter, noise and water rules",
+    "name": "Litter, noise and water rules",
+    "about": "Littering, tree debris disposal, noise limits, noise permits, water shortage penalties",
+    "first": 341,
+    "last": 389,
+    "sections": 47
+   },
+   {
+    "key": "34",
+    "file": "34-fire-advisory-board.md",
+    "label": "Chapter 34. Fire advisory board",
+    "name": "Fire advisory board",
+    "about": "Fire advisory board members, terms, purposes, fund solicitation, annual audit, funding",
+    "first": 392,
+    "last": 401,
+    "sections": 9
+   },
+   {
+    "key": "38",
+    "file": "38-fair-housing.md",
+    "label": "Chapter 38. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination ban, familial status, complaints, hearings, lending and brokerage",
+    "first": 407,
+    "last": 418,
+    "sections": 12
+   },
+   {
+    "key": "42",
+    "file": "42-land-development-regulations-1.md",
+    "label": "Chapter 42. Land development regulations (part 1 of 6)",
+    "name": "Land development regulations",
+    "about": "Future land use map, mobile homes, planning board, vested rights, nonconformities, fees",
+    "part": 1,
+    "parts": 6,
+    "first": 467,
+    "last": 505,
+    "sections": 36
+   },
+   {
+    "key": "42",
+    "file": "42-land-development-regulations-2.md",
+    "label": "Chapter 42. Land development regulations (part 2 of 6)",
+    "name": "Land development regulations",
+    "about": "Development applications, dedications, right-of-way abandonment, phasing, security, tree removal, drainage",
+    "part": 2,
+    "parts": 6,
+    "first": 506,
+    "last": 564,
+    "sections": 58
+   },
+   {
+    "key": "42",
+    "file": "42-land-development-regulations-3.md",
+    "label": "Chapter 42. Land development regulations (part 3 of 6)",
+    "name": "Land development regulations",
+    "about": "Accessory structures, docks and piers, off-site signs, noise, smoke, fire hazards, mining",
+    "part": 3,
+    "parts": 6,
+    "first": 565,
+    "last": 629,
+    "sections": 62
+   },
+   {
+    "key": "42",
+    "file": "42-land-development-regulations-4.md",
+    "label": "Chapter 42. Land development regulations (part 4 of 6)",
+    "name": "Land development regulations",
+    "about": "Shoreline uses, lot standards, clustering, landscaping, parking areas, trash dumpsters, dimensional standards",
+    "part": 4,
+    "parts": 6,
+    "first": 630,
+    "last": 694,
+    "sections": 64
+   },
+   {
+    "key": "42",
+    "file": "42-land-development-regulations-5.md",
+    "label": "Chapter 42. Land development regulations (part 5 of 6)",
+    "name": "Land development regulations",
+    "about": "Subdivision improvements, sewers, stormwater, street design, access management, sidewalks, bikeways, variances",
+    "part": 5,
+    "parts": 6,
+    "first": 696,
+    "last": 731,
+    "sections": 35
+   },
+   {
+    "key": "42",
+    "file": "42-land-development-regulations-6.md",
+    "label": "Chapter 42. Land development regulations (part 6 of 6)",
+    "name": "Land development regulations",
+    "about": "Manufactured homes, recreational vehicles, tanks, communication towers, tower permits, abandonment",
+    "part": 6,
+    "parts": 6,
+    "first": 732,
+    "last": 750,
+    "sections": 19
+   },
+   {
+    "key": "46",
+    "file": "46-county-jail.md",
+    "label": "Chapter 46. County jail",
+    "name": "County jail",
+    "about": "Chief correctional officer duties, prisoner work programs",
+    "first": 753,
+    "last": 754,
+    "sections": 2
+   },
+   {
+    "key": "50",
+    "file": "50-public-nudity-rules.md",
+    "label": "Chapter 50. Public nudity rules",
+    "name": "Public nudity rules",
+    "about": "Public nudity ban, sexual offender residence limits, penalties, fees, enforcement, exemptions",
+    "first": 759,
+    "last": 773,
+    "sections": 15
+   },
+   {
+    "key": "54",
+    "file": "54-county-recreation-facilities.md",
+    "label": "Chapter 54. County recreation facilities",
+    "name": "County recreation facilities",
+    "about": "Facility bans on fires, camping, alcohol, tobacco, animals, ATVs, permits, fees",
+    "first": 776,
+    "last": 798,
+    "sections": 23
+   },
+   {
+    "key": "58",
+    "file": "58-local-housing-assistance.md",
+    "label": "Chapter 58. Local housing assistance",
+    "name": "Local housing assistance",
+    "about": "Housing assistance trust fund, housing partnership, advisory committee, incentive plan",
+    "first": 802,
+    "last": 809,
+    "sections": 8
+   },
+   {
+    "key": "62",
+    "file": "62-solid-waste-collection-and-assessments.md",
+    "label": "Chapter 62. Solid waste collection and assessments",
+    "name": "Solid waste collection and assessments",
+    "about": "Container dumping and burning bans, limb disposal, rates, assessment rolls, hardship exemptions",
+    "first": 821,
+    "last": 856,
+    "sections": 32
+   },
+   {
+    "key": "66",
+    "file": "66-sewer-district-assessments-1.md",
+    "label": "Chapter 66. Sewer district assessments (part 1 of 2)",
+    "name": "Sewer district assessments",
+    "about": "District purposes, indebtedness, partial-year assessments, sewer connections, rate resolutions, hardship assistance",
+    "part": 1,
+    "parts": 2,
+    "first": 886,
+    "last": 960,
+    "sections": 72
+   },
+   {
+    "key": "66",
+    "file": "66-sewer-district-assessments-2.md",
+    "label": "Chapter 66. Sewer district assessments (part 2 of 2)",
+    "name": "Sewer district assessments",
+    "about": "Service assessment rolls, liens, collection method, hardship assistance, annual rate resolutions",
+    "part": 2,
+    "parts": 2,
+    "first": 961,
+    "last": 1016,
+    "sections": 52
+   },
+   {
+    "key": "70",
+    "file": "70-local-taxes-and-exemptions.md",
+    "label": "Chapter 70. Local taxes and exemptions",
+    "name": "Local taxes and exemptions",
+    "about": "Tourist tax, sales surtax, gas tax, enterprise zone exemptions, revocation",
+    "first": 1024,
+    "last": 1051,
+    "sections": 26
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-and-truck-restrictions.md",
+    "label": "Chapter 74. Traffic and truck restrictions",
+    "name": "Traffic and truck restrictions",
+    "about": "Vehicle weight limit, truck restrictions, engine brake ban, golf carts on roads",
+    "first": 1054,
+    "last": 1058,
+    "sections": 5
+   },
+   {
+    "key": "78",
+    "file": "78-boating-and-waterway-rules.md",
+    "label": "Chapter 78. Boating and waterway rules",
+    "name": "Boating and waterway rules",
+    "about": "No-wake canal zones, river slow zones, seawall permits, regulatory markers",
+    "first": 1063,
+    "last": 1158,
+    "sections": 68
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the building official is needed before erecting, altering or rebuilding any building, structure or sign. Work in flood hazard areas also needs a floodplain permit.",
+    "sections": [
+     531,
+     727
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 42-183",
+      "file": "42-land-development-regulations-2.md"
+     },
+     {
+      "n": 727,
+      "name": "§ 42-984",
+      "file": "42-land-development-regulations-5.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in the mixed use urban development district may stand up to six feet tall in side and rear yards. Electric and barbed wire fences are banned in residential areas.",
+    "sections": [
+     593
+    ],
+    "cites": [
+     {
+      "n": 593,
+      "name": "§ 42-435",
+      "file": "42-land-development-regulations-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the mixed use urban development district, sheds and garages go only in side or rear yards and not into required setbacks. Vehicles and motor homes cannot serve as accessory storage.",
+    "sections": [
+     591
+    ],
+    "cites": [
+     {
+      "n": 591,
+      "name": "§ 42-433",
+      "file": "42-land-development-regulations-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In the mixed use urban development district, pools go in side or rear yards, and no overhead power line may pass over or within 10 feet of the water edge.",
+    "sections": [
+     592
+    ],
+    "cites": [
+     {
+      "n": 592,
+      "name": "§ 42-434",
+      "file": "42-land-development-regulations-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unserviceable vehicles must be shielded from view, with no more than two per landowner, outside front and side setbacks. Repair vehicles may stay 60 days if registered and plated.",
+    "sections": [
+     354,
+     686
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 30-74",
+      "file": "30-litter-noise-and-water-rules.md"
+     },
+     {
+      "n": 686,
+      "name": "§ 42-800",
+      "file": "42-land-development-regulations-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Animals in places open to the public must be on a leash six feet or less, or otherwise restrained, or they are impounded. Trained assistance and police animals are exempt.",
+    "sections": [
+     204
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 14-67",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Animal control must investigate and declare a dog dangerous, such as after it bites or attacks a person or repeatedly severely injures a pet off its owner's property.",
+    "sections": [
+     189,
+     230
+    ],
+    "cites": [
+     {
+      "n": 189,
+      "name": "§ 14-1",
+      "file": "14-animal-control.md"
+     },
+     {
+      "n": 230,
+      "name": "§ 14-178",
+      "file": "14-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise at a property line may not exceed the hour's usual street and traffic level, except in industrial areas. Special permits to exceed it need written OK from owners within 500 feet.",
+    "sections": [
+     606,
+     374
+    ],
+    "cites": [
+     {
+      "n": 606,
+      "name": "§ 42-502",
+      "file": "42-land-development-regulations-3.md"
+     },
+     {
+      "n": 374,
+      "name": "§ 30-109",
+      "file": "30-litter-noise-and-water-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash may not pile up on residential property over seven days without arranged disposal. Yard trash is defined to include branches up to four feet long and four inches thick.",
+    "sections": [
+     355,
+     835
+    ],
+    "cites": [
+     {
+      "n": 355,
+      "name": "§ 30-75",
+      "file": "30-litter-noise-and-water-rules.md"
+     },
+     {
+      "n": 835,
+      "name": "§ 62-141",
+      "file": "62-solid-waste-collection-and-assessments.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning follows state rules, F.A.C. ch. 62-256, which this code adopts. Residential garbage may not accumulate over seven days without arranged disposal.",
+    "sections": [
+     609,
+     355
+    ],
+    "cites": [
+     {
+      "n": 609,
+      "name": "§ 42-505",
+      "file": "42-land-development-regulations-3.md"
+     },
+     {
+      "n": 355,
+      "name": "§ 30-75",
+      "file": "30-litter-noise-and-water-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code can bring a fine up to $500, up to 60 days in jail, or both. Each day of a continuing violation counts as a separate offense.",
+    "sections": [
+     41,
+     469
+    ],
+    "cites": [
+     {
+      "n": 41,
+      "name": "§ 1-12",
+      "file": "01-code-rules-and-definitions.md"
+     },
+     {
+      "n": 469,
+      "name": "§ 42-3",
+      "file": "42-land-development-regulations-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Canvassers and solicitors in unincorporated Taylor County need a license, costing $175 per day. Peddlers pay $175 per day and transient merchants $375 per day.",
+    "sections": [
+     290
+    ],
+    "cites": [
+     {
+      "n": 290,
+      "name": "§ 18-62",
+      "file": "18-solicitors-and-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use designated beaches-area streets, such as in Dekle and Ezell, if insured, equipped and driven by a licensed driver. ATVs are barred on county recreational property.",
+    "sections": [
+     1057,
+     786
+    ],
+    "cites": [
+     {
+      "n": 1057,
+      "name": "§ 74-4",
+      "file": "74-traffic-and-truck-restrictions.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 54-11",
+      "file": "54-county-recreation-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are banned on county recreational property unless the county board and administrator authorize them in writing.",
+    "sections": [
+     778
+    ],
+    "cites": [
+     {
+      "n": 778,
+      "name": "§ 54-3",
+      "file": "54-county-recreation-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Overnight camping, including tents, shelters and RVs, is banned on county recreational property without written approval from the county administrator.",
+    "sections": [
+     779
+    ],
+    "cites": [
+     {
+      "n": 779,
+      "name": "§ 54-4",
+      "file": "54-county-recreation-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco is banned inside the Taylor County Sports Complex and Shady Grove Community Park. The sections shown don't state the vaping rule.",
+    "sections": [
+     782,
+     385
+    ],
+    "cites": [
+     {
+      "n": 782,
+      "name": "§ 54-7",
+      "file": "54-county-recreation-facilities.md"
+     },
+     {
+      "n": 385,
+      "name": "§ 30-175",
+      "file": "30-litter-noise-and-water-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Wrecked or derelict property, including substantially damaged buildings, left unprotected for more than 90 days is abandoned property. For unsafe buildings, the building official may shorten the appeal deadline.",
+    "sections": [
+     485,
+     351
+    ],
+    "cites": [
+     {
+      "n": 485,
+      "name": "§ 42-49",
+      "file": "42-land-development-regulations-1.md"
+     },
+     {
+      "n": 351,
+      "name": "§ 30-71",
+      "file": "30-litter-noise-and-water-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew"
+  ],
+  "missing": [
+   "State open burning and smoke rules, F.A.C. ch. 62-256 (§ 42-505).",
+   "The Standard Housing Code, 1997 edition, for housing and building standards (§ 42-291).",
+   "State lawn and landscape irrigation rules, F.A.C. ch. 40B-21 (§ 30-134).",
+   "National Flood Insurance Program rules from FEMA, for development in flood hazard areas (§ 42-651)."
+  ],
+  "topics": {
+   "pets-and-animals": 53,
+   "yards-and-weeds": 24,
+   "fences": 1,
+   "noise": 15,
+   "trash-and-burning": 37,
+   "parking-and-vehicles": 19,
+   "traffic": 30,
+   "streets-and-sidewalks": 43,
+   "building-and-permits": 72,
+   "zoning": 192,
+   "housing-and-rentals": 41,
+   "nuisances": 15,
+   "business-licenses": 68,
+   "alcohol-and-tobacco": 24,
+   "fire-and-fireworks": 20,
+   "signs": 13,
+   "utilities": 75,
+   "taxes-and-fees": 184,
+   "parks-and-public-property": 90,
+   "public-offenses": 28,
+   "health": 45,
+   "emergencies": 54,
+   "enforcement": 102,
+   "government": 248
+  }
+ }
+}

@@ -1,0 +1,609 @@
+{
+ "us-ga-white-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1390,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Commission structure, county manager, county attorney, budget, financial management, audit",
+    "first": 67,
+    "last": 101,
+    "sections": 19
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-rules.md",
+    "label": "Chapter 1. Code general rules",
+    "name": "Code general rules",
+    "about": "Code adoption, definitions, amendments, supplementation, general penalty, corporate liability",
+    "first": 104,
+    "last": 123,
+    "sections": 20
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-finance-1.md",
+    "label": "Chapter 2. Administration and finance (part 1 of 3)",
+    "name": "Administration and finance",
+    "about": "Meeting rules, minutes, official map, volunteer firemen, RV park rules",
+    "part": 1,
+    "parts": 3,
+    "first": 156,
+    "last": 241,
+    "sections": 80
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-finance-2.md",
+    "label": "Chapter 2. Administration and finance (part 2 of 3)",
+    "name": "Administration and finance",
+    "about": "Flag respect, county vehicle use, budget process, amendments, reporting, technology purchases",
+    "part": 2,
+    "parts": 3,
+    "first": 242,
+    "last": 309,
+    "sections": 67
+   },
+   {
+    "key": "2",
+    "file": "02-administration-and-finance-3.md",
+    "label": "Chapter 2. Administration and finance (part 3 of 3)",
+    "name": "Administration and finance",
+    "about": "Required bonds, capital projects, debt and investments, travel rules, county grant policy",
+    "part": 3,
+    "parts": 3,
+    "first": 310,
+    "last": 345,
+    "sections": 36
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-licenses.md",
+    "label": "Chapter 6. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol license applications, locations, renewals, breweries, suspension, sales hours",
+    "first": 374,
+    "last": 441,
+    "sections": 62
+   },
+   {
+    "key": "10",
+    "file": "10-animal-control.md",
+    "label": "Chapter 10. Animal control",
+    "name": "Animal control",
+    "about": "Running at large, impoundment, classified dogs, breeding licenses, vaccinations, euthanasia",
+    "first": 447,
+    "last": 499,
+    "sections": 49
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-development-rules-1.md",
+    "label": "Chapter 14. Building and development rules (part 1 of 2)",
+    "name": "Building and development rules",
+    "about": "Building permits, contractor duties, fees, occupancy certificates, appeals, development planning",
+    "part": 1,
+    "parts": 2,
+    "first": 521,
+    "last": 590,
+    "sections": 66
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-development-rules-2.md",
+    "label": "Chapter 14. Building and development rules (part 2 of 2)",
+    "name": "Building and development rules",
+    "about": "Site plan specifications, street names and numbering, nuisances, towers, permit fees, complaints",
+    "part": 2,
+    "parts": 2,
+    "first": 591,
+    "last": 659,
+    "sections": 65
+   },
+   {
+    "key": "16",
+    "file": "16-short-term-rental-hosts.md",
+    "label": "Chapter 16. Short-term rental hosts",
+    "name": "Short-term rental hosts",
+    "about": "Short-term rental host licenses, fees, applications, reservations, violations",
+    "first": 665,
+    "last": 674,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-emergency-management.md",
+    "label": "Chapter 18. Emergency management",
+    "name": "Emergency management",
+    "about": "Curfews, overcharging, emergency powers, volunteers, vital records, critical infrastructure",
+    "first": 681,
+    "last": 717,
+    "sections": 36
+   },
+   {
+    "key": "22",
+    "file": "22-jail-fund-and-indigent-defense.md",
+    "label": "Chapter 22. Jail fund and indigent defense",
+    "name": "Jail fund and indigent defense",
+    "about": "Jail fund deposits, additional penalties, indigent defense applications, fees, waivers",
+    "first": 725,
+    "last": 733,
+    "sections": 9
+   },
+   {
+    "key": "26",
+    "file": "26-911-and-emergency-services.md",
+    "label": "Chapter 26. 911 and emergency services",
+    "name": "911 and emergency services",
+    "about": "911 charge, emergency management agency, fire service fees, volunteer firefighters",
+    "first": 741,
+    "last": 766,
+    "sections": 25
+   },
+   {
+    "key": "28",
+    "file": "28-fee-schedule.md",
+    "label": "Chapter 28. Fee schedule",
+    "name": "Fee schedule",
+    "about": "Permits, animal control, recreation, occupational taxes, alcohol taxes, amendments",
+    "first": 768,
+    "last": 769,
+    "sections": 2
+   },
+   {
+    "key": "30",
+    "file": "30-environment-and-watershed-rules-1.md",
+    "label": "Chapter 30. Environment and watershed rules (part 1 of 2)",
+    "name": "Environment and watershed rules",
+    "about": "Penalties, bond forfeiture, watershed district restrictions, flood hazard reduction, permits",
+    "part": 1,
+    "parts": 2,
+    "first": 778,
+    "last": 843,
+    "sections": 40
+   },
+   {
+    "key": "30",
+    "file": "30-environment-and-watershed-rules-2.md",
+    "label": "Chapter 30. Environment and watershed rules (part 2 of 2)",
+    "name": "Environment and watershed rules",
+    "about": "River corridor and wetland protection, mountain and hillside districts, lot sizes, setbacks, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 844,
+    "last": 951,
+    "sections": 90
+   },
+   {
+    "key": "34",
+    "file": "34-health-regulations.md",
+    "label": "Chapter 34. Health regulations",
+    "name": "Health regulations",
+    "about": "Board of health rules: sewage, water supply, sanitation, rabies, body art",
+    "first": 953,
+    "last": 953,
+    "sections": 1
+   },
+   {
+    "key": "38",
+    "file": "38-indigent-funeral-assistance.md",
+    "label": "Chapter 38. Indigent funeral assistance",
+    "name": "Indigent funeral assistance",
+    "about": "Funeral aid policy, applications, eligibility, assistance limits, penalties",
+    "first": 958,
+    "last": 968,
+    "sections": 11
+   },
+   {
+    "key": "42",
+    "file": "42-background-check-board.md",
+    "label": "Chapter 42. Background check board",
+    "name": "Background check board",
+    "about": "Criminal background check board, appointments, terms, officers, duties, purchasing",
+    "first": 972,
+    "last": 987,
+    "sections": 14
+   },
+   {
+    "key": "46",
+    "file": "46-county-personnel-rules-1.md",
+    "label": "Chapter 46. County personnel rules (part 1 of 2)",
+    "name": "County personnel rules",
+    "about": "Merit system, hiring, promotions, probation, demotions, layoffs, discipline, social media rules",
+    "part": 1,
+    "parts": 2,
+    "first": 1010,
+    "last": 1106,
+    "sections": 97
+   },
+   {
+    "key": "46",
+    "file": "46-county-personnel-rules-2.md",
+    "label": "Chapter 46. County personnel rules (part 2 of 2)",
+    "name": "County personnel rules",
+    "about": "Grievances, appeals, work hours, paid time off, leave, pay plan, training",
+    "part": 2,
+    "parts": 2,
+    "first": 1107,
+    "last": 1201,
+    "sections": 83
+   },
+   {
+    "key": "50",
+    "file": "50-septage-and-development-permits.md",
+    "label": "Chapter 50. Septage and development permits",
+    "name": "Septage and development permits",
+    "about": "Septage permits, revocation, development agreements, joint development authority, certiorari",
+    "first": 1205,
+    "last": 1216,
+    "sections": 12
+   },
+   {
+    "key": "54",
+    "file": "54-roads-and-utilities.md",
+    "label": "Chapter 54. Roads and utilities",
+    "name": "Roads and utilities",
+    "about": "Road classification and standards, speed limits, mailboxes, utility permits, driveways, bonds",
+    "first": 1227,
+    "last": 1315,
+    "sections": 75
+   },
+   {
+    "key": "58",
+    "file": "58-signs.md",
+    "label": "Chapter 58. Signs",
+    "name": "Signs",
+    "about": "Sign permits, fees, height and area limits, abandoned signs, enforcement",
+    "first": 1318,
+    "last": 1351,
+    "sections": 34
+   },
+   {
+    "key": "62",
+    "file": "62-solid-waste-and-litter.md",
+    "label": "Chapter 62. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Waste disposal, litter, yard trimmings, recycling, transfer stations",
+    "first": 1355,
+    "last": 1366,
+    "sections": 12
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-1.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 1 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Mobile home decal fees, occupation tax, subdivision purpose, preliminary plat approval",
+    "part": 1,
+    "parts": 5,
+    "first": 1374,
+    "last": 1501,
+    "sections": 112
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-2.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 2 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Final plats, street standards, private streets, curbs, water system, open space",
+    "part": 2,
+    "parts": 5,
+    "first": 1502,
+    "last": 1623,
+    "sections": 103
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-3.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 3 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Recording plats, lot frontage, street paving, nonconforming lots, district requirements",
+    "part": 3,
+    "parts": 5,
+    "first": 1624,
+    "last": 1738,
+    "sections": 81
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-4.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 4 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Site plans, apartments and townhouses, special use permits, planned developments, rezoning",
+    "part": 4,
+    "parts": 5,
+    "first": 1739,
+    "last": 1787,
+    "sections": 48
+   },
+   {
+    "key": "66",
+    "file": "66-zoning-and-subdivisions-5.md",
+    "label": "Chapter 66. Zoning and subdivisions (part 5 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Public hearings, planning commission review, variances, buffers, judicial review, penalties",
+    "part": 5,
+    "parts": 5,
+    "first": 1788,
+    "last": 1820,
+    "sections": 31
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Unincorporated areas: a building permit is required to build, enlarge, alter, repair, move or demolish a building, or install its electrical, gas, mechanical or plumbing systems.",
+    "sections": [
+     554
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 14-78",
+      "file": "14-building-and-development-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term hosts need an approved eligibility form from county planning and a host license. A local contact must respond to complaints within two hours; check-in is 6 a.m. to 10 p.m.",
+    "sections": [
+     671,
+     669
+    ],
+    "cites": [
+     {
+      "n": 671,
+      "name": "§ 16-206",
+      "file": "16-short-term-rental-hosts.md"
+     },
+     {
+      "n": 669,
+      "name": "§ 16-204",
+      "file": "16-short-term-rental-hosts.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, a dog must be leashed, under voice control, or confined. Classified dangerous or vicious dogs need a county certificate of registration.",
+    "sections": [
+     452,
+     483
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 10-106",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 10-226",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers must be suitable. Burning or smoldering material, dead animals, flammable or explosive material, and large items like stoves, refrigerators or tree limbs may not be put in them.",
+    "sections": [
+     1358
+    ],
+    "cites": [
+     {
+      "n": 1358,
+      "name": "§ 62-24",
+      "file": "62-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Up to three accessory buildings per acre. Setback at least 15 feet from property lines and 10 feet from the main building. Residential lot height limit: 50 feet.",
+    "sections": [
+     1703
+    ],
+    "cites": [
+     {
+      "n": 1703,
+      "name": "§ 511",
+      "file": "66-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Listed home businesses (offices, repairs, tutoring, day care) may run as a secondary use to the home. Post a sign before starting. Upholstery and cottage manufacturing need an accessory building.",
+    "sections": [
+     1716,
+     1719
+    ],
+    "cites": [
+     {
+      "n": 1716,
+      "name": "§ 603",
+      "file": "66-zoning-and-subdivisions-3.md"
+     },
+     {
+      "n": 1719,
+      "name": "§ 606",
+      "file": "66-zoning-and-subdivisions-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable barking is continuous for 30 minutes or intermittent for one hour or more. A complaint needs two separate complainants. This covers animal noise only.",
+    "sections": [
+     457
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 10-135",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs the director classes as dangerous or vicious must stay locked in a secure pen or indoors. Outside, use a leash of four feet or less; vicious dogs also need a muzzle.",
+    "sections": [
+     485,
+     483
+    ],
+    "cites": [
+     {
+      "n": 485,
+      "name": "§ 10-228.1",
+      "file": "10-animal-control.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 10-226",
+      "file": "10-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a rule sets its own penalty, a violation carries a fine up to $1,000, up to 180 days, or both. Each day it continues is a separate offense.",
+    "sections": [
+     73,
+     122
+    ],
+    "cites": [
+     {
+      "n": 73,
+      "name": "Resolution no. 97-17",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 1-19",
+      "file": "01-code-general-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous or unfit buildings can be ordered repaired or demolished. If the owner doesn't comply, the county administrator may repair, close or demolish it and post a placard.",
+    "sections": [
+     602,
+     604
+    ],
+    "cites": [
+     {
+      "n": 602,
+      "name": "§ 14-146",
+      "file": "14-building-and-development-rules-2.md"
+     },
+     {
+      "n": 604,
+      "name": "§ 14-148",
+      "file": "14-building-and-development-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews apply only during a declared emergency or disaster, set by county resolution with dates and hours. They cover unincorporated areas unless the resolution says otherwise.",
+    "sections": [
+     684,
+     685
+    ],
+    "cites": [
+     {
+      "n": 684,
+      "name": "§ 18-4",
+      "file": "18-emergency-management.md"
+     },
+     {
+      "n": 685,
+      "name": "(1) Curfew",
+      "file": "18-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Public fireworks displays need a permit from the local fire authority, filed at least ten days before the event with a fall-out map of the display site.",
+    "sections": [
+     765
+    ],
+    "cites": [
+     {
+      "n": 765,
+      "name": "§ 26-127",
+      "file": "26-911-and-emergency-services.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "County board of health rules on sewage, water supply, sanitation and rabies (§ 34-1)."
+  ],
+  "topics": {
+   "pets-and-animals": 46,
+   "yards-and-weeds": 16,
+   "fences": 5,
+   "noise": 1,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 20,
+   "traffic": 16,
+   "streets-and-sidewalks": 140,
+   "building-and-permits": 95,
+   "zoning": 341,
+   "housing-and-rentals": 53,
+   "nuisances": 18,
+   "home-business": 7,
+   "business-licenses": 72,
+   "alcohol-and-tobacco": 68,
+   "fire-and-fireworks": 6,
+   "signs": 34,
+   "utilities": 99,
+   "taxes-and-fees": 102,
+   "parks-and-public-property": 13,
+   "public-offenses": 10,
+   "health": 39,
+   "emergencies": 64,
+   "enforcement": 146,
+   "government": 554
+  }
+ }
+}

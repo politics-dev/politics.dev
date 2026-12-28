@@ -1,0 +1,452 @@
+{
+ "us-id-cottonwood/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 249,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface, general provisions, city officer salaries",
+    "first": 2,
+    "last": 11,
+    "sections": 6
+   },
+   {
+    "key": "2",
+    "file": "02-airport.md",
+    "label": "Title 2. Airport",
+    "name": "Airport",
+    "about": "Airport fees, flight stops, building limits, fueling, hazardous substances, aerial application",
+    "first": 14,
+    "last": 26,
+    "sections": 12
+   },
+   {
+    "key": "3",
+    "file": "03-claims-and-solicitation.md",
+    "label": "Title 3. Claims and solicitation",
+    "name": "Claims and solicitation",
+    "about": "Claims against the city, payment sources, door to door solicitation",
+    "first": 27,
+    "last": 33,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-liquor-licenses-and-solicitation.md",
+    "label": "Title 5. Liquor licenses and solicitation",
+    "name": "Liquor licenses and solicitation",
+    "about": "No-solicitation registry, liquor license fees, qualifications, hours, minors, revocation",
+    "first": 34,
+    "last": 55,
+    "sections": 21
+   },
+   {
+    "key": "6",
+    "file": "06-dogs-and-animal-control.md",
+    "label": "Title 6. Dogs and animal control",
+    "name": "Dogs and animal control",
+    "about": "Dog collars and tags, impoundment, running at large, dangerous dogs, kennel licenses",
+    "first": 57,
+    "last": 76,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-solid-waste-and-burning.md",
+    "label": "Title 8. Solid waste and burning",
+    "name": "Solid waste and burning",
+    "about": "Compulsory garbage service, burning permits, weed control, wellhead protection zones, violations",
+    "first": 79,
+    "last": 100,
+    "sections": 21
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-camping.md",
+    "label": "Title 9. Public conduct and camping",
+    "name": "Public conduct and camping",
+    "about": "Prohibited conduct, camping in public parks, penalties",
+    "first": 103,
+    "last": 109,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Prohibited vehicle areas, parking rules, vehicle removal, sound amplifier limits",
+    "first": 110,
+    "last": 122,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-street-names-and-trees.md",
+    "label": "Title 12. Street names and trees",
+    "name": "Street names and trees",
+    "about": "Street and address numbering, tree committee, tree permits, pruning, fees",
+    "first": 126,
+    "last": 147,
+    "sections": 18
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-service.md",
+    "label": "Title 13. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Service rates, backflow prevention, connection requirements, liens, water shutoffs, discharge rules",
+    "first": 148,
+    "last": 178,
+    "sections": 26
+   },
+   {
+    "key": "15",
+    "file": "15-flood-and-building-rules.md",
+    "label": "Title 15. Flood and building rules",
+    "name": "Flood and building rules",
+    "about": "Flood map boundaries, variances, construction standards, trailer placement, fees",
+    "first": 187,
+    "last": 235,
+    "sections": 46
+   },
+   {
+    "key": "16",
+    "file": "16-subdivisions.md",
+    "label": "Title 16. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plat preparation, contents, approval procedure",
+    "first": 238,
+    "last": 248,
+    "sections": 11
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-rules.md",
+    "label": "Title 17. Zoning rules",
+    "name": "Zoning rules",
+    "about": "Billboards, bed and breakfasts, kennels, residence and commercial zones, airport zones, variances",
+    "first": 249,
+    "last": 294,
+    "sections": 45
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in authorized containers at the curb line; manual cans max 40 pounds. Bags must weigh under 35 pounds and go out the pickup morning, except yard-waste bags.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 8.04.080",
+      "file": "08-solid-waste-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned unless allowed by code or permit. Trash, garbage, tires and plastics may never be burned. Non-campfire burns run 8 a.m. to 10 p.m. unless permitted.",
+    "sections": [
+     87,
+     88,
+     89
+    ],
+    "cites": [
+     {
+      "n": 87,
+      "name": "§ 8.04.100",
+      "file": "08-solid-waste-and-burning.md"
+     },
+     {
+      "n": 88,
+      "name": "A. Definitions",
+      "file": "08-solid-waste-and-burning.md"
+     },
+     {
+      "n": 89,
+      "name": "B. Burn Permits",
+      "file": "08-solid-waste-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicle sound systems audible 50 feet away on public streets or lots open to the public are banned, except for emergency crews and parades. Dogs may not bark in ways that unreasonably disturb neighbors.",
+    "sections": [
+     115,
+     73
+    ],
+    "cites": [
+     {
+      "n": 115,
+      "name": "§ 10.08.090",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 73,
+      "name": "§ 6.04.200",
+      "file": "06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 17 and under may not be in public places 10:30 p.m. to 5 a.m. Sunday through Thursday, or midnight to 5 a.m. Friday and Saturday, unless supervised or permitted in writing.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "Camping in public parks",
+      "file": "09-public-conduct-and-camping.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license or leash my dog?",
+    "a": "Dogs may not run at large or roam public streets or places unless under control. Impounded dogs without a valid city license owe a license fee before release.",
+    "sections": [
+     65,
+     64
+    ],
+    "cites": [
+     {
+      "n": 65,
+      "name": "§ 6.04.120",
+      "file": "06-dogs-and-animal-control.md"
+     },
+     {
+      "n": 64,
+      "name": "§ 6.04.110",
+      "file": "06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In the Residence B zone, poultry and rabbits may be kept on a lot in buildings or enclosures approved by the health officer or zoning commission, without odors or noise. No flock size is given.",
+    "sections": [
+     276
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "Residence b zone",
+      "file": "17-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on public property is unlawful unless the city or law authorizes it. That covers streets, sidewalks, rights of way and parks, including living in a vehicle parked there.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "Camping in public parks",
+      "file": "09-public-conduct-and-camping.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle, including recreational vehicles, campers and trailers, may stay in one spot on a public street or city property more than 72 hours without a city special parking permit.",
+    "sections": [
+     114,
+     116
+    ],
+    "cites": [
+     {
+      "n": 114,
+      "name": "§ 10.08.080",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 10.08.100",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In the Residence A zone, sheds and garages stay out of the front yard and at least 5 feet from lot lines. Buildings cover at most 45% of a lot.",
+    "sections": [
+     275
+    ],
+    "cites": [
+     {
+      "n": 275,
+      "name": "Chapter 17.16",
+      "file": "17-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What makes a dog legally dangerous?",
+    "a": "A dog may be declared dangerous if it aggressively bit a person, animal or fowl, maliciously damaged property, or was declared dangerous elsewhere. Owners have five business days to appeal.",
+    "sections": [
+     69,
+     68
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "§ 6.04.160",
+      "file": "06-dogs-and-animal-control.md"
+     },
+     {
+      "n": 68,
+      "name": "§ 6.04.150",
+      "file": "06-dogs-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license or registration to sell door to door?",
+    "a": "Sellers must register each day with the city clerk before selling, valid 9 a.m. to 5 p.m. that day only. Residents can list their address on a central no-solicitation registry.",
+    "sections": [
+     33,
+     34
+    ],
+    "cites": [
+     {
+      "n": 33,
+      "name": "Door to door solicitation",
+      "file": "03-claims-and-solicitation.md"
+     },
+     {
+      "n": 34,
+      "name": "§ 5.04.100",
+      "file": "05-liquor-licenses-and-solicitation.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are permitted in the Residence A zone, subject to conditions noted in that chapter. Residents with a commercial use at home pay the commercial trash rate.",
+    "sections": [
+     275,
+     86
+    ],
+    "cites": [
+     {
+      "n": 275,
+      "name": "Chapter 17.16",
+      "file": "17-zoning-rules.md"
+     },
+     {
+      "n": 86,
+      "name": "§ 8.04.090",
+      "file": "08-solid-waste-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed and breakfasts are permitted in the Residence A zone and are conditional uses in any district.",
+    "sections": [
+     275,
+     256
+    ],
+    "cites": [
+     {
+      "n": 275,
+      "name": "Chapter 17.16",
+      "file": "17-zoning-rules.md"
+     },
+     {
+      "n": 256,
+      "name": "§ 17.08.180",
+      "file": "17-zoning-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a city ordinance is generally a misdemeanor: up to a $300 fine, six months in jail, or both, unless the ordinance sets another penalty. Each day is a separate offense.",
+    "sections": [
+     8
+    ],
+    "cites": [
+     {
+      "n": 8,
+      "name": "Chapter 1.12",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "fence-height",
+   "fireworks",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "pools",
+   "garage-sales",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The adopted building codes for construction, repairs and maintenance: § 17.40.020.",
+   "The LHTAC manual for street and road improvement standards: § 12.16.020."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 6,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 14,
+   "traffic": 5,
+   "streets-and-sidewalks": 20,
+   "building-and-permits": 19,
+   "zoning": 66,
+   "housing-and-rentals": 23,
+   "nuisances": 7,
+   "home-business": 1,
+   "business-licenses": 12,
+   "alcohol-and-tobacco": 22,
+   "fire-and-fireworks": 7,
+   "signs": 1,
+   "utilities": 37,
+   "taxes-and-fees": 23,
+   "parks-and-public-property": 17,
+   "public-offenses": 9,
+   "health": 15,
+   "emergencies": 23,
+   "enforcement": 24,
+   "government": 21
+  }
+ }
+}

@@ -1,0 +1,735 @@
+{
+ "us-fl-clay-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1502,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system and ordinance adoption",
+    "first": 122,
+    "last": 126,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, construction rules, severability, general penalty, injunctive relief",
+    "first": 133,
+    "last": 145,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-court-costs-ethics-and-adult-businesses-1.md",
+    "label": "Chapter 2. Court costs, ethics and adult businesses (part 1 of 3)",
+    "name": "Court costs, ethics and adult businesses",
+    "about": "Court costs, education trust funds, liens, special magistrate hearings, foreclosure registration",
+    "part": 1,
+    "parts": 3,
+    "first": 163,
+    "last": 241,
+    "sections": 71
+   },
+   {
+    "key": "2",
+    "file": "02-court-costs-ethics-and-adult-businesses-2.md",
+    "label": "Chapter 2. Court costs, ethics and adult businesses (part 2 of 3)",
+    "name": "Court costs, ethics and adult businesses",
+    "about": "Gift rules, complaints, adult business license applications, annual fees, suspension and revocation",
+    "part": 2,
+    "parts": 3,
+    "first": 242,
+    "last": 284,
+    "sections": 38
+   },
+   {
+    "key": "2",
+    "file": "02-court-costs-ethics-and-adult-businesses-3.md",
+    "label": "Chapter 2. Court costs, ethics and adult businesses (part 3 of 3)",
+    "name": "Court costs, ethics and adult businesses",
+    "about": "Adult business land use limits, lighting, escort services, worker records, variances, penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 285,
+    "last": 347,
+    "sections": 58
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-and-consumption.md",
+    "label": "Chapter 3. Alcohol sales and consumption",
+    "name": "Alcohol sales and consumption",
+    "about": "Alcohol sale hours, drinking on county property, fight exhibition ban",
+    "first": 351,
+    "last": 354,
+    "sections": 4
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Animal services, vaccinations, animals at large, cruelty, aggressive dogs, pet sales, breeders",
+    "first": 359,
+    "last": 380,
+    "sections": 22
+   },
+   {
+    "key": "5",
+    "file": "05-boating-rules.md",
+    "label": "Chapter 5. Boating rules",
+    "name": "Boating rules",
+    "about": "Slow speed and no-wake zones, no water skiing zones, vessel violations, signs",
+    "first": 385,
+    "last": 395,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-property-safety.md",
+    "label": "Chapter 6. Building and property safety",
+    "name": "Building and property safety",
+    "about": "Building permits, wind speed lines, unsafe building abatement, demolition, fire prevention",
+    "first": 413,
+    "last": 512,
+    "sections": 96
+   },
+   {
+    "key": "7",
+    "file": "07-contractor-certification-1.md",
+    "label": "Chapter 7. Contractor certification (part 1 of 2)",
+    "name": "Contractor certification",
+    "about": "Contractor certificates, examinations, reciprocity, fees, appeals, revocation",
+    "part": 1,
+    "parts": 2,
+    "first": 536,
+    "last": 632,
+    "sections": 92
+   },
+   {
+    "key": "7",
+    "file": "07-contractor-certification-2.md",
+    "label": "Chapter 7. Contractor certification (part 2 of 2)",
+    "name": "Contractor certification",
+    "about": "Disaster debris removal certificates, contractor penalties, certificate revocation, emergency sirens",
+    "part": 2,
+    "parts": 2,
+    "first": 633,
+    "last": 679,
+    "sections": 42
+   },
+   {
+    "key": "8",
+    "file": "08-fair-housing.md",
+    "label": "Chapter 8. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination in sales, rentals, financing, brokerage, complaints, hearings",
+    "first": 683,
+    "last": 696,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-solid-waste-and-litter-1.md",
+    "label": "Chapter 10. Solid waste and litter (part 1 of 2)",
+    "name": "Solid waste and litter",
+    "about": "Litter, waste hauling permits and bonds, disposal fees, benefit unit assessments",
+    "part": 1,
+    "parts": 2,
+    "first": 700,
+    "last": 742,
+    "sections": 40
+   },
+   {
+    "key": "10",
+    "file": "10-solid-waste-and-litter-2.md",
+    "label": "Chapter 10. Solid waste and litter (part 2 of 2)",
+    "name": "Solid waste and litter",
+    "about": "Solid waste assessment credits, rate resolutions, liens, interim assessments, exemptions",
+    "part": 2,
+    "parts": 2,
+    "first": 743,
+    "last": 780,
+    "sections": 38
+   },
+   {
+    "key": "11",
+    "file": "11-health-permits-and-housing.md",
+    "label": "Chapter 11. Health permits and housing",
+    "name": "Health permits and housing",
+    "about": "Health permit fees, inspections, housing trust fund, affordable housing committee",
+    "first": 782,
+    "last": 823,
+    "sections": 38
+   },
+   {
+    "key": "12",
+    "file": "12-business-permits-and-rules-1.md",
+    "label": "Chapter 12. Business permits and rules (part 1 of 2)",
+    "name": "Business permits and rules",
+    "about": "Permits, alarm contractors, false alarms, vehicle title loans, hours of sale",
+    "part": 1,
+    "parts": 2,
+    "first": 836,
+    "last": 883,
+    "sections": 48
+   },
+   {
+    "key": "12",
+    "file": "12-business-permits-and-rules-2.md",
+    "label": "Chapter 12. Business permits and rules (part 2 of 2)",
+    "name": "Business permits and rules",
+    "about": "Adult arcade rules, special event permits, alcohol at county events, signage, safety",
+    "part": 2,
+    "parts": 2,
+    "first": 884,
+    "last": 922,
+    "sections": 39
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-and-parking.md",
+    "label": "Chapter 13. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Weight limits, ATV road use, parking prohibitions, fire lanes, civil penalties",
+    "first": 926,
+    "last": 947,
+    "sections": 20
+   },
+   {
+    "key": "14",
+    "file": "14-junk-vehicles.md",
+    "label": "Chapter 14. Junk vehicles",
+    "name": "Junk vehicles",
+    "about": "Junk vehicle bans on public and private property, removal, exemptions",
+    "first": 950,
+    "last": 956,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-public-conduct-and-curfews.md",
+    "label": "Chapter 15. Public conduct and curfews",
+    "name": "Public conduct and curfews",
+    "about": "Curfews, loitering, party alcohol, county property conduct, career service appeals",
+    "first": 963,
+    "last": 1011,
+    "sections": 43
+   },
+   {
+    "key": "16",
+    "file": "16-impact-fees-and-housing-1.md",
+    "label": "Chapter 16. Impact fees and housing (part 1 of 4)",
+    "name": "Impact fees and housing",
+    "about": "School and road impact fees, Section 8 housing, sidewalk fund, plat fees",
+    "part": 1,
+    "parts": 4,
+    "first": 1040,
+    "last": 1075,
+    "sections": 35
+   },
+   {
+    "key": "16",
+    "file": "16-impact-fees-and-housing-2.md",
+    "label": "Chapter 16. Impact fees and housing (part 2 of 4)",
+    "name": "Impact fees and housing",
+    "about": "Impact fee exemptions, affordable housing deferrals, mobility fees, developer credits, rate adjustments",
+    "part": 2,
+    "parts": 4,
+    "first": 1076,
+    "last": 1102,
+    "sections": 27
+   },
+   {
+    "key": "16",
+    "file": "16-impact-fees-and-housing-3.md",
+    "label": "Chapter 16. Impact fees and housing (part 3 of 4)",
+    "name": "Impact fees and housing",
+    "about": "Fire, law enforcement, park and jail impact fees",
+    "part": 3,
+    "parts": 4,
+    "first": 1103,
+    "last": 1147,
+    "sections": 45
+   },
+   {
+    "key": "16",
+    "file": "16-impact-fees-and-housing-4.md",
+    "label": "Chapter 16. Impact fees and housing (part 4 of 4)",
+    "name": "Impact fees and housing",
+    "about": "Library impact fees, land conservation committee, property acquisition, stewardship partnerships",
+    "part": 4,
+    "parts": 4,
+    "first": 1148,
+    "last": 1189,
+    "sections": 40
+   },
+   {
+    "key": "17",
+    "file": "17-county-library.md",
+    "label": "Chapter 17. County library",
+    "name": "County library",
+    "about": "Library director, advisory committee, library duties, compensation, revenue",
+    "first": 1191,
+    "last": 1204,
+    "sections": 13
+   },
+   {
+    "key": "18",
+    "file": "18-special-assessments-and-bonds-1.md",
+    "label": "Chapter 18. Special assessments and bonds (part 1 of 5)",
+    "name": "Special assessments and bonds",
+    "about": "Railway crossing obstructions, assessment bonds, gas tax pledges, road projects",
+    "part": 1,
+    "parts": 5,
+    "first": 1206,
+    "last": 1247,
+    "sections": 41
+   },
+   {
+    "key": "18",
+    "file": "18-special-assessments-and-bonds-2.md",
+    "label": "Chapter 18. Special assessments and bonds (part 2 of 5)",
+    "name": "Special assessments and bonds",
+    "about": "Sales surtax levy, street naming, addressing system, assessment notices, collection",
+    "part": 2,
+    "parts": 5,
+    "first": 1248,
+    "last": 1342,
+    "sections": 60
+   },
+   {
+    "key": "18",
+    "file": "18-special-assessments-and-bonds-3.md",
+    "label": "Chapter 18. Special assessments and bonds (part 3 of 5)",
+    "name": "Special assessments and bonds",
+    "about": "Stormwater assessments, assessment resolutions, obligations, anticipation notes, tax collection",
+    "part": 3,
+    "parts": 5,
+    "first": 1343,
+    "last": 1380,
+    "sections": 37
+   },
+   {
+    "key": "18",
+    "file": "18-special-assessments-and-bonds-4.md",
+    "label": "Chapter 18. Special assessments and bonds (part 4 of 5)",
+    "name": "Special assessments and bonds",
+    "about": "Assessment reductions, municipal service benefit units, budgets, borrowing authority",
+    "part": 4,
+    "parts": 5,
+    "first": 1381,
+    "last": 1508,
+    "sections": 111
+   },
+   {
+    "key": "18",
+    "file": "18-special-assessments-and-bonds-5.md",
+    "label": "Chapter 18. Special assessments and bonds (part 5 of 5)",
+    "name": "Special assessments and bonds",
+    "about": "Branan Field tree preservation, landscape irrigation schedules, appeals, penalties",
+    "part": 5,
+    "parts": 5,
+    "first": 1511,
+    "last": 1551,
+    "sections": 40
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-1.md",
+    "label": "Chapter 19. Utilities and franchises (part 1 of 6)",
+    "name": "Utilities and franchises",
+    "about": "Septic and well permits, sewage system approvals, health board rules",
+    "part": 1,
+    "parts": 6,
+    "first": 1553,
+    "last": 1646,
+    "sections": 91
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-2.md",
+    "label": "Chapter 19. Utilities and franchises (part 2 of 6)",
+    "name": "Utilities and franchises",
+    "about": "Water service applications, meter testing, rate schedules, stormwater and erosion control",
+    "part": 2,
+    "parts": 6,
+    "first": 1649,
+    "last": 1743,
+    "sections": 86
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-3.md",
+    "label": "Chapter 19. Utilities and franchises (part 3 of 6)",
+    "name": "Utilities and franchises",
+    "about": "Cable television franchise rules, grantee duties, customer rights, transfers, forfeiture",
+    "part": 3,
+    "parts": 6,
+    "first": 1744,
+    "last": 1779,
+    "sections": 35
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-4.md",
+    "label": "Chapter 19. Utilities and franchises (part 4 of 6)",
+    "name": "Utilities and franchises",
+    "about": "Cable customer service standards, enforcement, franchise foreclosure, nondiscrimination",
+    "part": 4,
+    "parts": 6,
+    "first": 1780,
+    "last": 1794,
+    "sections": 13
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-5.md",
+    "label": "Chapter 19. Utilities and franchises (part 5 of 6)",
+    "name": "Utilities and franchises",
+    "about": "Solid waste disposal, electric franchise, shrimp trawling rules, hospital district",
+    "part": 5,
+    "parts": 6,
+    "first": 1795,
+    "last": 1854,
+    "sections": 52
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-6.md",
+    "label": "Chapter 19. Utilities and franchises (part 6 of 6)",
+    "name": "Utilities and franchises",
+    "about": "Utility authority bonds, rates and fees, property transfers, free service ban, prison-made products",
+    "part": 6,
+    "parts": 6,
+    "first": 1855,
+    "last": 1896,
+    "sections": 41
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Amplified sound heard inside an occupied home not your own for 5 straight minutes is banned, and so is barking heard at a property line for 5 minutes.",
+    "sections": [
+     967
+    ],
+    "cites": [
+     {
+      "n": 967,
+      "name": "§ 15-5",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 16 and under may not be in public 11 p.m. to 5 a.m. Sunday through Thursday, or 1 to 5 a.m. Saturday and Sunday. Errands, work and emergencies are defenses.",
+    "sections": [
+     976
+    ],
+    "cites": [
+     {
+      "n": 976,
+      "name": "§ 15-22",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Animals may not run at large on public or private property unless closely supervised for hunting, shows or training.",
+    "sections": [
+     366
+    ],
+    "cites": [
+     {
+      "n": 366,
+      "name": "§ 4-22",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breeds are named. A dog is aggressive after unprovoked severe injury, or dangerous after biting, attacking or severely injuring someone. Owners register it and carry $100,000 insurance.",
+    "sections": [
+     377
+    ],
+    "cites": [
+     {
+      "n": 377,
+      "name": "§ 4-34",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On unincorporated private land, a junk vehicle must be removed within 15 days of a posted notice, or the owner faces a misdemeanor.",
+    "sections": [
+     953
+    ],
+    "cites": [
+     {
+      "n": 953,
+      "name": "§ 14-19",
+      "file": "14-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Licensed contractors usually apply, but a homeowner may build their own home with a permit, one per 12 months. Chapter 6 sets narrower owner-builder limits.",
+    "sections": [
+     540,
+     420
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 7-4",
+      "file": "07-contractor-certification-1.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 6-38",
+      "file": "06-building-and-property-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In unincorporated areas, outdoor burning, including leaves and lawn debris, is banned during the county's emergency unless a government permit allows it.",
+    "sections": [
+     971
+    ],
+    "cites": [
+     {
+      "n": 971,
+      "name": "§ 15-9",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling, using or setting off fireworks and sparklers is banned in unincorporated areas under a 2004 emergency declaration the code says continues indefinitely.",
+    "sections": [
+     971
+    ],
+    "cites": [
+     {
+      "n": 971,
+      "name": "§ 15-9",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "The state ATV road allowance doesn't apply in Clay County. Golf carts and ATVs may not run on Lake Geneva or Lake Brooklyn exposed shores, sunset to sunrise.",
+    "sections": [
+     929,
+     973
+    ],
+    "cites": [
+     {
+      "n": 929,
+      "name": "§ 13-4",
+      "file": "13-traffic-and-parking.md"
+     },
+     {
+      "n": 973,
+      "name": "§ 15-11",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty carry a fine up to $500, up to 60 days in jail, or both, and each day is a separate offense. Some sections set their own penalties.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 1-8",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "In unincorporated areas, solicitors must leave homes marked 'No Soliciting'. They may call only 9 a.m. to 9 p.m. on weekdays, not Sundays or holidays.",
+    "sections": [
+     970
+    ],
+    "cites": [
+     {
+      "n": 970,
+      "name": "§ 15-8",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is banned on county-owned or controlled land unless the county board permits it for set places and dates. These sections don't cover private land.",
+    "sections": [
+     963
+    ],
+    "cites": [
+     {
+      "n": 963,
+      "name": "§ 15-3",
+      "file": "15-public-conduct-and-curfews.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached garages, stables and other accessory buildings in unincorporated areas must have a county-issued address, posted on the property.",
+    "sections": [
+     1282
+    ],
+    "cites": [
+     {
+      "n": 1282,
+      "name": "§ 18-275",
+      "file": "18-special-assessments-and-bonds-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official may order an unsafe building repaired, vacated, boarded or demolished. If owners don't act, the county may repair or secure it and place a lien.",
+    "sections": [
+     478,
+     484
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 6-182",
+      "file": "06-building-and-property-safety.md"
+     },
+     {
+      "n": 484,
+      "name": "§ 6-188",
+      "file": "06-building-and-property-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Residential garage and yard sales are exempt from the county's transient merchant rules.",
+    "sections": [
+     838
+    ],
+    "cites": [
+     {
+      "n": 838,
+      "name": "§ 12-23",
+      "file": "12-business-permits-and-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool and spa servicing contractors need a county certificate, which requires an exam. These sections cover contractors, not homeowners' pools.",
+    "sections": [
+     626
+    ],
+    "cites": [
+     {
+      "n": 626,
+      "name": "§ 7-182",
+      "file": "07-contractor-certification-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are approved under the Land Development Code. Adult entertainment and sexually oriented businesses can't be home occupations.",
+    "sections": [
+     303
+    ],
+    "cites": [
+     {
+      "n": 303,
+      "name": "§ 2.3-44",
+      "file": "02-court-costs-ethics-and-adult-businesses-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "short-term-rentals",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The Land Development Code (zoning, setbacks, fences, home occupations): named in § 2-113, but its rules are not in these sections.",
+   "The International Property Maintenance Code (building and yard upkeep standards): adopted by reference in § 11.5-41."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 27,
+   "noise": 5,
+   "trash-and-burning": 37,
+   "parking-and-vehicles": 21,
+   "traffic": 27,
+   "streets-and-sidewalks": 74,
+   "building-and-permits": 114,
+   "zoning": 50,
+   "housing-and-rentals": 45,
+   "nuisances": 59,
+   "home-business": 1,
+   "business-licenses": 289,
+   "alcohol-and-tobacco": 18,
+   "fire-and-fireworks": 36,
+   "signs": 5,
+   "utilities": 171,
+   "taxes-and-fees": 439,
+   "parks-and-public-property": 79,
+   "public-offenses": 96,
+   "health": 92,
+   "emergencies": 28,
+   "enforcement": 213,
+   "government": 420
+  }
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "us-ga-sparta/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 555,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter enrollment, legislative act, incorporation powers, city charter text",
+    "first": 26,
+    "last": 32,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-city-government.md",
+    "label": "Title 1. City government",
+    "name": "City government",
+    "about": "Municipal powers, government structure, elections, officer removal",
+    "first": 33,
+    "last": 36,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-elections-and-officers.md",
+    "label": "Title 2. Elections and officers",
+    "name": "Elections and officers",
+    "about": "Elections, vacancies, plurality voting, officer removal, government organization",
+    "first": 37,
+    "last": 45,
+    "sections": 9
+   },
+   {
+    "key": "3",
+    "file": "03-ordinances-and-mayors-powers.md",
+    "label": "Title 3. Ordinances and mayor's powers",
+    "name": "Ordinances and mayor's powers",
+    "about": "Ordinance effect, emergencies, codification, mayor's powers, administrative affairs",
+    "first": 46,
+    "last": 54,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-city-officers-and-courts.md",
+    "label": "Title 4. City officers and courts",
+    "name": "City officers and courts",
+    "about": "City attorney, city clerk, treasurer, rules and regulations, judicial branch",
+    "first": 55,
+    "last": 59,
+    "sections": 5
+   },
+   {
+    "key": "5",
+    "file": "05-municipal-court-appeals.md",
+    "label": "Title 5. Municipal court appeals",
+    "name": "Municipal court appeals",
+    "about": "Certiorari review of municipal court decisions, court rules",
+    "first": 60,
+    "last": 61,
+    "sections": 2
+   },
+   {
+    "key": "6",
+    "file": "06-taxes-fees-and-budget.md",
+    "label": "Title 6. Taxes, fees and budget",
+    "name": "Taxes, fees and budget",
+    "about": "Property tax millage, occupation taxes, franchises, sewer fees, budget changes, audits",
+    "first": 63,
+    "last": 77,
+    "sections": 15
+   },
+   {
+    "key": "7",
+    "file": "07-definitions-and-repealers.md",
+    "label": "Title 7. Definitions and repealers",
+    "name": "Definitions and repealers",
+    "about": "Charter definitions, rules of construction, specific repealer, general repealer",
+    "first": 78,
+    "last": 80,
+    "sections": 3
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-provisions.md",
+    "label": "Title 1 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Definitions, interpretation, computing time, acts by agents, right of entry, general penalty",
+    "first": 84,
+    "last": 94,
+    "sections": 11
+   },
+   {
+    "key": "b2",
+    "file": "b02-records-and-personnel.md",
+    "label": "Title 2 (second numbering). Records and personnel",
+    "name": "Records and personnel",
+    "about": "Open records requests, records management, job testing, identity theft, credit card payments",
+    "first": 102,
+    "last": 158,
+    "sections": 57
+   },
+   {
+    "key": "b3",
+    "file": "b03-checks-and-purchasing.md",
+    "label": "Title 3 (second numbering). Checks and purchasing",
+    "name": "Checks and purchasing",
+    "about": "Authority to sign checks, drafts and negotiable instruments, purchasing rules",
+    "first": 160,
+    "last": 161,
+    "sections": 2
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-taxes-1.md",
+    "label": "Title 5 (second numbering). Business licenses and taxes (part 1 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Professional and insurer license fees, financial institution tax, beer dealer rules, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 173,
+    "last": 239,
+    "sections": 65
+   },
+   {
+    "key": "b5",
+    "file": "b05-business-licenses-and-taxes-2.md",
+    "label": "Title 5 (second numbering). Business licenses and taxes (part 2 of 2)",
+    "name": "Business licenses and taxes",
+    "about": "Adult entertainment rules, operating hours, licenses, nuisance declarations, conduct limits",
+    "part": 2,
+    "parts": 2,
+    "first": 240,
+    "last": 260,
+    "sections": 21
+   },
+   {
+    "key": "b6",
+    "file": "b06-animal-control.md",
+    "label": "Title 6 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Rabies vaccination, impoundment, dangerous dogs, tethering, feral cat colonies, hogs",
+    "first": 262,
+    "last": 292,
+    "sections": 31
+   },
+   {
+    "key": "b8",
+    "file": "b08-garbage-litter-and-noise.md",
+    "label": "Title 8 (second numbering). Garbage, litter and noise",
+    "name": "Garbage, litter and noise",
+    "about": "Garbage and trash rates, containers, littering, premises cleanup, noise regulation, violations",
+    "first": 299,
+    "last": 329,
+    "sections": 31
+   },
+   {
+    "key": "b9",
+    "file": "b09-public-order-and-fireworks.md",
+    "label": "Title 9 (second numbering). Public order and fireworks",
+    "name": "Public order and fireworks",
+    "about": "Disorderly conduct, fireworks, public drinking, drug presence, firearm discharge, police powers",
+    "first": 333,
+    "last": 341,
+    "sections": 9
+   },
+   {
+    "key": "b10",
+    "file": "b10-traffic-and-railroad-crossings.md",
+    "label": "Title 10 (second numbering). Traffic and railroad crossings",
+    "name": "Traffic and railroad crossings",
+    "about": "Rules of the road, speed zones, parking prohibitions, through trucks, train crossings",
+    "first": 347,
+    "last": 367,
+    "sections": 21
+   },
+   {
+    "key": "b12",
+    "file": "b12-sidewalks-sales-and-parades.md",
+    "label": "Title 12 (second numbering). Sidewalks, sales and parades",
+    "name": "Sidewalks, sales and parades",
+    "about": "Sidewalk sweeping, merchandise displays, sidewalk sales, sign rules, parade permits",
+    "first": 371,
+    "last": 388,
+    "sections": 18
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer-service.md",
+    "label": "Title 13 (second numbering). Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water rates, meter billing, mandatory sewer connections, septic systems, watering limits",
+    "first": 393,
+    "last": 414,
+    "sections": 20
+   },
+   {
+    "key": "b15",
+    "file": "b15-building-and-housing-codes.md",
+    "label": "Title 15 (second numbering). Building and housing codes",
+    "name": "Building and housing codes",
+    "about": "Building codes, unsafe structures, rubbish, exterior property, rent signs, flood damage",
+    "first": 421,
+    "last": 469,
+    "sections": 48
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-ordinance-1.md",
+    "label": "Title 17 (second numbering). Zoning ordinance (part 1 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Zoning definitions, lot rules, home occupations, buffers, mobile offices, flood district",
+    "part": 1,
+    "parts": 2,
+    "first": 476,
+    "last": 596,
+    "sections": 120
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-ordinance-2.md",
+    "label": "Title 17 (second numbering). Zoning ordinance (part 2 of 2)",
+    "name": "Zoning ordinance",
+    "about": "Parking spaces, loading, sign permits, nonconforming uses, zoning enforcement, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 597,
+    "last": 646,
+    "sections": 49
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A zoning administrator's building permit is required before building, erecting, moving or altering any building, structure or sign. Permits lapse if work doesn't start within six months.",
+    "sections": [
+     623,
+     624
+    ],
+    "cites": [
+     {
+      "n": 623,
+      "name": "§ 17.32.030",
+      "file": "b17-zoning-ordinance-2.md"
+     },
+     {
+      "n": 624,
+      "name": "§ 17.32.040",
+      "file": "b17-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Annoying loud noise is banned. Sound audible 100 feet away is presumed unlawful 11 p.m. to 7 a.m. Sunday through Thursday, and midnight to 7 a.m. Saturday and Sunday mornings.",
+    "sections": [
+     324,
+     323
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "§ 8.16.040",
+      "file": "b08-garbage-litter-and-noise.md"
+     },
+     {
+      "n": 323,
+      "name": "§ 8.16.030",
+      "file": "b08-garbage-litter-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs may not run at large. Off the owner's property, a dog needs a leash. On it, a dog must be tethered or enclosed in a secure pen or fence.",
+    "sections": [
+     274,
+     276
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 6.04.110",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 276,
+      "name": "Specific requirements for enclosures",
+      "file": "b06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage belongs in fly-proof containers for city pickup. Trash may not be placed on streets, sidewalks, alleys or parks. Private haulers need sanitary committee permission.",
+    "sections": [
+     310,
+     311,
+     313
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 8.08.080",
+      "file": "b08-garbage-litter-and-noise.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 8.08.090",
+      "file": "b08-garbage-litter-and-noise.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 8.08.110",
+      "file": "b08-garbage-litter-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not average more than 30 inches over a 90-day period. Ornamental grasses in landscaped areas are excluded.",
+    "sections": [
+     443
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 15.07.320",
+      "file": "b15-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings are allowed by right in R-1, R-2, R-2A, C-1, C-2 and I-1 zones, not F-H. A building permit from the zoning administrator is required before erecting one.",
+    "sections": [
+     586,
+     623
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 17.12.020",
+      "file": "b17-zoning-ordinance-1.md"
+     },
+     {
+      "n": 623,
+      "name": "§ 17.32.030",
+      "file": "b17-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed in R-1, R-2 and R-2A zones. Only residents may work in one, limited to 25% of one floor, with no outside storage or accessory buildings.",
+    "sections": [
+     592,
+     588
+    ],
+    "cites": [
+     {
+      "n": 592,
+      "name": "§ 17.16.010",
+      "file": "b17-zoning-ordinance-1.md"
+     },
+     {
+      "n": 588,
+      "name": "Zoning",
+      "file": "b17-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools must be safe, secure, sanitary, and free of stagnant water. Spas with a safety cover meeting ASTM F 1346 are exempt. Commercial pools: 20 feet minimum from property lines.",
+    "sections": [
+     444,
+     567
+    ],
+    "cites": [
+     {
+      "n": 444,
+      "name": "§ 15.07.330",
+      "file": "b15-building-and-housing-codes.md"
+     },
+     {
+      "n": 567,
+      "name": "§ 17.04.900",
+      "file": "b17-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Conduct, not breed, defines one: it severely injures a person, animal or fowl unprovoked, or bites after a potentially dangerous classification. Owners must post a 'WARNING, DANGEROUS DOG' notice.",
+    "sections": [
+     263,
+     285
+    ],
+    "cites": [
+     {
+      "n": 263,
+      "name": "Sparta municipal code",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 285,
+      "name": "§ 6.04.190",
+      "file": "b06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "Are there height limits for fences?",
+    "a": "On corners where either street is under 60 feet wide, fences and hedges may not exceed 3 feet, unless a 24-hour traffic light or four-way stop is there.",
+    "sections": [
+     559
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 17.04.820",
+      "file": "b17-zoning-ordinance-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "Can I set off fireworks?",
+    "a": "Firecrackers, roman candles, skyrockets, torpedoes and other fireworks with gunpowder or explosives may not be used, kept for sale, sold or furnished in the city.",
+    "sections": [
+     335
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "§ 9.04.030",
+      "file": "b09-public-order-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Code officials may condemn unsafe or unfit structures, including neglected or abandoned ones that become nuisances. In emergencies, they may order boarding up or repairs at the owner's cost.",
+    "sections": [
+     436,
+     437
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 15.07.100",
+      "file": "b15-building-and-housing-codes.md"
+     },
+     {
+      "n": 437,
+      "name": "§ 15.07.110",
+      "file": "b15-building-and-housing-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew?",
+    "a": "During a declared emergency, the mayor may impose emergency curfew rules, not limited to minors. Those powers last 72 hours, renewable while the emergency continues.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 2.12.030",
+      "file": "b02-records-and-personnel.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations are infractions, fined up to $500, unless an ordinance makes them misdemeanors: up to $1,000 or six months jail. Each day is a separate offense.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "§ 1.08.010",
+      "file": "b01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Building codes, including the Standard Building Code and National Electrical Code: adopted by reference in § 15.04.010.",
+   "Zoning map, which sets each lot's zone: incorporated by reference in § 17.04.430.",
+   "State dangerous dog law, O.C.G.A. 4-8-2 through 4-8-30: adopted by reference in § 6.04.180."
+  ],
+  "topics": {
+   "pets-and-animals": 33,
+   "yards-and-weeds": 4,
+   "fences": 6,
+   "noise": 5,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 16,
+   "traffic": 24,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 34,
+   "zoning": 156,
+   "housing-and-rentals": 29,
+   "nuisances": 25,
+   "home-business": 4,
+   "business-licenses": 64,
+   "alcohol-and-tobacco": 51,
+   "fire-and-fireworks": 1,
+   "signs": 24,
+   "utilities": 29,
+   "taxes-and-fees": 50,
+   "public-offenses": 17,
+   "health": 17,
+   "emergencies": 19,
+   "enforcement": 51,
+   "government": 150
+  }
+ }
+}

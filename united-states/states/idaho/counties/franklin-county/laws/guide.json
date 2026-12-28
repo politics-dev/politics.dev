@@ -1,0 +1,488 @@
+{
+ "us-id-franklin-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 406,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-rules-and-definitions.md",
+    "label": "Chapter 10. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code title, acceptance, amendments, repeals, definitions, district boundaries, penalty",
+    "first": 4,
+    "last": 18,
+    "sections": 15
+   },
+   {
+    "key": "30",
+    "file": "30-boards-and-commissions.md",
+    "label": "Chapter 30. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Historic preservation commission, board membership, powers, meetings, staff, special restrictions",
+    "first": 24,
+    "last": 38,
+    "sections": 15
+   },
+   {
+    "key": "31",
+    "file": "31.md",
+    "label": "Chapter 31",
+    "name": "",
+    "about": "Referendum and initiative petition deadlines, public corporation powers, board of directors, finances",
+    "first": 40,
+    "last": 68,
+    "sections": 29
+   },
+   {
+    "key": "32",
+    "file": "32-comprehensive-plan.md",
+    "label": "Chapter 32. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Land use, population, economy, natural resources, roads, airports, waste disposal",
+    "first": 72,
+    "last": 97,
+    "sections": 25
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-collection.md",
+    "label": "Chapter 50. Solid waste collection",
+    "name": "Solid waste collection",
+    "about": "Residential and commercial collection, containers, collection frequency, fees, nuisances, penalty",
+    "first": 100,
+    "last": 121,
+    "sections": 22
+   },
+   {
+    "key": "51",
+    "file": "51.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Schedule of fees, fee collection, appeals, penalty",
+    "first": 123,
+    "last": 130,
+    "sections": 8
+   },
+   {
+    "key": "70",
+    "file": "70-parking-lot-rules.md",
+    "label": "Chapter 70. Parking lot rules",
+    "name": "Parking lot rules",
+    "about": "Park and ride lots, courthouse overnight parking, regulations, penalty",
+    "first": 133,
+    "last": 142,
+    "sections": 10
+   },
+   {
+    "key": "71",
+    "file": "71-roads-used-as-runways.md",
+    "label": "Chapter 71. Roads used as runways",
+    "name": "Roads used as runways",
+    "about": "Road designations, runway prohibition, signing, exemptions, penalty",
+    "first": 145,
+    "last": 156,
+    "sections": 11
+   },
+   {
+    "key": "90",
+    "file": "90-animal-confinement-and-rabies.md",
+    "label": "Chapter 90. Animal confinement and rabies",
+    "name": "Animal confinement and rabies",
+    "about": "Animal confinement operations, building permits, variances, rabies prophylaxis, wild animals",
+    "first": 161,
+    "last": 187,
+    "sections": 25
+   },
+   {
+    "key": "91",
+    "file": "91-air-quality-and-waste-tires.md",
+    "label": "Chapter 91. Air quality and waste tires",
+    "name": "Air quality and waste tires",
+    "about": "Air alerts, burning rules, heating appliances, waste tire disposal, tire fees",
+    "first": 192,
+    "last": 211,
+    "sections": 20
+   },
+   {
+    "key": "92",
+    "file": "92-county-road-rights-of-way.md",
+    "label": "Chapter 92. County road rights-of-way",
+    "name": "County road rights-of-way",
+    "about": "Irrigation spray, hauling solid waste, signs, traffic hazards, fences",
+    "first": 216,
+    "last": 233,
+    "sections": 16
+   },
+   {
+    "key": "93",
+    "file": "93-waterways-and-reservoirs.md",
+    "label": "Chapter 93. Waterways and reservoirs",
+    "name": "Waterways and reservoirs",
+    "about": "Waterway and reservoir use, Winder reservoir regulations, penalty",
+    "first": 235,
+    "last": 237,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-liquor-licenses.md",
+    "label": "Chapter 110. Liquor licenses",
+    "name": "Liquor licenses",
+    "about": "License fees, renewals, catering and Sunday permits, location restrictions",
+    "first": 240,
+    "last": 258,
+    "sections": 19
+   },
+   {
+    "key": "111",
+    "file": "111.md",
+    "label": "Chapter 111",
+    "name": "",
+    "about": "Production and delivery prohibited, state regulations, penalty",
+    "first": 261,
+    "last": 263,
+    "sections": 3
+   },
+   {
+    "key": "112",
+    "file": "112-junk-yards-and-dumps.md",
+    "label": "Chapter 112. Junk yards and dumps",
+    "name": "Junk yards and dumps",
+    "about": "County control of junk yards and dump yards, penalty",
+    "first": 265,
+    "last": 266,
+    "sections": 2
+   },
+   {
+    "key": "130",
+    "file": "130-firearms-and-minors.md",
+    "label": "Chapter 130. Firearms and minors",
+    "name": "Firearms and minors",
+    "about": "Minors and parent responsibility, firing guns near reservoirs, enforcement, penalty",
+    "first": 271,
+    "last": 275,
+    "sections": 5
+   },
+   {
+    "key": "150",
+    "file": "150-building-and-road-permits.md",
+    "label": "Chapter 150. Building and road permits",
+    "name": "Building and road permits",
+    "about": "Building permits, road right-of-way permits, official county map, city impact area",
+    "first": 284,
+    "last": 312,
+    "sections": 28
+   },
+   {
+    "key": "151",
+    "file": "151-manufactured-home-parks.md",
+    "label": "Chapter 151. Manufactured home parks",
+    "name": "Manufactured home parks",
+    "about": "Park layout and construction standards, manufactured home restrictions, permits, variances, enforcement",
+    "first": 314,
+    "last": 324,
+    "sections": 11
+   },
+   {
+    "key": "152",
+    "file": "152-subdivision-rules.md",
+    "label": "Chapter 152. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Subdivision approval, preliminary and final plats, blocks, lots, financial guarantees",
+    "first": 332,
+    "last": 380,
+    "sections": 47
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-and-land-use-1.md",
+    "label": "Chapter 153. Zoning and land use (part 1 of 2)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, variances, nonconforming uses, density standards, stream setbacks, water quality",
+    "part": 1,
+    "parts": 2,
+    "first": 389,
+    "last": 456,
+    "sections": 68
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-and-land-use-2.md",
+    "label": "Chapter 153. Zoning and land use (part 2 of 2)",
+    "name": "Zoning and land use",
+    "about": "Steep slopes, stream corridors, cluster development, road standards, fire protection",
+    "part": 2,
+    "parts": 2,
+    "first": 457,
+    "last": 480,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Curbside containers set out unobstructed by 7 a.m. on collection day, no earlier than the evening before, and not left over 24 hours. Containers over 300 pounds may be rejected.",
+    "sections": [
+     107,
+     108
+    ],
+    "cites": [
+     {
+      "n": 107,
+      "name": "§ 50.022",
+      "file": "50-solid-waste-collection.md"
+     },
+     {
+      "n": 108,
+      "name": "§ 50.023",
+      "file": "50-solid-waste-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed for new buildings, structures and mobile homes, and for remodels that change outside dimensions. Driveways and county road right-of-way work need a Recorder's permit.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 150.015",
+      "file": "150-building-and-road-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Limit: two unregistered vehicles and two inoperable or dismantled vehicles stored on any parcel in the county. Camp trailers registered the prior year count as registered.",
+    "sections": [
+     209
+    ],
+    "cites": [
+     {
+      "n": 209,
+      "name": "§ 91.42",
+      "file": "91-air-quality-and-waste-tires.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "At road intersections, fences, hedges and walls over 3 feet tall within the vision triangle (40 feet along each road) are a traffic hazard to remove.",
+    "sections": [
+     222,
+     233
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 92.30",
+      "file": "92-county-road-rights-of-way.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 92.99",
+      "file": "92-county-road-rights-of-way.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, plastics, tires, treated lumber, wet or green vegetation and similar materials is banned. Open and wood burning are barred when DEQ forecasts an AQI of 75 or more.",
+    "sections": [
+     196,
+     194
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 91.05",
+      "file": "91-air-quality-and-waste-tires.md"
+     },
+     {
+      "n": 194,
+      "name": "§ 91.03",
+      "file": "91-air-quality-and-waste-tires.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Unmarried minors under 18 may not be on streets in unincorporated areas after 10 p.m. Sunday to Thursday, or midnight Friday, Saturday or holidays, unless with a parent or guardian.",
+    "sections": [
+     271
+    ],
+    "cites": [
+     {
+      "n": 271,
+      "name": "§ 130.01",
+      "file": "130-firearms-and-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "New development may not exceed 80 dBA at a residential or commercial property line in daylight, or 50 dBA from dusk to dawn. This limits development, not everyday noise.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 153.114",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "New sheds and garages need a county building permit. Zoning sets their height and setbacks; the zoning table lists a 40-foot maximum height in each base zone.",
+    "sections": [
+     286,
+     448
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 150.015",
+      "file": "150-building-and-road-permits.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 153.121",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Damaged buildings get a placard: green means lawful occupancy, orange means restricted use, and red means unsafe, do not enter or occupy. A red placard is not a demolition order.",
+    "sections": [
+     310
+    ],
+    "cites": [
+     {
+      "n": 310,
+      "name": "§ 150.086",
+      "file": "150-building-and-road-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Only the County Courthouse Parking Lot is covered: parking a boat, boat trailer, recreational vehicle, mobile home or truck over 9,000 pounds there is unlawful.",
+    "sections": [
+     135
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "§ 70.03",
+      "file": "70-parking-lot-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "The county land use policy says home occupations will be permitted. The zoning use table marks which uses need a conditional use permit.",
+    "sections": [
+     89,
+     445
+    ],
+    "cites": [
+     {
+      "n": 89,
+      "name": "§ 32.40",
+      "file": "32-comprehensive-plan.md"
+     },
+     {
+      "n": 445,
+      "name": "§ 153.113",
+      "file": "153-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations: up to six months in jail, a $1,000 fine, or both, each day a separate offense. Some property and nuisance rules carry a fine up to $300.",
+    "sections": [
+     469,
+     233
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 153.999",
+      "file": "153-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 233,
+      "name": "§ 92.99",
+      "file": "92-county-road-rights-of-way.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The Official Zoning Map of Franklin County, which shows each zoning district, is adopted by reference: § 153.112.",
+   "The official county road map is adopted by reference: § 150.036."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 4,
+   "fences": 3,
+   "noise": 1,
+   "trash-and-burning": 46,
+   "parking-and-vehicles": 12,
+   "traffic": 23,
+   "streets-and-sidewalks": 43,
+   "building-and-permits": 26,
+   "zoning": 162,
+   "housing-and-rentals": 14,
+   "nuisances": 13,
+   "business-licenses": 6,
+   "alcohol-and-tobacco": 21,
+   "signs": 4,
+   "utilities": 14,
+   "taxes-and-fees": 25,
+   "parks-and-public-property": 17,
+   "public-offenses": 7,
+   "health": 24,
+   "emergencies": 11,
+   "enforcement": 44,
+   "government": 95
+  }
+ }
+}

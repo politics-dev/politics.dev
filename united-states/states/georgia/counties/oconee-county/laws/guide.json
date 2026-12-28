@@ -1,0 +1,2142 @@
+{
+ "us-ga-oconee-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1819,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter-1.md",
+    "label": "Front matter (part 1 of 11)",
+    "name": "Front matter",
+    "about": "Code numbering, ethics, budget, finance director, ADA compliance, citizen participation",
+    "part": 1,
+    "parts": 11,
+    "first": 51,
+    "last": 165,
+    "sections": 87
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-2.md",
+    "label": "Front matter (part 2 of 11)",
+    "name": "Front matter",
+    "about": "Ethics board, conflicts of interest, streetlight standards, restaurant and store licenses",
+    "part": 2,
+    "parts": 11,
+    "first": 166,
+    "last": 218,
+    "sections": 45
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-3.md",
+    "label": "Front matter (part 3 of 11)",
+    "name": "Front matter",
+    "about": "Adult entertainment rules, vicious dogs, animal control, plumbing inspections, emergency powers",
+    "part": 3,
+    "parts": 11,
+    "first": 219,
+    "last": 332,
+    "sections": 80
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-4.md",
+    "label": "Front matter (part 4 of 11)",
+    "name": "Front matter",
+    "about": "Enforcement penalties, emergency curfews, false alarms, no-smoking signs, theft of county services",
+    "part": 4,
+    "parts": 11,
+    "first": 333,
+    "last": 444,
+    "sections": 84
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-5.md",
+    "label": "Front matter (part 5 of 11)",
+    "name": "Front matter",
+    "about": "Identity theft program, tattoo and piercing permits, hygiene rules, personal property disposal",
+    "part": 5,
+    "parts": 11,
+    "first": 445,
+    "last": 510,
+    "sections": 64
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-6.md",
+    "label": "Front matter (part 6 of 11)",
+    "name": "Front matter",
+    "about": "Subdivision rules, road and drainage standards, variances, special lighting districts, planning director duties",
+    "part": 6,
+    "parts": 11,
+    "first": 517,
+    "last": 651,
+    "sections": 110
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-7.md",
+    "label": "Front matter (part 7 of 11)",
+    "name": "Front matter",
+    "about": "Garbage containers, yard trimmings, sanitary landfills, occupation tax, through-truck limits, parking",
+    "part": 7,
+    "parts": 11,
+    "first": 662,
+    "last": 825,
+    "sections": 112
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-8.md",
+    "label": "Front matter (part 8 of 11)",
+    "name": "Front matter",
+    "about": "Water shortages, wastewater discharge violations, sewer and water fees, connection permits",
+    "part": 8,
+    "parts": 11,
+    "first": 826,
+    "last": 915,
+    "sections": 86
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-9.md",
+    "label": "Front matter (part 9 of 11)",
+    "name": "Front matter",
+    "about": "Wastewater pretreatment, phosphorus control, sampling, fire meters, private septic systems",
+    "part": 9,
+    "parts": 11,
+    "first": 916,
+    "last": 974,
+    "sections": 57
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-10.md",
+    "label": "Front matter (part 10 of 11)",
+    "name": "Front matter",
+    "about": "Septic systems, pit privies, stream pollution, outdoor water schedule, sewer connections",
+    "part": 10,
+    "parts": 11,
+    "first": 975,
+    "last": 1024,
+    "sections": 48
+   },
+   {
+    "key": "front",
+    "file": "000-front-matter-11.md",
+    "label": "Front matter (part 11 of 11)",
+    "name": "Front matter",
+    "about": "Wastewater enforcement, discharge permits, industrial pretreatment, consent orders, development code articles",
+    "part": 11,
+    "parts": 11,
+    "first": 1025,
+    "last": 1071,
+    "sections": 45
+   },
+   {
+    "key": "102",
+    "file": "102-development-code-basics.md",
+    "label": "Chapter 102. Development code basics",
+    "name": "Development code basics",
+    "about": "Authority and adoption of the Development Code",
+    "first": 1072,
+    "last": 1073,
+    "sections": 2
+   },
+   {
+    "key": "103",
+    "file": "103-development-code-basics.md",
+    "label": "Chapter 103. Development code basics",
+    "name": "Development code basics",
+    "about": "Code components, conflicting ordinances, repeal, severability, effective date",
+    "first": 1074,
+    "last": 1078,
+    "sections": 5
+   },
+   {
+    "key": "104",
+    "file": "104-development-code-purpose.md",
+    "label": "Chapter 104. Development code purpose",
+    "name": "Development code purpose",
+    "about": "Purpose of the code, comprehensive plan, interpretation, private agreements",
+    "first": 1080,
+    "last": 1083,
+    "sections": 4
+   },
+   {
+    "key": "105",
+    "file": "105-development-code-scope.md",
+    "label": "Chapter 105. Development code scope",
+    "name": "Development code scope",
+    "about": "Lands covered by the code, exemptions, how regulations apply",
+    "first": 1085,
+    "last": 1087,
+    "sections": 3
+   },
+   {
+    "key": "106",
+    "file": "106-land-use-and-construction.md",
+    "label": "Chapter 106. Land use and construction",
+    "name": "Land use and construction",
+    "about": "General prohibitions, property division, height and density, yards, lot size, nonconformities",
+    "first": 1088,
+    "last": 1095,
+    "sections": 8
+   },
+   {
+    "key": "107",
+    "file": "107-nonconforming-development.md",
+    "label": "Chapter 107. Nonconforming development",
+    "name": "Nonconforming development",
+    "about": "Nonconforming uses, structures, lots and signs, zoning district definitions",
+    "first": 1096,
+    "last": 1106,
+    "sections": 9
+   },
+   {
+    "key": "203",
+    "file": "203-zoning-districts.md",
+    "label": "Chapter 203. Zoning districts",
+    "name": "Zoning districts",
+    "about": "Renaming of previous zoning districts, official zoning map",
+    "first": 1107,
+    "last": 1108,
+    "sections": 2
+   },
+   {
+    "key": "204",
+    "file": "204-zoning-districts.md",
+    "label": "Chapter 204. Zoning districts",
+    "name": "Zoning districts",
+    "about": "Official zoning map, map amendments, boundary interpretation, retained zoning approvals",
+    "first": 1109,
+    "last": 1114,
+    "sections": 6
+   },
+   {
+    "key": "205",
+    "file": "205-zoning-districts.md",
+    "label": "Chapter 205. Zoning districts",
+    "name": "Zoning districts",
+    "about": "Agricultural, residential, business, office and industrial district uses",
+    "first": 1115,
+    "last": 1131,
+    "sections": 16
+   },
+   {
+    "key": "206",
+    "file": "206-zoning-overlay-districts.md",
+    "label": "Chapter 206. Zoning overlay districts",
+    "name": "Zoning overlay districts",
+    "about": "Scenic preservation, flood prone, special and Mars Hill overlays, definitions",
+    "first": 1132,
+    "last": 1143,
+    "sections": 12
+   },
+   {
+    "key": "207",
+    "file": "207-land-use-chart.md",
+    "label": "Chapter 207. Land use chart",
+    "name": "Land use chart",
+    "about": "Allowed and prohibited uses, special uses, use restrictions, future land use areas",
+    "first": 1145,
+    "last": 1158,
+    "sections": 8
+   },
+   {
+    "key": "302",
+    "file": "302-use-separation-distances.md",
+    "label": "Chapter 302. Use separation distances",
+    "name": "Use separation distances",
+    "about": "Required separation from certain uses, waiver or reduction of separations",
+    "first": 1159,
+    "last": 1161,
+    "sections": 3
+   },
+   {
+    "key": "303",
+    "file": "303-special-use-approval.md",
+    "label": "Chapter 303. Special use approval",
+    "name": "Special use approval",
+    "about": "Special use approval, EPCRA reporting businesses, single and two-family dwelling standards",
+    "first": 1163,
+    "last": 1165,
+    "sections": 3
+   },
+   {
+    "key": "304",
+    "file": "304-manufactured-home-standards.md",
+    "label": "Chapter 304. Manufactured home standards",
+    "name": "Manufactured home standards",
+    "about": "Foundations, landings, siding, roofs, minimum width, qualified manufactured homes",
+    "first": 1166,
+    "last": 1173,
+    "sections": 8
+   },
+   {
+    "key": "305",
+    "file": "305-multifamily-and-townhouse-standards.md",
+    "label": "Chapter 305. Multifamily and townhouse standards",
+    "name": "Multifamily and townhouse standards",
+    "about": "Recreation amenities, building arrangement, townhouses, nonresidential building standards",
+    "first": 1175,
+    "last": 1180,
+    "sections": 6
+   },
+   {
+    "key": "306",
+    "file": "306-building-exterior-standards.md",
+    "label": "Chapter 306. Building exterior standards",
+    "name": "Building exterior standards",
+    "about": "Dumpster screening, posted street addresses, exterior lighting, construction requirements",
+    "first": 1181,
+    "last": 1185,
+    "sections": 5
+   },
+   {
+    "key": "307",
+    "file": "307-adult-business-rules.md",
+    "label": "Chapter 307. Adult business rules",
+    "name": "Adult business rules",
+    "about": "Adult use limits, distance rules, employee rules, permit revocation, private airstrips",
+    "first": 1186,
+    "last": 1195,
+    "sections": 10
+   },
+   {
+    "key": "308",
+    "file": "308-asphalt-and-concrete-plants.md",
+    "label": "Chapter 308. Asphalt and concrete plants",
+    "name": "Asphalt and concrete plants",
+    "about": "Application requirements, operating restrictions, asphalt and concrete plants",
+    "first": 1196,
+    "last": 1198,
+    "sections": 3
+   },
+   {
+    "key": "309",
+    "file": "309-auto-sales-and-repair.md",
+    "label": "Chapter 309. Auto sales and repair",
+    "name": "Auto sales and repair",
+    "about": "Car sales, storage yards, wrecker services, auto repair, bed and breakfasts",
+    "first": 1199,
+    "last": 1205,
+    "sections": 7
+   },
+   {
+    "key": "313",
+    "file": "313-animals-and-agritourism.md",
+    "label": "Chapter 313. Animals and agritourism",
+    "name": "Animals and agritourism",
+    "about": "Boarding, breeding and raising animals, agritourism, backyard hen flocks",
+    "first": 1206,
+    "last": 1210,
+    "sections": 5
+   },
+   {
+    "key": "317",
+    "file": "317-cemeteries.md",
+    "label": "Chapter 317. Cemeteries",
+    "name": "Cemeteries",
+    "about": "New and existing cemeteries, mausoleums, crematories",
+    "first": 1212,
+    "last": 1215,
+    "sections": 4
+   },
+   {
+    "key": "318",
+    "file": "318-churches-and-clubs.md",
+    "label": "Chapter 318. Churches and clubs",
+    "name": "Churches and clubs",
+    "about": "Community and neighborhood churches, nonprofit clubs and fraternal organizations, zoning restrictions",
+    "first": 1216,
+    "last": 1219,
+    "sections": 4
+   },
+   {
+    "key": "320",
+    "file": "320-recreation-centers-and-shelters.md",
+    "label": "Chapter 320. Recreation centers and shelters",
+    "name": "Recreation centers and shelters",
+    "about": "Community and neighborhood recreation centers, food banks, housing shelters, day care",
+    "first": 1220,
+    "last": 1224,
+    "sections": 5
+   },
+   {
+    "key": "323",
+    "file": "323-day-care-and-fuel-stations.md",
+    "label": "Chapter 323. Day care and fuel stations",
+    "name": "Day care and fuel stations",
+    "about": "Group day care facilities, day care centers, gasoline stations with fuel pumps",
+    "first": 1225,
+    "last": 1227,
+    "sections": 3
+   },
+   {
+    "key": "324",
+    "file": "324-truck-stops-and-golf-courses.md",
+    "label": "Chapter 324. Truck stops and golf courses",
+    "name": "Truck stops and golf courses",
+    "about": "General requirements, truck stops, fuel-pump convenience stores, golf courses",
+    "first": 1228,
+    "last": 1231,
+    "sections": 4
+   },
+   {
+    "key": "325",
+    "file": "325-golf-course-standards.md",
+    "label": "Chapter 325. Golf course standards",
+    "name": "Golf course standards",
+    "about": "Course standards, lighting, accessory uses, grocery stores, junk and scrap yards, landscaping services",
+    "first": 1232,
+    "last": 1238,
+    "sections": 7
+   },
+   {
+    "key": "329",
+    "file": "329-manufactured-homes-and-rv-parks.md",
+    "label": "Chapter 329. Manufactured homes and RV parks",
+    "name": "Manufactured homes and RV parks",
+    "about": "Manufactured home installation, parks, RV parks, skirting, mini-warehouses",
+    "first": 1239,
+    "last": 1261,
+    "sections": 23
+   },
+   {
+    "key": "330",
+    "file": "330-commercial-development-rules.md",
+    "label": "Chapter 330. Commercial development rules",
+    "name": "Commercial development rules",
+    "about": "Access, outside storage, landscaping, dumpsters, mini-warehouses, outdoor recreation",
+    "first": 1262,
+    "last": 1269,
+    "sections": 8
+   },
+   {
+    "key": "331",
+    "file": "331-outdoor-recreation-businesses.md",
+    "label": "Chapter 331. Outdoor recreation businesses",
+    "name": "Outdoor recreation businesses",
+    "about": "Drive-in theaters, fairgrounds, amusement parks, go-carts, racing, zoos, stables",
+    "first": 1270,
+    "last": 1278,
+    "sections": 9
+   },
+   {
+    "key": "332",
+    "file": "332-care-homes-and-mining.md",
+    "label": "Chapter 332. Care homes and mining",
+    "name": "Care homes and mining",
+    "about": "Personal care home categories, resident managers, bulk petroleum storage, quarries, mining",
+    "first": 1280,
+    "last": 1284,
+    "sections": 5
+   },
+   {
+    "key": "334",
+    "file": "334.md",
+    "label": "Chapter 334",
+    "name": "",
+    "about": "Application requirements, restrictions, distance requirements, state permits",
+    "first": 1285,
+    "last": 1289,
+    "sections": 5
+   },
+   {
+    "key": "335",
+    "file": "335-cell-towers-and-antennas.md",
+    "label": "Chapter 335. Cell towers and antennas",
+    "name": "Cell towers and antennas",
+    "about": "Tower locations, shared use, lighting, security, removal of abandoned towers",
+    "first": 1291,
+    "last": 1308,
+    "sections": 18
+   },
+   {
+    "key": "337",
+    "file": "337-private-schools.md",
+    "label": "Chapter 337. Private schools",
+    "name": "Private schools",
+    "about": "Private elementary, secondary and postsecondary schools, self-storage of RVs and boats",
+    "first": 1309,
+    "last": 1312,
+    "sections": 4
+   },
+   {
+    "key": "338",
+    "file": "338-stadiums-and-amphitheaters.md",
+    "label": "Chapter 338. Stadiums and amphitheaters",
+    "name": "Stadiums and amphitheaters",
+    "about": "General and development rules, landscaping, dumpsters, stadiums, arenas, amphitheaters",
+    "first": 1313,
+    "last": 1318,
+    "sections": 5
+   },
+   {
+    "key": "339",
+    "file": "339-stadium-site-rules.md",
+    "label": "Chapter 339. Stadium site rules",
+    "name": "Stadium site rules",
+    "about": "Site requirements for stadiums, coliseums, arenas and amphitheaters",
+    "first": 1319,
+    "last": 1320,
+    "sections": 2
+   },
+   {
+    "key": "340",
+    "file": "340-temporary-uses-and-events.md",
+    "label": "Chapter 340. Temporary uses and events",
+    "name": "Temporary uses and events",
+    "about": "Circuses, seasonal sales, swap meets, yard sales, mobile food units, temporary offices",
+    "first": 1322,
+    "last": 1330,
+    "sections": 9
+   },
+   {
+    "key": "341",
+    "file": "341-temporary-buildings-and-timbering.md",
+    "label": "Chapter 341. Temporary buildings and timbering",
+    "name": "Temporary buildings and timbering",
+    "about": "Temporary construction buildings, sales offices, timbering and forestry",
+    "first": 1331,
+    "last": 1333,
+    "sections": 3
+   },
+   {
+    "key": "342",
+    "file": "342-agricultural-activity.md",
+    "label": "Chapter 342. Agricultural activity",
+    "name": "Agricultural activity",
+    "about": "Bona fide agricultural activity, limits on clearing along streams",
+    "first": 1334,
+    "last": 1335,
+    "sections": 2
+   },
+   {
+    "key": "343",
+    "file": "343-solar-energy-and-utilities.md",
+    "label": "Chapter 343. Solar energy and utilities",
+    "name": "Solar energy and utilities",
+    "about": "Solar energy systems and farms, transformers, gas regulator stations, veterinary clinics",
+    "first": 1337,
+    "last": 1344,
+    "sections": 8
+   },
+   {
+    "key": "345",
+    "file": "345-waste-and-recycling-facilities.md",
+    "label": "Chapter 345. Waste and recycling facilities",
+    "name": "Waste and recycling facilities",
+    "about": "Recycling centers, composting, landfills, earthen fill, bury pits, warehousing",
+    "first": 1346,
+    "last": 1355,
+    "sections": 10
+   },
+   {
+    "key": "347",
+    "file": "347-accessory-uses-and-home-businesses.md",
+    "label": "Chapter 347. Accessory uses and home businesses",
+    "name": "Accessory uses and home businesses",
+    "about": "Accessory use size and setbacks, personal horse stables, home occupations",
+    "first": 1356,
+    "last": 1361,
+    "sections": 6
+   },
+   {
+    "key": "350",
+    "file": "350-home-occupations.md",
+    "label": "Chapter 350. Home occupations",
+    "name": "Home occupations",
+    "about": "Home offices and businesses, family day care homes, guest houses, garage apartments",
+    "first": 1362,
+    "last": 1368,
+    "sections": 7
+   },
+   {
+    "key": "351",
+    "file": "351-guest-houses-and-rentals.md",
+    "label": "Chapter 351. Guest houses and rentals",
+    "name": "Guest houses and rentals",
+    "about": "Guest house and garage apartment standards, short-term rentals",
+    "first": 1369,
+    "last": 1373,
+    "sections": 5
+   },
+   {
+    "key": "353",
+    "file": "353-accessory-uses-for-businesses.md",
+    "label": "Chapter 353. Accessory uses for businesses",
+    "name": "Accessory uses for businesses",
+    "about": "Cluster mailboxes, accessory uses for churches, commercial and industrial sites, farm tenant dwellings, helipads",
+    "first": 1375,
+    "last": 1387,
+    "sections": 13
+   },
+   {
+    "key": "359",
+    "file": "359-airstrips-and-landing-areas.md",
+    "label": "Chapter 359. Airstrips and landing areas",
+    "name": "Airstrips and landing areas",
+    "about": "FAA guidelines, takeoff and landing areas, operating restrictions, night watchman residence",
+    "first": 1388,
+    "last": 1391,
+    "sections": 4
+   },
+   {
+    "key": "360",
+    "file": "360-outdoor-display-and-storage.md",
+    "label": "Chapter 360. Outdoor display and storage",
+    "name": "Outdoor display and storage",
+    "about": "Outdoor display areas, development restrictions, security-required uses",
+    "first": 1392,
+    "last": 1394,
+    "sections": 3
+   },
+   {
+    "key": "361",
+    "file": "361-outdoor-display-and-storage.md",
+    "label": "Chapter 361. Outdoor display and storage",
+    "name": "Outdoor display and storage",
+    "about": "Permanent and temporary outdoor display areas, sales promotions, outdoor storage",
+    "first": 1395,
+    "last": 1398,
+    "sections": 4
+   },
+   {
+    "key": "362",
+    "file": "362-outdoor-storage.md",
+    "label": "Chapter 362. Outdoor storage",
+    "name": "Outdoor storage",
+    "about": "Outdoor storage in commercial and industrial zoning districts, prohibited uses",
+    "first": 1399,
+    "last": 1401,
+    "sections": 3
+   },
+   {
+    "key": "364",
+    "file": "364-lot-and-building-standards.md",
+    "label": "Chapter 364. Lot and building standards",
+    "name": "Lot and building standards",
+    "about": "Banned hazardous products and processes, lot lines, setbacks, yards, height and density",
+    "first": 1402,
+    "last": 1411,
+    "sections": 8
+   },
+   {
+    "key": "404",
+    "file": "404-lot-size-rules.md",
+    "label": "Chapter 404. Lot size rules",
+    "name": "Lot size rules",
+    "about": "Minimum lot requirements, flood plain lots, buildable area, nonresidential lot size",
+    "first": 1413,
+    "last": 1416,
+    "sections": 4
+   },
+   {
+    "key": "406",
+    "file": "406-lot-size-rules.md",
+    "label": "Chapter 406. Lot size rules",
+    "name": "Lot size rules",
+    "about": "Minimum lot size for septic and well water lots, lot size increases",
+    "first": 1417,
+    "last": 1418,
+    "sections": 2
+   },
+   {
+    "key": "407",
+    "file": "407-lot-frontage.md",
+    "label": "Chapter 407. Lot frontage",
+    "name": "Lot frontage",
+    "about": "Required street frontage for building lots",
+    "first": 1420,
+    "last": 1420,
+    "sections": 1
+   },
+   {
+    "key": "408",
+    "file": "408-lot-width-and-depth.md",
+    "label": "Chapter 408. Lot width and depth",
+    "name": "Lot width and depth",
+    "about": "Minimum lot width, width increases, minimum lot depth",
+    "first": 1422,
+    "last": 1424,
+    "sections": 3
+   },
+   {
+    "key": "409",
+    "file": "409-setbacks-and-yards.md",
+    "label": "Chapter 409. Setbacks and yards",
+    "name": "Setbacks and yards",
+    "about": "Setback requirements, front yard exceptions, side yard reductions, accessory setbacks",
+    "first": 1425,
+    "last": 1428,
+    "sections": 4
+   },
+   {
+    "key": "410",
+    "file": "410-accessory-buildings.md",
+    "label": "Chapter 410. Accessory buildings",
+    "name": "Accessory buildings",
+    "about": "Accessory building and structure setbacks, animal and poultry housing",
+    "first": 1429,
+    "last": 1430,
+    "sections": 2
+   },
+   {
+    "key": "411",
+    "file": "411-dwelling-size-minimums.md",
+    "label": "Chapter 411. Dwelling size minimums",
+    "name": "Dwelling size minimums",
+    "about": "Minimum floor area within principal dwelling units",
+    "first": 1432,
+    "last": 1432,
+    "sections": 1
+   },
+   {
+    "key": "412",
+    "file": "412-building-height-rules.md",
+    "label": "Chapter 412. Building height rules",
+    "name": "Building height rules",
+    "about": "How heights are measured, maximum building and structure heights, subdivision definitions",
+    "first": 1434,
+    "last": 1440,
+    "sections": 4
+   },
+   {
+    "key": "503",
+    "file": "503-subdivisions.md",
+    "label": "Chapter 503. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Definitions of minor and major subdivisions",
+    "first": 1441,
+    "last": 1442,
+    "sections": 2
+   },
+   {
+    "key": "504",
+    "file": "504-subdivisions.md",
+    "label": "Chapter 504. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Maximum lots, minimum lot sizes and widths, setbacks, conservation subdivisions",
+    "first": 1443,
+    "last": 1447,
+    "sections": 5
+   },
+   {
+    "key": "505",
+    "file": "505-subdivisions.md",
+    "label": "Chapter 505. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Conservation subdivision lot sizes, yield plans, site analysis, open space standards",
+    "first": 1448,
+    "last": 1454,
+    "sections": 7
+   },
+   {
+    "key": "506",
+    "file": "506-subdivisions.md",
+    "label": "Chapter 506. Subdivisions",
+    "name": "Subdivisions",
+    "about": "Master planned developments: dwelling limits, lot sizes, setbacks, buffers, concept plans",
+    "first": 1456,
+    "last": 1470,
+    "sections": 15
+   },
+   {
+    "key": "507",
+    "file": "507-planned-unit-developments.md",
+    "label": "Chapter 507. Planned unit developments",
+    "name": "Planned unit developments",
+    "about": "Planned unit development types, ownership, residential, shopping, industrial, institutional standards",
+    "first": 1471,
+    "last": 1480,
+    "sections": 10
+   },
+   {
+    "key": "508",
+    "file": "508-owners-associations-and-parking.md",
+    "label": "Chapter 508. Owners' associations and parking",
+    "name": "Owners' associations and parking",
+    "about": "Owner's associations, open space management, when off-street parking is required",
+    "first": 1481,
+    "last": 1488,
+    "sections": 5
+   },
+   {
+    "key": "604",
+    "file": "604-parking-requirements.md",
+    "label": "Chapter 604. Parking requirements",
+    "name": "Parking requirements",
+    "about": "Parking spaces by use, handicap parking, shared parking, dedication to parking use",
+    "first": 1489,
+    "last": 1496,
+    "sections": 8
+   },
+   {
+    "key": "605",
+    "file": "605-parking-requirements.md",
+    "label": "Chapter 605. Parking requirements",
+    "name": "Parking requirements",
+    "about": "Shared parking between day and night users, mixed use developments, shared agreements",
+    "first": 1497,
+    "last": 1500,
+    "sections": 4
+   },
+   {
+    "key": "606",
+    "file": "606-parking-requirements.md",
+    "label": "Chapter 606. Parking requirements",
+    "name": "Parking requirements",
+    "about": "Parking space locations, off-site parking, parking lot design",
+    "first": 1501,
+    "last": 1503,
+    "sections": 3
+   },
+   {
+    "key": "607",
+    "file": "607-parking-requirements.md",
+    "label": "Chapter 607. Parking requirements",
+    "name": "Parking requirements",
+    "about": "Parking lot aisles, truck parking, setbacks, lighting, waivers, inter-parcel access",
+    "first": 1504,
+    "last": 1510,
+    "sections": 7
+   },
+   {
+    "key": "608",
+    "file": "608-access-easements.md",
+    "label": "Chapter 608. Access easements",
+    "name": "Access easements",
+    "about": "Internal access easements between properties, easement provisions, relief",
+    "first": 1511,
+    "last": 1513,
+    "sections": 3
+   },
+   {
+    "key": "609",
+    "file": "609-parking-lot-and-loading-rules.md",
+    "label": "Chapter 609. Parking lot and loading rules",
+    "name": "Parking lot and loading rules",
+    "about": "Parking lot surfacing, curbing, landscaping, temporary lots, maintenance, truck loading",
+    "first": 1514,
+    "last": 1521,
+    "sections": 8
+   },
+   {
+    "key": "612",
+    "file": "612-truck-loading-rules.md",
+    "label": "Chapter 612. Truck loading rules",
+    "name": "Truck loading rules",
+    "about": "Loading area surfacing and screening, limits on truck loading on streets",
+    "first": 1523,
+    "last": 1525,
+    "sections": 3
+   },
+   {
+    "key": "614",
+    "file": "614-through-truck-limits.md",
+    "label": "Chapter 614. Through truck limits",
+    "name": "Through truck limits",
+    "about": "Prohibited through trucks, travel in residential subdivisions, overnight truck stays",
+    "first": 1526,
+    "last": 1528,
+    "sections": 3
+   },
+   {
+    "key": "615",
+    "file": "615-parking-prohibitions.md",
+    "label": "Chapter 615. Parking prohibitions",
+    "name": "Parking prohibitions",
+    "about": "Parking bans for trucks, business vehicles, boats, RVs and on streets",
+    "first": 1530,
+    "last": 1537,
+    "sections": 5
+   },
+   {
+    "key": "701",
+    "file": "701-sign-regulations.md",
+    "label": "Chapter 701. Sign regulations",
+    "name": "Sign regulations",
+    "about": "Sign regulation intent and conformity with this article",
+    "first": 1538,
+    "last": 1539,
+    "sections": 2
+   },
+   {
+    "key": "702",
+    "file": "702-sign-regulations.md",
+    "label": "Chapter 702. Sign regulations",
+    "name": "Sign regulations",
+    "about": "Sign definitions, land use categories, changeable copy, flags, freestanding and illuminated signs",
+    "first": 1540,
+    "last": 1547,
+    "sections": 8
+   },
+   {
+    "key": "703",
+    "file": "703-sign-regulations.md",
+    "label": "Chapter 703. Sign regulations",
+    "name": "Sign regulations",
+    "about": "Signs regulated, signs exempt from regulation, prohibited signs",
+    "first": 1548,
+    "last": 1550,
+    "sections": 3
+   },
+   {
+    "key": "704",
+    "file": "704-sign-types-and-prohibitions.md",
+    "label": "Chapter 704. Sign types and prohibitions",
+    "name": "Sign types and prohibitions",
+    "about": "Animated and flashing signs, banners, portable signs, roof and pole signs, inflatables",
+    "first": 1551,
+    "last": 1566,
+    "sections": 16
+   },
+   {
+    "key": "705",
+    "file": "705-sign-standards.md",
+    "label": "Chapter 705. Sign standards",
+    "name": "Sign standards",
+    "about": "Sign setbacks, spacing, ground clearance, maintenance, lighting, visibility",
+    "first": 1568,
+    "last": 1576,
+    "sections": 9
+   },
+   {
+    "key": "706",
+    "file": "706-sign-standards.md",
+    "label": "Chapter 706. Sign standards",
+    "name": "Sign standards",
+    "about": "How sign area and height are measured, sign types by land use",
+    "first": 1578,
+    "last": 1580,
+    "sections": 3
+   },
+   {
+    "key": "707",
+    "file": "707-sign-standards.md",
+    "label": "Chapter 707. Sign standards",
+    "name": "Sign standards",
+    "about": "Freestanding and building signs, entrance signs, planned centers, flags, temporary signs",
+    "first": 1581,
+    "last": 1595,
+    "sections": 15
+   },
+   {
+    "key": "708",
+    "file": "708-temporary-signs.md",
+    "label": "Chapter 708. Temporary signs",
+    "name": "Temporary signs",
+    "about": "Temporary event signs, duration, number, size, location, portable banners, weekend signs",
+    "first": 1596,
+    "last": 1603,
+    "sections": 8
+   },
+   {
+    "key": "709",
+    "file": "709-sign-approvals-and-landscaping.md",
+    "label": "Chapter 709. Sign approvals and landscaping",
+    "name": "Sign approvals and landscaping",
+    "about": "Sign approvals and appeals, nonconforming signs, buffers, vehicle use area plantings",
+    "first": 1604,
+    "last": 1615,
+    "sections": 9
+   },
+   {
+    "key": "803",
+    "file": "803-landscaping-and-buffers.md",
+    "label": "Chapter 803. Landscaping and buffers",
+    "name": "Landscaping and buffers",
+    "about": "Landscape plans, vehicle area screening, sight distance, landscape strips, buffers",
+    "first": 1616,
+    "last": 1621,
+    "sections": 6
+   },
+   {
+    "key": "808",
+    "file": "808-landscaping-and-buffers.md",
+    "label": "Chapter 808. Landscaping and buffers",
+    "name": "Landscaping and buffers",
+    "about": "Buffer widths, required screening, buffer types, maintenance, waivers",
+    "first": 1622,
+    "last": 1626,
+    "sections": 5
+   },
+   {
+    "key": "811",
+    "file": "811-landscaping-and-buffers.md",
+    "label": "Chapter 811. Landscaping and buffers",
+    "name": "Landscaping and buffers",
+    "about": "Site landscaping plan requirements, criteria and exemptions",
+    "first": 1628,
+    "last": 1630,
+    "sections": 3
+   },
+   {
+    "key": "812",
+    "file": "812-landscaping-and-buffers.md",
+    "label": "Chapter 812. Landscaping and buffers",
+    "name": "Landscaping and buffers",
+    "about": "Acceptable plant materials, approval of plants, prohibited species, alternate species",
+    "first": 1632,
+    "last": 1635,
+    "sections": 4
+   },
+   {
+    "key": "813",
+    "file": "813-landscaping-and-buffers.md",
+    "label": "Chapter 813. Landscaping and buffers",
+    "name": "Landscaping and buffers",
+    "about": "Plant installation, performance and maintenance sureties, stream corridor definitions",
+    "first": 1637,
+    "last": 1649,
+    "sections": 8
+   },
+   {
+    "key": "903",
+    "file": "903-river-and-stream-protection.md",
+    "label": "Chapter 903. River and stream protection",
+    "name": "River and stream protection",
+    "about": "Criteria for state protected rivers and regulated streams",
+    "first": 1650,
+    "last": 1651,
+    "sections": 2
+   },
+   {
+    "key": "904",
+    "file": "904-river-and-stream-protection.md",
+    "label": "Chapter 904. River and stream protection",
+    "name": "River and stream protection",
+    "about": "Protected rivers, regulated streams, recorded restrictions, stream buffers",
+    "first": 1653,
+    "last": 1656,
+    "sections": 4
+   },
+   {
+    "key": "905",
+    "file": "905-river-and-stream-protection.md",
+    "label": "Chapter 905. River and stream protection",
+    "name": "River and stream protection",
+    "about": "Minimum stream buffer widths, buffer protection rules, watershed protection areas",
+    "first": 1657,
+    "last": 1660,
+    "sections": 4
+   },
+   {
+    "key": "907",
+    "file": "907-watershed-protection.md",
+    "label": "Chapter 907. Watershed protection",
+    "name": "Watershed protection",
+    "about": "Water supply watersheds, conservation corridors, restrictions and exemptions",
+    "first": 1662,
+    "last": 1665,
+    "sections": 4
+   },
+   {
+    "key": "908",
+    "file": "908-watershed-protection.md",
+    "label": "Chapter 908. Watershed protection",
+    "name": "Watershed protection",
+    "about": "Other watersheds, conservation corridors, county authority",
+    "first": 1666,
+    "last": 1668,
+    "sections": 3
+   },
+   {
+    "key": "910",
+    "file": "910-drinking-water-protection.md",
+    "label": "Chapter 910. Drinking water protection",
+    "name": "Drinking water protection",
+    "about": "Findings and objectives for protecting public drinking water and groundwater",
+    "first": 1670,
+    "last": 1671,
+    "sections": 2
+   },
+   {
+    "key": "911",
+    "file": "911-aquifer-and-wetlands-protection.md",
+    "label": "Chapter 911. Aquifer and wetlands protection",
+    "name": "Aquifer and wetlands protection",
+    "about": "Aquifer recharge areas, pollution susceptibility, chemical tanks, permits, wetlands findings",
+    "first": 1673,
+    "last": 1682,
+    "sections": 10
+   },
+   {
+    "key": "919",
+    "file": "919-wetlands-protection.md",
+    "label": "Chapter 919. Wetlands protection",
+    "name": "Wetlands protection",
+    "about": "Wetland protection area boundaries and local development permit requirements",
+    "first": 1684,
+    "last": 1686,
+    "sections": 3
+   },
+   {
+    "key": "921",
+    "file": "921-wetlands-protection.md",
+    "label": "Chapter 921. Wetlands protection",
+    "name": "Wetlands protection",
+    "about": "Allowed and prohibited wetland uses, certification, permits, assessment relief",
+    "first": 1687,
+    "last": 1692,
+    "sections": 6
+   },
+   {
+    "key": "926",
+    "file": "926-conservation-areas.md",
+    "label": "Chapter 926. Conservation areas",
+    "name": "Conservation areas",
+    "about": "Primary and secondary conservation areas, allowed uses in natural resource areas",
+    "first": 1694,
+    "last": 1696,
+    "sections": 3
+   },
+   {
+    "key": "927",
+    "file": "927-conservation-areas.md",
+    "label": "Chapter 927. Conservation areas",
+    "name": "Conservation areas",
+    "about": "Undisturbed open space, allowed uses, non-permitted open space uses",
+    "first": 1697,
+    "last": 1699,
+    "sections": 3
+   },
+   {
+    "key": "928",
+    "file": "928-conservation-areas.md",
+    "label": "Chapter 928. Conservation areas",
+    "name": "Conservation areas",
+    "about": "Primary and secondary conservation areas, land ownership under conservation easements",
+    "first": 1701,
+    "last": 1703,
+    "sections": 3
+   },
+   {
+    "key": "929",
+    "file": "929-conservation-easements.md",
+    "label": "Chapter 929. Conservation easements",
+    "name": "Conservation easements",
+    "about": "Creating natural resources easements and easement guidelines",
+    "first": 1705,
+    "last": 1706,
+    "sections": 2
+   },
+   {
+    "key": "930",
+    "file": "930-conservation-easements.md",
+    "label": "Chapter 930. Conservation easements",
+    "name": "Conservation easements",
+    "about": "Creating conservation easements and easement guidelines",
+    "first": 1707,
+    "last": 1714,
+    "sections": 3
+   },
+   {
+    "key": "1002",
+    "file": "1002-road-and-street-design.md",
+    "label": "Chapter 1002. Road and street design",
+    "name": "Road and street design",
+    "about": "Road design specs, traffic signs and striping, GDOT and AASHTO standards, trip generation",
+    "first": 1715,
+    "last": 1719,
+    "sections": 5
+   },
+   {
+    "key": "1003",
+    "file": "1003-subdivision-standards.md",
+    "label": "Chapter 1003. Subdivision standards",
+    "name": "Subdivision standards",
+    "about": "Land suitability, dedications, paved road access, street names, blocks, lots, planned developments",
+    "first": 1721,
+    "last": 1733,
+    "sections": 13
+   },
+   {
+    "key": "1004",
+    "file": "1004-subdivision-improvements.md",
+    "label": "Chapter 1004. Subdivision improvements",
+    "name": "Subdivision improvements",
+    "about": "Required street improvements for subdivisions, multifamily and nonresidential projects, maintenance period",
+    "first": 1734,
+    "last": 1737,
+    "sections": 4
+   },
+   {
+    "key": "1005",
+    "file": "1005-subdivision-surveys.md",
+    "label": "Chapter 1005. Subdivision surveys",
+    "name": "Subdivision surveys",
+    "about": "Survey monuments, development boundaries, lot and street corners, floodplain elevations, easements",
+    "first": 1739,
+    "last": 1743,
+    "sections": 5
+   },
+   {
+    "key": "1006",
+    "file": "1006-subdivision-easements.md",
+    "label": "Chapter 1006. Subdivision easements",
+    "name": "Subdivision easements",
+    "about": "Utility, pedestrian, drainage and conservation easements, overlapping easements",
+    "first": 1744,
+    "last": 1748,
+    "sections": 5
+   },
+   {
+    "key": "1007",
+    "file": "1007-utility-relocation.md",
+    "label": "Chapter 1007. Utility relocation",
+    "name": "Utility relocation",
+    "about": "Moving utility facilities, replacement right-of-way, relocation costs, county rules",
+    "first": 1750,
+    "last": 1754,
+    "sections": 5
+   },
+   {
+    "key": "1008",
+    "file": "1008-street-design.md",
+    "label": "Chapter 1008. Street design",
+    "name": "Street design",
+    "about": "Street access, classifications, private streets, traffic impact studies, grades and intersections",
+    "first": 1755,
+    "last": 1765,
+    "sections": 11
+   },
+   {
+    "key": "1009",
+    "file": "1009-street-signs-and-lights.md",
+    "label": "Chapter 1009. Street signs and lights",
+    "name": "Street signs and lights",
+    "about": "Street name signs, traffic signs, striping, decorative posts, street lights",
+    "first": 1767,
+    "last": 1771,
+    "sections": 5
+   },
+   {
+    "key": "1011",
+    "file": "1011-private-bridges-and-dams.md",
+    "label": "Chapter 1011. Private bridges and dams",
+    "name": "Private bridges and dams",
+    "about": "Private bridge and dam specifications, ownership, maintenance, damages, exemptions",
+    "first": 1772,
+    "last": 1778,
+    "sections": 7
+   },
+   {
+    "key": "1012",
+    "file": "1012-driveway-permits.md",
+    "label": "Chapter 1012. Driveway permits",
+    "name": "Driveway permits",
+    "about": "Driveway permits, design and installation standards, state road access, private access drives",
+    "first": 1780,
+    "last": 1788,
+    "sections": 9
+   },
+   {
+    "key": "1013",
+    "file": "1013-turn-lanes-and-entrances.md",
+    "label": "Chapter 1013. Turn lanes and entrances",
+    "name": "Turn lanes and entrances",
+    "about": "Deceleration and turn lanes, subdivision entrances, median breaks, multi-family driveways",
+    "first": 1789,
+    "last": 1794,
+    "sections": 6
+   },
+   {
+    "key": "1014",
+    "file": "1014-sidewalks-and-drainage.md",
+    "label": "Chapter 1014. Sidewalks and drainage",
+    "name": "Sidewalks and drainage",
+    "about": "Sidewalk requirements and locations, storm drainage",
+    "first": 1795,
+    "last": 1797,
+    "sections": 3
+   },
+   {
+    "key": "1016",
+    "file": "1016-water-sewer-and-hydrants.md",
+    "label": "Chapter 1016. Water, sewer and hydrants",
+    "name": "Water, sewer and hydrants",
+    "about": "Required utilities, water supply, fire hydrants, sanitary sewer disposal",
+    "first": 1799,
+    "last": 1802,
+    "sections": 4
+   },
+   {
+    "key": "1017",
+    "file": "1017-utilities-in-streets.md",
+    "label": "Chapter 1017. Utilities in streets",
+    "name": "Utilities in streets",
+    "about": "Utility locations in streets, pavement cuts, project construction overview",
+    "first": 1803,
+    "last": 1806,
+    "sections": 4
+   },
+   {
+    "key": "1018",
+    "file": "1018-construction-inspections.md",
+    "label": "Chapter 1018. Construction inspections",
+    "name": "Construction inspections",
+    "about": "Construction responsibility, phase inspections, as-built data, final inspection, site grading",
+    "first": 1807,
+    "last": 1811,
+    "sections": 5
+   },
+   {
+    "key": "1019",
+    "file": "1019-clearing-and-grading.md",
+    "label": "Chapter 1019. Clearing and grading",
+    "name": "Clearing and grading",
+    "about": "Start of clearing and grading activities, slope rules",
+    "first": 1812,
+    "last": 1813,
+    "sections": 2
+   },
+   {
+    "key": "1020",
+    "file": "1020-excavation-and-trenching.md",
+    "label": "Chapter 1020. Excavation and trenching",
+    "name": "Excavation and trenching",
+    "about": "Trench permits, OSHA safety rules, excavation certificates, inspections, violations",
+    "first": 1814,
+    "last": 1821,
+    "sections": 8
+   },
+   {
+    "key": "1021",
+    "file": "1021-utility-installation-in-roads.md",
+    "label": "Chapter 1021. Utility installation in roads",
+    "name": "Utility installation in roads",
+    "about": "Utility installation permits, relocation costs, roadway grading, slopes, asphalt construction",
+    "first": 1823,
+    "last": 1830,
+    "sections": 8
+   },
+   {
+    "key": "1022",
+    "file": "1022-building-permits.md",
+    "label": "Chapter 1022. Building permits",
+    "name": "Building permits",
+    "about": "Building permit requirement, site development, certificates of occupancy",
+    "first": 1832,
+    "last": 1838,
+    "sections": 4
+   },
+   {
+    "key": "1102",
+    "file": "1102-stormwater-and-erosion-control.md",
+    "label": "Chapter 1102. Stormwater and erosion control",
+    "name": "Stormwater and erosion control",
+    "about": "Stormwater management, owner responsibilities, erosion and sedimentation definitions, exemptions",
+    "first": 1839,
+    "last": 1843,
+    "sections": 5
+   },
+   {
+    "key": "1106",
+    "file": "1106-stormwater-and-erosion-control.md",
+    "label": "Chapter 1106. Stormwater and erosion control",
+    "name": "Stormwater and erosion control",
+    "about": "General stormwater provisions, minimum requirements, best management practices",
+    "first": 1844,
+    "last": 1845,
+    "sections": 2
+   },
+   {
+    "key": "1107",
+    "file": "1107-stormwater-and-erosion-control.md",
+    "label": "Chapter 1107. Stormwater and erosion control",
+    "name": "Stormwater and erosion control",
+    "about": "Erosion control applications, plan requirements, permits, inspection and enforcement",
+    "first": 1846,
+    "last": 1850,
+    "sections": 5
+   },
+   {
+    "key": "1109",
+    "file": "1109-erosion-enforcement.md",
+    "label": "Chapter 1109. Erosion enforcement",
+    "name": "Erosion enforcement",
+    "about": "Unpermitted land disturbance, stop-work orders, bond forfeiture, monetary penalties, certification",
+    "first": 1851,
+    "last": 1858,
+    "sections": 8
+   },
+   {
+    "key": "1114",
+    "file": "1114-stormwater-discharges.md",
+    "label": "Chapter 1114. Stormwater discharges",
+    "name": "Stormwater discharges",
+    "about": "Discharge prohibitions, construction discharges, property inspections, spill notification",
+    "first": 1860,
+    "last": 1863,
+    "sections": 4
+   },
+   {
+    "key": "1115",
+    "file": "1115-stormwater-discharges.md",
+    "label": "Chapter 1115. Stormwater discharges",
+    "name": "Stormwater discharges",
+    "about": "Stormwater system maintenance duties, easements, property access and inspection",
+    "first": 1864,
+    "last": 1867,
+    "sections": 4
+   },
+   {
+    "key": "1116",
+    "file": "1116-storm-drainage-design.md",
+    "label": "Chapter 1116. Storm drainage design",
+    "name": "Storm drainage design",
+    "about": "Stormwater permits and standards, drainage design, catch basins, maintenance responsibilities",
+    "first": 1868,
+    "last": 1880,
+    "sections": 13
+   },
+   {
+    "key": "1117",
+    "file": "1117-storm-drainage-design.md",
+    "label": "Chapter 1117. Storm drainage design",
+    "name": "Storm drainage design",
+    "about": "Drainage easements, roadway stormwater, catch basins, maintenance responsibilities, discharge management",
+    "first": 1881,
+    "last": 1895,
+    "sections": 11
+   },
+   {
+    "key": "1118",
+    "file": "1118-violations-and-lot-grading.md",
+    "label": "Chapter 1118. Violations and lot grading",
+    "name": "Violations and lot grading",
+    "about": "Stormwater violation notices, civil penalties, lot grading, driveways, drainage, groundwater",
+    "first": 1896,
+    "last": 1909,
+    "sections": 14
+   },
+   {
+    "key": "1128",
+    "file": "1128-flood-damage-prevention.md",
+    "label": "Chapter 1128. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood damage findings, objectives, and definitions of structures and floors",
+    "first": 1911,
+    "last": 1917,
+    "sections": 7
+   },
+   {
+    "key": "1130",
+    "file": "1130-flood-damage-prevention.md",
+    "label": "Chapter 1130. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Official flood data sources, liability disclaimer, flood development permits",
+    "first": 1918,
+    "last": 1920,
+    "sections": 3
+   },
+   {
+    "key": "1132",
+    "file": "1132-flood-damage-prevention.md",
+    "label": "Chapter 1132. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Planning director as flood administrator and related duties",
+    "first": 1921,
+    "last": 1922,
+    "sections": 2
+   },
+   {
+    "key": "1133",
+    "file": "1133-flood-damage-prevention.md",
+    "label": "Chapter 1133. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood construction standards, shallow flooding zones, subdivisions, critical facilities, variances",
+    "first": 1923,
+    "last": 1937,
+    "sections": 10
+   },
+   {
+    "key": "1203",
+    "file": "1203-development-approvals.md",
+    "label": "Chapter 1203. Development approvals",
+    "name": "Development approvals",
+    "about": "Zoning changes, major and minor subdivision approvals, multifamily and nonresidential projects",
+    "first": 1938,
+    "last": 1942,
+    "sections": 5
+   },
+   {
+    "key": "1204",
+    "file": "1204-development-approvals.md",
+    "label": "Chapter 1204. Development approvals",
+    "name": "Development approvals",
+    "about": "Application intake, responsible reviewers, zoning change applications and initiation",
+    "first": 1943,
+    "last": 1949,
+    "sections": 7
+   },
+   {
+    "key": "1206",
+    "file": "1206-zoning-change-applications.md",
+    "label": "Chapter 1206. Zoning change applications",
+    "name": "Zoning change applications",
+    "about": "Application contents, campaign contribution disclosure, impact analysis, concept plans",
+    "first": 1950,
+    "last": 1954,
+    "sections": 5
+   },
+   {
+    "key": "1207",
+    "file": "1207-zoning-change-decisions.md",
+    "label": "Chapter 1207. Zoning change decisions",
+    "name": "Zoning change decisions",
+    "about": "Standards for rezoning and special use approvals, board action",
+    "first": 1955,
+    "last": 1957,
+    "sections": 3
+   },
+   {
+    "key": "1208",
+    "file": "1208-zoning-change-decisions.md",
+    "label": "Chapter 1208. Zoning change decisions",
+    "name": "Zoning change decisions",
+    "about": "Planning department and commission roles, approval process, reapplication waiting periods, hearings",
+    "first": 1958,
+    "last": 1964,
+    "sections": 7
+   },
+   {
+    "key": "1209",
+    "file": "1209-zoning-change-decisions.md",
+    "label": "Chapter 1209. Zoning change decisions",
+    "name": "Zoning change decisions",
+    "about": "Public notice, hearing procedures, required attendance, conditional approvals",
+    "first": 1965,
+    "last": 1968,
+    "sections": 4
+   },
+   {
+    "key": "1210",
+    "file": "1210-zoning-change-decisions.md",
+    "label": "Chapter 1210. Zoning change decisions",
+    "name": "Zoning change decisions",
+    "about": "Requests to change conditions of conditional zoning approval",
+    "first": 1969,
+    "last": 1969,
+    "sections": 1
+   },
+   {
+    "key": "1211",
+    "file": "1211-zoning-change-decisions.md",
+    "label": "Chapter 1211. Zoning change decisions",
+    "name": "Zoning change decisions",
+    "about": "Withdrawing, tabling or deferring zoning requests, reconsideration",
+    "first": 1970,
+    "last": 1972,
+    "sections": 3
+   },
+   {
+    "key": "1213",
+    "file": "1213-development-approvals.md",
+    "label": "Chapter 1213. Development approvals",
+    "name": "Development approvals",
+    "about": "Regional review thresholds, DRI review, permit suspension during zoning changes",
+    "first": 1973,
+    "last": 1978,
+    "sections": 6
+   },
+   {
+    "key": "1216",
+    "file": "1216-preliminary-plats-and-site-plans.md",
+    "label": "Chapter 1216. Preliminary plats and site plans",
+    "name": "Preliminary plats and site plans",
+    "about": "Preliminary plat and site plan approval, certifications, expiration, planned unit developments",
+    "first": 1980,
+    "last": 1992,
+    "sections": 13
+   },
+   {
+    "key": "1217",
+    "file": "1217-planned-unit-developments.md",
+    "label": "Chapter 1217. Planned unit developments",
+    "name": "Planned unit developments",
+    "about": "PUD plan administration, conformity to approved plans, site plans and plats",
+    "first": 1993,
+    "last": 1994,
+    "sections": 2
+   },
+   {
+    "key": "1218",
+    "file": "1218-development-approvals.md",
+    "label": "Chapter 1218. Development approvals",
+    "name": "Development approvals",
+    "about": "Concept plans, impact analyses, site plans, subdivision plats, general requirements",
+    "first": 1995,
+    "last": 1998,
+    "sections": 4
+   },
+   {
+    "key": "1220",
+    "file": "1220-development-permits.md",
+    "label": "Chapter 1220. Development permits",
+    "name": "Development permits",
+    "about": "Development permit approval, issuance, expiration and floodplain requirements",
+    "first": 2000,
+    "last": 2005,
+    "sections": 6
+   },
+   {
+    "key": "1221",
+    "file": "1221-construction-plan-requirements.md",
+    "label": "Chapter 1221. Construction plan requirements",
+    "name": "Construction plan requirements",
+    "about": "Erosion, grading, stormwater, street, utility, septic and lighting plans",
+    "first": 2007,
+    "last": 2015,
+    "sections": 9
+   },
+   {
+    "key": "1222",
+    "file": "1222-driveway-permits.md",
+    "label": "Chapter 1222. Driveway permits",
+    "name": "Driveway permits",
+    "about": "When driveway permits are required, and when they expire",
+    "first": 2017,
+    "last": 2018,
+    "sections": 2
+   },
+   {
+    "key": "1223",
+    "file": "1223-aquifer-protection-permits.md",
+    "label": "Chapter 1223. Aquifer protection permits",
+    "name": "Aquifer protection permits",
+    "about": "Aquifer protection site plans, exemptions, filing fee, review procedures, permit duration",
+    "first": 2020,
+    "last": 2026,
+    "sections": 7
+   },
+   {
+    "key": "1224",
+    "file": "1224-wetlands-protection-permits.md",
+    "label": "Chapter 1224. Wetlands protection permits",
+    "name": "Wetlands protection permits",
+    "about": "Wetlands protection site plans, review procedures, permit duration",
+    "first": 2028,
+    "last": 2033,
+    "sections": 5
+   },
+   {
+    "key": "1225",
+    "file": "1225-building-permits.md",
+    "label": "Chapter 1225. Building permits",
+    "name": "Building permits",
+    "about": "Building permit procedures, construction progress, occupancy certificates, sign permits",
+    "first": 2035,
+    "last": 2039,
+    "sections": 5
+   },
+   {
+    "key": "1227",
+    "file": "1227-building-moving-permits.md",
+    "label": "Chapter 1227. Building moving permits",
+    "name": "Building moving permits",
+    "about": "Moving permits, limits on moves, inspections, bonds, public safety requirements",
+    "first": 2041,
+    "last": 2046,
+    "sections": 6
+   },
+   {
+    "key": "1228",
+    "file": "1228.md",
+    "label": "Chapter 1228",
+    "name": "",
+    "about": "License application, investigation, denial, suspension, revocation and hearings, nonuse forfeiture",
+    "first": 2047,
+    "last": 2055,
+    "sections": 9
+   },
+   {
+    "key": "1229",
+    "file": "1229-final-subdivision-plats.md",
+    "label": "Chapter 1229. Final subdivision plats",
+    "name": "Final subdivision plats",
+    "about": "Final plat applications, sureties, review, contents, digital submissions, certificates",
+    "first": 2056,
+    "last": 2063,
+    "sections": 8
+   },
+   {
+    "key": "1232",
+    "file": "1232-final-subdivision-plats.md",
+    "label": "Chapter 1232. Final subdivision plats",
+    "name": "Final subdivision plats",
+    "about": "Plat certificates, health and water certifications, dedications, private street and agricultural notices",
+    "first": 2064,
+    "last": 2074,
+    "sections": 11
+   },
+   {
+    "key": "1234",
+    "file": "1234-field-changes.md",
+    "label": "Chapter 1234. Field changes",
+    "name": "Field changes",
+    "about": "Authority and process for approving field changes, emergency change requests",
+    "first": 2076,
+    "last": 2078,
+    "sections": 3
+   },
+   {
+    "key": "1235",
+    "file": "1235-appeals-and-variances.md",
+    "label": "Chapter 1235. Appeals and variances",
+    "name": "Appeals and variances",
+    "about": "Appeal types, board duties, procedures, costs and assessments, street light provisions",
+    "first": 2080,
+    "last": 2092,
+    "sections": 11
+   },
+   {
+    "key": "1303",
+    "file": "1303-zoning-variances.md",
+    "label": "Chapter 1303. Zoning variances",
+    "name": "Zoning variances",
+    "about": "Special exception variance standards, limits and refiling restrictions",
+    "first": 2093,
+    "last": 2099,
+    "sections": 6
+   },
+   {
+    "key": "1304",
+    "file": "1304-zoning-variances.md",
+    "label": "Chapter 1304. Zoning variances",
+    "name": "Zoning variances",
+    "about": "Hardship variance standards, approval limits, refiling restrictions",
+    "first": 2100,
+    "last": 2104,
+    "sections": 5
+   },
+   {
+    "key": "1305",
+    "file": "1305-flood-variances.md",
+    "label": "Chapter 1305. Flood variances",
+    "name": "Flood variances",
+    "about": "Flood damage variance standards, approval limits and conditions",
+    "first": 2106,
+    "last": 2109,
+    "sections": 4
+   },
+   {
+    "key": "1306",
+    "file": "1306-administrative-appeals.md",
+    "label": "Chapter 1306. Administrative appeals",
+    "name": "Administrative appeals",
+    "about": "Starting administrative appeals, suspending legal proceedings, board decisions",
+    "first": 2112,
+    "last": 2115,
+    "sections": 4
+   },
+   {
+    "key": "1307",
+    "file": "1307-administrative-appeals.md",
+    "label": "Chapter 1307. Administrative appeals",
+    "name": "Administrative appeals",
+    "about": "Appeal hearings before commissioners, public notice, withdrawal, attendance rules",
+    "first": 2116,
+    "last": 2120,
+    "sections": 5
+   },
+   {
+    "key": "1308",
+    "file": "1308-administrative-appeals.md",
+    "label": "Chapter 1308. Administrative appeals",
+    "name": "Administrative appeals",
+    "about": "Written appeal decisions, conditional approvals, final decisions, permit suspensions",
+    "first": 2122,
+    "last": 2131,
+    "sections": 6
+   },
+   {
+    "key": "1402",
+    "file": "1402-text-amendments.md",
+    "label": "Chapter 1402. Text amendments",
+    "name": "Text amendments",
+    "about": "Who reviews text amendments, schedules and fees, initiation and process",
+    "first": 2132,
+    "last": 2142,
+    "sections": 11
+   },
+   {
+    "key": "1406",
+    "file": "1406-text-amendments.md",
+    "label": "Chapter 1406. Text amendments",
+    "name": "Text amendments",
+    "about": "Public notice, hearings, decision standards, and effect of text amendments",
+    "first": 2143,
+    "last": 2148,
+    "sections": 6
+   },
+   {
+    "key": "1410",
+    "file": "1410-code-enforcement.md",
+    "label": "Chapter 1410. Code enforcement",
+    "name": "Code enforcement",
+    "about": "Enforcement of land development and land use rules, illegal sign removal, penalties",
+    "first": 2149,
+    "last": 2153,
+    "sections": 5
+   },
+   {
+    "key": "1411",
+    "file": "1411-code-enforcement.md",
+    "label": "Chapter 1411. Code enforcement",
+    "name": "Code enforcement",
+    "about": "Illegal subdivisions and structures, vegetation restoration, citations, penalties, liability",
+    "first": 2154,
+    "last": 2165,
+    "sections": 10
+   },
+   {
+    "key": "1502",
+    "file": "1502-definitions-1.md",
+    "label": "Chapter 1502. Definitions (part 1 of 2)",
+    "name": "Definitions",
+    "about": "Interpretation rules and definitions of terms from B through L",
+    "part": 1,
+    "parts": 2,
+    "first": 2166,
+    "last": 2177,
+    "sections": 12
+   },
+   {
+    "key": "1502",
+    "file": "1502-definitions-2.md",
+    "label": "Chapter 1502. Definitions (part 2 of 2)",
+    "name": "Definitions",
+    "about": "Definitions of terms from N through Z",
+    "part": 2,
+    "parts": 2,
+    "first": 2178,
+    "last": 2185,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set trash out on collection day, not before noon the day before, and clear of passage. Move containers back to storage after pickup. Open containers and untied plastic bags are not permitted.",
+    "sections": [
+     680
+    ],
+    "cites": [
+     {
+      "n": 680,
+      "name": "§ 54-93",
+      "file": "000-front-matter-7.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that disturbs neighbors is prohibited. Sound plainly audible 300 feet away counts as a violation from 10 p.m. to 7 a.m. weekdays and 11 p.m. to 7 a.m. weekends.",
+    "sections": [
+     430
+    ],
+    "cites": [
+     {
+      "n": 430,
+      "name": "§ 38-12",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to five hens per lot under one acre, or up to five per acre on larger lots. Keep them in a coop in the rear yard. No roosters or other fowl, and no selling chickens or manure.",
+    "sections": [
+     1210
+    ],
+    "cites": [
+     {
+      "n": 1210,
+      "name": "§ 316",
+      "file": "313-animals-and-agritourism.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential (R) districts, fences and walls may not exceed 8 feet in side or rear yards, or 4 feet in a required front yard.",
+    "sections": [
+     1435
+    ],
+    "cites": [
+     {
+      "n": 1435,
+      "name": "§ 412.02",
+      "file": "412-building-height-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Most county violations: fine up to $1,000, up to 180 days in jail or county work, or both. Each continuing day is a separate offense. Building code: $250 minimum first fine.",
+    "sections": [
+     85,
+     365
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 1-19",
+      "file": "000-front-matter-1.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 22-75",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals of under 30 days are banned in all zones except where Article 2 allows. Each needs an annual license. Except in AG zones, a unit may be rented once per 30-day period.",
+    "sections": [
+     1373,
+     2181
+    ],
+    "cites": [
+     {
+      "n": 1373,
+      "name": "§ 352",
+      "file": "351-guest-houses-and-rentals.md"
+     },
+     {
+      "n": 2181,
+      "name": "R",
+      "file": "1502-definitions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard and garage sales are allowed in agricultural and residential zones, up to three days each and four times per calendar year. Selling other people's merchandise is a violation.",
+    "sections": [
+     1328
+    ],
+    "cites": [
+     {
+      "n": 1328,
+      "name": "§ 340.07",
+      "file": "340-temporary-uses-and-events.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home offices are allowed by right, up to 500 square feet or 25 percent of the home. Home businesses need Special Use approval in R-1, R-2, R-3 and M-H, capped at 700 square feet.",
+    "sections": [
+     1363,
+     1364
+    ],
+    "cites": [
+     {
+      "n": 1363,
+      "name": "§ 350.02",
+      "file": "350-home-occupations.md"
+     },
+     {
+      "n": 1364,
+      "name": "§ 350.03",
+      "file": "350-home-occupations.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit from the Planning Director is required before any building or structure is erected, moved, added to, or structurally altered. Permits must follow the Development Code.",
+    "sections": [
+     2035
+    ],
+    "cites": [
+     {
+      "n": 2035,
+      "name": "§ 1225.01",
+      "file": "1225-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a solicitation permit from the sheriff. Applicants must be 18, a U.S. citizen or legal alien, and apply 15 to 60 days before the activity.",
+    "sections": [
+     492,
+     490
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "§ 38-144",
+      "file": "000-front-matter-5.md"
+     },
+     {
+      "n": 490,
+      "name": "§ 38-142",
+      "file": "000-front-matter-5.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners get notice of a dangerous or vicious classification and seven days to request a hearing. Off property, a dangerous dog needs a leash of six feet or less or a locked crate.",
+    "sections": [
+     254,
+     261
+    ],
+    "cites": [
+     {
+      "n": 254,
+      "name": "§ 10-63",
+      "file": "000-front-matter-3.md"
+     },
+     {
+      "n": 261,
+      "name": "§ 10-69",
+      "file": "000-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Owners must keep domestic animals and livestock from running at large.",
+    "sections": [
+     266
+    ],
+    "cites": [
+     {
+      "n": 266,
+      "name": "§ 10-92",
+      "file": "000-front-matter-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached garages must sit 200 feet from the street or in the rear or side yard. In R-3 and M-H, storage sheds max 1,000 square feet; metal ones over 500 need Special Use approval.",
+    "sections": [
+     1359,
+     1358
+    ],
+    "cites": [
+     {
+      "n": 1359,
+      "name": "§ 348",
+      "file": "347-accessory-uses-and-home-businesses.md"
+     },
+     {
+      "n": 1358,
+      "name": "§ 347.03",
+      "file": "347-accessory-uses-and-home-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Cars not in operating condition must be parked in the rear yard, a garage or a carport, not between the house and the street. Auto parts go in a garage or storage building.",
+    "sections": [
+     1359,
+     1105
+    ],
+    "cites": [
+     {
+      "n": 1359,
+      "name": "§ 348",
+      "file": "347-accessory-uses-and-home-businesses.md"
+     },
+     {
+      "n": 1105,
+      "name": "Dwelling, garden apartment",
+      "file": "107-nonconforming-development.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "A curfew applies only during a declared emergency. The chairperson sets the hours and areas, and essential workers and residents restoring their own property are exempt.",
+    "sections": [
+     336
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 18-8",
+      "file": "000-front-matter-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Official Zoning Map, which sets each lot's district and is adopted by reference: § 204.",
+   "State building and fire codes for existing buildings, adopted by reference: § 22-72.",
+   "State Board of Health environmental rules, adopted by reference: § 26-1.",
+   "Georgia DOT road construction standards for county streets, adopted by reference: § 1008.05."
+  ],
+  "topics": {
+   "pets-and-animals": 63,
+   "yards-and-weeds": 28,
+   "fences": 5,
+   "noise": 17,
+   "trash-and-burning": 47,
+   "parking-and-vehicles": 61,
+   "traffic": 61,
+   "streets-and-sidewalks": 172,
+   "building-and-permits": 197,
+   "zoning": 628,
+   "housing-and-rentals": 64,
+   "nuisances": 32,
+   "home-business": 14,
+   "business-licenses": 139,
+   "alcohol-and-tobacco": 16,
+   "fire-and-fireworks": 28,
+   "signs": 80,
+   "utilities": 447,
+   "taxes-and-fees": 91,
+   "parks-and-public-property": 28,
+   "public-offenses": 48,
+   "health": 98,
+   "emergencies": 65,
+   "enforcement": 178,
+   "government": 231
+  }
+ }
+}

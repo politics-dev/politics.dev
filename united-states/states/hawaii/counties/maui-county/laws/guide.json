@@ -1,0 +1,1109 @@
+{
+ "us-hi-maui-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 3005,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Foreword, how to use the code, title page, statutory references",
+    "first": 75,
+    "last": 94,
+    "sections": 4
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, citation, repeals, definitions, severability, rules and regulations",
+    "first": 108,
+    "last": 153,
+    "sections": 39
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-departments-1.md",
+    "label": "Title 2. County government and departments (part 1 of 3)",
+    "name": "County government and departments",
+    "about": "Council structure, departments, planning director, planning commission, advisory committees, transportation costs",
+    "part": 1,
+    "parts": 3,
+    "first": 156,
+    "last": 333,
+    "sections": 139
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-departments-2.md",
+    "label": "Title 2. County government and departments (part 2 of 3)",
+    "name": "County government and departments",
+    "about": "Contracts, claims, insurance, financial disclosures, salaries, personal property sales",
+    "part": 2,
+    "parts": 3,
+    "first": 335,
+    "last": 412,
+    "sections": 67
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-and-departments-3.md",
+    "label": "Title 2. County government and departments (part 3 of 3)",
+    "name": "County government and departments",
+    "about": "Workforce housing credits, fast-track permits, civil fines, fee waivers, annual reports",
+    "part": 3,
+    "parts": 3,
+    "first": 419,
+    "last": 505,
+    "sections": 78
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-finance-and-grants-1.md",
+    "label": "Title 3. Taxes, finance and grants (part 1 of 6)",
+    "name": "Taxes, finance and grants",
+    "about": "Investment policy, travel purchases, claims settlements, grant and loan funds, bids, leases",
+    "part": 1,
+    "parts": 6,
+    "first": 508,
+    "last": 657,
+    "sections": 121
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-finance-and-grants-2.md",
+    "label": "Title 3. Taxes, finance and grants (part 2 of 6)",
+    "name": "Taxes, finance and grants",
+    "about": "Real property tax administration, tax liens, tax deeds, classification, refunds, collections",
+    "part": 2,
+    "parts": 6,
+    "first": 659,
+    "last": 755,
+    "sections": 87
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-finance-and-grants-3.md",
+    "label": "Title 3. Taxes, finance and grants (part 3 of 6)",
+    "name": "Taxes, finance and grants",
+    "about": "Tax exemptions for dedicated land, homes, nonprofits, child care, veterans, kuleana land",
+    "part": 3,
+    "parts": 6,
+    "first": 756,
+    "last": 811,
+    "sections": 53
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-finance-and-grants-4.md",
+    "label": "Title 3. Taxes, finance and grants (part 4 of 6)",
+    "name": "Taxes, finance and grants",
+    "about": "Tax rate tiers, circuit breaker credit, deferred tax, minimum tax, special assessments",
+    "part": 4,
+    "parts": 6,
+    "first": 812,
+    "last": 946,
+    "sections": 112
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-finance-and-grants-5.md",
+    "label": "Title 3. Taxes, finance and grants (part 5 of 6)",
+    "name": "Taxes, finance and grants",
+    "about": "Special improvement districts, special taxes, bond ordinances, debt limits, enterprise zones",
+    "part": 5,
+    "parts": 6,
+    "first": 954,
+    "last": 1034,
+    "sections": 79
+   },
+   {
+    "key": "3",
+    "file": "03-taxes-finance-and-grants-6.md",
+    "label": "Title 3. Taxes, finance and grants (part 6 of 6)",
+    "name": "Taxes, finance and grants",
+    "about": "Enterprise zones, county incentives, revolving fund, surcharge, Hawaiian home lands funds",
+    "part": 6,
+    "parts": 6,
+    "first": 1036,
+    "last": 1098,
+    "sections": 50
+   },
+   {
+    "key": "5",
+    "file": "05-taxi-and-bicycle-tour-permits.md",
+    "label": "Title 5. Taxi and bicycle tour permits",
+    "name": "Taxi and bicycle tour permits",
+    "about": "Taxi licenses, taxi meters, fares, bicycle tour permits, penalties, appeals",
+    "first": 1102,
+    "last": 1188,
+    "sections": 78
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control-and-licensing.md",
+    "label": "Title 6. Animal control and licensing",
+    "name": "Animal control and licensing",
+    "about": "Animal rules, impoundment, dangerous dog appeals, animal licensing, pound, fences, redemption",
+    "first": 1191,
+    "last": 1238,
+    "sections": 41
+   },
+   {
+    "key": "8",
+    "file": "08-solid-waste-and-alarm-systems.md",
+    "label": "Title 8. Solid waste and alarm systems",
+    "name": "Solid waste and alarm systems",
+    "about": "Disposal permits, collection rules, prohibitions, penalties, alarm registration, suspension of response",
+    "first": 1242,
+    "last": 1326,
+    "sections": 73
+   },
+   {
+    "key": "9",
+    "file": "09-public-nuisances-and-noise.md",
+    "label": "Title 9. Public nuisances and noise",
+    "name": "Public nuisances and noise",
+    "about": "Air and replica guns, auto graveyards, property upkeep, prohibited noise, penalties",
+    "first": 1329,
+    "last": 1385,
+    "sections": 49
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-parking-and-vehicles-1.md",
+    "label": "Title 10. Traffic, parking and vehicles (part 1 of 4)",
+    "name": "Traffic, parking and vehicles",
+    "about": "Traffic authority, school zones, vehicle lighting, brakes, safety glass, mirrors, equipment",
+    "part": 1,
+    "parts": 4,
+    "first": 1392,
+    "last": 1473,
+    "sections": 78
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-parking-and-vehicles-2.md",
+    "label": "Title 10. Traffic, parking and vehicles (part 2 of 4)",
+    "name": "Traffic, parking and vehicles",
+    "about": "Driving rules, passing, following distance, turns, U-turns, speed limits, stop signs",
+    "part": 2,
+    "parts": 4,
+    "first": 1476,
+    "last": 1546,
+    "sections": 65
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-parking-and-vehicles-3.md",
+    "label": "Title 10. Traffic, parking and vehicles (part 3 of 4)",
+    "name": "Traffic, parking and vehicles",
+    "about": "Parking rules, tow-away zones, funeral processions, backing, motorcycles, crosswalks",
+    "part": 3,
+    "parts": 4,
+    "first": 1548,
+    "last": 1615,
+    "sections": 57
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-parking-and-vehicles-4.md",
+    "label": "Title 10. Traffic, parking and vehicles (part 4 of 4)",
+    "name": "Traffic, parking and vehicles",
+    "about": "Special moving permits, bus loads, trailers, paid parking zones, parking permits, parking fees",
+    "part": 4,
+    "parts": 4,
+    "first": 1617,
+    "last": 1675,
+    "sections": 49
+   },
+   {
+    "key": "11",
+    "file": "11-public-bus-system.md",
+    "label": "Title 11. Public bus system",
+    "name": "Public bus system",
+    "about": "County bus system, fares, advertising, bus passes, paratransit card, bus stops",
+    "first": 1678,
+    "last": 1718,
+    "sections": 33
+   },
+   {
+    "key": "12",
+    "file": "12-streets-trees-and-signs-1.md",
+    "label": "Title 12. Streets, trees and signs (part 1 of 2)",
+    "name": "Streets, trees and signs",
+    "about": "Parking area trees, road naming, performance bonds, permits, variances, violations",
+    "part": 1,
+    "parts": 2,
+    "first": 1722,
+    "last": 1835,
+    "sections": 100
+   },
+   {
+    "key": "12",
+    "file": "12-streets-trees-and-signs-2.md",
+    "label": "Title 12. Streets, trees and signs (part 2 of 2)",
+    "name": "Streets, trees and signs",
+    "about": "Sign regulation, surface maintenance criteria, minor encroachments, recycled glass use",
+    "part": 2,
+    "parts": 2,
+    "first": 1838,
+    "last": 1883,
+    "sections": 31
+   },
+   {
+    "key": "13",
+    "file": "13-parks-and-recreation.md",
+    "label": "Title 13. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Camping permits and fees, curfews, park concessions, plot assignments, penalties",
+    "first": 1884,
+    "last": 1922,
+    "sections": 31
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-improvements-1.md",
+    "label": "Title 14. Water, sewer and improvements (part 1 of 6)",
+    "name": "Water, sewer and improvements",
+    "about": "Water service rates, domestic demand, water mains, fire protection, leak detection, shortages",
+    "part": 1,
+    "parts": 6,
+    "first": 1927,
+    "last": 2016,
+    "sections": 77
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-improvements-2.md",
+    "label": "Title 14. Water, sewer and improvements (part 2 of 6)",
+    "name": "Water, sewer and improvements",
+    "about": "Wastewater discharge permits, industrial pretreatment, grease haulers, violations, sampling",
+    "part": 2,
+    "parts": 6,
+    "first": 2018,
+    "last": 2069,
+    "sections": 50
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-improvements-3.md",
+    "label": "Title 14. Water, sewer and improvements (part 3 of 6)",
+    "name": "Water, sewer and improvements",
+    "about": "Wastewater inspections, service charges, emergency suspensions, criminal prosecution, credits",
+    "part": 3,
+    "parts": 6,
+    "first": 2070,
+    "last": 2176,
+    "sections": 96
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-improvements-4.md",
+    "label": "Title 14. Water, sewer and improvements (part 4 of 6)",
+    "name": "Water, sewer and improvements",
+    "about": "Sewer improvement districts, assessment liens, bonds, petitions, hearings, installments",
+    "part": 4,
+    "parts": 6,
+    "first": 2178,
+    "last": 2286,
+    "sections": 102
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-improvements-5.md",
+    "label": "Title 14. Water, sewer and improvements (part 5 of 6)",
+    "name": "Water, sewer and improvements",
+    "about": "Improvement district bonds, reassessments, collection, hearings, liens",
+    "part": 5,
+    "parts": 6,
+    "first": 2288,
+    "last": 2366,
+    "sections": 72
+   },
+   {
+    "key": "14",
+    "file": "14-water-sewer-and-improvements-6.md",
+    "label": "Title 14. Water, sewer and improvements (part 6 of 6)",
+    "name": "Water, sewer and improvements",
+    "about": "Impact fees, Hana roadway fund, transportation plans, hearings, appeals, fee refunds",
+    "part": 6,
+    "parts": 6,
+    "first": 2368,
+    "last": 2436,
+    "sections": 62
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-signs-1.md",
+    "label": "Title 16. Building codes and signs (part 1 of 2)",
+    "name": "Building codes and signs",
+    "about": "Building and fire code amendments, residential code, safe rooms, signs, appeals",
+    "part": 1,
+    "parts": 2,
+    "first": 2443,
+    "last": 2469,
+    "sections": 23
+   },
+   {
+    "key": "16",
+    "file": "16-building-codes-and-signs-2.md",
+    "label": "Title 16. Building codes and signs (part 2 of 2)",
+    "name": "Building codes and signs",
+    "about": "Sign regulations, sign sizes, prohibited signs, variances, energy code amendments",
+    "part": 2,
+    "parts": 2,
+    "first": 2471,
+    "last": 2528,
+    "sections": 49
+   },
+   {
+    "key": "103",
+    "file": "103-building-code-administration.md",
+    "label": "Title 103. Building code administration",
+    "name": "Building code administration",
+    "about": "General provisions, liability, permits, licensing, right of entry",
+    "first": 2529,
+    "last": 2533,
+    "sections": 5
+   },
+   {
+    "key": "104",
+    "file": "104-building-permits.md",
+    "label": "Title 104. Building permits",
+    "name": "Building permits",
+    "about": "Permits required, exempt work, applications, construction documents, time limits",
+    "first": 2534,
+    "last": 2539,
+    "sections": 6
+   },
+   {
+    "key": "105",
+    "file": "105-plumbing-code-and-inspections.md",
+    "label": "Title 105. Plumbing code and inspections",
+    "name": "Plumbing code and inspections",
+    "about": "Uniform Plumbing Code amendments, other inspections, deleted sections",
+    "first": 2540,
+    "last": 2548,
+    "sections": 9
+   },
+   {
+    "key": "b16",
+    "file": "b16-building-code-amendments.md",
+    "label": "Title 16 (second numbering). Building code amendments",
+    "name": "Building code amendments",
+    "about": "Amended sections, building official duties, permits, fees, temporary structures",
+    "first": 2549,
+    "last": 2582,
+    "sections": 31
+   },
+   {
+    "key": "b111",
+    "file": "b111-certificates-of-occupancy.md",
+    "label": "Title 111 (second numbering). Certificates of occupancy",
+    "name": "Certificates of occupancy",
+    "about": "Change of occupancy, certificates issued, temporary occupancy, revocation, violations",
+    "first": 2583,
+    "last": 2588,
+    "sections": 6
+   },
+   {
+    "key": "b112",
+    "file": "b112-variances-and-appeals.md",
+    "label": "Title 112 (second numbering). Variances and appeals",
+    "name": "Variances and appeals",
+    "about": "Board of variances and appeals, variance and appeal decisions",
+    "first": 2589,
+    "last": 2590,
+    "sections": 2
+   },
+   {
+    "key": "b113",
+    "file": "b113-violations-and-penalties.md",
+    "label": "Title 113 (second numbering). Violations and penalties",
+    "name": "Violations and penalties",
+    "about": "Unlawful acts, violation penalties",
+    "first": 2591,
+    "last": 2592,
+    "sections": 2
+   },
+   {
+    "key": "b114",
+    "file": "b114.md",
+    "label": "Title 114 (second numbering)",
+    "name": "",
+    "about": "Authority, work done contrary to code provisions",
+    "first": 2593,
+    "last": 2593,
+    "sections": 1
+   },
+   {
+    "key": "b115",
+    "file": "b115-unsafe-buildings.md",
+    "label": "Title 115 (second numbering). Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Notice to owner, posting signs, unsafe or dilapidated structures",
+    "first": 2594,
+    "last": 2597,
+    "sections": 4
+   },
+   {
+    "key": "c16",
+    "file": "c16-hale-h-l-wai-structures.md",
+    "label": "Title 16 (third numbering). Hale hālāwai structures",
+    "name": "Hale hālāwai structures",
+    "about": "Hale hālāwai design, thatched ends, size and location, fire protection, framing",
+    "first": 2598,
+    "last": 2614,
+    "sections": 13
+   },
+   {
+    "key": "c429",
+    "file": "c429-alternative-construction-standards.md",
+    "label": "Title 429 (third numbering). Alternative construction standards",
+    "name": "Alternative construction standards",
+    "about": "Impact-resistant walls, structural integrity, ventilation, special inspection",
+    "first": 2615,
+    "last": 2622,
+    "sections": 8
+   },
+   {
+    "key": "c430",
+    "file": "c430-roof-construction-standards.md",
+    "label": "Title 430 (third numbering). Roof construction standards",
+    "name": "Roof construction standards",
+    "about": "Roofs, roof openings, high-wind roof coverings, accessibility",
+    "first": 2623,
+    "last": 2625,
+    "sections": 2
+   },
+   {
+    "key": "d16",
+    "file": "d16-wind-and-flood-rules.md",
+    "label": "Title 16 (numbering 4). Wind and flood rules",
+    "name": "Wind and flood rules",
+    "about": "Wind resistance inspections, foundations, a fund, flood hazard areas, variances",
+    "first": 2626,
+    "last": 2666,
+    "sections": 39
+   },
+   {
+    "key": "d18",
+    "file": "d18-subdivision-rules-1.md",
+    "label": "Title 18 (numbering 4). Subdivision rules (part 1 of 2)",
+    "name": "Subdivision rules",
+    "about": "Definitions, final and preliminary plats, street classes, lot suitability, monuments",
+    "part": 1,
+    "parts": 2,
+    "first": 2670,
+    "last": 2783,
+    "sections": 110
+   },
+   {
+    "key": "d18",
+    "file": "d18-subdivision-rules-2.md",
+    "label": "Title 18 (numbering 4). Subdivision rules (part 2 of 2)",
+    "name": "Subdivision rules",
+    "about": "Water, sewer, streets, sidewalks, stormwater, inspections, fees, occupancy",
+    "part": 2,
+    "parts": 2,
+    "first": 2785,
+    "last": 2840,
+    "sections": 45
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-1.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 1 of 10)",
+    "name": "Zoning code",
+    "about": "Zoning districts, permitted uses, height, lot width, accessory uses, maps",
+    "part": 1,
+    "parts": 10,
+    "first": 2850,
+    "last": 2918,
+    "sections": 55
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-2.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 2 of 10)",
+    "name": "Zoning code",
+    "about": "Purpose, restrictions, special uses, district standards, agricultural retail structures, kitchenettes",
+    "part": 2,
+    "parts": 10,
+    "first": 2921,
+    "last": 3026,
+    "sections": 84
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-3.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 3 of 10)",
+    "name": "Zoning code",
+    "about": "Purpose, accessory structures, setbacks, environmental controls, parking, time sharing plans",
+    "part": 3,
+    "parts": 10,
+    "first": 3028,
+    "last": 3090,
+    "sections": 53
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-4.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 4 of 10)",
+    "name": "Zoning code",
+    "about": "WRA districts, building height, yards, parking, urban design, permit expiration",
+    "part": 4,
+    "parts": 10,
+    "first": 3092,
+    "last": 3121,
+    "sections": 29
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-5.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 5 of 10)",
+    "name": "Zoning code",
+    "about": "Historic districts, wellhead protection zones, variances, prohibited uses, yards",
+    "part": 5,
+    "parts": 10,
+    "first": 3123,
+    "last": 3204,
+    "sections": 71
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-6.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 6 of 10)",
+    "name": "Zoning code",
+    "about": "Planned development districts, permit revocation, enforcement, special use standards",
+    "part": 6,
+    "parts": 10,
+    "first": 3206,
+    "last": 3278,
+    "sections": 63
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-7.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 7 of 10)",
+    "name": "Zoning code",
+    "about": "Planned development districts (PD-K, PD-WK), hotel limits, permit application",
+    "part": 7,
+    "parts": 10,
+    "first": 3280,
+    "last": 3352,
+    "sections": 64
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-8.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 8 of 10)",
+    "name": "Zoning code",
+    "about": "Agricultural and planned districts, environment, energy, design, signs, residential",
+    "part": 8,
+    "parts": 10,
+    "first": 3354,
+    "last": 3407,
+    "sections": 46
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-9.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 9 of 10)",
+    "name": "Zoning code",
+    "about": "Controlling plan, unit limits, lot types, parking, subdivision review, amendments",
+    "part": 9,
+    "parts": 10,
+    "first": 3409,
+    "last": 3489,
+    "sections": 60
+   },
+   {
+    "key": "d19",
+    "file": "d19-zoning-code-10.md",
+    "label": "Title 19 (numbering 4). Zoning code (part 10 of 10)",
+    "name": "Zoning code",
+    "about": "Council and board authority, appeals, variances, criminal and administrative enforcement",
+    "part": 10,
+    "parts": 10,
+    "first": 3491,
+    "last": 3499,
+    "sections": 8
+   },
+   {
+    "key": "d20",
+    "file": "d20-environmental-protection-1.md",
+    "label": "Title 20 (numbering 4). Environmental protection (part 1 of 2)",
+    "name": "Environmental protection",
+    "about": "Grading and grubbing permits, wastewater connections, abandoned vehicles, litter removal",
+    "part": 1,
+    "parts": 2,
+    "first": 3503,
+    "last": 3568,
+    "sections": 61
+   },
+   {
+    "key": "d20",
+    "file": "d20-environmental-protection-2.md",
+    "label": "Title 20 (numbering 4). Environmental protection (part 2 of 2)",
+    "name": "Environmental protection",
+    "about": "Reclaimed water rules, sand mining moratorium, penalties, climate action plan",
+    "part": 2,
+    "parts": 2,
+    "first": 3570,
+    "last": 3651,
+    "sections": 67
+   },
+   {
+    "key": "d22",
+    "file": "d22-agricultural-park-leases.md",
+    "label": "Title 22 (numbering 4). Agricultural park leases",
+    "name": "Agricultural park leases",
+    "about": "Kula agricultural park lot leases, applicant scoring and selection, conditions, severability",
+    "first": 3655,
+    "last": 3681,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens may not be kept in or within 20 feet of any dwelling (R326). The zoning code defines small-scale keeping of chickens for home use, including in agricultural and rural districts.",
+    "sections": [
+     2462,
+     2864
+    ],
+    "cites": [
+     {
+      "n": 2462,
+      "name": "Hawaii residential safe room",
+      "file": "16-building-codes-and-signs-1.md"
+     },
+     {
+      "n": 2864,
+      "name": "Two-story building - Underground Parking Area",
+      "file": "d19-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months must be licensed, applied for within 30 days of getting them, renewed every two years, with the tag worn on the collar. Dogs must be kept within lawful fences with gates secured.",
+    "sections": [
+     1200,
+     1220
+    ],
+    "cites": [
+     {
+      "n": 1200,
+      "name": "§ 6.04.020",
+      "file": "06-animal-control-and-licensing.md"
+     },
+     {
+      "n": 1220,
+      "name": "§ 6.08.020",
+      "file": "06-animal-control-and-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An enforcement or animal control officer with probable cause may designate a dog dangerous if it attacked a person causing bodily injury, among other acts. Owners may appeal to the dangerous dog board.",
+    "sections": [
+     1204,
+     1210
+    ],
+    "cites": [
+     {
+      "n": 1204,
+      "name": "§ 6.04.046",
+      "file": "06-animal-control-and-licensing.md"
+     },
+     {
+      "n": 1210,
+      "name": "§ 6.04.095",
+      "file": "06-animal-control-and-licensing.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Brush over 18 inches must be cleared 30 to 100 feet from buildings, scaled to its height. Lots of half an acre or less may need the whole lot cleared.",
+    "sections": [
+     2449
+    ],
+    "cites": [
+     {
+      "n": 2449,
+      "name": "§ 10.13.2",
+      "file": "16-building-codes-and-signs-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In chapter 19.39 districts, front-yard boundary fences may be no more than four feet above grade. Fences and walls in setbacks may reach seven feet. Fences over seven feet need a permit.",
+    "sections": [
+     3100,
+     2885,
+     2576
+    ],
+    "cites": [
+     {
+      "n": 3100,
+      "name": "§ 19.39.090",
+      "file": "d19-zoning-code-4.md"
+     },
+     {
+      "n": 2885,
+      "name": "§ 19.08.050",
+      "file": "d19-zoning-code-1.md"
+     },
+     {
+      "n": 2576,
+      "name": "§ 16.25.105",
+      "file": "b16-building-code-amendments.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "A short-term rental home needs a permit: one per lot in a single-family home, not an accessory dwelling, with quiet hours 9 p.m. to 8 a.m. and a posted sign. Some lots are limited further by condo status.",
+    "sections": [
+     3208,
+     2914
+    ],
+    "cites": [
+     {
+      "n": 3208,
+      "name": "§ 19.65.030",
+      "file": "d19-zoning-code-6.md"
+     },
+     {
+      "n": 2914,
+      "name": "§ 19.12.025",
+      "file": "d19-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In chapter 19.39 residential districts, a home occupation must stay secondary and be unnoticed by an average neighbor. In commercial districts it must be inside a completely enclosed building.",
+    "sections": [
+     3099
+    ],
+    "cites": [
+     {
+      "n": 3099,
+      "name": "§ 19.39.080",
+      "file": "d19-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is allowed only in four named parks, in designated areas. Maui residents may sleep in vehicles in designated county lots 7 p.m. to 7 a.m. without cooking.",
+    "sections": [
+     1889,
+     1648
+    ],
+    "cites": [
+     {
+      "n": 1889,
+      "name": "§ 13.04A.200",
+      "file": "13-parks-and-recreation.md"
+     },
+     {
+      "n": 1648,
+      "name": "§ 10.76.076",
+      "file": "10-traffic-parking-and-vehicles-4.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A derelict vehicle is inoperable with major parts removed or damaged, and is ten years old or older or meets another listed condition. After a posted notice, the property owner may have it towed at the owner's expense.",
+    "sections": [
+     3560,
+     3564
+    ],
+    "cites": [
+     {
+      "n": 3560,
+      "name": "§ 20.20.020",
+      "file": "d20-environmental-protection-1.md"
+     },
+     {
+      "n": 3564,
+      "name": "§ 20.20.060",
+      "file": "d20-environmental-protection-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners pay monthly refuse collection charges set in the budget ordinance, covering one unit per legally permitted dwelling. Extra units are paid in advance. This section covers fees only.",
+    "sections": [
+     1246
+    ],
+    "cites": [
+     {
+      "n": 1246,
+      "name": "§ 8.04.030",
+      "file": "08-solid-waste-and-alarm-systems.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required to construct, enlarge, alter, repair or move a building or structure. Fences and walls up to seven feet, and retaining walls with under three feet of retainage, are exempt.",
+    "sections": [
+     2576,
+     3469
+    ],
+    "cites": [
+     {
+      "n": 2576,
+      "name": "§ 16.25.105",
+      "file": "b16-building-code-amendments.md"
+     },
+     {
+      "n": 3469,
+      "name": "§ 19.500.050",
+      "file": "d19-zoning-code-9.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools and spas are classed as accessory structures in Use Group U under the building code. In the Wailuku PD-WK/3 residential subdistricts, swimming pools are a listed accessory use.",
+    "sections": [
+     3312,
+     2614
+    ],
+    "cites": [
+     {
+      "n": 3312,
+      "name": "§ 19.80.020",
+      "file": "d19-zoning-code-7.md"
+     },
+     {
+      "n": 2614,
+      "name": "§ 16.26C.312",
+      "file": "c16-hale-h-l-wai-structures.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "In chapter 19.39 districts, temporary displays for yard and garage sales are allowed in required yards. Business merchandising displays and discarded appliances or machinery are not.",
+    "sections": [
+     3102
+    ],
+    "cites": [
+     {
+      "n": 3102,
+      "name": "§ 19.39.110",
+      "file": "d19-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties depend on the code. Dog code violations carry fines up to $500 with minimums, such as $50 for a first violation. Sign violations carry fines of $100 to $1,000.",
+    "sections": [
+     1213,
+     2466
+    ],
+    "cites": [
+     {
+      "n": 1213,
+      "name": "§ 6.04.110",
+      "file": "06-animal-control-and-licensing.md"
+     },
+     {
+      "n": 2466,
+      "name": "§ 16.12A.040",
+      "file": "16-building-codes-and-signs-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "No one may smoke in a county bus, or in designated non-smoking areas at county bus stops and transit facilities. Places that ban smoking must post signs reading SMOKING PROHIBITED BY LAW.",
+    "sections": [
+     1702,
+     1273
+    ],
+    "cites": [
+     {
+      "n": 1702,
+      "name": "§ 11.04.010",
+      "file": "11-public-bus-system.md"
+     },
+     {
+      "n": 1273,
+      "name": "§ 8.20.035",
+      "file": "08-solid-waste-and-alarm-systems.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "A driver may not run a vehicle sound system audible 50 feet away or more in a public area. Calls for help or hazard warnings are exempt.",
+    "sections": [
+     1375
+    ],
+    "cites": [
+     {
+      "n": 1375,
+      "name": "§ 9.36.030",
+      "file": "09-public-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Structurally unsafe, dilapidated or abandoned buildings are public nuisances. The building official orders repair, rehabilitation, demolition or removal by the procedure in the code.",
+    "sections": [
+     2594
+    ],
+    "cites": [
+     {
+      "n": 2594,
+      "name": "§ 115.1",
+      "file": "b115-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Every vendor must get a vendor's license from the county director before doing business in the county. Denied applicants may request a hearing within ten working days.",
+    "sections": [
+     1111,
+     1123
+    ],
+    "cites": [
+     {
+      "n": 1111,
+      "name": "§ 5.12.020",
+      "file": "05-taxi-and-bicycle-tour-permits.md"
+     },
+     {
+      "n": 1123,
+      "name": "§ 5.12.140",
+      "file": "05-taxi-and-bicycle-tour-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking is prohibited on listed street portions in several districts, such as parts of Wailuku streets. RV, boat and trailer rules are not set out in these sections.",
+    "sections": [
+     1551
+    ],
+    "cites": [
+     {
+      "n": 1551,
+      "name": "§ 10.48.040",
+      "file": "10-traffic-parking-and-vehicles-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be fired or used only under a police chief permit, for supervised public displays, religious ceremonies, or commercial farmers scaring crop-eating birds. Permits set the time, place and type.",
+    "sections": [
+     1263
+    ],
+    "cites": [
+     {
+      "n": 1263,
+      "name": "§ 8.16.020",
+      "file": "08-solid-waste-and-alarm-systems.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfew: minors under thirteen, 8 p.m. to 4 a.m.; thirteen to under sixteen, 10 p.m. to 4 a.m.; sixteen to under eighteen, midnight to 4 a.m..",
+    "sections": [
+     1344
+    ],
+    "cites": [
+     {
+      "n": 1344,
+      "name": "§ 9.24.020",
+      "file": "09-public-nuisances-and-noise.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "golf-carts",
+   "snow",
+   "sheds"
+  ],
+  "missing": [
+   "The building code: the International Residential Code (2006 edition) is adopted by reference, so its full rules are not here (§ 16.08A.R100).",
+   "The electrical code: the National Electrical Code (NFPA 70, 2008 edition) is adopted by reference, so its wiring rules are not here (§ 16.18B.010).",
+   "Driveway construction: the county's Standard Details for Public Works Construction are adopted by reference, so driveway specs are not here (§ 12.08.100)."
+  ],
+  "topics": {
+   "pets-and-animals": 54,
+   "yards-and-weeds": 20,
+   "fences": 9,
+   "noise": 10,
+   "trash-and-burning": 50,
+   "parking-and-vehicles": 159,
+   "traffic": 235,
+   "streets-and-sidewalks": 232,
+   "building-and-permits": 243,
+   "zoning": 639,
+   "housing-and-rentals": 191,
+   "nuisances": 37,
+   "home-business": 14,
+   "business-licenses": 127,
+   "alcohol-and-tobacco": 30,
+   "fire-and-fireworks": 36,
+   "signs": 49,
+   "utilities": 326,
+   "taxes-and-fees": 603,
+   "parks-and-public-property": 134,
+   "public-offenses": 74,
+   "health": 68,
+   "emergencies": 67,
+   "enforcement": 251,
+   "government": 615
+  }
+ }
+}

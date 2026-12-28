@@ -1,0 +1,794 @@
+{
+ "us-ga-spalding-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1550,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 4)",
+    "name": "Front matter",
+    "about": "County boundaries, commissioner eligibility, officer bonds, homestead exemptions, bond issues",
+    "part": 1,
+    "parts": 4,
+    "first": 9,
+    "last": 99,
+    "sections": 61
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 4)",
+    "name": "Front matter",
+    "about": "Authority bonds, sinking funds, refunding, authority members, poll workers",
+    "part": 2,
+    "parts": 4,
+    "first": 100,
+    "last": 163,
+    "sections": 58
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter (part 3 of 4)",
+    "name": "Front matter",
+    "about": "Board vacancies, meetings, compensation, charter ballot forms, officer salaries, fees",
+    "part": 3,
+    "parts": 4,
+    "first": 164,
+    "last": 217,
+    "sections": 51
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-4.md",
+    "label": "Front matter (part 4 of 4)",
+    "name": "Front matter",
+    "about": "Court judge pay, juries, court procedures, contempt, marshals, appeals, office expenses",
+    "part": 4,
+    "parts": 4,
+    "first": 218,
+    "last": 310,
+    "sections": 87
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code adoption, effective date, rules of construction, severability, repeal effects, penalty",
+    "first": 313,
+    "last": 324,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-meetings-and-ethics.md",
+    "label": "Chapter 2. Meetings and ethics",
+    "name": "Meetings and ethics",
+    "about": "Open meetings, agendas, recordings, smoking areas, ethics complaints, incompatible services",
+    "first": 327,
+    "last": 442,
+    "sections": 93
+   },
+   {
+    "key": "3",
+    "file": "03-fire-and-911-services.md",
+    "label": "Chapter 3. Fire and 911 services",
+    "name": "Fire and 911 services",
+    "about": "Fire district rules, hydrants, 911 charge, false alarms, manufactured home permits",
+    "first": 444,
+    "last": 506,
+    "sections": 60
+   },
+   {
+    "key": "4",
+    "file": "04-assessments-and-liens.md",
+    "label": "Chapter 4. Assessments and liens",
+    "name": "Assessments and liens",
+    "about": "Work by county, assessments, installment payments, liens, mailbox requirements, new residential development",
+    "first": 508,
+    "last": 566,
+    "sections": 49
+   },
+   {
+    "key": "5",
+    "file": "05-utility-lines-and-septic-systems.md",
+    "label": "Chapter 5. Utility lines and septic systems",
+    "name": "Utility lines and septic systems",
+    "about": "Utility line permits, installation, relocation, theft of utilities, watering limits, septic systems",
+    "first": 568,
+    "last": 594,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06-business-and-alcohol-licenses-1.md",
+    "label": "Chapter 6. Business and alcohol licenses (part 1 of 3)",
+    "name": "Business and alcohol licenses",
+    "about": "Alcohol license qualifications, sales hours, minors, wholesale dealers, in-room sales",
+    "part": 1,
+    "parts": 3,
+    "first": 610,
+    "last": 679,
+    "sections": 69
+   },
+   {
+    "key": "6",
+    "file": "06-business-and-alcohol-licenses-2.md",
+    "label": "Chapter 6. Business and alcohol licenses (part 2 of 3)",
+    "name": "Business and alcohol licenses",
+    "about": "Occupation tax, business license tax, used car sales, adult entertainment conditions, miscellaneous",
+    "part": 2,
+    "parts": 3,
+    "first": 680,
+    "last": 754,
+    "sections": 73
+   },
+   {
+    "key": "6",
+    "file": "06-business-and-alcohol-licenses-3.md",
+    "label": "Chapter 6. Business and alcohol licenses (part 3 of 3)",
+    "name": "Business and alcohol licenses",
+    "about": "Pawn shops, door-to-door solicitation, permits, low-impact activities, enforcement",
+    "part": 3,
+    "parts": 3,
+    "first": 756,
+    "last": 804,
+    "sections": 42
+   },
+   {
+    "key": "7",
+    "file": "07-traffic-and-roads.md",
+    "label": "Chapter 7. Traffic and roads",
+    "name": "Traffic and roads",
+    "about": "Speed limits, no-parking zones, road names, motorized carts, hazardous waste transport",
+    "first": 806,
+    "last": 852,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-property-stormwater-and-impact-fees-1.md",
+    "label": "Chapter 8. Property, stormwater and impact fees (part 1 of 2)",
+    "name": "Property, stormwater and impact fees",
+    "about": "Unfit buildings, sidewalks, weeds, rodents, stormwater discharges, violation notices",
+    "part": 1,
+    "parts": 2,
+    "first": 855,
+    "last": 902,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-property-stormwater-and-impact-fees-2.md",
+    "label": "Chapter 8. Property, stormwater and impact fees (part 2 of 2)",
+    "name": "Property, stormwater and impact fees",
+    "about": "Development impact fees, fee credits, refunds, appeals, enforcement, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 905,
+    "last": 925,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-health-department-rules.md",
+    "label": "Chapter 9. Health department rules",
+    "name": "Health department rules",
+    "about": "Health department ordinances, mental hospital admissions, permits, violations, enforcement",
+    "first": 926,
+    "last": 935,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-magistrate-court.md",
+    "label": "Chapter 10. Magistrate court",
+    "name": "Magistrate court",
+    "about": "Court jurisdiction, location, chief and part-time magistrates, constables, clerk of court",
+    "first": 937,
+    "last": 943,
+    "sections": 7
+   },
+   {
+    "key": "11",
+    "file": "11-noise-and-false-alarms.md",
+    "label": "Chapter 11. Noise and false alarms",
+    "name": "Noise and false alarms",
+    "about": "Disorderly conduct, noise limits, noise permits, false alarm fees, loads on vehicles",
+    "first": 946,
+    "last": 986,
+    "sections": 35
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-1.md",
+    "label": "Chapter 12. Zoning and land development (part 1 of 13)",
+    "name": "Zoning and land development",
+    "about": "Animal rules, dangerous dogs, school system, water supplies, land use definitions",
+    "part": 1,
+    "parts": 13,
+    "first": 990,
+    "last": 1052,
+    "sections": 41
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-2.md",
+    "label": "Chapter 12. Zoning and land development (part 2 of 13)",
+    "name": "Zoning and land development",
+    "about": "Zoning districts, nonconforming uses, fence heights, screening, solar and airport definitions",
+    "part": 2,
+    "parts": 13,
+    "first": 1053,
+    "last": 1092,
+    "sections": 39
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-3.md",
+    "label": "Chapter 12. Zoning and land development (part 3 of 13)",
+    "name": "Zoning and land development",
+    "about": "Zoning variances, rezoning amendments, conditional approvals, appeals, mobile food vendors, disaster housing",
+    "part": 3,
+    "parts": 13,
+    "first": 1093,
+    "last": 1128,
+    "sections": 34
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-4.md",
+    "label": "Chapter 12. Zoning and land development (part 4 of 13)",
+    "name": "Zoning and land development",
+    "about": "Agriculture-tourism district, R-1A residential standards, pre-application review, lot size rules",
+    "part": 4,
+    "parts": 13,
+    "first": 1129,
+    "last": 1159,
+    "sections": 31
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-5.md",
+    "label": "Chapter 12. Zoning and land development (part 5 of 13)",
+    "name": "Zoning and land development",
+    "about": "Residential district standards for R-2 through R-5, permitted uses, boundaries",
+    "part": 5,
+    "parts": 13,
+    "first": 1160,
+    "last": 1189,
+    "sections": 29
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-6.md",
+    "label": "Chapter 12. Zoning and land development (part 6 of 13)",
+    "name": "Zoning and land development",
+    "about": "R-6 residential and C-1 commercial standards, plan review, data center decommissioning",
+    "part": 6,
+    "parts": 13,
+    "first": 1190,
+    "last": 1223,
+    "sections": 33
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-7.md",
+    "label": "Chapter 12. Zoning and land development (part 7 of 13)",
+    "name": "Zoning and land development",
+    "about": "C-2 commercial, planned development, incentives, data center decommissioning, village node",
+    "part": 7,
+    "parts": 13,
+    "first": 1224,
+    "last": 1260,
+    "sections": 37
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-8.md",
+    "label": "Chapter 12. Zoning and land development (part 8 of 13)",
+    "name": "Zoning and land development",
+    "about": "Active adult residential, PRRRD districts, office and institutional standards, landscaping, parking",
+    "part": 8,
+    "parts": 13,
+    "first": 1261,
+    "last": 1296,
+    "sections": 36
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-9.md",
+    "label": "Chapter 12. Zoning and land development (part 9 of 13)",
+    "name": "Zoning and land development",
+    "about": "Wetlands protection, airport height limits, nonconforming uses, planned development standards",
+    "part": 9,
+    "parts": 13,
+    "first": 1297,
+    "last": 1347,
+    "sections": 50
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-10.md",
+    "label": "Chapter 12. Zoning and land development (part 10 of 13)",
+    "name": "Zoning and land development",
+    "about": "Mixed-use overlay, NEID development, official zoning map, planning and appeals boards",
+    "part": 10,
+    "parts": 13,
+    "first": 1348,
+    "last": 1380,
+    "sections": 32
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-11.md",
+    "label": "Chapter 12. Zoning and land development (part 11 of 13)",
+    "name": "Zoning and land development",
+    "about": "Subdivision regulations, minor subdivisions, plat approval, construction specs, street widths, variances, penalties",
+    "part": 11,
+    "parts": 13,
+    "first": 1381,
+    "last": 1438,
+    "sections": 47
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-12.md",
+    "label": "Chapter 12. Zoning and land development (part 12 of 13)",
+    "name": "Zoning and land development",
+    "about": "Greenspace design, utility installation standards, homeowner documents, appeals board, surety bonds",
+    "part": 12,
+    "parts": 13,
+    "first": 1439,
+    "last": 1491,
+    "sections": 45
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-land-development-13.md",
+    "label": "Chapter 12. Zoning and land development (part 13 of 13)",
+    "name": "Zoning and land development",
+    "about": "Sign types and rules, abandoned signs, inspections, parking space counts",
+    "part": 13,
+    "parts": 13,
+    "first": 1492,
+    "last": 1616,
+    "sections": 112
+   },
+   {
+    "key": "201",
+    "file": "201-lighting-and-development-standards-1.md",
+    "label": "Chapter 201. Lighting and development standards (part 1 of 2)",
+    "name": "Lighting and development standards",
+    "about": "Light trespass, parking lot lighting, telecom towers, development drainage, occupancy certificates",
+    "part": 1,
+    "parts": 2,
+    "first": 1617,
+    "last": 1682,
+    "sections": 56
+   },
+   {
+    "key": "201",
+    "file": "201-lighting-and-development-standards-2.md",
+    "label": "Chapter 201. Lighting and development standards (part 2 of 2)",
+    "name": "Lighting and development standards",
+    "about": "Tree protection, historic properties, annexed land rezoning, ground-mounted solar, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 1683,
+    "last": 1781,
+    "sections": 94
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats need a rabies certificate and $2 county tag, obtained October 1 to November 30 yearly, and must wear it. Off your property, dogs must be under control.",
+    "sections": [
+     1023,
+     994
+    ],
+    "cites": [
+     {
+      "n": 1023,
+      "name": "§ 303",
+      "file": "12-zoning-and-land-development-1.md"
+     },
+     {
+      "n": 994,
+      "name": "§ 12-1005",
+      "file": "12-zoning-and-land-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Household garbage goes only in marked county containers. Other solid waste must be in proper containers, and rubbish bundles are capped at 50 pounds. Curbside placement is on collection days.",
+    "sections": [
+     548,
+     541
+    ],
+    "cites": [
+     {
+      "n": 548,
+      "name": "§ 4-2014",
+      "file": "04-assessments-and-liens.md"
+     },
+     {
+      "n": 541,
+      "name": "§ 4-2003",
+      "file": "04-assessments-and-liens.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is needed to erect, move or demolish a building over 120 square feet, to excavate for construction, or to install a manufactured home. Tool sheds and fences meeting code are exempt.",
+    "sections": [
+     1089,
+     864
+    ],
+    "cites": [
+     {
+      "n": 1089,
+      "name": "§ 408",
+      "file": "12-zoning-and-land-development-2.md"
+     },
+     {
+      "n": 864,
+      "name": "(A) Building",
+      "file": "08-property-stormwater-and-impact-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that disturbs a neighborhood is unlawful. Outdoor loudspeakers need a board permit. No residential vehicle repair from 9 p.m. to 9 a.m. Construction hours vary by zone.",
+    "sections": [
+     979,
+     978
+    ],
+    "cites": [
+     {
+      "n": 979,
+      "name": "§ 11-4002",
+      "file": "11-noise-and-false-alarms.md"
+     },
+     {
+      "n": 978,
+      "name": "§ 11-4001",
+      "file": "11-noise-and-false-alarms.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds and grass may not exceed 12 inches in the yard of developed property of five acres or less. After seven days from a notice, the owner must cut. Controlled natural growth and gardens are exempt.",
+    "sections": [
+     875
+    ],
+    "cites": [
+     {
+      "n": 875,
+      "name": "§ 8-3003",
+      "file": "08-property-stormwater-and-impact-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences max six feet, and max four feet in a front yard in listed residential and commercial zones. No encroaching into public right-of-way. Barbed wire is allowed for livestock only in AR-1 and AR-2.",
+    "sections": [
+     1085
+    ],
+    "cites": [
+     {
+      "n": 1085,
+      "name": "§ 404",
+      "file": "12-zoning-and-land-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In AR-2 districts, on lots of one acre or more, up to four chickens may be kept for pets or eggs. No roosters. Keep them in a rear-yard fence at least 20 feet from property lines.",
+    "sections": [
+     1125
+    ],
+    "cites": [
+     {
+      "n": 1125,
+      "name": "§ 603",
+      "file": "12-zoning-and-land-development-3.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and low-speed vehicles may use streets only in active adult, village node and planned development residential districts. Off-road vehicles, ATVs included, are barred on county public roads.",
+    "sections": [
+     824,
+     826
+    ],
+    "cites": [
+     {
+      "n": 824,
+      "name": "§ 7-1013",
+      "file": "07-traffic-and-roads.md"
+     },
+     {
+      "n": 826,
+      "name": "§ 7-1015",
+      "file": "07-traffic-and-roads.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A non-running car with no current plate may stay in the open only with a county storage license. Otherwise keep it fully enclosed in a rear-yard structure, out of public view.",
+    "sections": [
+     829,
+     1053
+    ],
+    "cites": [
+     {
+      "n": 829,
+      "name": "§ 7-2002",
+      "file": "07-traffic-and-roads.md"
+     },
+     {
+      "n": 1053,
+      "name": "Zoning",
+      "file": "12-zoning-and-land-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations in residential zones need board of zoning appeals approval. A home business also needs annual county registration and an occupation tax. General home occupations are capped at two outside workers.",
+    "sections": [
+     1537,
+     1053,
+     664
+    ],
+    "cites": [
+     {
+      "n": 1537,
+      "name": "§ 224",
+      "file": "12-zoning-and-land-development-13.md"
+     },
+     {
+      "n": 1053,
+      "name": "Zoning",
+      "file": "12-zoning-and-land-development-2.md"
+     },
+     {
+      "n": 664,
+      "name": "§ 6-1084",
+      "file": "06-business-and-alcohol-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers must register with county Community Development and pay a fee first. Charitable, religious and political callers are exempt. No Sunday calls or calls from 8 p.m. to 9 a.m.",
+    "sections": [
+     795,
+     794
+    ],
+    "cites": [
+     {
+      "n": 795,
+      "name": "§ 6-9002",
+      "file": "06-business-and-alcohol-licenses-3.md"
+     },
+     {
+      "n": 794,
+      "name": "§ 6-9001",
+      "file": "06-business-and-alcohol-licenses-3.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The county classifies a dog as dangerous or vicious after a report and investigation, with certified-mail notice and a 15-day right to request a hearing. The sections shown name no breeds.",
+    "sections": [
+     998
+    ],
+    "cites": [
+     {
+      "n": 998,
+      "name": "§ 12-1011",
+      "file": "12-zoning-and-land-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Visitors may not smoke inside any county-controlled building, and entrances must have no-smoking signs. Smokeless tobacco is not banned. The sections shown cover county buildings only.",
+    "sections": [
+     412,
+     413
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 2-11003",
+      "file": "02-meetings-and-ethics.md"
+     },
+     {
+      "n": 413,
+      "name": "§ 2-11004",
+      "file": "02-meetings-and-ethics.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Curfews apply only during a declared local emergency, when the board chair sets the hours. Essential workers are exempt. The sections shown set no standing curfew.",
+    "sections": [
+     505
+    ],
+    "cites": [
+     {
+      "n": 505,
+      "name": "§ 3-5006",
+      "file": "03-fire-and-911-services.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Each day a violation continues is a separate offense. Violators must correct the problem within the time the court sets, or a reasonable time. Penalties follow Georgia law.",
+    "sections": [
+     319
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 1-1007",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An abandoned building, or one unfit for habitation or dangerous to health, is declared a public nuisance. The county public officer may make that finding.",
+    "sections": [
+     871,
+     859
+    ],
+    "cites": [
+     {
+      "n": 871,
+      "name": "§ 8-2003",
+      "file": "08-property-stormwater-and-impact-fees-1.md"
+     },
+     {
+      "n": 859,
+      "name": "§ 8-1005",
+      "file": "08-property-stormwater-and-impact-fees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "One-story tool sheds and playhouses up to 120 square feet need no building permit. Larger sheds and garages need one. Zoning setbacks are not in the sections shown.",
+    "sections": [
+     864,
+     1089
+    ],
+    "cites": [
+     {
+      "n": 864,
+      "name": "(A) Building",
+      "file": "08-property-stormwater-and-impact-fees-1.md"
+     },
+     {
+      "n": 1089,
+      "name": "§ 408",
+      "file": "12-zoning-and-land-development-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In O&I districts, private pools must meet the Standard Swimming Pool Code. On A-T farms, agritourism pools serve only overnight guests, two per 25 acres.",
+    "sections": [
+     1133,
+     1279
+    ],
+    "cites": [
+     {
+      "n": 1133,
+      "name": "Zoning",
+      "file": "12-zoning-and-land-development-4.md"
+     },
+     {
+      "n": 1279,
+      "name": "Zoning",
+      "file": "12-zoning-and-land-development-8.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "On farms in the A-T district, agritourism guests may stay overnight in tents or temporary structures for up to seven nights.",
+    "sections": [
+     1067
+    ],
+    "cites": [
+     {
+      "n": 1067,
+      "name": "Zoning",
+      "file": "12-zoning-and-land-development-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "garage-sales",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The construction codes, such as the International Building and Residential Codes, are adopted by reference (§ 106).",
+   "Georgia's Uniform Rules of the Road, which set county traffic rules, are adopted by reference (§ 7-1002)."
+  ],
+  "topics": {
+   "pets-and-animals": 21,
+   "yards-and-weeds": 32,
+   "fences": 7,
+   "noise": 11,
+   "trash-and-burning": 26,
+   "parking-and-vehicles": 26,
+   "traffic": 32,
+   "streets-and-sidewalks": 94,
+   "building-and-permits": 91,
+   "zoning": 487,
+   "housing-and-rentals": 75,
+   "nuisances": 39,
+   "home-business": 7,
+   "business-licenses": 125,
+   "alcohol-and-tobacco": 66,
+   "fire-and-fireworks": 33,
+   "signs": 99,
+   "utilities": 118,
+   "taxes-and-fees": 156,
+   "parks-and-public-property": 20,
+   "public-offenses": 54,
+   "health": 39,
+   "emergencies": 34,
+   "enforcement": 208,
+   "government": 425
+  }
+ }
+}
