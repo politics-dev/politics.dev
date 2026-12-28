@@ -1,0 +1,24 @@
+name: A law here is wrong
+description: The text is misread, out of date, in the wrong place, or missing a section
+title: "Mistake: "
+labels: [law text]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Which law?
+      description: A link to the page here, or the section id (such as us-nj-newark/code/212)
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong?
+      description: Copy the words as they are here, then the words as they should be
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: Where is the official text?
+      description: A link to the government's page, if you have it

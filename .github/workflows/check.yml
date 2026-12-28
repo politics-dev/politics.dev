@@ -1,0 +1,90 @@
+# Checks every pull request. The check script and the law text come from the base branch,
+# so a pull request can't change the rules or the law it is checked against.
+# Runs with a read-only token and never sees secrets.
+#
+# It runs on pull_request_target, not pull_request, so a first-time contributor's pull request is
+# checked (and can auto-merge) without waiting for a maintainer to approve the run. That is safe
+# only because nothing from the pull request is ever executed: this workflow file comes from the
+# default branch, the script comes from the base branch, and the pull request's files are checked
+# out as data. Keep it that way: never run, import, build or install anything from `pr/`.
+# In a public repo GitHub blocks pull_request_target unless an Actions policy allows it for this
+# file (Settings > Actions > Policies, see .github/CONTRIBUTING.md, "For maintainers").
+name: check
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: read
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # The LOCUS city and county codes (laws/*-code-locus/, about 4 GB) and the section folders of the full
+      # codes (US Code, regulations, NJ statutes, D.C. Code: about 1 GB more) are left out of both checkouts,
+      # with the same patterns as data/sparse-checkout.txt (tools/test_paths.py keeps them equal). When a proposal
+      # quotes a section there, tools/check.py adds that one folder to the trusted checkout with
+      # `git sparse-checkout add`, which fetches it with this job's read-only token. Only trusted code runs here.
+      - name: Trusted tools and laws (base branch)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/united-states/**/laws/*-locus/
+            !/united-states/states/*/laws/statutes/*/
+            !/united-states/laws/cfr/*/*/
+            !/united-states/laws/usc/*/*/
+            !/united-states/states/district-of-columbia/laws/code/*/*/
+            !/united-states/states/new-jersey/laws/statutes/*/
+      - name: Pull request files (data only, never executed)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          persist-credentials: false
+          # Fork pull requests: read as data by trusted/tools/check.py, never executed (see the top).
+          allow-unsafe-pr-checkout: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/united-states/**/laws/*-locus/
+            !/united-states/states/*/laws/statutes/*/
+            !/united-states/laws/cfr/*/*/
+            !/united-states/laws/usc/*/*/
+            !/united-states/states/district-of-columbia/laws/code/*/*/
+            !/united-states/states/new-jersey/laws/statutes/*/
+      - name: List changed files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          : > changed.txt
+          for page in $(seq 1 30); do
+            # One call a page: on a pull request with a whole state's law in it, each call takes seconds.
+            gh api "repos/$REPO/pulls/$PR/files?per_page=100&page=$page" > files.json
+            weird=$(jq '[.[] | select(.filename | test("[[:cntrl:]]"))] | length' files.json)
+            if [ "$weird" != "0" ]; then
+              echo "::error::A file name in this pull request contains a newline or another control character. Rename it."
+              exit 1
+            fi
+            out=$(jq -r '.[] | select(.status != "removed") | .filename' files.json)
+            [ -z "$out" ] && break
+            printf '%s\n' "$out" >> changed.txt
+          done
+          echo "Changed files:"; cat changed.txt
+      - name: Check
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        # Always the base branch's check script: a pull request never runs its own code here.
+        # The run's summary page shows each proposal's edits to the law in red and green.
+        run: python3 trusted/tools/check.py --root pr --laws-root trusted --changed changed.txt --author "$AUTHOR" --summary "$GITHUB_STEP_SUMMARY"

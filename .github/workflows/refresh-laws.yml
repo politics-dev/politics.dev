@@ -1,0 +1,120 @@
+# Weekly: asks every official source in data/registry/sources.json whether it changed, rebuilds the ones that
+# did, and opens (or updates) one pull request, branch `laws-refresh`, with the new text for a
+# maintainer to review. Nothing merges by itself. If the sources changed but no law's words did, only the
+# records change (data/registry/sources.json, data/registry/codes.tsv, sources/), and those go straight to main.
+# A new Cherry Hill document opens an issue instead: scans need OCR and a careful read first.
+#
+# Needs: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+# Without it the branch is still pushed and an issue links to it.
+name: refresh-laws
+on:
+  schedule:
+    - cron: "41 11 * * 1"   # Mondays, 6:41 AM US Eastern (standard time)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild the national, New Jersey and D.C. layers even if no source changed"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: refresh-laws
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # The whole repo takes most of the machine's disk, and the downloads need room too. This leaves out what
+          # the job never rebuilds (the LOCUS codes and the other states' statutes) and keeps what it does.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/united-states/**/laws/*-locus/
+            !/united-states/states/*/laws/statutes/*/
+            /united-states/states/new-jersey/laws/statutes/*/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ask each source whether it changed
+        id: check
+        run: python3 tools/sources.py check --github-output "$GITHUB_OUTPUT"
+
+      - name: Rebuild what changed
+        id: build
+        if: steps.check.outputs.builds != '' || inputs.force
+        env:
+          BUILDS: ${{ inputs.force && 'data/ingest/build_national.sh data/ingest/build_state.sh data/ingest/build_dc.sh' || steps.check.outputs.builds }}
+        run: |
+          set -euo pipefail
+          pip install --quiet lxml pyarrow
+          for b in $BUILDS; do echo "::group::$b"; bash "$b"; echo "::endgroup::"; done
+          python3 tools/check.py
+          git status --porcelain > ../changed.txt
+          # awk, not grep -v: grep fails when it prints nothing, which is the "only the records changed" case
+          words=$(awk '$2 !~ "^(data/registry/sources[.]json|data/registry/codes[.]tsv|sources/.*)$"' ../changed.txt | wc -l)
+          echo "files=$(wc -l < ../changed.txt)" >> "$GITHUB_OUTPUT"
+          echo "law_files=$words" >> "$GITHUB_OUTPUT"
+
+      - name: Record the check when no law's words changed
+        if: steps.build.outputs.files != '' && steps.build.outputs.files != '0' && steps.build.outputs.law_files == '0'
+        run: |
+          set -euo pipefail
+          git config user.name "politics.dev bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/registry/sources.json data/registry/codes.tsv sources
+          git commit -m "Law sources checked: new editions, no words changed in the loaded laws"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Open or update the refresh pull request
+        if: steps.build.outputs.law_files != '' && steps.build.outputs.law_files != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SUMMARY: ${{ steps.check.outputs.summary }}
+        run: |
+          set -euo pipefail
+          git config user.name "politics.dev bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B laws-refresh
+          git add -A united-states data sources
+          git commit -m "Laws: refresh from official sources ($(date -u +%Y-%m-%d))"
+          git push --force origin laws-refresh
+          n=$(git diff --name-only HEAD~1 | wc -l)
+          body=$(printf '%s\n' "Weekly refresh from the official sources (\`tools/sources.py check\`):" "" '```' "$SUMMARY" '```' "" \
+            "$n files changed: the sections whose words changed, their contents pages and the registry. Every other section keeps the edition it came from in \`as_of\`." \
+            "Read a few changed sections against the source before merging. The \`check\` workflow does not run on pull requests the bot opens.")
+          open=$(gh api "repos/$REPO/pulls?head=${REPO%%/*}:laws-refresh&state=open" --jq 'length')
+          if [ "$open" != "0" ]; then echo "The open refresh pull request now has this week's text."; exit 0; fi
+          if ! gh api "repos/$REPO/pulls" -f title="Laws: refresh from official sources" -f head=laws-refresh -f base=main -f body="$body"; then
+            gh api "repos/$REPO/issues" -f title="Law refresh ready to review (branch laws-refresh)" \
+              -f body="$body"$'\n\n'"The bot could not open a pull request (turn on Settings > Actions > General > Allow GitHub Actions to create and approve pull requests). Compare: https://github.com/$REPO/compare/main...laws-refresh"
+          fi
+
+      - name: New Cherry Hill documents need a maintainer
+        if: contains(steps.check.outputs.changed, 'chnj-zoning')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SUMMARY: ${{ steps.check.outputs.summary }}
+        run: |
+          set -euo pipefail
+          title="New documents on Cherry Hill's zoning page"
+          open=$(gh api "repos/$REPO/issues?state=open&per_page=100" --jq "[.[] | select(.title == \"$title\")] | length")
+          if [ "$open" != "0" ]; then echo "Issue already open."; exit 0; fi
+          line=$(printf '%s\n' "$SUMMARY" | grep '^chnj-zoning')
+          gh api "repos/$REPO/issues" -f title="$title" -f body="$(printf '%s\n' \
+            "The weekly source check found documents on https://chnj.gov/160/Zoning-Ordinance that are not in the repo:" "" \
+            "$line" "" \
+            "If one is a new zoning ordinance: add its DocumentCenter id to data/ingest/build.sh and its text to" \
+            "data/ingest/cherry_hill_amendments.py, run bash data/ingest/build.sh (needs poppler-utils and tesseract-ocr)," \
+            "read the OCR text against the scan, and add the ids to \"documents\" in data/registry/sources.json. If none is law," \
+            "just add the ids to \"documents\" so the check stops asking.")"

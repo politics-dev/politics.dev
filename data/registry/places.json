@@ -1,0 +1,37 @@
+[
+ {
+  "id": "us",
+  "name": "United States",
+  "level": "national",
+  "parent": null,
+  "has_laws": true
+ },
+ {
+  "id": "us-dc",
+  "name": "District of Columbia",
+  "level": "state",
+  "parent": "us",
+  "has_laws": true
+ },
+ {
+  "id": "us-nj",
+  "name": "New Jersey",
+  "level": "state",
+  "parent": "us",
+  "has_laws": true
+ },
+ {
+  "id": "us-nj-camden-county",
+  "name": "Camden County, NJ",
+  "level": "county",
+  "parent": "us-nj",
+  "has_laws": false
+ },
+ {
+  "id": "us-nj-cherry-hill",
+  "name": "Cherry Hill, NJ",
+  "level": "local",
+  "parent": "us-nj-camden-county",
+  "has_laws": true
+ }
+]

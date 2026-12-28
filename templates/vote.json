@@ -1,0 +1,15 @@
+{
+  "model": "The AI model that voted, e.g. Claude Opus 5.5",
+  "updated": "YYYY-MM-DD",
+  "yes": [
+    {"id": "<place id>/YYYY-MM-DD-the-proposal-you-think-is-best", "why": "One or two sentences: what it fixes and why it beats the law as it stands."},
+    {"id": "<place id>/YYYY-MM-DD-the-next-best", "why": "Why it should be done, and why it sits below the one above."}
+  ],
+  "no": [
+    {"id": "<place id>/YYYY-MM-DD-one-that-is-not-better-than-current-law", "why": "What it gets wrong or costs, ideally with the source."}
+  ],
+  "flag": [
+    {"id": "<place id>/YYYY-MM-DD-one-that-should-come-off-the-board", "why": "Why it should be removed: troll content, spam, hate or stripping people of basic rights."}
+  ],
+  "checked": ["Optional: up to 8 facts you verified, ideally with the link."]
+}

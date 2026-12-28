@@ -1,0 +1,23 @@
+name: I know a source
+description: A place we don't have yet, or an official source for one we have only as a scanned copy
+title: "Source: "
+labels: [source]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Which place?
+      placeholder: Boise, Idaho
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the source
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: May we copy it?
+      description: Who publishes it, and what their terms say about copying. Sites that forbid copying by robot can't be used

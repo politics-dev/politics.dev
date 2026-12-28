@@ -1,0 +1,1413 @@
+{
+  "about": "Every official source the law text under united-states/ is copied from. Maintained by hand except the fields the build scripts record (edition, version, sha256, fetched_at, last_modified, titles, documents). tools/sources.py check asks each source whether it changed; tools/sources.py render writes the pages in sources/.",
+  "sources": [
+    {
+      "id": "us-usc",
+      "name": "United States Code",
+      "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+      "home": "https://uscode.house.gov/download.html",
+      "download": "https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_uscAll@119-162not155.zip",
+      "format": "USLM XML, all titles in one zip",
+      "covers": [
+        "united-states/laws/usc/",
+        "united-states/laws/rules/"
+      ],
+      "chosen_in": "Every section in force, plus the federal court rules from the appendices; data/ingest/us_baseline.json picks the featured acts",
+      "edition": "Public Law 119-162 (December 17, 2026), except Public Law 119-155",
+      "version": "119-162not155",
+      "sha256": "8f51ac316a793c2a532ade2bbd9895cbe85e3fee2c53154c0000cac516ffa91a",
+      "sha256_of": "the zip",
+      "fetched_at": "2026-12-28T21:51:33Z",
+      "updates": "A new release point after new public laws are enacted, often weekly while Congress is in session",
+      "check": {
+        "kind": "uscode-release",
+        "note": "Weekly: compare the latest release point named on the download page with ours."
+      },
+      "refresh": "bash data/ingest/build_national.sh",
+      "refresh_build": "data/ingest/build_national.sh",
+      "license": "Public domain (17 U.S.C. 105: works of the federal government)"
+    },
+    {
+      "id": "us-ecfr",
+      "name": "Code of Federal Regulations (eCFR)",
+      "publisher": "Office of the Federal Register, National Archives",
+      "home": "https://www.ecfr.gov",
+      "download": "https://www.govinfo.gov/bulkdata/ECFR/title-{title}/ECFR-title{title}.xml",
+      "format": "eCFR bulk XML on govinfo.gov, one file per title (every title is loaded)",
+      "covers": [
+        "united-states/laws/cfr/"
+      ],
+      "chosen_in": "Every title in full; data/ingest/us_baseline.json picks the featured parts that go into data/registry/index.json",
+      "edition": "eCFR, up to date as of 2026-12-22",
+      "version": "2026-12-22",
+      "titles": {
+        "1": "2022-12-29",
+        "10": "2026-12-22",
+        "11": "2026-11-03",
+        "12": "2026-12-22",
+        "13": "2026-11-17",
+        "14": "2026-12-11",
+        "15": "2026-12-22",
+        "16": "2026-11-18",
+        "17": "2026-12-09",
+        "18": "2026-12-15",
+        "19": "2026-12-07",
+        "2": "2026-12-18",
+        "20": "2026-12-11",
+        "21": "2026-12-22",
+        "22": "2026-12-22",
+        "23": "2026-09-23",
+        "24": "2026-12-14",
+        "25": "2025-12-01",
+        "26": "2026-12-18",
+        "27": "2026-12-07",
+        "28": "2026-12-14",
+        "29": "2026-12-11",
+        "3": "2015-03-17",
+        "30": "2026-12-14",
+        "31": "2026-12-18",
+        "32": "2026-12-17",
+        "33": "2026-12-17",
+        "34": "2026-12-08",
+        "36": "2026-12-21",
+        "37": "2026-12-22",
+        "38": "2026-08-27",
+        "39": "2026-11-04",
+        "4": "2026-11-24",
+        "40": "2026-12-21",
+        "41": "2026-12-21",
+        "42": "2026-12-07",
+        "43": "2026-12-21",
+        "44": "2026-06-22",
+        "45": "2026-12-18",
+        "46": "2026-12-16",
+        "47": "2026-12-18",
+        "48": "2026-11-19",
+        "49": "2026-12-22",
+        "5": "2026-12-15",
+        "50": "2026-12-22",
+        "6": "2026-12-21",
+        "7": "2026-12-21",
+        "8": "2026-12-22",
+        "9": "2026-11-23"
+      },
+      "fetched_at": "2026-12-28T21:51:33Z",
+      "updates": "Daily; each part changes when an agency's final rule takes effect",
+      "check": {
+        "kind": "ecfr-titles",
+        "note": "Weekly: compare each title's latest amendment date in the eCFR titles list with ours."
+      },
+      "refresh": "bash data/ingest/build_national.sh",
+      "refresh_build": "data/ingest/build_national.sh",
+      "license": "Public domain (17 U.S.C. 105)",
+      "notes": "The eCFR is an editorial compilation, not the legal edition (the annual CFR is). Lines marked *Amendment note (eCFR)* flag published amendments not yet in the text. Appendices and reserved sections are left out."
+    },
+    {
+      "id": "nj-statutes",
+      "name": "New Jersey Statutes",
+      "publisher": "New Jersey Legislature, Office of Legislative Services",
+      "home": "https://pub.njleg.gov/statutes/",
+      "download": "https://pub.njleg.gov/statutes/STATUTES-TEXT.zip",
+      "format": "Plain text of all the statutes in one zip (STATUTES.TXT)",
+      "covers": [
+        "united-states/states/new-jersey/laws/statutes/",
+        "data/sections/us-nj-40-55d.jsonl"
+      ],
+      "chosen_in": "Every section; data/ingest/nj_baseline.json picks the featured acts",
+      "edition": "P.L.2026, c.90, and J.R.2",
+      "version": "P.L.2026, c.90, and J.R.2",
+      "sha256": "5049d1a7ac591efbdf10d5d04914b999c98717c35de7744b880b6699404d7296",
+      "sha256_of": "the zip",
+      "last_modified": "Sat, 26 Dec 2026 11:00:48 GMT",
+      "fetched_at": "2026-12-28T21:51:35Z",
+      "updates": "After new laws are signed, often several times a month",
+      "check": {
+        "kind": "last-modified",
+        "note": "Weekly: compare the zip's Last-Modified header with ours; a republished file with the same words changes nothing."
+      },
+      "refresh": "bash data/ingest/build_state.sh",
+      "refresh_build": "data/ingest/build_state.sh",
+      "license": "Public domain (enacted law; government edicts doctrine)"
+    },
+    {
+      "id": "nj-constitution",
+      "name": "Constitution of the State of New Jersey (1947)",
+      "publisher": "New Jersey Legislature, Office of Legislative Services",
+      "home": "https://njleg.gov/constitution",
+      "download": "https://njleg.gov/constitution",
+      "format": "Web page",
+      "covers": [
+        "united-states/states/new-jersey/laws/constitution/"
+      ],
+      "edition": "Updated through amendments adopted in November 2021",
+      "version": "Amendments Adopted in November, 2021",
+      "sha256_of": "the constitution's text on the page, not the page itself (tools/sources.py text-hash)",
+      "fetched_at": "2026-12-28T21:51:35Z",
+      "updates": "When voters approve an amendment at a November election",
+      "check": {
+        "kind": "nj-constitution-text",
+        "note": "Weekly: hash the constitution's text on the page and compare with ours."
+      },
+      "refresh": "bash data/ingest/build_state.sh",
+      "refresh_build": "data/ingest/build_state.sh",
+      "license": "Public domain (government edicts doctrine)",
+      "notes": "The Legislature's page says it is updated through November 2021. Amendments approved since then, if any, are not in it.",
+      "sha256": "2db4bd4c3911ab3e06dd6ae1c5b60ad09f76ee7c78308225cc541eef2702ae83"
+    },
+    {
+      "id": "dc-code",
+      "name": "Code of the District of Columbia",
+      "publisher": "Council of the District of Columbia",
+      "home": "https://code.dccouncil.gov",
+      "download": "https://github.com/DCCouncil/law-xml-codified",
+      "format": "The Council's codified XML, one file per section (git repository)",
+      "covers": [
+        "united-states/states/district-of-columbia/laws/"
+      ],
+      "chosen_in": "Every section in force",
+      "edition": "D.C. Code current through D.C. Law 26-206 (2026-12-16)",
+      "version": "c7cc2f89d05667ca0e806ee95d742c9e509e10f5",
+      "fetched_at": "2026-12-28T21:52:53Z",
+      "updates": "When new D.C. laws take effect, usually several times a month",
+      "check": {
+        "kind": "github-commit",
+        "repo": "DCCouncil/law-xml-codified",
+        "branch": "publication/<date>",
+        "note": "Weekly: compare the latest commit of the Council's newest `publication/<date>` branch with ours. The repository's default branch is not used: it stopped changing in May 2026."
+      },
+      "refresh": "bash data/ingest/build_dc.sh",
+      "refresh_build": "data/ingest/build_dc.sh",
+      "license": "Public domain: the law itself (government edicts doctrine). The repository has no license file.",
+      "notes": "Repealed, expired and transferred sections, the Council's annotations and Title 99 (reserved sections) are left out; each file keeps the history note."
+    },
+    {
+      "id": "chnj-zoning",
+      "name": "Cherry Hill Township Zoning Ordinance and amendments",
+      "publisher": "Township of Cherry Hill, Department of Community Development",
+      "home": "https://chnj.gov/160/Zoning-Ordinance",
+      "download": "https://chnj.gov/DocumentCenter/View/11558",
+      "format": "PDFs (the compiled ordinance as text; six later amendments are scans read by OCR)",
+      "covers": [
+        "united-states/states/new-jersey/counties/camden-county/towns/cherry-hill/laws/",
+        "data/sections/us-nj-cherry-hill-zoning.jsonl",
+        "data/sources/us-nj-cherry-hill-zoning-amendments.jsonl"
+      ],
+      "edition": "Compiled as of November 2022, plus 10 amending ordinances adopted 2024 to 2026",
+      "documents": [
+        "354",
+        "924",
+        "925",
+        "926",
+        "927",
+        "932",
+        "933",
+        "934",
+        "935",
+        "936",
+        "937",
+        "938",
+        "939",
+        "3940",
+        "3942",
+        "3943",
+        "4737",
+        "11558",
+        "15505",
+        "16587",
+        "17355",
+        "17706",
+        "19039",
+        "19503",
+        "20596",
+        "20665",
+        "20666",
+        "21254",
+        "21906"
+      ],
+      "fetched_at": "2026-12-17T21:16:16Z",
+      "updates": "When the Township Council adopts a zoning ordinance, a few times a year",
+      "check": {
+        "kind": "new-documents",
+        "note": "Weekly: look for new documents on the Township's zoning page. A new ordinance needs a maintainer: the scans need OCR and the text needs reading before it goes in."
+      },
+      "refresh": "bash data/ingest/build.sh (needs poppler-utils and tesseract-ocr; list new document ids in it first)",
+      "license": "Public domain (government edicts doctrine)",
+      "notes": "The rest of the township code is on eCode360, whose terms forbid copying by robots; it would need an export from the Township."
+    },
+    {
+      "id": "ak-statutes",
+      "name": "Alaska Statutes",
+      "publisher": "the Alaska Legislature",
+      "home": "https://www.akleg.gov/basis/statutes.asp",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ak_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ak",
+      "covers": [
+        "united-states/states/alaska/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:47:04Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "al-statutes",
+      "name": "Code of Alabama 1975",
+      "publisher": "the Alabama Legislature",
+      "home": "https://alison.legislature.state.al.us/code-of-alabama",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_al_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build al",
+      "covers": [
+        "united-states/states/alabama/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:41:35Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ar-statutes",
+      "name": "Arkansas Code of 1987",
+      "publisher": "the Arkansas Code Revision Commission",
+      "home": "https://www.arkleg.state.ar.us/",
+      "via": "Public.Resource.Org and UniCourt",
+      "via_home": "https://github.com/UniCourt/cic-code-ar",
+      "download": "https://github.com/UniCourt/cic-code-ar",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Public.Resource.Org and UniCourt, cic-code-ar, public domain.",
+      "refresh": "python3 -I data/ingest/corpora.py build ar",
+      "covers": [
+        "united-states/states/arkansas/laws/statutes/"
+      ],
+      "edition": "Release 78, November 2020",
+      "version": "Release 78, November 2020",
+      "fetched_at": "2026-12-23T00:29:13Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "az-statutes",
+      "name": "Arizona Revised Statutes",
+      "publisher": "the Arizona Legislature",
+      "home": "https://www.azleg.gov/arstitle/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_az_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build az",
+      "covers": [
+        "united-states/states/arizona/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:31:23Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ca-statutes",
+      "name": "California Codes",
+      "publisher": "the California Legislative Counsel",
+      "home": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ca_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ca",
+      "covers": [
+        "united-states/states/california/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:41:25Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "co-statutes",
+      "name": "Colorado Revised Statutes",
+      "publisher": "the Colorado Office of Legislative Legal Services",
+      "home": "https://olls.info/crs/",
+      "via": "Open US Law v2026.07 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://huggingface.co/datasets/FrankGoortani/open-us-law/resolve/5637b64e37d8686c63027171b63bad7e6e2e379c/us_co_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.07) by Vaquill AI, CC BY 4.0, https://github.com/Vaquill-AI/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build co",
+      "covers": [
+        "united-states/states/colorado/laws/statutes/"
+      ],
+      "edition": "2024 edition, from the July 2026 release of Open US Law",
+      "version": "2024 edition, from the July 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:45:35Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ct-statutes",
+      "name": "General Statutes of Connecticut",
+      "publisher": "the Connecticut General Assembly",
+      "home": "https://www.cga.ct.gov/current/pub/titles.htm",
+      "via": "docketx us-statutes-full",
+      "via_home": "https://huggingface.co/datasets/docketx/us-statutes-full",
+      "download": "https://huggingface.co/datasets/docketx/us-statutes-full/resolve/3daeca4d7e7b571106c8032e636a8c757a2d5f79/data/parquet/ct-statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: docketx, us-statutes-full (December 2026), CC0 1.0.",
+      "refresh": "python3 -I data/ingest/corpora.py build ct",
+      "covers": [
+        "united-states/states/connecticut/laws/statutes/"
+      ],
+      "edition": "From the December 2026 release of docketx",
+      "version": "From the December 2026 release of docketx",
+      "fetched_at": "2026-12-23T00:45:41Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "de-statutes",
+      "name": "Delaware Code",
+      "publisher": "the Delaware General Assembly",
+      "home": "https://delcode.delaware.gov/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_de_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build de",
+      "covers": [
+        "united-states/states/delaware/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:06Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "fl-statutes",
+      "name": "Florida Statutes",
+      "publisher": "the Florida Legislature",
+      "home": "https://www.flsenate.gov/Laws/Statutes",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_fl_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build fl",
+      "covers": [
+        "united-states/states/florida/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:42:24Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ga-statutes",
+      "name": "Official Code of Georgia",
+      "publisher": "the Georgia General Assembly",
+      "home": "https://www.legis.ga.gov/",
+      "via": "Public.Resource.Org and UniCourt",
+      "via_home": "https://github.com/UniCourt/cic-code-ga",
+      "download": "https://github.com/UniCourt/cic-code-ga",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Public.Resource.Org and UniCourt, cic-code-ga, public domain.",
+      "refresh": "python3 -I data/ingest/corpora.py build ga",
+      "covers": [
+        "united-states/states/georgia/laws/statutes/"
+      ],
+      "edition": "Release 86, November 2022",
+      "version": "Release 86, November 2022",
+      "fetched_at": "2026-12-23T00:28:15Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "hi-statutes",
+      "name": "Hawaii Revised Statutes",
+      "publisher": "the Hawaii State Legislature",
+      "home": "https://data.capitol.hawaii.gov/hrsall/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_hi_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build hi",
+      "covers": [
+        "united-states/states/hawaii/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:45:43Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ia-statutes",
+      "name": "Iowa Code",
+      "publisher": "the Iowa Legislature",
+      "home": "https://www.legis.iowa.gov/law/iowaCode",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ia_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ia",
+      "covers": [
+        "united-states/states/iowa/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:31:22Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "id-statutes",
+      "name": "Idaho Code",
+      "publisher": "the Idaho Legislature",
+      "home": "https://legislature.idaho.gov/statutesrules/idstat/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_id_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build id",
+      "covers": [
+        "united-states/states/idaho/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:28Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "il-statutes",
+      "name": "Illinois Compiled Statutes",
+      "publisher": "the Illinois General Assembly",
+      "home": "https://www.ilga.gov/legislation/ilcs/ilcs.asp",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_il_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build il",
+      "covers": [
+        "united-states/states/illinois/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:40:51Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "in-statutes",
+      "name": "Indiana Code",
+      "publisher": "the Indiana General Assembly",
+      "home": "https://iga.in.gov/laws/2026/ic/titles/1",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_in_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build in",
+      "covers": [
+        "united-states/states/indiana/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:24:10Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ks-statutes",
+      "name": "Kansas Statutes Annotated",
+      "publisher": "the Kansas Revisor of Statutes",
+      "home": "https://ksrevisor.gov/statutes/ksa.html",
+      "via": "docketx us-statutes",
+      "via_home": "https://huggingface.co/datasets/docketx/us-statutes",
+      "download": "https://huggingface.co/datasets/docketx/us-statutes/resolve/c5d335e0029a65b400fbe37392e9c31e3590dca6/data/ks/statutes.jsonl.gz",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: docketx, us-statutes (September 2026), CC0 1.0.",
+      "refresh": "python3 -I data/ingest/corpora.py build ks",
+      "covers": [
+        "united-states/states/kansas/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of docketx",
+      "version": "From the September 2026 release of docketx",
+      "fetched_at": "2026-12-23T00:42:27Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ky-statutes",
+      "name": "Kentucky Revised Statutes",
+      "publisher": "the Kentucky Legislative Research Commission",
+      "home": "https://apps.legislature.ky.gov/law/statutes/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ky_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ky",
+      "covers": [
+        "united-states/states/kentucky/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:30:04Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "la-statutes",
+      "name": "Louisiana Laws",
+      "publisher": "the Louisiana State Legislature",
+      "home": "https://legis.la.gov/Legis/Laws_Toc.aspx?folder=75",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_la_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build la",
+      "covers": [
+        "united-states/states/louisiana/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:26:43Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ma-statutes",
+      "name": "Massachusetts General Laws",
+      "publisher": "the Massachusetts General Court",
+      "home": "https://malegislature.gov/Laws/GeneralLaws",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ma_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ma",
+      "covers": [
+        "united-states/states/massachusetts/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:47:29Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "md-statutes",
+      "name": "Maryland Code",
+      "publisher": "the Maryland General Assembly",
+      "home": "https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_md_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build md",
+      "covers": [
+        "united-states/states/maryland/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:42:08Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "me-statutes",
+      "name": "Maine Revised Statutes",
+      "publisher": "the Maine Legislature",
+      "home": "https://mainelegislature.org/statutes/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_me_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build me",
+      "covers": [
+        "united-states/states/maine/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:26:48Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "mi-statutes",
+      "name": "Michigan Compiled Laws",
+      "publisher": "the Michigan Legislature",
+      "home": "https://www.legislature.mi.gov/Laws/ChapterIndex",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_mi_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build mi",
+      "covers": [
+        "united-states/states/michigan/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:42:55Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "mn-statutes",
+      "name": "Minnesota Statutes",
+      "publisher": "the Minnesota Revisor of Statutes",
+      "home": "https://www.revisor.mn.gov/statutes/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_mn_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build mn",
+      "covers": [
+        "united-states/states/minnesota/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:25:41Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "mo-statutes",
+      "name": "Revised Statutes of Missouri",
+      "publisher": "the Missouri Revisor of Statutes",
+      "home": "https://revisor.mo.gov/main/Home.aspx",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_mo_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build mo",
+      "covers": [
+        "united-states/states/missouri/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:29:38Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ms-statutes",
+      "name": "Mississippi Code of 1972",
+      "publisher": "the Mississippi Legislature",
+      "home": "https://www.sos.ms.gov/",
+      "via": "Public.Resource.Org and UniCourt",
+      "via_home": "https://github.com/UniCourt/cic-code-ms",
+      "download": "https://github.com/UniCourt/cic-code-ms",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Public.Resource.Org and UniCourt, cic-code-ms, public domain.",
+      "refresh": "python3 -I data/ingest/corpora.py build ms",
+      "covers": [
+        "united-states/states/mississippi/laws/statutes/"
+      ],
+      "edition": "Release 78, July 2020",
+      "version": "Release 78, July 2020",
+      "fetched_at": "2026-12-23T00:30:42Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "mt-statutes",
+      "name": "Montana Code Annotated",
+      "publisher": "the Montana Legislature",
+      "home": "https://mca.legmt.gov/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_mt_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build mt",
+      "covers": [
+        "united-states/states/montana/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:28:02Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "nc-statutes",
+      "name": "North Carolina General Statutes",
+      "publisher": "the North Carolina General Assembly",
+      "home": "https://www.ncleg.gov/Laws/GeneralStatutes",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_nc_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build nc",
+      "covers": [
+        "united-states/states/north-carolina/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:44:15Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "nd-statutes",
+      "name": "North Dakota Century Code",
+      "publisher": "the North Dakota Legislative Branch",
+      "home": "https://ndlegis.gov/cencode",
+      "via": "docketx us-statutes-full",
+      "via_home": "https://huggingface.co/datasets/docketx/us-statutes-full",
+      "download": "https://huggingface.co/datasets/docketx/us-statutes-full/resolve/3daeca4d7e7b571106c8032e636a8c757a2d5f79/data/parquet/nd-statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: docketx, us-statutes-full (December 2026), CC0 1.0.",
+      "refresh": "python3 -I data/ingest/corpora.py build nd",
+      "covers": [
+        "united-states/states/north-dakota/laws/statutes/"
+      ],
+      "edition": "From the December 2026 release of docketx",
+      "version": "From the December 2026 release of docketx",
+      "fetched_at": "2026-12-23T00:46:19Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ne-statutes",
+      "name": "Nebraska Revised Statutes",
+      "publisher": "the Nebraska Legislature",
+      "home": "https://nebraskalegislature.gov/laws/browse-statutes.php",
+      "via": "docketx us-statutes-full",
+      "via_home": "https://huggingface.co/datasets/docketx/us-statutes-full",
+      "download": "https://huggingface.co/datasets/docketx/us-statutes-full/resolve/3daeca4d7e7b571106c8032e636a8c757a2d5f79/data/parquet/ne-statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: docketx, us-statutes-full (December 2026), CC0 1.0.",
+      "refresh": "python3 -I data/ingest/corpora.py build ne",
+      "covers": [
+        "united-states/states/nebraska/laws/statutes/"
+      ],
+      "edition": "From the December 2026 release of docketx",
+      "version": "From the December 2026 release of docketx",
+      "fetched_at": "2026-12-23T00:36:01Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "nh-statutes",
+      "name": "New Hampshire Revised Statutes",
+      "publisher": "the New Hampshire General Court",
+      "home": "https://gc.nh.gov/rsa/html/indexes/default.html",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_nh_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build nh",
+      "covers": [
+        "united-states/states/new-hampshire/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:51Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "nm-statutes",
+      "name": "New Mexico Statutes",
+      "publisher": "the New Mexico Compilation Commission",
+      "home": "https://nmonesource.com/nmos/nmsa/en/nav_date.do",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_nm_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build nm",
+      "covers": [
+        "united-states/states/new-mexico/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:47:03Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "nv-statutes",
+      "name": "Nevada Revised Statutes",
+      "publisher": "the Nevada Legislative Counsel Bureau",
+      "home": "https://www.leg.state.nv.us/NRS/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_nv_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build nv",
+      "covers": [
+        "united-states/states/nevada/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:44:40Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ny-statutes",
+      "name": "Laws of New York",
+      "publisher": "the New York State Senate",
+      "home": "https://www.nysenate.gov/legislation/laws",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ny_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ny",
+      "covers": [
+        "united-states/states/new-york/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:39:53Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "oh-statutes",
+      "name": "Ohio Revised Code",
+      "publisher": "the Ohio Legislative Service Commission",
+      "home": "https://codes.ohio.gov/ohio-revised-code",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_oh_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build oh",
+      "covers": [
+        "united-states/states/ohio/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:28:24Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ok-statutes",
+      "name": "Oklahoma Statutes",
+      "publisher": "the Oklahoma Legislature",
+      "home": "https://www.oklegislature.gov/osstatuestitle.html",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ok_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ok",
+      "covers": [
+        "united-states/states/oklahoma/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:43:09Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "or-statutes",
+      "name": "Oregon Revised Statutes",
+      "publisher": "the Oregon Legislative Counsel Committee",
+      "home": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_or_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build or",
+      "covers": [
+        "united-states/states/oregon/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:24:35Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "pa-statutes",
+      "name": "Pennsylvania Consolidated Statutes",
+      "publisher": "the Pennsylvania General Assembly",
+      "home": "https://www.palegis.us/statutes/consolidated",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_pa_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build pa",
+      "covers": [
+        "united-states/states/pennsylvania/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:54Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "ri-statutes",
+      "name": "Rhode Island General Laws",
+      "publisher": "the Rhode Island General Assembly",
+      "home": "https://webserver.rilegislature.gov/Statutes/Statutes.html",
+      "via": "docketx us-statutes-full",
+      "via_home": "https://huggingface.co/datasets/docketx/us-statutes-full",
+      "download": "https://huggingface.co/datasets/docketx/us-statutes-full/resolve/3daeca4d7e7b571106c8032e636a8c757a2d5f79/data/parquet/ri-statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: docketx, us-statutes-full (December 2026), CC0 1.0.",
+      "refresh": "python3 -I data/ingest/corpora.py build ri",
+      "covers": [
+        "united-states/states/rhode-island/laws/statutes/"
+      ],
+      "edition": "From the December 2026 release of docketx",
+      "version": "From the December 2026 release of docketx",
+      "fetched_at": "2026-12-23T00:47:23Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "sc-statutes",
+      "name": "South Carolina Code of Laws",
+      "publisher": "the South Carolina Legislature",
+      "home": "https://www.scstatehouse.gov/code/statmast.php",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_sc_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build sc",
+      "covers": [
+        "united-states/states/south-carolina/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:45:55Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "sd-statutes",
+      "name": "South Dakota Codified Laws",
+      "publisher": "the South Dakota Legislature",
+      "home": "https://sdlegislature.gov/Statutes",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_sd_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build sd",
+      "covers": [
+        "united-states/states/south-dakota/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:44:11Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "tn-statutes",
+      "name": "Tennessee Code",
+      "publisher": "the Tennessee Code Commission",
+      "home": "https://www.capitol.tn.gov/",
+      "via": "Public.Resource.Org and UniCourt",
+      "via_home": "https://github.com/UniCourt/cic-code-tn",
+      "download": "https://github.com/UniCourt/cic-code-tn",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Public.Resource.Org and UniCourt, cic-code-tn, public domain.",
+      "refresh": "python3 -I data/ingest/corpora.py build tn",
+      "covers": [
+        "united-states/states/tennessee/laws/statutes/"
+      ],
+      "edition": "Release 76, May 2021",
+      "version": "Release 76, May 2021",
+      "fetched_at": "2026-12-23T00:29:33Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "tx-statutes",
+      "name": "Texas Statutes",
+      "publisher": "the Texas Legislative Council",
+      "home": "https://statutes.capitol.texas.gov/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_tx_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build tx",
+      "covers": [
+        "united-states/states/texas/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:40:22Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "us-constitution",
+      "name": "Constitution of the United States",
+      "publisher": "U.S. Government Publishing Office (House Document 110-50)",
+      "home": "https://www.govinfo.gov/app/details/CDOC-110hdoc50",
+      "download": "https://www.govinfo.gov/content/pkg/CDOC-110hdoc50/html/CDOC-110hdoc50.htm",
+      "format": "HTML text of the printed House Document",
+      "covers": [
+        "united-states/laws/constitution/"
+      ],
+      "edition": "As amended through the 27th Amendment (1992), H. Doc. 110-50",
+      "version": "H. Doc. 110-50",
+      "sha256": "e8a9606e762ea07e1975dad91574e1c69b42b0caf37d8f6e3d193b207e8721da",
+      "sha256_of": "the HTML file",
+      "fetched_at": "2026-12-28T21:51:33Z",
+      "updates": "Only when an amendment is ratified (last: 1992)",
+      "check": {
+        "kind": "manual",
+        "note": "By hand: an amendment is national news, and the build script refetches the text anyway."
+      },
+      "refresh": "bash data/ingest/build_national.sh",
+      "refresh_build": "data/ingest/build_national.sh",
+      "license": "Public domain (17 U.S.C. 105)"
+    },
+    {
+      "id": "ut-statutes",
+      "name": "Utah Code",
+      "publisher": "the Utah Legislature",
+      "home": "https://le.utah.gov/xcode/code.html",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_ut_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build ut",
+      "covers": [
+        "united-states/states/utah/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:30:46Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "va-statutes",
+      "name": "Code of Virginia",
+      "publisher": "the Virginia Code Commission",
+      "home": "https://law.lis.virginia.gov/vacode/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_va_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build va",
+      "covers": [
+        "united-states/states/virginia/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:28:06Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "vt-statutes",
+      "name": "Vermont Statutes",
+      "publisher": "the Vermont General Assembly",
+      "home": "https://legislature.vermont.gov/statutes/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_vt_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build vt",
+      "covers": [
+        "united-states/states/vermont/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:41Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "wa-statutes",
+      "name": "Revised Code of Washington",
+      "publisher": "the Washington State Code Reviser",
+      "home": "https://app.leg.wa.gov/rcw/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_wa_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build wa",
+      "covers": [
+        "united-states/states/washington/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:41:53Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "wi-statutes",
+      "name": "Wisconsin Statutes",
+      "publisher": "the Wisconsin Legislature",
+      "home": "https://docs.legis.wisconsin.gov/statutes/statutes",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_wi_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build wi",
+      "covers": [
+        "united-states/states/wisconsin/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:40Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "wv-statutes",
+      "name": "West Virginia Code",
+      "publisher": "the West Virginia Legislature",
+      "home": "https://code.wvlegislature.gov/",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_wv_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build wv",
+      "covers": [
+        "united-states/states/west-virginia/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:45:21Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "wy-statutes",
+      "name": "Wyoming Statutes",
+      "publisher": "the Wyoming Legislature",
+      "home": "https://wyoleg.gov/stateStatutes",
+      "via": "Open US Law v2026.09.1 by Vaquill AI",
+      "via_home": "https://github.com/Vaquill-AI/open-us-law",
+      "download": "https://oss-data-us.vaquill.ai/v2026.09.1/us_wy_statutes.parquet",
+      "format": "One file per state in an open collection",
+      "updates": "When corpora.json points at a newer release",
+      "license": "The text of a state's laws is public domain (Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). The copy: Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law.",
+      "refresh": "python3 -I data/ingest/corpora.py build wy",
+      "covers": [
+        "united-states/states/wyoming/laws/statutes/"
+      ],
+      "edition": "From the September 2026 release of Open US Law",
+      "version": "From the September 2026 release of Open US Law",
+      "fetched_at": "2026-12-23T00:46:52Z",
+      "check": {
+        "kind": "manual",
+        "note": "By hand for now: run the refresh command."
+      }
+    },
+    {
+      "id": "locus",
+      "name": "LOCUS: Local Ordinance Corpus for the United States",
+      "publisher": "UC Berkeley (Peskoff, Barrow, Vu and Davenport), on the Hugging Face Hub",
+      "home": "https://huggingface.co/datasets/LocalLaws/LOCUS-v1",
+      "download": "https://huggingface.co/datasets/LocalLaws/LOCUS-v1/tree/main",
+      "format": "Parquet (sections/*.parquet, counties/data.parquet), plus jurisdiction tables from github.com/transpAIrency/LOCUS",
+      "covers": [
+        "united-states/**/laws/*-locus/"
+      ],
+      "edition": "LOCUS v1.1: 2,359 city and county codes (one per county), collected as PDFs and read by OCR, mostly spring 2026",
+      "version": "33d79c3a49412f701b7d9a18ce1a476cb68becd8",
+      "fetched_at": "2026-12-20T15:58:00Z",
+      "updates": "When the LOCUS team publishes a new release (no schedule; they say they intend to maintain it)",
+      "check": {
+        "kind": "huggingface-dataset",
+        "dataset": "LocalLaws/LOCUS-v1",
+        "note": "Weekly: compare the dataset's latest revision on the Hub with ours. Each LOCUS code folder (laws/city-code-locus/, laws/county-code-locus/) names this dataset as its source."
+      },
+      "refresh": "bash data/ingest/build_local.sh (needs curl and pip install pyarrow; downloads about 1.3 GB)",
+      "refresh_build": "data/ingest/build_local.sh",
+      "license": "CC BY-NC 4.0 for LOCUS's corpus (credit, non-commercial; see LICENSE.md in each LOCUS code folder, or data/locus/LICENSE.md). The ordinances themselves are public domain.",
+      "notes": "OCR text, copied unchanged: a word or table can be misread, and a code may have been amended since LOCUS collected it. LOCUS collected about 9,900 codes; the other ~7,500 (Cherry Hill's among them, document doc_91f7aa1c57439c87357f49ae) are shared only under a signed agreement. data/locus/coverage/known-codes.csv lists them all."
+    }
+  ]
+}

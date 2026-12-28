@@ -1,0 +1,12 @@
+# Changes to the rules, the tools, the lists and the law text need a maintainer's review.
+# Contributions (new proposals and your own votes/<username>.json) don't match these lines.
+# It only asks for a review. Don't turn on "Require review from Code Owners": the merge workflow could then merge nothing.
+/*.md @zswetz
+/LICENSE @zswetz
+/CITATION.cff @zswetz
+/.github/ @zswetz
+/data/ @zswetz
+/sources/ @zswetz
+/templates/ @zswetz
+/tools/ @zswetz
+/united-states/**/laws/ @zswetz

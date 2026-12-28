@@ -1,0 +1,54 @@
+# Combines every vote file into the stack rank, moves statuses, and rewrites the board (proposals/), every
+# vote's reason (votes/_by-proposal/) and the place homepages (the README.md in each place folder), then
+# commits them to main. Runs nightly, after every auto-merge (merge.yml starts it), and when a maintainer
+# pushes proposals or votes.
+name: nightly
+on:
+  schedule:
+    - cron: "17 7 * * *"   # 2:17 AM US Eastern (standard time)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["united-states/**/proposals/**", "votes/*.json"]
+permissions:
+  contents: write
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+jobs:
+  nightly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The LOCUS codes (about 4 GB) and the full codes' section folders stay out, as in
+          # data/sparse-checkout.txt; tools/check.py fetches the folders proposals quote.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/united-states/**/laws/*-locus/
+            !/united-states/states/*/laws/statutes/*/
+            !/united-states/laws/cfr/*/*/
+            !/united-states/laws/usc/*/*/
+            !/united-states/states/district-of-columbia/laws/code/*/*/
+            !/united-states/states/new-jersey/laws/statutes/*/
+      - name: Combine the votes
+        run: python3 tools/nightly.py
+      - name: Rewrite the place homepages
+        run: python3 tools/build_places.py
+      - name: Check the result
+        run: python3 tools/check.py
+      - name: Commit generated files
+        run: |
+          set -euo pipefail
+          git config user.name "politics.dev bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A proposals/ votes/_by-proposal/ united-states/
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "Board: combined stack rank, statuses, place homepages"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1

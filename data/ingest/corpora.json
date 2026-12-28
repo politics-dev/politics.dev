@@ -1,0 +1,523 @@
+{
+ "datasets": {
+  "vaquill-2026-09": {
+   "name": "Open US Law v2026.09.1 by Vaquill AI",
+   "home": "https://github.com/Vaquill-AI/open-us-law",
+   "released": "September 2026",
+   "file": "https://oss-data-us.vaquill.ai/v2026.09.1/us_{st}_statutes.parquet",
+   "checksums": "https://oss-data-us.vaquill.ai/v2026.09.1/SHA256SUMS.json",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "credit": "Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law",
+   "short": "Open US Law"
+  },
+  "vaquill-2026-07": {
+   "name": "Open US Law v2026.07 by Vaquill AI",
+   "home": "https://github.com/Vaquill-AI/open-us-law",
+   "released": "July 2026",
+   "file": "https://huggingface.co/datasets/FrankGoortani/open-us-law/resolve/5637b64e37d8686c63027171b63bad7e6e2e379c/us_{st}_statutes.parquet",
+   "checksums": "https://huggingface.co/datasets/FrankGoortani/open-us-law/resolve/5637b64e37d8686c63027171b63bad7e6e2e379c/SHA256SUMS.json",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Open US Law (v2026.07) by Vaquill AI, CC BY 4.0, https://github.com/Vaquill-AI/open-us-law",
+   "short": "Open US Law"
+  },
+  "docketx-2026-12": {
+   "name": "docketx us-statutes-full",
+   "short": "docketx",
+   "home": "https://huggingface.co/datasets/docketx/us-statutes-full",
+   "released": "December 2026",
+   "file": "https://huggingface.co/datasets/docketx/us-statutes-full/resolve/3daeca4d7e7b571106c8032e636a8c757a2d5f79/data/parquet/{st}-statutes.parquet",
+   "sha256": {
+    "ct": "38613084e51886cae0d767677bb39aa44097417ffe4b00a7196ff552fcdbc5be",
+    "ne": "0f1f67a355bbb398cfc18ab4ca73771b4eb53161871453d07eee9178c68b8401",
+    "ri": "8a750b330c1194adc8ab421c93e534b7649bfbb56313760cffc7b67fc5806d1c",
+    "nd": "beb9f13ef5264fdb0f11c2ee2c6a6f3b08539f206e977cc51fc81571ac8765fb"
+   },
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "credit": "docketx, us-statutes-full (December 2026), CC0 1.0"
+  },
+  "docketx-2026-09": {
+   "name": "docketx us-statutes",
+   "short": "docketx",
+   "home": "https://huggingface.co/datasets/docketx/us-statutes",
+   "released": "September 2026",
+   "file": "https://huggingface.co/datasets/docketx/us-statutes/resolve/c5d335e0029a65b400fbe37392e9c31e3590dca6/data/{st}/statutes.jsonl.gz",
+   "sha256": {
+    "ks": "e26ac9c9c764272f3cfd9bd87b78a835105e19be185276234f48f4e45e9c8829"
+   },
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "credit": "docketx, us-statutes (September 2026), CC0 1.0"
+  },
+  "public-resource": {
+   "name": "Public.Resource.Org and UniCourt",
+   "home": "https://github.com/UniCourt",
+   "file": "https://github.com/UniCourt/cic-code-{st}",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "credit": "Public.Resource.Org and UniCourt, cic-code-{st}, public domain",
+   "short": "Public.Resource.Org"
+  }
+ },
+ "states": {
+  "ak": {
+   "from": "vaquill-2026-09",
+   "name": "Alaska Statutes",
+   "cite": "AS {num}",
+   "publisher": "the Alaska Legislature",
+   "home": "https://www.akleg.gov/basis/statutes.asp",
+   "title": "^(\\d+)\\.",
+   "chapter": "^(\\d+\\.\\d+)\\."
+  },
+  "al": {
+   "from": "vaquill-2026-09",
+   "name": "Code of Alabama 1975",
+   "cite": "Ala. Code § {num}",
+   "publisher": "the Alabama Legislature",
+   "home": "https://alison.legislature.state.al.us/code-of-alabama",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "Title 7, the Uniform Commercial Code (sales, loans secured by goods, checks), is missing. Read it on the official page."
+  },
+  "ar": {
+   "from": "public-resource",
+   "name": "Arkansas Code of 1987",
+   "cite": "Ark. Code § {num}",
+   "publisher": "the Arkansas Code Revision Commission",
+   "home": "https://www.arkleg.state.ar.us/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "This copy is years old, and later laws have changed it. Check the current text with the state before you rely on it. About 1,160 sections that look current have no text here, most of them in Title 26 (taxes). They say \"[No text in source]\"."
+  },
+  "az": {
+   "from": "vaquill-2026-09",
+   "name": "Arizona Revised Statutes",
+   "cite": "A.R.S. § {num}",
+   "publisher": "the Arizona Legislature",
+   "home": "https://www.azleg.gov/arstitle/"
+  },
+  "ca": {
+   "from": "vaquill-2026-09",
+   "name": "California Codes",
+   "cite": "Cal. {name} § {num}",
+   "publisher": "the California Legislative Counsel",
+   "home": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+   "unit": "Code",
+   "chapter_unit": "Part"
+  },
+  "co": {
+   "from": "vaquill-2026-07",
+   "name": "Colorado Revised Statutes",
+   "cite": "C.R.S. § {num}",
+   "publisher": "the Colorado Office of Legislative Legal Services",
+   "home": "https://olls.info/crs/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "chapter_unit": "Article",
+   "edition": "2024 edition",
+   "asks": "The state wants a statement from anyone who publishes from its own statute database (C.R.S. § 2-5-118). This copy came through Open US Law instead. A publisher should read that section first."
+  },
+  "ct": {
+   "from": "docketx-2026-12",
+   "name": "General Statutes of Connecticut",
+   "cite": "Conn. Gen. Stat. § {num}",
+   "publisher": "the Connecticut General Assembly",
+   "home": "https://www.cga.ct.gov/current/pub/titles.htm",
+   "title": "^([^-]+)-",
+   "notice": "Title 42a, the Uniform Commercial Code, is missing: no open collection has a whole copy of it. Read it on the official page. After the text of many sections come the state's own notes on its history and on court cases: they are not part of the law."
+  },
+  "de": {
+   "from": "vaquill-2026-09",
+   "name": "Delaware Code",
+   "cite": "{title} Del. C. § {num}",
+   "publisher": "the Delaware General Assembly",
+   "home": "https://delcode.delaware.gov/",
+   "notice": "About 300 sections are missing. If a number is not here, look it up on the official page."
+  },
+  "fl": {
+   "from": "vaquill-2026-09",
+   "name": "Florida Statutes",
+   "cite": "Fla. Stat. § {num}",
+   "publisher": "the Florida Legislature",
+   "home": "https://www.flsenate.gov/Laws/Statutes",
+   "chapter": "^(\\d+[A-Z]?)\\.",
+   "notice": "The editor's notes under a section are left out, among them changes that apply for one budget year only. The official page has them."
+  },
+  "ga": {
+   "from": "public-resource",
+   "name": "Official Code of Georgia",
+   "cite": "O.C.G.A. § {num}",
+   "publisher": "the Georgia General Assembly",
+   "home": "https://www.legis.ga.gov/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "This copy is years old, and later laws have changed it. Check the current text with the state before you rely on it."
+  },
+  "hi": {
+   "from": "vaquill-2026-09",
+   "name": "Hawaii Revised Statutes",
+   "cite": "Haw. Rev. Stat. § {num}",
+   "publisher": "the Hawaii State Legislature",
+   "home": "https://data.capitol.hawaii.gov/hrsall/",
+   "chapter": "^([^-]+)-"
+  },
+  "ia": {
+   "from": "vaquill-2026-09",
+   "name": "Iowa Code",
+   "cite": "Iowa Code § {num}",
+   "publisher": "the Iowa Legislature",
+   "home": "https://www.legis.iowa.gov/law/iowaCode",
+   "chapter": "^(\\d+[A-Z]*)\\."
+  },
+  "id": {
+   "from": "vaquill-2026-09",
+   "name": "Idaho Code",
+   "cite": "Idaho Code § {num}",
+   "publisher": "the Idaho Legislature",
+   "home": "https://legislature.idaho.gov/statutesrules/idstat/",
+   "title": "^([^-]+)-",
+   "asks": "Idaho claims copyright in its code and asks anyone who copies it for commercial advantage for a licence (Idaho Code § 74-123). This repo is non-commercial; a commercial user should read that section first."
+  },
+  "il": {
+   "from": "vaquill-2026-09",
+   "name": "Illinois Compiled Statutes",
+   "cite": "{title} ILCS {num}",
+   "publisher": "the Illinois General Assembly",
+   "home": "https://www.ilga.gov/legislation/ilcs/ilcs.asp",
+   "unit": "Chapter",
+   "chapter_unit": "Act"
+  },
+  "in": {
+   "from": "vaquill-2026-09",
+   "name": "Indiana Code",
+   "cite": "Ind. Code § {num}",
+   "publisher": "the Indiana General Assembly",
+   "home": "https://iga.in.gov/laws/2026/ic/titles/1",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "chapter_unit": "Article"
+  },
+  "ks": {
+   "from": "docketx-2026-09",
+   "name": "Kansas Statutes Annotated",
+   "cite": "K.S.A. {num}",
+   "publisher": "the Kansas Revisor of Statutes",
+   "home": "https://ksrevisor.gov/statutes/ksa.html",
+   "title": "^([^-]+)-",
+   "unit": "Chapter",
+   "chapter_unit": "Article"
+  },
+  "ky": {
+   "from": "vaquill-2026-09",
+   "name": "Kentucky Revised Statutes",
+   "cite": "KRS {num}",
+   "publisher": "the Kentucky Legislative Research Commission",
+   "home": "https://apps.legislature.ky.gov/law/statutes/",
+   "chapter": "^(\\d+[A-Z]?)\\.",
+   "asks": "Kentucky asks for an agreement before anyone uses its statutes database for a commercial purpose (KRS 61.874). This repo is non-commercial; a commercial user should read that section first.",
+   "notice": "Chapter 355, the Uniform Commercial Code (sales, loans secured by goods, checks), is missing. Read it on the official page."
+  },
+  "la": {
+   "from": "vaquill-2026-09",
+   "name": "Louisiana Laws",
+   "cite": "{name} {num}",
+   "publisher": "the Louisiana State Legislature",
+   "home": "https://legis.la.gov/Legis/Laws_Toc.aspx?folder=75"
+  },
+  "ma": {
+   "from": "vaquill-2026-09",
+   "name": "Massachusetts General Laws",
+   "cite": "Mass. Gen. Laws ch. {title}, § {num}",
+   "publisher": "the Massachusetts General Court",
+   "home": "https://malegislature.gov/Laws/GeneralLaws",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter",
+   "notice": "About 1,300 sections are missing, those whose number holds a dash: the Uniform Commercial Code (chapter 106), the Uniform Probate Code (chapter 190B), the Business Corporation Act (chapter 156D) and chapter 209D. Read them on the official page."
+  },
+  "md": {
+   "from": "vaquill-2026-09",
+   "name": "Maryland Code",
+   "cite": "Md. Code, {name} § {num}",
+   "publisher": "the Maryland General Assembly",
+   "home": "https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes",
+   "chapter": "^([^-]+)-",
+   "unit": "Article",
+   "chapter_unit": "Title"
+  },
+  "me": {
+   "from": "vaquill-2026-09",
+   "name": "Maine Revised Statutes",
+   "cite": "{title} M.R.S. § {num}",
+   "publisher": "the Maine Legislature",
+   "home": "https://mainelegislature.org/statutes/",
+   "asks": "The State of Maine claims a copyright in its codified statutes. Its own site is the place to check the current text."
+  },
+  "mi": {
+   "from": "vaquill-2026-09",
+   "name": "Michigan Compiled Laws",
+   "cite": "MCL {num}",
+   "publisher": "the Michigan Legislature",
+   "home": "https://www.legislature.mi.gov/Laws/ChapterIndex",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter",
+   "title": "^(\\d+[A-Za-z]?)\\."
+  },
+  "mn": {
+   "from": "vaquill-2026-09",
+   "name": "Minnesota Statutes",
+   "cite": "Minn. Stat. § {num}",
+   "publisher": "the Minnesota Revisor of Statutes",
+   "home": "https://www.revisor.mn.gov/statutes/",
+   "title": "^(\\d+[A-Z]*)\\.",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter"
+  },
+  "mo": {
+   "from": "vaquill-2026-09",
+   "name": "Revised Statutes of Missouri",
+   "cite": "Mo. Rev. Stat. § {num}",
+   "publisher": "the Missouri Revisor of Statutes",
+   "home": "https://revisor.mo.gov/main/Home.aspx",
+   "title": "^(\\d+[A-Z]?)\\.",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter",
+   "notice": "Chapter 400, the Uniform Commercial Code (sales, loans secured by goods, checks), is missing. Read it on the official page."
+  },
+  "ms": {
+   "from": "public-resource",
+   "name": "Mississippi Code of 1972",
+   "cite": "Miss. Code § {num}",
+   "publisher": "the Mississippi Legislature",
+   "home": "https://www.sos.ms.gov/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "This copy is years old, and later laws have changed it. Check the current text with the state before you rely on it. Title 79 (corporations, associations and partnerships) is missing its text."
+  },
+  "mt": {
+   "from": "vaquill-2026-09",
+   "name": "Montana Code Annotated",
+   "cite": "Mont. Code Ann. § {num}",
+   "publisher": "the Montana Legislature",
+   "home": "https://mca.legmt.gov/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-"
+  },
+  "nc": {
+   "from": "vaquill-2026-09",
+   "name": "North Carolina General Statutes",
+   "cite": "N.C. Gen. Stat. § {num}",
+   "publisher": "the North Carolina General Assembly",
+   "home": "https://www.ncleg.gov/Laws/GeneralStatutes",
+   "title": "^([^-]+)-",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter",
+   "notice": "The Rules of Civil Procedure (§ 1A-1) and the Rules of Evidence (§ 8C-1) are missing their text, and about 200 sections of other chapters are missing. Read them on the official page."
+  },
+  "nd": {
+   "from": "docketx-2026-12",
+   "name": "North Dakota Century Code",
+   "cite": "N.D. Cent. Code § {num}",
+   "publisher": "the North Dakota Legislative Branch",
+   "home": "https://ndlegis.gov/cencode",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-"
+  },
+  "ne": {
+   "from": "docketx-2026-12",
+   "name": "Nebraska Revised Statutes",
+   "cite": "Neb. Rev. Stat. § {num}",
+   "publisher": "the Nebraska Legislature",
+   "home": "https://nebraskalegislature.gov/laws/browse-statutes.php",
+   "title": "^([^-]+)-",
+   "chapter": "two-digits",
+   "unit": "Chapter",
+   "chapter_unit": "Article",
+   "notice": "The Uniform Commercial Code (sales, loans secured by goods, checks) is missing. Read it on the official page."
+  },
+  "nh": {
+   "from": "vaquill-2026-09",
+   "name": "New Hampshire Revised Statutes",
+   "cite": "RSA {num}",
+   "publisher": "the New Hampshire General Court",
+   "home": "https://gc.nh.gov/rsa/html/indexes/default.html",
+   "chapter": "^([^:]+):",
+   "notice": "Chapter 382-A, the Uniform Commercial Code (sales, loans secured by goods, checks), is missing. Read it on the official page."
+  },
+  "nm": {
+   "from": "vaquill-2026-09",
+   "name": "New Mexico Statutes",
+   "cite": "N.M. Stat. § {num}",
+   "publisher": "the New Mexico Compilation Commission",
+   "home": "https://nmonesource.com/nmos/nmsa/en/nav_date.do",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "unit": "Chapter",
+   "chapter_unit": "Article"
+  },
+  "nv": {
+   "from": "vaquill-2026-09",
+   "name": "Nevada Revised Statutes",
+   "cite": "NRS {num}",
+   "publisher": "the Nevada Legislative Counsel Bureau",
+   "home": "https://www.leg.state.nv.us/NRS/",
+   "title": "^(\\d+[A-Z]?)\\.",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter"
+  },
+  "ny": {
+   "from": "vaquill-2026-09",
+   "name": "Laws of New York",
+   "cite": "N.Y. {name} § {num}",
+   "publisher": "the New York State Senate",
+   "home": "https://www.nysenate.gov/legislation/laws",
+   "unit": "Law",
+   "chapter_unit": "Article"
+  },
+  "oh": {
+   "from": "vaquill-2026-09",
+   "name": "Ohio Revised Code",
+   "cite": "Ohio Rev. Code § {num}",
+   "publisher": "the Ohio Legislative Service Commission",
+   "home": "https://codes.ohio.gov/ohio-revised-code"
+  },
+  "ok": {
+   "from": "vaquill-2026-09",
+   "name": "Oklahoma Statutes",
+   "cite": "Okla. Stat. § {num}",
+   "publisher": "the Oklahoma Legislature",
+   "home": "https://www.oklegislature.gov/osstatuestitle.html",
+   "title": "^([^-]+)-"
+  },
+  "or": {
+   "from": "vaquill-2026-09",
+   "name": "Oregon Revised Statutes",
+   "cite": "ORS {num}",
+   "publisher": "the Oregon Legislative Counsel Committee",
+   "home": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx",
+   "title": "^(\\d+[A-Z]?)\\.",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter"
+  },
+  "pa": {
+   "from": "vaquill-2026-09",
+   "name": "Pennsylvania Consolidated Statutes",
+   "cite": "{title} Pa.C.S. § {num}",
+   "publisher": "the Pennsylvania General Assembly",
+   "home": "https://www.palegis.us/statutes/consolidated",
+   "notice": "Only the consolidated statutes are here. Older Pennsylvania acts that were never consolidated, such as the Municipalities Planning Code, are not."
+  },
+  "ri": {
+   "from": "docketx-2026-12",
+   "name": "Rhode Island General Laws",
+   "cite": "R.I. Gen. Laws § {num}",
+   "publisher": "the Rhode Island General Assembly",
+   "home": "https://webserver.rilegislature.gov/Statutes/Statutes.html",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "Title 40.1 (behavioral healthcare), Chapter 7-16 (limited liability companies) and most of Title 6A (the Uniform Commercial Code) are missing. Read them on the official page."
+  },
+  "sc": {
+   "from": "vaquill-2026-09",
+   "name": "South Carolina Code of Laws",
+   "cite": "S.C. Code § {num}",
+   "publisher": "the South Carolina Legislature",
+   "home": "https://www.scstatehouse.gov/code/statmast.php",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "About 350 sections are missing. If a number is not here, look it up on the official page."
+  },
+  "sd": {
+   "from": "vaquill-2026-09",
+   "name": "South Dakota Codified Laws",
+   "cite": "SDCL {num}",
+   "publisher": "the South Dakota Legislature",
+   "home": "https://sdlegislature.gov/Statutes",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "About 500 sections are missing. If a number is not here, look it up on the official page."
+  },
+  "tn": {
+   "from": "public-resource",
+   "name": "Tennessee Code",
+   "cite": "Tenn. Code § {num}",
+   "publisher": "the Tennessee Code Commission",
+   "home": "https://www.capitol.tn.gov/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "notice": "This copy is years old, and later laws have changed it. Check the current text with the state before you rely on it. About 280 sections that look current have no text here. They say \"[No text in source]\"."
+  },
+  "tx": {
+   "from": "vaquill-2026-09",
+   "name": "Texas Statutes",
+   "cite": "Tex. {name} {num}",
+   "publisher": "the Texas Legislative Council",
+   "home": "https://statutes.capitol.texas.gov/",
+   "unit": "Code"
+  },
+  "ut": {
+   "from": "vaquill-2026-09",
+   "name": "Utah Code",
+   "cite": "Utah Code § {num}",
+   "publisher": "the Utah Legislature",
+   "home": "https://le.utah.gov/xcode/code.html",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-"
+  },
+  "va": {
+   "from": "vaquill-2026-09",
+   "name": "Code of Virginia",
+   "cite": "Va. Code § {num}",
+   "publisher": "the Virginia Code Commission",
+   "home": "https://law.lis.virginia.gov/vacode/",
+   "title": "^([^-]+)-"
+  },
+  "vt": {
+   "from": "vaquill-2026-09",
+   "name": "Vermont Statutes",
+   "cite": "{title} V.S.A. § {num}",
+   "publisher": "the Vermont General Assembly",
+   "home": "https://legislature.vermont.gov/statutes/"
+  },
+  "wa": {
+   "from": "vaquill-2026-09",
+   "name": "Revised Code of Washington",
+   "cite": "RCW {num}",
+   "publisher": "the Washington State Code Reviser",
+   "home": "https://app.leg.wa.gov/rcw/",
+   "title": "^([^.]+)\\.",
+   "chapter": "^([^.]+\\.\\w+?)[.-]"
+  },
+  "wi": {
+   "from": "vaquill-2026-09",
+   "name": "Wisconsin Statutes",
+   "cite": "Wis. Stat. § {num}",
+   "publisher": "the Wisconsin Legislature",
+   "home": "https://docs.legis.wisconsin.gov/statutes/statutes",
+   "title": "^([^.]+)\\.",
+   "unit": "Chapter",
+   "chapter_unit": "Chapter"
+  },
+  "wv": {
+   "from": "vaquill-2026-09",
+   "name": "West Virginia Code",
+   "cite": "W. Va. Code § {num}",
+   "publisher": "the West Virginia Legislature",
+   "home": "https://code.wvlegislature.gov/",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-",
+   "unit": "Chapter",
+   "chapter_unit": "Article"
+  },
+  "wy": {
+   "from": "vaquill-2026-09",
+   "name": "Wyoming Statutes",
+   "cite": "Wyo. Stat. § {num}",
+   "publisher": "the Wyoming Legislature",
+   "home": "https://wyoleg.gov/stateStatutes",
+   "title": "^([^-]+)-",
+   "chapter": "^([^-]+-[^-]+)-"
+  }
+ }
+}

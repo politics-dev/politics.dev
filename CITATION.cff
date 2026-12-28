@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "politics.dev: US laws in one open repo"
+message: "If you use this repo, please cite it, and cite the source of the law text you use (see sources/README.md)."
+type: dataset
+authors:
+  - name: "politics.dev contributors"
+url: "https://politics.dev"
+repository-code: "https://github.com/politics-dev/politics.dev"
+license: CC-BY-NC-4.0

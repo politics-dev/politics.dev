@@ -1,0 +1,59 @@
+{
+  "generated_by": "data/ingest/build.sh",
+  "files": [
+    {
+      "file": "sections/us-nj-40-55d.jsonl",
+      "sha256": "5f284aa272cbef9bfa93d827a1b84e2314de9ac7ad8f9558d2275d8401c8e776",
+      "rows": 303,
+      "words": 90250,
+      "jurisdictions": [
+        "New Jersey"
+      ],
+      "status": {
+        "as_of_source": 303
+      },
+      "sources": [
+        {
+          "url": "https://pub.njleg.gov/statutes/STATUTES-TEXT.zip",
+          "publisher": "New Jersey Legislature, Office of Legislative Services",
+          "sha256": "44c639bef71351e1e1e1f7f2f099f786691e2cbb4fbb8cb8df16cff645e1e6f7",
+          "fetched_at": "2026-12-17T21:16:16Z",
+          "method": "bulk-text"
+        }
+      ]
+    },
+    {
+      "file": "sections/us-nj-cherry-hill-zoning.jsonl",
+      "sha256": "ce2d722d65f8b3dcfb1858bfd255b09a9ee26e44900732b26da0aaf49ea0752c",
+      "rows": 1040,
+      "words": 156952,
+      "jurisdictions": [
+        "Cherry Hill, NJ"
+      ],
+      "status": {
+        "as_of_source": 919,
+        "amended_after_source": 121
+      },
+      "sources": [
+        {
+          "url": "https://chnj.gov/DocumentCenter/View/11558/ZONING-ORDINANCE-NOVEMBER-2022",
+          "publisher": "Township of Cherry Hill, Department of Community Development",
+          "sha256": "2df00949fe082a0a0f5f03d3115f78d6111afda42c4b411d04c0f77e5cfaef78",
+          "fetched_at": "2026-12-17T21:16:16Z",
+          "method": "pdf-text"
+        }
+      ]
+    },
+    {
+      "file": "sources/us-nj-cherry-hill-zoning-amendments.jsonl",
+      "sha256": "34b93c34d515f88b32017fcd8b84631e288425dd9eff50af178616805b42e280",
+      "rows": 10,
+      "words": 57330,
+      "jurisdictions": [
+        "Cherry Hill, NJ"
+      ],
+      "status": {},
+      "sources": "10 source documents (see each row)"
+    }
+  ]
+}

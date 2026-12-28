@@ -1,0 +1,81 @@
+# Auto-merges a pull request into the record when its checks passed and it only adds proposals and
+# adds or changes the author's own votes/<username>.json. Everything else waits for a maintainer.
+# The rule is tools/paths.py from main, the same file check.py uses, so the two can't drift apart.
+# Merged means recorded, not endorsed. This job never checks out or runs pull request code.
+# `check` runs on pull_request_target; for those runs workflow_run.head_sha is the pull request's
+# head commit, which is how the pull request is found below. Only pull requests into the default
+# branch are merged here.
+name: merge
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+permissions:
+  actions: write
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  merge:
+    if: github.event.workflow_run.event == 'pull_request_target' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trusted rule (main, never the pull request)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          path: trusted
+          persist-credentials: false
+          sparse-checkout: |
+            tools
+            data/registry
+      - name: Merge contribution-only pull requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          pr=""
+          for page in $(seq 1 20); do
+            batch=$(gh api "repos/$REPO/pulls?state=open&per_page=100&page=$page" --jq ".[] | select(.head.sha == \"$HEAD_SHA\" and .draft == false) | .number")
+            if [ -n "$batch" ]; then pr=$(printf '%s\n' "$batch" | head -n1); break; fi
+            n=$(gh api "repos/$REPO/pulls?state=open&per_page=100&page=$page" --jq 'length')
+            [ "$n" -lt 100 ] && break
+          done
+          if [ -z "$pr" ]; then echo "No open, non-draft pull request at $HEAD_SHA"; exit 0; fi
+          gh api "repos/$REPO/pulls/$pr" > pr.json
+          base=$(jq -r '.base.ref' pr.json)
+          if [ "$base" != "$DEFAULT_BRANCH" ]; then echo "#$pr targets $base, not $DEFAULT_BRANCH: not merged here."; exit 0; fi
+          author=$(jq -r '.user.login' pr.json | tr '[:upper:]' '[:lower:]')
+          total=$(jq -r '.changed_files' pr.json)
+          # Every page of the file list. GitHub lists at most 3,000 files, so a bigger pull request
+          # never matches the total below and waits for a maintainer.
+          : > files.ndjson
+          for page in $(seq 1 30); do
+            gh api "repos/$REPO/pulls/$pr/files?per_page=100&page=$page" > page.json
+            n=$(jq 'length' page.json)
+            [ "$n" -eq 0 ] && break
+            jq -c '.[]' page.json >> files.ndjson
+            [ "$n" -lt 100 ] && break
+          done
+          count=$(jq -s 'length' files.ndjson)
+          # A file name with a newline (or any control character) could pose as two lines below: never auto-merge one.
+          weird=$(jq -s '[.[] | select(.filename | test("[[:cntrl:]]"))] | length' files.ndjson)
+          jq -r '"\(.status) \(.filename)"' files.ndjson > files.txt
+          echo "PR #$pr by $author, $count of $total files:"; cat files.txt
+          ok=yes
+          [ "$weird" -eq 0 ] || { ok=no; echo "A file name has a control character."; }
+          [ "$count" -ge 1 ] && [ "$count" -eq "$total" ] || { ok=no; echo "Listed $count of $total files."; }
+          [ "$(wc -l < files.txt)" -eq "$count" ] || ok=no
+          if [ "$ok" = yes ] && python3 -I trusted/tools/paths.py merge-ok --author "$author" < files.txt; then
+            gh api -X PUT "repos/$REPO/pulls/$pr/merge" -f merge_method=squash -f sha="$HEAD_SHA"
+            echo "Merged #$pr into the record."
+            # A merge by this token doesn't trigger push workflows, so start the leaderboard job directly.
+            gh api -X POST "repos/$REPO/actions/workflows/nightly.yml/dispatches" -f ref=main
+          else
+            gh api -X POST "repos/$REPO/issues/$pr/labels" -f "labels[]=needs-maintainer" >/dev/null
+            echo "#$pr changes files outside the auto-merge areas; labelled needs-maintainer."
+          fi

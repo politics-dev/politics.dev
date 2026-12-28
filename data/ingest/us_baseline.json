@@ -1,0 +1,888 @@
+{
+ "about": "The national baseline: which parts of the United States Code are loaded into united-states/laws/usc/. Each entry is one act or group of sections, named by its popular name, with a topic from tools/pdlib.py TOPICS. `include` lists official USLM identifiers from the Office of the Law Revision Counsel's XML: a whole title (/us/usc/t52), a chapter, subchapter or part (/us/usc/t42/ch45), or one section (/us/usc/t26/s42). Maintainers edit this file to add law; anyone can suggest additions in an issue (laws/us/usc/MAP.md lists every chapter). `regulations` lists parts of the Code of Federal Regulations, loaded from the eCFR API by title, part and optional subpart (section text only; appendices are left out). Then run: bash data/ingest/build_national.sh",
+ "acts": [
+  {
+   "name": "General provisions of the US Code (rules of construction, enactment)",
+   "topic": "government",
+   "include": [
+    "/us/usc/t1"
+   ],
+   "what": "How federal statutes are read: definitions used across all laws, how acts are enacted, published and repealed."
+  },
+  {
+   "name": "The President (presidential elections, succession, office)",
+   "topic": "government",
+   "include": [
+    "/us/usc/t3"
+   ],
+   "what": "Electoral College timetable and the Electoral Count Reform Act, presidential succession, pay and staff."
+  },
+  {
+   "name": "Flag, seal, seat of government, and the States",
+   "topic": "government",
+   "include": [
+    "/us/usc/t4"
+   ],
+   "what": "The flag code, the seat of government, and limits on how states may tax and treat residents and federal land."
+  },
+  {
+   "name": "Administrative Procedure Act, Freedom of Information Act, Privacy Act",
+   "topic": "government",
+   "include": [
+    "/us/usc/t5/ptI/ch5/schII",
+    "/us/usc/t5/ptI/ch7"
+   ],
+   "what": "How federal agencies write rules and decide cases, public access to records (FOIA, 5 U.S.C. 552), the Privacy Act, and court review of agency action."
+  },
+  {
+   "name": "Voting and elections (Voting Rights Act, NVRA, HAVA, UOCAVA, campaign finance)",
+   "topic": "government",
+   "include": [
+    "/us/usc/t52"
+   ],
+   "what": "All of Title 52: voting rights enforcement, voter registration, election administration standards, military and overseas voting, and federal campaign finance law."
+  },
+  {
+   "name": "Lobbying Disclosure Act",
+   "topic": "government",
+   "include": [
+    "/us/usc/t2/ch26"
+   ],
+   "what": "Who must register as a federal lobbyist and what they must report."
+  },
+  {
+   "name": "Public debt limit",
+   "topic": "government",
+   "include": [
+    "/us/usc/t31/s3101"
+   ],
+   "what": "The statutory ceiling on federal borrowing."
+  },
+  {
+   "name": "Civil rights (42 U.S.C. 1981 to 1983 and the Civil Rights Act of 1964)",
+   "topic": "civil-rights",
+   "include": [
+    "/us/usc/t42/ch21"
+   ],
+   "what": "Equal rights to contract and own property, suits for violations of rights under color of law (section 1983), and the Civil Rights Act of 1964: public accommodations, federally funded programs, and employment (Title VII)."
+  },
+  {
+   "name": "Religious Freedom Restoration Act",
+   "topic": "civil-rights",
+   "include": [
+    "/us/usc/t42/ch21B"
+   ],
+   "what": "Limits on federal government burdens on religious exercise."
+  },
+  {
+   "name": "Americans with Disabilities Act",
+   "topic": "civil-rights",
+   "include": [
+    "/us/usc/t42/ch126"
+   ],
+   "what": "Disability discrimination in employment, state and local government services and transit, and businesses open to the public."
+  },
+  {
+   "name": "Title IX of the Education Amendments of 1972",
+   "topic": "civil-rights",
+   "include": [
+    "/us/usc/t20/ch38"
+   ],
+   "what": "Sex discrimination in federally funded education programs."
+  },
+  {
+   "name": "Age Discrimination in Employment Act",
+   "topic": "civil-rights",
+   "include": [
+    "/us/usc/t29/ch14"
+   ],
+   "what": "Age discrimination against workers 40 and older."
+  },
+  {
+   "name": "Religious Land Use and Institutionalized Persons Act",
+   "topic": "zoning",
+   "include": [
+    "/us/usc/t42/ch21C"
+   ],
+   "what": "Limits on zoning and landmarking that burden religious assemblies, and protections for people in institutions."
+  },
+  {
+   "name": "Telecommunications Act limits on local regulation (cell towers, market entry)",
+   "topic": "zoning",
+   "include": [
+    "/us/usc/t47/s253",
+    "/us/usc/t47/s332"
+   ],
+   "what": "What towns may and may not do when zoning cell towers and regulating telecom providers."
+  },
+  {
+   "name": "Fair Housing Act",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t42/ch45"
+   ],
+   "what": "Discrimination in selling, renting, financing and zoning for housing, including accessibility rules for new multifamily buildings."
+  },
+  {
+   "name": "United States Housing Act of 1937 (public housing, Section 8)",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t42/ch8"
+   ],
+   "what": "Public housing and the Section 8 housing choice voucher program."
+  },
+  {
+   "name": "Cranston-Gonzalez National Affordable Housing Act (HOME program)",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t42/ch130"
+   ],
+   "what": "HOME Investment Partnerships grants to states and towns for affordable housing."
+  },
+  {
+   "name": "McKinney-Vento Homeless Assistance Act",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t42/ch119"
+   ],
+   "what": "Federal homelessness programs: Continuum of Care, emergency shelter grants, and the Interagency Council on Homelessness."
+  },
+  {
+   "name": "Housing and Community Development Act (Community Development Block Grants)",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t42/ch69"
+   ],
+   "what": "Community Development Block Grants that fund local housing, infrastructure and anti-poverty work."
+  },
+  {
+   "name": "Real Estate Settlement Procedures Act",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t12/ch27"
+   ],
+   "what": "Disclosure and kickback rules for home purchase closings and mortgage servicing."
+  },
+  {
+   "name": "Low-income housing tax credit",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t26/s42"
+   ],
+   "what": "The main federal subsidy for building affordable rental housing (26 U.S.C. 42)."
+  },
+  {
+   "name": "National Environmental Policy Act",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t42/ch55"
+   ],
+   "what": "Environmental review of federal actions and projects, and federal permitting procedures."
+  },
+  {
+   "name": "Clean Water Act",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t33/ch26"
+   ],
+   "what": "Water quality standards, discharge permits (including municipal stormwater), wetlands permits, and wastewater grants."
+  },
+  {
+   "name": "Clean Air Act",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t42/ch85"
+   ],
+   "what": "Air quality standards, state implementation plans, vehicle emissions, hazardous air pollutants, acid rain, and ozone protection."
+  },
+  {
+   "name": "Safe Drinking Water Act",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t42/ch6A/schXII"
+   ],
+   "what": "Standards for public water systems, including lead pipes and contaminants."
+  },
+  {
+   "name": "Endangered Species Act",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t16/ch35"
+   ],
+   "what": "Listing and protecting endangered and threatened species and their habitat."
+  },
+  {
+   "name": "Comprehensive Environmental Response, Compensation, and Liability Act (Superfund)",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t42/ch103"
+   ],
+   "what": "Cleanup of hazardous waste sites and who pays for it."
+  },
+  {
+   "name": "Federal-aid highways",
+   "topic": "transport",
+   "include": [
+    "/us/usc/t23/ch1"
+   ],
+   "what": "How federal highway money flows to states and towns, and the conditions attached to it."
+  },
+  {
+   "name": "Public transportation (federal transit law)",
+   "topic": "transport",
+   "include": [
+    "/us/usc/t49/stIII/ch53"
+   ],
+   "what": "Federal grants for buses, rail transit and transit planning."
+  },
+  {
+   "name": "Fair Labor Standards Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t29/ch8"
+   ],
+   "what": "Federal minimum wage, overtime and child labor rules."
+  },
+  {
+   "name": "National Labor Relations Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t29/ch7/schII"
+   ],
+   "what": "The right to organize unions and bargain collectively, and unfair labor practices."
+  },
+  {
+   "name": "Family and Medical Leave Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t29/ch28"
+   ],
+   "what": "Unpaid, job-protected leave for family and medical reasons."
+  },
+  {
+   "name": "Occupational Safety and Health Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t29/ch15"
+   ],
+   "what": "Workplace safety standards and their enforcement."
+  },
+  {
+   "name": "Antitrust laws (Sherman Act, Clayton Act)",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch1"
+   ],
+   "what": "Monopolies, price fixing, mergers and other restraints of trade."
+  },
+  {
+   "name": "Federal Trade Commission Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch2/schI"
+   ],
+   "what": "The FTC and the ban on unfair or deceptive business practices."
+  },
+  {
+   "name": "Truth in Lending Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch41/schI"
+   ],
+   "what": "Disclosure of credit costs, mortgage lending rules, and credit card protections."
+  },
+  {
+   "name": "Fair Credit Reporting Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch41/schIII"
+   ],
+   "what": "Credit reports: accuracy, access, disputes and who may see them."
+  },
+  {
+   "name": "Equal Credit Opportunity Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch41/schIV"
+   ],
+   "what": "Discrimination in lending."
+  },
+  {
+   "name": "Fair Debt Collection Practices Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch41/schV"
+   ],
+   "what": "What debt collectors may and may not do."
+  },
+  {
+   "name": "Federal Arbitration Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t9"
+   ],
+   "what": "Enforcement of arbitration agreements, including in consumer and employment contracts."
+  },
+  {
+   "name": "Unemployment insurance (federal-state program and federal unemployment tax)",
+   "topic": "business",
+   "include": [
+    "/us/usc/t42/ch7/schIII",
+    "/us/usc/t26/stC/ch23"
+   ],
+   "what": "Grants for state unemployment programs and the Federal Unemployment Tax Act that funds them."
+  },
+  {
+   "name": "Patient Protection and Affordable Care Act (coverage provisions)",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch157"
+   ],
+   "what": "Health insurance exchanges, premium subsidies and related coverage rules."
+  },
+  {
+   "name": "Health insurance market reforms (Public Health Service Act, part A)",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch6A/schXXV/ptA"
+   ],
+   "what": "Rules for individual and group health plans: pre-existing conditions, dependent coverage to 26, preventive care, surprise billing."
+  },
+  {
+   "name": "Emergency Medical Treatment and Labor Act",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/s1395dd"
+   ],
+   "what": "Hospitals' duty to screen and stabilize anyone with an emergency, regardless of ability to pay."
+  },
+  {
+   "name": "Medicaid",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch7/schXIX"
+   ],
+   "what": "Federal rules for the state-run health coverage program for low-income people, and the federal share of its cost."
+  },
+  {
+   "name": "Children's Health Insurance Program (CHIP)",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch7/schXXI"
+   ],
+   "what": "Federal grants to states for health coverage for children in families above the Medicaid limit."
+  },
+  {
+   "name": "Supplemental Nutrition Assistance Program (food stamps)",
+   "topic": "health",
+   "include": [
+    "/us/usc/t7/ch51"
+   ],
+   "what": "Eligibility, benefits and administration of SNAP."
+  },
+  {
+   "name": "Firearms (Gun Control Act and related laws)",
+   "topic": "public-safety",
+   "include": [
+    "/us/usc/t18/ptI/ch44"
+   ],
+   "what": "Federal gun licensing, background checks, prohibited persons and prohibited weapons."
+  },
+  {
+   "name": "Controlled Substances Act",
+   "topic": "public-safety",
+   "include": [
+    "/us/usc/t21/ch13/schI"
+   ],
+   "what": "Drug schedules (including marijuana), registration, and federal drug crimes."
+  },
+  {
+   "name": "Robert T. Stafford Disaster Relief and Emergency Assistance Act",
+   "topic": "public-safety",
+   "include": [
+    "/us/usc/t42/ch68"
+   ],
+   "what": "Federal disaster declarations and aid to states, towns and families, including hazard mitigation."
+  },
+  {
+   "name": "Individuals with Disabilities Education Act",
+   "topic": "education",
+   "include": [
+    "/us/usc/t20/ch33"
+   ],
+   "what": "The right of children with disabilities to a free appropriate public education, and grants to schools."
+  },
+  {
+   "name": "Head Start",
+   "topic": "education",
+   "include": [
+    "/us/usc/t42/ch105/schII"
+   ],
+   "what": "Early childhood education, health and nutrition programs for low-income children and families."
+  },
+  {
+   "name": "Elementary and Secondary Education Act, Title I part A (aid to schools with low-income students)",
+   "topic": "education",
+   "include": [
+    "/us/usc/t20/ch70/schI/ptA"
+   ],
+   "what": "The largest federal K-12 program: grants to school districts, state standards, testing and accountability."
+  },
+  {
+   "name": "Higher Education Act, Title IV part A (Pell Grants and student aid)",
+   "topic": "education",
+   "include": [
+    "/us/usc/t20/ch28/schIV/ptA"
+   ],
+   "what": "Pell Grants, TRIO, work-study and other grants to college students."
+  },
+  {
+   "name": "Federal income, payroll and estate tax basics (Internal Revenue Code, selected sections)",
+   "topic": "taxes",
+   "include": [
+    "/us/usc/t26/s1",
+    "/us/usc/t26/s11",
+    "/us/usc/t26/s21",
+    "/us/usc/t26/s24",
+    "/us/usc/t26/s25A",
+    "/us/usc/t26/s32",
+    "/us/usc/t26/s36B",
+    "/us/usc/t26/s61",
+    "/us/usc/t26/s62",
+    "/us/usc/t26/s63",
+    "/us/usc/t26/s121",
+    "/us/usc/t26/s151",
+    "/us/usc/t26/s163",
+    "/us/usc/t26/s164",
+    "/us/usc/t26/s170",
+    "/us/usc/t26/s199A",
+    "/us/usc/t26/s501",
+    "/us/usc/t26/s1031",
+    "/us/usc/t26/s1401",
+    "/us/usc/t26/s2001",
+    "/us/usc/t26/s2010",
+    "/us/usc/t26/s3101",
+    "/us/usc/t26/s3111",
+    "/us/usc/t26/s4081"
+   ],
+   "what": "Income tax rates, the standard deduction, child and earned income credits, mortgage interest and state and local tax deductions, charitable giving, tax-exempt organizations, payroll and self-employment tax rates, the estate tax, and the federal gasoline tax."
+  },
+  {
+   "name": "Social Security (old-age, survivors and disability insurance)",
+   "topic": "other",
+   "include": [
+    "/us/usc/t42/ch7/schII"
+   ],
+   "what": "Who qualifies for Social Security retirement, survivor and disability benefits, and how benefits are computed."
+  },
+  {
+   "name": "Supplemental Security Income (SSI)",
+   "topic": "other",
+   "include": [
+    "/us/usc/t42/ch7/schXVI"
+   ],
+   "what": "Cash benefits for low-income people who are aged, blind or disabled."
+  },
+  {
+   "name": "Temporary Assistance for Needy Families (TANF)",
+   "topic": "other",
+   "include": [
+    "/us/usc/t42/ch7/schIV/ptA"
+   ],
+   "what": "Block grants to states for cash assistance and work programs for families with children."
+  },
+  {
+   "name": "Immigration and Nationality Act",
+   "topic": "other",
+   "include": [
+    "/us/usc/t8/ch12"
+   ],
+   "what": "All of the INA: definitions, visas and green cards and their limits, admission and grounds of inadmissibility, asylum and refugees, detention and removal, employer sanctions, and citizenship and naturalization."
+  },
+  {
+   "name": "Section 230 (online platforms)",
+   "topic": "other",
+   "include": [
+    "/us/usc/t47/s230"
+   ],
+   "what": "Liability protection for websites and apps that host or moderate content posted by others."
+  },
+  {
+   "name": "Medicare",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch7/schXVIII"
+   ],
+   "what": "Health insurance for people 65 and older and people with disabilities: hospital insurance (Part A), medical insurance (Part B), Medicare Advantage (Part C), drug coverage (Part D) and drug price negotiation."
+  },
+  {
+   "name": "Older Americans Act",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch35"
+   ],
+   "what": "Area agencies on aging, senior centers, meals on wheels, caregiver support and elder rights programs."
+  },
+  {
+   "name": "Veterans' health care and disability compensation",
+   "topic": "health",
+   "include": [
+    "/us/usc/t38/ptII/ch17",
+    "/us/usc/t38/ptII/ch11"
+   ],
+   "what": "VA hospitals and medical care, community care, and compensation for service-connected disabilities."
+  },
+  {
+   "name": "National School Lunch Act",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch13"
+   ],
+   "what": "Free and reduced-price school lunches, who qualifies, nutrition standards and summer meals."
+  },
+  {
+   "name": "Child Nutrition Act (school breakfast, WIC)",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch13A"
+   ],
+   "what": "School breakfast, the WIC program for women, infants and children, and school wellness rules."
+  },
+  {
+   "name": "Low-Income Home Energy Assistance Act (LIHEAP)",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch94"
+   ],
+   "what": "Federal help paying heating and cooling bills, run by states."
+  },
+  {
+   "name": "Social services block grant and elder justice",
+   "topic": "health",
+   "include": [
+    "/us/usc/t42/ch7/schXX"
+   ],
+   "what": "Flexible grants to states for social services, and the Elder Justice Act."
+  },
+  {
+   "name": "Child Care and Development Block Grant Act",
+   "topic": "education",
+   "include": [
+    "/us/usc/t42/ch105/schII–B"
+   ],
+   "what": "Federal child care subsidies for low-income families, health and safety standards for providers, and state plans."
+  },
+  {
+   "name": "Federal Direct Student Loans",
+   "topic": "education",
+   "include": [
+    "/us/usc/t20/ch28/schIV/ptD"
+   ],
+   "what": "Federal student loans made by the Department of Education: terms, repayment plans and forgiveness."
+  },
+  {
+   "name": "National Flood Insurance Act",
+   "topic": "environment",
+   "include": [
+    "/us/usc/t42/ch50"
+   ],
+   "what": "Federal flood insurance, flood maps, and the floodplain rules a town must adopt so its residents can buy coverage."
+  },
+  {
+   "name": "National Historic Preservation Act",
+   "topic": "zoning",
+   "include": [
+    "/us/usc/t54/stIII/dA"
+   ],
+   "what": "The National Register of Historic Places, state historic preservation offices, and Section 106 review of federal projects."
+  },
+  {
+   "name": "Uniform Relocation Assistance and Real Property Acquisition Policies Act",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t42/ch61"
+   ],
+   "what": "What people and businesses displaced by federally funded projects, including redevelopment and eminent domain, are owed."
+  },
+  {
+   "name": "Community Reinvestment Act",
+   "topic": "housing",
+   "include": [
+    "/us/usc/t12/ch30"
+   ],
+   "what": "Banks' duty to meet the credit needs of the whole community, including low- and moderate-income neighborhoods."
+  },
+  {
+   "name": "Davis-Bacon Act (prevailing wages on federal construction)",
+   "topic": "business",
+   "include": [
+    "/us/usc/t40/stII/ptA/ch31/schIV"
+   ],
+   "what": "Local prevailing wages on federally funded construction, including many town and school projects."
+  },
+  {
+   "name": "Worker Adjustment and Retraining Notification Act (WARN)",
+   "topic": "business",
+   "include": [
+    "/us/usc/t29/ch23"
+   ],
+   "what": "Advance notice employers must give before plant closings and mass layoffs."
+  },
+  {
+   "name": "Telephone Consumer Protection Act (robocalls and texts)",
+   "topic": "business",
+   "include": [
+    "/us/usc/t47/s227"
+   ],
+   "what": "Limits on robocalls, autodialed texts and telemarketing, and the Do Not Call registry."
+  },
+  {
+   "name": "Children's Online Privacy Protection Act",
+   "topic": "business",
+   "include": [
+    "/us/usc/t15/ch91"
+   ],
+   "what": "What websites and apps must do before collecting personal information from children under 13."
+  },
+  {
+   "name": "Broadband Equity, Access, and Deployment program (BEAD)",
+   "topic": "transport",
+   "include": [
+    "/us/usc/t47/s1702"
+   ],
+   "what": "The $42.45 billion federal program for high-speed internet in unserved and underserved places."
+  },
+  {
+   "name": "Census and House apportionment",
+   "topic": "government",
+   "include": [
+    "/us/usc/t13/ch5",
+    "/us/usc/t2/s2a",
+    "/us/usc/t2/s2c"
+   ],
+   "what": "The decennial census, how House seats are divided among the states, and single-member districts."
+  },
+  {
+   "name": "Police pattern-or-practice investigations",
+   "topic": "civil-rights",
+   "include": [
+    "/us/usc/t34/s12601"
+   ],
+   "what": "The Justice Department's power to sue police departments that routinely violate people's rights."
+  },
+  {
+   "name": "Tax incentives for communities and households (opportunity zones, municipal bonds, clean energy credits)",
+   "topic": "taxes",
+   "include": [
+    "/us/usc/t26/s1400Z–1",
+    "/us/usc/t26/s1400Z–2",
+    "/us/usc/t26/s103",
+    "/us/usc/t26/s141",
+    "/us/usc/t26/s25C",
+    "/us/usc/t26/s25D",
+    "/us/usc/t26/s30D"
+   ],
+   "what": "Opportunity zones, the tax exemption for state and local bonds, and credits for home energy improvements, home solar and electric vehicles."
+  }
+ ],
+ "regulations": [
+  {
+   "name": "Fair Housing Act regulations (HUD)",
+   "topic": "housing",
+   "title": 24,
+   "part": "100",
+   "what": "HUD's rules on discriminatory housing practices, including disparate impact and accessibility."
+  },
+  {
+   "name": "Housing Choice Voucher (Section 8) program rules",
+   "topic": "housing",
+   "title": 24,
+   "part": "982",
+   "what": "How public housing agencies run the Section 8 voucher program: eligibility, rents, inspections, portability."
+  },
+  {
+   "name": "HOME Investment Partnerships program rules",
+   "topic": "housing",
+   "title": 24,
+   "part": "92",
+   "what": "Rules for spending HOME affordable housing grants: eligible uses, rent and income limits, affordability periods."
+  },
+  {
+   "name": "Community Development Block Grant rules",
+   "topic": "housing",
+   "title": 24,
+   "part": "570",
+   "what": "Eligible activities, national objectives and citizen participation for CDBG grants to towns and counties."
+  },
+  {
+   "name": "ADA Title II regulations (state and local governments)",
+   "topic": "civil-rights",
+   "title": 28,
+   "part": "35",
+   "what": "Disability access rules for towns, counties, states and their programs, including web and app accessibility."
+  },
+  {
+   "name": "ADA Title III regulations (businesses open to the public)",
+   "topic": "civil-rights",
+   "title": 28,
+   "part": "36",
+   "what": "Disability access rules for public accommodations and commercial facilities."
+  },
+  {
+   "name": "Title IX regulations (Department of Education)",
+   "topic": "civil-rights",
+   "title": 34,
+   "part": "106",
+   "what": "Sex discrimination rules for schools and colleges that receive federal money."
+  },
+  {
+   "name": "Wireless facility siting rules for state and local governments (FCC)",
+   "topic": "zoning",
+   "title": 47,
+   "part": "1",
+   "subpart": "U",
+   "what": "Shot clocks and limits on local review of cell towers and small wireless facilities."
+  },
+  {
+   "name": "Historic preservation review (Section 106)",
+   "topic": "zoning",
+   "title": 36,
+   "part": "800",
+   "what": "How federal agencies consider effects on historic properties before funding or permitting a project."
+  },
+  {
+   "name": "NPDES permit program, including municipal stormwater (EPA)",
+   "topic": "environment",
+   "title": 40,
+   "part": "122",
+   "what": "Clean Water Act discharge permits, including the stormwater permits towns hold for their storm sewers."
+  },
+  {
+   "name": "Lead and Copper Rule (EPA drinking water)",
+   "topic": "environment",
+   "title": 40,
+   "part": "141",
+   "subpart": "I",
+   "what": "Lead and copper limits for public water systems, lead service line inventories and replacement."
+  },
+  {
+   "name": "Metropolitan and statewide transportation planning",
+   "topic": "transport",
+   "title": 23,
+   "part": "450",
+   "what": "How states and metropolitan planning organizations plan and choose federally funded transportation projects."
+  },
+  {
+   "name": "ADA transportation services rules (DOT)",
+   "topic": "transport",
+   "title": 49,
+   "part": "37",
+   "what": "Accessibility rules for buses, trains and paratransit."
+  },
+  {
+   "name": "Overtime exemptions for executive, administrative and professional employees (DOL)",
+   "topic": "business",
+   "title": 29,
+   "part": "541",
+   "what": "Which salaried workers are exempt from overtime, including the salary threshold."
+  },
+  {
+   "name": "Family and Medical Leave Act regulations (DOL)",
+   "topic": "business",
+   "title": 29,
+   "part": "825",
+   "what": "Eligibility, notice, certification and job restoration rules under the FMLA."
+  },
+  {
+   "name": "SNAP household eligibility and certification rules (USDA)",
+   "topic": "health",
+   "title": 7,
+   "part": "273",
+   "what": "Who qualifies for SNAP, income and resource tests, work requirements and benefit calculation."
+  },
+  {
+   "name": "Uniform Guidance for federal grants (OMB)",
+   "topic": "government",
+   "title": 2,
+   "part": "200",
+   "what": "The rules every town, school district and nonprofit follows when spending federal grants: procurement, allowable costs, audits."
+  },
+  {
+   "name": "Consolidated Plan for HUD grants",
+   "topic": "housing",
+   "title": 24,
+   "part": "91",
+   "what": "How towns and states plan CDBG, HOME and other HUD money, including required citizen participation."
+  },
+  {
+   "name": "Continuum of Care homelessness program rules",
+   "topic": "housing",
+   "title": 24,
+   "part": "578",
+   "what": "How local Continuums of Care are organized and spend HUD homelessness grants."
+  },
+  {
+   "name": "Overtime pay rules (DOL)",
+   "topic": "business",
+   "title": 29,
+   "part": "778",
+   "what": "How overtime is calculated under the Fair Labor Standards Act: regular rate, hours worked, exclusions."
+  },
+  {
+   "name": "IDEA special education regulations (Department of Education)",
+   "topic": "education",
+   "title": 34,
+   "part": "300",
+   "what": "Evaluations, IEPs, least restrictive environment, discipline and parents' rights for students with disabilities."
+  },
+  {
+   "name": "National ambient air quality standards (EPA)",
+   "topic": "environment",
+   "title": 40,
+   "part": "50",
+   "what": "The national limits on ozone, particulate matter, lead and other common air pollutants (methods appendices left out)."
+  },
+  {
+   "name": "Flood insurance eligibility and definitions (FEMA)",
+   "topic": "environment",
+   "title": 44,
+   "part": "59",
+   "what": "How communities join the National Flood Insurance Program and what the program's terms mean."
+  },
+  {
+   "name": "Floodplain management criteria (FEMA)",
+   "topic": "environment",
+   "title": 44,
+   "part": "60",
+   "what": "The building and land use rules towns must adopt in flood zones to keep flood insurance available."
+  },
+  {
+   "name": "Child Care and Development Fund rules (HHS)",
+   "topic": "education",
+   "title": 45,
+   "part": "98",
+   "what": "State child care subsidy programs: eligibility, family copays, provider payments and health and safety."
+  },
+  {
+   "name": "Uniform Relocation Act regulations (DOT)",
+   "topic": "housing",
+   "title": 49,
+   "part": "24",
+   "what": "Appraisal, offers and relocation help for people displaced by federally funded projects."
+  },
+  {
+   "name": "National School Lunch Program rules (USDA)",
+   "topic": "health",
+   "title": 7,
+   "part": "210",
+   "what": "How schools run the lunch program: meal patterns, free and reduced-price meals, reimbursements."
+  },
+  {
+   "name": "WIC program rules (USDA)",
+   "topic": "health",
+   "title": 7,
+   "part": "246",
+   "what": "Eligibility, food packages and clinic rules for the Special Supplemental Nutrition Program for Women, Infants, and Children."
+  }
+ ]
+}

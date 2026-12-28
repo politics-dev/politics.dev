@@ -1,0 +1,44 @@
+# Tests the rules and the generated registries when a maintainer changes the tools or the data.
+# Read-only token, no secrets. Contribution pull requests (proposals and votes) don't trigger it.
+name: tools
+on:
+  pull_request:
+    paths: ["tools/**", "data/**", ".github/**", "sources/**", "united-states/**/README.md",
+            "united-states/**/guide.json", "united-states/states/*/topics/**"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/united-states/**/laws/*-locus/
+            !/united-states/states/*/laws/statutes/*/
+            !/united-states/laws/cfr/*/*/
+            !/united-states/laws/usc/*/*/
+            !/united-states/states/district-of-columbia/laws/code/*/*/
+            !/united-states/states/new-jersey/laws/statutes/*/
+      - name: What a contributor may add (tools/paths.py) and the checks built on it
+        run: python3 tools/test_paths.py
+      - name: Red and green edits match the text they come from (tools/law_diff.py)
+        run: python3 tools/test_law_diff.py
+      - name: Town codes, homepages and search (tools/codebook.py, build_places.py, find.py, law.py)
+        run: python3 tools/test_codebook.py
+      - name: Places and codes registry is up to date
+        run: python3 data/ingest/build_registry.py --check
+      - name: The weekly law refresh's rules
+        run: python3 tools/test_refresh.py
+      - name: The shared state loader (data/ingest/state_code.py)
+        run: python3 tools/test_state_code.py
+      - name: States from open collections (data/ingest/corpora.py)
+        run: python3 tools/test_corpora.py
+      - name: The thanks and sources pages are up to date
+        run: python3 tools/sources.py render --check
+      - name: Place homepages and state topic pages are up to date
+        run: python3 tools/build_places.py --check
