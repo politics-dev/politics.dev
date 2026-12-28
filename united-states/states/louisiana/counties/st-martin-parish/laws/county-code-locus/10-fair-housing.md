@@ -1,0 +1,175 @@
+---
+code: us-la-st-martin-parish/code
+place: us-la-st-martin-parish
+chapter: "Chapter 10. Fair housing"
+sections: "254-262"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_5438c09ca2bf781c7c6cc2cc"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 10. Fair housing
+
+[United States](../../../../../../README.md) › [Louisiana](../../../../README.md) › [St. Martin Parish, LA](../../README.md) › [All chapters](README.md) › **Chapter 10. Fair housing**
+
+Housing discrimination bans, sale and rental rules, financing and brokerage, intimidation
+
+9 sections. The law starts [below the list](#254): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 10-19 Policy](#254) | States the parish policy to provide fair housing throughout the parish, within constitutional limits. |
+| [§ 10-20 Definitions](#255) | Defines discriminatory housing practice, dwelling and family for the fair housing article. |
+| [§ 10-21 Application of prohibitions](#256) | Anti-discrimination housing rules cover most homes, but exempt private owners of no more than three single-family houses. |
+| [§ 10-22 Discrimination in the sale or rental of housing](#257) | Bans refusing to sell or rent a home based on race, color, religion or national origin. |
+| [Discrimination](#258) | Bans ads showing bias, false claims that homes are unavailable, and for-profit pitches about neighborhood racial change. |
+| [§ 10-23 Discrimination in the financing of housing](#259) | Lenders may not deny loans or set worse terms for housing based on race, color, religion or national origin. |
+| [§ 10-24 Discrimination in the provision of brokerage services](#260) | Brokers and listing services may not deny access or membership based on race, color, religion or national origin. |
+| [§ 10-25 Exemption](#261) | Religious groups and private clubs may limit their own non-commercial housing to members of the same religion or club members. |
+| [§ 10-26 Interference, coercion or intimidation](#262) | Bans coercing, threatening or intimidating anyone for exercising fair housing rights under the article. |
+
+<!-- section us-la-st-martin-parish/code/254 -->
+<a name="254"></a>
+
+## Sec. 10-19. Policy.
+
+<sub>[us-la-st-martin-parish/code/254](#254)</sub>
+
+It is the policy of the parish council to provide, within constitutional limitations, for fair housing throughout the parish.
+
+(Code 1979, § 7.5-16; Ord. of 10-7-1980, § 1)
+
+<!-- section us-la-st-martin-parish/code/255 -->
+<a name="255"></a>
+
+## Sec. 10-20. Definitions.
+
+<sub>[us-la-st-martin-parish/code/255](#255)</sub>
+
+The following words, terms and phrases, when used in this article, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+*Discriminatory housing practice* means an act that is unlawful under section 10-22, 10-23 or 10-24.
+
+*Dwelling* means any building, structure or portion thereof which is occupied as, or designed or intended for occupancy as, a residence by one or more families, and any vacant land which is offered for sale or lease for the construction or location thereon of any such building, structure or portion thereof.
+
+*Family* includes a single individual.
+
+*Person* includes one or more individuals, corporations, partnerships, associations, labor organizations, legal representatives, mutual companies, joint stock companies, trust, unincorporated organizations, trustees, trustees in bankruptcy, receivers and fiduciaries.
+
+*To rent* includes to lease, to sublease, to let and otherwise to grant for a consideration the right to occupy premises not owned by the occupant.
+
+(Code 1979, § 7.5-17)
+
+<!-- section us-la-st-martin-parish/code/256 -->
+<a name="256"></a>
+
+## Sec. 10-21. Application of prohibitions.
+
+<sub>[us-la-st-martin-parish/code/256](#256)</sub>
+
+(a) Subject to the provisions of subsection (b) of this section and section 10-25, the prohibitions against discrimination in the sale or rental of housing set forth in section 10-22 shall apply to all dwellings except as exempted by subsection (b) of this section.
+
+(b) Nothing in section 10-22 (other than subsection (3) of section 10-22) shall apply to:
+
+(1) Any single-family house sold or rented by an owner; provided that such private individual owner does not own more than three such single-family houses at any one time; provided further that in the case of the sale of any such single-family house by a private individual owner not residing in such house at the time of such sale or who
+
+---
+
+*State law reference—Louisiana Equal Housing Opportunity Act, R.S. 51:2601 et seq.
+ST. MARTIN PARISH CODE
+
+was not the most recent resident of such house prior to such sale, the exemption granted by this subsection shall apply only with respect to one such sale within any 24-month period; provided further that such bona fide private individual owner does not own any interest in, nor is there owned or reserved on his behalf, under any express or voluntary agreement, title to or any right to all or a portion of the proceeds from the sale or rental of, more than three single-family houses at any one time; provided further that the sale or rental of any such single-family house shall be excepted from the application of this article only if such house is sold or rented:
+
+a. Without the use in any manner of the sales or rental facilities or the sales or rental services of any real estate broker, agent or salesman, of or such facilities or services of any person in the business of selling or renting dwellings, or of any employee or agent of any such broker, agent, salesman or person; and
+
+b. Without the publication, posting or mailing, after notice of any advertisement or written notice in violation of section 10-22(3);
+
+but nothing in this provision shall prohibit the use of attorneys, escrow agents, abstractors, title companies and other such professional assistance necessary to perfect or transfer the title; or
+
+(2) Rooms or units in dwellings containing living quarters occupied or intended to be occupied by no more than four families living independently of each other if the owner actually maintains and occupies one of such living quarters in his residence.
+
+(c) For the purpose of subsection (b) of this section, a person shall be deemed to be in the business of selling or renting dwellings if:
+
+(1) He has, within the preceding 12 months, participated as agent other than in the sale of his own personal residence in providing sales or rental facilities or sales or rental services in two or more transactions involving the sale or rental of any dwelling or any interest therein; or
+
+(2) He is the owner of any dwelling designed or intended for occupancy by, or occupied by, five or more families.
+
+(Code 1979, § 7.5-18; Ord. of 10-7-1980, § 3)
+
+<!-- section us-la-st-martin-parish/code/257 -->
+<a name="257"></a>
+
+## Sec. 10-22. Discrimination in the sale or rental of housing.
+
+<sub>[us-la-st-martin-parish/code/257](#257)</sub>
+
+As made applicable by section 10-21 and except as exempted by subsection (2) of this section and section 10-25, it shall be unlawful:
+
+(1) To refuse to sell or rent after being made a bona fide offer, or to otherwise make unavailable or deny a dwelling to any person because of race, color, religion or national origin.
+
+(2) To discriminate against any person in the terms, conditions or privileges of sale or rental of dwelling, or in the provision of services or facilities in connection therewith, because of race, color, religion or national origin.
+
+<!-- section us-la-st-martin-parish/code/258 -->
+<a name="258"></a>
+
+## DISCRIMINATION
+
+<sub>[us-la-st-martin-parish/code/258](#258)</sub>
+
+(3) To make, print or publish, or cause to be made, printed or published any notice, statement or advertisement with respect to the sale or rental of a dwelling that indicates any preference, limitation or discrimination based on race, color, religion or national origin, or an intention to make any such preference, limitation or discrimination.
+
+(4) To represent to any person because of race, color, religion or national origin that any dwelling is not available for inspection, sale or rental when such dwelling is in fact so available.
+
+(5) For profit, to induce or attempt to induce any person to sell or rent any dwelling by representations regarding the entry or prospective entry into the neighborhood of a person or persons of a particular race, color, religion or national origin.
+
+(Code 1979, § 7.5-19; Ord. of 10-7-1980, § 4)
+
+<!-- section us-la-st-martin-parish/code/259 -->
+<a name="259"></a>
+
+## Sec. 10-23. Discrimination in the financing of housing.
+
+<sub>[us-la-st-martin-parish/code/259](#259)</sub>
+
+It shall be unlawful for any bank, building and loan association, insurance company or other corporation, association, firm or enterprise whose business consists in whole or in part in the making of commercial real estate loans to deny a loan or other financial assistance to a person applying therefor for the purpose of purchasing, constructing, improving, repairing or maintaining a dwelling, or to discriminate against him in the fixing of the amount, interest rate, duration or other terms or conditions of such loan or other financial assistance because of the race, color, religion or national origin of such person or of any person associated with him in connection with such loan or other financial assistance or the purposes of such loan or other financial assistance, or of the present or prospective owners, leases, tenants or occupants of the dwelling or dwellings in relation to which such loan or financial assistance is to be made or given; provided, that nothing contained in this section shall impair the scope or effectiveness of the exception contained in section 10-21(b).
+
+(Code 1979, § 7.5-20; Ord. of 10-7-1980, § 5)
+
+<!-- section us-la-st-martin-parish/code/260 -->
+<a name="260"></a>
+
+## Sec. 10-24. Discrimination in the provision of brokerage services.
+
+<sub>[us-la-st-martin-parish/code/260](#260)</sub>
+
+It shall be unlawful to deny any person access to or membership or participation in any multiple-listing service, real estate brokers' organization, or other service, organization or facility relating to the business of selling or renting dwellings, or to discriminate against him in the terms or conditions of such access, membership or participation, on account of race, color, religion or national origin.
+
+(Code 1979, § 7.5-21; Ord. of 10-7-1980, § 6)
+
+<!-- section us-la-st-martin-parish/code/261 -->
+<a name="261"></a>
+
+## Sec. 10-25. Exemption.
+
+<sub>[us-la-st-martin-parish/code/261](#261)</sub>
+
+Nothing in this article shall prohibit a religious organization, association or society, or any nonprofit institution or organization operated, supervised or controlled by or in conjunction with a religious organization operation, association or society, from limiting the sale, rental or occupancy of dwellings which it owns or operates for other than a commercial purpose to
+ST. MARTIN PARISH CODE
+
+persons of the same religion, or from giving preference to such persons, unless membership in such religion is restricted on account of race, color or national origin. Nor shall anything in this article prohibit a private club not in fact open to the public, which as an incident to its primary purpose or purposes provides lodgings which it owns or operates for other than a commercial purpose, from limiting the rental or occupancy of such lodgings to its members or from giving preference to its members.
+
+(Code 1979, § 7.5-22; Ord. of 10-7-1980, § 7)
+
+<!-- section us-la-st-martin-parish/code/262 -->
+<a name="262"></a>
+
+## Sec. 10-26. Interference, coercion or intimidation.
+
+<sub>[us-la-st-martin-parish/code/262](#262)</sub>
+
+It shall be unlawful to coerce, intimidate, threaten or interfere with any person in the exercise or enjoyment of, or on account of his having exercised or enjoyed, or on account of his having aided or encouraged any other person in the exercise or enjoyment of, any right granted or protected by section 10-21, 10-22, 10-23 or 10-24.
+
+(Code 1979, § 7.5-23; Ord. of 10-7-1980, § 8)

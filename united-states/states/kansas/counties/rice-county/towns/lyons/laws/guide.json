@@ -1,0 +1,518 @@
+{
+ "us-ks-lyons/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 925,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How sections are numbered and the ordinance adopting the city code",
+    "first": 9,
+    "last": 15,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-rules.md",
+    "label": "Chapter 1. General rules",
+    "name": "General rules",
+    "about": "Definitions, how to read the code, and the general penalty",
+    "first": 25,
+    "last": 40,
+    "sections": 16
+   },
+   {
+    "key": "2",
+    "file": "02-administration.md",
+    "label": "Chapter 2. Administration",
+    "name": "Administration",
+    "about": "Mayor, council, city officers, library board, public records, ethics, elections",
+    "first": 58,
+    "last": 139,
+    "sections": 76
+   },
+   {
+    "key": "4",
+    "file": "04-animals.md",
+    "label": "Chapter 4. Animals",
+    "name": "Animals",
+    "about": "Dogs, cats, chickens, licenses, impoundment, vicious and nuisance animals",
+    "first": 147,
+    "last": 194,
+    "sections": 46
+   },
+   {
+    "key": "6",
+    "file": "06-buildings-and-housing-1.md",
+    "label": "Chapter 6. Buildings and housing (part 1 of 2)",
+    "name": "Buildings and housing",
+    "about": "Building, electrical and plumbing codes, permits, moving and dangerous buildings",
+    "part": 1,
+    "parts": 2,
+    "first": 208,
+    "last": 281,
+    "sections": 71
+   },
+   {
+    "key": "6",
+    "file": "06-buildings-and-housing-2.md",
+    "label": "Chapter 6. Buildings and housing (part 2 of 2)",
+    "name": "Buildings and housing",
+    "about": "Contractor licenses, upkeep of homes, unfit and blighted property",
+    "part": 2,
+    "parts": 2,
+    "first": 282,
+    "last": 305,
+    "sections": 24
+   },
+   {
+    "key": "8",
+    "file": "08-businesses.md",
+    "label": "Chapter 8. Businesses",
+    "name": "Businesses",
+    "about": "Peddler licenses, sales of beer and liquor, and related business rules",
+    "first": 318,
+    "last": 391,
+    "sections": 71
+   },
+   {
+    "key": "10",
+    "file": "10-cemetery.md",
+    "label": "Chapter 10. Cemetery",
+    "name": "Cemetery",
+    "about": "Lots, burials, headstones, visiting hours and conduct",
+    "first": 397,
+    "last": 417,
+    "sections": 21
+   },
+   {
+    "key": "12",
+    "file": "12-municipal-court.md",
+    "label": "Chapter 12. Municipal court",
+    "name": "Municipal court",
+    "about": "City judge, court sessions, paying fines, failure to appear, court costs",
+    "first": 420,
+    "last": 427,
+    "sections": 8
+   },
+   {
+    "key": "16",
+    "file": "16-floodplain-management.md",
+    "label": "Chapter 16. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Building permits and standards in flood zones, variances and appeals",
+    "first": 438,
+    "last": 471,
+    "sections": 34
+   },
+   {
+    "key": "18",
+    "file": "18-fire-and-fireworks.md",
+    "label": "Chapter 18. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire department, hydrants, fire code, open burning and fireworks",
+    "first": 478,
+    "last": 502,
+    "sections": 24
+   },
+   {
+    "key": "20",
+    "file": "20-health.md",
+    "label": "Chapter 20. Health",
+    "name": "Health",
+    "about": "City health officer and face covering definitions",
+    "first": 505,
+    "last": 506,
+    "sections": 2
+   },
+   {
+    "key": "22",
+    "file": "22-civil-rights-and-fair-housing.md",
+    "label": "Chapter 22. Civil rights and fair housing",
+    "name": "Civil rights and fair housing",
+    "about": "Discrimination in housing and civil rights, complaints and penalties",
+    "first": 510,
+    "last": 516,
+    "sections": 7
+   },
+   {
+    "key": "24",
+    "file": "24-police-and-unclaimed-property.md",
+    "label": "Chapter 24. Police and unclaimed property",
+    "name": "Police and unclaimed property",
+    "about": "Police department, arrests, and claiming or auctioning held property",
+    "first": 522,
+    "last": 531,
+    "sections": 10
+   },
+   {
+    "key": "26",
+    "file": "26-nuisances-junk-cars-and-weeds.md",
+    "label": "Chapter 26. Nuisances, junk cars and weeds",
+    "name": "Nuisances, junk cars and weeds",
+    "about": "Property nuisances, inoperable vehicles, tall weeds, city cleanup and costs",
+    "first": 536,
+    "last": 573,
+    "sections": 38
+   },
+   {
+    "key": "28",
+    "file": "28-public-offenses-and-curfew.md",
+    "label": "Chapter 28. Public offenses and curfew",
+    "name": "Public offenses and curfew",
+    "about": "The adopted state-model offense code and the curfew for minors",
+    "first": 577,
+    "last": 579,
+    "sections": 2
+   },
+   {
+    "key": "30",
+    "file": "30-parks-and-swimming-pool.md",
+    "label": "Chapter 30. Parks and swimming pool",
+    "name": "Parks and swimming pool",
+    "about": "Park hours and conduct, camping, alcohol, and pool rules",
+    "first": 585,
+    "last": 607,
+    "sections": 22
+   },
+   {
+    "key": "32",
+    "file": "32-streets-sidewalks-and-trees.md",
+    "label": "Chapter 32. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Snow removal, sidewalk work, street trees, library conduct and the airport",
+    "first": 614,
+    "last": 651,
+    "sections": 36
+   },
+   {
+    "key": "36",
+    "file": "36-traffic-and-vehicles.md",
+    "label": "Chapter 36. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Parking, speed limits, truck routes, golf carts, UTVs, fines, towing",
+    "first": 662,
+    "last": 713,
+    "sections": 50
+   },
+   {
+    "key": "38",
+    "file": "38-city-utilities-and-trash.md",
+    "label": "Chapter 38. City utilities and trash",
+    "name": "City utilities and trash",
+    "about": "Water, sewer, trash collection and natural gas service, rates and billing",
+    "first": 723,
+    "last": 851,
+    "sections": 128
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-1.md",
+    "label": "Chapter 40. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Zoning districts and what each allows, starting with residential areas",
+    "part": 1,
+    "parts": 3,
+    "first": 885,
+    "last": 962,
+    "sections": 64
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-2.md",
+    "label": "Chapter 40. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Planned developments, business and industrial districts, landscaping, signs, parking",
+    "part": 2,
+    "parts": 3,
+    "first": 963,
+    "last": 1056,
+    "sections": 70
+   },
+   {
+    "key": "40",
+    "file": "40-zoning-3.md",
+    "label": "Chapter 40. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Fences, home businesses, permits, appeals, rezoning and some charter ordinances",
+    "part": 3,
+    "parts": 3,
+    "first": 1057,
+    "last": 1136,
+    "sections": 73
+   },
+   {
+    "key": "15",
+    "file": "15-charter-ordinances.md",
+    "label": "Chapter 15. Charter ordinances",
+    "name": "Charter ordinances",
+    "about": "City exemptions from state law: officers, tax levies, court costs, stormwater",
+    "first": 1137,
+    "last": 1171,
+    "sections": 30
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Only with a $20 yearly permit in R-1 or R-2: six maximum, no roosters. Coops go behind the house, within 20 feet, 10 from lot lines, 25 from neighboring homes.",
+    "sections": [
+     183,
+     185,
+     187
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 4-128",
+      "file": "04-animals.md"
+     },
+     {
+      "n": 185,
+      "name": "§ 4-129",
+      "file": "04-animals.md"
+     },
+     {
+      "n": 187,
+      "name": "§ 4-131",
+      "file": "04-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Register dogs over three months old yearly, before April 1, or pay a $125 late fine. Dogs may never run at large.",
+    "sections": [
+     175,
+     177
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "§ 4-122",
+      "file": "04-animals.md"
+     },
+     {
+      "n": 177,
+      "name": "§ 4-123",
+      "file": "04-animals.md"
+     }
+    ]
+   },
+   {
+    "q": "How many dogs and cats can I have?",
+    "a": "No more than five cats and dogs combined on any premises. The fine for having more is $100.",
+    "sections": [
+     161
+    ],
+    "cites": [
+     {
+      "n": 161,
+      "name": "§ 4-86",
+      "file": "04-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or have a fire outside?",
+    "a": "Open burning and recreational fires are banned. Portable outdoor fireplaces are allowed if constantly attended, with an extinguisher or other approved equipment ready.",
+    "sections": [
+     488
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 18-58",
+      "file": "18-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Residential grass and weeds over eight inches are presumed blight. Once notified, city residents have five days to cut, and no further notice comes that year.",
+    "sections": [
+     565,
+     567
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "Nuisances",
+      "file": "26-nuisances-junk-cars-and-weeds.md"
+     },
+     {
+      "n": 567,
+      "name": "§ 26-87",
+      "file": "26-nuisances-junk-cars-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The abutting owner or occupant, within 12 hours after snow or ice stops, or 12 hours after sunrise if it falls at night. Fine: $25 per violation.",
+    "sections": [
+     623
+    ],
+    "cites": [
+     {
+      "n": 623,
+      "name": "§ 32-28",
+      "file": "32-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "July 4 only, 8 a.m. to 11:59 p.m. (July 5 instead when the 4th is a Sunday). Bottle rockets and sky lanterns are banned.",
+    "sections": [
+     498,
+     495
+    ],
+    "cites": [
+     {
+      "n": 498,
+      "name": "§ 18-88",
+      "file": "18-fire-and-fireworks.md"
+     },
+     {
+      "n": 495,
+      "name": "§ 18-85",
+      "file": "18-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Outdoors, only up to 30 days. Longer storage must be in a garage or building, behind adequate screening, or part of a properly zoned business.",
+    "sections": [
+     554
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 26-34",
+      "file": "26-nuisances-junk-cars-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "q": "Can I park a car or trailer on my lawn?",
+    "a": "Not in residential districts, except in an established driveway or parking area with an all-weather surface such as concrete or gravel. First fine: $30.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 36-8",
+      "file": "36-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on city streets?",
+    "a": "Yes, if registered and licensed with police, insured, and driven by a licensed driver. Not after sunset or on streets posted over 30 mph.",
+    "sections": [
+     672,
+     674,
+     671
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 36-33",
+      "file": "36-traffic-and-vehicles.md"
+     },
+     {
+      "n": 674,
+      "name": "§ 36-35",
+      "file": "36-traffic-and-vehicles.md"
+     },
+     {
+      "n": 671,
+      "name": "§ 36-32",
+      "file": "36-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes to build, enlarge, move or re-roof any building or structure. Get the permit from the city clerk before starting.",
+    "sections": [
+     217
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 6-60",
+      "file": "06-buildings-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Eight feet, unless the planning commission and council allow more. It can't sit closer to the street than the district's front setback line. Schools and parks differ.",
+    "sections": [
+     1065
+    ],
+    "cites": [
+     {
+      "n": 1065,
+      "name": "§ 40-684",
+      "file": "40-zoning-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "City of Lyons Mobile Home Code, 1991 edition, adopted by § 6-144: its mobile home rules aren't here.",
+   "International Fire Code, 2018 edition, adopted by § 18-58: only the city's changes appear here.",
+   "Uniform Public Offense Code, 2021 edition, adopted by § 28-1: most city criminal offenses are in that book.",
+   "Standard Traffic Ordinance for Kansas Cities, 2021 edition, adopted by § 36-2: the basic driving rules aren't here."
+  ],
+  "topics": {
+   "pets-and-animals": 50,
+   "yards-and-weeds": 20,
+   "fences": 5,
+   "noise": 6,
+   "trash-and-burning": 29,
+   "parking-and-vehicles": 44,
+   "traffic": 34,
+   "streets-and-sidewalks": 43,
+   "building-and-permits": 88,
+   "zoning": 179,
+   "housing-and-rentals": 33,
+   "nuisances": 49,
+   "home-business": 1,
+   "business-licenses": 66,
+   "alcohol-and-tobacco": 48,
+   "fire-and-fireworks": 27,
+   "signs": 9,
+   "utilities": 123,
+   "taxes-and-fees": 75,
+   "parks-and-public-property": 59,
+   "public-offenses": 28,
+   "health": 32,
+   "emergencies": 39,
+   "enforcement": 140,
+   "government": 210
+  }
+ }
+}

@@ -1,0 +1,518 @@
+{
+ "us-in-princeton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 641,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, adopting ordinance",
+    "first": 11,
+    "last": 17,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Rules of construction, definitions, amendments, severability, general penalty, offenses",
+    "first": 27,
+    "last": 38,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-board-and-employees.md",
+    "label": "Chapter 2. City board and employees",
+    "name": "City board and employees",
+    "about": "Public works board, alarm charges, purchasing, capital fund, employee benefits",
+    "first": 46,
+    "last": 116,
+    "sections": 66
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Chapter 3. Animal control",
+    "name": "Animal control",
+    "about": "Vicious animals, nuisance animals, impoundment, euthanasia, vaccination, dangerous animals",
+    "first": 117,
+    "last": 126,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-unsafe-buildings-and-floods.md",
+    "label": "Chapter 4. Unsafe buildings and floods",
+    "name": "Unsafe buildings and floods",
+    "about": "Unsafe buildings, regulatory flood elevation, improvement permits, flood variances",
+    "first": 131,
+    "last": 145,
+    "sections": 14
+   },
+   {
+    "key": "5",
+    "file": "05-fair-housing-rules.md",
+    "label": "Chapter 5. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Housing discrimination ban, brokerage, intimidation, HUD programs, administrative enforcement",
+    "first": 150,
+    "last": 163,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-trash-collection.md",
+    "label": "Chapter 6. Trash collection",
+    "name": "Trash collection",
+    "about": "Rubbish collection charges, trash burning ban, bulk item pickup, collection rules, fees",
+    "first": 167,
+    "last": 179,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-dealer-and-taxi-licenses.md",
+    "label": "Chapter 11. Dealer and taxi licenses",
+    "name": "Dealer and taxi licenses",
+    "about": "Records of goods, purchases from minors, bonds, taxicab rules, insurance",
+    "first": 188,
+    "last": 218,
+    "sections": 29
+   },
+   {
+    "key": "12",
+    "file": "12-public-order-and-nuisances.md",
+    "label": "Chapter 12. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Loitering, alcohol on city property, vehicle noise, abandoned refrigerators, fireworks",
+    "first": 221,
+    "last": 226,
+    "sections": 6
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-rules-and-parking.md",
+    "label": "Chapter 13. Traffic rules and parking",
+    "name": "Traffic rules and parking",
+    "about": "Intersections, one-way alleys, loading zones, parking meters, handicapped spaces, off-road vehicles",
+    "first": 233,
+    "last": 313,
+    "sections": 78
+   },
+   {
+    "key": "14",
+    "file": "14-nuisances-and-abandoned-vehicles.md",
+    "label": "Chapter 14. Nuisances and abandoned vehicles",
+    "name": "Nuisances and abandoned vehicles",
+    "about": "Nuisance abatement, abandoned vehicle notices, sound-producing devices, noise, penalties",
+    "first": 318,
+    "last": 337,
+    "sections": 19
+   },
+   {
+    "key": "15",
+    "file": "15-planning-and-development-boards.md",
+    "label": "Chapter 15. Planning and development boards",
+    "name": "Planning and development boards",
+    "about": "Plan commission, economic development commission, housing authority, bonds, funds",
+    "first": 343,
+    "last": 363,
+    "sections": 19
+   },
+   {
+    "key": "16",
+    "file": "16-excavations-and-pipelines.md",
+    "label": "Chapter 16. Excavations and pipelines",
+    "name": "Excavations and pipelines",
+    "about": "Board approval, pipeline work, fill, surface restoration, cleanup, inspections",
+    "first": 368,
+    "last": 374,
+    "sections": 7
+   },
+   {
+    "key": "17",
+    "file": "17-water-and-sewer-utility-1.md",
+    "label": "Chapter 17. Water and sewer utility (part 1 of 3)",
+    "name": "Water and sewer utility",
+    "about": "Water well ban, service connections, sewer connection rules, utility permits, sprinkler rates",
+    "part": 1,
+    "parts": 3,
+    "first": 377,
+    "last": 477,
+    "sections": 76
+   },
+   {
+    "key": "17",
+    "file": "17-water-and-sewer-utility-2.md",
+    "label": "Chapter 17. Water and sewer utility (part 2 of 3)",
+    "name": "Water and sewer utility",
+    "about": "Utility charges, delinquent accounts, pretreatment, permits, waste analysis",
+    "part": 2,
+    "parts": 3,
+    "first": 478,
+    "last": 542,
+    "sections": 61
+   },
+   {
+    "key": "17",
+    "file": "17-water-and-sewer-utility-3.md",
+    "label": "Chapter 17. Water and sewer utility (part 3 of 3)",
+    "name": "Water and sewer utility",
+    "about": "Monitoring reports, recordkeeping, search warrants, administrative fines, appeals, penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 543,
+    "last": 602,
+    "sections": 58
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-1.md",
+    "label": "Chapter 18. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Zoning map, residential and business districts, signs, home occupations",
+    "part": 1,
+    "parts": 3,
+    "first": 604,
+    "last": 674,
+    "sections": 65
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-2.md",
+    "label": "Chapter 18. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Residential density rules, business and manufacturing limits, environmental districts, communications facilities",
+    "part": 2,
+    "parts": 3,
+    "first": 675,
+    "last": 716,
+    "sections": 39
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-3.md",
+    "label": "Chapter 18. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Signs and billboards, planned unit developments, variances, nonconforming uses, zoning appeals, fees",
+    "part": 3,
+    "parts": 3,
+    "first": 717,
+    "last": 769,
+    "sections": 53
+   }
+  ],
+  "answers": [
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks in city limits are allowed only on set dates and hours, such as 5 to 11 p.m. on Memorial, Labor and Veterans Days. Never on streets or in parks.",
+    "sections": [
+     226
+    ],
+    "cites": [
+     {
+      "n": 226,
+      "name": "§ 12-6",
+      "file": "12-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before building, demolishing or structurally altering any structure. Single and two-family homes pay $50 plus 5 cents per square foot.",
+    "sections": [
+     753
+    ],
+    "cites": [
+     {
+      "n": 753,
+      "name": "§ 11.40",
+      "file": "18-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts are banned in city limits unless registered each year for a $50 fee, insured, lighted and driven by a licensed driver. Off-road vehicles have similar rules.",
+    "sections": [
+     263,
+     264
+    ],
+    "cites": [
+     {
+      "n": 263,
+      "name": "§ 13-31",
+      "file": "13-traffic-rules-and-parking.md"
+     },
+     {
+      "n": 264,
+      "name": "§ 13-32",
+      "file": "13-traffic-rules-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential-zoned streets, boats, motor homes, trailers, semi-trailers and truck-trailers may not be parked or stored, except up to four hours in 24 for loading or unloading.",
+    "sections": [
+     280
+    ],
+    "cites": [
+     {
+      "n": 280,
+      "name": "§ 13-57",
+      "file": "13-traffic-rules-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a dangerous animal is banned in city limits. An animal can't be called dangerous if it was defending someone, provoked, or only growled or barked.",
+    "sections": [
+     117,
+     116
+    ],
+    "cites": [
+     {
+      "n": 117,
+      "name": "§ 3-2",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 3.1",
+      "file": "02-city-board-and-employees.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "An animal may not run at large, or cause annoyance through loud howling or other noise or by entering others' property, unless under the owner's control.",
+    "sections": [
+     118
+    ],
+    "cites": [
+     {
+      "n": 118,
+      "name": "§ 3-3",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned except grill and cooking fires, and recreational or ceremonial fires of clean untreated wood under 1,000 cubic feet that are not used for disposal.",
+    "sections": [
+     172
+    ],
+    "cites": [
+     {
+      "n": 172,
+      "name": "§ 6-6",
+      "file": "06-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Neglected vegetation 12 inches or taller on private land is a nuisance. Under the weed article, growth over nine inches counts. Planted ornamentals and crops are exempt.",
+    "sections": [
+     319,
+     327
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 14-2",
+      "file": "14-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 327,
+      "name": "§ 14-36",
+      "file": "14-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must be inside the home, run only by family members, hire no extra worker, and store nothing outside. Clinics, salons, kennels and restaurants are excluded.",
+    "sections": [
+     672
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "a. A home occupation is any use conducted…",
+      "file": "18-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A code violation with no set penalty can cost up to $2,500, and each day counts separately. Zoning violations cost $10 to $300.",
+    "sections": [
+     37,
+     754
+    ],
+    "cites": [
+     {
+      "n": 37,
+      "name": "§ 1-11",
+      "file": "01-how-the-code-works.md"
+     },
+     {
+      "n": 754,
+      "name": "§ 11.50",
+      "file": "18-zoning-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in city-approved containers. Bulk items go curbside from 7 a.m. to 6 p.m. the day before pickup, two per household per week.",
+    "sections": [
+     171,
+     177
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 6-5",
+      "file": "06-trash-collection.md"
+     },
+     {
+      "n": 177,
+      "name": "§ 6-44",
+      "file": "06-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary or annoying noise is a nuisance. Animals that disturb people by howling or other noise are not allowed unless controlled. Vehicle noise limits are in 12-3.",
+    "sections": [
+     319,
+     118,
+     223
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 14-2",
+      "file": "14-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 3-3",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 12-3",
+      "file": "12-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Accumulated junk and abandoned materials on private land are a nuisance. Vehicles kept for wrecking or salvage fall under the zoning salvage-yard definition.",
+    "sections": [
+     319,
+     632
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 14-2",
+      "file": "14-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 2.01",
+      "file": "18-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building too dilapidated for habitation, too unsanitary to be safe for neighbors, or a more-than-ordinary fire hazard is a nuisance (14-2, item 6).",
+    "sections": [
+     319
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 14-2",
+      "file": "14-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The zoning rules: the official zoning map is adopted by reference (Sec. 3.00), so your zone, setbacks and accessory-building limits aren't here.",
+   "The Uniform Building Code, 675 IAC 13-2.2-1 et seq., is adopted for outdoor signs (Sec. 6.29), so the building rules it covers aren't here."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 6,
+   "fences": 2,
+   "noise": 9,
+   "trash-and-burning": 11,
+   "parking-and-vehicles": 44,
+   "traffic": 52,
+   "streets-and-sidewalks": 12,
+   "building-and-permits": 31,
+   "zoning": 137,
+   "housing-and-rentals": 31,
+   "nuisances": 16,
+   "home-business": 1,
+   "business-licenses": 39,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 7,
+   "signs": 7,
+   "utilities": 192,
+   "taxes-and-fees": 32,
+   "parks-and-public-property": 6,
+   "public-offenses": 7,
+   "health": 25,
+   "emergencies": 17,
+   "enforcement": 80,
+   "government": 130
+  }
+ }
+}

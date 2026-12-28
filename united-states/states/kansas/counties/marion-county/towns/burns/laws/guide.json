@@ -1,0 +1,419 @@
+{
+ "us-ks-burns/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 545,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-administration.md",
+    "label": "Chapter 1. Administration",
+    "name": "Administration",
+    "about": "Mayor, council, city staff, public records, money and general penalty",
+    "first": 4,
+    "last": 83,
+    "sections": 73
+   },
+   {
+    "key": "2",
+    "file": "02-animals-and-dogs.md",
+    "label": "Chapter 2. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Pets, livestock limits, dog registration, vicious and exotic animals",
+    "first": 86,
+    "last": 122,
+    "sections": 34
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-and-beer.md",
+    "label": "Chapter 3. Alcohol and beer",
+    "name": "Alcohol and beer",
+    "about": "Liquor and beer licenses, sales hours, drinking places, special events",
+    "first": 125,
+    "last": 188,
+    "sections": 55
+   },
+   {
+    "key": "4",
+    "file": "04-building-and-construction.md",
+    "label": "Chapter 4. Building and construction",
+    "name": "Building and construction",
+    "about": "Building permits, contractors, electrical and plumbing work, moving and unsafe buildings",
+    "first": 192,
+    "last": 274,
+    "sections": 70
+   },
+   {
+    "key": "5",
+    "file": "05-peddlers-and-solicitors.md",
+    "label": "Chapter 5. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Door-to-door and street selling, sound devices used for advertising",
+    "first": 278,
+    "last": 282,
+    "sections": 4
+   },
+   {
+    "key": "6",
+    "file": "06-elections.md",
+    "label": "Chapter 6. Elections",
+    "name": "Elections",
+    "about": "City election rules, voting hours, when terms of office start",
+    "first": 285,
+    "last": 287,
+    "sections": 3
+   },
+   {
+    "key": "7",
+    "file": "07-fire-and-fireworks.md",
+    "label": "Chapter 7. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Burning, fire hazards, hydrants, false alarms, fireworks sales and use",
+    "first": 291,
+    "last": 324,
+    "sections": 31
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-weeds-and-housing.md",
+    "label": "Chapter 8. Nuisances, weeds and housing",
+    "name": "Nuisances, weeds and housing",
+    "about": "Blight, junk vehicles, weeds, housing upkeep, rats and damaged buildings",
+    "first": 328,
+    "last": 417,
+    "sections": 82
+   },
+   {
+    "key": "9",
+    "file": "09-municipal-court.md",
+    "label": "Chapter 9. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge, court sessions, paying fines and failing to appear",
+    "first": 419,
+    "last": 429,
+    "sections": 11
+   },
+   {
+    "key": "10",
+    "file": "10-police.md",
+    "label": "Chapter 10. Police",
+    "name": "Police",
+    "about": "Police department, unclaimed property and repeat calls to loud parties",
+    "first": 431,
+    "last": 445,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-public-offenses.md",
+    "label": "Chapter 11. Public offenses",
+    "name": "Public offenses",
+    "about": "Adopts the state league's model code of public offenses",
+    "first": 448,
+    "last": 448,
+    "sections": 1
+   },
+   {
+    "key": "12",
+    "file": "12-city-parks.md",
+    "label": "Chapter 12. City parks",
+    "name": "City parks",
+    "about": "Park rules on vehicles, fires, camping, hunting, alcohol and damage",
+    "first": 452,
+    "last": 462,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-streets-sidewalks-and-trees.md",
+    "label": "Chapter 13. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk permits and repairs, street use, tree care, snow removal",
+    "first": 465,
+    "last": 508,
+    "sections": 41
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-and-parking.md",
+    "label": "Chapter 14. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic rules, fines, truck and trailer parking, hazardous material routes",
+    "first": 511,
+    "last": 525,
+    "sections": 12
+   },
+   {
+    "key": "15",
+    "file": "15-water-sewer-and-trash.md",
+    "label": "Chapter 15. Water, sewer and trash",
+    "name": "Water, sewer and trash",
+    "about": "Utility bills and hookups, sewer rules, trash service, water emergencies",
+    "first": 528,
+    "last": 638,
+    "sections": 104
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Register dogs over six months old within 30 days, with rabies proof: $5 if spayed or neutered, $25 if not. Dogs may never run at large.",
+    "sections": [
+     110,
+     115
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 2-201",
+      "file": "02-animals-and-dogs.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 2-206",
+      "file": "02-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens or livestock?",
+    "a": "Keeping animals or fowl is banned, except dogs and safely kept household pets such as cats, rabbits and parakeets. Chickens aren't named among the exceptions.",
+    "sections": [
+     93
+    ],
+    "cites": [
+     {
+      "n": 93,
+      "name": "§ 2-109",
+      "file": "02-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned in city limits except cooking fires. Burning solid waste requires an approved incinerator, a variance and a written permit.",
+    "sections": [
+     299,
+     615
+    ],
+    "cites": [
+     {
+      "n": 299,
+      "name": "§ 7-204",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 15-512",
+      "file": "15-water-sewer-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "On residential property, weeds and grass over 12 inches are presumed to be blight. Your duty extends to the middle of adjacent streets and alleys.",
+    "sections": [
+     370,
+     371
+    ],
+    "cites": [
+     {
+      "n": 370,
+      "name": "§ 8-401",
+      "file": "08-nuisances-weeds-and-housing.md"
+     },
+     {
+      "n": 371,
+      "name": "§ 8-402",
+      "file": "08-nuisances-weeds-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Not in the open beyond 30 days. Unregistered or inoperable vehicles are a nuisance unless inside a building or screened from public view and children.",
+    "sections": [
+     357
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 8-303",
+      "file": "08-nuisances-weeds-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant, within 12 hours after snow or ice stops, or 12 hours after sunrise for nighttime storms. Don't put private snow on streets or sidewalks.",
+    "sections": [
+     504
+    ],
+    "cites": [
+     {
+      "n": 504,
+      "name": "§ 13-401",
+      "file": "13-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "July 1 through 4, 8:00 a.m. to midnight. Never in streets, parks or public places. The mayor or fire inspector can ban them in hazardous weather.",
+    "sections": [
+     312,
+     317,
+     324
+    ],
+    "cites": [
+     {
+      "n": 312,
+      "name": "§ 7-303",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 317,
+      "name": "§ 7-308",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 324,
+      "name": "§ 7-315",
+      "file": "07-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before building, altering, repairing, moving or demolishing structures, or doing regulated electrical, gas or plumbing work. Homeowners doing their own work need one too.",
+    "sections": [
+     201,
+     207
+    ],
+    "cites": [
+     {
+      "n": 201,
+      "name": "§ 4-210",
+      "file": "04-building-and-construction.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 4-226",
+      "file": "04-building-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park a trailer on the street?",
+    "a": "Only if hitched to a working vehicle or in a marked area. Mobile homes, farm equipment and trucks over 24,000 pounds also need a marked area.",
+    "sections": [
+     516
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 14-202",
+      "file": "14-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Which animals are too dangerous to keep?",
+    "a": "Vicious animals, including any that attack without provocation, and dangerous wild animals such as poisonous snakes, bears, raccoons, skunks and monkeys. Some institutions and pet shops are exempt.",
+    "sections": [
+     100,
+     122
+    ],
+    "cites": [
+     {
+      "n": 100,
+      "name": "§ 2-115",
+      "file": "02-animals-and-dogs.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 2-301",
+      "file": "02-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about barking dogs and other noisy animals?",
+    "a": "Loud, frequent and habitual barking, howling or screeching that disturbs a neighborhood is banned. The city can impound the animal at the owner's expense.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 2-112",
+      "file": "02-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a specific punishment applies, a violation can bring a fine up to $1,000, up to 179 days in jail, or both.",
+    "sections": [
+     19
+    ],
+    "cites": [
+     {
+      "n": 19,
+      "name": "§ 1-116",
+      "file": "01-administration.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Building code: the 2015 International Building Code is adopted by reference (§ 4-202).",
+   "Electrical code: the 2014 National Electrical Code is adopted by reference (§ 4-302).",
+   "Plumbing code: the Uniform Plumbing Code is adopted by reference (§ 4-402).",
+   "Public offenses: the 2020 Uniform Public Offense Code is adopted by reference (§ 11-101).",
+   "Traffic rules: the 2020 Standard Traffic Ordinance for Kansas Cities is adopted by reference (§ 14-101)."
+  ],
+  "topics": {
+   "pets-and-animals": 34,
+   "yards-and-weeds": 20,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 13,
+   "traffic": 17,
+   "streets-and-sidewalks": 42,
+   "building-and-permits": 60,
+   "zoning": 2,
+   "housing-and-rentals": 17,
+   "nuisances": 70,
+   "business-licenses": 32,
+   "alcohol-and-tobacco": 51,
+   "fire-and-fireworks": 33,
+   "utilities": 78,
+   "taxes-and-fees": 44,
+   "parks-and-public-property": 13,
+   "public-offenses": 18,
+   "health": 25,
+   "emergencies": 16,
+   "enforcement": 50,
+   "government": 117
+  }
+ }
+}

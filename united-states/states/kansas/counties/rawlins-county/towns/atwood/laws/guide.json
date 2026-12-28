@@ -1,0 +1,547 @@
+{
+ "us-ks-atwood/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 644,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, section numbering, and the ordinance adopting the code",
+    "first": 6,
+    "last": 11,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-rules.md",
+    "label": "Chapter 1. General rules",
+    "name": "General rules",
+    "about": "Definitions, how the code works, and the general penalty",
+    "first": 25,
+    "last": 38,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Mayor, council, officers, boards, fees and public records",
+    "first": 46,
+    "last": 67,
+    "sections": 20
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-and-beer.md",
+    "label": "Chapter 4. Alcohol and beer",
+    "name": "Alcohol and beer",
+    "about": "Liquor taxes, beer licenses, sale hours and drinking by minors",
+    "first": 75,
+    "last": 97,
+    "sections": 22
+   },
+   {
+    "key": "6",
+    "file": "06-animals-and-pets.md",
+    "label": "Chapter 6. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dogs, chickens, banned animals, rabies shots and dog licenses",
+    "first": 102,
+    "last": 126,
+    "sections": 22
+   },
+   {
+    "key": "8",
+    "file": "08-buildings-and-unsafe-structures.md",
+    "label": "Chapter 8. Buildings and unsafe structures",
+    "name": "Buildings and unsafe structures",
+    "about": "Building permits, repair or demolition of unsafe buildings, and liens",
+    "first": 141,
+    "last": 169,
+    "sections": 28
+   },
+   {
+    "key": "10",
+    "file": "10-door-to-door-sales-and-snow-removal.md",
+    "label": "Chapter 10. Door-to-door sales and snow removal",
+    "name": "Door-to-door sales and snow removal",
+    "about": "Solicitor registration, commercial snow removal licenses and snow disposal",
+    "first": 175,
+    "last": 194,
+    "sections": 19
+   },
+   {
+    "key": "12",
+    "file": "12-court-costs.md",
+    "label": "Chapter 12. Court costs",
+    "name": "Court costs",
+    "about": "What municipal court charges for each case",
+    "first": 200,
+    "last": 200,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-hazardous-spill-costs.md",
+    "label": "Chapter 14. Hazardous spill costs",
+    "name": "Hazardous spill costs",
+    "about": "Who pays for spill cleanup and the duty to report releases",
+    "first": 206,
+    "last": 211,
+    "sections": 6
+   },
+   {
+    "key": "16",
+    "file": "16-flood-areas.md",
+    "label": "Chapter 16. Flood areas",
+    "name": "Flood areas",
+    "about": "Floodplain permits, building standards, variances and penalties",
+    "first": 222,
+    "last": 252,
+    "sections": 30
+   },
+   {
+    "key": "18",
+    "file": "18-fire-and-fireworks.md",
+    "label": "Chapter 18. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Volunteer fire department, open burning and fireworks rules",
+    "first": 259,
+    "last": 278,
+    "sections": 18
+   },
+   {
+    "key": "26",
+    "file": "26-nuisances-weeds-and-noise.md",
+    "label": "Chapter 26. Nuisances, weeds and noise",
+    "name": "Nuisances, weeds and noise",
+    "about": "Tall weeds, open excavations, noise limits and enforcement",
+    "first": 299,
+    "last": 344,
+    "sections": 44
+   },
+   {
+    "key": "28",
+    "file": "28-offenses-and-curfew.md",
+    "label": "Chapter 28. Offenses and curfew",
+    "name": "Offenses and curfew",
+    "about": "Public offense code, drugs, public conduct and the curfew for minors",
+    "first": 350,
+    "last": 360,
+    "sections": 11
+   },
+   {
+    "key": "30",
+    "file": "30-lake-and-wildlife-areas.md",
+    "label": "Chapter 30. Lake and wildlife areas",
+    "name": "Lake and wildlife areas",
+    "about": "Swimming, fishing, boating, weapons, vehicles and conduct",
+    "first": 366,
+    "last": 373,
+    "sections": 8
+   },
+   {
+    "key": "32",
+    "file": "32-trash-and-garbage.md",
+    "label": "Chapter 32. Trash and garbage",
+    "name": "Trash and garbage",
+    "about": "Trash collection, burning, littering, hauling permits and fees",
+    "first": 378,
+    "last": 397,
+    "sections": 19
+   },
+   {
+    "key": "34",
+    "file": "34-streets-and-sidewalks.md",
+    "label": "Chapter 34. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk care, utility work in rights-of-way and dangerous buildings",
+    "first": 406,
+    "last": 442,
+    "sections": 34
+   },
+   {
+    "key": "38",
+    "file": "38-lodging-tax.md",
+    "label": "Chapter 38. Lodging tax",
+    "name": "Lodging tax",
+    "about": "Tax on hotel stays, tourism fund and late penalties",
+    "first": 451,
+    "last": 457,
+    "sections": 7
+   },
+   {
+    "key": "40",
+    "file": "40-traffic-and-vehicles.md",
+    "label": "Chapter 40. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Speed limits, parking, junk vehicles, golf carts and ATVs",
+    "first": 471,
+    "last": 546,
+    "sections": 74
+   },
+   {
+    "key": "42",
+    "file": "42-water-and-sewer.md",
+    "label": "Chapter 42. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Utility bills, shutoffs, water conservation, connections and sewer discharges",
+    "first": 560,
+    "last": 647,
+    "sections": 82
+   },
+   {
+    "key": "44",
+    "file": "44-trees.md",
+    "label": "Chapter 44. Trees",
+    "name": "Trees",
+    "about": "Tree board, street tree planting, removal and commercial tree permits",
+    "first": 652,
+    "last": 674,
+    "sections": 22
+   },
+   {
+    "key": "46",
+    "file": "46-zoning-1.md",
+    "label": "Chapter 46. Zoning (part 1 of 3)",
+    "name": "Zoning",
+    "about": "Building permits, zoning boards, rezoning, home businesses, RVs and fences",
+    "part": 1,
+    "parts": 3,
+    "first": 696,
+    "last": 770,
+    "sections": 70
+   },
+   {
+    "key": "46",
+    "file": "46-zoning-2.md",
+    "label": "Chapter 46. Zoning (part 2 of 3)",
+    "name": "Zoning",
+    "about": "Zoning districts, land uses, parking spaces, signs and conditional uses",
+    "part": 2,
+    "parts": 3,
+    "first": 771,
+    "last": 822,
+    "sections": 51
+   },
+   {
+    "key": "46",
+    "file": "46-zoning-3.md",
+    "label": "Chapter 46. Zoning (part 3 of 3)",
+    "name": "Zoning",
+    "about": "Nonconforming uses and charter ordinances, including utility billing",
+    "part": 3,
+    "parts": 3,
+    "first": 823,
+    "last": 850,
+    "sections": 27
+   },
+   {
+    "key": "b38",
+    "file": "b38-lodging-tax-and-later-charter-ordinances.md",
+    "label": "Chapter 38 (second numbering). Lodging tax and later charter ordinances",
+    "name": "Lodging tax and later charter ordinances",
+    "about": "Lodging tax rate and newer charter ordinances on utility billing",
+    "first": 851,
+    "last": 866,
+    "sections": 12
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to six, family use only, kept in a backyard coop 50 feet from others' occupied buildings, no yard grazing or roosters. $3 license within 15 days, renewed yearly.",
+    "sections": [
+     104,
+     105
+    ],
+    "cites": [
+     {
+      "n": 104,
+      "name": "§ 6-3",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 105,
+      "name": "Animals",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license and control my dog?",
+    "a": "License dogs over six months by January 1 yearly, with rabies proof; newly acquired dogs get 15 days. Off your property, someone responsible must control them. Stricter at Lake Atwood.",
+    "sections": [
+     119,
+     120,
+     110
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "§ 6-59",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 120,
+      "name": "§ 6-60",
+      "file": "06-animals-and-pets.md"
+     },
+     {
+      "n": 110,
+      "name": "§ 6-29",
+      "file": "06-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds on residential property over eight inches are a nuisance. After notices, you get ten days to cut before the city may do it and bill you.",
+    "sections": [
+     307,
+     311
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 26-47",
+      "file": "26-nuisances-weeds-and-noise.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 26-71",
+      "file": "26-nuisances-weeds-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car lacking a current plate, or inoperable over 30 days, can't sit outside on private noncommercial property, even tarped. Residential zones limit outdoor inoperable vehicles to 14 days.",
+    "sections": [
+     505,
+     506,
+     765
+    ],
+    "cites": [
+     {
+      "n": 505,
+      "name": "§ 40-154",
+      "file": "40-traffic-and-vehicles.md"
+     },
+     {
+      "n": 506,
+      "name": "§ 40-155",
+      "file": "40-traffic-and-vehicles.md"
+     },
+     {
+      "n": 765,
+      "name": "§ 46-247",
+      "file": "46-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The property owner or occupant. Without a sidewalk, keep a four-foot footpath along the street clear. Don't put snow from private property onto city streets.",
+    "sections": [
+     410,
+     192
+    ],
+    "cites": [
+     {
+      "n": 410,
+      "name": "§ 34-48",
+      "file": "34-streets-and-sidewalks.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 10-51",
+      "file": "10-door-to-door-sales-and-snow-removal.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Only at homes with five or fewer dwellings, for normal household burning. No fire may give off smoke after 6:00 p.m.",
+    "sections": [
+     381,
+     270
+    ],
+    "cites": [
+     {
+      "n": 381,
+      "name": "§ 32-4",
+      "file": "32-trash-and-garbage.md"
+     },
+     {
+      "n": 270,
+      "name": "§ 18-54",
+      "file": "18-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise is banned. Residential zones also cap sound at 70 decibels from 7 a.m. to 10 p.m. and 60 overnight, measured at the complainant's property line.",
+    "sections": [
+     341,
+     340
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 26-182",
+      "file": "26-nuisances-weeds-and-noise.md"
+     },
+     {
+      "n": 340,
+      "name": "§ 26-181",
+      "file": "26-nuisances-weeds-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for new construction, structural changes or a change in property use, including water wells and sewer lines. Agricultural-only use in A-1 zones is exempt.",
+    "sections": [
+     721
+    ],
+    "cites": [
+     {
+      "n": 721,
+      "name": "§ 46-83",
+      "file": "46-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Yes, in daytime on streets posted 30 mph or less, not along state or federal highways. You need a non-restricted driver's license, insurance and $50 yearly city registration.",
+    "sections": [
+     531,
+     532,
+     537
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 40-193",
+      "file": "40-traffic-and-vehicles.md"
+     },
+     {
+      "n": 532,
+      "name": "§ 40-194",
+      "file": "40-traffic-and-vehicles.md"
+     },
+     {
+      "n": 537,
+      "name": "§ 40-199",
+      "file": "40-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "June 27 through July 5, from 10:00 a.m. to midnight. The mayor and council may set different hours for a Sunday.",
+    "sections": [
+     276
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 18-86",
+      "file": "18-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "In residential districts, a sale can last up to three days in a row, no more than twice in 12 months at the same location.",
+    "sections": [
+     761
+    ],
+    "cites": [
+     {
+      "n": 761,
+      "name": "§ 46-244",
+      "file": "46-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Many are allowed in residential districts, using up to 25% of the home's floor area, run only by residents. Auto repair and secondhand sales are among those banned.",
+    "sections": [
+     762,
+     763
+    ],
+    "cites": [
+     {
+      "n": 762,
+      "name": "§ 46-245",
+      "file": "46-zoning-1.md"
+     },
+     {
+      "n": 763,
+      "name": "Zoning",
+      "file": "46-zoning-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "The traffic rules: the code adopts the Standard Traffic Ordinance for Kansas Cities by reference (§ 40-1).",
+   "Many criminal offenses: the code adopts the Uniform Public Offense Code by reference (§ 28-1).",
+   "The zoning district map, which shows your property's zone, is adopted by reference (§ 46-207).",
+   "City fees, such as dog licenses and permits: the fee schedule is adopted by reference (§ 2-110).",
+   "Flood maps and the flood insurance study are adopted by reference (§ 16-24)."
+  ],
+  "topics": {
+   "pets-and-animals": 25,
+   "yards-and-weeds": 20,
+   "fences": 3,
+   "noise": 10,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 30,
+   "traffic": 68,
+   "streets-and-sidewalks": 48,
+   "building-and-permits": 32,
+   "zoning": 98,
+   "housing-and-rentals": 16,
+   "nuisances": 56,
+   "home-business": 3,
+   "business-licenses": 33,
+   "alcohol-and-tobacco": 29,
+   "fire-and-fireworks": 20,
+   "signs": 17,
+   "utilities": 113,
+   "taxes-and-fees": 46,
+   "parks-and-public-property": 32,
+   "public-offenses": 22,
+   "health": 29,
+   "emergencies": 38,
+   "enforcement": 121,
+   "government": 95
+  }
+ }
+}

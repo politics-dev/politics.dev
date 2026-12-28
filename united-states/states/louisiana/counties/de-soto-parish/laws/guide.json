@@ -1,0 +1,603 @@
+{
+ "us-la-de-soto-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 452,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, adopting ordinance number 13 of 2011",
+    "first": 7,
+    "last": 13,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, construction rules, amendments, severability, general penalty, rates and fees",
+    "first": 26,
+    "last": 40,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-wards-and-boards.md",
+    "label": "Chapter 2. Wards and boards",
+    "name": "Wards and boards",
+    "about": "Ward and justice districts, salaries, director, advisory board, budget, representation petitions",
+    "first": 48,
+    "last": 73,
+    "sections": 22
+   },
+   {
+    "key": "6",
+    "file": "06-airport-zoning.md",
+    "label": "Chapter 6. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport zones, height limits, use restrictions, permits, appeals, vehicles on runways",
+    "first": 76,
+    "last": 94,
+    "sections": 18
+   },
+   {
+    "key": "10",
+    "file": "10-alcohol-sales-and-permits.md",
+    "label": "Chapter 10. Alcohol sales and permits",
+    "name": "Alcohol sales and permits",
+    "about": "Alcohol consumption limits, permit applications and fees, hours, Sunday sales, employee cards",
+    "first": 97,
+    "last": 115,
+    "sections": 19
+   },
+   {
+    "key": "14",
+    "file": "14-animal-control-and-beekeeping.md",
+    "label": "Chapter 14. Animal control and beekeeping",
+    "name": "Animal control and beekeeping",
+    "about": "Animal owner duties, rabies vaccines, holding periods, adoption, snake keeping, hive registration",
+    "first": 121,
+    "last": 163,
+    "sections": 41
+   },
+   {
+    "key": "18",
+    "file": "18-building-code-and-permits.md",
+    "label": "Chapter 18. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Building official duties, permits, inspections, occupancy certificates, fees, stop work orders",
+    "first": 166,
+    "last": 177,
+    "sections": 12
+   },
+   {
+    "key": "22",
+    "file": "22-insurance-tax-collection.md",
+    "label": "Chapter 22. Insurance tax collection",
+    "name": "Insurance tax collection",
+    "about": "Tax levy and collection, interest and penalties, fraudulent returns, imported goods",
+    "first": 202,
+    "last": 290,
+    "sections": 81
+   },
+   {
+    "key": "26",
+    "file": "26-communications-towers.md",
+    "label": "Chapter 26. Communications towers",
+    "name": "Communications towers",
+    "about": "Tower setbacks, lighting, fencing, wind loads, collocation, equipment shelters, permits",
+    "first": 307,
+    "last": 331,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-outdoor-burning.md",
+    "label": "Chapter 30. Outdoor burning",
+    "name": "Outdoor burning",
+    "about": "Outdoor burning rules, enclosure and lid requirements, District No. 1",
+    "first": 335,
+    "last": 337,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "34-floodplain-management.md",
+    "label": "Chapter 34. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood development permits, administrator duties, variances, flood standards, floodways",
+    "first": 341,
+    "last": 371,
+    "sections": 31
+   },
+   {
+    "key": "38",
+    "file": "38-ambulance-district-and-911.md",
+    "label": "Chapter 38. Ambulance district and 911",
+    "name": "Ambulance district and 911",
+    "about": "Ambulance district creation, director, exclusive rights, address notices, 911 misuse",
+    "first": 380,
+    "last": 386,
+    "sections": 7
+   },
+   {
+    "key": "42",
+    "file": "42-inmate-medical-reimbursement.md",
+    "label": "Chapter 42. Inmate medical reimbursement",
+    "name": "Inmate medical reimbursement",
+    "about": "Inmate reimbursement for medical, psychiatric and dental expenses",
+    "first": 391,
+    "last": 391,
+    "sections": 1
+   },
+   {
+    "key": "46",
+    "file": "46-traffic-and-truck-rules.md",
+    "label": "Chapter 46. Traffic and truck rules",
+    "name": "Traffic and truck rules",
+    "about": "Metal-tire vehicles, Jake brake ban, truck through-traffic, parking in ditches, speed limits",
+    "first": 396,
+    "last": 404,
+    "sections": 9
+   },
+   {
+    "key": "50",
+    "file": "50-nuisances-and-cleanup.md",
+    "label": "Chapter 50. Nuisances and cleanup",
+    "name": "Nuisances and cleanup",
+    "about": "Nuisance notices, liens, noise volume, salvage yard fencing, weed cutting, abandoned vehicles",
+    "first": 408,
+    "last": 424,
+    "sections": 16
+   },
+   {
+    "key": "51",
+    "file": "51-noise-rules.md",
+    "label": "Chapter 51. Noise rules",
+    "name": "Noise rules",
+    "about": "Noise limits, decibel tables, exemptions, measuring procedures, enforcement",
+    "first": 427,
+    "last": 437,
+    "sections": 11
+   },
+   {
+    "key": "54",
+    "file": "54-property-nudity-and-curfew.md",
+    "label": "Chapter 54. Property, nudity and curfew",
+    "name": "Property, nudity and curfew",
+    "about": "Injuring parish property, nudity bans, juvenile curfew, exceptions, enforcement procedure, fines",
+    "first": 441,
+    "last": 452,
+    "sections": 11
+   },
+   {
+    "key": "58",
+    "file": "58-license-and-fee-schedules.md",
+    "label": "Chapter 58. License and fee schedules",
+    "name": "License and fee schedules",
+    "about": "Fee and license amounts set in schedules",
+    "first": 454,
+    "last": 454,
+    "sections": 1
+   },
+   {
+    "key": "62",
+    "file": "62-peddler-licenses.md",
+    "label": "Chapter 62. Peddler licenses",
+    "name": "Peddler licenses",
+    "about": "Peddler license application, fingerprints, bonds, fees, investigations, denial, revocation, display",
+    "first": 458,
+    "last": 481,
+    "sections": 24
+   },
+   {
+    "key": "66",
+    "file": "66-permits-and-inspections.md",
+    "label": "Chapter 66. Permits and inspections",
+    "name": "Permits and inspections",
+    "about": "Insurance proof, pipeline standards, completion declarations, inspections, public project interference",
+    "first": 484,
+    "last": 491,
+    "sections": 8
+   },
+   {
+    "key": "70",
+    "file": "70.md",
+    "label": "Chapter 70",
+    "name": "",
+    "about": "Creation, board composition, meetings and rules, staff and finances, powers",
+    "first": 496,
+    "last": 500,
+    "sections": 5
+   },
+   {
+    "key": "74",
+    "file": "74-public-library.md",
+    "label": "Chapter 74. Public library",
+    "name": "Public library",
+    "about": "Library established at parish seat, board of control, costs",
+    "first": 503,
+    "last": 505,
+    "sections": 3
+   },
+   {
+    "key": "78",
+    "file": "78-roads-and-heavy-vehicles.md",
+    "label": "Chapter 78. Roads and heavy vehicles",
+    "name": "Roads and heavy vehicles",
+    "about": "Road obstructions, utility lines, heavy hauling permits, bridge weight limits, culverts, driveways",
+    "first": 508,
+    "last": 531,
+    "sections": 23
+   },
+   {
+    "key": "82",
+    "file": "82-solid-waste-and-disposal.md",
+    "label": "Chapter 82. Solid waste and disposal",
+    "name": "Solid waste and disposal",
+    "about": "Waste permits, disposal rules, bonding, fines, justice of the peace jurisdiction",
+    "first": 534,
+    "last": 546,
+    "sections": 12
+   },
+   {
+    "key": "86",
+    "file": "86.md",
+    "label": "Chapter 86",
+    "name": "",
+    "about": "Solar farm permits, utility connections, district boundaries, subdivision approvals, drainage",
+    "first": 554,
+    "last": 711,
+    "sections": 57
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must not run at large. A dog is at large if unaccompanied and unrestrained on a road or public place; hunting, herding and search dogs are exempt. Guard dogs must be registered.",
+    "sections": [
+     126,
+     122,
+     127
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 14-21",
+      "file": "14-animal-control-and-beekeeping.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 14-2",
+      "file": "14-animal-control-and-beekeeping.md"
+     },
+     {
+      "n": 127,
+      "name": "§ 14-22",
+      "file": "14-animal-control-and-beekeeping.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Juveniles under 17 may not be in public places outside municipal limits from 10 p.m. to 5 a.m., starting at midnight on Fridays and Saturdays. Parents may not knowingly allow it.",
+    "sections": [
+     449,
+     450
+    ],
+    "cites": [
+     {
+      "n": 449,
+      "name": "§ 54-56",
+      "file": "54-property-nudity-and-curfew.md"
+     },
+     {
+      "n": 450,
+      "name": "(b) Prohibitions",
+      "file": "54-property-nudity-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unreasonable noise is barred, including loud music, horns, construction and power tools. Vehicle music audible at a residential property line from 10 p.m. to 8 a.m. is barred.",
+    "sections": [
+     428,
+     434
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 51-2",
+      "file": "51-noise-rules.md"
+     },
+     {
+      "n": 434,
+      "name": "§ 51-7",
+      "file": "51-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In unincorporated areas, outdoor burning must be in a lidded enclosure, or get an E911 permit number by calling 1-855-600-BURN first. An adult must attend. Burn bans apply. Routine yard work is exempt.",
+    "sections": [
+     335
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "§ 30-1",
+      "file": "30-outdoor-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste goes in parish containers or compactor stations; construction debris, appliances and brush go in marked containers. Scavenging, and dumping trash anywhere in the parish, are barred.",
+    "sections": [
+     539
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 82-5",
+      "file": "82-solid-waste-and-disposal.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A parish permit is required to build, enlarge, alter or repair a structure, unless exempt. Exempt: one-story sheds up to 200 square feet without utilities, fences up to six feet, and minor repairs.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 18-4",
+      "file": "18-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds up to 200 square feet, one story, with no utilities need no building permit. Where building setback lines apply, buildings sit 30 feet back from the front and 15 feet from a side street on corner lots.",
+    "sections": [
+     169,
+     607
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 18-4",
+      "file": "18-building-code-and-permits.md"
+     },
+     {
+      "n": 607,
+      "name": "C. Building Setback Lines",
+      "file": "86.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Prefabricated pools less than 24 inches deep need no building permit.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "§ 18-4",
+      "file": "18-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and obnoxious weeds are those over six inches tall. Owners of vacant lots in recognized subdivisions outside municipalities must cut them within 15 days of a registered or certified letter from the parish.",
+    "sections": [
+     419,
+     420
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 50-37",
+      "file": "50-nuisances-and-cleanup.md"
+     },
+     {
+      "n": 420,
+      "name": "§ 50-38",
+      "file": "50-nuisances-and-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The animal facility director classifies a dog as dangerous after an investigation. The owner must keep it in a locked pen at least 6 by 8 feet or 48 square feet.",
+    "sections": [
+     130,
+     136
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "(1)",
+      "file": "14-animal-control-and-beekeeping.md"
+     },
+     {
+      "n": 136,
+      "name": "b",
+      "file": "14-animal-control-and-beekeeping.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Legal fireworks discharge is exempt from the noise limits, with hours extended to 12:30 a.m. on July 4 and December 31.",
+    "sections": [
+     434
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 51-7",
+      "file": "51-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a permit, which requires a parish occupational license first. Non-residents, and residents for out-of-state firms, must file a $1,000 surety bond with the police jury.",
+    "sections": [
+     467,
+     472
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 62-33",
+      "file": "62-peddler-licenses.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 62-38",
+      "file": "62-peddler-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "For peddler permits, a parish occupational license for the activity must come first. The occupational license tax follows state law. These sections do not address where a home business may operate.",
+    "sections": [
+     467,
+     207
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 62-33",
+      "file": "62-peddler-licenses.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 22-26",
+      "file": "22-insurance-tax-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A motor vehicle found abandoned on public or private property may be taken into custody by the policing authority, which can remove and store it.",
+    "sections": [
+     424
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 50-70",
+      "file": "50-nuisances-and-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Where a structure looks unsafe, the building official may inspect it. Unsafe or code-violating work can be halted by written stop-work order.",
+    "sections": [
+     168,
+     177
+    ],
+    "cites": [
+     {
+      "n": 168,
+      "name": "§ 18-3",
+      "file": "18-building-code-and-permits.md"
+     },
+     {
+      "n": 177,
+      "name": "§ 18-12",
+      "file": "18-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a parish rule with no set penalty is a misdemeanor: up to 30 days in parish jail, a fine up to $500, or both. Each day of violation is a separate offense.",
+    "sections": [
+     35
+    ],
+    "cites": [
+     {
+      "n": 35,
+      "name": "§ 1-9",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Louisiana State Uniform Construction Code, which building permits follow: §18-5",
+   "Wastewater Pretreatment Ordinance, adopted by reference: §86-102"
+  ],
+  "topics": {
+   "pets-and-animals": 41,
+   "yards-and-weeds": 6,
+   "fences": 3,
+   "noise": 14,
+   "trash-and-burning": 17,
+   "parking-and-vehicles": 9,
+   "traffic": 27,
+   "streets-and-sidewalks": 32,
+   "building-and-permits": 25,
+   "zoning": 66,
+   "housing-and-rentals": 3,
+   "nuisances": 10,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 20,
+   "utilities": 61,
+   "taxes-and-fees": 84,
+   "parks-and-public-property": 20,
+   "public-offenses": 21,
+   "health": 6,
+   "emergencies": 42,
+   "enforcement": 63,
+   "government": 80
+  }
+ }
+}

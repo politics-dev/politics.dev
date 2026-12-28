@@ -1,0 +1,707 @@
+{
+ "us-la-rapides-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1281,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Indian Creek dam and reservoir, tourism authority, livestock shows",
+    "first": 168,
+    "last": 170,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-parish-districts-and-boundaries.md",
+    "label": "Chapter 1. Parish districts and boundaries",
+    "name": "Parish districts and boundaries",
+    "about": "Nine police jury districts, ward boundaries, justice of the peace wards",
+    "first": 173,
+    "last": 181,
+    "sections": 8
+   },
+   {
+    "key": "2",
+    "file": "02-police-jury-and-employees-1.md",
+    "label": "Chapter 2. Police jury and employees (part 1 of 2)",
+    "name": "Police jury and employees",
+    "about": "Meetings, hiring and discipline, travel and vehicles, nepotism, budgets, district foremen",
+    "part": 1,
+    "parts": 2,
+    "first": 183,
+    "last": 248,
+    "sections": 62
+   },
+   {
+    "key": "2",
+    "file": "02-police-jury-and-employees-2.md",
+    "label": "Chapter 2. Police jury and employees (part 2 of 2)",
+    "name": "Police jury and employees",
+    "about": "Road engineer and superintendent, drug testing, sexual harassment complaints, equal opportunity hiring",
+    "part": 2,
+    "parts": 2,
+    "first": 249,
+    "last": 305,
+    "sections": 53
+   },
+   {
+    "key": "3",
+    "file": "03-airport-rules-and-height-limits.md",
+    "label": "Chapter 3. Airport rules and height limits",
+    "name": "Airport rules and height limits",
+    "about": "Airport landing and flight rules, gas storage, height limits, permits, appeals",
+    "first": 309,
+    "last": 382,
+    "sections": 72
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-and-ambulance-rules-1.md",
+    "label": "Chapter 4. Alcohol and ambulance rules (part 1 of 2)",
+    "name": "Alcohol and ambulance rules",
+    "about": "Alcohol permit fees, hours, caterers, sales to minors, gallonage tax, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 386,
+    "last": 441,
+    "sections": 53
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-and-ambulance-rules-2.md",
+    "label": "Chapter 4. Alcohol and ambulance rules (part 2 of 2)",
+    "name": "Alcohol and ambulance rules",
+    "about": "Ambulance licenses, sole provider contracts, medical transport permits, attendant rules",
+    "part": 2,
+    "parts": 2,
+    "first": 442,
+    "last": 465,
+    "sections": 24
+   },
+   {
+    "key": "5",
+    "file": "05-amusements-and-games.md",
+    "label": "Chapter 5. Amusements and games",
+    "name": "Amusements and games",
+    "about": "Circuses, carnivals, coin machines, tavern hours, game licenses, records, penalties",
+    "first": 468,
+    "last": 511,
+    "sections": 41
+   },
+   {
+    "key": "6",
+    "file": "06-cats-and-building-permits.md",
+    "label": "Chapter 6. Cats and building permits",
+    "name": "Cats and building permits",
+    "about": "Cats at large, impounding, construction code, building permits, flood hazard areas",
+    "first": 513,
+    "last": 587,
+    "sections": 59
+   },
+   {
+    "key": "7",
+    "file": "07-emergency-management-and-demolitions.md",
+    "label": "Chapter 7. Emergency management and demolitions",
+    "name": "Emergency management and demolitions",
+    "about": "Emergency director, mutual aid, succession, incident system, demolition orders, liens",
+    "first": 588,
+    "last": 608,
+    "sections": 14
+   },
+   {
+    "key": "9",
+    "file": "09-court-and-coroner-fees.md",
+    "label": "Chapter 9. Court and coroner fees",
+    "name": "Court and coroner fees",
+    "about": "Juror expenses, witness fees, coroner charges, autopsy fees, judicial system charges",
+    "first": 610,
+    "last": 616,
+    "sections": 7
+   },
+   {
+    "key": "10",
+    "file": "10-economic-development-and-flood-rules.md",
+    "label": "Chapter 10. Economic development and flood rules",
+    "name": "Economic development and flood rules",
+    "about": "Development board, industrial advisory board, floodplain permits, floodways, flood violations",
+    "first": 617,
+    "last": 637,
+    "sections": 21
+   },
+   {
+    "key": "11",
+    "file": "11-franchise-fees.md",
+    "label": "Chapter 11. Franchise fees",
+    "name": "Franchise fees",
+    "about": "Franchise grants, monthly reports, fee schedule, payment interest, records, exemptions",
+    "first": 640,
+    "last": 653,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12.md",
+    "label": "Chapter 12",
+    "name": "",
+    "about": "Permit required, property owner consent, permit fees, proximity to bridges, violations, penalties",
+    "first": 655,
+    "last": 658,
+    "sections": 4
+   },
+   {
+    "key": "13",
+    "file": "13-dumping-litter-and-weeds.md",
+    "label": "Chapter 13. Dumping, litter and weeds",
+    "name": "Dumping, litter and weeds",
+    "about": "Dumping bans, landfill hours, littering penalties, weed cutting, glass bottle littering",
+    "first": 661,
+    "last": 692,
+    "sections": 32
+   },
+   {
+    "key": "14",
+    "file": "14-sewage-and-septic-systems.md",
+    "label": "Chapter 14. Sewage and septic systems",
+    "name": "Sewage and septic systems",
+    "about": "Septic systems, roadside discharge bans, community sewers, minimum lot size, penalties",
+    "first": 694,
+    "last": 703,
+    "sections": 9
+   },
+   {
+    "key": "15",
+    "file": "15-housing-authority-and-fair-housing.md",
+    "label": "Chapter 15. Housing authority and fair housing",
+    "name": "Housing authority and fair housing",
+    "about": "Housing authority powers, commissioners, housing discrimination bans, enforcement, penalties",
+    "first": 705,
+    "last": 723,
+    "sections": 19
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Permit required in Wards Nine and Ten, application and issuance, violations, penalties",
+    "first": 725,
+    "last": 727,
+    "sections": 3
+   },
+   {
+    "key": "17",
+    "file": "17-parish-library.md",
+    "label": "Chapter 17. Parish library",
+    "name": "Parish library",
+    "about": "Library creation, financing, control board, library merger, cable television rules",
+    "first": 728,
+    "last": 736,
+    "sections": 8
+   },
+   {
+    "key": "18",
+    "file": "18-traffic-parking-and-speed-rules.md",
+    "label": "Chapter 18. Traffic, parking and speed rules",
+    "name": "Traffic, parking and speed rules",
+    "about": "Abandoned vehicles, speed limits, truck weight limits, school buses, bridges, handicapped parking",
+    "first": 738,
+    "last": 755,
+    "sections": 17
+   },
+   {
+    "key": "19",
+    "file": "19-public-offenses-and-lake-areas.md",
+    "label": "Chapter 19. Public offenses and lake areas",
+    "name": "Public offenses and lake areas",
+    "about": "Burning lots, gambling, weapons, solicitation, kratom ban, Cotile and Larto lake areas",
+    "first": 761,
+    "last": 829,
+    "sections": 65
+   },
+   {
+    "key": "20",
+    "file": "20-parish-roads-and-rights-of-way.md",
+    "label": "Chapter 20. Parish roads and rights-of-way",
+    "name": "Parish roads and rights-of-way",
+    "about": "Driveway pipes, road renaming, ditch cleaning, road standards, roadside permits, drainage",
+    "first": 831,
+    "last": 867,
+    "sections": 35
+   },
+   {
+    "key": "21",
+    "file": "21-fire-district-and-employee-policies-1.md",
+    "label": "Chapter 21. Fire district and employee policies (part 1 of 5)",
+    "name": "Fire district and employee policies",
+    "about": "Fire district creation, fire prevention code, drug testing policy, complaint procedures",
+    "part": 1,
+    "parts": 5,
+    "first": 871,
+    "last": 911,
+    "sections": 40
+   },
+   {
+    "key": "21",
+    "file": "21-fire-district-and-employee-policies-2.md",
+    "label": "Chapter 21. Fire district and employee policies (part 2 of 5)",
+    "name": "Fire district and employee policies",
+    "about": "District boundaries, drug testing levels, positive-result notices, privacy, hearings",
+    "part": 2,
+    "parts": 5,
+    "first": 913,
+    "last": 965,
+    "sections": 49
+   },
+   {
+    "key": "21",
+    "file": "21-fire-district-and-employee-policies-3.md",
+    "label": "Chapter 21. Fire district and employee policies (part 3 of 5)",
+    "name": "Fire district and employee policies",
+    "about": "Employee drug testing notices, assistance plan, firefighter discipline, sexual harassment rules",
+    "part": 3,
+    "parts": 5,
+    "first": 968,
+    "last": 1017,
+    "sections": 48
+   },
+   {
+    "key": "21",
+    "file": "21-fire-district-and-employee-policies-4.md",
+    "label": "Chapter 21. Fire district and employee policies (part 4 of 5)",
+    "name": "Fire district and employee policies",
+    "about": "Commissioner appointments and terms, district boundaries, public corporation powers, legal liability",
+    "part": 4,
+    "parts": 5,
+    "first": 1018,
+    "last": 1124,
+    "sections": 104
+   },
+   {
+    "key": "21",
+    "file": "21-fire-district-and-employee-policies-5.md",
+    "label": "Chapter 21. Fire district and employee policies (part 5 of 5)",
+    "name": "Fire district and employee policies",
+    "about": "Commissioner appointments, office terms, district seals and journals, domicile, boundaries, officers",
+    "part": 5,
+    "parts": 5,
+    "first": 1125,
+    "last": 1267,
+    "sections": 131
+   },
+   {
+    "key": "22",
+    "file": "22-subdivision-regulations.md",
+    "label": "Chapter 22. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision plats, streets, servitudes, sewer, lot specifications, large developments, penalties",
+    "first": 1270,
+    "last": 1326,
+    "sections": 54
+   },
+   {
+    "key": "23",
+    "file": "23-sales-and-use-tax-1.md",
+    "label": "Chapter 23. Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Forestry acreage tax, peddler licenses, sales tax definitions, tax levy, due dates",
+    "part": 1,
+    "parts": 2,
+    "first": 1328,
+    "last": 1409,
+    "sections": 80
+   },
+   {
+    "key": "23",
+    "file": "23-sales-and-use-tax-2.md",
+    "label": "Chapter 23. Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Dealer records, tax collection, examinations, refunds, penalties, collector authority",
+    "part": 2,
+    "parts": 2,
+    "first": 1410,
+    "last": 1483,
+    "sections": 72
+   },
+   {
+    "key": "24",
+    "file": "24-grading-and-erosion-control.md",
+    "label": "Chapter 24. Grading and erosion control",
+    "name": "Grading and erosion control",
+    "about": "Grading permits, erosion control, used oil, inspections, cease and desist orders, penalties",
+    "first": 1485,
+    "last": 1512,
+    "sections": 28
+   },
+   {
+    "key": "25",
+    "file": "25-outdoor-burning.md",
+    "label": "Chapter 25. Outdoor burning",
+    "name": "Outdoor burning",
+    "about": "Outdoor burning ban, exceptions, traffic hazards, penalties, restriction authority",
+    "first": 1514,
+    "last": 1519,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-solar-farms-and-special-districts.md",
+    "label": "Chapter 26. Solar farms and special districts",
+    "name": "Solar farms and special districts",
+    "about": "Solar farm permits, fees, transfers, port, library, airport, ethics, drainage, recreation boards",
+    "first": 1521,
+    "last": 1579,
+    "sections": 48
+   }
+  ],
+  "answers": [
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Outside incorporated towns and cities, minors under 17 may not be in public places 11 p.m. to 5 a.m. Sunday to Thursday, or 12:01 to 5 a.m. Friday and Saturday.",
+    "sections": [
+     792,
+     791,
+     793
+    ],
+    "cites": [
+     {
+      "n": 792,
+      "name": "§ 19-66",
+      "file": "19-public-offenses-and-lake-areas.md"
+     },
+     {
+      "n": 791,
+      "name": "§ 19-65",
+      "file": "19-public-offenses-and-lake-areas.md"
+     },
+     {
+      "n": 793,
+      "name": "§ 19-67",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary or disturbing noise is unlawful anywhere in the parish. Radios and yelling on streets are listed, especially 11 p.m. to 7 a.m.",
+    "sections": [
+     787,
+     786
+    ],
+    "cites": [
+     {
+      "n": 787,
+      "name": "§ 19-52",
+      "file": "19-public-offenses-and-lake-areas.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 19-51",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be set off within 25 yards of a public road, within any residential subdivision, within 50 yards of a church or school, or toward homes or businesses.",
+    "sections": [
+     763,
+     806
+    ],
+    "cites": [
+     {
+      "n": 763,
+      "name": "§ 19-4",
+      "file": "19-public-offenses-and-lake-areas.md"
+     },
+     {
+      "n": 806,
+      "name": "Sec. 19½-1. Rules and regulations for…",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning is generally barred. Owners may burn their leaves, grass and twigs if non-commercial and attended at all times. Vacant-lot burning in Fire District 2, outside Alexandria, needs a permit.",
+    "sections": [
+     1515,
+     761
+    ],
+    "cites": [
+     {
+      "n": 1515,
+      "name": "§ 25-2",
+      "file": "25-outdoor-burning.md"
+     },
+     {
+      "n": 761,
+      "name": "§ 19-2",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Owners may not let chickens or poultry roam onto streets or others' property in recognized subdivisions or District A outside cities. This covers roaming birds, not keeping them.",
+    "sections": [
+     542,
+     544
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 6-111",
+      "file": "06-cats-and-building-permits.md"
+     },
+     {
+      "n": 544,
+      "name": "§ 6-113",
+      "file": "06-cats-and-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "In subdivisions outside cities, and within 200 feet of them, the parish may cut weeds and bill owners. Grass over 8 inches needs prior notice; listed wards get 15 days.",
+    "sections": [
+     673,
+     675,
+     663
+    ],
+    "cites": [
+     {
+      "n": 673,
+      "name": "§ 13-19",
+      "file": "13-dumping-litter-and-weeds.md"
+     },
+     {
+      "n": 675,
+      "name": "§ 13-21",
+      "file": "13-dumping-litter-and-weeds.md"
+     },
+     {
+      "n": 663,
+      "name": "§ 13-3",
+      "file": "13-dumping-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing an inoperable or junk vehicle on private residential property is unlawful, fine up to $250 or 30 days. Also barred on public streets and rights-of-way.",
+    "sections": [
+     664,
+     738
+    ],
+    "cites": [
+     {
+      "n": 664,
+      "name": "§ 13-3",
+      "file": "13-dumping-litter-and-weeds.md"
+     },
+     {
+      "n": 738,
+      "name": "§ 18-1",
+      "file": "18-traffic-parking-and-speed-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Storing or abandoning any vehicle in a parish road right-of-way is prohibited. Owners get 7 days' notice to move it before it is removed.",
+    "sections": [
+     738
+    ],
+    "cites": [
+     {
+      "n": 738,
+      "name": "§ 18-1",
+      "file": "18-traffic-parking-and-speed-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a $200 license. Itinerant farm or seafood vendors who buy direct pay $100. Entering homes uninvited to sell or take orders is a misdemeanor nuisance.",
+    "sections": [
+     1332,
+     777
+    ],
+    "cites": [
+     {
+      "n": 1332,
+      "name": "§ 23-5",
+      "file": "23-sales-and-use-tax-1.md"
+     },
+     {
+      "n": 777,
+      "name": "§ 19-15",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before you build, enlarge, alter, repair, move or demolish a building, or change its electrical, gas, mechanical or plumbing systems. Repairs after disasters also need one.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "Permits",
+      "file": "06-cats-and-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Under the rabies rule, a dog that bites a person in the parish, or is bitten by an animal suspected of rabies, is impounded for 10 days of observation.",
+    "sections": [
+     515
+    ],
+    "cites": [
+     {
+      "n": 515,
+      "name": "§ 6-20",
+      "file": "06-cats-and-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The police jury can hold a hearing on a dilapidated, dangerous or unsafe building, then order it demolished or repaired. Appeals due within 5 days (24 hours on 24-hour notice).",
+    "sections": [
+     605
+    ],
+    "cites": [
+     {
+      "n": 605,
+      "name": "§ 8",
+      "file": "07-emergency-management-and-demolitions.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pool water may drain on your lot, or to the storm sewer if chlorine is under 1 mg/l and pH 7 to 8. It may not reach neighboring lots.",
+    "sections": [
+     1493
+    ],
+    "cites": [
+     {
+      "n": 1493,
+      "name": "§ 24-9",
+      "file": "24-grading-and-erosion-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking or lighting tobacco is banned in parish-owned or leased buildings, except the jail, the coliseum and Esler Regional Airport. Fine: $50.",
+    "sections": [
+     203
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "§ 2-7.4",
+      "file": "02-police-jury-and-employees-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is prohibited in boat launching areas of parish recreation areas.",
+    "sections": [
+     806
+    ],
+    "cites": [
+     {
+      "n": 806,
+      "name": "Sec. 19½-1. Rules and regulations for…",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties are set rule by rule. For example, a fireworks violation carries a fine up to $100 or 10 days in jail.",
+    "sections": [
+     763
+    ],
+    "cites": [
+     {
+      "n": 763,
+      "name": "§ 19-4",
+      "file": "19-public-offenses-and-lake-areas.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "trash"
+  ],
+  "missing": [
+   "The National Fire Prevention Code, adopted by reference (§ 21-4).",
+   "The 1982 Flood Insurance Study for unincorporated areas, adopted by reference for flood hazard areas (§ 10½-6).",
+   "The Rapides Parish Highway Department construction standards, adopted by reference (§ 20-30)."
+  ],
+  "topics": {
+   "pets-and-animals": 20,
+   "yards-and-weeds": 8,
+   "fences": 1,
+   "noise": 6,
+   "trash-and-burning": 39,
+   "parking-and-vehicles": 17,
+   "traffic": 31,
+   "streets-and-sidewalks": 110,
+   "building-and-permits": 56,
+   "zoning": 127,
+   "housing-and-rentals": 33,
+   "nuisances": 23,
+   "business-licenses": 99,
+   "alcohol-and-tobacco": 66,
+   "fire-and-fireworks": 13,
+   "utilities": 115,
+   "taxes-and-fees": 273,
+   "parks-and-public-property": 109,
+   "public-offenses": 45,
+   "health": 127,
+   "emergencies": 90,
+   "enforcement": 169,
+   "government": 619
+  }
+ }
+}

@@ -1,0 +1,80 @@
+---
+code: us-ia-clinton/code
+place: us-ia-clinton
+chapter: "Chapter 11. Wards"
+sections: "23-23"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_14bb9293a57dcc152a12ab37"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 11. Wards
+
+[United States](../../../../../../../../README.md) › [Iowa](../../../../../../README.md) › [Clinton County, IA](../../../../README.md) › [Clinton, IA](../../README.md) › [All chapters](README.md) › **Chapter 11. Wards**
+
+City divided into four wards and precinct boundaries
+
+1 section. The law starts [below the list](#23): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 11.01 Division into wards](#23) | Divides the city into four wards and describes the First Ward's boundaries by street centerlines. |
+
+<!-- section us-ia-clinton/code/23 -->
+<a name="23"></a>
+
+## § 11.01 DIVISION INTO WARDS.
+
+<sub>[us-ia-clinton/code/23](#23)</sub>
+
+The city is four wards described as follows.
+
+(A) The First Ward in the city shall be bounded as follows.
+
+(1) *First Ward; First Precinct.* All that part of the city bounded as follows:
+
+Starting at the center of the intersection of 7th Avenue South & Argyle Court; Thence easterly along the centerline of 7th Avenue South to the centerline of South 5th Street; Thence northerly along the centerline of South 5th Street to the centerline of 6th Avenue South; Thence easterly along the centerline of 6th Avenue South to the centerline of South 4th Street; Thence northerly along the centerline of South 4th Street to the centerline of 5th Avenue South; Thence easterly along the centerline of 5th Avenue South to the centerline of Riverview Drive; Thence northerly along the centerline of Riverview Drive to centerline, if extended easterly, of 4th Avenue South; Thence easterly along the extended centerline of 4th Avenue South to the eastern city limits of Clinton, being the thread of the main channel of the Mississippi River; Thence southerly along the eastern city limits of Clinton to the approximate centerline of Beaver Slough; Thence southwesterly along the centerline of Beaver Slough to approximately an extension south from the South 5th Street boat ramp; Thence northerly along the South 5th Street boat ramp to the railroad tracks along the north edge of the South 5th Street boat ramp; Thence southwesterly approximately along the south edge of the railroad tracks along the
+edge of the Mississippi River to the extension of the old 18th Place right-of-way and the toe of the Mississippi River levee; Thence northerly along the centerline of the old 18th Place right-of-way to the centerline of Camanche Avenue; Thence southerly along the centerline of Camanche Avenue to the centerline of 18th Place; Thence northerly along the centerline of 18th Place to the centerline of 15th Avenue South; Thence westerly along the centerline of 15th Avenue South to the centerline of South 12th Street; Thence northerly along the centerline of South 12th Street to the centerline of Briar Cliff Lane; Thence northerly along the centerline of Briar Cliff Lane to the centerline of South 10th Street; Thence northerly along the centerline of South 10th Street to the centerline of Lincoln Boulevard; Thence northerly along the centerline of Lincoln Boulevard and continuing northerly on the centerline of Argyle Court to the centerline of 7th Avenue South, which is the starting point.
+
+(2) First Ward; Second Precinct. All the parts of the city lying south and west of the following described lines:
+
+Starting at the intersection between the eastern city limits of Clinton to the approximate centerline of the north inlet of Beaver Slough; Thence southerly along the centerline of Beaver Slough to approximately an extension south from the South 5th Street boat ramp; Thence northerly along the South 5th Street boat ramp to the railroad tracks along the north edge of the South 5th Street boat ramp; Thence southerly approximately along the south edge of the railroad tracks along the edge of the Mississippi River to the extension of the old 18th Place right-of-way and the toe of the Mississippi River levee; Thence northerly along the centerline of the old 18th Place right-of-way to the centerline of Camanche Avenue; Thence southerly along the centerline of Camanche Avenue to the centerline of 18th Place; Thence northerly along the centerline of 18th Place to the centerline of 15th Avenue South; Thence westerly along the centerline of 15th Avenue South to the centerline of South 12th Street; Thence northerly along the centerline of South 12th Street to the centerline of 13th Avenue South; Thence westerly along the centerline of 13th Avenue South to the centerline of South 17th Street; Thence northerly along the centerline of South 17th Street to the centerline of South Bluff Boulevard; Thence southerly along the centerline of South Bluff Boulevard and continuing westerly on Harts Mill Road to the centerline of South 32nd Street; Thence northerly along the centerline of South 32nd Street to the centerline of 2nd Avenue South (230th Street), being the city limits of Clinton.
+
+(B) The Second Ward in the city shall be bounded as follows.
+
+(1) Second Ward; First Precinct. All that part of the city bounded as follows:
+
+Starting at the center of the intersection of North Bluff Boulevard and 3rd Avenue North; Thence southerly along the centerline of 3rd Avenue North to the centerline of North 2nd Street; Thence northerly along the centerline of North 2nd Street to the centerline of 4th Avenue North; Thence southerly along the centerline of 4th Avenue north to the east line of Roosevelt Street; Thence southerly along the south edge of the baseball parking lot and continuing on the centerline of the roadway along the west side of Riverview Park to centerline of 1st Avenue; Thence easterly along the centerline of 1st Avenue and its extension to the eastern city limits of Clinton, being the thread of the main channel of the Mississippi River; Thence southerly along the eastern city limits of Clinton to an extension of the centerline of 4th Avenue South; Thence westerly to the centerline of Riverview Drive; Thence southerly along the centerline of Riverview Drive to the centerline of 5th Avenue South; Thence westerly along the centerline of 5th Avenue South to the centerline of South 4th Street; Thence southerly along the centerline of South 4th Street to the centerline of 6th Avenue South; Thence westerly along the centerline of 6th Avenue South to the centerline of South 5th Street; Thence southerly along the centerline of South 5th Street to the centerline of 7th Avenue South; Thence westerly along the centerline of 7th Avenue South to the centerline of Argyle Court; Thence northerly along the centerline of Argyle Court to the centerline of 5th Avenue South; Thence easterly along the centerline of 5th Avenue South to the centerline of South 9th Street; Thence northerly along the centerline of South 9th Street to the centerline of South Bluff Boulevard; Thence northerly along the centerline of South Bluff Boulevard and North Bluff Boulevard to the centerline 3rd Avenue North, which is the starting point.
+
+(2) Second Ward; Second Precinct. All that part of the city bounded as follows:
+
+Starting at the center of the intersection of 13th Avenue South and South 12th Street; Thence westerly along the centerline of 13th Avenue South to the centerline of South 17th Street; Thence northerly along the centerline of South 17th Street to the centerline of South Bluff Boulevard; Thence southerly along the centerline of South Bluff Boulevard and continuing westerly on Harts Mill Road to the centerline of South 32nd Street; Thence northerly along the centerline of South 32nd Street to the centerline of South 230th Street; Thence easterly along the centerline of 2nd Avenue South (230th Street) to the centerline of South Bluff Boulevard; Thence southerly along South Bluff Boulevard to the centerline of South 9th Street; Thence southerly along the centerline of South 9th Street to the centerline of 8th Avenue South; Thence westerly along the centerline of 8th Avenue South to the centerline of Argyle Court; Thence southerly along the centerline of Argyle Court to the centerline of 8th Avenue South; Thence southerly along the centerline of Lincoln Boulevard to the centerline of South 10th Street; Thence southerly along the centerline of South 10th Street to the centerline of Briar Cliff Lane; Thence southerly along the centerline of Briar Cliff Lane to the centerline of South 12th Street; Thence southerly along the centerline of South 12th Street to the centerline of 13th Avenue South, which is the starting point.
+
+(C) The Third Ward in the city shall be bounded as follows.
+
+(1) Third Ward; First Precinct. All that part of the city bounded as follows:
+
+The Third Ward; First Precinct in the city shall be bounded as follows.
+
+Starting at the center of the intersection of 13th Avenue North and Woodland Drive; Thence southerly and easterly on a serpentine path along the center line of Woodland Drive to the centerline of Oakhurst Drive; Thence southerly along the centerline of Oakhurst Drive to the centerline of North 4th Street; Thence southerly along the centerline of North 4th Street to the centerline of 7th Avenue North; Thence northerly along the centerline of 7th Avenue North to the centerline of North Bluff Boulevard; Thence southerly along the centerline of North Bluff Boulevard to the centerline of 3rd Avenue North; Thence southerly along the centerline of 3rd Avenue North to the centerline of North 2nd Street; Thence northerly along the centerline of North 2nd Street to the centerline of 4th Avenue North; Thence southerly along the centerline of 4th Avenue north to the east line of Roosevelt Street; Thence southerly along the south edge of the baseball parking lot and continuing on the centerline of the roadway along the west side of Riverview Park to centerline of 1st Avenue; Thence easterly along the centerline of 1st Avenue and its extension to the eastern city limits of Clinton; Thence northerly along the eastern city limits of Clinton to the centerline of 19th Avenue North; Thence northerly along the centerline of 19th Avenue North to the centerline of North 7th Street; Thence southerly along the centerline of North 7th Street to the centerline of 16th Avenue North; Thence southerly along the centerline of 16th Avenue North to the centerline of Lazy Lane; Thence southerly along the centerline of Lazy Lane to the centerline of 15th Avenue North; Thence southerly along the centerline of 15th Avenue North to the centerline of North 5th Street; Thence southerly along the centerline of Lazy Lane to the centerline of 15th Avenue North to the centerline of North 4th Street; Thence southerly along the centerline of North 4th Street to the centerline of 13th Avenue North; Thence westerly along the centerline of 13th Avenue North to the centerline of Woodland Drive, which is the starting point.
+
+(2) Third Ward; Second Precinct. The Third Ward; Second Precinct in the city shall be bounded as follows:
+
+Starting at the center of the intersection of 13th Avenue North and Woodland Drive; Thence southerly and easterly on a serpentine path along the centerline of Woodland Drive to the centerline of Oakhurst Drive; Thence southerly along the centerline of Oakhurst Drive to the centerline of North 4th Street; Thence southerly along the centerline of North 4th Street to the centerline of 7th Avenue North; Thence northerly along the centerline of 7th Avenue North to the centerline of North Bluff Boulevard; Thence southerly along the centerline of North Bluff Boulevard and continuing on South Bluff Boulevard to the centerline of 2nd Avenue South; Thence westerly along the centerline of 2nd Avenue South to the western city limits of Clinton; Thence northerly along the western city limits of Clinton to the centerline of 13th Avenue North; Thence easterly along the centerline of 13th Avenue North to the centerline of Woodland Drive, which is the starting point.
+
+(D) The Fourth Ward in the city shall be bounded as follows.
+
+(1) Fourth Ward; First Precinct. All that part of the city lying north of the following described lines:
+
+Commencing at the intersection of the west corporate limits of said city and the centerline of Main Avenue, being U.S. Highway 136; Thence easterly along the centerline of Main Avenue to the centerline of North 3rd Street; Thence northerly along the centerline of North 3rd Street to the centerline of 26th Avenue North; Thence southerly along the centerline of 26th Avenue North to the centerline of Pershing Boulevard; Thence northerly along the centerline of Pershing Boulevard to the centerline of 29th Avenue North; Thence southerly along the centerline of 29th Avenue North to the centerline of the alley east of Garfield Street; Thence northerly along the centerline of the alley east of Garfield Street to the centerline of 30th Avenue North; Thence southerly along the centerline of 30th Avenue North and its southerly extension to the east city limit, being the thread of the main channel of the Mississippi River.
+
+(2) Fourth Ward; Second Precinct. The Fourth Ward; Second Precinct in the city shall be bounded as follows:
+
+Commencing at the intersection of the west city limits of said city and the centerline of Main Avenue, being U.S. Highway 136; Thence easterly along the centerline of Main Avenue to the centerline of North 3rd Street; Thence northerly along the centerline of North 3rd Street to the centerline of 26th Avenue North; Thence southerly along the centerline of 26th Avenue North to the centerline of Pershing Boulevard; Thence northerly along the centerline of Pershing Boulevard to the centerline of 29th Avenue North; Thence southerly along the centerline of 29th Avenue North to the centerline of the alley east of Garfield Street; Thence northerly along the centerline of the alley east of Garfield Street to the centerline of 30th Avenue North; Thence southerly along the centerline of 30th Avenue North and its southerly extension to the east city limit, being the thread of the main channel of the Mississippi River; Thence southerly along the eastern city limits of Clinton to the centerline of 19th Avenue North; Thence northerly along the centerline of 19th Avenue North to the centerline of North 7th Street; Thence southerly along the centerline of North 7th Street to the centerline of 18th Avenue North; Thence northerly along the centerline of 18th Avenue North to the centerline of North 10th Street; Thence southerly along the centerline of North 10th Street to the centerline of 16th Avenue North; Thence southerly along the centerline of 16th Avenue North to the centerline of Lazy Lane; Thence southerly along the centerline of Lazy Lane to the centerline of 15th Avenue North; Thence southerly along the centerline of 15th Avenue North to the centerline of North 5th Street; Thence southerly along the centerline of North 5th Street to the centerline of 15th Avenue North; Thence southerly along the centerline of 15th Avenue North to the centerline of North 4th Street; Thence southerly along the centerline of North 4th Street to the centerline of 13th Avenue North; Thence westerly along the centerline of 13th Avenue North to the western city limits of Clinton; Thence north and east on the west city limits to the centerline of Main Avenue, being U.S. Highway 136 and also the point of beginning.
+
+(Iowa Code §§ 372.4, 372.13(7)) (1999 Code, § 3.01) (Ord. 2244, passed 8-28-2001; Ord. 2250, passed 12-11-2001; Res. 02-28, passed 1-8-2002; Ord. 2252, passed 1-8-2002; Ord. 2458, passed 8-23-2011; Ord. 2462, passed 9-2-2011; Ord. 2691, passed 12-14-2021)
+
+---

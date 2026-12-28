@@ -1,0 +1,606 @@
+{
+ "us-ks-winfield/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 1007,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering, copyright and the ordinance that adopted the code",
+    "first": 39,
+    "last": 45,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-rules.md",
+    "label": "Chapter 1. General rules",
+    "name": "General rules",
+    "about": "Definitions, how the code works, the general penalty",
+    "first": 54,
+    "last": 64,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Commissioners, officers, police, city boards, land bank, public records",
+    "first": 89,
+    "last": 148,
+    "sections": 49
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol.md",
+    "label": "Chapter 6. Alcohol",
+    "name": "Alcohol",
+    "about": "Beer and liquor licenses, sale hours, public drinking, caterers",
+    "first": 161,
+    "last": 229,
+    "sections": 62
+   },
+   {
+    "key": "8",
+    "file": "08-community-events.md",
+    "label": "Chapter 8. Community events",
+    "name": "Community events",
+    "about": "Event permits, fees, insurance, street closures, alcohol at events",
+    "first": 233,
+    "last": 246,
+    "sections": 14
+   },
+   {
+    "key": "10",
+    "file": "10-animals.md",
+    "label": "Chapter 10. Animals",
+    "name": "Animals",
+    "about": "Pet limits, dog and cat registration, running at large, dangerous animals",
+    "first": 259,
+    "last": 313,
+    "sections": 53
+   },
+   {
+    "key": "14",
+    "file": "14-airport.md",
+    "label": "Chapter 14. Airport",
+    "name": "Airport",
+    "about": "Strother Field airport and industrial park rules",
+    "first": 315,
+    "last": 315,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-buildings-and-housing-1.md",
+    "label": "Chapter 18. Buildings and housing (part 1 of 2)",
+    "name": "Buildings and housing",
+    "about": "Trade licenses and building, residential, electrical, plumbing and gas codes",
+    "part": 1,
+    "parts": 2,
+    "first": 346,
+    "last": 404,
+    "sections": 52
+   },
+   {
+    "key": "18",
+    "file": "18-buildings-and-housing-2.md",
+    "label": "Chapter 18. Buildings and housing (part 2 of 2)",
+    "name": "Buildings and housing",
+    "about": "Unsafe structures, house moving, address numbers, housing standards, pools",
+    "part": 2,
+    "parts": 2,
+    "first": 405,
+    "last": 449,
+    "sections": 42
+   },
+   {
+    "key": "22",
+    "file": "22-businesses.md",
+    "label": "Chapter 22. Businesses",
+    "name": "Businesses",
+    "about": "Garage sales, adult businesses, pawn and scrap dealers, food trucks, vehicles-for-hire",
+    "first": 469,
+    "last": 539,
+    "sections": 66
+   },
+   {
+    "key": "26",
+    "file": "26-cemeteries.md",
+    "label": "Chapter 26. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Burial sites, records, markers, decorations, plantings, columbaria, cemetery conduct",
+    "first": 546,
+    "last": 583,
+    "sections": 36
+   },
+   {
+    "key": "30",
+    "file": "30-court-costs-and-fees.md",
+    "label": "Chapter 30. Court costs and fees",
+    "name": "Court costs and fees",
+    "about": "Municipal court costs and wastewater surcharge rates",
+    "first": 588,
+    "last": 596,
+    "sections": 2
+   },
+   {
+    "key": "34",
+    "file": "34-tree-service-fee.md",
+    "label": "Chapter 34. Tree service fee",
+    "name": "Tree service fee",
+    "about": "License fee to trim, remove or treat trees and shrubs",
+    "first": 597,
+    "last": 597,
+    "sections": 1
+   },
+   {
+    "key": "38",
+    "file": "38-fire-and-fireworks.md",
+    "label": "Chapter 38. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire code, open burning, fireworks, anhydrous ammonia, fire insurance proceeds",
+    "first": 605,
+    "last": 650,
+    "sections": 46
+   },
+   {
+    "key": "42",
+    "file": "42-discrimination-and-fair-housing.md",
+    "label": "Chapter 42. Discrimination and fair housing",
+    "name": "Discrimination and fair housing",
+    "about": "Unfair practices in jobs, housing, real estate and public places",
+    "first": 655,
+    "last": 660,
+    "sections": 6
+   },
+   {
+    "key": "46",
+    "file": "46-public-library.md",
+    "label": "Chapter 46. Public library",
+    "name": "Public library",
+    "about": "The Winfield Public Library",
+    "first": 662,
+    "last": 662,
+    "sections": 1
+   },
+   {
+    "key": "50",
+    "file": "50-oil-wells-and-city-lake.md",
+    "label": "Chapter 50. Oil wells and City Lake",
+    "name": "Oil wells and City Lake",
+    "about": "Oil and gas drilling, lake camping, boating, fishing and hunting",
+    "first": 672,
+    "last": 737,
+    "sections": 61
+   },
+   {
+    "key": "54",
+    "file": "54-nuisances.md",
+    "label": "Chapter 54. Nuisances",
+    "name": "Nuisances",
+    "about": "Weeds, tall grass, noise, inoperable vehicles, problem and street trees",
+    "first": 746,
+    "last": 786,
+    "sections": 40
+   },
+   {
+    "key": "58",
+    "file": "58-public-offenses.md",
+    "label": "Chapter 58. Public offenses",
+    "name": "Public offenses",
+    "about": "Smoking, trespassing, littering, curfew, drugs, RV and trailer rules",
+    "first": 793,
+    "last": 820,
+    "sections": 26
+   },
+   {
+    "key": "62",
+    "file": "62-parks-and-recreation.md",
+    "label": "Chapter 62. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Golf course, parks, fairgrounds, aquatic center, camping, park conduct",
+    "first": 824,
+    "last": 842,
+    "sections": 18
+   },
+   {
+    "key": "66",
+    "file": "66-peddlers-and-solicitors.md",
+    "label": "Chapter 66. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Door-to-door sales licenses and soliciting hours",
+    "first": 846,
+    "last": 855,
+    "sections": 9
+   },
+   {
+    "key": "70",
+    "file": "70-streets-and-sidewalks.md",
+    "label": "Chapter 70. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Snow removal, sidewalk repair, obstructions, street cuts and permits",
+    "first": 857,
+    "last": 919,
+    "sections": 48
+   },
+   {
+    "key": "74",
+    "file": "74-traffic-and-parking.md",
+    "label": "Chapter 74. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Trucks, golf carts, parking zones, meters, towing, stop signs",
+    "first": 929,
+    "last": 987,
+    "sections": 58
+   },
+   {
+    "key": "78",
+    "file": "78-utilities-1.md",
+    "label": "Chapter 78. Utilities (part 1 of 3)",
+    "name": "Utilities",
+    "about": "Water, electric and gas service, rates and billing",
+    "part": 1,
+    "parts": 3,
+    "first": 1020,
+    "last": 1124,
+    "sections": 96
+   },
+   {
+    "key": "78",
+    "file": "78-utilities-2.md",
+    "label": "Chapter 78. Utilities (part 2 of 3)",
+    "name": "Utilities",
+    "about": "Sewer connections and charges, trash collection, burning waste",
+    "part": 2,
+    "parts": 3,
+    "first": 1125,
+    "last": 1212,
+    "sections": 82
+   },
+   {
+    "key": "78",
+    "file": "78-utilities-3.md",
+    "label": "Chapter 78. Utilities (part 3 of 3)",
+    "name": "Utilities",
+    "about": "Stormwater pollution, spills, erosion control, violations and appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 1213,
+    "last": 1238,
+    "sections": 26
+   },
+   {
+    "key": "82",
+    "file": "82-tree-service-licenses.md",
+    "label": "Chapter 82. Tree service licenses",
+    "name": "Tree service licenses",
+    "about": "Who needs a license, insurance, vehicle markings, revocation",
+    "first": 1245,
+    "last": 1255,
+    "sections": 11
+   },
+   {
+    "key": "86",
+    "file": "86-zoning-and-charter-ordinances.md",
+    "label": "Chapter 86. Zoning and charter ordinances",
+    "name": "Zoning and charter ordinances",
+    "about": "Zoning adopted by reference, plus charter ordinances on taxes and boards",
+    "first": 1257,
+    "last": 1354,
+    "sections": 70
+   },
+   {
+    "key": "21",
+    "file": "21-stormwater-utility-and-charter-ordinances.md",
+    "label": "Chapter 21. Stormwater utility and charter ordinances",
+    "name": "Stormwater utility and charter ordinances",
+    "about": "Stormwater utility setup and budget, board membership charter ordinances",
+    "first": 1356,
+    "last": 1374,
+    "sections": 17
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Register dogs over six months yearly, within 30 days of getting or bringing one, with rabies proof. Dogs must be fenced or on a held leash or chain.",
+    "sections": [
+     295,
+     296,
+     299
+    ],
+    "cites": [
+     {
+      "n": 295,
+      "name": "§ 10-131",
+      "file": "10-animals.md"
+     },
+     {
+      "n": 296,
+      "name": "Animals",
+      "file": "10-animals.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 10-134",
+      "file": "10-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Keeping chickens, ducks or geese in the city is prohibited, except one chicken for exhibit in 4-H or the county free fair.",
+    "sections": [
+     266
+    ],
+    "cites": [
+     {
+      "n": 266,
+      "name": "§ 10-7",
+      "file": "10-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and rank vegetation over 12 inches are not allowed. Owners, agents and occupants must cut or destroy weeds on their lots.",
+    "sections": [
+     756,
+     757
+    ],
+    "cites": [
+     {
+      "n": 756,
+      "name": "§ 54-31",
+      "file": "54-nuisances.md"
+     },
+     {
+      "n": 757,
+      "name": "Nuisances",
+      "file": "54-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants of abutting lots, within five hours; for nighttime snow or ice, within five hours after sunrise. Otherwise the city may clear it and charge.",
+    "sections": [
+     871
+    ],
+    "cites": [
+     {
+      "n": 871,
+      "name": "§ 70-3",
+      "file": "70-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No. Recreational fires are allowed: aged or compressed logs only, contained, up to 3 feet wide, 15 feet from structures, not midnight to 6 a.m. outside campgrounds.",
+    "sections": [
+     1187,
+     606
+    ],
+    "cites": [
+     {
+      "n": 1187,
+      "name": "§ 78-524",
+      "file": "78-utilities-2.md"
+     },
+     {
+      "n": 606,
+      "name": "§ 38-32",
+      "file": "38-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Outside, 30 consecutive days at most, unless in a carport or screened from view and children. Zoning-compliant businesses are excepted. No plate suggests inoperable.",
+    "sections": [
+     768,
+     765
+    ],
+    "cites": [
+     {
+      "n": 768,
+      "name": "§ 54-93",
+      "file": "54-nuisances.md"
+     },
+     {
+      "n": 765,
+      "name": "§ 54-91",
+      "file": "54-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No RVs or travel trailers on any street. Boats and trailers: 72 hours residential, 24 business district; trailers only 60 minutes overnight on most streets.",
+    "sections": [
+     795,
+     945
+    ],
+    "cites": [
+     {
+      "n": 795,
+      "name": "§ 58-3",
+      "file": "58-public-offenses.md"
+     },
+     {
+      "n": 945,
+      "name": "§ 74-113",
+      "file": "74-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Only in listed areas, such as near golf courses, the lake and fairgrounds, on streets 30 mph or less. Drivers must be 18, licensed and insured.",
+    "sections": [
+     946
+    ],
+    "cites": [
+     {
+      "n": 946,
+      "name": "§ 74-114",
+      "file": "74-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes, for 16 and younger: midnight to 6 a.m., or 1 to 6 a.m. Saturdays and Sundays. Exceptions include being with a parent, work and errands.",
+    "sections": [
+     805
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 58-91",
+      "file": "58-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Sales of three or more items need a paid permit. Two per address yearly, three days each (nonprofits differ). Remove outdoor items within one day.",
+    "sections": [
+     487,
+     488,
+     489,
+     490
+    ],
+    "cites": [
+     {
+      "n": 487,
+      "name": "§ 22-151",
+      "file": "22-businesses.md"
+     },
+     {
+      "n": 488,
+      "name": "§ 22-152",
+      "file": "22-businesses.md"
+     },
+     {
+      "n": 489,
+      "name": "§ 22-153",
+      "file": "22-businesses.md"
+     },
+     {
+      "n": 490,
+      "name": "§ 22-154",
+      "file": "22-businesses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Personal fireworks, including sparklers, are banned in the city, as are sky lanterns. Licensed operators may put on permitted public displays.",
+    "sections": [
+     630,
+     631,
+     632
+    ],
+    "cites": [
+     {
+      "n": 630,
+      "name": "§ 38-61",
+      "file": "38-fire-and-fireworks.md"
+     },
+     {
+      "n": 631,
+      "name": "§ 38-62",
+      "file": "38-fire-and-fireworks.md"
+     },
+     {
+      "n": 632,
+      "name": "§ 38-63",
+      "file": "38-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a license lasting five days; local businesses with a permanent store or office are exempt. No peddling or charity soliciting 9 p.m. to 7 a.m.",
+    "sections": [
+     850,
+     847,
+     848
+    ],
+    "cites": [
+     {
+      "n": 850,
+      "name": "§ 66-31",
+      "file": "66-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 847,
+      "name": "§ 66-2",
+      "file": "66-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 848,
+      "name": "§ 66-3",
+      "file": "66-peddlers-and-solicitors.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Zoning rules: adopted by reference (§ 86-1), so districts, setbacks and related land-use rules aren't here.",
+   "Building, residential, electrical and plumbing codes: adopted by reference (§§ 18-61, 18-81, 18-101, 18-121), with local changes here.",
+   "2015 International Fire Code: adopted by reference (§ 38-31), with local changes here.",
+   "Uniform Public Offense Code for Kansas Cities: adopted by reference (§ 58-1).",
+   "Standard Traffic Ordinance for Kansas Cities: adopted by reference (§ 74-81)."
+  ],
+  "topics": {
+   "pets-and-animals": 56,
+   "yards-and-weeds": 25,
+   "noise": 9,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 62,
+   "traffic": 39,
+   "streets-and-sidewalks": 82,
+   "building-and-permits": 109,
+   "zoning": 13,
+   "housing-and-rentals": 30,
+   "nuisances": 39,
+   "home-business": 5,
+   "business-licenses": 136,
+   "alcohol-and-tobacco": 79,
+   "fire-and-fireworks": 44,
+   "signs": 4,
+   "utilities": 194,
+   "taxes-and-fees": 72,
+   "parks-and-public-property": 114,
+   "public-offenses": 52,
+   "health": 69,
+   "emergencies": 1,
+   "enforcement": 104,
+   "government": 175
+  }
+ }
+}

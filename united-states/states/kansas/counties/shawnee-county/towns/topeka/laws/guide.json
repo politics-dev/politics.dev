@@ -1,0 +1,759 @@
+{
+ "us-ks-topeka/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 2628,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "How the code works and the general penalty for violations",
+    "first": 3,
+    "last": 15,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-1.md",
+    "label": "Title 2. City government (part 1 of 4)",
+    "name": "City government",
+    "about": "Council, city records, departments, neighborhood programs, fire and police",
+    "part": 1,
+    "parts": 4,
+    "first": 22,
+    "last": 128,
+    "sections": 69
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-2.md",
+    "label": "Title 2. City government (part 2 of 4)",
+    "name": "City government",
+    "about": "Municipal court: judges, warrants, bond, diversion, trials, expungement",
+    "part": 2,
+    "parts": 4,
+    "first": 129,
+    "last": 196,
+    "sections": 68
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-3.md",
+    "label": "Title 2. City government (part 3 of 4)",
+    "name": "City government",
+    "about": "Administrative hearings, hazardous material costs, employees, civil service, pensions, insurance",
+    "part": 3,
+    "parts": 4,
+    "first": 198,
+    "last": 320,
+    "sections": 97
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-4.md",
+    "label": "Title 2. City government (part 4 of 4)",
+    "name": "City government",
+    "about": "City boards and commissions, including planning, zoning appeals and ADA",
+    "part": 4,
+    "parts": 4,
+    "first": 322,
+    "last": 411,
+    "sections": 72
+   },
+   {
+    "key": "3",
+    "file": "03-money-purchasing-and-taxes-1.md",
+    "label": "Title 3. Money, purchasing and taxes (part 1 of 2)",
+    "name": "Money, purchasing and taxes",
+    "about": "Fees, city funds, bids, surplus property, claims, downtown improvement district",
+    "part": 1,
+    "parts": 2,
+    "first": 415,
+    "last": 523,
+    "sections": 67
+   },
+   {
+    "key": "3",
+    "file": "03-money-purchasing-and-taxes-2.md",
+    "label": "Title 3. Money, purchasing and taxes (part 2 of 2)",
+    "name": "Money, purchasing and taxes",
+    "about": "Special assessments, property tax exemptions and business improvement districts",
+    "part": 2,
+    "parts": 2,
+    "first": 528,
+    "last": 584,
+    "sections": 49
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-1.md",
+    "label": "Title 5. Business licenses (part 1 of 3)",
+    "name": "Business licenses",
+    "about": "Licensing rules and fees, franchises, buses, beer sales, trade contractors",
+    "part": 1,
+    "parts": 3,
+    "first": 590,
+    "last": 713,
+    "sections": 93
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-2.md",
+    "label": "Title 5. Business licenses (part 2 of 3)",
+    "name": "Business licenses",
+    "about": "Mobile home trades, security firms, pawnbrokers, peddlers, food trucks, flea markets",
+    "part": 2,
+    "parts": 3,
+    "first": 719,
+    "last": 831,
+    "sections": 99
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-3.md",
+    "label": "Title 5. Business licenses (part 3 of 3)",
+    "name": "Business licenses",
+    "about": "Precious metals, salvage yards, auctions, sign hangers, taxis, tree services",
+    "part": 3,
+    "parts": 3,
+    "first": 836,
+    "last": 912,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-animals.md",
+    "label": "Title 6. Animals",
+    "name": "Animals",
+    "about": "Pet permits, dangerous dogs, banned animals, chickens and livestock",
+    "first": 916,
+    "last": 968,
+    "sections": 47
+   },
+   {
+    "key": "8",
+    "file": "08-health-safety-and-property-upkeep-1.md",
+    "label": "Title 8. Health, safety and property upkeep (part 1 of 2)",
+    "name": "Health, safety and property upkeep",
+    "about": "Alarms, smoking, trash, fire, burning, air pollution, weeds, property maintenance",
+    "part": 1,
+    "parts": 2,
+    "first": 977,
+    "last": 1086,
+    "sections": 89
+   },
+   {
+    "key": "8",
+    "file": "08-health-safety-and-property-upkeep-2.md",
+    "label": "Title 8. Health, safety and property upkeep (part 2 of 2)",
+    "name": "Health, safety and property upkeep",
+    "about": "Vacant property registration, unsafe structures and fire insurance proceeds",
+    "part": 2,
+    "parts": 2,
+    "first": 1088,
+    "last": 1110,
+    "sections": 20
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-and-offenses.md",
+    "label": "Title 9. Public conduct and offenses",
+    "name": "Public conduct and offenses",
+    "about": "Alcohol, discrimination, tenant protections, graffiti, noise, camping, drugs, weapons",
+    "first": 1114,
+    "last": 1256,
+    "sections": 110
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-1.md",
+    "label": "Title 10. Traffic and parking (part 1 of 3)",
+    "name": "Traffic and parking",
+    "about": "Driving rules, speed limits, impoundment, scooters, bikes, buses and parades",
+    "part": 1,
+    "parts": 3,
+    "first": 1260,
+    "last": 1381,
+    "sections": 95
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-2.md",
+    "label": "Title 10. Traffic and parking (part 2 of 3)",
+    "name": "Traffic and parking",
+    "about": "Parking rules, meters, tickets, boots, towing and taxi operations",
+    "part": 2,
+    "parts": 3,
+    "first": 1385,
+    "last": 1474,
+    "sections": 85
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-3.md",
+    "label": "Title 10. Traffic and parking (part 3 of 3)",
+    "name": "Traffic and parking",
+    "about": "Truck parking and routes, weight limits, oversize permits, pedestrians in roadways",
+    "part": 3,
+    "parts": 3,
+    "first": 1476,
+    "last": 1506,
+    "sections": 27
+   },
+   {
+    "key": "11",
+    "file": "11-parks-and-zoo.md",
+    "label": "Title 11. Parks and zoo",
+    "name": "Parks and zoo",
+    "about": "Park closing hours, donated property, Munn Memorial and the zoo",
+    "first": 1509,
+    "last": 1514,
+    "sections": 5
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-sidewalks-1.md",
+    "label": "Title 12. Streets and sidewalks (part 1 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Obstructions, street names, sidewalk uses, traffic hazards, railroads, utility digging",
+    "part": 1,
+    "parts": 2,
+    "first": 1517,
+    "last": 1595,
+    "sections": 69
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-sidewalks-2.md",
+    "label": "Title 12. Streets and sidewalks (part 2 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk repair, snow removal, curb cuts, impact fees, trees, special events",
+    "part": 2,
+    "parts": 2,
+    "first": 1599,
+    "last": 1692,
+    "sections": 78
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-1.md",
+    "label": "Title 13. Water, sewer and stormwater (part 1 of 3)",
+    "name": "Water, sewer and stormwater",
+    "about": "Water service, rates, hydrants, conservation stages and stormwater enforcement",
+    "part": 1,
+    "parts": 3,
+    "first": 1696,
+    "last": 1784,
+    "sections": 72
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-2.md",
+    "label": "Title 13. Water, sewer and stormwater (part 2 of 3)",
+    "name": "Water, sewer and stormwater",
+    "about": "Sewer connections, repairs, wastewater permits, discharge limits and liquid haulers",
+    "part": 2,
+    "parts": 3,
+    "first": 1785,
+    "last": 1858,
+    "sections": 68
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-stormwater-3.md",
+    "label": "Title 13. Water, sewer and stormwater (part 3 of 3)",
+    "name": "Water, sewer and stormwater",
+    "about": "Sewer charges, grease traps, stormwater fees, runoff control and prohibited discharges",
+    "part": 3,
+    "parts": 3,
+    "first": 1859,
+    "last": 1937,
+    "sections": 69
+   },
+   {
+    "key": "14",
+    "file": "14-buildings-and-construction-1.md",
+    "label": "Title 14. Buildings and construction (part 1 of 3)",
+    "name": "Buildings and construction",
+    "about": "Permits, fences, building, electrical and plumbing codes",
+    "part": 1,
+    "parts": 3,
+    "first": 1941,
+    "last": 2075,
+    "sections": 108
+   },
+   {
+    "key": "14",
+    "file": "14-buildings-and-construction-2.md",
+    "label": "Title 14. Buildings and construction (part 2 of 3)",
+    "name": "Buildings and construction",
+    "about": "Cross connections, fire code, mechanical code and home building rules",
+    "part": 2,
+    "parts": 3,
+    "first": 2076,
+    "last": 2195,
+    "sections": 83
+   },
+   {
+    "key": "14",
+    "file": "14-buildings-and-construction-3.md",
+    "label": "Title 14. Buildings and construction (part 3 of 3)",
+    "name": "Buildings and construction",
+    "about": "Home construction details, mobile home parks, street work, house numbers, energy",
+    "part": 3,
+    "parts": 3,
+    "first": 2200,
+    "last": 2329,
+    "sections": 99
+   },
+   {
+    "key": "17",
+    "file": "17-grading-floodplains-and-demolition.md",
+    "label": "Title 17. Grading, floodplains and demolition",
+    "name": "Grading, floodplains and demolition",
+    "about": "Grading permits, stream buffers, demolition permits and floodplain building rules",
+    "first": 2337,
+    "last": 2414,
+    "sections": 66
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-1.md",
+    "label": "Title 18. Planning, zoning and franchises (part 1 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Comprehensive plan, sign rules and design variances",
+    "part": 1,
+    "parts": 12,
+    "first": 2423,
+    "last": 2459,
+    "sections": 33
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-2.md",
+    "label": "Title 18. Planning, zoning and franchises (part 2 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Subdividing land, plats, street and lot standards, zoning district basics",
+    "part": 2,
+    "parts": 12,
+    "first": 2467,
+    "last": 2535,
+    "sections": 63
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-3.md",
+    "label": "Title 18. Planning, zoning and franchises (part 3 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Definitions of zoning terms, A to Z",
+    "part": 3,
+    "parts": 12,
+    "first": 2538,
+    "last": 2564,
+    "sections": 26
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-4.md",
+    "label": "Title 18. Planning, zoning and franchises (part 4 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Which uses each zoning district allows, lot sizes and setbacks",
+    "part": 4,
+    "parts": 12,
+    "first": 2566,
+    "last": 2689,
+    "sections": 84
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-5.md",
+    "label": "Title 18. Planning, zoning and franchises (part 5 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Mixed use, downtown, airport zones, fences, garage sales, home businesses",
+    "part": 5,
+    "parts": 12,
+    "first": 2692,
+    "last": 2760,
+    "sections": 62
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-6.md",
+    "label": "Title 18. Planning, zoning and franchises (part 6 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Nonconforming uses, special uses, yards, landscaping and parking lots",
+    "part": 6,
+    "parts": 12,
+    "first": 2762,
+    "last": 2801,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-7.md",
+    "label": "Title 18. Planning, zoning and franchises (part 7 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Parking spaces, rezoning, historic landmarks, site plans, cell towers",
+    "part": 7,
+    "parts": 12,
+    "first": 2802,
+    "last": 2852,
+    "sections": 45
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-8.md",
+    "label": "Title 18. Planning, zoning and franchises (part 8 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Overlay district standards and charter ordinances on government and courts",
+    "part": 8,
+    "parts": 12,
+    "first": 2854,
+    "last": 2997,
+    "sections": 92
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-9.md",
+    "label": "Title 18. Planning, zoning and franchises (part 9 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Charter ordinances on taxes and sewers, plus telecom, electric, bus franchises",
+    "part": 9,
+    "parts": 12,
+    "first": 2999,
+    "last": 3107,
+    "sections": 82
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-10.md",
+    "label": "Title 18. Planning, zoning and franchises (part 10 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Ambulance, natural gas, electric and other utility franchise agreements",
+    "part": 10,
+    "parts": 12,
+    "first": 3108,
+    "last": 3183,
+    "sections": 71
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-11.md",
+    "label": "Title 18. Planning, zoning and franchises (part 11 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "Telephone company franchise agreements: fees, insurance, use of streets",
+    "part": 11,
+    "parts": 12,
+    "first": 3184,
+    "last": 3273,
+    "sections": 85
+   },
+   {
+    "key": "18",
+    "file": "18-planning-zoning-and-franchises-12.md",
+    "label": "Title 18. Planning, zoning and franchises (part 12 of 12)",
+    "name": "Planning, zoning and franchises",
+    "about": "More telecom and wireless franchise agreements, including Mobilitie",
+    "part": 12,
+    "parts": 12,
+    "first": 3274,
+    "last": 3362,
+    "sections": 79
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to license or leash my dog?",
+    "a": "Yes. Dogs, cats and pot-belly pigs need a city permit by six months old. Off your property, dogs need a leash or similar physical control.",
+    "sections": [
+     937,
+     924,
+     916
+    ],
+    "cites": [
+     {
+      "n": 937,
+      "name": "§ 6.15.020",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 924,
+      "name": "§ 6.05.090",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 916,
+      "name": "§ 6.05.010",
+      "file": "06-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "12 inches, and noxious weeds are banned. Gardens, native plantings and cultivated trees and shrubs don't count. Undeveloped lots over two acres have different rules.",
+    "sections": [
+     1079
+    ],
+    "cites": [
+     {
+      "n": 1079,
+      "name": "§ 8.60.150",
+      "file": "08-health-safety-and-property-upkeep-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The property owner. Single-family and M-1 lots get 48 hours after the storm ends; larger multifamily, business and mixed-use properties get 24.",
+    "sections": [
+     1610
+    ],
+    "cites": [
+     {
+      "n": 1610,
+      "name": "§ 12.40.010",
+      "file": "12-streets-and-sidewalks-2.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Where other rules allow, yes: in an enclosed pen within a fenced area, never loose, and at least 50 feet from other people's homes.",
+    "sections": [
+     960,
+     961
+    ],
+    "cites": [
+     {
+      "n": 960,
+      "name": "§ 6.30.010",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 961,
+      "name": "§ 6.30.020",
+      "file": "06-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only: July 3, 10 a.m. to 11 p.m., and July 4, 10 a.m. to 11:59 p.m. Special events differ. Metal sparklers are banned.",
+    "sections": [
+     1025
+    ],
+    "cites": [
+     {
+      "n": 1025,
+      "name": "(a) Definitions",
+      "file": "08-health-safety-and-property-upkeep-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No, though businesses can get special permission. Cooking fires in stoves or barbecue pits are allowed. Rubbish-free recreational fires up to 3 feet wide, 2 high need no fire-code permit.",
+    "sections": [
+     1043,
+     1046,
+     1047,
+     2094
+    ],
+    "cites": [
+     {
+      "n": 1043,
+      "name": "§ 8.45.020",
+      "file": "08-health-safety-and-property-upkeep-1.md"
+     },
+     {
+      "n": 1046,
+      "name": "§ 8.45.050",
+      "file": "08-health-safety-and-property-upkeep-1.md"
+     },
+     {
+      "n": 1047,
+      "name": "§ 8.45.060",
+      "file": "08-health-safety-and-property-upkeep-1.md"
+     },
+     {
+      "n": 2094,
+      "name": "Chapter 1, Section 105.5.34, Open burning, is…",
+      "file": "14-buildings-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise and construction hours?",
+    "a": "Unreasonably loud noise is banned. Vehicle sound systems can't be audible 50 feet away. Exterior construction is banned 7 p.m. to 7 a.m. without city approval.",
+    "sections": [
+     1229,
+     1311,
+     1235
+    ],
+    "cites": [
+     {
+      "n": 1229,
+      "name": "§ 9.45.170",
+      "file": "09-public-conduct-and-offenses.md"
+     },
+     {
+      "n": 1311,
+      "name": "§ 10.20.090",
+      "file": "10-traffic-and-parking-1.md"
+     },
+     {
+      "n": 1235,
+      "name": "§ 9.45.290",
+      "file": "09-public-conduct-and-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences need a permit; eight feet is the usual maximum. In R and M districts, beyond the house front: four feet, or six on some corner lots.",
+    "sections": [
+     2747,
+     1973
+    ],
+    "cites": [
+     {
+      "n": 2747,
+      "name": "§ 18.210.040",
+      "file": "18-planning-zoning-and-franchises-5.md"
+     },
+     {
+      "n": 1973,
+      "name": "§ 14.20.040",
+      "file": "14-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes for most building, demolition, electrical, plumbing and mechanical work. Home exemptions include sheds up to 150 square feet, painting and nonstructural repairs.",
+    "sections": [
+     2150,
+     2151
+    ],
+    "cites": [
+     {
+      "n": 2150,
+      "name": "§ 14.55.090",
+      "file": "14-buildings-and-construction-2.md"
+     },
+     {
+      "n": 2151,
+      "name": "§ 14.55.100",
+      "file": "14-buildings-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Where can I park an RV, boat or trailer?",
+    "a": "Street trailers: one hour daily, except loading or construction. Vehicles on streets over 48 hours are abandoned. Home parking requires pavement or gravel, except back yards up to three months.",
+    "sections": [
+     1476,
+     1332,
+     1396
+    ],
+    "cites": [
+     {
+      "n": 1476,
+      "name": "§ 10.70.010",
+      "file": "10-traffic-and-parking-3.md"
+     },
+     {
+      "n": 1332,
+      "name": "§ 10.25.010",
+      "file": "10-traffic-and-parking-1.md"
+     },
+     {
+      "n": 1396,
+      "name": "§ 10.60.120",
+      "file": "10-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "No permit if no customers or employees come. Otherwise: permit, at most one outside employee, no signs, sales or garage use, 25 percent floor space, open 8 a.m.-8 p.m.",
+    "sections": [
+     2746
+    ],
+    "cites": [
+     {
+      "n": 2746,
+      "name": "§ 18.210.035",
+      "file": "18-planning-zoning-and-franchises-5.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Homes in R, M, MS-1, X, D or RR-1 districts can hold them twice in 12 months, up to four consecutive days each.",
+    "sections": [
+     2745
+    ],
+    "cites": [
+     {
+      "n": 2745,
+      "name": "§ 18.210.030",
+      "file": "18-planning-zoning-and-franchises-5.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Property maintenance code (2024 International Property Maintenance Code), with local changes (§ 8.60.010).",
+   "Standard Traffic Ordinance for Kansas Cities: most everyday driving rules (§ 10.15.010).",
+   "Uniform Public Offense Code for Kansas Cities: many common offenses (§ 9.05.080).",
+   "Building and residential codes (2021 International Building and Residential Codes) (§§ 14.20.010, 14.55.010).",
+   "Fire code (2021 International Fire Code) (§ 14.40.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 50,
+   "yards-and-weeds": 25,
+   "fences": 6,
+   "noise": 20,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 111,
+   "traffic": 152,
+   "streets-and-sidewalks": 197,
+   "building-and-permits": 320,
+   "zoning": 361,
+   "housing-and-rentals": 99,
+   "nuisances": 54,
+   "home-business": 5,
+   "business-licenses": 334,
+   "alcohol-and-tobacco": 82,
+   "fire-and-fireworks": 69,
+   "signs": 38,
+   "utilities": 412,
+   "taxes-and-fees": 220,
+   "parks-and-public-property": 37,
+   "public-offenses": 101,
+   "health": 80,
+   "emergencies": 67,
+   "enforcement": 330,
+   "government": 564
+  }
+ }
+}

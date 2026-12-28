@@ -1,0 +1,723 @@
+{
+ "us-ky-bowling-green/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 851,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-general-provisions-1.md",
+    "label": "Title 1. Code general provisions (part 1 of 3)",
+    "name": "Code general provisions",
+    "about": "Code designation, definitions, rules of construction, general penalty, amendments",
+    "part": 1,
+    "parts": 3,
+    "first": 5,
+    "last": 10,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions-2.md",
+    "label": "Title 1. Code general provisions (part 2 of 3)",
+    "name": "Code general provisions",
+    "about": "Severability of code parts and invalid provisions",
+    "part": 2,
+    "parts": 3,
+    "first": 11,
+    "last": 11,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions-3.md",
+    "label": "Title 1. Code general provisions (part 3 of 3)",
+    "name": "Code general provisions",
+    "about": "City territorial limits and boundary description",
+    "part": 3,
+    "parts": 3,
+    "first": 12,
+    "last": 12,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-1.md",
+    "label": "Title 2. City administration (part 1 of 2)",
+    "name": "City administration",
+    "about": "City classification, official bonds, eminent domain, mayor duties, departments, divisions",
+    "part": 1,
+    "parts": 2,
+    "first": 13,
+    "last": 118,
+    "sections": 105
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-2.md",
+    "label": "Title 2. City administration (part 2 of 2)",
+    "name": "City administration",
+    "about": "Board membership and powers, transient room tax, code enforcement board, lienholder notification",
+    "part": 2,
+    "parts": 2,
+    "first": 119,
+    "last": 166,
+    "sections": 45
+   },
+   {
+    "key": "3",
+    "file": "03-airport-rules.md",
+    "label": "Title 3. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport board, concessions licenses, hunting and firearm bans, trespassing, crop spraying",
+    "first": 170,
+    "last": 178,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-licenses.md",
+    "label": "Title 4. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol administrator, inspections, license fees, revocation, premises sales, minors, keg registration",
+    "first": 181,
+    "last": 221,
+    "sections": 41
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Title 5. Animal control",
+    "name": "Animal control",
+    "about": "Animal licenses, rabies vaccination, nuisance animals, vicious animals, poultry, livestock, penalties",
+    "first": 222,
+    "last": 244,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-contractor-licenses.md",
+    "label": "Title 6. Building and contractor licenses",
+    "name": "Building and contractor licenses",
+    "about": "Building inspector, plumbing code, permits, house moving, contractor licenses, revocation",
+    "first": 246,
+    "last": 292,
+    "sections": 46
+   },
+   {
+    "key": "8",
+    "file": "08-cemeteries.md",
+    "label": "Title 8. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Fairview Cemetery operations, burial certificates, lot transfers, fees, monuments, veterans section, penalties",
+    "first": 293,
+    "last": 324,
+    "sections": 31
+   },
+   {
+    "key": "9",
+    "file": "09-solicitation-and-jewelry-sales.md",
+    "label": "Title 9. Solicitation and jewelry sales",
+    "name": "Solicitation and jewelry sales",
+    "about": "Jewelry and coin sales reports, aggressive and passive solicitation, obstructive congregation, penalties",
+    "first": 325,
+    "last": 339,
+    "sections": 15
+   },
+   {
+    "key": "10",
+    "file": "10-electrical-code.md",
+    "label": "Title 10. Electrical code",
+    "name": "Electrical code",
+    "about": "National electrical code, electrical inspector, fire alarm systems, fee schedule, permits, disconnection",
+    "first": 340,
+    "last": 358,
+    "sections": 19
+   },
+   {
+    "key": "11",
+    "file": "11-procurement-and-tax-incentives.md",
+    "label": "Title 11. Procurement and tax incentives",
+    "name": "Procurement and tax incentives",
+    "about": "Procurement rules, property tax assessments, moratorium certificates, job incentives, tax increment financing",
+    "first": 359,
+    "last": 409,
+    "sections": 51
+   },
+   {
+    "key": "12",
+    "file": "12-fire-department.md",
+    "label": "Title 12. Fire department",
+    "name": "Fire department",
+    "about": "Fire chief, department organization, safety standards, hydrants, burn permits, responses outside city",
+    "first": 411,
+    "last": 447,
+    "sections": 37
+   },
+   {
+    "key": "13",
+    "file": "13-health-department-and-smoking.md",
+    "label": "Title 13. Health department and smoking",
+    "name": "Health department and smoking",
+    "about": "Joint health department, smoking bans, posted signs, civil penalties, enforcement",
+    "first": 448,
+    "last": 465,
+    "sections": 18
+   },
+   {
+    "key": "14",
+    "file": "14-unlawful-practices.md",
+    "label": "Title 14. Unlawful practices",
+    "name": "Unlawful practices",
+    "about": "Definitions, applicability, enforcement, penalties, complaint procedures, enumerated unlawful practices",
+    "first": 466,
+    "last": 472,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-licenses-alarms-and-fireworks.md",
+    "label": "Title 15. Licenses, alarms and fireworks",
+    "name": "Licenses, alarms and fireworks",
+    "about": "Alarm personnel, fireworks sales, cannabis business licenses, massage licenses, permits, penalties",
+    "first": 473,
+    "last": 537,
+    "sections": 65
+   },
+   {
+    "key": "16",
+    "file": "16-city-property-rules.md",
+    "label": "Title 16. City property rules",
+    "name": "City property rules",
+    "about": "Rules and regulations for city properties",
+    "first": 539,
+    "last": 539,
+    "sections": 1
+   },
+   {
+    "key": "17",
+    "file": "17-personnel-policies.md",
+    "label": "Title 17. Personnel policies",
+    "name": "Personnel policies",
+    "about": "Classification and pay plans, probation, dismissals, discrimination ban, affirmative action",
+    "first": 540,
+    "last": 556,
+    "sections": 17
+   },
+   {
+    "key": "18",
+    "file": "18-business-licenses-and-taxes.md",
+    "label": "Title 18. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Occupational license fees, net profit returns, transient permits, entertainment licenses, insurance tax",
+    "first": 558,
+    "last": 587,
+    "sections": 30
+   },
+   {
+    "key": "19",
+    "file": "19-police-department.md",
+    "label": "Title 19. Police department",
+    "name": "Police department",
+    "about": "Police chief, department organization, personnel rules, concealed weapons, off-duty work",
+    "first": 589,
+    "last": 597,
+    "sections": 9
+   },
+   {
+    "key": "20",
+    "file": "20-solid-waste-collection.md",
+    "label": "Title 20. Solid waste collection",
+    "name": "Solid waste collection",
+    "about": "County collection duty, private collector ban, yard waste rules, penalties",
+    "first": 600,
+    "last": 604,
+    "sections": 5
+   },
+   {
+    "key": "21",
+    "file": "21-streets-and-stormwater.md",
+    "label": "Title 21. Streets and stormwater",
+    "name": "Streets and stormwater",
+    "about": "Right-of-way permits, street repairs, surety bonds, stormwater fees, illicit discharges",
+    "first": 608,
+    "last": 660,
+    "sections": 53
+   },
+   {
+    "key": "22",
+    "file": "22-traffic-and-parking.md",
+    "label": "Title 22. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic control devices, one-way streets, parking limits, towed vehicles, bicycles, penalties",
+    "first": 661,
+    "last": 749,
+    "sections": 84
+   },
+   {
+    "key": "23",
+    "file": "23-municipal-utilities-board-1.md",
+    "label": "Title 23. Municipal utilities board (part 1 of 2)",
+    "name": "Municipal utilities board",
+    "about": "Utilities board officers, audits, bonds, sewer use rules, sewer connections, penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 750,
+    "last": 782,
+    "sections": 33
+   },
+   {
+    "key": "23",
+    "file": "23-municipal-utilities-board-2.md",
+    "label": "Title 23. Municipal utilities board (part 2 of 2)",
+    "name": "Municipal utilities board",
+    "about": "Water shortage response, cross-connection control, fire hydrants, water system prohibitions",
+    "part": 2,
+    "parts": 2,
+    "first": 783,
+    "last": 789,
+    "sections": 7
+   },
+   {
+    "key": "24",
+    "file": "24-licensing.md",
+    "label": "Title 24. Licensing",
+    "name": "Licensing",
+    "about": "Findings, public policy declaration, purpose, definitions, licensing",
+    "first": 791,
+    "last": 800,
+    "sections": 10
+   },
+   {
+    "key": "25",
+    "file": "25-ethics-and-conflicts-of-interest.md",
+    "label": "Title 25. Ethics and conflicts of interest",
+    "name": "Ethics and conflicts of interest",
+    "about": "Conduct standards, conflicts, off-duty work, gifts, political activity, nepotism, financial disclosure",
+    "first": 801,
+    "last": 813,
+    "sections": 13
+   },
+   {
+    "key": "26",
+    "file": "26-trees-and-tree-board.md",
+    "label": "Title 26. Trees and tree board",
+    "name": "Trees and tree board",
+    "about": "Tree board, suggested and undesirable species, tree topping, tree removal, penalties",
+    "first": 814,
+    "last": 831,
+    "sections": 16
+   },
+   {
+    "key": "27",
+    "file": "27-property-maintenance-and-nuisances.md",
+    "label": "Title 27. Property maintenance and nuisances",
+    "name": "Property maintenance and nuisances",
+    "about": "Unsafe structures, weeds, heat supply, premises numbers, motor vehicles, nuisances, penalties",
+    "first": 833,
+    "last": 863,
+    "sections": 29
+   },
+   {
+    "key": "28",
+    "file": "28-flood-damage-prevention.md",
+    "label": "Title 28. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Special flood hazard areas, development permits, enforcement, penalties, variances, critical facilities",
+    "first": 865,
+    "last": 888,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to five non-crowing poultry per property. No roosters or crowing poultry are allowed in city limits, and poultry may not run at large.",
+    "sections": [
+     227
+    ],
+    "cites": [
+     {
+      "n": 227,
+      "name": "§ 5-1.07",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register my dog or cat?",
+    "a": "Each owner of a dog or cat must register it yearly with the Bowling Green-Warren County Humane Society, pay the fee, and keep the tag on its collar at all times.",
+    "sections": [
+     223
+    ],
+    "cites": [
+     {
+      "n": 223,
+      "name": "§ 5-1.03",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What rules apply to vicious or dangerous dogs?",
+    "a": "Vicious or dangerous animals must stay indoors or in a secure pen at least 5 by 10 feet. Moving one needs a muzzle and a leash up to six feet.",
+    "sections": [
+     235
+    ],
+    "cites": [
+     {
+      "n": 235,
+      "name": "§ 5-1.15",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 10 inches are a nuisance, even on the strip to the curb. Undeveloped lots over two acres: mow within 50 feet of structures or property lines.",
+    "sections": [
+     847
+    ],
+    "cites": [
+     {
+      "n": 847,
+      "name": "§ 27-4.07",
+      "file": "27-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive or unreasonably loud noise is unlawful, judged by time, place and nature of the sound. Vehicle sound systems plainly audible 50 or more feet away are prohibited.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 9-3.03",
+      "file": "09-solicitation-and-jewelry-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning needs a permit, except fires for warmth, cooking or camping that are 3 feet or less and stay in a fire pit, attended by someone over 18.",
+    "sections": [
+     435,
+     436
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 12-6.01",
+      "file": "12-fire-department.md"
+     },
+     {
+      "n": 436,
+      "name": "§ 12-6.02",
+      "file": "12-fire-department.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On City streets, no boat, camper, trailer or vehicle over 7 feet wide, 20 feet long or 7½ feet tall may park over one hour.",
+    "sections": [
+     691
+    ],
+    "cites": [
+     {
+      "n": 691,
+      "name": "§ 22-4.04",
+      "file": "22-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Golf carts may use City streets posted 35 mph or less if permitted by the Warren County Sheriff and insured, with a licensed driver, only from sunrise to sunset.",
+    "sections": [
+     741,
+     742
+    ],
+    "cites": [
+     {
+      "n": 741,
+      "name": "§ 22-10.01",
+      "file": "22-traffic-and-parking.md"
+     },
+     {
+      "n": 742,
+      "name": "§ 22-10.02",
+      "file": "22-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junk motor vehicle may not be parked or stored on private property over three days unless it is inside a building. Business-zoned lots may hold two inoperable vehicles.",
+    "sections": [
+     843,
+     665
+    ],
+    "cites": [
+     {
+      "n": 843,
+      "name": "§ 27-4.03",
+      "file": "27-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 665,
+      "name": "§ 22-2",
+      "file": "22-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep the adjacent sidewalk and right-of-way free of obstructions. Snow may not be deposited on city streets or sidewalks, and drainage may not cause ice there.",
+    "sections": [
+     609,
+     855
+    ],
+    "cites": [
+     {
+      "n": 609,
+      "name": "§ 21-1.02",
+      "file": "21-streets-and-stormwater.md"
+     },
+     {
+      "n": 855,
+      "name": "§ 27-5.04",
+      "file": "27-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction under the Kentucky Building Code needs a building permit, as do fences, pools, demolition and manufactured homes. Electrical work needs a written permit, except repairs adding no load.",
+    "sections": [
+     267,
+     357
+    ],
+    "cites": [
+     {
+      "n": 267,
+      "name": "§ 6-8.01",
+      "file": "06-building-and-contractor-licenses.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 10-4.01",
+      "file": "10-electrical-code.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A building permit is required to install a swimming pool, and no plan review fee is charged for it. Permit fees start at $20 for estimated construction up to $3,000.",
+    "sections": [
+     267
+    ],
+    "cites": [
+     {
+      "n": 267,
+      "name": "§ 6-8.01",
+      "file": "06-building-and-contractor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business in the City, including renting real estate, must register with the Office of Occupational License and pay a $50 fee before starting.",
+    "sections": [
+     559,
+     560
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 18-2.01",
+      "file": "18-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 18-2.02",
+      "file": "18-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting out property counts as a business. Before renting, you must register with the Office of Occupational License and pay the one-time $50 fee.",
+    "sections": [
+     559
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 18-2.01",
+      "file": "18-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors who pass through the City to sell door to door are subject to the requirements of Subchapter 18-3.",
+    "sections": [
+     572,
+     558
+    ],
+    "cites": [
+     {
+      "n": 572,
+      "name": "§ 18-3.01",
+      "file": "18-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 558,
+      "name": "§ 18-1",
+      "file": "18-business-licenses-and-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking banned?",
+    "a": "Smoking is banned in certain public places and workplaces. Uncontested fines: $25 first offense, $50 second, $100 third. The sections shown do not list those areas.",
+    "sections": [
+     451,
+     464
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 13-2.02",
+      "file": "13-health-department-and-smoking.md"
+     },
+     {
+      "n": 464,
+      "name": "§ 13-4.01",
+      "file": "13-health-department-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings, including vacant ones not secured from entry, are nuisances the city can act on. Buildings vacant or unused for a year and neglected, dilapidated or unsanitary are abandoned.",
+    "sections": [
+     842,
+     835
+    ],
+    "cites": [
+     {
+      "n": 842,
+      "name": "§ 27-4.02",
+      "file": "27-property-maintenance-and-nuisances.md"
+     },
+     {
+      "n": 835,
+      "name": "§ 27-1.03",
+      "file": "27-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential trash, recyclables and yard waste go at the curb for collection by the Warren County franchisee. Storing trash containers that no collector serves is a public nuisance.",
+    "sections": [
+     600,
+     856
+    ],
+    "cites": [
+     {
+      "n": 600,
+      "name": "§ 20-1.01",
+      "file": "20-solid-waste-collection.md"
+     },
+     {
+      "n": 856,
+      "name": "§ 27-5.05",
+      "file": "27-property-maintenance-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Rules with no set penalty are misdemeanors: $5 to $500 fine, up to 12 months jail, or both. Each day of a violation is a separate offense.",
+    "sections": [
+     9
+    ],
+    "cites": [
+     {
+      "n": 9,
+      "name": "§ 1-5",
+      "file": "01-code-general-provisions-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "fireworks",
+   "sheds",
+   "garage-sales",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The zoning rules: the code adopts them by reference (§ 27-2.01), so districts, setbacks, fence heights and shed placement aren't here.",
+   "The Kentucky Building Code and Kentucky Residential Code: the code adopts them by reference (§ 6-2.01).",
+   "The International Property Maintenance Code, which governs weeds, vehicles and unsafe buildings: adopted by reference (§ 27-3.01).",
+   "The Kentucky Standards of Safety for fire and fireworks: adopted by reference (§ 12-2.01)."
+  ],
+  "topics": {
+   "pets-and-animals": 27,
+   "yards-and-weeds": 20,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 46,
+   "traffic": 57,
+   "streets-and-sidewalks": 67,
+   "building-and-permits": 83,
+   "zoning": 19,
+   "housing-and-rentals": 23,
+   "nuisances": 29,
+   "business-licenses": 107,
+   "alcohol-and-tobacco": 60,
+   "fire-and-fireworks": 45,
+   "signs": 3,
+   "utilities": 70,
+   "taxes-and-fees": 110,
+   "parks-and-public-property": 67,
+   "public-offenses": 47,
+   "health": 30,
+   "emergencies": 33,
+   "enforcement": 124,
+   "government": 244
+  }
+ }
+}

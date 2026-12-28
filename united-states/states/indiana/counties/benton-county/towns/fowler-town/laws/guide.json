@@ -1,0 +1,576 @@
+{
+ "us-in-fowler-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 495,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, amendments, general penalty, severability, prior ordinances",
+    "first": 13,
+    "last": 23,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-town-council-and-clerk.md",
+    "label": "Chapter 2. Town council and clerk",
+    "name": "Town council and clerk",
+    "about": "Council meetings, clerk-treasurer duties, budgets, appropriations, town boards",
+    "first": 38,
+    "last": 106,
+    "sections": 64
+   },
+   {
+    "key": "5",
+    "file": "05-fair-housing.md",
+    "label": "Chapter 5. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination, real estate transactions, brokerage, intimidation, HUD programs",
+    "first": 110,
+    "last": 120,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-building-permits-and-inspections.md",
+    "label": "Chapter 6. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building code adoption, permits, fees, inspections, stop orders, certificates of occupancy",
+    "first": 126,
+    "last": 141,
+    "sections": 16
+   },
+   {
+    "key": "7",
+    "file": "07-flood-damage-prevention.md",
+    "label": "Chapter 7. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard standards, floodways, variances, increased cost of compliance",
+    "first": 157,
+    "last": 190,
+    "sections": 33
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Licenses for operating within town limits, applications, revocation, appeals, badges",
+    "first": 197,
+    "last": 208,
+    "sections": 10
+   },
+   {
+    "key": "12",
+    "file": "12-weapons-and-fireworks.md",
+    "label": "Chapter 12. Weapons and fireworks",
+    "name": "Weapons and fireworks",
+    "about": "Use of weapons, intoxicating substances, fireworks display, insurance certificates",
+    "first": 215,
+    "last": 218,
+    "sections": 4
+   },
+   {
+    "key": "14",
+    "file": "14-park-rules.md",
+    "label": "Chapter 14. Park rules",
+    "name": "Park rules",
+    "about": "Vehicles in parks, camping ban, shelter house charges, park hours",
+    "first": 222,
+    "last": 225,
+    "sections": 4
+   },
+   {
+    "key": "16",
+    "file": "16-trash-collection.md",
+    "label": "Chapter 16. Trash collection",
+    "name": "Trash collection",
+    "about": "Sidewalk cleanliness, trash containers, collection service, litter, delinquent payment",
+    "first": 232,
+    "last": 242,
+    "sections": 10
+   },
+   {
+    "key": "18",
+    "file": "18-street-work-and-excavations.md",
+    "label": "Chapter 18. Street work and excavations",
+    "name": "Street work and excavations",
+    "about": "Sidewalk obstructions, excavation permits, pavement restoration, barricades, street repaving, parades",
+    "first": 248,
+    "last": 273,
+    "sections": 25
+   },
+   {
+    "key": "20",
+    "file": "20-traffic-rules.md",
+    "label": "Chapter 20. Traffic rules",
+    "name": "Traffic rules",
+    "about": "Traffic directions, traffic control devices, parking rules, bus stops, parking schedules",
+    "first": 295,
+    "last": 399,
+    "sections": 97
+   },
+   {
+    "key": "22",
+    "file": "22-water-sewer-and-stormwater-1.md",
+    "label": "Chapter 22. Water, sewer and stormwater (part 1 of 2)",
+    "name": "Water, sewer and stormwater",
+    "about": "Private wells, water charges, summer sprinkling, sewer pretreatment, discharge permits",
+    "part": 1,
+    "parts": 2,
+    "first": 420,
+    "last": 489,
+    "sections": 63
+   },
+   {
+    "key": "22",
+    "file": "22-water-sewer-and-stormwater-2.md",
+    "label": "Chapter 22. Water, sewer and stormwater (part 2 of 2)",
+    "name": "Water, sewer and stormwater",
+    "about": "Search warrants, enforcement penalties, cross-connection controls, stormwater board, stormwater fee",
+    "part": 2,
+    "parts": 2,
+    "first": 490,
+    "last": 540,
+    "sections": 47
+   },
+   {
+    "key": "91",
+    "file": "91-nuisances-subdivisions-and-zoning-1.md",
+    "label": "Chapter 91. Nuisances, subdivisions and zoning (part 1 of 2)",
+    "name": "Nuisances, subdivisions and zoning",
+    "about": "Animal and vehicle nuisances, nuisance enforcement, subdivision approvals, plat recording, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 543,
+    "last": 585,
+    "sections": 41
+   },
+   {
+    "key": "91",
+    "file": "91-nuisances-subdivisions-and-zoning-2.md",
+    "label": "Chapter 91. Nuisances, subdivisions and zoning (part 2 of 2)",
+    "name": "Nuisances, subdivisions and zoning",
+    "about": "Zoning districts, building height, setbacks, accessory buildings, fences, parking, variances",
+    "part": 2,
+    "parts": 2,
+    "first": 595,
+    "last": 653,
+    "sections": 59
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Wheeled 96-gallon bins go within four feet of the curb or paved road. Trash may not sit in the street or on sidewalks, and leftover items must come in promptly after pickup.",
+    "sections": [
+     238,
+     251
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "§ 16-48",
+      "file": "16-trash-collection.md"
+     },
+     {
+      "n": 251,
+      "name": "§ 18-4",
+      "file": "18-street-work-and-excavations.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, rank vegetation and grass may not grow past six inches on any property in town, residential, business or industrial. Bushes, trees, flowers and garden plants are excluded.",
+    "sections": [
+     549
+    ],
+    "cites": [
+     {
+      "n": 549,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences may not exceed 48 inches if wire or 72 inches if solid on a residential lot, or seven feet on a business or light industrial lot.",
+    "sections": [
+     632
+    ],
+    "cites": [
+     {
+      "n": 632,
+      "name": "§ 152.133",
+      "file": "91-nuisances-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Must my dog wear a tag, and can it run loose?",
+    "a": "Pets may not run at large in town at any time, or go without a tag with owner contact information.",
+    "sections": [
+     547,
+     545
+    ],
+    "cites": [
+     {
+      "n": 547,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     },
+     {
+      "n": 545,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On residential property, junk cars and abandoned, unlicensed, uninsured or inoperable vehicles may not be stored outside a building, covered or not.",
+    "sections": [
+     554
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 91-4",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "The sections shown don't name chickens. Keeping any animal whose foul odors detract from nearby property is a prohibited nuisance.",
+    "sections": [
+     547
+    ],
+    "cites": [
+     {
+      "n": 547,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Any vertebrate with a tendency to attack or endanger people or other domestic animals is dangerous, and keeping one is a prohibited nuisance. No breed is named in these sections.",
+    "sections": [
+     543,
+     547
+    ],
+    "cites": [
+     {
+      "n": 543,
+      "name": "§ 91-1",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     },
+     {
+      "n": 547,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and side-by-sides may drive town streets and alleys with a valid license, lights 30 minutes before sunset to 30 after sunrise, and a six-foot flag.",
+    "sections": [
+     396,
+     395
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "§ 20-342",
+      "file": "20-traffic-rules.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 20-341",
+      "file": "20-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Residential streets bar trucks, trailers and buses larger than a pickup or van. Business streets limit RVs and buses that size to one hour. The police chief may grant exceptions.",
+    "sections": [
+     346
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 20-172",
+      "file": "20-traffic-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, a permit is required before building, altering or repairing any building or structure, except exemptions in state rules. Concrete pours and covered electrical, plumbing or insulation need prior inspection.",
+    "sections": [
+     132,
+     134
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "§ 6-25",
+      "file": "06-building-permits-and-inspections.md"
+     },
+     {
+      "n": 134,
+      "name": "§ 6-27",
+      "file": "06-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached accessory buildings may have a footprint of no more than 864 square feet and side walls no taller than 10 feet. Attached ones need footers.",
+    "sections": [
+     618,
+     611
+    ],
+    "cites": [
+     {
+      "n": 618,
+      "name": "(D) Accessory buildings",
+      "file": "91-nuisances-subdivisions-and-zoning-2.md"
+     },
+     {
+      "n": 611,
+      "name": "§ 152.056",
+      "file": "91-nuisances-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private swimming pools are allowed in residential districts for private use, not commercial use. Pool drainage may not enter the sewer without the superintendent's authorization.",
+    "sections": [
+     611,
+     438
+    ],
+    "cites": [
+     {
+      "n": 611,
+      "name": "§ 152.056",
+      "file": "91-nuisances-subdivisions-and-zoning-2.md"
+     },
+     {
+      "n": 438,
+      "name": "§ 22-56",
+      "file": "22-water-sewer-and-stormwater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations need a Board of Zoning Appeals hearing and approval. Only residents may run one, within the house, using at most 15% of the dwelling's floor area.",
+    "sections": [
+     611
+    ],
+    "cites": [
+     {
+      "n": 611,
+      "name": "§ 152.056",
+      "file": "91-nuisances-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Peddlers, solicitors and itinerant merchants need a town license first. Licenses expire 90 days after issue and cannot be transferred.",
+    "sections": [
+     201
+    ],
+    "cites": [
+     {
+      "n": 201,
+      "name": "§ 8-46",
+      "file": "08.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant of each parcel must clear snow and ice from the abutting sidewalk, ordinarily within 12 hours after a storm ends.",
+    "sections": [
+     252
+    ],
+    "cites": [
+     {
+      "n": 252,
+      "name": "§ 18-5",
+      "file": "18-street-work-and-excavations.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Barking dogs that disturb a neighborhood's peace and quiet are unlawful.",
+    "sections": [
+     547
+    ],
+    "cites": [
+     {
+      "n": 547,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations: fines up to $2,500 for a first offense, $7,500 for later ones. Zoning violations: $100 each. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     19,
+     653
+    ],
+    "cites": [
+     {
+      "n": 19,
+      "name": "§ 1-7",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 653,
+      "name": "§ 152.999",
+      "file": "91-nuisances-subdivisions-and-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings follow Indiana's Unsafe Building Law (IC 36-7-9), enforced by the building inspector. Owners of buildings vacant 90 days or more face $250 penalties, up to $5,000 a year.",
+    "sections": [
+     552,
+     553
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "(9) Penalty",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     },
+     {
+      "n": 553,
+      "name": "(g) Unsafe buildings and unsafe premises",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning is banned on land not zoned residential or agricultural, and for any material not permitted. Burns need firefighting equipment on site.",
+    "sections": [
+     550
+    ],
+    "cites": [
+     {
+      "n": 550,
+      "name": "Nuisances",
+      "file": "91-nuisances-subdivisions-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Licensed public displays are allowed under state law, with insurance of at least $10,000 for persons and $10,000 for property.",
+    "sections": [
+     218
+    ],
+    "cites": [
+     {
+      "n": 218,
+      "name": "§ 12-22",
+      "file": "12-weapons-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is banned in the town park, including keeping a tent, camper, mobile home or other habitable structure there.",
+    "sections": [
+     223
+    ],
+    "cites": [
+     {
+      "n": 223,
+      "name": "§ 14-2",
+      "file": "14-park-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "smoking"
+  ],
+  "missing": [
+   "Indiana building rules (675 IAC, Indiana Fire Prevention and Building Safety Commission): adopted by reference in § 6-23."
+  ],
+  "topics": {
+   "pets-and-animals": 2,
+   "yards-and-weeds": 4,
+   "fences": 2,
+   "trash-and-burning": 13,
+   "parking-and-vehicles": 41,
+   "traffic": 72,
+   "streets-and-sidewalks": 43,
+   "building-and-permits": 40,
+   "zoning": 91,
+   "housing-and-rentals": 15,
+   "nuisances": 22,
+   "home-business": 2,
+   "business-licenses": 20,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 3,
+   "signs": 3,
+   "utilities": 111,
+   "taxes-and-fees": 46,
+   "parks-and-public-property": 13,
+   "public-offenses": 7,
+   "health": 22,
+   "emergencies": 40,
+   "enforcement": 78,
+   "government": 91
+  }
+ }
+}

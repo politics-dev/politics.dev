@@ -1,0 +1,758 @@
+{
+ "us-ia-iowa-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 731,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance amendments, city powers, council districts, mayor, appointments, initiative and referendum",
+    "first": 2,
+    "last": 57,
+    "sections": 49
+   },
+   {
+    "key": "1",
+    "file": "01-city-code-general-provisions.md",
+    "label": "Title 1. City code general provisions",
+    "name": "City code general provisions",
+    "about": "Code rules, penalties, mayor and council, city officers, civil service commission",
+    "first": 59,
+    "last": 74,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02.md",
+    "label": "Title 2",
+    "name": "",
+    "about": "Discrimination complaints, housing practices, hotel tax, bond financing, fee schedule",
+    "first": 75,
+    "last": 101,
+    "sections": 24
+   },
+   {
+    "key": "3",
+    "file": "03.md",
+    "label": "Title 3",
+    "name": "",
+    "about": "Wastewater user charges, sewer district, operation fund, tax rate, liquor licenses",
+    "first": 102,
+    "last": 120,
+    "sections": 16
+   },
+   {
+    "key": "4",
+    "file": "04-liquor-licenses-and-sales.md",
+    "label": "Title 4. Liquor licenses and sales",
+    "name": "Liquor licenses and sales",
+    "about": "Liquor licenses, outdoor service areas, open containers, underage and intoxicated sales",
+    "first": 121,
+    "last": 138,
+    "sections": 16
+   },
+   {
+    "key": "5",
+    "file": "05-for-hire-vehicle-licenses.md",
+    "label": "Title 5. For-hire vehicle licenses",
+    "name": "For-hire vehicle licenses",
+    "about": "Driver and vehicle requirements, pedicabs, horsedrawn vehicles, liability insurance, rates",
+    "first": 141,
+    "last": 163,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-nuisances-weeds-and-burning.md",
+    "label": "Title 6. Nuisances, weeds and burning",
+    "name": "Nuisances, weeds and burning",
+    "about": "Public nuisances, weed control, natural areas, open burning, hazardous materials incidents",
+    "first": 166,
+    "last": 189,
+    "sections": 22
+   },
+   {
+    "key": "8",
+    "file": "08-animals-and-public-order.md",
+    "label": "Title 8. Animals and public order",
+    "name": "Animals and public order",
+    "about": "Animal licenses, rabies, dangerous animals, community cats, curfew, loitering, public urination",
+    "first": 192,
+    "last": 224,
+    "sections": 30
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-and-parking-1.md",
+    "label": "Title 9. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Traffic control, right of way, turning, parking rules, fire lanes, food trucks",
+    "part": 1,
+    "parts": 2,
+    "first": 226,
+    "last": 258,
+    "sections": 31
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-and-parking-2.md",
+    "label": "Title 9. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Metered parking, pedestrian rules, bicycles, safety belts, vehicle size, traffic cameras",
+    "part": 2,
+    "parts": 2,
+    "first": 259,
+    "last": 278,
+    "sections": 17
+   },
+   {
+    "key": "10",
+    "file": "10-parks-and-public-permits.md",
+    "label": "Title 10. Parks and public permits",
+    "name": "Parks and public permits",
+    "about": "Permits, sidewalk cafes, mobile vendors, park rules, cemetery care, library trustees",
+    "first": 279,
+    "last": 332,
+    "sections": 50
+   },
+   {
+    "key": "12",
+    "file": "12-utility-franchises.md",
+    "label": "Title 12. Utility franchises",
+    "name": "Utility franchises",
+    "about": "Utility franchise fees, city pole use, installation locations, renewable energy options",
+    "first": 333,
+    "last": 360,
+    "sections": 26
+   },
+   {
+    "key": "13",
+    "file": "13-airport-rules.md",
+    "label": "Title 13. Airport rules",
+    "name": "Airport rules",
+    "about": "Airport use, aircraft fueling, unicom radio, aircraft repair, wrecked aircraft, underground tanks",
+    "first": 361,
+    "last": 372,
+    "sections": 12
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-1.md",
+    "label": "Title 14. Zoning code (part 1 of 15)",
+    "name": "Zoning code",
+    "about": "Zoning map, single-family and multi-family zones, general and dimensional rules",
+    "part": 1,
+    "parts": 15,
+    "first": 376,
+    "last": 396,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-2.md",
+    "label": "Title 14. Zoning code (part 2 of 15)",
+    "name": "Zoning code",
+    "about": "Commercial zones, central business standards, industrial zones, use tables",
+    "part": 2,
+    "parts": 15,
+    "first": 398,
+    "last": 409,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-3.md",
+    "label": "Title 14. Zoning code (part 3 of 15)",
+    "name": "Zoning code",
+    "about": "Interim development zones, public zones, parking setbacks, screening, regulating plan",
+    "part": 3,
+    "parts": 15,
+    "first": 410,
+    "last": 437,
+    "sections": 22
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-4.md",
+    "label": "Title 14. Zoning code (part 4 of 15)",
+    "name": "Zoning code",
+    "about": "Parking and service access, parking construction, forecourts, building type standards",
+    "part": 4,
+    "parts": 15,
+    "first": 438,
+    "last": 444,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-5.md",
+    "label": "Title 14. Zoning code (part 5 of 15)",
+    "name": "Zoning code",
+    "about": "Building size and massing, frontage types, pedestrian access, open space, courtyards",
+    "part": 5,
+    "parts": 15,
+    "first": 445,
+    "last": 457,
+    "sections": 13
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-6.md",
+    "label": "Title 14. Zoning code (part 6 of 15)",
+    "name": "Zoning code",
+    "about": "Historic and conservation overlays, historic review, design review, use categories",
+    "part": 6,
+    "parts": 15,
+    "first": 458,
+    "last": 469,
+    "sections": 11
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-7.md",
+    "label": "Title 14. Zoning code (part 7 of 15)",
+    "name": "Zoning code",
+    "about": "Group living, adult business uses, variances",
+    "part": 7,
+    "parts": 15,
+    "first": 470,
+    "last": 472,
+    "sections": 3
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-8.md",
+    "label": "Title 14. Zoning code (part 8 of 15)",
+    "name": "Zoning code",
+    "about": "Special exceptions and provisional use approval criteria",
+    "part": 8,
+    "parts": 15,
+    "first": 473,
+    "last": 474,
+    "sections": 2
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-9.md",
+    "label": "Title 14. Zoning code (part 9 of 15)",
+    "name": "Zoning code",
+    "about": "Approval criteria, temporary uses, nonconforming uses, development standards, affordable housing",
+    "part": 9,
+    "parts": 15,
+    "first": 476,
+    "last": 489,
+    "sections": 13
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-10.md",
+    "label": "Title 14. Zoning code (part 10 of 15)",
+    "name": "Zoning code",
+    "about": "Affordable housing requirements, incentives, off-street parking standards, terminal parking islands",
+    "part": 10,
+    "parts": 15,
+    "first": 490,
+    "last": 499,
+    "sections": 9
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-11.md",
+    "label": "Title 14. Zoning code (part 11 of 15)",
+    "name": "Zoning code",
+    "about": "Driveway spacing, access management, vision triangles, street trees, screening standards",
+    "part": 11,
+    "parts": 15,
+    "first": 500,
+    "last": 533,
+    "sections": 30
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-12.md",
+    "label": "Title 14. Zoning code (part 12 of 15)",
+    "name": "Zoning code",
+    "about": "Outdoor lighting, sensitive areas, wetlands, stream corridors, steep slopes, floodplains",
+    "part": 12,
+    "parts": 15,
+    "first": 534,
+    "last": 564,
+    "sections": 28
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-13.md",
+    "label": "Title 14. Zoning code (part 13 of 15)",
+    "name": "Zoning code",
+    "about": "Airport overlay zones, board of adjustment, certificates of occupancy, sign permits, violations",
+    "part": 13,
+    "parts": 15,
+    "first": 566,
+    "last": 624,
+    "sections": 54
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-14.md",
+    "label": "Title 14. Zoning code (part 14 of 15)",
+    "name": "Zoning code",
+    "about": "Rezonings, comprehensive plan amendments, annexation, right-of-way vacations, historic approvals",
+    "part": 14,
+    "parts": 15,
+    "first": 625,
+    "last": 634,
+    "sections": 10
+   },
+   {
+    "key": "14",
+    "file": "14-zoning-code-15.md",
+    "label": "Title 14. Zoning code (part 15 of 15)",
+    "name": "Zoning code",
+    "about": "Zoning definitions, historic preservation, sign, floodplain and small wind terms",
+    "part": 15,
+    "parts": 15,
+    "first": 636,
+    "last": 642,
+    "sections": 7
+   },
+   {
+    "key": "15",
+    "file": "15-subdivisions-and-streets.md",
+    "label": "Title 15. Subdivisions and streets",
+    "name": "Subdivisions and streets",
+    "about": "Plat approval, concept plans, streets, sidewalks, driveways, excavations, addressing, small wireless",
+    "first": 644,
+    "last": 670,
+    "sections": 24
+   },
+   {
+    "key": "16",
+    "file": "16-utilities-and-public-works-1.md",
+    "label": "Title 16. Utilities and public works (part 1 of 3)",
+    "name": "Utilities and public works",
+    "about": "Electric utility systems, underground service, tree trimming, tap-on fees, project costs",
+    "part": 1,
+    "parts": 3,
+    "first": 671,
+    "last": 698,
+    "sections": 24
+   },
+   {
+    "key": "16",
+    "file": "16-utilities-and-public-works-2.md",
+    "label": "Title 16. Utilities and public works (part 2 of 3)",
+    "name": "Utilities and public works",
+    "about": "Water meters and mains, private wells, sanitary sewers, industrial discharges, enforcement",
+    "part": 2,
+    "parts": 3,
+    "first": 699,
+    "last": 729,
+    "sections": 30
+   },
+   {
+    "key": "16",
+    "file": "16-utilities-and-public-works-3.md",
+    "label": "Title 16. Utilities and public works (part 3 of 3)",
+    "name": "Utilities and public works",
+    "about": "Stormwater utility, illicit discharges, solid waste collection, building code amendments",
+    "part": 3,
+    "parts": 3,
+    "first": 732,
+    "last": 769,
+    "sections": 31
+   },
+   {
+    "key": "17",
+    "file": "17-building-and-housing-rules-1.md",
+    "label": "Title 17. Building and housing rules (part 1 of 2)",
+    "name": "Building and housing rules",
+    "about": "Inspections, minimum dwelling standards, rooming units, emergency orders, condemnation referrals",
+    "part": 1,
+    "parts": 2,
+    "first": 770,
+    "last": 798,
+    "sections": 29
+   },
+   {
+    "key": "17",
+    "file": "17-building-and-housing-rules-2.md",
+    "label": "Title 17. Building and housing rules (part 2 of 2)",
+    "name": "Building and housing rules",
+    "about": "Building movers, grading permits, tree protection, erosion control, moratorium, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 799,
+    "last": 827,
+    "sections": 25
+   },
+   {
+    "key": "18",
+    "file": "18-development-standards.md",
+    "label": "Title 18. Development standards",
+    "name": "Development standards",
+    "about": "Compliance, design standards, development activity, performance guarantees",
+    "first": 829,
+    "last": 833,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, with an urban chicken permit from the police chief, valid three years and not transferable. The permit must also meet a council-adopted policy.",
+    "sections": [
+     200
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 8-4-12",
+      "file": "08-animals-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Keeping four or more dogs over four months old needs a permit, and anyone walking a dog must remove its waste immediately.",
+    "sections": [
+     197
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 8-4-6",
+      "file": "08-animals-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences over six feet, and electric or barbed-wire fences, need a permit. Fences more than 10% solid are capped at eight feet within setbacks or five feet of lot lines, except in some districts.",
+    "sections": [
+     612,
+     477
+    ],
+    "cites": [
+     {
+      "n": 612,
+      "name": "§ 14-8B-4",
+      "file": "14-zoning-code-13.md"
+     },
+     {
+      "n": 477,
+      "name": "§ 14-4C-2",
+      "file": "14-zoning-code-9.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds ten inches or taller, or with a seed head forming, count as weeds.",
+    "sections": [
+     169
+    ],
+    "cites": [
+     {
+      "n": 169,
+      "name": "Weed control",
+      "file": "06-nuisances-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping an inoperable or obsolete vehicle on private property for more than 48 hours is a public nuisance. Vehicles fully inside a building, and some held by junkyards, are exempt.",
+    "sections": [
+     167,
+     495
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 6-1-2",
+      "file": "06-nuisances-weeds-and-burning.md"
+     },
+     {
+      "n": 495,
+      "name": "Article a. off street parking and loading…",
+      "file": "14-zoning-code-10.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner, tenant or person in control of the property must clear snow and ice from the abutting sidewalk within 24 hours. If not, the city may remove it and bill the owner.",
+    "sections": [
+     662
+    ],
+    "cites": [
+     {
+      "n": 662,
+      "name": "Chapter 1",
+      "file": "15-subdivisions-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "The city collects residential refuse weekly; private pickup is banned. Put containers out no earlier than 3 p.m. the day before, and before 7 a.m. on collection day.",
+    "sections": [
+     751
+    ],
+    "cites": [
+     {
+      "n": 751,
+      "name": "§ 16-3H-8",
+      "file": "16-utilities-and-public-works-3.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves or trash is banned unless a declared disaster or a fire department permit allows it. Campfires and cooking in approved steel, brick or masonry containers need no permit.",
+    "sections": [
+     178
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "Open burning",
+      "file": "06-nuisances-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer and display fireworks are banned inside city limits unless the fire marshal gives written permission for a display. A violation carries a fine of at least $250.",
+    "sections": [
+     217
+    ],
+    "cites": [
+     {
+      "n": 217,
+      "name": "§ 8-5-12",
+      "file": "08-animals-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs people of ordinary sensitivity is a noise disturbance. Amplified sound at outdoor dining areas can't run midnight to 10 a.m. or within 300 feet of a residential zone.",
+    "sections": [
+     174,
+     483
+    ],
+    "cites": [
+     {
+      "n": 174,
+      "name": "§ 6-4-1",
+      "file": "06-nuisances-weeds-and-burning.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 14-4D-4",
+      "file": "14-zoning-code-9.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Type B home businesses need a permit from housing and inspection services, valid two years and renewable. Revocation bars a new permit for two years.",
+    "sections": [
+     614
+    ],
+    "cites": [
+     {
+      "n": 614,
+      "name": "§ 14-8B-6",
+      "file": "14-zoning-code-13.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Some work needs a permit first: fences over six feet, retaining walls over four feet, and grading on steep, flood, wetland or drainage land. Lots in a required subdivision need a recorded plat first.",
+    "sections": [
+     612,
+     811,
+     648
+    ],
+    "cites": [
+     {
+      "n": 612,
+      "name": "§ 14-8B-4",
+      "file": "14-zoning-code-13.md"
+     },
+     {
+      "n": 811,
+      "name": "§ 17-8-4",
+      "file": "17-building-and-housing-rules-2.md"
+     },
+     {
+      "n": 648,
+      "name": "§ 15-1-5",
+      "file": "15-subdivisions-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in listed places such as city parking ramps, City Plaza, the airport and within 50 feet of outdoor stages. E-cigarettes are covered. Buses ban them too.",
+    "sections": [
+     182,
+     180
+    ],
+    "cites": [
+     {
+      "n": 182,
+      "name": "Chapter 10",
+      "file": "06-nuisances-weeds-and-burning.md"
+     },
+     {
+      "n": 180,
+      "name": "Chapter 8",
+      "file": "06-nuisances-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors 16 and 17 may not be in public places midnight to 5 a.m. without an adult; work and religious trips are exceptions.",
+    "sections": [
+     221
+    ],
+    "cites": [
+     {
+      "n": 221,
+      "name": "§ 8-6-2",
+      "file": "08-animals-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal that killed a person or pet, seriously injured someone, or fought is dangerous. It can't be tethered or allowed in a city dog park. Keeping a prohibited animal is barred under 8-4-6.",
+    "sections": [
+     198,
+     197
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 8-4-7",
+      "file": "08-animals-and-public-order.md"
+     },
+     {
+      "n": 197,
+      "name": "§ 8-4-6",
+      "file": "08-animals-and-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unoccupied building that is unsecured, or empty 180 days or more, counts as abandoned. Buildings dilapidated enough to attract children or harbor crime are public nuisances.",
+    "sections": [
+     166,
+     167
+    ],
+    "cites": [
+     {
+      "n": 166,
+      "name": "§ 6-1-1",
+      "file": "06-nuisances-weeds-and-burning.md"
+     },
+     {
+      "n": 167,
+      "name": "§ 6-1-2",
+      "file": "06-nuisances-weeds-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a city code rule is a simple misdemeanor or municipal infraction, unless another penalty applies. Fines follow Iowa Code section 903.1(1)(a).",
+    "sections": [
+     64,
+     607
+    ],
+    "cites": [
+     {
+      "n": 64,
+      "name": "§ 1-4-1",
+      "file": "01-city-code-general-provisions.md"
+     },
+     {
+      "n": 607,
+      "name": "§ 14-7C-5",
+      "file": "14-zoning-code-13.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "golf-carts",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "camping"
+  ],
+  "missing": [
+   "The fire code, International Fire Code 2024 edition with listed amendments: adopted by § 7-1-1.",
+   "The building code, as amended: § 17-8-5 cites its section 105.5 for permits; the adopting section is not shown."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 21,
+   "fences": 7,
+   "noise": 6,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 32,
+   "traffic": 46,
+   "streets-and-sidewalks": 76,
+   "building-and-permits": 48,
+   "zoning": 225,
+   "housing-and-rentals": 50,
+   "nuisances": 18,
+   "home-business": 3,
+   "business-licenses": 38,
+   "alcohol-and-tobacco": 25,
+   "fire-and-fireworks": 19,
+   "signs": 12,
+   "utilities": 102,
+   "taxes-and-fees": 35,
+   "parks-and-public-property": 46,
+   "public-offenses": 29,
+   "health": 19,
+   "emergencies": 34,
+   "enforcement": 54,
+   "government": 95
+  }
+ }
+}

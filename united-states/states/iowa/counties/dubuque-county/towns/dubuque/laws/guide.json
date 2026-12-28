@@ -1,0 +1,776 @@
+{
+ "us-ia-dubuque/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 563,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, ordinances up to 4-26 included",
+    "first": 2,
+    "last": 4,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-code-rules-1.md",
+    "label": "Title 1. City government and code rules (part 1 of 2)",
+    "name": "City government and code rules",
+    "about": "Code citation, amendments, charter, council, meetings, motions, elections",
+    "part": 1,
+    "parts": 2,
+    "first": 6,
+    "last": 29,
+    "sections": 21
+   },
+   {
+    "key": "1",
+    "file": "01-city-government-and-code-rules-2.md",
+    "label": "Title 1. City government and code rules (part 2 of 2)",
+    "name": "City government and code rules",
+    "about": "Emergency succession, hearings and appeals, civil service and advisory commissions",
+    "part": 2,
+    "parts": 2,
+    "first": 30,
+    "last": 44,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-revitalization-commission.md",
+    "label": "Title 2. Revitalization commission",
+    "name": "Revitalization commission",
+    "about": "Commission membership, terms, meetings, compensation, property tax, revitalization areas",
+    "first": 48,
+    "last": 60,
+    "sections": 13
+   },
+   {
+    "key": "3",
+    "file": "03-economic-development-and-taxes.md",
+    "label": "Title 3. Economic development and taxes",
+    "name": "Economic development and taxes",
+    "about": "Industrial projects, shell buildings, relocation assistance, hotel and motel tax",
+    "first": 61,
+    "last": 75,
+    "sections": 13
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-regulation-1.md",
+    "label": "Title 4. Business licenses and regulation (part 1 of 2)",
+    "name": "Business licenses and regulation",
+    "about": "Liquor and beer licenses, Sunday sales, solicitors, pawnbrokers, junk and salvage dealers",
+    "part": 1,
+    "parts": 2,
+    "first": 76,
+    "last": 94,
+    "sections": 17
+   },
+   {
+    "key": "4",
+    "file": "04-business-licenses-and-regulation-2.md",
+    "label": "Title 4. Business licenses and regulation (part 2 of 2)",
+    "name": "Business licenses and regulation",
+    "about": "Taxicabs, adult entertainment, mobile food vendors, ambulances, food and hotel sanitation, nuisances",
+    "part": 2,
+    "parts": 2,
+    "first": 97,
+    "last": 117,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-nuisances-and-public-offenses.md",
+    "label": "Title 6. Nuisances and public offenses",
+    "name": "Nuisances and public offenses",
+    "about": "Noise, cleanup, trees, fire prevention, alarm permits, loitering, parental responsibility",
+    "first": 118,
+    "last": 146,
+    "sections": 24
+   },
+   {
+    "key": "7",
+    "file": "07-animals-and-social-host-rules.md",
+    "label": "Title 7. Animals and social host rules",
+    "name": "Animals and social host rules",
+    "about": "Dog and cat licenses, vicious animals, rabies control, social host duties",
+    "first": 148,
+    "last": 182,
+    "sections": 32
+   },
+   {
+    "key": "8",
+    "file": "08-human-rights-and-traffic-rules-1.md",
+    "label": "Title 8. Human rights and traffic rules (part 1 of 2)",
+    "name": "Human rights and traffic rules",
+    "about": "Education, employment and housing discrimination, civil rights enforcement, fair housing",
+    "part": 1,
+    "parts": 2,
+    "first": 183,
+    "last": 207,
+    "sections": 24
+   },
+   {
+    "key": "8",
+    "file": "08-human-rights-and-traffic-rules-2.md",
+    "label": "Title 8. Human rights and traffic rules (part 2 of 2)",
+    "name": "Human rights and traffic rules",
+    "about": "Vehicle registration, licenses, traffic signs, accidents, motorcycles, speed limits",
+    "part": 2,
+    "parts": 2,
+    "first": 208,
+    "last": 225,
+    "sections": 13
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-parking-and-streets-1.md",
+    "label": "Title 9. Traffic, parking and streets (part 1 of 3)",
+    "name": "Traffic, parking and streets",
+    "about": "Automated speed enforcement, turning, signals, pedestrians, school buses, vehicle equipment",
+    "part": 1,
+    "parts": 3,
+    "first": 226,
+    "last": 256,
+    "sections": 26
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-parking-and-streets-2.md",
+    "label": "Title 9. Traffic, parking and streets (part 2 of 3)",
+    "name": "Traffic, parking and streets",
+    "about": "Parking bans, loading zones, parking ramps and lots, meters, snow removal, residential permits",
+    "part": 2,
+    "parts": 3,
+    "first": 259,
+    "last": 267,
+    "sections": 9
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-parking-and-streets-3.md",
+    "label": "Title 9. Traffic, parking and streets (part 3 of 3)",
+    "name": "Traffic, parking and streets",
+    "about": "Scofflaw, towing and storage, noise, trucks and machinery, excavations, encroachments, sidewalk cafes",
+    "part": 3,
+    "parts": 3,
+    "first": 268,
+    "last": 296,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-public-property-and-rights-of-way.md",
+    "label": "Title 10. Public property and rights-of-way",
+    "name": "Public property and rights-of-way",
+    "about": "Parks and trails, railroads, boats and waterfront structures, valet parking, cable rights-of-way",
+    "first": 298,
+    "last": 306,
+    "sections": 8
+   },
+   {
+    "key": "11",
+    "file": "11-cable-utilities-and-airport-zoning-1.md",
+    "label": "Title 11. Cable, utilities and airport zoning (part 1 of 3)",
+    "name": "Cable, utilities and airport zoning",
+    "about": "Franchise terms, construction standards, facility placement, permits, audits, consumer protection",
+    "part": 1,
+    "parts": 3,
+    "first": 307,
+    "last": 336,
+    "sections": 30
+   },
+   {
+    "key": "11",
+    "file": "11-cable-utilities-and-airport-zoning-2.md",
+    "label": "Title 11. Cable, utilities and airport zoning (part 2 of 3)",
+    "name": "Cable, utilities and airport zoning",
+    "about": "Insurance, open video, rates, indemnification, franchise fees, termination, tree pruning",
+    "part": 2,
+    "parts": 3,
+    "first": 337,
+    "last": 380,
+    "sections": 40
+   },
+   {
+    "key": "11",
+    "file": "11-cable-utilities-and-airport-zoning-3.md",
+    "label": "Title 11. Cable, utilities and airport zoning (part 3 of 3)",
+    "name": "Cable, utilities and airport zoning",
+    "about": "Electric cooperative, small cell and fiber aesthetics, airport zoning, water meters",
+    "part": 3,
+    "parts": 3,
+    "first": 381,
+    "last": 396,
+    "sections": 14
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-trash-1.md",
+    "label": "Title 13. Water, sewer and trash (part 1 of 3)",
+    "name": "Water, sewer and trash",
+    "about": "Water service connections, backflow prevention, sewer rates, sewage disposal, liens for unpaid bills",
+    "part": 1,
+    "parts": 3,
+    "first": 398,
+    "last": 413,
+    "sections": 15
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-trash-2.md",
+    "label": "Title 13. Water, sewer and trash (part 2 of 3)",
+    "name": "Water, sewer and trash",
+    "about": "Industrial pretreatment, gas main connections, stormwater fees, impervious surface appeals, solid waste",
+    "part": 2,
+    "parts": 3,
+    "first": 414,
+    "last": 425,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-water-sewer-and-trash-3.md",
+    "label": "Title 13. Water, sewer and trash (part 3 of 3)",
+    "name": "Water, sewer and trash",
+    "about": "Trash, recycling, organic waste and bulky item collection, containers, building code",
+    "part": 3,
+    "parts": 3,
+    "first": 427,
+    "last": 441,
+    "sections": 13
+   },
+   {
+    "key": "14",
+    "file": "14-energy-and-electrical-codes.md",
+    "label": "Title 14. Energy and electrical codes",
+    "name": "Energy and electrical codes",
+    "about": "International energy conservation code, electrical code amendments",
+    "first": 443,
+    "last": 446,
+    "sections": 4
+   },
+   {
+    "key": "80",
+    "file": "80-electrical-code.md",
+    "label": "Title 80. Electrical code",
+    "name": "Electrical code",
+    "about": "Existing electrical systems, alternate materials, modifications, tests, conflicting provisions",
+    "first": 447,
+    "last": 453,
+    "sections": 7
+   },
+   {
+    "key": "81",
+    "file": "81-electrical-code.md",
+    "label": "Title 81. Electrical code",
+    "name": "Electrical code",
+    "about": "Code official powers, electrical service panel labels, field identification, uses not permitted",
+    "first": 454,
+    "last": 459,
+    "sections": 6
+   },
+   {
+    "key": "b14",
+    "file": "b14-building-fire-and-zoning-codes-1.md",
+    "label": "Title 14 (second numbering). Building, fire and zoning codes (part 1 of 4)",
+    "name": "Building, fire and zoning codes",
+    "about": "Fire code amendments, key boxes, property maintenance, existing buildings, permits",
+    "part": 1,
+    "parts": 4,
+    "first": 460,
+    "last": 500,
+    "sections": 36
+   },
+   {
+    "key": "b14",
+    "file": "b14-building-fire-and-zoning-codes-2.md",
+    "label": "Title 14 (second numbering). Building, fire and zoning codes (part 2 of 4)",
+    "name": "Building, fire and zoning codes",
+    "about": "Building orders, demolition, condo conversions, permits, variances, pools, flood areas",
+    "part": 2,
+    "parts": 4,
+    "first": 502,
+    "last": 536,
+    "sections": 30
+   },
+   {
+    "key": "b14",
+    "file": "b14-building-fire-and-zoning-codes-3.md",
+    "label": "Title 14 (second numbering). Building, fire and zoning codes (part 3 of 4)",
+    "name": "Building, fire and zoning codes",
+    "about": "Zoning title, purpose, definitions, administration, building permit issuance",
+    "part": 3,
+    "parts": 4,
+    "first": 537,
+    "last": 538,
+    "sections": 2
+   },
+   {
+    "key": "b14",
+    "file": "b14-building-fire-and-zoning-codes-4.md",
+    "label": "Title 14 (second numbering). Building, fire and zoning codes (part 4 of 4)",
+    "name": "Building, fire and zoning codes",
+    "about": "Single story structures, land use, nonconformities, zoning districts",
+    "part": 4,
+    "parts": 4,
+    "first": 539,
+    "last": 542,
+    "sections": 4
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-subdivisions-and-signs-1.md",
+    "label": "Title 16 (second numbering). Zoning, subdivisions and signs (part 1 of 6)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Two-family residential, conditional uses, parking, signs, downtown and recreation districts",
+    "part": 1,
+    "parts": 6,
+    "first": 543,
+    "last": 572,
+    "sections": 26
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-subdivisions-and-signs-2.md",
+    "label": "Title 16 (second numbering). Zoning, subdivisions and signs (part 2 of 6)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Sign regulations, definitions, wind energy systems, siting requirements",
+    "part": 2,
+    "parts": 6,
+    "first": 573,
+    "last": 584,
+    "sections": 12
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-subdivisions-and-signs-3.md",
+    "label": "Title 16 (second numbering). Zoning, subdivisions and signs (part 3 of 6)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Payday lending siting, zoning board, commission applications, historic preservation, definitions",
+    "part": 3,
+    "parts": 6,
+    "first": 585,
+    "last": 590,
+    "sections": 5
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-subdivisions-and-signs-4.md",
+    "label": "Title 16 (second numbering). Zoning, subdivisions and signs (part 4 of 6)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Design review, conservation and solar subdivisions, streets, site plans, parking lots, landscaping",
+    "part": 4,
+    "parts": 6,
+    "first": 591,
+    "last": 617,
+    "sections": 24
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-subdivisions-and-signs-5.md",
+    "label": "Title 16 (second numbering). Zoning, subdivisions and signs (part 5 of 6)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Big box and retail design, nonconforming parking, bicycle and shared parking, signs",
+    "part": 5,
+    "parts": 6,
+    "first": 618,
+    "last": 628,
+    "sections": 11
+   },
+   {
+    "key": "b16",
+    "file": "b16-zoning-subdivisions-and-signs-6.md",
+    "label": "Title 16 (second numbering). Zoning, subdivisions and signs (part 6 of 6)",
+    "name": "Zoning, subdivisions and signs",
+    "about": "Sign permits, inspections, prohibited and exempt signs, pole and wall signs, marquees",
+    "part": 6,
+    "parts": 6,
+    "first": 629,
+    "last": 648,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "The code bars selling baby chicks or ducklings as pets. Fowl may not run loose off the owner's property.",
+    "sections": [
+     157,
+     164
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "Article a. miscellaneous provisions",
+      "file": "07-animals-and-social-host-rules.md"
+     },
+     {
+      "n": 164,
+      "name": "§ 7-6B-7",
+      "file": "07-animals-and-social-host-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be leashed or restrained off the owner's property, or they count as running at large, which is unlawful. The licensing text is not in this copy.",
+    "sections": [
+     158
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "Article b. dogs and cats",
+      "file": "07-animals-and-social-host-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential lots: fences up to 7 feet, or 4 feet in required front yards. Corner lots keep 10 feet of clear view. School and nonresidential fences are exempt.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "Land use general provisions",
+      "file": "b14-building-fire-and-zoning-codes-4.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set trash out by 6 a.m. on pickup day, no more than 24 hours early, and remove containers within 24 hours after.",
+    "sections": [
+     434
+    ],
+    "cites": [
+     {
+      "n": 434,
+      "name": "§ 13-6A-8",
+      "file": "13-water-sewer-and-trash-3.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive noise that annoys others is banned. Outdoor amplified music that disturbs others is barred 10 p.m. to 9 a.m. Sunday to Thursday, midnight to 9 a.m. weekends (6-5-1 M).",
+    "sections": [
+     119
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "Noises",
+      "file": "06-nuisances-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners must clear sidewalk snow and ice within 24 hours after snowfall, unless a written agreement gives it to a tenant. Snow may not be pushed onto streets without permission.",
+    "sections": [
+     483,
+     286
+    ],
+    "cites": [
+     {
+      "n": 483,
+      "name": "Article j. property maintenance code",
+      "file": "b14-building-fire-and-zoning-codes-1.md"
+     },
+     {
+      "n": 286,
+      "name": "Chapter 1",
+      "file": "09-traffic-parking-and-streets-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Any pool or hot tub over 24 inches deep needs a building permit. It needs a fence at least 48 inches high with self-closing, self-latching gates. Location follows zoning.",
+    "sections": [
+     524,
+     483
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "Swimming pools",
+      "file": "b14-building-fire-and-zoning-codes-2.md"
+     },
+     {
+      "n": 483,
+      "name": "Article j. property maintenance code",
+      "file": "b14-building-fire-and-zoning-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash or yard waste needs the city manager's permission. Bonfires need a fire chief permit. Charcoal and propane grilling are exempt.",
+    "sections": [
+     132
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "Fire prevention regulations",
+      "file": "06-nuisances-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only on your own or consenting property: July 3, 9 a.m. to 10 p.m.; July 4, 9 a.m. to 11 p.m.; Dec. 31, 9 a.m. to 11:59 p.m. (7-SA-10).",
+    "sections": [
+     144
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "7-sa-10: projectiles, slingshots, knuckles of…",
+      "file": "06-nuisances-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed ban appears here. Unprovoked bites, attacks or menacing chases make a dog potentially vicious. Repeated unprovoked bites, or one serious bite, make it vicious.",
+    "sections": [
+     175,
+     176
+    ],
+    "cites": [
+     {
+      "n": 175,
+      "name": "Article e. potentially vicious dogs",
+      "file": "07-animals-and-social-host-rules.md"
+     },
+     {
+      "n": 176,
+      "name": "Article f: vicious dogs and cats",
+      "file": "07-animals-and-social-host-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking is banned on streets posted as no parking, or for longer than posted times. The sections shown do not name RVs, boats or trailers.",
+    "sections": [
+     261
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 9-14-321.602",
+      "file": "09-traffic-parking-and-streets-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing an unused or inoperable vehicle in a public right-of-way is banned. Unlicensed or uninsured vehicles count as unused. Vehicle parts left on any lot are a nuisance.",
+    "sections": [
+     286,
+     118
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "Chapter 1",
+      "file": "09-traffic-parking-and-streets-3.md"
+     },
+     {
+      "n": 118,
+      "name": "§ 6-4-3",
+      "file": "06-nuisances-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Residential accessory buildings can't sit in a required front yard. Sheds of 120 sq ft or less can sit 3 feet from side and rear lines if 6 feet from the house.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "Land use general provisions",
+      "file": "b14-building-fire-and-zoning-codes-4.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Swimming pools and signs need a permit. Permit applications are reviewed before issue.",
+    "sections": [
+     524,
+     625,
+     495
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "Swimming pools",
+      "file": "b14-building-fire-and-zoning-codes-2.md"
+     },
+     {
+      "n": 625,
+      "name": "§ 16-15-6",
+      "file": "b16-zoning-subdivisions-and-signs-5.md"
+     },
+     {
+      "n": 495,
+      "name": "§ 14-2-3",
+      "file": "b14-building-fire-and-zoning-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a city license, a fee, and a $5,000 bond (4-SA-2, 4-SA-5, 4-SA-6). Sellers of their own art or crafts, nonprofits, churches and schools are exempt (4-SA-3).",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "Article a. solicitors",
+      "file": "04-business-licenses-and-regulation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in elevators, public theaters, hotel and lodging beds, large retail stores, and Dubuque transit buses. Large stores hold over 100 people or employ over 10.",
+    "sections": [
+     132
+    ],
+    "cites": [
+     {
+      "n": 132,
+      "name": "Fire prevention regulations",
+      "file": "06-nuisances-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping on public streets, sidewalks, parks or land is banned, except in areas the City Manager designates. The code counts sleeping or storing belongings there as camping.",
+    "sections": [
+     144
+    ],
+    "cites": [
+     {
+      "n": 144,
+      "name": "7-sa-10: projectiles, slingshots, knuckles of…",
+      "file": "06-nuisances-and-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building with an incomplete exterior shell for six months or more is abandoned. Its owner must register it with the City within 30 days and hold a license.",
+    "sections": [
+     512,
+     454
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 14-4-1",
+      "file": "b14-building-fire-and-zoning-codes-2.md"
+     },
+     {
+      "n": 454,
+      "name": "§ 81-1",
+      "file": "81-electrical-code.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a city code rule is punishable by the fine in Iowa Code 903.1 plus court costs, unless another penalty is set. Municipal infractions also carry civil penalties.",
+    "sections": [
+     14
+    ],
+    "cites": [
+     {
+      "n": 14,
+      "name": "General penalty",
+      "file": "01-city-government-and-code-rules-1.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "grass-height",
+   "golf-carts",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew"
+  ],
+  "missing": [
+   "International Building Code, 2021 edition, the construction and permit code (adopted by § 14-1A-1).",
+   "International Property Maintenance Code, 2021 edition, covering snow, weeds and vehicles (adopted by § 14-1J-1). Its weed rule points to § 6-8-2, which this copy does not show.",
+   "Iowa Code chapter 1351 and Iowa rules for swimming pools and spas (adopted by § 14-9-6)."
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 8,
+   "noise": 7,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 34,
+   "traffic": 62,
+   "streets-and-sidewalks": 51,
+   "building-and-permits": 77,
+   "zoning": 104,
+   "housing-and-rentals": 24,
+   "nuisances": 28,
+   "home-business": 3,
+   "business-licenses": 42,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 18,
+   "signs": 31,
+   "utilities": 115,
+   "taxes-and-fees": 34,
+   "parks-and-public-property": 16,
+   "public-offenses": 29,
+   "health": 20,
+   "emergencies": 13,
+   "enforcement": 43,
+   "government": 102
+  }
+ }
+}

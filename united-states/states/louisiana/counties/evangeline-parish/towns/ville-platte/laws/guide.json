@@ -1,0 +1,592 @@
+{
+ "us-la-ville-platte/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 718,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance for the municipal code, repeals, amendments, penalties",
+    "first": 22,
+    "last": 22,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, rules of construction, severability, general penalties, fines",
+    "first": 32,
+    "last": 42,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-personnel.md",
+    "label": "Chapter 2. City government and personnel",
+    "name": "City government and personnel",
+    "about": "Council meetings, districts, hiring, employee awards, drug testing, penalties",
+    "first": 49,
+    "last": 79,
+    "sections": 29
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-permits.md",
+    "label": "Chapter 3. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Permit fees, sales hours, minors, intoxicated patrons, gambling, drug rules",
+    "first": 83,
+    "last": 124,
+    "sections": 41
+   },
+   {
+    "key": "4",
+    "file": "04.md",
+    "label": "Chapter 4",
+    "name": "",
+    "about": "Permits, deposits, sewage fees, amusements, raffles, licenses",
+    "first": 132,
+    "last": 144,
+    "sections": 13
+   },
+   {
+    "key": "5",
+    "file": "05-animal-control.md",
+    "label": "Chapter 5. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, dangerous animals, bites, rabies vaccination, tags, impoundment",
+    "first": 149,
+    "last": 171,
+    "sections": 20
+   },
+   {
+    "key": "6",
+    "file": "06-building-placement-and-permits.md",
+    "label": "Chapter 6. Building placement and permits",
+    "name": "Building placement and permits",
+    "about": "Commercial building placement, building permits, appeals board, compliance certificates",
+    "first": 176,
+    "last": 190,
+    "sections": 15
+   },
+   {
+    "key": "7",
+    "file": "07-cemetery-plots-and-burials.md",
+    "label": "Chapter 7. Cemetery plots and burials",
+    "name": "Cemetery plots and burials",
+    "about": "Burial plot sales, burial permits, maximum burials per plot",
+    "first": 192,
+    "last": 196,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-street-names-and-addresses.md",
+    "label": "Chapter 8. Street names and addresses",
+    "name": "Street names and addresses",
+    "about": "Street names, address numbers, addressing director, plan, gifts and grants",
+    "first": 200,
+    "last": 206,
+    "sections": 7
+   },
+   {
+    "key": "9",
+    "file": "09-drainage-and-flood-control.md",
+    "label": "Chapter 9. Drainage and flood control",
+    "name": "Drainage and flood control",
+    "about": "Culverts, drainage obstruction bans, floodplain permits, administrator duties, standards",
+    "first": 213,
+    "last": 238,
+    "sections": 26
+   },
+   {
+    "key": "10",
+    "file": "10-electrical-code-and-licenses.md",
+    "label": "Chapter 10. Electrical code and licenses",
+    "name": "Electrical code and licenses",
+    "about": "Electrical permits, inspections, licenses, bonds, meter and fuse rules",
+    "first": 244,
+    "last": 269,
+    "sections": 25
+   },
+   {
+    "key": "11",
+    "file": "11-fire-department.md",
+    "label": "Chapter 11. Fire department",
+    "name": "Fire department",
+    "about": "Fire department rules, obstruction, false alarms, firefighter retirement exemption",
+    "first": 273,
+    "last": 281,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-littering-and-burning.md",
+    "label": "Chapter 12. Littering and burning",
+    "name": "Littering and burning",
+    "about": "Litter and burning bans, trash containers, landfill use, trash collection",
+    "first": 284,
+    "last": 288,
+    "sections": 5
+   },
+   {
+    "key": "13",
+    "file": "13-fair-housing.md",
+    "label": "Chapter 13. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, housing appeals board, enforcement, conciliation",
+    "first": 291,
+    "last": 311,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-sales-and-use-tax-1.md",
+    "label": "Chapter 14. Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Sales tax collection, dealer records, import permits, peddlers' licenses, violations",
+    "part": 1,
+    "parts": 2,
+    "first": 319,
+    "last": 437,
+    "sections": 95
+   },
+   {
+    "key": "14",
+    "file": "14-sales-and-use-tax-2.md",
+    "label": "Chapter 14. Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax refunds, credits for returned goods, grievance procedure, collector hearings, special fund",
+    "part": 2,
+    "parts": 2,
+    "first": 438,
+    "last": 459,
+    "sections": 21
+   },
+   {
+    "key": "15",
+    "file": "15-traffic-and-parking-rules.md",
+    "label": "Chapter 15. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, reckless driving, bicycles, taxicab certificates, handicapped parking",
+    "first": 462,
+    "last": 476,
+    "sections": 15
+   },
+   {
+    "key": "16",
+    "file": "16-nuisance-abatement-and-demolition.md",
+    "label": "Chapter 16. Nuisance abatement and demolition",
+    "name": "Nuisance abatement and demolition",
+    "about": "Nuisance removal, weed cutting, unsafe building repair or demolition, liens",
+    "first": 484,
+    "last": 547,
+    "sections": 64
+   },
+   {
+    "key": "17",
+    "file": "17-criminal-offenses.md",
+    "label": "Chapter 17. Criminal offenses",
+    "name": "Criminal offenses",
+    "about": "Battery, trespass, property damage, prostitution, indecent exposure, smoking rules",
+    "first": 560,
+    "last": 642,
+    "sections": 77
+   },
+   {
+    "key": "18",
+    "file": "18-peddlers-and-solicitors.md",
+    "label": "Chapter 18. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Door-to-door sales permits, solicitor hours, bonds, investigations, license fees",
+    "first": 646,
+    "last": 680,
+    "sections": 33
+   },
+   {
+    "key": "19",
+    "file": "19-historic-preservation-and-mobile-homes.md",
+    "label": "Chapter 19. Historic preservation and mobile homes",
+    "name": "Historic preservation and mobile homes",
+    "about": "Historic district approvals, mobile homes, signs, floodlights, demolition by neglect",
+    "first": 686,
+    "last": 722,
+    "sections": 35
+   },
+   {
+    "key": "20",
+    "file": "20-plumbing-and-water-connections.md",
+    "label": "Chapter 20. Plumbing and water connections",
+    "name": "Plumbing and water connections",
+    "about": "Plumbing pipes, sewer connections, backflow prevention, plumbing permits, licenses",
+    "first": 731,
+    "last": 788,
+    "sections": 55
+   },
+   {
+    "key": "21",
+    "file": "21-sidewalks-and-street-obstructions.md",
+    "label": "Chapter 21. Sidewalks and street obstructions",
+    "name": "Sidewalks and street obstructions",
+    "about": "Obstruction permits, sidewalk standards, pole and wire moves, deposits, revocation",
+    "first": 794,
+    "last": 817,
+    "sections": 23
+   },
+   {
+    "key": "22",
+    "file": "22-telecom-towers-and-subdivisions.md",
+    "label": "Chapter 22. Telecom towers and subdivisions",
+    "name": "Telecom towers and subdivisions",
+    "about": "Wireless tower locations, franchises, plat requirements, street widths, street names, penalties",
+    "first": 825,
+    "last": 910,
+    "sections": 76
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must go in containers of 5 to 35 gallons with handles, or in sealed or tied plastic bags. Non-compliant garbage is not collected.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 12-3",
+      "file": "12-littering-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle abandoned on a city street for ten days or more is impounded. Removal costs up to $15 plus storage.",
+    "sections": [
+     469,
+     495
+    ],
+    "cites": [
+     {
+      "n": 469,
+      "name": "§ 15-8",
+      "file": "15-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 495,
+      "name": "§ 16-23",
+      "file": "16-nuisance-abatement-and-demolition.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not grow over 12 inches within 150 feet of an existing building. Owners must cut growth over 12 inches at least three times a year.",
+    "sections": [
+     532,
+     500
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 16-132",
+      "file": "16-nuisance-abatement-and-demolition.md"
+     },
+     {
+      "n": 500,
+      "name": "§ 16-36",
+      "file": "16-nuisance-abatement-and-demolition.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unnecessary noise that annoys others is unlawful. Playing music or yelling on streets is listed as disturbing, especially 11 p.m. to 7 a.m.",
+    "sections": [
+     633,
+     485
+    ],
+    "cites": [
+     {
+      "n": 633,
+      "name": "§ 17-117",
+      "file": "17-criminal-offenses.md"
+     },
+     {
+      "n": 485,
+      "name": "§ 16-2",
+      "file": "16-nuisance-abatement-and-demolition.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may be set off only on lawful dates, on your own property, 9 a.m. to 8 p.m., and not within 1,000 feet of a church, hospital or school. Bottle and penny rockets are banned.",
+    "sections": [
+     632
+    ],
+    "cites": [
+     {
+      "n": 632,
+      "name": "(b) Discharges",
+      "file": "17-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bull terriers, American and Staffordshire terriers, and mixes showing that breed are vicious dogs. So is any dog that attacks or bites without provocation.",
+    "sections": [
+     162
+    ],
+    "cites": [
+     {
+      "n": 162,
+      "name": "§ 5-41",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Owners may not let a dog or other canine roam at large in the city.",
+    "sections": [
+     155
+    ],
+    "cites": [
+     {
+      "n": 155,
+      "name": "§ 5-21",
+      "file": "05-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Dangerous buildings may be ordered repaired or demolished after a hearing. Unoccupied ones bring charges only after certified-mail notice and ten days to fix.",
+    "sections": [
+     508,
+     529
+    ],
+    "cites": [
+     {
+      "n": 508,
+      "name": "§ 16-95",
+      "file": "16-nuisance-abatement-and-demolition.md"
+     },
+     {
+      "n": 529,
+      "name": "§ 16-113",
+      "file": "16-nuisance-abatement-and-demolition.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A city building permit is required before you build, enlarge, alter, repair, move or demolish a building, change its use, or install electrical, gas, mechanical or plumbing work.",
+    "sections": [
+     183
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 6-17",
+      "file": "06-building-placement-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning garbage, trash or refuse is unlawful. Exceptions: outdoor food preparation and fire department training fires.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 12-2",
+      "file": "12-littering-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty carries a fine up to $200, up to 30 days in jail, or both. Each day of violation is a separate offense.",
+    "sections": [
+     40
+    ],
+    "cites": [
+     {
+      "n": 40,
+      "name": "§ 1-8",
+      "file": "01-code-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 17 may not be out in public 10 p.m. to 5 a.m. Sunday to Thursday, or midnight to 5 a.m. Friday and Saturday. Accompanied minors are exempt.",
+    "sections": [
+     579
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 17-20",
+      "file": "17-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is barred in all city buildings and facilities, with some exceptions. Violators face a fine up to $50, or 30 days in jail, or both.",
+    "sections": [
+     635
+    ],
+    "cites": [
+     {
+      "n": 635,
+      "name": "§ 17-119",
+      "file": "17-criminal-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a city license costing $100. Peddlers may not enter private homes uninvited to solicit, a misdemeanor nuisance.",
+    "sections": [
+     340,
+     648
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 14-3",
+      "file": "14-sales-and-use-tax-1.md"
+     },
+     {
+      "n": 648,
+      "name": "§ 18-3",
+      "file": "18-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Approved home occupations need off-street parking on the same lot, hard-surfaced or graveled. No parking space on a corner lot within 15 feet of an intersection.",
+    "sections": [
+     475
+    ],
+    "cites": [
+     {
+      "n": 475,
+      "name": "(a) General requirements",
+      "file": "15-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A motor vehicle may not be parked on a street to display it or to wash or repair it, except emergency repairs.",
+    "sections": [
+     468
+    ],
+    "cites": [
+     {
+      "n": 468,
+      "name": "§ 15-7",
+      "file": "15-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage needs a city permit before it is erected or enlarged. In the historic district, new construction should suit nearby buildings.",
+    "sections": [
+     183,
+     712
+    ],
+    "cites": [
+     {
+      "n": 183,
+      "name": "§ 6-17",
+      "file": "06-building-placement-and-permits.md"
+     },
+     {
+      "n": 712,
+      "name": "§ 19-80",
+      "file": "19-historic-preservation-and-mobile-homes.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Standard Housing Code, 1979 edition, on dwelling occupancy and upkeep: adopted by § 13-1.",
+   "Flood Insurance Study for Evangeline Parish, which sets flood hazard areas: adopted by § 9-37.",
+   "Louisiana Highway Regulatory Act and state highway rules, for traffic on state highways: adopted by § 15-1.",
+   "Technical building, electrical, plumbing and mechanical codes, for permitted work: adopted under § 6-16."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 8,
+   "fences": 2,
+   "noise": 4,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 14,
+   "traffic": 25,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 88,
+   "zoning": 97,
+   "housing-and-rentals": 29,
+   "nuisances": 73,
+   "home-business": 1,
+   "business-licenses": 90,
+   "alcohol-and-tobacco": 55,
+   "fire-and-fireworks": 16,
+   "signs": 11,
+   "utilities": 73,
+   "taxes-and-fees": 135,
+   "parks-and-public-property": 16,
+   "public-offenses": 92,
+   "health": 12,
+   "emergencies": 27,
+   "enforcement": 113,
+   "government": 115
+  }
+ }
+}

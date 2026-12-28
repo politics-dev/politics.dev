@@ -1,0 +1,731 @@
+{
+ "us-in-hillsboro-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 258,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance 2018-8 recodifying the town code",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Rules of interpretation, severability, repeals, general penalty, public records",
+    "first": 5,
+    "last": 23,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-employee-pay-and-policies.md",
+    "label": "Chapter 30. Employee pay and policies",
+    "name": "Employee pay and policies",
+    "about": "Employee pay, equal opportunity, drug-free workplace, town hall locking",
+    "first": 26,
+    "last": 29,
+    "sections": 4
+   },
+   {
+    "key": "31",
+    "file": "31-town-council-procedure.md",
+    "label": "Chapter 31. Town council procedure",
+    "name": "Town council procedure",
+    "about": "Council terms, open meetings, agendas, quorum, votes, Robert's Rules",
+    "first": 34,
+    "last": 72,
+    "sections": 39
+   },
+   {
+    "key": "32",
+    "file": "32-clerk-treasurer-office.md",
+    "label": "Chapter 32. Clerk-treasurer office",
+    "name": "Clerk-treasurer office",
+    "about": "Clerk-treasurer election, duties, deputies, travel expenses, office space",
+    "first": 74,
+    "last": 85,
+    "sections": 12
+   },
+   {
+    "key": "33",
+    "file": "33-town-budget-and-spending.md",
+    "label": "Chapter 33. Town budget and spending",
+    "name": "Town budget and spending",
+    "about": "Paying claims, budget, tax rate, reserve funds, cash handling controls",
+    "first": 88,
+    "last": 108,
+    "sections": 21
+   },
+   {
+    "key": "34",
+    "file": "34-ordinance-violations.md",
+    "label": "Chapter 34. Ordinance violations",
+    "name": "Ordinance violations",
+    "about": "Violations clerk, paying fines, enforcement, liens against property",
+    "first": 110,
+    "last": 115,
+    "sections": 6
+   },
+   {
+    "key": "35",
+    "file": "35-conflicts-of-interest-and-personnel.md",
+    "label": "Chapter 35. Conflicts of interest and personnel",
+    "name": "Conflicts of interest and personnel",
+    "about": "Nepotism, conflict of interest reporting, internal controls, personnel manual",
+    "first": 119,
+    "last": 125,
+    "sections": 7
+   },
+   {
+    "key": "36",
+    "file": "36-reserve-marshals-and-police-policy.md",
+    "label": "Chapter 36. Reserve marshals and police policy",
+    "name": "Reserve marshals and police policy",
+    "about": "Reserve marshal appointments, emergency and pursuit driving, use of force",
+    "first": 127,
+    "last": 129,
+    "sections": 3
+   },
+   {
+    "key": "50",
+    "file": "50-utility-deposits.md",
+    "label": "Chapter 50. Utility deposits",
+    "name": "Utility deposits",
+    "about": "Sewer and water account deposits",
+    "first": 132,
+    "last": 132,
+    "sections": 1
+   },
+   {
+    "key": "51",
+    "file": "51-trash-collection.md",
+    "label": "Chapter 51. Trash collection",
+    "name": "Trash collection",
+    "about": "Collection and disposal services, fees, appropriation",
+    "first": 134,
+    "last": 136,
+    "sections": 3
+   },
+   {
+    "key": "52",
+    "file": "52-town-water-system.md",
+    "label": "Chapter 52. Town water system",
+    "name": "Town water system",
+    "about": "Council oversight of waterworks, backflow and cross-connection protection",
+    "first": 138,
+    "last": 141,
+    "sections": 3
+   },
+   {
+    "key": "53",
+    "file": "53-sewer-connections-and-discharges.md",
+    "label": "Chapter 53. Sewer connections and discharges",
+    "name": "Sewer connections and discharges",
+    "about": "Sewer connection permits, unlawful acts, discharges, pretreatment, private systems, appeals",
+    "first": 143,
+    "last": 156,
+    "sections": 13
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-signs-and-signals.md",
+    "label": "Chapter 70. Traffic signs and signals",
+    "name": "Traffic signs and signals",
+    "about": "Traffic signs, signals, unauthorized markings, interference, penalties",
+    "first": 160,
+    "last": 165,
+    "sections": 6
+   },
+   {
+    "key": "71",
+    "file": "71-truck-routes-and-stop-signs.md",
+    "label": "Chapter 71. Truck routes and stop signs",
+    "name": "Truck routes and stop signs",
+    "about": "Truck restrictions, stop intersections, one-way streets",
+    "first": 169,
+    "last": 171,
+    "sections": 3
+   },
+   {
+    "key": "72",
+    "file": "72-parking-rules.md",
+    "label": "Chapter 72. Parking rules",
+    "name": "Parking rules",
+    "about": "No-parking zones, limited parking, disability spaces, truck parking, snow removal",
+    "first": 173,
+    "last": 179,
+    "sections": 7
+   },
+   {
+    "key": "73",
+    "file": "73-off-road-vehicles-and-golf-carts.md",
+    "label": "Chapter 73. Off-road vehicles and golf carts",
+    "name": "Off-road vehicles and golf carts",
+    "about": "Golf cart and off-road rules, registration, insurance, handicap and no-parking schedules",
+    "first": 181,
+    "last": 196,
+    "sections": 15
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, vicious animals, impoundment fees, abandonment, complaints",
+    "first": 199,
+    "last": 209,
+    "sections": 11
+   },
+   {
+    "key": "91",
+    "file": "91-fair-housing.md",
+    "label": "Chapter 91. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, real estate transactions, brokerage, enforcement",
+    "first": 211,
+    "last": 222,
+    "sections": 12
+   },
+   {
+    "key": "92",
+    "file": "92-parks-and-recreation.md",
+    "label": "Chapter 92. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Parks department, Betty Bailey Park use, penalties",
+    "first": 224,
+    "last": 226,
+    "sections": 3
+   },
+   {
+    "key": "93",
+    "file": "93-nuisances-and-weeds.md",
+    "label": "Chapter 93. Nuisances and weeds",
+    "name": "Nuisances and weeds",
+    "about": "Nuisance declarations, weed and vegetation removal, fees, complaint investigations",
+    "first": 228,
+    "last": 235,
+    "sections": 8
+   },
+   {
+    "key": "94",
+    "file": "94-open-burning.md",
+    "label": "Chapter 94. Open burning",
+    "name": "Open burning",
+    "about": "State open burning laws, extra burning limits, penalties",
+    "first": 237,
+    "last": 239,
+    "sections": 3
+   },
+   {
+    "key": "95",
+    "file": "95-street-and-sidewalk-work.md",
+    "label": "Chapter 95. Street and sidewalk work",
+    "name": "Street and sidewalk work",
+    "about": "Excavation permits, pavement restoration, barriers, sidewalk construction, obstructions",
+    "first": 242,
+    "last": 249,
+    "sections": 8
+   },
+   {
+    "key": "96",
+    "file": "96-camping-and-recreational-vehicles.md",
+    "label": "Chapter 96. Camping and recreational vehicles",
+    "name": "Camping and recreational vehicles",
+    "about": "Recreational vehicle and tent use, utility rules, penalties",
+    "first": 251,
+    "last": 256,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-business-licenses.md",
+    "label": "Chapter 110. Business licenses",
+    "name": "Business licenses",
+    "about": "Trade and business license applications, duration, revocation, appeals",
+    "first": 259,
+    "last": 267,
+    "sections": 9
+   },
+   {
+    "key": "111",
+    "file": "111-door-to-door-solicitation.md",
+    "label": "Chapter 111. Door-to-door solicitation",
+    "name": "Door-to-door solicitation",
+    "about": "Solicitor hours, nuisance declaration, solicitation fees, penalties",
+    "first": 269,
+    "last": 275,
+    "sections": 7
+   },
+   {
+    "key": "112",
+    "file": "112-liquor-sales-permits.md",
+    "label": "Chapter 112. Liquor sales permits",
+    "name": "Liquor sales permits",
+    "about": "Liquor retailer permits and consent to state issuance",
+    "first": 277,
+    "last": 277,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130-discharging-weapons.md",
+    "label": "Chapter 130. Discharging weapons",
+    "name": "Discharging weapons",
+    "about": "Firearm discharge ban, required signs, exemptions, penalties",
+    "first": 281,
+    "last": 285,
+    "sections": 5
+   },
+   {
+    "key": "131",
+    "file": "131-juvenile-curfew.md",
+    "label": "Chapter 131. Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Curfew hours for minors, definitions, enforcement, penalties",
+    "first": 287,
+    "last": 291,
+    "sections": 5
+   },
+   {
+    "key": "150",
+    "file": "150-hazard-mitigation-plan.md",
+    "label": "Chapter 150. Hazard mitigation plan",
+    "name": "Hazard mitigation plan",
+    "about": "Adopting the Fountain County multi-hazard mitigation plan",
+    "first": 294,
+    "last": 294,
+    "sections": 1
+   },
+   {
+    "key": "151",
+    "file": "151-state-building-code.md",
+    "label": "Chapter 151. State building code",
+    "name": "State building code",
+    "about": "State building code and enforcement statutes adopted by reference",
+    "first": 296,
+    "last": 297,
+    "sections": 2
+   },
+   {
+    "key": "152",
+    "file": "152-manufactured-homes.md",
+    "label": "Chapter 152. Manufactured homes",
+    "name": "Manufactured homes",
+    "about": "Manufactured home age limits, existing homes, enforcement",
+    "first": 299,
+    "last": 304,
+    "sections": 6
+   },
+   {
+    "key": "153",
+    "file": "153-unsafe-buildings.md",
+    "label": "Chapter 153. Unsafe buildings",
+    "name": "Unsafe buildings",
+    "about": "Town unsafe building law, state law incorporated by reference",
+    "first": 306,
+    "last": 306,
+    "sections": 1
+   },
+   {
+    "key": "154",
+    "file": "154-flood-damage-prevention.md",
+    "label": "Chapter 154. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard reduction, variances, penalties",
+    "first": 308,
+    "last": 314,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "Who picks up trash, and where can I put it?",
+    "a": "The town contracts for trash pickup at every residence inside town limits. Dumping junk, scrap or debris on any street, alley or sidewalk is unlawful.",
+    "sections": [
+     134,
+     231
+    ],
+    "cites": [
+     {
+      "n": 134,
+      "name": "§ 51.01",
+      "file": "51-trash-collection.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 93.04",
+      "file": "93-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Does my dog have to be leashed?",
+    "a": "Animals may not run at large in town. Off their owner's property, they need a leash, cord or chain, or voice control. Pets in Betty Bailey Park must be leashed.",
+    "sections": [
+     200,
+     199,
+     225
+    ],
+    "cites": [
+     {
+      "n": 200,
+      "name": "§ 90.02",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 199,
+      "name": "§ 90.01",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 225,
+      "name": "§ 92.02",
+      "file": "92-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no breed. A vicious animal has, without provocation, scratched or bitten a person causing injury, or attacks other animals. Keeping one in town is unlawful.",
+    "sections": [
+     199,
+     202
+    ],
+    "cites": [
+     {
+      "n": 199,
+      "name": "§ 90.01",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 202,
+      "name": "§ 90.04",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What are the rules on loud noise?",
+    "a": "Off-road vehicles and golf carts need a working muffler. They may not run within 100 feet of a dwelling from 9 p.m. to 6 a.m., unless on your own land or as an invited guest.",
+    "sections": [
+     187
+    ],
+    "cites": [
+     {
+      "n": 187,
+      "name": "§ 73.07",
+      "file": "73-off-road-vehicles-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Only clean wood, paper and dry leaves, no other trash. Burn between the later of 8 a.m. or sunrise and the earlier of sunset or 6 p.m.",
+    "sections": [
+     238,
+     237
+    ],
+    "cites": [
+     {
+      "n": 238,
+      "name": "§ 94.02",
+      "file": "94-open-burning.md"
+     },
+     {
+      "n": 237,
+      "name": "§ 94.01",
+      "file": "94-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Drivers 16 or older with a valid license may use golf carts and off-road vehicles on town roads and alleys, if registered with police and not on posted roads.",
+    "sections": [
+     184,
+     186,
+     189
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 73.04",
+      "file": "73-off-road-vehicles-and-golf-carts.md"
+     },
+     {
+      "n": 186,
+      "name": "§ 73.06",
+      "file": "73-off-road-vehicles-and-golf-carts.md"
+     },
+     {
+      "n": 189,
+      "name": "§ 73.09",
+      "file": "73-off-road-vehicles-and-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car with no current plate, unfit for use, or on blocks over 30 days is junk. Junk vehicles may not be kept in public view or on public rights-of-way.",
+    "sections": [
+     230,
+     231
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 93.03",
+      "file": "93-nuisances-and-weeds.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 93.04",
+      "file": "93-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-18s may not be in public places during curfew hours unless with a parent, going to or from work, or on a parent's signed errand.",
+    "sections": [
+     289,
+     287
+    ],
+    "cites": [
+     {
+      "n": 289,
+      "name": "§ 131.03",
+      "file": "131-juvenile-curfew.md"
+     },
+     {
+      "n": 287,
+      "name": "§ 131.01",
+      "file": "131-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. Peddlers, solicitors and transient merchants need a town license and must pay its fee. Soliciting is allowed Monday to Friday, 9 a.m. to 6 p.m.",
+    "sections": [
+     270,
+     273,
+     261
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 111.02",
+      "file": "111-door-to-door-solicitation.md"
+     },
+     {
+      "n": 273,
+      "name": "§ 111.05",
+      "file": "111-door-to-door-solicitation.md"
+     },
+     {
+      "n": 261,
+      "name": "§ 110.03",
+      "file": "110-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds over 12 inches are noxious. If an owner doesn't cut them within the ordinance deadline, the town may cut them and bill the owner through property taxes.",
+    "sections": [
+     230,
+     234
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 93.03",
+      "file": "93-nuisances-and-weeds.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 93.07",
+      "file": "93-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "An RV may not park on a town street or alley over three days, or be used as a home over seven days.",
+    "sections": [
+     253,
+     252
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 96.03",
+      "file": "96-camping-and-recreational-vehicles.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 96.02",
+      "file": "96-camping-and-recreational-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "A recreational vehicle, including pop-up campers, may not be used as a dwelling for over seven days, and no landowner may allow it.",
+    "sections": [
+     253,
+     252
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 96.03",
+      "file": "96-camping-and-recreational-vehicles.md"
+     },
+     {
+      "n": 252,
+      "name": "§ 96.02",
+      "file": "96-camping-and-recreational-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Unpolluted pool water goes to a storm sewer where one exists. Otherwise it may go to an approved natural outlet, or a sanitary sewer with the town's written approval.",
+    "sections": [
+     153
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 53.22",
+      "file": "53-sewer-connections-and-discharges.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building found unsafe after inspection is a public nuisance, to be abated by repair, rehabilitation, demolition or removal. The Building Commissioner acts under state law.",
+    "sections": [
+     306
+    ],
+    "cites": [
+     {
+      "n": 306,
+      "name": "§ 153.01",
+      "file": "153-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be discharged inside Betty Bailey Park. This rule covers only the park; these sections give no dates or hours for fireworks elsewhere.",
+    "sections": [
+     225
+    ],
+    "cites": [
+     {
+      "n": 225,
+      "name": "§ 92.02",
+      "file": "92-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A written permit from the Clerk-Treasurer is required before connecting to or altering a public sewer. General building permits are not set out in these sections.",
+    "sections": [
+     149
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 53.18",
+      "file": "53-sewer-connections-and-discharges.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: up to $2,500 for a first offense, up to $7,500 for later ones, not traffic or parking. Each day is a separate violation.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "State Building Code (675 I.A.C. 13-2.6-1 et seq.), which sets construction standards: adopted by § 151.01.",
+   "State open-burning law (I.C. 13-17-9) and State Air Pollution Control Board rules: adopted by § 94.01."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 2,
+   "trash-and-burning": 6,
+   "parking-and-vehicles": 15,
+   "traffic": 26,
+   "streets-and-sidewalks": 10,
+   "building-and-permits": 8,
+   "zoning": 8,
+   "housing-and-rentals": 20,
+   "nuisances": 17,
+   "business-licenses": 17,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 2,
+   "signs": 3,
+   "utilities": 23,
+   "taxes-and-fees": 15,
+   "parks-and-public-property": 5,
+   "public-offenses": 18,
+   "health": 5,
+   "emergencies": 8,
+   "enforcement": 34,
+   "government": 114
+  }
+ }
+}

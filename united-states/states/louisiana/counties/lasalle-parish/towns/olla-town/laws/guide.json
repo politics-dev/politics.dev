@@ -1,0 +1,620 @@
+{
+ "us-la-olla-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 724,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting new town code, repeal of older ordinances, penalties, amendment manner",
+    "first": 21,
+    "last": 21,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, construction, amendments, severability, general penalty, officer liability",
+    "first": 31,
+    "last": 44,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-town-government.md",
+    "label": "Chapter 2. Town government",
+    "name": "Town government",
+    "about": "Council qualifications and pay, appointments, conflicts, personnel policies, fences, signs, historic district",
+    "first": 59,
+    "last": 151,
+    "sections": 88
+   },
+   {
+    "key": "3",
+    "file": "03-alcoholic-beverage-permits.md",
+    "label": "Chapter 3. Alcoholic beverage permits",
+    "name": "Alcoholic beverage permits",
+    "about": "Alcohol permits, closing hours, open containers in vehicles, gallonage tax, suspensions",
+    "first": 154,
+    "last": 176,
+    "sections": 23
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-dogs.md",
+    "label": "Chapter 4. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Animal keeping permits, livestock limits, dog tags, running at large, impoundment, dangerous dogs",
+    "first": 182,
+    "last": 217,
+    "sections": 33
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-business-permits-1.md",
+    "label": "Chapter 5. Building and business permits (part 1 of 2)",
+    "name": "Building and business permits",
+    "about": "Building permits, international building and plumbing codes, inspections, occupancy certificates, violations",
+    "part": 1,
+    "parts": 2,
+    "first": 224,
+    "last": 261,
+    "sections": 36
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-business-permits-2.md",
+    "label": "Chapter 5. Building and business permits (part 2 of 2)",
+    "name": "Building and business permits",
+    "about": "Sexually oriented business licenses, locations, hours, inspections, penalties, municipal property use permits",
+    "part": 2,
+    "parts": 2,
+    "first": 265,
+    "last": 288,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06.md",
+    "label": "Chapter 6",
+    "name": "",
+    "about": "Established, member terms, officer elections, adopted rules, powers",
+    "first": 291,
+    "last": 298,
+    "sections": 7
+   },
+   {
+    "key": "8",
+    "file": "08-criminal-code.md",
+    "label": "Chapter 8. Criminal code",
+    "name": "Criminal code",
+    "about": "Crime definitions, battery, criminal damage, trespass, robbery, worthless checks, gambling",
+    "first": 314,
+    "last": 405,
+    "sections": 87
+   },
+   {
+    "key": "9",
+    "file": "09-fire-department.md",
+    "label": "Chapter 9. Fire department",
+    "name": "Fire department",
+    "about": "Fire service charges, fire hoses, hydrant parking, membership, burn bans, prosecution",
+    "first": 412,
+    "last": 443,
+    "sections": 30
+   },
+   {
+    "key": "10",
+    "file": "10-flood-damage-prevention.md",
+    "label": "Chapter 10. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard areas, variances, floodplain administrator, shallow flooding zones",
+    "first": 447,
+    "last": 469,
+    "sections": 22
+   },
+   {
+    "key": "11",
+    "file": "11-garbage-and-trash.md",
+    "label": "Chapter 11. Garbage and trash",
+    "name": "Garbage and trash",
+    "about": "Unsightly accumulations, garbage containers, monthly pickup fees",
+    "first": 473,
+    "last": 477,
+    "sections": 5
+   },
+   {
+    "key": "12",
+    "file": "12-nuisances-and-sanitation.md",
+    "label": "Chapter 12. Nuisances and sanitation",
+    "name": "Nuisances and sanitation",
+    "about": "Nuisances, abandoned vehicles, junk, noxious weeds, litter, dangerous buildings, livestock, peddlers",
+    "first": 482,
+    "last": 505,
+    "sections": 22
+   },
+   {
+    "key": "13",
+    "file": "13-sanitation-and-fair-housing.md",
+    "label": "Chapter 13. Sanitation and fair housing",
+    "name": "Sanitation and fair housing",
+    "about": "Backflow prevention, water connections, fair housing discrimination, interference, customer duties",
+    "first": 509,
+    "last": 543,
+    "sections": 33
+   },
+   {
+    "key": "14",
+    "file": "14-door-to-door-solicitation.md",
+    "label": "Chapter 14. Door-to-door solicitation",
+    "name": "Door-to-door solicitation",
+    "about": "Uninvited solicitors, peddlers, transient vendors, exceptions",
+    "first": 545,
+    "last": 545,
+    "sections": 1
+   },
+   {
+    "key": "15",
+    "file": "15-planning-and-subdivisions.md",
+    "label": "Chapter 15. Planning and subdivisions",
+    "name": "Planning and subdivisions",
+    "about": "Comprehensive plan, planning commission, subdivision plats, drainage, parking, street signs, surety bonds",
+    "first": 554,
+    "last": 633,
+    "sections": 76
+   },
+   {
+    "key": "16",
+    "file": "16-horses-and-sidewalks.md",
+    "label": "Chapter 16. Horses and sidewalks",
+    "name": "Horses and sidewalks",
+    "about": "Riding horses and driving vehicles on sidewalks",
+    "first": 635,
+    "last": 636,
+    "sections": 2
+   },
+   {
+    "key": "17",
+    "file": "17-business-license-tax.md",
+    "label": "Chapter 17. Business license tax",
+    "name": "Business license tax",
+    "about": "Business license levy, amounts, due dates, penalties, insurance company taxes, exemptions",
+    "first": 643,
+    "last": 684,
+    "sections": 40
+   },
+   {
+    "key": "18",
+    "file": "18-traffic-and-parking-rules.md",
+    "label": "Chapter 18. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Parking limits, stop intersections, engine brakes, truck limits, traffic fines by mail",
+    "first": 688,
+    "last": 704,
+    "sections": 11
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-1.md",
+    "label": "Chapter 19. Utilities and franchises (part 1 of 2)",
+    "name": "Utilities and franchises",
+    "about": "Sewer district, water meter deposits, privies, building sewer permits, sewer discharge limits",
+    "part": 1,
+    "parts": 2,
+    "first": 721,
+    "last": 803,
+    "sections": 80
+   },
+   {
+    "key": "19",
+    "file": "19-utilities-and-franchises-2.md",
+    "label": "Chapter 19. Utilities and franchises (part 2 of 2)",
+    "name": "Utilities and franchises",
+    "about": "Gas and cable television franchises, utility pole use, E-911 district, franchise fees",
+    "part": 2,
+    "parts": 2,
+    "first": 804,
+    "last": 899,
+    "sections": 89
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens are listed as livestock, and keeping livestock inside town limits is unlawful, yet chickens are named livestock with separate housing rules, including 150 feet from other uses.",
+    "sections": [
+     186,
+     503,
+     44
+    ],
+    "cites": [
+     {
+      "n": 186,
+      "name": "§ 4-17",
+      "file": "04-animals-and-dogs.md"
+     },
+     {
+      "n": 503,
+      "name": "§ 12-42",
+      "file": "12-nuisances-and-sanitation.md"
+     },
+     {
+      "n": 44,
+      "name": "§ 1-13",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need a $5 town tag and proof of current rabies vaccination. Dogs may not run at large, meaning outside the owner's direct control.",
+    "sections": [
+     195,
+     193,
+     201
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 4-39",
+      "file": "04-animals-and-dogs.md"
+     },
+     {
+      "n": 193,
+      "name": "§ 4-37",
+      "file": "04-animals-and-dogs.md"
+     },
+     {
+      "n": 201,
+      "name": "§ 4-45",
+      "file": "04-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is banned here. Dogs registered as pit bulls are presumed dangerous. Otherwise a dog is dangerous if its aggression, training or behavior poses serious risk of harm.",
+    "sections": [
+     208,
+     201,
+     202
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 4-52",
+      "file": "04-animals-and-dogs.md"
+     },
+     {
+      "n": 201,
+      "name": "§ 4-45",
+      "file": "04-animals-and-dogs.md"
+     },
+     {
+      "n": 202,
+      "name": "§ 4-46",
+      "file": "04-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "These sections set no height. Noxious weeds or grass may not accumulate on a lot or abutting sidewalk. After at least 10 days' notice to the owner, the town may cut and bill the cost.",
+    "sections": [
+     497
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 12-36",
+      "file": "12-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary loud noise that annoys or disturbs others is unlawful in town. Playing music or yelling is listed as disturbing, especially 11:00 p.m. to 7:00 a.m.",
+    "sections": [
+     393,
+     484
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 8-177",
+      "file": "08-criminal-code.md"
+     },
+     {
+      "n": 484,
+      "name": "§ 12-3",
+      "file": "12-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, paper, grass or debris is unlawful in town unless the fire is in a proper furnace or incinerator.",
+    "sections": [
+     386
+    ],
+    "cites": [
+     {
+      "n": 386,
+      "name": "§ 8-162",
+      "file": "08-criminal-code.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage must be kept in covered, rodent-proof containers of 30 gallons or less, placed where collectors can reach them. Businesses may use larger containers the health officer sets.",
+    "sections": [
+     475
+    ],
+    "cites": [
+     {
+      "n": 475,
+      "name": "§ 11-3",
+      "file": "11-garbage-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing a wrecked or junk vehicle on a vacant lot, unused lot area, street or sidewalk is unlawful. The town may remove it after 10 days' notice to the owner.",
+    "sections": [
+     496,
+     483
+    ],
+    "cites": [
+     {
+      "n": 496,
+      "name": "§ 12-35",
+      "file": "12-nuisances-and-sanitation.md"
+     },
+     {
+      "n": 483,
+      "name": "§ 12-2",
+      "file": "12-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Battery or electric carts may run on town streets and paths with a town permit and liability insurance, with proof carried on the cart. Utility vehicles like Gators and Mules aren't carts.",
+    "sections": [
+     703,
+     702
+    ],
+    "cites": [
+     {
+      "n": 703,
+      "name": "§ 18-42",
+      "file": "18-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 702,
+      "name": "§ 18-41",
+      "file": "18-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for constructing, remodeling, altering or moving a building or structure in town: get the mayor's permit first, with a board-set fee. Some work is exempt under state Act 12.",
+    "sections": [
+     224,
+     245
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 5-1",
+      "file": "05-building-and-business-permits-1.md"
+     },
+     {
+      "n": 245,
+      "name": "§ 5-55",
+      "file": "05-building-and-business-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage is a structure, so it needs the mayor's building permit, with a board-set fee.",
+    "sections": [
+     224
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 5-1",
+      "file": "05-building-and-business-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Permanent yard or garage sales are banned. A sale is permanent if it runs over 72 hours, has set hours on more than three days, or set days for over two weeks.",
+    "sections": [
+     492
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "(b) Permanent yard sales",
+      "file": "12-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Uninvited door-to-door selling is a nuisance, except sales of milk, dairy, produce, poultry or eggs. Peddlers must meet the town's peddler rules; farmers still need the occupational license.",
+    "sections": [
+     545,
+     493
+    ],
+    "cites": [
+     {
+      "n": 545,
+      "name": "§ 14-1",
+      "file": "14-door-to-door-solicitation.md"
+     },
+     {
+      "n": 493,
+      "name": "(c) Farmers and peddlers",
+      "file": "12-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco smoking is banned inside town buildings and at town recreation facilities, farmers' markets and courtyards. Vaping isn't named. Recreation fines: $25, then $50.",
+    "sections": [
+     61
+    ],
+    "cites": [
+     {
+      "n": 61,
+      "name": "§ 2-3",
+      "file": "02-town-government.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Tents, campers, trailers and motor homes may not be a permanent home in town. RVs may not be a residence, even temporarily.",
+    "sections": [
+     261
+    ],
+    "cites": [
+     {
+      "n": 261,
+      "name": "§ 5-83",
+      "file": "05-building-and-business-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not loiter in public 11:00 p.m. to 6:00 a.m. unless a parent or guardian is with them. Parents of minors under 17 may not knowingly allow it.",
+    "sections": [
+     395,
+     396
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 8-187",
+      "file": "08-criminal-code.md"
+     },
+     {
+      "n": 396,
+      "name": "§ 8-188",
+      "file": "08-criminal-code.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings, including vacant ones not secured against entry, get a written notice to repair or demolish. The board may condemn after a hearing, and the town may demolish.",
+    "sections": [
+     255,
+     502
+    ],
+    "cites": [
+     {
+      "n": 255,
+      "name": "§ 5-65",
+      "file": "05-building-and-business-permits-1.md"
+     },
+     {
+      "n": 502,
+      "name": "§ 12-41",
+      "file": "12-nuisances-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code can bring a fine up to $500, up to 60 days in jail, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     42
+    ],
+    "cites": [
+     {
+      "n": 42,
+      "name": "§ 1-11",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "snow",
+   "pools",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The Sanitary Code of the State of Louisiana, adopted by reference (§ 12-21).",
+   "The FEMA flood insurance study for LaSalle Parish, adopted by reference (§ 10-22)."
+  ],
+  "topics": {
+   "pets-and-animals": 36,
+   "yards-and-weeds": 2,
+   "fences": 1,
+   "noise": 2,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 9,
+   "traffic": 22,
+   "streets-and-sidewalks": 45,
+   "building-and-permits": 58,
+   "zoning": 110,
+   "housing-and-rentals": 35,
+   "nuisances": 26,
+   "home-business": 1,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 30,
+   "fire-and-fireworks": 32,
+   "signs": 13,
+   "utilities": 202,
+   "taxes-and-fees": 82,
+   "parks-and-public-property": 9,
+   "public-offenses": 96,
+   "health": 40,
+   "emergencies": 28,
+   "enforcement": 76,
+   "government": 155
+  }
+ }
+}

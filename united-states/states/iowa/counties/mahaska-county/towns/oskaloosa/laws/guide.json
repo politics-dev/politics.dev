@@ -1,0 +1,692 @@
+{
+ "us-ia-oskaloosa/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1065,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "How to use the code, title, statutory references, preamble, definitions",
+    "first": 112,
+    "last": 133,
+    "sections": 7
+   },
+   {
+    "key": "3",
+    "file": "03-mayor.md",
+    "label": "Title 3. Mayor",
+    "name": "Mayor",
+    "about": "Mayor eligibility, election and terms, mayoral powers and duties",
+    "first": 134,
+    "last": 136,
+    "sections": 3
+   },
+   {
+    "key": "5",
+    "file": "05-city-charter.md",
+    "label": "Title 5. City charter",
+    "name": "City charter",
+    "about": "Charter establishment, appointments and removal, initiative and referendum, amendments",
+    "first": 137,
+    "last": 153,
+    "sections": 17
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Corporate limits, wards and precincts, general penalties, civil citations, service",
+    "first": 156,
+    "last": 182,
+    "sections": 19
+   },
+   {
+    "key": "2",
+    "file": "02-council-and-city-officers-1.md",
+    "label": "Title 2. Council and city officers (part 1 of 2)",
+    "name": "Council and city officers",
+    "about": "Council powers, contracts, open and electronic meetings, treasurer, comprehensive plan, zoning",
+    "part": 1,
+    "parts": 2,
+    "first": 185,
+    "last": 288,
+    "sections": 92
+   },
+   {
+    "key": "2",
+    "file": "02-council-and-city-officers-2.md",
+    "label": "Title 2. Council and city officers (part 2 of 2)",
+    "name": "Council and city officers",
+    "about": "Public library, library board, nonresident use, spending, annual reports, trust funds",
+    "part": 2,
+    "parts": 2,
+    "first": 291,
+    "last": 335,
+    "sections": 36
+   },
+   {
+    "key": "b3",
+    "file": "b03-city-finances.md",
+    "label": "Title 3 (second numbering). City finances",
+    "name": "City finances",
+    "about": "Fund control, financial reports, property tax exemptions, hotel and motel tax",
+    "first": 336,
+    "last": 350,
+    "sections": 12
+   },
+   {
+    "key": "b5",
+    "file": "b05-alcohol-and-contractor-licenses.md",
+    "label": "Title 5 (second numbering). Alcohol and contractor licenses",
+    "name": "Alcohol and contractor licenses",
+    "about": "Liquor store location, open containers, beer purchases, electrical and contractor licenses",
+    "first": 353,
+    "last": 420,
+    "sections": 65
+   },
+   {
+    "key": "b6",
+    "file": "b06-animal-control.md",
+    "label": "Title 6 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Cruelty, fights, running at large, dangerous animals, immunization, impoundment, annual license",
+    "first": 425,
+    "last": 441,
+    "sections": 17
+   },
+   {
+    "key": "b8",
+    "file": "b08-nuisances-and-hazardous-waste.md",
+    "label": "Title 8 (second numbering). Nuisances and hazardous waste",
+    "name": "Nuisances and hazardous waste",
+    "about": "Fireworks, nuisances, hazardous waste, cutting weeds, abutting owner duties, cleanup charges",
+    "first": 445,
+    "last": 496,
+    "sections": 41
+   },
+   {
+    "key": "b9",
+    "file": "b09-public-offenses.md",
+    "label": "Title 9 (second numbering). Public offenses",
+    "name": "Public offenses",
+    "about": "False reports, obstruction, disorderly conduct, noise, nuisance parties, drug paraphernalia, minors, missiles",
+    "first": 499,
+    "last": 529,
+    "sections": 21
+   },
+   {
+    "key": "b10",
+    "file": "b10-traffic-and-parking-1.md",
+    "label": "Title 10 (second numbering). Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Turns, stop and yield rules, load limits, one-way traffic, school zones, parking areas",
+    "part": 1,
+    "parts": 2,
+    "first": 532,
+    "last": 648,
+    "sections": 88
+   },
+   {
+    "key": "b10",
+    "file": "b10-traffic-and-parking-2.md",
+    "label": "Title 10 (second numbering). Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Overtime parking, residential permits, abandoned vehicles, bicycle paths, obstructing streets, arrests",
+    "part": 2,
+    "parts": 2,
+    "first": 652,
+    "last": 740,
+    "sections": 77
+   },
+   {
+    "key": "b12",
+    "file": "b12-sidewalks-and-streets.md",
+    "label": "Title 12 (second numbering). Sidewalks and streets",
+    "name": "Sidewalks and streets",
+    "about": "Street naming, obstructions, sidewalk repair, driveway culverts, sidewalk cafes, urban trees",
+    "first": 745,
+    "last": 871,
+    "sections": 108
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer-connections-1.md",
+    "label": "Title 13 (second numbering). Water and sewer connections (part 1 of 3)",
+    "name": "Water and sewer connections",
+    "about": "Water and sewer connections, meters, prohibited discharges, interceptors, abandonment, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 875,
+    "last": 973,
+    "sections": 96
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer-connections-2.md",
+    "label": "Title 13 (second numbering). Water and sewer connections (part 2 of 3)",
+    "name": "Water and sewer connections",
+    "about": "Franchise grant, relocation expenses, indemnification, facility protection, franchise fee, exemptions",
+    "part": 2,
+    "parts": 3,
+    "first": 975,
+    "last": 995,
+    "sections": 17
+   },
+   {
+    "key": "b13",
+    "file": "b13-water-and-sewer-connections-3.md",
+    "label": "Title 13 (second numbering). Water and sewer connections (part 3 of 3)",
+    "name": "Water and sewer connections",
+    "about": "Underground and overground installation, franchise fee, performance testing, service continuity, rate regulation",
+    "part": 3,
+    "parts": 3,
+    "first": 996,
+    "last": 1003,
+    "sections": 8
+   },
+   {
+    "key": "b15",
+    "file": "b15-building-permits-and-inspections-1.md",
+    "label": "Title 15 (second numbering). Building permits and inspections (part 1 of 2)",
+    "name": "Building permits and inspections",
+    "about": "Building official, permits, inspections, certificate of occupancy, plumbing, leakage reports, roof structures",
+    "part": 1,
+    "parts": 2,
+    "first": 1008,
+    "last": 1133,
+    "sections": 119
+   },
+   {
+    "key": "b15",
+    "file": "b15-building-permits-and-inspections-2.md",
+    "label": "Title 15 (second numbering). Building permits and inspections (part 2 of 2)",
+    "name": "Building permits and inspections",
+    "about": "Unsafe buildings, demolition, historic districts, revitalization areas, certificates of appropriateness, rental compliance",
+    "part": 2,
+    "parts": 2,
+    "first": 1135,
+    "last": 1198,
+    "sections": 57
+   },
+   {
+    "key": "b16",
+    "file": "b16-subdivisions.md",
+    "label": "Title 16 (second numbering). Subdivisions",
+    "name": "Subdivisions",
+    "about": "Plats, final plat approval, street design, blocks, lots, sewers, sidewalks, variances, fees",
+    "first": 1202,
+    "last": 1236,
+    "sections": 34
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-code-1.md",
+    "label": "Title 17 (second numbering). Zoning code (part 1 of 4)",
+    "name": "Zoning code",
+    "about": "Zoning jurisdiction, conflicts, use types, district boundaries, land use matrix, glossary",
+    "part": 1,
+    "parts": 4,
+    "first": 1239,
+    "last": 1292,
+    "sections": 39
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-code-2.md",
+    "label": "Title 17 (second numbering). Zoning code (part 2 of 4)",
+    "name": "Zoning code",
+    "about": "Accessory and temporary uses, site development rules by district, planned unit development, overlays",
+    "part": 2,
+    "parts": 4,
+    "first": 1293,
+    "last": 1320,
+    "sections": 27
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-code-3.md",
+    "label": "Title 17 (second numbering). Zoning code (part 3 of 4)",
+    "name": "Zoning code",
+    "about": "Supplemental use standards, fences and walls, parking schedules, loading, vehicle use areas",
+    "part": 3,
+    "parts": 4,
+    "first": 1322,
+    "last": 1347,
+    "sections": 25
+   },
+   {
+    "key": "b17",
+    "file": "b17-zoning-code-4.md",
+    "label": "Title 17 (second numbering). Zoning code (part 4 of 4)",
+    "name": "Zoning code",
+    "about": "Tree preservation, parking lot landscaping, signs, nonconforming uses, permits, fees",
+    "part": 4,
+    "parts": 4,
+    "first": 1349,
+    "last": 1392,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permit needed to build, enlarge, alter, move or demolish any structure, including portable buildings and carports. Exempt: nonstructural work up to five hundred dollars, reroofing, siding and ordinary maintenance.",
+    "sections": [
+     1022,
+     1387
+    ],
+    "cites": [
+     {
+      "n": 1022,
+      "name": "§ 15.04.170",
+      "file": "b15-building-permits-and-inspections-1.md"
+     },
+     {
+      "n": 1387,
+      "name": "§ 17.11.040",
+      "file": "b17-zoning-code-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals may not host parties, and the owner must live in the city's zoning jurisdiction. All rentals must register with the rental housing program within 30 days.",
+    "sections": [
+     1330,
+     1192
+    ],
+    "cites": [
+     {
+      "n": 1330,
+      "name": "§ 17.06.090",
+      "file": "b17-zoning-code-3.md"
+     },
+     {
+      "n": 1192,
+      "name": "§ 15.60.040",
+      "file": "b15-building-permits-and-inspections-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, fences may be up to 4 feet in front yards and 6 feet in side and rear yards. A building permit is required.",
+    "sections": [
+     1335
+    ],
+    "cites": [
+     {
+      "n": 1335,
+      "name": "§ 17.06.140",
+      "file": "b17-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must cut weeds and tall grass yearly. After a three-day posted notice, grass must be 8 inches or less, or the city may cut it.",
+    "sections": [
+     478
+    ],
+    "cites": [
+     {
+      "n": 478,
+      "name": "§ 8.20.040",
+      "file": "b08-nuisances-and-hazardous-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners must clear sidewalks along their property of snow and ice. If not done within 24 hours after snow stops, the city may clear them and assess the cost as taxes.",
+    "sections": [
+     778
+    ],
+    "cites": [
+     {
+      "n": 778,
+      "name": "§ 12.12.140",
+      "file": "b12-sidewalks-and-streets.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash containers and contents may weigh no more than 75 pounds each. Toxic or hazardous waste may not go in trash. Only city-licensed collectors may pick up trash.",
+    "sections": [
+     464,
+     465
+    ],
+    "cites": [
+     {
+      "n": 464,
+      "name": "§ 8.12.080",
+      "file": "b08-nuisances-and-hazardous-waste.md"
+     },
+     {
+      "n": 465,
+      "name": "Article ii. collection and transportation",
+      "file": "b08-nuisances-and-hazardous-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk or junk vehicles may not be kept on private property in city limits. A vehicle missing an engine or two wheels may go to a demolisher.",
+    "sections": [
+     673,
+     677,
+     678
+    ],
+    "cites": [
+     {
+      "n": 673,
+      "name": "§ 10.60.090",
+      "file": "b10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 677,
+      "name": "§ 10.60.130",
+      "file": "b10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 678,
+      "name": "§ 10.60.140",
+      "file": "b10-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large in city limits. Off the owner's property, a dog must be leashed to six feet or less and controlled by a competent person.",
+    "sections": [
+     429,
+     425
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 6.04.050",
+      "file": "b06-animal-control.md"
+     },
+     {
+      "n": 425,
+      "name": "§ 6.04.010",
+      "file": "b06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a dangerous domestic animal is unlawful. This includes one that seriously injured a person without provocation, or was kept for animal fighting.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 6.04.090",
+      "file": "b06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public places from midnight to 6 a.m.. Exceptions include being with an adult, or travel to work or school.",
+    "sections": [
+     525
+    ],
+    "cites": [
+     {
+      "n": 525,
+      "name": "Offenses by or against minors",
+      "file": "b09-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, raucous noise near a residence or hospital that causes unreasonable distress is disorderly conduct. Horns are barred in posted quiet zones except in emergencies.",
+    "sections": [
+     505,
+     550
+    ],
+    "cites": [
+     {
+      "n": 505,
+      "name": "§ 9.12.010",
+      "file": "b09-public-offenses.md"
+     },
+     {
+      "n": 550,
+      "name": "§ 10.08.100",
+      "file": "b10-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning, including yard waste, is banned except listed cases like diseased trees, which need a fire department permit. Burning a structure needs a city council permit.",
+    "sections": [
+     462,
+     1085
+    ],
+    "cites": [
+     {
+      "n": 462,
+      "name": "Article i. general provisions",
+      "file": "b08-nuisances-and-hazardous-waste.md"
+     },
+     {
+      "n": 1085,
+      "name": "§ 15.16.130",
+      "file": "b15-building-permits-and-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "In R districts: one bird per two thousand sq ft, kept in the rear yard, with coops 25 feet from property lines. Hens only. AG districts have no limit.",
+    "sections": [
+     1333
+    ],
+    "cites": [
+     {
+      "n": 1333,
+      "name": "§ 17.06.120",
+      "file": "b17-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "An accessory building such as a shed may not damage neighbors by blocking views, sunlight or ventilation. Accessory structures must be kept in condition similar to living units.",
+    "sections": [
+     1333,
+     1059
+    ],
+    "cites": [
+     {
+      "n": 1333,
+      "name": "§ 17.06.120",
+      "file": "b17-zoning-code-3.md"
+     },
+     {
+      "n": 1059,
+      "name": "§ 15.08.010",
+      "file": "b15-building-permits-and-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales are allowed by right in the RR, R-1, R-2, R-3 and RM districts (Table 17.04.E). The table marks them not permitted in AG or commercial and industrial districts.",
+    "sections": [
+     1298
+    ],
+    "cites": [
+     {
+      "n": 1298,
+      "name": "D",
+      "file": "b17-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trailers, boats and RVs may not park on any surface other than hard surfaces such as concrete, asphalt or brick. Driveway parking may not reach the public right-of-way.",
+    "sections": [
+     1347,
+     615
+    ],
+    "cites": [
+     {
+      "n": 1347,
+      "name": "§ 17.07.110",
+      "file": "b17-zoning-code-3.md"
+     },
+     {
+      "n": 615,
+      "name": "§ 10.48.060",
+      "file": "b10-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use city streets from sunrise to sunset, by licensed drivers, with a slow-moving vehicle sign and bicycle safety flag.",
+    "sections": [
+     600
+    ],
+    "cites": [
+     {
+      "n": 600,
+      "name": "§ 10.42.020",
+      "file": "b10-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings are public nuisances that must be repaired, rehabilitated, demolished or removed. Vacant buildings subject to registration must meet security and maintenance standards.",
+    "sections": [
+     1143,
+     1155
+    ],
+    "cites": [
+     {
+      "n": 1143,
+      "name": "§ 15.30.020",
+      "file": "b15-building-permits-and-inspections-2.md"
+     },
+     {
+      "n": 1155,
+      "name": "§ 15.34.060",
+      "file": "b15-building-permits-and-inspections-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers must hold a city license, carry it and show it on request. Licenses are valid only 9 a.m. to 5 p.m. on weekdays.",
+    "sections": [
+     409,
+     411
+    ],
+    "cites": [
+     {
+      "n": 409,
+      "name": "§ 5.24.090",
+      "file": "b05-alcohol-and-contractor-licenses.md"
+     },
+     {
+      "n": 411,
+      "name": "§ 5.24.110",
+      "file": "b05-alcohol-and-contractor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a code section sets its own penalty, violations are simple misdemeanors fined under Iowa Code 903.1. Scheduled fines follow Iowa Code 805.8C.",
+    "sections": [
+     171
+    ],
+    "cites": [
+     {
+      "n": 171,
+      "name": "§ 1.20.010",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "pools",
+   "home-business",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Official zoning map, which sets the zoning districts: adopted by reference in § 17.04.050.",
+   "International Fire Code, 2021 edition: adopted in § 15.16.030.",
+   "IRC/IBC building code, as most recently adopted by the city: followed under § 17.11.040.",
+   "Iowa Code scheduled traffic penalties, § 805.8A: adopted in § 10.08.111."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 25,
+   "fences": 1,
+   "noise": 7,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 75,
+   "traffic": 116,
+   "streets-and-sidewalks": 130,
+   "building-and-permits": 159,
+   "zoning": 180,
+   "housing-and-rentals": 45,
+   "nuisances": 38,
+   "home-business": 1,
+   "business-licenses": 83,
+   "alcohol-and-tobacco": 22,
+   "fire-and-fireworks": 38,
+   "signs": 21,
+   "utilities": 158,
+   "taxes-and-fees": 66,
+   "parks-and-public-property": 48,
+   "public-offenses": 30,
+   "health": 26,
+   "emergencies": 17,
+   "enforcement": 93,
+   "government": 163
+  }
+ }
+}

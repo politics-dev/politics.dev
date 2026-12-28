@@ -1,0 +1,725 @@
+{
+ "us-in-hancock-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 663,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance codifying county ordinances, incorporated publications",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-code-rules-and-definitions.md",
+    "label": "Chapter 10. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code interpretation, severability, section histories, public records, penalties",
+    "first": 5,
+    "last": 22,
+    "sections": 18
+   },
+   {
+    "key": "11",
+    "file": "11-voting-precincts.md",
+    "label": "Chapter 11. Voting precincts",
+    "name": "Voting precincts",
+    "about": "County precinct boundaries described by roads and township lines",
+    "first": 24,
+    "last": 24,
+    "sections": 1
+   },
+   {
+    "key": "30",
+    "file": "30-county-board-and-council.md",
+    "label": "Chapter 30. County board and council",
+    "name": "County board and council",
+    "about": "Board of commissioners, commissioner districts, county council, council duties",
+    "first": 26,
+    "last": 30,
+    "sections": 5
+   },
+   {
+    "key": "31",
+    "file": "31-personnel-policies.md",
+    "label": "Chapter 31. Personnel policies",
+    "name": "Personnel policies",
+    "about": "Personnel policies incorporated by reference, employment, salaries",
+    "first": 32,
+    "last": 32,
+    "sections": 1
+   },
+   {
+    "key": "32",
+    "file": "32-county-departments-and-boards.md",
+    "label": "Chapter 32. County departments and boards",
+    "name": "County departments and boards",
+    "about": "Building, health, drainage, sheriff, emergency management, parks, 911, cemetery boards",
+    "first": 34,
+    "last": 57,
+    "sections": 24
+   },
+   {
+    "key": "33",
+    "file": "33-county-funds.md",
+    "label": "Chapter 33. County funds",
+    "name": "County funds",
+    "about": "Bond sinking fund, forfeiture funds, economic development income tax, capital fund, grant funds",
+    "first": 61,
+    "last": 144,
+    "sections": 83
+   },
+   {
+    "key": "34",
+    "file": "34-county-finance-and-purchasing.md",
+    "label": "Chapter 34. County finance and purchasing",
+    "name": "County finance and purchasing",
+    "about": "Purchasing agents, claims payment, credit cards, investments, internal controls, fees",
+    "first": 147,
+    "last": 176,
+    "sections": 30
+   },
+   {
+    "key": "50",
+    "file": "50-septic-systems-and-sewage.md",
+    "label": "Chapter 50. Septic systems and sewage",
+    "name": "Septic systems and sewage",
+    "about": "Septic permits, sewage disposal rules, inspections, soil standards, drain fields, appeals",
+    "first": 183,
+    "last": 206,
+    "sections": 24
+   },
+   {
+    "key": "70",
+    "file": "70-parades-and-county-property.md",
+    "label": "Chapter 70. Parades and county property",
+    "name": "Parades and county property",
+    "about": "Parades and rallies, snow emergencies, rollerblades and skateboards, off-road vehicles",
+    "first": 209,
+    "last": 212,
+    "sections": 4
+   },
+   {
+    "key": "71",
+    "file": "71-speed-and-traffic-regulations.md",
+    "label": "Chapter 71. Speed and traffic regulations",
+    "name": "Speed and traffic regulations",
+    "about": "Speed limits, speed signs, school district traffic rules",
+    "first": 214,
+    "last": 217,
+    "sections": 4
+   },
+   {
+    "key": "72",
+    "file": "72-bridge-and-road-load-limits.md",
+    "label": "Chapter 72. Bridge and road load limits",
+    "name": "Bridge and road load limits",
+    "about": "Roads for use, excluded roads, bridge load limits, parking schedules, public notice",
+    "first": 219,
+    "last": 225,
+    "sections": 6
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animal control fines, restraint, animal care, impoundment",
+    "first": 229,
+    "last": 232,
+    "sections": 4
+   },
+   {
+    "key": "91",
+    "file": "91-food-service-and-pool-rules.md",
+    "label": "Chapter 91. Food service and pool rules",
+    "name": "Food service and pool rules",
+    "about": "Food permits, retail food, smoking ban, inspections, pool water chemistry, closures",
+    "first": 239,
+    "last": 308,
+    "sections": 69
+   },
+   {
+    "key": "92",
+    "file": "92-right-of-way-utilities-and-mailboxes.md",
+    "label": "Chapter 92. Right-of-way utilities and mailboxes",
+    "name": "Right-of-way utilities and mailboxes",
+    "about": "Utility installation in county right-of-way, foundry sand ban, mailbox placement",
+    "first": 310,
+    "last": 312,
+    "sections": 3
+   },
+   {
+    "key": "93",
+    "file": "93-curfew-for-minors.md",
+    "label": "Chapter 93. Curfew for minors",
+    "name": "Curfew for minors",
+    "about": "Curfew hours for minors aged 15 to 17 in public places",
+    "first": 314,
+    "last": 314,
+    "sections": 1
+   },
+   {
+    "key": "94",
+    "file": "94-campaign-signs-at-polls.md",
+    "label": "Chapter 94. Campaign signs at polls",
+    "name": "Campaign signs at polls",
+    "about": "Campaign signs and materials at county polls, removal within an hour of closing",
+    "first": 316,
+    "last": 316,
+    "sections": 1
+   },
+   {
+    "key": "110",
+    "file": "110-licenses-for-county-property.md",
+    "label": "Chapter 110. Licenses for county property",
+    "name": "Licenses for county property",
+    "about": "Licenses, permits and franchises on county property, nonexclusive grants, fees",
+    "first": 319,
+    "last": 320,
+    "sections": 2
+   },
+   {
+    "key": "111",
+    "file": "111-massage-therapist-licenses.md",
+    "label": "Chapter 111. Massage therapist licenses",
+    "name": "Massage therapist licenses",
+    "about": "Massage license board, parlor and therapist licenses, fees, display rules, revocation",
+    "first": 322,
+    "last": 333,
+    "sections": 12
+   },
+   {
+    "key": "112",
+    "file": "112-franchise-agreements.md",
+    "label": "Chapter 112. Franchise agreements",
+    "name": "Franchise agreements",
+    "about": "Franchise grant and term, street occupancy, system construction, rates, complaints, transfers",
+    "first": 335,
+    "last": 354,
+    "sections": 20
+   },
+   {
+    "key": "113",
+    "file": "113-moratorium-and-study-committee.md",
+    "label": "Chapter 113. Moratorium and study committee",
+    "name": "Moratorium and study committee",
+    "about": "Moratorium terms, exceptions, penalties, study committee",
+    "first": 356,
+    "last": 360,
+    "sections": 5
+   },
+   {
+    "key": "114",
+    "file": "114-vendor-registration.md",
+    "label": "Chapter 114. Vendor registration",
+    "name": "Vendor registration",
+    "about": "Registration certificates, revocation, public roadway use, bonds, outdoor food vendors",
+    "first": 362,
+    "last": 370,
+    "sections": 9
+   },
+   {
+    "key": "130",
+    "file": "130-weapons-and-public-property.md",
+    "label": "Chapter 130. Weapons and public property",
+    "name": "Weapons and public property",
+    "about": "Firearm discharge, bridge fishing, courthouse rules, section corners, deadly weapons",
+    "first": 373,
+    "last": 379,
+    "sections": 7
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building permits, occupancy certificates, inspections, stop-work orders, debris control, unsafe buildings",
+    "first": 382,
+    "last": 412,
+    "sections": 30
+   },
+   {
+    "key": "151",
+    "file": "151-comprehensive-plan.md",
+    "label": "Chapter 151. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Adoption of comprehensive plan, area planning department, plan exceptions",
+    "first": 414,
+    "last": 417,
+    "sections": 4
+   },
+   {
+    "key": "152",
+    "file": "152-flood-hazard-areas.md",
+    "label": "Chapter 152. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Floodplain permits, flood damage standards, variances, floodway and fringe rules",
+    "first": 423,
+    "last": 457,
+    "sections": 33
+   },
+   {
+    "key": "153",
+    "file": "153-driveway-and-sidewalk-permits.md",
+    "label": "Chapter 153. Driveway and sidewalk permits",
+    "name": "Driveway and sidewalk permits",
+    "about": "Driveway and sidewalk permits, design criteria, traffic impact analysis, performance bonds",
+    "first": 461,
+    "last": 482,
+    "sections": 21
+   },
+   {
+    "key": "154",
+    "file": "154-storm-water-management-1.md",
+    "label": "Chapter 154. Storm water management (part 1 of 2)",
+    "name": "Storm water management",
+    "about": "Stormwater definitions, prohibited discharges, drainage easements, utility placement, maintenance",
+    "part": 1,
+    "parts": 2,
+    "first": 486,
+    "last": 521,
+    "sections": 36
+   },
+   {
+    "key": "154",
+    "file": "154-storm-water-management-2.md",
+    "label": "Chapter 154. Storm water management (part 2 of 2)",
+    "name": "Storm water management",
+    "about": "Conceptual drainage plans, permit procedures, fees, performance assurances, variances, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 522,
+    "last": 536,
+    "sections": 15
+   },
+   {
+    "key": "155",
+    "file": "155-subdivision-regulations-1.md",
+    "label": "Chapter 155. Subdivision regulations (part 1 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plat committee, primary and secondary plats, sketch plans, street and block standards, easements",
+    "part": 1,
+    "parts": 2,
+    "first": 543,
+    "last": 585,
+    "sections": 40
+   },
+   {
+    "key": "155",
+    "file": "155-subdivision-regulations-2.md",
+    "label": "Chapter 155. Subdivision regulations (part 2 of 2)",
+    "name": "Subdivision regulations",
+    "about": "Plat recording, violations, certificate and bond forms, dedications, approval forms",
+    "part": 2,
+    "parts": 2,
+    "first": 586,
+    "last": 619,
+    "sections": 31
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-code-1.md",
+    "label": "Chapter 156. Zoning code (part 1 of 6)",
+    "name": "Zoning code",
+    "about": "Zoning map, area plan commission, board of zoning appeals, districts, land uses",
+    "part": 1,
+    "parts": 6,
+    "first": 627,
+    "last": 652,
+    "sections": 26
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-code-2.md",
+    "label": "Chapter 156. Zoning code (part 2 of 6)",
+    "name": "Zoning code",
+    "about": "Industrial districts, overlays for wellfields, corridors and airports, PUDs, height and accessory uses",
+    "part": 2,
+    "parts": 6,
+    "first": 653,
+    "last": 675,
+    "sections": 23
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-code-3.md",
+    "label": "Chapter 156. Zoning code (part 3 of 6)",
+    "name": "Zoning code",
+    "about": "Temporary uses, residential and home occupation rules, parking, loading, fences, telecom towers",
+    "part": 3,
+    "parts": 6,
+    "first": 676,
+    "last": 693,
+    "sections": 18
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-code-4.md",
+    "label": "Chapter 156. Zoning code (part 4 of 6)",
+    "name": "Zoning code",
+    "about": "Exterior lighting, non-residential design, adult uses, wind and solar energy, signs",
+    "part": 4,
+    "parts": 6,
+    "first": 695,
+    "last": 712,
+    "sections": 17
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-code-5.md",
+    "label": "Chapter 156. Zoning code (part 5 of 6)",
+    "name": "Zoning code",
+    "about": "Nonconforming structures, uses and signs, variances, rezoning, permits, violations",
+    "part": 5,
+    "parts": 6,
+    "first": 713,
+    "last": 736,
+    "sections": 22
+   },
+   {
+    "key": "156",
+    "file": "156-zoning-code-6.md",
+    "label": "Chapter 156. Zoning code (part 6 of 6)",
+    "name": "Zoning code",
+    "about": "Defined words and zoning definitions",
+    "part": 6,
+    "parts": 6,
+    "first": 737,
+    "last": 738,
+    "sections": 2
+   },
+   {
+    "key": "157",
+    "file": "157.md",
+    "label": "Chapter 157",
+    "name": "",
+    "about": "Permits, minimum standards, variances, enforcement, penalties, fee schedule, franchise table",
+    "first": 750,
+    "last": 763,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and other animals may not run at large. Owners must keep them securely enclosed, or on a chain of at least ten feet with swivels.",
+    "sections": [
+     230
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 90.04",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences: 6 feet max in side and rear yards, 42 inches in front yards, front fence at least 50% transparent. Farm fences exempt.",
+    "sections": [
+     689
+    ],
+    "cites": [
+     {
+      "n": 689,
+      "name": "Fence Height Measurement",
+      "file": "156-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: $100 first, then $100 more each time, up to $2,500. Working without a required permit: up to twice the permit fee.",
+    "sections": [
+     22,
+     634
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "§ 10.99",
+      "file": "10-code-rules-and-definitions.md"
+     },
+     {
+      "n": 634,
+      "name": "§ 156.010",
+      "file": "156-zoning-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before building, altering or repairing any building or structure costing more than $1,000. Apply to the Building Official first.",
+    "sections": [
+     388,
+     389
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 150.106",
+      "file": "150-building-permits-and-inspections.md"
+     },
+     {
+      "n": 389,
+      "name": "§ 150.107",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Off-street parking may not sit in a public right-of-way. In residential major subdivisions, open RV parking has setback and use limits, and the Board of Zoning Appeals can waive them.",
+    "sections": [
+     682
+    ],
+    "cites": [
+     {
+      "n": 682,
+      "name": "§ 156.069",
+      "file": "156-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages follow the zoning district's Permitted Accessory Structures table, which sets type, setbacks and maximum number. Planning Director decides whether unlisted ones are allowed.",
+    "sections": [
+     675
+    ],
+    "cites": [
+     {
+      "n": 675,
+      "name": "Permitted Accessory Structure Locations",
+      "file": "156-zoning-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Private pools follow 675 IAC 20. Pools built after Sept. 13, 1989 need set water turnover times, from 1 to 12 hours, and footbaths are banned.",
+    "sections": [
+     689,
+     291
+    ],
+    "cites": [
+     {
+      "n": 689,
+      "name": "Fence Height Measurement",
+      "file": "156-zoning-code-3.md"
+     },
+     {
+      "n": 291,
+      "name": "§ 91.72",
+      "file": "91-food-service-and-pool-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "In single-family residential zones, garage or yard sales are allowed four times a calendar year, up to 30 days total, and need no permit under this section.",
+    "sections": [
+     676
+    ],
+    "cites": [
+     {
+      "n": 676,
+      "name": "§ 156.063",
+      "file": "156-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In residential zones, home businesses need a resident operator, at most one non-resident employee and no outdoor storage. Space is capped at 500 square feet and 25% of the home.",
+    "sections": [
+     679
+    ],
+    "cites": [
+     {
+      "n": 679,
+      "name": "§ 156.066",
+      "file": "156-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 15: no public place after 11 p.m. or before 5 a.m. Ages 15-17 have separate weekend and weeknight hours. Parent escort and work, school or religious trips are defenses.",
+    "sections": [
+     314
+    ],
+    "cites": [
+     {
+      "n": 314,
+      "name": "§ 93.01",
+      "file": "93-curfew-for-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in indoor public places and workplaces, including bars, offices, schools and malls, and within 25 feet of their doors, windows and vents.",
+    "sections": [
+     270,
+     269
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 91.51",
+      "file": "91-food-service-and-pool-rules.md"
+     },
+     {
+      "n": 269,
+      "name": "§ 91.50",
+      "file": "91-food-service-and-pool-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Outside city and town limits, selling at doors needs a County Auditor certificate and $500 bond. Visits: 9 a.m.-7 p.m. weekdays and Saturday, noon-7 p.m. Sunday.",
+    "sections": [
+     362,
+     364,
+     367
+    ],
+    "cites": [
+     {
+      "n": 362,
+      "name": "§ 114.01",
+      "file": "114-vendor-registration.md"
+     },
+     {
+      "n": 364,
+      "name": "§ 114.03",
+      "file": "114-vendor-registration.md"
+     },
+     {
+      "n": 367,
+      "name": "§ 114.06",
+      "file": "114-vendor-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Off-road vehicles, as defined, may not be driven on public streets, highways or rights-of-way under state law.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 70.04",
+      "file": "70-parades-and-county-property.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "In residential major subdivisions, an open-parked recreational vehicle may not be used for living or sleeping, except for visits.",
+    "sections": [
+     682
+    ],
+    "cites": [
+     {
+      "n": 682,
+      "name": "§ 156.069",
+      "file": "156-zoning-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Zoning violations: notice of violation, then certified-mail penalty notice, then legal action. Structures declared unsafe may still be repaired or strengthened.",
+    "sections": [
+     736,
+     712
+    ],
+    "cites": [
+     {
+      "n": 736,
+      "name": "§ 156.118",
+      "file": "156-zoning-code-5.md"
+     },
+     {
+      "n": 712,
+      "name": "(C) Legal nonconforming (\"grandfathered\")…",
+      "file": "156-zoning-code-4.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "junk-cars",
+   "snow",
+   "short-term-rentals",
+   "trash"
+  ],
+  "missing": [
+   "Building and fire codes: Indiana Fire Prevention and Building Safety Commission rules (§ 150.115).",
+   "Food service and retail food store sanitation: Indiana State Board of Health rules (§ 91.18 and § 91.23).",
+   "Tattoo parlor operation: Indiana Administrative Code 410 IAC 1-5 (§ 91.60)."
+  ],
+  "topics": {
+   "pets-and-animals": 4,
+   "yards-and-weeds": 8,
+   "fences": 3,
+   "noise": 1,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 6,
+   "traffic": 20,
+   "streets-and-sidewalks": 57,
+   "building-and-permits": 63,
+   "zoning": 192,
+   "housing-and-rentals": 13,
+   "nuisances": 12,
+   "home-business": 4,
+   "business-licenses": 34,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 1,
+   "signs": 12,
+   "utilities": 115,
+   "taxes-and-fees": 41,
+   "parks-and-public-property": 30,
+   "public-offenses": 20,
+   "health": 97,
+   "emergencies": 49,
+   "enforcement": 91,
+   "government": 192
+  }
+ }
+}

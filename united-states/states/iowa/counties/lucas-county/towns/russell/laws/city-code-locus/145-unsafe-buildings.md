@@ -1,0 +1,157 @@
+---
+code: us-ia-russell/code
+place: us-ia-russell
+chapter: "Chapter 145. Unsafe buildings"
+sections: "512-519"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_51f24a6f07d850574b71979c"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 145. Unsafe buildings
+
+[United States](../../../../../../../../README.md) › [Iowa](../../../../../../README.md) › [Lucas County, IA](../../../../README.md) › [Russell, IA](../../README.md) › [All chapters](README.md) › **Chapter 145. Unsafe buildings**
+
+Unsafe building definition, owner notices, hearings, demolition, costs
+
+8 sections. The law starts [below the list](#512): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 145.01 Enforcement officer](#512) | The mayor is responsible for enforcing the unsafe buildings chapter. |
+| [§ 145.02 General definition of unsafe](#513) | Buildings that are structurally unsafe, a fire hazard, or dangerous from poor maintenance are unsafe and public nuisances. |
+| [§ 145.03 Unsafe building](#514) | Defines unsafe building as a structure or mobile home likely to partly or fully collapse from decay or faulty construction. |
+| [§ 145.04 Notice to owner](#515) | Unsafe building owners get written notice to start repairs or demolition within 48 hours, finishing in 90 days. |
+| [§ 145.05 Conduct of hearing](#516) | On request, the council holds a hearing after written notice so the owner can show cause against abatement. |
+| [§ 145.06 Posting of signs](#517) | Unsafe buildings must be posted at every entrance with a DO NOT ENTER sign until repairs or demolition are done. |
+| [§ 145.07 Right to demolish; municipal infraction](#518) | If owners ignore the notice, the city may prosecute them, do the work itself, or use a municipal infraction. |
+| [§ 145.08 Costs](#519) | Costs of city repairs or demolition are charged to the owner and assessed against the land like taxes. |
+
+<!-- section us-ia-russell/code/512 -->
+<a name="512"></a>
+
+## 145.01 ENFORCEMENT OFFICER.
+
+<sub>[us-ia-russell/code/512](#512)</sub>
+
+The Mayor is responsible for the enforcement of this chapter.
+
+---
+
+<!-- section us-ia-russell/code/513 -->
+<a name="513"></a>
+
+## 145.02 GENERAL DEFINITION OF UNSAFE.
+
+<sub>[us-ia-russell/code/513](#513)</sub>
+
+All buildings or structures that are structurally unsafe or not provided with adequate egress, or that constitute a fire hazard, or are otherwise dangerous to human life, or that in relation to existing use constitute a hazard to safety or health, or public welfare, by reason of inadequate maintenance, dilapidation, obsolescence, or abandonment, are, for the purpose of this chapter, unsafe buildings. All such unsafe buildings are hereby declared to be public nuisances and shall be abated by repair, rehabilitation, demolition, or removal in accordance with the procedure specified in this chapter.
+
+(Code of Iowa, Sec. 657A.1 and 364.12[3a])
+
+---
+
+<!-- section us-ia-russell/code/514 -->
+<a name="514"></a>
+
+## 145.03 UNSAFE BUILDING.
+
+<sub>[us-ia-russell/code/514](#514)</sub>
+
+“Unsafe building” means any structure or mobile home meeting any or all of the following criteria:
+
+1. Various Inadequacies. Whenever the building or structure, or any portion thereof, because of:
+A. Dilapidation, deterioration, or decay;
+B. Faulty construction;
+C. The removal, movement, or instability of any portion of the ground necessary for the purpose of supporting such building;
+D. The deterioration, decay, or inadequacy of its foundation; or
+E. Any other cause, is likely to partially or completely collapse.
+
+2. Manifestly Unsafe. Whenever, for any reason, the building or structure, or any portion thereof, is manifestly unsafe for the purpose for which it is being used.
+
+3. Inadequate Maintenance. Whenever a building or structure, used or intended to be used for dwelling purposes, because of dilapidation, decay, damage, faulty construction, or otherwise, is determined by any health officer to be unsanitary, unfit for human habitation or in such condition that it is likely to cause sickness or disease.
+
+4. Fire Hazard. Whenever any building or structure, because of dilapidated condition, deterioration, damage, or other cause, is determined by the Fire Marshal or Fire Chief to be a fire hazard.
+
+5. Abandoned. Whenever any portion of a building or structure remains on a site after the demolition or destruction of the building or structure or whenever any building or structure is abandoned for a period in excess of six months so as to constitute such building or portion thereof an attractive nuisance or hazard to the public.
+
+---
+
+<!-- section us-ia-russell/code/515 -->
+<a name="515"></a>
+
+## 145.04 NOTICE TO OWNER.
+
+<sub>[us-ia-russell/code/515](#515)</sub>
+
+The enforcement officer shall examine or cause to be examined every building or structure or portion thereof reported as dangerous or damaged and, if such is found to be an unsafe building as defined in this chapter, the enforcement officer shall give to the owner of such building or structure written notice stating the defects thereof. This notice may require the owner or person in charge of the building or premises, within 48 hours or such reasonable time as the circumstances require, to commence either the required repairs or improvements or demolition and removal of the building or structure or portions thereof, and all such work shall be completed within 90 days from date of notice, unless otherwise stipulated by the enforcement officer. If necessary, such notice shall also require the building, structure, or portion thereof to be vacated
+forthwith and not reoccupied until the required repairs and improvements are completed, inspected, and approved by the enforcement officer.
+
+(Code of Iowa, Sec. 364.12[3h])
+
+1. Notice Served. Such notice shall be served by sending by certified mail to the owner of record, according to Section 364.12[3h] of the Code of Iowa, if the owner is found within the City limits. If the owner is not found within the City limits, such service may be made upon the owner by registered mail or certified mail. The designated period within which said owner or person in charge is required to comply with the order of the enforcement officer shall begin as of the date the owner receives such notice.
+
+2. Hearing. Such notice shall also advise the owner that they may request a hearing before the Council on the notice by filing a written request for hearing within the time provided in the notice.
+
+<!-- section us-ia-russell/code/516 -->
+<a name="516"></a>
+
+## 145.05 CONDUCT OF HEARING.
+
+<sub>[us-ia-russell/code/516](#516)</sub>
+
+If requested, the Council shall conduct a hearing in accordance with the following:
+
+1. Notice. The owner shall be served with written notice specifying the date, time, and place of hearing.
+
+2. Owner’s Rights. At the hearing, the owner may appear and show cause why the alleged nuisance shall not be abated.
+
+3. Determination. The Council shall make and record findings of fact and may issue such order as it deems appropriate. $^{\dagger}$
+
+8
+
+Notes
+
+8
+
+$^{\dagger}$ EDITOR’S NOTE: Suggested forms of notice and of a resolution and order of the Council for the administration of this chapter are provided in the APPENDIX to this Code of Ordinances. Caution is urged in the use of this procedure. We recommend you review the situation with your attorney before initiating procedures and follow their recommendation carefully.
+
+<!-- section us-ia-russell/code/517 -->
+<a name="517"></a>
+
+## 145.06 POSTING OF SIGNS.
+
+<sub>[us-ia-russell/code/517](#517)</sub>
+
+The enforcement officer shall cause to be posted at each entrance to such building a notice to read:
+
+“DO NOT ENTER. UNSAFE TO OCCUPY. CITY OF RUSSELL, IOWA.”
+
+Such notice shall remain posted until the required demolition, removal or repairs are completed. Such notice shall not be removed without written permission of the enforcement officer and no person shall enter the building except for the purpose of making the required repairs or of demolishing the building.
+
+<!-- section us-ia-russell/code/518 -->
+<a name="518"></a>
+
+## 145.07 RIGHT TO DEMOLISH; MUNICIPAL INFRACTION.
+
+<sub>[us-ia-russell/code/518](#518)</sub>
+
+In case the owner fails, neglects, or refuses to comply with the notice to repair, rehabilitate, or to demolish and remove the building or structure or portion thereof, the Council may order the owner of the building prosecuted as a violator of the provisions of this chapter and may order the enforcement officer to proceed with the work specified in such notice. A statement of the cost of such work shall be transmitted to the Council. As an alternative to this action, the City may utilize the municipal infraction process to abate the nuisance.
+
+(Code of Iowa, Sec. 364.12[3h])
+
+<!-- section us-ia-russell/code/519 -->
+<a name="519"></a>
+
+## 145.08 COSTS.
+
+<sub>[us-ia-russell/code/519](#519)</sub>
+
+Costs incurred under Section 145.07 shall be paid out of the City treasury. Such costs shall be charged to the owner of the premises involved and levied as a special assessment against the land on which the building or structure is located, and shall be certified to the County Treasurer for collection in the manner provided for other taxes. In addition, the City may take any other action deemed appropriate to recover costs incurred.
+
+(Code of Iowa, Sec. 364.12[3h])
+
+---

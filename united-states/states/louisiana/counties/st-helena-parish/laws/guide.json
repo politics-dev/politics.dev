@@ -1,0 +1,452 @@
+{
+ "us-la-st-helena-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 575,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface and copyright note on the 1978 code republication",
+    "first": 15,
+    "last": 21,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Chapter 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Citation, word definitions, construction rules, repeal effect, amendments, general penalty",
+    "first": 31,
+    "last": 56,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-police-jury-government.md",
+    "label": "Chapter 2. Police jury government",
+    "name": "Police jury government",
+    "about": "Police jury form, wards, meetings, ordinances, agendas, personnel policy, affirmative action",
+    "first": 60,
+    "last": 89,
+    "sections": 25
+   },
+   {
+    "key": "3",
+    "file": "03-public-amusement-licenses.md",
+    "label": "Chapter 3. Public amusement licenses",
+    "name": "Public amusement licenses",
+    "about": "Amusement license applications, fees, revocation, complaints, renewals, parade permits",
+    "first": 93,
+    "last": 114,
+    "sections": 21
+   },
+   {
+    "key": "4",
+    "file": "04-livestock-at-large.md",
+    "label": "Chapter 4. Livestock at large",
+    "name": "Livestock at large",
+    "about": "Impounding, unclaimed sales, hogs, bulls, stallions, fences, dead animal dumping",
+    "first": 121,
+    "last": 140,
+    "sections": 18
+   },
+   {
+    "key": "5",
+    "file": "05-building-permits-and-floodplains.md",
+    "label": "Chapter 5. Building permits and floodplains",
+    "name": "Building permits and floodplains",
+    "about": "Building permits, water and sewer reviews, communications towers, condemnation, floodplain rules",
+    "first": 158,
+    "last": 241,
+    "sections": 82
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-services-and-addresses.md",
+    "label": "Chapter 6. Emergency services and addresses",
+    "name": "Emergency services and addresses",
+    "about": "Civil defense, 911 surcharge, street names, address numbers, debris removal",
+    "first": 246,
+    "last": 262,
+    "sections": 14
+   },
+   {
+    "key": "8",
+    "file": "08-cable-tv-and-electric-franchises.md",
+    "label": "Chapter 8. Cable TV and electric franchises",
+    "name": "Cable TV and electric franchises",
+    "about": "Cable and video franchise fees, public access programming, electric franchises",
+    "first": 267,
+    "last": 271,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-littering-and-landfills.md",
+    "label": "Chapter 9. Littering and landfills",
+    "name": "Littering and landfills",
+    "about": "Littering penalties, landfill permits, hazardous waste bans, landfill locations, nonresident limits",
+    "first": 280,
+    "last": 299,
+    "sections": 16
+   },
+   {
+    "key": "10",
+    "file": "10-health-units-and-sanitation.md",
+    "label": "Chapter 10. Health units and sanitation",
+    "name": "Health units and sanitation",
+    "about": "Health units, food handler testing, sanitary code, waste disposal, mobile homes",
+    "first": 304,
+    "last": 333,
+    "sections": 28
+   },
+   {
+    "key": "11",
+    "file": "11-housing-authority.md",
+    "label": "Chapter 11. Housing authority",
+    "name": "Housing authority",
+    "about": "Parish housing authority, low-rent projects, tax exemptions, unfair housing practices, complaints",
+    "first": 338,
+    "last": 357,
+    "sections": 18
+   },
+   {
+    "key": "12",
+    "file": "12-public-library.md",
+    "label": "Chapter 12. Public library",
+    "name": "Public library",
+    "about": "Parish library, board of control, Audubon regional library, special library tax",
+    "first": 360,
+    "last": 370,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-business-licenses-and-taxes.md",
+    "label": "Chapter 13. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "Late return penalties, insurance license tax, itinerant vendor permits, logging, junkyards",
+    "first": 377,
+    "last": 395,
+    "sections": 17
+   },
+   {
+    "key": "14",
+    "file": "14-alcoholic-beverage-permits.md",
+    "label": "Chapter 14. Alcoholic beverage permits",
+    "name": "Alcoholic beverage permits",
+    "about": "Open containers, alcohol sales licenses, permit fees, qualifications, suspensions, special events",
+    "first": 405,
+    "last": 463,
+    "sections": 56
+   },
+   {
+    "key": "15",
+    "file": "15-trespassing-and-noise.md",
+    "label": "Chapter 15. Trespassing and noise",
+    "name": "Trespassing and noise",
+    "about": "Trespassing, firearms near parks, open slush pits, handicapped parking, noise rules, variances",
+    "first": 466,
+    "last": 476,
+    "sections": 11
+   },
+   {
+    "key": "16",
+    "file": "16-hospital-fitness-center.md",
+    "label": "Chapter 16. Hospital fitness center",
+    "name": "Hospital fitness center",
+    "about": "Bond or insurance requirement, fitness center membership restrictions",
+    "first": 481,
+    "last": 482,
+    "sections": 2
+   },
+   {
+    "key": "17",
+    "file": "17-roads-traffic-and-abandoned-cars.md",
+    "label": "Chapter 17. Roads, traffic and abandoned cars",
+    "name": "Roads, traffic and abandoned cars",
+    "about": "Highway regulatory act, load limits, speed limits, racing ban, abandoned vehicle sales",
+    "first": 486,
+    "last": 500,
+    "sections": 15
+   },
+   {
+    "key": "19",
+    "file": "19-parish-planning-commission.md",
+    "label": "Chapter 19. Parish planning commission",
+    "name": "Parish planning commission",
+    "about": "Commission creation, member terms, compensation, officers, meetings, powers and duties",
+    "first": 506,
+    "last": 511,
+    "sections": 5
+   },
+   {
+    "key": "20",
+    "file": "20-citizen-participation-plan.md",
+    "label": "Chapter 20. Citizen participation plan",
+    "name": "Citizen participation plan",
+    "about": "Citizen participation plan and advisory committee",
+    "first": 514,
+    "last": 516,
+    "sections": 3
+   },
+   {
+    "key": "22",
+    "file": "22-social-security-coverage.md",
+    "label": "Chapter 22. Social security coverage",
+    "name": "Social security coverage",
+    "about": "Cancellation of social security coverage, additional benefits",
+    "first": 519,
+    "last": 519,
+    "sections": 1
+   },
+   {
+    "key": "23",
+    "file": "23-parish-taxes-and-tax-collection.md",
+    "label": "Chapter 23. Parish taxes and tax collection",
+    "name": "Parish taxes and tax collection",
+    "about": "General parish taxes, millage limits, dealer collection, assessments, penalties, licenses, storage fees",
+    "first": 534,
+    "last": 600,
+    "sections": 66
+   },
+   {
+    "key": "24",
+    "file": "24-special-districts.md",
+    "label": "Chapter 24. Special districts",
+    "name": "Special districts",
+    "about": "Fire, road, hospital, recreation, waterworks, gas and communications districts",
+    "first": 611,
+    "last": 667,
+    "sections": 38
+   },
+   {
+    "key": "25",
+    "file": "25-public-roads-and-drainage.md",
+    "label": "Chapter 25. Public roads and drainage",
+    "name": "Public roads and drainage",
+    "about": "Public road definitions, obstruction bans, drainage interference, drain diversion, penalties",
+    "first": 677,
+    "last": 688,
+    "sections": 10
+   },
+   {
+    "key": "26",
+    "file": "26-subdivision-regulations.md",
+    "label": "Chapter 26. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Preliminary and final plats, improvement bonds, streets, drainage, water, sewer, utilities",
+    "first": 698,
+    "last": 763,
+    "sections": 60
+   },
+   {
+    "key": "27",
+    "file": "27-utility-lines-in-roads.md",
+    "label": "Chapter 27. Utility lines in roads",
+    "name": "Utility lines in roads",
+    "about": "Wires near roads, utility road cuts, installation permits, pipeline and cable fees",
+    "first": 766,
+    "last": 777,
+    "sections": 10
+   },
+   {
+    "key": "28",
+    "file": "28-adult-business-licenses.md",
+    "label": "Chapter 28. Adult business licenses",
+    "name": "Adult business licenses",
+    "about": "Adult business licenses, hours, inspections, lighting and loitering rules, penalties",
+    "first": 778,
+    "last": 796,
+    "sections": 19
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A parish permit is required before moving or constructing any structure, or a substantial addition. The building permit fee is $25, plus flood delineation fees in some zones.",
+    "sections": [
+     158
+    ],
+    "cites": [
+     {
+      "n": 158,
+      "name": "§ 5-1",
+      "file": "05-building-permits-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound at a property line may not exceed 90 dBA. Entertainment venues: 90 dBA at the boundary 6 a.m. to 9 p.m., 65 dBA from 9 p.m. to 6 a.m.",
+    "sections": [
+     474
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "§ 15-53",
+      "file": "15-trespassing-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Newly placed buildings need 25-foot setbacks from front, side and rear lines and rights-of-way, and cannot sit on servitudes or rights-of-way.",
+    "sections": [
+     210
+    ],
+    "cites": [
+     {
+      "n": 210,
+      "name": "§ 5-155",
+      "file": "05-building-permits-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "In rural unincorporated areas, the police jury may condemn a dilapidated, dangerous building after notice and a hearing, then order demolition or repair.",
+    "sections": [
+     195,
+     196,
+     197
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 5-125",
+      "file": "05-building-permits-and-floodplains.md"
+     },
+     {
+      "n": 196,
+      "name": "§ 5-126",
+      "file": "05-building-permits-and-floodplains.md"
+     },
+     {
+      "n": 197,
+      "name": "§ 5-127",
+      "file": "05-building-permits-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the code where no penalty is set carries a fine up to $100, up to 30 days in jail, or both. Each day of violation counts as a separate offense.",
+    "sections": [
+     53
+    ],
+    "cites": [
+     {
+      "n": 53,
+      "name": "§ 1-21",
+      "file": "01-code-rules-and-definitions.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No general height limit appears here. Commercial land abutting homes needs an opaque fence at least six feet high. Mobile home parks need solid fences at least eight feet high.",
+    "sections": [
+     756,
+     168
+    ],
+    "cites": [
+     {
+      "n": 756,
+      "name": "§ 26-87",
+      "file": "26-subdivision-regulations.md"
+     },
+     {
+      "n": 168,
+      "name": "D",
+      "file": "05-building-permits-and-floodplains.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable car left on public property, or on private property without the owner's consent, for over five days is abandoned and may be impounded.",
+    "sections": [
+     497,
+     500
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 17-101",
+      "file": "17-roads-traffic-and-abandoned-cars.md"
+     },
+     {
+      "n": 500,
+      "name": "§ 17-104",
+      "file": "17-roads-traffic-and-abandoned-cars.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "The Louisiana Highway Regulatory Act, which governs traffic rules, is adopted by reference (§ 17-50).",
+   "The FEMA Flood Insurance Study, the basis for flood-area rules, is adopted by reference (§ 5-187)."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 3,
+   "fences": 2,
+   "noise": 6,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 12,
+   "traffic": 14,
+   "streets-and-sidewalks": 46,
+   "building-and-permits": 34,
+   "zoning": 73,
+   "housing-and-rentals": 39,
+   "nuisances": 26,
+   "business-licenses": 96,
+   "alcohol-and-tobacco": 44,
+   "fire-and-fireworks": 7,
+   "utilities": 44,
+   "taxes-and-fees": 96,
+   "parks-and-public-property": 18,
+   "public-offenses": 24,
+   "health": 36,
+   "emergencies": 35,
+   "enforcement": 77,
+   "government": 160
+  }
+ }
+}

@@ -1,0 +1,586 @@
+{
+ "us-la-allen-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 690,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system, ordinance number 5538",
+    "first": 18,
+    "last": 24,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code designation, definitions, section headings, amendments, severability, general penalty, wards",
+    "first": 34,
+    "last": 45,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-parish-administration.md",
+    "label": "Chapter 2. Parish administration",
+    "name": "Parish administration",
+    "about": "Courthouse hours, employee grievances, deferred pay, emergency planning, price gouging",
+    "first": 62,
+    "last": 146,
+    "sections": 80
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales.md",
+    "label": "Chapter 6. Alcohol sales",
+    "name": "Alcohol sales",
+    "about": "Alcohol hours, sales to under-21s, permits and fees, church and school proximity, penalties",
+    "first": 157,
+    "last": 181,
+    "sections": 23
+   },
+   {
+    "key": "10",
+    "file": "10-carnivals-and-games-of-chance.md",
+    "label": "Chapter 10. Carnivals and games of chance",
+    "name": "Carnivals and games of chance",
+    "about": "Traveling carnivals, games of chance, roulette and keno bans, fortuneteller ban",
+    "first": 183,
+    "last": 183,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-animals-and-livestock.md",
+    "label": "Chapter 14. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Dog licenses and vaccinations, dogs at large, livestock impounding, unclaimed livestock sales",
+    "first": 189,
+    "last": 211,
+    "sections": 22
+   },
+   {
+    "key": "18",
+    "file": "18-airport-zoning.md",
+    "label": "Chapter 18. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport name, district abolition, height limits, use restrictions, permits, board of appeals",
+    "first": 214,
+    "last": 233,
+    "sections": 19
+   },
+   {
+    "key": "22",
+    "file": "22-business-licenses-and-peddlers.md",
+    "label": "Chapter 22. Business licenses and peddlers",
+    "name": "Business licenses and peddlers",
+    "about": "Pest control reports, septic cleaners, peddler licenses, annual business tax",
+    "first": 237,
+    "last": 249,
+    "sections": 13
+   },
+   {
+    "key": "26",
+    "file": "26-emergency-preparedness.md",
+    "label": "Chapter 26. Emergency preparedness",
+    "name": "Emergency preparedness",
+    "about": "Mutual aid agreements, emergency operations, recruiting and training, parish equipment, gifts, appropriations",
+    "first": 254,
+    "last": 262,
+    "sections": 9
+   },
+   {
+    "key": "30",
+    "file": "30-housing-authority.md",
+    "label": "Chapter 30. Housing authority",
+    "name": "Housing authority",
+    "about": "Parish housing authority, low-income housing, unsafe dwelling findings",
+    "first": 264,
+    "last": 264,
+    "sections": 1
+   },
+   {
+    "key": "34",
+    "file": "34-voting-districts-and-precincts.md",
+    "label": "Chapter 34. Voting districts and precincts",
+    "name": "Voting districts and precincts",
+    "about": "Voter registration system, district maps, ward and precinct lists, elections",
+    "first": 274,
+    "last": 359,
+    "sections": 84
+   },
+   {
+    "key": "38",
+    "file": "38-ambulance-permits.md",
+    "label": "Chapter 38. Ambulance permits",
+    "name": "Ambulance permits",
+    "about": "Ambulance permits, insurance, driver licenses, inspections, equipment standards, unauthorized responses",
+    "first": 365,
+    "last": 382,
+    "sections": 18
+   },
+   {
+    "key": "42",
+    "file": "42-flood-damage-prevention.md",
+    "label": "Chapter 42. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain administrator, development permits, floodways, subdivision standards, certification, penalties",
+    "first": 389,
+    "last": 418,
+    "sections": 29
+   },
+   {
+    "key": "46",
+    "file": "46-cable-television-franchises.md",
+    "label": "Chapter 46. Cable television franchises",
+    "name": "Cable television franchises",
+    "about": "Cable television regulation, utility franchises, pipeline and water rights, liability insurance",
+    "first": 427,
+    "last": 469,
+    "sections": 43
+   },
+   {
+    "key": "50",
+    "file": "50-sanitation-and-nuisances.md",
+    "label": "Chapter 50. Sanitation and nuisances",
+    "name": "Sanitation and nuisances",
+    "about": "State sanitary code, junk storage limits, hospital provider designation, public nuisance definitions",
+    "first": 472,
+    "last": 476,
+    "sections": 5
+   },
+   {
+    "key": "54",
+    "file": "54-fair-housing.md",
+    "label": "Chapter 54. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination ban, real estate transactions, brokerage, enforcement, communication access",
+    "first": 484,
+    "last": 507,
+    "sections": 22
+   },
+   {
+    "key": "58",
+    "file": "58-parish-library.md",
+    "label": "Chapter 58. Parish library",
+    "name": "Parish library",
+    "about": "Library establishment, maintenance and support, board of control",
+    "first": 510,
+    "last": 512,
+    "sections": 3
+   },
+   {
+    "key": "62",
+    "file": "62-public-conduct-rules.md",
+    "label": "Chapter 62. Public conduct rules",
+    "name": "Public conduct rules",
+    "about": "Fences, curfews, gambling, trespass, smoking, noise, public camping, sex offender registration",
+    "first": 516,
+    "last": 530,
+    "sections": 15
+   },
+   {
+    "key": "66",
+    "file": "66-parish-parks.md",
+    "label": "Chapter 66. Parish parks",
+    "name": "Parish parks",
+    "about": "Parish park definitions, park use rules, conduct restrictions",
+    "first": 532,
+    "last": 532,
+    "sections": 1
+   },
+   {
+    "key": "70",
+    "file": "70.md",
+    "label": "Chapter 70",
+    "name": "",
+    "about": "Commission creation, membership, terms, expenditures, expansion, powers, area",
+    "first": 542,
+    "last": 557,
+    "sections": 13
+   },
+   {
+    "key": "74",
+    "file": "74-parish-roads.md",
+    "label": "Chapter 74. Parish roads",
+    "name": "Parish roads",
+    "about": "Road obstructions, drainage, utility permits, road acceptance, weight limits, trenching",
+    "first": 563,
+    "last": 597,
+    "sections": 33
+   },
+   {
+    "key": "78",
+    "file": "78-solid-waste-and-litter.md",
+    "label": "Chapter 78. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Littering, waste pickup stations, hazardous waste cleanup costs, disposal rules, penalties",
+    "first": 601,
+    "last": 615,
+    "sections": 13
+   },
+   {
+    "key": "82",
+    "file": "82-special-districts-and-boards-1.md",
+    "label": "Chapter 82. Special districts and boards (part 1 of 2)",
+    "name": "Special districts and boards",
+    "about": "District creation, boundaries, board membership, officials, tourist agency",
+    "part": 1,
+    "parts": 2,
+    "first": 687,
+    "last": 823,
+    "sections": 112
+   },
+   {
+    "key": "82",
+    "file": "82-special-districts-and-boards-2.md",
+    "label": "Chapter 82. Special districts and boards (part 2 of 2)",
+    "name": "Special districts and boards",
+    "about": "District creation, board terms, powers, fiscal agent, meetings, vacancies, compensation",
+    "part": 2,
+    "parts": 2,
+    "first": 825,
+    "last": 872,
+    "sections": 44
+   },
+   {
+    "key": "86",
+    "file": "86-sales-and-use-tax-1.md",
+    "label": "Chapter 86. Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax levy, collection duties, exemptions, dealer records, tourist commission funding",
+    "part": 1,
+    "parts": 2,
+    "first": 882,
+    "last": 921,
+    "sections": 39
+   },
+   {
+    "key": "86",
+    "file": "86-sales-and-use-tax-2.md",
+    "label": "Chapter 86. Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax remedies, refunds, imported goods permits, tax proceeds, adjudicated property bids",
+    "part": 2,
+    "parts": 2,
+    "first": 922,
+    "last": 940,
+    "sections": 19
+   },
+   {
+    "key": "90",
+    "file": "90-traffic-and-road-use.md",
+    "label": "Chapter 90. Traffic and road use",
+    "name": "Traffic and road use",
+    "about": "Speed limits, truck restrictions, parking on bridges, river access, general penalty",
+    "first": 945,
+    "last": 962,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over four months need inoculation and parish registration every 12 months. Yearly license tax. Parish parks require a leash of 10 feet or less.",
+    "sections": [
+     193,
+     195,
+     532
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 14-36",
+      "file": "14-animals-and-livestock.md"
+     },
+     {
+      "n": 195,
+      "name": "§ 14-38",
+      "file": "14-animals-and-livestock.md"
+     },
+     {
+      "n": 532,
+      "name": "§ 66-1",
+      "file": "66-parish-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud noise that disturbs nearby people is a prohibited nuisance. Loud music or amplifiers, especially 10 p.m. to 7 a.m., are listed examples.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 62-8",
+      "file": "62-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be on public streets outside city limits 11 p.m. to 5 a.m. Sunday through Friday, or midnight to 5 a.m. weekends, unless with a parent.",
+    "sections": [
+     517
+    ],
+    "cites": [
+     {
+      "n": 517,
+      "name": "§ 62-2",
+      "file": "62-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Household garbage may go only in containers at a parish pickup or transfer station. Stations also serve immediate or emergency needs for trees, limbs, metal and wood waste.",
+    "sections": [
+     613,
+     609
+    ],
+    "cites": [
+     {
+      "n": 613,
+      "name": "§ 78-53",
+      "file": "78-solid-waste-and-litter.md"
+     },
+     {
+      "n": 609,
+      "name": "§ 78-45",
+      "file": "78-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Living in a tent, RV or shelter on public land is unlawful unless designated for camping. Police must first offer an alternative place. Fine up to $25.",
+    "sections": [
+     524
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 62-9",
+      "file": "62-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation can bring a fine up to $500, up to 30 days in jail, or both; each day counts as a separate offense unless a chapter says otherwise.",
+    "sections": [
+     45
+    ],
+    "cites": [
+     {
+      "n": 45,
+      "name": "§ 1-11",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in parish buildings, facilities and vehicles. Operators of public places may adopt their own bans. Fine $25 to $50. The definition does not name vaping.",
+    "sections": [
+     520
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 62-5",
+      "file": "62-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing junk or wrecked cars on vacant or unused lot land in a recognized subdivision requires a six-foot chainlink fence and planted screening between it and any street.",
+    "sections": [
+     473
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 50-2",
+      "file": "50-sanitation-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "The sections shown give wire specs for legal fences outside city limits, such as four barbed strands with the top at least four feet up.",
+    "sections": [
+     516
+    ],
+    "cites": [
+     {
+      "n": 516,
+      "name": "§ 62-1",
+      "file": "62-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In flood zones, sheds and garages used for parking or storage can be no larger than a one-story two-car garage in A zones, or 100 square feet in V zones.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 42-32",
+      "file": "42-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings not maintained, unsanitary or unfit to live in are public health nuisances. Written notice requires abatement within 30 days at most. Fine up to $200.",
+    "sections": [
+     476
+    ],
+    "cites": [
+     {
+      "n": 476,
+      "name": "(2) The following are hereby declared to be…",
+      "file": "50-sanitation-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors need a parish license or permit before selling anything door to door. State-defined peddlers need a $100 license. Church and school fundraisers and political surveys are exempt.",
+    "sections": [
+     239,
+     242
+    ],
+    "cites": [
+     {
+      "n": 239,
+      "name": "§ 22-3",
+      "file": "22-business-licenses-and-peddlers.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 22-38",
+      "file": "22-business-licenses-and-peddlers.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Intentionally leaving a motor vehicle unattended on a parish road in a way that makes movement harder is prohibited. The sections shown don't address boats or trailers.",
+    "sections": [
+     961
+    ],
+    "cites": [
+     {
+      "n": 961,
+      "name": "§ 90-101",
+      "file": "90-traffic-and-road-use.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks are prohibited in parish parks, and firearms may not be discharged within 1,500 yards of a park boundary.",
+    "sections": [
+     532
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 66-1",
+      "file": "66-parish-parks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A written parish permit is required before digging trenches under or across a parish road. Development permits under the flood chapter are reviewed by the floodplain administrator.",
+    "sections": [
+     579,
+     408
+    ],
+    "cites": [
+     {
+      "n": 579,
+      "name": "§ 74-42",
+      "file": "74-parish-roads.md"
+     },
+     {
+      "n": 408,
+      "name": "§ 42-62",
+      "file": "42-flood-damage-prevention.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "burning",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The FEMA Flood Insurance Study for Allen Parish dated April 4, 2025, which maps the flood hazard areas: adopted by § 42-34."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 4,
+   "traffic": 20,
+   "streets-and-sidewalks": 88,
+   "building-and-permits": 14,
+   "zoning": 43,
+   "housing-and-rentals": 16,
+   "nuisances": 5,
+   "business-licenses": 26,
+   "alcohol-and-tobacco": 23,
+   "signs": 1,
+   "utilities": 105,
+   "taxes-and-fees": 94,
+   "parks-and-public-property": 35,
+   "public-offenses": 20,
+   "health": 34,
+   "emergencies": 99,
+   "enforcement": 37,
+   "government": 340
+  }
+ }
+}

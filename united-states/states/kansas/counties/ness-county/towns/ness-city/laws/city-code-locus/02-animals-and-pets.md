@@ -1,0 +1,639 @@
+---
+code: us-ks-ness-city/code
+place: us-ks-ness-city
+chapter: "Chapter 2. Animals and pets"
+sections: "86-121"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_f1fcf4017cdce739533b39d1"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 2. Animals and pets
+
+[United States](../../../../../../../../README.md) › [Kansas](../../../../../../README.md) › [Ness County, KS](../../../../README.md) › [Ness City, KS](../../README.md) › [All chapters](README.md) › **Chapter 2. Animals and pets**
+
+Dog registration, loose and noisy animals, banned animals, hens
+
+31 sections. The law starts [below the list](#86): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 2-101 Definitions](#86) | Defines abandon as leaving an animal without proper care arranged for 48 hours, and animal shelter. |
+| [§ 2-102 Animal control officer; duty to impound; citation alternative](#87) | The Animal Control Officer enforces the animal chapter and must impound violating animals, except where a citation applies. |
+| [§ 2-103 Same; capture/destruction](#88) | Officers may set traps and use tranquilizers, or firearms on rabid, vicious or nuisance animals that cannot be caught. |
+| [§ 2-104 Same; right of entry; unlawful interference](#89) | Animal Control Officers may enter unenclosed private land to collect animals in violation, and interfering with them is unlawful. |
+| [§ 2-105 Municipal pound established](#90) | A city pound, which may be contracted out, must hold strays, isolate sick or rabid animals and humanely destroy animals. |
+| [§ 2-106 Breaking pound](#91) | Breaking into the pound or freeing impounded animals is unlawful, as is feeding them without authority. |
+| [§ 2-109 Keeping animals](#93) | Keeping horses, mules, cattle, sheep, goats, swine or wild animals within city limits is unlawful, with exceptions such as stockyards. |
+| [§ 2-110 Animal traps](#94) | Above-ground animal traps with spring guns, spring jaws, clamps or cutting parts are banned unless they hold animals unharmed. |
+| [§ 2-111 Nuisance; animal activities prohibited](#95) | An animal is a nuisance if it bothers people, injures others, damages property, scatters refuse, or threatens health. |
+| [§ 2-112 Noisy animals](#96) | Keeping an animal whose loud, frequent barking, howling or screeching disturbs a neighborhood is prohibited. |
+| [§ 2-113 Animal confines; shelters](#97) | Animal pens must be clean, dry and odor-free, with excrement removed at least once a week. |
+| [§ 2-113A Same; stockyards; commercial holding pens](#98) | Stockyards and commercial holding pens must be cleaned as the Health Officer requires to control fly breeding. |
+| [§ 2-114 Death of animals](#99) | Owners must dispose of dead animals within 24 hours by burial, approved incineration, rendering, or other approved means. |
+| [§ 2-116 Running at large](#101) | Letting any animal or fowl run at large in the city is unlawful, and loose animals are impounded. |
+| [§ 2-117 Impoundment; fee; notice; record](#102) | Impound fees are $25 for the first impoundment, $50 for the second, $75 after that, plus feeding costs. |
+| [§ 2-118 Redemption of impounded animals](#103) | An owner can get an impounded animal back before sale or destruction by paying the impound fee and costs. |
+| [§ 2-119 Duty to report animal bites; impoundment of rabies suspects](#104) | Animal bites must be reported to the clerk, and a biting animal may be impounded up to 30 days. |
+| [§ 2-120 Animals bitten by rabid animals](#105) | A bitten pet must be reported and destroyed unless vaccinated and then confined for 90 days. |
+| [§ 2-122 Emergency; proclamation](#107) | During an imminent rabies danger the mayor may order all animals confined, and loose ones may be disposed of. |
+| [§ 2-123 Kennel licenses](#108) | Keeping more than three dogs or cats over six months old needs a $500 yearly kennel license. |
+| [§ 2-201 Registration and vaccination required; fee](#110) | Dogs over six months need yearly registration and rabies proof; fee is $2 if spayed or neutered, $5 if not. |
+| [§ 2-202 Dog tags](#111) | Dog tags show the registration number and must be on the collar; removing another dog's tag is unlawful. |
+| [§ 2-203 Same; counterfeit tag](#112) | Putting a tag on a dog that belongs to another, or using a fake or forged tag, is unlawful. |
+| [§ 2-204 Evidence of vaccination](#113) | Dog owners must display a current rabies vaccination certificate from an accredited veterinarian, within two years, when asked. |
+| [§ 2-205 Visiting dogs](#114) | Registration rules do not apply to dogs visiting for under 30 days, but those dogs must stay under restraint. |
+| [§ 2-206 Running at large; fine](#115) | A dog running at large is impounded, and an untagged dog's owner pays $25, $50, then $100 fines plus board bill. |
+| [§ 2-207 Impoundment; record; notice; redemption; minimum fee](#116) | Impounded dogs are held at least three business days for owners to reclaim, with a minimum $25 impoundment fee. |
+| [§ 2-208 Disposition of unclaimed dogs](#117) | Unclaimed dogs may be destroyed or sold, and a new owner's dog must be spayed or neutered first. |
+| [§ 2-209 Confinement of dogs in heat](#118) | An unspayed female dog in heat must be confined so no other dog can reach her, except for planned breeding. |
+| [§ 2-210 Muzzling](#119) | The mayor may order all city dogs muzzled for a set period to prevent biting, published in the official newspaper. |
+| [§ 2-301 Exotic animals](#121) | Keeping dangerous wild animals is banned, including bears, apes, bobcats, poisonous animals and crocodilians 30 inches or longer. |
+
+<!-- section us-ks-ness-city/code/86 -->
+<a name="86"></a>
+
+## § 2-101 DEFINITIONS.
+
+<sub>[us-ks-ness-city/code/86](#86)</sub>
+
+For the purpose of this chapter, the following definitions shall apply unless the context clearly indicates or requires a different meaning.
+
+**ABANDON.** Includes the leaving of an animal by its owner or other person responsible for its care or custody without making effective provisions for its proper care over a 48-hour-period.
+
+**ANIMAL SHELTER.** The facility or facilities operated by the city or its authorized agents for the purpose of impounding or caring for animals under the authority of this chapter or state law.
+
+**ANIMALS.** All vertebrate and invertebrate animals, such as, but not limited to, bovine cattle, horses and other equines, hogs, goats, dogs, cats, rabbits, sheep, chickens, ducks, geese, turkeys, pigeons and other fowl or wild animals, reptiles, fish, bees or birds that have been tamed, domesticated or captivated.
+
+**AT LARGE.** To be outside of a fence or other enclosure that restrains the animals to a particular premises or not under the control, by leash or lead, of the owner or other authorized person capable of restraining the animal. Animals tethered to a stationary object within range of public thoroughfares are deemed to be AT LARGE.
+
+**BITE.** Any actual or suspected abrasion, scratch, puncture, tear, bruise or piercing of the skin, caused by any animal, which is actually or suspected of being contaminated or inoculated with the saliva from the animal, directly or indirectly, regardless of the health of the animal causing such bite.
+
+**CAT.** Any member of the species felis catus, regardless of sex.
+
+**DANGEROUS OR VICIOUS ANIMAL.** Any animal deemed to be dangerous or vicious.
+
+**DOG.** Any member of the species canis familiaris, regardless of sex.
+
+**FOWL.** All animals that are included in the zoological class aves, which shall include, but not limited to, chickens, ducks, geese, turkeys, guineas and pigeons.
+
+**HARBOR.** Any person who shall allow any animal to habitually remain or lodge or to be fed within his or her home, store, yard, enclosure or place of business or any other premises where he or she resides or controls.
+
+**HUMANE LIVE ANIMAL TRAP.** Any cage trap that upon activation encloses an animal without placing any physical restraint upon any part of the body of such animal.
+
+**HUMANELY EUTHANIZE.** The proper injection of a substance that quickly and painlessly terminates the life of an animal, or any other method approved by the American Veterinary Medical Association or the American Humane Society.
+
+**IMMEDIATE CONTROL.** The regulation and supervision by a competent person so that an animal is unable to run or get loose at will.
+
+**KENNEL.** Any establishment, commercial or otherwise, maintained for breeding, rearing, grooming, boarding or otherwise harboring, in an enclosure in one location only, more than six cats and dogs in total over the age of six months.
+
+**LIVESTOCK.** Includes, but is not limited to cattle, horses, goats, sheep or other animals commonly regarded or used as farm or ranch animals.
+
+**NEUTERED.** Any male or female cat or dog that has been permanently rendered sterile.
+
+**OWN.** Includes own, keep, harbor, shelter, manage, possess or have a part interest in any animal. If a minor OWNS any such animal subject to the provisions of this chapter, the head of the household of which such minor is a member shall be deemed to OWN such animal for the purposes of this chapter.
+
+**OWNER.** The one who owns, or his or her employee, agent or other competent person into whose charge an animal has been placed by the actual owner as described in the definition for “own” above.
+
+**VACCINATION.** An injection of a vaccine, approved by the State Board of Public Health, and administered by a licensed veterinarian for the purpose of immunizing an animal against rabies.
+
+**VETERINARIAN.** A doctor of veterinary medicine licensed by the State of Kansas.
+
+<!-- section us-ks-ness-city/code/87 -->
+<a name="87"></a>
+
+## § 2-102 ANIMAL CONTROL OFFICER; DUTY TO IMPOUND; CITATION ALTERNATIVE.
+
+<sub>[us-ks-ness-city/code/87](#87)</sub>
+
+(a) There is hereby created the position of Animal Control Officer for the city and such officer shall be charged with the enforcement of this chapter. Any person employed by the city as an Animal Control Officer and commissioned by the City Council of the city shall have such powers and authority as allowed by law in the enforcement of this chapter. All Animal Control Officers shall be subject to the supervision and direction of the Mayor of the city.
+
+(b) Except as provided in division (c) below, it shall be the duty of the Animal Control Officer to take up and impound all animals found in the city in violation of the provisions of this chapter.
+
+(c) As an alternative to the provisions of division (b) above, any law enforcement officer or the Animal Control Officer may issue a citation to the owner, harborer or keeper of an animal in violation of this chapter, and the person receiving the citation shall, within ten days, appear in the Municipal Court of the city to answer the charged violation of this chapter.
+
+<!-- section us-ks-ness-city/code/88 -->
+<a name="88"></a>
+
+## § 2-103 SAME; CAPTURE/DESTRUCTION.
+
+<sub>[us-ks-ness-city/code/88](#88)</sub>
+
+When deemed necessary by law enforcement officers or the Animal Control Officer for the health, safety and welfare of the residents of the city, such officers and/or their agents may:
+
+(a) Place a humane trap on public or a requesting resident’s property for the purpose of capturing any animal defined in this chapter as creating a nuisance in the city;
+
+(b) Use any tranquilizer guns, humane traps or other suitable devices to subdue and capture any animal that is deemed by the Animal Control Officer, in his or her discretion, to be of a danger to itself or to the public health and safety; or
+
+(c) Use firearms or other suitable weapons to destroy any rabid animal, any vicious animal or any animal creating a nuisance as defined in § 2-111 of this article, where such animal is impossible or impractical to catch, capture or tranquilize.
+
+<!-- section us-ks-ness-city/code/89 -->
+<a name="89"></a>
+
+## § 2-104 SAME; RIGHT OF ENTRY; UNLAWFUL INTERFERENCE.
+
+<sub>[us-ks-ness-city/code/89](#89)</sub>
+
+(a) The Animal Control Officer or any law enforcement officer shall have the right of entry upon any private unenclosed lots or lands for the purpose of collecting any animal whose presence thereupon is a violation of this chapter, to the extent allowed by law.
+
+(b) It shall be unlawful for any person to interfere with the Animal Control Officer in the exercise of his or her duties.
+
+<!-- section us-ks-ness-city/code/90 -->
+<a name="90"></a>
+
+## § 2-105 MUNICIPAL POUND ESTABLISHED.
+
+<sub>[us-ks-ness-city/code/90](#90)</sub>
+
+(a) A municipal pound shall be established to carry out the provisions of this chapter. Such a pound may be operated by a contractor and all services required herein may be provided by a contractor.
+
+(b) When so contracted, the pound shall have the following services and facilities as a minimum:
+
+(1) Adequate pickup and impounding of all stray and ownerless dogs and cats and animals otherwise in violation of the provisions of this chapter;
+
+(2) Group holding facilities for stray, ownerless and unvaccinated animals impounded for violation of the provisions of this chapter;
+
+(3) Individual isolation facilities for sick, biting, rabid and suspected rabid animals; and
+
+(4) Facilities for the humane destruction of animals.
+
+<!-- section us-ks-ness-city/code/91 -->
+<a name="91"></a>
+
+## § 2-106 BREAKING POUND.
+
+<sub>[us-ks-ness-city/code/91](#91)</sub>
+
+(a) It shall be unlawful for any unauthorized person to open, unlock, break open or attempt to break open the pound, or to take or let out any animal placed therein, or take or attempt to take from an authorized officer of this city any animal taken up by him or her under the provisions of this chapter, or in any manner interfere with or hinder any authorized officer or employee of this city in catching, taking up or impounding any animal.
+
+(b) It shall be unlawful for any person or persons, other than those duly authorized, to care for, feed, attempt to feed or interfere in any way with the care of impounded animals.
+
+<!-- section us-ks-ness-city/code/93 -->
+<a name="93"></a>
+
+## § 2-109 KEEPING ANIMALS.
+
+<sub>[us-ks-ness-city/code/93](#93)</sub>
+
+(a) It shall be unlawful for the owner, lessee, occupant or person in charge of any premises in the city to possess and maintain any animal or fowl within the city or permit to be maintained thereon any stable, shed, pen or other place where horses, mules, cattle, sheep, goats or swine, or undomesticated animals are kept.
+
+(b) This provision shall not apply to:
+
+(1) The maintaining of a stockyard or sales barn for the loading, unloading, temporary detention and sale of such livestock, if the location of such stockyard or sales barn does not otherwise violate the zoning ordinances of the city;
+(2) The maintaining of dogs which are regulated by Art. 2 of this chapter;
+
+(3) The maintaining of non-poisonous and non-vicious animals and fowl which are commonly kept as household pets, such as cats, hamsters, rabbits, parakeets and comparable animals, when kept as household pets and in a safe and sanitary manner in accordance with § 2-113 of this article; and
+
+(4) The transporting of animals through the city by ordinary and customary means.
+
+<!-- section us-ks-ness-city/code/94 -->
+<a name="94"></a>
+
+## § 2-110 ANIMAL TRAPS.
+
+<sub>[us-ks-ness-city/code/94](#94)</sub>
+
+It shall be unlawful for any person to use, place, set out or deploy any animal trap aboveground, which makes use of a spring gun, spring jaws, clamping devices, cutting or stabbing mechanism, or any other devices that will damage or severely injure any animal when caught or trapped by the device or trap; except that nothing herein contained shall prohibit the use of animal traps that are so designed to trap and hold animals without injuring the animals.
+
+<!-- section us-ks-ness-city/code/95 -->
+<a name="95"></a>
+
+## § 2-111 NUISANCE; ANIMAL ACTIVITIES PROHIBITED.
+
+<sub>[us-ks-ness-city/code/95](#95)</sub>
+
+(a) It shall be unlawful for the owner of any animal to keep or maintain such animal in the city so as to constitute a nuisance.
+
+(b) For the purpose of this section, *NUISANCE* is defined as any animal which:
+
+(1) Molests or interferes with persons in the public right-of-way;
+
+(2) Injures persons or other domestic animals;
+
+(3) Damages public or private property other than that of its owner or harborer by its activities or with its excrement;
+
+(4) Scatters refuse that is bagged or otherwise contained; or
+
+(5) Causes any condition that threatens or endangers the health or well-being of persons or other animals.
+
+(c) If a summons is issued charging violation of this provision, a subpoena shall also be issued to the complainant to testify to the nuisance under oath.
+
+<!-- section us-ks-ness-city/code/96 -->
+<a name="96"></a>
+
+## § 2-112 NOISY ANIMALS.
+
+<sub>[us-ks-ness-city/code/96](#96)</sub>
+
+The keeping or harboring of any animal which by loud, frequent and habitual barking, howling, yelping, mewing, roaring or screeching shall disturb the peace of any neighborhood is hereby prohibited. It shall be the duty of any person harboring or keeping such loud or noisy animal or animals to abate the condition, and if he or she fails to do so, the city may abate it by taking up, impounding and/or disposing of the animal at the expense of the owner.
+
+<!-- section us-ks-ness-city/code/97 -->
+<a name="97"></a>
+
+## § 2-113 ANIMAL CONFINES; SHELTERS.
+
+<sub>[us-ks-ness-city/code/97](#97)</sub>
+
+(a) It shall be unlawful for any person to keep or maintain any animal in any yard, structure or area that is not clean, dry and sanitary, free from debris and offensive odors that annoy any neighbor, and devoid of rodents and vermin.
+
+(b) Excrement shall be removed at least once each week from any animal shelter, pen or yard area where animals are kept, or more often if necessary to prevent or control odors, fly breeding or rodent infestation. If excrement is stored on the premises by any animal owner, it shall be stored in adequate containers with fly-tight lids, and all such stored or accumulated wastes shall be disposed of at least once each week.
+
+(c) All animal shelters, pens and yards shall be so located that adequate drainage is obtained, normal drying occurs, and standing water is not present.
+
+(d) All animal shelters and board fences confining animals shall be maintained in good repair, and all animal shelters and board fences confining animals subject to residential and commercial classification shall be protected from deterioration by painting or comparable treatment.
+
+(e) Barbed wire fences and electrically charged fences shall not be permitted for animal confines except on properties in which an agricultural classification permit is held or where the barbed wire fence or electrically charged fence is protected by an exterior fence.
+
+(f) All premises in which animals are kept shall be subject to inspection by the Animal Control Officer, duly authorized law enforcement officer or Public Health Official. If the Officer or Official determines from such inspection that the premises are not being maintained in a clean and sanitary manner, he or she shall notify the owner of the animals in writing to correct the sanitation deficiencies within 24 hours after notice is served on the owner. Any animal kept under any condition that could endanger the public or animal health or create a health nuisance may be impounded. Animals shall be released after fees are paid and cause for impoundment has been corrected.
+
+<!-- section us-ks-ness-city/code/98 -->
+<a name="98"></a>
+
+## § 2-113A SAME; STOCKYARDS; COMMERCIAL HOLDING PENS.
+
+<sub>[us-ks-ness-city/code/98](#98)</sub>
+
+Animal shelters owned or operated as a stockyard or commercial holding pen shall be adequately maintained and cleaned as often as is necessary, as determined by the Health Officer, to control fly breeding or to control other conditions adversely affecting the public health including the following:
+(a) Collected fecal material and other solid organic waste shall be disposed of at a sanitary landfill, fertilizer processing plant or by proper dispersal on land used for agricultural purposes;
+
+(b) Grain or protein feed shall be stored in tightly covered rodent-proof metal containers or rodent-proof bins;
+
+(c) Premises subject to the terms of this section shall be maintained free of rodent harborage and in accordance with Ch. VIII, Art. 6, of this code;
+
+(d) Wherever reasonable, use shall be made of anti-coagulant rodenticides for the control of rodents and organo-phosphorus insecticides for the control of flies or any other effective chemical means for the control of rodents and flies;
+
+(e) Wherever reasonable, use shall be made of soil sterilants and herbicides or other effective means for the control of weeds and grass around structures and buildings;
+
+(f) Enclosures including fences where animals such as horses, cows, sheep and goats are maintained shall be constructed in a manner, using dimension lumber materials, or other effective means to prevent such animals from breaking out or causing hazard to persons or property;
+
+(g) The solid wastes accumulated from the cleaning of animal shelters and holding pens maintained by persons subject to a residential classification permit as herein provided shall be stored in metal containers, with tight-fitting metal lids, and all such stored or accumulated wastes shall be disposed of at least once each week;
+
+(h) Holding lots, pens and floors of sheds and buildings where animals are held and which are maintained by persons subject to a commercial, industrial or agricultural classification permit according to the terms of this chapter shall be surfaced with concrete or asphaltic materials and that the drainage system of such surfaced areas shall include proper retaining walls and traps to control the waste from draining into watercourses and such drainage system shall be subject to the approval of the Health Officer. The Health Officer shall waive this standard for domestic animal holding operations where such animal holding is longer than 24 hours for any domestic animal involved or where dirt lots are more appropriate to the proper care of cattle, horses or sheep; and
+
+(i) Solid wastes accumulated from the cleaning of animal shelters and holding pens maintained by persons subject to a commercial, industrial or agricultural permit according to the terms of this chapter shall be stored on concrete slabs or other facilities, such as dirt lots on which is stockpiled manure with an exposed perimeter as approved by the Health Officer; provided, that all solid waste shall be properly disposed of at least once each week or as may be approved by the Health Officer.
+
+<!-- section us-ks-ness-city/code/99 -->
+<a name="99"></a>
+
+## § 2-114 DEATH OF ANIMALS.
+
+<sub>[us-ks-ness-city/code/99](#99)</sub>
+
+All dead animals shall be disposed of by the owner or keepers within 24 hours of the animal’s death, by burial, incineration in a facility approved by the Animal Control Officer, by rendering or by other lawful means approved by the Animal Control Officer. No dead animal shall be dumped on any public or private property.
+
+<!-- section us-ks-ness-city/code/101 -->
+<a name="101"></a>
+
+## § 2-116 RUNNING AT LARGE.
+
+<sub>[us-ks-ness-city/code/101](#101)</sub>
+
+It shall be unlawful for any person to willfully allow any animal or fowl under his or her control to be or to run at large within the city. Any animal or fowl found at large shall be impounded as provided in §§ 2-117 of this article or 2-207 (dogs) of this code of ordinances.
+
+<!-- section us-ks-ness-city/code/102 -->
+<a name="102"></a>
+
+## § 2-117 IMPOUNDMENT; FEE; NOTICE; RECORD.
+
+<sub>[us-ks-ness-city/code/102](#102)</sub>
+
+(a) (1) The Animal Control Officer or law enforcement officer shall impound any animal or fowl found at large in the city or constituting a nuisance or otherwise in violation of this chapter in a suitable pound or enclosure provided or contracted for by the city.
+
+(2) The impounding officer shall make diligent inquiry as to the owner of the animal and shall notify the owner thereof of such impoundment as soon as reasonably possible.
+
+(b) The city shall be entitled to receive from such owner an impoundment fee of $25 for the first impoundment, $50 for the second impoundment and $75 for the third and each subsequent impoundment, plus the actual cost of feeding and maintaining the animal while impounded.
+
+(c) In case the identity of the owner of the impounded animal or fowl cannot be ascertained, the Animal Control Officer or police officer shall, upon taking any such animal into custody and impounding the same, make a record thereof, with a description of the animal and the date and place taken into custody and the place of impounding, and shall thereupon immediately post a public notice stating that the animal, describing the same with the date and place of taking, has been taken up, and that unless the charges of impounding the same, together with any license fees due and unpaid, are paid within three business days from the date of the notice, that the animal will be disposed of as provided in this code.
+
+(d) The Animal Control Officer shall each month submit a report to the person designated by the city showing the number of animals impounded and disposed of, and the fees collected pursuant to this article and shall pay those fees to the City Clerk for credit to the General Operating Fund.
+(Ord. 653a, passed - -)
+
+<!-- section us-ks-ness-city/code/103 -->
+<a name="103"></a>
+
+## § 2-118 REDEMPTION OF IMPOUNDED ANIMALS.
+
+<sub>[us-ks-ness-city/code/103](#103)</sub>
+
+At any time before the sale or destruction of any animal impounded under the provisions of this article, except for animals impounded under §§ 2-115 (vicious) and 2-119 (rabid) of this article, the owner thereof may redeem the animal by paying the Animal Control Officer or any person in charge, the impounding fee and all costs incurred as a result of such impoundment.
+
+<!-- section us-ks-ness-city/code/104 -->
+<a name="104"></a>
+
+## § 2-119 DUTY TO REPORT ANIMAL BITES; IMPOUNDMENT OF RABIES SUSPECTS.
+
+<sub>[us-ks-ness-city/code/104](#104)</sub>
+
+(a) Whenever any dog, cat or other warm blooded animal has bitten a person, it shall be the duty of any person having knowledge of the incident to report the same to the City Clerk who shall notify the Health Officer.
+
+(b) (1) Any law enforcement officer or local Health Officer may take up, upon private or public property, any animal that has bitten or scratched a person or other animal and impound the animal in the city pound, securely penned and separated from other animals, or in a veterinary hospital or animal care facility for a period of not more than 30 days during which time the local Health Officer shall determine whether or not such animal is suffering from a disease and, if not, the local Health Officer shall authorize the release of the animal upon payment by the owner of the boarding fee therefor. The Health Officer may authorize the keeping of any such animal on the owner’s premises if the owner produces a rabies vaccination certificate showing that the animal has valid rabies vaccination protection. Impoundment costs shall be borne by the owner. If, in the opinion of the local Health Officer, symptoms develop justifying a microscopic examination, then the animal shall be killed and examination made by the state’s Board of Health.
+
+(2) (A) In lieu of the provisions of division (a) above, the owner of any such animal may, at his or her own expense, take such animal to any duly qualified and licensed veterinarian in the city for observation.
+
+(B) Such veterinarian shall report his or her findings in writing to the local Health Officer.
+
+(C) If, in the opinion of such veterinarian, a microscopic examination is justified, then the animal shall be turned over to the Animal Control Officer or any law enforcement officer to be killed and examination made by the state’s Board of Health.
+
+(3) Any animal desired for observation by the local Health Officer under this section shall be delivered to the Animal Control Officer or any law enforcement officer upon demand and shall not be withheld, hidden or harbored. Any person violating this section shall be guilty of a violation of this code. Upon refusal of any person to so deliver such animal, the Municipal Judge shall cause a warrant to be issued for the arrest of such person, which warrant shall also provide for the surrender of the animal and shall be lawful authority for the apprehending and forcible taking of such animal.
+
+(Ord. 487, passed - -)
+
+<!-- section us-ks-ness-city/code/105 -->
+<a name="105"></a>
+
+## § 2-120 ANIMALS BITTEN BY RABID ANIMALS.
+
+<sub>[us-ks-ness-city/code/105](#105)</sub>
+
+(a) Whenever a dog, cat or other animal is bitten by a rabid animal or an animal later proved to have been rabid, it shall be the duty of the owner of the animal that is bitten, to report that fact to the local Health Officer and/or the Police Department.
+
+(b) It shall also be the duty of the owner of the bitten animal to either destroy or have his or her bitten animal destroyed unless:
+
+(1) The animal that was bitten had been vaccinated against rabies at least three weeks before being bitten and has a current vaccination;
+
+(2) If the bitten animal has a current vaccination, it shall be confined for 90 days;
+
+(3) The bitten animal shall be released from confinement only upon written order from the local Health Officer, who declares the animal to be free of rabies; and
+
+(4) If the animal is found to have contracted rabies during confinement, it shall be properly disposed of.
+
+<!-- section us-ks-ness-city/code/107 -->
+<a name="107"></a>
+
+## § 2-122 EMERGENCY; PROCLAMATION.
+
+<sub>[us-ks-ness-city/code/107](#107)</sub>
+
+The Mayor is hereby authorized, whenever in his or her opinion, the danger to the public safety from rabid animals is made imminent to issue a proclamation ordering all persons owning any animal in the city to confine the animal in a good and sufficient enclosure from which the animal cannot escape, or fasten such animal by means of a chain on the premises where the owner may reside, for such time as may be specified in such proclamation. Any animal not confined during such time may be disposed of wherever found by any police officer or the Animal Control Officer of the city. The owner of such animal shall be prosecuted for such violation thereof.
+
+<!-- section us-ks-ness-city/code/108 -->
+<a name="108"></a>
+
+## § 2-123 KENNEL LICENSES.
+
+<sub>[us-ks-ness-city/code/108](#108)</sub>
+
+(a) No person or household shall own or harbor more than three dogs of six months of age or older or more than one litter of pups, or more than three cats of more than six months of age or more than one litter of kittens, or more than a total
+of six dogs and cats more than six months of age in any combination, or engage in the commercial business of breeding, buying, selling, trading, training or boarding cats or dogs or both cats and dogs, without having obtained a kennel license from the City Clerk.
+
+(b) Kennel licenses must be renewed annually. No kennel license shall be issued until an inspection certificate has been issued by the Animal Control Officer certifying approval of the kennel and compliance with the applicable laws of the city and the state, and a certificate by the Zoning Code Enforcement Officer has been issued certifying that the applicant for the kennel license is not violating zoning laws of the city. If the City Clerk has not received any protest against the kennel, the City Clerk may issue a renewal of an existing kennel license at the same location without any report from the Animal Control Officer and Zoning Code Enforcement Officer. If the Animal Control Officer or the Zoning Code Enforcement Officer finds that the holder of any kennel license is violating any zoning law, or any other law of the state, or of the city, or is maintaining the facility in a manner detrimental to the health, safety or peace of mind of any person residing in the immediate vicinity, he or she shall report such fact to the City Clerk, and the license shall not be renewed except after a public hearing before the governing body.
+
+(c) The Animal Control Officer, the Zoning Enforcement Officer or any law enforcement officer shall have the right to inspect any premises licensed under this section at any reasonable time and nothing shall prevent the entry onto private property for the purpose of inspection. The application for a kennel shall constitute consent to such entry and inspection.
+
+(d) The governing body may suspend or revoke a kennel license if, pursuant to a public hearing, it finds any of the following:
+
+(1) The kennel is maintained in violation of any applicable law of the state or of the city;
+
+(2) The kennel is maintained so as to be a public nuisance; or
+
+(3) The kennel is maintained so as to be detrimental to the health, safety or peace of mind of persons residing in the immediate vicinity.
+
+(e) The annual kennel license fee shall be $500. Payment of such license fee is in addition to, and not in lieu of, the dog license fees otherwise required under this chapter.
+
+(f) This section shall not apply to and will not be construed to require a kennel license for a licensed veterinarian to operate an animal hospital.
+
+<!-- section us-ks-ness-city/code/110 -->
+<a name="110"></a>
+
+## § 2-201 REGISTRATION AND VACCINATION REQUIRED; FEE.
+
+<sub>[us-ks-ness-city/code/110](#110)</sub>
+
+(a) (1) Every owner of any dog over six months of age shall annually register with the City Clerk his or her name and address with the name, sex and description of each dog owned and kept within the city. It shall be unlawful for the owner of any newly acquired dog or any dog brought into the city to fail to register such animal within 30 days from acquisition or bringing the dog into the city. It shall be unlawful for the owner of any previously registered dog to fail to maintain current registration of such dog.
+
+(2) Upon registration, the owner shall present a current, completed certificate of immunization against rabies. No registration shall follow without evidence of this document, and it shall be unlawful for the owner of any dog over six months of age to fail to maintain effective rabies immunization of such dog.
+
+(3) The owner or harborer of any dog shall, at the time of registering such dog, present to the City Clerk a certificate from an accredited veterinarian showing that a male dog has been neutered or a female dog has been spayed, if the dog has been neutered or spayed.
+
+(4) The City Clerk shall collect an annual registration fee of $2 for each neutered male dog and for each spayed female
+dog, and $5 for each unneutered male dog and for each unspayed female dog.
+
+(5) The registration year shall be from January 1 through December 31 of each year. The fee shall be payable before March 1 of each year without penalty.
+
+(b) Registration fees as enumerated above may be prorated for newly acquired dogs or for dogs owned by a person or persons moving to and establishing a home in the city during a calendar year. Every owner or harborer of dog or dogs who shall fail to register the same prior to March 1 of each year shall pay in addition to the registration fee herein provided a penalty fee for late registration of $0.
+
+<!-- section us-ks-ness-city/code/111 -->
+<a name="111"></a>
+
+## § 2-202 DOG TAGS.
+
+<sub>[us-ks-ness-city/code/111](#111)</sub>
+
+(a) It shall be the duty of the City Clerk or designated agent, upon a showing of current rabies immunization and receipt of the registration fee hereinbefore required, to keep a record of the registration of dogs, the time of the registration, the name of the owner or keeper, the number of the registration, and the amount paid therefor, and shall deliver to the owner or keeper of the dog a certificate in writing, stating that the person has registered the dog and the number by which the dog is registered, and shall also deliver to the owner or keeper of the dog a tag with the registration number and the registration year thereon, which shall be, by the owner or keeper, attached to the collar to be used on the dog so registered.
+
+(b) When any tag has become lost during a registration period, the owner of the dog may request a duplicate tag for the remainder of the registration period. When so requested, the City Clerk shall, upon presentation of the registration certificate, issue a duplicate of such tag. It shall be unlawful for any person to take off or remove the city registration tag from any dog belonging to another, or remove the strap or collar on which the same is fastened.
+
+<!-- section us-ks-ness-city/code/112 -->
+<a name="112"></a>
+
+## § 2-203 SAME; COUNTERFEIT TAG.
+
+<sub>[us-ks-ness-city/code/112](#112)</sub>
+
+It shall be unlawful for any person to place on any dog a tag issued for any other dog or to make or use any false, forged or counterfeited tag or imitation thereof.
+
+<!-- section us-ks-ness-city/code/113 -->
+<a name="113"></a>
+
+## § 2-204 EVIDENCE OF VACCINATION.
+
+<sub>[us-ks-ness-city/code/113](#113)</sub>
+
+It shall be unlawful for the owner of any dog kept within the city to fail to display a current certificate of immunization against rabies issued by an accredited veterinarian evidencing the vaccination of such dog within two years, when requested by the Animal Control Officer or any law enforcement officer.
+
+<!-- section us-ks-ness-city/code/114 -->
+<a name="114"></a>
+
+## § 2-205 VISITING DOGS.
+
+<sub>[us-ks-ness-city/code/114](#114)</sub>
+
+The provisions of this article with respect to registration shall not apply to any dog owned by any person visiting or temporarily remaining within the city for less than 30 days, however, such dogs shall be kept under restraint by the owner thereof at all times.
+
+<!-- section us-ks-ness-city/code/115 -->
+<a name="115"></a>
+
+## § 2-206 RUNNING AT LARGE; FINE.
+
+<sub>[us-ks-ness-city/code/115](#115)</sub>
+
+(a) It shall be unlawful for the owner or harborer of any dog to permit such dog to run at large within the city at any time.
+
+(b) Any dog running at large within the city shall be impounded as set out in §2-207 of this article.
+
+(c) The owner of any dog impounded for running at large without the tag required by §2-202 of this article shall: for the first offense, pay a fine of $25, plus the board bill; for the second offense, a fine of $50, plus the board bill; for a third and subsequent offenses, a fine of $100, plus the board bill.
+
+(d) For the first offense of an animal running at large with a tag as required by §2-202 of this article, the owner or harborer claiming any animal, shall, in addition to presenting a registration receipt, pay the cost of the board bill. For a second offense, the owner or harborer shall pay a fine of $25, plus the board bill. For a third and all subsequent offenses, the owner or harborer shall pay a fine of $100 plus the cost of the board bill.
+
+(Ord. 453, passed - -)
+
+<!-- section us-ks-ness-city/code/116 -->
+<a name="116"></a>
+
+## § 2-207 IMPOUNDMENT; RECORD; NOTICE; REDEMPTION; MINIMUM FEE.
+
+<sub>[us-ks-ness-city/code/116](#116)</sub>
+
+(a) Any dog found in violation of the provisions of this article shall be subject to impoundment by the city.
+
+(b) A record of all dogs impounded shall be kept by the city containing the following information: color; sex; weight; height; identifying marks; registration number (if any); and the date of impoundment.
+
+(c) No dog impounded under this section shall be disposed of until after expiration of a minimum of three full business days of custody during which the public has clear access to inspect and recover the dog through time periods ordinarily accepted as usual business hours. During such time of custody, the city shall attempt to notify the owner or custodian of any dog impounded by such facility if the owner or custodian is known or reasonably ascertainable. Such dog may, at any time, be released to the legal owner, moved to a veterinary hospital for treatment or observation, released in any manner, if such dog was a gift to the animal shelter, or euthanized by a licensed veterinarian if it appears to the veterinarian that the dog is diseased or disabled beyond recovery. If within three full business days the owner does not appear to claim the dog, then the dog may be sold, euthanized or otherwise disposed of.
+
+(d) If at any time before the sale or destruction of any dog impounded under the provisions of this article, the owner of an
+impounded dog does appear and redeem the dog, it shall be turned over to the person claiming it upon payment of any impoundment fees or penalties plus the actual costs of impoundment, and shall not apply to any dog alleged as being vicious under § 2-115 of this article or suspected of rabies under §2-119 of this article.
+
+(e) The minimum impoundment fee shall be $25.
+
+(f) Any dog impounded may not be released without a current rabies vaccination.
+
+(g) Impoundment hereunder shall not preclude any court from imposing and executing any fine that might otherwise be levied under this article for violation of any of the provisions thereof; nor shall impoundment be a defense in any prosecution commenced hereunder.
+
+(h) The redemption of any dog impounded for a violation of any provision of this chapter shall be prima facie evidence of the violation of such provision by the person redeeming the dog.
+
+<!-- section us-ks-ness-city/code/117 -->
+<a name="117"></a>
+
+## § 2-208 DISPOSITION OF UNCLAIMED DOGS.
+
+<sub>[us-ks-ness-city/code/117](#117)</sub>
+
+(a) If any dog is not redeemed by its owner or harborer within the time allowed for redemption as specified in §2-207 of this article, the Animal Control Officer, any authorized law enforcement officer, any authorized veterinarian or any duly authorized pound personnel may destroy such dog or sell the same for the costs of impoundment and keeping, plus any registration fee due for the current year.
+
+(b) No dog may be transferred to the permanent custody of a prospective owner unless:
+
+(1) Such dog has been surgically spayed or neutered before the physical transfer of the dog occurs; or
+
+(2) The prospective owner signs an agreement to have the dog spayed or neutered and deposits with the city not less than the lowest nor more than the highest cost of spaying or neutering in the community as determined by the city. Any funds deposited under such an agreement shall be refunded to such person upon presentation of a written statement signed by a licensed veterinarian that the dog has been spayed or neutered. If such person does not reclaim the deposit within six months after receiving custody of the dog, the city shall keep the deposit and may reclaim the unspayed or unneutered dog.
+
+(c) Nothing in this section shall be construed to require sterilization of a dog that is being held by the city and that may be claimed by its rightful owner within the holding period established in § 2-207 of this article.
+
+<!-- section us-ks-ness-city/code/118 -->
+<a name="118"></a>
+
+## § 2-209 CONFINEMENT OF DOGS IN HEAT.
+
+<sub>[us-ks-ness-city/code/118](#118)</sub>
+
+Any unspayed female dog in the stage of estrus (heat) shall be confined during such period of time in a house, building or secure enclosure, and the area of enclosure shall be so constructed that no other dog or dogs may gain voluntary access to the confined animal except for purposes of planned breeding. Any animal that is in the state of estrus (heat) and that is not properly confined, or any such animal that is creating a neighborhood nuisance, shall be removed to a boarding kennel, to a veterinary hospital or to the animal shelter. All expenses incurred as a result of the confinement shall be paid by the owner. The owner of animals removed to the animal shelter shall be charged at the rate established from time to time by the animal shelter for routine confinement.
+
+<!-- section us-ks-ness-city/code/119 -->
+<a name="119"></a>
+
+## § 2-210 MUZZLING.
+
+<sub>[us-ks-ness-city/code/119](#119)</sub>
+
+Whenever the Mayor shall deem it necessary for the protection and welfare of the inhabitants of the city, he or she shall issue an order requiring all dogs kept within the city to be effectively muzzled for such length of time as may be specified in the order, to prevent them from biting or injuring persons or animals. Such order shall be published in the official newspaper of the city for such period of time as the Mayor may deem necessary.
+
+<!-- section us-ks-ness-city/code/121 -->
+<a name="121"></a>
+
+## § 2-301 EXOTIC ANIMALS.
+
+<sub>[us-ks-ness-city/code/121](#121)</sub>
+
+(a) It shall be unlawful for any person, firm or corporation or other entity to keep, maintain or have in his, her or its possession or under his, her or its control within the city any poisonous reptile or any other dangerous wild animal or reptile, any vicious or dangerous animal or any other animal or reptile of wild, vicious or dangerous propensities.
+
+(b) It shall be unlawful for any person to keep, maintain or have in his or her possession or under his or her control within the city any of the following animals:
+
+(1) All poisonous animals;
+
+(2) Apes; chimpanzees, gibbons, gorillas, orangutans and siamangs;
+
+(3) Armadillos;
+
+(4) Baboons;
+(5) Badgers;
+
+(6) Bears;
+
+(7) Bisons;
+
+(8) Bobcats;
+
+(9) Camels;
+
+(10) Cassowaries;
+
+(11) Cattle; all breeds, ages and genders;
+
+(12) Cheetahs;
+
+(13) Crocodilians, 30 inches in length or more;
+
+(14) Crows;
+
+(15) Coyotes;
+
+(16) Deer, including all members of the deer family, for example, white-tailed deer, elk, antelope and moose;
+
+(17) Elephants;
+
+(18) Emus;
+
+(19) Fowl, including domestic chickens, pheasants, quail, doves, peafowl, pigeons, guineas, ducks and geese; with respect to domestic chickens, it is permissible to have up to six hens. No roosters are allowed;
+
+(20) Foxes;
+
+(21) Gamecocks and other fighting birds;
+
+(22) Giraffes;
+
+(23) Goats;
+
+(24) Hippopotami;
+
+(25) Horses, including stallions, mares, geldings, colts, foals, mules, jacks, jennies, donkeys, jacks and hinnys;
+
+(26) Hyenas;
+
+(27) Jaguars;
+
+(28) Leopards;
+
+(29) Lions;
+
+(30) Llamas, alpacas and vicunas;
+
+(31) Lynxes;
+
+(32) Monkeys;
+
+(33) Ocelots;
+
+(34) Opossums;
+
+(35) Ostriches;
+
+(36) Pigs and swine;
+
+(37) Pumas; also known as cougars, mountain lions and panthers;
+
+(38) Pythons, boa constrictors or anacondas;
+
+(39) Raccoons;
+
+(40) Rhinoceroses;
+
+(41) Sheep;
+
+(42) Skunks;
+
+(43) Tigers; and
+
+(44) Wolves.
+
+(c) The prohibitions of this section shall not apply to bona fide pet shops, zoos, circuses, carnivals, educational institutions, parades or medical institutions, if:
+(1) Their location conforms to the provisions of zoning ordinances of the city;
+
+(2) All animals and animal quarters are kept in a clean and sanitary condition and so maintained as to eliminate objectionable odors; and
+
+(3) Animals are maintained in quarters so constructed as to prevent their escape.
+
+(d) The Municipal Judge shall have the authority to order any animal deemed vicious confined, destroyed or removed from the city.
+
+(Ord. 676, passed - -)

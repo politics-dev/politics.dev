@@ -1,0 +1,576 @@
+{
+ "us-in-jasper-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 825,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption and repeal, interpretation, severability, general penalty, county districts",
+    "first": 3,
+    "last": 36,
+    "sections": 27
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-1.md",
+    "label": "Title 2. County government (part 1 of 2)",
+    "name": "County government",
+    "about": "Commissioner meetings, county jail, community corrections, emergency management, co-payments",
+    "part": 1,
+    "parts": 2,
+    "first": 40,
+    "last": 134,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02-county-government-2.md",
+    "label": "Title 2. County government (part 2 of 2)",
+    "name": "County government",
+    "about": "Economic development, animal control officer, drainage commission, marijuana eradication, terms",
+    "part": 2,
+    "parts": 2,
+    "first": 136,
+    "last": 224,
+    "sections": 70
+   },
+   {
+    "key": "3",
+    "file": "03-county-finances-and-fees.md",
+    "label": "Title 3. County finances and fees",
+    "name": "County finances and fees",
+    "about": "Purchasing rules, county funds, fee schedules, tax abatements, electronic payments, map fund",
+    "first": 227,
+    "last": 304,
+    "sections": 62
+   },
+   {
+    "key": "4",
+    "file": "04-county-employee-benefits.md",
+    "label": "Title 4. County employee benefits",
+    "name": "County employee benefits",
+    "about": "Deferred compensation, retirement fund, legal holidays, employment security, contracts",
+    "first": 307,
+    "last": 322,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dogs at large, impoundment, bites and rabies, dangerous dogs, vaccinations, production animals",
+    "first": 328,
+    "last": 348,
+    "sections": 21
+   },
+   {
+    "key": "8",
+    "file": "08-food-and-body-art-permits.md",
+    "label": "Title 8. Food and body art permits",
+    "name": "Food and body art permits",
+    "about": "Food establishment permits, inspections, body art rules, burning ban, penalties",
+    "first": 352,
+    "last": 386,
+    "sections": 33
+   },
+   {
+    "key": "9",
+    "file": "09-fair-housing.md",
+    "label": "Title 9. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, real estate transactions, brokerage, intimidation, enforcement",
+    "first": 389,
+    "last": 401,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-county-speed-limits.md",
+    "label": "Title 10. County speed limits",
+    "name": "County speed limits",
+    "about": "Speed limits by road, twenty to forty-five miles per hour, penalties",
+    "first": 404,
+    "last": 414,
+    "sections": 9
+   },
+   {
+    "key": "11",
+    "file": "11-roads-and-vehicle-weight.md",
+    "label": "Title 11. Roads and vehicle weight",
+    "name": "Roads and vehicle weight",
+    "about": "Highway map, weight limits, load postings, golf cart and off-road rules, fees",
+    "first": 417,
+    "last": 448,
+    "sections": 25
+   },
+   {
+    "key": "12",
+    "file": "12-parade-permits.md",
+    "label": "Title 12. Parade permits",
+    "name": "Parade permits",
+    "about": "Parade permit applications, standards, safety measures, judicial review, revocation",
+    "first": 453,
+    "last": 464,
+    "sections": 12
+   },
+   {
+    "key": "13",
+    "file": "13-septic-systems-and-wells.md",
+    "label": "Title 13. Septic systems and wells",
+    "name": "Septic systems and wells",
+    "about": "Septic contractors, sewage connection fees, water well rules, inspections, well abandonment",
+    "first": 467,
+    "last": 484,
+    "sections": 16
+   },
+   {
+    "key": "15",
+    "file": "15-building-permits.md",
+    "label": "Title 15. Building permits",
+    "name": "Building permits",
+    "about": "Permit applications and fees, occupancy certificates, unsafe building code, nuisances, penalties",
+    "first": 489,
+    "last": 532,
+    "sections": 41
+   },
+   {
+    "key": "16",
+    "file": "16-drainage-and-flood-control.md",
+    "label": "Title 16. Drainage and flood control",
+    "name": "Drainage and flood control",
+    "about": "Floodway permits, regulated drains, detention and retention basins, drainage design standards",
+    "first": 535,
+    "last": 613,
+    "sections": 62
+   },
+   {
+    "key": "17",
+    "file": "17-flood-hazard-areas.md",
+    "label": "Title 17. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Floodplain development permits, administrator duties, construction standards, variances",
+    "first": 617,
+    "last": 666,
+    "sections": 43
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-1.md",
+    "label": "Title 20. Zoning and land use (part 1 of 8)",
+    "name": "Zoning and land use",
+    "about": "Zoning districts, permitted uses, development standards, board duties",
+    "part": 1,
+    "parts": 8,
+    "first": 669,
+    "last": 775,
+    "sections": 76
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-2.md",
+    "label": "Title 20. Zoning and land use (part 2 of 8)",
+    "name": "Zoning and land use",
+    "about": "Accessory buildings, fences, driveways, home businesses, kennels, pets, height rules",
+    "part": 2,
+    "parts": 8,
+    "first": 779,
+    "last": 842,
+    "sections": 58
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-3.md",
+    "label": "Title 20. Zoning and land use (part 3 of 8)",
+    "name": "Zoning and land use",
+    "about": "Landscaping, lighting, loading, outdoor storage, parking, performance and sign standards",
+    "part": 3,
+    "parts": 8,
+    "first": 843,
+    "last": 886,
+    "sections": 43
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-4.md",
+    "label": "Title 20. Zoning and land use (part 4 of 8)",
+    "name": "Zoning and land use",
+    "about": "Subdivision types, special exceptions, wind turbines, wireless facilities, billboards, temporary uses",
+    "part": 4,
+    "parts": 8,
+    "first": 887,
+    "last": 942,
+    "sections": 48
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-5.md",
+    "label": "Title 20. Zoning and land use (part 5 of 8)",
+    "name": "Zoning and land use",
+    "about": "Street standards, easements, lot rules, utilities, nonconforming uses, permit processes",
+    "part": 5,
+    "parts": 8,
+    "first": 943,
+    "last": 994,
+    "sections": 50
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-6.md",
+    "label": "Title 20. Zoning and land use (part 6 of 8)",
+    "name": "Zoning and land use",
+    "about": "Appeals, development plans, plats, variances, rezoning, violations, enforcement, fines",
+    "part": 6,
+    "parts": 8,
+    "first": 995,
+    "last": 1027,
+    "sections": 28
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-7.md",
+    "label": "Title 20. Zoning and land use (part 7 of 8)",
+    "name": "Zoning and land use",
+    "about": "Defined words and terms used in the development code",
+    "part": 7,
+    "parts": 8,
+    "first": 1029,
+    "last": 1030,
+    "sections": 2
+   },
+   {
+    "key": "20",
+    "file": "20-zoning-and-land-use-8.md",
+    "label": "Title 20. Zoning and land use (part 8 of 8)",
+    "name": "Zoning and land use",
+    "about": "Land use matrix by zoning district, filing fees, forms",
+    "part": 8,
+    "parts": 8,
+    "first": 1031,
+    "last": 1033,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes for new construction, and for alterations or repairs that affect the exterior or structural strength. A permit is void if work is not underway within six months.",
+    "sections": [
+     493,
+     494
+    ],
+    "cites": [
+     {
+      "n": 493,
+      "name": "§ 15.05.050",
+      "file": "15-building-permits.md"
+     },
+     {
+      "n": 494,
+      "name": "§ 15.05.060",
+      "file": "15-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large off the owner's property unless leashed or otherwise controlled. A dog without a required collar or license tag can be impounded.",
+    "sections": [
+     331,
+     332,
+     334
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 6.05.040",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 332,
+      "name": "§ 6.05.050",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 334,
+      "name": "§ 6.05.070",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Farm districts A1-A3 only: farmstead fences up to 5 feet in front and side yards, 8 feet in rear; livestock and field fences up to 6 feet.",
+    "sections": [
+     810
+    ],
+    "cites": [
+     {
+      "n": 810,
+      "name": "§ 20.50.280",
+      "file": "20-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "One inoperable vehicle may sit outdoors per lot, not in the front yard or on the street. Off the driveway, it must be inside or behind a six-foot privacy fence.",
+    "sections": [
+     857
+    ],
+    "cites": [
+     {
+      "n": 857,
+      "name": "§ 20.50.570",
+      "file": "20-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs may not park on the street in the listed zoning districts. Two per lot, not ahead of front facade. Driveway use: 72 hours max, for loading or cleaning.",
+    "sections": [
+     859
+    ],
+    "cites": [
+     {
+      "n": 859,
+      "name": "§ 20.50.590",
+      "file": "20-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Type 1 needs no permit, bars customers, and caps the business at 15% of the house. Type 2 needs a permit, one outside employee, and 7 a.m. to 9 p.m. hours.",
+    "sections": [
+     826,
+     827
+    ],
+    "cites": [
+     {
+      "n": 826,
+      "name": "§ 20.50.360",
+      "file": "20-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 827,
+      "name": "§ 20.50.370",
+      "file": "20-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals must be in a lawfully built home meeting building code: the main house or an accessory dwelling. RVs, cars and shipping containers are not allowed.",
+    "sections": [
+     872
+    ],
+    "cites": [
+     {
+      "n": 872,
+      "name": "§ 20.50.715",
+      "file": "20-zoning-and-land-use-3.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales, yard sales and auctions need no temporary permit. Up to three such events a year per site, lasting no more than 10 days.",
+    "sections": [
+     893
+    ],
+    "cites": [
+     {
+      "n": 893,
+      "name": "§ 20.50.870",
+      "file": "20-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and off-road vehicles may use public highways only with a driver's license and proof of financial responsibility. Owners must register them yearly with the Sheriff.",
+    "sections": [
+     443,
+     445
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 11.35.030",
+      "file": "11-roads-and-vehicle-weight.md"
+     },
+     {
+      "n": 445,
+      "name": "§ 11.35.050",
+      "file": "11-roads-and-vehicle-weight.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves, limbs or rubbish may not be burned on any paved road, street or alley in the county road system. Other open burning follows county and state law.",
+    "sections": [
+     366,
+     807
+    ],
+    "cites": [
+     {
+      "n": 366,
+      "name": "§ 8.10.010",
+      "file": "08-food-and-body-art-permits.md"
+     },
+     {
+      "n": 807,
+      "name": "§ 20.50.250",
+      "file": "20-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dangerous dog or cat threatens people or animals because of its species, size, temperament, or repeated running at large. Its owner must keep it securely confined and post warning signs.",
+    "sections": [
+     328,
+     338
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "§ 6.05.010",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 6.05.110",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools follow the Indiana Swimming Pool Code. In farm districts A1-A3, a pool fence in a side or rear yard may be up to 8 feet.",
+    "sections": [
+     492,
+     810
+    ],
+    "cites": [
+     {
+      "n": 492,
+      "name": "§ 15.05.040",
+      "file": "15-building-permits.md"
+     },
+     {
+      "n": 810,
+      "name": "§ 20.50.280",
+      "file": "20-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings that endanger life, health or safety count as unsafe, including fire hazards and buildings abandoned for more than half a year that become attractive nuisances. Procedure follows Indiana unsafe building law.",
+    "sections": [
+     556,
+     511
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 16.10.100",
+      "file": "16-drainage-and-flood-control.md"
+     },
+     {
+      "n": 511,
+      "name": "§ 15.10.030",
+      "file": "15-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a chapter sets its own penalty, violations are fined up to $2,500 each. Private sewage violations: $300, plus $50 a day until corrected.",
+    "sections": [
+     22,
+     470
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "§ 1.10.010",
+      "file": "01-general-code-provisions.md"
+     },
+     {
+      "n": 470,
+      "name": "§ 13.05.040",
+      "file": "13-septic-systems-and-wells.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "noise",
+   "fireworks",
+   "snow",
+   "sheds",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "trash"
+  ],
+  "missing": [
+   "Indiana building, electrical, plumbing, mechanical and swimming pool codes (Title 675 IAC), adopted by § 15.05.040.",
+   "Indiana retail food sanitation and bed-and-breakfast rules (410 IAC 7-24 and 7-15.5), adopted by § 8.05.040."
+  ],
+  "topics": {
+   "pets-and-animals": 42,
+   "yards-and-weeds": 26,
+   "fences": 16,
+   "trash-and-burning": 5,
+   "parking-and-vehicles": 9,
+   "traffic": 30,
+   "streets-and-sidewalks": 65,
+   "building-and-permits": 46,
+   "zoning": 233,
+   "housing-and-rentals": 32,
+   "nuisances": 14,
+   "home-business": 8,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 3,
+   "signs": 15,
+   "utilities": 103,
+   "taxes-and-fees": 46,
+   "parks-and-public-property": 25,
+   "public-offenses": 31,
+   "health": 61,
+   "emergencies": 81,
+   "enforcement": 77,
+   "government": 198
+  }
+ }
+}

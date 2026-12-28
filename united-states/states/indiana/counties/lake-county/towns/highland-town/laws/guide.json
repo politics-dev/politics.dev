@@ -1,0 +1,770 @@
+{
+ "us-in-highland-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1430,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Title 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code adoption, repeal, definitions, severability, penalties",
+    "first": 4,
+    "last": 34,
+    "sections": 25
+   },
+   {
+    "key": "2",
+    "file": "02-1.md",
+    "label": "Title 2 (part 1 of 3)",
+    "name": "",
+    "about": "Title VI nondiscrimination policy, complaints, limited English proficiency, public involvement, training",
+    "part": 1,
+    "parts": 3,
+    "first": 38,
+    "last": 82,
+    "sections": 44
+   },
+   {
+    "key": "2",
+    "file": "02-2.md",
+    "label": "Title 2 (part 2 of 3)",
+    "name": "",
+    "about": "Council terms, open meetings, agendas, motions, voting, residency, clerk-treasurer and fees",
+    "part": 2,
+    "parts": 3,
+    "first": 88,
+    "last": 164,
+    "sections": 69
+   },
+   {
+    "key": "2",
+    "file": "02-3.md",
+    "label": "Title 2 (part 3 of 3)",
+    "name": "",
+    "about": "Risk management, ethics code, public records, retention of recordings, information technology",
+    "part": 3,
+    "parts": 3,
+    "first": 166,
+    "last": 221,
+    "sections": 50
+   },
+   {
+    "key": "3",
+    "file": "03-finance-and-purchasing-1.md",
+    "label": "Title 3. Finance and purchasing (part 1 of 3)",
+    "name": "Finance and purchasing",
+    "about": "Public works contracts, bids, professional services, change orders, trench safety, purchasing agents",
+    "part": 1,
+    "parts": 3,
+    "first": 226,
+    "last": 286,
+    "sections": 55
+   },
+   {
+    "key": "3",
+    "file": "03-finance-and-purchasing-2.md",
+    "label": "Title 3. Finance and purchasing (part 2 of 3)",
+    "name": "Finance and purchasing",
+    "about": "Bonds, short-term loans, capital assets, inventories, public deposits, investments, city funds",
+    "part": 2,
+    "parts": 3,
+    "first": 288,
+    "last": 348,
+    "sections": 50
+   },
+   {
+    "key": "3",
+    "file": "03-finance-and-purchasing-3.md",
+    "label": "Title 3. Finance and purchasing (part 3 of 3)",
+    "name": "Finance and purchasing",
+    "about": "Public safety tax fund, economic development tax, procurement methods, fraud reporting, suspension",
+    "part": 3,
+    "parts": 3,
+    "first": 349,
+    "last": 413,
+    "sections": 58
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License fees, adult entertainment, contractor vehicle identification, insurance, renewals, penalties",
+    "first": 417,
+    "last": 518,
+    "sections": 86
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog and animal licenses, dangerous dogs, impoundment, rabies, wild animals, shelters",
+    "first": 521,
+    "last": 551,
+    "sections": 26
+   },
+   {
+    "key": "8",
+    "file": "08-streets-sidewalks-and-trees.md",
+    "label": "Title 8. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk repair, snow removal, street cut permits, public trees, tree board",
+    "first": 555,
+    "last": 608,
+    "sections": 45
+   },
+   {
+    "key": "9",
+    "file": "09-police-fire-and-public-safety-1.md",
+    "label": "Title 9. Police, fire and public safety (part 1 of 2)",
+    "name": "Police, fire and public safety",
+    "about": "Fire chief duties, police pension, fingerprint and impound fees",
+    "part": 1,
+    "parts": 2,
+    "first": 612,
+    "last": 695,
+    "sections": 66
+   },
+   {
+    "key": "9",
+    "file": "09-police-fire-and-public-safety-2.md",
+    "label": "Title 9. Police, fire and public safety (part 2 of 2)",
+    "name": "Police, fire and public safety",
+    "about": "Nuisances, abandoned vehicles, false alarms, fireworks, fire lanes, fines",
+    "part": 2,
+    "parts": 2,
+    "first": 699,
+    "last": 800,
+    "sections": 74
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed zones, turns, truck deliveries, parking permits, fifteen-minute parking, off-road vehicles",
+    "first": 807,
+    "last": 950,
+    "sections": 101
+   },
+   {
+    "key": "11",
+    "file": "11-parks-and-recreation.md",
+    "label": "Title 11. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park rules, hours, fees, hunting and fishing, firearms, swimming, special events",
+    "first": 956,
+    "last": 1027,
+    "sections": 62
+   },
+   {
+    "key": "12",
+    "file": "12-water-sewer-and-garbage-1.md",
+    "label": "Title 12. Water, sewer and garbage (part 1 of 2)",
+    "name": "Water, sewer and garbage",
+    "about": "Water rates, sanitary district funds, garbage and recycling fees",
+    "part": 1,
+    "parts": 2,
+    "first": 1032,
+    "last": 1081,
+    "sections": 44
+   },
+   {
+    "key": "12",
+    "file": "12-water-sewer-and-garbage-2.md",
+    "label": "Title 12. Water, sewer and garbage (part 2 of 2)",
+    "name": "Water, sewer and garbage",
+    "about": "Sewer connections, discharge limits, stormwater utility fee, illicit discharges, watercourse protection",
+    "part": 2,
+    "parts": 2,
+    "first": 1088,
+    "last": 1162,
+    "sections": 70
+   },
+   {
+    "key": "14",
+    "file": "14-redevelopment-commission.md",
+    "label": "Title 14. Redevelopment commission",
+    "name": "Redevelopment commission",
+    "about": "Commissioner terms and removal, redevelopment fund, bonding powers, investments, zoning duties",
+    "first": 1166,
+    "last": 1241,
+    "sections": 67
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-land-rules-1.md",
+    "label": "Title 15. Building and land rules (part 1 of 3)",
+    "name": "Building and land rules",
+    "about": "Occupancy permits, property maintenance, pool inspections, electrical contractor licenses, unsafe structures",
+    "part": 1,
+    "parts": 3,
+    "first": 1246,
+    "last": 1335,
+    "sections": 81
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-land-rules-2.md",
+    "label": "Title 15. Building and land rules (part 2 of 3)",
+    "name": "Building and land rules",
+    "about": "Garbage, plumbing, electrical, unsafe buildings, wireless sites, exterior appearance",
+    "part": 2,
+    "parts": 3,
+    "first": 1336,
+    "last": 1400,
+    "sections": 58
+   },
+   {
+    "key": "15",
+    "file": "15-building-and-land-rules-3.md",
+    "label": "Title 15. Building and land rules (part 3 of 3)",
+    "name": "Building and land rules",
+    "about": "Erosion control, stormwater runoff, flood hazard rules, variances, plat surveys",
+    "part": 3,
+    "parts": 3,
+    "first": 1402,
+    "last": 1441,
+    "sections": 35
+   },
+   {
+    "key": "17",
+    "file": "17-subdividing-land.md",
+    "label": "Title 17. Subdividing land",
+    "name": "Subdividing land",
+    "about": "Plat approval, hearings, public facility standards, streets, alleys, sewers, water supply",
+    "first": 1445,
+    "last": 1486,
+    "sections": 33
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-1.md",
+    "label": "Title 18. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Zoning districts, residential uses, definitions, use variances, outdoor storage",
+    "part": 1,
+    "parts": 5,
+    "first": 1492,
+    "last": 1546,
+    "sections": 49
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-2.md",
+    "label": "Title 18. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Transitional uses, design standards, business district uses, noise limits, use limits",
+    "part": 2,
+    "parts": 5,
+    "first": 1548,
+    "last": 1609,
+    "sections": 53
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-3.md",
+    "label": "Title 18. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Downtown and boulevard overlay districts, plan approval, building materials, roofs",
+    "part": 3,
+    "parts": 5,
+    "first": 1610,
+    "last": 1633,
+    "sections": 20
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-4.md",
+    "label": "Title 18. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Landscaping, stormwater ponds, parking and loading requirements",
+    "part": 4,
+    "parts": 5,
+    "first": 1636,
+    "last": 1658,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-5.md",
+    "label": "Title 18. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Sign rules, nonconforming uses, board of zoning appeals, traffic impact, violations",
+    "part": 5,
+    "parts": 5,
+    "first": 1661,
+    "last": 1732,
+    "sections": 61
+   },
+   {
+    "key": "b1",
+    "file": "b01-waterworks-rules.md",
+    "label": "Title 1 (second numbering). Waterworks rules",
+    "name": "Waterworks rules",
+    "about": "Definitions, superintendent of the waterworks",
+    "first": 1739,
+    "last": 1740,
+    "sections": 2
+   },
+   {
+    "key": "b2",
+    "file": "b02-utility-rates-and-charges.md",
+    "label": "Title 2 (second numbering). Utility rates and charges",
+    "name": "Utility rates and charges",
+    "about": "Usage and minimum monthly charges, extensions, workforce and utility rules",
+    "first": 1741,
+    "last": 1745,
+    "sections": 4
+   },
+   {
+    "key": "b5",
+    "file": "b05.md",
+    "label": "Title 5 (second numbering)",
+    "name": "",
+    "about": "Definitions and Chapter V of the code",
+    "first": 1746,
+    "last": 1753,
+    "sections": 3
+   },
+   {
+    "key": "c1",
+    "file": "c01-council-meeting-rules.md",
+    "label": "Title 1 (third numbering). Council meeting rules",
+    "name": "Council meeting rules",
+    "about": "Robert's Rules of Order, meeting notices, agendas",
+    "first": 1754,
+    "last": 1770,
+    "sections": 13
+   },
+   {
+    "key": "c2",
+    "file": "c02-ethics-and-conflicts-of-interest.md",
+    "label": "Title 2 (third numbering). Ethics and conflicts of interest",
+    "name": "Ethics and conflicts of interest",
+    "about": "Scope, ethics, conflicts of interest, policy review reporting",
+    "first": 1771,
+    "last": 1775,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash my dog?",
+    "a": "Dogs must be kept under restraint, meaning on a leash or inside the owner's enclosed premises. In town parks, leashes can't be longer than six feet.",
+    "sections": [
+     524,
+     540,
+     980
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 6.05.040",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 540,
+      "name": "§ 6.15.010",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 980,
+      "name": "§ 11.10.090",
+      "file": "11-parks-and-recreation.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds (including grasses) over 10 inches are not allowed on any premises, except cultivated flowers and gardens. Parkway native grasses are capped at six inches.",
+    "sections": [
+     1334,
+     1639
+    ],
+    "cites": [
+     {
+      "n": 1334,
+      "name": "§ 15.25.340",
+      "file": "15-building-and-land-rules-1.md"
+     },
+     {
+      "n": 1639,
+      "name": "(B) Landscaping Credits",
+      "file": "18-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners must clear snow from sidewalks within 48 hours after a snowfall ends. Snow may not be pushed into streets or alleys.",
+    "sections": [
+     556
+    ],
+    "cites": [
+     {
+      "n": 556,
+      "name": "§ 8.05.020",
+      "file": "08-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use the town's 95-gallon standard container. Set it at ground level within 15 feet of the street or alley on collection days, and move it back the same day.",
+    "sections": [
+     1071
+    ],
+    "cites": [
+     {
+      "n": 1071,
+      "name": "§ 12.15.070",
+      "file": "12-water-sewer-and-garbage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Radios and parties: 10 p.m. to 7 a.m. if plainly audible across property lines. Construction: 8 p.m. to 7 a.m. Lawnmowers: 9 p.m. to 7 a.m.",
+    "sections": [
+     762
+    ],
+    "cites": [
+     {
+      "n": 762,
+      "name": "§ 9.70.020",
+      "file": "09-police-fire-and-public-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 15: a violation to be in a public place after 10 p.m. or before 5:30 a.m. Ages 15 to 17 have limits such as 10:30 p.m. Sunday to Thursday.",
+    "sections": [
+     724,
+     800
+    ],
+    "cites": [
+     {
+      "n": 724,
+      "name": "§ 9.45.010",
+      "file": "09-police-fire-and-public-safety-2.md"
+     },
+     {
+      "n": 800,
+      "name": "§ 9.90.010",
+      "file": "09-police-fire-and-public-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Allowed only: June 29 to July 9 from 5 p.m. to two hours after sunset; July 4 10 a.m. to midnight; Dec. 31 10 a.m. to Jan. 1 1 a.m.",
+    "sections": [
+     785
+    ],
+    "cites": [
+     {
+      "n": 785,
+      "name": "§ 9.80.020",
+      "file": "09-police-fire-and-public-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Cars without current plates or insurance, or that can't run safely, count as junk. Owners have five days to prove a car runs, or it may be towed.",
+    "sections": [
+     746
+    ],
+    "cites": [
+     {
+      "n": 746,
+      "name": "§ 9.60.010",
+      "file": "09-police-fire-and-public-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, boats and trailers: garage, carport, yard, or driveway behind the front line. RVs not licensed in Lake County may park on a street one week with a $50 permit.",
+    "sections": [
+     888
+    ],
+    "cites": [
+     {
+      "n": 888,
+      "name": "§ 10.20.270",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences can't go in a required front yard in residential districts, and can't exceed six feet in side or rear yards. Front hedges are capped at 3 feet 6 inches.",
+    "sections": [
+     1497
+    ],
+    "cites": [
+     {
+      "n": 1497,
+      "name": "(A) Interpretation and Application",
+      "file": "18-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building work costing over $500 needs a permit. A licensed surveyor's plat is also needed, except for remodels, additions under 900 square feet, satellite dishes, signs and garages.",
+    "sections": [
+     1258,
+     1417
+    ],
+    "cites": [
+     {
+      "n": 1258,
+      "name": "§ 15.10.070",
+      "file": "15-building-and-land-rules-1.md"
+     },
+     {
+      "n": 1417,
+      "name": "§ 15.55.010",
+      "file": "15-building-and-land-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must register and get a business license. If no specific fee applies, it's $30 when paid before March 1, or $50 after February 28.",
+    "sections": [
+     417,
+     421,
+     1506
+    ],
+    "cites": [
+     {
+      "n": 417,
+      "name": "§ 5.05.010",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 421,
+      "name": "§ 5.05.050",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 1506,
+      "name": "§ 18.05.150",
+      "file": "18-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals are owner-occupied homes rented for stays of seven days or less. Anyone renting real estate needs a business license.",
+    "sections": [
+     1517,
+     417
+    ],
+    "cites": [
+     {
+      "n": 1517,
+      "name": "§ 18.05.260",
+      "file": "18-zoning-1.md"
+     },
+     {
+      "n": 417,
+      "name": "§ 5.05.010",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dogs are dangerous if they aggressively attack people, severely injure or kill a domestic animal off their owner's property, or are trained for dog fighting. Breed isn't named.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 6.15.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Openly burning refuse, garbage or rubbish is an offense; leaves are not named. Unpaid civil violations of this chapter can bring $100 to $2,500 per violation.",
+    "sections": [
+     1069,
+     1081
+    ],
+    "cites": [
+     {
+      "n": 1069,
+      "name": "§ 12.15.050",
+      "file": "12-water-sewer-and-garbage-1.md"
+     },
+     {
+      "n": 1081,
+      "name": "§ 12.15.150",
+      "file": "12-water-sewer-and-garbage-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed?",
+    "a": "In R-1A and R-1 districts, sheds and playhouses can't sit in the front yard. A side yard facing a street counts as front yard for 50 feet.",
+    "sections": [
+     1545
+    ],
+    "cites": [
+     {
+      "n": 1545,
+      "name": "§ 18.15.070",
+      "file": "18-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Any swimming pool installation needs a town permit first. Above-ground pools are inspected by the electrical inspector before a final occupancy permit is given.",
+    "sections": [
+     1278
+    ],
+    "cites": [
+     {
+      "n": 1278,
+      "name": "§ 15.15.070",
+      "file": "15-building-and-land-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The code official can condemn unsafe or unfit buildings. In imminent danger, occupants can be ordered out, and openings boarded up or the building secured.",
+    "sections": [
+     1329,
+     1330
+    ],
+    "cites": [
+     {
+      "n": 1329,
+      "name": "§ 15.25.290",
+      "file": "15-building-and-land-rules-1.md"
+     },
+     {
+      "n": 1330,
+      "name": "§ 15.25.300",
+      "file": "15-building-and-land-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive an ATV or off-road vehicle on the street?",
+    "a": "ATVs and off-road vehicles can't be driven on any town street or sidewalk, except in police-authorized emergencies. Golf carts are excluded from that definition.",
+    "sections": [
+     895,
+     894
+    ],
+    "cites": [
+     {
+      "n": 895,
+      "name": "§ 10.25.020",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 894,
+      "name": "§ 10.25.010",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines depend on the chapter. Unpaid solid-waste civil violations cost $100 to $2,500 each, each day a separate offense. Violations with no set penalty follow a general section.",
+    "sections": [
+     1081,
+     800
+    ],
+    "cites": [
+     {
+      "n": 1081,
+      "name": "§ 12.15.150",
+      "file": "12-water-sewer-and-garbage-1.md"
+     },
+     {
+      "n": 800,
+      "name": "§ 9.90.010",
+      "file": "09-police-fire-and-public-safety-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "garage-sales",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Indiana fire prevention and building rules, which govern construction and alterations, are adopted by reference (§ 15.10.050).",
+   "Indiana's unsafe building law (IC 36-7-9) is adopted by reference (§ 15.30.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 29,
+   "yards-and-weeds": 29,
+   "fences": 4,
+   "noise": 15,
+   "trash-and-burning": 20,
+   "parking-and-vehicles": 69,
+   "traffic": 66,
+   "streets-and-sidewalks": 96,
+   "building-and-permits": 183,
+   "zoning": 249,
+   "housing-and-rentals": 50,
+   "nuisances": 36,
+   "home-business": 6,
+   "business-licenses": 103,
+   "alcohol-and-tobacco": 20,
+   "fire-and-fireworks": 29,
+   "signs": 27,
+   "utilities": 172,
+   "taxes-and-fees": 193,
+   "parks-and-public-property": 67,
+   "public-offenses": 31,
+   "health": 19,
+   "emergencies": 22,
+   "enforcement": 140,
+   "government": 533
+  }
+ }
+}

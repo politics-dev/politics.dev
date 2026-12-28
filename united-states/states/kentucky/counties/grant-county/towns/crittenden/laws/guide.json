@@ -1,0 +1,722 @@
+{
+ "us-ky-crittenden/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 419,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance numbers 164-2002, 199-2008, 254-2016, 265-2018",
+    "first": 4,
+    "last": 7,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-rules.md",
+    "label": "Chapter 10. General code rules",
+    "name": "General code rules",
+    "about": "Code designation, definitions, rules of construction, severability, historical references, general penalty",
+    "first": 10,
+    "last": 22,
+    "sections": 13
+   },
+   {
+    "key": "20",
+    "file": "20-city-officers.md",
+    "label": "Chapter 20. City officers",
+    "name": "City officers",
+    "about": "Elections, terms, qualifications, vacancies, removal, compensation, meetings, officer duties",
+    "first": 27,
+    "last": 51,
+    "sections": 24
+   },
+   {
+    "key": "21",
+    "file": "21.md",
+    "label": "Chapter 21",
+    "name": "",
+    "about": "Oath, bond, compensation, training incentive program, office established, duties",
+    "first": 54,
+    "last": 60,
+    "sections": 7
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-code-boards.md",
+    "label": "Chapter 22. Zoning and code boards",
+    "name": "Zoning and code boards",
+    "about": "Board of adjustment, code enforcement board, members, funding, powers and duties",
+    "first": 64,
+    "last": 71,
+    "sections": 7
+   },
+   {
+    "key": "23",
+    "file": "23-purchasing-and-budgets.md",
+    "label": "Chapter 23. Purchasing and budgets",
+    "name": "Purchasing and budgets",
+    "about": "Budgets, audits, sealed bids, negotiations, contract bonds, prevailing wage",
+    "first": 74,
+    "last": 103,
+    "sections": 29
+   },
+   {
+    "key": "24",
+    "file": "24-open-records.md",
+    "label": "Chapter 24. Open records",
+    "name": "Open records",
+    "about": "Records requests, inspection, copy rates, protected records, concealing records",
+    "first": 106,
+    "last": 115,
+    "sections": 10
+   },
+   {
+    "key": "25",
+    "file": "25-open-meetings.md",
+    "label": "Chapter 25. Open meetings",
+    "name": "Open meetings",
+    "about": "Public meetings, closed sessions, meeting schedules, special meetings, video teleconferences, enforcement",
+    "first": 118,
+    "last": 124,
+    "sections": 7
+   },
+   {
+    "key": "26",
+    "file": "26-ethics-code.md",
+    "label": "Chapter 26. Ethics code",
+    "name": "Ethics code",
+    "about": "Conflicts, gifts, financial disclosure, nepotism, ethics board, advisory opinions",
+    "first": 130,
+    "last": 160,
+    "sections": 31
+   },
+   {
+    "key": "27",
+    "file": "27-personnel-pay-plan.md",
+    "label": "Chapter 27. Personnel pay plan",
+    "name": "Personnel pay plan",
+    "about": "Job classifications, pay periods, pay rates, employee discharge",
+    "first": 162,
+    "last": 165,
+    "sections": 4
+   },
+   {
+    "key": "28",
+    "file": "28-property-tax.md",
+    "label": "Chapter 28. Property tax",
+    "name": "Property tax",
+    "about": "Property assessment adoption, tax levy, due dates, discounts, penalties",
+    "first": 169,
+    "last": 175,
+    "sections": 7
+   },
+   {
+    "key": "30",
+    "file": "30-sewer-system.md",
+    "label": "Chapter 30. Sewer system",
+    "name": "Sewer system",
+    "about": "Sewer service, discharge permits, user fees, tap-on fees, billing, disconnection",
+    "first": 185,
+    "last": 243,
+    "sections": 59
+   },
+   {
+    "key": "31",
+    "file": "31-garbage-dumpsters.md",
+    "label": "Chapter 31. Garbage dumpsters",
+    "name": "Garbage dumpsters",
+    "about": "Dumpster maintenance, collection locations, rates, billing, penalties",
+    "first": 246,
+    "last": 250,
+    "sections": 5
+   },
+   {
+    "key": "40",
+    "file": "40-traffic-control.md",
+    "label": "Chapter 40. Traffic control",
+    "name": "Traffic control",
+    "about": "Traffic signals and signs, crosswalks, speed limits, stop signs, funeral processions",
+    "first": 262,
+    "last": 296,
+    "sections": 33
+   },
+   {
+    "key": "41",
+    "file": "41-street-specifications-and-hearings.md",
+    "label": "Chapter 41. Street specifications and hearings",
+    "name": "Street specifications and hearings",
+    "about": "Street specifications, public hearing notices, public testimony, care and maintenance, penalties",
+    "first": 301,
+    "last": 311,
+    "sections": 11
+   },
+   {
+    "key": "1",
+    "file": "01-grading-and-utility-construction.md",
+    "label": "Chapter 1. Grading and utility construction",
+    "name": "Grading and utility construction",
+    "about": "Grading, excavation, subgrade, utility protection, water and sewer extensions",
+    "first": 312,
+    "last": 327,
+    "sections": 15
+   },
+   {
+    "key": "50",
+    "file": "50-nuisances.md",
+    "label": "Chapter 50. Nuisances",
+    "name": "Nuisances",
+    "about": "Nuisances, abatement, liens, suspension of licenses, penalties",
+    "first": 330,
+    "last": 337,
+    "sections": 8
+   },
+   {
+    "key": "51",
+    "file": "51-animals-and-dogs.md",
+    "label": "Chapter 51. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Livestock and fowl bans, dog registration, running at large, barking, penalties",
+    "first": 340,
+    "last": 350,
+    "sections": 10
+   },
+   {
+    "key": "52",
+    "file": "52-weapons-and-curfew.md",
+    "label": "Chapter 52. Weapons and curfew",
+    "name": "Weapons and curfew",
+    "about": "Concealed weapons ban, curfew, enforcement, plantings in rights-of-way",
+    "first": 354,
+    "last": 362,
+    "sections": 9
+   },
+   {
+    "key": "53",
+    "file": "53-yard-sale-licenses.md",
+    "label": "Chapter 53. Yard sale licenses",
+    "name": "Yard sale licenses",
+    "about": "Yard sales, sale licenses, two sales a year, fees, penalties",
+    "first": 364,
+    "last": 365,
+    "sections": 2
+   },
+   {
+    "key": "60",
+    "file": "60-business-license-tax.md",
+    "label": "Chapter 60. Business license tax",
+    "name": "Business license tax",
+    "about": "License tax due dates, certificates, posting, business locations, enforcement, penalties",
+    "first": 368,
+    "last": 376,
+    "sections": 9
+   },
+   {
+    "key": "61",
+    "file": "61-insurance-company-tax.md",
+    "label": "Chapter 61. Insurance company tax",
+    "name": "Insurance company tax",
+    "about": "Insurance tax on life and other policies, due dates, breakdowns, penalties",
+    "first": 378,
+    "last": 383,
+    "sections": 6
+   },
+   {
+    "key": "62",
+    "file": "62-bank-franchise-tax.md",
+    "label": "Chapter 62. Bank franchise tax",
+    "name": "Bank franchise tax",
+    "about": "Franchise tax on financial institutions, 0.025 percent deposits, tax lien",
+    "first": 385,
+    "last": 389,
+    "sections": 5
+   },
+   {
+    "key": "63",
+    "file": "63-alcohol-licenses-and-sales.md",
+    "label": "Chapter 63. Alcohol licenses and sales",
+    "name": "Alcohol licenses and sales",
+    "about": "Alcohol licenses, sale hours, server training, keg registration, fees, revocation",
+    "first": 391,
+    "last": 417,
+    "sections": 27
+   },
+   {
+    "key": "64",
+    "file": "64-host-registration.md",
+    "label": "Chapter 64. Host registration",
+    "name": "Host registration",
+    "about": "Annual host registration and fee, host duties, permit renewal, enforcement",
+    "first": 419,
+    "last": 424,
+    "sections": 6
+   },
+   {
+    "key": "70",
+    "file": "70-building-code.md",
+    "label": "Chapter 70. Building code",
+    "name": "Building code",
+    "about": "Kentucky building code, permits, residential and commercial fees, inspections, electrical inspectors, penalties",
+    "first": 432,
+    "last": 452,
+    "sections": 20
+   },
+   {
+    "key": "71",
+    "file": "71-trailer-court-deposits.md",
+    "label": "Chapter 71. Trailer court deposits",
+    "name": "Trailer court deposits",
+    "about": "Trailer court operator deposits, information to tax collector, penalties",
+    "first": 454,
+    "last": 456,
+    "sections": 3
+   },
+   {
+    "key": "72",
+    "file": "72-fireworks-and-open-burning.md",
+    "label": "Chapter 72. Fireworks and open burning",
+    "name": "Fireworks and open burning",
+    "about": "Open burning permits, fireworks sales, liability insurance, destruction, penalties",
+    "first": 459,
+    "last": 466,
+    "sections": 8
+   },
+   {
+    "key": "73",
+    "file": "73-property-maintenance.md",
+    "label": "Chapter 73. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Exterior upkeep, awnings, vacant land, occupant duties, liens, appeals, enforcement",
+    "first": 469,
+    "last": 506,
+    "sections": 38
+   },
+   {
+    "key": "80",
+    "file": "80-comprehensive-plan.md",
+    "label": "Chapter 80. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Grant County comprehensive plan adopted by reference, 1996 edition",
+    "first": 508,
+    "last": 508,
+    "sections": 1
+   },
+   {
+    "key": "81",
+    "file": "81-zoning.md",
+    "label": "Chapter 81. Zoning",
+    "name": "Zoning",
+    "about": "Grant County zoning ordinance adopted by reference, publication, full text on file",
+    "first": 511,
+    "last": 511,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Each short-term rental must be registered yearly, with a $25 fee and a contact within 25 miles. Stays over ten consecutive days don't count.",
+    "sections": [
+     420,
+     419
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 64.002",
+      "file": "64-host-registration.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 64.001",
+      "file": "64-host-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Hens (non-crowing fowl) may be kept for non-commercial use in predator-proof housing giving 3 sq ft per bird. Max eight on lots under half an acre; kept in the rear yard.",
+    "sections": [
+     342
+    ],
+    "cites": [
+     {
+      "n": 342,
+      "name": "§ 51.003",
+      "file": "51-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run loose as a nuisance or hazard. Unlicensed loose dogs may be impounded. Vicious dogs must be confined or leashed off their premises.",
+    "sections": [
+     346,
+     345,
+     349
+    ],
+    "cites": [
+     {
+      "n": 346,
+      "name": "§ 51.102",
+      "file": "51-animals-and-dogs.md"
+     },
+     {
+      "n": 345,
+      "name": "§ 51.101",
+      "file": "51-animals-and-dogs.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 51.151",
+      "file": "51-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 have a curfew: 11 p.m. to 6 a.m. Sunday through Thursday, and midnight to 6 a.m. Saturday and Sunday. Parent accompaniment is a defense.",
+    "sections": [
+     356,
+     355,
+     358
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 52.101",
+      "file": "52-weapons-and-curfew.md"
+     },
+     {
+      "n": 355,
+      "name": "§ 52.100",
+      "file": "52-weapons-and-curfew.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 52.103",
+      "file": "52-weapons-and-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass on residential land must be kept mowed to an average height of no more than ten inches. Growth of twelve inches or more is a nuisance.",
+    "sections": [
+     496,
+     332
+    ],
+    "cites": [
+     {
+      "n": 496,
+      "name": "§ 73.037",
+      "file": "73-property-maintenance.md"
+     },
+     {
+      "n": 332,
+      "name": "§ 50.003",
+      "file": "50-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Set containers at the curb no earlier than 4 p.m. the evening before pickup, and move them by noon the day after emptying.",
+    "sections": [
+     497,
+     247
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 73.038",
+      "file": "73-property-maintenance.md"
+     },
+     {
+      "n": 247,
+      "name": "§ 31.002",
+      "file": "31-garbage-dumpsters.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary noise or annoying vibrations, including animal noise, that disturb others are a nuisance. Short-term rentals keep quiet hours 10 p.m. to 8 a.m..",
+    "sections": [
+     332,
+     422
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "§ 50.003",
+      "file": "50-nuisances.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 64.004",
+      "file": "64-host-registration.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No one may burn trash, leaves, lumber or other combustibles within city limits without special permission from the Fire Chief.",
+    "sections": [
+     459
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 72.001",
+      "file": "72-fireworks-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using or selling fireworks inside city limits is banned except permitted public displays. Registered sellers may sell common fireworks to people 16 or older.",
+    "sections": [
+     461,
+     462
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 72.101",
+      "file": "72-fireworks-and-open-burning.md"
+     },
+     {
+      "n": 462,
+      "name": "§ 72.102",
+      "file": "72-fireworks-and-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear the abutting sidewalk of snow and ice, ordinarily within 12 hours after a storm. Violations are fined up to $100.",
+    "sections": [
+     309,
+     310
+    ],
+    "cites": [
+     {
+      "n": 309,
+      "name": "§ 41.200",
+      "file": "41-street-specifications-and-hearings.md"
+     },
+     {
+      "n": 310,
+      "name": "§ 41.999",
+      "file": "41-street-specifications-and-hearings.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before you build, remodel or demolish any building, including a garage or barn, get a permit from the Building Inspector. Demolition also needs a $30,000 bond.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 70.100",
+      "file": "70-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed, garage or other building needs a building permit before it is built, remodeled or demolished.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 70.100",
+      "file": "70-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Leaving a vehicle standing on the roadway is barred. Parking off the roadway in front of your home is allowed where permitted and not blocking traffic.",
+    "sections": [
+     291
+    ],
+    "cites": [
+     {
+      "n": 291,
+      "name": "§ 40.601",
+      "file": "40-traffic-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Abandoned or nondrivable motor vehicles are listed among nuisances in the property standards. Permitting a nuisance on your property is unlawful.",
+    "sections": [
+     473,
+     332
+    ],
+    "cites": [
+     {
+      "n": 473,
+      "name": "§ 73.005",
+      "file": "73-property-maintenance.md"
+     },
+     {
+      "n": 332,
+      "name": "§ 50.003",
+      "file": "50-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A vicious dog is one that tends to attack or endanger people or pets, or attacks unprovoked. Such dogs must be confined or leashed off the premises.",
+    "sections": [
+     348,
+     349
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "§ 51.150",
+      "file": "51-animals-and-dogs.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 51.151",
+      "file": "51-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building too dilapidated for habitation, unsanitary, or a fire hazard is a nuisance. The Code Enforcement Board issues final orders.",
+    "sections": [
+     332,
+     71
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "§ 50.003",
+      "file": "50-nuisances.md"
+     },
+     {
+      "n": 71,
+      "name": "§ 22.202",
+      "file": "22-zoning-and-code-boards.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Any business that this chapter requires a license for needs one before operating, and the license certificate fee is $0.",
+    "sections": [
+     368,
+     371
+    ],
+    "cites": [
+     {
+      "n": 368,
+      "name": "§ 60.001",
+      "file": "60-business-license-tax.md"
+     },
+     {
+      "n": 371,
+      "name": "§ 60.004",
+      "file": "60-business-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty carry a fine of up to $250. Certain property-maintenance violations carry $25 to $200 each, each day counted separately.",
+    "sections": [
+     22,
+     506
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "§ 10.999",
+      "file": "10-general-code-rules.md"
+     },
+     {
+      "n": 506,
+      "name": "§ 73.999",
+      "file": "73-property-maintenance.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Grant County Official Zoning Ordinance (zoning districts and land-use rules): adopted by § 81.001.",
+   "Kentucky Building Code, 1980 edition with later amendments (815 KAR 7:105): adopted by § 70.001."
+  ],
+  "topics": {
+   "pets-and-animals": 10,
+   "yards-and-weeds": 5,
+   "noise": 2,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 3,
+   "traffic": 30,
+   "streets-and-sidewalks": 29,
+   "building-and-permits": 30,
+   "zoning": 10,
+   "housing-and-rentals": 23,
+   "nuisances": 38,
+   "home-business": 3,
+   "business-licenses": 19,
+   "alcohol-and-tobacco": 27,
+   "fire-and-fireworks": 6,
+   "signs": 3,
+   "utilities": 65,
+   "taxes-and-fees": 40,
+   "public-offenses": 11,
+   "health": 3,
+   "emergencies": 2,
+   "enforcement": 54,
+   "government": 147
+  }
+ }
+}

@@ -1,0 +1,757 @@
+{
+ "us-ks-manhattan/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 1636,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Preface, section numbering and the ordinance adopting the code",
+    "first": 48,
+    "last": 53,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-rules.md",
+    "label": "Chapter 1. General rules",
+    "name": "General rules",
+    "about": "Definitions, how to read the code, general and Class A penalties",
+    "first": 61,
+    "last": 95,
+    "sections": 35
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Chapter 2. City government",
+    "name": "City government",
+    "about": "Public records, governing body, departments, municipal court, funds, boards",
+    "first": 135,
+    "last": 292,
+    "sections": 126
+   },
+   {
+    "key": "3",
+    "file": "03-handbills-and-posters.md",
+    "label": "Chapter 3. Handbills and posters",
+    "name": "Handbills and posters",
+    "about": "Posting bills and leaving handbills at homes and on cars",
+    "first": 297,
+    "last": 307,
+    "sections": 9
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-and-beer.md",
+    "label": "Chapter 4. Alcohol and beer",
+    "name": "Alcohol and beer",
+    "about": "Liquor and beer licenses, temporary permits, public drinking, downtown drinking area",
+    "first": 320,
+    "last": 388,
+    "sections": 59
+   },
+   {
+    "key": "5",
+    "file": "05-amusements-and-adult-businesses.md",
+    "label": "Chapter 5. Amusements and adult businesses",
+    "name": "Amusements and adult businesses",
+    "about": "Jukeboxes, amusement machines and licensing for adult businesses and workers",
+    "first": 399,
+    "last": 434,
+    "sections": 33
+   },
+   {
+    "key": "6",
+    "file": "06-animals.md",
+    "label": "Chapter 6. Animals",
+    "name": "Animals",
+    "about": "Pet licenses, loose or dangerous dogs, noise, cruelty, banned animals, shelter",
+    "first": 440,
+    "last": 478,
+    "sections": 37
+   },
+   {
+    "key": "7",
+    "file": "07-airport.md",
+    "label": "Chapter 7. Airport",
+    "name": "Airport",
+    "about": "Airport security, vehicles, aircraft operations, fueling and commercial aviation services",
+    "first": 496,
+    "last": 576,
+    "sections": 75
+   },
+   {
+    "key": "8",
+    "file": "08-buildings-and-construction-1.md",
+    "label": "Chapter 8. Buildings and construction (part 1 of 3)",
+    "name": "Buildings and construction",
+    "about": "Contractor licenses, building permits, electrical, plumbing and gas work",
+    "part": 1,
+    "parts": 3,
+    "first": 607,
+    "last": 683,
+    "sections": 60
+   },
+   {
+    "key": "8",
+    "file": "08-buildings-and-construction-2.md",
+    "label": "Chapter 8. Buildings and construction (part 2 of 3)",
+    "name": "Buildings and construction",
+    "about": "Mechanical work, property maintenance, home building, moving, demolition and signs",
+    "part": 2,
+    "parts": 3,
+    "first": 684,
+    "last": 755,
+    "sections": 66
+   },
+   {
+    "key": "8",
+    "file": "08-buildings-and-construction-3.md",
+    "label": "Chapter 8. Buildings and construction (part 3 of 3)",
+    "name": "Buildings and construction",
+    "about": "Alarm systems, fire-damaged buildings, energy, pools, rental registration, stormwater fees",
+    "part": 3,
+    "parts": 3,
+    "first": 757,
+    "last": 794,
+    "sections": 37
+   },
+   {
+    "key": "9",
+    "file": "09-cemeteries.md",
+    "label": "Chapter 9. Cemeteries",
+    "name": "Cemeteries",
+    "about": "City cemeteries, grave space fees, burials, conduct and cemetery board",
+    "first": 798,
+    "last": 817,
+    "sections": 19
+   },
+   {
+    "key": "10",
+    "file": "10-discrimination.md",
+    "label": "Chapter 10. Discrimination",
+    "name": "Discrimination",
+    "about": "Discrimination rules, complaints, hearings, penalties and exemptions",
+    "first": 822,
+    "last": 835,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-wards-and-precincts.md",
+    "label": "Chapter 12. Wards and precincts",
+    "name": "Wards and precincts",
+    "about": "Boundaries of the city's five wards and their voting precincts",
+    "first": 845,
+    "last": 855,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-fire-and-fireworks.md",
+    "label": "Chapter 13. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire code, hazardous storage limits, open burning and fireworks",
+    "first": 860,
+    "last": 898,
+    "sections": 35
+   },
+   {
+    "key": "15",
+    "file": "15-utility-and-telecom-franchises-1.md",
+    "label": "Chapter 15. Utility and telecom franchises (part 1 of 6)",
+    "name": "Utility and telecom franchises",
+    "about": "Cable television, Westar electric and Kansas Gas Service agreements",
+    "part": 1,
+    "parts": 6,
+    "first": 934,
+    "last": 964,
+    "sections": 30
+   },
+   {
+    "key": "15",
+    "file": "15-utility-and-telecom-franchises-2.md",
+    "label": "Chapter 15. Utility and telecom franchises (part 2 of 6)",
+    "name": "Utility and telecom franchises",
+    "about": "Gas, SBC phone, Kansas State University and phone tax terms",
+    "part": 2,
+    "parts": 6,
+    "first": 965,
+    "last": 1031,
+    "sections": 66
+   },
+   {
+    "key": "15",
+    "file": "15-utility-and-telecom-franchises-3.md",
+    "label": "Chapter 15. Utility and telecom franchises (part 3 of 6)",
+    "name": "Utility and telecom franchises",
+    "about": "Wamego Telecom, IdeaTek and Kansas Fiber network agreements",
+    "part": 3,
+    "parts": 6,
+    "first": 1032,
+    "last": 1077,
+    "sections": 46
+   },
+   {
+    "key": "15",
+    "file": "15-utility-and-telecom-franchises-4.md",
+    "label": "Chapter 15. Utility and telecom franchises (part 4 of 6)",
+    "name": "Utility and telecom franchises",
+    "about": "Kansas Fiber, Twin Valley and Cox Wireless agreements",
+    "part": 4,
+    "parts": 6,
+    "first": 1078,
+    "last": 1136,
+    "sections": 57
+   },
+   {
+    "key": "15",
+    "file": "15-utility-and-telecom-franchises-5.md",
+    "label": "Chapter 15. Utility and telecom franchises (part 5 of 6)",
+    "name": "Utility and telecom franchises",
+    "about": "Cox Wireless, ExteNet and Clearwave Fiber agreements",
+    "part": 5,
+    "parts": 6,
+    "first": 1137,
+    "last": 1186,
+    "sections": 48
+   },
+   {
+    "key": "15",
+    "file": "15-utility-and-telecom-franchises-6.md",
+    "label": "Chapter 15. Utility and telecom franchises (part 6 of 6)",
+    "name": "Utility and telecom franchises",
+    "about": "Unite Private Networks and MCImetro agreements",
+    "part": 6,
+    "parts": 6,
+    "first": 1187,
+    "last": 1234,
+    "sections": 47
+   },
+   {
+    "key": "16",
+    "file": "16-trash-and-refuse.md",
+    "label": "Chapter 16. Trash and refuse",
+    "name": "Trash and refuse",
+    "about": "Trash containers, garbage disposals, hauler vehicles and hauler licenses",
+    "first": 1237,
+    "last": 1250,
+    "sections": 13
+   },
+   {
+    "key": "17",
+    "file": "17-health-board-and-smoking.md",
+    "label": "Chapter 17. Health board and smoking",
+    "name": "Health board and smoking",
+    "about": "County-city health board, smoking and e-cigarette bans",
+    "first": 1256,
+    "last": 1267,
+    "sections": 12
+   },
+   {
+    "key": "18",
+    "file": "18-library.md",
+    "label": "Chapter 18. Library",
+    "name": "Library",
+    "about": "Library board and the library employee benefits tax",
+    "first": 1274,
+    "last": 1282,
+    "sections": 9
+   },
+   {
+    "key": "19",
+    "file": "19-business-licenses.md",
+    "label": "Chapter 19. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications and fees, pawnbrokers, solicitors, auctions, massage therapy",
+    "first": 1288,
+    "last": 1337,
+    "sections": 39
+   },
+   {
+    "key": "20",
+    "file": "20-mobile-home-parks.md",
+    "label": "Chapter 20. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park licenses, layout, setbacks, utilities, upkeep and fire safety",
+    "first": 1355,
+    "last": 1429,
+    "sections": 70
+   },
+   {
+    "key": "21",
+    "file": "21-nuisances-and-weeds.md",
+    "label": "Chapter 21. Nuisances and weeds",
+    "name": "Nuisances and weeds",
+    "about": "Junk, tall weeds, abatement costs and disorderly house nuisances",
+    "first": 1436,
+    "last": 1460,
+    "sections": 24
+   },
+   {
+    "key": "22",
+    "file": "22-crimes-and-public-conduct.md",
+    "label": "Chapter 22. Crimes and public conduct",
+    "name": "Crimes and public conduct",
+    "about": "Assault, theft, trespass, noise, firearms, curfew, marijuana and more",
+    "first": 1474,
+    "last": 1522,
+    "sections": 39
+   },
+   {
+    "key": "23",
+    "file": "23-parks-and-pools.md",
+    "label": "Chapter 23. Parks and pools",
+    "name": "Parks and pools",
+    "about": "Recreation fees, pool rules, park conduct and vehicles in parks",
+    "first": 1531,
+    "last": 1548,
+    "sections": 15
+   },
+   {
+    "key": "24",
+    "file": "24-door-to-door-sales-and-vending.md",
+    "label": "Chapter 24. Door-to-door sales and vending",
+    "name": "Door-to-door sales and vending",
+    "about": "Solicitor licenses and hours, mobile ice cream and other street vending",
+    "first": 1557,
+    "last": 1577,
+    "sections": 18
+   },
+   {
+    "key": "27",
+    "file": "27-private-security-patrols.md",
+    "label": "Chapter 27. Private security patrols",
+    "name": "Private security patrols",
+    "about": "Licenses, uniforms, vehicles and firearms for merchant guards and patrols",
+    "first": 1584,
+    "last": 1604,
+    "sections": 21
+   },
+   {
+    "key": "29",
+    "file": "29-pawnbrokers-and-metal-dealers.md",
+    "label": "Chapter 29. Pawnbrokers and metal dealers",
+    "name": "Pawnbrokers and metal dealers",
+    "about": "Loan records, police reports, interest charges and precious metal dealer licenses",
+    "first": 1610,
+    "last": 1628,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-streets-and-sidewalks.md",
+    "label": "Chapter 30. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Snow removal, sidewalk work, right-of-way permits, temporary uses, wireless equipment",
+    "first": 1635,
+    "last": 1732,
+    "sections": 81
+   },
+   {
+    "key": "31",
+    "file": "31-traffic-and-parking-1.md",
+    "label": "Chapter 31. Traffic and parking (part 1 of 3)",
+    "name": "Traffic and parking",
+    "about": "Truck routes, traffic ordinance changes, parking limits and limited-time zones",
+    "part": 1,
+    "parts": 3,
+    "first": 1755,
+    "last": 1808,
+    "sections": 47
+   },
+   {
+    "key": "31",
+    "file": "31-traffic-and-parking-2.md",
+    "label": "Chapter 31. Traffic and parking (part 2 of 3)",
+    "name": "Traffic and parking",
+    "about": "No-parking street lists, fines, Aggieville permits and parking fees",
+    "part": 2,
+    "parts": 3,
+    "first": 1811,
+    "last": 1841,
+    "sections": 28
+   },
+   {
+    "key": "31",
+    "file": "31-traffic-and-parking-3.md",
+    "label": "Chapter 31. Traffic and parking (part 3 of 3)",
+    "name": "Traffic and parking",
+    "about": "Parking garages, junk vehicles, permit zones, special events, scooters, snow routes",
+    "part": 3,
+    "parts": 3,
+    "first": 1842,
+    "last": 1896,
+    "sections": 52
+   },
+   {
+    "key": "32",
+    "file": "32-water-sewer-and-stormwater-1.md",
+    "label": "Chapter 32. Water, sewer and stormwater (part 1 of 2)",
+    "name": "Water, sewer and stormwater",
+    "about": "Water service, water shortage rules, rates and sewer connections",
+    "part": 1,
+    "parts": 2,
+    "first": 1919,
+    "last": 2014,
+    "sections": 85
+   },
+   {
+    "key": "32",
+    "file": "32-water-sewer-and-stormwater-2.md",
+    "label": "Chapter 32. Water, sewer and stormwater (part 2 of 2)",
+    "name": "Water, sewer and stormwater",
+    "about": "Wastewater limits, grease traps, stormwater pollution, industrial permits and enforcement",
+    "part": 2,
+    "parts": 2,
+    "first": 2015,
+    "last": 2093,
+    "sections": 77
+   },
+   {
+    "key": "33",
+    "file": "33-trees.md",
+    "label": "Chapter 33. Trees",
+    "name": "Trees",
+    "about": "Public trees, trimming along streets and tree service licenses",
+    "first": 2097,
+    "last": 2110,
+    "sections": 12
+   },
+   {
+    "key": "34",
+    "file": "34-taxis-and-hired-rides.md",
+    "label": "Chapter 34. Taxis and hired rides",
+    "name": "Taxis and hired rides",
+    "about": "Taxicab and livery licenses, driver licenses, rates, older charter ordinances",
+    "first": 2117,
+    "last": 2154,
+    "sections": 30
+   },
+   {
+    "key": "b8",
+    "file": "b08-charter-ordinances-1.md",
+    "label": "Chapter 8 (second numbering). Charter ordinances (part 1 of 2)",
+    "name": "Charter ordinances",
+    "about": "Guest tax, officials' pay, court costs, sewer system, housing authority",
+    "part": 1,
+    "parts": 2,
+    "first": 2155,
+    "last": 2173,
+    "sections": 18
+   },
+   {
+    "key": "b8",
+    "file": "b08-charter-ordinances-2.md",
+    "label": "Chapter 8 (second numbering). Charter ordinances (part 2 of 2)",
+    "name": "Charter ordinances",
+    "about": "Public improvements, guest tax, council vacancies and court costs",
+    "part": 2,
+    "parts": 2,
+    "first": 2174,
+    "last": 2180,
+    "sections": 7
+   },
+   {
+    "key": "b32",
+    "file": "b32-stormwater-charter-ordinances.md",
+    "label": "Chapter 32 (second numbering). Stormwater charter ordinances",
+    "name": "Stormwater charter ordinances",
+    "about": "Storm drainage fee and the stormwater management system",
+    "first": 2181,
+    "last": 2189,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to license or leash my dog or cat?",
+    "a": "License dogs and cats within 30 days of getting them or age four months, with rabies proof. Dogs off your property must be leashed, except in dog parks and permitted events.",
+    "sections": [
+     461,
+     450
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 6-37",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 6-22",
+      "file": "06-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Disturbing noise is banned. Amplified vehicle sound can't be plainly heard 50 feet away. Other amplified sound can't be plainly heard off-property 11 p.m. to 7 a.m.; Aggieville/downtown differ.",
+    "sections": [
+     1502
+    ],
+    "cites": [
+     {
+      "n": 1502,
+      "name": "§ 22-55",
+      "file": "22-crimes-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant of the abutting lot, within 36 hours after the precipitation stops. Otherwise the city may clear it and charge the costs.",
+    "sections": [
+     1681,
+     1683
+    ],
+    "cites": [
+     {
+      "n": 1681,
+      "name": "§ 30-71",
+      "file": "30-streets-and-sidewalks.md"
+     },
+     {
+      "n": 1683,
+      "name": "§ 30-73",
+      "file": "30-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Mow before 12 inches, including adjacent right-of-way. Exceptions include farmed land, wetlands, golf courses, natural creek areas and cultivated gardens.",
+    "sections": [
+     1445
+    ],
+    "cites": [
+     {
+      "n": 1445,
+      "name": "§ 21-26",
+      "file": "21-nuisances-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV or large vehicle on the street?",
+    "a": "Over 22 feet long or 8 feet wide or high: not overnight in residential areas without a temporary permit. No vehicle may stay in one spot over 48 hours.",
+    "sections": [
+     1789,
+     1794
+    ],
+    "cites": [
+     {
+      "n": 1789,
+      "name": "§ 31-32",
+      "file": "31-traffic-and-parking-1.md"
+     },
+     {
+      "n": 1794,
+      "name": "§ 31-37",
+      "file": "31-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keep it inside a garage or building. One vehicle may sit out up to 30 consecutive days while being repaired. Lawfully zoned businesses are also exempt.",
+    "sections": [
+     1854,
+     1855,
+     1856
+    ],
+    "cites": [
+     {
+      "n": 1854,
+      "name": "§ 31-123",
+      "file": "31-traffic-and-parking-3.md"
+     },
+     {
+      "n": 1855,
+      "name": "§ 31-124",
+      "file": "31-traffic-and-parking-3.md"
+     },
+     {
+      "n": 1856,
+      "name": "§ 31-125",
+      "file": "31-traffic-and-parking-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "July 1 through 4, 8 a.m. to midnight, unless the city manager bans them or changes dates. Not on streets or city parks, lots or facilities.",
+    "sections": [
+     886,
+     889,
+     896
+    ],
+    "cites": [
+     {
+      "n": 886,
+      "name": "§ 13-54",
+      "file": "13-fire-and-fireworks.md"
+     },
+     {
+      "n": 889,
+      "name": "§ 13-57",
+      "file": "13-fire-and-fireworks.md"
+     },
+     {
+      "n": 896,
+      "name": "§ 13-64",
+      "file": "13-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No. Exceptions include fireplaces, recreational fires meeting fire department conditions, cooking grills, and burning the fire chief authorizes by permit.",
+    "sections": [
+     880,
+     881
+    ],
+    "cites": [
+     {
+      "n": 880,
+      "name": "§ 13-36",
+      "file": "13-fire-and-fireworks.md"
+     },
+     {
+      "n": 881,
+      "name": "§ 13-37",
+      "file": "13-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "What are the rules for fences?",
+    "a": "Homes need no building permit for fences up to 7 feet, though other laws apply. Barbed or electric wire under 7 feet must be 30 feet from public right-of-way.",
+    "sections": [
+     713,
+     1652
+    ],
+    "cites": [
+     {
+      "n": 713,
+      "name": "Building",
+      "file": "08-buildings-and-construction-2.md"
+     },
+     {
+      "n": 1652,
+      "name": "§ 30-2",
+      "file": "30-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens or other fowl?",
+    "a": "Chickens, ducks and other fowl may not run loose. Pens or sheds for animals must be at least 25 feet from another person's house and kept clean.",
+    "sections": [
+     441,
+     442
+    ],
+    "cites": [
+     {
+      "n": 441,
+      "name": "§ 6-2",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 442,
+      "name": "§ 6-3",
+      "file": "06-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes, though qualified nonprofits can file a letter instead. No soliciting from 9 p.m. to 8 a.m. or at homes posted against it.",
+    "sections": [
+     1559,
+     1558
+    ],
+    "cites": [
+     {
+      "n": 1559,
+      "name": "§ 24-21",
+      "file": "24-door-to-door-sales-and-vending.md"
+     },
+     {
+      "n": 1558,
+      "name": "§ 24-2",
+      "file": "24-door-to-door-sales-and-vending.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 18: 12:01 to 5 a.m. weekdays, 1 to 5 a.m. weekends. Exceptions include being with a parent, work, emergencies and supervised activities.",
+    "sections": [
+     1518
+    ],
+    "cites": [
+     {
+      "n": 1518,
+      "name": "(a) Definitions. As used within this section…",
+      "file": "22-crimes-and-public-conduct.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Building and residential codes: the 2021 International codes are adopted by reference (§§ 8-31, 8-203); only local changes appear here.",
+   "Property maintenance code for existing buildings and housing: adopted by reference (§ 8-176).",
+   "Fire code: the International Fire Code is adopted by reference (§ 13-16).",
+   "Traffic laws: the Standard Traffic Ordinance for Kansas Cities is adopted by reference (§ 31-16).",
+   "Electrical and plumbing codes: adopted by reference (§§ 8-47, 8-92)."
+  ],
+  "topics": {
+   "pets-and-animals": 40,
+   "yards-and-weeds": 15,
+   "fences": 5,
+   "noise": 9,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 94,
+   "traffic": 75,
+   "streets-and-sidewalks": 196,
+   "building-and-permits": 98,
+   "zoning": 21,
+   "housing-and-rentals": 79,
+   "nuisances": 54,
+   "home-business": 1,
+   "business-licenses": 370,
+   "alcohol-and-tobacco": 69,
+   "fire-and-fireworks": 49,
+   "signs": 23,
+   "utilities": 357,
+   "taxes-and-fees": 146,
+   "parks-and-public-property": 134,
+   "public-offenses": 74,
+   "health": 53,
+   "emergencies": 23,
+   "enforcement": 205,
+   "government": 333
+  }
+ }
+}

@@ -1,0 +1,596 @@
+{
+ "us-la-winnfield/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 545,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance for new code, repeals, amendments, effective date",
+    "first": 13,
+    "last": 13,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, definitions, amendments, severability, general penalty, fines",
+    "first": 23,
+    "last": 35,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-employee-leave.md",
+    "label": "Chapter 2. City government and employee leave",
+    "name": "City government and employee leave",
+    "about": "Council meetings and pay, city vehicles, vacation, sick leave, retiree health insurance",
+    "first": 42,
+    "last": 68,
+    "sections": 23
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-permits.md",
+    "label": "Chapter 3. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Sales near schools, minors, hours, permit fees, revocations, restaurant permits",
+    "first": 72,
+    "last": 105,
+    "sections": 34
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Barking, livestock at large, rabies vaccines, dog tags, pit bulls, animal fighting",
+    "first": 113,
+    "last": 170,
+    "sections": 57
+   },
+   {
+    "key": "5",
+    "file": "05-vehicle-titles-and-plates.md",
+    "label": "Chapter 5. Vehicle titles and plates",
+    "name": "Vehicle titles and plates",
+    "about": "Vehicle sales records, transfer reports, lost plates, dealer plate fees",
+    "first": 174,
+    "last": 186,
+    "sections": 12
+   },
+   {
+    "key": "6",
+    "file": "06-building-and-construction-rules.md",
+    "label": "Chapter 6. Building and construction rules",
+    "name": "Building and construction rules",
+    "about": "Building code adoption, permits, fees, licenses, mobile homes, inspections",
+    "first": 191,
+    "last": 211,
+    "sections": 21
+   },
+   {
+    "key": "7",
+    "file": "07-electrical-code-and-licenses.md",
+    "label": "Chapter 7. Electrical code and licenses",
+    "name": "Electrical code and licenses",
+    "about": "Electrical code, inspector duties, work permits, license fees, revocations",
+    "first": 220,
+    "last": 241,
+    "sections": 16
+   },
+   {
+    "key": "8",
+    "file": "08-fire-code-and-flood-rules.md",
+    "label": "Chapter 8. Fire code and flood rules",
+    "name": "Fire code and flood rules",
+    "about": "Fire code, fire department staffing, outdoor burning permits, floodplain standards",
+    "first": 247,
+    "last": 304,
+    "sections": 50
+   },
+   {
+    "key": "9",
+    "file": "09-litter-and-garbage.md",
+    "label": "Chapter 9. Litter and garbage",
+    "name": "Litter and garbage",
+    "about": "Litter bans, garbage collection charges, trash preparation, abandoned vehicles, notices",
+    "first": 314,
+    "last": 351,
+    "sections": 32
+   },
+   {
+    "key": "10",
+    "file": "10-gas-code.md",
+    "label": "Chapter 10. Gas code",
+    "name": "Gas code",
+    "about": "Standard gas code adopted with 1983 amendments and cross references",
+    "first": 353,
+    "last": 353,
+    "sections": 1
+   },
+   {
+    "key": "11",
+    "file": "11-sanitation-noise-and-historic-districts.md",
+    "label": "Chapter 11. Sanitation, noise and historic districts",
+    "name": "Sanitation, noise and historic districts",
+    "about": "Sanitary code, smoking and fireworks, noise limits, disabled vehicles, historic district approvals",
+    "first": 358,
+    "last": 406,
+    "sections": 47
+   },
+   {
+    "key": "12",
+    "file": "12-peddlers-games-and-licenses.md",
+    "label": "Chapter 12. Peddlers, games and licenses",
+    "name": "Peddlers, games and licenses",
+    "about": "Peddler and charity solicitation rules, bingo and video games, license taxes, wreckers",
+    "first": 413,
+    "last": 472,
+    "sections": 57
+   },
+   {
+    "key": "13",
+    "file": "13-traffic-and-parking-rules.md",
+    "label": "Chapter 13. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, stop signs, truck routes, ATV bans, handicapped parking, jake brakes",
+    "first": 477,
+    "last": 499,
+    "sections": 22
+   },
+   {
+    "key": "14",
+    "file": "14-criminal-offenses-and-signs.md",
+    "label": "Chapter 14. Criminal offenses and signs",
+    "name": "Criminal offenses and signs",
+    "about": "Theft, firearm discharge, noise, dress code, airport trespass, sign permits",
+    "first": 507,
+    "last": 536,
+    "sections": 27
+   },
+   {
+    "key": "15",
+    "file": "15-recreation-board-and-parks.md",
+    "label": "Chapter 15. Recreation board and parks",
+    "name": "Recreation board and parks",
+    "about": "Recreation board members, budgets, park facility dress code, searches, donations",
+    "first": 541,
+    "last": 549,
+    "sections": 9
+   },
+   {
+    "key": "16",
+    "file": "16.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "New subdivision conditions, board appointments, compensation, terms, officers, powers",
+    "first": 554,
+    "last": 559,
+    "sections": 6
+   },
+   {
+    "key": "17",
+    "file": "17-plumbing-code.md",
+    "label": "Chapter 17. Plumbing code",
+    "name": "Plumbing code",
+    "about": "Plumbing inspector, backflow prevention, water system hazards, violation penalties",
+    "first": 563,
+    "last": 595,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18-police-psychological-evaluations.md",
+    "label": "Chapter 18. Police psychological evaluations",
+    "name": "Police psychological evaluations",
+    "about": "New police employees, psychological evaluation requirement, exemptions for non-armed staff",
+    "first": 597,
+    "last": 597,
+    "sections": 1
+   },
+   {
+    "key": "19",
+    "file": "19-water-and-sewer-service.md",
+    "label": "Chapter 19. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Service deposits, water and sewer rates, billing, disconnections, drinking water protection",
+    "first": 606,
+    "last": 641,
+    "sections": 35
+   },
+   {
+    "key": "20",
+    "file": "20-obstructions-and-street-trees.md",
+    "label": "Chapter 20. Obstructions and street trees",
+    "name": "Obstructions and street trees",
+    "about": "Encroaching trees, sidewalk obstructions, house numbering, tree committee, dead tree removal",
+    "first": 647,
+    "last": 685,
+    "sections": 33
+   },
+   {
+    "key": "21",
+    "file": "21.md",
+    "label": "Chapter 21",
+    "name": "",
+    "about": "Permits, license and registration fee, insurance, stands, cruising, minimum operator age",
+    "first": 690,
+    "last": 699,
+    "sections": 10
+   },
+   {
+    "key": "22",
+    "file": "22-alarm-systems.md",
+    "label": "Chapter 22. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm operating requirements, false alarm fees, official assistance, exceptions",
+    "first": 701,
+    "last": 706,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 18 inches on a lot or adjacent sidewalk. If the owner fails to cut them, the city cuts and bills at least $75.",
+    "sections": [
+     348,
+     349
+    ],
+    "cites": [
+     {
+      "n": 348,
+      "name": "§ 9-96",
+      "file": "09-litter-and-garbage.md"
+     },
+     {
+      "n": 349,
+      "name": "§ 9-97",
+      "file": "09-litter-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residential garbage goes in the contractor's containers. Trash is collected only when set near the street; tree limbs must be 5 feet or less, and leaves need a container.",
+    "sections": [
+     335,
+     342
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "§ 9-52",
+      "file": "09-litter-and-garbage.md"
+     },
+     {
+      "n": 342,
+      "name": "§ 9-68",
+      "file": "09-litter-and-garbage.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit bulls are banned in the city. Only owners with a pre-ordinance license may keep one, under strict conditions. Vicious dogs are regulated separately.",
+    "sections": [
+     149,
+     148
+    ],
+    "cites": [
+     {
+      "n": 149,
+      "name": "§ 4-45",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 148,
+      "name": "§ 4-44",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to leash or confine my dog?",
+    "a": "Dogs may not run at large. Each must be confined in its owner's yard or enclosure, or chained, unless a licensed dog is on a secure leash with its owner.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 4-33",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive noise that disturbs others is banned. Loudspeakers heard 50 feet away are barred 10 p.m. to 7 a.m. weekdays and 10 p.m. to 10 a.m. weekends, unless permitted.",
+    "sections": [
+     515,
+     379
+    ],
+    "cites": [
+     {
+      "n": 515,
+      "name": "§ 14-45",
+      "file": "14-criminal-offenses-and-signs.md"
+     },
+     {
+      "n": 379,
+      "name": "§ 11-44",
+      "file": "11-sanitation-noise-and-historic-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, lumber or rubbish is banned on public or private land in city limits. Construction waste burning needs a fire chief permit. Outdoor cooking and warming fires are exempt.",
+    "sections": [
+     273,
+     275,
+     274
+    ],
+    "cites": [
+     {
+      "n": 273,
+      "name": "§ 8-70",
+      "file": "08-fire-code-and-flood-rules.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 8-72",
+      "file": "08-fire-code-and-flood-rules.md"
+     },
+     {
+      "n": 274,
+      "name": "§ 8-71",
+      "file": "08-fire-code-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "What fireworks are legal?",
+    "a": "Only common ICC Class C fireworks listed in state law R.S. 51:651 may be possessed, sold or used. Cherry bombs, tubular salutes, oversized firecrackers and aerial bombs are banned.",
+    "sections": [
+     365
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 11-7",
+      "file": "11-sanitation-noise-and-historic-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and tobacco use, including chewing, are banned inside city-owned buildings, vehicles, premises and facilities. This covers the public, officials and employees.",
+    "sections": [
+     363
+    ],
+    "cites": [
+     {
+      "n": 363,
+      "name": "§ 11-5.1",
+      "file": "11-sanitation-noise-and-historic-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a permit for plumbing or wiring work?",
+    "a": "Plumbing and wiring work needs a city clerk permit first. Homeowners may do it in their own home. Minor repairs like leaky faucets are exempt.",
+    "sections": [
+     208,
+     232,
+     191
+    ],
+    "cites": [
+     {
+      "n": 208,
+      "name": "§ 6-42",
+      "file": "06-building-and-construction-rules.md"
+     },
+     {
+      "n": 232,
+      "name": "§ 7-66",
+      "file": "07-electrical-code-and-licenses.md"
+     },
+     {
+      "n": 191,
+      "name": "§ 6-1",
+      "file": "06-building-and-construction-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Wrecked or inoperable total-loss cars may not sit on vacant lots, unused lot areas, streets or sidewalks. Licensed salvage yards are exempt; repair shops keep customers' cars 30 days max.",
+    "sections": [
+     387,
+     390,
+     386
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 11-62",
+      "file": "11-sanitation-noise-and-historic-districts.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 11-65",
+      "file": "11-sanitation-noise-and-historic-districts.md"
+     },
+     {
+      "n": 386,
+      "name": "§ 11-61",
+      "file": "11-sanitation-noise-and-historic-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a $100 city license. Going into homes uninvited to sell goods is a misdemeanor nuisance, except charity solicitors and sales of farm produce, milk, eggs or poultry.",
+    "sections": [
+     429,
+     413
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 12-31",
+      "file": "12-peddlers-games-and-licenses.md"
+     },
+     {
+      "n": 413,
+      "name": "§ 12-1",
+      "file": "12-peddlers-games-and-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive an ATV or go-cart on the street?",
+    "a": "Go-carts and ATVs (4-wheelers, Gators) may not use city streets, roads, sidewalks or alleys without police chief permission for parades or festivals. Parents may not let minors drive them.",
+    "sections": [
+     484
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "§ 13-19",
+      "file": "13-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Juveniles out in public after curfew can be counseled, escorted home, released to a custodian or cited by misdemeanor summons. Errands, work, emergencies and supervised events are exempt.",
+    "sections": [
+     529,
+     528
+    ],
+    "cites": [
+     {
+      "n": 529,
+      "name": "§ 14-103",
+      "file": "14-criminal-offenses-and-signs.md"
+     },
+     {
+      "n": 528,
+      "name": "§ 14-102",
+      "file": "14-criminal-offenses-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations with no set penalty: fine up to $500, up to 60 days jail, or both. Each day of a continuing violation is a separate offense.",
+    "sections": [
+     30
+    ],
+    "cites": [
+     {
+      "n": 30,
+      "name": "§ 1-8",
+      "file": "01-code-rules-and-penalties.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl must stay in a pen, coop or fenced area, kept clean with waste removed twice a week. Livestock need city registration and 1 acre for the first head.",
+    "sections": [
+     120,
+     121,
+     122
+    ],
+    "cites": [
+     {
+      "n": 120,
+      "name": "§ 4-8",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 121,
+      "name": "§ 4-9",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 122,
+      "name": "§ 4-10",
+      "file": "04-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "rv-parking",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The building code: the National Building Code, 1976 edition with 1977 amendments, is adopted by reference (§ 6-1).",
+   "The state sanitary code, as prepared by the Louisiana Board of Health, is adopted by reference (§ 11-1).",
+   "The FEMA Flood Insurance Study for Winn Parish, dated August 19, 2020, sets the flood hazard areas by reference (§ 8.5-17)."
+  ],
+  "topics": {
+   "pets-and-animals": 55,
+   "yards-and-weeds": 22,
+   "fences": 1,
+   "noise": 13,
+   "trash-and-burning": 35,
+   "parking-and-vehicles": 19,
+   "traffic": 49,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 54,
+   "zoning": 37,
+   "housing-and-rentals": 8,
+   "nuisances": 26,
+   "business-licenses": 87,
+   "alcohol-and-tobacco": 36,
+   "fire-and-fireworks": 33,
+   "signs": 9,
+   "utilities": 63,
+   "taxes-and-fees": 56,
+   "parks-and-public-property": 15,
+   "public-offenses": 74,
+   "health": 35,
+   "emergencies": 23,
+   "enforcement": 74,
+   "government": 105
+  }
+ }
+}

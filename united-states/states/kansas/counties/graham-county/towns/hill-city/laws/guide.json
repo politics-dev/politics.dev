@@ -1,0 +1,479 @@
+{
+ "us-ks-hill-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 785,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "The ordinance that adopted this city code",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-administration.md",
+    "label": "Chapter 1. Administration",
+    "name": "Administration",
+    "about": "Council, mayor, city officers, personnel, public records, money, general penalty",
+    "first": 5,
+    "last": 95,
+    "sections": 82
+   },
+   {
+    "key": "2",
+    "file": "02-animals.md",
+    "label": "Chapter 2. Animals",
+    "name": "Animals",
+    "about": "Dog registration, running at large, pit bulls, noisy and vicious animals",
+    "first": 98,
+    "last": 135,
+    "sections": 35
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-and-beer.md",
+    "label": "Chapter 3. Alcohol and beer",
+    "name": "Alcohol and beer",
+    "about": "Liquor and cereal malt beverage licenses, sale hours, event permits, keg rules",
+    "first": 138,
+    "last": 198,
+    "sections": 53
+   },
+   {
+    "key": "4",
+    "file": "04-buildings-and-construction-1.md",
+    "label": "Chapter 4. Buildings and construction (part 1 of 2)",
+    "name": "Buildings and construction",
+    "about": "Building, electrical and plumbing permits, contractor licenses and fire limits",
+    "part": 1,
+    "parts": 2,
+    "first": 201,
+    "last": 296,
+    "sections": 93
+   },
+   {
+    "key": "4",
+    "file": "04-buildings-and-construction-2.md",
+    "label": "Chapter 4. Buildings and construction (part 2 of 2)",
+    "name": "Buildings and construction",
+    "about": "Moving houses, unsafe buildings, house numbers, mobile homes and fences",
+    "part": 2,
+    "parts": 2,
+    "first": 298,
+    "last": 369,
+    "sections": 67
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Chapter 5. Business licenses",
+    "name": "Business licenses",
+    "about": "General business licenses, peddlers, door-to-door sales, concession stands",
+    "first": 372,
+    "last": 414,
+    "sections": 40
+   },
+   {
+    "key": "6",
+    "file": "06-elections.md",
+    "label": "Chapter 6. Elections",
+    "name": "Elections",
+    "about": "City election dates, voting hours and terms of office",
+    "first": 417,
+    "last": 421,
+    "sections": 5
+   },
+   {
+    "key": "7",
+    "file": "07-fire-and-fireworks.md",
+    "label": "Chapter 7. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire department, open burning, fire hazards, fireworks dates and sales",
+    "first": 424,
+    "last": 453,
+    "sections": 28
+   },
+   {
+    "key": "8",
+    "file": "08-health-nuisances-and-housing.md",
+    "label": "Chapter 8. Health, nuisances and housing",
+    "name": "Health, nuisances and housing",
+    "about": "Weeds, junk vehicles, property upkeep, unfit dwellings, rats, fair housing",
+    "first": 456,
+    "last": 566,
+    "sections": 103
+   },
+   {
+    "key": "9",
+    "file": "09-municipal-court.md",
+    "label": "Chapter 9. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge, court sessions, fines, court costs and failure to appear",
+    "first": 569,
+    "last": 580,
+    "sections": 12
+   },
+   {
+    "key": "10",
+    "file": "10-police.md",
+    "label": "Chapter 10. Police",
+    "name": "Police",
+    "about": "Police department, unclaimed property auctions, police calls to loud parties",
+    "first": 583,
+    "last": 597,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-public-offenses.md",
+    "label": "Chapter 11. Public offenses",
+    "name": "Public offenses",
+    "about": "Offense code, golf course trespass, smoking in city buildings, youth curfew",
+    "first": 600,
+    "last": 604,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-parks-and-airport.md",
+    "label": "Chapter 12. Parks and airport",
+    "name": "Parks and airport",
+    "about": "Park rules, municipal airport use and leases, recreation and golf commissions",
+    "first": 606,
+    "last": 641,
+    "sections": 34
+   },
+   {
+    "key": "13",
+    "file": "13-streets-sidewalks-and-trees.md",
+    "label": "Chapter 13. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk repair, street cuts, tree care and snow removal",
+    "first": 644,
+    "last": 705,
+    "sections": 58
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-and-vehicles.md",
+    "label": "Chapter 14. Traffic and vehicles",
+    "name": "Traffic and vehicles",
+    "about": "Speed limits, parking, truck routes, ATVs, parades, hazardous materials",
+    "first": 708,
+    "last": 748,
+    "sections": 36
+   },
+   {
+    "key": "15",
+    "file": "15-city-utilities.md",
+    "label": "Chapter 15. City utilities",
+    "name": "City utilities",
+    "about": "Water, electric, sewer and trash service, rates and water emergencies",
+    "first": 751,
+    "last": 852,
+    "sections": 95
+   },
+   {
+    "key": "16",
+    "file": "16-planning-and-zoning.md",
+    "label": "Chapter 16. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Planning commission, zoning districts, yard sizes, permits, off-street parking",
+    "first": 854,
+    "last": 881,
+    "sections": 26
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Register dogs over six months yearly, with rabies vaccination: $5, or $25 lifetime tag, due before March 1; new arrivals within 30 days. No running at large.",
+    "sections": [
+     122,
+     127
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 2-201",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 127,
+      "name": "§ 2-206",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned?",
+    "a": "Yes. Pit bulls are banned: Staffordshire bull terriers, American pit bull terriers, American Staffordshire terriers, and dogs that appear predominantly those breeds. Vicious animals are also banned.",
+    "sections": [
+     105,
+     112
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 2-109",
+      "file": "02-animals.md"
+     },
+     {
+      "n": 112,
+      "name": "§ 2-115",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "On residential property, weeds and native grasses over 12 inches are presumed blighting. Owners and occupants are responsible, including out to the middle of adjacent streets and alleys.",
+    "sections": [
+     511,
+     512
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 8-401",
+      "file": "08-health-nuisances-and-housing.md"
+     },
+     {
+      "n": 512,
+      "name": "§ 8-402",
+      "file": "08-health-nuisances-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Only inside a garage or storage building, or behind screening at least six feet high enclosing the property. Not moving under its own power for over 30 days counts.",
+    "sections": [
+     496,
+     497
+    ],
+    "cites": [
+     {
+      "n": 496,
+      "name": "§ 8-303",
+      "file": "08-health-nuisances-and-housing.md"
+     },
+     {
+      "n": 497,
+      "name": "§ 8-304",
+      "file": "08-health-nuisances-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "No. Burning leaves, weeds, trash or yard waste is banned. Attended recreational fires in a fire pit, using wood or charcoal, need no permit.",
+    "sections": [
+     439
+    ],
+    "cites": [
+     {
+      "n": 439,
+      "name": "§ 7-204",
+      "file": "07-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "June 27 to July 3 and July 5, 8 a.m. to 11 p.m.; July 4, 8 a.m. to \"12:00 p.m.\", apparently noon. None within 100 feet of sellers or storage.",
+    "sections": [
+     451,
+     450
+    ],
+    "cites": [
+     {
+      "n": 451,
+      "name": "§ 7-302",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 450,
+      "name": "§ 7-301",
+      "file": "07-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be, and do I need a permit?",
+    "a": "Permit required. Open fences up to 4 feet: anywhere except within 10 feet of curbs or 6 of alleys. Other fences, to 8 feet: house front rearward only.",
+    "sections": [
+     367,
+     365
+    ],
+    "cites": [
+     {
+      "n": 367,
+      "name": "§ 4-1006",
+      "file": "04-buildings-and-construction-2.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 4-1004",
+      "file": "04-buildings-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The abutting owner or occupant, within 12 hours after snow or ice stops; if it falls at night, within 12 hours after sunrise. Don't put private snow in streets.",
+    "sections": [
+     701
+    ],
+    "cites": [
+     {
+      "n": 701,
+      "name": "§ 13-501",
+      "file": "13-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No street storage of travel trailers, except motorized ones 9 feet wide or less. Parked trailers max out at 102 inches wide; no vehicle may stay over 48 hours.",
+    "sections": [
+     359,
+     727,
+     718
+    ],
+    "cites": [
+     {
+      "n": 359,
+      "name": "§ 4-919",
+      "file": "04-buildings-and-construction-2.md"
+     },
+     {
+      "n": 727,
+      "name": "§ 14-217",
+      "file": "14-traffic-and-vehicles.md"
+     },
+     {
+      "n": 718,
+      "name": "§ 14-208",
+      "file": "14-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before building, enlarging, altering, repairing, moving or demolishing a structure, changing its use, or doing regulated electrical, gas, mechanical or plumbing work.",
+    "sections": [
+     212
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 4-210",
+      "file": "04-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive an ATV on the street?",
+    "a": "Yes, on city streets and alleys, not on state or federal highways. You need a driver's license and liability insurance, plus lights between sunset and sunrise.",
+    "sections": [
+     731,
+     732,
+     733
+    ],
+    "cites": [
+     {
+      "n": 731,
+      "name": "§ 14-302",
+      "file": "14-traffic-and-vehicles.md"
+     },
+     {
+      "n": 732,
+      "name": "§ 14-303",
+      "file": "14-traffic-and-vehicles.md"
+     },
+     {
+      "n": 733,
+      "name": "§ 14-304",
+      "file": "14-traffic-and-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a permit to sell door to door?",
+    "a": "Yes, a permit from the City Clerk, issued 24 hours after applying. Peddlers and solicitors may sell only from 8 a.m. to 9 p.m.; license fees can also apply.",
+    "sections": [
+     399,
+     390
+    ],
+    "cites": [
+     {
+      "n": 399,
+      "name": "§ 5-302",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 390,
+      "name": "§ 5-207",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Building code: the International Building Code is adopted by reference (§ 4-202).",
+   "Electrical and plumbing codes, including the Uniform Plumbing Code, are adopted by reference (§§ 4-302, 4-402).",
+   "Fire prevention code: adopted by reference (§ 7-201).",
+   "Uniform Public Offense Code for Kansas Cities, covering most local offenses: adopted by reference (§ 11-101).",
+   "Standard Traffic Ordinance for Kansas Cities, the main driving and parking rules: adopted by reference (§ 14-101)."
+  ],
+  "topics": {
+   "pets-and-animals": 35,
+   "yards-and-weeds": 35,
+   "fences": 8,
+   "noise": 4,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 31,
+   "traffic": 33,
+   "streets-and-sidewalks": 64,
+   "building-and-permits": 118,
+   "zoning": 35,
+   "housing-and-rentals": 43,
+   "nuisances": 75,
+   "home-business": 1,
+   "business-licenses": 91,
+   "alcohol-and-tobacco": 51,
+   "fire-and-fireworks": 27,
+   "signs": 1,
+   "utilities": 86,
+   "taxes-and-fees": 76,
+   "parks-and-public-property": 36,
+   "public-offenses": 22,
+   "health": 36,
+   "emergencies": 15,
+   "enforcement": 124,
+   "government": 163
+  }
+ }
+}

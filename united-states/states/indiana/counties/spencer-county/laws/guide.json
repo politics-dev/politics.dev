@@ -1,0 +1,580 @@
+{
+ "us-in-spencer-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 466,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance enacting the county code, declaring an emergency",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "010-code-interpretation-rules.md",
+    "label": "Chapter 10. Code interpretation rules",
+    "name": "Code interpretation rules",
+    "about": "Rules of interpretation, severability, limitation periods, public records, general penalty",
+    "first": 5,
+    "last": 22,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "030-county-commissioners-and-districts.md",
+    "label": "Chapter 30. County commissioners and districts",
+    "name": "County commissioners and districts",
+    "about": "Board of commissioners, council election districts, electronic meetings policy",
+    "first": 24,
+    "last": 25,
+    "sections": 2
+   },
+   {
+    "key": "31",
+    "file": "031-county-personnel-policies.md",
+    "label": "Chapter 31. County personnel policies",
+    "name": "County personnel policies",
+    "about": "Employee travel and mileage, drug and alcohol policy, conflicts of interest, leave, direct deposit",
+    "first": 29,
+    "last": 46,
+    "sections": 17
+   },
+   {
+    "key": "32",
+    "file": "032-county-boards-and-commissions.md",
+    "label": "Chapter 32. County boards and commissions",
+    "name": "County boards and commissions",
+    "about": "Development, parks, weed control, public defender, emergency response, port authority",
+    "first": 50,
+    "last": 61,
+    "sections": 12
+   },
+   {
+    "key": "34",
+    "file": "034-emergency-management.md",
+    "label": "Chapter 34. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency advisory council, operations plan, disaster powers, emergency orders",
+    "first": 67,
+    "last": 95,
+    "sections": 28
+   },
+   {
+    "key": "35",
+    "file": "035-county-fees-and-purchasing.md",
+    "label": "Chapter 35. County fees and purchasing",
+    "name": "County fees and purchasing",
+    "about": "Offender and recording fees, fixed assets, purchasing policy, grants",
+    "first": 99,
+    "last": 123,
+    "sections": 24
+   },
+   {
+    "key": "36",
+    "file": "036-county-taxes.md",
+    "label": "Chapter 36. County taxes",
+    "name": "County taxes",
+    "about": "Innkeeper tax, county income tax, homestead credit, dog license tax, delinquent taxes",
+    "first": 127,
+    "last": 138,
+    "sections": 11
+   },
+   {
+    "key": "37",
+    "file": "037-county-policies-and-programs.md",
+    "label": "Chapter 37. County policies and programs",
+    "name": "County policies and programs",
+    "about": "Recycled paper, ADA transition plan, internal controls, pretrial diversion, hazardous property",
+    "first": 141,
+    "last": 148,
+    "sections": 8
+   },
+   {
+    "key": "50",
+    "file": "050-state-health-rules-adopted.md",
+    "label": "Chapter 50. State health rules adopted",
+    "name": "State health rules adopted",
+    "about": "Adopted state statutes and health rules, on-site sewage systems, penalty",
+    "first": 151,
+    "last": 152,
+    "sections": 2
+   },
+   {
+    "key": "51",
+    "file": "051-garbage-and-refuse-rules.md",
+    "label": "Chapter 51. Garbage and refuse rules",
+    "name": "Garbage and refuse rules",
+    "about": "Private refuse container fees, load securing, permits, landfill inspections, sanitary rules, enforcement",
+    "first": 156,
+    "last": 163,
+    "sections": 8
+   },
+   {
+    "key": "70",
+    "file": "070-county-road-traffic-rules.md",
+    "label": "Chapter 70. County road traffic rules",
+    "name": "County road traffic rules",
+    "about": "Emergency vehicle removal, truck hauling permits, traffic cameras, weight and bridge limits",
+    "first": 168,
+    "last": 173,
+    "sections": 6
+   },
+   {
+    "key": "71",
+    "file": "071-off-road-vehicles.md",
+    "label": "Chapter 71. Off-road vehicles",
+    "name": "Off-road vehicles",
+    "about": "Off-road and farm vehicles on county highways, speed limits",
+    "first": 175,
+    "last": 179,
+    "sections": 4
+   },
+   {
+    "key": "90",
+    "file": "090-trash-weeds-and-junk-vehicles.md",
+    "label": "Chapter 90. Trash, weeds and junk vehicles",
+    "name": "Trash, weeds and junk vehicles",
+    "about": "Burning guidelines, junk and trash, weeds, compost, abandoned vehicles, hearings",
+    "first": 184,
+    "last": 227,
+    "sections": 44
+   },
+   {
+    "key": "92",
+    "file": "092-fair-housing-rules.md",
+    "label": "Chapter 92. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Housing discrimination, real estate transactions, brokerage services, intimidation, enforcement",
+    "first": 230,
+    "last": 240,
+    "sections": 11
+   },
+   {
+    "key": "110",
+    "file": "110-haulers-installers-and-peddlers.md",
+    "label": "Chapter 110. Haulers, installers and peddlers",
+    "name": "Haulers, installers and peddlers",
+    "about": "Solid waste hauler registration, utility installer certification, transient merchant licenses",
+    "first": 243,
+    "last": 246,
+    "sections": 4
+   },
+   {
+    "key": "111",
+    "file": "111-food-establishment-rules.md",
+    "label": "Chapter 111. Food establishment rules",
+    "name": "Food establishment rules",
+    "about": "Food license, inspections, mobile vendors, plan approval, unwholesome food, suspension",
+    "first": 248,
+    "last": 257,
+    "sections": 10
+   },
+   {
+    "key": "112",
+    "file": "112-tattoo-and-body-art-rules.md",
+    "label": "Chapter 112. Tattoo and body art rules",
+    "name": "Tattoo and body art rules",
+    "about": "Body art licenses, inspections, artist training, sterilization, needles, infectious waste",
+    "first": 259,
+    "last": 281,
+    "sections": 23
+   },
+   {
+    "key": "113",
+    "file": "113-massage-establishment-rules.md",
+    "label": "Chapter 113. Massage establishment rules",
+    "name": "Massage establishment rules",
+    "about": "Permits, equipment, sanitation, sleeping quarters, opposite-sex massage limits, penalty",
+    "first": 283,
+    "last": 292,
+    "sections": 10
+   },
+   {
+    "key": "114",
+    "file": "114-adult-entertainment-businesses.md",
+    "label": "Chapter 114. Adult entertainment businesses",
+    "name": "Adult entertainment businesses",
+    "about": "Age limits, hours, licenses, fees, suspension, revocation, exhibition rules, location limits",
+    "first": 295,
+    "last": 326,
+    "sections": 31
+   },
+   {
+    "key": "130",
+    "file": "130-county-building-rules.md",
+    "label": "Chapter 130. County building rules",
+    "name": "County building rules",
+    "about": "Weapons ban in courthouse, tobacco ban in county buildings, synthetic cannabinoid sales, penalty",
+    "first": 328,
+    "last": 331,
+    "sections": 4
+   },
+   {
+    "key": "150",
+    "file": "150-fire-district-and-road-dust.md",
+    "label": "Chapter 150. Fire district and road dust",
+    "name": "Fire district and road dust",
+    "about": "Temporary building inspector, fire district, gravel road dust products, notice and hearings",
+    "first": 335,
+    "last": 345,
+    "sections": 11
+   },
+   {
+    "key": "151",
+    "file": "151-building-permits-and-erosion-control.md",
+    "label": "Chapter 151. Building permits and erosion control",
+    "name": "Building permits and erosion control",
+    "about": "Building permits, occupancy certificates, stop-work orders, erosion control plans, right-of-way work",
+    "first": 347,
+    "last": 391,
+    "sections": 42
+   },
+   {
+    "key": "152",
+    "file": "152-property-addresses-and-numbering.md",
+    "label": "Chapter 152. Property addresses and numbering",
+    "name": "Property addresses and numbering",
+    "about": "Property address numbering system, road numbering, street address requirements, enforcement",
+    "first": 393,
+    "last": 400,
+    "sections": 8
+   },
+   {
+    "key": "153",
+    "file": "153-stormwater-and-drainage-control.md",
+    "label": "Chapter 153. Stormwater and drainage control",
+    "name": "Stormwater and drainage control",
+    "about": "Stormwater control policy, detention, drainage tile limits, roadside ditches, culverts, variances",
+    "first": 403,
+    "last": 420,
+    "sections": 18
+   },
+   {
+    "key": "154",
+    "file": "154-flood-hazard-rules.md",
+    "label": "Chapter 154. Flood hazard rules",
+    "name": "Flood hazard rules",
+    "about": "Flood hazard reduction, flood insurance standards, variances, penalty",
+    "first": 422,
+    "last": 429,
+    "sections": 8
+   },
+   {
+    "key": "155",
+    "file": "155-solar-energy-systems.md",
+    "label": "Chapter 155. Solar energy systems",
+    "name": "Solar energy systems",
+    "about": "Solar energy approval, setbacks, decommissioning security, construction standards, property value guarantee",
+    "first": 434,
+    "last": 470,
+    "sections": 36
+   },
+   {
+    "key": "156",
+    "file": "156-subdivision-control.md",
+    "label": "Chapter 156. Subdivision control",
+    "name": "Subdivision control",
+    "about": "County subdivision ordinance adopted by reference, with all later amendments",
+    "first": 472,
+    "last": 472,
+    "sections": 1
+   },
+   {
+    "key": "157",
+    "file": "157-zoning-rules-1.md",
+    "label": "Chapter 157. Zoning rules (part 1 of 2)",
+    "name": "Zoning rules",
+    "about": "Zoning districts, nonconforming uses, parking, height, manufactured housing, confined feeding",
+    "part": 1,
+    "parts": 2,
+    "first": 475,
+    "last": 491,
+    "sections": 17
+   },
+   {
+    "key": "157",
+    "file": "157-zoning-rules-2.md",
+    "label": "Chapter 157. Zoning rules (part 2 of 2)",
+    "name": "Zoning rules",
+    "about": "Waste disposal facilities, flood zones, residential and business districts, board of zoning appeals, penalty",
+    "part": 2,
+    "parts": 2,
+    "first": 492,
+    "last": 524,
+    "sections": 31
+   },
+   {
+    "key": "158",
+    "file": "158.md",
+    "label": "Chapter 158",
+    "name": "",
+    "about": "Intent, applicability, safety design standards, decommissioning plan, liability insurance, setbacks",
+    "first": 526,
+    "last": 546,
+    "sections": 16
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash that attracts animals goes in vermin-proof, lidded containers. Bulky items over 50 pounds, tires and dead animals go to the landfill, not in containers.",
+    "sections": [
+     159,
+     161,
+     218
+    ],
+    "cites": [
+     {
+      "n": 159,
+      "name": "§ 51.16",
+      "file": "051-garbage-and-refuse-rules.md"
+     },
+     {
+      "n": 161,
+      "name": "§ 51.18",
+      "file": "051-garbage-and-refuse-rules.md"
+     },
+     {
+      "n": 218,
+      "name": "§ 90.29",
+      "file": "090-trash-weeds-and-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds may not exceed 18 inches in a residential or business zone, or within 100 feet of a single-family home. Crops, hay and pasture are exempt.",
+    "sections": [
+     219
+    ],
+    "cites": [
+     {
+      "n": 219,
+      "name": "§ 90.30",
+      "file": "090-trash-weeds-and-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential fences and walls may reach six feet, but not into the required front yard. Hedges up to four feet may sit in front or side yards, except at corners.",
+    "sections": [
+     512
+    ],
+    "cites": [
+     {
+      "n": 512,
+      "name": "§ 157.121",
+      "file": "157-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car that doesn't run is junk and can't be kept on any property unless in a garage or hidden by a fence or screen.",
+    "sections": [
+     220,
+     209
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 90.31",
+      "file": "090-trash-weeds-and-junk-vehicles.md"
+     },
+     {
+      "n": 209,
+      "name": "Junk vehicle",
+      "file": "090-trash-weeds-and-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction needs a building permit from the Building Commissioner before work starts. Erecting, enlarging or moving a building also needs an improvement location permit, except agricultural buildings.",
+    "sections": [
+     352,
+     516
+    ],
+    "cites": [
+     {
+      "n": 352,
+      "name": "§ 151.006",
+      "file": "151-building-permits-and-erosion-control.md"
+     },
+     {
+      "n": 516,
+      "name": "§ 157.150",
+      "file": "157-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning household trash, painted or treated wood, and emergency-risk unattended burning is banned. Clean wood, leaves and brush may be burned; piles over 125 cubic feet need County Dispatch notice.",
+    "sections": [
+     188,
+     189
+    ],
+    "cites": [
+     {
+      "n": 188,
+      "name": "§ 90.05",
+      "file": "090-trash-weeds-and-junk-vehicles.md"
+     },
+     {
+      "n": 189,
+      "name": "§ 90.06",
+      "file": "090-trash-weeds-and-junk-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers without an established county business need a transient merchant license from the county, $50 per six months. Farmers selling their own produce outside towns are exempt.",
+    "sections": [
+     245
+    ],
+    "cites": [
+     {
+      "n": 245,
+      "name": "§ 110.03",
+      "file": "110-haulers-installers-and-peddlers.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dog tax payments go to township assessors or trustees, and $0.50 of each goes to the county Humane Society. This section does not set leash rules.",
+    "sections": [
+     133
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "§ 36.07",
+      "file": "036-county-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco and vape products are banned in listed county buildings such as the courthouse, in county vehicles, and at polling places during voting. Law enforcement's non-public areas are exempt.",
+    "sections": [
+     329
+    ],
+    "cites": [
+     {
+      "n": 329,
+      "name": "§ 130.02",
+      "file": "130-county-building-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building that endangers life, health or safety can be declared unsafe and ordered repaired or removed under the county unsafe building law. Willful noncompliance: civil penalties up to $5,000.",
+    "sections": [
+     371,
+     366,
+     391
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "Unsafe building",
+      "file": "151-building-permits-and-erosion-control.md"
+     },
+     {
+      "n": 366,
+      "name": "§ 151.030",
+      "file": "151-building-permits-and-erosion-control.md"
+     },
+     {
+      "n": 391,
+      "name": "§ 151.999",
+      "file": "151-building-permits-and-erosion-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation can bring a fine up to $2,500 for a first offense and up to $7,500 after that, except traffic and parking. Each day counts as a separate violation.",
+    "sections": [
+     22
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "§ 10.99",
+      "file": "010-code-interpretation-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "noise",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "State fire prevention and building safety rules (Title 675 of the Indiana Administrative Code), adopted by reference in § 151.017.",
+   "Indiana statutes and Indiana Department of Health rules on health, adopted by reference in § 50.01.",
+   "The county subdivision ordinance, adopted by reference in § 156.01."
+  ],
+  "topics": {
+   "pets-and-animals": 4,
+   "yards-and-weeds": 4,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 7,
+   "traffic": 12,
+   "streets-and-sidewalks": 22,
+   "building-and-permits": 41,
+   "zoning": 119,
+   "housing-and-rentals": 14,
+   "nuisances": 23,
+   "business-licenses": 53,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 4,
+   "signs": 3,
+   "utilities": 54,
+   "taxes-and-fees": 29,
+   "parks-and-public-property": 2,
+   "public-offenses": 23,
+   "health": 45,
+   "emergencies": 53,
+   "enforcement": 59,
+   "government": 119
+  }
+ }
+}

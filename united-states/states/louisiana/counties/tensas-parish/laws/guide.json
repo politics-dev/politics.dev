@@ -1,0 +1,403 @@
+{
+ "us-la-tensas-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 200,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Chapter and section numbering system, adopting ordinance",
+    "first": 4,
+    "last": 8,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-penalties.md",
+    "label": "Chapter 1. Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, definitions, amendments, severability, general penalty, fees",
+    "first": 17,
+    "last": 29,
+    "sections": 13
+   },
+   {
+    "key": "2",
+    "file": "02-districts-and-regional-planning.md",
+    "label": "Chapter 2. Districts and regional planning",
+    "name": "Districts and regional planning",
+    "about": "Holidays, voting districts, regional planning commission, voting rights, records",
+    "first": 35,
+    "last": 44,
+    "sections": 8
+   },
+   {
+    "key": "4",
+    "file": "04-alcohol-sales-licenses.md",
+    "label": "Chapter 4. Alcohol sales licenses",
+    "name": "Alcohol sales licenses",
+    "about": "Closing hours, license fees, retail and wholesale licenses, qualifications, suspension",
+    "first": 50,
+    "last": 65,
+    "sections": 13
+   },
+   {
+    "key": "6",
+    "file": "06-animals-at-large.md",
+    "label": "Chapter 6. Animals at large",
+    "name": "Animals at large",
+    "about": "Dogs and livestock at large, impound fees, notices, animal sales",
+    "first": 69,
+    "last": 75,
+    "sections": 6
+   },
+   {
+    "key": "8",
+    "file": "08-airstrip-use-fees.md",
+    "label": "Chapter 8. Airstrip use fees",
+    "name": "Airstrip use fees",
+    "about": "Agricultural airstrip fee for non-tenants, set by police jury",
+    "first": 78,
+    "last": 78,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-building-code-and-permits.md",
+    "label": "Chapter 10. Building code and permits",
+    "name": "Building code and permits",
+    "about": "State code adoption, unsafe structures, building permits, permit display",
+    "first": 82,
+    "last": 85,
+    "sections": 4
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-preparedness.md",
+    "label": "Chapter 12. Emergency preparedness",
+    "name": "Emergency preparedness",
+    "about": "Local homeland security and emergency agency under the parish president",
+    "first": 88,
+    "last": 88,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Chapter 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, administrator duties, variances, building standards, floodways",
+    "first": 96,
+    "last": 118,
+    "sections": 22
+   },
+   {
+    "key": "16",
+    "file": "16-public-library.md",
+    "label": "Chapter 16. Public library",
+    "name": "Public library",
+    "about": "Parish public library establishment, funding, operation and support",
+    "first": 121,
+    "last": 121,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-nuisances-and-abatement.md",
+    "label": "Chapter 18. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Nuisance definitions, notices to abate, parish cleanup, liens for costs",
+    "first": 125,
+    "last": 133,
+    "sections": 9
+   },
+   {
+    "key": "20",
+    "file": "20-public-conduct-rules.md",
+    "label": "Chapter 20. Public conduct rules",
+    "name": "Public conduct rules",
+    "about": "Smoking, solicitation, trespass, lake discharges, trash bins, white goods",
+    "first": 138,
+    "last": 149,
+    "sections": 12
+   },
+   {
+    "key": "22",
+    "file": "22-roads-ditches-and-utility-work.md",
+    "label": "Chapter 22. Roads, ditches and utility work",
+    "name": "Roads, ditches and utility work",
+    "about": "Ditch preservation, road right-of-way permits, utility bonds, repairs, violations",
+    "first": 153,
+    "last": 169,
+    "sections": 16
+   },
+   {
+    "key": "24",
+    "file": "24.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Findings, purpose, applicability, eligibility criteria, public funds limits",
+    "first": 176,
+    "last": 179,
+    "sections": 4
+   },
+   {
+    "key": "26",
+    "file": "26-special-districts.md",
+    "label": "Chapter 26. Special districts",
+    "name": "Special districts",
+    "about": "Drainage, waterworks, sewer and recreation districts",
+    "first": 191,
+    "last": 198,
+    "sections": 8
+   },
+   {
+    "key": "27",
+    "file": "27-garbage-fee-and-road-tax.md",
+    "label": "Chapter 27. Garbage fee and road tax",
+    "name": "Garbage fee and road tax",
+    "about": "Garbage fee billing, road fund sales tax, tax proposition",
+    "first": 200,
+    "last": 211,
+    "sections": 6
+   },
+   {
+    "key": "28",
+    "file": "28-sales-and-use-tax.md",
+    "label": "Chapter 28. Sales and use tax",
+    "name": "Sales and use tax",
+    "about": "Tax collection, exemptions, penalties, interest, collector powers",
+    "first": 212,
+    "last": 280,
+    "sections": 63
+   },
+   {
+    "key": "30",
+    "file": "30-traffic-and-parking-rules.md",
+    "label": "Chapter 30. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Traffic control, parking of large equipment, old ordinances, water system franchise",
+    "first": 284,
+    "last": 296,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Parish collects residential garbage and trash in unincorporated areas, only from approved containers; garbage left outside a container is litter. Single-family homes pay $25 monthly. A second container costs $60.",
+    "sections": [
+     202,
+     203
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 27-3",
+      "file": "27-garbage-fee-and-road-tax.md"
+     },
+     {
+      "n": 203,
+      "name": "§ 27-4",
+      "file": "27-garbage-fee-and-road-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary or unauthorized noises and annoying vibrations, including animal noises, are declared a nuisance when maintained or permitted on private property.",
+    "sections": [
+     126,
+     125
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 18-2",
+      "file": "18-nuisances-and-abatement.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 18-1",
+      "file": "18-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "No dog may run at large on unenclosed land or trespass on another's land, unless hunting with its owner or keeper. This covers roaming only, not registration or leashing.",
+    "sections": [
+     69
+    ],
+    "cites": [
+     {
+      "n": 69,
+      "name": "§ 6-1",
+      "file": "06-animals-at-large.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A structure needs a permit under this chapter and state law. If work starts without one, the fee is ten times the regular fee, paid before work continues.",
+    "sections": [
+     84,
+     82
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 10-3",
+      "file": "10-building-code-and-permits.md"
+     },
+     {
+      "n": 82,
+      "name": "§ 10-1",
+      "file": "10-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in all parish buildings, facilities and vehicles, which must post no-smoking signs. Public places may choose their own indoor smoking ban.",
+    "sections": [
+     138
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 20-1",
+      "file": "20-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The parish may condemn and demolish or remove dilapidated, dangerous buildings, after notice and a hearing for the owner. Unfit or unsanitary buildings also count as nuisances.",
+    "sections": [
+     83,
+     126
+    ],
+    "cites": [
+     {
+      "n": 83,
+      "name": "§ 10-2",
+      "file": "10-building-code-and-permits.md"
+     },
+     {
+      "n": 126,
+      "name": "§ 18-2",
+      "file": "18-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section sets another penalty: fine up to $500, up to 30 days jail, up to 100 hours community service. Each day a continuing violation lasts is a separate offense.",
+    "sections": [
+     27,
+     8
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 1-10",
+      "file": "01-code-rules-and-penalties.md"
+     },
+     {
+      "n": 8,
+      "name": "Ordinance no. 2018-11-13",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Accumulations of junk, rubbish and abandoned materials or metals on private property are declared a nuisance. The code does not name cars specifically.",
+    "sections": [
+     126
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 18-2",
+      "file": "18-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Entering private homes uninvited to solicit or sell goods is a nuisance and misdemeanor. Sales of milk, dairy, vegetables, poultry, eggs and farm or garden produce are exempt.",
+    "sections": [
+     140
+    ],
+    "cites": [
+     {
+      "n": 140,
+      "name": "§ 20-3",
+      "file": "20-public-conduct-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "State Uniform Construction Code, the state building rules, adopted by reference (§ 10-1).",
+   "Louisiana Civil Code nuisance articles 664 to 674, adopted by reference (§ 18-1).",
+   "FEMA Flood Insurance Study for floodplain rules, adopted by reference (§ 14-59)."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 3,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 2,
+   "traffic": 3,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 10,
+   "zoning": 2,
+   "nuisances": 10,
+   "business-licenses": 11,
+   "alcohol-and-tobacco": 14,
+   "signs": 1,
+   "utilities": 26,
+   "taxes-and-fees": 70,
+   "parks-and-public-property": 7,
+   "public-offenses": 8,
+   "emergencies": 27,
+   "enforcement": 34,
+   "government": 51
+  }
+ }
+}

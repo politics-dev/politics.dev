@@ -1,0 +1,734 @@
+{
+ "us-ky-kuttawa/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 500,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance 96-8-5 adopting a code supplement",
+    "first": 2,
+    "last": 5,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "10-general-provisions.md",
+    "label": "Chapter 10. General provisions",
+    "name": "General provisions",
+    "about": "Definitions, rules of construction, severability, repeals, general penalty",
+    "first": 8,
+    "last": 27,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-form-of-government.md",
+    "label": "Chapter 30. Form of government",
+    "name": "Form of government",
+    "about": "Mayor-council form, governing officers",
+    "first": 30,
+    "last": 31,
+    "sections": 2
+   },
+   {
+    "key": "31",
+    "file": "31-city-officers.md",
+    "label": "Chapter 31. City officers",
+    "name": "City officers",
+    "about": "Oaths, bonds, pay, removal, elections, city clerk, officials training",
+    "first": 36,
+    "last": 49,
+    "sections": 13
+   },
+   {
+    "key": "32",
+    "file": "32-city-council-procedures.md",
+    "label": "Chapter 32. City council procedures",
+    "name": "City council procedures",
+    "about": "Council members, meetings, quorum, ordinances, mayor veto, records",
+    "first": 54,
+    "last": 73,
+    "sections": 20
+   },
+   {
+    "key": "33",
+    "file": "33-city-finances.md",
+    "label": "Chapter 33. City finances",
+    "name": "City finances",
+    "about": "Budget, audits, improvement assessments, investment policy, grants",
+    "first": 79,
+    "last": 111,
+    "sections": 32
+   },
+   {
+    "key": "34",
+    "file": "34-public-records.md",
+    "label": "Chapter 34. Public records",
+    "name": "Public records",
+    "about": "Records requests, copy fees, time limits, protected records",
+    "first": 114,
+    "last": 128,
+    "sections": 14
+   },
+   {
+    "key": "35",
+    "file": "35-local-taxes.md",
+    "label": "Chapter 35. Local taxes",
+    "name": "Local taxes",
+    "about": "Property and vehicle taxes, bank franchise tax, restaurant tax, delinquency",
+    "first": 130,
+    "last": 137,
+    "sections": 8
+   },
+   {
+    "key": "36",
+    "file": "36-ethics-rules.md",
+    "label": "Chapter 36. Ethics rules",
+    "name": "Ethics rules",
+    "about": "Conflicts of interest, gifts, financial statements, nepotism, ethics board",
+    "first": 139,
+    "last": 173,
+    "sections": 31
+   },
+   {
+    "key": "37",
+    "file": "37-restaurant-tax.md",
+    "label": "Chapter 37. Restaurant tax",
+    "name": "Restaurant tax",
+    "about": "Restaurant tax, tax commissioners, audits, collection, delinquency",
+    "first": 175,
+    "last": 181,
+    "sections": 7
+   },
+   {
+    "key": "38",
+    "file": "38-business-and-payroll-taxes.md",
+    "label": "Chapter 38. Business and payroll taxes",
+    "name": "Business and payroll taxes",
+    "about": "Business license tax, payroll tax, confidentiality, penalties",
+    "first": 183,
+    "last": 188,
+    "sections": 6
+   },
+   {
+    "key": "50",
+    "file": "50-natural-gas-service.md",
+    "label": "Chapter 50. Natural gas service",
+    "name": "Natural gas service",
+    "about": "Gas lines, gas fitter licenses, permits, appliance standards, billing, deposits",
+    "first": 191,
+    "last": 217,
+    "sections": 26
+   },
+   {
+    "key": "51",
+    "file": "51-water-and-sewer.md",
+    "label": "Chapter 51. Water and sewer",
+    "name": "Water and sewer",
+    "about": "Water and sewer rates, connections, mandatory hookup, billing, service agreements",
+    "first": 222,
+    "last": 247,
+    "sections": 26
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-discharge-rules.md",
+    "label": "Chapter 52. Sewer discharge rules",
+    "name": "Sewer discharge rules",
+    "about": "Industrial pretreatment, grease traps, discharge permits, penalties, user charges",
+    "first": 252,
+    "last": 302,
+    "sections": 49
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-control.md",
+    "label": "Chapter 70. Traffic control",
+    "name": "Traffic control",
+    "about": "Obeying traffic directions, signals, traffic-control devices, police duties, penalty",
+    "first": 304,
+    "last": 316,
+    "sections": 13
+   },
+   {
+    "key": "71",
+    "file": "71-driving-rules.md",
+    "label": "Chapter 71. Driving rules",
+    "name": "Driving rules",
+    "about": "Obstructing traffic, u-turns, accident reports, parade permits, smoke emissions",
+    "first": 320,
+    "last": 341,
+    "sections": 22
+   },
+   {
+    "key": "72",
+    "file": "72-parking.md",
+    "label": "Chapter 72. Parking",
+    "name": "Parking",
+    "about": "Parking limits, towing and impounds, snow emergencies, disability permits, penalty",
+    "first": 344,
+    "last": 363,
+    "sections": 20
+   },
+   {
+    "key": "73",
+    "file": "73-bicycles-and-motorcycles.md",
+    "label": "Chapter 73. Bicycles and motorcycles",
+    "name": "Bicycles and motorcycles",
+    "about": "Bicycle and motorcycle operation, skating, clinging to vehicles, penalty",
+    "first": 365,
+    "last": 369,
+    "sections": 5
+   },
+   {
+    "key": "74",
+    "file": "74-golf-carts.md",
+    "label": "Chapter 74. Golf carts",
+    "name": "Golf carts",
+    "about": "Golf cart operation, state law, vehicle requirement exemptions, penalty",
+    "first": 371,
+    "last": 378,
+    "sections": 8
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Leashing, cruelty, waste cleanup, livestock, impounding, dog kennels, rabies vaccination",
+    "first": 383,
+    "last": 406,
+    "sections": 24
+   },
+   {
+    "key": "91",
+    "file": "91-street-openings-and-sidewalks.md",
+    "label": "Chapter 91. Street openings and sidewalks",
+    "name": "Street openings and sidewalks",
+    "about": "Excavation permits, pavement repair, sidewalk construction, obstructions, snow removal",
+    "first": 408,
+    "last": 424,
+    "sections": 17
+   },
+   {
+    "key": "92",
+    "file": "92-nuisance-abatement.md",
+    "label": "Chapter 92. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance conditions, noise offenses, notices, hearings, fines, liens",
+    "first": 426,
+    "last": 441,
+    "sections": 16
+   },
+   {
+    "key": "93",
+    "file": "93-fireworks.md",
+    "label": "Chapter 93. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks sales and use, liability bonds, blasting permits, open burning, penalty",
+    "first": 445,
+    "last": 455,
+    "sections": 10
+   },
+   {
+    "key": "94",
+    "file": "94-litter.md",
+    "label": "Chapter 94. Litter",
+    "name": "Litter",
+    "about": "Litter from vehicles, loose loads, gutter sweeping, property litter, penalty",
+    "first": 457,
+    "last": 463,
+    "sections": 7
+   },
+   {
+    "key": "95",
+    "file": "95-unsanitary-conditions.md",
+    "label": "Chapter 95. Unsanitary conditions",
+    "name": "Unsanitary conditions",
+    "about": "Unsanitary health conditions, penalty",
+    "first": 465,
+    "last": 466,
+    "sections": 2
+   },
+   {
+    "key": "111",
+    "file": "111-pawnbrokers.md",
+    "label": "Chapter 111. Pawnbrokers",
+    "name": "Pawnbrokers",
+    "about": "Pawn bonds, daily reports, receipts, maximum interest, resale prices, penalty",
+    "first": 470,
+    "last": 478,
+    "sections": 9
+   },
+   {
+    "key": "112",
+    "file": "112-insurance-premium-tax.md",
+    "label": "Chapter 112. Insurance premium tax",
+    "name": "Insurance premium tax",
+    "about": "Insurance company license tax, premiums, due dates, collection reports",
+    "first": 480,
+    "last": 488,
+    "sections": 9
+   },
+   {
+    "key": "113",
+    "file": "113-amusement-licenses.md",
+    "label": "Chapter 113. Amusement licenses",
+    "name": "Amusement licenses",
+    "about": "Dance hall and pinball licenses, pool rooms, minors, hours, penalty",
+    "first": 492,
+    "last": 502,
+    "sections": 10
+   },
+   {
+    "key": "114",
+    "file": "114-alcohol-licenses.md",
+    "label": "Chapter 114. Alcohol licenses",
+    "name": "Alcohol licenses",
+    "about": "Alcohol license applications, renewals, fees, restrictions, revocation, appeals",
+    "first": 504,
+    "last": 516,
+    "sections": 13
+   },
+   {
+    "key": "115",
+    "file": "115-temporary-car-sales.md",
+    "label": "Chapter 115. Temporary car sales",
+    "name": "Temporary car sales",
+    "about": "Licensed dealer temporary sales and displays, permit application, permit fee",
+    "first": 517,
+    "last": 517,
+    "sections": 1
+   },
+   {
+    "key": "116",
+    "file": "116-short-term-rentals.md",
+    "label": "Chapter 116. Short-term rentals",
+    "name": "Short-term rentals",
+    "about": "Registration, responsible party, occupancy limits, rental periods, tax payments",
+    "first": 519,
+    "last": 528,
+    "sections": 10
+   },
+   {
+    "key": "117",
+    "file": "117.md",
+    "label": "Chapter 117",
+    "name": "",
+    "about": "Cannabis business prohibited, referendum vote, public drinking, killing animals, Vista Ridge",
+    "first": 530,
+    "last": 539,
+    "sections": 7
+   },
+   {
+    "key": "130",
+    "file": "130-public-conduct.md",
+    "label": "Chapter 130. Public conduct",
+    "name": "Public conduct",
+    "about": "Signs on trees, lake bathing, public intoxication, penalties",
+    "first": 540,
+    "last": 543,
+    "sections": 4
+   },
+   {
+    "key": "150",
+    "file": "150-building-code.md",
+    "label": "Chapter 150. Building code",
+    "name": "Building code",
+    "about": "Kentucky building code, safety standards, enforcement, appeals, penalty",
+    "first": 546,
+    "last": 549,
+    "sections": 4
+   },
+   {
+    "key": "151",
+    "file": "151.md",
+    "label": "Chapter 151",
+    "name": "",
+    "about": "Establishment, membership, officers and staff, meetings, bylaws, powers and duties",
+    "first": 551,
+    "last": 556,
+    "sections": 6
+   },
+   {
+    "key": "152",
+    "file": "152-zoning-ordinance.md",
+    "label": "Chapter 152. Zoning ordinance",
+    "name": "Zoning ordinance",
+    "about": "Zoning code and zoning map adopted by reference",
+    "first": 558,
+    "last": 558,
+    "sections": 1
+   },
+   {
+    "key": "153",
+    "file": "153-flood-hazard-areas.md",
+    "label": "Chapter 153. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Floodplain permits, construction standards, subdivision rules, variances, penalty",
+    "first": 562,
+    "last": 586,
+    "sections": 25
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and other fowl are banned in city limits unless zoning allows them. The Mayor, with Council approval, may allow other animals on written request.",
+    "sections": [
+     391
+    ],
+    "cites": [
+     {
+      "n": 391,
+      "name": "§ 90.09",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs off their owner's property without a leash, cord or chain are at large and impounded for at least five days unless reclaimed. Registration here covers only dangerous dogs.",
+    "sections": [
+     383,
+     395,
+     404
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 90.01",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 90.13",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 90.42",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise plainly audible 50 feet away, or inside a neighbor's occupied building, is a violation. Construction noise audible 50 feet away is banned from 9 p.m. to 7 a.m.",
+    "sections": [
+     429
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "§ 92.04",
+      "file": "92-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners and occupants must not let grass or weeds reach 12 inches or taller on their land; that growth is a public nuisance.",
+    "sections": [
+     428
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 92.03",
+      "file": "92-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing an inoperative or unfit motor vehicle within city limits is a public nuisance, unless the city has authorized the premises for that.",
+    "sections": [
+     428
+    ],
+    "cites": [
+     {
+      "n": 428,
+      "name": "§ 92.03",
+      "file": "92-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must clear snow and ice from the sidewalk along their property, generally within 12 hours after a storm ends, as weather allows.",
+    "sections": [
+     423
+    ],
+    "cites": [
+     {
+      "n": 423,
+      "name": "§ 91.33",
+      "file": "91-street-openings-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Register with the City Clerk yearly by July 1 ($150). Stays must be 24 hours or more; no guest may stay over 30 consecutive days a year without Council approval.",
+    "sections": [
+     521,
+     525
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 116.03",
+      "file": "116-short-term-rentals.md"
+     },
+     {
+      "n": 525,
+      "name": "§ 116.07",
+      "file": "116-short-term-rentals.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of garbage, household rubbish and other debris is banned. Leaves and limbs are exempt if done under other applicable laws.",
+    "sections": [
+     454
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 93.22",
+      "file": "93-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Litter may not be thrown or left on any private property in the city, occupied or vacant. Owners may keep authorized receptacles so litter doesn't blow onto streets.",
+    "sections": [
+     461,
+     428
+    ],
+    "cites": [
+     {
+      "n": 461,
+      "name": "§ 94.05",
+      "file": "94-litter.md"
+     },
+     {
+      "n": 428,
+      "name": "§ 92.03",
+      "file": "92-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Display fireworks need a permit from the Fire Chief or another authorized city official for public shows, with listed exceptions. Consumer fireworks can't be sold to anyone under 18.",
+    "sections": [
+     446,
+     447
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 93.02",
+      "file": "93-fireworks.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 93.03",
+      "file": "93-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A vehicle left parked on a public street for 24 hours or longer is unlawful and deemed abandoned. Parking is also barred on streets marked by signs or yellow curbs.",
+    "sections": [
+     349,
+     347
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 72.06",
+      "file": "72-parking.md"
+     },
+     {
+      "n": 347,
+      "name": "§ 72.04",
+      "file": "72-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may be operated on city streets with speed limits of 35 mph or less, under state law.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 74.03",
+      "file": "74-golf-carts.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Two permits appear in these sections: gas piping work needs a permit from the Gas Inspector first. Development in flood zones needs a permit from the Floodplain Administrator.",
+    "sections": [
+     195,
+     577
+    ],
+    "cites": [
+     {
+      "n": 195,
+      "name": "§ 50.05",
+      "file": "50-natural-gas-service.md"
+     },
+     {
+      "n": 577,
+      "name": "§ 153.27",
+      "file": "153-flood-hazard-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Filling a pool over 1,000 gallons may qualify for a one-time yearly sewer charge exemption if you document its size and claim it that month.",
+    "sections": [
+     299
+    ],
+    "cites": [
+     {
+      "n": 299,
+      "name": "§ 52.83",
+      "file": "52-sewer-discharge-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "A business entity doing business in the city must get a city business license before starting, costing $50.",
+    "sections": [
+     184
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 38.02",
+      "file": "38-business-and-payroll-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog already found dangerous needs a $500 certificate, a proper enclosure, a $100,000 surety bond or liability policy.",
+    "sections": [
+     404,
+     383
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "§ 90.42",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 383,
+      "name": "§ 90.01",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations of the nuisance chapter are misdemeanors: a fine up to $500, up to 30 days in jail, or both. Other violations with no set penalty carry up to $250.",
+    "sections": [
+     438,
+     27
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "§ 92.13",
+      "file": "92-nuisance-abatement.md"
+     },
+     {
+      "n": 27,
+      "name": "§ 10.99",
+      "file": "10-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Zoning Code and city zoning map (districts, setbacks and lot rules): adopted by reference in § 152.01.",
+   "The Kentucky Building Code, Plumbing Code, Residential Code and Standards of Safety: adopted by reference in § 150.01."
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 1,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 19,
+   "traffic": 41,
+   "streets-and-sidewalks": 36,
+   "building-and-permits": 18,
+   "zoning": 14,
+   "housing-and-rentals": 10,
+   "nuisances": 25,
+   "home-business": 1,
+   "business-licenses": 37,
+   "alcohol-and-tobacco": 19,
+   "fire-and-fireworks": 9,
+   "signs": 2,
+   "utilities": 101,
+   "taxes-and-fees": 75,
+   "parks-and-public-property": 6,
+   "public-offenses": 19,
+   "health": 10,
+   "emergencies": 25,
+   "enforcement": 69,
+   "government": 139
+  }
+ }
+}

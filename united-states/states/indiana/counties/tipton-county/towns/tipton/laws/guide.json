@@ -1,0 +1,590 @@
+{
+ "us-in-tipton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 467,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance for new city code, repeal of older ordinances, amendment rules",
+    "first": 12,
+    "last": 12,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, rules of construction, amendments, severability, general penalty",
+    "first": 22,
+    "last": 33,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Chapter 2. City administration",
+    "name": "City administration",
+    "about": "Council rules, purchasing, city court, nepotism, tax abatement, sick leave",
+    "first": 43,
+    "last": 107,
+    "sections": 64
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Chapter 3. Animal control",
+    "name": "Animal control",
+    "about": "Dog limits, impoundment, animal cruelty, animal bites, vicious animals, kennel licenses",
+    "first": 116,
+    "last": 142,
+    "sections": 23
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-1.md",
+    "label": "Chapter 4. Building code (part 1 of 2)",
+    "name": "Building code",
+    "about": "Permit fees, inspections, certificate of occupancy, penalties, unsafe buildings, variances",
+    "part": 1,
+    "parts": 2,
+    "first": 161,
+    "last": 223,
+    "sections": 58
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-2.md",
+    "label": "Chapter 4. Building code (part 2 of 2)",
+    "name": "Building code",
+    "about": "Interior structure, occupant duties, exterior property, environmental requirements, appeals",
+    "part": 2,
+    "parts": 2,
+    "first": 224,
+    "last": 241,
+    "sections": 17
+   },
+   {
+    "key": "5",
+    "file": "05-cemetery-rules.md",
+    "label": "Chapter 5. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Advisory board, cemetery hours, monument foundations",
+    "first": 247,
+    "last": 249,
+    "sections": 3
+   },
+   {
+    "key": "6",
+    "file": "06-trash-and-recycling.md",
+    "label": "Chapter 6. Trash and recycling",
+    "name": "Trash and recycling",
+    "about": "Trash collection, recycling, yard waste, outdoor burning, fees, fair housing",
+    "first": 252,
+    "last": 279,
+    "sections": 23
+   },
+   {
+    "key": "7",
+    "file": "07-taxi-licenses.md",
+    "label": "Chapter 7. Taxi licenses",
+    "name": "Taxi licenses",
+    "about": "Taxi stands, applications, fees, insurance, inspections, terms, transfers, display",
+    "first": 287,
+    "last": 296,
+    "sections": 10
+   },
+   {
+    "key": "8",
+    "file": "08-public-order-rules.md",
+    "label": "Chapter 8. Public order rules",
+    "name": "Public order rules",
+    "about": "Firearms, handbills, minor curfew, loitering, fireworks, zone boundaries, hours and patron duties",
+    "first": 299,
+    "last": 314,
+    "sections": 16
+   },
+   {
+    "key": "9",
+    "file": "09-traffic-and-parking-rules.md",
+    "label": "Chapter 9. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Traffic direction, one-way streets, truck routes, parking time limits, handicap parking, impoundment",
+    "first": 323,
+    "last": 435,
+    "sections": 110
+   },
+   {
+    "key": "10",
+    "file": "10-noise-control.md",
+    "label": "Chapter 10. Noise control",
+    "name": "Noise control",
+    "about": "Musical instruments, radios, horns, sound trucks, vehicle noise, engine brakes, abatement",
+    "first": 438,
+    "last": 445,
+    "sections": 8
+   },
+   {
+    "key": "11",
+    "file": "11-nuisance-and-abandoned-vehicles.md",
+    "label": "Chapter 11. Nuisance and abandoned vehicles",
+    "name": "Nuisance and abandoned vehicles",
+    "about": "Nuisance abatement, abandoned vehicles, towing fees, disposal",
+    "first": 449,
+    "last": 465,
+    "sections": 16
+   },
+   {
+    "key": "12",
+    "file": "12-park-rules.md",
+    "label": "Chapter 12. Park rules",
+    "name": "Park rules",
+    "about": "Park hours, alcohol in parks, merchandise sales, park beautification funds",
+    "first": 468,
+    "last": 472,
+    "sections": 5
+   },
+   {
+    "key": "13",
+    "file": "13-door-to-door-solicitors.md",
+    "label": "Chapter 13. Door-to-door solicitors",
+    "name": "Door-to-door solicitors",
+    "about": "Prior invitation rule, solicitation hours, no-solicitation signs, licenses, fees, revocation",
+    "first": 476,
+    "last": 488,
+    "sections": 13
+   },
+   {
+    "key": "14",
+    "file": "14-street-work-and-trees.md",
+    "label": "Chapter 14. Street work and trees",
+    "name": "Street work and trees",
+    "about": "Excavation permits, deposits, barricades, tree planting, tree care, tree protection, fees, appeals",
+    "first": 497,
+    "last": 548,
+    "sections": 48
+   },
+   {
+    "key": "15",
+    "file": "15-utilities.md",
+    "label": "Chapter 15. Utilities",
+    "name": "Utilities",
+    "about": "Water and sewer, stormwater fee, billing, cemetery lots, golf fees, peddlers",
+    "first": 552,
+    "last": 608,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "City trash pickup is weekly. Cans may go out from 7 p.m. the day before and must come in by 7 a.m. after pickup. Service is $22 monthly per dwelling.",
+    "sections": [
+     259,
+     260
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 6-8",
+      "file": "06-trash-and-recycling.md"
+     },
+     {
+      "n": 260,
+      "name": "§ 6-9",
+      "file": "06-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Keeping chickens is unlawful within city limits. The ban covers ducks, geese, hogs, cows, horses and similar farm animals.",
+    "sections": [
+     121
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "§ 3-5",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large: off their owner's property, they must be leashed or under immediate control. Over five dogs needs an annual kennel license after a neighbor hearing.",
+    "sections": [
+     131,
+     137,
+     116
+    ],
+    "cites": [
+     {
+      "n": 131,
+      "name": "§ 3-15",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 137,
+      "name": "§ 3-21",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 116,
+      "name": "§ 3-1",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog is deemed vicious only after a prior court judgment finds it dangerous, violent or vicious. Such dogs must be muzzled in public and penned outdoors.",
+    "sections": [
+     130
+    ],
+    "cites": [
+     {
+      "n": 130,
+      "name": "§ 3-14",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise from radios, stereos or instruments is a nuisance at any hour, except instruments at permitted parades or functions. Vehicle noise that annoys others is unlawful.",
+    "sections": [
+     440,
+     439,
+     389
+    ],
+    "cites": [
+     {
+      "n": 440,
+      "name": "§ 10-3",
+      "file": "10-noise-control.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 10-2",
+      "file": "10-noise-control.md"
+     },
+     {
+      "n": 389,
+      "name": "§ 9-90",
+      "file": "09-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only on set dates and hours, such as June 29 to July 9 and Dec 31 to Jan 1. Parks, schools, churches and streets need consent.",
+    "sections": [
+     307
+    ],
+    "cites": [
+     {
+      "n": 307,
+      "name": "§ 8-9",
+      "file": "08-public-order-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning is not allowed within Tipton's city limits, under city and state rules.",
+    "sections": [
+     258
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 6-7",
+      "file": "06-trash-and-recycling.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Ages 13-17: after 11 p.m. Sun.-Thu. or 1-5 a.m. weekends. Under 13: after 10 p.m. or before 5 a.m. Accompanied kids and lawful work or events are exempt.",
+    "sections": [
+     302
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 8-4",
+      "file": "08-public-order-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Vegetation eight inches or taller, left uncut on neglected or abandoned private property, is a nuisance. Planted ornamental or useful growth is exempt.",
+    "sections": [
+     450
+    ],
+    "cites": [
+     {
+      "n": 450,
+      "name": "§ 11-2",
+      "file": "11-nuisance-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle three or more model years old, left visible from public property over 20 days, is a nuisance. Violations draw a notice and a $100 fine plus costs.",
+    "sections": [
+     458,
+     460
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "Nuisances",
+      "file": "11-nuisance-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 460,
+      "name": "§ 11-23",
+      "file": "11-nuisance-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "RVs, campers, buses and trailers may not park on public streets over 48 hours. Trucks, trailers and vehicles over 24 feet or with 3+ axles: two hours unless the police chief permits.",
+    "sections": [
+     412,
+     409
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 9-122",
+      "file": "09-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 409,
+      "name": "§ 9-119",
+      "file": "09-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts need licensed drivers and a yearly $30 inspection. City streets only, not sidewalks or SR 19 or 28 except to cross. Horn, lights and seat belts required.",
+    "sections": [
+     338
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 9-16",
+      "file": "09-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is required before you build or alter a structure, such as an extension, a patio, finishing a basement, or moving a load-bearing wall.",
+    "sections": [
+     180,
+     163
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 4-57",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 163,
+      "name": "§ 4-3",
+      "file": "04-building-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Yard structures over 10 by 12 feet need a building permit. Sheds count as accessory structures, which may not be used for human habitation.",
+    "sections": [
+     180,
+     234
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 4-57",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 4-175",
+      "file": "04-building-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A building permit is needed to build, alter or repair a swimming pool or yard structure over 10 by 12 feet. The Indiana Swimming Pool Code is adopted by reference.",
+    "sections": [
+     180,
+     178
+    ],
+    "cites": [
+     {
+      "n": 180,
+      "name": "§ 4-57",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 178,
+      "name": "§ 4-55",
+      "file": "04-building-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors need a license, which costs $10.00 per day. The mayor may revoke it for fraud, violations, or a breach of the peace.",
+    "sections": [
+     607,
+     487
+    ],
+    "cites": [
+     {
+      "n": 607,
+      "name": "Peddlers, solicitors, etc",
+      "file": "15-utilities.md"
+     },
+     {
+      "n": 487,
+      "name": "§ 13-28",
+      "file": "13-door-to-door-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "No one may sleep on public streets, sidewalks, alleys or public ways, or in a public building without permission. Police must warn first; fines run $10 to $200.",
+    "sections": [
+     305
+    ],
+    "cites": [
+     {
+      "n": 305,
+      "name": "§ 8-7",
+      "file": "08-public-order-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Buildings the building commissioner finds unsafe are public nuisances to be abated under Indiana's unsafe building law. Vacant structures boarded up 28 days or more can count as abandoned.",
+    "sections": [
+     197,
+     162,
+     234
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 4-103",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 162,
+      "name": "§ 4-2",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 234,
+      "name": "§ 4-175",
+      "file": "04-building-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a city rule with no set penalty can draw a fine up to $2,500. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     32
+    ],
+    "cites": [
+     {
+      "n": 32,
+      "name": "§ 1-11",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "Indiana Building Code and residential, electrical and energy codes, adopted by reference: § 4-55",
+   "Indiana Fire Prevention Code, adopted by reference: § 4-31"
+  ],
+  "topics": {
+   "pets-and-animals": 23,
+   "yards-and-weeds": 18,
+   "fences": 1,
+   "noise": 9,
+   "trash-and-burning": 32,
+   "parking-and-vehicles": 46,
+   "traffic": 91,
+   "streets-and-sidewalks": 42,
+   "building-and-permits": 46,
+   "zoning": 12,
+   "housing-and-rentals": 33,
+   "nuisances": 32,
+   "home-business": 1,
+   "business-licenses": 27,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 7,
+   "signs": 3,
+   "utilities": 23,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 24,
+   "public-offenses": 13,
+   "health": 3,
+   "emergencies": 11,
+   "enforcement": 47,
+   "government": 94
+  }
+ }
+}

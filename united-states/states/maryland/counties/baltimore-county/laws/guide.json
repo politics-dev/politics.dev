@@ -1,0 +1,658 @@
+{
+ "us-md-baltimore-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 463,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "Charter preamble, council powers and procedure, departments, budget officers, auditor",
+    "part": 1,
+    "parts": 2,
+    "first": 2,
+    "last": 78,
+    "sections": 69
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Budget submission, appropriations, borrowing referendum, purchasing, ethics, elected officials' crimes",
+    "part": 2,
+    "parts": 2,
+    "first": 79,
+    "last": 162,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02.md",
+    "label": "Title 2",
+    "name": "",
+    "about": "County auditor, spending affordability committee, assistance requests, agreements, liability",
+    "first": 163,
+    "last": 178,
+    "sections": 15
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-1.md",
+    "label": "Title 3. County employees and boards (part 1 of 7)",
+    "name": "County employees and boards",
+    "about": "Boards and commissions, members, qualifications, tenure, removal, ex officio members",
+    "part": 1,
+    "parts": 7,
+    "first": 179,
+    "last": 188,
+    "sections": 10
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-2.md",
+    "label": "Title 3. County employees and boards (part 2 of 7)",
+    "name": "County employees and boards",
+    "about": "County-funded agencies, social services, appeals board, code enforcement, real property",
+    "part": 2,
+    "parts": 7,
+    "first": 189,
+    "last": 209,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-3.md",
+    "label": "Title 3. County employees and boards (part 3 of 7)",
+    "name": "County employees and boards",
+    "about": "Classified and exempt employees, personnel board, hiring tests, promotions, dismissals, vacations",
+    "part": 3,
+    "parts": 7,
+    "first": 210,
+    "last": 234,
+    "sections": 24
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-4.md",
+    "label": "Title 3. County employees and boards (part 4 of 7)",
+    "name": "County employees and boards",
+    "about": "Special employee rules, leaves, suspensions, sick leave, promotions, personnel records",
+    "part": 4,
+    "parts": 7,
+    "first": 235,
+    "last": 252,
+    "sections": 17
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-5.md",
+    "label": "Title 3. County employees and boards (part 5 of 7)",
+    "name": "County employees and boards",
+    "about": "Veterans preference for fire and police hiring",
+    "part": 5,
+    "parts": 7,
+    "first": 253,
+    "last": 253,
+    "sections": 1
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-6.md",
+    "label": "Title 3. County employees and boards (part 6 of 7)",
+    "name": "County employees and boards",
+    "about": "Employees retirement system, pensions and retirement authority",
+    "part": 6,
+    "parts": 7,
+    "first": 255,
+    "last": 255,
+    "sections": 1
+   },
+   {
+    "key": "3",
+    "file": "03-county-employees-and-boards-7.md",
+    "label": "Title 3. County employees and boards (part 7 of 7)",
+    "name": "County employees and boards",
+    "about": "Deferred compensation plan, state's attorney, orphans court, public ethics",
+    "part": 7,
+    "parts": 7,
+    "first": 256,
+    "last": 262,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "07-county-finance-and-funds-1.md",
+    "label": "Title 7. County finance and funds (part 1 of 3)",
+    "name": "County finance and funds",
+    "about": "Financial disclosure filings, open government, county fair election fund",
+    "part": 1,
+    "parts": 3,
+    "first": 263,
+    "last": 267,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "07-county-finance-and-funds-2.md",
+    "label": "Title 7. County finance and funds (part 2 of 3)",
+    "name": "County finance and funds",
+    "about": "Revenue authority definitions and revenue bonds",
+    "part": 2,
+    "parts": 3,
+    "first": 269,
+    "last": 271,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-county-finance-and-funds-3.md",
+    "label": "Title 7. County finance and funds (part 3 of 3)",
+    "name": "County finance and funds",
+    "about": "Purchasing, general obligation bonds, volunteer fire companies, self-insurance, health insurance fund",
+    "part": 3,
+    "parts": 3,
+    "first": 272,
+    "last": 284,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-county-special-funds.md",
+    "label": "Title 10. County special funds",
+    "name": "County special funds",
+    "about": "Special funds for stormwater, retiree benefits, clean energy, opioid abatement, housing, neglected property",
+    "first": 285,
+    "last": 300,
+    "sections": 15
+   },
+   {
+    "key": "11",
+    "file": "11-county-property-taxes.md",
+    "label": "Title 11. County property taxes",
+    "name": "County property taxes",
+    "about": "Property valuation, tax bills, transfer and recordation taxes, delinquent liens, various taxes",
+    "first": 301,
+    "last": 311,
+    "sections": 10
+   },
+   {
+    "key": "12",
+    "file": "12-animals-and-pets.md",
+    "label": "Title 12. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Hens and roosters, animal licenses, dogs and cats, rabies, dangerous animals",
+    "first": 312,
+    "last": 329,
+    "sections": 17
+   },
+   {
+    "key": "13",
+    "file": "13-public-health-and-safety.md",
+    "label": "Title 13. Public health and safety",
+    "name": "Public health and safety",
+    "about": "Smoking in public places, alarms, tobacco distribution, fire prevention code, consumer protection",
+    "first": 330,
+    "last": 345,
+    "sections": 14
+   },
+   {
+    "key": "14",
+    "file": "14-public-order-and-fire-lanes.md",
+    "label": "Title 14. Public order and fire lanes",
+    "name": "Public order and fire lanes",
+    "about": "Fire lane obstructions, firearms and weapons, noise rules, volunteer fire awards, offenses",
+    "first": 346,
+    "last": 353,
+    "sections": 7
+   },
+   {
+    "key": "17",
+    "file": "17-traffic-cameras-and-roads.md",
+    "label": "Title 17. Traffic cameras and roads",
+    "name": "Traffic cameras and roads",
+    "about": "Surveillance devices, speed cameras, school bus cameras, height monitors, roads and sidewalks",
+    "first": 354,
+    "last": 364,
+    "sections": 9
+   },
+   {
+    "key": "19",
+    "file": "19.md",
+    "label": "Title 19",
+    "name": "",
+    "about": "Police officers, unclaimed property, off-duty police work, system connections, charges and assessments",
+    "first": 365,
+    "last": 371,
+    "sections": 6
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Title 20",
+    "name": "",
+    "about": "Payment due dates, bonds, wastewater regulation, adult businesses, ambulance services, amusements",
+    "first": 372,
+    "last": 380,
+    "sections": 8
+   },
+   {
+    "key": "21",
+    "file": "21-business-licenses-1.md",
+    "label": "Title 21. Business licenses (part 1 of 4)",
+    "name": "Business licenses",
+    "about": "Licenses for auctioneers, camps, electricians, food trucks, hotels, peddlers, plumbers",
+    "part": 1,
+    "parts": 4,
+    "first": 381,
+    "last": 395,
+    "sections": 15
+   },
+   {
+    "key": "21",
+    "file": "21-business-licenses-2.md",
+    "label": "Title 21. Business licenses (part 2 of 4)",
+    "name": "Business licenses",
+    "about": "Plumbing and sewer contractors, towing, vehicles for hire, junk dealers, pet cemeteries",
+    "part": 2,
+    "parts": 4,
+    "first": 396,
+    "last": 414,
+    "sections": 19
+   },
+   {
+    "key": "21",
+    "file": "21-business-licenses-3.md",
+    "label": "Title 21. Business licenses (part 3 of 4)",
+    "name": "Business licenses",
+    "about": "Electronic device dealers, firearm storage, donation bins, signs, farmland easements",
+    "part": 3,
+    "parts": 4,
+    "first": 415,
+    "last": 428,
+    "sections": 11
+   },
+   {
+    "key": "21",
+    "file": "21-business-licenses-4.md",
+    "label": "Title 21. Business licenses (part 4 of 4)",
+    "name": "Business licenses",
+    "about": "Cable franchises, cable systems, redevelopment authority, prohibited practices, human relations",
+    "part": 4,
+    "parts": 4,
+    "first": 429,
+    "last": 439,
+    "sections": 8
+   },
+   {
+    "key": "30",
+    "file": "30-parks-and-open-space.md",
+    "label": "Title 30. Parks and open space",
+    "name": "Parks and open space",
+    "about": "Park funding, prohibited park activities, background checks, Lake Roland",
+    "first": 441,
+    "last": 448,
+    "sections": 7
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-1.md",
+    "label": "Title 32. Zoning and development (part 1 of 8)",
+    "name": "Zoning and development",
+    "about": "Building permit plan review, agency referrals, zoning appeals, petition deadlines",
+    "part": 1,
+    "parts": 8,
+    "first": 449,
+    "last": 455,
+    "sections": 7
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-2.md",
+    "label": "Title 32. Zoning and development (part 2 of 8)",
+    "name": "Zoning and development",
+    "about": "Development definitions, accessory structures, general terms",
+    "part": 2,
+    "parts": 8,
+    "first": 456,
+    "last": 456,
+    "sections": 1
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-3.md",
+    "label": "Title 32. Zoning and development (part 3 of 8)",
+    "name": "Zoning and development",
+    "about": "Zoning regulations and defined terms, hearing officer, improvements",
+    "part": 3,
+    "parts": 8,
+    "first": 457,
+    "last": 457,
+    "sections": 1
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-4.md",
+    "label": "Title 32. Zoning and development (part 4 of 8)",
+    "name": "Zoning and development",
+    "about": "Commercial district authorities, adequate public facilities, open space, historic preservation",
+    "part": 4,
+    "parts": 8,
+    "first": 458,
+    "last": 461,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-5.md",
+    "label": "Title 32. Zoning and development (part 5 of 8)",
+    "name": "Zoning and development",
+    "about": "Flood hazard findings and floodplain management provisions",
+    "part": 5,
+    "parts": 8,
+    "first": 462,
+    "last": 464,
+    "sections": 3
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-6.md",
+    "label": "Title 32. Zoning and development (part 6 of 8)",
+    "name": "Zoning and development",
+    "about": "Compliance, violation notices, stop-work orders, growth allocation",
+    "part": 6,
+    "parts": 8,
+    "first": 465,
+    "last": 469,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-7.md",
+    "label": "Title 32. Zoning and development (part 7 of 8)",
+    "name": "Zoning and development",
+    "about": "Chesapeake Bay critical area protection, general definitions",
+    "part": 7,
+    "parts": 8,
+    "first": 470,
+    "last": 470,
+    "sections": 1
+   },
+   {
+    "key": "32",
+    "file": "32-zoning-and-development-8.md",
+    "label": "Title 32. Zoning and development (part 8 of 8)",
+    "name": "Zoning and development",
+    "about": "Water quality, streams, wetlands, floodplains, stormwater management, variances",
+    "part": 8,
+    "parts": 8,
+    "first": 471,
+    "last": 473,
+    "sections": 3
+   },
+   {
+    "key": "33",
+    "file": "33-grading-and-forest-conservation-1.md",
+    "label": "Title 33. Grading and forest conservation (part 1 of 2)",
+    "name": "Grading and forest conservation",
+    "about": "Penalties, grading permits, sediment control, forest conservation, excavation",
+    "part": 1,
+    "parts": 2,
+    "first": 474,
+    "last": 480,
+    "sections": 7
+   },
+   {
+    "key": "33",
+    "file": "33-grading-and-forest-conservation-2.md",
+    "label": "Title 33. Grading and forest conservation (part 2 of 2)",
+    "name": "Grading and forest conservation",
+    "about": "Enforcement, noncompliance penalties, petroleum storage, individual water supplies, property conveyance",
+    "part": 2,
+    "parts": 2,
+    "first": 481,
+    "last": 492,
+    "sections": 11
+   },
+   {
+    "key": "34",
+    "file": "34-watershed-protection.md",
+    "label": "Title 34. Watershed protection",
+    "name": "Watershed protection",
+    "about": "Sewage plant discharges, watershed restoration program, building rules",
+    "first": 493,
+    "last": 497,
+    "sections": 4
+   },
+   {
+    "key": "35",
+    "file": "35-housing-and-rentals-1.md",
+    "label": "Title 35. Housing and rentals (part 1 of 2)",
+    "name": "Housing and rentals",
+    "about": "Housing definitions, rent escrow, livability code, legislative findings",
+    "part": 1,
+    "parts": 2,
+    "first": 498,
+    "last": 502,
+    "sections": 5
+   },
+   {
+    "key": "35",
+    "file": "35-housing-and-rentals-2.md",
+    "label": "Title 35. Housing and rentals (part 2 of 2)",
+    "name": "Housing and rentals",
+    "about": "Rental housing licenses, county council rules, bill procedure, motions, hearings",
+    "part": 2,
+    "parts": 2,
+    "first": 503,
+    "last": 515,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats are licensed; unsterilized pets pay at least twice the sterilized fee, and sterilizing after licensing earns a rebate.",
+    "sections": [
+     311
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "Title 2. - permits and licenses",
+      "file": "11-county-property-taxes.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "After a county notice about a road nuisance, grass or weeds over 8 inches must be cut to 3 inches or less, starting within 5 days.",
+    "sections": [
+     331
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 13-7-118",
+      "file": "13-public-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools 24 inches deep or more need an enclosure keeping small children out, at least 4 feet high with gates; 5 feet for outdoor semi-public pools with no lifeguard.",
+    "sections": [
+     328
+    ],
+    "cites": [
+     {
+      "n": 328,
+      "name": "Title 6. - swimming pools and bathing beaches",
+      "file": "12-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Household noise that unreasonably disturbs neighbors' peace and quiet is prohibited; police investigate complaints. Noise from business machinery falls outside this rule.",
+    "sections": [
+     353
+    ],
+    "cites": [
+     {
+      "n": 353,
+      "name": "Title 3. - noise",
+      "file": "14-public-order-and-fire-lanes.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking banned?",
+    "a": "Smoking or carrying lighted tobacco is prohibited in public places, except in designated smoking areas. Entrance signs must say so; violators face up to $50.",
+    "sections": [
+     334
+    ],
+    "cites": [
+     {
+      "n": 334,
+      "name": "Title 8. - smoking in public places",
+      "file": "13-public-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Max three a year, none after 11 p.m., none at a spot used three times that year, and 21 days' certified-mail notice to owners within 1,500 feet. State law also applies.",
+    "sections": [
+     345
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "Title 2. - fire prevention code, rules, and…",
+      "file": "13-public-health-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Selling goods or services door to door or on county streets needs a huckster and peddler license from the Clerk of the Court; farmers selling their own produce are exempt.",
+    "sections": [
+     390
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "Title 11. - hucksters and peddlers",
+      "file": "21-business-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Vacant structures can be designated by the county, which notifies the owner in writing and may inspect; owners can seek reconsideration.",
+    "sections": [
+     499
+    ],
+    "cites": [
+     {
+      "n": 499,
+      "name": "§ 35-2-402",
+      "file": "35-housing-and-rentals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by law. Under § 33-4-115, a violation is a misdemeanor fined up to $1,000, or a civil penalty up to $5,000. Each day is a separate offense.",
+    "sections": [
+     474
+    ],
+    "cites": [
+     {
+      "n": 474,
+      "name": "§ 33-4-115",
+      "file": "33-grading-and-forest-conservation-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "During a declared local state of emergency, the County Executive may order curfews to protect people in the county.",
+    "sections": [
+     176
+    ],
+    "cites": [
+     {
+      "n": 176,
+      "name": "Article 8. Validity",
+      "file": "02.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "building-permit",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "County Zoning Regulations, which apply to license and permit applications (§ 12-2-102).",
+   "The county Fire Prevention Code and the outside codes it incorporates by reference (§ 14-2-101).",
+   "Baltimore County Building Code, named in the Livability Code (§ 35-5-101)."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 5,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 6,
+   "traffic": 9,
+   "streets-and-sidewalks": 13,
+   "building-and-permits": 29,
+   "zoning": 39,
+   "housing-and-rentals": 13,
+   "nuisances": 9,
+   "business-licenses": 43,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 10,
+   "signs": 2,
+   "utilities": 37,
+   "taxes-and-fees": 27,
+   "parks-and-public-property": 22,
+   "public-offenses": 18,
+   "health": 21,
+   "emergencies": 18,
+   "enforcement": 41,
+   "government": 278
+  }
+ }
+}

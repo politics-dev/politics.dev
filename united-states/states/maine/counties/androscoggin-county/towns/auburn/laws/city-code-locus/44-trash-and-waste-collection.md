@@ -1,0 +1,287 @@
+---
+code: us-me-auburn/code
+place: us-me-auburn
+chapter: "Chapter 44. Trash and waste collection"
+sections: "1075-1094"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_a6e69957c7684020604eca25"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 44. Trash and waste collection
+
+[United States](../../../../../../../../README.md) › [Maine](../../../../../../README.md) › [Androscoggin County, ME](../../../../README.md) › [Auburn, ME](../../README.md) › [All chapters](README.md) › **Chapter 44. Trash and waste collection**
+
+Trash fees, containers, yard waste, leaves, landlord duties, disposal fees
+
+18 sections. The law starts [below the list](#1075): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 44-1 Definitions](#1075) | Defines commercial activity as licensed property or service providers, such as hotels, restaurants, warehouses and business offices. |
+| [§ 44-21 Residential collection; fees](#1077) | City collects trash and recycling in containers of 30 pounds or less, set out after 6 p.m. the day before. |
+| [§ 44-22 Collection from apartment buildings; fees](#1078) | City trash pickup for apartments is limited to approved owners; buildings of four to seven units pay per-unit fees. |
+| [§ 44-23 Commercial collection excluded](#1079) | The city does not collect solid waste or recycling from any business or commercial property. |
+| [§ 44-24 Time for setting out waste for collection](#1080) | Trash goes out after 6 p.m. the day before pickup and must be out by 7 a.m. collection day. |
+| [§ 44-25 Standards for waste containers](#1081) | Trash containers need tight lids or sealed bags, weigh 30 pounds or less and hold 33 gallons or less. |
+| [§ 44-26 Types of waste collected by city](#1082) | Only household waste goes out for city pickup, unless the public works director allows construction or bulky items. |
+| [§ 44-27 Collection of leaves and yard waste](#1083) | Leaves, grass and yard waste go out in up to four containers weekly, with branches two inches thick or less. |
+| [§ 44-28 Disposal of ashes](#1084) | Hot ashes may not be put out for collection, and ashes must be kept separate in a closed container. |
+| [§ 44-29 Duties of landlords](#1085) | Landlords must give tenants enough compliant waste containers for a week and keep them stored neatly and accessible. |
+| [§ 44-30 Right of city to refuse to collect certain waste](#1086) | The city may refuse improperly set out trash, including sharp items, which owners must haul away at their own cost. |
+| [§ 44-31 Unauthorized removal of waste set out for collection](#1087) | No unauthorized person may take garbage or other waste that has been set out for city collection. |
+| [§ 44-32 Accumulations of refuse](#1088) | Property owners may not let material collect that attracts flies, smells, or is unsightly or offensive to the public. |
+| [§ 44-33 Transporting offensive substances](#1089) | Carrying leaking or smelly substances through streets is prohibited, and such containers may not be left standing in a street. |
+| [§ 44-84 Designation of place](#1091) | The city manager designates the public waste facility, and no one may dump rubbish, junk or waste anywhere else. |
+| [§ 44-85 Unauthorized removal of materials](#1092) | Taking any materials from a waste disposal facility without a city manager permit is unlawful. |
+| [§ 44-86 Regulations for use](#1093) | Waste facility use follows the city manager's rules, which must be published in a newspaper and posted at the site. |
+| [§ 44-87 Fees for use of waste disposal facilities](#1094) | Nonresidential waste carries disposal fees, and bills unpaid more than 30 days accrue interest at the tax rate. |
+
+<!-- section us-me-auburn/code/1075 -->
+<a name="1075"></a>
+
+## Sec. 44-1. Definitions.
+
+<sub>[us-me-auburn/code/1075](#1075)</sub>
+
+The following words, terms and phrases, when used in this article, shall have the meanings ascribed to them in this section, except where the context clearly indicates a different meaning:
+
+**Commercial activity** means any property or service provider, which is required and/or has received a license from the city to conduct business and/or a structure used for commercial or business purposes including, but not limited to, the following:
+
+(1) Hotels, motels, bed and breakfast facilities, restaurants, warehouses;
+
+(2) Markets, bakeries, grocery stores, food vendors;
+
+(3) Manufacturing or industrial facilities;
+
+(4) Business offices;
+
+(5) Any business establishment adjoining or within a residential structure;
+
+(6) Trailer parks and manufactured home parks; and
+
+(7) Condominiums.
+
+**Commercial waste** means solid waste generated by a commercial property or as a result of commercial activity.
+
+**Multiple-unit apartment building** means an apartment building of four or more dwelling units.
+
+**Owner** means the actual owner of the building. The term "owner" does not include any legal entity, including, but not limited to, a limited liability company, a limited liability partnership, or a limited partnership or a corporation.
+
+**Residential properties** means any property, located in the city, upon which is situated a residential structure containing between one and three dwelling units and/or owner-occupied apartment buildings containing between four and seven dwelling units. To qualify as an owner-occupied apartment building, the owner would need to demonstrate through ownership documents and vehicle registration, driver's license or some other acceptable forms that he does in fact own the building and resides at that address.
+
+(Ord. of 11-3-2003, § A)
+
+<!-- section us-me-auburn/code/1077 -->
+<a name="1077"></a>
+
+## Sec. 44-21. Residential collection; fees.
+
+<sub>[us-me-auburn/code/1077](#1077)</sub>
+
+(a) The city will provide for the collection of solid waste and recyclable material from all residential properties as defined herein. Fees for residential waste collection shall be in accordance with city costs on a per unit basis.
+AUBURN CODE
+
+(b) Occupants of residential properties that receive city waste collection shall utilize suitable containers for the storage, transportation and disposal of solid waste. This includes all solid waste placed curbside for disposal. The weight of solid waste placed in each suitable container shall not exceed 30 pounds.
+
+(c) All residents who live in residential structures receiving city waste collection shall separate recyclable material from their rubbish. Recyclable material must either be transported to the facility or be placed in suitable recycling containers for curbside collection.
+
+(d) Recyclable material and solid waste are to be set curbside no earlier than 6:00 p.m. of the day preceding regularly scheduled waste collection and no later than 7:00 a.m. of the day of waste collection as established by public works.
+
+(Ord. of 11-3-2003, § B)
+
+<!-- section us-me-auburn/code/1078 -->
+<a name="1078"></a>
+
+## Sec. 44-22. Collection from apartment buildings; fees.
+
+<sub>[us-me-auburn/code/1078](#1078)</sub>
+
+(a) The city will collect solid waste and recyclable material from multiple unit apartment buildings for only those buildings owned by applicants who complete, submit and receive approval of an application to continue this service.
+
+(b) All residential properties containing four to seven units, excluding owner-occupied, will be assessed a fee per unit for solid waste and recycling collection and disposal. To qualify for owner-occupied exemption the applicant must show proof of building residency. Fees per unit will be assessed and billed in accordance with the city’s billing and collection policy. Failure to pay fee will result in termination of service. The city may adjust the fee annually to reflect city’s costs.
+
+(Ord. of 11-3-2003, § C)
+
+<!-- section us-me-auburn/code/1079 -->
+<a name="1079"></a>
+
+## Sec. 44-23. Commercial collection excluded.
+
+<sub>[us-me-auburn/code/1079](#1079)</sub>
+
+Solid waste and recyclable material will not be collected by the city from any commercial activity or property.
+
+(Ord. of 11-3-2003, § C)
+
+<!-- section us-me-auburn/code/1080 -->
+<a name="1080"></a>
+
+## Sec. 44-24. Time for setting out waste for collection.
+
+<sub>[us-me-auburn/code/1080](#1080)</sub>
+
+No person shall put out waste for collection sooner than 6:00 p.m. on the day preceding the date on which waste is collected by the city in such location, and no person shall allow any waste containers to remain on any street or sidewalk for more than 24 hours after the collection of waste has been completed. Waste must be out for collection no later than 7:00 a.m. of the day on which waste is collected by the city in such location.
+
+(Code 1967, § 22-3.1)
+
+<!-- section us-me-auburn/code/1081 -->
+<a name="1081"></a>
+
+## Sec. 44-25. Standards for waste containers.
+
+<sub>[us-me-auburn/code/1081](#1081)</sub>
+
+No person shall put out waste, including garbage, for collection by the city except in suitable, durable containers covered by a tight fitting cover or securely closed plastic bags designed for trash disposal, which are:
+
+(1) Watertight and flytight;
+(2) Free from sharp edges and not exceeding 30 pounds in weight, including contents; and
+
+(3) No larger than 33 gallons in capacity.
+
+(Code 1967, § 22-3.3)
+
+<!-- section us-me-auburn/code/1082 -->
+<a name="1082"></a>
+
+## Sec. 44-26. Types of waste collected by city.
+
+<sub>[us-me-auburn/code/1082](#1082)</sub>
+
+No person shall put out waste for collection by the city other than household waste, except that waste from construction repairs or household waste which is too large to fit inside standard containers may be put out for collection by special permission of the public works director.
+
+(Code 1967, § 22-3.4)
+
+<!-- section us-me-auburn/code/1083 -->
+<a name="1083"></a>
+
+## Sec. 44-27. Collection of leaves and yard waste.
+
+<sub>[us-me-auburn/code/1083](#1083)</sub>
+
+The term "household waste," includes leaves, grass cuttings, weeds, branches and the like. Such materials, not to exceed four containers per week, must be contained, and branches and prunings shall not exceed two inches in diameter and 24 inches in length.
+
+(Code 1967, § 22-3.5)
+
+<!-- section us-me-auburn/code/1084 -->
+<a name="1084"></a>
+
+## Sec. 44-28. Disposal of ashes.
+
+<sub>[us-me-auburn/code/1084](#1084)</sub>
+
+No person shall put out hot ashes for collection, and all ashes put out for collection shall be separated from all other kinds of waste and secured in a closed container.
+
+(Code 1967, § 22-3.6)
+
+<!-- section us-me-auburn/code/1085 -->
+<a name="1085"></a>
+
+## Sec. 44-29. Duties of landlords.
+
+<sub>[us-me-auburn/code/1085](#1085)</sub>
+
+Every owner of rental property shall provide his tenants with a sufficient number of waste containers meeting the requirements of section 44-25 to meet their normal weekly requirements for waste disposal. Such containers shall be stored in a sightly manner on the premises at locations reasonably accessible to the tenants at all times when not legally upon the street or sidewalk for collection.
+
+(Code 1967, § 22-3.7)
+
+<!-- section us-me-auburn/code/1086 -->
+<a name="1086"></a>
+
+## Sec. 44-30. Right of city to refuse to collect certain waste.
+
+<sub>[us-me-auburn/code/1086](#1086)</sub>
+
+The city may refuse to accept for collection any waste which has been put out for collection in a manner which does not comply with the requirements of sections 44-24 through 44-28, including sharp objects which could protrude from waste containers, such as broken glass and other sharp objects such as razors, hypodermic needles, etc., which materials shall be contained in a puncture-resistant container. The owner of such waste shall transport it or cause it to be transported to the municipal solid waste disposal facility at his own expense.
+
+(Code 1967, § 22-3.8)
+AUBURN CODE
+
+<!-- section us-me-auburn/code/1087 -->
+<a name="1087"></a>
+
+## Sec. 44-31. Unauthorized removal of waste set out for collection.
+
+<sub>[us-me-auburn/code/1087](#1087)</sub>
+
+No unauthorized person shall remove any garbage or waste or any portion of any garbage or waste that has been placed for collection by the city.
+
+(Code 1967, § 22-3.9)
+
+<!-- section us-me-auburn/code/1088 -->
+<a name="1088"></a>
+
+## Sec. 44-32. Accumulations of refuse.
+
+<sub>[us-me-auburn/code/1088](#1088)</sub>
+
+No person shall allow any material to collect or lie on property which he owns, occupies or controls in such a manner that it attracts flies, annoys or interferes with the safety, health, comfort or repose of the public, emits odors, or is unsightly or is offensive.
+
+(Code 1967, § 25-2.1)
+
+<!-- section us-me-auburn/code/1089 -->
+<a name="1089"></a>
+
+## Sec. 44-33. Transporting offensive substances.
+
+<sub>[us-me-auburn/code/1089](#1089)</sub>
+
+No person shall carry or convey through any street or public place any substance or any package or bag containing any substance in such a manner that it drips, leaks or drops and emits odors, or is offensive, nor shall such a conveyance or containers be left standing in any street or any public place.
+
+(Code 1967, § 25-2.2)
+
+**Secs. 44-34—44-54. Reserved.**
+
+<!-- section us-me-auburn/code/1091 -->
+<a name="1091"></a>
+
+## Sec. 44-84. Designation of place.
+
+<sub>[us-me-auburn/code/1091](#1091)</sub>
+
+The city manager shall designate a place as a public waste facility for the depositing of rubbish, ashes, cinders, tin cans, junk, and other household or commercial or industrial waste or refuse, and no person shall deposit such materials elsewhere than at such designated facility.
+
+(Code 1967, § 25-2.3)
+
+<!-- section us-me-auburn/code/1092 -->
+<a name="1092"></a>
+
+## Sec. 44-85. Unauthorized removal of materials.
+
+<sub>[us-me-auburn/code/1092](#1092)</sub>
+
+It shall be unlawful for any person to take any materials of any kind or nature from or about any waste disposal facility without a permit from the city manager.
+
+(Code 1967, § 25-2.6)
+
+<!-- section us-me-auburn/code/1093 -->
+<a name="1093"></a>
+
+## Sec. 44-86. Regulations for use.
+
+<sub>[us-me-auburn/code/1093](#1093)</sub>
+
+Use of any waste disposal facility shall be governed by this article and by such regulations not inconsistent with the provisions of this article as the city manager may establish for this purpose.
+Notice of any such regulations shall be given by publication in a local newspaper and by conspicuous posting at the site of any waste disposal facility. The term "waste disposal facility," for purposes of this article, includes the waste facility located on Goldthwaite Road.
+
+(Code 1967, § 25-2.7)
+
+<!-- section us-me-auburn/code/1094 -->
+<a name="1094"></a>
+
+## Sec. 44-87. Fees for use of waste disposal facilities.
+
+<sub>[us-me-auburn/code/1094](#1094)</sub>
+
+(a) The city manager may levy fees in accordance with a schedule adopted by Mid Maine Waste Action Corporation for disposal of nonresidential solid waste at the energy recovery plant upon those persons who generate such waste. The fees assessed shall also include the city’s cost of administering the billing process.
+
+(b) For purposes of this subsection (b), the term "nonresidential solid waste" means all industrial and commercial waste, including waste from multiunit apartment buildings in common ownership consisting of eight or more dwelling units.
+
+(c) Contractors and utilities with prior credit approval will be billed on a monthly basis for services provided.
+
+(d) Interest shall be due upon any disposal fees which remain unpaid for more than 30 days from the date of billing. The rate of interest shall be the same as that which has been currently established for unpaid municipal property taxes and may be amended from time to time by the city council.
+
+(Code 1967, §§ 25-2.8, 25-2.9)

@@ -1,0 +1,779 @@
+{
+ "us-ma-pittsfield/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1198,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Incorporation, short title, definitions, city charter sections",
+    "first": 12,
+    "last": 12,
+    "sections": 1
+   },
+   {
+    "key": "2",
+    "file": "02-city-council.md",
+    "label": "Chapter 2. City council",
+    "name": "City council",
+    "about": "Council composition, president, prohibitions, information access, appointments, ordinances, vacancies",
+    "first": 14,
+    "last": 22,
+    "sections": 9
+   },
+   {
+    "key": "3",
+    "file": "03-mayor.md",
+    "label": "Chapter 3. Mayor",
+    "name": "Mayor",
+    "about": "Mayor's appointments, temporary appointments, approval and veto, acting mayor, delegation, vacancies",
+    "first": 23,
+    "last": 29,
+    "sections": 7
+   },
+   {
+    "key": "4",
+    "file": "04-school-committee.md",
+    "label": "Chapter 4. School committee",
+    "name": "School committee",
+    "about": "Committee chair and clerk, prohibitions, compensation, powers, vacancies",
+    "first": 31,
+    "last": 37,
+    "sections": 7
+   },
+   {
+    "key": "6",
+    "file": "06-city-agencies.md",
+    "label": "Chapter 6. City agencies",
+    "name": "City agencies",
+    "about": "Organization of city agencies, administrative orders, merit principles",
+    "first": 39,
+    "last": 40,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-city-budget.md",
+    "label": "Chapter 7. City budget",
+    "name": "City budget",
+    "about": "Fiscal year, budget meeting, operating budget, budget action, overspending",
+    "first": 42,
+    "last": 46,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-city-elections.md",
+    "label": "Chapter 8. City elections",
+    "name": "City elections",
+    "about": "Preliminary elections, regular city election, ballot positions, nonpartisan elections, wards",
+    "first": 48,
+    "last": 55,
+    "sections": 8
+   },
+   {
+    "key": "9",
+    "file": "09-citizen-initiatives.md",
+    "label": "Chapter 9. Citizen initiatives",
+    "name": "Citizen initiatives",
+    "about": "Ineligible measures, recall, conflicting provisions, initiative and referendum limits",
+    "first": 56,
+    "last": 58,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-charter-changes.md",
+    "label": "Chapter 10. Charter changes",
+    "name": "Charter changes",
+    "about": "Charter amendments, specific provisions, ordinance and charter reviews, office holding, enforcement",
+    "first": 60,
+    "last": 68,
+    "sections": 9
+   },
+   {
+    "key": "11",
+    "file": "11-continuation-of-government.md",
+    "label": "Chapter 11. Continuation of government",
+    "name": "Continuation of government",
+    "about": "Continuation of government, records and property transfers, effect on obligations, taxes",
+    "first": 70,
+    "last": 82,
+    "sections": 6
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code citation, construction rules, repeal, severability, city seal, licensing power, publication",
+    "first": 92,
+    "last": 127,
+    "sections": 26
+   },
+   {
+    "key": "b2",
+    "file": "b02-city-boards-and-officers-1.md",
+    "label": "Chapter 2 (second numbering). City boards and officers (part 1 of 3)",
+    "name": "City boards and officers",
+    "about": "City vehicles, weights and measures sealer, public health, nurse manager, special employees",
+    "part": 1,
+    "parts": 3,
+    "first": 167,
+    "last": 361,
+    "sections": 98
+   },
+   {
+    "key": "b2",
+    "file": "b02-city-boards-and-officers-2.md",
+    "label": "Chapter 2 (second numbering). City boards and officers (part 2 of 3)",
+    "name": "City boards and officers",
+    "about": "Department cooperation, board composition, quorum, youth commission, special employees, disclosure notices",
+    "part": 2,
+    "parts": 3,
+    "first": 362,
+    "last": 530,
+    "sections": 97
+   },
+   {
+    "key": "b2",
+    "file": "b02-city-boards-and-officers-3.md",
+    "label": "Chapter 2 (second numbering). City boards and officers (part 3 of 3)",
+    "name": "City boards and officers",
+    "about": "Affirmative action, boards, quorum, training, liability, superintendent, dog restraint and found dogs",
+    "part": 3,
+    "parts": 3,
+    "first": 533,
+    "last": 680,
+    "sections": 98
+   },
+   {
+    "key": "b3",
+    "file": "b03-building-and-property-code.md",
+    "label": "Chapter 3 (second numbering). Building and property code",
+    "name": "Building and property code",
+    "about": "State building code, demolition permits, unsafe structures, exterior property, occupancy, ventilation",
+    "first": 683,
+    "last": 744,
+    "sections": 41
+   },
+   {
+    "key": "b4",
+    "file": "b04-emergency-management.md",
+    "label": "Chapter 4 (second numbering). Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency agency, police aid to other towns, criminal and noncriminal enforcement",
+    "first": 749,
+    "last": 786,
+    "sections": 20
+   },
+   {
+    "key": "b5",
+    "file": "b05-electrical-wiring-and-conduits.md",
+    "label": "Chapter 5 (second numbering). Electrical wiring and conduits",
+    "name": "Electrical wiring and conduits",
+    "about": "Electrical permits, wire inspector, violations, underground conduits, overhead wire removal, street openings",
+    "first": 788,
+    "last": 837,
+    "sections": 27
+   },
+   {
+    "key": "b6",
+    "file": "b06-city-finances.md",
+    "label": "Chapter 6 (second numbering). City finances",
+    "name": "City finances",
+    "about": "Fiscal year, bonds, purchasing, supplies, restaurant meal tax, abatement agreements, spending limits",
+    "first": 854,
+    "last": 955,
+    "sections": 57
+   },
+   {
+    "key": "b7",
+    "file": "b07-fire-department.md",
+    "label": "Chapter 7 (second numbering). Fire department",
+    "name": "Fire department",
+    "about": "Fire chief duties, fireworks sales, key boxes, dangerous materials, hydrant blocking, demolitions",
+    "first": 957,
+    "last": 995,
+    "sections": 28
+   },
+   {
+    "key": "b8",
+    "file": "b08-trash-and-solid-waste.md",
+    "label": "Chapter 8 (second numbering). Trash and solid waste",
+    "name": "Trash and solid waste",
+    "about": "Trash collection, containers, animal waste, dumpsters, styrofoam and plastic bag bans",
+    "first": 1000,
+    "last": 1020,
+    "sections": 18
+   },
+   {
+    "key": "b9",
+    "file": "b09-vendor-licenses.md",
+    "label": "Chapter 9 (second numbering). Vendor licenses",
+    "name": "Vendor licenses",
+    "about": "Vehicle vendor licenses, weights and measures, transient vendor carts, sidewalk placement, revocation",
+    "first": 1025,
+    "last": 1051,
+    "sections": 23
+   },
+   {
+    "key": "b10",
+    "file": "b10-junk-dealers.md",
+    "label": "Chapter 10 (second numbering). Junk dealers",
+    "name": "Junk dealers",
+    "about": "Junk dealers and waste collectors",
+    "first": 1052,
+    "last": 1062,
+    "sections": 6
+   },
+   {
+    "key": "b11",
+    "file": "b11-business-licenses.md",
+    "label": "Chapter 11 (second numbering). Business licenses",
+    "name": "Business licenses",
+    "about": "Fingerprinting, lodging and billiard fees, charitable licenses, burglar alarms, parades, outdoor tables",
+    "first": 1067,
+    "last": 1142,
+    "sections": 52
+   },
+   {
+    "key": "b12",
+    "file": "b12-fire-prevention.md",
+    "label": "Chapter 12 (second numbering). Fire prevention",
+    "name": "Fire prevention",
+    "about": "Yard plot plans, lumberyard fire protection, operational fire prevention, violation penalties",
+    "first": 1146,
+    "last": 1154,
+    "sections": 7
+   },
+   {
+    "key": "b13",
+    "file": "b13-traffic-and-parking-1.md",
+    "label": "Chapter 13 (second numbering). Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Traffic signals, sidewalk driving, left-turn bans, overtaking, accessible parking, timed parking, loading",
+    "part": 1,
+    "parts": 2,
+    "first": 1164,
+    "last": 1267,
+    "sections": 75
+   },
+   {
+    "key": "b13",
+    "file": "b13-traffic-and-parking-2.md",
+    "label": "Chapter 13 (second numbering). Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Parking meters, veterans' lot use, tow-away zones, fire lanes, amplified sound",
+    "part": 2,
+    "parts": 2,
+    "first": 1268,
+    "last": 1394,
+    "sections": 88
+   },
+   {
+    "key": "b14",
+    "file": "b14-public-nuisances-and-conduct.md",
+    "label": "Chapter 14 (second numbering). Public nuisances and conduct",
+    "name": "Public nuisances and conduct",
+    "about": "Dumping in waterways, storing vehicles, fences, public consumption, graffiti, laser pointers",
+    "first": 1398,
+    "last": 1432,
+    "sections": 27
+   },
+   {
+    "key": "b15",
+    "file": "b15-pawnbrokers-and-dealers.md",
+    "label": "Chapter 15 (second numbering). Pawnbrokers and dealers",
+    "name": "Pawnbrokers and dealers",
+    "about": "Pawnbroker licenses, bonds, purchase records, police reports, lost property, restrictions",
+    "first": 1435,
+    "last": 1455,
+    "sections": 19
+   },
+   {
+    "key": "b16",
+    "file": "b16-city-employment.md",
+    "label": "Chapter 16 (second numbering). City employment",
+    "name": "City employment",
+    "about": "Job classification, compensation schedules, overtime, physical exams, bilingual pay, volunteer program",
+    "first": 1460,
+    "last": 1533,
+    "sections": 54
+   },
+   {
+    "key": "b18",
+    "file": "b18-police-department.md",
+    "label": "Chapter 18 (second numbering). Police department",
+    "name": "Police department",
+    "about": "Police chief duties, reserve force, rules, immigration policies, surveillance technology oversight",
+    "first": 1535,
+    "last": 1567,
+    "sections": 24
+   },
+   {
+    "key": "b19",
+    "file": "b19-sewer-connections-and-use.md",
+    "label": "Chapter 19 (second numbering). Sewer connections and use",
+    "name": "Sewer connections and use",
+    "about": "Sewer connections, building sewer permits, discharge limits, interceptors, easements, billing, surcharges",
+    "first": 1577,
+    "last": 1654,
+    "sections": 56
+   },
+   {
+    "key": "b20",
+    "file": "b20-street-numbers-and-signs.md",
+    "label": "Chapter 20 (second numbering). Street numbers and signs",
+    "name": "Street numbers and signs",
+    "about": "House numbers, sliding on streets, sign heights, marquees, projections, driveway criteria",
+    "first": 1672,
+    "last": 1793,
+    "sections": 86
+   },
+   {
+    "key": "b21",
+    "file": "b21-taxicabs.md",
+    "label": "Chapter 21 (second numbering). Taxicabs",
+    "name": "Taxicabs",
+    "about": "Taxicab licenses, insurance, inspections, passenger rules, outside trip fares, signage, smoking",
+    "first": 1799,
+    "last": 1835,
+    "sections": 31
+   },
+   {
+    "key": "b22",
+    "file": "b22-water-service.md",
+    "label": "Chapter 22 (second numbering). Water service",
+    "name": "Water service",
+    "about": "Water division, rules, annual reports, meters, water rates, vacant premises, billing",
+    "first": 1842,
+    "last": 1871,
+    "sections": 20
+   },
+   {
+    "key": "b24",
+    "file": "b24-sign-rules-and-fees.md",
+    "label": "Chapter 24 (second numbering). Sign rules and fees",
+    "name": "Sign rules and fees",
+    "about": "Schedule of fees, sign exemptions, permit process, sign appeals, nonconforming signs",
+    "first": 1876,
+    "last": 1916,
+    "sections": 22
+   },
+   {
+    "key": "b26",
+    "file": "b26-stormwater-rules.md",
+    "label": "Chapter 26 (second numbering). Stormwater rules",
+    "name": "Stormwater rules",
+    "about": "Land disturbance, stormwater design plans, permits, watercourse protection, surety, inspections",
+    "first": 1919,
+    "last": 1948,
+    "sections": 23
+   },
+   {
+    "key": "b27",
+    "file": "b27-wetlands-protection.md",
+    "label": "Chapter 27 (second numbering). Wetlands protection",
+    "name": "Wetlands protection",
+    "about": "Wetlands jurisdiction, permits, public hearings, enforcement, waivers, burden of proof",
+    "first": 1951,
+    "last": 1976,
+    "sections": 18
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yearly license: $15 if spayed or neutered, $25 if not. Dogs must not run loose: they need a controlling person or a leash of six feet or less.",
+    "sections": [
+     633,
+     631,
+     1876
+    ],
+    "cites": [
+     {
+      "n": 633,
+      "name": "§ 2",
+      "file": "b02-city-boards-and-officers-3.md"
+     },
+     {
+      "n": 631,
+      "name": "§ 2",
+      "file": "b02-city-boards-and-officers-3.md"
+     },
+     {
+      "n": 1876,
+      "name": "§ 24-1",
+      "file": "b24-sign-rules-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Four-unit or smaller homes get weekly pickup in a 48-gallon City toter, 168 pounds max, lid closed. Set containers within five feet of the road; remove them within 24 hours.",
+    "sections": [
+     1003,
+     1006
+    ],
+    "cites": [
+     {
+      "n": 1003,
+      "name": "§ 8-3",
+      "file": "b08-trash-and-solid-waste.md"
+     },
+     {
+      "n": 1006,
+      "name": "§ 8-4",
+      "file": "b08-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 10 inches are banned on all premises, except trees, shrubs, cultivated flowers and gardens. First offense warning, second $50, then $100, $200.",
+    "sections": [
+     719,
+     760,
+     762
+    ],
+    "cites": [
+     {
+      "n": 719,
+      "name": "§ 3-4.10",
+      "file": "b03-building-and-property-code.md"
+     },
+     {
+      "n": 760,
+      "name": "§ 4",
+      "file": "b04-emergency-management.md"
+     },
+     {
+      "n": 762,
+      "name": "§ 4",
+      "file": "b04-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners must clear paved sidewalk snow and ice within 24 hours, to 36 inches wide. If not, the City clears it and charges the owner plus a $50 fee.",
+    "sections": [
+     1698,
+     1700
+    ],
+    "cites": [
+     {
+      "n": 1698,
+      "name": "§ 20-20",
+      "file": "b20-street-numbers-and-signs.md"
+     },
+     {
+      "n": 1700,
+      "name": "§ 20-21.1",
+      "file": "b20-street-numbers-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "A City Clerk license covers up to six chickens and can't be transferred. Farms under MGL c. 40A, §3 are exempt. Fees: $25 to apply, $10 renewal.",
+    "sections": [
+     667,
+     1876
+    ],
+    "cites": [
+     {
+      "n": 667,
+      "name": "§ 2",
+      "file": "b02-city-boards-and-officers-3.md"
+     },
+     {
+      "n": 1876,
+      "name": "§ 24-1",
+      "file": "b24-sign-rules-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disrupts others or exceeds sound limits is a nuisance. Vehicles need mufflers and no unnecessary horns. Without a meter, plainly audible at 100 feet in residential zones.",
+    "sections": [
+     1380,
+     1384,
+     1388
+    ],
+    "cites": [
+     {
+      "n": 1380,
+      "name": "§ 13",
+      "file": "b13-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1384,
+      "name": "§ 13",
+      "file": "b13-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1388,
+      "name": "§ 13",
+      "file": "b13-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Selling or using fireworks is banned in the City, except permitted displays run by professional operators. Use or possession: $25 for a first offense.",
+    "sections": [
+     967,
+     764
+    ],
+    "cites": [
+     {
+      "n": 967,
+      "name": "§ 7-12",
+      "file": "b07-fire-department.md"
+     },
+     {
+      "n": 764,
+      "name": "§ 4",
+      "file": "b04-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Many violations carry noncriminal fines under Chapter 4 1/2, from $25 to $500 per offense; in many cases each day is a separate offense.",
+    "sections": [
+     760,
+     764,
+     266
+    ],
+    "cites": [
+     {
+      "n": 760,
+      "name": "§ 4",
+      "file": "b04-emergency-management.md"
+     },
+     {
+      "n": 764,
+      "name": "§ 4",
+      "file": "b04-emergency-management.md"
+     },
+     {
+      "n": 266,
+      "name": "§ 2-89.2",
+      "file": "b02-city-boards-and-officers-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Nonoperating, junked or unregistered cars can't be parked or stored on your property over 10 days. Major repairs are allowed only inside an enclosed structure.",
+    "sections": [
+     719
+    ],
+    "cites": [
+     {
+      "n": 719,
+      "name": "§ 3-4.10",
+      "file": "b03-building-and-property-code.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Demolition needs a Building Inspector permit and bond. Installing or altering a fence and projecting awnings over public ways also need one.",
+    "sections": [
+     686,
+     1422,
+     1753
+    ],
+    "cites": [
+     {
+      "n": 686,
+      "name": "§ 3-3",
+      "file": "b03-building-and-property-code.md"
+     },
+     {
+      "n": 1422,
+      "name": "§ 14-18",
+      "file": "b14-public-nuisances-and-conduct.md"
+     },
+     {
+      "n": 1753,
+      "name": "§ 20-72",
+      "file": "b20-street-numbers-and-signs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dogs that unprovoked approach people in apparent attack in public, have a known attack tendency, or whose owner got three restraint citations in 12 months. Some provoked injuries are exempt.",
+    "sections": [
+     646
+    ],
+    "cites": [
+     {
+      "n": 646,
+      "name": "§ 2",
+      "file": "b02-city-boards-and-officers-3.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Any fence needs a Building Inspector permit, none may block traffic views, and barbed wire and electric fences are restricted.",
+    "sections": [
+     1422
+    ],
+    "cites": [
+     {
+      "n": 1422,
+      "name": "§ 14-18",
+      "file": "b14-public-nuisances-and-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation may have one sign up to two square feet without a permit.",
+    "sections": [
+     1904
+    ],
+    "cites": [
+     {
+      "n": 1904,
+      "name": "Article 25-5",
+      "file": "b24-sign-rules-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe or unfit buildings can be condemned. A public nuisance goes to City Council, which holds a hearing and can order the owner to abate it.",
+    "sections": [
+     705,
+     707
+    ],
+    "cites": [
+     {
+      "n": 705,
+      "name": "§ 3-4.5",
+      "file": "b03-building-and-property-code.md"
+     },
+     {
+      "n": 707,
+      "name": "§ 3-4.5",
+      "file": "b03-building-and-property-code.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory structures, including detached garages, fences and walls, must be kept structurally sound and in good repair.",
+    "sections": [
+     719
+    ],
+    "cites": [
+     {
+      "n": 719,
+      "name": "§ 3-4.10",
+      "file": "b03-building-and-property-code.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and hawkers or peddlers need a city license and fingerprints, submitted within 10 days of applying.",
+    "sections": [
+     1067
+    ],
+    "cites": [
+     {
+      "n": 1067,
+      "name": "§ 11-0",
+      "file": "b11-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Taxi drivers may not smoke or use a vaping device while a passenger is in the cab.",
+    "sections": [
+     1820
+    ],
+    "cites": [
+     {
+      "n": 1820,
+      "name": "§ 21-18",
+      "file": "b21-taxicabs.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Zoning Ordinance and Zoning Map, which set districts and uses: adopted by reference in § 25-5.",
+   "State building code, 780 CMR, which the unsafe-building rules refer to: § 3-4.5."
+  ],
+  "topics": {
+   "pets-and-animals": 44,
+   "yards-and-weeds": 10,
+   "fences": 1,
+   "noise": 17,
+   "trash-and-burning": 29,
+   "parking-and-vehicles": 98,
+   "traffic": 84,
+   "streets-and-sidewalks": 103,
+   "building-and-permits": 100,
+   "zoning": 31,
+   "housing-and-rentals": 34,
+   "nuisances": 43,
+   "business-licenses": 156,
+   "alcohol-and-tobacco": 11,
+   "fire-and-fireworks": 38,
+   "signs": 47,
+   "utilities": 128,
+   "taxes-and-fees": 80,
+   "parks-and-public-property": 24,
+   "public-offenses": 39,
+   "health": 31,
+   "emergencies": 19,
+   "enforcement": 83,
+   "government": 486
+  }
+ }
+}

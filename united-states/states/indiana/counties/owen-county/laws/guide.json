@@ -1,0 +1,747 @@
+{
+ "us-in-owen-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 826,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Codification ordinance 2020-0046 and general regulations title",
+    "first": 3,
+    "last": 10,
+    "sections": 3
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, severability, reference rules, errors, limitation periods, general penalty",
+    "first": 12,
+    "last": 29,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-county-government-procedures.md",
+    "label": "Chapter 30. County government procedures",
+    "name": "County government procedures",
+    "about": "Meetings, payroll, courthouse security, claims, grant reports, building use, insurance",
+    "first": 38,
+    "last": 70,
+    "sections": 33
+   },
+   {
+    "key": "31",
+    "file": "31-county-boards-and-commissions.md",
+    "label": "Chapter 31. County boards and commissions",
+    "name": "County boards and commissions",
+    "about": "Planning, emergency management, capital projects, health board, visitors commission",
+    "first": 75,
+    "last": 116,
+    "sections": 41
+   },
+   {
+    "key": "32",
+    "file": "32-sheriffs-department.md",
+    "label": "Chapter 32. Sheriff's department",
+    "name": "Sheriff's department",
+    "about": "Service weapons, oaths and commissions, probation, training, uniforms, inmate fees and health care",
+    "first": 121,
+    "last": 132,
+    "sections": 12
+   },
+   {
+    "key": "33",
+    "file": "33-emergency-medical-services.md",
+    "label": "Chapter 33. Emergency medical services",
+    "name": "Emergency medical services",
+    "about": "County emergency response system, EMS debt write-off, non-emergency transport policy",
+    "first": 134,
+    "last": 136,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "34-voter-precincts.md",
+    "label": "Chapter 34. Voter precincts",
+    "name": "Voter precincts",
+    "about": "Precinct order and maps, clerk duties, polling place accessibility, HAVA funds",
+    "first": 138,
+    "last": 142,
+    "sections": 5
+   },
+   {
+    "key": "35",
+    "file": "35-county-funds.md",
+    "label": "Chapter 35. County funds",
+    "name": "County funds",
+    "about": "Rainy day, bridge, road sign, courts security, jail commissary funds",
+    "first": 148,
+    "last": 168,
+    "sections": 21
+   },
+   {
+    "key": "36",
+    "file": "36-tax-abatements-and-local-taxes.md",
+    "label": "Chapter 36. Tax abatements and local taxes",
+    "name": "Tax abatements and local taxes",
+    "about": "Tax abatements, CAGIT and income taxes, innkeeper tax, wheel tax",
+    "first": 175,
+    "last": 185,
+    "sections": 10
+   },
+   {
+    "key": "37",
+    "file": "37-county-property-and-policies.md",
+    "label": "Chapter 37. County property and policies",
+    "name": "County property and policies",
+    "about": "Surplus property, smoking ban, courthouse firearms ban, investment policy",
+    "first": 190,
+    "last": 206,
+    "sections": 17
+   },
+   {
+    "key": "38",
+    "file": "38-county-purchasing-rules.md",
+    "label": "Chapter 38. County purchasing rules",
+    "name": "County purchasing rules",
+    "about": "Purchasing thresholds, bids, proposals, public works, contractor requirements",
+    "first": 214,
+    "last": 253,
+    "sections": 38
+   },
+   {
+    "key": "39",
+    "file": "39-county-employee-policies.md",
+    "label": "Chapter 39. County employee policies",
+    "name": "County employee policies",
+    "about": "Conflict of interest, hiring, drug-free workplace, travel and mileage",
+    "first": 256,
+    "last": 292,
+    "sections": 37
+   },
+   {
+    "key": "40",
+    "file": "40-county-fees.md",
+    "label": "Chapter 40. County fees",
+    "name": "County fees",
+    "about": "Copy, recording, plat, building and health fees, returned checks",
+    "first": 298,
+    "last": 320,
+    "sections": 23
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-management.md",
+    "label": "Chapter 50. Solid waste management",
+    "name": "Solid waste management",
+    "about": "Solid waste fees, district fund, trespass, light waste permits, penalties",
+    "first": 322,
+    "last": 336,
+    "sections": 14
+   },
+   {
+    "key": "51",
+    "file": "51-recycling-program.md",
+    "label": "Chapter 51. Recycling program",
+    "name": "Recycling program",
+    "about": "Recycling operator, acceptable items, separation standards, fees, anti-scavenging",
+    "first": 338,
+    "last": 347,
+    "sections": 10
+   },
+   {
+    "key": "52",
+    "file": "52-private-sewage-systems.md",
+    "label": "Chapter 52. Private sewage systems",
+    "name": "Private sewage systems",
+    "about": "Septic permits, inspections, appeals, notices, inspection and installation fees, penalties",
+    "first": 351,
+    "last": 361,
+    "sections": 10
+   },
+   {
+    "key": "53",
+    "file": "53-infrastructure-development-zone.md",
+    "label": "Chapter 53. Infrastructure development zone",
+    "name": "Infrastructure development zone",
+    "about": "Zone designation, county except Spencer, broadband infrastructure",
+    "first": 363,
+    "last": 363,
+    "sections": 1
+   },
+   {
+    "key": "70",
+    "file": "70-road-use-and-weight-limits.md",
+    "label": "Chapter 70. Road use and weight limits",
+    "name": "Road use and weight limits",
+    "about": "Road use permits, hazardous travel levels, bridge weight limits, stalled vehicles",
+    "first": 367,
+    "last": 395,
+    "sections": 29
+   },
+   {
+    "key": "71",
+    "file": "71-speed-limits-and-licenses.md",
+    "label": "Chapter 71. Speed limits and licenses",
+    "name": "Speed limits and licenses",
+    "about": "Speed limits, licenses and fees, slow-moving vehicle emblems, wheel rims",
+    "first": 398,
+    "last": 412,
+    "sections": 15
+   },
+   {
+    "key": "72",
+    "file": "72-handicapped-parking.md",
+    "label": "Chapter 72. Handicapped parking",
+    "name": "Handicapped parking",
+    "about": "Penalties for parking in handicapped spaces without a valid placard",
+    "first": 414,
+    "last": 415,
+    "sections": 2
+   },
+   {
+    "key": "73",
+    "file": "73-off-road-vehicles-and-skateboards.md",
+    "label": "Chapter 73. Off-road vehicles and skateboards",
+    "name": "Off-road vehicles and skateboards",
+    "about": "ATV and off-road vehicle rules, skateboard ban, speed and parking schedules",
+    "first": 419,
+    "last": 438,
+    "sections": 17
+   },
+   {
+    "key": "90",
+    "file": "90-garbage-and-nuisances.md",
+    "label": "Chapter 90. Garbage and nuisances",
+    "name": "Garbage and nuisances",
+    "about": "Garbage removal, nuisance conditions, county cleanup costs, vegetative dumping, penalties",
+    "first": 441,
+    "last": 457,
+    "sections": 17
+   },
+   {
+    "key": "91",
+    "file": "91-special-event-permits.md",
+    "label": "Chapter 91. Special event permits",
+    "name": "Special event permits",
+    "about": "Permit application, approval, revocation, payment, enforcement, waivers, penalties",
+    "first": 459,
+    "last": 472,
+    "sections": 14
+   },
+   {
+    "key": "92",
+    "file": "92-alarm-system-registration.md",
+    "label": "Chapter 92. Alarm system registration",
+    "name": "Alarm system registration",
+    "about": "Alarm registration, fees, prohibited activity, violation notices, enforcement, penalties",
+    "first": 474,
+    "last": 481,
+    "sections": 8
+   },
+   {
+    "key": "93",
+    "file": "93-fair-housing.md",
+    "label": "Chapter 93. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, brokerage services, intimidation, exemptions, enforcement",
+    "first": 483,
+    "last": 493,
+    "sections": 11
+   },
+   {
+    "key": "94",
+    "file": "94-county-road-permits.md",
+    "label": "Chapter 94. County road permits",
+    "name": "County road permits",
+    "about": "Road construction specs, obstructions, utility lines, dumping, road permits, bonds, fees, culverts",
+    "first": 496,
+    "last": 535,
+    "sections": 39
+   },
+   {
+    "key": "95",
+    "file": "95-driller-registration.md",
+    "label": "Chapter 95. Driller registration",
+    "name": "Driller registration",
+    "about": "Driller registration, state license copy, $5 fee, records, penalties",
+    "first": 537,
+    "last": 540,
+    "sections": 4
+   },
+   {
+    "key": "96",
+    "file": "96-park-rules.md",
+    "label": "Chapter 96. Park rules",
+    "name": "Park rules",
+    "about": "Park hours, fires, rubbish disposal, restrooms, pet supervision, penalties",
+    "first": 542,
+    "last": 547,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-transient-merchant-licenses.md",
+    "label": "Chapter 110. Transient merchant licenses",
+    "name": "Transient merchant licenses",
+    "about": "Transient merchant license, state law adoption, application, fee, bond",
+    "first": 550,
+    "last": 553,
+    "sections": 4
+   },
+   {
+    "key": "111",
+    "file": "111-food-establishment-permits.md",
+    "label": "Chapter 111. Food establishment permits",
+    "name": "Food establishment permits",
+    "about": "Food permits, fees, inspections, temporary events, critical violations, permit suspension",
+    "first": 560,
+    "last": 592,
+    "sections": 32
+   },
+   {
+    "key": "112",
+    "file": "112-tattoo-and-piercing-rules.md",
+    "label": "Chapter 112. Tattoo and piercing rules",
+    "name": "Tattoo and piercing rules",
+    "about": "Facility standards, artist responsibilities, mobile units, permits, inspections, closures, fines",
+    "first": 594,
+    "last": 610,
+    "sections": 17
+   },
+   {
+    "key": "113",
+    "file": "113-salvage-yard-fencing.md",
+    "label": "Chapter 113. Salvage yard fencing",
+    "name": "Salvage yard fencing",
+    "about": "Perimeter fence required for salvage yards opened after the effective date, penalties",
+    "first": 612,
+    "last": 613,
+    "sections": 2
+   },
+   {
+    "key": "114",
+    "file": "114-communications-system-license.md",
+    "label": "Chapter 114. Communications system license",
+    "name": "Communications system license",
+    "about": "Licenses, system construction, excavations, licensee fees, FCC compliance, liability",
+    "first": 615,
+    "last": 633,
+    "sections": 15
+   },
+   {
+    "key": "150",
+    "file": "150-county-farm-land-sales.md",
+    "label": "Chapter 150. County farm land sales",
+    "name": "County farm land sales",
+    "about": "Plat fee deposits, criteria for selling county farm ground",
+    "first": 634,
+    "last": 636,
+    "sections": 3
+   },
+   {
+    "key": "151",
+    "file": "151-building-permits.md",
+    "label": "Chapter 151. Building permits",
+    "name": "Building permits",
+    "about": "Building permits, inspections, occupancy certificates, stop work orders, fines",
+    "first": 643,
+    "last": 669,
+    "sections": 25
+   },
+   {
+    "key": "152",
+    "file": "152-road-names-and-addresses.md",
+    "label": "Chapter 152. Road names and addresses",
+    "name": "Road names and addresses",
+    "about": "Road naming, address numbering, road signs, maps, property owner duties, penalties",
+    "first": 673,
+    "last": 687,
+    "sections": 14
+   },
+   {
+    "key": "153",
+    "file": "153-floodplain-management.md",
+    "label": "Chapter 153. Floodplain management",
+    "name": "Floodplain management",
+    "about": "Floodplain permits, standards, variances, flood data, historic structures",
+    "first": 695,
+    "last": 728,
+    "sections": 33
+   },
+   {
+    "key": "154",
+    "file": "154.md",
+    "label": "Chapter 154",
+    "name": "",
+    "about": "Permit applications, review committee, county commissioners action, bonds, renewals, inspections, penalties",
+    "first": 730,
+    "last": 741,
+    "sections": 12
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-1.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 1 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Zones, permitted uses, residential and commercial standards, planned developments, plat approval",
+    "part": 1,
+    "parts": 3,
+    "first": 747,
+    "last": 795,
+    "sections": 49
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-2.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 2 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Street and lot design, parking, wireless towers, conditional uses, variances",
+    "part": 2,
+    "parts": 3,
+    "first": 796,
+    "last": 855,
+    "sections": 58
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-3.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 3 of 3)",
+    "name": "Zoning and subdivisions",
+    "about": "Design variances, commissioners' duties, board members, conflicts, appeals, judicial review, violations",
+    "part": 3,
+    "parts": 3,
+    "first": 856,
+    "last": 921,
+    "sections": 65
+   },
+   {
+    "key": "156",
+    "file": "156-unsafe-and-vacant-buildings.md",
+    "label": "Chapter 156. Unsafe and vacant buildings",
+    "name": "Unsafe and vacant buildings",
+    "about": "Unsafe premises orders, hearings, emergency repairs, liens, receivers, forfeitures",
+    "first": 923,
+    "last": 963,
+    "sections": 40
+   }
+  ],
+  "answers": [
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On private property, no more than two disassembled, unlicensed or inoperable vehicles may sit for over 14 days, unless at a legally zoned car business.",
+    "sections": [
+     455,
+     454
+    ],
+    "cites": [
+     {
+      "n": 455,
+      "name": "§ 90.57",
+      "file": "90-garbage-and-nuisances.md"
+     },
+     {
+      "n": 454,
+      "name": "§ 90.56",
+      "file": "90-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, for work affecting electrical, plumbing, ventilating, heating, air conditioning or structural elements. Cosmetic repairs, and an occupant's own repair or maintenance of a private home, need none.",
+    "sections": [
+     650,
+     651
+    ],
+    "cites": [
+     {
+      "n": 650,
+      "name": "§ 151.020",
+      "file": "151-building-permits.md"
+     },
+     {
+      "n": 651,
+      "name": "§ 151.021",
+      "file": "151-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise destroying neighbors' enjoyment is a nuisance. Operating a radio or sound device 11 p.m. to 7 a.m., or audible 50 feet away, is prima facie evidence of a violation.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 90.16",
+      "file": "90-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Ordinance violations with no set penalty cost $100 to $2,500 for a first offense, $100 to $7,500 after. Each day is a separate offense. Traffic and parking rules are excluded.",
+    "sections": [
+     29
+    ],
+    "cites": [
+     {
+      "n": 29,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Accessory buildings like sheds and garages are allowed on the same residential lot as the home. Barns and tool sheds are allowed on agricultural land.",
+    "sections": [
+     766,
+     772
+    ],
+    "cites": [
+     {
+      "n": 766,
+      "name": "§ 155.045",
+      "file": "155-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 772,
+      "name": "§ 155.051",
+      "file": "155-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences and hedges may go in any residential yard, but not where they block a driver leaving a driveway or a pedestrian path.",
+    "sections": [
+     597
+    ],
+    "cites": [
+     {
+      "n": 597,
+      "name": "§ 112.04",
+      "file": "112-tattoo-and-piercing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are permitted in estate, single-family and multi-family residential zones. The definition sets limits, such as no alterations to the dwelling for some types.",
+    "sections": [
+     762,
+     759
+    ],
+    "cites": [
+     {
+      "n": 762,
+      "name": "§ 155.027",
+      "file": "155-zoning-and-subdivisions-1.md"
+     },
+     {
+      "n": 759,
+      "name": "§ 155.013",
+      "file": "155-zoning-and-subdivisions-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed and breakfasts are operator-lived homes serving breakfast, for stays up to 30 consecutive days. As conditional uses, they need an on-site operator and at most three guest rooms.",
+    "sections": [
+     560,
+     847
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 111.001",
+      "file": "111-food-establishment-permits.md"
+     },
+     {
+      "n": 847,
+      "name": "§ 155.182",
+      "file": "155-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "During an open burning emergency declared by the Commissioners' president, any open fire in unincorporated areas needs a written fire department permit and an adult over 18 watching it.",
+    "sections": [
+     205,
+     204
+    ],
+    "cites": [
+     {
+      "n": 205,
+      "name": "§ 37.41",
+      "file": "37-county-property-and-policies.md"
+     },
+     {
+      "n": 204,
+      "name": "§ 37.40",
+      "file": "37-county-property-and-policies.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Structurally impaired, fire or health hazard, nuisance or vacant and blighted buildings count as unsafe. Abandoned unsafe property can go to a court receiver for repair or sale.",
+    "sections": [
+     934,
+     954
+    ],
+    "cites": [
+     {
+      "n": 934,
+      "name": "§ 156.04",
+      "file": "156-unsafe-and-vacant-buildings.md"
+     },
+     {
+      "n": 954,
+      "name": "§ 156.24",
+      "file": "156-unsafe-and-vacant-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Commercial garbage trucks crossing county roads must keep a tarp fastened over the bed. Dumping garbage or debris illegally is barred.",
+    "sections": [
+     335,
+     442
+    ],
+    "cites": [
+     {
+      "n": 335,
+      "name": "§ 50.45",
+      "file": "50-solid-waste-management.md"
+     },
+     {
+      "n": 442,
+      "name": "§ 90.02",
+      "file": "90-garbage-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco use is banned in all county-owned or occupied buildings. Special events on county grounds also bar smoking.",
+    "sections": [
+     192,
+     464
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 37.03",
+      "file": "37-county-property-and-policies.md"
+     },
+     {
+      "n": 464,
+      "name": "§ 91.06",
+      "file": "91-special-event-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Using a swimming pool before its final inspection and approval is a violation under the county's building fines.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "Violation Fines",
+      "file": "151-building-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Veterans Park is open dawn to dusk. No overnight camping is allowed there, and no vehicle may stay after closing.",
+    "sections": [
+     542
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 96.01",
+      "file": "96-park-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "State building and fire safety rules (675 Indiana Administrative Code), adopted by § 151.060.",
+   "State transient merchant license law (I.C. 25-37-1), adopted by § 110.01."
+  ],
+  "topics": {
+   "pets-and-animals": 3,
+   "yards-and-weeds": 10,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 25,
+   "traffic": 55,
+   "streets-and-sidewalks": 83,
+   "building-and-permits": 42,
+   "zoning": 164,
+   "housing-and-rentals": 19,
+   "nuisances": 57,
+   "home-business": 1,
+   "business-licenses": 28,
+   "alcohol-and-tobacco": 6,
+   "fire-and-fireworks": 2,
+   "utilities": 38,
+   "taxes-and-fees": 78,
+   "parks-and-public-property": 27,
+   "public-offenses": 41,
+   "health": 86,
+   "emergencies": 47,
+   "enforcement": 103,
+   "government": 282
+  }
+ }
+}

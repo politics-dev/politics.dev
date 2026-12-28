@@ -1,0 +1,521 @@
+{
+ "us-la-sabine-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 450,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new parish code, repeal of old ordinances, penalties, amendments",
+    "first": 9,
+    "last": 9,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, rules of construction, amendments, penalties, severability, rates and fees",
+    "first": 19,
+    "last": 35,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-parish-districts-and-wards.md",
+    "label": "Chapter 2. Parish districts and wards",
+    "name": "Parish districts and wards",
+    "about": "Wards, justice districts, police jury districts, precincts, retirement system",
+    "first": 40,
+    "last": 64,
+    "sections": 24
+   },
+   {
+    "key": "4",
+    "file": "04.md",
+    "label": "Chapter 4",
+    "name": "",
+    "about": "Zoned area, obstruction line, building and vegetation restrictions, penalties, civil enforcement",
+    "first": 68,
+    "last": 74,
+    "sections": 7
+   },
+   {
+    "key": "6",
+    "file": "06-alcohol-sales-permits.md",
+    "label": "Chapter 6. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Wards without sales, closing hours, permit fees, minors, gambling, billiards, consumption",
+    "first": 80,
+    "last": 119,
+    "sections": 39
+   },
+   {
+    "key": "8",
+    "file": "08-livestock-and-animals.md",
+    "label": "Chapter 8. Livestock and animals",
+    "name": "Livestock and animals",
+    "about": "Livestock at large ban, violations, impoundment and sale, penalties",
+    "first": 125,
+    "last": 131,
+    "sections": 6
+   },
+   {
+    "key": "10",
+    "file": "10-building-code-and-permits.md",
+    "label": "Chapter 10. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Uniform construction code adoption, building permits, compliance certificates, enforcement, penalties",
+    "first": 135,
+    "last": 143,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-emergency-management.md",
+    "label": "Chapter 12. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency office creation, director, grants and gifts, emergency plan, shared services",
+    "first": 149,
+    "last": 153,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14-fireworks-and-burn-permits.md",
+    "label": "Chapter 14. Fireworks and burn permits",
+    "name": "Fireworks and burn permits",
+    "about": "Fireworks rules, burn permits, inspections and entry, liability, enforcement penalties",
+    "first": 160,
+    "last": 176,
+    "sections": 16
+   },
+   {
+    "key": "16",
+    "file": "16-flood-damage-prevention.md",
+    "label": "Chapter 16. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, floodplain administrator, variances, standards, penalties",
+    "first": 183,
+    "last": 203,
+    "sections": 21
+   },
+   {
+    "key": "18",
+    "file": "18-fair-housing.md",
+    "label": "Chapter 18. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, brokerage rules, investigations, enforcement, intimidation penalties",
+    "first": 209,
+    "last": 224,
+    "sections": 16
+   },
+   {
+    "key": "20",
+    "file": "20.md",
+    "label": "Chapter 20",
+    "name": "",
+    "about": "Care denial for inability to pay, claims, co-payments, waived fees, monthly billing",
+    "first": 230,
+    "last": 240,
+    "sections": 11
+   },
+   {
+    "key": "22",
+    "file": "22-sales-tax.md",
+    "label": "Chapter 22. Sales tax",
+    "name": "Sales tax",
+    "about": "Sales tax rate, penalties, collector powers, revenue use, licenses, game operation",
+    "first": 250,
+    "last": 313,
+    "sections": 61
+   },
+   {
+    "key": "24",
+    "file": "24-speed-limits-and-road-vehicles.md",
+    "label": "Chapter 24. Speed limits and road vehicles",
+    "name": "Speed limits and road vehicles",
+    "about": "Highway act, speed limits on parish roads, cleated tractors, oversize vehicle permits",
+    "first": 319,
+    "last": 325,
+    "sections": 6
+   },
+   {
+    "key": "26",
+    "file": "26-nuisances-and-abandoned-vehicles.md",
+    "label": "Chapter 26. Nuisances and abandoned vehicles",
+    "name": "Nuisances and abandoned vehicles",
+    "about": "Nuisance notices, abatement liens, weed cutting, abandoned vehicle seizure and sale, penalties",
+    "first": 331,
+    "last": 352,
+    "sections": 21
+   },
+   {
+    "key": "28",
+    "file": "28-fences-littering-and-smoking.md",
+    "label": "Chapter 28. Fences, littering and smoking",
+    "name": "Fences, littering and smoking",
+    "about": "Fences, trespass, indoor smoking ban, 911 misuse, littering penalties, roadside signs",
+    "first": 357,
+    "last": 374,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30.md",
+    "label": "Chapter 30",
+    "name": "",
+    "about": "Board of commissioners, director, financing, bonding and taxing authority, property purchases, personnel",
+    "first": 381,
+    "last": 395,
+    "sections": 15
+   },
+   {
+    "key": "32",
+    "file": "32-solicitors-and-peddlers.md",
+    "label": "Chapter 32. Solicitors and peddlers",
+    "name": "Solicitors and peddlers",
+    "about": "Charitable solicitation, entrance restrictions, peddler licenses, fingerprints, bonds, revocations",
+    "first": 402,
+    "last": 426,
+    "sections": 25
+   },
+   {
+    "key": "34",
+    "file": "34-housing-authority-and-planning.md",
+    "label": "Chapter 34. Housing authority and planning",
+    "name": "Housing authority and planning",
+    "about": "Regional planning, housing authority creation, membership, meetings, staff, finances, powers",
+    "first": 434,
+    "last": 441,
+    "sections": 7
+   },
+   {
+    "key": "36",
+    "file": "36-parish-library.md",
+    "label": "Chapter 36. Parish library",
+    "name": "Parish library",
+    "about": "Free public library, main and branch libraries, board of control, reports",
+    "first": 445,
+    "last": 447,
+    "sections": 3
+   },
+   {
+    "key": "38",
+    "file": "38-parish-roads-and-heavy-vehicles.md",
+    "label": "Chapter 38. Parish roads and heavy vehicles",
+    "name": "Parish roads and heavy vehicles",
+    "about": "Road closures, utility lines, bridges, culverts, vehicle weight limits, oversize permits",
+    "first": 471,
+    "last": 521,
+    "sections": 42
+   },
+   {
+    "key": "40",
+    "file": "40-sales-records-and-reports.md",
+    "label": "Chapter 40. Sales records and reports",
+    "name": "Sales records and reports",
+    "about": "Required records, daily reports to sheriff, seller identification, purchases from minors, penalties",
+    "first": 525,
+    "last": 529,
+    "sections": 5
+   },
+   {
+    "key": "42",
+    "file": "42-parish-disposal-areas.md",
+    "label": "Chapter 42. Parish disposal areas",
+    "name": "Parish disposal areas",
+    "about": "Municipal use of disposal areas, misdemeanor violations, application processing, penalties, recommendations",
+    "first": 536,
+    "last": 545,
+    "sections": 8
+   },
+   {
+    "key": "44",
+    "file": "44-emergency-telephone-service.md",
+    "label": "Chapter 44. Emergency telephone service",
+    "name": "Emergency telephone service",
+    "about": "Service creation and scope, board of commissioners, boundaries, funding, recommendations",
+    "first": 553,
+    "last": 571,
+    "sections": 19
+   },
+   {
+    "key": "46",
+    "file": "46-subdivision-regulations.md",
+    "label": "Chapter 46. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision plats, street circulation, cul-de-sacs, intersections, signs, street specifications, penalties",
+    "first": 575,
+    "last": 589,
+    "sections": 15
+   },
+   {
+    "key": "48",
+    "file": "48-utility-districts-and-waste-disposal.md",
+    "label": "Chapter 48. Utility districts and waste disposal",
+    "name": "Utility districts and waste disposal",
+    "about": "District creation, water rates, bonds, taxes, utility permits, disposal inspections",
+    "first": 592,
+    "last": 638,
+    "sections": 33
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Playing a radio or other sound device so it disturbs neighbors' peace or quiet is unlawful. Unnecessary noise, vibrations and animal noise are declared nuisances.",
+    "sections": [
+     349,
+     350
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 26-99",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 350,
+      "name": "Nuisances",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over six inches tall are obnoxious. Vacant lots in recognized subdivisions outside towns must be cut within 15 days of a certified letter from the police jury.",
+    "sections": [
+     338,
+     339
+    ],
+    "cites": [
+     {
+      "n": 338,
+      "name": "§ 26-35",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 339,
+      "name": "§ 26-36",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Outdoor burning of garbage, grass, leaves or brush needs a written permit from the fire chief, requested 48 hours ahead. Grills and indoor heating devices are exempt.",
+    "sections": [
+     173,
+     172
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 14-106",
+      "file": "14-fireworks-and-burn-permits.md"
+     },
+     {
+      "n": 172,
+      "name": "§ 14-105",
+      "file": "14-fireworks-and-burn-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Keeping an abandoned car on your land is a public nuisance. Cars in an enclosed building (a permanent roofed carport counts) or at an authorized storage business are exempt.",
+    "sections": [
+     345,
+     343
+    ],
+    "cites": [
+     {
+      "n": 345,
+      "name": "§ 26-67",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 343,
+      "name": "§ 26-65",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Open dumping of household trash, junk or garbage on public or private land is a misdemeanor, unless taken to a designated disposal site. Setting fire to refuse containers is too.",
+    "sections": [
+     537
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "(a) Misdemeanor criminal acts defined",
+      "file": "42-parish-disposal-areas.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Covered work, such as building, enlarging, altering, repairing or moving a structure or its electrical, gas, mechanical or plumbing systems, needs a parish building permit.",
+    "sections": [
+     138,
+     136
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 10-3",
+      "file": "10-building-code-and-permits.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 10-2",
+      "file": "10-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking or lighting cigarettes, pipes or cigars is banned inside parish-owned or leased buildings. Vaping is not named in this rule.",
+    "sections": [
+     361
+    ],
+    "cites": [
+     {
+      "n": 361,
+      "name": "§ 28-5",
+      "file": "28-fences-littering-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers, called peddlers, need a parish permit, which requires an occupational license first. Non-residents, or residents for out-of-state firms, must file a $1,000 surety bond.",
+    "sections": [
+     412,
+     417
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 32-35",
+      "file": "32-solicitors-and-peddlers.md"
+     },
+     {
+      "n": 417,
+      "name": "§ 32-40",
+      "file": "32-solicitors-and-peddlers.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dilapidated building unfit for human habitation, or one that is unsanitary or a more than ordinarily dangerous fire hazard, is declared a nuisance.",
+    "sections": [
+     331
+    ],
+    "cites": [
+     {
+      "n": 331,
+      "name": "§ 26-1",
+      "file": "26-nuisances-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "For hunting leases only: fence of at least 39-inch wire, treated seven-foot posts ten feet apart, two strands of barbed wire on top, a locked gate, and legal posting.",
+    "sections": [
+     360
+    ],
+    "cites": [
+     {
+      "n": 360,
+      "name": "§ 28-4",
+      "file": "28-fences-littering-and-smoking.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Rules with no set penalty are misdemeanors: up to 30 days in parish jail, a fine up to $500, or both. Each day a violation continues is a separate offense.",
+    "sections": [
+     28
+    ],
+    "cites": [
+     {
+      "n": 28,
+      "name": "§ 1-7",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The state uniform construction code and the 2012 International Building Code, adopted by reference (§ 10-2).",
+   "The FEMA Flood Insurance Study for Sabine Parish, which sets flood hazard areas, adopted by reference (§ 16-30)."
+  ],
+  "topics": {
+   "pets-and-animals": 7,
+   "yards-and-weeds": 6,
+   "fences": 3,
+   "noise": 5,
+   "trash-and-burning": 25,
+   "parking-and-vehicles": 8,
+   "traffic": 14,
+   "streets-and-sidewalks": 50,
+   "building-and-permits": 25,
+   "zoning": 54,
+   "housing-and-rentals": 19,
+   "nuisances": 11,
+   "business-licenses": 60,
+   "alcohol-and-tobacco": 40,
+   "fire-and-fireworks": 13,
+   "signs": 1,
+   "utilities": 32,
+   "taxes-and-fees": 69,
+   "parks-and-public-property": 16,
+   "public-offenses": 36,
+   "health": 15,
+   "emergencies": 37,
+   "enforcement": 53,
+   "government": 152
+  }
+ }
+}

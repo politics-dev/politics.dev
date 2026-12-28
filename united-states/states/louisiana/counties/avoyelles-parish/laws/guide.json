@@ -1,0 +1,510 @@
+{
+ "us-la-avoyelles-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 560,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code numbering system and adopting ordinance",
+    "first": 22,
+    "last": 26,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, construction rules, amendments, general penalty, ward boundary changes",
+    "first": 35,
+    "last": 51,
+    "sections": 17
+   },
+   {
+    "key": "2",
+    "file": "02-governing-body-and-employees.md",
+    "label": "Chapter 2. Governing body and employees",
+    "name": "Governing body and employees",
+    "about": "Holidays, juror pay, purchase limits, smoking ban, election districts, employee drug testing",
+    "first": 57,
+    "last": 102,
+    "sections": 39
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-permits.md",
+    "label": "Chapter 3. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Sale hours, permit fees, fingerprinting, church and school limits, minors, penalties",
+    "first": 107,
+    "last": 140,
+    "sections": 32
+   },
+   {
+    "key": "4",
+    "file": "04-ambulance-permits.md",
+    "label": "Chapter 4. Ambulance permits",
+    "name": "Ambulance permits",
+    "about": "Ambulance permits, insurance, inspections, driver and EMT qualifications, equipment, penalties",
+    "first": 143,
+    "last": 159,
+    "sections": 17
+   },
+   {
+    "key": "5",
+    "file": "05-livestock-and-airport-zoning.md",
+    "label": "Chapter 5. Livestock and airport zoning",
+    "name": "Livestock and airport zoning",
+    "about": "Livestock at large, impounding fees, airport height and land use zones, permits",
+    "first": 165,
+    "last": 195,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06-building-code-and-housing.md",
+    "label": "Chapter 6. Building code and housing",
+    "name": "Building code and housing",
+    "about": "Construction code, unsafe housing demolition, wireless tower standards, flood hazard permits, variances",
+    "first": 207,
+    "last": 246,
+    "sections": 37
+   },
+   {
+    "key": "7",
+    "file": "07-civil-defense-and-fair-housing.md",
+    "label": "Chapter 7. Civil defense and fair housing",
+    "name": "Civil defense and fair housing",
+    "about": "Emergency interim successors, civil defense, public shelters, fair housing enforcement",
+    "first": 249,
+    "last": 293,
+    "sections": 38
+   },
+   {
+    "key": "8",
+    "file": "08-drainage-districts-and-waste-tires.md",
+    "label": "Chapter 8. Drainage districts and waste tires",
+    "name": "Drainage districts and waste tires",
+    "about": "Drainage districts, waste tire permits, prohibited uses, wells, flood standards",
+    "first": 296,
+    "last": 365,
+    "sections": 63
+   },
+   {
+    "key": "9",
+    "file": "09-franchise-and-servitude-schedule.md",
+    "label": "Chapter 9. Franchise and servitude schedule",
+    "name": "Franchise and servitude schedule",
+    "about": "Reference list of franchises and servitudes by grantee",
+    "first": 367,
+    "last": 367,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-litter-and-junkyards.md",
+    "label": "Chapter 10. Litter and junkyards",
+    "name": "Litter and junkyards",
+    "about": "Littering types and fines, litter-free zones, abandoned vehicles, junkyard nuisances, abatement costs",
+    "first": 375,
+    "last": 430,
+    "sections": 54
+   },
+   {
+    "key": "11",
+    "file": "11-industrial-districts.md",
+    "label": "Chapter 11. Industrial districts",
+    "name": "Industrial districts",
+    "about": "Industrial District No. 1, No. 2 and No. 4 creation",
+    "first": 433,
+    "last": 436,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-public-library.md",
+    "label": "Chapter 12. Public library",
+    "name": "Public library",
+    "about": "Library establishment, financial support, board of control, insurance payments",
+    "first": 439,
+    "last": 443,
+    "sections": 5
+   },
+   {
+    "key": "13",
+    "file": "13-business-licenses-and-taxes.md",
+    "label": "Chapter 13. Business licenses and taxes",
+    "name": "Business licenses and taxes",
+    "about": "License tax, due dates, insurance taxes, charitable gaming, peddlers, video poker, fireworks",
+    "first": 448,
+    "last": 457,
+    "sections": 10
+   },
+   {
+    "key": "14",
+    "file": "14-weapons-gambling-and-permits.md",
+    "label": "Chapter 14. Weapons, gambling and permits",
+    "name": "Weapons, gambling and permits",
+    "about": "Weapons on premises, gambling houses, carnivals, illegal dumping, hunting, license revocation",
+    "first": 461,
+    "last": 494,
+    "sections": 34
+   },
+   {
+    "key": "15",
+    "file": "15-fish-and-game-commission.md",
+    "label": "Chapter 15. Fish and game commission",
+    "name": "Fish and game commission",
+    "about": "Fish and game preserve, commission members, nonresident deer registration, park damage, insurance",
+    "first": 498,
+    "last": 518,
+    "sections": 20
+   },
+   {
+    "key": "16",
+    "file": "16-employee-pay-and-leave.md",
+    "label": "Chapter 16. Employee pay and leave",
+    "name": "Employee pay and leave",
+    "about": "Pay schedule, timekeeping, holidays, sick and annual leave, travel allowances, juror contributions",
+    "first": 521,
+    "last": 533,
+    "sections": 12
+   },
+   {
+    "key": "17",
+    "file": "17-planning-and-development-boards.md",
+    "label": "Chapter 17. Planning and development boards",
+    "name": "Planning and development boards",
+    "about": "Planning commission, industrial development board, tourism agency, regional planning",
+    "first": 536,
+    "last": 553,
+    "sections": 18
+   },
+   {
+    "key": "18",
+    "file": "18-parish-roads-and-bridges.md",
+    "label": "Chapter 18. Parish roads and bridges",
+    "name": "Parish roads and bridges",
+    "about": "Road closures, road names, culverts, bridge inspections, hauling permits, debris, penalties",
+    "first": 557,
+    "last": 582,
+    "sections": 26
+   },
+   {
+    "key": "19",
+    "file": "19-forest-land-acreage-tax.md",
+    "label": "Chapter 19. Forest land acreage tax",
+    "name": "Forest land acreage tax",
+    "about": "Acreage tax levy on forest and cut-over land, assessment rolls, state remittance",
+    "first": 585,
+    "last": 589,
+    "sections": 5
+   },
+   {
+    "key": "20",
+    "file": "20-taxicab-operation.md",
+    "label": "Chapter 20. Taxicab operation",
+    "name": "Taxicab operation",
+    "about": "Written permission for taxi operators, doctor's certificate, vehicle bond, inspection slip",
+    "first": 592,
+    "last": 592,
+    "sections": 1
+   },
+   {
+    "key": "21",
+    "file": "21-parking-and-traffic.md",
+    "label": "Chapter 21. Parking and traffic",
+    "name": "Parking and traffic",
+    "about": "Railroad crossing devices, courthouse reserved spaces, no-parking areas, parish speed limits",
+    "first": 595,
+    "last": 600,
+    "sections": 6
+   },
+   {
+    "key": "22",
+    "file": "22-water-gas-and-sewer-districts.md",
+    "label": "Chapter 22. Water, gas and sewer districts",
+    "name": "Water, gas and sewer districts",
+    "about": "Residential sewage systems, waterworks districts, gas utility districts, sewerage districts",
+    "first": 605,
+    "last": 614,
+    "sections": 9
+   },
+   {
+    "key": "23",
+    "file": "23-sexually-oriented-businesses.md",
+    "label": "Chapter 23. Sexually oriented businesses",
+    "name": "Sexually oriented businesses",
+    "about": "Licenses, fingerprinting, fees, prohibited acts, suspensions, revocations, employee cards",
+    "first": 617,
+    "last": 648,
+    "sections": 31
+   },
+   {
+    "key": "24",
+    "file": "24-subdivision-regulations.md",
+    "label": "Chapter 24. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, street design, sewer standards, lots, servitudes, bonds, penalties",
+    "first": 660,
+    "last": 716,
+    "sections": 55
+   }
+  ],
+  "answers": [
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless a section sets its own penalty, a violation is a misdemeanor: up to 30 days in jail or a $100 fine. Each day it continues is a separate offense.",
+    "sections": [
+     43
+    ],
+    "cites": [
+     {
+      "n": 43,
+      "name": "§ 1-8",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners and occupants must keep property sanitary and litter-free, and refuse is handled only as the article describes.",
+    "sections": [
+     380
+    ],
+    "cites": [
+     {
+      "n": 380,
+      "name": "§ 10-6",
+      "file": "10-litter-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building or substantially improving a home, business or other structure in unincorporated areas, or towns with a parish agreement, needs a development permit before work starts.",
+    "sections": [
+     239,
+     207
+    ],
+    "cites": [
+     {
+      "n": 239,
+      "name": "§ 6-134",
+      "file": "06-building-code-and-housing.md"
+     },
+     {
+      "n": 207,
+      "name": "§ 6-2",
+      "file": "06-building-code-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable cars left over five days on public land, or on private land without consent, are abandoned. Junk on a lot is a nuisance unless a licensed junk dealer stores it.",
+    "sections": [
+     407,
+     412
+    ],
+    "cites": [
+     {
+      "n": 407,
+      "name": "§ 10-33",
+      "file": "10-litter-and-junkyards.md"
+     },
+     {
+      "n": 412,
+      "name": "§ 10-38",
+      "file": "10-litter-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "State-defined peddlers need a $100 license. Going uninvited into homes to sell is a nuisance, except farm produce, eggs and dairy.",
+    "sections": [
+     455,
+     466
+    ],
+    "cites": [
+     {
+      "n": 455,
+      "name": "§ 13-7",
+      "file": "13-business-licenses-and-taxes.md"
+     },
+     {
+      "n": 466,
+      "name": "§ 14-6",
+      "file": "14-weapons-gambling-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unnecessary or unauthorized noises and annoying vibrations, including animal noise, are declared a nuisance. The list is illustrative, not complete.",
+    "sections": [
+     395
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 10-21",
+      "file": "10-litter-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Noxious weeds and other rank vegetation on any property are declared a nuisance. The list is illustrative, not complete.",
+    "sections": [
+     395
+    ],
+    "cites": [
+     {
+      "n": 395,
+      "name": "§ 10-21",
+      "file": "10-litter-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a hearing on 10 days' notice, an unsafe building may be ordered demolished or repaired, or declared blighted. Appeals are due within five days.",
+    "sections": [
+     214,
+     215,
+     427
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 6-52",
+      "file": "06-building-code-and-housing.md"
+     },
+     {
+      "n": 215,
+      "name": "§ 6-53",
+      "file": "06-building-code-and-housing.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 10-65",
+      "file": "10-litter-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Lighted tobacco smoking is banned in buildings and facilities the parish owns or leases. Public places may ban it inside.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "§ 2-10",
+      "file": "02-governing-body-and-employees.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of tires is banned in the parish. Dense smoke in unreasonable amounts is a nuisance.",
+    "sections": [
+     333,
+     395
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 8.1-47",
+      "file": "08-drainage-districts-and-waste-tires.md"
+     },
+     {
+      "n": 395,
+      "name": "§ 10-21",
+      "file": "10-litter-and-junkyards.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Noncommercial accessory buildings such as storage sheds and barns carry a permit fee of $0.05 per sq. ft. plus inspection fees.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 6-135",
+      "file": "06-building-code-and-housing.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The Louisiana State Uniform Construction Code (building code), adopted by reference (§ 6-2).",
+   "The federal flood insurance rate maps (FIRM) and floodplain rules, adopted by reference (§ 8.5-3)."
+  ],
+  "topics": {
+   "pets-and-animals": 9,
+   "yards-and-weeds": 1,
+   "fences": 4,
+   "noise": 1,
+   "trash-and-burning": 43,
+   "parking-and-vehicles": 8,
+   "traffic": 13,
+   "streets-and-sidewalks": 47,
+   "building-and-permits": 14,
+   "zoning": 98,
+   "housing-and-rentals": 20,
+   "nuisances": 32,
+   "business-licenses": 71,
+   "alcohol-and-tobacco": 40,
+   "fire-and-fireworks": 4,
+   "utilities": 45,
+   "taxes-and-fees": 37,
+   "parks-and-public-property": 35,
+   "public-offenses": 50,
+   "health": 20,
+   "emergencies": 44,
+   "enforcement": 85,
+   "government": 158
+  }
+ }
+}

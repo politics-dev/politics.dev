@@ -1,0 +1,489 @@
+{
+ "us-la-jefferson-davis-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 606,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code adoption, repealed ordinances, custody, ban on altering code",
+    "first": 10,
+    "last": 10,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-general-parish-rules.md",
+    "label": "Chapter 1. General parish rules",
+    "name": "General parish rules",
+    "about": "Courthouse hours, holidays, nonsufficient fund fees, smoke-free campus, indecent exposure, ward boundaries",
+    "first": 20,
+    "last": 39,
+    "sections": 20
+   },
+   {
+    "key": "2",
+    "file": "02-airport-zoning.md",
+    "label": "Chapter 2. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport height limits, use restrictions, nonconforming uses, variances, hazard lighting, appeals",
+    "first": 42,
+    "last": 57,
+    "sections": 16
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-permits.md",
+    "label": "Chapter 3. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Sales to minors, sale hours, church distance rule, permit fees, revocation",
+    "first": 59,
+    "last": 72,
+    "sections": 13
+   },
+   {
+    "key": "4",
+    "file": "04-video-poker-device-tax.md",
+    "label": "Chapter 4. Video poker device tax",
+    "name": "Video poker device tax",
+    "about": "Annual license tax on video draw poker devices and amusement games",
+    "first": 73,
+    "last": 74,
+    "sections": 2
+   },
+   {
+    "key": "5",
+    "file": "05-animals-and-buildings.md",
+    "label": "Chapter 5. Animals and buildings",
+    "name": "Animals and buildings",
+    "about": "Stray animals, carcass disposal, dangerous buildings, flood rules, mobile homes",
+    "first": 78,
+    "last": 145,
+    "sections": 58
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-management.md",
+    "label": "Chapter 6. Emergency management",
+    "name": "Emergency management",
+    "about": "Local emergency organization, director, gifts, plans, equipment use, fallout shelters",
+    "first": 146,
+    "last": 154,
+    "sections": 8
+   },
+   {
+    "key": "7",
+    "file": "07-courthouse-and-justice-wards.md",
+    "label": "Chapter 7. Courthouse and justice wards",
+    "name": "Courthouse and justice wards",
+    "about": "Courthouse as seat of justice, justice of the peace wards, criminalistics lab assessments",
+    "first": 155,
+    "last": 158,
+    "sections": 4
+   },
+   {
+    "key": "8",
+    "file": "08-voting-precincts.md",
+    "label": "Chapter 8. Voting precincts",
+    "name": "Voting precincts",
+    "about": "Precinct boundaries and polling places, districts 1 to 12",
+    "first": 167,
+    "last": 195,
+    "sections": 29
+   },
+   {
+    "key": "9",
+    "file": "09-garbage-and-lot-cleanup.md",
+    "label": "Chapter 9. Garbage and lot cleanup",
+    "name": "Garbage and lot cleanup",
+    "about": "Litter rules, garbage franchise, lot cleanliness, cutting notices, liens",
+    "first": 199,
+    "last": 206,
+    "sections": 7
+   },
+   {
+    "key": "10",
+    "file": "10-septic-tanks-and-drainage.md",
+    "label": "Chapter 10. Septic tanks and drainage",
+    "name": "Septic tanks and drainage",
+    "about": "Septic tank cleaning, drainage obstruction, permits, insurance, rates, hazardous materials cleanup",
+    "first": 208,
+    "last": 254,
+    "sections": 47
+   },
+   {
+    "key": "11",
+    "file": "11-parish-library.md",
+    "label": "Chapter 11. Parish library",
+    "name": "Parish library",
+    "about": "Library establishment, financing, board of control",
+    "first": 255,
+    "last": 257,
+    "sections": 3
+   },
+   {
+    "key": "12",
+    "file": "12-taxes-and-drilling-permits.md",
+    "label": "Chapter 12. Taxes and drilling permits",
+    "name": "Taxes and drilling permits",
+    "about": "License tax, hotel occupancy tax, cable tax, drilling and logging permits",
+    "first": 259,
+    "last": 296,
+    "sections": 31
+   },
+   {
+    "key": "13",
+    "file": "13-roads-and-traffic.md",
+    "label": "Chapter 13. Roads and traffic",
+    "name": "Roads and traffic",
+    "about": "Truck limits, stop signs, speed limits, one-way roads, towed vehicles",
+    "first": 299,
+    "last": 343,
+    "sections": 42
+   },
+   {
+    "key": "14",
+    "file": "14-public-conduct-and-pipelines.md",
+    "label": "Chapter 14. Public conduct and pipelines",
+    "name": "Public conduct and pipelines",
+    "about": "Swimming bans, trespass, loud noise, courthouse smoking, licenses, pipeline permits",
+    "first": 345,
+    "last": 384,
+    "sections": 38
+   },
+   {
+    "key": "15",
+    "file": "15.md",
+    "label": "Chapter 15",
+    "name": "",
+    "about": "Commission creation, membership, articles of incorporation, board of directors, bond approval",
+    "first": 393,
+    "last": 407,
+    "sections": 14
+   },
+   {
+    "key": "16",
+    "file": "16-1.md",
+    "label": "Chapter 16 (part 1 of 2)",
+    "name": "",
+    "about": "Board of commissioners: appointments, terms, compensation, powers, boundaries",
+    "part": 1,
+    "parts": 2,
+    "first": 411,
+    "last": 458,
+    "sections": 43
+   },
+   {
+    "key": "16",
+    "file": "16-2.md",
+    "label": "Chapter 16 (part 2 of 2)",
+    "name": "",
+    "about": "Houssiere Park, commissioners, corporate seal, boundaries, governing authority, initial members",
+    "part": 2,
+    "parts": 2,
+    "first": 459,
+    "last": 559,
+    "sections": 89
+   },
+   {
+    "key": "17",
+    "file": "17-public-roads-and-drainage.md",
+    "label": "Chapter 17. Public roads and drainage",
+    "name": "Public roads and drainage",
+    "about": "Heavy vehicles, road obstructions, culverts, drainage, road acceptance, road naming",
+    "first": 562,
+    "last": 582,
+    "sections": 20
+   },
+   {
+    "key": "18",
+    "file": "18-subdivisions-and-plats.md",
+    "label": "Chapter 18. Subdivisions and plats",
+    "name": "Subdivisions and plats",
+    "about": "Plat approval, street and drainage specs, lot rules, floodplain standards, house numbering",
+    "first": 584,
+    "last": 604,
+    "sections": 19
+   },
+   {
+    "key": "19",
+    "file": "19-cable-television-franchise.md",
+    "label": "Chapter 19. Cable television franchise",
+    "name": "Cable television franchise",
+    "about": "Franchise term, franchise fees, rates, service area, performance bond, unauthorized connections",
+    "first": 605,
+    "last": 624,
+    "sections": 20
+   },
+   {
+    "key": "20",
+    "file": "20-pipeline-franchise.md",
+    "label": "Chapter 20. Pipeline franchise",
+    "name": "Pipeline franchise",
+    "about": "Franchise grant, pipeline and equipment installation conditions, damages",
+    "first": 625,
+    "last": 628,
+    "sections": 4
+   },
+   {
+    "key": "21",
+    "file": "21-zoning.md",
+    "label": "Chapter 21. Zoning",
+    "name": "Zoning",
+    "about": "Zoning districts, wind energy, lot and building rules, planned developments, permits, fees",
+    "first": 630,
+    "last": 718,
+    "sections": 78
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "In unincorporated areas, residents and businesses must contract with the one trash hauler the police jury awards the exclusive franchise.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 9-6",
+      "file": "09-garbage-and-lot-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Outside subdivisions in unincorporated areas, grass or weeds over 16 inches can be cited if they are a nuisance or hazard. Farmland and wetlands are exempt.",
+    "sections": [
+     204,
+     205
+    ],
+    "cites": [
+     {
+      "n": 204,
+      "name": "§ 9-21",
+      "file": "09-garbage-and-lot-cleanup.md"
+     },
+     {
+      "n": 205,
+      "name": "§ 9-22",
+      "file": "09-garbage-and-lot-cleanup.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a parish rule with no set penalty: fine up to $1,000, up to 180 days jail, or both. Unless stated otherwise, each day counts as a separate offense.",
+    "sections": [
+     22
+    ],
+    "cites": [
+     {
+      "n": 22,
+      "name": "§ 1-3",
+      "file": "01-general-parish-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Disturbing neighbors with loud radios or music is unlawful. From 10 p.m. to 7 a.m., sound plainly audible 50 feet away is presumed a violation. Fine: $100 per violation.",
+    "sections": [
+     351
+    ],
+    "cites": [
+     {
+      "n": 351,
+      "name": "§ 14-6",
+      "file": "14-public-conduct-and-pipelines.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On parish and state roads outside city limits, a total-loss vehicle left over 72 hours can be removed after a 10-day notice.",
+    "sections": [
+     336,
+     338
+    ],
+    "cites": [
+     {
+      "n": 336,
+      "name": "§ 13-30",
+      "file": "13-roads-and-traffic.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 13-32",
+      "file": "13-roads-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Allowed in any district meeting its lot, bulk and parking rules. Studios and professional offices qualify if they add no daily car trips. Stores and real estate offices don't qualify.",
+    "sections": [
+     660,
+     639
+    ],
+    "cites": [
+     {
+      "n": 660,
+      "name": "§ 21-10.5",
+      "file": "21-zoning.md"
+     },
+     {
+      "n": 639,
+      "name": "§ 21-2",
+      "file": "21-zoning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "The parish may seek a court order stopping work done without a required permit. The state uniform construction code governs construction.",
+    "sections": [
+     145
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "Article iv. building codes and permits",
+      "file": "05-animals-and-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Outside city limits, the police jury may condemn and demolish buildings that are unsafe, unsanitary or a fire hazard, except farm buildings on farmland. Costs become a lien.",
+    "sections": [
+     110,
+     114
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "Sec. $5\\frac{1}{2}$ -3. Dangerous buildings-…",
+      "file": "05-animals-and-buildings.md"
+     },
+     {
+      "n": 114,
+      "name": "Sec. 5½-12. Same-Lien for costs of removal by…",
+      "file": "05-animals-and-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, as state law defines them, need a $100 parish license. Other businesses owe a parish occupational license tax.",
+    "sections": [
+     259
+    ],
+    "cites": [
+     {
+      "n": 259,
+      "name": "§ 12-1",
+      "file": "12-taxes-and-drilling-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "The courthouse, annex and registrar of voters campus, grounds included, is smoke-free. A violation is fined $100 plus court costs.",
+    "sections": [
+     27
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 1-6",
+      "file": "01-general-parish-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks and other pyrotechnics are banned on Houssiere Park, parish land on Bayou Nezpique. Sales and manufacture need a license; its fee is set by the state fire marshal.",
+    "sections": [
+     475,
+     357
+    ],
+    "cites": [
+     {
+      "n": 475,
+      "name": "§ 16-119",
+      "file": "16-2.md"
+     },
+     {
+      "n": 357,
+      "name": "§ 14-15",
+      "file": "14-public-conduct-and-pipelines.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The state uniform construction code (the building rules) adopted by § 5½-132; its text is not in the shown sections."
+  ],
+  "topics": {
+   "pets-and-animals": 19,
+   "yards-and-weeds": 8,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 12,
+   "parking-and-vehicles": 27,
+   "traffic": 40,
+   "streets-and-sidewalks": 56,
+   "building-and-permits": 37,
+   "zoning": 131,
+   "housing-and-rentals": 2,
+   "nuisances": 12,
+   "home-business": 2,
+   "business-licenses": 50,
+   "alcohol-and-tobacco": 15,
+   "fire-and-fireworks": 4,
+   "signs": 2,
+   "utilities": 130,
+   "taxes-and-fees": 57,
+   "parks-and-public-property": 25,
+   "public-offenses": 32,
+   "health": 24,
+   "emergencies": 37,
+   "enforcement": 43,
+   "government": 173
+  }
+ }
+}

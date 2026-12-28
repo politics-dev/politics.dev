@@ -1,0 +1,649 @@
+{
+ "us-la-oak-grove-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 445,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter preamble and statement of purpose",
+    "first": 23,
+    "last": 23,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-incorporation-and-powers.md",
+    "label": "Chapter 1. Incorporation and powers",
+    "name": "Incorporation and powers",
+    "about": "Corporate existence, form of government, town boundaries, municipal powers",
+    "first": 24,
+    "last": 27,
+    "sections": 4
+   },
+   {
+    "key": "2",
+    "file": "02-town-council.md",
+    "label": "Chapter 2. Town council",
+    "name": "Town council",
+    "about": "Council election and size, qualifications, pay, vacancies, meetings, ordinances, audits",
+    "first": 28,
+    "last": 42,
+    "sections": 15
+   },
+   {
+    "key": "3",
+    "file": "03-mayors-office.md",
+    "label": "Chapter 3. Mayor's office",
+    "name": "Mayor's office",
+    "about": "Mayor's election, terms, qualifications, pay, vacancies, powers, veto, relations with council",
+    "first": 43,
+    "last": 52,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-town-officers-and-employees.md",
+    "label": "Chapter 4. Town officers and employees",
+    "name": "Town officers and employees",
+    "about": "Clerk, tax collector, treasurer, police chief, street commissioner, town attorney, employees",
+    "first": 53,
+    "last": 62,
+    "sections": 10
+   },
+   {
+    "key": "5",
+    "file": "05-mayors-court.md",
+    "label": "Chapter 5. Mayor's court",
+    "name": "Mayor's court",
+    "about": "Municipal court, prosecutions by affidavit, accused's rights, appeals, court costs",
+    "first": 63,
+    "last": 72,
+    "sections": 10
+   },
+   {
+    "key": "6",
+    "file": "06-finance-and-procurement.md",
+    "label": "Chapter 6. Finance and procurement",
+    "name": "Finance and procurement",
+    "about": "Fiscal year, bonded debt, procurement, franchises and permits, facsimile signatures, disasters",
+    "first": 73,
+    "last": 80,
+    "sections": 8
+   },
+   {
+    "key": "7",
+    "file": "07-charter-referendum.md",
+    "label": "Chapter 7. Charter referendum",
+    "name": "Charter referendum",
+    "about": "Referendum requirement, reversion to mayor and aldermen government",
+    "first": 81,
+    "last": 82,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "08-charter-effectiveness.md",
+    "label": "Chapter 8. Charter effectiveness",
+    "name": "Charter effectiveness",
+    "about": "When charter takes effect, persons elected under charter, severability, general laws",
+    "first": 83,
+    "last": 88,
+    "sections": 6
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-general-provisions.md",
+    "label": "Chapter 1 (second numbering). Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, construction rules, amendments, general penalty, repealed ordinances, severability",
+    "first": 91,
+    "last": 104,
+    "sections": 14
+   },
+   {
+    "key": "b2",
+    "file": "b02-council-meetings-and-procedure.md",
+    "label": "Chapter 2 (second numbering). Council meetings and procedure",
+    "name": "Council meetings and procedure",
+    "about": "Council meetings, order of business, procedure rules, City Hall smoking ban",
+    "first": 108,
+    "last": 116,
+    "sections": 8
+   },
+   {
+    "key": "b3",
+    "file": "b03-animals-and-dogs.md",
+    "label": "Chapter 3 (second numbering). Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Animal cruelty, rabies vaccination, running at large, dangerous dogs, impoundment, disposition",
+    "first": 121,
+    "last": 132,
+    "sections": 12
+   },
+   {
+    "key": "b4",
+    "file": "b04-building-and-plumbing-rules.md",
+    "label": "Chapter 4 (second numbering). Building and plumbing rules",
+    "name": "Building and plumbing rules",
+    "about": "Fire limits, building moves, condemnations, backflow devices, pools, sewer and water connections",
+    "first": 143,
+    "last": 184,
+    "sections": 34
+   },
+   {
+    "key": "b5",
+    "file": "b05-cemeteries.md",
+    "label": "Chapter 5 (second numbering). Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery lots, sales, care and maintenance, monuments, enclosures, cemetery fund",
+    "first": 186,
+    "last": 194,
+    "sections": 9
+   },
+   {
+    "key": "b6",
+    "file": "b06-civil-defense.md",
+    "label": "Chapter 6 (second numbering). Civil defense",
+    "name": "Civil defense",
+    "about": "Civil defense director, state and federal aid, defense plan, emergency declarations",
+    "first": 197,
+    "last": 202,
+    "sections": 6
+   },
+   {
+    "key": "b7",
+    "file": "b07-fire-burning-and-flood.md",
+    "label": "Chapter 7 (second numbering). Fire, burning and flood",
+    "name": "Fire, burning and flood",
+    "about": "Fireworks, open-air burning, incinerators, refuse fire hazards, floodplain permits, flood standards",
+    "first": 206,
+    "last": 241,
+    "sections": 30
+   },
+   {
+    "key": "b8",
+    "file": "b08-litter-and-weeds.md",
+    "label": "Chapter 8 (second numbering). Litter and weeds",
+    "name": "Litter and weeds",
+    "about": "Litter, sidewalk cleanliness, noxious weeds, grass cutting, rubbish abatement, refuse burial",
+    "first": 246,
+    "last": 273,
+    "sections": 27
+   },
+   {
+    "key": "b9",
+    "file": "b09-noise-and-electric-fences.md",
+    "label": "Chapter 9 (second numbering). Noise and electric fences",
+    "name": "Noise and electric fences",
+    "about": "Electric fence standards, unnecessary noise limits, noise tests, septic tanks",
+    "first": 276,
+    "last": 280,
+    "sections": 5
+   },
+   {
+    "key": "b10",
+    "file": "b10-water-and-sewer-service.md",
+    "label": "Chapter 10 (second numbering). Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer service, deposits, meters, rates, sewer district, private line repairs",
+    "first": 285,
+    "last": 303,
+    "sections": 19
+   },
+   {
+    "key": "b11",
+    "file": "b11-business-and-alcohol-licenses.md",
+    "label": "Chapter 11 (second numbering). Business and alcohol licenses",
+    "name": "Business and alcohol licenses",
+    "about": "Annual license tax, alcohol permits, insurance and chain store taxes, penalties",
+    "first": 308,
+    "last": 337,
+    "sections": 28
+   },
+   {
+    "key": "b12",
+    "file": "b12-criminal-code.md",
+    "label": "Chapter 12 (second numbering). Criminal code",
+    "name": "Criminal code",
+    "about": "Criminal definitions, battery, theft, criminal mischief, weapons, smoking in workplaces, penalties",
+    "first": 347,
+    "last": 448,
+    "sections": 101
+   },
+   {
+    "key": "b13",
+    "file": "b13-police-and-fire-departments.md",
+    "label": "Chapter 13 (second numbering). Police and fire departments",
+    "name": "Police and fire departments",
+    "about": "Retirement and social security enrollment, police department, chief duties, uniforms, fire apparatus",
+    "first": 456,
+    "last": 488,
+    "sections": 33
+   },
+   {
+    "key": "b14",
+    "file": "b14-streets-and-obstructions.md",
+    "label": "Chapter 14 (second numbering). Streets and obstructions",
+    "name": "Streets and obstructions",
+    "about": "Ditch culverts, sidewalk obstructions, merchandise display, barricades, street work permits, backfilling",
+    "first": 492,
+    "last": 507,
+    "sections": 16
+   },
+   {
+    "key": "b15",
+    "file": "b15-subdivision-platting.md",
+    "label": "Chapter 15 (second numbering). Subdivision platting",
+    "name": "Subdivision platting",
+    "about": "Plat approval, subdivision construction plans, street layout and grades, right-of-way widths",
+    "first": 509,
+    "last": 522,
+    "sections": 14
+   },
+   {
+    "key": "b16",
+    "file": "b16-traffic-and-parking-rules.md",
+    "label": "Chapter 16 (second numbering). Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, one-way streets, stop signs, turn limits, parking, weight limits",
+    "first": 525,
+    "last": 573,
+    "sections": 23
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Owning or harboring chickens, ducks, geese, or peacocks inside town limits is unlawful. Fines run up to $50 a day.",
+    "sections": [
+     122
+    ],
+    "cites": [
+     {
+      "n": 122,
+      "name": "§ 3-2",
+      "file": "b03-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Yes. Dogs over three months need rabies registration and a collar tag, valid to March thirty-first of the next year. Off your property, leash them to eight feet or less.",
+    "sections": [
+     123,
+     125
+    ],
+    "cites": [
+     {
+      "n": 123,
+      "name": "§ 3-20",
+      "file": "b03-animals-and-dogs.md"
+     },
+     {
+      "n": 125,
+      "name": "§ 3-22",
+      "file": "b03-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Use tied plastic bags in cans up to 55 gallons. Set out no more than 18 hours before pickup, and bring cans in within 18 hours after.",
+    "sections": [
+     270,
+     271
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 8-41",
+      "file": "b08-litter-and-weeds.md"
+     },
+     {
+      "n": 271,
+      "name": "§ 8-42",
+      "file": "b08-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 12 inches on any property you own or occupy. Exception: where zoning allows grass grown for livestock or commercial use.",
+    "sections": [
+     258,
+     260
+    ],
+    "cites": [
+     {
+      "n": 258,
+      "name": "§ 8-13",
+      "file": "b08-litter-and-weeds.md"
+     },
+     {
+      "n": 260,
+      "name": "§ 8-15",
+      "file": "b08-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary noise that annoys or disturbs others is unlawful inside town limits. Music, horns, and yelling are named, especially from 11 p.m. to 7 a.m.",
+    "sections": [
+     277
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 9-2",
+      "file": "b09-noise-and-electric-fences.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Yes. Minors under 17 may not be in public places 11 p.m. to 4 a.m. Sunday to Thursday, or midnight to 4 a.m. Friday and Saturday, unless an exception applies.",
+    "sections": [
+     426,
+     427
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 12-114",
+      "file": "b12-criminal-code.md"
+     },
+     {
+      "n": 427,
+      "name": "§ 12-115",
+      "file": "b12-criminal-code.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be possessed, sold, or used inside town limits, except for park displays with a police chief permit.",
+    "sections": [
+     206
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 7-1",
+      "file": "b07-fire-burning-and-flood.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning of trash, paper, grass, or debris is unlawful unless in a proper furnace or incinerator. Burning in streets, alleys, or parks is banned.",
+    "sections": [
+     207,
+     266
+    ],
+    "cites": [
+     {
+      "n": 207,
+      "name": "§ 7-2",
+      "file": "b07-fire-burning-and-flood.md"
+     },
+     {
+      "n": 266,
+      "name": "§ 8-19",
+      "file": "b08-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in enclosed public places like restaurants, retail stores, banks, and elevators, and outdoors near entrances, playgrounds, and bleachers. First fine up to $100.",
+    "sections": [
+     435,
+     437,
+     444
+    ],
+    "cites": [
+     {
+      "n": 435,
+      "name": "§ 12-123",
+      "file": "b12-criminal-code.md"
+     },
+     {
+      "n": 437,
+      "name": "§ 12-125",
+      "file": "b12-criminal-code.md"
+     },
+     {
+      "n": 444,
+      "name": "§ 12-132",
+      "file": "b12-criminal-code.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Installing or altering a pool needs a clerk permit. Pools need a fence at least five feet high with gates. Private pools with low boards need eight feet of depth.",
+    "sections": [
+     170,
+     175,
+     176
+    ],
+    "cites": [
+     {
+      "n": 170,
+      "name": "§ 4-81",
+      "file": "b04-building-and-plumbing-rules.md"
+     },
+     {
+      "n": 175,
+      "name": "§ 4-86",
+      "file": "b04-building-and-plumbing-rules.md"
+     },
+     {
+      "n": 176,
+      "name": "§ 4-87",
+      "file": "b04-building-and-plumbing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs are defined by behavior, not breed: any dog that has bitten a person or endangers life or limb. Such dogs must be muzzled in public.",
+    "sections": [
+     126,
+     127
+    ],
+    "cites": [
+     {
+      "n": 126,
+      "name": "§ 3-23",
+      "file": "b03-animals-and-dogs.md"
+     },
+     {
+      "n": 127,
+      "name": "§ 3-24",
+      "file": "b03-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a $200 license. Going onto private property to solicit without an invitation is a nuisance and misdemeanor, except farm and dairy sales.",
+    "sections": [
+     313,
+     382
+    ],
+    "cites": [
+     {
+      "n": 313,
+      "name": "§ 11-6",
+      "file": "b11-business-and-alcohol-licenses.md"
+     },
+     {
+      "n": 382,
+      "name": "§ 12-58",
+      "file": "b12-criminal-code.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Moving a building needs a police chief permit, obtained 36 hours ahead. Installing or altering a pool needs a clerk permit. Other building work follows the state construction code.",
+    "sections": [
+     145,
+     170,
+     147
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 4-3",
+      "file": "b04-building-and-plumbing-rules.md"
+     },
+     {
+      "n": 170,
+      "name": "§ 4-81",
+      "file": "b04-building-and-plumbing-rules.md"
+     },
+     {
+      "n": 147,
+      "name": "§ 4-20",
+      "file": "b04-building-and-plumbing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Rubbish, including junk, meaning equipment missing parts or in obvious disrepair, may not be stored on a lot. Abandoned vehicles get 24 hours after a windshield notice before towing.",
+    "sections": [
+     268
+    ],
+    "cites": [
+     {
+      "n": 268,
+      "name": "§ 8-30",
+      "file": "b08-litter-and-weeds.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a hearing, council may order a dangerous building demolished or repaired within a set time. Appeal within five days. Town costs become a lien on the property.",
+    "sections": [
+     163,
+     166
+    ],
+    "cites": [
+     {
+      "n": 163,
+      "name": "§ 4-68",
+      "file": "b04-building-and-plumbing-rules.md"
+     },
+     {
+      "n": 166,
+      "name": "§ 4-71",
+      "file": "b04-building-and-plumbing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Electric fences are banned within town limits. Pools need an enclosure at least five feet high. Other fence heights are not set in the sections shown.",
+    "sections": [
+     276,
+     175
+    ],
+    "cites": [
+     {
+      "n": 276,
+      "name": "§ 9-1",
+      "file": "b09-noise-and-electric-fences.md"
+     },
+     {
+      "n": 175,
+      "name": "§ 4-86",
+      "file": "b04-building-and-plumbing-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations without a set penalty carry a fine up to $500, up to 60 days in jail, or both. Each day a violation continues counts as a separate offense.",
+    "sections": [
+     99
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 1-8",
+      "file": "b01-code-general-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Louisiana State Uniform Construction Code, the building standards, adopted in § 4-20.",
+   "FEMA Flood Insurance Study for West Carroll Parish, which sets flood hazard areas, adopted in § 7.5-22."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 9,
+   "fences": 2,
+   "noise": 3,
+   "trash-and-burning": 21,
+   "parking-and-vehicles": 9,
+   "traffic": 23,
+   "streets-and-sidewalks": 35,
+   "building-and-permits": 33,
+   "zoning": 20,
+   "housing-and-rentals": 17,
+   "nuisances": 28,
+   "business-licenses": 23,
+   "alcohol-and-tobacco": 42,
+   "fire-and-fireworks": 29,
+   "signs": 1,
+   "utilities": 31,
+   "taxes-and-fees": 28,
+   "parks-and-public-property": 27,
+   "public-offenses": 82,
+   "health": 16,
+   "emergencies": 30,
+   "enforcement": 45,
+   "government": 128
+  }
+ }
+}

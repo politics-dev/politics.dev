@@ -1,0 +1,988 @@
+{
+ "us-la-st-bernard-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1805,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new parish code, repeal of old ordinances, amendments, penalties",
+    "first": 50,
+    "last": 50,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, definitions, saved ordinances, amendments, supplements, severability, penalties",
+    "first": 59,
+    "last": 70,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-parish-council-and-administration.md",
+    "label": "Chapter 2. Parish council and administration",
+    "name": "Parish council and administration",
+    "about": "Council salaries, parish manager, ordinance procedure, smoking in buildings, hearing officers, liens",
+    "first": 80,
+    "last": 114,
+    "sections": 33
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-permits.md",
+    "label": "Chapter 3. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Alcohol permit fees, ownership changes, renewal, lewd entertainment rules, suspensions, hearings",
+    "first": 117,
+    "last": 171,
+    "sections": 54
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control-1.md",
+    "label": "Chapter 4. Animal control (part 1 of 2)",
+    "name": "Animal control",
+    "about": "Livestock at large, rabies vaccines, backyard hens, animal licenses, nuisance animals, grooming",
+    "part": 1,
+    "parts": 2,
+    "first": 190,
+    "last": 240,
+    "sections": 49
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control-2.md",
+    "label": "Chapter 4. Animal control (part 2 of 2)",
+    "name": "Animal control",
+    "about": "Vicious dog registration, impoundment, spay and neuter rules, permit fines, adoption",
+    "part": 2,
+    "parts": 2,
+    "first": 241,
+    "last": 278,
+    "sections": 34
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-construction-codes-1.md",
+    "label": "Chapter 5. Building and construction codes (part 1 of 4)",
+    "name": "Building and construction codes",
+    "about": "Building code, permit fees, fences, house numbers, variances, unsafe buildings",
+    "part": 1,
+    "parts": 4,
+    "first": 294,
+    "last": 352,
+    "sections": 57
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-construction-codes-2.md",
+    "label": "Chapter 5. Building and construction codes (part 2 of 4)",
+    "name": "Building and construction codes",
+    "about": "Modular homes, coastal use permits, mechanical code, two-family homes, appeals",
+    "part": 2,
+    "parts": 4,
+    "first": 353,
+    "last": 389,
+    "sections": 33
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-construction-codes-3.md",
+    "label": "Chapter 5. Building and construction codes (part 3 of 4)",
+    "name": "Building and construction codes",
+    "about": "Electrical code, plumbing and gas codes, cancellation fees, waste facility hearings",
+    "part": 3,
+    "parts": 4,
+    "first": 390,
+    "last": 456,
+    "sections": 66
+   },
+   {
+    "key": "5",
+    "file": "05-building-and-construction-codes-4.md",
+    "label": "Chapter 5. Building and construction codes (part 4 of 4)",
+    "name": "Building and construction codes",
+    "about": "Stationary engineer licenses, illicit discharges, penalties, cable television channel",
+    "part": 4,
+    "parts": 4,
+    "first": 457,
+    "last": 514,
+    "sections": 48
+   },
+   {
+    "key": "6",
+    "file": "06-cemetery-rules.md",
+    "label": "Chapter 6. Cemetery rules",
+    "name": "Cemetery rules",
+    "about": "Cemetery setbacks, height limits, drainage, parking, roadways, access, plot plans, advertising",
+    "first": 515,
+    "last": 523,
+    "sections": 9
+   },
+   {
+    "key": "7",
+    "file": "07-emergency-management-and-fair-housing.md",
+    "label": "Chapter 7. Emergency management and fair housing",
+    "name": "Emergency management and fair housing",
+    "about": "Emergency director, disaster proclamations, fire auxiliary, housing discrimination bans",
+    "first": 524,
+    "last": 546,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-elections-and-districts.md",
+    "label": "Chapter 8. Elections and districts",
+    "name": "Elections and districts",
+    "about": "Political advertisements, council districts, elections, justice of the peace districts, maps",
+    "first": 548,
+    "last": 565,
+    "sections": 18
+   },
+   {
+    "key": "9",
+    "file": "09-finances-bids-and-purchasing.md",
+    "label": "Chapter 9. Finances, bids and purchasing",
+    "name": "Finances, bids and purchasing",
+    "about": "Fiscal year, annual audit, accounts payable, bid advertising, professional service contracts",
+    "first": 576,
+    "last": 615,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-fire-safety-and-flood-rules.md",
+    "label": "Chapter 10. Fire safety and flood rules",
+    "name": "Fire safety and flood rules",
+    "about": "Fire investigations, explosives, open burning, fire lanes, occupancy certificates, flood permits",
+    "first": 620,
+    "last": 673,
+    "sections": 50
+   },
+   {
+    "key": "11",
+    "file": "11-property-maintenance-and-safety-1.md",
+    "label": "Chapter 11. Property maintenance and safety (part 1 of 4)",
+    "name": "Property maintenance and safety",
+    "about": "Grass cutting, garbage collection, littering, dumping, scavenging, abandoned property, unfit dwellings",
+    "part": 1,
+    "parts": 4,
+    "first": 679,
+    "last": 748,
+    "sections": 54
+   },
+   {
+    "key": "11",
+    "file": "11-property-maintenance-and-safety-2.md",
+    "label": "Chapter 11. Property maintenance and safety (part 2 of 4)",
+    "name": "Property maintenance and safety",
+    "about": "Waste facility permits, construction noise, unsafe structures, variances, violation penalties",
+    "part": 2,
+    "parts": 4,
+    "first": 749,
+    "last": 837,
+    "sections": 88
+   },
+   {
+    "key": "11",
+    "file": "11-property-maintenance-and-safety-3.md",
+    "label": "Chapter 11. Property maintenance and safety (part 3 of 4)",
+    "name": "Property maintenance and safety",
+    "about": "Rodent and pest control, exterior and interior structure rules, lighting, plumbing hazards",
+    "part": 3,
+    "parts": 4,
+    "first": 838,
+    "last": 900,
+    "sections": 61
+   },
+   {
+    "key": "11",
+    "file": "11-property-maintenance-and-safety-4.md",
+    "label": "Chapter 11. Property maintenance and safety (part 4 of 4)",
+    "name": "Property maintenance and safety",
+    "about": "Room temperature, electrical hazards, historic district exterior changes, fences, aerials, commission",
+    "part": 4,
+    "parts": 4,
+    "first": 901,
+    "last": 984,
+    "sections": 79
+   },
+   {
+    "key": "12",
+    "file": "12-mobile-home-parks.md",
+    "label": "Chapter 12. Mobile home parks",
+    "name": "Mobile home parks",
+    "about": "Park permits, water and sewer, electrical service, pets, sanitation, flood areas, variances",
+    "first": 986,
+    "last": 1044,
+    "sections": 58
+   },
+   {
+    "key": "13",
+    "file": "13-licenses-taxes-and-solicitation.md",
+    "label": "Chapter 13. Licenses, taxes and solicitation",
+    "name": "Licenses, taxes and solicitation",
+    "about": "Junk dealer permits, amusement rides, food sales, sales tax, solicitation permits",
+    "first": 1055,
+    "last": 1128,
+    "sections": 69
+   },
+   {
+    "key": "14",
+    "file": "14-public-conduct-and-games.md",
+    "label": "Chapter 14. Public conduct and games",
+    "name": "Public conduct and games",
+    "about": "Lewd conduct, firearms, garage sales, bingo and game licenses, adjudicated property",
+    "first": 1138,
+    "last": 1186,
+    "sections": 48
+   },
+   {
+    "key": "15",
+    "file": "15-pipelines-dredging-and-explosives.md",
+    "label": "Chapter 15. Pipelines, dredging and explosives",
+    "name": "Pipelines, dredging and explosives",
+    "about": "Pipeline permits, performance bonds, liability insurance, dredging, explosives, fees",
+    "first": 1188,
+    "last": 1240,
+    "sections": 51
+   },
+   {
+    "key": "16",
+    "file": "16-parks-and-recreation.md",
+    "label": "Chapter 16. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park commissions, glass and vehicle bans, curfews, pet rules, dog park, trails",
+    "first": 1242,
+    "last": 1254,
+    "sections": 13
+   },
+   {
+    "key": "17",
+    "file": "17-parish-personnel-rules-1.md",
+    "label": "Chapter 17. Parish personnel rules (part 1 of 2)",
+    "name": "Parish personnel rules",
+    "about": "Ethics, nepotism, political activity limits, discipline, personnel board, self-referral, pay cuts",
+    "part": 1,
+    "parts": 2,
+    "first": 1286,
+    "last": 1347,
+    "sections": 58
+   },
+   {
+    "key": "17",
+    "file": "17-parish-personnel-rules-2.md",
+    "label": "Chapter 17. Parish personnel rules (part 2 of 2)",
+    "name": "Parish personnel rules",
+    "about": "Annual and sick leave, probation, evaluations, workers' compensation, Social Security",
+    "part": 2,
+    "parts": 2,
+    "first": 1348,
+    "last": 1417,
+    "sections": 67
+   },
+   {
+    "key": "18",
+    "file": "18-planning-and-consumer-protection.md",
+    "label": "Chapter 18. Planning and consumer protection",
+    "name": "Planning and consumer protection",
+    "about": "Planning commission members, powers, consumer protection department, regional planning area",
+    "first": 1421,
+    "last": 1435,
+    "sections": 15
+   },
+   {
+    "key": "19",
+    "file": "19-streets-excavations-and-trees.md",
+    "label": "Chapter 19. Streets, excavations and trees",
+    "name": "Streets, excavations and trees",
+    "about": "Excavation notices, road repair bonds, dumpsters, street renaming, tree commission",
+    "first": 1439,
+    "last": 1448,
+    "sections": 10
+   },
+   {
+    "key": "20",
+    "file": "20-traffic-and-parking-rules.md",
+    "label": "Chapter 20. Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Traffic signals, stop signs, angle parking, parking meters and fees, crosswalks",
+    "first": 1477,
+    "last": 1577,
+    "sections": 97
+   },
+   {
+    "key": "21",
+    "file": "21-taxicabs-and-for-hire-vehicles.md",
+    "label": "Chapter 21. Taxicabs and for-hire vehicles",
+    "name": "Taxicabs and for-hire vehicles",
+    "about": "Taxi permits, driver permits, insurance, vehicle rules, suspensions",
+    "first": 1593,
+    "last": 1690,
+    "sections": 92
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-1.md",
+    "label": "Chapter 22. Zoning and land use (part 1 of 6)",
+    "name": "Zoning and land use",
+    "about": "Purpose, zoning districts, building size, fences, accessory buildings",
+    "part": 1,
+    "parts": 6,
+    "first": 1693,
+    "last": 1743,
+    "sections": 51
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-2.md",
+    "label": "Chapter 22. Zoning and land use (part 2 of 6)",
+    "name": "Zoning and land use",
+    "about": "Yard rules, commercial and industrial zones, home occupations, tree removal",
+    "part": 2,
+    "parts": 6,
+    "first": 1744,
+    "last": 1800,
+    "sections": 57
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-3.md",
+    "label": "Chapter 22. Zoning and land use (part 3 of 6)",
+    "name": "Zoning and land use",
+    "about": "Tree preservation, signs, parking, design standards, solid walls",
+    "part": 3,
+    "parts": 6,
+    "first": 1801,
+    "last": 1855,
+    "sections": 51
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-4.md",
+    "label": "Chapter 22. Zoning and land use (part 4 of 6)",
+    "name": "Zoning and land use",
+    "about": "Rural community zones, short-term rentals, recreational vehicles, site improvements",
+    "part": 4,
+    "parts": 6,
+    "first": 1856,
+    "last": 1906,
+    "sections": 48
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-5.md",
+    "label": "Chapter 22. Zoning and land use (part 5 of 6)",
+    "name": "Zoning and land use",
+    "about": "Subdivision approval, lot design, road grades, drainage, sewers, sidewalks",
+    "part": 5,
+    "parts": 6,
+    "first": 1907,
+    "last": 1941,
+    "sections": 32
+   },
+   {
+    "key": "22",
+    "file": "22-zoning-and-land-use-6.md",
+    "label": "Chapter 22. Zoning and land use (part 6 of 6)",
+    "name": "Zoning and land use",
+    "about": "Definitions, cable TV franchise terms, fair housing accommodation requests, fees",
+    "part": 6,
+    "parts": 6,
+    "first": 1942,
+    "last": 2031,
+    "sections": 77
+   },
+   {
+    "key": "b1",
+    "file": "b01-parish-charter.md",
+    "label": "Chapter 1 (second numbering). Parish charter",
+    "name": "Parish charter",
+    "about": "Form of government, boundaries, general and special powers, joint agreements",
+    "first": 2033,
+    "last": 2039,
+    "sections": 7
+   },
+   {
+    "key": "b2",
+    "file": "b02-parish-council.md",
+    "label": "Chapter 2 (second numbering). Parish council",
+    "name": "Parish council",
+    "about": "Council composition, elections, term limits, vacancies, pay, ordinances, audits",
+    "first": 2040,
+    "last": 2063,
+    "sections": 24
+   },
+   {
+    "key": "b3",
+    "file": "b03-parish-president.md",
+    "label": "Chapter 3 (second numbering). Parish president",
+    "name": "Parish president",
+    "about": "Election, qualifications, pay, powers and duties, vacancies, disability",
+    "first": 2064,
+    "last": 2074,
+    "sections": 11
+   },
+   {
+    "key": "b4",
+    "file": "b04-parish-departments.md",
+    "label": "Chapter 4 (second numbering). Parish departments",
+    "name": "Parish departments",
+    "about": "Finance, public works, community development, fire, parks, human resources, library",
+    "first": 2075,
+    "last": 2091,
+    "sections": 17
+   },
+   {
+    "key": "b5",
+    "file": "b05-parish-budget.md",
+    "label": "Chapter 5 (second numbering). Parish budget",
+    "name": "Parish budget",
+    "about": "Fiscal year, operating and capital budgets, bonded debt, purchasing",
+    "first": 2092,
+    "last": 2103,
+    "sections": 12
+   },
+   {
+    "key": "b6",
+    "file": "b06-initiative-referendum-and-recall.md",
+    "label": "Chapter 6 (second numbering). Initiative, referendum and recall",
+    "name": "Initiative, referendum and recall",
+    "about": "Citizen petitions, ordinance referendums, recall, removal by suit",
+    "first": 2104,
+    "last": 2106,
+    "sections": 3
+   },
+   {
+    "key": "b7",
+    "file": "b07-ethics-and-charter-changes.md",
+    "label": "Chapter 7 (second numbering). Ethics and charter changes",
+    "name": "Ethics and charter changes",
+    "about": "Code of ethics, conflicts of interest, charter amendments, bonding, oaths",
+    "first": 2107,
+    "last": 2117,
+    "sections": 11
+   },
+   {
+    "key": "b8",
+    "file": "b08-appointment-and-ethics-boards.md",
+    "label": "Chapter 8 (second numbering). Appointment and ethics boards",
+    "name": "Appointment and ethics boards",
+    "about": "Appointments review board, ethics board, their duties and operation",
+    "first": 2118,
+    "last": 2124,
+    "sections": 7
+   },
+   {
+    "key": "b9",
+    "file": "b09-charter-transition.md",
+    "label": "Chapter 9 (second numbering). Charter transition",
+    "name": "Charter transition",
+    "about": "Continued actions, special districts, tax levies, retirement systems, initial districts",
+    "first": 2125,
+    "last": 2139,
+    "sections": 15
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs need registration with proof of rabies vaccination; new residents have 30 days. Unconfined dogs need a secure leash or direct control.",
+    "sections": [
+     206,
+     223
+    ],
+    "cites": [
+     {
+      "n": 206,
+      "name": "§ 4-30",
+      "file": "04-animal-control-1.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 4-57",
+      "file": "04-animal-control-1.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Backyard hens are allowed on lots with a home. Coops plus yards over 120 square feet need a permit. Other fowl need zoning for them and 100 feet from homes.",
+    "sections": [
+     197,
+     254
+    ],
+    "cites": [
+     {
+      "n": 197,
+      "name": "§ 4-8",
+      "file": "04-animal-control-1.md"
+     },
+     {
+      "n": 254,
+      "name": "§ 4-121",
+      "file": "04-animal-control-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked or wrecked car may not be stored in public view on private land. Ten days after notice it can be towed, with fines of $100 to $300 per vehicle.",
+    "sections": [
+     721,
+     720
+    ],
+    "cites": [
+     {
+      "n": 721,
+      "name": "§ 11-28",
+      "file": "11-property-maintenance-and-safety-1.md"
+     },
+     {
+      "n": 720,
+      "name": "§ 11-27",
+      "file": "11-property-maintenance-and-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds over 8 inches are unlawful within 150 feet of a building or street in residential, commercial and industrial zones.",
+    "sections": [
+     689,
+     692
+    ],
+    "cites": [
+     {
+      "n": 689,
+      "name": "§ 11-1",
+      "file": "11-property-maintenance-and-safety-1.md"
+     },
+     {
+      "n": 692,
+      "name": "§ 11-2.1.1",
+      "file": "11-property-maintenance-and-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In Arabi, Chalmette, Meraux, Violet and R-1 districts, fences up to 36 inches stay a foot from sidewalks. Taller ones follow the front setback.",
+    "sections": [
+     1737
+    ],
+    "cites": [
+     {
+      "n": 1737,
+      "name": "§ 22-4-2.15",
+      "file": "22-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Machinery over 65 decibels is barred 10 p.m. to 7 a.m.. Permitted sound equipment may run 8 a.m. to 10 p.m., or 10 a.m. to 10 p.m. on Sundays and holidays.",
+    "sections": [
+     695,
+     776
+    ],
+    "cites": [
+     {
+      "n": 695,
+      "name": "§ 11-4",
+      "file": "11-property-maintenance-and-safety-1.md"
+     },
+     {
+      "n": 776,
+      "name": "(1) The only sounds permitted shall be either…",
+      "file": "11-property-maintenance-and-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned unless authorized. Clearing-land debris needs a fire chief permit. One backyard fire pit up to 4 feet wide is allowed.",
+    "sections": [
+     624,
+     343
+    ],
+    "cites": [
+     {
+      "n": 624,
+      "name": "§ 10-5",
+      "file": "10-fire-safety-and-flood-rules.md"
+     },
+     {
+      "n": 343,
+      "name": "§ 5-15",
+      "file": "05-building-and-construction-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be possessed, sold or used in the parish except the permitted kinds.",
+    "sections": [
+     621
+    ],
+    "cites": [
+     {
+      "n": 621,
+      "name": "§ 10-2",
+      "file": "10-fire-safety-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking an RV, boat or trailer on a street to store it is banned; towing follows 36 hours after notice. On a residential lot with a finished home, up to two boats or RVs are allowed.",
+    "sections": [
+     1540,
+     1753
+    ],
+    "cites": [
+     {
+      "n": 1540,
+      "name": "§ 20-138",
+      "file": "20-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 1753,
+      "name": "Zoning",
+      "file": "22-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals need a $500 yearly permit, expiring February 1, which does not transfer. Stays are capped at 12 guests, with no events for other invited people.",
+    "sections": [
+     1877,
+     1712
+    ],
+    "cites": [
+     {
+      "n": 1877,
+      "name": "§ 22-9-8.1",
+      "file": "22-zoning-and-land-use-4.md"
+     },
+     {
+      "n": 1712,
+      "name": "Zoning",
+      "file": "22-zoning-and-land-use-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Two garage sales per household per year, each up to three consecutive days. The zoning code limits yard sales to two consecutive days.",
+    "sections": [
+     1141,
+     1753
+    ],
+    "cites": [
+     {
+      "n": 1141,
+      "name": "§ 14-4",
+      "file": "14-public-conduct-and-games.md"
+     },
+     {
+      "n": 1753,
+      "name": "Zoning",
+      "file": "22-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Beauty salons, medical or dental offices, restaurants, stores, veterinary uses and tourist homes cannot be home businesses. Visible signs or customer traffic are violations.",
+    "sections": [
+     1755,
+     1756
+    ],
+    "cites": [
+     {
+      "n": 1755,
+      "name": "§ 22-5-7.4",
+      "file": "22-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1756,
+      "name": "§ 22-5-7.5",
+      "file": "22-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools deeper than 24 inches need a barrier at least 72 inches tall, with self-closing, self-latching gates. Spas with an approved safety cover are exempt.",
+    "sections": [
+     857,
+     419
+    ],
+    "cites": [
+     {
+      "n": 857,
+      "name": "§ 11-176",
+      "file": "11-property-maintenance-and-safety-3.md"
+     },
+     {
+      "n": 419,
+      "name": "§ 5-113",
+      "file": "05-building-and-construction-codes-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Four-plexes and larger, and commercial sites, need covered bulk trash containers and a permit. Over 10 pounds of litter, like mattresses, counts as excessive litter.",
+    "sections": [
+     718,
+     702
+    ],
+    "cites": [
+     {
+      "n": 718,
+      "name": "§ 11-25",
+      "file": "11-property-maintenance-and-safety-1.md"
+     },
+     {
+      "n": 702,
+      "name": "§ 11-20",
+      "file": "11-property-maintenance-and-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building work needs a permit and certificate of occupancy. Fees: $10 processing, plus $6 per thousand of cost on the first $10,000.",
+    "sections": [
+     1860,
+     314
+    ],
+    "cites": [
+     {
+      "n": 1860,
+      "name": "§ 22-9-4.6",
+      "file": "22-zoning-and-land-use-4.md"
+     },
+     {
+      "n": 314,
+      "name": "Building Permit Fees",
+      "file": "05-building-and-construction-codes-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds go in rear or side yards, at most 15 feet mean height and 10 feet at the eave. Storage buildings over 500 square feet in flood zones must be flood-proofed.",
+    "sections": [
+     1752,
+     1751
+    ],
+    "cites": [
+     {
+      "n": 1752,
+      "name": "Zoning",
+      "file": "22-zoning-and-land-use-2.md"
+     },
+     {
+      "n": 1751,
+      "name": "§ 22-5-4.2",
+      "file": "22-zoning-and-land-use-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous or vicious dogs need registration, at least $200,000 liability insurance and a proper enclosure. Outside, they must be muzzled and on a chain leash up to six feet.",
+    "sections": [
+     243,
+     242
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 4-102",
+      "file": "04-animal-control-2.md"
+     },
+     {
+      "n": 242,
+      "name": "§ 4-101",
+      "file": "04-animal-control-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, as state law defines them, need a $100 license. Selling by outcry, meaning shouting, is banned in residential areas.",
+    "sections": [
+     1104,
+     780
+    ],
+    "cites": [
+     {
+      "n": 1104,
+      "name": "§ 13-98",
+      "file": "13-licenses-taxes-and-solicitation.md"
+     },
+     {
+      "n": 780,
+      "name": "§ 11-138",
+      "file": "11-property-maintenance-and-safety-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Torres Park bars loitering 8 p.m. to 5 a.m., and 15 named parks bar entry 8 p.m. to 6 a.m.. Two subdivision playgrounds close 10 p.m. to 6 a.m..",
+    "sections": [
+     1250,
+     1140
+    ],
+    "cites": [
+     {
+      "n": 1250,
+      "name": "§ 16-9",
+      "file": "16-parks-and-recreation.md"
+     },
+     {
+      "n": 1140,
+      "name": "§ 14-3",
+      "file": "14-public-conduct-and-games.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty is a fine up to $500, up to 30 days in jail, or both. Each day it continues is a separate offense.",
+    "sections": [
+     67
+    ],
+    "cites": [
+     {
+      "n": 67,
+      "name": "§ 1-8",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned structures holding standing water must be made safe within 15 days, or the parish acts and bills the owner.",
+    "sections": [
+     633
+    ],
+    "cites": [
+     {
+      "n": 633,
+      "name": "§ 10-23.2",
+      "file": "10-fire-safety-and-flood-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "RVs on standalone lots of 6,000 square feet or more, outside the federal levee, may be occupied up to 30 days at a time and 180 days a year.",
+    "sections": [
+     1867
+    ],
+    "cites": [
+     {
+      "n": 1867,
+      "name": "§ 22-9-5.6",
+      "file": "22-zoning-and-land-use-4.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco is banned inside the Sidney Torres Park community playground. Government buildings have designated smoking areas.",
+    "sections": [
+     1252,
+     97
+    ],
+    "cites": [
+     {
+      "n": 1252,
+      "name": "§ 16-11",
+      "file": "16-parks-and-recreation.md"
+     },
+     {
+      "n": 97,
+      "name": "§ 2-40",
+      "file": "02-parish-council-and-administration.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "golf-carts",
+   "snow"
+  ],
+  "missing": [
+   "The Louisiana sanitary code that governs keeping livestock and fowl, adopted by reference: § 4-7(c).",
+   "The FEMA flood insurance study that maps the special flood hazard areas, adopted by reference: § 10.5-7."
+  ],
+  "topics": {
+   "pets-and-animals": 93,
+   "yards-and-weeds": 38,
+   "fences": 18,
+   "noise": 36,
+   "trash-and-burning": 44,
+   "parking-and-vehicles": 56,
+   "traffic": 93,
+   "streets-and-sidewalks": 83,
+   "building-and-permits": 219,
+   "zoning": 307,
+   "housing-and-rentals": 146,
+   "nuisances": 94,
+   "home-business": 7,
+   "business-licenses": 228,
+   "alcohol-and-tobacco": 59,
+   "fire-and-fireworks": 43,
+   "signs": 17,
+   "utilities": 131,
+   "taxes-and-fees": 123,
+   "parks-and-public-property": 38,
+   "public-offenses": 67,
+   "health": 104,
+   "emergencies": 63,
+   "enforcement": 212,
+   "government": 461
+  }
+ }
+}

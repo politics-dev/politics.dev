@@ -1,0 +1,518 @@
+{
+ "us-ia-mediapolis/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 300,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Charter, code citation, construction rules, savings clause, penalties, municipal infractions",
+    "first": 11,
+    "last": 32,
+    "sections": 22
+   },
+   {
+    "key": "2",
+    "file": "02-city-officers-and-boards.md",
+    "label": "Chapter 2. City officers and boards",
+    "name": "City officers and boards",
+    "about": "Officer pay, bonds, duties, runoff elections, health officer, library board, annual report",
+    "first": 41,
+    "last": 62,
+    "sections": 20
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Animal neglect, livestock, running at large, vicious dogs, rabies vaccination, impoundment, dangerous animals",
+    "first": 70,
+    "last": 102,
+    "sections": 30
+   },
+   {
+    "key": "6",
+    "file": "06-building-permits-and-house-numbers.md",
+    "label": "Chapter 6. Building permits and house numbers",
+    "name": "Building permits and house numbers",
+    "about": "Construction permits, building standards, rebuilding, moving buildings, house numbering",
+    "first": 108,
+    "last": 129,
+    "sections": 20
+   },
+   {
+    "key": "8",
+    "file": "08-solicitor-and-merchant-licenses.md",
+    "label": "Chapter 8. Solicitor and merchant licenses",
+    "name": "Solicitor and merchant licenses",
+    "about": "Solicitor licenses, transient merchant bonds, business hours, display, revocation, exemptions",
+    "first": 135,
+    "last": 147,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-fire-safety-and-displays.md",
+    "label": "Chapter 10. Fire safety and displays",
+    "name": "Fire safety and displays",
+    "about": "Garbage burning, false fire alarms, firefighting equipment, public display permits, penalties",
+    "first": 151,
+    "last": 159,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-spoiled-food-sales.md",
+    "label": "Chapter 12. Spoiled food sales",
+    "name": "Spoiled food sales",
+    "about": "Ban on selling tainted, unsound, rotten or diseased food",
+    "first": 162,
+    "last": 162,
+    "sections": 1
+   },
+   {
+    "key": "14",
+    "file": "14-nuisances-and-abatement.md",
+    "label": "Chapter 14. Nuisances and abatement",
+    "name": "Nuisances and abatement",
+    "about": "Nuisance declarations, abatement warrants and costs, discarded containers, weeds, owner liability",
+    "first": 166,
+    "last": 180,
+    "sections": 15
+   },
+   {
+    "key": "16",
+    "file": "16-public-order-offenses.md",
+    "label": "Chapter 16. Public order offenses",
+    "name": "Public order offenses",
+    "about": "Resisting arrest, public alcohol, firearms, concealed weapons, minors' curfew, disorderly conduct",
+    "first": 184,
+    "last": 200,
+    "sections": 16
+   },
+   {
+    "key": "18",
+    "file": "18-park-rules.md",
+    "label": "Chapter 18. Park rules",
+    "name": "Park rules",
+    "about": "Park parking, drive use, fires, littering, park hours, commercial use, band shell",
+    "first": 205,
+    "last": 212,
+    "sections": 8
+   },
+   {
+    "key": "20",
+    "file": "20-trash-collection-and-fees.md",
+    "label": "Chapter 20. Trash collection and fees",
+    "name": "Trash collection and fees",
+    "about": "Trash containers, collection schedules, yard waste, disposal sites, fees, dumpsters, billing",
+    "first": 216,
+    "last": 230,
+    "sections": 14
+   },
+   {
+    "key": "22",
+    "file": "22-streets-and-sidewalks.md",
+    "label": "Chapter 22. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk repair, snow removal, utility franchises, excavation, poles, cables",
+    "first": 235,
+    "last": 263,
+    "sections": 28
+   },
+   {
+    "key": "26",
+    "file": "26-telecommunications-facilities.md",
+    "label": "Chapter 26. Telecommunications facilities",
+    "name": "Telecommunications facilities",
+    "about": "Leases, fees, placement, applications, abandonment, termination",
+    "first": 270,
+    "last": 283,
+    "sections": 14
+   },
+   {
+    "key": "28",
+    "file": "28-traffic-and-parking.md",
+    "label": "Chapter 28. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Unsafe driving, truck and golf cart rules, parking, towing, stop signs",
+    "first": 292,
+    "last": 332,
+    "sections": 38
+   },
+   {
+    "key": "30",
+    "file": "30-utilities-and-sewer-service.md",
+    "label": "Chapter 30. Utilities and sewer service",
+    "name": "Utilities and sewer service",
+    "about": "Utility deposits, billing, disconnection, water connections, sewer rules, rates",
+    "first": 348,
+    "last": 402,
+    "sections": 52
+   }
+  ],
+  "answers": [
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Lawn grass must be kept at no more than six inches. Noxious weeds, as listed in Iowa Code 317.1A, must be cut or destroyed.",
+    "sections": [
+     173
+    ],
+    "cites": [
+     {
+      "n": 173,
+      "name": "§ 14-6",
+      "file": "14-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners, occupants and tenants must clear sidewalk snow and ice within 24 hours. If they don't, the city may clear it at $0.50 a running foot and assess the cost.",
+    "sections": [
+     246,
+     247
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 22-30",
+      "file": "22-streets-and-sidewalks.md"
+     },
+     {
+      "n": 247,
+      "name": "§ 22-31",
+      "file": "22-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents get one container from the designated hauler, kept covered. On collection days set it within three feet of the alley or street. Yard waste may not go in dumpsters.",
+    "sections": [
+     220,
+     223,
+     226
+    ],
+    "cites": [
+     {
+      "n": 220,
+      "name": "§ 20-23",
+      "file": "20-trash-collection-and-fees.md"
+     },
+     {
+      "n": 223,
+      "name": "§ 20-26",
+      "file": "20-trash-collection-and-fees.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 20-29",
+      "file": "20-trash-collection-and-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 18 may not be in public 11 p.m. to 5 a.m. Sunday through Thursday, or 12:30 to 5 a.m. Saturday and Sunday. Accompanied minors are exempt.",
+    "sections": [
+     192
+    ],
+    "cites": [
+     {
+      "n": 192,
+      "name": "§ 16-9",
+      "file": "16-public-order-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves and yard waste may be burned only Wednesdays, Fridays and Saturdays, 7 a.m. to 7 p.m. Burning garbage, tires or plastic is always banned.",
+    "sections": [
+     151
+    ],
+    "cites": [
+     {
+      "n": 151,
+      "name": "§ 10-1",
+      "file": "10-fire-safety-and-displays.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts: valid operator's license, sunrise to sunset, not on primary road extensions. ATVs and UTVs: driver's license, age 18, 4 a.m. to 10 p.m., 35 mph limit.",
+    "sections": [
+     302,
+     329
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 28-11",
+      "file": "28-traffic-and-parking.md"
+     },
+     {
+      "n": 329,
+      "name": "§ 28-140",
+      "file": "28-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats may not run at large. Fenced or leashed on the owner's land, or on a six-foot leash elsewhere, they are not at large.",
+    "sections": [
+     78
+    ],
+    "cites": [
+     {
+      "n": 78,
+      "name": "§ 4-25",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a vicious dog is unlawful. A dog is vicious if it attacked or bit someone without provocation, or has a known tendency to.",
+    "sections": [
+     81,
+     93
+    ],
+    "cites": [
+     {
+      "n": 81,
+      "name": "§ 4-28",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 93,
+      "name": "§ 4-101",
+      "file": "04-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, raucous noise near a home that intentionally or recklessly causes unreasonable distress is disorderly conduct. Engine brakes audible 300 feet away are presumed violations.",
+    "sections": [
+     193,
+     296
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 16-10",
+      "file": "16-public-order-offenses.md"
+     },
+     {
+      "n": 296,
+      "name": "§ 28-5",
+      "file": "28-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Unlicensed or inoperable vehicles may not sit in the front yard, even on a driveway, unless under a roofed enclosure. Junked vehicles get certified-mail notice and two weeks to remove.",
+    "sections": [
+     314,
+     175,
+     177
+    ],
+    "cites": [
+     {
+      "n": 314,
+      "name": "§ 28-54",
+      "file": "28-traffic-and-parking.md"
+     },
+     {
+      "n": 175,
+      "name": "§ 14-31",
+      "file": "14-nuisances-and-abatement.md"
+     },
+     {
+      "n": 177,
+      "name": "§ 14-33",
+      "file": "14-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers need a license from the city clerk: $5 application fee and $20 a year for solicitors. Entering homes without invitation to solicit is a nuisance. Farmers selling their own products are exempt.",
+    "sections": [
+     138,
+     136
+    ],
+    "cites": [
+     {
+      "n": 138,
+      "name": "§ 8-45",
+      "file": "08-solicitor-and-merchant-licenses.md"
+     },
+     {
+      "n": 136,
+      "name": "§ 8-20",
+      "file": "08-solicitor-and-merchant-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Outbuildings in fire limits need a mayor's permit if made of other materials. Limits: 12 feet tall, 150 square feet, 20 feet from buildings, 5 feet from the lot line.",
+    "sections": [
+     113
+    ],
+    "cites": [
+     {
+      "n": 113,
+      "name": "§ 6-14",
+      "file": "06-building-permits-and-house-numbers.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Within the fire limits, building, enlarging or altering a structure needs a mayor's permit. Work on public sewers or connections needs a city permit.",
+    "sections": [
+     110,
+     383
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 6-12",
+      "file": "06-building-permits-and-house-numbers.md"
+     },
+     {
+      "n": 383,
+      "name": "§ 30-211",
+      "file": "30-utilities-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Public displays need a council permit, filed at least a month ahead, and follow state hours. Unpermitted display is fined $250.",
+    "sections": [
+     155,
+     158,
+     159
+    ],
+    "cites": [
+     {
+      "n": 155,
+      "name": "§ 10-26",
+      "file": "10-fire-safety-and-displays.md"
+     },
+     {
+      "n": 158,
+      "name": "§ 10-29",
+      "file": "10-fire-safety-and-displays.md"
+     },
+     {
+      "n": 159,
+      "name": "§ 10-30",
+      "file": "10-fire-safety-and-displays.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned, dilapidated or dangerous buildings are nuisances. Once declared unsafe, a building can be abated, including removal, repair or dismantling.",
+    "sections": [
+     167,
+     168
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "Mediapolis code",
+      "file": "14-nuisances-and-abatement.md"
+     },
+     {
+      "n": 168,
+      "name": "§ 14-2",
+      "file": "14-nuisances-and-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating a city ordinance is a misdemeanor, fined at least $65 and up to $625, unless another ordinance sets a different penalty. Courts may order up to 30 days jail.",
+    "sections": [
+     26
+    ],
+    "cites": [
+     {
+      "n": 26,
+      "name": "§ 1-15",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "rv-parking",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [],
+  "topics": {
+   "pets-and-animals": 30,
+   "yards-and-weeds": 8,
+   "noise": 3,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 21,
+   "traffic": 35,
+   "streets-and-sidewalks": 41,
+   "building-and-permits": 25,
+   "zoning": 13,
+   "housing-and-rentals": 1,
+   "nuisances": 17,
+   "business-licenses": 24,
+   "alcohol-and-tobacco": 1,
+   "fire-and-fireworks": 16,
+   "signs": 2,
+   "utilities": 74,
+   "taxes-and-fees": 27,
+   "parks-and-public-property": 21,
+   "public-offenses": 22,
+   "health": 9,
+   "enforcement": 37,
+   "government": 37
+  }
+ }
+}

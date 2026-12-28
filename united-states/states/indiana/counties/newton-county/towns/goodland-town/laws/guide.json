@@ -1,0 +1,625 @@
+{
+ "us-in-goodland-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 108,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-rules-and-definitions.md",
+    "label": "Chapter 10. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Rules of construction, definitions, code severability, general penalty",
+    "first": 4,
+    "last": 14,
+    "sections": 11
+   },
+   {
+    "key": "30",
+    "file": "30-town-council.md",
+    "label": "Chapter 30. Town council",
+    "name": "Town council",
+    "about": "Council members, regular meetings, special meetings, legislative body",
+    "first": 17,
+    "last": 17,
+    "sections": 1
+   },
+   {
+    "key": "31",
+    "file": "31-town-employees.md",
+    "label": "Chapter 31. Town employees",
+    "name": "Town employees",
+    "about": "Employee benefits, drug-free workplace, town marshal, marshal reserve, nepotism",
+    "first": 19,
+    "last": 23,
+    "sections": 5
+   },
+   {
+    "key": "32",
+    "file": "32-parks-and-recreation.md",
+    "label": "Chapter 32. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Park board, athletic committee, school facility use, racetrack pedestrians, skateboards",
+    "first": 25,
+    "last": 30,
+    "sections": 6
+   },
+   {
+    "key": "33",
+    "file": "33-fishing-rules.md",
+    "label": "Chapter 33. Fishing rules",
+    "name": "Fishing rules",
+    "about": "Fishing and keeping fish in the public pond, abolishing council districts",
+    "first": 31,
+    "last": 33,
+    "sections": 2
+   },
+   {
+    "key": "34",
+    "file": "34-ordinance-violations-clerk.md",
+    "label": "Chapter 34. Ordinance violations clerk",
+    "name": "Ordinance violations clerk",
+    "about": "Clerk-treasurer as violations clerk, written appearances, waivers, fines",
+    "first": 35,
+    "last": 35,
+    "sections": 1
+   },
+   {
+    "key": "35",
+    "file": "35-town-finances-and-purchasing.md",
+    "label": "Chapter 35. Town finances and purchasing",
+    "name": "Town finances and purchasing",
+    "about": "Accident report fee, bad checks, asset inventory, purchasing, cash, credit cards, travel",
+    "first": 37,
+    "last": 44,
+    "sections": 8
+   },
+   {
+    "key": "37",
+    "file": "37-economic-development-commission.md",
+    "label": "Chapter 37. Economic development commission",
+    "name": "Economic development commission",
+    "about": "Economic development commission, redevelopment commission, state code duties",
+    "first": 46,
+    "last": 47,
+    "sections": 2
+   },
+   {
+    "key": "50",
+    "file": "50-utility-bills-and-disconnections.md",
+    "label": "Chapter 50. Utility bills and disconnections",
+    "name": "Utility bills and disconnections",
+    "about": "Utility deposits, billing, disconnections, town vendor services",
+    "first": 50,
+    "last": 52,
+    "sections": 3
+   },
+   {
+    "key": "51",
+    "file": "51-water-use-and-rationing.md",
+    "label": "Chapter 51. Water use and rationing",
+    "name": "Water use and rationing",
+    "about": "Water rationing, excessive or unauthorized use, private wells, backflow prevention",
+    "first": 54,
+    "last": 62,
+    "sections": 7
+   },
+   {
+    "key": "52",
+    "file": "52-sewer-discharge-rules.md",
+    "label": "Chapter 52. Sewer discharge rules",
+    "name": "Sewer discharge rules",
+    "about": "Bans on stormwater and groundwater entering the sanitary sewer",
+    "first": 63,
+    "last": 63,
+    "sections": 1
+   },
+   {
+    "key": "53",
+    "file": "53-storm-water-utility.md",
+    "label": "Chapter 53. Storm water utility",
+    "name": "Storm water utility",
+    "about": "Storm water taxing district, storm water management funding, definitions",
+    "first": 66,
+    "last": 66,
+    "sections": 1
+   },
+   {
+    "key": "54",
+    "file": "54-trash-collection.md",
+    "label": "Chapter 54. Trash collection",
+    "name": "Trash collection",
+    "about": "Trash and refuse charges for water customers",
+    "first": 68,
+    "last": 68,
+    "sections": 1
+   },
+   {
+    "key": "70",
+    "file": "70-parking-and-street-damage.md",
+    "label": "Chapter 70. Parking and street damage",
+    "name": "Parking and street damage",
+    "about": "Damaging streets, parking time limits, prohibited parking, handicapped and commercial parking, signs",
+    "first": 71,
+    "last": 76,
+    "sections": 6
+   },
+   {
+    "key": "71",
+    "file": "71-slow-moving-vehicles.md",
+    "label": "Chapter 71. Slow moving vehicles",
+    "name": "Slow moving vehicles",
+    "about": "Definitions of slow-moving vehicles, low-speed vehicles, motorized carts",
+    "first": 78,
+    "last": 78,
+    "sections": 1
+   },
+   {
+    "key": "72",
+    "file": "72-golf-carts-and-off-road-vehicles.md",
+    "label": "Chapter 72. Golf carts and off-road vehicles",
+    "name": "Golf carts and off-road vehicles",
+    "about": "Golf cart definitions and off-road vehicle rules",
+    "first": 80,
+    "last": 80,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "90-nuisances.md",
+    "label": "Chapter 90. Nuisances",
+    "name": "Nuisances",
+    "about": "Animal, real estate and vehicle nuisances, enforcement, restrictions",
+    "first": 83,
+    "last": 90,
+    "sections": 7
+   },
+   {
+    "key": "92",
+    "file": "92-dumping-at-sewer-plant.md",
+    "label": "Chapter 92. Dumping at sewer plant",
+    "name": "Dumping at sewer plant",
+    "about": "Trash and construction debris dumping ban, resident brush and lawn debris",
+    "first": 92,
+    "last": 92,
+    "sections": 1
+   },
+   {
+    "key": "93",
+    "file": "93-tree-trimming.md",
+    "label": "Chapter 93. Tree trimming",
+    "name": "Tree trimming",
+    "about": "Owner duty to trim trees over sidewalks and street signs, eight-foot clearance",
+    "first": 94,
+    "last": 94,
+    "sections": 1
+   },
+   {
+    "key": "110",
+    "file": "110-solicitations.md",
+    "label": "Chapter 110. Solicitations",
+    "name": "Solicitations",
+    "about": "Definitions for peddlers, solicitors, charities and businesses",
+    "first": 96,
+    "last": 96,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130-curfew-for-minors.md",
+    "label": "Chapter 130. Curfew for minors",
+    "name": "Curfew for minors",
+    "about": "Curfew hours for children aged 15 to 17 in public places",
+    "first": 99,
+    "last": 99,
+    "sections": 1
+   },
+   {
+    "key": "131",
+    "file": "131-guns-and-dangerous-devices.md",
+    "label": "Chapter 131. Guns and dangerous devices",
+    "name": "Guns and dangerous devices",
+    "about": "Discharging guns, slingshots and missiles, exceptions, dangerous devices",
+    "first": 101,
+    "last": 102,
+    "sections": 2
+   },
+   {
+    "key": "132",
+    "file": "132-alcohol-and-tobacco.md",
+    "label": "Chapter 132. Alcohol and tobacco",
+    "name": "Alcohol and tobacco",
+    "about": "Liquor retailer permit consent, tobacco use at baseball diamond",
+    "first": 104,
+    "last": 105,
+    "sections": 2
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Permits, fees, inspections, stop orders, occupancy certificates, violations, appeals",
+    "first": 108,
+    "last": 123,
+    "sections": 16
+   },
+   {
+    "key": "151",
+    "file": "151-flood-hazard-areas.md",
+    "label": "Chapter 151. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Floodplain management, flood hazard permits, construction standards, variances",
+    "first": 125,
+    "last": 125,
+    "sections": 1
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-and-subdivision-code-1.md",
+    "label": "Chapter 170. Zoning and subdivision code (part 1 of 2)",
+    "name": "Zoning and subdivision code",
+    "about": "Accessory structures, elevations, fences, home occupations, mobile homes, nonconformities, subdivisions",
+    "part": 1,
+    "parts": 2,
+    "first": 127,
+    "last": 141,
+    "sections": 15
+   },
+   {
+    "key": "170",
+    "file": "170-zoning-and-subdivision-code-2.md",
+    "label": "Chapter 170. Zoning and subdivision code (part 2 of 2)",
+    "name": "Zoning and subdivision code",
+    "about": "Subdivision improvement standards, design specifications, documents, definitions",
+    "part": 2,
+    "parts": 2,
+    "first": 142,
+    "last": 145,
+    "sections": 4
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Each water customer pays a trash charge and gets one pickup a week. Set trash at a convenient spot near the street or alley, as the provider instructs.",
+    "sections": [
+     68
+    ],
+    "cites": [
+     {
+      "n": 68,
+      "name": "§ 54.01",
+      "file": "54-trash-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes for new buildings, additions (rooms, porches, decks), garages, sheds, and roof work. Projects over $1,500 also need one, not counting finishes, trim, cabinets or cosmetic exterior work.",
+    "sections": [
+     114,
+     113
+    ],
+    "cites": [
+     {
+      "n": 114,
+      "name": "§ 150.07",
+      "file": "150-building-permits-and-inspections.md"
+     },
+     {
+      "n": 113,
+      "name": "§ 150.06",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential side and rear yard fences may reach 6 ft; front yard fences three and one-half ft. Another rule allows 7 ft in side and rear yards, so the code conflicts.",
+    "sections": [
+     135,
+     133
+    ],
+    "cites": [
+     {
+      "n": 135,
+      "name": "(C) Fence Regulations",
+      "file": "170-zoning-and-subdivision-code-1.md"
+     },
+     {
+      "n": 133,
+      "name": "(A) Accessory Structure Requirements",
+      "file": "170-zoning-and-subdivision-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass and other vegetation may not grow over 6 inches tall within town limits. Bushes, trees, flowers, and ornamental or garden plants are exempt.",
+    "sections": [
+     85
+    ],
+    "cites": [
+     {
+      "n": 85,
+      "name": "§ 91.03",
+      "file": "90-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "On residential property, abandoned, unlicensed, uninsured or inoperable vehicles must be kept inside a building. Covered or tarped ones count too.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "§ 90.04",
+      "file": "90-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No. Keeping poultry within town limits is unlawful and a nuisance. Cattle, horses, goats, sheep and swine are covered too.",
+    "sections": [
+     84
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 90.02",
+      "file": "90-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 15: no public place after 10 PM or before 5 AM, any day. Ages 15 to 17: after 10 PM Sunday to Thursday, and 11 PM Friday and Saturday.",
+    "sections": [
+     99
+    ],
+    "cites": [
+     {
+      "n": 99,
+      "name": "§ 130.01",
+      "file": "130-curfew-for-minors.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines run up to $2,500 per offense, and each day a violation continues is a separate offense. Some violators may pay up to $250 to the Violations Clerk instead.",
+    "sections": [
+     14,
+     139
+    ],
+    "cites": [
+     {
+      "n": 14,
+      "name": "§ 10.99",
+      "file": "10-code-rules-and-definitions.md"
+     },
+     {
+      "n": 139,
+      "name": "§ 170.10",
+      "file": "170-zoning-and-subdivision-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds: 5 ft minimum from side lot lines, 10 ft from rear, 50 ft behind the front building line, 16 ft maximum height. A permit is required.",
+    "sections": [
+     133,
+     114
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "(A) Accessory Structure Requirements",
+      "file": "170-zoning-and-subdivision-code-1.md"
+     },
+     {
+      "n": 114,
+      "name": "§ 150.07",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools: 5 ft from side lot lines, 10 ft from the rear, 50 ft behind the front building line. Private pools need a fence at least 5 ft tall.",
+    "sections": [
+     133
+    ],
+    "cites": [
+     {
+      "n": 133,
+      "name": "(A) Accessory Structure Requirements",
+      "file": "170-zoning-and-subdivision-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Yes, if it uses up to 35% of floor space (500 sq ft max), has no non-family staff, one 1 sq ft sign, and no business after 8 PM.",
+    "sections": [
+     136
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "(D) Home Occupation Regulations",
+      "file": "170-zoning-and-subdivision-code-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Vicious animals may not be kept within town limits. The definition of vicious animal decides which dogs count, so check its full text.",
+    "sections": [
+     84,
+     83
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 90.02",
+      "file": "90-nuisances.md"
+     },
+     {
+      "n": 83,
+      "name": "§ 90.01",
+      "file": "90-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers, as peddlers or solicitors, need a license. Licenses expire 90 days after issue and can't be transferred. Police, census takers and election candidates are exempt.",
+    "sections": [
+     96
+    ],
+    "cites": [
+     {
+      "n": 96,
+      "name": "§ 110.01",
+      "file": "110-solicitations.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks and semi-trailers over 10,000 lb may not park in residential areas over 4 hours in 24, except at the Union Street lot or for town service.",
+    "sections": [
+     75
+    ],
+    "cites": [
+     {
+      "n": 75,
+      "name": "§ 70.05",
+      "file": "70-parking-and-street-damage.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Within 50 feet of the town's baseball diamonds, no one may smoke, vape or use tobacco. This rule covers only that area.",
+    "sections": [
+     105
+    ],
+    "cites": [
+     {
+      "n": 105,
+      "name": "§ 132.02",
+      "file": "132-alcohol-and-tobacco.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Living in a camper parked on residential property is limited to 14 days. This rule covers campers only.",
+    "sections": [
+     86
+    ],
+    "cites": [
+     {
+      "n": 86,
+      "name": "§ 90.04",
+      "file": "90-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Only dogs are named here. A dog whose frequent howling, yelping or barking disturbs people or the neighborhood is a nuisance.",
+    "sections": [
+     84
+    ],
+    "cites": [
+     {
+      "n": 84,
+      "name": "§ 90.02",
+      "file": "90-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts must show a slow-moving vehicle emblem or flashing lamp at the back, occupants must stay seated, and drivers must follow traffic rules. Where they may drive is not in the shown text.",
+    "sections": [
+     80
+    ],
+    "cites": [
+     {
+      "n": 80,
+      "name": "§ 72.01",
+      "file": "72-golf-carts-and-off-road-vehicles.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "burning",
+   "fireworks",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Indiana building rules (I.A.C. Title 675, including later amendments): adopted by reference in § 150.05."
+  ],
+  "topics": {
+   "pets-and-animals": 1,
+   "yards-and-weeds": 2,
+   "fences": 1,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 6,
+   "traffic": 6,
+   "streets-and-sidewalks": 5,
+   "building-and-permits": 20,
+   "zoning": 21,
+   "housing-and-rentals": 2,
+   "nuisances": 6,
+   "home-business": 3,
+   "business-licenses": 2,
+   "alcohol-and-tobacco": 3,
+   "signs": 1,
+   "utilities": 14,
+   "taxes-and-fees": 10,
+   "parks-and-public-property": 8,
+   "public-offenses": 6,
+   "health": 4,
+   "emergencies": 2,
+   "enforcement": 14,
+   "government": 30
+  }
+ }
+}

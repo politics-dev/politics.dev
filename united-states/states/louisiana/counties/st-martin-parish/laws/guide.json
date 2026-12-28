@@ -1,0 +1,604 @@
+{
+ "us-la-st-martin-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 843,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system and ordinance number 13-06-1023",
+    "first": 33,
+    "last": 39,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-rules-and-definitions.md",
+    "label": "Chapter 1. Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Code citation, rules of construction, catchlines, repeal effect, severability, parish boundaries",
+    "first": 50,
+    "last": 58,
+    "sections": 9
+   },
+   {
+    "key": "2",
+    "file": "02-parish-council-and-meetings.md",
+    "label": "Chapter 2. Parish council and meetings",
+    "name": "Parish council and meetings",
+    "about": "Council districts, meetings, agendas, public comment, personnel rules, tree board",
+    "first": 70,
+    "last": 97,
+    "sections": 26
+   },
+   {
+    "key": "4",
+    "file": "04-business-permits-and-sales.md",
+    "label": "Chapter 4. Business permits and sales",
+    "name": "Business permits and sales",
+    "about": "Permit applications, fees, health certificates, sales to under-21s, operating hours, revocation",
+    "first": 104,
+    "last": 129,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Chapter 6. Animal control",
+    "name": "Animal control",
+    "about": "Dangerous dog hearings, impoundment, redemption, tags, steel traps, neglect seizures",
+    "first": 138,
+    "last": 190,
+    "sections": 49
+   },
+   {
+    "key": "8",
+    "file": "08-building-permits-and-drainage.md",
+    "label": "Chapter 8. Building permits and drainage",
+    "name": "Building permits and drainage",
+    "about": "Building permits, state construction code, stormwater pollution plans, drainage standards, engineering",
+    "first": 202,
+    "last": 248,
+    "sections": 38
+   },
+   {
+    "key": "10",
+    "file": "10-fair-housing.md",
+    "label": "Chapter 10. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, sale and rental rules, financing and brokerage, intimidation",
+    "first": 254,
+    "last": 262,
+    "sections": 9
+   },
+   {
+    "key": "12",
+    "file": "12-fire-protection-district.md",
+    "label": "Chapter 12. Fire protection district",
+    "name": "Fire protection district",
+    "about": "False alarm rewards, hydrant tampering, fire district boundaries, salaries, buildings",
+    "first": 268,
+    "last": 284,
+    "sections": 15
+   },
+   {
+    "key": "14",
+    "file": "14-flood-damage-prevention.md",
+    "label": "Chapter 14. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, variances, flood standards, subdivision standards, drainage culverts, penalties",
+    "first": 292,
+    "last": 325,
+    "sections": 32
+   },
+   {
+    "key": "16",
+    "file": "16-fallout-shelters.md",
+    "label": "Chapter 16. Fallout shelters",
+    "name": "Fallout shelters",
+    "about": "Shelter director, gifts and assistance, emergency plan, recruiting and training, parish equipment",
+    "first": 331,
+    "last": 337,
+    "sections": 6
+   },
+   {
+    "key": "18",
+    "file": "18-public-library.md",
+    "label": "Chapter 18. Public library",
+    "name": "Public library",
+    "about": "Parish public library, location, employees, board of control, finances",
+    "first": 341,
+    "last": 345,
+    "sections": 5
+   },
+   {
+    "key": "20",
+    "file": "20-business-taxes-and-licenses-1.md",
+    "label": "Chapter 20. Business taxes and licenses (part 1 of 2)",
+    "name": "Business taxes and licenses",
+    "about": "Insurance tax, amusement machine licenses, franchise fee, wagering reports, hours",
+    "part": 1,
+    "parts": 2,
+    "first": 359,
+    "last": 417,
+    "sections": 56
+   },
+   {
+    "key": "20",
+    "file": "20-business-taxes-and-licenses-2.md",
+    "label": "Chapter 20. Business taxes and licenses (part 2 of 2)",
+    "name": "Business taxes and licenses",
+    "about": "Sales tax records, refunds, penalties, tourism commission, buffer zones, decommissioning plans",
+    "part": 2,
+    "parts": 2,
+    "first": 418,
+    "last": 467,
+    "sections": 49
+   },
+   {
+    "key": "22",
+    "file": "22-traffic-and-parking.md",
+    "label": "Chapter 22. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Speed limits, stop streets, load limits, no-parking zones, school zones, fire lanes",
+    "first": 471,
+    "last": 487,
+    "sections": 17
+   },
+   {
+    "key": "24",
+    "file": "24-property-nuisance-and-debris.md",
+    "label": "Chapter 24. Property nuisance and debris",
+    "name": "Property nuisance and debris",
+    "about": "Notice to remove, fines, lot debris rules, expenses as taxes, administrative hearings, repeat offenses",
+    "first": 498,
+    "last": 564,
+    "sections": 60
+   },
+   {
+    "key": "26",
+    "file": "26-public-conduct-and-noise.md",
+    "label": "Chapter 26. Public conduct and noise",
+    "name": "Public conduct and noise",
+    "about": "Trespass, littering, levee parking, mass gatherings, glass bans, burning, sound limits",
+    "first": 569,
+    "last": 590,
+    "sections": 22
+   },
+   {
+    "key": "28",
+    "file": "28-parks-hunting-and-boats.md",
+    "label": "Chapter 28. Parks, hunting and boats",
+    "name": "Parks, hunting and boats",
+    "about": "Hunting with dogs, levee boat speed, park rules, trail ride permits, park hours",
+    "first": 599,
+    "last": 641,
+    "sections": 35
+   },
+   {
+    "key": "30",
+    "file": "30-regional-planning-area.md",
+    "label": "Chapter 30. Regional planning area",
+    "name": "Regional planning area",
+    "about": "Acadiana regional planning area, membership, organization, meetings",
+    "first": 646,
+    "last": 650,
+    "sections": 4
+   },
+   {
+    "key": "32",
+    "file": "32-road-encroachments.md",
+    "label": "Chapter 32. Road encroachments",
+    "name": "Road encroachments",
+    "about": "Bridge and culvert permits, diving and fishing from bridges, plowing roads, fences, driveway entrances",
+    "first": 654,
+    "last": 660,
+    "sections": 7
+   },
+   {
+    "key": "34",
+    "file": "34-adult-business-licenses.md",
+    "label": "Chapter 34. Adult business licenses",
+    "name": "Adult business licenses",
+    "about": "Adult business licenses, employee cards, fees, inspections, hours, nudity rules, penalties",
+    "first": 663,
+    "last": 686,
+    "sections": 24
+   },
+   {
+    "key": "36",
+    "file": "36-solid-waste-and-litter.md",
+    "label": "Chapter 36. Solid waste and litter",
+    "name": "Solid waste and litter",
+    "about": "Garbage collection licenses, littering, burning ban, hazardous waste, landfill permits, monitoring",
+    "first": 692,
+    "last": 769,
+    "sections": 75
+   },
+   {
+    "key": "38",
+    "file": "38-sewer-and-water-districts.md",
+    "label": "Chapter 38. Sewer and water districts",
+    "name": "Sewer and water districts",
+    "about": "Sewerage and waterworks districts, commissioners, cross-connection control, water services, bond authority",
+    "first": 785,
+    "last": 833,
+    "sections": 42
+   },
+   {
+    "key": "40",
+    "file": "40-subdivision-regulations.md",
+    "label": "Chapter 40. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval, street widths and grades, sidewalks, setbacks, utilities, park land",
+    "first": 846,
+    "last": 924,
+    "sections": 77
+   },
+   {
+    "key": "42",
+    "file": "42-utilities-zoning-and-airports-1.md",
+    "label": "Chapter 42. Utilities, zoning and airports (part 1 of 3)",
+    "name": "Utilities, zoning and airports",
+    "about": "Sewer connections and charges, Lafayette and Acadiana airport zones, utility franchise expirations",
+    "part": 1,
+    "parts": 3,
+    "first": 929,
+    "last": 982,
+    "sections": 44
+   },
+   {
+    "key": "42",
+    "file": "42-utilities-zoning-and-airports-2.md",
+    "label": "Chapter 42. Utilities, zoning and airports (part 2 of 3)",
+    "name": "Utilities, zoning and airports",
+    "about": "Gas, pipeline, cable, electric franchises, waste hauling, water systems",
+    "part": 2,
+    "parts": 3,
+    "first": 983,
+    "last": 1024,
+    "sections": 28
+   },
+   {
+    "key": "42",
+    "file": "42-utilities-zoning-and-airports-3.md",
+    "label": "Chapter 42. Utilities, zoning and airports (part 3 of 3)",
+    "name": "Utilities, zoning and airports",
+    "about": "Zoning districts, permitted uses, lot requirements, yard area, zoning change procedure, permitted signs",
+    "part": 3,
+    "parts": 3,
+    "first": 1025,
+    "last": 1130,
+    "sections": 87
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Parish owners must license dogs and cats 3 months or older yearly: $5 if spayed or neutered, $10 if not. Off-property, dogs must be leashed, caged or in a vehicle.",
+    "sections": [
+     145,
+     147
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 6-24",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 147,
+      "name": "§ 6-26",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Stephensville-Belle River area: bags 30 gallons or less, under 35 pounds; cans 20 to 35 gallons. Set out no more than 24 hours before pickup.",
+    "sections": [
+     717,
+     716,
+     718
+    ],
+    "cites": [
+     {
+      "n": 717,
+      "name": "(c) Individual household-type disposable…",
+      "file": "36-solid-waste-and-litter.md"
+     },
+     {
+      "n": 716,
+      "name": "(b) Individual household-type nondisposable…",
+      "file": "36-solid-waste-and-litter.md"
+     },
+     {
+      "n": 718,
+      "name": "§ 36-41",
+      "file": "36-solid-waste-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Occupied lots: grass or weeds over 12 inches are banned, including abutting sidewalks. Unoccupied lots: limit is two feet, with forest and commercial-farm exceptions.",
+    "sections": [
+     514,
+     516
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "§ 24-66",
+      "file": "24-property-nuisance-and-debris.md"
+     },
+     {
+      "n": 516,
+      "name": "§ 24-67",
+      "file": "24-property-nuisance-and-debris.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sound limits at property lines: 60 decibels residential 7 a.m. to 10 p.m., 50 overnight, 70 commercial. Yard power tools barred at homes 10 p.m. to 6 a.m.",
+    "sections": [
+     586,
+     588
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 26-37",
+      "file": "26-public-conduct-and-noise.md"
+     },
+     {
+      "n": 588,
+      "name": "§ 26-39",
+      "file": "26-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Trash, tires, building debris and other refuse brought in for dumping or burning are banned in unincorporated areas. Burning leaves, brush and limbs from your own property is allowed.",
+    "sections": [
+     582
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 26-10",
+      "file": "26-public-conduct-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes. Any structure needs a permit from the parish building permit agent before it is constructed.",
+    "sections": [
+     202
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 8-1",
+      "file": "08-building-permits-and-drainage.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Lake Fausse Pointe Park: $10 daily with hookup, $7 without, stays up to 14 days. Uncle Dick Davis Campground: park on asphalt; quiet 10:30 p.m. to 8 a.m.",
+    "sections": [
+     612,
+     614
+    ],
+    "cites": [
+     {
+      "n": 612,
+      "name": "§ 28-14",
+      "file": "28-parks-hunting-and-boats.md"
+     },
+     {
+      "n": 614,
+      "name": "§ 28-16",
+      "file": "28-parks-hunting-and-boats.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Any structure needs a building permit. A lot may have two main buildings at most. Setbacks: at least 20 feet front, and 15 feet from a side street on corners.",
+    "sections": [
+     202,
+     1024,
+     879
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 8-1",
+      "file": "08-building-permits-and-drainage.md"
+     },
+     {
+      "n": 1024,
+      "name": "§ 4",
+      "file": "42-utilities-zoning-and-airports-2.md"
+     },
+     {
+      "n": 879,
+      "name": "§ 40-95",
+      "file": "40-subdivision-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The parish council may condemn and demolish abandoned buildings that are dilapidated and dangerous. Owners get written notice and a chance to appear before criminal charges.",
+    "sections": [
+     552,
+     544
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "§ 24-177",
+      "file": "24-property-nuisance-and-debris.md"
+     },
+     {
+      "n": 544,
+      "name": "§ 24-170",
+      "file": "24-property-nuisance-and-debris.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation is a misdemeanor, fined up to $500, jailed up to 30 days, or both; each day counts separately. Chapter 24 violations add costs of at least $250.",
+    "sections": [
+     56,
+     560
+    ],
+    "cites": [
+     {
+      "n": 56,
+      "name": "§ 1-7",
+      "file": "01-code-rules-and-definitions.md"
+     },
+     {
+      "n": 560,
+      "name": "§ 24-195",
+      "file": "24-property-nuisance-and-debris.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned indoors at the parish courthouse except in a designated smoking area. Violators face a civil penalty of up to $50 each violation.",
+    "sections": [
+     72
+    ],
+    "cites": [
+     {
+      "n": 72,
+      "name": "§ 2-3",
+      "file": "02-parish-council-and-meetings.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs: indoors or in a locked pen with signs; muzzled and leashed (four feet max) off property. Vicious dogs: fine up to $500, and ordered euthanized.",
+    "sections": [
+     179,
+     176
+    ],
+    "cites": [
+     {
+      "n": 179,
+      "name": "§ 6-116",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 176,
+      "name": "§ 6-113",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Fees for overnight stays at hotels, motels, bed and breakfasts, camping facilities or houseboats carry a four percent tourism tax within the parish.",
+    "sections": [
+     452
+    ],
+    "cites": [
+     {
+      "n": 452,
+      "name": "§ 20-276",
+      "file": "20-business-taxes-and-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In the R-1R restricted single-family district, home occupations are a permitted use, subject to subdivision covenants.",
+    "sections": [
+     1104
+    ],
+    "cites": [
+     {
+      "n": 1104,
+      "name": "Maximum Height of Main Building",
+      "file": "42-utilities-zoning-and-airports-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fence-height",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "garage-sales",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "Flood maps and the FEMA Flood Insurance Study dated November 4, 2010, which set the flood hazard areas: adopted by reference in § 14-7.",
+   "The zoning ordinance, with district lot, height and setback rules: referred to in § 40-95."
+  ],
+  "topics": {
+   "pets-and-animals": 54,
+   "yards-and-weeds": 12,
+   "fences": 2,
+   "noise": 8,
+   "trash-and-burning": 76,
+   "parking-and-vehicles": 13,
+   "traffic": 25,
+   "streets-and-sidewalks": 64,
+   "building-and-permits": 40,
+   "zoning": 197,
+   "housing-and-rentals": 29,
+   "nuisances": 54,
+   "home-business": 1,
+   "business-licenses": 85,
+   "alcohol-and-tobacco": 30,
+   "fire-and-fireworks": 17,
+   "signs": 8,
+   "utilities": 125,
+   "taxes-and-fees": 85,
+   "parks-and-public-property": 49,
+   "public-offenses": 70,
+   "health": 25,
+   "emergencies": 43,
+   "enforcement": 133,
+   "government": 160
+  }
+ }
+}

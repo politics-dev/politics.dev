@@ -1,0 +1,1244 @@
+{
+ "us-ks-wichita/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 3702,
+  "filter": false,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter and charter ordinances (part 1 of 5)",
+    "name": "Front matter and charter ordinances",
+    "about": "Code numbering and early charter ordinances on taxes and special assessments",
+    "part": 1,
+    "parts": 5,
+    "first": 62,
+    "last": 96,
+    "sections": 24
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter and charter ordinances (part 2 of 5)",
+    "name": "Front matter and charter ordinances",
+    "about": "Charter ordinances on transit bonds, municipal court, police and fire pensions",
+    "part": 2,
+    "parts": 5,
+    "first": 97,
+    "last": 108,
+    "sections": 12
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter and charter ordinances (part 3 of 5)",
+    "name": "Front matter and charter ordinances",
+    "about": "Pawnbroker fees, guest tax and public improvement project rules",
+    "part": 3,
+    "parts": 5,
+    "first": 110,
+    "last": 118,
+    "sections": 9
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-4.md",
+    "label": "Front matter and charter ordinances (part 4 of 5)",
+    "name": "Front matter and charter ordinances",
+    "about": "Police and fire retirement fund, disability, survivor and deferred retirement benefits",
+    "part": 4,
+    "parts": 5,
+    "first": 119,
+    "last": 125,
+    "sections": 7
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-5.md",
+    "label": "Front matter and charter ordinances (part 5 of 5)",
+    "name": "Front matter and charter ordinances",
+    "about": "Housing authority board, pawnbroker records, closed records and kiosk definitions",
+    "part": 5,
+    "parts": 5,
+    "first": 126,
+    "last": 130,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-general-rules-and-municipal-court.md",
+    "label": "Title 1. General rules and municipal court",
+    "name": "General rules and municipal court",
+    "about": "Court procedure, deferred judgment, victim rights and municipal ID cards",
+    "first": 136,
+    "last": 193,
+    "sections": 50
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-1.md",
+    "label": "Title 2. City government and civil rights (part 1 of 7)",
+    "name": "City government and civil rights",
+    "about": "Mayor and city council, elections, meetings and appeals",
+    "part": 1,
+    "parts": 7,
+    "first": 196,
+    "last": 255,
+    "sections": 56
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-2.md",
+    "label": "Title 2. City government and civil rights (part 2 of 7)",
+    "name": "City government and civil rights",
+    "about": "Council recall, bond disclosures and the ban on discrimination",
+    "part": 2,
+    "parts": 7,
+    "first": 256,
+    "last": 268,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-3.md",
+    "label": "Title 2. City government and civil rights (part 3 of 7)",
+    "name": "City government and civil rights",
+    "about": "City manager, departments, review board, art museum and planning commission",
+    "part": 3,
+    "parts": 7,
+    "first": 270,
+    "last": 364,
+    "sections": 78
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-4.md",
+    "label": "Title 2. City government and civil rights (part 4 of 7)",
+    "name": "City government and civil rights",
+    "about": "Historic preservation, sustainability, addiction coalition and airport authority boards",
+    "part": 4,
+    "parts": 7,
+    "first": 365,
+    "last": 430,
+    "sections": 63
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-5.md",
+    "label": "Title 2. City government and civil rights (part 5 of 7)",
+    "name": "City government and civil rights",
+    "about": "Advisory boards, city money, special assessments and application fees",
+    "part": 5,
+    "parts": 7,
+    "first": 431,
+    "last": 538,
+    "sections": 99
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-6.md",
+    "label": "Title 2. City government and civil rights (part 6 of 7)",
+    "name": "City government and civil rights",
+    "about": "City employee retirement plans, pensions, DROP and survivor benefits",
+    "part": 6,
+    "parts": 7,
+    "first": 541,
+    "last": 577,
+    "sections": 36
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-civil-rights-7.md",
+    "label": "Title 2. City government and civil rights (part 7 of 7)",
+    "name": "City government and civil rights",
+    "about": "Supplemental retirement, police reserve, district boards and public records",
+    "part": 7,
+    "parts": 7,
+    "first": 579,
+    "last": 669,
+    "sections": 80
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-1.md",
+    "label": "Title 3. Business licenses and permits (part 1 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Utility franchise fees, adult entertainment and after-hours establishments",
+    "part": 1,
+    "parts": 10,
+    "first": 673,
+    "last": 745,
+    "sections": 68
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-2.md",
+    "label": "Title 3. Business licenses and permits (part 2 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Escort services, rodeos, portable storage containers and community events",
+    "part": 2,
+    "parts": 10,
+    "first": 748,
+    "last": 829,
+    "sections": 70
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-3.md",
+    "label": "Title 3. Business licenses and permits (part 3 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Event street closures, parades and utility pole franchises",
+    "part": 3,
+    "parts": 10,
+    "first": 830,
+    "last": 897,
+    "sections": 63
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-4.md",
+    "label": "Title 3. Business licenses and permits (part 4 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Entertainment establishments, teen clubs and party vehicles",
+    "part": 4,
+    "parts": 10,
+    "first": 900,
+    "last": 955,
+    "sections": 51
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-5.md",
+    "label": "Title 3. Business licenses and permits (part 5 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Short-term rentals, alarm systems and garage sales",
+    "part": 5,
+    "parts": 10,
+    "first": 960,
+    "last": 1018,
+    "sections": 56
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-6.md",
+    "label": "Title 3. Business licenses and permits (part 6 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Tow trucks, trash haulers, massage businesses and home occupations",
+    "part": 6,
+    "parts": 10,
+    "first": 1022,
+    "last": 1106,
+    "sections": 77
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-7.md",
+    "label": "Title 3. Business licenses and permits (part 7 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Private security, disinterment, and ambulance services",
+    "part": 7,
+    "parts": 10,
+    "first": 1109,
+    "last": 1203,
+    "sections": 84
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-8.md",
+    "label": "Title 3. Business licenses and permits (part 8 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Ambulances and taxicabs",
+    "part": 8,
+    "parts": 10,
+    "first": 1204,
+    "last": 1288,
+    "sections": 79
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-9.md",
+    "label": "Title 3. Business licenses and permits (part 9 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Limousines, street sales from vehicles, school buses and telecom franchises",
+    "part": 9,
+    "parts": 10,
+    "first": 1290,
+    "last": 1383,
+    "sections": 88
+   },
+   {
+    "key": "3",
+    "file": "03-business-licenses-and-permits-10.md",
+    "label": "Title 3. Business licenses and permits (part 10 of 10)",
+    "name": "Business licenses and permits",
+    "about": "Telecom franchises, farmers markets, transient merchants and sidewalk vendors",
+    "part": 10,
+    "parts": 10,
+    "first": 1384,
+    "last": 1477,
+    "sections": 90
+   },
+   {
+    "key": "4",
+    "file": "04-alcoholic-beverages-1.md",
+    "label": "Title 4. Alcoholic beverages (part 1 of 2)",
+    "name": "Alcoholic beverages",
+    "about": "Minors and alcohol, common consumption areas and beer licenses",
+    "part": 1,
+    "parts": 2,
+    "first": 1482,
+    "last": 1539,
+    "sections": 46
+   },
+   {
+    "key": "4",
+    "file": "04-alcoholic-beverages-2.md",
+    "label": "Title 4. Alcoholic beverages (part 2 of 2)",
+    "name": "Alcoholic beverages",
+    "about": "Liquor by the drink, clubs, bars, caterers and hours",
+    "part": 2,
+    "parts": 2,
+    "first": 1543,
+    "last": 1578,
+    "sections": 33
+   },
+   {
+    "key": "5",
+    "file": "05-crimes-and-public-conduct-1.md",
+    "label": "Title 5. Crimes and public conduct (part 1 of 3)",
+    "name": "Crimes and public conduct",
+    "about": "Nuisance parties, assault, camping, drugs, false alarms, fences and gambling",
+    "part": 1,
+    "parts": 3,
+    "first": 1581,
+    "last": 1677,
+    "sections": 76
+   },
+   {
+    "key": "5",
+    "file": "05-crimes-and-public-conduct-2.md",
+    "label": "Title 5. Crimes and public conduct (part 2 of 3)",
+    "name": "Crimes and public conduct",
+    "about": "Graffiti, theft, illegal dumping, curfew for minors and noise",
+    "part": 2,
+    "parts": 3,
+    "first": 1679,
+    "last": 1770,
+    "sections": 77
+   },
+   {
+    "key": "5",
+    "file": "05-crimes-and-public-conduct-3.md",
+    "label": "Title 5. Crimes and public conduct (part 3 of 3)",
+    "name": "Crimes and public conduct",
+    "about": "Property damage, trespass, sex offenses, weapons and protective orders",
+    "part": 3,
+    "parts": 3,
+    "first": 1772,
+    "last": 1873,
+    "sections": 75
+   },
+   {
+    "key": "6",
+    "file": "06-animals-1.md",
+    "label": "Title 6. Animals (part 1 of 2)",
+    "name": "Animals",
+    "about": "Cruelty, running at large, dangerous dogs, pit bulls and bites",
+    "part": 1,
+    "parts": 2,
+    "first": 1876,
+    "last": 1901,
+    "sections": 23
+   },
+   {
+    "key": "6",
+    "file": "06-animals-2.md",
+    "label": "Title 6. Animals (part 2 of 2)",
+    "name": "Animals",
+    "about": "Dog licenses, pet limits, permits, fowl, dog parks and wild animals",
+    "part": 2,
+    "parts": 2,
+    "first": 1902,
+    "last": 1935,
+    "sections": 31
+   },
+   {
+    "key": "7",
+    "file": "07-health-and-sanitation-1.md",
+    "label": "Title 7. Health and sanitation (part 1 of 2)",
+    "name": "Health and sanitation",
+    "about": "Trash, recycling, littering, child care homes and water wells",
+    "part": 1,
+    "parts": 2,
+    "first": 1941,
+    "last": 2004,
+    "sections": 56
+   },
+   {
+    "key": "7",
+    "file": "07-health-and-sanitation-2.md",
+    "label": "Title 7. Health and sanitation (part 2 of 2)",
+    "name": "Health and sanitation",
+    "about": "Nuisances, tall weeds, junk, air pollution, body art and pools",
+    "part": 2,
+    "parts": 2,
+    "first": 2008,
+    "last": 2099,
+    "sections": 81
+   },
+   {
+    "key": "8",
+    "file": "08-property-nuisances.md",
+    "label": "Title 8. Property nuisances",
+    "name": "Property nuisances",
+    "about": "Weeds, junk vehicles, outdoor storage and chronic nuisance properties",
+    "first": 2102,
+    "last": 2137,
+    "sections": 30
+   },
+   {
+    "key": "9",
+    "file": "09-parks-rivers-trees-and-airports-1.md",
+    "label": "Title 9. Parks, rivers, trees and airports (part 1 of 4)",
+    "name": "Parks, rivers, trees and airports",
+    "about": "Park use and rentals, encroachments, trees and Century II",
+    "part": 1,
+    "parts": 4,
+    "first": 2140,
+    "last": 2247,
+    "sections": 100
+   },
+   {
+    "key": "9",
+    "file": "09-parks-rivers-trees-and-airports-2.md",
+    "label": "Title 9. Parks, rivers, trees and airports (part 2 of 4)",
+    "name": "Parks, rivers, trees and airports",
+    "about": "Heliports and boating rules on the Arkansas rivers",
+    "part": 2,
+    "parts": 4,
+    "first": 2251,
+    "last": 2350,
+    "sections": 96
+   },
+   {
+    "key": "9",
+    "file": "09-parks-rivers-trees-and-airports-3.md",
+    "label": "Title 9. Parks, rivers, trees and airports (part 3 of 4)",
+    "name": "Parks, rivers, trees and airports",
+    "about": "Airport property, business, parking, security and general conduct",
+    "part": 3,
+    "parts": 4,
+    "first": 2357,
+    "last": 2395,
+    "sections": 39
+   },
+   {
+    "key": "9",
+    "file": "09-parks-rivers-trees-and-airports-4.md",
+    "label": "Title 9. Parks, rivers, trees and airports (part 4 of 4)",
+    "name": "Parks, rivers, trees and airports",
+    "about": "Airfield safety, fueling, vehicle driving and aircraft operations",
+    "part": 4,
+    "parts": 4,
+    "first": 2396,
+    "last": 2442,
+    "sections": 47
+   },
+   {
+    "key": "10",
+    "file": "10-streets-and-sidewalks-1.md",
+    "label": "Title 10. Streets and sidewalks (part 1 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Sidewalk care, snow, street-use permits, excavation and new sidewalks",
+    "part": 1,
+    "parts": 2,
+    "first": 2449,
+    "last": 2554,
+    "sections": 94
+   },
+   {
+    "key": "10",
+    "file": "10-streets-and-sidewalks-2.md",
+    "label": "Title 10. Streets and sidewalks (part 2 of 2)",
+    "name": "Streets and sidewalks",
+    "about": "Driveway approaches, curbs, pavement cuts, building moves and street performers",
+    "part": 2,
+    "parts": 2,
+    "first": 2556,
+    "last": 2657,
+    "sections": 91
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking-1.md",
+    "label": "Title 11. Traffic and parking (part 1 of 5)",
+    "name": "Traffic and parking",
+    "about": "Traffic definitions, accidents, emergency vehicles and signs",
+    "part": 1,
+    "parts": 5,
+    "first": 2661,
+    "last": 2813,
+    "sections": 141
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking-2.md",
+    "label": "Title 11. Traffic and parking (part 2 of 5)",
+    "name": "Traffic and parking",
+    "about": "Sight obstructions, speed limits, turns, funerals and drunk driving",
+    "part": 2,
+    "parts": 5,
+    "first": 2815,
+    "last": 2896,
+    "sections": 71
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking-3.md",
+    "label": "Title 11. Traffic and parking (part 3 of 5)",
+    "name": "Traffic and parking",
+    "about": "Licenses, pedestrians, bicycles, scooters, golf carts and snow routes",
+    "part": 3,
+    "parts": 5,
+    "first": 2897,
+    "last": 2983,
+    "sections": 78
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking-4.md",
+    "label": "Title 11. Traffic and parking (part 4 of 5)",
+    "name": "Traffic and parking",
+    "about": "Parking rules and meters, vehicle lights, mufflers and motorcycles",
+    "part": 4,
+    "parts": 5,
+    "first": 2985,
+    "last": 3067,
+    "sections": 75
+   },
+   {
+    "key": "11",
+    "file": "11-traffic-and-parking-5.md",
+    "label": "Title 11. Traffic and parking (part 5 of 5)",
+    "name": "Traffic and parking",
+    "about": "Vehicle size and weight, fines, speed schedules, towing and impounds",
+    "part": 5,
+    "parts": 5,
+    "first": 3070,
+    "last": 3122,
+    "sections": 46
+   },
+   {
+    "key": "12",
+    "file": "12-railroads-and-work-zones.md",
+    "label": "Title 12. Railroads and work zones",
+    "name": "Railroads and work zones",
+    "about": "Railroad crossings and tracks, plus signs and barricades for street work",
+    "first": 3125,
+    "last": 3147,
+    "sections": 21
+   },
+   {
+    "key": "14",
+    "file": "14-industrial-compliance-certificates.md",
+    "label": "Title 14. Industrial compliance certificates",
+    "name": "Industrial compliance certificates",
+    "about": "Certificates for qualifying industries and how industrial districts are formed",
+    "first": 3151,
+    "last": 3165,
+    "sections": 14
+   },
+   {
+    "key": "15",
+    "file": "15-fire-code-and-fireworks.md",
+    "label": "Title 15. Fire code and fireworks",
+    "name": "Fire code and fireworks",
+    "about": "Local changes to the fire code, open burning, fireworks and smoke alarms",
+    "first": 3170,
+    "last": 3311,
+    "sections": 79
+   },
+   {
+    "key": "16",
+    "file": "16-sewers-and-stormwater-1.md",
+    "label": "Title 16. Sewers and stormwater (part 1 of 4)",
+    "name": "Sewers and stormwater",
+    "about": "Sewer connections, drain layer licenses, septic systems and sewer charges",
+    "part": 1,
+    "parts": 4,
+    "first": 3314,
+    "last": 3403,
+    "sections": 86
+   },
+   {
+    "key": "16",
+    "file": "16-sewers-and-stormwater-2.md",
+    "label": "Title 16. Sewers and stormwater (part 2 of 4)",
+    "name": "Sewers and stormwater",
+    "about": "Wastewater discharge permits and industrial pretreatment",
+    "part": 2,
+    "parts": 4,
+    "first": 3407,
+    "last": 3462,
+    "sections": 53
+   },
+   {
+    "key": "16",
+    "file": "16-sewers-and-stormwater-3.md",
+    "label": "Title 16. Sewers and stormwater (part 3 of 4)",
+    "name": "Sewers and stormwater",
+    "about": "Grease interceptors, stormwater fees and water pollution rules",
+    "part": 3,
+    "parts": 4,
+    "first": 3464,
+    "last": 3502,
+    "sections": 37
+   },
+   {
+    "key": "16",
+    "file": "16-sewers-and-stormwater-4.md",
+    "label": "Title 16. Sewers and stormwater (part 4 of 4)",
+    "name": "Sewers and stormwater",
+    "about": "Construction and industrial runoff, drainage standards and enforcement",
+    "part": 4,
+    "parts": 4,
+    "first": 3503,
+    "last": 3523,
+    "sections": 21
+   },
+   {
+    "key": "17",
+    "file": "17-water-service-1.md",
+    "label": "Title 17. Water service (part 1 of 2)",
+    "name": "Water service",
+    "about": "Water accounts, backflow protection, rates, meters and service lines",
+    "part": 1,
+    "parts": 2,
+    "first": 3526,
+    "last": 3597,
+    "sections": 65
+   },
+   {
+    "key": "17",
+    "file": "17-water-service-2.md",
+    "label": "Title 17. Water service (part 2 of 2)",
+    "name": "Water service",
+    "about": "Lawn watering limits, drought stages and water department payments",
+    "part": 2,
+    "parts": 2,
+    "first": 3599,
+    "last": 3625,
+    "sections": 25
+   },
+   {
+    "key": "18",
+    "file": "18-building-inspection-and-unsafe-structures.md",
+    "label": "Title 18. Building inspection and unsafe structures",
+    "name": "Building inspection and unsafe structures",
+    "about": "Parking lot striping, demolition costs, unfit buildings and property upkeep standards",
+    "first": 3629,
+    "last": 3709,
+    "sections": 77
+   },
+   {
+    "key": "19",
+    "file": "19-building-and-trade-code.md",
+    "label": "Title 19. Building and trade code",
+    "name": "Building and trade code",
+    "about": "Adopts the Wichita and Sedgwick County building code",
+    "first": 3713,
+    "last": 3713,
+    "sections": 1
+   },
+   {
+    "key": "20",
+    "file": "20-housing-and-fair-housing.md",
+    "label": "Title 20. Housing and fair housing",
+    "name": "Housing and fair housing",
+    "about": "Minimum housing standards, correctional placement residences and fair housing",
+    "first": 3717,
+    "last": 3763,
+    "sections": 44
+   },
+   {
+    "key": "21",
+    "file": "21-plumbing.md",
+    "label": "Title 21. Plumbing",
+    "name": "Plumbing",
+    "about": "Plumbing code, amendments, licenses and permits",
+    "first": 3767,
+    "last": 3778,
+    "sections": 8
+   },
+   {
+    "key": "22",
+    "file": "22-mobile-home-mechanical-work.md",
+    "label": "Title 22. Mobile home mechanical work",
+    "name": "Mobile home mechanical work",
+    "about": "Certificates and licenses for mobile home heating and cooling work",
+    "first": 3784,
+    "last": 3793,
+    "sections": 9
+   },
+   {
+    "key": "23",
+    "file": "23-awnings-and-canopies.md",
+    "label": "Title 23. Awnings and canopies",
+    "name": "Awnings and canopies",
+    "about": "Permits and construction rules for awnings and marquees over sidewalks",
+    "first": 3798,
+    "last": 3812,
+    "sections": 14
+   },
+   {
+    "key": "24",
+    "file": "24-signs.md",
+    "label": "Title 24. Signs",
+    "name": "Signs",
+    "about": "Sign permits, sizes by zoning district, temporary signs and billboards",
+    "first": 3815,
+    "last": 3872,
+    "sections": 54
+   },
+   {
+    "key": "25",
+    "file": "25-oil-and-gas-wells.md",
+    "label": "Title 25. Oil and gas wells",
+    "name": "Oil and gas wells",
+    "about": "Drilling districts, permits, bonds and well inspection",
+    "first": 3875,
+    "last": 3899,
+    "sections": 25
+   },
+   {
+    "key": "26",
+    "file": "26-mobile-homes-and-rv-camps.md",
+    "label": "Title 26. Mobile homes and RV camps",
+    "name": "Mobile homes and RV camps",
+    "about": "Where mobile homes and RVs may go, park licenses and standards",
+    "first": 3904,
+    "last": 3940,
+    "sections": 34
+   },
+   {
+    "key": "27",
+    "file": "27-floodplain-development.md",
+    "label": "Title 27. Floodplain development",
+    "name": "Floodplain development",
+    "about": "Floodplain permits and building standards in flood areas",
+    "first": 3944,
+    "last": 3964,
+    "sections": 21
+   },
+   {
+    "key": "28",
+    "file": "28-zoning-landscaping-and-airport-zones.md",
+    "label": "Title 28. Zoning, landscaping and airport zones",
+    "name": "Zoning, landscaping and airport zones",
+    "about": "Adoption of zoning and subdivision rules, landscaping and airport height limits",
+    "first": 3967,
+    "last": 4035,
+    "sections": 65
+   },
+   {
+    "key": "29",
+    "file": "29-solar-energy-installations.md",
+    "label": "Title 29. Solar energy installations",
+    "name": "Solar energy installations",
+    "about": "Solar installation guidelines, local amendments, licenses and permits",
+    "first": 4038,
+    "last": 4066,
+    "sections": 29
+   },
+   {
+    "key": "30",
+    "file": "30-neglected-buildings.md",
+    "label": "Title 30. Neglected buildings",
+    "name": "Neglected buildings",
+    "about": "Registration, fees and penalties for neglected and vacant buildings",
+    "first": 4070,
+    "last": 4088,
+    "sections": 19
+   },
+   {
+    "key": "31",
+    "file": "31-land-bank-and-utility-franchises-1.md",
+    "label": "Title 31. Land bank and utility franchises (part 1 of 4)",
+    "name": "Land bank and utility franchises",
+    "about": "Land bank board, cable television and Butler electric co-op franchise",
+    "part": 1,
+    "parts": 4,
+    "first": 4091,
+    "last": 4146,
+    "sections": 34
+   },
+   {
+    "key": "31",
+    "file": "31-land-bank-and-utility-franchises-2.md",
+    "label": "Title 31. Land bank and utility franchises (part 2 of 4)",
+    "name": "Land bank and utility franchises",
+    "about": "Kansas Gas and Electric and Kansas Gas Service franchises",
+    "part": 2,
+    "parts": 4,
+    "first": 4147,
+    "last": 4167,
+    "sections": 20
+   },
+   {
+    "key": "31",
+    "file": "31-land-bank-and-utility-franchises-3.md",
+    "label": "Title 31. Land bank and utility franchises (part 3 of 4)",
+    "name": "Land bank and utility franchises",
+    "about": "Black Hills gas, telecom franchises and extensions",
+    "part": 3,
+    "parts": 4,
+    "first": 4168,
+    "last": 4201,
+    "sections": 34
+   },
+   {
+    "key": "31",
+    "file": "31-land-bank-and-utility-franchises-4.md",
+    "label": "Title 31. Land bank and utility franchises (part 4 of 4)",
+    "name": "Land bank and utility franchises",
+    "about": "Older telecom franchise agreements and their amendments",
+    "part": 4,
+    "parts": 4,
+    "first": 4202,
+    "last": 4238,
+    "sections": 36
+   },
+   {
+    "key": "b1",
+    "file": "b01-wildflower-franchise-installation.md",
+    "label": "Title 1 (second numbering). Wildflower franchise: installation",
+    "name": "Wildflower franchise: installation",
+    "about": "Where and how Wildflower may install its wireless network",
+    "first": 4239,
+    "last": 4243,
+    "sections": 5
+   },
+   {
+    "key": "b2",
+    "file": "b02-wildflower-franchise-term.md",
+    "label": "Title 2 (second numbering). Wildflower franchise: term",
+    "name": "Wildflower franchise: term",
+    "about": "How long the agreement lasts and how it ends",
+    "first": 4244,
+    "last": 4246,
+    "sections": 3
+   },
+   {
+    "key": "b3",
+    "file": "b03-wildflower-franchise-upkeep-and-insurance.md",
+    "label": "Title 3 (second numbering). Wildflower franchise: upkeep and insurance",
+    "name": "Wildflower franchise: upkeep and insurance",
+    "about": "Moving equipment for city projects, maintenance and insurance",
+    "first": 4247,
+    "last": 4249,
+    "sections": 3
+   },
+   {
+    "key": "b8",
+    "file": "b08-wildflower-defaults-and-other-franchises.md",
+    "label": "Title 8 (second numbering). Wildflower defaults and other franchises",
+    "name": "Wildflower defaults and other franchises",
+    "about": "Default remedies, then the Level 3 agreement and Verizon's opening",
+    "first": 4250,
+    "last": 4260,
+    "sections": 11
+   },
+   {
+    "key": "c1",
+    "file": "c01-verizon-franchise-installation.md",
+    "label": "Title 1 (third numbering). Verizon franchise: installation",
+    "name": "Verizon franchise: installation",
+    "about": "Construction, permits, inspections and utility poles for Verizon equipment",
+    "first": 4261,
+    "last": 4278,
+    "sections": 16
+   },
+   {
+    "key": "c2",
+    "file": "c02-verizon-franchise-term.md",
+    "label": "Title 2 (third numbering). Verizon franchise: term",
+    "name": "Verizon franchise: term",
+    "about": "Length, extension and ending of the Verizon agreement",
+    "first": 4279,
+    "last": 4282,
+    "sections": 4
+   },
+   {
+    "key": "c3",
+    "file": "c03-verizon-franchise-equipment-removal.md",
+    "label": "Title 3 (third numbering). Verizon franchise: equipment removal",
+    "name": "Verizon franchise: equipment removal",
+    "about": "Removing or abandoning equipment and who pays to move it",
+    "first": 4283,
+    "last": 4286,
+    "sections": 4
+   },
+   {
+    "key": "c4",
+    "file": "c04-verizon-franchise-power-and-insurance.md",
+    "label": "Title 4 (third numbering). Verizon franchise: power and insurance",
+    "name": "Verizon franchise: power and insurance",
+    "about": "Electricity, maintenance, indemnification and insurance",
+    "first": 4288,
+    "last": 4297,
+    "sections": 8
+   },
+   {
+    "key": "c8",
+    "file": "c08-verizon-franchise-defaults.md",
+    "label": "Title 8 (third numbering). Verizon franchise: defaults",
+    "name": "Verizon franchise: defaults",
+    "about": "What counts as default, remedies, termination and interest",
+    "first": 4298,
+    "last": 4302,
+    "sections": 5
+   },
+   {
+    "key": "c9",
+    "file": "c09-verizon-franchise-interference.md",
+    "label": "Title 9 (third numbering). Verizon franchise: interference",
+    "name": "Verizon franchise: interference",
+    "about": "Keeping equipment from interfering with other communications and public safety",
+    "first": 4303,
+    "last": 4305,
+    "sections": 3
+   },
+   {
+    "key": "c10",
+    "file": "c10-verizon-and-cox-agreements.md",
+    "label": "Title 10 (third numbering). Verizon and Cox agreements",
+    "name": "Verizon and Cox agreements",
+    "about": "Verizon notices and assignment, then the start of Cox's wireless agreement",
+    "first": 4306,
+    "last": 4312,
+    "sections": 6
+   },
+   {
+    "key": "d1",
+    "file": "d01-cox-wireless-franchise-installation.md",
+    "label": "Title 1 (numbering 4). Cox wireless franchise: installation",
+    "name": "Cox wireless franchise: installation",
+    "about": "Permits, pole placement and fees for Cox wireless equipment",
+    "first": 4313,
+    "last": 4325,
+    "sections": 13
+   },
+   {
+    "key": "d3",
+    "file": "d03-cox-wireless-franchise-terms.md",
+    "label": "Title 3 (numbering 4). Cox wireless franchise: terms",
+    "name": "Cox wireless franchise: terms",
+    "about": "Equipment removal, insurance, defaults, interference and other provisions",
+    "first": 4326,
+    "last": 4336,
+    "sections": 11
+   },
+   {
+    "key": "d10",
+    "file": "d10-other-utility-and-telecom-franchises.md",
+    "label": "Title 10 (numbering 4). Other utility and telecom franchises",
+    "name": "Other utility and telecom franchises",
+    "about": "End of Cox agreement, MCImetro, Butler electric and treated wastewater franchises",
+    "first": 4337,
+    "last": 4359,
+    "sections": 23
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Up to three fowl without a permit; four to 12 need a $25 animal maintenance permit. Roosters are banned, with limited farm, industrial and livestock-show exceptions.",
+    "sections": [
+     1908,
+     1914
+    ],
+    "cites": [
+     {
+      "n": 1908,
+      "name": "§ 6.04.157",
+      "file": "06-animals-2.md"
+     },
+     {
+      "n": 1914,
+      "name": "§ 6.04.171",
+      "file": "06-animals-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license my dog or keep it from running loose?",
+    "a": "Dogs over five months need rabies vaccination, microchip (unless a vet objects) and a $15 license, plus $35 if unaltered. Running loose is illegal except designated dog parks.",
+    "sections": [
+     1888,
+     1905,
+     1923
+    ],
+    "cites": [
+     {
+      "n": 1888,
+      "name": "§ 6.04.040",
+      "file": "06-animals-1.md"
+     },
+     {
+      "n": 1905,
+      "name": "§ 6.04.150",
+      "file": "06-animals-2.md"
+     },
+     {
+      "n": 1923,
+      "name": "§ 6.04.218",
+      "file": "06-animals-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Over 12 inches is a nuisance, including along abutting streets and alleys. After notice, the city may cut it and charge the property owner.",
+    "sections": [
+     2016,
+     2117
+    ],
+    "cites": [
+     {
+      "n": 2016,
+      "name": "§ 7.40.060",
+      "file": "07-health-and-sanitation-2.md"
+     },
+     {
+      "n": 2117,
+      "name": "§ 8.01.130",
+      "file": "08-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Not outdoors on private property; junked or inoperable vehicles, including untagged ones, are a nuisance. Exceptions: inside a building, or held by a properly licensed, zoned business.",
+    "sections": [
+     2119
+    ],
+    "cites": [
+     {
+      "n": 2119,
+      "name": "§ 8.01.140",
+      "file": "08-property-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV or trailer on the street?",
+    "a": "Residential streets: RVs and trailers get two hours per 24 hours per block side without a permit, except loading. Unhitched trailers can't be left on streets or alleys.",
+    "sections": [
+     2986,
+     2994
+    ],
+    "cites": [
+     {
+      "n": 2986,
+      "name": "§ 11.52.020",
+      "file": "11-traffic-and-parking-4.md"
+     },
+     {
+      "n": 2994,
+      "name": "§ 11.52.060",
+      "file": "11-traffic-and-parking-4.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "No permission needed: ground fireworks June 27 to July 5, aerials July 3 to 5, 10 a.m. to midnight. Never in streets or vehicles. Bottle rockets, sky lanterns banned.",
+    "sections": [
+     3287
+    ],
+    "cites": [
+     {
+      "n": 3287,
+      "name": "§ 15.01.590",
+      "file": "15-fire-code-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What are the rules on loud noise?",
+    "a": "Unreasonably loud noise is illegal. Construction is limited to 7 a.m. to 10 p.m., except urgent permitted work. Car stereos audible fifty feet away bring a mandatory fifty-dollar fine.",
+    "sections": [
+     1762,
+     2906
+    ],
+    "cites": [
+     {
+      "n": 1762,
+      "name": "§ 5.63.010",
+      "file": "05-crimes-and-public-conduct-2.md"
+     },
+     {
+      "n": 2906,
+      "name": "§ 11.38.380",
+      "file": "11-traffic-and-parking-3.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Unsupervised: 15 and under, 11 p.m. to 6 a.m. (midnight Friday, Saturday); 16 to under 18, midnight to 6 a.m. (1 a.m. weekends). Exemptions include work.",
+    "sections": [
+     1746
+    ],
+    "cites": [
+     {
+      "n": 1746,
+      "name": "§ 5.52.010",
+      "file": "05-crimes-and-public-conduct-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are pit bulls banned?",
+    "a": "No. Adult pit bulls need a microchip and must be spayed or neutered unless held by a licensed breeder or otherwise exempt. Generally no more than two per home.",
+    "sections": [
+     1894
+    ],
+    "cites": [
+     {
+      "n": 1894,
+      "name": "§ 6.04.052",
+      "file": "06-animals-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Do I need a permit to burn outdoors?",
+    "a": "Yes for open burning, though recreational fires are excepted from the operating permit. Burn sunrise to sunset unless approved; smoky or hazardous burning is prohibited.",
+    "sections": [
+     3180,
+     3206,
+     3204
+    ],
+    "cites": [
+     {
+      "n": 3180,
+      "name": "Chapter 1, Section 105.6.32 of the…",
+      "file": "15-fire-code-and-fireworks.md"
+     },
+     {
+      "n": 3206,
+      "name": "Chapter 3, Section 307.2 of the International…",
+      "file": "15-fire-code-and-fireworks.md"
+     },
+     {
+      "n": 3204,
+      "name": "Chapter 3, Section 307.1.1 of the International…",
+      "file": "15-fire-code-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "What are the rules for garage sales?",
+    "a": "License costs two dollars and fifty cents a day. Two sales per address yearly, one per six months, up to three days each, 7 a.m. to 10 p.m.",
+    "sections": [
+     1009,
+     1010
+    ],
+    "cites": [
+     {
+      "n": 1009,
+      "name": "§ 3.44.110",
+      "file": "03-business-licenses-and-permits-5.md"
+     },
+     {
+      "n": 1010,
+      "name": "§ 3.44.120",
+      "file": "03-business-licenses-and-permits-5.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on city streets?",
+    "a": "Yes, if 16 or older with a non-restricted license, insurance and required equipment, on streets 30 mph or less. Never on state or federal highways, sidewalks or bike lanes.",
+    "sections": [
+     2978,
+     2979,
+     2980,
+     2981
+    ],
+    "cites": [
+     {
+      "n": 2978,
+      "name": "§ 11.51.020",
+      "file": "11-traffic-and-parking-3.md"
+     },
+     {
+      "n": 2979,
+      "name": "§ 11.51.050",
+      "file": "11-traffic-and-parking-3.md"
+     },
+     {
+      "n": 2980,
+      "name": "§ 11.51.060",
+      "file": "11-traffic-and-parking-3.md"
+     },
+     {
+      "n": 2981,
+      "name": "§ 11.51.070",
+      "file": "11-traffic-and-parking-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Zoning rules (districts, setbacks, fence heights, land uses): the Unified Zoning Code is adopted by reference (§ 28.04.010).",
+   "Building and trade rules (building permits and construction standards): the Wichita/Sedgwick Unified Building and Trade Code (§ 18.15.010).",
+   "The International Fire Code, 2018: adopted in § 15.01.010; only the city's amendments are here.",
+   "Subdivision rules for splitting and platting land: the Wichita-Sedgwick County Subdivision Regulations (§ 28.05.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 62,
+   "yards-and-weeds": 34,
+   "fences": 13,
+   "noise": 24,
+   "trash-and-burning": 63,
+   "parking-and-vehicles": 145,
+   "traffic": 378,
+   "streets-and-sidewalks": 334,
+   "building-and-permits": 229,
+   "zoning": 153,
+   "housing-and-rentals": 126,
+   "nuisances": 135,
+   "home-business": 6,
+   "business-licenses": 739,
+   "alcohol-and-tobacco": 126,
+   "fire-and-fireworks": 99,
+   "signs": 61,
+   "utilities": 413,
+   "taxes-and-fees": 235,
+   "parks-and-public-property": 302,
+   "public-offenses": 231,
+   "health": 145,
+   "emergencies": 71,
+   "enforcement": 565,
+   "government": 678
+  }
+ }
+}

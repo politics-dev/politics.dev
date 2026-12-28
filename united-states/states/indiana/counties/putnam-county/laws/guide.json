@@ -1,0 +1,597 @@
+{
+ "us-in-putnam-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 485,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-how-the-code-works.md",
+    "label": "Chapter 10. How the code works",
+    "name": "How the code works",
+    "about": "Interpretation, definitions, severability, public records, general penalty",
+    "first": 4,
+    "last": 21,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-county-boundary.md",
+    "label": "Chapter 30. County boundary",
+    "name": "County boundary",
+    "about": "Legal description of county boundary by townships and ranges",
+    "first": 24,
+    "last": 24,
+    "sections": 1
+   },
+   {
+    "key": "31",
+    "file": "31.md",
+    "label": "Chapter 31",
+    "name": "",
+    "about": "Authority composition, appointments, director, officers, reports to commissioners, powers",
+    "first": 29,
+    "last": 47,
+    "sections": 19
+   },
+   {
+    "key": "32",
+    "file": "32-county-funds.md",
+    "label": "Chapter 32. County funds",
+    "name": "County funds",
+    "about": "Pre-trial diversion, asset forfeiture, rainy day, 911 donation, animal care, bridge funds",
+    "first": 49,
+    "last": 56,
+    "sections": 8
+   },
+   {
+    "key": "33",
+    "file": "33-county-taxes.md",
+    "label": "Chapter 33. County taxes",
+    "name": "County taxes",
+    "about": "Wheel tax, vehicle surtax, economic development income tax, dog tax, innkeeper's tax",
+    "first": 59,
+    "last": 63,
+    "sections": 5
+   },
+   {
+    "key": "34",
+    "file": "34-county-service-fees.md",
+    "label": "Chapter 34. County service fees",
+    "name": "County service fees",
+    "about": "Jail vehicle storage, sex offender registration, 911 fee, jury fee, copy fee",
+    "first": 65,
+    "last": 74,
+    "sections": 10
+   },
+   {
+    "key": "35",
+    "file": "35-county-employee-rules.md",
+    "label": "Chapter 35. County employee rules",
+    "name": "County employee rules",
+    "about": "Deferred compensation, mileage, overtime, bonds, conflict of interest, nepotism rules",
+    "first": 76,
+    "last": 95,
+    "sections": 18
+   },
+   {
+    "key": "36",
+    "file": "36-incident-management-and-assets.md",
+    "label": "Chapter 36. Incident management and assets",
+    "name": "Incident management and assets",
+    "about": "National incident management system, variance reporting, capital asset policy",
+    "first": 97,
+    "last": 99,
+    "sections": 3
+   },
+   {
+    "key": "37",
+    "file": "37-ambulance-service.md",
+    "label": "Chapter 37. Ambulance service",
+    "name": "Ambulance service",
+    "about": "Primary ambulance provider, advanced life support, EMS billing, right of first refusal",
+    "first": 101,
+    "last": 106,
+    "sections": 6
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-and-landfills.md",
+    "label": "Chapter 50. Solid waste and landfills",
+    "name": "Solid waste and landfills",
+    "about": "Landfill permits, refuse vehicles, hazardous waste, enforcement, abatement penalties",
+    "first": 113,
+    "last": 137,
+    "sections": 25
+   },
+   {
+    "key": "51",
+    "file": "51-septic-and-sewage-systems.md",
+    "label": "Chapter 51. Septic and sewage systems",
+    "name": "Septic and sewage systems",
+    "about": "On-site sewage systems, system failures, drainage, permits, inspections, penalty",
+    "first": 139,
+    "last": 144,
+    "sections": 6
+   },
+   {
+    "key": "70",
+    "file": "70-vehicle-inspection-fund.md",
+    "label": "Chapter 70. Vehicle inspection fund",
+    "name": "Vehicle inspection fund",
+    "about": "Vehicle inspection fund, sheriff's fee for inspecting vehicles",
+    "first": 146,
+    "last": 146,
+    "sections": 1
+   },
+   {
+    "key": "71",
+    "file": "71-speed-limits.md",
+    "label": "Chapter 71. Speed limits",
+    "name": "Speed limits",
+    "about": "County road speed limits and penalties for violations",
+    "first": 148,
+    "last": 149,
+    "sections": 2
+   },
+   {
+    "key": "72",
+    "file": "72-road-weight-limits.md",
+    "label": "Chapter 72. Road weight limits",
+    "name": "Road weight limits",
+    "about": "Weight limits, temporary weight limits, authority, penalties",
+    "first": 151,
+    "last": 156,
+    "sections": 6
+   },
+   {
+    "key": "73",
+    "file": "73-road-opening-conditions.md",
+    "label": "Chapter 73. Road opening conditions",
+    "name": "Road opening conditions",
+    "about": "Conditions to open roads, required road conditions, county employee restraints",
+    "first": 158,
+    "last": 161,
+    "sections": 4
+   },
+   {
+    "key": "74",
+    "file": "74-off-road-vehicle-roads.md",
+    "label": "Chapter 74. Off-road vehicle roads",
+    "name": "Off-road vehicle roads",
+    "about": "Off-road vehicle county road designation, definitions, restrictions, authority",
+    "first": 163,
+    "last": 166,
+    "sections": 4
+   },
+   {
+    "key": "75",
+    "file": "75-weather-emergencies-and-traffic.md",
+    "label": "Chapter 75. Weather emergencies and traffic",
+    "name": "Weather emergencies and traffic",
+    "about": "Weather warnings, employer duties, traffic schedules, stop intersections, truck routes, parking schedules",
+    "first": 168,
+    "last": 181,
+    "sections": 14
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Animal owner duties, neglect, dangerous dogs, licenses, rabies tags, impoundment, reclamation",
+    "first": 192,
+    "last": 242,
+    "sections": 51
+   },
+   {
+    "key": "91",
+    "file": "91-fair-housing-rules.md",
+    "label": "Chapter 91. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Housing discrimination ban, brokerage, intimidation, HUD programs, administrative enforcement",
+    "first": 244,
+    "last": 255,
+    "sections": 12
+   },
+   {
+    "key": "92",
+    "file": "92-recreational-trail-rules.md",
+    "label": "Chapter 92. Recreational trail rules",
+    "name": "Recreational trail rules",
+    "about": "Multi-use trail rules, motorized vehicle and hunting ban, equine use areas",
+    "first": 257,
+    "last": 257,
+    "sections": 1
+   },
+   {
+    "key": "93",
+    "file": "93-driveway-installation.md",
+    "label": "Chapter 93. Driveway installation",
+    "name": "Driveway installation",
+    "about": "Driveway requests, installation requirements, notices, signs, construction, penalty",
+    "first": 259,
+    "last": 266,
+    "sections": 8
+   },
+   {
+    "key": "94",
+    "file": "94-mailboxes.md",
+    "label": "Chapter 94. Mailboxes",
+    "name": "Mailboxes",
+    "about": "County not responsible for damaged mailboxes, setback rules",
+    "first": 268,
+    "last": 268,
+    "sections": 1
+   },
+   {
+    "key": "110",
+    "file": "110-food-service-permits.md",
+    "label": "Chapter 110. Food service permits",
+    "name": "Food service permits",
+    "about": "Food permits, plan review, inspections, late fees, suspensions, handler certification",
+    "first": 278,
+    "last": 317,
+    "sections": 40
+   },
+   {
+    "key": "111",
+    "file": "111-recreation-facility-permits.md",
+    "label": "Chapter 111. Recreation facility permits",
+    "name": "Recreation facility permits",
+    "about": "Facility permits, minimum requirements, interactive play attractions, closures, inspections",
+    "first": 319,
+    "last": 328,
+    "sections": 10
+   },
+   {
+    "key": "130",
+    "file": "130-synthetic-cannabinoid-ban.md",
+    "label": "Chapter 130. Synthetic cannabinoid ban",
+    "name": "Synthetic cannabinoid ban",
+    "about": "Ban on selling or burning K2 and Spice products, penalty",
+    "first": 330,
+    "last": 331,
+    "sections": 2
+   },
+   {
+    "key": "131",
+    "file": "131-contaminated-property.md",
+    "label": "Chapter 131. Contaminated property",
+    "name": "Contaminated property",
+    "about": "Contaminated property designation, public notice, owner duties, occupation ban, health department",
+    "first": 333,
+    "last": 345,
+    "sections": 13
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building permits, inspection fees, occupancy certificates, appeals, storage tanks, penalties",
+    "first": 352,
+    "last": 391,
+    "sections": 40
+   },
+   {
+    "key": "151",
+    "file": "151-floodplain-rules.md",
+    "label": "Chapter 151. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Floodways, special flood hazard areas, development permits, administrator, severability",
+    "first": 393,
+    "last": 400,
+    "sections": 8
+   },
+   {
+    "key": "152",
+    "file": "152-property-address-numbers.md",
+    "label": "Chapter 152. Property address numbers",
+    "name": "Property address numbers",
+    "about": "Property address numbering, road numbering, street address requirements, incorporated towns",
+    "first": 402,
+    "last": 409,
+    "sections": 8
+   },
+   {
+    "key": "153",
+    "file": "153-contractor-registry.md",
+    "label": "Chapter 153. Contractor registry",
+    "name": "Contractor registry",
+    "about": "Contractor listing fees, requirements, bonds, insurance, suspension, hearing and appeal",
+    "first": 411,
+    "last": 423,
+    "sections": 13
+   },
+   {
+    "key": "154",
+    "file": "154-subdivisions-and-platting-1.md",
+    "label": "Chapter 154. Subdivisions and platting (part 1 of 2)",
+    "name": "Subdivisions and platting",
+    "about": "Replats, plat vacations, improvement location permits, fees, preliminary approval, lots and blocks",
+    "part": 1,
+    "parts": 2,
+    "first": 428,
+    "last": 473,
+    "sections": 46
+   },
+   {
+    "key": "154",
+    "file": "154-subdivisions-and-platting-2.md",
+    "label": "Chapter 154. Subdivisions and platting (part 2 of 2)",
+    "name": "Subdivisions and platting",
+    "about": "Commercial and industrial subdivisions, drainage, sewers, water, streets, easements, conservation areas",
+    "part": 2,
+    "parts": 2,
+    "first": 474,
+    "last": 508,
+    "sections": 33
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-1.md",
+    "label": "Chapter 155. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zone maps, district rules, lot requirements, signs, parking, RV parks",
+    "part": 1,
+    "parts": 2,
+    "first": 514,
+    "last": 542,
+    "sections": 29
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-2.md",
+    "label": "Chapter 155. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Confined feeding operations, permits, board of zoning appeals, special exceptions, wireless towers",
+    "part": 2,
+    "parts": 2,
+    "first": 543,
+    "last": 561,
+    "sections": 18
+   },
+   {
+    "key": "156",
+    "file": "156-stormwater-standards.md",
+    "label": "Chapter 156. Stormwater standards",
+    "name": "Stormwater standards",
+    "about": "Stormwater technical standards manual adopted by reference, easements",
+    "first": 563,
+    "last": 567,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register my dog?",
+    "a": "Dogs 6 months or older by March 1 must be licensed each year, valid to the next March 1, with the tag on a collar or harness. Service dogs' license fees are waived.",
+    "sections": [
+     230,
+     231,
+     232
+    ],
+    "cites": [
+     {
+      "n": 230,
+      "name": "§ 90.156",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 231,
+      "name": "§ 90.157",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 232,
+      "name": "§ 90.158",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "Dangerous status turns on conduct: one aggressive bite causing serious injury, or two unprovoked bites or attacks in 12 months off the owner's property. Declared dogs need a secure six-foot kennel.",
+    "sections": [
+     193,
+     216,
+     218
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 90.002",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 216,
+      "name": "§ 90.115",
+      "file": "90-animal-control.md"
+     },
+     {
+      "n": 218,
+      "name": "§ 90.117",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is needed for work over $1,500 on any building or structure, including repairs. Agricultural structures with no electrical use are excluded. Demolition over $1,500 needs one too.",
+    "sections": [
+     358
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 150.007",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Up to 400 square feet on the same parcel as a main building, a shed is an accessory structure, not a dwelling. Permits apply only above $1,500 of work.",
+    "sections": [
+     394,
+     358
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 151.002",
+      "file": "151-floodplain-rules.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 150.007",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Outdoor private pools are accessory structures and must be surrounded by a wall or fence at least five feet high, with lockable gate latches.",
+    "sections": [
+     537
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "§ 155.046",
+      "file": "155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences are allowed if they meet zoning requirements. Screening walls or fences, where required, must be at least six feet high.",
+    "sections": [
+     537,
+     449
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "§ 155.046",
+      "file": "155-zoning-1.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 154.050",
+      "file": "154-subdivisions-and-platting-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "In the A2 Agriculture district, junked or inoperable vehicles can't be stored in front yards. Discarding two or more inoperable, unlicensed vehicles worth only scrap counts as dumping.",
+    "sections": [
+     522,
+     133
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 155.023",
+      "file": "155-zoning-1.md"
+     },
+     {
+      "n": 133,
+      "name": "§ 50.52",
+      "file": "50-solid-waste-and-landfills.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are a permitted use in the R1 low-density residential district, as the home occupation definition describes.",
+    "sections": [
+     523
+    ],
+    "cites": [
+     {
+      "n": 523,
+      "name": "§ 155.024",
+      "file": "155-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty carry fines up to $2,500 for a first offense and $7,500 after, except traffic and parking. Each day counts as a separate violation.",
+    "sections": [
+     21
+    ],
+    "cites": [
+     {
+      "n": 21,
+      "name": "§ 10.99",
+      "file": "10-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "Indiana building and fire safety rules, Title 675 of the Indiana Administrative Code (§ 150.005).",
+   "Indiana on-site sewage system rules, 410 I.A.C. 6-8.3 and 6-10.1 (§ 51.03)."
+  ],
+  "topics": {
+   "pets-and-animals": 54,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 8,
+   "traffic": 15,
+   "streets-and-sidewalks": 31,
+   "building-and-permits": 43,
+   "zoning": 119,
+   "housing-and-rentals": 17,
+   "nuisances": 13,
+   "home-business": 1,
+   "business-licenses": 23,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 1,
+   "signs": 2,
+   "utilities": 18,
+   "taxes-and-fees": 31,
+   "parks-and-public-property": 20,
+   "public-offenses": 6,
+   "health": 67,
+   "emergencies": 32,
+   "enforcement": 57,
+   "government": 109
+  }
+ }
+}

@@ -1,0 +1,1356 @@
+{
+ "us-md-prince-georges-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 3369,
+  "filter": false,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 2)",
+    "name": "Front matter",
+    "about": "County charter, council composition, legislative and executive branches, administration, purchasing, definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 17,
+    "last": 38,
+    "sections": 22
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 2)",
+    "name": "Front matter",
+    "about": "Charter budget and appropriations, personnel law and board, general provisions, charter amendments, transitional departments",
+    "part": 2,
+    "parts": 2,
+    "first": 39,
+    "last": 62,
+    "sections": 23
+   },
+   {
+    "key": "1",
+    "file": "01-flag-and-general-code-rules.md",
+    "label": "Chapter 1. Flag and general code rules",
+    "name": "Flag and general code rules",
+    "about": "Flag display protocol, county seal and name, code construction, penalties, effective dates, severability",
+    "first": 64,
+    "last": 94,
+    "sections": 30
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-1.md",
+    "label": "Chapter 2. County administration (part 1 of 7)",
+    "name": "County administration",
+    "about": "Council composition and pay, property sales, travel mileage, board of appeals, commission for women, complaints",
+    "part": 1,
+    "parts": 7,
+    "first": 178,
+    "last": 275,
+    "sections": 81
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-2.md",
+    "label": "Chapter 2. County administration (part 2 of 7)",
+    "name": "County administration",
+    "about": "Office of Human Rights, discrimination complaints, housing discrimination, cease and desist orders, exemptions",
+    "part": 2,
+    "parts": 7,
+    "first": 276,
+    "last": 361,
+    "sections": 84
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-3.md",
+    "label": "Chapter 2. County administration (part 3 of 7)",
+    "name": "County administration",
+    "about": "Minority business contracts, special assessments, prevailing wages, contractor licenses and permits, electrical code",
+    "part": 3,
+    "parts": 7,
+    "first": 362,
+    "last": 416,
+    "sections": 54
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-4.md",
+    "label": "Chapter 2. County administration (part 4 of 7)",
+    "name": "County administration",
+    "about": "Commercial building permit fees, business license fees, urban renewal plans and bonds, eminent domain, records",
+    "part": 4,
+    "parts": 7,
+    "first": 417,
+    "last": 462,
+    "sections": 46
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-5.md",
+    "label": "Chapter 2. County administration (part 5 of 7)",
+    "name": "County administration",
+    "about": "Council affidavits, financial disclosure, ex parte communications, executive director, whistleblower protection, tree planting committee",
+    "part": 5,
+    "parts": 7,
+    "first": 463,
+    "last": 515,
+    "sections": 49
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-6.md",
+    "label": "Chapter 2. County administration (part 6 of 7)",
+    "name": "County administration",
+    "about": "Hardship garbage collection, urban area special assessments, sand and gravel advisory committee, disability commission, reports",
+    "part": 6,
+    "parts": 7,
+    "first": 516,
+    "last": 616,
+    "sections": 95
+   },
+   {
+    "key": "2",
+    "file": "02-county-administration-7.md",
+    "label": "Chapter 2. County administration (part 7 of 7)",
+    "name": "County administration",
+    "about": "Committees, youth opportunities program, language access, immigration enforcement threats, police accountability board, trial boards",
+    "part": 7,
+    "parts": 7,
+    "first": 617,
+    "last": 674,
+    "sections": 55
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control-and-care-1.md",
+    "label": "Chapter 3. Animal control and care (part 1 of 2)",
+    "name": "Animal control and care",
+    "about": "Animal control administrator, animal shelter, animal commission, citations and fines, impounding, dangerous animals, dog and cat licenses",
+    "part": 1,
+    "parts": 2,
+    "first": 690,
+    "last": 741,
+    "sections": 50
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control-and-care-2.md",
+    "label": "Chapter 3. Animal control and care (part 2 of 2)",
+    "name": "Animal control and care",
+    "about": "Animal permits, pet shop licenses, cruelty and neglect, bite reports, rabies quarantine, pit bulls",
+    "part": 2,
+    "parts": 2,
+    "first": 742,
+    "last": 802,
+    "sections": 61
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-1.md",
+    "label": "Chapter 4. Building code (part 1 of 3)",
+    "name": "Building code",
+    "about": "Adopted building code, administration, permits, stop-work orders, certificates of occupancy, unsafe structures",
+    "part": 1,
+    "parts": 3,
+    "first": 820,
+    "last": 890,
+    "sections": 55
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-2.md",
+    "label": "Chapter 4. Building code (part 2 of 3)",
+    "name": "Building code",
+    "about": "Soils and foundations, special inspections, electrical and mechanical systems, elevators, residential construction, energy code amendments",
+    "part": 2,
+    "parts": 3,
+    "first": 891,
+    "last": 946,
+    "sections": 48
+   },
+   {
+    "key": "4",
+    "file": "04-building-code-3.md",
+    "label": "Chapter 4. Building code (part 3 of 3)",
+    "name": "Building code",
+    "about": "EV parking requirements, certificates of occupancy, fee schedule, code alerts, permit early warning, universal design, penalties",
+    "part": 3,
+    "parts": 3,
+    "first": 948,
+    "last": 978,
+    "sections": 29
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-1.md",
+    "label": "Chapter 5. Business licenses and permits (part 1 of 4)",
+    "name": "Business licenses and permits",
+    "about": "Charitable gaming permits, prize limits, COVID-19 vaccination requirement, license display, denial, short-term rental licenses",
+    "part": 1,
+    "parts": 4,
+    "first": 987,
+    "last": 1105,
+    "sections": 70
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-2.md",
+    "label": "Chapter 5. Business licenses and permits (part 2 of 4)",
+    "name": "Business licenses and permits",
+    "about": "Massage establishments, massage technicians, picnic permits, solicitor licenses, roadway solicitation, monetary fines",
+    "part": 2,
+    "parts": 4,
+    "first": 1106,
+    "last": 1167,
+    "sections": 58
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-3.md",
+    "label": "Chapter 5. Business licenses and permits (part 3 of 4)",
+    "name": "Business licenses and permits",
+    "about": "Public swimming pool supervision, lifeguard requirements, license renewal, temporary suspension, police inspections",
+    "part": 3,
+    "parts": 4,
+    "first": 1168,
+    "last": 1245,
+    "sections": 74
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits-4.md",
+    "label": "Chapter 5. Business licenses and permits (part 4 of 4)",
+    "name": "Business licenses and permits",
+    "about": "Model studio licenses, shopping cart identification, cash management, entertainer licenses, security and callboxes",
+    "part": 4,
+    "parts": 4,
+    "first": 1246,
+    "last": 1323,
+    "sections": 75
+   },
+   {
+    "key": "5A",
+    "file": "05a-cable-television-franchise-1.md",
+    "label": "Chapter 5A. Cable television franchise (part 1 of 2)",
+    "name": "Cable television franchise",
+    "about": "Cable franchise grant, filing fees, design and construction, public access channels, consumer protection, rate regulation",
+    "part": 1,
+    "parts": 2,
+    "first": 1326,
+    "last": 1340,
+    "sections": 15
+   },
+   {
+    "key": "5A",
+    "file": "05a-cable-television-franchise-2.md",
+    "label": "Chapter 5A. Cable television franchise (part 2 of 2)",
+    "name": "Cable television franchise",
+    "about": "Performance bonds, transfers, open video systems, theft of service, telecommunications facilities, small wireless facilities",
+    "part": 2,
+    "parts": 2,
+    "first": 1341,
+    "last": 1360,
+    "sections": 19
+   },
+   {
+    "key": "5B",
+    "file": "05b-chesapeake-bay-critical-area-1.md",
+    "label": "Chapter 5B. Chesapeake Bay critical area (part 1 of 2)",
+    "name": "Chesapeake Bay critical area",
+    "about": "Agriculture, soil plans, filter strips, critical area development, intensely developed overlays",
+    "part": 1,
+    "parts": 2,
+    "first": 1367,
+    "last": 1379,
+    "sections": 11
+   },
+   {
+    "key": "5B",
+    "file": "05b-chesapeake-bay-critical-area-2.md",
+    "label": "Chapter 5B. Chesapeake Bay critical area (part 2 of 2)",
+    "name": "Chesapeake Bay critical area",
+    "about": "Limited development and resource conservation overlays, critical area buffer, woodland planting, habitat, wetlands, shore erosion",
+    "part": 2,
+    "parts": 2,
+    "first": 1380,
+    "last": 1393,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-management.md",
+    "label": "Chapter 6. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency powers, county executive authority, emergency management director, volunteers, emergency council, declarations",
+    "first": 1399,
+    "last": 1448,
+    "sections": 49
+   },
+   {
+    "key": "7",
+    "file": "07-courts-and-criminal-justice.md",
+    "label": "Chapter 7. Courts and criminal justice",
+    "name": "Courts and criminal justice",
+    "about": "Domestic relations and juvenile masters, Court of Appeals, pretrial custody, victim awards, criminal justice council",
+    "first": 1459,
+    "last": 1481,
+    "sections": 23
+   },
+   {
+    "key": "8",
+    "file": "08.md",
+    "label": "Chapter 8",
+    "name": "",
+    "about": "Numbered districts from Vansville No. 1 to Berwyn No. 21",
+    "first": 1483,
+    "last": 1503,
+    "sections": 21
+   },
+   {
+    "key": "9",
+    "file": "09-electrical-code-and-permits.md",
+    "label": "Chapter 9. Electrical code and permits",
+    "name": "Electrical code and permits",
+    "about": "Electrical code adoption, electrical permits, plans, inspections, power company rules, alarm systems, alarm licenses",
+    "first": 1514,
+    "last": 1559,
+    "sections": 37
+   },
+   {
+    "key": "10",
+    "file": "10-budget-taxes-and-finance-1.md",
+    "label": "Chapter 10. Budget, taxes and finance (part 1 of 6)",
+    "name": "Budget, taxes and finance",
+    "about": "Budget control, property valuation, tax sales, surplus tax sale funds, housing rehabilitation fund, community bank lending",
+    "part": 1,
+    "parts": 6,
+    "first": 1638,
+    "last": 1725,
+    "sections": 82
+   },
+   {
+    "key": "10",
+    "file": "10-budget-taxes-and-finance-2.md",
+    "label": "Chapter 10. Budget, taxes and finance (part 2 of 6)",
+    "name": "Budget, taxes and finance",
+    "about": "Borrowing and bonds, municipal tax differential, transfer tax, recordation tax, school surcharge, income tax, tax deferral",
+    "part": 2,
+    "parts": 6,
+    "first": 1727,
+    "last": 1768,
+    "sections": 40
+   },
+   {
+    "key": "10",
+    "file": "10-budget-taxes-and-finance-3.md",
+    "label": "Chapter 10. Budget, taxes and finance (part 3 of 6)",
+    "name": "Budget, taxes and finance",
+    "about": "Tax due dates and penalties, personal property rates, conservation tax credit, renters' tax relief, energy tax, hotel tax",
+    "part": 3,
+    "parts": 6,
+    "first": 1770,
+    "last": 1824,
+    "sections": 52
+   },
+   {
+    "key": "10",
+    "file": "10-budget-taxes-and-finance-4.md",
+    "label": "Chapter 10. Budget, taxes and finance (part 4 of 6)",
+    "name": "Budget, taxes and finance",
+    "about": "Business incubator tax credits, accessibility credits, elderly and open space credits, nonprofit swim clubs, enterprise funds",
+    "part": 4,
+    "parts": 6,
+    "first": 1825,
+    "last": 1885,
+    "sections": 59
+   },
+   {
+    "key": "10",
+    "file": "10-budget-taxes-and-finance-5.md",
+    "label": "Chapter 10. Budget, taxes and finance (part 5 of 6)",
+    "name": "Budget, taxes and finance",
+    "about": "Nontidal wetland fund, stormwater management district, revenue reserve fund, tax levy collection, labor peace agreements, youth jobs fund",
+    "part": 5,
+    "parts": 6,
+    "first": 1887,
+    "last": 1935,
+    "sections": 49
+   },
+   {
+    "key": "10",
+    "file": "10-budget-taxes-and-finance-6.md",
+    "label": "Chapter 10. Budget, taxes and finance (part 6 of 6)",
+    "name": "Budget, taxes and finance",
+    "about": "Video lottery impact grants, grocery store tax credit, public election fund, supplier diversity, surety bonding program",
+    "part": 6,
+    "parts": 6,
+    "first": 1936,
+    "last": 1986,
+    "sections": 49
+   },
+   {
+    "key": "10A",
+    "file": "10a-government-contracts-and-bidding-1.md",
+    "label": "Chapter 10A. Government contracts and bidding (part 1 of 3)",
+    "name": "Government contracts and bidding",
+    "about": "Centralized contracting, competitive bidding, pricing data, prevailing wages, minority business certification, debarment",
+    "part": 1,
+    "parts": 3,
+    "first": 2028,
+    "last": 2081,
+    "sections": 53
+   },
+   {
+    "key": "10A",
+    "file": "10a-government-contracts-and-bidding-2.md",
+    "label": "Chapter 10A. Government contracts and bidding (part 2 of 3)",
+    "name": "Government contracts and bidding",
+    "about": "Authorized resellers, prompt payment, sheltered workshops, project labor agreements, clean energy, police towing contracts",
+    "part": 2,
+    "parts": 3,
+    "first": 2082,
+    "last": 2113,
+    "sections": 31
+   },
+   {
+    "key": "10A",
+    "file": "10a-government-contracts-and-bidding-3.md",
+    "label": "Chapter 10A. Government contracts and bidding (part 3 of 3)",
+    "name": "Government contracts and bidding",
+    "about": "Mentor-protege program, unbundling contracts, first source hiring, local business certification, contractor evaluations",
+    "part": 3,
+    "parts": 3,
+    "first": 2114,
+    "last": 2130,
+    "sections": 17
+   },
+   {
+    "key": "11",
+    "file": "11-fire-safety-and-prevention-1.md",
+    "label": "Chapter 11. Fire safety and prevention (part 1 of 2)",
+    "name": "Fire safety and prevention",
+    "about": "Fire procedures, fire chief authority, fire investigations, fire reports, inspections, explosives permits, smoke alarms",
+    "part": 1,
+    "parts": 2,
+    "first": 2140,
+    "last": 2199,
+    "sections": 52
+   },
+   {
+    "key": "11",
+    "file": "11-fire-safety-and-prevention-2.md",
+    "label": "Chapter 11. Fire safety and prevention (part 2 of 2)",
+    "name": "Fire safety and prevention",
+    "about": "Fireworks, open burning, water supply and hydrants, fire access, junk yards, volunteer fire companies, death benefits",
+    "part": 2,
+    "parts": 2,
+    "first": 2200,
+    "last": 2253,
+    "sections": 47
+   },
+   {
+    "key": "12",
+    "file": "12-health-and-food-safety-1.md",
+    "label": "Chapter 12. Health and food safety (part 1 of 2)",
+    "name": "Health and food safety",
+    "about": "Board of health, food service permits and closures, food manager certification, food trucks, clinics, rodent-proof rules",
+    "part": 1,
+    "parts": 2,
+    "first": 2273,
+    "last": 2332,
+    "sections": 58
+   },
+   {
+    "key": "12",
+    "file": "12-health-and-food-safety-2.md",
+    "label": "Chapter 12. Health and food safety (part 2 of 2)",
+    "name": "Health and food safety",
+    "about": "Signs and vendors, food permits, perishable food coding, lactation rooms, assisted living licenses, vending nutrition",
+    "part": 2,
+    "parts": 2,
+    "first": 2333,
+    "last": 2388,
+    "sections": 52
+   },
+   {
+    "key": "13",
+    "file": "13-housing-and-property-rules-1.md",
+    "label": "Chapter 13. Housing and property rules (part 1 of 4)",
+    "name": "Housing and property rules",
+    "about": "Housing code, unsafe conditions, pest elimination, water and plumbing, rent increase limits, rental assistance program",
+    "part": 1,
+    "parts": 4,
+    "first": 2413,
+    "last": 2469,
+    "sections": 54
+   },
+   {
+    "key": "13",
+    "file": "13-housing-and-property-rules-2.md",
+    "label": "Chapter 13. Housing and property rules (part 2 of 4)",
+    "name": "Housing and property rules",
+    "about": "Landlord property maintenance, access, condition reports, security deposits, lease terms, evictions, rental licenses",
+    "part": 2,
+    "parts": 4,
+    "first": 2471,
+    "last": 2535,
+    "sections": 63
+   },
+   {
+    "key": "13",
+    "file": "13-housing-and-property-rules-3.md",
+    "label": "Chapter 13. Housing and property rules (part 3 of 4)",
+    "name": "Housing and property rules",
+    "about": "Change of ownership, property maintenance, weeds, exterior walls, condemnation of hazardous structures, civil fines",
+    "part": 3,
+    "parts": 4,
+    "first": 2536,
+    "last": 2628,
+    "sections": 88
+   },
+   {
+    "key": "13",
+    "file": "13-housing-and-property-rules-4.md",
+    "label": "Chapter 13. Housing and property rules (part 4 of 4)",
+    "name": "Housing and property rules",
+    "about": "Foreclosure registration, utility cost disclosure, home energy audits, sale notices, vacant building designation, administrative hearings",
+    "part": 4,
+    "parts": 4,
+    "first": 2629,
+    "last": 2707,
+    "sections": 78
+   },
+   {
+    "key": "13A",
+    "file": "13a-public-employee-bargaining.md",
+    "label": "Chapter 13A. Public employee bargaining",
+    "name": "Public employee bargaining",
+    "about": "Employee rights, exclusive representatives, collective bargaining, impasse procedures, strikes, unfair labor practices",
+    "first": 2712,
+    "last": 2751,
+    "sections": 23
+   },
+   {
+    "key": "14",
+    "file": "14-public-nuisance-and-crime-rules-1.md",
+    "label": "Chapter 14. Public nuisance and crime rules (part 1 of 2)",
+    "name": "Public nuisance and crime rules",
+    "about": "Juvenile curfew, parental responsibility, public urination, prostitution free zones, weapons to minors, drug paraphernalia",
+    "part": 1,
+    "parts": 2,
+    "first": 2752,
+    "last": 2819,
+    "sections": 66
+   },
+   {
+    "key": "14",
+    "file": "14-public-nuisance-and-crime-rules-2.md",
+    "label": "Chapter 14. Public nuisance and crime rules (part 2 of 2)",
+    "name": "Public nuisance and crime rules",
+    "about": "Signage, nuisance abatement board, public nuisances, unlawful acts, building standards, identity theft, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 2820,
+    "last": 2846,
+    "sections": 26
+   },
+   {
+    "key": "15A",
+    "file": "15a-housing-and-community-development-plan.md",
+    "label": "Chapter 15A. Housing and community development plan",
+    "name": "Housing and community development plan",
+    "about": "Consolidated housing plan, annual action plan, citizen participation, federally assisted housing review",
+    "first": 2850,
+    "last": 2857,
+    "sections": 8
+   },
+   {
+    "key": "15B",
+    "file": "15b-redevelopment-authority.md",
+    "label": "Chapter 15B. Redevelopment authority",
+    "name": "Redevelopment authority",
+    "about": "Authority creation, powers, bonds, budgets, community advisory committee, operating procedures, conflicts of interest",
+    "first": 2860,
+    "last": 2891,
+    "sections": 29
+   },
+   {
+    "key": "15C",
+    "file": "15c-housing-policy-advisory-board.md",
+    "label": "Chapter 15C. Housing policy advisory board",
+    "name": "Housing policy advisory board",
+    "about": "Board authority, membership, terms, meetings, reporting requirements",
+    "first": 2892,
+    "last": 2897,
+    "sections": 6
+   },
+   {
+    "key": "16",
+    "file": "16-county-personnel-system-1.md",
+    "label": "Chapter 16. County personnel system (part 1 of 4)",
+    "name": "County personnel system",
+    "about": "Personnel policy, classification and salary, anniversary dates, nepotism, examinations, filling vacancies, bargaining rights",
+    "part": 1,
+    "parts": 4,
+    "first": 2914,
+    "last": 2973,
+    "sections": 57
+   },
+   {
+    "key": "16",
+    "file": "16-county-personnel-system-2.md",
+    "label": "Chapter 16. County personnel system (part 2 of 4)",
+    "name": "County personnel system",
+    "about": "Eligibility registers, probation, appeals, employee status, performance evaluations, separation, discipline, hearing boards",
+    "part": 2,
+    "parts": 4,
+    "first": 2974,
+    "last": 3014,
+    "sections": 39
+   },
+   {
+    "key": "16",
+    "file": "16-county-personnel-system-3.md",
+    "label": "Chapter 16. County personnel system (part 3 of 4)",
+    "name": "County personnel system",
+    "about": "Grievance procedures, Personnel Board hearings, employee health and safety, tuition, deferred compensation, insurance, personnel records",
+    "part": 3,
+    "parts": 4,
+    "first": 3015,
+    "last": 3043,
+    "sections": 29
+   },
+   {
+    "key": "16",
+    "file": "16-county-personnel-system-4.md",
+    "label": "Chapter 16. County personnel system (part 4 of 4)",
+    "name": "County personnel system",
+    "about": "Administrative, military, disability, family and medical leave, furloughs, pensions, death benefits, political activity, sanctions",
+    "part": 4,
+    "parts": 4,
+    "first": 3044,
+    "last": 3068,
+    "sections": 25
+   },
+   {
+    "key": "17",
+    "file": "17-plumbing-and-gas-code.md",
+    "label": "Chapter 17. Plumbing and gas code",
+    "name": "Plumbing and gas code",
+    "about": "Plumbing and gas fitting regulations, sewer cleaning, adopted rules, Washington Suburban Sanitary District standards",
+    "first": 3070,
+    "last": 3070,
+    "sections": 1
+   },
+   {
+    "key": "18",
+    "file": "18-sheriff-and-police-department.md",
+    "label": "Chapter 18. Sheriff and police department",
+    "name": "Sheriff and police department",
+    "about": "Sheriff's office, jail boarding, prisoner rules, personal property custody, neighborhood watch, firearms use, drug analysis lab",
+    "first": 3086,
+    "last": 3163,
+    "sections": 63
+   },
+   {
+    "key": "18A",
+    "file": "18a-vacant-county-lots-program.md",
+    "label": "Chapter 18A. Vacant county lots program",
+    "name": "Vacant county lots program",
+    "about": "Cultivate-A-Lot program, vacant county property catalog, approval conditions, fees, inspections, parcel size",
+    "first": 3165,
+    "last": 3170,
+    "sections": 6
+   },
+   {
+    "key": "19",
+    "file": "19-air-quality-and-noise.md",
+    "label": "Chapter 19. Air quality and noise",
+    "name": "Air quality and noise",
+    "about": "State air quality rules, construction noise limits, coal tar product ban, carryout bag charge, civil citations",
+    "first": 3183,
+    "last": 3248,
+    "sections": 63
+   },
+   {
+    "key": "20",
+    "file": "20-taxicab-licenses.md",
+    "label": "Chapter 20. Taxicab licenses",
+    "name": "Taxicab licenses",
+    "about": "Taxicab certificates, driver conduct, rates, trip records, inspections, renewal, emergency fuel surcharge",
+    "first": 3259,
+    "last": 3335,
+    "sections": 76
+   },
+   {
+    "key": "20A",
+    "file": "20a-transportation-demand-management.md",
+    "label": "Chapter 20A. Transportation demand management",
+    "name": "Transportation demand management",
+    "about": "Transportation demand plans, districts, agreements, compliance evaluation, noncompliance actions, improvement fund",
+    "first": 3341,
+    "last": 3360,
+    "sections": 18
+   },
+   {
+    "key": "21",
+    "file": "21-solid-waste-and-recycling-1.md",
+    "label": "Chapter 21. Solid waste and recycling (part 1 of 2)",
+    "name": "Solid waste and recycling",
+    "about": "Solid waste deposits, collection licenses, vehicle registration, refuse storage, sanitary landfills, rubble fills, environmental surcharge",
+    "part": 1,
+    "parts": 2,
+    "first": 3379,
+    "last": 3428,
+    "sections": 48
+   },
+   {
+    "key": "21",
+    "file": "21-solid-waste-and-recycling-2.md",
+    "label": "Chapter 21. Solid waste and recycling (part 2 of 2)",
+    "name": "Solid waste and recycling",
+    "about": "Recycling program, materials to be recycled, scavenging ban, landfill disposal ban, commercial recycling, recycling surcharge",
+    "part": 2,
+    "parts": 2,
+    "first": 3429,
+    "last": 3450,
+    "sections": 20
+   },
+   {
+    "key": "21A",
+    "file": "21a-parking-authority.md",
+    "label": "Chapter 21A. Parking authority",
+    "name": "Parking authority",
+    "about": "Revenue Authority purpose, board membership, powers, bonds, operating budget, parking districts, parking facilities",
+    "first": 3454,
+    "last": 3481,
+    "sections": 28
+   },
+   {
+    "key": "22",
+    "file": "22-septic-and-sewage-licenses.md",
+    "label": "Chapter 22. Septic and sewage licenses",
+    "name": "Septic and sewage licenses",
+    "about": "Septic permits, license fees and renewals, vehicle permits, chemical toilets, privy design, sewage nuisances, property transfer inspections",
+    "first": 3492,
+    "last": 3540,
+    "sections": 42
+   },
+   {
+    "key": "23",
+    "file": "23-road-construction-and-permits-1.md",
+    "label": "Chapter 23. Road construction and permits (part 1 of 2)",
+    "name": "Road construction and permits",
+    "about": "Road improvement obligations, permits and fees, plan review, bonds, haul road permits, oversize vehicle permits, inspections",
+    "part": 1,
+    "parts": 2,
+    "first": 3546,
+    "last": 3570,
+    "sections": 23
+   },
+   {
+    "key": "23",
+    "file": "23-road-construction-and-permits-2.md",
+    "label": "Chapter 23. Road construction and permits (part 2 of 2)",
+    "name": "Road construction and permits",
+    "about": "Road widths, curbs and sidewalks, paving, street lighting, roadside trees, traffic signals, road closures, snow removal, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 3571,
+    "last": 3613,
+    "sections": 40
+   },
+   {
+    "key": "25",
+    "file": "25-trees-and-woodland-conservation.md",
+    "label": "Chapter 25. Trees and woodland conservation",
+    "name": "Trees and woodland conservation",
+    "about": "Tree and shrub protection, roadside trees, utility line pruning, tree canopy requirements, woodland conservation, forest stand delineations",
+    "first": 3618,
+    "last": 3647,
+    "sections": 30
+   },
+   {
+    "key": "26",
+    "file": "26-traffic-and-parking-rules-1.md",
+    "label": "Chapter 26. Traffic and parking rules (part 1 of 2)",
+    "name": "Traffic and parking rules",
+    "about": "Traffic control devices, speed monitoring, turn signs, stop sign cameras, loading zones, bus stops, parking meters, impounding vehicles",
+    "part": 1,
+    "parts": 2,
+    "first": 3663,
+    "last": 3732,
+    "sections": 67
+   },
+   {
+    "key": "26",
+    "file": "26-traffic-and-parking-rules-2.md",
+    "label": "Chapter 26. Traffic and parking rules (part 2 of 2)",
+    "name": "Traffic and parking rules",
+    "about": "Public parking facilities, prohibited conduct, through truck bans, snow emergency routes, abandoned vehicles, impoundment hearings",
+    "part": 2,
+    "parts": 2,
+    "first": 3733,
+    "last": 3770,
+    "sections": 38
+   },
+   {
+    "key": "26A",
+    "file": "26a-motor-vehicle-repair-licenses.md",
+    "label": "Chapter 26A. Motor vehicle repair licenses",
+    "name": "Motor vehicle repair licenses",
+    "about": "Repair facility licenses, bonds, invoices, inspections, denial or revocation, appeals, penalties",
+    "first": 3775,
+    "last": 3784,
+    "sections": 10
+   },
+   {
+    "key": "28",
+    "file": "28-civil-citations-and-fines.md",
+    "label": "Chapter 28. Civil citations and fines",
+    "name": "Civil citations and fines",
+    "about": "Civil violation schedule, citation contents, trial election, district court proceedings, fire code and pawn dealer violations",
+    "first": 3802,
+    "last": 3851,
+    "sections": 39
+   },
+   {
+    "key": "29",
+    "file": "29-historic-preservation.md",
+    "label": "Chapter 29. Historic preservation",
+    "name": "Historic preservation",
+    "about": "Historic sites and districts, work permits, demolition by neglect, historic criteria, designation petitions, violations, easements",
+    "first": 3861,
+    "last": 3902,
+    "sections": 42
+   },
+   {
+    "key": "30",
+    "file": "30-agricultural-land-preservation.md",
+    "label": "Chapter 30. Agricultural land preservation",
+    "name": "Agricultural land preservation",
+    "about": "Agricultural preservation districts, easements, right-to-farm notices, ranking criteria, offers to purchase, program funding",
+    "first": 3906,
+    "last": 3929,
+    "sections": 24
+   },
+   {
+    "key": "31",
+    "file": "31-development-authority.md",
+    "label": "Chapter 31. Development authority",
+    "name": "Development authority",
+    "about": "Authority members, staff, bond issuance, deposit guidelines, annual reports, tax-exempt status, termination",
+    "first": 3931,
+    "last": 3952,
+    "sections": 22
+   },
+   {
+    "key": "32",
+    "file": "32-grading-flood-and-wetland-rules-1.md",
+    "label": "Chapter 32. Grading, flood and wetland rules (part 1 of 4)",
+    "name": "Grading, flood and wetland rules",
+    "about": "Grading code, permits, violations, certificates of occupancy, erosion control plan changes, inspections",
+    "part": 1,
+    "parts": 4,
+    "first": 3973,
+    "last": 4023,
+    "sections": 50
+   },
+   {
+    "key": "32",
+    "file": "32-grading-flood-and-wetland-rules-2.md",
+    "label": "Chapter 32. Grading, flood and wetland rules (part 2 of 4)",
+    "name": "Grading, flood and wetland rules",
+    "about": "Ground preparation, fill and slopes, stormwater management plans, performance bonds, rebates, appeals",
+    "part": 2,
+    "parts": 4,
+    "first": 4024,
+    "last": 4079,
+    "sections": 53
+   },
+   {
+    "key": "32",
+    "file": "32-grading-flood-and-wetland-rules-3.md",
+    "label": "Chapter 32. Grading, flood and wetland rules (part 3 of 4)",
+    "name": "Grading, flood and wetland rules",
+    "about": "Floodplain administration, flood permits, flood construction standards, coastal and wetland floodplain rules",
+    "part": 3,
+    "parts": 4,
+    "first": 4080,
+    "last": 4109,
+    "sections": 30
+   },
+   {
+    "key": "32",
+    "file": "32-grading-flood-and-wetland-rules-4.md",
+    "label": "Chapter 32. Grading, flood and wetland rules (part 4 of 4)",
+    "name": "Grading, flood and wetland rules",
+    "about": "Floodplain permit requirements, appeals, nontidal wetland permits, mitigation, wetland monitoring, expanded buffers",
+    "part": 4,
+    "parts": 4,
+    "first": 4110,
+    "last": 4138,
+    "sections": 28
+   },
+   {
+    "key": "33",
+    "file": "33-suburban-transit-district.md",
+    "label": "Chapter 33. Suburban transit district",
+    "name": "Suburban transit district",
+    "about": "Transit district creation, commission members, taxes, six-year transit programs, district enlargement, obligations",
+    "first": 4141,
+    "last": 4170,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put trash and recycling at the curb after 6 p.m. the day before pickup, and remove them on pickup day. Containers need tight lids, metal or tough plastic, and weigh 60 pounds maximum.",
+    "sections": [
+     3392
+    ],
+    "cites": [
+     {
+      "n": 3392,
+      "name": "§ 21-113",
+      "file": "21-solid-waste-and-recycling-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of homes and commercial property must clear snow and ice from the public space beside it, unless a tenant has taken that duty. Fines up to $100 per offense.",
+    "sections": [
+     3591
+    ],
+    "cites": [
+     {
+      "n": 3591,
+      "name": "§ 23-150",
+      "file": "23-road-construction-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Cut weeds to 12 inches or less on lots of one acre or less in unincorporated areas, and to 6 inches or less in public space beside homes and businesses.",
+    "sections": [
+     2574,
+     3591
+    ],
+    "cites": [
+     {
+      "n": 2574,
+      "name": "§ 13-264",
+      "file": "13-housing-and-property-rules-3.md"
+     },
+     {
+      "n": 3591,
+      "name": "§ 23-150",
+      "file": "23-road-construction-and-permits-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Short-term rentals need an annual license for the address. With a filed application and a primary-residence certificate, you may operate 90 days while it's pending.",
+    "sections": [
+     1095,
+     1096
+    ],
+    "cites": [
+     {
+      "n": 1095,
+      "name": "§ 5-175",
+      "file": "05-business-licenses-and-permits-1.md"
+     },
+     {
+      "n": 1096,
+      "name": "§ 5-175.01",
+      "file": "05-business-licenses-and-permits-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences up to four feet tall need no permit, except in Chesapeake Bay Critical Area overlay zones. Pool barriers must be at least six feet high.",
+    "sections": [
+     830,
+     907
+    ],
+    "cites": [
+     {
+      "n": 830,
+      "name": "§ 4-111",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 907,
+      "name": "§ 4-209",
+      "file": "04-building-code-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction, alteration, and demolition need a permit, except small work: sheds under 150 square feet, fences up to 4 feet, and retaining walls up to 2 feet.",
+    "sections": [
+     830,
+     961
+    ],
+    "cites": [
+     {
+      "n": 830,
+      "name": "§ 4-111",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 961,
+      "name": "§ 4-352",
+      "file": "04-building-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds under 150 square feet need no permit, with one per one- or two-family property. Sheds of 150 square feet or more need a permit.",
+    "sections": [
+     830,
+     961
+    ],
+    "cites": [
+     {
+      "n": 830,
+      "name": "§ 4-111",
+      "file": "04-building-code-1.md"
+     },
+     {
+      "n": 961,
+      "name": "§ 4-352",
+      "file": "04-building-code-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Outdoor pools and spas need a barrier at least six feet high. Public pools of 2,500 square feet or more also need lifeguards, by number of swimmers.",
+    "sections": [
+     907,
+     1196
+    ],
+    "cites": [
+     {
+      "n": 907,
+      "name": "§ 4-209",
+      "file": "04-building-code-2.md"
+     },
+     {
+      "n": 1196,
+      "name": "§ 5-224",
+      "file": "05-business-licenses-and-permits-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Leaving a car that doesn't run on private property more than 48 hours is abandoned unless kept in an enclosed building. Fines: $100, then $500, then $1,000 each time.",
+    "sections": [
+     3754,
+     3716
+    ],
+    "cites": [
+     {
+      "n": 3754,
+      "name": "§ 26-162",
+      "file": "26-traffic-and-parking-rules-2.md"
+     },
+     {
+      "n": 3716,
+      "name": "§ 26-141.01",
+      "file": "26-traffic-and-parking-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle or trailer may park on County roads or public land if it is unregistered or shows expired registration stickers. Fine: $100 per violation.",
+    "sections": [
+     3696
+    ],
+    "cites": [
+     {
+      "n": 3696,
+      "name": "§ 26-127.01",
+      "file": "26-traffic-and-parking-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Pit Bull Terriers may not be kept in the County except pre-1996 dogs that are registered and kept in a building or secure kennel. Potentially dangerous dogs must meet owner conditions.",
+    "sections": [
+     790,
+     786
+    ],
+    "cites": [
+     {
+      "n": 790,
+      "name": "§ 3-185.01",
+      "file": "03-animal-control-and-care-2.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 3-182",
+      "file": "03-animal-control-and-care-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "A dog off its owner's premises must be under restraint, or it is at large and its owner is strictly liable. Potentially dangerous dogs need a valid pet license.",
+    "sections": [
+     727,
+     786
+    ],
+    "cites": [
+     {
+      "n": 727,
+      "name": "§ 3-135",
+      "file": "03-animal-control-and-care-1.md"
+     },
+     {
+      "n": 786,
+      "name": "§ 3-182",
+      "file": "03-animal-control-and-care-2.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under-17s may not be in public places from 10 p.m., or 11:59 p.m. on Friday and Saturday nights, until 5 a.m. Being with a parent is an exception.",
+    "sections": [
+     2752,
+     2753
+    ],
+    "cites": [
+     {
+      "n": 2752,
+      "name": "§ 14-102",
+      "file": "14-public-nuisance-and-crime-rules-1.md"
+     },
+     {
+      "n": 2753,
+      "name": "§ 14-103",
+      "file": "14-public-nuisance-and-crime-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that is loud, annoying, or unusual for its time or place counts as a noise disturbance. Nighttime is 9 p.m. to 7 a.m.",
+    "sections": [
+     3194
+    ],
+    "cites": [
+     {
+      "n": 3194,
+      "name": "§ 19-121",
+      "file": "19-air-quality-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Most open fires need an adult attending in view, 30 feet from buildings, and notice to Public Safety Communications. Burning garbage, tires, plastic, rubber, or dead animals is banned.",
+    "sections": [
+     2201
+    ],
+    "cites": [
+     {
+      "n": 2201,
+      "name": "§ 11-268",
+      "file": "11-fire-safety-and-prevention-2.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Possessing, selling, discharging, or using fireworks is banned in the County, except at a display permitted by the State Fire Marshal.",
+    "sections": [
+     2200,
+     2141
+    ],
+    "cites": [
+     {
+      "n": 2200,
+      "name": "§ 11-267",
+      "file": "11-fire-safety-and-prevention-2.md"
+     },
+     {
+      "n": 2141,
+      "name": "§ 11-102",
+      "file": "11-fire-safety-and-prevention-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and e-cigarettes are banned in restaurants and bars open to the public, except some private clubs and certain licensed venues. Also banned indoors in public and senior housing.",
+    "sections": [
+     3210,
+     3215
+    ],
+    "cites": [
+     {
+      "n": 3210,
+      "name": "§ 19-131",
+      "file": "19-air-quality-and-noise.md"
+     },
+     {
+      "n": 3215,
+      "name": "§ 19-136",
+      "file": "19-air-quality-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Living in vehicles on public streets or rights-of-way is unlawful, except at designated campgrounds or recreation parks. Six or more consecutive hours of eating, resting, or sleeping counts as living.",
+    "sections": [
+     3701
+    ],
+    "cites": [
+     {
+      "n": 3701,
+      "name": "§ 26-127.06",
+      "file": "26-traffic-and-parking-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door solicitors need a license. The application requires two 2-by-2-inch photos and two references. The fee totals $132 before a 10% technology fee.",
+    "sections": [
+     1163,
+     420
+    ],
+    "cites": [
+     {
+      "n": 1163,
+      "name": "§ 5-203",
+      "file": "05-business-licenses-and-permits-2.md"
+     },
+     {
+      "n": 420,
+      "name": "Business license fees",
+      "file": "02-county-administration-4.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings can be ordered vacated and secured, or condemned and demolished, with costs charged to the owner. Unmaintained vacant buildings draw a $1,000 fine.",
+    "sections": [
+     2657,
+     2427,
+     2426
+    ],
+    "cites": [
+     {
+      "n": 2657,
+      "name": "§ 13-1120.05",
+      "file": "13-housing-and-property-rules-4.md"
+     },
+     {
+      "n": 2427,
+      "name": "§ 13-115",
+      "file": "13-housing-and-property-rules-1.md"
+     },
+     {
+      "n": 2426,
+      "name": "§ 13-114",
+      "file": "13-housing-and-property-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A willful violation of the County Code with no set penalty can bring a fine up to $5,000 or up to six months in jail.",
+    "sections": [
+     94
+    ],
+    "cites": [
+     {
+      "n": 94,
+      "name": "§ 1-123",
+      "file": "01-flag-and-general-code-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "golf-carts",
+   "garage-sales",
+   "home-business"
+  ],
+  "missing": [
+   "The building code: the County adopts it by reference (§ 4-101), so its construction details aren't here.",
+   "State swimming pool regulations (COMAR 10.17.01): the County adopts them by reference (§ 5-210).",
+   "State food service facility regulations (COMAR 10.15.03): the County adopts them by reference (§ 12-102)."
+  ],
+  "topics": {
+   "pets-and-animals": 102,
+   "yards-and-weeds": 54,
+   "fences": 3,
+   "noise": 20,
+   "trash-and-burning": 130,
+   "parking-and-vehicles": 103,
+   "traffic": 108,
+   "streets-and-sidewalks": 117,
+   "building-and-permits": 333,
+   "zoning": 210,
+   "housing-and-rentals": 323,
+   "nuisances": 91,
+   "business-licenses": 545,
+   "alcohol-and-tobacco": 44,
+   "fire-and-fireworks": 117,
+   "signs": 16,
+   "utilities": 218,
+   "taxes-and-fees": 339,
+   "parks-and-public-property": 73,
+   "public-offenses": 239,
+   "health": 207,
+   "emergencies": 92,
+   "enforcement": 505,
+   "government": 1198
+  }
+ }
+}

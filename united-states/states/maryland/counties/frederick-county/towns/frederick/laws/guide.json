@@ -1,0 +1,326 @@
+{
+ "us-md-frederick/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 876,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter-1.md",
+    "label": "Front matter (part 1 of 11)",
+    "name": "Front matter",
+    "about": "Ordinance purpose, procedures, comprehensive plan amendments, enforcement, master plans",
+    "part": 1,
+    "parts": 11,
+    "first": 19,
+    "last": 104,
+    "sections": 71
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-2.md",
+    "label": "Front matter (part 2 of 11)",
+    "name": "Front matter",
+    "about": "Procedures, accessibility adjustments, violations, permit revocation, zoning districts",
+    "part": 2,
+    "parts": 11,
+    "first": 105,
+    "last": 174,
+    "sections": 65
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-3.md",
+    "label": "Front matter (part 3 of 11)",
+    "name": "Front matter",
+    "about": "Zoning rules, traditional neighborhood design, mixed use, airport overlay, solar access",
+    "part": 3,
+    "parts": 11,
+    "first": 175,
+    "last": 244,
+    "sections": 67
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-4.md",
+    "label": "Front matter (part 4 of 11)",
+    "name": "Front matter",
+    "about": "Highway noise overlay, historic preservation, subdivision, plats, access, building permits",
+    "part": 4,
+    "parts": 11,
+    "first": 245,
+    "last": 300,
+    "sections": 53
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-5.md",
+    "label": "Front matter (part 5 of 11)",
+    "name": "Front matter",
+    "about": "Archeological protection, landscaping, buffers, parking and loading standards",
+    "part": 5,
+    "parts": 11,
+    "first": 301,
+    "last": 343,
+    "sections": 40
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-6.md",
+    "label": "Front matter (part 6 of 11)",
+    "name": "Front matter",
+    "about": "Parks, street standards, dumpster enclosures, environmental and forest conservation rules",
+    "part": 6,
+    "parts": 11,
+    "first": 344,
+    "last": 379,
+    "sections": 29
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-7.md",
+    "label": "Front matter (part 7 of 11)",
+    "name": "Front matter",
+    "about": "Accessory uses, permitted uses, adult uses, bed and breakfasts, child care, gas stations",
+    "part": 7,
+    "parts": 11,
+    "first": 380,
+    "last": 440,
+    "sections": 54
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-8.md",
+    "label": "Front matter (part 8 of 11)",
+    "name": "Front matter",
+    "about": "Utilities, shopping centers, signs, telecommunications, townhouses, nonconforming uses",
+    "part": 8,
+    "parts": 11,
+    "first": 442,
+    "last": 487,
+    "sections": 44
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-9.md",
+    "label": "Front matter (part 9 of 11)",
+    "name": "Front matter",
+    "about": "Definitions of land use and building terms, A through F",
+    "part": 9,
+    "parts": 11,
+    "first": 489,
+    "last": 674,
+    "sections": 176
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-10.md",
+    "label": "Front matter (part 10 of 11)",
+    "name": "Front matter",
+    "about": "Definitions from hardship through street",
+    "part": 10,
+    "parts": 11,
+    "first": 675,
+    "last": 863,
+    "sections": 184
+   },
+   {
+    "key": "front",
+    "file": "00-front-matter-11.md",
+    "label": "Front matter (part 11 of 11)",
+    "name": "Front matter",
+    "about": "Definitions through yard, submittal requirements, plats, site plans, references",
+    "part": 11,
+    "parts": 11,
+    "first": 864,
+    "last": 965,
+    "sections": 93
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential zones, fences and walls may not exceed six feet in any yard and generally may not extend past the front of the house. Some commercial zones allow eight feet.",
+    "sections": [
+     411,
+     412
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "§ 821",
+      "file": "00-front-matter-7.md"
+     },
+     {
+      "n": 412,
+      "name": "(b) Residential Zoning Districts",
+      "file": "00-front-matter-7.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds and garages are accessory structures. They must sit on the same parcel as the main use and stay subordinate to it. Front yards are limited to a short list, such as mailboxes and driveways.",
+    "sections": [
+     387
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 803",
+      "file": "00-front-matter-7.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building permits cover building construction, enlargement, alteration and repair. Apply with or after the zoning permit. Zoning permits are waived for in-kind maintenance and some interior work.",
+    "sections": [
+     70,
+     66,
+     563
+    ],
+    "cites": [
+     {
+      "n": 70,
+      "name": "§ 303",
+      "file": "00-front-matter-1.md"
+     },
+     {
+      "n": 66,
+      "name": "§ 302",
+      "file": "00-front-matter-1.md"
+     },
+     {
+      "n": 563,
+      "name": "Building Permit",
+      "file": "00-front-matter-9.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales are allowed in residential zones. Goods can't sit in front or side yards except on sale day. Items bought to resell and commercial outdoor sales are banned.",
+    "sections": [
+     470
+    ],
+    "cites": [
+     {
+      "n": 470,
+      "name": "Table 867-1 Temporary Uses",
+      "file": "00-front-matter-8.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations need conditional use approval in all R, D, NC and GC districts. No-impact home occupations need only a zoning certificate.",
+    "sections": [
+     424
+    ],
+    "cites": [
+     {
+      "n": 424,
+      "name": "§ 829",
+      "file": "00-front-matter-7.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed-and-breakfast and tourist homes need conditional use approval in listed residential and mixed-use zones. They must be 500 feet from another such home, and the owner must live there.",
+    "sections": [
+     398
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 809",
+      "file": "00-front-matter-7.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Zoning violations get written notice and time to fix, then possibly a civil penalty. Forest conservation violations face fines up to $1,000, each day counting separately.",
+    "sections": [
+     116,
+     368
+    ],
+    "cites": [
+     {
+      "n": 116,
+      "name": "§ 317",
+      "file": "00-front-matter-2.md"
+     },
+     {
+      "n": 368,
+      "name": "B. Inspections",
+      "file": "00-front-matter-6.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "dangerous-dogs",
+   "grass-height",
+   "noise",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "pools",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings",
+   "trash"
+  ],
+  "missing": [
+   "The adopted building code, which applies to building permits (§ 303).",
+   "Construction, material and testing standards that the code incorporates by reference (§ 1003)."
+  ],
+  "topics": {
+   "pets-and-animals": 6,
+   "yards-and-weeds": 41,
+   "fences": 9,
+   "noise": 17,
+   "trash-and-burning": 2,
+   "parking-and-vehicles": 28,
+   "traffic": 24,
+   "streets-and-sidewalks": 47,
+   "building-and-permits": 110,
+   "zoning": 662,
+   "housing-and-rentals": 63,
+   "nuisances": 10,
+   "home-business": 3,
+   "business-licenses": 56,
+   "alcohol-and-tobacco": 9,
+   "fire-and-fireworks": 2,
+   "signs": 27,
+   "utilities": 60,
+   "taxes-and-fees": 6,
+   "parks-and-public-property": 33,
+   "public-offenses": 15,
+   "health": 16,
+   "emergencies": 39,
+   "enforcement": 21,
+   "government": 43
+  }
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "us-ks-ness-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 667,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-administration.md",
+    "label": "Chapter 1. Administration",
+    "name": "Administration",
+    "about": "Mayor, council, city officers, public records, investments, general penalty",
+    "first": 4,
+    "last": 83,
+    "sections": 74
+   },
+   {
+    "key": "2",
+    "file": "02-animals-and-pets.md",
+    "label": "Chapter 2. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Dog registration, loose and noisy animals, banned animals, hens",
+    "first": 86,
+    "last": 121,
+    "sections": 31
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-and-beer.md",
+    "label": "Chapter 3. Alcohol and beer",
+    "name": "Alcohol and beer",
+    "about": "Liquor and beer licenses, sale hours, minors, event permits",
+    "first": 124,
+    "last": 179,
+    "sections": 49
+   },
+   {
+    "key": "4",
+    "file": "04-buildings-and-construction-1.md",
+    "label": "Chapter 4. Buildings and construction (part 1 of 2)",
+    "name": "Buildings and construction",
+    "about": "Public building commission, permits, inspections, contractor and electrician licenses",
+    "part": 1,
+    "parts": 2,
+    "first": 182,
+    "last": 274,
+    "sections": 90
+   },
+   {
+    "key": "4",
+    "file": "04-buildings-and-construction-2.md",
+    "label": "Chapter 4. Buildings and construction (part 2 of 2)",
+    "name": "Buildings and construction",
+    "about": "Plumber licenses, building moving, unsafe structures, fences, propane, mobile homes",
+    "part": 2,
+    "parts": 2,
+    "first": 275,
+    "last": 341,
+    "sections": 60
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-peddlers.md",
+    "label": "Chapter 5. Business licenses and peddlers",
+    "name": "Business licenses and peddlers",
+    "about": "Business license fees, door-to-door sales licenses, sales hours",
+    "first": 344,
+    "last": 368,
+    "sections": 24
+   },
+   {
+    "key": "6",
+    "file": "06-elections.md",
+    "label": "Chapter 6. Elections",
+    "name": "Elections",
+    "about": "City election voting hours, terms of mayor and council members",
+    "first": 371,
+    "last": 374,
+    "sections": 4
+   },
+   {
+    "key": "7",
+    "file": "07-fire-and-fireworks.md",
+    "label": "Chapter 7. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire code, open burning, fire hazards, fireworks dates and permits",
+    "first": 377,
+    "last": 408,
+    "sections": 30
+   },
+   {
+    "key": "8",
+    "file": "08-health-nuisances-and-housing.md",
+    "label": "Chapter 8. Health, nuisances and housing",
+    "name": "Health, nuisances and housing",
+    "about": "Weeds, junk cars, blight, unsafe housing, fair housing, noise",
+    "first": 412,
+    "last": 517,
+    "sections": 96
+   },
+   {
+    "key": "9",
+    "file": "09-municipal-court.md",
+    "label": "Chapter 9. Municipal court",
+    "name": "Municipal court",
+    "about": "City judge, court sessions, paying fines, court costs",
+    "first": 520,
+    "last": 531,
+    "sections": 12
+   },
+   {
+    "key": "12",
+    "file": "12-city-park.md",
+    "label": "Chapter 12. City park",
+    "name": "City park",
+    "about": "Park rules on vehicles, fires, hunting, alcohol and damage",
+    "first": 535,
+    "last": 545,
+    "sections": 10
+   },
+   {
+    "key": "13",
+    "file": "13-streets-sidewalks-and-trees.md",
+    "label": "Chapter 13. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk repair, digging and curb cuts, diseased or dangerous trees",
+    "first": 548,
+    "last": 585,
+    "sections": 36
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-and-off-road-vehicles.md",
+    "label": "Chapter 14. Traffic and off-road vehicles",
+    "name": "Traffic and off-road vehicles",
+    "about": "Golf carts, ATVs, work-site utility vehicles, scooters, careless driving",
+    "first": 590,
+    "last": 609,
+    "sections": 19
+   },
+   {
+    "key": "15",
+    "file": "15-utilities-and-trash.md",
+    "label": "Chapter 15. Utilities and trash",
+    "name": "Utilities and trash",
+    "about": "Water and sewer service and bills, garbage pickup, water emergencies",
+    "first": 612,
+    "last": 740,
+    "sections": 123
+   },
+   {
+    "key": "16",
+    "file": "16-planning-and-zoning.md",
+    "label": "Chapter 16. Planning and zoning",
+    "name": "Planning and zoning",
+    "about": "Planning commission, zoning appeals board, adopted zoning and floodplain rules",
+    "first": 743,
+    "last": 754,
+    "sections": 9
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs over six months need yearly registration and rabies shots; the fee is $2 if spayed or neutered, $5 if not. Dogs may never run loose.",
+    "sections": [
+     110,
+     115
+    ],
+    "cites": [
+     {
+      "n": 110,
+      "name": "§ 2-201",
+      "file": "02-animals-and-pets.md"
+     },
+     {
+      "n": 115,
+      "name": "§ 2-206",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Yes, up to six hens. No roosters are allowed.",
+    "sections": [
+     121
+    ],
+    "cites": [
+     {
+      "n": 121,
+      "name": "§ 2-301",
+      "file": "02-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "On residential property, weeds and native grasses over 12 inches count as blight. After city notice, you have 10 days to cut them.",
+    "sections": [
+     454,
+     455
+    ],
+    "cites": [
+     {
+      "n": 454,
+      "name": "§ 8-402",
+      "file": "08-health-nuisances-and-housing.md"
+     },
+     {
+      "n": 455,
+      "name": "§ 8-403",
+      "file": "08-health-nuisances-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "What are the fence rules?",
+    "a": "A $50 permit is needed to build or substantially replace a fence. Only decorative fences, up to 4 feet, may go in the front setback. Elsewhere generally 6 feet.",
+    "sections": [
+     319,
+     321,
+     322
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 4-902",
+      "file": "04-buildings-and-construction-2.md"
+     },
+     {
+      "n": 321,
+      "name": "§ 4-904",
+      "file": "04-buildings-and-construction-2.md"
+     },
+     {
+      "n": 322,
+      "name": "§ 4-905",
+      "file": "04-buildings-and-construction-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, before building, enlarging, altering, repairing, moving or demolishing a building, changing its use, or doing regulated electrical, gas, mechanical or plumbing work.",
+    "sections": [
+     198
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 4-210",
+      "file": "04-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Not in streets, alleys or vacant lots within fire limits, or within 25 feet of buildings. Burning solid waste needs an approved incinerator, variance and written permit.",
+    "sections": [
+     383,
+     705
+    ],
+    "cites": [
+     {
+      "n": 383,
+      "name": "§ 7-204",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 705,
+      "name": "§ 15-512",
+      "file": "15-utilities-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "June 28 through July 5, 11 a.m. to 11 p.m. (until midnight July 4). The mayor and council can ban them in hazardous weather.",
+    "sections": [
+     396,
+     408
+    ],
+    "cites": [
+     {
+      "n": 396,
+      "name": "§ 7-303",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 408,
+      "name": "§ 7-315",
+      "file": "07-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Yes, if 14 or older, with city decal or plate, insurance, brake lights and slow-moving sign. Head and taillights required half hour before sunset to half hour after sunrise.",
+    "sections": [
+     598,
+     599,
+     601
+    ],
+    "cites": [
+     {
+      "n": 598,
+      "name": "§ 14-305",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     },
+     {
+      "n": 599,
+      "name": "§ 14-306",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     },
+     {
+      "n": 601,
+      "name": "§ 14-308",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     }
+    ]
+   },
+   {
+    "q": "Can I drive an ATV on the street?",
+    "a": "Yes, with an unrestricted driver's license and liability insurance. Riders under 18 need helmets. Motorcycle-style lights required half hour before sunset to half hour before sunrise.",
+    "sections": [
+     602,
+     603,
+     605,
+     606
+    ],
+    "cites": [
+     {
+      "n": 602,
+      "name": "§ 14-309",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     },
+     {
+      "n": 603,
+      "name": "§ 14-310",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     },
+     {
+      "n": 605,
+      "name": "§ 14-312",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     },
+     {
+      "n": 606,
+      "name": "§ 14-313",
+      "file": "14-traffic-and-off-road-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Not in the open for more than 30 days. Vehicles inside a garage or building, or screened from public view, are exempt. Unregistered vehicles can count.",
+    "sections": [
+     441
+    ],
+    "cites": [
+     {
+      "n": 441,
+      "name": "§ 8-303",
+      "file": "08-health-nuisances-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonably loud or disturbing noise is illegal, including yelling, singing or construction plainly audible 75 feet past the property line. Some activities are exempt.",
+    "sections": [
+     514,
+     515
+    ],
+    "cites": [
+     {
+      "n": 514,
+      "name": "§ 8-1002",
+      "file": "08-health-nuisances-and-housing.md"
+     },
+     {
+      "n": 515,
+      "name": "§ 8-1003",
+      "file": "08-health-nuisances-and-housing.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Yes. It is generally $25 a day, at most $100 per six months, with sales from 8 a.m. to 9 p.m. Some sellers, including nonprofits, pay no fee.",
+    "sections": [
+     357,
+     362
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 5-202",
+      "file": "05-business-licenses-and-peddlers.md"
+     },
+     {
+      "n": 362,
+      "name": "§ 5-207",
+      "file": "05-business-licenses-and-peddlers.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Zoning rules (districts, land uses, setbacks): adopted by reference in § 16-201.",
+   "Building code (International Building Code): adopted by reference in § 4-202.",
+   "Electrical code (National Electrical Code of 2020): adopted by reference in § 4-302.",
+   "Plumbing and gas code (Uniform Plumbing Code): adopted by reference in § 4-402.",
+   "Floodplain zoning rules: adopted by reference in § 16-401."
+  ],
+  "topics": {
+   "pets-and-animals": 31,
+   "yards-and-weeds": 21,
+   "fences": 14,
+   "noise": 7,
+   "trash-and-burning": 33,
+   "parking-and-vehicles": 12,
+   "traffic": 22,
+   "streets-and-sidewalks": 38,
+   "building-and-permits": 98,
+   "zoning": 18,
+   "housing-and-rentals": 31,
+   "nuisances": 77,
+   "business-licenses": 78,
+   "alcohol-and-tobacco": 48,
+   "fire-and-fireworks": 36,
+   "utilities": 94,
+   "taxes-and-fees": 57,
+   "parks-and-public-property": 12,
+   "public-offenses": 13,
+   "health": 23,
+   "emergencies": 13,
+   "enforcement": 75,
+   "government": 126
+  }
+ }
+}

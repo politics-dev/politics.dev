@@ -1,0 +1,643 @@
+{
+ "us-la-assumption-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 589,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code preface and chapter numbering system",
+    "first": 9,
+    "last": 10,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Code citation, word definitions, repeal effects, severability, amendments, general penalty",
+    "first": 26,
+    "last": 47,
+    "sections": 22
+   },
+   {
+    "key": "2",
+    "file": "02-governing-body-and-wards.md",
+    "label": "Chapter 2. Governing body and wards",
+    "name": "Governing body and wards",
+    "about": "Police jury membership, pay, organization, wards, voting precincts, polling places, justice districts",
+    "first": 50,
+    "last": 79,
+    "sections": 29
+   },
+   {
+    "key": "3",
+    "file": "03-fairs-parades-and-amusements.md",
+    "label": "Chapter 3. Fairs, parades and amusements",
+    "name": "Fairs, parades and amusements",
+    "about": "Fair and parade permits, amusement licenses, license fees, investigations, audits, forfeiture",
+    "first": 85,
+    "last": 113,
+    "sections": 26
+   },
+   {
+    "key": "4",
+    "file": "04-animals-and-livestock.md",
+    "label": "Chapter 4. Animals and livestock",
+    "name": "Animals and livestock",
+    "about": "Dog vaccinations and tags, livestock at large, impoundment fees, dangerous animal rules",
+    "first": 124,
+    "last": 143,
+    "sections": 18
+   },
+   {
+    "key": "5",
+    "file": "05-building-permits-and-inspections-1.md",
+    "label": "Chapter 5. Building permits and inspections (part 1 of 2)",
+    "name": "Building permits and inspections",
+    "about": "Building permit procedures, mobile homes, tower permits, inspections, penalties, fees",
+    "part": 1,
+    "parts": 2,
+    "first": 163,
+    "last": 266,
+    "sections": 89
+   },
+   {
+    "key": "5",
+    "file": "05-building-permits-and-inspections-2.md",
+    "label": "Chapter 5. Building permits and inspections (part 2 of 2)",
+    "name": "Building permits and inspections",
+    "about": "Construction inspections, occupancy certificates, utility connections, violation notices, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 267,
+    "last": 303,
+    "sections": 36
+   },
+   {
+    "key": "6",
+    "file": "06-emergency-preparedness.md",
+    "label": "Chapter 6. Emergency preparedness",
+    "name": "Emergency preparedness",
+    "about": "Homeland security agency, director duties, pipeline and agriculture service charges, penalties",
+    "first": 306,
+    "last": 321,
+    "sections": 15
+   },
+   {
+    "key": "7",
+    "file": "07-bonfire-regulations.md",
+    "label": "Chapter 7. Bonfire regulations",
+    "name": "Bonfire regulations",
+    "about": "Bonfire ban within 250 feet of property lines",
+    "first": 324,
+    "last": 324,
+    "sections": 1
+   },
+   {
+    "key": "8",
+    "file": "08-cable-and-video-franchises.md",
+    "label": "Chapter 8. Cable and video franchises",
+    "name": "Cable and video franchises",
+    "about": "Cable or video service fees, franchise grants, right-of-way permits",
+    "first": 327,
+    "last": 329,
+    "sections": 3
+   },
+   {
+    "key": "9",
+    "file": "09-trash-and-solid-waste.md",
+    "label": "Chapter 9. Trash and solid waste",
+    "name": "Trash and solid waste",
+    "about": "Dumping bans, refuse collection, storage rules, waste permits, liens, penalties",
+    "first": 338,
+    "last": 400,
+    "sections": 62
+   },
+   {
+    "key": "10",
+    "file": "10-health-units-and-sanitary-code.md",
+    "label": "Chapter 10. Health units and sanitary code",
+    "name": "Health units and sanitary code",
+    "about": "Sanitary code, health units, health officer appointment, quarantine, health officer salaries",
+    "first": 403,
+    "last": 416,
+    "sections": 13
+   },
+   {
+    "key": "11",
+    "file": "11-housing-and-fair-housing.md",
+    "label": "Chapter 11. Housing and fair housing",
+    "name": "Housing and fair housing",
+    "about": "Housing authority, fair housing commission, unfair housing practices, penalties, exemptions",
+    "first": 424,
+    "last": 445,
+    "sections": 22
+   },
+   {
+    "key": "12",
+    "file": "12-public-library.md",
+    "label": "Chapter 12. Public library",
+    "name": "Public library",
+    "about": "Library establishment, parishwide funding, board of control, librarian duties",
+    "first": 447,
+    "last": 450,
+    "sections": 4
+   },
+   {
+    "key": "13",
+    "file": "13-business-and-occupational-licenses.md",
+    "label": "Chapter 13. Business and occupational licenses",
+    "name": "Business and occupational licenses",
+    "about": "Occupational license tax, peddlers, soliciting limits, junkyards, salvage yards, video poker licenses",
+    "first": 457,
+    "last": 480,
+    "sections": 23
+   },
+   {
+    "key": "14",
+    "file": "14-alcohol-sales-and-licenses.md",
+    "label": "Chapter 14. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Alcohol permits, suspensions and revocations, employee certificates, sale distance limits, hours",
+    "first": 488,
+    "last": 513,
+    "sections": 25
+   },
+   {
+    "key": "15",
+    "file": "15-public-order-and-nuisances.md",
+    "label": "Chapter 15. Public order and nuisances",
+    "name": "Public order and nuisances",
+    "about": "Trespass, firearm discharge, fireworks, loitering, noise, minors' curfew, smoking bans",
+    "first": 515,
+    "last": 523,
+    "sections": 9
+   },
+   {
+    "key": "16",
+    "file": "16-addresses-airport-and-tourism.md",
+    "label": "Chapter 16. Addresses, airport and tourism",
+    "name": "Addresses, airport and tourism",
+    "about": "Airport designation, parishwide addressing system, tourist commission, inmate medical co-pay, risk agency",
+    "first": 525,
+    "last": 530,
+    "sections": 5
+   },
+   {
+    "key": "17",
+    "file": "17-traffic-and-road-rules.md",
+    "label": "Chapter 17. Traffic and road rules",
+    "name": "Traffic and road rules",
+    "about": "Speed and load limits, parking, one-way streets, stop signs, engine brake ban",
+    "first": 532,
+    "last": 546,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-parks-bridges-and-boat-landings.md",
+    "label": "Chapter 18. Parks, bridges and boat landings",
+    "name": "Parks, bridges and boat landings",
+    "about": "Bridge fishing, swimming bans, no-ski zones, camping, boat landing parking",
+    "first": 549,
+    "last": 555,
+    "sections": 6
+   },
+   {
+    "key": "19",
+    "file": "19-regional-and-parish-planning.md",
+    "label": "Chapter 19. Regional and parish planning",
+    "name": "Regional and parish planning",
+    "about": "Regional planning commission membership, members' pay, officers, staff hiring, powers",
+    "first": 559,
+    "last": 570,
+    "sections": 12
+   },
+   {
+    "key": "20",
+    "file": "20-food-stamp-program-agreement.md",
+    "label": "Chapter 20. Food stamp program agreement",
+    "name": "Food stamp program agreement",
+    "about": "State agreement, jury responsibilities, nondiscrimination, amendments, cancellation rights",
+    "first": 573,
+    "last": 578,
+    "sections": 6
+   },
+   {
+    "key": "21",
+    "file": "21-public-carrier-vehicles.md",
+    "label": "Chapter 21. Public carrier vehicles",
+    "name": "Public carrier vehicles",
+    "about": "Public carrier certificates, insurance requirements, vehicle markings, enforcement penalties",
+    "first": 580,
+    "last": 597,
+    "sections": 18
+   },
+   {
+    "key": "22",
+    "file": "22-employee-contributions-and-withholding.md",
+    "label": "Chapter 22. Employee contributions and withholding",
+    "name": "Employee contributions and withholding",
+    "about": "Employee and employer contributions, wage withholding, records, agreements",
+    "first": 602,
+    "last": 608,
+    "sections": 6
+   },
+   {
+    "key": "23",
+    "file": "23-parish-taxes.md",
+    "label": "Chapter 23. Parish taxes",
+    "name": "Parish taxes",
+    "about": "General millage limits, special taxes, sales tax rate, beer tax, penalties",
+    "first": 612,
+    "last": 616,
+    "sections": 4
+   },
+   {
+    "key": "24",
+    "file": "24-special-districts-and-boards-1.md",
+    "label": "Chapter 24. Special districts and boards (part 1 of 2)",
+    "name": "Special districts and boards",
+    "about": "Gravity drainage district creation, boundaries, board of commissioners, consolidation",
+    "part": 1,
+    "parts": 2,
+    "first": 643,
+    "last": 669,
+    "sections": 27
+   },
+   {
+    "key": "24",
+    "file": "24-special-districts-and-boards-2.md",
+    "label": "Chapter 24. Special districts and boards (part 2 of 2)",
+    "name": "Special districts and boards",
+    "about": "Recreation, road lighting, sewerage, waterworks, hospital and sales tax districts",
+    "part": 2,
+    "parts": 2,
+    "first": 670,
+    "last": 700,
+    "sections": 26
+   },
+   {
+    "key": "25",
+    "file": "25-roads-drainage-and-waterways.md",
+    "label": "Chapter 25. Roads, drainage and waterways",
+    "name": "Roads, drainage and waterways",
+    "about": "Drainage trespass, road obstructions, driveways, utility crossings, pipeline permits, no-wake zones",
+    "first": 704,
+    "last": 738,
+    "sections": 29
+   },
+   {
+    "key": "26",
+    "file": "26-subdivision-regulations.md",
+    "label": "Chapter 26. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Plat approval phases, lot and street standards, mobile home parks, campgrounds, setbacks",
+    "first": 743,
+    "last": 779,
+    "sections": 36
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Excessive noise is banned. Unpermitted construction within 300 feet of homes is barred 9 p.m. to 6 a.m. weekdays and Saturdays, and 9 p.m. to 7 a.m. Sundays and holidays.",
+    "sections": [
+     519
+    ],
+    "cites": [
+     {
+      "n": 519,
+      "name": "§ 15-5",
+      "file": "15-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Drain liquid from garbage and rubbish. Tree trimmings must be 4 feet or less, tied in bundles up to 2 feet thick. Bagged leaves: 50 pounds maximum.",
+    "sections": [
+     349
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 9-53",
+      "file": "09-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large. Exempt: hunting, cattle, government or law enforcement dogs actively worked under an owner's or agent's physical supervision.",
+    "sections": [
+     142
+    ],
+    "cites": [
+     {
+      "n": 142,
+      "name": "§ 4-105",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle that cannot lawfully move under its own power is abandoned; missing tags or inspection alone don't count. Unfixed violations after 10 days can bring cleanup charges.",
+    "sections": [
+     342,
+     345
+    ],
+    "cites": [
+     {
+      "n": 342,
+      "name": "§ 9-4",
+      "file": "09-trash-and-solid-waste.md"
+     },
+     {
+      "n": 345,
+      "name": "(4) If the owner fails or refuses to take…",
+      "file": "09-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors under 17 may not loiter in public places 10 p.m. to 5 a.m. Monday to Thursday, or 11 p.m. to 5 a.m. Friday to Sunday, unless with a parent or adult guardian.",
+    "sections": [
+     520
+    ],
+    "cites": [
+     {
+      "n": 520,
+      "name": "§ 15-6",
+      "file": "15-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Bottle rockets cannot be sold or used parish-wide. Fireworks sales run 8 a.m. to 9 p.m., or 10 p.m. on the eves of July 4, December 25 and January 1.",
+    "sections": [
+     517
+    ],
+    "cites": [
+     {
+      "n": 517,
+      "name": "§ 15-3",
+      "file": "15-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, altering, demolishing or moving structures needs a parish permit. Exempt: painting, carpeting, retaining walls not over 4 feet, and similar minor work.",
+    "sections": [
+     229,
+     240
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "§ 5-332",
+      "file": "05-building-permits-and-inspections-1.md"
+     },
+     {
+      "n": 240,
+      "name": "§ 5-349",
+      "file": "05-building-permits-and-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers need a $100 license. Entering private property uninvited to sell or solicit is a misdemeanor, except for fresh dairy and produce vendors.",
+    "sections": [
+     459,
+     462
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 13-3",
+      "file": "13-business-and-occupational-licenses.md"
+     },
+     {
+      "n": 462,
+      "name": "§ 13-150",
+      "file": "13-business-and-occupational-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Defined by behavior, not breed: unprovoked biting or attacking, menacing chases, a known tendency to attack, or two rabies quarantines in two years.",
+    "sections": [
+     136,
+     137
+    ],
+    "cites": [
+     {
+      "n": 136,
+      "name": "§ 4-100",
+      "file": "04-animals-and-livestock.md"
+     },
+     {
+      "n": 137,
+      "name": "§ 4-101",
+      "file": "04-animals-and-livestock.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass or weeds more than 12 inches long count as tall grass, measured perpendicular to the ground.",
+    "sections": [
+     356
+    ],
+    "cites": [
+     {
+      "n": 356,
+      "name": "§ 9-100",
+      "file": "09-trash-and-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached one-story tool sheds up to 200 square feet need no plans or inspection. Subdivision covenants keep buildings 8 feet from side lines, 10 from rear.",
+    "sections": [
+     241,
+     778
+    ],
+    "cites": [
+     {
+      "n": 241,
+      "name": "§ 5-350",
+      "file": "05-building-permits-and-inspections-1.md"
+     },
+     {
+      "n": 778,
+      "name": "§ 26-60",
+      "file": "26-subdivision-regulations.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping is prohibited at two parish-leased boat-launch lots: Attakapas Landing and Shell Beach on Lake Verret. Fine up to $100 or 10 days in jail, or both.",
+    "sections": [
+     552
+    ],
+    "cites": [
+     {
+      "n": 552,
+      "name": "§ 18-50",
+      "file": "18-parks-bridges-and-boat-landings.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Tobacco smoking is banned inside parish government buildings except in designated smoking areas. Fine up to $50. Vaping is not named.",
+    "sections": [
+     522
+    ],
+    "cites": [
+     {
+      "n": 522,
+      "name": "§ 15-20",
+      "file": "15-public-order-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe vacant buildings not secured against entry can be taken down or made safe by the building official. Condemnation needs photos and a police jury majority vote.",
+    "sections": [
+     298,
+     192
+    ],
+    "cites": [
+     {
+      "n": 298,
+      "name": "§ 5-466",
+      "file": "05-building-permits-and-inspections-2.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 5-52",
+      "file": "05-building-permits-and-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry a fine up to $100, up to 30 days' imprisonment, or both. Each day counts separately. Many chapters set their own penalties.",
+    "sections": [
+     47
+    ],
+    "cites": [
+     {
+      "n": 47,
+      "name": "§ 1-21",
+      "file": "01-code-general-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Prefabricated pools under 24 inches deep, up to 5,000 gallons and installed entirely above ground need no permit.",
+    "sections": [
+     240
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 5-349",
+      "file": "05-building-permits-and-inspections-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Campgrounds and RV parks only: a solid wood, vinyl or approved fence 6 to 14 feet tall along lines facing developed residential or commercial property.",
+    "sections": [
+     776
+    ],
+    "cites": [
+     {
+      "n": 776,
+      "name": "§ 26-48",
+      "file": "26-subdivision-regulations.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals"
+  ],
+  "missing": [
+   "The Louisiana State Sanitary Code, which sets health and sanitation rules, is adopted by reference (§ 10-1).",
+   "The Louisiana Highway Regulatory Act and its rules are adopted by reference for traffic violations (§ 17-96)."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 9,
+   "fences": 2,
+   "noise": 3,
+   "trash-and-burning": 43,
+   "parking-and-vehicles": 11,
+   "traffic": 26,
+   "streets-and-sidewalks": 34,
+   "building-and-permits": 85,
+   "zoning": 62,
+   "housing-and-rentals": 31,
+   "nuisances": 25,
+   "business-licenses": 47,
+   "alcohol-and-tobacco": 27,
+   "fire-and-fireworks": 3,
+   "signs": 1,
+   "utilities": 79,
+   "taxes-and-fees": 56,
+   "parks-and-public-property": 23,
+   "public-offenses": 42,
+   "health": 51,
+   "emergencies": 31,
+   "enforcement": 80,
+   "government": 186
+  }
+ }
+}

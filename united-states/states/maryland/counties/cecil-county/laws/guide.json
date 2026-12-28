@@ -1,0 +1,891 @@
+{
+ "us-md-cecil-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 802,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Council compensation, vacancies, emergency laws, budgets, borrowing limits, auditor",
+    "first": 3,
+    "last": 58,
+    "sections": 55
+   },
+   {
+    "key": "1",
+    "file": "001-code-general-provisions.md",
+    "label": "Chapter 1. Code general provisions",
+    "name": "Code general provisions",
+    "about": "Legislative intent, effective dates, code amendments, severability, repealer",
+    "first": 61,
+    "last": 69,
+    "sections": 9
+   },
+   {
+    "key": "10",
+    "file": "010-airport-board.md",
+    "label": "Chapter 10. Airport board",
+    "name": "Airport board",
+    "about": "Board members and powers, airport control, funds and grants, borrowing, rules",
+    "first": 72,
+    "last": 85,
+    "sections": 13
+   },
+   {
+    "key": "16",
+    "file": "016.md",
+    "label": "Chapter 16",
+    "name": "",
+    "about": "Creation, membership, powers, recreation programs, land and facilities, borrowing, advocacy",
+    "first": 89,
+    "last": 132,
+    "sections": 38
+   },
+   {
+    "key": "21",
+    "file": "021-elections-and-districts.md",
+    "label": "Chapter 21. Elections and districts",
+    "name": "Elections and districts",
+    "about": "Exemptions, qualifications, election districts",
+    "first": 133,
+    "last": 135,
+    "sections": 3
+   },
+   {
+    "key": "34",
+    "file": "034-emergency-management.md",
+    "label": "Chapter 34. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management, emergency medical services, 9-1-1 telephone system, powers and duties",
+    "first": 137,
+    "last": 141,
+    "sections": 5
+   },
+   {
+    "key": "39",
+    "file": "039-ethics-and-financial-disclosure.md",
+    "label": "Chapter 39. Ethics and financial disclosure",
+    "name": "Ethics and financial disclosure",
+    "about": "Conflicts of interest, financial disclosures, gifts, procurement, enforcement, records",
+    "first": 143,
+    "last": 199,
+    "sections": 54
+   },
+   {
+    "key": "45",
+    "file": "045-clean-energy-and-repair-funds.md",
+    "label": "Chapter 45. Clean energy and repair funds",
+    "name": "Clean energy and repair funds",
+    "about": "Tax deductions from claims, clean energy loans, community reinvestment fund",
+    "first": 200,
+    "last": 202,
+    "sections": 3
+   },
+   {
+    "key": "49",
+    "file": "049.md",
+    "label": "Chapter 49",
+    "name": "",
+    "about": "Reimbursement of emergency services costs, vehicle signal devices, annual financial statements",
+    "first": 204,
+    "last": 207,
+    "sections": 4
+   },
+   {
+    "key": "56",
+    "file": "056-investment-policy.md",
+    "label": "Chapter 56. Investment policy",
+    "name": "Investment policy",
+    "about": "Investment objectives, authorized institutions, collateral, internal controls, reporting",
+    "first": 210,
+    "last": 223,
+    "sections": 14
+   },
+   {
+    "key": "60",
+    "file": "060-maintenance-costs-and-bills.md",
+    "label": "Chapter 60. Maintenance costs and bills",
+    "name": "Maintenance costs and bills",
+    "about": "Maintenance costs and the obligation to pay bills",
+    "first": 226,
+    "last": 228,
+    "sections": 2
+   },
+   {
+    "key": "66",
+    "file": "066-open-meetings.md",
+    "label": "Chapter 66. Open meetings",
+    "name": "Open meetings",
+    "about": "Open meeting rules, exceptions, public records, violations and penalties",
+    "first": 230,
+    "last": 234,
+    "sections": 5
+   },
+   {
+    "key": "70",
+    "file": "070.md",
+    "label": "Chapter 70",
+    "name": "",
+    "about": "Nomination procedure, removal from office, performance evaluations, collective bargaining, negotiators, limits",
+    "first": 238,
+    "last": 246,
+    "sections": 8
+   },
+   {
+    "key": "74",
+    "file": "074-county-council-records.md",
+    "label": "Chapter 74. County council records",
+    "name": "County council records",
+    "about": "Clerk as custodian of council acts, indexing, public records, evidence",
+    "first": 248,
+    "last": 251,
+    "sections": 4
+   },
+   {
+    "key": "81",
+    "file": "081-police-mutual-aid.md",
+    "label": "Chapter 81. Police mutual aid",
+    "name": "Police mutual aid",
+    "about": "Requests for assistance, emergencies, fresh pursuit, immunity, indemnification, agreement term",
+    "first": 253,
+    "last": 259,
+    "sections": 7
+   },
+   {
+    "key": "82",
+    "file": "082-police-accountability-board.md",
+    "label": "Chapter 82. Police accountability board",
+    "name": "Police accountability board",
+    "about": "Charging committee, membership, meetings, budget, ethics, rules, recordkeeping",
+    "first": 261,
+    "last": 268,
+    "sections": 8
+   },
+   {
+    "key": "87",
+    "file": "087.md",
+    "label": "Chapter 87",
+    "name": "",
+    "about": "Department head, director appointment, organization, subdepartments, engineering supervision, director duties",
+    "first": 270,
+    "last": 276,
+    "sections": 7
+   },
+   {
+    "key": "92",
+    "file": "092-county-purchasing.md",
+    "label": "Chapter 92. County purchasing",
+    "name": "County purchasing",
+    "about": "Procurement authority, purchasing manual, vendor requirements, bid protests, asset disposal, local preference",
+    "first": 279,
+    "last": 289,
+    "sections": 10
+   },
+   {
+    "key": "97",
+    "file": "097-water-and-sewer-system.md",
+    "label": "Chapter 97. Water and sewer system",
+    "name": "Water and sewer system",
+    "about": "Sanitary district, connections, front-foot assessments, service charges, bonds, penalties",
+    "first": 293,
+    "last": 325,
+    "sections": 32
+   },
+   {
+    "key": "101",
+    "file": "101-school-bus-rules.md",
+    "label": "Chapter 101. School bus rules",
+    "name": "School bus rules",
+    "about": "Bus service for non-state-aided schools, board travel expenses, school bus safety cameras",
+    "first": 328,
+    "last": 330,
+    "sections": 3
+   },
+   {
+    "key": "105",
+    "file": "105-county-seal-and-flag.md",
+    "label": "Chapter 105. County seal and flag",
+    "name": "County seal and flag",
+    "about": "Seal description, copyright and use guidelines, flag and colors",
+    "first": 333,
+    "last": 336,
+    "sections": 3
+   },
+   {
+    "key": "110",
+    "file": "110-road-and-drainage-district.md",
+    "label": "Chapter 110. Road and drainage district",
+    "name": "Road and drainage district",
+    "about": "District boundaries, road and drainage funds, tax levy, road transfers, right of entry",
+    "first": 340,
+    "last": 361,
+    "sections": 19
+   },
+   {
+    "key": "112",
+    "file": "112-trust-agreement.md",
+    "label": "Chapter 112. Trust agreement",
+    "name": "Trust agreement",
+    "about": "Establishment, trust approval, trustee powers, county obligations, amendments, severability",
+    "first": 364,
+    "last": 371,
+    "sections": 8
+   },
+   {
+    "key": "115",
+    "file": "115-hospital-funding.md",
+    "label": "Chapter 115. Hospital funding",
+    "name": "Hospital funding",
+    "about": "Funding for Union Hospital, county taxes to support it, budget process",
+    "first": 373,
+    "last": 373,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130-zoning-for-liquor-licenses.md",
+    "label": "Chapter 130. Zoning for liquor licenses",
+    "name": "Zoning for liquor licenses",
+    "about": "Zoning certificates required for alcoholic beverage license applications",
+    "first": 377,
+    "last": 378,
+    "sections": 2
+   },
+   {
+    "key": "136",
+    "file": "136-tags-and-stickers.md",
+    "label": "Chapter 136. Tags and stickers",
+    "name": "Tags and stickers",
+    "about": "Tag and sticker issuance, display rules",
+    "first": 379,
+    "last": 380,
+    "sections": 2
+   },
+   {
+    "key": "142",
+    "file": "142-animal-control.md",
+    "label": "Chapter 142. Animal control",
+    "name": "Animal control",
+    "about": "Dog impoundment, dangerous dogs, kennels, pet shops, animal licenses, tags, bite reports",
+    "first": 383,
+    "last": 427,
+    "sections": 44
+   },
+   {
+    "key": "148",
+    "file": "148-licenses-and-building-rules.md",
+    "label": "Chapter 148. Licenses and building rules",
+    "name": "Licenses and building rules",
+    "about": "License fees, bonds, residency oath, sheriff complaint investigations, building construction, unsafe structures",
+    "first": 430,
+    "last": 442,
+    "sections": 13
+   },
+   {
+    "key": "157",
+    "file": "157-building-code-and-permits.md",
+    "label": "Chapter 157. Building code and permits",
+    "name": "Building code and permits",
+    "about": "Permit fees, address numbers, unsafe structure condemnation, stop-work orders",
+    "first": 443,
+    "last": 449,
+    "sections": 7
+   },
+   {
+    "key": "165",
+    "file": "165-cemeteries-and-burials.md",
+    "label": "Chapter 165. Cemeteries and burials",
+    "name": "Cemeteries and burials",
+    "about": "Pauper burial charges, snow removal in cemeteries",
+    "first": 452,
+    "last": 453,
+    "sections": 2
+   },
+   {
+    "key": "180",
+    "file": "180-juvenile-curfew.md",
+    "label": "Chapter 180. Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Minor curfew rules, parent and business duties, enforcement, penalties, curfew hours",
+    "first": 455,
+    "last": 460,
+    "sections": 6
+   },
+   {
+    "key": "191",
+    "file": "191-electrical-code-and-permits.md",
+    "label": "Chapter 191. Electrical code and permits",
+    "name": "Electrical code and permits",
+    "about": "National Electrical Code, electrical board, licenses, inspections, permit fees, violations",
+    "first": 462,
+    "last": 485,
+    "sections": 23
+   },
+   {
+    "key": "195",
+    "file": "195-building-standards.md",
+    "label": "Chapter 195. Building standards",
+    "name": "Building standards",
+    "about": "Adopted commercial code standards, amendments, fees, permit suspension, stop-work orders",
+    "first": 487,
+    "last": 502,
+    "sections": 13
+   },
+   {
+    "key": "209",
+    "file": "209-fox-hunting-rules.md",
+    "label": "Chapter 209. Fox hunting rules",
+    "name": "Fox hunting rules",
+    "about": "Shooting hounded foxes, digging out dens, selling fox hides, enforcement",
+    "first": 505,
+    "last": 508,
+    "sections": 4
+   },
+   {
+    "key": "225",
+    "file": "225.md",
+    "label": "Chapter 225",
+    "name": "",
+    "about": "Adoption of standards, with 1968 and 1982 amendment history",
+    "first": 510,
+    "last": 510,
+    "sections": 1
+   },
+   {
+    "key": "229",
+    "file": "229.md",
+    "label": "Chapter 229",
+    "name": "",
+    "about": "Licenses, permits, permit denial and transfer, inspections, exemptions, fees, display rules",
+    "first": 512,
+    "last": 522,
+    "sections": 11
+   },
+   {
+    "key": "240",
+    "file": "240-property-maintenance-code.md",
+    "label": "Chapter 240. Property maintenance code",
+    "name": "Property maintenance code",
+    "about": "Structural, plumbing, electrical, fire safety rules, occupancy, condemnation, notices, owner duties, appeals",
+    "first": 524,
+    "last": 548,
+    "sections": 25
+   },
+   {
+    "key": "244",
+    "file": "244-manufactured-home-rules.md",
+    "label": "Chapter 244. Manufactured home rules",
+    "name": "Manufactured home rules",
+    "about": "Manufactured home licenses, fees, building permits, rental tax, violations and penalties",
+    "first": 551,
+    "last": 557,
+    "sections": 7
+   },
+   {
+    "key": "261",
+    "file": "261-park-rules.md",
+    "label": "Chapter 261. Park rules",
+    "name": "Park rules",
+    "about": "Nondiscrimination, park rules, permits, enforcement, violations and penalties",
+    "first": 560,
+    "last": 565,
+    "sections": 6
+   },
+   {
+    "key": "262",
+    "file": "262-secondhand-dealers.md",
+    "label": "Chapter 262. Secondhand dealers",
+    "name": "Secondhand dealers",
+    "about": "Dealer licenses, transaction lists, bills of sale, police holds, prohibited items",
+    "first": 567,
+    "last": 576,
+    "sections": 10
+   },
+   {
+    "key": "265",
+    "file": "265-peddlers-and-solicitors.md",
+    "label": "Chapter 265. Peddlers and solicitors",
+    "name": "Peddlers and solicitors",
+    "about": "Peddling and soliciting permits, registration, hours, revocation, fees, penalties",
+    "first": 579,
+    "last": 588,
+    "sections": 10
+   },
+   {
+    "key": "270",
+    "file": "270-plumbing.md",
+    "label": "Chapter 270. Plumbing",
+    "name": "Plumbing",
+    "about": "Plumbing permits, inspections, licensed plumbers, fees, backflow valves, appeals",
+    "first": 590,
+    "last": 620,
+    "sections": 31
+   },
+   {
+    "key": "285",
+    "file": "285.md",
+    "label": "Chapter 285",
+    "name": "",
+    "about": "Licenses for collection, transportation and disposal, reporting, violations, appeals",
+    "first": 623,
+    "last": 634,
+    "sections": 10
+   },
+   {
+    "key": "295",
+    "file": "295-directional-signs.md",
+    "label": "Chapter 295. Directional signs",
+    "name": "Directional signs",
+    "about": "Directional sign rules, adopted regulations, violations and penalties",
+    "first": 635,
+    "last": 638,
+    "sections": 3
+   },
+   {
+    "key": "301",
+    "file": "301-septage-disposal.md",
+    "label": "Chapter 301. Septage disposal",
+    "name": "Septage disposal",
+    "about": "Septage hauler permits, discharge charges, monitoring, limits, insurance",
+    "first": 641,
+    "last": 653,
+    "sections": 13
+   },
+   {
+    "key": "310",
+    "file": "310-sludge-permit-notices.md",
+    "label": "Chapter 310. Sludge permit notices",
+    "name": "Sludge permit notices",
+    "about": "Notice to neighbors, public information meetings for state sludge permits",
+    "first": 657,
+    "last": 658,
+    "sections": 2
+   },
+   {
+    "key": "312",
+    "file": "312-erosion-and-sediment-control.md",
+    "label": "Chapter 312. Erosion and sediment control",
+    "name": "Erosion and sediment control",
+    "about": "Erosion and sediment control plans, permits, inspections, security, penalties",
+    "first": 661,
+    "last": 683,
+    "sections": 23
+   },
+   {
+    "key": "318",
+    "file": "318-waste-disposal-facilities.md",
+    "label": "Chapter 318. Waste disposal facilities",
+    "name": "Waste disposal facilities",
+    "about": "Disposal facility hours, fees, accepted waste, recycling, scavenging ban, rules",
+    "first": 685,
+    "last": 700,
+    "sections": 16
+   },
+   {
+    "key": "322",
+    "file": "322-illegal-stormwater-discharges.md",
+    "label": "Chapter 322. Illegal stormwater discharges",
+    "name": "Illegal stormwater discharges",
+    "about": "Illegal discharges, illicit connections, spill reporting, monitoring, enforcement, abatement costs",
+    "first": 702,
+    "last": 719,
+    "sections": 18
+   },
+   {
+    "key": "325",
+    "file": "325-stormwater-management.md",
+    "label": "Chapter 325. Stormwater management",
+    "name": "Stormwater management",
+    "about": "Stormwater control plans, permits, design rules, financial assurance, inspections, maintenance, penalties",
+    "first": 723,
+    "last": 751,
+    "sections": 29
+   },
+   {
+    "key": "333",
+    "file": "333-swimming-pool-code.md",
+    "label": "Chapter 333. Swimming pool code",
+    "name": "Swimming pool code",
+    "about": "Adoption of International Swimming Pool and Spa Code, amendments, deletions",
+    "first": 753,
+    "last": 756,
+    "sections": 4
+   },
+   {
+    "key": "337",
+    "file": "337-tax-credits-and-deferrals.md",
+    "label": "Chapter 337. Tax credits and deferrals",
+    "name": "Tax credits and deferrals",
+    "about": "Land tax credits, tax deferrals, liens, senior and veteran credits, tax collection",
+    "first": 761,
+    "last": 809,
+    "sections": 38
+   },
+   {
+    "key": "342",
+    "file": "342.md",
+    "label": "Chapter 342",
+    "name": "",
+    "about": "Definitions, County Council authority, appeals, violations and penalties",
+    "first": 812,
+    "last": 814,
+    "sections": 3
+   },
+   {
+    "key": "353",
+    "file": "353-abandoned-vehicles.md",
+    "label": "Chapter 353. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Unlawful abandonment, impounding vehicles, disposal of impounded vehicles",
+    "first": 816,
+    "last": 818,
+    "sections": 3
+   },
+   {
+    "key": "359",
+    "file": "359-parking-and-towing.md",
+    "label": "Chapter 359. Parking and towing",
+    "name": "Parking and towing",
+    "about": "Parking rules, fire lanes, handicapped spaces, towing, impounds, junked vehicles",
+    "first": 821,
+    "last": 844,
+    "sections": 24
+   },
+   {
+    "key": "365",
+    "file": "365-1.md",
+    "label": "Chapter 365 (part 1 of 2)",
+    "name": "",
+    "about": "Sewer permits, connection charges, discharge limits, interceptors, industrial cost recovery fee",
+    "part": 1,
+    "parts": 2,
+    "first": 848,
+    "last": 901,
+    "sections": 49
+   },
+   {
+    "key": "365",
+    "file": "365-2.md",
+    "label": "Chapter 365 (part 2 of 2)",
+    "name": "",
+    "about": "Franchise rules, operator rules, point system, personnel policies, meeting rules, minutes",
+    "part": 2,
+    "parts": 2,
+    "first": 902,
+    "last": 943,
+    "sections": 35
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be kept under restraint at all times, by leash, chain, kennel or fence. Owners of animals other than cats must keep them from leaving their property unattended or unrestrained.",
+    "sections": [
+     404
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "§ 142-20",
+      "file": "142-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "No one may park, store or leave a wrecked, junked, inoperative or abandoned vehicle on private or public property in the county, attended or not. Licensed junkyards are exempt.",
+    "sections": [
+     840
+    ],
+    "cites": [
+     {
+      "n": 840,
+      "name": "§ 359-20",
+      "file": "359-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Trucks, trailers or vehicles over 8,000 pounds gross weight may not park on roads signed no truck or trailer parking. Vehicles may not park in violation of posted parking signs.",
+    "sections": [
+     831,
+     825
+    ],
+    "cites": [
+     {
+      "n": 831,
+      "name": "§ 359-11",
+      "file": "359-parking-and-towing.md"
+     },
+     {
+      "n": 825,
+      "name": "§ 359-5",
+      "file": "359-parking-and-towing.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "No breed is named here. Dogs are declared dangerous after unprovoked injury to a person, or severe injury to an animal off the owner's property. Owners pay a $75 yearly fee per dog.",
+    "sections": [
+     392,
+     396
+    ],
+    "cites": [
+     {
+      "n": 392,
+      "name": "§ 142-9",
+      "file": "142-animal-control.md"
+     },
+     {
+      "n": 396,
+      "name": "§ 142-13",
+      "file": "142-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "The county removes the permit exemption for one-story tool and storage sheds and playhouses up to 120 square feet, so those need a building permit.",
+    "sections": [
+     438
+    ],
+    "cites": [
+     {
+      "n": 438,
+      "name": "§ 101.2.1",
+      "file": "148-licenses-and-building-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Manufactured homes in a park need a building permit before going on a lot. Temporary structures over 360 square feet for gatherings of 50 or more need a permit. These are the only cases shown.",
+    "sections": [
+     554,
+     439
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 244-4",
+      "file": "244-manufactured-home-rules.md"
+     },
+     {
+      "n": 439,
+      "name": "§ 3103.1.1",
+      "file": "148-licenses-and-building-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Public pools need a barrier at least 72 inches high (60 for Class C or E pools, 36 for wading pools). Private pools must meet barrier sections 305.2.1 to 305.7.",
+    "sections": [
+     756
+    ],
+    "cites": [
+     {
+      "n": 756,
+      "name": "§ 333-4",
+      "file": "333-swimming-pool-code.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "Where and when can I drop off trash?",
+    "a": "Central Landfill: Monday to Saturday, 7:30 a.m. to 3:30 p.m. Transfer stations: 8 a.m. to 4 p.m. on set days. All are closed on listed county holidays. Hours may change without notice.",
+    "sections": [
+     688
+    ],
+    "cites": [
+     {
+      "n": 688,
+      "name": "§ 318-4",
+      "file": "318-waste-disposal-facilities.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not be in public places from 10 p.m. to 6 a.m. most nights, or 11 p.m. to 6 a.m. Friday and Saturday. Adults over 21 escorting them, errands, work and supervised activities are exempt.",
+    "sections": [
+     456
+    ],
+    "cites": [
+     {
+      "n": 456,
+      "name": "§ 180-2",
+      "file": "180-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors register with Permits and Inspections, giving a Maryland sales tax number and a driver's license copy. No permit goes to anyone under 18. Homes posted No Peddlers are off limits.",
+    "sections": [
+     582,
+     585
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 265-3",
+      "file": "265-peddlers-and-solicitors.md"
+     },
+     {
+      "n": 585,
+      "name": "§ 265-6",
+      "file": "265-peddlers-and-solicitors.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Code Official may condemn a structure found unsafe or unfit for use, after notifying the owner. Violators may owe the county's abatement costs and attorneys' fees.",
+    "sections": [
+     448,
+     449
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 157-8",
+      "file": "157-building-code-and-permits.md"
+     },
+     {
+      "n": 449,
+      "name": "§ 157-9",
+      "file": "157-building-code-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Park rule violators are fined $50 per citation. Property maintenance violations carry fines up to $1,000 and/or 90 days in jail, each day a separate offense.",
+    "sections": [
+     565,
+     542
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 261-6",
+      "file": "261-park-rules.md"
+     },
+     {
+      "n": 542,
+      "name": "§ 240-15",
+      "file": "240-property-maintenance-code.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Camping in county parks needs a permit and must be in areas the Department designates.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 261-5",
+      "file": "261-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "In county parks, fires are allowed only in designated fire receptacles.",
+    "sections": [
+     564
+    ],
+    "cites": [
+     {
+      "n": 564,
+      "name": "§ 261-5",
+      "file": "261-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales are not counted as secondhand dealer sales under chapter 262.",
+    "sections": [
+     567
+    ],
+    "cites": [
+     {
+      "n": 567,
+      "name": "§ 262-1",
+      "file": "262-secondhand-dealers.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "noise",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The 2021 International Residential Code and Building Code, with county changes: adopted by § 157-1.",
+   "The 2021 International Plumbing Code: adopted by § 270-6.",
+   "The Cecil County Road Code and Standard Specifications: adopted by § 295-5."
+  ],
+  "topics": {
+   "pets-and-animals": 49,
+   "yards-and-weeds": 1,
+   "noise": 1,
+   "trash-and-burning": 37,
+   "parking-and-vehicles": 27,
+   "traffic": 9,
+   "streets-and-sidewalks": 25,
+   "building-and-permits": 113,
+   "zoning": 9,
+   "housing-and-rentals": 31,
+   "nuisances": 15,
+   "business-licenses": 70,
+   "alcohol-and-tobacco": 2,
+   "fire-and-fireworks": 10,
+   "signs": 1,
+   "utilities": 176,
+   "taxes-and-fees": 100,
+   "parks-and-public-property": 33,
+   "public-offenses": 33,
+   "health": 31,
+   "emergencies": 19,
+   "enforcement": 111,
+   "government": 310
+  }
+ }
+}

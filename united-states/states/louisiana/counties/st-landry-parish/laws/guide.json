@@ -1,0 +1,811 @@
+{
+ "us-la-st-landry-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1045,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "2015 ordinance adopting the new parish code, repeal of older ordinances, penalties, amendment procedure",
+    "first": 24,
+    "last": 24,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-parish-charter.md",
+    "label": "Chapter 1. Parish charter",
+    "name": "Parish charter",
+    "about": "Home rule charter, form of government, boundaries, general and special powers, cooperative agreements",
+    "first": 43,
+    "last": 49,
+    "sections": 7
+   },
+   {
+    "key": "2",
+    "file": "02-parish-council.md",
+    "label": "Chapter 2. Parish council",
+    "name": "Parish council",
+    "about": "Council composition, forfeiture, vacancies, pay, prohibitions, meetings, audit, ordinances, taxes",
+    "first": 50,
+    "last": 68,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-parish-president.md",
+    "label": "Chapter 3. Parish president",
+    "name": "Parish president",
+    "about": "President's election, qualifications, pay, forfeiture, vacancies, absence, disability, powers",
+    "first": 69,
+    "last": 79,
+    "sections": 11
+   },
+   {
+    "key": "4",
+    "file": "04-parish-departments.md",
+    "label": "Chapter 4. Parish departments",
+    "name": "Parish departments",
+    "about": "Chief administrative officer, legal, finance, public works, parks, personnel, road administration",
+    "first": 80,
+    "last": 94,
+    "sections": 15
+   },
+   {
+    "key": "5",
+    "file": "05-parish-budget.md",
+    "label": "Chapter 5. Parish budget",
+    "name": "Parish budget",
+    "about": "Operating and capital budgets, budget amendments, lapse of appropriations, bond debt, electronic signatures",
+    "first": 95,
+    "last": 105,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-initiative-and-referendum.md",
+    "label": "Chapter 6. Initiative and referendum",
+    "name": "Initiative and referendum",
+    "about": "Citizen power to propose and repeal ordinances, referendum votes, restrictions",
+    "first": 106,
+    "last": 106,
+    "sections": 1
+   },
+   {
+    "key": "7",
+    "file": "07-amending-the-charter.md",
+    "label": "Chapter 7. Amending the charter",
+    "name": "Amending the charter",
+    "about": "Charter amendments by council vote or voter petition, petition signature rules",
+    "first": 107,
+    "last": 108,
+    "sections": 2
+   },
+   {
+    "key": "8",
+    "file": "08-ethics-and-legal-process.md",
+    "label": "Chapter 8. Ethics and legal process",
+    "name": "Ethics and legal process",
+    "about": "Code of ethics, bonding, oaths of office, advisory boards, recall, removal by suit",
+    "first": 109,
+    "last": 119,
+    "sections": 11
+   },
+   {
+    "key": "9",
+    "file": "09-charter-transition.md",
+    "label": "Chapter 9. Charter transition",
+    "name": "Charter transition",
+    "about": "Continuation of actions, special districts, tax levies, retirement systems, election schedule, charter ballot",
+    "first": 120,
+    "last": 130,
+    "sections": 11
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-rules-and-definitions.md",
+    "label": "Chapter 1 (second numbering). Code rules and definitions",
+    "name": "Code rules and definitions",
+    "about": "Citation, definitions, computation of time, interpretation, repeal effect, amendments, general penalty",
+    "first": 133,
+    "last": 148,
+    "sections": 16
+   },
+   {
+    "key": "b2",
+    "file": "b02-council-rules-and-property-1.md",
+    "label": "Chapter 2 (second numbering). Council rules and property (part 1 of 2)",
+    "name": "Council rules and property",
+    "about": "Council committees, rules of order, meetings, public comment, travel expense policy",
+    "part": 1,
+    "parts": 2,
+    "first": 163,
+    "last": 213,
+    "sections": 49
+   },
+   {
+    "key": "b2",
+    "file": "b02-council-rules-and-property-2.md",
+    "label": "Chapter 2 (second numbering). Council rules and property (part 2 of 2)",
+    "name": "Council rules and property",
+    "about": "Board membership and meetings, adjudicated property sales, donations, acquisition by parish",
+    "part": 2,
+    "parts": 2,
+    "first": 216,
+    "last": 234,
+    "sections": 19
+   },
+   {
+    "key": "b4",
+    "file": "b04-airport-zoning.md",
+    "label": "Chapter 4 (second numbering). Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport fund, operations manual, airport zones, height limits, use restrictions, permits, appeals",
+    "first": 241,
+    "last": 253,
+    "sections": 12
+   },
+   {
+    "key": "b6",
+    "file": "b06-alcohol-and-adult-entertainment.md",
+    "label": "Chapter 6 (second numbering). Alcohol and adult entertainment",
+    "name": "Alcohol and adult entertainment",
+    "about": "Alcohol permits, exotic dancing permit tax, suspensions, special event permits, unlawful acts",
+    "first": 260,
+    "last": 313,
+    "sections": 53
+   },
+   {
+    "key": "b8",
+    "file": "b08-animal-control.md",
+    "label": "Chapter 8 (second numbering). Animal control",
+    "name": "Animal control",
+    "about": "Animal control scope, nuisance animals, rabies inoculation, tethering, dangerous animals, community cats",
+    "first": 325,
+    "last": 378,
+    "sections": 52
+   },
+   {
+    "key": "b10",
+    "file": "b10-housing-authority-and-precincts.md",
+    "label": "Chapter 10 (second numbering). Housing authority and precincts",
+    "name": "Housing authority and precincts",
+    "about": "Housing authority determination, commissioners, building permits, certificates of compliance, precinct boundaries",
+    "first": 382,
+    "last": 434,
+    "sections": 51
+   },
+   {
+    "key": "b14",
+    "file": "b14-emergency-management.md",
+    "label": "Chapter 14 (second numbering). Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency office, director, federal and state aid, plans, personnel, equipment",
+    "first": 438,
+    "last": 442,
+    "sections": 5
+   },
+   {
+    "key": "b16",
+    "file": "b16-fire-protection-and-safety.md",
+    "label": "Chapter 16 (second numbering). Fire protection and safety",
+    "name": "Fire protection and safety",
+    "about": "Fire districts, certificates of occupancy, hazard removal, fire investigation, penalties",
+    "first": 450,
+    "last": 498,
+    "sections": 47
+   },
+   {
+    "key": "b18",
+    "file": "b18-floodplain-management.md",
+    "label": "Chapter 18 (second numbering). Floodplain management",
+    "name": "Floodplain management",
+    "about": "Flood hazard areas, development permits, variances, floodplain administrator, floodways",
+    "first": 505,
+    "last": 527,
+    "sections": 23
+   },
+   {
+    "key": "b20",
+    "file": "b20-health-board-and-hospital-district.md",
+    "label": "Chapter 20 (second numbering). Health board and hospital district",
+    "name": "Health board and hospital district",
+    "about": "Health board, disease reporting, dangerous substance storage, hospital service district",
+    "first": 532,
+    "last": 547,
+    "sections": 11
+   },
+   {
+    "key": "b22",
+    "file": "b22-fair-housing.md",
+    "label": "Chapter 22 (second numbering). Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, financing, brokerage rules, enforcement, intimidation bans",
+    "first": 553,
+    "last": 566,
+    "sections": 14
+   },
+   {
+    "key": "b24",
+    "file": "b24-occupational-license-tax.md",
+    "label": "Chapter 24 (second numbering). Occupational license tax",
+    "name": "Occupational license tax",
+    "about": "Occupational license tax, records, pawnbrokers, racino funds, trail ride permits",
+    "first": 577,
+    "last": 650,
+    "sections": 68
+   },
+   {
+    "key": "b26",
+    "file": "b26-nuisance-abatement.md",
+    "label": "Chapter 26 (second numbering). Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance definitions, owner notices, hearings, abatement charges, demolition, vehicle information",
+    "first": 660,
+    "last": 707,
+    "sections": 48
+   },
+   {
+    "key": "b28",
+    "file": "b28-public-conduct-offenses.md",
+    "label": "Chapter 28 (second numbering). Public conduct offenses",
+    "name": "Public conduct offenses",
+    "about": "Abandoned property, drug-free zones, gambling, noise, skateboards, prisoner work, inmate costs",
+    "first": 716,
+    "last": 756,
+    "sections": 41
+   },
+   {
+    "key": "b30",
+    "file": "b30-veterans-memorial-park.md",
+    "label": "Chapter 30 (second numbering). Veterans Memorial Park",
+    "name": "Veterans Memorial Park",
+    "about": "Park establishment, board of control, use charges, gifts, powers, vacancies",
+    "first": 766,
+    "last": 776,
+    "sections": 11
+   },
+   {
+    "key": "b32",
+    "file": "b32-highway-corridor-districts.md",
+    "label": "Chapter 32 (second numbering). Highway corridor districts",
+    "name": "Highway corridor districts",
+    "about": "Planning commission, interstate and collector districts, buffer rules, traffic plan, grandfathering",
+    "first": 786,
+    "last": 850,
+    "sections": 60
+   },
+   {
+    "key": "b34",
+    "file": "b34-drinking-water-protection.md",
+    "label": "Chapter 34 (second numbering). Drinking water protection",
+    "name": "Drinking water protection",
+    "about": "Critical drinking water areas, prohibited uses, special permits, complaints, enforcement",
+    "first": 853,
+    "last": 863,
+    "sections": 11
+   },
+   {
+    "key": "b36",
+    "file": "b36-roads-and-culverts.md",
+    "label": "Chapter 36 (second numbering). Roads and culverts",
+    "name": "Roads and culverts",
+    "about": "Public roads, road widths, utility pipelines, culverts, speed bumps, road acceptance",
+    "first": 876,
+    "last": 919,
+    "sections": 41
+   },
+   {
+    "key": "b38",
+    "file": "b38-garbage-and-litter.md",
+    "label": "Chapter 38 (second numbering). Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Garbage cans, trash hauling, debris removal, litter bans, littering penalties",
+    "first": 923,
+    "last": 952,
+    "sections": 30
+   },
+   {
+    "key": "b40",
+    "file": "b40-subdivisions-and-mobile-homes-1.md",
+    "label": "Chapter 40 (second numbering). Subdivisions and mobile homes (part 1 of 2)",
+    "name": "Subdivisions and mobile homes",
+    "about": "Subdivision applicability, blocks, rights-of-way, street rules, drainage, permits, variances, plats",
+    "part": 1,
+    "parts": 2,
+    "first": 974,
+    "last": 1054,
+    "sections": 69
+   },
+   {
+    "key": "b40",
+    "file": "b40-subdivisions-and-mobile-homes-2.md",
+    "label": "Chapter 40 (second numbering). Subdivisions and mobile homes (part 2 of 2)",
+    "name": "Subdivisions and mobile homes",
+    "about": "Enforcement and penalties, mobile home permits, inspections, setbacks, foundations, sewer connections",
+    "part": 2,
+    "parts": 2,
+    "first": 1055,
+    "last": 1104,
+    "sections": 46
+   },
+   {
+    "key": "b42",
+    "file": "b42-sales-and-gaming-taxes.md",
+    "label": "Chapter 42 (second numbering). Sales and gaming taxes",
+    "name": "Sales and gaming taxes",
+    "about": "Cable providers, Sales Tax District No. 3, gaming tax, penalties, vehicle collections",
+    "first": 1110,
+    "last": 1136,
+    "sections": 26
+   },
+   {
+    "key": "b44",
+    "file": "b44-traffic-and-parking.md",
+    "label": "Chapter 44 (second numbering). Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Highway regulatory act, speed limits, school bus passing, courthouse parking, heavy truck limits, towing",
+    "first": 1140,
+    "last": 1155,
+    "sections": 16
+   },
+   {
+    "key": "b46",
+    "file": "b46-special-district-creation.md",
+    "label": "Chapter 46 (second numbering). Special district creation",
+    "name": "Special district creation",
+    "about": "District creation and boundaries, commissioners, powers, rate setting, fiscal agent, permit approval",
+    "first": 1173,
+    "last": 1200,
+    "sections": 27
+   },
+   {
+    "key": "c10",
+    "file": "c10-utility-and-cable-franchises-1.md",
+    "label": "Chapter 10 (third numbering). Utility and cable franchises (part 1 of 4)",
+    "name": "Utility and cable franchises",
+    "about": "Pipeline, electric, water and gas utility franchise ordinances from 1930 to 1973",
+    "part": 1,
+    "parts": 4,
+    "first": 1204,
+    "last": 1250,
+    "sections": 43
+   },
+   {
+    "key": "c10",
+    "file": "c10-utility-and-cable-franchises-2.md",
+    "label": "Chapter 10 (third numbering). Utility and cable franchises (part 2 of 4)",
+    "name": "Utility and cable franchises",
+    "about": "Water systems and cable TV franchises, transfers, receiver sales, unlawful acts",
+    "part": 2,
+    "parts": 4,
+    "first": 1251,
+    "last": 1285,
+    "sections": 34
+   },
+   {
+    "key": "c10",
+    "file": "c10-utility-and-cable-franchises-3.md",
+    "label": "Chapter 10 (third numbering). Utility and cable franchises (part 3 of 4)",
+    "name": "Utility and cable franchises",
+    "about": "Village of Palmetto cable system, Tri-Parish cable, water corporations, franchise grants, police powers",
+    "part": 3,
+    "parts": 4,
+    "first": 1286,
+    "last": 1312,
+    "sections": 26
+   },
+   {
+    "key": "c10",
+    "file": "c10-utility-and-cable-franchises-4.md",
+    "label": "Chapter 10 (third numbering). Utility and cable franchises (part 4 of 4)",
+    "name": "Utility and cable franchises",
+    "about": "Water and cable franchises, Cleco power, police power, indemnification",
+    "part": 4,
+    "parts": 4,
+    "first": 1313,
+    "last": 1319,
+    "sections": 7
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Fowl must stay in a sanitary, fully enclosed pen or coop at least 25 feet from any building used for sleeping, living or working. They may not run loose on others' property.",
+    "sections": [
+     347
+    ],
+    "cites": [
+     {
+      "n": 347,
+      "name": "§ 8-21",
+      "file": "b08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to keep my dog from running loose?",
+    "a": "Dogs may not run loose off their owner's land unless an HOA allows it. Intact dogs never may, except working dogs. Unaltered-dog fines: $75, $150, then $200.",
+    "sections": [
+     340,
+     335
+    ],
+    "cites": [
+     {
+      "n": 340,
+      "name": "§ 8-14",
+      "file": "b08-animal-control.md"
+     },
+     {
+      "n": 335,
+      "name": "§ 8-10",
+      "file": "b08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 12 inches are banned within city limits and occupied subdivisions; elsewhere the limit is 24 inches. Fines: $100, $200, then $300.",
+    "sections": [
+     662,
+     672
+    ],
+    "cites": [
+     {
+      "n": 662,
+      "name": "§ 26-21",
+      "file": "b26-nuisance-abatement.md"
+     },
+     {
+      "n": 672,
+      "name": "§ 26-29",
+      "file": "b26-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Outside the towns, get a parish permit before building or placing a residence, commercial building or other structure on a lot. Building first doubles the normal fee.",
+    "sections": [
+     387,
+     1102
+    ],
+    "cites": [
+     {
+      "n": 387,
+      "name": "§ 10-6",
+      "file": "b10-housing-authority-and-precincts.md"
+     },
+     {
+      "n": 1102,
+      "name": "§ 40-426",
+      "file": "b40-subdivisions-and-mobile-homes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unnecessary or disturbing noise in the parish is a misdemeanor, up to $500 or 30 days jail. Business amplifiers over 85 decibels past 50 feet are barred.",
+    "sections": [
+     731,
+     730
+    ],
+    "cites": [
+     {
+      "n": 731,
+      "name": "§ 28-16",
+      "file": "b28-public-conduct-offenses.md"
+     },
+     {
+      "n": 730,
+      "name": "§ 28-15",
+      "file": "b28-public-conduct-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go out no earlier than 5 p.m. the day before collection, by 4 a.m. on pickup day, and come in by 8 p.m. Bags may not weigh over 35 pounds.",
+    "sections": [
+     927,
+     924
+    ],
+    "cites": [
+     {
+      "n": 927,
+      "name": "§ 38-5",
+      "file": "b38-garbage-and-litter.md"
+     },
+     {
+      "n": 924,
+      "name": "§ 38-2",
+      "file": "b38-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking on the paved or traveled part of a parish road under 25 feet wide is banned for any vehicle. Disabled vehicles must move within 36 hours.",
+    "sections": [
+     1151,
+     1148
+    ],
+    "cites": [
+     {
+      "n": 1151,
+      "name": "§ 44-11",
+      "file": "b44-traffic-and-parking.md"
+     },
+     {
+      "n": 1148,
+      "name": "§ 44-9",
+      "file": "b44-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A vehicle left inoperable 3 days on public land, or 24 hours on private land without consent, is abandoned. Junk vehicles must go within 48 hours of written notice.",
+    "sections": [
+     704,
+     932
+    ],
+    "cites": [
+     {
+      "n": 704,
+      "name": "Affidavit",
+      "file": "b26-nuisance-abatement.md"
+     },
+     {
+      "n": 932,
+      "name": "§ 38-10",
+      "file": "b38-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Inside the I-49 Corridor, a fence must be solid, opaque, one uniform color, and at least six feet tall. Metal mesh and chain link with metal slats are barred.",
+    "sections": [
+     835,
+     837
+    ],
+    "cites": [
+     {
+      "n": 835,
+      "name": "§ 32-98",
+      "file": "b32-highway-corridor-districts.md"
+     },
+     {
+      "n": 837,
+      "name": "§ 32-100",
+      "file": "b32-highway-corridor-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog, and what must owners do?",
+    "a": "Dangerous status turns on behavior, such as biting or attacking. Owners register within three business days, pay a $50 yearly permit, wear a red tag, and microchip.",
+    "sections": [
+     371,
+     369,
+     368
+    ],
+    "cites": [
+     {
+      "n": 371,
+      "name": "§ 8-37",
+      "file": "b08-animal-control.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 8-35",
+      "file": "b08-animal-control.md"
+     },
+     {
+      "n": 368,
+      "name": "§ 8-34",
+      "file": "b08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Anyone conducting a business in the parish owes an annual occupational license tax under R.S. 47:341 to 363. State licenses must be shown before the parish issues one.",
+    "sections": [
+     577,
+     582
+    ],
+    "cites": [
+     {
+      "n": 577,
+      "name": "§ 24-1",
+      "file": "b24-occupational-license-tax.md"
+     },
+     {
+      "n": 582,
+      "name": "§ 24-6",
+      "file": "b24-occupational-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers, hawkers and itinerant vendors, including anyone taking orders for later delivery, need an annual license at a flat fee.",
+    "sections": [
+     582,
+     577
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "§ 24-6",
+      "file": "b24-occupational-license-tax.md"
+     },
+     {
+      "n": 577,
+      "name": "§ 24-1",
+      "file": "b24-occupational-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in public places, schools, and enclosed workplaces or facilities the parish owns or runs, and within 25 feet of their entrances. Vaping is not named.",
+    "sections": [
+     207
+    ],
+    "cites": [
+     {
+      "n": 207,
+      "name": "§ 2-148",
+      "file": "b02-council-rules-and-property-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "After a council hearing, a dilapidated building can be condemned and ordered demolished or repaired. The parish demolishes it if the owner does not act in time.",
+    "sections": [
+     696,
+     697
+    ],
+    "cites": [
+     {
+      "n": 696,
+      "name": "§ 26-82",
+      "file": "b26-nuisance-abatement.md"
+     },
+     {
+      "n": 697,
+      "name": "§ 26-83",
+      "file": "b26-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires and burning are banned in parks and subdivisions. Private dumps need a state DEQ permit.",
+    "sections": [
+     1096,
+     937
+    ],
+    "cites": [
+     {
+      "n": 1096,
+      "name": "§ 40-416",
+      "file": "b40-subdivisions-and-mobile-homes-2.md"
+     },
+     {
+      "n": 937,
+      "name": "§ 38-15",
+      "file": "b38-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In subdivisions, buildings must sit at least 20 feet from the front line, 15 from a side street on corners, and 10 from interior and rear lines.",
+    "sections": [
+     1018,
+     1081
+    ],
+    "cites": [
+     {
+      "n": 1018,
+      "name": "§ 40-204",
+      "file": "b40-subdivisions-and-mobile-homes-1.md"
+     },
+     {
+      "n": 1081,
+      "name": "§ 40-392",
+      "file": "b40-subdivisions-and-mobile-homes-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a rule with no set penalty is a misdemeanor: up to $500 fine, 30 days jail, or both. Each day is a separate offense.",
+    "sections": [
+     147,
+     24
+    ],
+    "cites": [
+     {
+      "n": 147,
+      "name": "§ 1-14",
+      "file": "b01-code-rules-and-definitions.md"
+     },
+     {
+      "n": 24,
+      "name": "Ordinance no. 2015-003",
+      "file": "00-front-matter.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Building standards: the Louisiana State Uniform Construction Code, adopted by reference in Sec. 10-4.",
+   "Traffic: the Highway Regulatory Act, R.S. 32:143 et seq., adopted by reference in Sec. 44-11."
+  ],
+  "topics": {
+   "pets-and-animals": 58,
+   "yards-and-weeds": 13,
+   "fences": 3,
+   "noise": 6,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 13,
+   "traffic": 38,
+   "streets-and-sidewalks": 146,
+   "building-and-permits": 65,
+   "zoning": 113,
+   "housing-and-rentals": 63,
+   "nuisances": 42,
+   "business-licenses": 34,
+   "alcohol-and-tobacco": 62,
+   "fire-and-fireworks": 39,
+   "signs": 1,
+   "utilities": 200,
+   "taxes-and-fees": 111,
+   "parks-and-public-property": 30,
+   "public-offenses": 87,
+   "health": 32,
+   "emergencies": 38,
+   "enforcement": 123,
+   "government": 361
+  }
+ }
+}

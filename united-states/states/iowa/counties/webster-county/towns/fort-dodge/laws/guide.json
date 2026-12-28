@@ -1,0 +1,645 @@
+{
+ "us-ia-fort-dodge/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 1355,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code instructions, charter, council composition and meetings, mayor, city manager, salary board",
+    "first": 54,
+    "last": 108,
+    "sections": 36
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, citation, effective date, savings clauses, city seal, penalty",
+    "first": 112,
+    "last": 140,
+    "sections": 23
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-1.md",
+    "label": "Title 2. City administration (part 1 of 2)",
+    "name": "City administration",
+    "about": "Council meetings, city officers, housing code inspector, human rights, historic preservation commission",
+    "part": 1,
+    "parts": 2,
+    "first": 146,
+    "last": 215,
+    "sections": 59
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration-2.md",
+    "label": "Title 2. City administration (part 2 of 2)",
+    "name": "City administration",
+    "about": "Voter registration, election judges, municipal wards, art board, overtime",
+    "part": 2,
+    "parts": 2,
+    "first": 217,
+    "last": 350,
+    "sections": 115
+   },
+   {
+    "key": "3",
+    "file": "03-tax-exemptions-and-purchasing.md",
+    "label": "Title 3. Tax exemptions and purchasing",
+    "name": "Tax exemptions and purchasing",
+    "about": "Partial tax exemptions, competitive bidding, city debt notice hearings",
+    "first": 353,
+    "last": 387,
+    "sections": 32
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "License applications and fees, taxicabs, circuses, mobile food vending, revocations",
+    "first": 391,
+    "last": 494,
+    "sections": 91
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Dog and cat licenses, dangerous animals, running at large, impoundment",
+    "first": 498,
+    "last": 632,
+    "sections": 117
+   },
+   {
+    "key": "8",
+    "file": "08-health-milk-and-yard-waste.md",
+    "label": "Title 8. Health, milk and yard waste",
+    "name": "Health, milk and yard waste",
+    "about": "Milk grading and inspection, yard waste separation, sanitation abatement, unpaid charges",
+    "first": 637,
+    "last": 709,
+    "sections": 62
+   },
+   {
+    "key": "9",
+    "file": "09-public-order-and-safety.md",
+    "label": "Title 9. Public order and safety",
+    "name": "Public order and safety",
+    "about": "Disorderly conduct, firearms, gambling, intoxicating beverages, fire hazards, minors on streets",
+    "first": 712,
+    "last": 857,
+    "sections": 125
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-1.md",
+    "label": "Title 10. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Parking permits and citations, abandoned and stolen vehicles, towing, one-way streets",
+    "part": 1,
+    "parts": 2,
+    "first": 860,
+    "last": 979,
+    "sections": 103
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking-2.md",
+    "label": "Title 10. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Vehicle noise and mufflers, skateboards, ATVs and snowmobiles, snow removal",
+    "part": 2,
+    "parts": 2,
+    "first": 982,
+    "last": 1098,
+    "sections": 109
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-sidewalks.md",
+    "label": "Title 12. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Street improvements, right-of-way permits, sidewalk certificates, street trees, overhead wires",
+    "first": 1102,
+    "last": 1224,
+    "sections": 104
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-water-service-1.md",
+    "label": "Title 13. Sewer and water service (part 1 of 2)",
+    "name": "Sewer and water service",
+    "about": "Sewer connections, service charges, sewer builder licenses, industrial discharge limits",
+    "part": 1,
+    "parts": 2,
+    "first": 1227,
+    "last": 1301,
+    "sections": 69
+   },
+   {
+    "key": "13",
+    "file": "13-sewer-and-water-service-2.md",
+    "label": "Title 13. Sewer and water service (part 2 of 2)",
+    "name": "Sewer and water service",
+    "about": "Sewer permits, stormwater charges, backflow prevention, connection fees, shallow well protection",
+    "part": 2,
+    "parts": 2,
+    "first": 1302,
+    "last": 1352,
+    "sections": 47
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-trade-licenses-1.md",
+    "label": "Title 14. Building and trade licenses (part 1 of 2)",
+    "name": "Building and trade licenses",
+    "about": "Building code administration, trade licenses, examinations, board of appeals, permit fees",
+    "part": 1,
+    "parts": 2,
+    "first": 1355,
+    "last": 1484,
+    "sections": 121
+   },
+   {
+    "key": "14",
+    "file": "14-building-and-trade-licenses-2.md",
+    "label": "Title 14. Building and trade licenses (part 2 of 2)",
+    "name": "Building and trade licenses",
+    "about": "Mechanical and fuel gas codes, house movers, unsafe buildings, floodplain zoning",
+    "part": 2,
+    "parts": 2,
+    "first": 1486,
+    "last": 1576,
+    "sections": 81
+   },
+   {
+    "key": "16",
+    "file": "16-subdivision-and-platting.md",
+    "label": "Title 16. Subdivision and platting",
+    "name": "Subdivision and platting",
+    "about": "Plat definitions, street and lot standards, parks and school sites",
+    "first": 1580,
+    "last": 1871,
+    "sections": 61
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Put containers out by 5 a.m. on pickup day, no earlier than 5 p.m. the day before, and remove them within 24 hours. Garbage is collected weekly, recycling every other week.",
+    "sections": [
+     653,
+     654
+    ],
+    "cites": [
+     {
+      "n": 653,
+      "name": "§ 8.16.030",
+      "file": "08-health-milk-and-yard-waste.md"
+     },
+     {
+      "n": 654,
+      "name": "§ 8.16.040",
+      "file": "08-health-milk-and-yard-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting property owners must clear snow and ice from the sidewalk within 24 hours after the snow or ice stops. If it stays longer, the city may remove it.",
+    "sections": [
+     1191,
+     1192
+    ],
+    "cites": [
+     {
+      "n": 1191,
+      "name": "§ 12.40.012",
+      "file": "12-streets-and-sidewalks.md"
+     },
+     {
+      "n": 1192,
+      "name": "§ 12.40.016",
+      "file": "12-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be kept under 10 inches. Cultivated flowers, gardens and farm crops are excluded. After a violation notice, the city may cut them and bill the owner.",
+    "sections": [
+     1489
+    ],
+    "cites": [
+     {
+      "n": 1489,
+      "name": "FDMC Section 302",
+      "file": "14-building-and-trade-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, yard waste or construction waste outdoors is banned. Cut firewood is allowed in outdoor fireplaces or pits up to 3 feet wide and 2 feet high. Other fires need a fire chief permit.",
+    "sections": [
+     709
+    ],
+    "cites": [
+     {
+      "n": 709,
+      "name": "§ 8.38.020",
+      "file": "08-health-milk-and-yard-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and roosters must stay in a fenced area and be secured in a coop at night. Coops go in the rear yard, or a side yard if setbacks cannot be met. No registration is required.",
+    "sections": [
+     524,
+     526
+    ],
+    "cites": [
+     {
+      "n": 524,
+      "name": "§ 1",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 526,
+      "name": "§ 3",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only on your own property: July 1 to 4, 5 to 10 p.m. (later on July 4 and some weekends), and Dec 31, 5 p.m. to 12:30 a.m. Jan 1.",
+    "sections": [
+     811
+    ],
+    "cites": [
+     {
+      "n": 811,
+      "name": "§ 9.24.050",
+      "file": "09-public-order-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 12: 9 p.m. to 5 a.m. Under 15: 10 p.m. to 5 a.m. Under 18: 12:30 a.m. to 5 a.m. Exceptions include being with a parent, or going to work or activities with prior parental approval.",
+    "sections": [
+     853,
+     854
+    ],
+    "cites": [
+     {
+      "n": 853,
+      "name": "§ 9.54.020",
+      "file": "09-public-order-and-safety.md"
+     },
+     {
+      "n": 854,
+      "name": "§ 9.54.030",
+      "file": "09-public-order-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that does not run?",
+    "a": "A junk vehicle, such as one missing an engine or wheels, is a nuisance if stored outside. Store it in a garage or behind a six-foot fence, no taller than the fence.",
+    "sections": [
+     1080,
+     1083,
+     1087
+    ],
+    "cites": [
+     {
+      "n": 1080,
+      "name": "§ 10.56.020",
+      "file": "10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1083,
+      "name": "§ 10.56.050",
+      "file": "10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1087,
+      "name": "§ 10.56.090",
+      "file": "10-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles may not stay on streets or public lots over 24 hours. Motor homes, trailers and trucks over 84 inches wide or 20 feet long: 60 minutes by day, 30 at night.",
+    "sections": [
+     902,
+     929
+    ],
+    "cites": [
+     {
+      "n": 902,
+      "name": "§ 10.20.030",
+      "file": "10-traffic-and-parking-1.md"
+     },
+     {
+      "n": 929,
+      "name": "§ 10.20.165",
+      "file": "10-traffic-and-parking-1.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Renting a dwelling requires a city certificate of rental housing compliance, or a written application for one. Short stays are not named; the rule covers any dwelling primarily occupied by non-owners.",
+    "sections": [
+     1377,
+     1374
+    ],
+    "cites": [
+     {
+      "n": 1377,
+      "name": "§ 14.08.060",
+      "file": "14-building-and-trade-licenses-1.md"
+     },
+     {
+      "n": 1374,
+      "name": "§ 14.08.030",
+      "file": "14-building-and-trade-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "These sections name no banned breeds. A dog that seriously injures or kills, or bites again after a dangerous finding, can be declared vicious and removed or destroyed. Dangerous-animal owners need one hundred thousand dollars of liability insurance.",
+    "sections": [
+     596,
+     598,
+     595
+    ],
+    "cites": [
+     {
+      "n": 596,
+      "name": "§ 6.20.020",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 598,
+      "name": "Animal protection and control",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 595,
+      "name": "Vicious and dangerous animals",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs, cats and ferrets may not run at large. Off your property they must be on a leash of 16 feet or less under control, shortened to 6 feet near people or animals.",
+    "sections": [
+     565
+    ],
+    "cites": [
+     {
+      "n": 565,
+      "name": "§ 6.12.010",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Vehicles need a working muffler, with no cutouts or straight pipes. Tires may not squeal from hard starts or stops. Food trucks may not run disturbing loudspeakers. Covers vehicles and food trucks only.",
+    "sections": [
+     1023,
+     1026,
+     491
+    ],
+    "cites": [
+     {
+      "n": 1023,
+      "name": "§ 10.36.050",
+      "file": "10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1026,
+      "name": "§ 10.36.070",
+      "file": "10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 491,
+      "name": "§ 5.77.070",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs and snowmobiles may not be driven on city streets, rights-of-way or public property, except for government, emergency, farm, construction or approved events. Golf carts are not named.",
+    "sections": [
+     1061,
+     1060
+    ],
+    "cites": [
+     {
+      "n": 1061,
+      "name": "§ 10.48.020",
+      "file": "10-traffic-and-parking-2.md"
+     },
+     {
+      "n": 1060,
+      "name": "§ 10.48.010",
+      "file": "10-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Chapters 14.34 and 14.46 allow up to 30 days in jail or a $100 fine, or a civil municipal infraction. Speed camera fines start at $25, double in construction zones.",
+    "sections": [
+     1474,
+     1523,
+     1095
+    ],
+    "cites": [
+     {
+      "n": 1474,
+      "name": "§ 14.34.170",
+      "file": "14-building-and-trade-licenses-1.md"
+     },
+     {
+      "n": 1523,
+      "name": "§ 14.46.160",
+      "file": "14-building-and-trade-licenses-2.md"
+     },
+     {
+      "n": 1095,
+      "name": "§ 10.60.040",
+      "file": "10-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Unsafe buildings, including those with structural, fire or health hazards, are public nuisances to repair, demolish or remove. Vacant buildings in code violation for six months count as abandoned.",
+    "sections": [
+     1526,
+     1527,
+     1488
+    ],
+    "cites": [
+     {
+      "n": 1526,
+      "name": "§ 14.48.020",
+      "file": "14-building-and-trade-licenses-2.md"
+     },
+     {
+      "n": 1527,
+      "name": "§ 14.48.030",
+      "file": "14-building-and-trade-licenses-2.md"
+     },
+     {
+      "n": 1488,
+      "name": "§ 202",
+      "file": "14-building-and-trade-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Permits cover building moves near streets or sidewalks (council), demolition using a street, and new or altered signs (licensed sign contractors). Minor sign repairs are exempt.",
+    "sections": [
+     1536,
+     1539,
+     1438
+    ],
+    "cites": [
+     {
+      "n": 1536,
+      "name": "§ 14.51.010",
+      "file": "14-building-and-trade-licenses-2.md"
+     },
+     {
+      "n": 1539,
+      "name": "§ 14.51.040",
+      "file": "14-building-and-trade-licenses-2.md"
+     },
+     {
+      "n": 1438,
+      "name": "§ 14.28.050",
+      "file": "14-building-and-trade-licenses-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Only in flood hazard areas: a shed or garage up to six hundred square feet may be exempt from flood elevation if used only for parking or storage, anchored, and not lived in.",
+    "sections": [
+     1555
+    ],
+    "cites": [
+     {
+      "n": 1555,
+      "name": "K. Accessory Structures to Residential Uses",
+      "file": "14-building-and-trade-licenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door solicitors taking orders for later delivery, and transient merchants selling goods at retail, need a city license, applied for at least five business days ahead.",
+    "sections": [
+     398,
+     393
+    ],
+    "cites": [
+     {
+      "n": 398,
+      "name": "§ 5.04.070",
+      "file": "05-business-licenses.md"
+     },
+     {
+      "n": 393,
+      "name": "Business licenses and regulations",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "pools",
+   "garage-sales",
+   "home-business",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The zoning ordinance (fence heights, setbacks, home businesses, sign placement): referred to by § 10.56.100 and § 14.28.060, but not in these sections.",
+   "The building code (International Building Code and Residential Code, 2015 editions): adopted by § 14.04.030.",
+   "The fire code (International Fire Code, 2021 edition): adopted by § 14.12.030.",
+   "The property maintenance code (International Property Maintenance Code, used for rental certificates): adopted by § 14.08.030."
+  ],
+  "topics": {
+   "pets-and-animals": 116,
+   "yards-and-weeds": 37,
+   "fences": 2,
+   "noise": 18,
+   "trash-and-burning": 25,
+   "parking-and-vehicles": 70,
+   "traffic": 153,
+   "streets-and-sidewalks": 165,
+   "building-and-permits": 105,
+   "zoning": 78,
+   "housing-and-rentals": 31,
+   "nuisances": 56,
+   "business-licenses": 202,
+   "alcohol-and-tobacco": 12,
+   "fire-and-fireworks": 32,
+   "signs": 15,
+   "utilities": 161,
+   "taxes-and-fees": 113,
+   "parks-and-public-property": 39,
+   "public-offenses": 99,
+   "health": 79,
+   "emergencies": 18,
+   "enforcement": 160,
+   "government": 273
+  }
+ }
+}

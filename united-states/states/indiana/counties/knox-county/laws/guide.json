@@ -1,0 +1,572 @@
+{
+ "us-in-knox-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 449,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the county code of ordinances",
+    "first": 4,
+    "last": 4,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, interpretation, severability, errors, general penalty, public records",
+    "first": 6,
+    "last": 23,
+    "sections": 17
+   },
+   {
+    "key": "30",
+    "file": "30-county-boards-and-departments.md",
+    "label": "Chapter 30. County boards and departments",
+    "name": "County boards and departments",
+    "about": "Parks, cemeteries, housing, drainage, tourism, weed control, planning, other county boards",
+    "first": 25,
+    "last": 48,
+    "sections": 23
+   },
+   {
+    "key": "31",
+    "file": "31-employee-policies.md",
+    "label": "Chapter 31. Employee policies",
+    "name": "Employee policies",
+    "about": "Personnel policy handbook, emergency medical leave sharing bank",
+    "first": 50,
+    "last": 51,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-county-finances-and-purchasing.md",
+    "label": "Chapter 32. County finances and purchasing",
+    "name": "County finances and purchasing",
+    "about": "Appropriations, warrants, electronic payments, credit cards, internal controls, purchasing, fees",
+    "first": 54,
+    "last": 67,
+    "sections": 14
+   },
+   {
+    "key": "33",
+    "file": "33-911-emergency-number.md",
+    "label": "Chapter 33. 911 emergency number",
+    "name": "911 emergency number",
+    "about": "Universal 911 emergency telephone number, reporting crimes and emergencies",
+    "first": 69,
+    "last": 69,
+    "sections": 1
+   },
+   {
+    "key": "34",
+    "file": "34-county-administration.md",
+    "label": "Chapter 34. County administration",
+    "name": "County administration",
+    "about": "Courthouse hours, ADA plan and grievances, polling place access, multi-hazard plan, copying",
+    "first": 71,
+    "last": 82,
+    "sections": 12
+   },
+   {
+    "key": "35",
+    "file": "35-emergency-management.md",
+    "label": "Chapter 35. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management department, director powers, volunteers, emergency plan, special powers, violations",
+    "first": 89,
+    "last": 117,
+    "sections": 28
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste-and-dumping.md",
+    "label": "Chapter 50. Solid waste and dumping",
+    "name": "Solid waste and dumping",
+    "about": "Dumping ban, solid waste district, cleanup fund, landfill fund, fees, penalties",
+    "first": 123,
+    "last": 139,
+    "sections": 17
+   },
+   {
+    "key": "51",
+    "file": "51-septic-systems.md",
+    "label": "Chapter 51. Septic systems",
+    "name": "Septic systems",
+    "about": "Installer licenses, system requirements, permits, inspections, fees, penalties",
+    "first": 143,
+    "last": 162,
+    "sections": 20
+   },
+   {
+    "key": "70",
+    "file": "70-vehicle-loads-and-parking.md",
+    "label": "Chapter 70. Vehicle loads and parking",
+    "name": "Vehicle loads and parking",
+    "about": "Secured loads, falling loads, off-road vehicles, unlawful parking, penalties",
+    "first": 167,
+    "last": 172,
+    "sections": 6
+   },
+   {
+    "key": "90",
+    "file": "90-fair-housing.md",
+    "label": "Chapter 90. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, real estate transactions, brokerage, intimidation, enforcement",
+    "first": 176,
+    "last": 185,
+    "sections": 10
+   },
+   {
+    "key": "91",
+    "file": "91.md",
+    "label": "Chapter 91",
+    "name": "",
+    "about": "Definitions, violations, removal, entry upon property, assessed costs, unpaid costs, appeals",
+    "first": 187,
+    "last": 195,
+    "sections": 9
+   },
+   {
+    "key": "92",
+    "file": "92-street-addresses-and-roads.md",
+    "label": "Chapter 92. Street addresses and roads",
+    "name": "Street addresses and roads",
+    "about": "Street address numbering, rights-of-way, road bores, dumping on streets, road petitions, restoration",
+    "first": 198,
+    "last": 231,
+    "sections": 34
+   },
+   {
+    "key": "93",
+    "file": "93-fire-districts.md",
+    "label": "Chapter 93. Fire districts",
+    "name": "Fire districts",
+    "about": "Fire district formation for townships and communities",
+    "first": 233,
+    "last": 237,
+    "sections": 5
+   },
+   {
+    "key": "94",
+    "file": "94-animal-control.md",
+    "label": "Chapter 94. Animal control",
+    "name": "Animal control",
+    "about": "Animal licenses, kennel registration, tags, impounding, redemption, motorists duties, penalties",
+    "first": 239,
+    "last": 251,
+    "sections": 13
+   },
+   {
+    "key": "95",
+    "file": "95-after-dark-park-rules.md",
+    "label": "Chapter 95. After-dark park rules",
+    "name": "After-dark park rules",
+    "about": "After-dark rules for county parks, penalties",
+    "first": 253,
+    "last": 254,
+    "sections": 2
+   },
+   {
+    "key": "110",
+    "file": "110-food-establishment-permits.md",
+    "label": "Chapter 110. Food establishment permits",
+    "name": "Food establishment permits",
+    "about": "Food permits, permit fees, inspections, temporary food, violation correction, enforcement",
+    "first": 256,
+    "last": 287,
+    "sections": 31
+   },
+   {
+    "key": "111",
+    "file": "111-synthetic-cannabinoid-ban.md",
+    "label": "Chapter 111. Synthetic cannabinoid ban",
+    "name": "Synthetic cannabinoid ban",
+    "about": "Prohibited synthetic cannabinoid products, effective date, penalties",
+    "first": 289,
+    "last": 291,
+    "sections": 3
+   },
+   {
+    "key": "112",
+    "file": "112-tattoo-and-body-piercing.md",
+    "label": "Chapter 112. Tattoo and body piercing",
+    "name": "Tattoo and body piercing",
+    "about": "Tattoo and piercing sanitation, operator training, patron records, needles, permits, inspections",
+    "first": 293,
+    "last": 324,
+    "sections": 32
+   },
+   {
+    "key": "113",
+    "file": "113-ephedrine-product-sales.md",
+    "label": "Chapter 113. Ephedrine product sales",
+    "name": "Ephedrine product sales",
+    "about": "Limits on selling or buying ephedrine products, penalties",
+    "first": 326,
+    "last": 328,
+    "sections": 3
+   },
+   {
+    "key": "114",
+    "file": "114.md",
+    "label": "Chapter 114",
+    "name": "",
+    "about": "License applications, fees, operation rules, complaints, legal action, penalties",
+    "first": 330,
+    "last": 338,
+    "sections": 9
+   },
+   {
+    "key": "115",
+    "file": "115-food-market-sanitation.md",
+    "label": "Chapter 115. Food market sanitation",
+    "name": "Food market sanitation",
+    "about": "Food market permits, sanitation, inspections, condemned food, disease control, penalties",
+    "first": 340,
+    "last": 348,
+    "sections": 9
+   },
+   {
+    "key": "130",
+    "file": "130-weapons-on-government-property.md",
+    "label": "Chapter 130. Weapons on government property",
+    "name": "Weapons on government property",
+    "about": "Ban on dangerous weapons on government property, penalties",
+    "first": 350,
+    "last": 351,
+    "sections": 2
+   },
+   {
+    "key": "150",
+    "file": "150-subdivision-rules.md",
+    "label": "Chapter 150. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Major and minor subdivisions, plat approval, variances, streets, utilities, bonds",
+    "first": 355,
+    "last": 380,
+    "sections": 24
+   },
+   {
+    "key": "151",
+    "file": "151-storm-water-and-drainage.md",
+    "label": "Chapter 151. Storm water and drainage",
+    "name": "Storm water and drainage",
+    "about": "Drainage plan approval, storm sewer and channel standards, detention, bonds, regulated drains, fees",
+    "first": 382,
+    "last": 409,
+    "sections": 27
+   },
+   {
+    "key": "152",
+    "file": "152-zoning-rules-1.md",
+    "label": "Chapter 152. Zoning rules (part 1 of 3)",
+    "name": "Zoning rules",
+    "about": "Zoning districts, agricultural and residential zones, accessory uses, setbacks, performance standards, landscaping",
+    "part": 1,
+    "parts": 3,
+    "first": 419,
+    "last": 439,
+    "sections": 21
+   },
+   {
+    "key": "152",
+    "file": "152-zoning-rules-2.md",
+    "label": "Chapter 152. Zoning rules (part 2 of 3)",
+    "name": "Zoning rules",
+    "about": "Residential, business and industrial districts, manufactured homes, parking and loading standards, permits",
+    "part": 2,
+    "parts": 3,
+    "first": 440,
+    "last": 472,
+    "sections": 32
+   },
+   {
+    "key": "152",
+    "file": "152-zoning-rules-3.md",
+    "label": "Chapter 152. Zoning rules (part 3 of 3)",
+    "name": "Zoning rules",
+    "about": "Prohibited signs, telecommunication facilities, mineral extraction, nonconforming uses, variances, appeals",
+    "part": 3,
+    "parts": 3,
+    "first": 473,
+    "last": 506,
+    "sections": 34
+   },
+   {
+    "key": "153",
+    "file": "153-comprehensive-plan.md",
+    "label": "Chapter 153. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "Land use, transportation, capital improvements, goals, implementation plans",
+    "first": 508,
+    "last": 515,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Outside city and town limits, dogs need a license and rabies shot by May 1 ($2 if fixed, $3 if not). Unleashed dogs off the owner's land are 'at large.'",
+    "sections": [
+     240,
+     239
+    ],
+    "cites": [
+     {
+      "n": 240,
+      "name": "§ 94.02",
+      "file": "94-animal-control.md"
+     },
+     {
+      "n": 239,
+      "name": "§ 94.01",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste left along a county roadway must be in a proper storage container for collection. Dumping anywhere except an approved landfill is barred.",
+    "sections": [
+     128
+    ],
+    "cites": [
+     {
+      "n": 128,
+      "name": "§ 50.18",
+      "file": "50-solid-waste-and-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In residential districts, no fence or wall in a front setback can exceed 42 inches. Ornamental fences in side and rear setbacks follow each zone's accessory structure height rule.",
+    "sections": [
+     431
+    ],
+    "cites": [
+     {
+      "n": 431,
+      "name": "§ 152.022",
+      "file": "152-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "At the property line, a use's noise can't exceed its zone's standard for over 30 minutes an hour, or 20 decibels above it at any time. Traffic and temporary construction exempt.",
+    "sections": [
+     433
+    ],
+    "cites": [
+     {
+      "n": 433,
+      "name": "§ 152.024",
+      "file": "152-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "A recreational vehicle may park on any street or highway for up to 24 hours, subject to that street's parking limits. Visitors' RVs may stay up to seven days.",
+    "sections": [
+     432
+    ],
+    "cites": [
+     {
+      "n": 432,
+      "name": "§ 152.023",
+      "file": "152-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Animal wardens may kill a dangerous, vicious or ferocious animal found at large that can't be safely captured. Breed rules aren't in the shown text.",
+    "sections": [
+     244
+    ],
+    "cites": [
+     {
+      "n": 244,
+      "name": "§ 94.06",
+      "file": "94-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations without their own penalty bring a fine up to $2,500 for a first offense, up to $7,500 after that. Each day it continues is a separate violation.",
+    "sections": [
+     23
+    ],
+    "cites": [
+     {
+      "n": 23,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Swimming pools are allowed as accessory uses to a home, with the required permits. Pool fencing and setbacks aren't in the shown text.",
+    "sections": [
+     429
+    ],
+    "cites": [
+     {
+      "n": 429,
+      "name": "(C) Residential accessory uses",
+      "file": "152-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage sales, rummage sales and similar temporary uses are limited to ten calendar days in any zone district.",
+    "sections": [
+     432
+    ],
+    "cites": [
+     {
+      "n": 432,
+      "name": "§ 152.023",
+      "file": "152-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In the R-A rural residence district, a home occupation is a permitted use. Its conditions and definition aren't in the shown text.",
+    "sections": [
+     439
+    ],
+    "cites": [
+     {
+      "n": 439,
+      "name": "§ 152.042",
+      "file": "152-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Only an emergency power appears here: during a declared emergency, the commissioners may establish curfews.",
+    "sections": [
+     109
+    ],
+    "cites": [
+     {
+      "n": 109,
+      "name": "§ 35.45",
+      "file": "35-emergency-management.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Discarding an inoperable, unlicensed vehicle worth only scrap counts as dumping, barred outside approved landfills. Keeping one on your own land isn't addressed in the shown text.",
+    "sections": [
+     127,
+     128
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 50.17",
+      "file": "50-solid-waste-and-dumping.md"
+     },
+     {
+      "n": 128,
+      "name": "§ 50.18",
+      "file": "50-solid-waste-and-dumping.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Once an official declares a nonconforming building unsafe, it can't be restored or rebuilt after six months, except per its district's rules. Strengthening it to safety is allowed.",
+    "sections": [
+     498
+    ],
+    "cites": [
+     {
+      "n": 498,
+      "name": "§ 152.224",
+      "file": "152-zoning-rules-3.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "burning",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "building-permit",
+   "sheds",
+   "short-term-rentals",
+   "door-to-door",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Indiana State Department of Health residential sewage rules, 410 I.A.C. 6-8.1 (adopted by § 51.04).",
+   "State Board of Health food market sanitation regulation HFD 19 (adopted by § 115.03)."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 11,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 15,
+   "parking-and-vehicles": 12,
+   "traffic": 9,
+   "streets-and-sidewalks": 26,
+   "building-and-permits": 11,
+   "zoning": 126,
+   "housing-and-rentals": 17,
+   "nuisances": 1,
+   "home-business": 1,
+   "business-licenses": 31,
+   "alcohol-and-tobacco": 5,
+   "fire-and-fireworks": 5,
+   "signs": 6,
+   "utilities": 36,
+   "taxes-and-fees": 20,
+   "parks-and-public-property": 7,
+   "public-offenses": 11,
+   "health": 86,
+   "emergencies": 36,
+   "enforcement": 38,
+   "government": 73
+  }
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "us-ks-humboldt/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 731,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "The ordinance that adopted this code",
+    "first": 2,
+    "last": 2,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-administration.md",
+    "label": "Chapter 1. Administration",
+    "name": "Administration",
+    "about": "Council, mayor, clerk, public records, the general penalty",
+    "first": 5,
+    "last": 116,
+    "sections": 102
+   },
+   {
+    "key": "2",
+    "file": "02-animals.md",
+    "label": "Chapter 2. Animals",
+    "name": "Animals",
+    "about": "Which animals are allowed, loose animals, dog and cat registration",
+    "first": 119,
+    "last": 155,
+    "sections": 35
+   },
+   {
+    "key": "3",
+    "file": "03-beer-and-liquor.md",
+    "label": "Chapter 3. Beer and liquor",
+    "name": "Beer and liquor",
+    "about": "Licenses, hours of sale, open containers",
+    "first": 158,
+    "last": 200,
+    "sections": 39
+   },
+   {
+    "key": "4",
+    "file": "04-buildings-and-construction.md",
+    "label": "Chapter 4. Buildings and construction",
+    "name": "Buildings and construction",
+    "about": "Building, electrical and plumbing permits, moving, unsafe structures",
+    "first": 203,
+    "last": 325,
+    "sections": 114
+   },
+   {
+    "key": "5",
+    "file": "05-door-to-door-sales.md",
+    "label": "Chapter 5. Door-to-door sales",
+    "name": "Door-to-door sales",
+    "about": "Licenses for peddlers and solicitors",
+    "first": 329,
+    "last": 343,
+    "sections": 14
+   },
+   {
+    "key": "6",
+    "file": "06-elections.md",
+    "label": "Chapter 6. Elections",
+    "name": "Elections",
+    "about": "Terms, wards, candidates, campaign signs",
+    "first": 346,
+    "last": 355,
+    "sections": 7
+   },
+   {
+    "key": "7",
+    "file": "07-fire-and-fireworks.md",
+    "label": "Chapter 7. Fire and fireworks",
+    "name": "Fire and fireworks",
+    "about": "Fire department, burning, fireworks dates",
+    "first": 358,
+    "last": 399,
+    "sections": 39
+   },
+   {
+    "key": "8",
+    "file": "08-health-nuisances-and-housing-1.md",
+    "label": "Chapter 8. Health, nuisances and housing (part 1 of 2)",
+    "name": "Health, nuisances and housing",
+    "about": "Weeds, junk cars, blight, unfit houses, minimum housing standards",
+    "part": 1,
+    "parts": 2,
+    "first": 402,
+    "last": 478,
+    "sections": 72
+   },
+   {
+    "key": "8",
+    "file": "08-health-nuisances-and-housing-2.md",
+    "label": "Chapter 8. Health, nuisances and housing (part 2 of 2)",
+    "name": "Health, nuisances and housing",
+    "about": "Hazardous spills, human relations committee, fair housing, job discrimination",
+    "part": 2,
+    "parts": 2,
+    "first": 480,
+    "last": 517,
+    "sections": 35
+   },
+   {
+    "key": "9",
+    "file": "09-municipal-court.md",
+    "label": "Chapter 9. Municipal court",
+    "name": "Municipal court",
+    "about": "Judge, clerk, fines, failure to appear",
+    "first": 520,
+    "last": 532,
+    "sections": 13
+   },
+   {
+    "key": "10",
+    "file": "10-police.md",
+    "label": "Chapter 10. Police",
+    "name": "Police",
+    "about": "Department rules and unclaimed property",
+    "first": 535,
+    "last": 544,
+    "sections": 9
+   },
+   {
+    "key": "11",
+    "file": "11-public-offenses.md",
+    "label": "Chapter 11. Public offenses",
+    "name": "Public offenses",
+    "about": "Curfew and noise",
+    "first": 547,
+    "last": 555,
+    "sections": 8
+   },
+   {
+    "key": "12",
+    "file": "12-parks-pool-library-and-cemetery.md",
+    "label": "Chapter 12. Parks, pool, library and cemetery",
+    "name": "Parks, pool, library and cemetery",
+    "about": "Park rules, camping, alcohol in parks",
+    "first": 558,
+    "last": 590,
+    "sections": 30
+   },
+   {
+    "key": "13",
+    "file": "13-streets-sidewalks-and-trees.md",
+    "label": "Chapter 13. Streets, sidewalks and trees",
+    "name": "Streets, sidewalks and trees",
+    "about": "Sidewalk repair, digging, trees, snow",
+    "first": 593,
+    "last": 643,
+    "sections": 47
+   },
+   {
+    "key": "14",
+    "file": "14-traffic-and-parking.md",
+    "label": "Chapter 14. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Parking, golf carts, impounded vehicles",
+    "first": 646,
+    "last": 689,
+    "sections": 41
+   },
+   {
+    "key": "15",
+    "file": "15-utilities.md",
+    "label": "Chapter 15. Utilities",
+    "name": "Utilities",
+    "about": "Water, gas, sewer, trash, bills, drought",
+    "first": 692,
+    "last": 813,
+    "sections": 112
+   },
+   {
+    "key": "16",
+    "file": "16-zoning-and-planning.md",
+    "label": "Chapter 16. Zoning and planning",
+    "name": "Zoning and planning",
+    "about": "Planning commission; the zoning rules are in another document",
+    "first": 816,
+    "last": 832,
+    "sections": 13
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a hedge fence be?",
+    "a": "A hedge fence bordering a street, alley or sidewalk may not grow over about four feet or overhang and block a sidewalk.",
+    "sections": [
+     634
+    ],
+    "cites": [
+     {
+      "n": 634,
+      "name": "§ 13-312",
+      "file": "13-streets-sidewalks-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass get?",
+    "a": "Over ten inches is presumed to be blight.",
+    "sections": [
+     445
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 8-402",
+      "file": "08-health-nuisances-and-housing-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on my street?",
+    "a": "Not on residential streets, except briefly for loading, a disabled vehicle, or business needs when off-street parking isn't available.",
+    "sections": [
+     665
+    ],
+    "cites": [
+     {
+      "n": 665,
+      "name": "§ 14-216",
+      "file": "14-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "They aren't named in the list of allowed animals. It allows “some fowl” kept as household pets, such as parakeets.",
+    "sections": [
+     127
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 2-109",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I register my dog or cat?",
+    "a": "Yes, every year once it's over six months old, with proof of a rabies shot. $5 if spayed or neutered, $10 if not.",
+    "sections": [
+     143
+    ],
+    "cites": [
+     {
+      "n": 143,
+      "name": "§ 2-201",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are pit bulls allowed?",
+    "a": "No, nor rottweilers, unless registered with the city by the end of 2007.",
+    "sections": [
+     153
+    ],
+    "cites": [
+     {
+      "n": 153,
+      "name": "§ 2-211",
+      "file": "02-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about noise?",
+    "a": "Loud or unnecessary noise that annoys or endangers others is unlawful, including by loudspeaker, unless needed to protect property or someone's health or safety.",
+    "sections": [
+     553
+    ],
+    "cites": [
+     {
+      "n": 553,
+      "name": "§ 11-205",
+      "file": "11-public-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Never garbage. Other burning needs a permit approved by the Fire Chief.",
+    "sections": [
+     375
+    ],
+    "cites": [
+     {
+      "n": 375,
+      "name": "§ 7-206",
+      "file": "07-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When are fireworks allowed?",
+    "a": "8 a.m. to midnight, June 27 to July 4, unless the Fire Chief bans them for hazardous weather. No bottle rockets.",
+    "sections": [
+     388,
+     391,
+     399
+    ],
+    "cites": [
+     {
+      "n": 388,
+      "name": "§ 7-303",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 391,
+      "name": "§ 7-307",
+      "file": "07-fire-and-fireworks.md"
+     },
+     {
+      "n": 399,
+      "name": "§ 7-315",
+      "file": "07-fire-and-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Yes, to build, add on, remodel, move or demolish a building or structure, or to repair or replace a roof or siding.",
+    "sections": [
+     214
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 4-210",
+      "file": "04-buildings-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Up to $1,000, up to 179 days in jail, or both, when no other penalty is set.",
+    "sections": [
+     20
+    ],
+    "cites": [
+     {
+      "n": 20,
+      "name": "§ 1-116",
+      "file": "01-administration.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "The zoning rules, zoning map, flood plain and subdivision rules (§§ 16-201 to 16-401): the code adopts them by reference, so setbacks and most fence rules aren't here.",
+   "The International Building Code (§ 4-202), the National Electrical Code (§ 4-302) and the Uniform Plumbing Code (§ 4-402).",
+   "The Uniform Public Offense Code (§ 11-101), a League of Kansas Municipalities book.",
+   "The Standard Traffic Ordinance (§ 14-101), which holds most of the driving rules."
+  ],
+  "topics": {
+   "pets-and-animals": 37,
+   "yards-and-weeds": 20,
+   "fences": 1,
+   "noise": 3,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 34,
+   "traffic": 32,
+   "streets-and-sidewalks": 56,
+   "building-and-permits": 95,
+   "zoning": 10,
+   "housing-and-rentals": 30,
+   "nuisances": 50,
+   "business-licenses": 49,
+   "alcohol-and-tobacco": 29,
+   "fire-and-fireworks": 45,
+   "signs": 2,
+   "utilities": 100,
+   "taxes-and-fees": 58,
+   "parks-and-public-property": 31,
+   "public-offenses": 24,
+   "health": 28,
+   "emergencies": 33,
+   "enforcement": 86,
+   "government": 177
+  }
+ }
+}

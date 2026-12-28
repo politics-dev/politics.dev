@@ -1,0 +1,624 @@
+{
+ "us-la-east-feliciana-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 762,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, parish boundaries, bond referendums, sales tax, live oak tree registry",
+    "first": 11,
+    "last": 46,
+    "sections": 19
+   },
+   {
+    "key": "1",
+    "file": "01.md",
+    "label": "Chapter 1",
+    "name": "",
+    "about": "President's duties, criminal justice council, jury travel, payroll withholdings, fire rating",
+    "first": 51,
+    "last": 66,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-alcohol-sales-and-licenses.md",
+    "label": "Chapter 2. Alcohol sales and licenses",
+    "name": "Alcohol sales and licenses",
+    "about": "Sunday sales ban, distance limits, gallonage tax, wholesaler and retailer licenses, penalties",
+    "first": 75,
+    "last": 114,
+    "sections": 38
+   },
+   {
+    "key": "3",
+    "file": "03-animal-control.md",
+    "label": "Chapter 3. Animal control",
+    "name": "Animal control",
+    "about": "Animals at large, livestock, carcass disposal, vaccinations, dog tags, vicious dogs",
+    "first": 117,
+    "last": 130,
+    "sections": 14
+   },
+   {
+    "key": "3A",
+    "file": "03a-bingo-licenses.md",
+    "label": "Chapter 3A. Bingo licenses",
+    "name": "Bingo licenses",
+    "about": "License eligibility, applications, receipts reporting, audits, license fees, bingo committee",
+    "first": 134,
+    "last": 148,
+    "sections": 15
+   },
+   {
+    "key": "3B",
+    "file": "03b-manufactured-homes-and-construction.md",
+    "label": "Chapter 3B. Manufactured homes and construction",
+    "name": "Manufactured homes and construction",
+    "about": "Uniform construction code, permits, installation standards, manufactured home parks, privacy fencing, penalties",
+    "first": 155,
+    "last": 186,
+    "sections": 32
+   },
+   {
+    "key": "4",
+    "file": "04-emergency-management.md",
+    "label": "Chapter 4. Emergency management",
+    "name": "Emergency management",
+    "about": "Parish emergency office, director duties, governor's orders, accepting assistance, disaster plans",
+    "first": 188,
+    "last": 194,
+    "sections": 7
+   },
+   {
+    "key": "4A",
+    "file": "04a-communications-towers.md",
+    "label": "Chapter 4A. Communications towers",
+    "name": "Communications towers",
+    "about": "Tower permit requirements, collocation, fencing and signage, abandoned towers, road damage, penalties",
+    "first": 201,
+    "last": 214,
+    "sections": 14
+   },
+   {
+    "key": "5",
+    "file": "05-justice-of-the-peace.md",
+    "label": "Chapter 5. Justice of the peace",
+    "name": "Justice of the peace",
+    "about": "Justice of the peace district wards, justice salaries",
+    "first": 216,
+    "last": 217,
+    "sections": 2
+   },
+   {
+    "key": "5A",
+    "file": "05a-flood-damage-prevention.md",
+    "label": "Chapter 5A. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard areas, development permits, floodplain administrator duties, general and specific standards, floodways",
+    "first": 225,
+    "last": 254,
+    "sections": 28
+   },
+   {
+    "key": "6",
+    "file": "06-utility-franchises-1.md",
+    "label": "Chapter 6. Utility franchises (part 1 of 2)",
+    "name": "Utility franchises",
+    "about": "Electric, gas and pipeline franchises, cable rates, street occupancy, relocation, trimming trees, safety",
+    "part": 1,
+    "parts": 2,
+    "first": 262,
+    "last": 317,
+    "sections": 55
+   },
+   {
+    "key": "6",
+    "file": "06-utility-franchises-2.md",
+    "label": "Chapter 6. Utility franchises (part 2 of 2)",
+    "name": "Utility franchises",
+    "about": "Cable extensions, subscriber charges, franchise fees, insurance, violations, enforcement",
+    "part": 2,
+    "parts": 2,
+    "first": 318,
+    "last": 349,
+    "sections": 31
+   },
+   {
+    "key": "6A",
+    "file": "06a-sewage-disposal.md",
+    "label": "Chapter 6A. Sewage disposal",
+    "name": "Sewage disposal",
+    "about": "Sewage disposal permits, prohibited areas, overnight storage, plans, mobile home sewage",
+    "first": 354,
+    "last": 371,
+    "sections": 12
+   },
+   {
+    "key": "7",
+    "file": "07.md",
+    "label": "Chapter 7",
+    "name": "",
+    "about": "Grass and weed control, sanitary permits, beverage license permits, kratom sales rules",
+    "first": 372,
+    "last": 387,
+    "sections": 16
+   },
+   {
+    "key": "8",
+    "file": "08-substandard-housing.md",
+    "label": "Chapter 8. Substandard housing",
+    "name": "Substandard housing",
+    "about": "Findings on unsafe and insanitary dwellings, shortage of safe housing, need for authority",
+    "first": 388,
+    "last": 388,
+    "sections": 1
+   },
+   {
+    "key": "9",
+    "file": "09-regional-joint-commission.md",
+    "label": "Chapter 9. Regional joint commission",
+    "name": "Regional joint commission",
+    "about": "Joint commission creation, board of commissioners, special tax financing, treasurer bond",
+    "first": 390,
+    "last": 397,
+    "sections": 7
+   },
+   {
+    "key": "10",
+    "file": "10-nuisances-and-burn-bans.md",
+    "label": "Chapter 10. Nuisances and burn bans",
+    "name": "Nuisances and burn bans",
+    "about": "Dumping, burn bans, nuisance abatement, oil leaks from parked vehicles, fortunetelling, penalties",
+    "first": 404,
+    "last": 460,
+    "sections": 56
+   },
+   {
+    "key": "11",
+    "file": "11-peddler-and-vendor-licenses.md",
+    "label": "Chapter 11. Peddler and vendor licenses",
+    "name": "Peddler and vendor licenses",
+    "about": "License tax, exemptions, traveling salesmen, peddler definitions, petroleum deliveries, penalties",
+    "first": 462,
+    "last": 468,
+    "sections": 7
+   },
+   {
+    "key": "12",
+    "file": "12-zoning-and-planning.md",
+    "label": "Chapter 12. Zoning and planning",
+    "name": "Zoning and planning",
+    "about": "Planning commission, zoning map, farm, multifamily, commercial and industrial districts, junkyards",
+    "first": 481,
+    "last": 552,
+    "sections": 68
+   },
+   {
+    "key": "12A",
+    "file": "12a-airport-zoning.md",
+    "label": "Chapter 12A. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Feliciana Airpark, airspace zones, land use limits, nonconforming uses, board of appeal",
+    "first": 555,
+    "last": 573,
+    "sections": 19
+   },
+   {
+    "key": "12B",
+    "file": "12b-prisoner-labor-and-inmate-fees.md",
+    "label": "Chapter 12B. Prisoner labor and inmate fees",
+    "name": "Prisoner labor and inmate fees",
+    "about": "Prisoner labor under state law, inmate medical and dental fees",
+    "first": 575,
+    "last": 576,
+    "sections": 2
+   },
+   {
+    "key": "13",
+    "file": "13.md",
+    "label": "Chapter 13",
+    "name": "",
+    "about": "District boundaries, governing body, membership and terms, powers, funding, appointments, severability",
+    "first": 587,
+    "last": 615,
+    "sections": 25
+   },
+   {
+    "key": "13A",
+    "file": "13a-roads-and-right-of-way-work.md",
+    "label": "Chapter 13A. Roads and right-of-way work",
+    "name": "Roads and right-of-way work",
+    "about": "Road excavation, heavy loads, signs, drainage obstruction, work permits, flagmen",
+    "first": 619,
+    "last": 652,
+    "sections": 33
+   },
+   {
+    "key": "15",
+    "file": "15-occupational-and-sales-taxes-1.md",
+    "label": "Chapter 15. Occupational and sales taxes (part 1 of 2)",
+    "name": "Occupational and sales taxes",
+    "about": "Tax levy, insurer tax, dealer collection, returns, records, late payment penalties",
+    "part": 1,
+    "parts": 2,
+    "first": 661,
+    "last": 739,
+    "sections": 78
+   },
+   {
+    "key": "15",
+    "file": "15-occupational-and-sales-taxes-2.md",
+    "label": "Chapter 15. Occupational and sales taxes (part 2 of 2)",
+    "name": "Occupational and sales taxes",
+    "about": "Tourism tax, additional one-fourth percent tax, tax penalties, collector hearings, vehicle tax agreements",
+    "part": 2,
+    "parts": 2,
+    "first": 740,
+    "last": 788,
+    "sections": 49
+   },
+   {
+    "key": "16",
+    "file": "16-traffic-and-junked-vehicles.md",
+    "label": "Chapter 16. Traffic and junked vehicles",
+    "name": "Traffic and junked vehicles",
+    "about": "Speed and weight limits, school vehicles, hazardous loads, abandoned and junked vehicles",
+    "first": 792,
+    "last": 816,
+    "sections": 24
+   },
+   {
+    "key": "16A",
+    "file": "16a-ambulance-services.md",
+    "label": "Chapter 16A. Ambulance services",
+    "name": "Ambulance services",
+    "about": "Ambulance permits, insurance, driver and EMT qualifications, equipment standards, suspension, revocation",
+    "first": 820,
+    "last": 834,
+    "sections": 15
+   },
+   {
+    "key": "17",
+    "file": "17-wards-and-subdivisions-1.md",
+    "label": "Chapter 17. Wards and subdivisions (part 1 of 2)",
+    "name": "Wards and subdivisions",
+    "about": "Ward and precinct boundaries, subdivision classifications, definitions, exceptions, survey plat requirements",
+    "part": 1,
+    "parts": 2,
+    "first": 838,
+    "last": 878,
+    "sections": 35
+   },
+   {
+    "key": "17",
+    "file": "17-wards-and-subdivisions-2.md",
+    "label": "Chapter 17. Wards and subdivisions (part 2 of 2)",
+    "name": "Wards and subdivisions",
+    "about": "Preliminary and final plats, lots, sewers, storm drainage, variances, bonding, road materials",
+    "part": 2,
+    "parts": 2,
+    "first": 879,
+    "last": 1015,
+    "sections": 46
+   }
+  ],
+  "answers": [
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that is loud, raucous and disturbs others' peace is banned. Loudspeakers in public places can't run within 150 feet of a home except 8 a.m. to sunset.",
+    "sections": [
+     457,
+     459
+    ],
+    "cites": [
+     {
+      "n": 457,
+      "name": "§ 10-80",
+      "file": "10-nuisances-and-burn-bans.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 10-82",
+      "file": "10-nuisances-and-burn-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to license and vaccinate my dog?",
+    "a": "Dogs need a rabies vaccination and a tag marked VACCINATED on the collar. The license is $1.00 plus the shot's cost. Dogs from outside the parish must be immunized.",
+    "sections": [
+     124,
+     128
+    ],
+    "cites": [
+     {
+      "n": 124,
+      "name": "§ 3-15",
+      "file": "03-animal-control.md"
+     },
+     {
+      "n": 128,
+      "name": "§ 3-19",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junked vehicles (lacking a current plate or inspection, and wrecked, dismantled, inoperative or discarded) may not be kept on private land unless inside a building or at a licensed junkyard.",
+    "sections": [
+     804,
+     809
+    ],
+    "cites": [
+     {
+      "n": 804,
+      "name": "§ 16-21",
+      "file": "16-traffic-and-junked-vehicles.md"
+     },
+     {
+      "n": 809,
+      "name": "§ 16-26",
+      "file": "16-traffic-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit from the parish building official is required to build, enlarge, alter, repair, move or demolish a building, or change its occupancy. Electrical, gas, mechanical and plumbing work too.",
+    "sections": [
+     157
+    ],
+    "cites": [
+     {
+      "n": 157,
+      "name": "§ 3B-33",
+      "file": "03b-manufactured-homes-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No general limit is shown. Junkyards need a fence at least 10 feet high. RV parks and junked-car storage yards need at least 6 feet.",
+    "sections": [
+     539,
+     186,
+     809
+    ],
+    "cites": [
+     {
+      "n": 539,
+      "name": "§ 12-140",
+      "file": "12-zoning-and-planning.md"
+     },
+     {
+      "n": 186,
+      "name": "§ 3B-72",
+      "file": "03b-manufactured-homes-and-construction.md"
+     },
+     {
+      "n": 809,
+      "name": "§ 16-26",
+      "file": "16-traffic-and-junked-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners of vacant lots under five acres in a recognized subdivision outside a municipality must not let grass, noxious weeds or other vegetation grow and remain. No height is set.",
+    "sections": [
+     372,
+     448
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 7-2",
+      "file": "07.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 10-72",
+      "file": "10-nuisances-and-burn-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "When the Police Jury president issues a burn ban for very high fire danger, burning brush, grass or vegetable matter is banned until recalled.",
+    "sections": [
+     412
+    ],
+    "cites": [
+     {
+      "n": 412,
+      "name": "§ 10-8",
+      "file": "10-nuisances-and-burn-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In an R-1 single-family district, minimum yards are 20 feet front and 5 feet side and rear, and 40% of the lot must stay free of structures. Other districts differ.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 12-103",
+      "file": "12-zoning-and-planning.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "In R-1 districts, home businesses are a special exception use: inside the home only, no more than two employees besides residents, no signs, low traffic.",
+    "sections": [
+     521
+    ],
+    "cites": [
+     {
+      "n": 521,
+      "name": "§ 12-103",
+      "file": "12-zoning-and-planning.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door peddlers pay an annual license tax: $100 on foot, $200 by motor vehicle. Selling only your own produce needs no license.",
+    "sections": [
+     462,
+     465
+    ],
+    "cites": [
+     {
+      "n": 462,
+      "name": "§ 11-1",
+      "file": "11-peddler-and-vendor-licenses.md"
+     },
+     {
+      "n": 465,
+      "name": "§ 11-4",
+      "file": "11-peddler-and-vendor-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Dumping trash or garbage on parish roads, or on another's land without permission, is unlawful. Accumulated rubbish or junk on any property is a nuisance.",
+    "sections": [
+     404,
+     448
+    ],
+    "cites": [
+     {
+      "n": 404,
+      "name": "§ 10-1",
+      "file": "10-nuisances-and-burn-bans.md"
+     },
+     {
+      "n": 448,
+      "name": "§ 10-72",
+      "file": "10-nuisances-and-burn-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The sections name no banned breeds and don't define 'vicious dog'. A vicious dog that violates the dog rules and can't be safely taken and vaccinated must be humanely destroyed.",
+    "sections": [
+     127
+    ],
+    "cites": [
+     {
+      "n": 127,
+      "name": "§ 3-18",
+      "file": "03-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A dilapidated building unfit for habitation, or a more than ordinarily dangerous fire hazard, is declared a nuisance. These sections set no removal or repair process.",
+    "sections": [
+     448
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 10-72",
+      "file": "10-nuisances-and-burn-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Each rule sets its own penalty. Building code violations: fine of at least $200 or jail up to 30 days. Dumping: up to $500, 30 days, or both.",
+    "sections": [
+     184,
+     404
+    ],
+    "cites": [
+     {
+      "n": 184,
+      "name": "§ 3B-68",
+      "file": "03b-manufactured-homes-and-construction.md"
+     },
+     {
+      "n": 404,
+      "name": "§ 10-1",
+      "file": "10-nuisances-and-burn-bans.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The parish building and technical codes (electrical, gas, mechanical, plumbing): adopted in § 3B-32.",
+   "The FEMA Flood Insurance Study for floodplain rules: adopted in § 5A-57."
+  ],
+  "topics": {
+   "pets-and-animals": 15,
+   "yards-and-weeds": 7,
+   "fences": 1,
+   "noise": 10,
+   "trash-and-burning": 14,
+   "parking-and-vehicles": 16,
+   "traffic": 32,
+   "streets-and-sidewalks": 79,
+   "building-and-permits": 35,
+   "zoning": 130,
+   "housing-and-rentals": 26,
+   "nuisances": 22,
+   "home-business": 1,
+   "business-licenses": 112,
+   "alcohol-and-tobacco": 50,
+   "fire-and-fireworks": 8,
+   "signs": 2,
+   "utilities": 87,
+   "taxes-and-fees": 159,
+   "parks-and-public-property": 14,
+   "public-offenses": 43,
+   "health": 39,
+   "emergencies": 43,
+   "enforcement": 117,
+   "government": 174
+  }
+ }
+}

@@ -1,0 +1,1352 @@
+{
+ "us-ia-story-city/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 834,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Chapter 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code title, definitions, city powers, indemnity, severability, penalties",
+    "first": 4,
+    "last": 17,
+    "sections": 14
+   },
+   {
+    "key": "2",
+    "file": "02-form-of-government.md",
+    "label": "Chapter 2. Form of government",
+    "name": "Form of government",
+    "about": "Council and mayor terms, officer powers and duties, copies on file",
+    "first": 19,
+    "last": 24,
+    "sections": 6
+   },
+   {
+    "key": "3",
+    "file": "03-municipal-infractions-and-penalties.md",
+    "label": "Chapter 3. Municipal infractions and penalties",
+    "name": "Municipal infractions and penalties",
+    "about": "Municipal infractions, environmental violations, civil citations, alternative relief, criminal penalties",
+    "first": 26,
+    "last": 31,
+    "sections": 6
+   },
+   {
+    "key": "5",
+    "file": "05-city-officers-and-records.md",
+    "label": "Chapter 5. City officers and records",
+    "name": "City officers and records",
+    "about": "Oaths, bonds, officer duties, conflicts of interest, removal, vacancies, gifts",
+    "first": 33,
+    "last": 43,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-nominations-and-elections.md",
+    "label": "Chapter 6. Nominations and elections",
+    "name": "Nominations and elections",
+    "about": "Nominating petitions, adding names, filing objections, persons elected, voting precincts",
+    "first": 45,
+    "last": 51,
+    "sections": 7
+   },
+   {
+    "key": "7",
+    "file": "07-city-finances-and-budget.md",
+    "label": "Chapter 7. City finances and budget",
+    "name": "City finances and budget",
+    "about": "Finance officer, cash and fund control, budgets, accounting",
+    "first": 53,
+    "last": 59,
+    "sections": 7
+   },
+   {
+    "key": "10",
+    "file": "10-shell-building-tax-exemption.md",
+    "label": "Chapter 10. Shell building tax exemption",
+    "name": "Shell building tax exemption",
+    "about": "Shell building exemptions, eligibility, applications, community development groups",
+    "first": 63,
+    "last": 67,
+    "sections": 5
+   },
+   {
+    "key": "15",
+    "file": "15-mayor.md",
+    "label": "Chapter 15. Mayor",
+    "name": "Mayor",
+    "about": "Mayor term of office, mayor powers and duties",
+    "first": 69,
+    "last": 71,
+    "sections": 3
+   },
+   {
+    "key": "17",
+    "file": "17-city-council.md",
+    "label": "Chapter 17. City council",
+    "name": "City council",
+    "about": "Council number and terms, powers, meetings, appointments, compensation",
+    "first": 73,
+    "last": 78,
+    "sections": 6
+   },
+   {
+    "key": "18",
+    "file": "18-city-clerk-duties.md",
+    "label": "Chapter 18. City clerk duties",
+    "name": "City clerk duties",
+    "about": "Records, minutes, certifying measures, meeting attendance, licenses, elections, city seal",
+    "first": 80,
+    "last": 92,
+    "sections": 13
+   },
+   {
+    "key": "19",
+    "file": "19-city-treasurer.md",
+    "label": "Chapter 19. City treasurer",
+    "name": "City treasurer",
+    "about": "City clerk serves as treasurer and performs its duties",
+    "first": 94,
+    "last": 96,
+    "sections": 3
+   },
+   {
+    "key": "20",
+    "file": "20-city-attorney.md",
+    "label": "Chapter 20. City attorney",
+    "name": "City attorney",
+    "about": "Attorney appointment, power of attorney, ordinance preparation, legal opinions, document preparation",
+    "first": 99,
+    "last": 106,
+    "sections": 8
+   },
+   {
+    "key": "21",
+    "file": "21.md",
+    "label": "Chapter 21",
+    "name": "",
+    "about": "Appointment and term, compensation, powers and duties, administrative responsibility, attorney relationship",
+    "first": 108,
+    "last": 113,
+    "sections": 6
+   },
+   {
+    "key": "22",
+    "file": "22-public-library.md",
+    "label": "Chapter 22. Public library",
+    "name": "Public library",
+    "about": "Library trustees, board organization, contracting with other libraries, nonresident use",
+    "first": 115,
+    "last": 122,
+    "sections": 8
+   },
+   {
+    "key": "23",
+    "file": "23.md",
+    "label": "Chapter 23",
+    "name": "",
+    "about": "Commission officers, chairperson and vice chairperson selection, powers and duties",
+    "first": 123,
+    "last": 123,
+    "sections": 1
+   },
+   {
+    "key": "24",
+    "file": "24-parks-and-recreation.md",
+    "label": "Chapter 24. Parks and recreation",
+    "name": "Parks and recreation",
+    "about": "Advisory board purpose, members and terms, meetings, powers, administration",
+    "first": 125,
+    "last": 130,
+    "sections": 6
+   },
+   {
+    "key": "25",
+    "file": "25.md",
+    "label": "Chapter 25",
+    "name": "",
+    "about": "Board establishment, trustee appointments, pay, funds control, accounting, discriminatory rates, discontinuance",
+    "first": 132,
+    "last": 141,
+    "sections": 10
+   },
+   {
+    "key": "26",
+    "file": "26-tree-board.md",
+    "label": "Chapter 26. Tree board",
+    "name": "Tree board",
+    "about": "Tree board creation, members and terms, meetings, powers and duties",
+    "first": 143,
+    "last": 147,
+    "sections": 5
+   },
+   {
+    "key": "30",
+    "file": "30-police-department.md",
+    "label": "Chapter 30. Police department",
+    "name": "Police department",
+    "about": "Department rules, peace officer qualifications, training, police chief duties, summoning aid, weapons",
+    "first": 149,
+    "last": 158,
+    "sections": 10
+   },
+   {
+    "key": "35",
+    "file": "35-fire-department.md",
+    "label": "Chapter 35. Fire department",
+    "name": "Fire department",
+    "about": "Fire chief duties, training, insurance, mutual aid, calls outside city, citations",
+    "first": 160,
+    "last": 172,
+    "sections": 13
+   },
+   {
+    "key": "36",
+    "file": "36-hazardous-spill-cleanup.md",
+    "label": "Chapter 36. Hazardous spill cleanup",
+    "name": "Hazardous spill cleanup",
+    "about": "Cleanup duties, cleanup cost liability, notifications, police authority",
+    "first": 174,
+    "last": 180,
+    "sections": 7
+   },
+   {
+    "key": "37",
+    "file": "37-first-responders.md",
+    "label": "Chapter 37. First responders",
+    "name": "First responders",
+    "about": "Volunteer first responders department, organization, training, fire safety",
+    "first": 182,
+    "last": 185,
+    "sections": 4
+   },
+   {
+    "key": "38",
+    "file": "38-fire-walls-and-building-work.md",
+    "label": "Chapter 38. Fire walls and building work",
+    "name": "Fire walls and building work",
+    "about": "Fire wall construction, doors, joists, building permits, moving buildings, repairs",
+    "first": 186,
+    "last": 199,
+    "sections": 14
+   },
+   {
+    "key": "40",
+    "file": "40-public-peace-offenses.md",
+    "label": "Chapter 40. Public peace offenses",
+    "name": "Public peace offenses",
+    "about": "Assault, harassment, disorderly conduct, causing pain or injury",
+    "first": 201,
+    "last": 204,
+    "sections": 4
+   },
+   {
+    "key": "41",
+    "file": "41-public-safety-offenses.md",
+    "label": "Chapter 41. Public safety offenses",
+    "name": "Public safety offenses",
+    "about": "False reports, refusing officers, interference, discharging weapons, fireworks, barbed wire",
+    "first": 205,
+    "last": 217,
+    "sections": 13
+   },
+   {
+    "key": "42",
+    "file": "42-property-crimes.md",
+    "label": "Chapter 42. Property crimes",
+    "name": "Property crimes",
+    "about": "Defacing notices, unauthorized entry, fraud, theft",
+    "first": 218,
+    "last": 221,
+    "sections": 4
+   },
+   {
+    "key": "43",
+    "file": "43-drugs-and-intoxication.md",
+    "label": "Chapter 43. Drugs and intoxication",
+    "name": "Drugs and intoxication",
+    "about": "Controlled substances, drug paraphernalia, alcohol consumption and intoxication",
+    "first": 224,
+    "last": 231,
+    "sections": 8
+   },
+   {
+    "key": "50",
+    "file": "50-nuisances.md",
+    "label": "Chapter 50. Nuisances",
+    "name": "Nuisances",
+    "about": "Other conditions, nuisance prohibitions, abatement, written notice",
+    "first": 232,
+    "last": 236,
+    "sections": 5
+   },
+   {
+    "key": "55",
+    "file": "55-animals-and-pets.md",
+    "label": "Chapter 55. Animals and pets",
+    "name": "Animals and pets",
+    "about": "Animal neglect, vicious dogs, at-large rules, rabies vaccinations, impounding",
+    "first": 238,
+    "last": 256,
+    "sections": 19
+   },
+   {
+    "key": "60",
+    "file": "60-traffic-enforcement.md",
+    "label": "Chapter 60. Traffic enforcement",
+    "name": "Traffic enforcement",
+    "about": "Traffic administration, traffic direction, accident reports, officer authority, parades",
+    "first": 257,
+    "last": 262,
+    "sections": 6
+   },
+   {
+    "key": "61",
+    "file": "61-traffic-signs-and-markings.md",
+    "label": "Chapter 61. Traffic signs and markings",
+    "name": "Traffic signs and markings",
+    "about": "Traffic control device installation, crosswalks, traffic lanes, standards, compliance",
+    "first": 264,
+    "last": 268,
+    "sections": 5
+   },
+   {
+    "key": "62",
+    "file": "62-street-driving-rules.md",
+    "label": "Chapter 62. Street driving rules",
+    "name": "Street driving rules",
+    "about": "Sidewalk driving, clinging to vehicles, quiet zones, intersection views, milling, vehicle noise",
+    "first": 271,
+    "last": 276,
+    "sections": 6
+   },
+   {
+    "key": "63",
+    "file": "63-speed-limits.md",
+    "label": "Chapter 63. Speed limits",
+    "name": "Speed limits",
+    "about": "State speed limits, parks and cemeteries, special speed zones",
+    "first": 278,
+    "last": 283,
+    "sections": 6
+   },
+   {
+    "key": "65",
+    "file": "65-stop-signs-and-right-of-way.md",
+    "label": "Chapter 65. Stop signs and right-of-way",
+    "name": "Stop signs and right-of-way",
+    "about": "Four-way stops, yield rules, school stops, pedestrian right-of-way, traffic controls",
+    "first": 284,
+    "last": 291,
+    "sections": 8
+   },
+   {
+    "key": "66",
+    "file": "66-truck-routes-and-load-limits.md",
+    "label": "Chapter 66. Truck routes and load limits",
+    "name": "Truck routes and load limits",
+    "about": "Temporary embargoes, weight and size permits, street and bridge load limits",
+    "first": 293,
+    "last": 297,
+    "sections": 5
+   },
+   {
+    "key": "67",
+    "file": "67-pedestrians-and-walking.md",
+    "label": "Chapter 67. Pedestrians and walking",
+    "name": "Pedestrians and walking",
+    "about": "Walking in streets, hitchhiking, pedestrian crossings, sidewalk use",
+    "first": 299,
+    "last": 302,
+    "sections": 4
+   },
+   {
+    "key": "68",
+    "file": "68-one-way-streets.md",
+    "label": "Chapter 68. One-way streets",
+    "name": "One-way streets",
+    "about": "Designated one-way streets, signs, traffic direction on listed streets",
+    "first": 304,
+    "last": 304,
+    "sections": 1
+   },
+   {
+    "key": "69",
+    "file": "69-parking-rules.md",
+    "label": "Chapter 69. Parking rules",
+    "name": "Parking rules",
+    "about": "Curb parking, angle parking, disabled parking, no-parking zones, snow emergencies, three-hour limit",
+    "first": 306,
+    "last": 317,
+    "sections": 12
+   },
+   {
+    "key": "70",
+    "file": "70-parking-tickets-and-towing.md",
+    "label": "Chapter 70. Parking tickets and towing",
+    "name": "Parking tickets and towing",
+    "about": "Arrests and citations, scheduled violations, unattended vehicles, impounding vehicles",
+    "first": 319,
+    "last": 324,
+    "sections": 6
+   },
+   {
+    "key": "75",
+    "file": "75-snowmobiles-and-atvs.md",
+    "label": "Chapter 75. Snowmobiles and ATVs",
+    "name": "Snowmobiles and ATVs",
+    "about": "Snowmobile and all-terrain vehicle operation, general rules, negligence, accident reports",
+    "first": 327,
+    "last": 333,
+    "sections": 7
+   },
+   {
+    "key": "76",
+    "file": "76-bicycles.md",
+    "label": "Chapter 76. Bicycles",
+    "name": "Bicycles",
+    "about": "Bicycle riding rules, paths, speed, parking, equipment, towing, special penalty",
+    "first": 335,
+    "last": 348,
+    "sections": 14
+   },
+   {
+    "key": "77",
+    "file": "77-licenses-and-plates.md",
+    "label": "Chapter 77. Licenses and plates",
+    "name": "Licenses and plates",
+    "about": "License required, license plates or decals, record keeping, rental agencies",
+    "first": 350,
+    "last": 353,
+    "sections": 4
+   },
+   {
+    "key": "78",
+    "file": "78-golf-carts.md",
+    "label": "Chapter 78. Golf carts",
+    "name": "Golf carts",
+    "about": "Golf cart riding, operation, driver's license, equipment, hours, registration",
+    "first": 355,
+    "last": 362,
+    "sections": 8
+   },
+   {
+    "key": "79",
+    "file": "79-atvs-and-utvs.md",
+    "label": "Chapter 79. ATVs and UTVs",
+    "name": "ATVs and UTVs",
+    "about": "ATV and UTV operation, prohibited streets, rules of operation",
+    "first": 364,
+    "last": 368,
+    "sections": 5
+   },
+   {
+    "key": "80",
+    "file": "80-abandoned-vehicles.md",
+    "label": "Chapter 80. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandoned vehicle possession, mailed notice, reclamation of vehicles",
+    "first": 370,
+    "last": 374,
+    "sections": 5
+   },
+   {
+    "key": "90",
+    "file": "90-water-service-connections.md",
+    "label": "Chapter 90. Water service connections",
+    "name": "Water service connections",
+    "about": "Mandatory water connections, abandoned connections, permits, connection charges, plumbers, water service pipe",
+    "first": 375,
+    "last": 386,
+    "sections": 12
+   },
+   {
+    "key": "92",
+    "file": "92-water-billing-and-liens.md",
+    "label": "Chapter 92. Water billing and liens",
+    "name": "Water billing and liens",
+    "about": "Water service billing, discontinuing service, unpaid bill liens, customer deposits, vacancies",
+    "first": 387,
+    "last": 395,
+    "sections": 9
+   },
+   {
+    "key": "93",
+    "file": "93.md",
+    "label": "Chapter 93",
+    "name": "",
+    "about": "Construction by city, construction by owner, rights of city, definitions",
+    "first": 397,
+    "last": 401,
+    "sections": 5
+   },
+   {
+    "key": "94",
+    "file": "94-protection-zones.md",
+    "label": "Chapter 94. Protection zones",
+    "name": "Protection zones",
+    "about": "Substances regulated, zone maps, restrictions in primary and secondary zones, inspections, penalties",
+    "first": 403,
+    "last": 413,
+    "sections": 11
+   },
+   {
+    "key": "95",
+    "file": "95-sewer-use-rules.md",
+    "label": "Chapter 95. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Sewer connections, prohibited acts, service outside city, entry rights, penalties",
+    "first": 415,
+    "last": 423,
+    "sections": 9
+   },
+   {
+    "key": "96",
+    "file": "96-sewer-connections-and-permits.md",
+    "label": "Chapter 96. Sewer connections and permits",
+    "name": "Sewer connections and permits",
+    "about": "Sewer permits, connection charges, plumber requirements, interceptors, sewer taps, violations",
+    "first": 425,
+    "last": 435,
+    "sections": 11
+   },
+   {
+    "key": "97",
+    "file": "97-storm-water-and-grease.md",
+    "label": "Chapter 97. Storm water and grease",
+    "name": "Storm water and grease",
+    "about": "Storm water discharges, restricted discharges, fats, oils and grease program",
+    "first": 437,
+    "last": 443,
+    "sections": 7
+   },
+   {
+    "key": "98",
+    "file": "98-septic-systems.md",
+    "label": "Chapter 98. Septic systems",
+    "name": "Septic systems",
+    "about": "When systems are required or prohibited, permits, maintenance, abandonment, septage disposal",
+    "first": 445,
+    "last": 452,
+    "sections": 8
+   },
+   {
+    "key": "99",
+    "file": "99-sewer-rates-and-billing.md",
+    "label": "Chapter 99. Sewer rates and billing",
+    "name": "Sewer rates and billing",
+    "about": "Special sewer rates, cost responsibility, bill payment, liens, rate review, rate notices",
+    "first": 454,
+    "last": 463,
+    "sections": 10
+   },
+   {
+    "key": "100",
+    "file": "100-building-sewers.md",
+    "label": "Chapter 100. Building sewers",
+    "name": "Building sewers",
+    "about": "Building sewer construction by city or owner, installation, definitions",
+    "first": 465,
+    "last": 469,
+    "sections": 5
+   },
+   {
+    "key": "101",
+    "file": "101-storm-sewer-fees.md",
+    "label": "Chapter 101. Storm sewer fees",
+    "name": "Storm sewer fees",
+    "about": "Storm drainage district, rates, bill payment, liens for nonpayment",
+    "first": 472,
+    "last": 477,
+    "sections": 6
+   },
+   {
+    "key": "105",
+    "file": "105-garbage-and-litter.md",
+    "label": "Chapter 105. Garbage and litter",
+    "name": "Garbage and litter",
+    "about": "Sanitary disposal, open burning, yard waste separation, littering, dumping, hazardous waste",
+    "first": 479,
+    "last": 489,
+    "sections": 11
+   },
+   {
+    "key": "106",
+    "file": "106-trash-collection.md",
+    "label": "Chapter 106. Trash collection",
+    "name": "Trash collection",
+    "about": "Collection service and vehicles, loading, frequency, bulky rubbish, disposal fees, liens",
+    "first": 492,
+    "last": 499,
+    "sections": 8
+   },
+   {
+    "key": "110",
+    "file": "110-energy-franchise.md",
+    "label": "Chapter 110. Energy franchise",
+    "name": "Energy franchise",
+    "about": "Franchise term and fees, facility construction, relocation, insurance, hold harmless, successors",
+    "first": 501,
+    "last": 517,
+    "sections": 17
+   },
+   {
+    "key": "111",
+    "file": "111-franchise-and-building-moves.md",
+    "label": "Chapter 111. Franchise and building moves",
+    "name": "Franchise and building moves",
+    "about": "Franchise rules, moving buildings, indemnification, protecting franchisee property",
+    "first": 519,
+    "last": 523,
+    "sections": 5
+   },
+   {
+    "key": "112",
+    "file": "112-cable-television.md",
+    "label": "Chapter 112. Cable television",
+    "name": "Cable television",
+    "about": "Cable franchise length, service standards, customer credits, parental controls, renewal, penalties",
+    "first": 525,
+    "last": 605,
+    "sections": 81
+   },
+   {
+    "key": "113",
+    "file": "113-franchise-fees.md",
+    "label": "Chapter 113. Franchise fees",
+    "name": "Franchise fees",
+    "about": "Franchise fee exemptions, report and payment, customer notice, city map, annexations, records",
+    "first": 607,
+    "last": 613,
+    "sections": 7
+   },
+   {
+    "key": "114",
+    "file": "114-cable-and-video-providers.md",
+    "label": "Chapter 114. Cable and video providers",
+    "name": "Cable and video providers",
+    "about": "Certificate of franchise authority, franchise fee, audit",
+    "first": 615,
+    "last": 617,
+    "sections": 3
+   },
+   {
+    "key": "115",
+    "file": "115-cemetery.md",
+    "label": "Chapter 115. Cemetery",
+    "name": "Cemetery",
+    "about": "Cemetery trust, lot sales, perpetual care, annual care, trust fund",
+    "first": 619,
+    "last": 629,
+    "sections": 11
+   },
+   {
+    "key": "120",
+    "file": "120.md",
+    "label": "Chapter 120",
+    "name": "",
+    "about": "License or permit requirements, investigation, council action, prohibited sales, amusement devices",
+    "first": 631,
+    "last": 636,
+    "sections": 6
+   },
+   {
+    "key": "121",
+    "file": "121.md",
+    "label": "Chapter 121",
+    "name": "",
+    "about": "Permit application and fees, city approval, expiration, refunds, legal-age restriction, self-service ban",
+    "first": 639,
+    "last": 649,
+    "sections": 11
+   },
+   {
+    "key": "122",
+    "file": "122-licenses-and-revocation.md",
+    "label": "Chapter 122. Licenses and revocation",
+    "name": "Licenses and revocation",
+    "about": "License application and fees, bonds, display, revocation hearings, appeals, charitable exemptions",
+    "first": 651,
+    "last": 668,
+    "sections": 18
+   },
+   {
+    "key": "123",
+    "file": "123-house-moving.md",
+    "label": "Chapter 123. House moving",
+    "name": "House moving",
+    "about": "House mover permits, bonds, insurance, time limits, overhead wires",
+    "first": 671,
+    "last": 682,
+    "sections": 12
+   },
+   {
+    "key": "124",
+    "file": "124-lodging-tax.md",
+    "label": "Chapter 124. Lodging tax",
+    "name": "Lodging tax",
+    "about": "Tax on lodging rentals, exemptions, use of tax revenue, administration",
+    "first": 684,
+    "last": 687,
+    "sections": 4
+   },
+   {
+    "key": "125",
+    "file": "125-junk-yards.md",
+    "label": "Chapter 125. Junk yards",
+    "name": "Junk yards",
+    "about": "Junk yard licensing, definitions, license requirement, public safety purpose",
+    "first": 689,
+    "last": 692,
+    "sections": 4
+   },
+   {
+    "key": "135",
+    "file": "135-street-use-rules.md",
+    "label": "Chapter 135. Street use rules",
+    "name": "Street use rules",
+    "about": "Barricaded streets, business use of streets, washing vehicles, burning, excavations, snow dumping, driveway culverts",
+    "first": 693,
+    "last": 701,
+    "sections": 9
+   },
+   {
+    "key": "136",
+    "file": "136-sidewalks.md",
+    "label": "Chapter 136. Sidewalks",
+    "name": "Sidewalks",
+    "about": "Snow removal, sidewalk repair and construction, permits, standards, barricades, merchandise and sales stands",
+    "first": 703,
+    "last": 720,
+    "sections": 18
+   },
+   {
+    "key": "137",
+    "file": "137-vacating-streets-and-alleys.md",
+    "label": "Chapter 137. Vacating streets and alleys",
+    "name": "Vacating streets and alleys",
+    "about": "Power to vacate, planning commission, vacation hearings, findings, disposal of vacated streets",
+    "first": 722,
+    "last": 727,
+    "sections": 6
+   },
+   {
+    "key": "138",
+    "file": "138-street-grades.md",
+    "label": "Chapter 138. Street grades",
+    "name": "Street grades",
+    "about": "Official street, alley and sidewalk grades, grade records",
+    "first": 728,
+    "last": 729,
+    "sections": 2
+   },
+   {
+    "key": "139",
+    "file": "139-street-names.md",
+    "label": "Chapter 139. Street names",
+    "name": "Street names",
+    "about": "Naming new streets, changing street names, street name map, recording names",
+    "first": 731,
+    "last": 735,
+    "sections": 5
+   },
+   {
+    "key": "140",
+    "file": "140-access-limits.md",
+    "label": "Chapter 140. Access limits",
+    "name": "Access limits",
+    "about": "Police power exercise, definitions, limited right of access",
+    "first": 737,
+    "last": 739,
+    "sections": 3
+   },
+   {
+    "key": "145",
+    "file": "145-mobile-homes.md",
+    "label": "Chapter 145. Mobile homes",
+    "name": "Mobile homes",
+    "about": "Mobile home definitions, conversion to real property, foundation requirements",
+    "first": 741,
+    "last": 743,
+    "sections": 3
+   },
+   {
+    "key": "150",
+    "file": "150-building-numbers.md",
+    "label": "Chapter 150. Building numbers",
+    "name": "Building numbers",
+    "about": "Building numbering plan, owner duties, definitions of principal building",
+    "first": 745,
+    "last": 747,
+    "sections": 3
+   },
+   {
+    "key": "151",
+    "file": "151-street-trees.md",
+    "label": "Chapter 151. Street trees",
+    "name": "Street trees",
+    "about": "Tree species, spacing, permits, public tree care, tree board, appeals",
+    "first": 749,
+    "last": 766,
+    "sections": 18
+   },
+   {
+    "key": "155",
+    "file": "155-sign-code.md",
+    "label": "Chapter 155. Sign code",
+    "name": "Sign code",
+    "about": "Sign permits, fees, unsafe signs, ground, wall and roof signs, nonconforming signs",
+    "first": 768,
+    "last": 789,
+    "sections": 22
+   },
+   {
+    "key": "156",
+    "file": "156-building-codes.md",
+    "label": "Chapter 156. Building codes",
+    "name": "Building codes",
+    "about": "Mechanical, fuel gas, plumbing, property maintenance, energy, existing building, swimming pool codes",
+    "first": 790,
+    "last": 797,
+    "sections": 7
+   },
+   {
+    "key": "157",
+    "file": "157-dangerous-buildings.md",
+    "label": "Chapter 157. Dangerous buildings",
+    "name": "Dangerous buildings",
+    "about": "Dangerous building definition, conditions and defects, enforcement",
+    "first": 799,
+    "last": 800,
+    "sections": 2
+   },
+   {
+    "key": "158",
+    "file": "158-vacant-commercial-buildings.md",
+    "label": "Chapter 158. Vacant commercial buildings",
+    "name": "Vacant commercial buildings",
+    "about": "Registering vacant commercial buildings in central business district, permits, fire hazards",
+    "first": 802,
+    "last": 804,
+    "sections": 3
+   },
+   {
+    "key": "160",
+    "file": "160-zoning-and-floodplains.md",
+    "label": "Chapter 160. Zoning and floodplains",
+    "name": "Zoning and floodplains",
+    "about": "Zoning overlay, floodway and floodway fringe districts, board of adjustment, variances, penalties, amendments",
+    "first": 806,
+    "last": 821,
+    "sections": 16
+   },
+   {
+    "key": "165",
+    "file": "165-zoning-definitions.md",
+    "label": "Chapter 165. Zoning definitions",
+    "name": "Zoning definitions",
+    "about": "Zoning title, purpose, definitions, lot and yard terms, building heights, C district",
+    "first": 823,
+    "last": 831,
+    "sections": 9
+   },
+   {
+    "key": "166",
+    "file": "166-zoning-districts.md",
+    "label": "Chapter 166. Zoning districts",
+    "name": "Zoning districts",
+    "about": "Zoning map, district boundaries, residential, commercial, industrial, PUD, conservation districts",
+    "first": 834,
+    "last": 860,
+    "sections": 26
+   },
+   {
+    "key": "167",
+    "file": "167-nonconforming-uses.md",
+    "label": "Chapter 167. Nonconforming uses",
+    "name": "Nonconforming uses",
+    "about": "Nonconforming lots, uses and structures, additional signs, construction begun",
+    "first": 862,
+    "last": 869,
+    "sections": 8
+   },
+   {
+    "key": "168",
+    "file": "168-compliance-certificates.md",
+    "label": "Chapter 168. Compliance certificates",
+    "name": "Compliance certificates",
+    "about": "Demolition and construction certificates, occupancy certificates, fees, board of adjustment, appeals",
+    "first": 870,
+    "last": 882,
+    "sections": 13
+   },
+   {
+    "key": "175",
+    "file": "175-subdivision-plats.md",
+    "label": "Chapter 175. Subdivision plats",
+    "name": "Subdivision plats",
+    "about": "Plat jurisdiction, acre subdivisions, auditor's plats, vacating plats, variances, fees, penalties",
+    "first": 884,
+    "last": 895,
+    "sections": 12
+   },
+   {
+    "key": "176",
+    "file": "176-subdivision-improvements.md",
+    "label": "Chapter 176. Subdivision improvements",
+    "name": "Subdivision improvements",
+    "about": "Streets, sanitary and water systems, storm sewers, sidewalks, street lights, utilities, street trees",
+    "first": 897,
+    "last": 906,
+    "sections": 10
+   },
+   {
+    "key": "177",
+    "file": "177-plat-approval-and-bonds.md",
+    "label": "Chapter 177. Plat approval and bonds",
+    "name": "Plat approval and bonds",
+    "about": "Preliminary and final plats, minor plats, performance and maintenance bonds, administrative plats",
+    "first": 908,
+    "last": 921,
+    "sections": 14
+   },
+   {
+    "key": "178",
+    "file": "178-plat-recording-and-improvements.md",
+    "label": "Chapter 178. Plat recording and improvements",
+    "name": "Plat recording and improvements",
+    "about": "Plat recording, building permits, construction and acceptance of improvements",
+    "first": 923,
+    "last": 928,
+    "sections": 6
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Poultry counts as livestock here. Keeping poultry or bees in the City is unlawful unless the Council gives written consent or the zoning rules allow it.",
+    "sections": [
+     242,
+     238
+    ],
+    "cites": [
+     {
+      "n": 242,
+      "name": "§ 55.05",
+      "file": "55-animals-and-pets.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 55.01",
+      "file": "55-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Does my dog need a rabies shot?",
+    "a": "Every dog owner must have the dog vaccinated against rabies. Unvaccinated dogs six months or older may not be kept in the City. Dogs in licensed kennels not allowed to run loose are exempt.",
+    "sections": [
+     247
+    ],
+    "cites": [
+     {
+      "n": 247,
+      "name": "§ 55.10",
+      "file": "55-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Keeping a vicious dog is unlawful. A dog counts if it attacked without provocation, killed a pet, chased people more than once, or was trained to attack. The sections shown name no breeds.",
+    "sections": [
+     246,
+     238
+    ],
+    "cites": [
+     {
+      "n": 246,
+      "name": "§ 55.09",
+      "file": "55-animals-and-pets.md"
+     },
+     {
+      "n": 238,
+      "name": "§ 55.01",
+      "file": "55-animals-and-pets.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 8 inches on developed residential, commercial or industrial land, or 12 inches on undeveloped land not used for farm crops. Wildlife habitats are exempt.",
+    "sections": [
+     231
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "Chapter 50",
+      "file": "43-drugs-and-intoxication.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences: 4 feet max in required front yards, 6 feet in required side or rear yards. Barbed wire or electric fences need Council consent unless on farmland of 10+ acres.",
+    "sections": [
+     858,
+     212
+    ],
+    "cites": [
+     {
+      "n": 858,
+      "name": "§ 166.21",
+      "file": "166-zoning-districts.md"
+     },
+     {
+      "n": 212,
+      "name": "§ 41.09",
+      "file": "41-public-safety-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, raucous noise near a home or public building that causes unreasonable distress is disorderly conduct. Excessive motor vehicle noise, like squealing tires or needless horn honking, is also banned.",
+    "sections": [
+     203,
+     276
+    ],
+    "cites": [
+     {
+      "n": 203,
+      "name": "§ 40.03",
+      "file": "40-public-peace-offenses.md"
+     },
+     {
+      "n": 276,
+      "name": "§ 62.08",
+      "file": "62-street-driving-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Only leaves and yard waste from your own site, in April or October, 9:00 a.m. to 9:00 p.m., 20 feet from structures. Trash and paper are banned.",
+    "sections": [
+     483
+    ],
+    "cites": [
+     {
+      "n": 483,
+      "name": "§ 105.05",
+      "file": "105-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only on July 3 (9 a.m. to 10 p.m.), July 4 (9 a.m. to 11 p.m.), and December 31 (9 a.m. to 12:30 a.m. the next day). Public land needs Council approval.",
+    "sections": [
+     216
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 41.13",
+      "file": "41-public-safety-offenses.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No RV, boat, trailer, or truck with over one ton of freight capacity may park on any street, except briefly to load or unload. Pickups and light delivery trucks are exempt.",
+    "sections": [
+     315
+    ],
+    "cites": [
+     {
+      "n": 315,
+      "name": "§ 69.10",
+      "file": "69-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use streets only to go directly between home and Riverbend Golf Course, never on Broad Street, and not for fun. ATVs may use streets only where the Council designates them.",
+    "sections": [
+     358,
+     331
+    ],
+    "cites": [
+     {
+      "n": 358,
+      "name": "§ 78.04",
+      "file": "78-golf-carts.md"
+     },
+     {
+      "n": 331,
+      "name": "§ 75.05",
+      "file": "75-snowmobiles-and-atvs.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Storing junk or a junk vehicle on private property inside city limits is unlawful. Having a current license is no defense.",
+    "sections": [
+     236
+    ],
+    "cites": [
+     {
+      "n": 236,
+      "name": "Chapter 51",
+      "file": "50-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting property owners must promptly clear snow and ice from sidewalks. If not done within 12 hours, the City may clear it and charge the owner like a property tax.",
+    "sections": [
+     705
+    ],
+    "cites": [
+     {
+      "n": 705,
+      "name": "§ 136.03",
+      "file": "136-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Vacant buildings must be registered within 120 days of becoming vacant. New structures and business repairs in fire districts need a Council permit. Sewer connections need a written City permit.",
+    "sections": [
+     804,
+     192,
+     425
+    ],
+    "cites": [
+     {
+      "n": 804,
+      "name": "§ 158.03",
+      "file": "158-vacant-commercial-buildings.md"
+     },
+     {
+      "n": 192,
+      "name": "§ 38.11",
+      "file": "38-fire-walls-and-building-work.md"
+     },
+     {
+      "n": 425,
+      "name": "§ 96.01",
+      "file": "96-sewer-connections-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "No sheds in front or side yards, or within 5 feet of a house or lot line. Rear yards: 30% coverage cap and 12 feet maximum height. Movable sheds under 100 square feet are exempt.",
+    "sections": [
+     858
+    ],
+    "cites": [
+     {
+      "n": 858,
+      "name": "§ 166.21",
+      "file": "166-zoning-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools follow the 2018 International Swimming Pool and Spa Code, with City changes. Permit fees follow the Building Official's schedule.",
+    "sections": [
+     797
+    ],
+    "cites": [
+     {
+      "n": 797,
+      "name": "§ 156.13",
+      "file": "156-building-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations are allowed as accessory uses in R-2 and A-1 districts. In R-2 they may not employ anyone outside the immediate family.",
+    "sections": [
+     841,
+     838
+    ],
+    "cites": [
+     {
+      "n": 841,
+      "name": "§ 166.10",
+      "file": "166-zoning-districts.md"
+     },
+     {
+      "n": 838,
+      "name": "§ 166.05",
+      "file": "166-zoning-districts.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers need a license, plus an application fee. Fees: $10 a year for a solicitor's principal, $25 for peddlers or transient merchants for up to 30 days. Carry the license and show it on request.",
+    "sections": [
+     655,
+     658
+    ],
+    "cites": [
+     {
+      "n": 655,
+      "name": "§ 122.05",
+      "file": "122-licenses-and-revocation.md"
+     },
+     {
+      "n": 658,
+      "name": "§ 122.08",
+      "file": "122-licenses-and-revocation.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Who can't smoke or vape?",
+    "a": "Anyone under 21 may not smoke, use, possess, or buy tobacco, vapor products, alternative nicotine products, or cigarettes. Employees of a licensed seller may possess them at work.",
+    "sections": [
+     229,
+     639
+    ],
+    "cites": [
+     {
+      "n": 229,
+      "name": "Chapter 46",
+      "file": "43-drugs-and-intoxication.md"
+     },
+     {
+      "n": 639,
+      "name": "§ 121.01",
+      "file": "121.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A building that endangers life, health, or safety counts as dangerous, such as from unsafe exits, serious decay, fire, wind or flood damage, or use as a harbor for crime.",
+    "sections": [
+     799
+    ],
+    "cites": [
+     {
+      "n": 799,
+      "name": "§ 157.01",
+      "file": "157-dangerous-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep residential containers on your property, with garbage and yard waste secured so it cannot blow away. Do not use others' containers without consent or take trash set out for collection.",
+    "sections": [
+     488,
+     489
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 105.10",
+      "file": "105-garbage-and-litter.md"
+     },
+     {
+      "n": 489,
+      "name": "§ 105.11",
+      "file": "105-garbage-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations carry a fine of $105 to $855, and the court may add up to 30 days in jail. A penalty expressly set for a particular provision overrides this.",
+    "sections": [
+     17
+    ],
+    "cites": [
+     {
+      "n": 17,
+      "name": "§ 1.14",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Mechanical code, adopted by reference with Iowa Administrative Rule 641, chapter 61 (section 156.05).",
+   "Plumbing code, adopted by reference with Iowa Administrative Rule 641, chapter 25 (section 156.07).",
+   "Swimming pool and spa code, the International Swimming Pool and Spa Code, 2018 edition (section 156.13)."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 29,
+   "fences": 3,
+   "noise": 5,
+   "trash-and-burning": 22,
+   "parking-and-vehicles": 25,
+   "traffic": 86,
+   "streets-and-sidewalks": 111,
+   "building-and-permits": 71,
+   "zoning": 105,
+   "housing-and-rentals": 14,
+   "nuisances": 29,
+   "business-licenses": 64,
+   "alcohol-and-tobacco": 23,
+   "fire-and-fireworks": 29,
+   "signs": 23,
+   "utilities": 212,
+   "taxes-and-fees": 63,
+   "parks-and-public-property": 35,
+   "public-offenses": 36,
+   "health": 32,
+   "emergencies": 26,
+   "enforcement": 69,
+   "government": 168
+  }
+ }
+}

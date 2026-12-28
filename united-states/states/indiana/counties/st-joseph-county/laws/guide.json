@@ -1,0 +1,894 @@
+{
+ "us-in-st-joseph-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1232,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-interpretation-rules.md",
+    "label": "Chapter 10. Code interpretation rules",
+    "name": "Code interpretation rules",
+    "about": "Code interpretation, severability, limitation periods, public records, general penalty",
+    "first": 19,
+    "last": 38,
+    "sections": 20
+   },
+   {
+    "key": "11",
+    "file": "11-ordinances-and-resolutions.md",
+    "label": "Chapter 11. Ordinances and resolutions",
+    "name": "Ordinances and resolutions",
+    "about": "Ordinance and statutory resolution rules, certification form, board action",
+    "first": 39,
+    "last": 45,
+    "sections": 7
+   },
+   {
+    "key": "35",
+    "file": "35.md",
+    "label": "Chapter 35",
+    "name": "",
+    "about": "Requirement to appear and update information, petitioner compliance",
+    "first": 54,
+    "last": 54,
+    "sections": 1
+   },
+   {
+    "key": "30",
+    "file": "30-county-council.md",
+    "label": "Chapter 30. County council",
+    "name": "County council",
+    "about": "Council powers and duties, council meetings, council staff",
+    "first": 61,
+    "last": 63,
+    "sections": 3
+   },
+   {
+    "key": "31",
+    "file": "31-county-job-descriptions.md",
+    "label": "Chapter 31. County job descriptions",
+    "name": "County job descriptions",
+    "about": "Buildings maintenance engineer, medical officer, safety director, personnel director job duties",
+    "first": 64,
+    "last": 74,
+    "sections": 11
+   },
+   {
+    "key": "32",
+    "file": "32-county-boards-and-departments.md",
+    "label": "Chapter 32. County boards and departments",
+    "name": "County boards and departments",
+    "about": "Airport, building, highway, health, hospital, housing, park boards, public defenders, police reserves",
+    "first": 75,
+    "last": 114,
+    "sections": 39
+   },
+   {
+    "key": "33",
+    "file": "33-emergency-management.md",
+    "label": "Chapter 33. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency advisory council, director duties, operations plan, emergency powers, volunteers",
+    "first": 115,
+    "last": 147,
+    "sections": 33
+   },
+   {
+    "key": "34",
+    "file": "34-county-budget-and-funds.md",
+    "label": "Chapter 34. County budget and funds",
+    "name": "County budget and funds",
+    "about": "Council budget, drain and bridge funds, petty cash, bad check fees, electronic transfers",
+    "first": 148,
+    "last": 205,
+    "sections": 58
+   },
+   {
+    "key": "b35",
+    "file": "b35-tax-abatement-and-county-taxes.md",
+    "label": "Chapter 35 (second numbering). Tax abatement and county taxes",
+    "name": "Tax abatement and county taxes",
+    "about": "Tax abatements, industrial and warehouse development, excise surtax, wheel tax, vehicle exemptions",
+    "first": 206,
+    "last": 237,
+    "sections": 32
+   },
+   {
+    "key": "b36",
+    "file": "b36-employees-and-public-works.md",
+    "label": "Chapter 36 (second numbering). Employees and public works",
+    "name": "Employees and public works",
+    "about": "Leave, anti-nepotism, public works bids, local preferences, certified payroll",
+    "first": 238,
+    "last": 276,
+    "sections": 39
+   },
+   {
+    "key": "b50",
+    "file": "b50-solid-waste-and-landfills.md",
+    "label": "Chapter 50 (second numbering). Solid waste and landfills",
+    "name": "Solid waste and landfills",
+    "about": "Solid waste district board, vehicle covering, disposal permits, landfill operations, incineration",
+    "first": 286,
+    "last": 336,
+    "sections": 49
+   },
+   {
+    "key": "b51",
+    "file": "b51-septic-and-sewage-systems.md",
+    "label": "Chapter 51 (second numbering). Septic and sewage systems",
+    "name": "Septic and sewage systems",
+    "about": "Septic system permits, siting, site preparation, absorption fields, cluster systems, variances",
+    "first": 337,
+    "last": 377,
+    "sections": 40
+   },
+   {
+    "key": "b52",
+    "file": "b52-water-wells-and-water-quality-1.md",
+    "label": "Chapter 52 (second numbering). Water wells and water quality (part 1 of 2)",
+    "name": "Water wells and water quality",
+    "about": "Well drillers, lab licenses, potable well siting, separation distances, property transfer testing",
+    "part": 1,
+    "parts": 2,
+    "first": 378,
+    "last": 405,
+    "sections": 28
+   },
+   {
+    "key": "b52",
+    "file": "b52-water-wells-and-water-quality-2.md",
+    "label": "Chapter 52 (second numbering). Water wells and water quality (part 2 of 2)",
+    "name": "Water wells and water quality",
+    "about": "Nonpotable well siting, well installation, disinfection, water advisory board, health fund",
+    "part": 2,
+    "parts": 2,
+    "first": 406,
+    "last": 437,
+    "sections": 31
+   },
+   {
+    "key": "b53",
+    "file": "b53-stormwater-runoff-rules.md",
+    "label": "Chapter 53 (second numbering). Stormwater runoff rules",
+    "name": "Stormwater runoff rules",
+    "about": "Construction site runoff, storm water pollution plans, inspections, violations, penalty",
+    "first": 438,
+    "last": 443,
+    "sections": 6
+   },
+   {
+    "key": "b54",
+    "file": "b54-snow-removal-rules.md",
+    "label": "Chapter 54 (second numbering). Snow removal rules",
+    "name": "Snow removal rules",
+    "about": "Owner duties to remove snow and ice, restrictions on depositing snow",
+    "first": 445,
+    "last": 447,
+    "sections": 3
+   },
+   {
+    "key": "b70",
+    "file": "b70-traffic-signs-and-speed-limits.md",
+    "label": "Chapter 70 (second numbering). Traffic signs and speed limits",
+    "name": "Traffic signs and speed limits",
+    "about": "Traffic signs and devices, speed limits, urban areas, alcohol in vehicles, violations, fee payment",
+    "first": 457,
+    "last": 477,
+    "sections": 21
+   },
+   {
+    "key": "b71",
+    "file": "b71-parking-rules.md",
+    "label": "Chapter 71 (second numbering). Parking rules",
+    "name": "Parking rules",
+    "about": "Parking on roads, accessible parking, signs and painting, violations, fines",
+    "first": 478,
+    "last": 486,
+    "sections": 9
+   },
+   {
+    "key": "b72",
+    "file": "b72.md",
+    "label": "Chapter 72 (second numbering)",
+    "name": "",
+    "about": "Permit requirement, conditions, duration, fee, operation requirements",
+    "first": 487,
+    "last": 492,
+    "sections": 6
+   },
+   {
+    "key": "b73",
+    "file": "b73-truck-weight-limits.md",
+    "label": "Chapter 73 (second numbering). Truck weight limits",
+    "name": "Truck weight limits",
+    "about": "Weight limit violations, bridge limits, engine brake ban, signs, penalties, speed limits",
+    "first": 493,
+    "last": 513,
+    "sections": 21
+   },
+   {
+    "key": "b75",
+    "file": "b75-off-road-vehicles-and-snowmobiles.md",
+    "label": "Chapter 75 (second numbering). Off-road vehicles and snowmobiles",
+    "name": "Off-road vehicles and snowmobiles",
+    "about": "State law adoption, operation on county roads, off-road and snowmobile rules, penalty",
+    "first": 514,
+    "last": 518,
+    "sections": 5
+   },
+   {
+    "key": "b90",
+    "file": "b90-animal-control-rules.md",
+    "label": "Chapter 90 (second numbering). Animal control rules",
+    "name": "Animal control rules",
+    "about": "Animal care, lost animals, wild and exotic animals, honey bees, rabies, permits, fees",
+    "first": 531,
+    "last": 571,
+    "sections": 41
+   },
+   {
+    "key": "b91",
+    "file": "b91-open-burning-rules.md",
+    "label": "Chapter 91 (second numbering). Open burning rules",
+    "name": "Open burning rules",
+    "about": "Open burning requirements, leaf burning, enforcement, violations, continuing violations, penalty",
+    "first": 573,
+    "last": 579,
+    "sections": 7
+   },
+   {
+    "key": "b92",
+    "file": "b92-fire-control-rules.md",
+    "label": "Chapter 92 (second numbering). Fire control rules",
+    "name": "Fire control rules",
+    "about": "Burning permission, domestic and commercial fires, combustible storage, fireworks restrictions",
+    "first": 580,
+    "last": 591,
+    "sections": 12
+   },
+   {
+    "key": "b93",
+    "file": "b93.md",
+    "label": "Chapter 93 (second numbering)",
+    "name": "",
+    "about": "Establishment, operational standards, location, administration, fees, court costs",
+    "first": 592,
+    "last": 600,
+    "sections": 9
+   },
+   {
+    "key": "b94",
+    "file": "b94-alarm-systems.md",
+    "label": "Chapter 94 (second numbering). Alarm systems",
+    "name": "Alarm systems",
+    "about": "False alarm responses, alarm silencers, automatic dialers, penalties",
+    "first": 601,
+    "last": 606,
+    "sections": 6
+   },
+   {
+    "key": "b95",
+    "file": "b95-public-swimming-pools.md",
+    "label": "Chapter 95 (second numbering). Public swimming pools",
+    "name": "Public swimming pools",
+    "about": "Pool water quality, safety, depth markings, bather loads, warning signs, cleaning, closures",
+    "first": 607,
+    "last": 635,
+    "sections": 29
+   },
+   {
+    "key": "b96",
+    "file": "b96-smoking-in-public-places.md",
+    "label": "Chapter 96 (second numbering). Smoking in public places",
+    "name": "Smoking in public places",
+    "about": "Smoke-free public places and workplaces, outside distance, signs, enforcement, penalties",
+    "first": 636,
+    "last": 650,
+    "sections": 15
+   },
+   {
+    "key": "b97",
+    "file": "b97.md",
+    "label": "Chapter 97 (second numbering)",
+    "name": "",
+    "about": "Prohibited acts, owner-occupied dwelling exemption, complaint and hearing procedure",
+    "first": 651,
+    "last": 655,
+    "sections": 5
+   },
+   {
+    "key": "b110",
+    "file": "b110.md",
+    "label": "Chapter 110 (second numbering)",
+    "name": "",
+    "about": "License application, surety bond, license fee, right-of-way sales ban, parking space",
+    "first": 665,
+    "last": 676,
+    "sections": 12
+   },
+   {
+    "key": "b111",
+    "file": "b111-secondhand-and-precious-metal-dealers.md",
+    "label": "Chapter 111 (second numbering). Secondhand and precious metal dealers",
+    "name": "Secondhand and precious metal dealers",
+    "about": "Dealer licenses, precious metals reporting, permits, record keeping, revocation, paraphernalia",
+    "first": 677,
+    "last": 700,
+    "sections": 24
+   },
+   {
+    "key": "b112",
+    "file": "b112.md",
+    "label": "Chapter 112 (second numbering)",
+    "name": "",
+    "about": "Permit required, application, form and fee, refusal, county fair exemption, time limit",
+    "first": 701,
+    "last": 707,
+    "sections": 6
+   },
+   {
+    "key": "b113",
+    "file": "b113-massage-establishments.md",
+    "label": "Chapter 113 (second numbering). Massage establishments",
+    "name": "Massage establishments",
+    "about": "Massage permits, facilities, operation, therapist requirements, inspections, variances",
+    "first": 708,
+    "last": 725,
+    "sections": 18
+   },
+   {
+    "key": "b114",
+    "file": "b114-tattoo-and-body-piercing.md",
+    "label": "Chapter 114 (second numbering). Tattoo and body piercing",
+    "name": "Tattoo and body piercing",
+    "about": "Tattoo facility permits, practitioners, equipment, needles, dyes, inspections",
+    "first": 726,
+    "last": 745,
+    "sections": 20
+   },
+   {
+    "key": "b115",
+    "file": "b115-sexually-oriented-businesses.md",
+    "label": "Chapter 115 (second numbering). Sexually oriented businesses",
+    "name": "Sexually oriented businesses",
+    "about": "Business permits, employee licenses, film exhibition, minors, lighting, hours, nudity ban",
+    "first": 746,
+    "last": 767,
+    "sections": 22
+   },
+   {
+    "key": "b116",
+    "file": "b116-livestock-feeding-operations.md",
+    "label": "Chapter 116 (second numbering). Livestock feeding operations",
+    "name": "Livestock feeding operations",
+    "about": "Agricultural advisory board, permits, setbacks, separation distances, manure storage, dead animal disposal",
+    "first": 768,
+    "last": 795,
+    "sections": 28
+   },
+   {
+    "key": "b117",
+    "file": "b117.md",
+    "label": "Chapter 117 (second numbering)",
+    "name": "",
+    "about": "Permits, construction, venue fees, inspections, compliance, food protection certification, appeals",
+    "first": 796,
+    "last": 817,
+    "sections": 22
+   },
+   {
+    "key": "b130",
+    "file": "b130-noise-control-rules.md",
+    "label": "Chapter 130 (second numbering). Noise control rules",
+    "name": "Noise control rules",
+    "about": "Loud noise prohibitions, industrial zone exemptions, special exception permits, enforcement, penalties",
+    "first": 824,
+    "last": 844,
+    "sections": 21
+   },
+   {
+    "key": "b131",
+    "file": "b131-county-park-rules.md",
+    "label": "Chapter 131 (second numbering). County park rules",
+    "name": "County park rules",
+    "about": "Firearms and weapons, alcohol, swimming, dogs, fire containers, camping, traffic, sales",
+    "first": 845,
+    "last": 874,
+    "sections": 30
+   },
+   {
+    "key": "b132",
+    "file": "b132-juvenile-curfew.md",
+    "label": "Chapter 132 (second numbering). Juvenile curfew",
+    "name": "Juvenile curfew",
+    "about": "Curfew for children under 18, parent responsibility, exceptions, fines",
+    "first": 875,
+    "last": 881,
+    "sections": 7
+   },
+   {
+    "key": "b150",
+    "file": "b150-building-permits-and-contractors.md",
+    "label": "Chapter 150 (second numbering). Building permits and contractors",
+    "name": "Building permits and contractors",
+    "about": "Improvement location permits, electrical and plumbing permits, driveway permits, contractor registration",
+    "first": 910,
+    "last": 941,
+    "sections": 32
+   },
+   {
+    "key": "b151",
+    "file": "b151-building-and-trade-codes.md",
+    "label": "Chapter 151 (second numbering). Building and trade codes",
+    "name": "Building and trade codes",
+    "about": "Adopted codes, permits, stop orders, electrical and plumbing licenses, unsafe building sealing",
+    "first": 942,
+    "last": 978,
+    "sections": 37
+   },
+   {
+    "key": "b152",
+    "file": "b152.md",
+    "label": "Chapter 152 (second numbering)",
+    "name": "",
+    "about": "Permits, insurance requirements, contractor and railroad liability, tree damage, moving notice",
+    "first": 979,
+    "last": 992,
+    "sections": 14
+   },
+   {
+    "key": "b153",
+    "file": "b153-subdivision-control.md",
+    "label": "Chapter 153 (second numbering). Subdivision control",
+    "name": "Subdivision control",
+    "about": "Subdivision standards, intersections, easements, water, flood areas, minor replats, surety for improvements",
+    "first": 993,
+    "last": 1042,
+    "sections": 50
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-1.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 1 of 7)",
+    "name": "Zoning rules",
+    "about": "Zoning title and scope, yards, zone map, nonconforming lots and uses, violations, exemptions",
+    "part": 1,
+    "parts": 7,
+    "first": 1044,
+    "last": 1115,
+    "sections": 71
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-2.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 2 of 7)",
+    "name": "Zoning rules",
+    "about": "Intent, permitted and special uses, general development standards",
+    "part": 2,
+    "parts": 7,
+    "first": 1116,
+    "last": 1141,
+    "sections": 26
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-3.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 3 of 7)",
+    "name": "Zoning rules",
+    "about": "Plat approval, open space, mobile home parks, historic districts, floodplain definitions",
+    "part": 3,
+    "parts": 7,
+    "first": 1142,
+    "last": 1179,
+    "sections": 36
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-4.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 4 of 7)",
+    "name": "Zoning rules",
+    "about": "Floodplain status, permitted uses, landscaping, foundation and parking lot plantings",
+    "part": 4,
+    "parts": 7,
+    "first": 1180,
+    "last": 1205,
+    "sections": 25
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-5.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 5 of 7)",
+    "name": "Zoning rules",
+    "about": "Sign lighting, sign measurement, temporary signs, parking and loading, bicycle parking, wireless facilities",
+    "part": 5,
+    "parts": 7,
+    "first": 1206,
+    "last": 1266,
+    "sections": 59
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-6.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 6 of 7)",
+    "name": "Zoning rules",
+    "about": "Tower removal, wind and solar energy systems, agritourism, commitments, zoning board powers",
+    "part": 6,
+    "parts": 7,
+    "first": 1267,
+    "last": 1330,
+    "sections": 62
+   },
+   {
+    "key": "b154",
+    "file": "b154-zoning-rules-7.md",
+    "label": "Chapter 154 (second numbering). Zoning rules (part 7 of 7)",
+    "name": "Zoning rules",
+    "about": "Variances, special uses, violations, entry, cease and desist orders, penalties",
+    "part": 7,
+    "parts": 7,
+    "first": 1331,
+    "last": 1518,
+    "sections": 24
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off their owner's property, dogs must be leashed or they are 'at large' and can be impounded. Dogs without a valid license can be impounded. Park leashes: six feet max.",
+    "sections": [
+     531,
+     551,
+     863
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "§ 90.01",
+      "file": "b90-animal-control-rules.md"
+     },
+     {
+      "n": 551,
+      "name": "§ 90.35",
+      "file": "b90-animal-control-rules.md"
+     },
+     {
+      "n": 863,
+      "name": "§ 131.33",
+      "file": "b131-county-park-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yards: fences up to 36 inches, or 48 inches if over 70% open. Within 35 feet of a street corner: 30 inches max.",
+    "sections": [
+     1094,
+     1108
+    ],
+    "cites": [
+     {
+      "n": 1094,
+      "name": "(a) Accessory buildings",
+      "file": "b154-zoning-rules-1.md"
+     },
+     {
+      "n": 1108,
+      "name": "§ 154.075",
+      "file": "b154-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners or occupants must clear sidewalks to full paved width within 24 hours of snowfall. In multi-unit homes, the ground-floor occupant must. No pushing snow onto sidewalks or hydrants.",
+    "sections": [
+     446,
+     447
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 54.03",
+      "file": "b54-snow-removal-rules.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 54.04",
+      "file": "b54-snow-removal-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work costing over $500 needs a building commissioner permit: construction, repair, alteration or demolition. Painting, and repair or maintenance at 15% of building value or less, need none.",
+    "sections": [
+     947
+    ],
+    "cites": [
+     {
+      "n": 947,
+      "name": "§ 151.05",
+      "file": "b151-building-and-trade-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "On residential lots under one acre, detached accessory buildings can total up to the greater of the home's ground-floor area or 960 sq ft, max 19 feet tall.",
+    "sections": [
+     1094
+    ],
+    "cites": [
+     {
+      "n": 1094,
+      "name": "(a) Accessory buildings",
+      "file": "b154-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Up to three garage or yard sales per lot each calendar year, each lasting three days at most, sunrise to sunset only. Goods can't sit in the public right-of-way.",
+    "sections": [
+     1095,
+     1096
+    ],
+    "cites": [
+     {
+      "n": 1095,
+      "name": "§ 154.071",
+      "file": "b154-zoning-rules-1.md"
+     },
+     {
+      "n": 1096,
+      "name": "§ 154.071",
+      "file": "b154-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks: 5 p.m. to 2 hours after sunset June 29-July 9 (not July 4); July 4, 10 a.m. to midnight; Dec 31, 10 a.m. to 1 a.m. Not on public land.",
+    "sections": [
+     588
+    ],
+    "cites": [
+     {
+      "n": 588,
+      "name": "§ 92.16",
+      "file": "b92-fire-control-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "No loud or unreasonable noise that disturbs others' peace, anywhere in the county. Examples include car horns, loud exhaust, and construction outside set hours.",
+    "sections": [
+     824,
+     825
+    ],
+    "cites": [
+     {
+      "n": 824,
+      "name": "§ 130.01",
+      "file": "b130-noise-control-rules.md"
+     },
+     {
+      "n": 825,
+      "name": "§ 130.02",
+      "file": "b130-noise-control-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking is banned in public places countywide, including restaurants, stores, workplaces, libraries and city or county parks. Private homes are exempt.",
+    "sections": [
+     638,
+     640
+    ],
+    "cites": [
+     {
+      "n": 638,
+      "name": "§ 96.03",
+      "file": "b96-smoking-in-public-places.md"
+     },
+     {
+      "n": 640,
+      "name": "§ 96.05",
+      "file": "b96-smoking-in-public-places.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Leaves can't be burned unless the health officer approves an open burn in writing. Refuse may be burned only in an approved incinerator or in special arranged burns.",
+    "sections": [
+     575,
+     311
+    ],
+    "cites": [
+     {
+      "n": 575,
+      "name": "§ 91.03",
+      "file": "b91-open-burning-rules.md"
+     },
+     {
+      "n": 311,
+      "name": "§ 50.51",
+      "file": "b50-solid-waste-and-landfills.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 15: no public place after 11 p.m. or before 5 a.m., any day. Ages 15 to 17 have separate hours by weekday.",
+    "sections": [
+     875,
+     876
+    ],
+    "cites": [
+     {
+      "n": 875,
+      "name": "§ 132.01",
+      "file": "b132-juvenile-curfew.md"
+     },
+     {
+      "n": 876,
+      "name": "§ 132.02",
+      "file": "b132-juvenile-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses: no outside storage or business signs, at most two customers on site at once, and deliveries no larger than home-delivery vehicles. Tutoring and sewing are examples.",
+    "sections": [
+     1097
+    ],
+    "cites": [
+     {
+      "n": 1097,
+      "name": "§ 154.072",
+      "file": "b154-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Off-road vehicles on county roads must carry state-minimum insurance, obey traffic laws, and use lights at night. Golf carts aren't named in this excerpt.",
+    "sections": [
+     517
+    ],
+    "cites": [
+     {
+      "n": 517,
+      "name": "§ 75.04",
+      "file": "b75-off-road-vehicles-and-snowmobiles.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a county license from the auditor, issued after an application, surety bond and fees. A city or town peddler license doesn't replace it.",
+    "sections": [
+     669
+    ],
+    "cites": [
+     {
+      "n": 669,
+      "name": "§ 110.05",
+      "file": "b110.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The enforcement authority can order an unsafe building sealed: entries padlocked, a no-entry notice posted, and other openings secured.",
+    "sections": [
+     977
+    ],
+    "cites": [
+     {
+      "n": 977,
+      "name": "§ 151.70",
+      "file": "b151-building-and-trade-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking a county rule with no set penalty costs a fine from the schedule of fines and fees. Each day counts separately. State law caps county fines at $2,500.",
+    "sections": [
+     38
+    ],
+    "cites": [
+     {
+      "n": 38,
+      "name": "§ 10.99",
+      "file": "10-code-interpretation-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal charged with or found dangerous can be impounded. Breed rules and the full definition of dangerous aren't in these excerpts.",
+    "sections": [
+     551
+    ],
+    "cites": [
+     {
+      "n": 551,
+      "name": "§ 90.35",
+      "file": "b90-animal-control-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "rv-parking",
+   "junk-cars",
+   "pools",
+   "short-term-rentals",
+   "camping",
+   "trash"
+  ],
+  "missing": [
+   "Indiana building and fire rules (675 I.A.C.): the code adopts them by reference (§ 151.02), so the construction standards aren't here.",
+   "Septic and well rules (IDOH and 312 I.A.C. 13): adopted by reference (§ 51.03 and § 52.033).",
+   "Official zoning map: § 154.026 refers to it, and it isn't in these excerpts, so each lot's district isn't shown.",
+   "Indiana unsafe-building law (IC 36-7-9): cited for sealing orders (§ 151.70)."
+  ],
+  "topics": {
+   "pets-and-animals": 70,
+   "yards-and-weeds": 15,
+   "fences": 3,
+   "noise": 10,
+   "trash-and-burning": 63,
+   "parking-and-vehicles": 44,
+   "traffic": 61,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 122,
+   "zoning": 293,
+   "housing-and-rentals": 21,
+   "nuisances": 42,
+   "home-business": 6,
+   "business-licenses": 131,
+   "alcohol-and-tobacco": 39,
+   "fire-and-fireworks": 15,
+   "signs": 27,
+   "utilities": 130,
+   "taxes-and-fees": 129,
+   "parks-and-public-property": 62,
+   "public-offenses": 46,
+   "health": 222,
+   "emergencies": 69,
+   "enforcement": 160,
+   "government": 284
+  }
+ }
+}

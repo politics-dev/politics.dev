@@ -1,0 +1,654 @@
+{
+ "us-in-angola/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1108,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "01-general-code-provisions.md",
+    "label": "Title 1. General code provisions",
+    "name": "General code provisions",
+    "about": "Code adoption, definitions, severability, construction rules, public records, city seal, penalty",
+    "first": 2,
+    "last": 25,
+    "sections": 24
+   },
+   {
+    "key": "2",
+    "file": "02-city-administration.md",
+    "label": "Title 2. City administration",
+    "name": "City administration",
+    "about": "Council districts, meetings, departments, public records fees, internal controls, employee handbook",
+    "first": 28,
+    "last": 79,
+    "sections": 50
+   },
+   {
+    "key": "3",
+    "file": "03-finance-and-purchasing.md",
+    "label": "Title 3. Finance and purchasing",
+    "name": "Finance and purchasing",
+    "about": "Public works bonds, advance vouchers, city funds, investments, capitalization, purchasing, auctions",
+    "first": 82,
+    "last": 147,
+    "sections": 64
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses.md",
+    "label": "Title 5. Business licenses",
+    "name": "Business licenses",
+    "about": "Permits, peddlers, business licenses, sexually explicit films, taxicabs, taxicab drivers",
+    "first": 150,
+    "last": 199,
+    "sections": 48
+   },
+   {
+    "key": "6",
+    "file": "06-animal-control.md",
+    "label": "Title 6. Animal control",
+    "name": "Animal control",
+    "about": "Running at large, barking dogs, enforcement, impoundment, penalties",
+    "first": 202,
+    "last": 206,
+    "sections": 5
+   },
+   {
+    "key": "8",
+    "file": "08-health-sanitation-and-nuisances.md",
+    "label": "Title 8. Health, sanitation and nuisances",
+    "name": "Health, sanitation and nuisances",
+    "about": "Garbage containers, collection, nuisances, excessive noise, tree removal, billing, park smoking",
+    "first": 209,
+    "last": 244,
+    "sections": 35
+   },
+   {
+    "key": "9",
+    "file": "09-public-order.md",
+    "label": "Title 9. Public order",
+    "name": "Public order",
+    "about": "Interference with officials, missiles, firearms, skateboards, open burning, fair housing, fireworks",
+    "first": 249,
+    "last": 272,
+    "sections": 23
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic devices, speed limits, stop signs, parking limits, semitrailers, towing, school parking",
+    "first": 282,
+    "last": 338,
+    "sections": 52
+   },
+   {
+    "key": "12",
+    "file": "12-streets-and-construction.md",
+    "label": "Title 12. Streets and construction",
+    "name": "Streets and construction",
+    "about": "Parades, sidewalks, street specifications, water mains, hydrants, sewers, softball fees",
+    "first": 347,
+    "last": 426,
+    "sections": 75
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-utility-1.md",
+    "label": "Title 13. Water and sewer utility (part 1 of 3)",
+    "name": "Water and sewer utility",
+    "about": "Water mains, meters, backflow devices, shutoffs, meter deposits, sewer use, penalties",
+    "part": 1,
+    "parts": 3,
+    "first": 434,
+    "last": 477,
+    "sections": 43
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-utility-2.md",
+    "label": "Title 13. Water and sewer utility (part 2 of 3)",
+    "name": "Water and sewer utility",
+    "about": "Accidental discharges, pretreatment, meter testing, sewer rates, surcharges, delinquencies, appeals",
+    "part": 2,
+    "parts": 3,
+    "first": 478,
+    "last": 533,
+    "sections": 53
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-utility-3.md",
+    "label": "Title 13. Water and sewer utility (part 3 of 3)",
+    "name": "Water and sewer utility",
+    "about": "Stormwater quality and quantity, drainage easements, spill reporting, inspections, stop work orders",
+    "part": 3,
+    "parts": 3,
+    "first": 534,
+    "last": 589,
+    "sections": 56
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-1.md",
+    "label": "Title 15. Buildings and construction (part 1 of 2)",
+    "name": "Buildings and construction",
+    "about": "Building permits, moving or razing, inspections, utility disconnection, fire prevention code",
+    "part": 1,
+    "parts": 2,
+    "first": 598,
+    "last": 671,
+    "sections": 72
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-construction-2.md",
+    "label": "Title 15. Buildings and construction (part 2 of 2)",
+    "name": "Buildings and construction",
+    "about": "Floodplain administration, floodplain standards, historic preservation commission, historic districts, paint colors",
+    "part": 2,
+    "parts": 2,
+    "first": 673,
+    "last": 705,
+    "sections": 33
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-1.md",
+    "label": "Title 18. Zoning and unified development (part 1 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Definitions, purpose, transition rules, administration, plan commission, zoning definitions",
+    "part": 1,
+    "parts": 9,
+    "first": 723,
+    "last": 760,
+    "sections": 37
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-2.md",
+    "label": "Title 18. Zoning and unified development (part 2 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Planned development districts, special exceptions, development standards, permitted uses",
+    "part": 2,
+    "parts": 9,
+    "first": 761,
+    "last": 890,
+    "sections": 106
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-3.md",
+    "label": "Title 18. Zoning and unified development (part 3 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Permitted uses, plan commission, unified development standards, design standards, procedures",
+    "part": 3,
+    "parts": 9,
+    "first": 891,
+    "last": 1029,
+    "sections": 109
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-4.md",
+    "label": "Title 18. Zoning and unified development (part 4 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Easement, entryway, floodplain, lot, open space, landscaping, stormwater, street, and surety standards",
+    "part": 4,
+    "parts": 9,
+    "first": 1030,
+    "last": 1073,
+    "sections": 43
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-5.md",
+    "label": "Title 18. Zoning and unified development (part 5 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Architectural, driveway, fence and wall, height, lighting, outdoor storage, special exception standards",
+    "part": 5,
+    "parts": 9,
+    "first": 1074,
+    "last": 1129,
+    "sections": 56
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-6.md",
+    "label": "Title 18. Zoning and unified development (part 6 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Design standards, parking lot planting, lake residential, wall signs, sign placement",
+    "part": 6,
+    "parts": 9,
+    "first": 1130,
+    "last": 1189,
+    "sections": 60
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-7.md",
+    "label": "Title 18. Zoning and unified development (part 7 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Residential and commercial signs, nonconforming uses, Common Council duties, Board of Zoning Appeals",
+    "part": 7,
+    "parts": 9,
+    "first": 1190,
+    "last": 1224,
+    "sections": 34
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-8.md",
+    "label": "Title 18. Zoning and unified development (part 8 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Improvement location permits, special exceptions, development plans, planned development, applications",
+    "part": 8,
+    "parts": 9,
+    "first": 1225,
+    "last": 1239,
+    "sections": 15
+   },
+   {
+    "key": "18",
+    "file": "18-zoning-and-unified-development-9.md",
+    "label": "Title 18. Zoning and unified development (part 9 of 9)",
+    "name": "Zoning and unified development",
+    "about": "Detailed and final development plans, subdivisions, plat vacation, rezoning, violations, appeals",
+    "part": 9,
+    "parts": 9,
+    "first": 1240,
+    "last": 1254,
+    "sections": 15
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not run at large anywhere in the city, and barking or howling that disturbs neighbors is unlawful. Dogs may not roam other people's property without permission.",
+    "sections": [
+     202,
+     203
+    ],
+    "cites": [
+     {
+      "n": 202,
+      "name": "§ 6.05.010",
+      "file": "06-animal-control.md"
+     },
+     {
+      "n": 203,
+      "name": "§ 6.05.020",
+      "file": "06-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise that unreasonably disturbs the peace is banned, as is loud music or electronics that disturb others. Within 150 feet of a school, court or hospital, excessive noise that interferes is banned.",
+    "sections": [
+     224
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 8.15.030",
+      "file": "08-health-sanitation-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Trash goes in city containers at curbside no earlier than the evening before pickup. Brush and yard waste go curbside up to three days before the first Monday of the month.",
+    "sections": [
+     214,
+     244
+    ],
+    "cites": [
+     {
+      "n": 214,
+      "name": "§ 8.05.060",
+      "file": "08-health-sanitation-and-nuisances.md"
+     },
+     {
+      "n": 244,
+      "name": "§ 8.35.020",
+      "file": "08-health-sanitation-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner or occupant of a lot bordering a street must clear snow and ice from the adjoining sidewalk within 12 hours after snowfall.",
+    "sections": [
+     350
+    ],
+    "cites": [
+     {
+      "n": 350,
+      "name": "§ 12.05.040",
+      "file": "12-streets-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A building permit is needed before building, enlarging, moving or demolishing a class 1 or 2 structure, or changing its electrical, gas, mechanical or plumbing systems, unless exempt.",
+    "sections": [
+     613,
+     617
+    ],
+    "cites": [
+     {
+      "n": 613,
+      "name": "§ 15.10.070",
+      "file": "15-buildings-and-construction-1.md"
+     },
+     {
+      "n": 617,
+      "name": "§ 15.10.080",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Agricultural and park zones only. Front yards: 3 feet max, or 6 feet for livestock or field fences in agricultural zones. Side and rear yards: 8 feet (agricultural) or 6 feet (park).",
+    "sections": [
+     1086,
+     1085
+    ],
+    "cites": [
+     {
+      "n": 1086,
+      "name": "§ 18.160.160",
+      "file": "18-zoning-and-unified-development-5.md"
+     },
+     {
+      "n": 1085,
+      "name": "§ 18.160.150",
+      "file": "18-zoning-and-unified-development-5.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Park and agricultural zones: up to 10 sheds, garages or other storage buildings per lot, in side or rear yards. Estate residential: up to three, totaling at most twice the house's footprint.",
+    "sections": [
+     1135,
+     1136
+    ],
+    "cites": [
+     {
+      "n": 1135,
+      "name": "§ 18.164.020",
+      "file": "18-zoning-and-unified-development-6.md"
+     },
+     {
+      "n": 1136,
+      "name": "§ 18.164.030",
+      "file": "18-zoning-and-unified-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A permit is needed. Type 2 (agricultural and listed residential zones): crafts, tutoring, hair, office work, no walk-in sales. Type 3 (agricultural only): trades and light manufacturing, no walk-in sales.",
+    "sections": [
+     1098,
+     1099
+    ],
+    "cites": [
+     {
+      "n": 1098,
+      "name": "§ 18.160.230",
+      "file": "18-zoning-and-unified-development-5.md"
+     },
+     {
+      "n": 1099,
+      "name": "§ 18.160.240",
+      "file": "18-zoning-and-unified-development-5.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks within city limits only: June 29 to July 9 except July 4, 5 p.m. to two hours after sunset; July 4, 10 a.m. to midnight; Dec. 31, 10 a.m. to 1 a.m. Jan. 1.",
+    "sections": [
+     270,
+     269
+    ],
+    "cites": [
+     {
+      "n": 270,
+      "name": "§ 9.15.020",
+      "file": "09-public-order.md"
+     },
+     {
+      "n": 269,
+      "name": "§ 9.15.010",
+      "file": "09-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning trash, yard waste, brush or debris is banned. Recreational fires must be 10 feet from structures, attended, use clean wood, and not run in high winds or dry spells.",
+    "sections": [
+     256
+    ],
+    "cites": [
+     {
+      "n": 256,
+      "name": "§ 9.05.070",
+      "file": "09-public-order.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Unpowered trailers may not park on streets or alleys. In listed residential and commercial zones, an RV or boat may not sit on a street or driveway over 48 hours in any 30 days.",
+    "sections": [
+     326,
+     1105,
+     759
+    ],
+    "cites": [
+     {
+      "n": 326,
+      "name": "§ 10.25.070",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 1105,
+      "name": "§ 18.160.300",
+      "file": "18-zoning-and-unified-development-5.md"
+     },
+     {
+      "n": 759,
+      "name": "§ 18.08.190",
+      "file": "18-zoning-and-unified-development-1.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping or camping in any public park is banned unless the people in charge of the park give permission.",
+    "sections": [
+     421
+    ],
+    "cites": [
+     {
+      "n": 421,
+      "name": "§ 12.25.130",
+      "file": "12-streets-and-construction.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in Firemen's Park, at East Mill and Williams Streets, including the sidewalk and bike trail on its south and east sides.",
+    "sections": [
+     242
+    ],
+    "cites": [
+     {
+      "n": 242,
+      "name": "§ 8.30.020",
+      "file": "08-health-sanitation-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Unless another penalty applies, a fine up to $2,500 for a first violation and up to $7,500 for repeats. Traffic and parking fines are capped at $2,500.",
+    "sections": [
+     25
+    ],
+    "cites": [
+     {
+      "n": 25,
+      "name": "§ 1.15.010",
+      "file": "01-general-code-provisions.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "No height limit is stated. Weeds and rank vegetation, including overgrown grass, on a lot are a nuisance. Hay and pasture crops are excluded.",
+    "sections": [
+     222,
+     235
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 8.15.010",
+      "file": "08-health-sanitation-and-nuisances.md"
+     },
+     {
+      "n": 235,
+      "name": "§ 8.25.020",
+      "file": "08-health-sanitation-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools count as recreation accessory structures, allowed in park, agricultural and estate residential zones, generally in side and rear yards only.",
+    "sections": [
+     1135,
+     1136
+    ],
+    "cites": [
+     {
+      "n": 1135,
+      "name": "§ 18.164.020",
+      "file": "18-zoning-and-unified-development-6.md"
+     },
+     {
+      "n": 1136,
+      "name": "§ 18.164.030",
+      "file": "18-zoning-and-unified-development-6.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "An unsafe, dangerous or unhealthy building is a public nuisance. The Building Department enforces the state dangerous-buildings law the city adopts.",
+    "sections": [
+     222,
+     599
+    ],
+    "cites": [
+     {
+      "n": 222,
+      "name": "§ 8.15.010",
+      "file": "08-health-sanitation-and-nuisances.md"
+     },
+     {
+      "n": 599,
+      "name": "§ 15.05.020",
+      "file": "15-buildings-and-construction-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Displaying or offering goods for sale on a sidewalk, street or alley is banned, unless the Mayor designates days when the ban does not apply.",
+    "sections": [
+     155
+    ],
+    "cites": [
+     {
+      "n": 155,
+      "name": "§ 5.10.010",
+      "file": "05-business-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "golf-carts",
+   "junk-cars",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "The zoning districts, setbacks and zoning map: the Unified Development Ordinance is adopted by reference (§ 18.04.010), so the map and district rules aren't here.",
+   "Indiana building and fire rules (675 IAC): adopted by reference in § 15.10.320 and § 15.15.040."
+  ],
+  "topics": {
+   "pets-and-animals": 14,
+   "yards-and-weeds": 30,
+   "fences": 10,
+   "noise": 6,
+   "trash-and-burning": 16,
+   "parking-and-vehicles": 61,
+   "traffic": 47,
+   "streets-and-sidewalks": 90,
+   "building-and-permits": 117,
+   "zoning": 485,
+   "housing-and-rentals": 52,
+   "nuisances": 23,
+   "home-business": 23,
+   "business-licenses": 52,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 20,
+   "signs": 26,
+   "utilities": 189,
+   "taxes-and-fees": 45,
+   "parks-and-public-property": 29,
+   "public-offenses": 21,
+   "health": 25,
+   "emergencies": 57,
+   "enforcement": 95,
+   "government": 180
+  }
+ }
+}

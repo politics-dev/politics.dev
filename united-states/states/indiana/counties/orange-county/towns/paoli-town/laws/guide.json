@@ -1,0 +1,824 @@
+{
+ "us-in-paoli-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 488,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code enactment ordinance 1999-6, special ordinances table",
+    "first": 2,
+    "last": 3,
+    "sections": 2
+   },
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code interpretation, definitions, severability, general penalty, public records",
+    "first": 6,
+    "last": 24,
+    "sections": 19
+   },
+   {
+    "key": "30",
+    "file": "30-town-council-procedures.md",
+    "label": "Chapter 30. Town council procedures",
+    "name": "Town council procedures",
+    "about": "Council membership, meetings, agendas, quorum, purchasing rules, vendor debarment",
+    "first": 26,
+    "last": 50,
+    "sections": 25
+   },
+   {
+    "key": "31",
+    "file": "31.md",
+    "label": "Chapter 31",
+    "name": "",
+    "about": "Position established, appointment, removal, duties, qualifications",
+    "first": 52,
+    "last": 56,
+    "sections": 5
+   },
+   {
+    "key": "32",
+    "file": "32-plan-commission-and-fire-department.md",
+    "label": "Chapter 32. Plan commission and fire department",
+    "name": "Plan commission and fire department",
+    "about": "Plan commission composition, terms, volunteer fire department, membership, fire service charges",
+    "first": 58,
+    "last": 79,
+    "sections": 22
+   },
+   {
+    "key": "33",
+    "file": "33-town-finances-and-funds.md",
+    "label": "Chapter 33. Town finances and funds",
+    "name": "Town finances and funds",
+    "about": "Bad check and accident report fees, economic development applications, funds",
+    "first": 82,
+    "last": 109,
+    "sections": 27
+   },
+   {
+    "key": "34",
+    "file": "34-town-personnel-policies.md",
+    "label": "Chapter 34. Town personnel policies",
+    "name": "Town personnel policies",
+    "about": "Drug-free workplace, take-home vehicles, pay scales, anti-nepotism, gift rules, ethics",
+    "first": 111,
+    "last": 126,
+    "sections": 15
+   },
+   {
+    "key": "35",
+    "file": "35-public-records-access.md",
+    "label": "Chapter 35. Public records access",
+    "name": "Public records access",
+    "about": "Records access officer, request fees, appeals, exempt records, inspection",
+    "first": 128,
+    "last": 135,
+    "sections": 8
+   },
+   {
+    "key": "36",
+    "file": "36-ordinance-violations-bureau.md",
+    "label": "Chapter 36. Ordinance violations bureau",
+    "name": "Ordinance violations bureau",
+    "about": "Violations clerk, fine schedules, violator trials, noncompliance enforcement",
+    "first": 137,
+    "last": 144,
+    "sections": 8
+   },
+   {
+    "key": "37",
+    "file": "37-town-boundary-description.md",
+    "label": "Chapter 37. Town boundary description",
+    "name": "Town boundary description",
+    "about": "Surveyed legal description of town boundaries, with map",
+    "first": 146,
+    "last": 147,
+    "sections": 2
+   },
+   {
+    "key": "50",
+    "file": "50-electric-service-rates.md",
+    "label": "Chapter 50. Electric service rates",
+    "name": "Electric service rates",
+    "about": "Electric meter deposits, residential, commercial, power, municipal, and street light rates",
+    "first": 149,
+    "last": 157,
+    "sections": 9
+   },
+   {
+    "key": "51",
+    "file": "51-sewer-use-and-charges.md",
+    "label": "Chapter 51. Sewer use and charges",
+    "name": "Sewer use and charges",
+    "about": "Sewer permits, illegal discharges, pretreatment, grease interceptors, user charges, billing",
+    "first": 163,
+    "last": 189,
+    "sections": 27
+   },
+   {
+    "key": "52",
+    "file": "52-trash-collection-rules.md",
+    "label": "Chapter 52. Trash collection rules",
+    "name": "Trash collection rules",
+    "about": "Prohibited items, trash containers, collection service charges, billing, unpaid charges",
+    "first": 193,
+    "last": 199,
+    "sections": 7
+   },
+   {
+    "key": "53",
+    "file": "53-water-rates-and-rules.md",
+    "label": "Chapter 53. Water rates and rules",
+    "name": "Water rates and rules",
+    "about": "Water rates, conservation rules, cross connection control, fire lines",
+    "first": 201,
+    "last": 205,
+    "sections": 5
+   },
+   {
+    "key": "70",
+    "file": "70-traffic-and-vehicle-rules.md",
+    "label": "Chapter 70. Traffic and vehicle rules",
+    "name": "Traffic and vehicle rules",
+    "about": "Weight limits, skateboard ban, golf carts, park speed limits, penalties",
+    "first": 208,
+    "last": 213,
+    "sections": 6
+   },
+   {
+    "key": "71",
+    "file": "71-parking-rules.md",
+    "label": "Chapter 71. Parking rules",
+    "name": "Parking rules",
+    "about": "Restricted areas, street parking, sidewalk ban, angle parking, penalties",
+    "first": 215,
+    "last": 222,
+    "sections": 7
+   },
+   {
+    "key": "73",
+    "file": "73-abandoned-vehicles.md",
+    "label": "Chapter 73. Abandoned vehicles",
+    "name": "Abandoned vehicles",
+    "about": "Abandonment ban, impoundment and sale by value, disposal, fund, penalties",
+    "first": 224,
+    "last": 240,
+    "sections": 17
+   },
+   {
+    "key": "74",
+    "file": "74-atv-and-dirt-bike-ban.md",
+    "label": "Chapter 74. ATV and dirt bike ban",
+    "name": "ATV and dirt bike ban",
+    "about": "Ban on ATVs, dirt bikes and go-carts, prohibited vehicle fund, penalties",
+    "first": 242,
+    "last": 247,
+    "sections": 5
+   },
+   {
+    "key": "90",
+    "file": "90-dog-and-animal-control.md",
+    "label": "Chapter 90. Dog and animal control",
+    "name": "Dog and animal control",
+    "about": "Dog licenses, restraint, dangerous animals, impoundment, abandonment, nuisances, fines",
+    "first": 250,
+    "last": 259,
+    "sections": 10
+   },
+   {
+    "key": "91",
+    "file": "91-fair-housing.md",
+    "label": "Chapter 91. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, brokerage services, intimidation, exemptions, enforcement",
+    "first": 261,
+    "last": 270,
+    "sections": 10
+   },
+   {
+    "key": "92",
+    "file": "92-weeds-and-nuisance-abatement.md",
+    "label": "Chapter 92. Weeds and nuisance abatement",
+    "name": "Weeds and nuisance abatement",
+    "about": "Nuisance removal notices, lien billing, weed height limits, easements, civil penalties",
+    "first": 275,
+    "last": 294,
+    "sections": 19
+   },
+   {
+    "key": "93",
+    "file": "93-loud-noise-rules.md",
+    "label": "Chapter 93. Loud noise rules",
+    "name": "Loud noise rules",
+    "about": "Unnecessary noise, prohibited property use, motorized vehicles, sound devices, exemptions, penalty",
+    "first": 296,
+    "last": 302,
+    "sections": 7
+   },
+   {
+    "key": "94",
+    "file": "94-cemetery-lot-sales.md",
+    "label": "Chapter 94. Cemetery lot sales",
+    "name": "Cemetery lot sales",
+    "about": "Lot and plot sale prices, cemetery deeds, council signatures",
+    "first": 304,
+    "last": 304,
+    "sections": 1
+   },
+   {
+    "key": "95",
+    "file": "95.md",
+    "label": "Chapter 95",
+    "name": "",
+    "about": "Permit required, application standards, permit contents, signs, public conduct, penalty",
+    "first": 306,
+    "last": 316,
+    "sections": 11
+   },
+   {
+    "key": "96",
+    "file": "96-snow-and-sidewalk-rules.md",
+    "label": "Chapter 96. Snow and sidewalk rules",
+    "name": "Snow and sidewalk rules",
+    "about": "Snow removal, sidewalk cleaning, excavation permits, street closures, bonds, obstructions, penalties",
+    "first": 318,
+    "last": 333,
+    "sections": 16
+   },
+   {
+    "key": "110",
+    "file": "110-liquor-permit-consent.md",
+    "label": "Chapter 110. Liquor permit consent",
+    "name": "Liquor permit consent",
+    "about": "Town consent for liquor retailer permits, no added conditions",
+    "first": 335,
+    "last": 335,
+    "sections": 1
+   },
+   {
+    "key": "111",
+    "file": "111-pool-table-business-licenses.md",
+    "label": "Chapter 111. Pool table business licenses",
+    "name": "Pool table business licenses",
+    "about": "Commercial pool and billiard table licenses, health and safety",
+    "first": 337,
+    "last": 337,
+    "sections": 1
+   },
+   {
+    "key": "112",
+    "file": "112.md",
+    "label": "Chapter 112",
+    "name": "",
+    "about": "Definitions, exceptions, application and licensing fees, license display, restricted places",
+    "first": 339,
+    "last": 343,
+    "sections": 5
+   },
+   {
+    "key": "113",
+    "file": "113.md",
+    "label": "Chapter 113",
+    "name": "",
+    "about": "License required, application, fee, insurance, compliance, revocation or suspension",
+    "first": 345,
+    "last": 347,
+    "sections": 3
+   },
+   {
+    "key": "130",
+    "file": "130-curfew-and-public-conduct.md",
+    "label": "Chapter 130. Curfew and public conduct",
+    "name": "Curfew and public conduct",
+    "about": "Curfew, alcohol, park rules, posting on poles, tampering with property",
+    "first": 349,
+    "last": 355,
+    "sections": 7
+   },
+   {
+    "key": "131",
+    "file": "131-firearms-and-weapons.md",
+    "label": "Chapter 131. Firearms and weapons",
+    "name": "Firearms and weapons",
+    "about": "Firearm discharge, air rifles, bows, throwing stones, weapon violation fund",
+    "first": 357,
+    "last": 364,
+    "sections": 8
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building permits, address numbers, inspections, stop-work orders, penalties",
+    "first": 371,
+    "last": 397,
+    "sections": 26
+   },
+   {
+    "key": "151",
+    "file": "151-floodplain-rules.md",
+    "label": "Chapter 151. Floodplain rules",
+    "name": "Floodplain rules",
+    "about": "Floodplain permits, floodways, variances, flood standards, appeals board",
+    "first": 400,
+    "last": 432,
+    "sections": 32
+   },
+   {
+    "key": "152",
+    "file": "152-state-building-standards.md",
+    "label": "Chapter 152. State building standards",
+    "name": "State building standards",
+    "about": "State building standards adopted by reference, Indiana Code 36-7-9",
+    "first": 434,
+    "last": 435,
+    "sections": 2
+   },
+   {
+    "key": "153",
+    "file": "153-street-and-utility-construction.md",
+    "label": "Chapter 153. Street and utility construction",
+    "name": "Street and utility construction",
+    "about": "Street right-of-way, grading, pavement requirements, sewer and water line costs",
+    "first": 437,
+    "last": 440,
+    "sections": 4
+   },
+   {
+    "key": "154",
+    "file": "154-vacant-and-abandoned-buildings.md",
+    "label": "Chapter 154. Vacant and abandoned buildings",
+    "name": "Vacant and abandoned buildings",
+    "about": "Vacant buildings, abandonment notices, orders to abate, owner civil penalties",
+    "first": 442,
+    "last": 447,
+    "sections": 6
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-1.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 1 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Board procedures, zoning districts, development standards, landscaping, bufferyards",
+    "part": 1,
+    "parts": 5,
+    "first": 462,
+    "last": 510,
+    "sections": 47
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-2.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 2 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Parking, loading, signs, storage, setbacks, home occupations",
+    "part": 2,
+    "parts": 5,
+    "first": 511,
+    "last": 537,
+    "sections": 26
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-3.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 3 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Mobile home parks, appeals board, development plans, fees, subdivision rules",
+    "part": 3,
+    "parts": 5,
+    "first": 538,
+    "last": 560,
+    "sections": 23
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-4.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 4 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Minor and major residential subdivisions, commercial and industrial subdivisions, waivers",
+    "part": 4,
+    "parts": 5,
+    "first": 561,
+    "last": 565,
+    "sections": 5
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-and-subdivisions-5.md",
+    "label": "Chapter 155. Zoning and subdivisions (part 5 of 5)",
+    "name": "Zoning and subdivisions",
+    "about": "Performance bonds, maintenance sureties, letters of credit, subdivision definitions",
+    "part": 5,
+    "parts": 5,
+    "first": 566,
+    "last": 567,
+    "sections": 2
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Every dog or cat must be registered within 30 days of coming into town and licensed yearly by June 1: $5 if neutered, $10 if not. Unrestrained animals may be impounded.",
+    "sections": [
+     251,
+     254
+    ],
+    "cites": [
+     {
+      "n": 251,
+      "name": "§ 90.02",
+      "file": "90-dog-and-animal-control.md"
+     },
+     {
+      "n": 254,
+      "name": "§ 90.05",
+      "file": "90-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, rank vegetation or grass taller than nine inches anywhere in town is a nuisance. Trees, bushes, flowers, ornamental plants and hay or pasture crops are excluded. Noxious weeds like Canadian thistle are banned.",
+    "sections": [
+     284,
+     286
+    ],
+    "cites": [
+     {
+      "n": 284,
+      "name": "§ 92.20",
+      "file": "92-weeds-and-nuisance-abatement.md"
+     },
+     {
+      "n": 286,
+      "name": "§ 92.22",
+      "file": "92-weeds-and-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Front yard fences are capped at 3 feet in SF districts, 6 feet in AG, MR, MF, HC, GC and TWN, and 8 feet in GI and LI.",
+    "sections": [
+     519
+    ],
+    "cites": [
+     {
+      "n": 519,
+      "name": "§ 155.103",
+      "file": "155-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents pay a $13 monthly refuse charge for a one-family dwelling. Hot ashes, liquids, tree limbs, broken concrete and furniture are not collected; garbage must be drained.",
+    "sections": [
+     196
+    ],
+    "cites": [
+     {
+      "n": 196,
+      "name": "§ 52.15",
+      "file": "52-trash-collection-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "The owner, occupant or person in control of a lot next to a sidewalk must clear snow within 12 daytime hours after snowfall stops. Where ice cannot be removed, sand must be spread on it.",
+    "sections": [
+     318
+    ],
+    "cites": [
+     {
+      "n": 318,
+      "name": "§ 96.01",
+      "file": "96-snow-and-sidewalk-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "An inoperable vehicle over five years old, left visible on private property over 14 days, is abandoned. Inoperable vehicles can be a public nuisance.",
+    "sections": [
+     224,
+     275
+    ],
+    "cites": [
+     {
+      "n": 224,
+      "name": "§ 73.01",
+      "file": "73-abandoned-vehicles.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 92.02",
+      "file": "92-weeds-and-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Cars, vans, motorcycles, SUVs and pickups may park on town streets and alleys. Other vehicles, and any vehicle with a trailer or attachment, may park only to load or unload, for up to one hour.",
+    "sections": [
+     216
+    ],
+    "cites": [
+     {
+      "n": 216,
+      "name": "§ 71.02",
+      "file": "71-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home occupations must be customary and incidental to residence. Real estate offices, clinics, bed and breakfasts and day cares are prohibited, and the operator must live there.",
+    "sections": [
+     530
+    ],
+    "cites": [
+     {
+      "n": 530,
+      "name": "§ 155.118",
+      "file": "155-zoning-and-subdivisions-2.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Construction is prohibited unless it follows a valid building permit from the Building Commissioner obtained before work starts. Building without a permit doubles the listed fees.",
+    "sections": [
+     380,
+     381
+    ],
+    "cites": [
+     {
+      "n": 380,
+      "name": "§ 150.15",
+      "file": "150-building-permits-and-inspections.md"
+     },
+     {
+      "n": 381,
+      "name": "§ 150.16",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Any change to land or structures in the area under Plan Commission jurisdiction needs an improvement location permit from the Administrator before work starts. Construction also needs a building permit.",
+    "sections": [
+     543,
+     380
+    ],
+    "cites": [
+     {
+      "n": 543,
+      "name": "§ 155.139",
+      "file": "155-zoning-and-subdivisions-3.md"
+     },
+     {
+      "n": 380,
+      "name": "§ 150.15",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Children aged 13 to 17 may not be in a public place from 11:00 p.m. to 5:00 a.m.. Exceptions include being with a parent or guardian, lawful work, and school, sports, religious or social events.",
+    "sections": [
+     349
+    ],
+    "cites": [
+     {
+      "n": 349,
+      "name": "§ 130.01",
+      "file": "130-curfew-and-public-conduct.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud, unreasonable or offensive noise that disturbs others is a violation. Sound plainly audible on adjoining property counts as evidence of a violation, and amplified advertising sound cast on public streets is prohibited.",
+    "sections": [
+     296,
+     297
+    ],
+    "cites": [
+     {
+      "n": 296,
+      "name": "§ 93.01",
+      "file": "93-loud-noise-rules.md"
+     },
+     {
+      "n": 297,
+      "name": "§ 93.02",
+      "file": "93-loud-noise-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "An animal that poses a clear and present danger to people, property or other animals is dangerous, and the ACO or any police officer may destroy it. The text shown does not address breeds.",
+    "sections": [
+     253
+    ],
+    "cites": [
+     {
+      "n": 253,
+      "name": "§ 90.04",
+      "file": "90-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens are listed as poultry. Peacocks, geese, ostriches and any fowl not specified as permitted are barred within town limits. The text shown sets no flock limit or permit for chickens.",
+    "sections": [
+     250,
+     253
+    ],
+    "cites": [
+     {
+      "n": 250,
+      "name": "§ 90.01",
+      "file": "90-dog-and-animal-control.md"
+     },
+     {
+      "n": 253,
+      "name": "§ 90.04",
+      "file": "90-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "ATVs, dirt bikes and go carts may not be used on town streets, alleys or sidewalks. Golf carts, UTVs and motorized bicycles must be covered by liability insurance and their operators follow traffic rules.",
+    "sections": [
+     243,
+     211
+    ],
+    "cites": [
+     {
+      "n": 243,
+      "name": "§ 74.02",
+      "file": "74-atv-and-dirt-bike-ban.md"
+     },
+     {
+      "n": 211,
+      "name": "§ 70.04",
+      "file": "70-traffic-and-vehicle-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Solicitors and peddlers need a license: apply in writing to the Clerk-Treasurer, pay $50 a year in advance, and show the license on demand to police or citizens.",
+    "sections": [
+     341,
+     342
+    ],
+    "cites": [
+     {
+      "n": 341,
+      "name": "§ 112.03",
+      "file": "112.md"
+     },
+     {
+      "n": 342,
+      "name": "§ 112.04",
+      "file": "112.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Where no other penalty is set, a violation can bring a fine up to $2,500, and each day is a separate offense. Animal rule violations start at $50 for a first offense.",
+    "sections": [
+     24,
+     259
+    ],
+    "cites": [
+     {
+      "n": 24,
+      "name": "§ 10.99",
+      "file": "10-general-code-provisions.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 90.10",
+      "file": "90-dog-and-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The owner of a vacant or abandoned building gets a 30-day notice to clean, secure and board it up. After 30 days, a $500 civil penalty can apply, up to $5,000 a year, unless exceptions apply.",
+    "sections": [
+     446,
+     447
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 154.05",
+      "file": "154-vacant-and-abandoned-buildings.md"
+     },
+     {
+      "n": 447,
+      "name": "§ 154.06",
+      "file": "154-vacant-and-abandoned-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "At Paoli parks, smoking is banned inside the playing field and in any closed facility. The sections shown do not mention vaping.",
+    "sections": [
+     354
+    ],
+    "cites": [
+     {
+      "n": 354,
+      "name": "§ 130.06",
+      "file": "130-curfew-and-public-conduct.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "burning",
+   "fireworks",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "camping"
+  ],
+  "missing": [
+   "Indiana fire prevention and building safety rules (I.A.C. 675), adopted by reference in § 150.50.",
+   "Indiana state building standards (I.C. 36-7-9), adopted by reference in § 152.01."
+  ],
+  "topics": {
+   "pets-and-animals": 12,
+   "yards-and-weeds": 20,
+   "fences": 4,
+   "noise": 8,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 29,
+   "traffic": 17,
+   "streets-and-sidewalks": 42,
+   "building-and-permits": 44,
+   "zoning": 105,
+   "housing-and-rentals": 16,
+   "nuisances": 31,
+   "home-business": 2,
+   "business-licenses": 18,
+   "alcohol-and-tobacco": 3,
+   "fire-and-fireworks": 13,
+   "signs": 8,
+   "utilities": 44,
+   "taxes-and-fees": 50,
+   "parks-and-public-property": 22,
+   "public-offenses": 20,
+   "health": 10,
+   "emergencies": 32,
+   "enforcement": 50,
+   "government": 148
+  }
+ }
+}

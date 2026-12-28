@@ -1,0 +1,629 @@
+{
+ "us-ky-danville/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 697,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Section numbering system, adopting ordinances",
+    "first": 4,
+    "last": 8,
+    "sections": 2
+   },
+   {
+    "key": "1",
+    "file": "01-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "How code is cited, rules of construction, repeal effects, severability, amendments",
+    "first": 10,
+    "last": 21,
+    "sections": 12
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-licenses-1.md",
+    "label": "Chapter 2. City government and licenses (part 1 of 2)",
+    "name": "City government and licenses",
+    "about": "City seal, emergency powers, officers, vacancies, board membership, budget, conflicts",
+    "part": 1,
+    "parts": 2,
+    "first": 53,
+    "last": 175,
+    "sections": 100
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-licenses-2.md",
+    "label": "Chapter 2. City government and licenses (part 2 of 2)",
+    "name": "City government and licenses",
+    "about": "Ethics filings, city licenses, underage sales, sidewalk cafes, signs",
+    "part": 2,
+    "parts": 2,
+    "first": 176,
+    "last": 282,
+    "sections": 82
+   },
+   {
+    "key": "3",
+    "file": "03-animals-and-dogs.md",
+    "label": "Chapter 3. Animals and dogs",
+    "name": "Animals and dogs",
+    "about": "Livestock and poultry bans, animals at large, dog control, animal abuse",
+    "first": 288,
+    "last": 300,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-house-numbers-and-building-rules.md",
+    "label": "Chapter 4. House numbers and building rules",
+    "name": "House numbers and building rules",
+    "about": "House numbers, building permits, historic districts, cable rate filings, penalties",
+    "first": 319,
+    "last": 396,
+    "sections": 71
+   },
+   {
+    "key": "5",
+    "file": "05-cemeteries-and-human-rights.md",
+    "label": "Chapter 5. Cemeteries and human rights",
+    "name": "Cemeteries and human rights",
+    "about": "Cemetery rules, trespass, human rights commission, housing and employment practices",
+    "first": 400,
+    "last": 437,
+    "sections": 35
+   },
+   {
+    "key": "6",
+    "file": "06-fire-flood-and-stormwater-1.md",
+    "label": "Chapter 6. Fire, flood and stormwater (part 1 of 2)",
+    "name": "Fire, flood and stormwater",
+    "about": "Fire protection, open burning, fireworks, fire code, floodplain purpose",
+    "part": 1,
+    "parts": 2,
+    "first": 444,
+    "last": 483,
+    "sections": 29
+   },
+   {
+    "key": "6",
+    "file": "06-fire-flood-and-stormwater-2.md",
+    "label": "Chapter 6. Fire, flood and stormwater (part 2 of 2)",
+    "name": "Fire, flood and stormwater",
+    "about": "Stormwater fees, erosion control, inspections, floodplain variances, penalties",
+    "part": 2,
+    "parts": 2,
+    "first": 484,
+    "last": 536,
+    "sections": 53
+   },
+   {
+    "key": "7",
+    "file": "07-garbage-collection.md",
+    "label": "Chapter 7. Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage collection service, containers, service charges, business requirements, liability, penalties",
+    "first": 539,
+    "last": 555,
+    "sections": 16
+   },
+   {
+    "key": "8",
+    "file": "08-nuisances-and-noise.md",
+    "label": "Chapter 8. Nuisances and noise",
+    "name": "Nuisances and noise",
+    "about": "Nuisance abatement, notices, liens, noise levels, noise permits, penalties",
+    "first": 559,
+    "last": 589,
+    "sections": 28
+   },
+   {
+    "key": "9",
+    "file": "09-public-conduct-rules.md",
+    "label": "Chapter 9. Public conduct rules",
+    "name": "Public conduct rules",
+    "about": "Damaged streets, spitting, shopping carts, loitering, smoking, concealed weapons",
+    "first": 592,
+    "last": 599,
+    "sections": 8
+   },
+   {
+    "key": "10",
+    "file": "10.md",
+    "label": "Chapter 10",
+    "name": "",
+    "about": "Pawnbroker licenses, precious metal dealers, reports, ten-day holds, parks board",
+    "first": 606,
+    "last": 634,
+    "sections": 26
+   },
+   {
+    "key": "11",
+    "file": "11-sound-amplification-permits.md",
+    "label": "Chapter 11. Sound amplification permits",
+    "name": "Sound amplification permits",
+    "about": "Shouting, sound-amplifying devices on streets, permits, exemptions, bonds, revocation",
+    "first": 636,
+    "last": 649,
+    "sections": 13
+   },
+   {
+    "key": "12",
+    "file": "12.md",
+    "label": "Chapter 12",
+    "name": "",
+    "about": "Establishment, composition, appointments, terms, organization, powers and duties",
+    "first": 653,
+    "last": 657,
+    "sections": 5
+   },
+   {
+    "key": "13",
+    "file": "13-mobile-food-vendors.md",
+    "label": "Chapter 13. Mobile food vendors",
+    "name": "Mobile food vendors",
+    "about": "Mobile food unit permits, insurance, vendor regulations, enforcement, penalties",
+    "first": 659,
+    "last": 663,
+    "sections": 5
+   },
+   {
+    "key": "14",
+    "file": "14-street-and-sidewalk-work.md",
+    "label": "Chapter 14. Street and sidewalk work",
+    "name": "Street and sidewalk work",
+    "about": "Pavement work, excavation, obstructions, silt control, permits, deposits, fees",
+    "first": 676,
+    "last": 727,
+    "sections": 49
+   },
+   {
+    "key": "15",
+    "file": "15-subdivision-rules.md",
+    "label": "Chapter 15. Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Saved 1977 subdivision regulations, continued in effect",
+    "first": 729,
+    "last": 729,
+    "sections": 1
+   },
+   {
+    "key": "16",
+    "file": "16-occupational-license-tax.md",
+    "label": "Chapter 16. Occupational license tax",
+    "name": "Occupational license tax",
+    "about": "Occupational license tax, returns, refunds, estimated payments, penalties, bonds",
+    "first": 736,
+    "last": 771,
+    "sections": 31
+   },
+   {
+    "key": "17",
+    "file": "17-traffic-parking-and-trees.md",
+    "label": "Chapter 17. Traffic, parking and trees",
+    "name": "Traffic, parking and trees",
+    "about": "Truck routes, parking, impoundment, golf carts, tree planting and topping",
+    "first": 773,
+    "last": 859,
+    "sections": 69
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-system-1.md",
+    "label": "Chapter 18. Water and sewer system (part 1 of 2)",
+    "name": "Water and sewer system",
+    "about": "Fluoride, water meters, sewer connections, pretreatment, industrial users",
+    "part": 1,
+    "parts": 2,
+    "first": 864,
+    "last": 888,
+    "sections": 24
+   },
+   {
+    "key": "18",
+    "file": "18-water-and-sewer-system-2.md",
+    "label": "Chapter 18. Water and sewer system (part 2 of 2)",
+    "name": "Water and sewer system",
+    "about": "Water service fees, nonresident surcharge, taps, delinquency, shortage rules, rationing",
+    "part": 2,
+    "parts": 2,
+    "first": 889,
+    "last": 916,
+    "sections": 27
+   },
+   {
+    "key": "19",
+    "file": "19-zoning.md",
+    "label": "Chapter 19. Zoning",
+    "name": "Zoning",
+    "about": "Boyle County and Danville zoning ordinance adopted by reference",
+    "first": 918,
+    "last": 918,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers go out only on collection days and must be brought back the same day. Cans hold 20 gallons or less, no more than two; cardboard bundles max 50 pounds.",
+    "sections": [
+     542,
+     541
+    ],
+    "cites": [
+     {
+      "n": 542,
+      "name": "§ 7-4",
+      "file": "07-garbage-collection.md"
+     },
+     {
+      "n": 541,
+      "name": "§ 7-3",
+      "file": "07-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "From 10 p.m. to 7 a.m., unnecessary noise from music or TVs crossing a residential line is banned, as is repeated animal barking. Lawn mowers in daylight are exempt.",
+    "sections": [
+     583,
+     585
+    ],
+    "cites": [
+     {
+      "n": 583,
+      "name": "§ 8-44",
+      "file": "08-nuisances-and-noise.md"
+     },
+     {
+      "n": 585,
+      "name": "§ 8-46",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned in enclosed public places, workplaces, and outdoor stadium, arena or amphitheater seating. Private homes and some hotel rooms are exempt.",
+    "sections": [
+     598
+    ],
+    "cites": [
+     {
+      "n": 598,
+      "name": "§ 9-7",
+      "file": "09-public-conduct-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be enclosed, leashed on a tether of 10 feet or less, or off-leash only on the owner's property under command.",
+    "sections": [
+     297
+    ],
+    "cites": [
+     {
+      "n": 297,
+      "name": "§ 3-33",
+      "file": "03-animals-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds must be kept no more than 12 inches high. Abutting owners keep the street edge clear, except shade trees and the sidewalk-to-curb grass strip.",
+    "sections": [
+     559
+    ],
+    "cites": [
+     {
+      "n": 559,
+      "name": "§ 8-1",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Within city limits, poultry must stay confined on its owner's property at all times, except when being transported. Poultry is barred from cemetery grounds.",
+    "sections": [
+     293,
+     412
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 3-17",
+      "file": "03-animals-and-dogs.md"
+     },
+     {
+      "n": 412,
+      "name": "§ 5-13",
+      "file": "05-cemeteries-and-human-rights.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open burning is banned except listed small fires, such as cooking or recreation. Listed fires need a permit 10 days ahead, except in AR-1 zones, and burn 1 to 9 p.m.",
+    "sections": [
+     445
+    ],
+    "cites": [
+     {
+      "n": 445,
+      "name": "§ 6-2",
+      "file": "06-fire-flood-and-stormwater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Wrecked, inoperative or abandoned cars on your land are a public nuisance unless kept in an enclosed building or at a licensed recycler. Collectors' parts cars have a separate, conditional exception.",
+    "sections": [
+     566,
+     565
+    ],
+    "cites": [
+     {
+      "n": 566,
+      "name": "§ 8-22",
+      "file": "08-nuisances-and-noise.md"
+     },
+     {
+      "n": 565,
+      "name": "§ 8-21",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard sale signs can be at most 12 by 18 inches, on a free-standing stake no taller than 30 inches, and must come down within 24 hours after the sale.",
+    "sections": [
+     680
+    ],
+    "cites": [
+     {
+      "n": 680,
+      "name": "§ 14-5",
+      "file": "14-street-and-sidewalk-work.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use city streets posted 25 mph or less, if the Boyle County Sheriff has inspected and permitted them and they are insured. Sunrise to sunset only.",
+    "sections": [
+     835,
+     836
+    ],
+    "cites": [
+     {
+      "n": 835,
+      "name": "§ 17-202",
+      "file": "17-traffic-parking-and-trees.md"
+     },
+     {
+      "n": 836,
+      "name": "§ 17-203",
+      "file": "17-traffic-parking-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Any business or for-profit activity needs an occupational license from the Finance Department before starting. The one-time fee is $25 per business.",
+    "sections": [
+     740,
+     739
+    ],
+    "cites": [
+     {
+      "n": 740,
+      "name": "§ 16-17",
+      "file": "16-occupational-license-tax.md"
+     },
+     {
+      "n": 739,
+      "name": "§ 16-16",
+      "file": "16-occupational-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Only consumer fireworks meeting federal and state rules may be sold, under KRS Chapter 227. Public displays need a state fire marshal permit.",
+    "sections": [
+     446
+    ],
+    "cites": [
+     {
+      "n": 446,
+      "name": "§ 6-3",
+      "file": "06-fire-flood-and-stormwater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In special flood hazard areas, residential accessory buildings are prohibited unless a special permit or floodplain variance is granted.",
+    "sections": [
+     484,
+     472
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "§ 6.5-38",
+      "file": "06-fire-flood-and-stormwater-2.md"
+     },
+     {
+      "n": 472,
+      "name": "§ 6.5-22",
+      "file": "06-fire-flood-and-stormwater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Filling a private residential pool with water is barred where the pool serves fewer than 25 dwelling units.",
+    "sections": [
+     914
+    ],
+    "cites": [
+     {
+      "n": 914,
+      "name": "§ 18-107",
+      "file": "18-water-and-sewer-system-2.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and solicitors work under city permits, which can be revoked for fraud or violations. The sections shown don't say when a permit is required.",
+    "sections": [
+     648,
+     21
+    ],
+    "cites": [
+     {
+      "n": 648,
+      "name": "§ 11-23",
+      "file": "11-sound-amplification-permits.md"
+     },
+     {
+      "n": 21,
+      "name": "§ 1-12",
+      "file": "01-general-code-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "No vehicle may park on sidewalks, in front of driveways, in intersections, at yellow curbs, or where signs bar parking.",
+    "sections": [
+     793
+    ],
+    "cites": [
+     {
+      "n": 793,
+      "name": "§ 17-33",
+      "file": "17-traffic-parking-and-trees.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "General fine up to $500, or up to 60 days in jail. Noise fines start at $50, rising to $75 after seven days. Fire code violations run $25 to $1,000.",
+    "sections": [
+     8,
+     576,
+     459
+    ],
+    "cites": [
+     {
+      "n": 8,
+      "name": "Adopting ordinances",
+      "file": "00-front-matter.md"
+     },
+     {
+      "n": 576,
+      "name": "§ 8-32",
+      "file": "08-nuisances-and-noise.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 6-38",
+      "file": "06-fire-flood-and-stormwater-1.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "A code officer's written notice of a public nuisance gives 10 days to fix it or request a hearing, or the city abates it.",
+    "sections": [
+     570
+    ],
+    "cites": [
+     {
+      "n": 570,
+      "name": "§ 8-26",
+      "file": "08-nuisances-and-noise.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "fence-height",
+   "snow",
+   "building-permit",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "The Kentucky Building Code, adopted in full, sets state construction rules that govern building permits (§ 4-16).",
+   "The Kentucky Residential Code, adopted by reference, covers homes (§ 4-36).",
+   "The NFPA Fire Prevention Code (NFPA 1), the city's fire code (§ 6-31).",
+   "The International Property Maintenance Code, covering upkeep of buildings (§ 4-161).",
+   "The Kentucky plumbing code, adopted by reference (§ 4-146)."
+  ],
+  "topics": {
+   "pets-and-animals": 13,
+   "yards-and-weeds": 26,
+   "fences": 3,
+   "noise": 15,
+   "trash-and-burning": 9,
+   "parking-and-vehicles": 29,
+   "traffic": 37,
+   "streets-and-sidewalks": 39,
+   "building-and-permits": 64,
+   "zoning": 31,
+   "housing-and-rentals": 12,
+   "nuisances": 23,
+   "home-business": 1,
+   "business-licenses": 60,
+   "alcohol-and-tobacco": 66,
+   "fire-and-fireworks": 21,
+   "signs": 2,
+   "utilities": 116,
+   "taxes-and-fees": 69,
+   "parks-and-public-property": 36,
+   "public-offenses": 45,
+   "health": 18,
+   "emergencies": 46,
+   "enforcement": 100,
+   "government": 217
+  }
+ }
+}

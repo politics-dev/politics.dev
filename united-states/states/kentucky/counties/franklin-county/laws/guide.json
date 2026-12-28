@@ -1,0 +1,737 @@
+{
+ "us-ky-franklin-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 672,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adopting the county code, compiling existing ordinances",
+    "first": 6,
+    "last": 6,
+    "sections": 1
+   },
+   {
+    "key": "10",
+    "file": "10-general-provisions.md",
+    "label": "Chapter 10. General provisions",
+    "name": "General provisions",
+    "about": "Short titles, definitions, rules of construction, severability, general penalty",
+    "first": 8,
+    "last": 27,
+    "sections": 20
+   },
+   {
+    "key": "30",
+    "file": "30-county-administration-1.md",
+    "label": "Chapter 30. County administration (part 1 of 2)",
+    "name": "County administration",
+    "about": "Personnel hiring, pay, discipline, layoffs, harassment, drug-free workplace policy",
+    "part": 1,
+    "parts": 2,
+    "first": 32,
+    "last": 87,
+    "sections": 56
+   },
+   {
+    "key": "30",
+    "file": "30-county-administration-2.md",
+    "label": "Chapter 30. County administration (part 2 of 2)",
+    "name": "County administration",
+    "about": "Leave, retirement, purchasing bids, road department, meetings, internet use",
+    "part": 2,
+    "parts": 2,
+    "first": 88,
+    "last": 164,
+    "sections": 76
+   },
+   {
+    "key": "31",
+    "file": "31-firefighters-and-development-boards.md",
+    "label": "Chapter 31. Firefighters and development boards",
+    "name": "Firefighters and development boards",
+    "about": "Firefighter qualifications, economic development authority, planning commission",
+    "first": 166,
+    "last": 170,
+    "sections": 5
+   },
+   {
+    "key": "32",
+    "file": "32-ethics-and-financial-disclosure.md",
+    "label": "Chapter 32. Ethics and financial disclosure",
+    "name": "Ethics and financial disclosure",
+    "about": "Standards of conduct, nepotism, financial disclosure, county ethics commission",
+    "first": 172,
+    "last": 176,
+    "sections": 5
+   },
+   {
+    "key": "33",
+    "file": "33-hotel-room-tax.md",
+    "label": "Chapter 33. Hotel room tax",
+    "name": "Hotel room tax",
+    "about": "Transient room tax levy, exemptions, collections, disbursements, convention center, audit",
+    "first": 179,
+    "last": 186,
+    "sections": 8
+   },
+   {
+    "key": "34",
+    "file": "34.md",
+    "label": "Chapter 34",
+    "name": "",
+    "about": "Establishment, agreement and maintenance, special service charge, excess funds",
+    "first": 188,
+    "last": 191,
+    "sections": 4
+   },
+   {
+    "key": "50",
+    "file": "50-solid-waste.md",
+    "label": "Chapter 50. Solid waste",
+    "name": "Solid waste",
+    "about": "Solid waste storage and collection, disposal methods, prohibited practices, landfill licenses",
+    "first": 193,
+    "last": 205,
+    "sections": 13
+   },
+   {
+    "key": "51",
+    "file": "51.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Establishment, powers and duties, plans and documentation, area included",
+    "first": 208,
+    "last": 212,
+    "sections": 5
+   },
+   {
+    "key": "52",
+    "file": "52.md",
+    "label": "Chapter 52",
+    "name": "",
+    "about": "Program establishment, administration, assessment collection, bonds or notes, amendments",
+    "first": 214,
+    "last": 218,
+    "sections": 5
+   },
+   {
+    "key": "53",
+    "file": "53-water-service-and-shortages.md",
+    "label": "Chapter 53. Water service and shortages",
+    "name": "Water service and shortages",
+    "about": "Water inspections, service shutoffs, contamination protection, shortage alerts and emergencies",
+    "first": 222,
+    "last": 235,
+    "sections": 14
+   },
+   {
+    "key": "54",
+    "file": "54-sewer-use-rules.md",
+    "label": "Chapter 54. Sewer use rules",
+    "name": "Sewer use rules",
+    "about": "Sewer connections, industrial discharges, pretreatment standards, fees, enforcement orders",
+    "first": 241,
+    "last": 273,
+    "sections": 32
+   },
+   {
+    "key": "55",
+    "file": "55-stormwater-discharges.md",
+    "label": "Chapter 55. Stormwater discharges",
+    "name": "Stormwater discharges",
+    "about": "Illegal stormwater discharges, inspections, violation notices, abatement, penalties",
+    "first": 275,
+    "last": 289,
+    "sections": 15
+   },
+   {
+    "key": "70",
+    "file": "70-speed-limits.md",
+    "label": "Chapter 70. Speed limits",
+    "name": "Speed limits",
+    "about": "Reduced speed limit on Swallowfield Road",
+    "first": 292,
+    "last": 292,
+    "sections": 1
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control.md",
+    "label": "Chapter 90. Animal control",
+    "name": "Animal control",
+    "about": "Dog restraint, vicious dogs, prohibited and allowed animals, impoundment, humane treatment",
+    "first": 297,
+    "last": 312,
+    "sections": 16
+   },
+   {
+    "key": "91",
+    "file": "91-property-upkeep-and-burning.md",
+    "label": "Chapter 91. Property upkeep and burning",
+    "name": "Property upkeep and burning",
+    "about": "Private property maintenance, non-operating vehicles, abandoned homes, excessive growth, open burning permits",
+    "first": 318,
+    "last": 335,
+    "sections": 18
+   },
+   {
+    "key": "92",
+    "file": "92-hazmat-response-team.md",
+    "label": "Chapter 92. Hazmat response team",
+    "name": "Hazmat response team",
+    "about": "Hazmat team creation, county emergency management, cost recovery",
+    "first": 337,
+    "last": 338,
+    "sections": 2
+   },
+   {
+    "key": "93",
+    "file": "93-fair-housing.md",
+    "label": "Chapter 93. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination in sales, rentals, financing, brokerage, enforcement, penalties",
+    "first": 340,
+    "last": 354,
+    "sections": 15
+   },
+   {
+    "key": "110",
+    "file": "110-occupational-license-tax.md",
+    "label": "Chapter 110. Occupational license tax",
+    "name": "Occupational license tax",
+    "about": "Occupational license tax, employer withholding, returns, refunds, confidentiality",
+    "first": 357,
+    "last": 369,
+    "sections": 13
+   },
+   {
+    "key": "111",
+    "file": "111-alcohol-sales-licenses.md",
+    "label": "Chapter 111. Alcohol sales licenses",
+    "name": "Alcohol sales licenses",
+    "about": "License types, sale hours, Sunday sales, mandatory server training",
+    "first": 371,
+    "last": 382,
+    "sections": 12
+   },
+   {
+    "key": "112",
+    "file": "112-adult-business-licenses.md",
+    "label": "Chapter 112. Adult business licenses",
+    "name": "Adult business licenses",
+    "about": "Adult booths, adult stores, adult theaters, hours, noise, employee registration",
+    "first": 384,
+    "last": 419,
+    "sections": 36
+   },
+   {
+    "key": "113",
+    "file": "113-license-fee-collection.md",
+    "label": "Chapter 113. License fee collection",
+    "name": "License fee collection",
+    "about": "License fee imposed, due dates, interest rate, collection records",
+    "first": 421,
+    "last": 425,
+    "sections": 5
+   },
+   {
+    "key": "114",
+    "file": "114-pawnbrokers.md",
+    "label": "Chapter 114. Pawnbrokers",
+    "name": "Pawnbrokers",
+    "about": "Pawnbroker definition, record of purchases, penalty",
+    "first": 427,
+    "last": 429,
+    "sections": 3
+   },
+   {
+    "key": "115",
+    "file": "115-vehicle-dealer-tent-sales.md",
+    "label": "Chapter 115. Vehicle dealer tent sales",
+    "name": "Vehicle dealer tent sales",
+    "about": "Temporary off-site vehicle sales, display events, licensing requirements",
+    "first": 431,
+    "last": 431,
+    "sections": 1
+   },
+   {
+    "key": "130",
+    "file": "130.md",
+    "label": "Chapter 130",
+    "name": "",
+    "about": "Findings, prohibitions, reasonable distance, posting signs, public education, penalty",
+    "first": 434,
+    "last": 442,
+    "sections": 9
+   },
+   {
+    "key": "131",
+    "file": "131.md",
+    "label": "Chapter 131",
+    "name": "",
+    "about": "Offenses, affirmative defenses, broadcast exemption, penalty",
+    "first": 444,
+    "last": 449,
+    "sections": 6
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-inspections.md",
+    "label": "Chapter 150. Building permits and inspections",
+    "name": "Building permits and inspections",
+    "about": "Building plan review, permits, inspections, electrical, fees, development moratoriums",
+    "first": 454,
+    "last": 473,
+    "sections": 20
+   },
+   {
+    "key": "151",
+    "file": "151-roads-and-rights-of-way.md",
+    "label": "Chapter 151. Roads and rights-of-way",
+    "name": "Roads and rights-of-way",
+    "about": "Road right-of-way, roadbed condition, street lights, encroachments, court road viewing",
+    "first": 476,
+    "last": 489,
+    "sections": 14
+   },
+   {
+    "key": "152",
+    "file": "152-stormwater-management.md",
+    "label": "Chapter 152. Stormwater management",
+    "name": "Stormwater management",
+    "about": "Stormwater approvals, best management practices, maintenance agreements, enforcement, penalty",
+    "first": 491,
+    "last": 500,
+    "sections": 10
+   },
+   {
+    "key": "153",
+    "file": "153.md",
+    "label": "Chapter 153",
+    "name": "",
+    "about": "Design and maintenance requirements, permitting process, inspection, enforcement",
+    "first": 502,
+    "last": 510,
+    "sections": 9
+   },
+   {
+    "key": "154",
+    "file": "154-comprehensive-plan.md",
+    "label": "Chapter 154. Comprehensive plan",
+    "name": "Comprehensive plan",
+    "about": "County comprehensive plan adopted by reference, amendments",
+    "first": 512,
+    "last": 512,
+    "sections": 1
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-1.md",
+    "label": "Chapter 155. Zoning rules (part 1 of 5)",
+    "name": "Zoning rules",
+    "about": "Zoning districts, zoning map, permitted uses table, variances, conditional use permits, appeals",
+    "part": 1,
+    "parts": 5,
+    "first": 521,
+    "last": 562,
+    "sections": 41
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-2.md",
+    "label": "Chapter 155. Zoning rules (part 2 of 5)",
+    "name": "Zoning rules",
+    "about": "Specific use rules: cemeteries, churches, schools, bars, landfills",
+    "part": 2,
+    "parts": 5,
+    "first": 563,
+    "last": 623,
+    "sections": 59
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-3.md",
+    "label": "Chapter 155. Zoning rules (part 3 of 5)",
+    "name": "Zoning rules",
+    "about": "Yard rules, fences, nonconforming uses, cell towers, planned developments",
+    "part": 3,
+    "parts": 5,
+    "first": 624,
+    "last": 670,
+    "sections": 47
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-4.md",
+    "label": "Chapter 155. Zoning rules (part 4 of 5)",
+    "name": "Zoning rules",
+    "about": "Flood hazard areas, flood permits, parking requirements, special vehicle parking",
+    "part": 4,
+    "parts": 5,
+    "first": 671,
+    "last": 702,
+    "sections": 32
+   },
+   {
+    "key": "155",
+    "file": "155-zoning-rules-5.md",
+    "label": "Chapter 155. Zoning rules (part 5 of 5)",
+    "name": "Zoning rules",
+    "about": "Sign rules, sign permits, sight triangles, billboards, sign variances",
+    "part": 5,
+    "parts": 5,
+    "first": 703,
+    "last": 745,
+    "sections": 43
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Residential zones: 4 ft max in front yards, 6 ft on sides and rear, and 8 ft on sides and rear in RL, RH and RM. Barbed wire and electric fences are barred there.",
+    "sections": [
+     629
+    ],
+    "cites": [
+     {
+      "n": 629,
+      "name": "§ 155.215",
+      "file": "155-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Non-crowing chickens only, on lots of at least 0.75 acre: 2 to 5 by lot size. Roosters and other poultry need at least five acres. Students in supervised agricultural programs have exceptions.",
+    "sections": [
+     560
+    ],
+    "cites": [
+     {
+      "n": 560,
+      "name": "§ 155.089",
+      "file": "155-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Generally yes. A permit is needed before building, moving, adding to or altering a habitable building, and before most construction outside Frankfort city limits. Bona fide farm buildings are exempt.",
+    "sections": [
+     532,
+     455
+    ],
+    "cites": [
+     {
+      "n": 532,
+      "name": "§ 155.026",
+      "file": "155-zoning-rules-1.md"
+     },
+     {
+      "n": 455,
+      "name": "§ 150.02",
+      "file": "150-building-permits-and-inspections.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Utility buildings: no front-yard placement, 2 ft side and rear setbacks, 12 ft height limit. Free-standing garages: 10 ft from the house, 2 ft side and rear, 15 ft high.",
+    "sections": [
+     631
+    ],
+    "cites": [
+     {
+      "n": 631,
+      "name": "§ 155.217",
+      "file": "155-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Above-ground pools 30 inches deep or more need a barrier at least 48 inches high, with self-latching gates. Pools can't go in front yards. Side and rear setbacks are 2 ft.",
+    "sections": [
+     631
+    ],
+    "cites": [
+     {
+      "n": 631,
+      "name": "§ 155.217",
+      "file": "155-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Solid waste collection is offered in unincorporated areas. Dumping garbage, junk, appliances, lumber or brush anywhere not allowed is unlawful. Yard waste piles: up to 10 by 5 by 3 feet.",
+    "sections": [
+     198,
+     195
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 50.06",
+      "file": "50-solid-waste.md"
+     },
+     {
+      "n": 195,
+      "name": "§ 50.03",
+      "file": "50-solid-waste.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A junked, wrecked or non-operating vehicle may not stay on any property over 30 days. Exempt: vehicles in an enclosed building or at a lawful business or storage place.",
+    "sections": [
+     320
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 91.03",
+      "file": "91-property-upkeep-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Residential lots under half an acre: RVs, boats and trailers can't park on grass, only on a driveway or indoors. Parking anywhere on residential property for up to 24 hours is allowed.",
+    "sections": [
+     700
+    ],
+    "cites": [
+     {
+      "n": 700,
+      "name": "§ 155.338",
+      "file": "155-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Minor home businesses need: only residents working, nothing visible outside, no address in ads, no clients on site, no extra parking or traffic. Major ones need a conditional use permit.",
+    "sections": [
+     569
+    ],
+    "cites": [
+     {
+      "n": 569,
+      "name": "§ 155.111",
+      "file": "155-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Only bed and breakfast homes are covered: in RR, RH or AG zones with a conditional use permit, owner living on site, up to six guest rooms, stays of six nights max.",
+    "sections": [
+     581
+    ],
+    "cites": [
+     {
+      "n": 581,
+      "name": "§ 155.122",
+      "file": "155-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Owners may not keep a dog with vicious propensity. A dog that bites or attacks someone off its owner's premises is presumed vicious. The shown text names no banned breed.",
+    "sections": [
+     302
+    ],
+    "cites": [
+     {
+      "n": 302,
+      "name": "§ 90.06",
+      "file": "90-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are barred inside public buildings, except in homes, private events, vape shops and certain rooms. Owners may ban it anywhere, even outdoors or in vehicles. Signs are required.",
+    "sections": [
+     436,
+     438,
+     435
+    ],
+    "cites": [
+     {
+      "n": 436,
+      "name": "§ 130.03",
+      "file": "130.md"
+     },
+     {
+      "n": 438,
+      "name": "§ 130.05",
+      "file": "130.md"
+     },
+     {
+      "n": 435,
+      "name": "§ 130.02",
+      "file": "130.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires are barred while a burn proclamation is in effect. The shown text doesn't say when proclamations are issued or what burning is allowed otherwise.",
+    "sections": [
+     333
+    ],
+    "cites": [
+     {
+      "n": 333,
+      "name": "§ 91.51",
+      "file": "91-property-upkeep-and-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "At a licensed premises, no sound equipment may be audible beyond the property, at any time. Drive-in theaters may not use central loudspeakers. These sections give no general noise limit.",
+    "sections": [
+     411,
+     572
+    ],
+    "cites": [
+     {
+      "n": 411,
+      "name": "§ 112.48",
+      "file": "112-adult-business-licenses.md"
+     },
+     {
+      "n": 572,
+      "name": "§ 155.114",
+      "file": "155-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "On a residential lot, no vehicle may be used for living, sleeping or housekeeping, or anywhere not approved for that use. Work pickups with campers in regular use are exempt.",
+    "sections": [
+     700
+    ],
+    "cites": [
+     {
+      "n": 700,
+      "name": "§ 155.338",
+      "file": "155-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Abandoned or uninhabitable mobile homes and campers may not stay on property over 30 days. In flood areas, officials may enter unsafe buildings to inspect.",
+    "sections": [
+     321,
+     679
+    ],
+    "cites": [
+     {
+      "n": 321,
+      "name": "§ 91.04",
+      "file": "91-property-upkeep-and-burning.md"
+     },
+     {
+      "n": 679,
+      "name": "§ 155.308",
+      "file": "155-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violations with no set penalty: fine up to $250 each. Dog rule violations: fine of $100 to $250 and 7 to 90 days in jail, with each continuing day a separate offense.",
+    "sections": [
+     27,
+     312
+    ],
+    "cites": [
+     {
+      "n": 27,
+      "name": "§ 10.99",
+      "file": "10-general-provisions.md"
+     },
+     {
+      "n": 312,
+      "name": "§ 90.99",
+      "file": "90-animal-control.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dog-license",
+   "grass-height",
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "door-to-door",
+   "curfew"
+  ],
+  "missing": [
+   "Kentucky Building Code and Kentucky Residential Code: adopted by § 150.02, so the full construction standards aren't here.",
+   "Zoning Map atlas: adopted by § 155.071, so which zone a parcel is in isn't shown here.",
+   "FEMA Flood Insurance Rate Maps: adopted by § 155.301, so flood zone boundaries aren't shown here."
+  ],
+  "topics": {
+   "pets-and-animals": 18,
+   "yards-and-weeds": 3,
+   "fences": 3,
+   "noise": 1,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 13,
+   "traffic": 9,
+   "streets-and-sidewalks": 27,
+   "building-and-permits": 38,
+   "zoning": 175,
+   "housing-and-rentals": 29,
+   "nuisances": 15,
+   "home-business": 2,
+   "business-licenses": 66,
+   "alcohol-and-tobacco": 27,
+   "fire-and-fireworks": 3,
+   "signs": 29,
+   "utilities": 91,
+   "taxes-and-fees": 65,
+   "parks-and-public-property": 5,
+   "public-offenses": 16,
+   "health": 16,
+   "emergencies": 43,
+   "enforcement": 63,
+   "government": 198
+  }
+ }
+}

@@ -1,0 +1,438 @@
+{
+ "us-ks-fort-scott/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku (summaries, topics, everyday words); Claude Sonnet (chapter names, quick answers, and a second read of every answer)",
+  "written": "2026-12-21",
+  "sections": 954,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Charter ordinances",
+    "name": "Charter ordinances",
+    "about": "How to use the code, and where Fort Scott opts out of state law",
+    "first": 20,
+    "last": 75,
+    "sections": 32
+   },
+   {
+    "key": "1",
+    "file": "01-general-rules.md",
+    "label": "Title 1. General rules",
+    "name": "General rules",
+    "about": "Definitions, entry to property for inspections, the general penalty",
+    "first": 94,
+    "last": 114,
+    "sections": 15
+   },
+   {
+    "key": "2",
+    "file": "02-city-government-and-boards.md",
+    "label": "Title 2. City government and boards",
+    "name": "City government and boards",
+    "about": "Elections, city commission conduct, advisory boards, downtown business district",
+    "first": 117,
+    "last": 242,
+    "sections": 102
+   },
+   {
+    "key": "3",
+    "file": "03-city-money-and-funds.md",
+    "label": "Title 3. City money and funds",
+    "name": "City money and funds",
+    "about": "Investments, special funds, loans and public improvement money",
+    "first": 245,
+    "last": 271,
+    "sections": 19
+   },
+   {
+    "key": "5",
+    "file": "05-business-licenses-and-permits.md",
+    "label": "Title 5. Business licenses and permits",
+    "name": "Business licenses and permits",
+    "about": "Alcohol, peddlers, taxis, trash haulers, gas wells, flea markets",
+    "first": 275,
+    "last": 416,
+    "sections": 129
+   },
+   {
+    "key": "6",
+    "file": "06-animals.md",
+    "label": "Title 6. Animals",
+    "name": "Animals",
+    "about": "Dog registration, loose and dangerous animals, rabies vaccination",
+    "first": 419,
+    "last": 457,
+    "sections": 36
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-nuisances.md",
+    "label": "Title 8. Health and nuisances",
+    "name": "Health and nuisances",
+    "about": "Litter, trash, nuisances, weeds, smoking, airport height limits",
+    "first": 461,
+    "last": 537,
+    "sections": 69
+   },
+   {
+    "key": "9",
+    "file": "09-public-peace-and-safety.md",
+    "label": "Title 9. Public peace and safety",
+    "name": "Public peace and safety",
+    "about": "Fair housing, noise, curfew, tobacco, firearms",
+    "first": 541,
+    "last": 575,
+    "sections": 25
+   },
+   {
+    "key": "10",
+    "file": "10-vehicles-and-traffic.md",
+    "label": "Title 10. Vehicles and traffic",
+    "name": "Vehicles and traffic",
+    "about": "Golf carts, parking, inoperable vehicles, bicycles, truck routes",
+    "first": 578,
+    "last": 642,
+    "sections": 55
+   },
+   {
+    "key": "12",
+    "file": "12-streets-sidewalks-trees-and-lakes.md",
+    "label": "Title 12. Streets, sidewalks, trees and lakes",
+    "name": "Streets, sidewalks, trees and lakes",
+    "about": "Sidewalks, street digging, trees, boating, fishing, camping",
+    "first": 646,
+    "last": 754,
+    "sections": 94
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-1.md",
+    "label": "Title 13. Water and sewer (part 1 of 2)",
+    "name": "Water and sewer",
+    "about": "Water service, bills, meters, sewer connections, cross-connections",
+    "part": 1,
+    "parts": 2,
+    "first": 759,
+    "last": 838,
+    "sections": 79
+   },
+   {
+    "key": "13",
+    "file": "13-water-and-sewer-2.md",
+    "label": "Title 13. Water and sewer (part 2 of 2)",
+    "name": "Water and sewer",
+    "about": "Banned drain connections, water emergencies, sewer charges, library returns",
+    "part": 2,
+    "parts": 2,
+    "first": 840,
+    "last": 915,
+    "sections": 67
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-fire-safety-1.md",
+    "label": "Title 15. Buildings and fire safety (part 1 of 2)",
+    "name": "Buildings and fire safety",
+    "about": "Building codes, electrical work, fireworks, burning, floodplain rules",
+    "part": 1,
+    "parts": 2,
+    "first": 920,
+    "last": 1029,
+    "sections": 88
+   },
+   {
+    "key": "15",
+    "file": "15-buildings-and-fire-safety-2.md",
+    "label": "Title 15. Buildings and fire safety (part 2 of 2)",
+    "name": "Buildings and fire safety",
+    "about": "Boundaries of the two fire zones",
+    "part": 2,
+    "parts": 2,
+    "first": 1031,
+    "last": 1032,
+    "sections": 2
+   },
+   {
+    "key": "16",
+    "file": "16-mobile-homes-and-trailers.md",
+    "label": "Title 16. Mobile homes and trailers",
+    "name": "Mobile homes and trailers",
+    "about": "Manufactured home placement, installation standards, trailer storage, mobile home parks",
+    "first": 1035,
+    "last": 1175,
+    "sections": 114
+   },
+   {
+    "key": "17",
+    "file": "17-zoning-and-historic-district.md",
+    "label": "Title 17. Zoning and historic district",
+    "name": "Zoning and historic district",
+    "about": "Zoning code adoption, historic district review, fences, land bank",
+    "first": 1178,
+    "last": 1382,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs six months or older need yearly registration, rabies proof and a tag: $3 if spayed or neutered, $5 if not. Keep them fenced, restrained or under control.",
+    "sections": [
+     427,
+     429
+    ],
+    "cites": [
+     {
+      "n": 427,
+      "name": "§ 6.08.020",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 429,
+      "name": "§ 6.08.040",
+      "file": "06-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "At homes, grass or weeds over 8 inches are presumed blight. One written notice covers the year. You have 10 days to cut, or the city may, charging $100.",
+    "sections": [
+     498,
+     499,
+     500
+    ],
+    "cites": [
+     {
+      "n": 498,
+      "name": "§ 8.24.020",
+      "file": "08-health-and-nuisances.md"
+     },
+     {
+      "n": 499,
+      "name": "§ 8.24.030",
+      "file": "08-health-and-nuisances.md"
+     },
+     {
+      "n": 500,
+      "name": "§ 8.24.040",
+      "file": "08-health-and-nuisances.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Only inside a garage or building, behind screening that hides it and keeps children out, or at a properly zoned business. No license plate presumes it's inoperable.",
+    "sections": [
+     600,
+     601,
+     602
+    ],
+    "cites": [
+     {
+      "n": 600,
+      "name": "§ 10.32.030",
+      "file": "10-vehicles-and-traffic.md"
+     },
+     {
+      "n": 601,
+      "name": "§ 10.32.040",
+      "file": "10-vehicles-and-traffic.md"
+     },
+     {
+      "n": 602,
+      "name": "§ 10.32.050",
+      "file": "10-vehicles-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners and occupants must keep the sidewalks and gutters next to their property repaired and clear of ice, snow and other material.",
+    "sections": [
+     651
+    ],
+    "cites": [
+     {
+      "n": 651,
+      "name": "§ 12.04.060",
+      "file": "12-streets-sidewalks-trees-and-lakes.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "A bonfire or rubbish fire on private land needs a written Fire Department permit, and must be over 50 feet from structures, or in an approved burner 25 feet away.",
+    "sections": [
+     966
+    ],
+    "cites": [
+     {
+      "n": 966,
+      "name": "§ 15.20.030",
+      "file": "15-buildings-and-fire-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "June 27 to July 4, not 10 p.m. to 7 a.m., except until midnight July 3 and 4. No bottle rockets. City parks and some places are off limits.",
+    "sections": [
+     965
+    ],
+    "cites": [
+     {
+      "n": 965,
+      "name": "§ 15.20.025",
+      "file": "15-buildings-and-fire-safety-1.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Noise disturbances are banned. From 11 p.m. to 7 a.m., this includes music or construction heard disturbingly across a property line. Frequently barking animals also count.",
+    "sections": [
+     554
+    ],
+    "cites": [
+     {
+      "n": 554,
+      "name": "§ 9.16.020",
+      "file": "09-public-peace-and-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart on the street?",
+    "a": "Yes, if 18 and licensed, on streets posted 35 mph or less, not state or federal highways or National Avenue. Needs registration, inspection, insurance, emblem, flag; lights after dark.",
+    "sections": [
+     582
+    ],
+    "cites": [
+     {
+      "n": 582,
+      "name": "A. Operation of golf carts",
+      "file": "10-vehicles-and-traffic.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Where can I park a trailer or camper?",
+    "a": "No trailers on streets zoned R/S or R/1 through R/4; no detached trailers on any street. One camping trailer per family may be stored in garage, side or rear yard.",
+    "sections": [
+     594,
+     1147
+    ],
+    "cites": [
+     {
+      "n": 594,
+      "name": "§ 10.24.040",
+      "file": "10-vehicles-and-traffic.md"
+     },
+     {
+      "n": 1147,
+      "name": "§ 16.12.010",
+      "file": "16-mobile-homes-and-trailers.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens or other fowl?",
+    "a": "Keeping animals or fowl so they offend neighbors or annoy the public is a nuisance. They also may not roam on streets or bother others.",
+    "sections": [
+     420,
+     421
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 6.04.020",
+      "file": "06-animals.md"
+     },
+     {
+      "n": 421,
+      "name": "§ 6.04.030",
+      "file": "06-animals.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a historic district fence be?",
+    "a": "In the Historic District, fences should not exceed six feet. They need design review and a building permit, and new ones need City Commission approval.",
+    "sections": [
+     1191
+    ],
+    "cites": [
+     {
+      "n": 1191,
+      "name": "§ 17.08.110",
+      "file": "17-zoning-and-historic-district.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What happens if a dog or animal is found dangerous?",
+    "a": "A judge may order it destroyed, removed, or kept with muzzle, four-foot leash, secure pen and $250,000 insurance. One that seriously injured or killed must be euthanized.",
+    "sections": [
+     439
+    ],
+    "cites": [
+     {
+      "n": 439,
+      "name": "§ 6.08.135",
+      "file": "06-animals.md"
+     }
+    ]
+   }
+  ],
+  "silent": [],
+  "missing": [
+   "Zoning and subdivision rules and district map: adopted by reference (§ 17.04.010), so most districts and setbacks aren't here.",
+   "2012 International Residential Code for home construction: adopted by reference (§ 15.03.010).",
+   "2012 International Property Maintenance Code for building upkeep: adopted by reference (§ 15.06.010).",
+   "2012 International Fire Code: adopted by reference (§ 15.20.010).",
+   "Standard Traffic Ordinance for Kansas Cities, 2021: speeding and other driving rules, adopted by reference (§ 10.04.010)."
+  ],
+  "topics": {
+   "pets-and-animals": 36,
+   "yards-and-weeds": 19,
+   "fences": 1,
+   "noise": 5,
+   "trash-and-burning": 31,
+   "parking-and-vehicles": 24,
+   "traffic": 56,
+   "streets-and-sidewalks": 53,
+   "building-and-permits": 110,
+   "zoning": 75,
+   "housing-and-rentals": 104,
+   "nuisances": 38,
+   "business-licenses": 86,
+   "alcohol-and-tobacco": 53,
+   "fire-and-fireworks": 19,
+   "signs": 8,
+   "utilities": 175,
+   "taxes-and-fees": 90,
+   "parks-and-public-property": 110,
+   "public-offenses": 25,
+   "health": 49,
+   "emergencies": 36,
+   "enforcement": 113,
+   "government": 180
+  }
+ }
+}

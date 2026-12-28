@@ -1,0 +1,896 @@
+{
+ "us-la-west-baton-rouge-parish/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1098,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Numbering system, 2007 ordinances, president approval or veto, clerk certificate",
+    "first": 47,
+    "last": 56,
+    "sections": 5
+   },
+   {
+    "key": "1",
+    "file": "01-home-rule-charter.md",
+    "label": "Chapter 1. Home rule charter",
+    "name": "Home rule charter",
+    "about": "Form of government, boundaries, general powers, joint service agreements",
+    "first": 74,
+    "last": 80,
+    "sections": 7
+   },
+   {
+    "key": "2",
+    "file": "02-parish-council.md",
+    "label": "Chapter 2. Parish council",
+    "name": "Parish council",
+    "about": "Council elections, vacancies, meetings, ordinances, taxes, investigations, audits",
+    "first": 81,
+    "last": 98,
+    "sections": 18
+   },
+   {
+    "key": "3",
+    "file": "03-parish-presidents-office.md",
+    "label": "Chapter 3. Parish president's office",
+    "name": "Parish president's office",
+    "about": "President's election, qualifications, powers, vacancies, absence and disability",
+    "first": 99,
+    "last": 108,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-parish-departments.md",
+    "label": "Chapter 4. Parish departments",
+    "name": "Parish departments",
+    "about": "Legal, finance, revenue, public works, utilities, parks, personnel policies",
+    "first": 109,
+    "last": 118,
+    "sections": 10
+   },
+   {
+    "key": "5",
+    "file": "05-parish-budget-and-debt.md",
+    "label": "Chapter 5. Parish budget and debt",
+    "name": "Parish budget and debt",
+    "about": "Budget preparation, amendments, capital budget, appropriations lapse, bonded debt",
+    "first": 119,
+    "last": 129,
+    "sections": 11
+   },
+   {
+    "key": "6",
+    "file": "06-initiative-and-referendum.md",
+    "label": "Chapter 6. Initiative and referendum",
+    "name": "Initiative and referendum",
+    "about": "Voter petitions to propose, amend or repeal ordinances, and referendum votes",
+    "first": 130,
+    "last": 131,
+    "sections": 2
+   },
+   {
+    "key": "7",
+    "file": "07-charter-amendments-and-boards.md",
+    "label": "Chapter 7. Charter amendments and boards",
+    "name": "Charter amendments and boards",
+    "about": "Charter amendments, officer bonds, oaths, advisory and administrative boards",
+    "first": 132,
+    "last": 138,
+    "sections": 7
+   },
+   {
+    "key": "8",
+    "file": "08-charter-transition-and-elections.md",
+    "label": "Chapter 8. Charter transition and elections",
+    "name": "Charter transition and elections",
+    "about": "Special districts, fees, tax levies, election of officials, charter ballot propositions",
+    "first": 139,
+    "last": 147,
+    "sections": 9
+   },
+   {
+    "key": "b1",
+    "file": "b01-code-rules-and-penalties.md",
+    "label": "Chapter 1 (second numbering). Code rules and penalties",
+    "name": "Code rules and penalties",
+    "about": "Code citation, definitions, amendments, ward boundaries, fees, general penalty",
+    "first": 149,
+    "last": 162,
+    "sections": 14
+   },
+   {
+    "key": "b2",
+    "file": "b02-council-rules-fees-and-tourism.md",
+    "label": "Chapter 2 (second numbering). Council rules, fees and tourism",
+    "name": "Council rules, fees and tourism",
+    "about": "Council meeting rules, community center fees, tourism board, film commission",
+    "first": 170,
+    "last": 208,
+    "sections": 37
+   },
+   {
+    "key": "b4",
+    "file": "b04-adult-use-businesses.md",
+    "label": "Chapter 4 (second numbering). Adult use businesses",
+    "name": "Adult use businesses",
+    "about": "Adult use locations, distance rules, permits, signage, enforcement",
+    "first": 213,
+    "last": 222,
+    "sections": 10
+   },
+   {
+    "key": "b6",
+    "file": "b06-alcohol-sales-permits.md",
+    "label": "Chapter 6 (second numbering). Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Permit fees, closing hours, distance from churches, suspensions, manager rules, penalties",
+    "first": 234,
+    "last": 300,
+    "sections": 64
+   },
+   {
+    "key": "b10",
+    "file": "b10-games-of-chance.md",
+    "label": "Chapter 10 (second numbering). Games of chance",
+    "name": "Games of chance",
+    "about": "Charitable raffles, bingo, keno, and off-track wagering license fees",
+    "first": 303,
+    "last": 305,
+    "sections": 3
+   },
+   {
+    "key": "b14",
+    "file": "b14-animal-and-livestock-control.md",
+    "label": "Chapter 14 (second numbering). Animal and livestock control",
+    "name": "Animal and livestock control",
+    "about": "Rabies tags, dangerous dogs, livestock rules, chickens, beehive registration",
+    "first": 319,
+    "last": 359,
+    "sections": 36
+   },
+   {
+    "key": "b22",
+    "file": "b22-council-districts-and-elections.md",
+    "label": "Chapter 22 (second numbering). Council districts and elections",
+    "name": "Council districts and elections",
+    "about": "Council pay, meeting attendance, voting districts, precincts, polling places",
+    "first": 365,
+    "last": 379,
+    "sections": 14
+   },
+   {
+    "key": "b26",
+    "file": "b26-emergency-preparedness.md",
+    "label": "Chapter 26 (second numbering). Emergency preparedness",
+    "name": "Emergency preparedness",
+    "about": "Emergency director duties, grants, training, department cooperation, sex offender housing",
+    "first": 382,
+    "last": 387,
+    "sections": 6
+   },
+   {
+    "key": "b28",
+    "file": "b28-fire-protection-and-ems.md",
+    "label": "Chapter 28 (second numbering). Fire protection and EMS",
+    "name": "Fire protection and EMS",
+    "about": "Fire district setup, fire civil service, adopted fire codes, EMS fees",
+    "first": 394,
+    "last": 410,
+    "sections": 15
+   },
+   {
+    "key": "b30",
+    "file": "b30-cable-and-utility-franchises.md",
+    "label": "Chapter 30 (second numbering). Cable and utility franchises",
+    "name": "Cable and utility franchises",
+    "about": "Cable television rules, electric utility franchises, franchise terms",
+    "first": 419,
+    "last": 426,
+    "sections": 8
+   },
+   {
+    "key": "b34",
+    "file": "b34-garbage-collection.md",
+    "label": "Chapter 34 (second numbering). Garbage collection",
+    "name": "Garbage collection",
+    "about": "Garbage carts, collection permits, storage, scavenging, littering, user fees",
+    "first": 431,
+    "last": 448,
+    "sections": 14
+   },
+   {
+    "key": "b46",
+    "file": "b46-parish-library.md",
+    "label": "Chapter 46 (second numbering). Parish library",
+    "name": "Parish library",
+    "about": "Parish library creation, financing and operation by the parish council",
+    "first": 453,
+    "last": 453,
+    "sections": 1
+   },
+   {
+    "key": "b50",
+    "file": "b50.md",
+    "label": "Chapter 50 (second numbering)",
+    "name": "",
+    "about": "Licenses per location, site standards, wastewater, washout pits, daily entry reports, minors",
+    "first": 463,
+    "last": 509,
+    "sections": 45
+   },
+   {
+    "key": "b54",
+    "file": "b54-traffic-and-parking-rules.md",
+    "label": "Chapter 54 (second numbering). Traffic and parking rules",
+    "name": "Traffic and parking rules",
+    "about": "Speed limits, stop signs, no-passing zones, load limits, handicapped parking",
+    "first": 512,
+    "last": 534,
+    "sections": 14
+   },
+   {
+    "key": "b58",
+    "file": "b58-public-conduct-and-permits.md",
+    "label": "Chapter 58 (second numbering). Public conduct and permits",
+    "name": "Public conduct and permits",
+    "about": "No-wake zones, noise and curfew rules, business permits, hotel rentals, E911 misuse",
+    "first": 535,
+    "last": 570,
+    "sections": 35
+   },
+   {
+    "key": "b62",
+    "file": "b62-personnel-and-pay-rules.md",
+    "label": "Chapter 62 (second numbering). Personnel and pay rules",
+    "name": "Personnel and pay rules",
+    "about": "Pay plans, leave, retirement, drug testing, e-mail use, termination",
+    "first": 592,
+    "last": 678,
+    "sections": 82
+   },
+   {
+    "key": "b66",
+    "file": "b66-heritage-trailway-rules.md",
+    "label": "Chapter 66 (second numbering). Heritage trailway rules",
+    "name": "Heritage trailway rules",
+    "about": "Trailway system of sidewalks, bike lanes and pedestrian facilities",
+    "first": 681,
+    "last": 681,
+    "sections": 1
+   },
+   {
+    "key": "b70",
+    "file": "b70-roads-and-drainage-ditches.md",
+    "label": "Chapter 70 (second numbering). Roads and drainage ditches",
+    "name": "Roads and drainage ditches",
+    "about": "Deposits in ditches, drainage obstruction, road construction permits, road maintenance",
+    "first": 684,
+    "last": 687,
+    "sections": 4
+   },
+   {
+    "key": "b74",
+    "file": "b74-special-districts-and-impact-fees.md",
+    "label": "Chapter 74 (second numbering). Special districts and impact fees",
+    "name": "Special districts and impact fees",
+    "about": "District creation, sales tax districts, impact fees, refunds, protests and appeals",
+    "first": 716,
+    "last": 779,
+    "sections": 50
+   },
+   {
+    "key": "b78",
+    "file": "b78-sales-and-use-tax-1.md",
+    "label": "Chapter 78 (second numbering). Sales and use tax (part 1 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax collection, dealer registration, audits, protests, refunds, personal liability",
+    "part": 1,
+    "parts": 2,
+    "first": 790,
+    "last": 908,
+    "sections": 92
+   },
+   {
+    "key": "b78",
+    "file": "b78-sales-and-use-tax-2.md",
+    "label": "Chapter 78 (second numbering). Sales and use tax (part 2 of 2)",
+    "name": "Sales and use tax",
+    "about": "Tax returns, import permits, auctioneers, appeal notices, refund claims",
+    "part": 2,
+    "parts": 2,
+    "first": 909,
+    "last": 1019,
+    "sections": 104
+   },
+   {
+    "key": "b86",
+    "file": "b86-utility-fees-and-connections.md",
+    "label": "Chapter 86 (second numbering). Utility fees and connections",
+    "name": "Utility fees and connections",
+    "about": "Utility deposits, monthly charges, connection fees, sewer inspection fee, backflow testing",
+    "first": 1029,
+    "last": 1069,
+    "sections": 38
+   },
+   {
+    "key": "b90",
+    "file": "b90-sign-licenses.md",
+    "label": "Chapter 90 (second numbering). Sign licenses",
+    "name": "Sign licenses",
+    "about": "Sign licensing, definitions, required certificates before license issuance",
+    "first": 1074,
+    "last": 1079,
+    "sections": 5
+   },
+   {
+    "key": "b94",
+    "file": "b94-antipoverty-and-food-aid.md",
+    "label": "Chapter 94 (second numbering). Antipoverty and food aid",
+    "name": "Antipoverty and food aid",
+    "about": "Emergency food program participation, antipoverty agency sponsorship",
+    "first": 1081,
+    "last": 1083,
+    "sections": 3
+   },
+   {
+    "key": "b101",
+    "file": "b101.md",
+    "label": "Chapter 101 (second numbering)",
+    "name": "",
+    "about": "Definitions, minimum requirements, separability clause",
+    "first": 1085,
+    "last": 1096,
+    "sections": 12
+   },
+   {
+    "key": "b102",
+    "file": "b102-regional-planning-commission.md",
+    "label": "Chapter 102 (second numbering). Regional planning commission",
+    "name": "Regional planning commission",
+    "about": "Expressway authority membership, regional planning commission, appointments, amendments",
+    "first": 1102,
+    "last": 1111,
+    "sections": 9
+   },
+   {
+    "key": "b103",
+    "file": "b103-flood-damage-prevention.md",
+    "label": "Chapter 103 (second numbering). Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Flood hazard standards, floor elevations, subdivisions, drainage obstruction bans, penalties",
+    "first": 1114,
+    "last": 1125,
+    "sections": 12
+   },
+   {
+    "key": "b104",
+    "file": "b104-zoning-and-neighborhood-design.md",
+    "label": "Chapter 104 (second numbering). Zoning and neighborhood design",
+    "name": "Zoning and neighborhood design",
+    "about": "Zoning districts, neighborhood development plans, street cross sections, fees, appeals",
+    "first": 1130,
+    "last": 1169,
+    "sections": 40
+   },
+   {
+    "key": "b105",
+    "file": "b105-subdivision-rules.md",
+    "label": "Chapter 105 (second numbering). Subdivision rules",
+    "name": "Subdivision rules",
+    "about": "Subdivision approval, lot and block design, turnarounds, utility connections, improvements",
+    "first": 1174,
+    "last": 1208,
+    "sections": 35
+   },
+   {
+    "key": "b106",
+    "file": "b106-stormwater-and-site-standards.md",
+    "label": "Chapter 106 (second numbering). Stormwater and site standards",
+    "name": "Stormwater and site standards",
+    "about": "Stormwater quality, fill mitigation, driveways, fire hydrants, district site rules",
+    "first": 1222,
+    "last": 1268,
+    "sections": 38
+   },
+   {
+    "key": "b107",
+    "file": "b107-sewer-connections-and-discharges.md",
+    "label": "Chapter 107 (second numbering). Sewer connections and discharges",
+    "name": "Sewer connections and discharges",
+    "about": "Sewer connections, prohibited discharges, grease interceptors, contractor registration, plats",
+    "first": 1274,
+    "last": 1320,
+    "sections": 41
+   },
+   {
+    "key": "b108",
+    "file": "b108-small-wireless-facilities.md",
+    "label": "Chapter 108 (second numbering). Small wireless facilities",
+    "name": "Small wireless facilities",
+    "about": "Small wireless permits, right-of-way rules, collocation on parish structures, rates",
+    "first": 1324,
+    "last": 1344,
+    "sections": 20
+   },
+   {
+    "key": "b109",
+    "file": "b109-weeds-junk-and-unsafe-buildings.md",
+    "label": "Chapter 109 (second numbering). Weeds, junk and unsafe buildings",
+    "name": "Weeds, junk and unsafe buildings",
+    "about": "Weed cutting, junk vehicle removal, demolition orders, property sales, fines",
+    "first": 1354,
+    "last": 1376,
+    "sections": 23
+   },
+   {
+    "key": "b110",
+    "file": "b110-fair-housing.md",
+    "label": "Chapter 110 (second numbering). Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans, exemptions, enforcement, investigations, subpoenas",
+    "first": 1379,
+    "last": 1386,
+    "sections": 8
+   },
+   {
+    "key": "b111",
+    "file": "b111-planning-and-zoning-1.md",
+    "label": "Chapter 111 (second numbering). Planning and zoning (part 1 of 3)",
+    "name": "Planning and zoning",
+    "about": "Zoning commission members, variances, zoning amendments, special use permits, fees",
+    "part": 1,
+    "parts": 3,
+    "first": 1399,
+    "last": 1448,
+    "sections": 49
+   },
+   {
+    "key": "b111",
+    "file": "b111-planning-and-zoning-2.md",
+    "label": "Chapter 111 (second numbering). Planning and zoning (part 2 of 3)",
+    "name": "Planning and zoning",
+    "about": "Implementation plans, plat approvals, design standards, violations and penalties, hearings",
+    "part": 2,
+    "parts": 3,
+    "first": 1449,
+    "last": 1481,
+    "sections": 29
+   },
+   {
+    "key": "b111",
+    "file": "b111-planning-and-zoning-3.md",
+    "label": "Chapter 111 (second numbering). Planning and zoning (part 3 of 3)",
+    "name": "Planning and zoning",
+    "about": "Lot descriptions, water well site, right-of-way and tax-delinquent property acquisition",
+    "part": 3,
+    "parts": 3,
+    "first": 1484,
+    "last": 1699,
+    "sections": 8
+   }
+  ],
+  "answers": [
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Chickens and other fowl are banned in recognized subdivisions on lots of one acre or less. Coops sit 10 feet from property lines and 50 feet from other homes.",
+    "sections": [
+     342,
+     338
+    ],
+    "cites": [
+     {
+      "n": 342,
+      "name": "§ 14-89",
+      "file": "b14-animal-and-livestock-control.md"
+     },
+     {
+      "n": 338,
+      "name": "§ 14-86",
+      "file": "b14-animal-and-livestock-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Containers stay covered except when loading or emptying, aren't overfilled, and the area is kept clean. New residential accounts pay a $25 cart deposit.",
+    "sections": [
+     443,
+     432
+    ],
+    "cites": [
+     {
+      "n": 443,
+      "name": "§ 34-59",
+      "file": "b34-garbage-collection.md"
+     },
+     {
+      "n": 432,
+      "name": "§ 34-2",
+      "file": "b34-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "In unincorporated areas, loud noise that disturbs others is prohibited. Music played loudly, especially 10 p.m. to 7 a.m., and animals whose frequent noise disturbs neighbors count as nuisances.",
+    "sections": [
+     536
+    ],
+    "cites": [
+     {
+      "n": 536,
+      "name": "§ 58-4",
+      "file": "b58-public-conduct-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners of lots outside municipalities may not let weeds or grass reach nine inches, or let trash or debris build up. Notice comes by certified letter. Cultivated land is exempt.",
+    "sections": [
+     1354
+    ],
+    "cites": [
+     {
+      "n": 1354,
+      "name": "§ 109-19",
+      "file": "b109-weeds-junk-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to keep my dog from running loose?",
+    "a": "Dogs and cats must be kept from running at large at all times; failing to prevent it is a misdemeanor. Tags can't be moved to another animal.",
+    "sections": [
+     324,
+     323
+    ],
+    "cites": [
+     {
+      "n": 324,
+      "name": "§ 14-30",
+      "file": "b14-animal-and-livestock-control.md"
+     },
+     {
+      "n": 323,
+      "name": "§ 14-29",
+      "file": "b14-animal-and-livestock-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "State dangerous-dog law (R.S. 14:102.12 to 14:102.18) is adopted here. Declared dangerous dogs must wear a yearly parish tag and carry a microchip implanted at the owner's expense.",
+    "sections": [
+     327,
+     328
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 14-32",
+      "file": "b14-animal-and-livestock-control.md"
+     },
+     {
+      "n": 328,
+      "name": "§ 14-33",
+      "file": "b14-animal-and-livestock-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools 18 inches deep or more in unincorporated areas need a five-foot fence or solid wall, with self-latching gates. Chain link or iron fences: openings four inches or less.",
+    "sections": [
+     1279
+    ],
+    "cites": [
+     {
+      "n": 1279,
+      "name": "§ 107-22",
+      "file": "b107-sewer-connections-and-discharges.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors face a curfew of 11 p.m. to 5 a.m. Monday through Thursday and midnight to 5 a.m. Friday through Sunday. Exceptions for working minors and those leaving organized activities.",
+    "sections": [
+     537
+    ],
+    "cites": [
+     {
+      "n": 537,
+      "name": "§ 58-5",
+      "file": "b58-public-conduct-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Do hotels or motels need a permit to rent rooms?",
+    "a": "Hotels and motels need a permit from the parish council clerk before renting rooms, and permits don't transfer. The tax article calls a hotel one with ten or more guestrooms.",
+    "sections": [
+     509,
+     823
+    ],
+    "cites": [
+     {
+      "n": 509,
+      "name": "§ 50-130",
+      "file": "b50.md"
+     },
+     {
+      "n": 823,
+      "name": "Taxation",
+      "file": "b78-sales-and-use-tax-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "In R-ED estate districts only, front-yard fences can be no taller than 48 inches and must be horizontal rail or wrought iron.",
+    "sections": [
+     1239
+    ],
+    "cites": [
+     {
+      "n": 1239,
+      "name": "b. Accessory buildings",
+      "file": "b106-stormwater-and-site-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "In R-ED districts, non-garage accessory buildings go behind the house, 50 feet from side lines, 25 from rear, 100 from a neighbor's home. One unless a site plan allows more.",
+    "sections": [
+     1239
+    ],
+    "cites": [
+     {
+      "n": 1239,
+      "name": "b. Accessory buildings",
+      "file": "b106-stormwater-and-site-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Disabled vehicles may not stay on a parish road over three days. Junk or wrecked cars stored on vacant lots must sit behind solid board or opaque fence.",
+    "sections": [
+     1363,
+     1368
+    ],
+    "cites": [
+     {
+      "n": 1363,
+      "name": "§ 109-99",
+      "file": "b109-weeds-junk-and-unsafe-buildings.md"
+     },
+     {
+      "n": 1368,
+      "name": "§ 109-104",
+      "file": "b109-weeds-junk-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Code violations: fine up to $500, up to 30 days in jail, or both. Each day counts separately. Zoning violations: up to $100, 30 days, or both.",
+    "sections": [
+     160,
+     1428
+    ],
+    "cites": [
+     {
+      "n": 160,
+      "name": "§ 1-12",
+      "file": "b01-code-rules-and-penalties.md"
+     },
+     {
+      "n": 1428,
+      "name": "§ 111-81",
+      "file": "b111-planning-and-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking (burning tobacco) is banned in parish-owned buildings and at parks' outdoor ball fields and facilities, except posted tobacco use areas.",
+    "sections": [
+     531,
+     532
+    ],
+    "cites": [
+     {
+      "n": 531,
+      "name": "(a) Definitions",
+      "file": "b54-traffic-and-parking-rules.md"
+     },
+     {
+      "n": 532,
+      "name": "(b) Prohibitions",
+      "file": "b54-traffic-and-parking-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard, garage and estate sales are exempt from secondhand-dealer rules at homes not zoned for business, if held on no more than three days a month.",
+    "sections": [
+     507
+    ],
+    "cites": [
+     {
+      "n": 507,
+      "name": "§ 50-121",
+      "file": "b50.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and itinerant vendors need a $200 annual license, or $100 for certain farm or seafood sellers. Farmers selling their own produce from a fixed location are exempt.",
+    "sections": [
+     467
+    ],
+    "cites": [
+     {
+      "n": 467,
+      "name": "§ 50-15",
+      "file": "b50.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV on the street?",
+    "a": "On-street parking is not allowed under the parish parking rules. One unoccupied recreational vehicle may be stored in any district if it doesn't block traffic sight lines.",
+    "sections": [
+     1228,
+     1259
+    ],
+    "cites": [
+     {
+      "n": 1228,
+      "name": "§ 106-67",
+      "file": "b106-stormwater-and-site-standards.md"
+     },
+     {
+      "n": 1259,
+      "name": "(b) Miscellaneous provisions",
+      "file": "b106-stormwater-and-site-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "How long can an RV or camping unit stay on a lot?",
+    "a": "Under this section's recreational-vehicle rules, a recreational vehicle or portable camping unit may not be placed or occupied by the same tenant beyond 120 days in any 12-month period.",
+    "sections": [
+     1259
+    ],
+    "cites": [
+     {
+      "n": 1259,
+      "name": "(b) Miscellaneous provisions",
+      "file": "b106-stormwater-and-site-standards.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "Derelict buildings, including vacant ones that are hazards, can be ordered vacated by the building official, who may close nearby sidewalks and streets with the council secretary-treasurer's approval.",
+    "sections": [
+     1355,
+     1360
+    ],
+    "cites": [
+     {
+      "n": 1355,
+      "name": "§ 109-42",
+      "file": "b109-weeds-junk-and-unsafe-buildings.md"
+     },
+     {
+      "n": 1360,
+      "name": "§ 109-47",
+      "file": "b109-weeds-junk-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn trash in the open?",
+    "a": "Open burning of solid waste anywhere in the parish is strictly prohibited. Leaves and yard debris aren't named in this section.",
+    "sections": [
+     447
+    ],
+    "cites": [
+     {
+      "n": 447,
+      "name": "§ 34-63",
+      "file": "b34-garbage-collection.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit for new construction?",
+    "a": "For new construction, a building permit requires evidence of an approved plat first.",
+    "sections": [
+     1278
+    ],
+    "cites": [
+     {
+      "n": 1278,
+      "name": "§ 107-21",
+      "file": "b107-sewer-connections-and-discharges.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "golf-carts",
+   "snow",
+   "home-business"
+  ],
+  "missing": [
+   "Zoning: the official zoning map and district rules are adopted by reference in § 104-3, so they are not in these sections.",
+   "Building codes: all building codes the parish adopts are incorporated by reference in § 111-145."
+  ],
+  "topics": {
+   "pets-and-animals": 39,
+   "yards-and-weeds": 1,
+   "fences": 5,
+   "noise": 1,
+   "trash-and-burning": 27,
+   "parking-and-vehicles": 20,
+   "traffic": 18,
+   "streets-and-sidewalks": 49,
+   "building-and-permits": 39,
+   "zoning": 222,
+   "housing-and-rentals": 24,
+   "nuisances": 25,
+   "home-business": 2,
+   "business-licenses": 100,
+   "alcohol-and-tobacco": 75,
+   "fire-and-fireworks": 16,
+   "signs": 2,
+   "utilities": 123,
+   "taxes-and-fees": 298,
+   "parks-and-public-property": 19,
+   "public-offenses": 17,
+   "health": 20,
+   "emergencies": 36,
+   "enforcement": 173,
+   "government": 322
+  }
+ }
+}

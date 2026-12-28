@@ -1,0 +1,812 @@
+{
+ "us-me-camden-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 832,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Charter, petitions and referendums, vacancies, personnel policy, planning board, comprehensive plan",
+    "first": 9,
+    "last": 62,
+    "sections": 49
+   },
+   {
+    "key": "1",
+    "file": "001-general-code-rules.md",
+    "label": "Chapter 1. General code rules",
+    "name": "General code rules",
+    "about": "Code purpose, authority, violations and penalties, severability, conflicting provisions, repealer, amendments",
+    "first": 65,
+    "last": 80,
+    "sections": 15
+   },
+   {
+    "key": "7",
+    "file": "007-alcohol-in-public-places.md",
+    "label": "Chapter 7. Alcohol in public places",
+    "name": "Alcohol in public places",
+    "about": "Public drinking penalties, definitions of public place and liquor",
+    "first": 84,
+    "last": 86,
+    "sections": 3
+   },
+   {
+    "key": "15",
+    "file": "015-dogs-and-noise.md",
+    "label": "Chapter 15. Dogs and noise",
+    "name": "Dogs and noise",
+    "about": "Dog leashing, dog licenses, cemetery and beach dog rules, noise, waste removal",
+    "first": 90,
+    "last": 104,
+    "sections": 13
+   },
+   {
+    "key": "28",
+    "file": "028.md",
+    "label": "Chapter 28",
+    "name": "",
+    "about": "Permit required, proof of insurance, fees, performance standards, emergency exceptions",
+    "first": 107,
+    "last": 122,
+    "sections": 16
+   },
+   {
+    "key": "36",
+    "file": "036.md",
+    "label": "Chapter 36",
+    "name": "",
+    "about": "Fees, rate setting procedures, execution of documents, amendments, federal law preemption",
+    "first": 125,
+    "last": 133,
+    "sections": 8
+   },
+   {
+    "key": "40",
+    "file": "040-cemeteries.md",
+    "label": "Chapter 40. Cemeteries",
+    "name": "Cemeteries",
+    "about": "Cemetery association, board of trustees, sexton, cemetery budget, donations",
+    "first": 135,
+    "last": 148,
+    "sections": 14
+   },
+   {
+    "key": "47",
+    "file": "047-gifts-and-donations.md",
+    "label": "Chapter 47. Gifts and donations",
+    "name": "Gifts and donations",
+    "about": "Gifts from donors, naming programs, conditional gifts, deposited or invested funds",
+    "first": 150,
+    "last": 156,
+    "sections": 7
+   },
+   {
+    "key": "51",
+    "file": "051.md",
+    "label": "Chapter 51",
+    "name": "",
+    "about": "Commission established, qualifications, powers and duties, meetings, limits of authority",
+    "first": 158,
+    "last": 163,
+    "sections": 6
+   },
+   {
+    "key": "56",
+    "file": "056-youth-curfew.md",
+    "label": "Chapter 56. Youth curfew",
+    "name": "Youth curfew",
+    "about": "Curfew, exceptions, parental responsibility, minors, violations, curfew horn",
+    "first": 165,
+    "last": 175,
+    "sections": 11
+   },
+   {
+    "key": "72",
+    "file": "072-municipal-disbursements.md",
+    "label": "Chapter 72. Municipal disbursements",
+    "name": "Municipal disbursements",
+    "about": "Disbursing municipal funds, trust fund disbursements, statutory basis",
+    "first": 178,
+    "last": 181,
+    "sections": 4
+   },
+   {
+    "key": "75",
+    "file": "075-firearm-discharge.md",
+    "label": "Chapter 75. Firearm discharge",
+    "name": "Firearm discharge",
+    "about": "Firearm discharge permits, nine prohibited areas, area descriptions, penalties",
+    "first": 183,
+    "last": 199,
+    "sections": 16
+   },
+   {
+    "key": "79",
+    "file": "079-fire-and-building-codes.md",
+    "label": "Chapter 79. Fire and building codes",
+    "name": "Fire and building codes",
+    "about": "Fire prevention, building codes, inspections, false alarms, administration",
+    "first": 201,
+    "last": 208,
+    "sections": 7
+   },
+   {
+    "key": "83",
+    "file": "083-fireworks.md",
+    "label": "Chapter 83. Fireworks",
+    "name": "Fireworks",
+    "about": "Consumer fireworks sales and use, penalties, seizure and disposal",
+    "first": 210,
+    "last": 214,
+    "sections": 5
+   },
+   {
+    "key": "92",
+    "file": "092-flood-hazard-areas.md",
+    "label": "Chapter 92. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Flood permits, development standards, conditional use review, certificates, appeals, variances",
+    "first": 217,
+    "last": 234,
+    "sections": 18
+   },
+   {
+    "key": "97",
+    "file": "097.md",
+    "label": "Chapter 97",
+    "name": "",
+    "about": "Licensure and inspection, definitions, compliance, severability",
+    "first": 236,
+    "last": 241,
+    "sections": 6
+   },
+   {
+    "key": "108",
+    "file": "108-harbor-and-docks.md",
+    "label": "Chapter 108. Harbor and docks",
+    "name": "Harbor and docks",
+    "about": "Harbor boundaries, harbormaster, vessel speed, docks and floats, launching ramp, fees",
+    "first": 243,
+    "last": 279,
+    "sections": 37
+   },
+   {
+    "key": "119",
+    "file": "119-house-trailer-moves.md",
+    "label": "Chapter 119. House trailer moves",
+    "name": "House trailer moves",
+    "about": "Certificate from tax collector to move house trailers on highways",
+    "first": 283,
+    "last": 284,
+    "sections": 2
+   },
+   {
+    "key": "140",
+    "file": "140-public-library.md",
+    "label": "Chapter 140. Public library",
+    "name": "Public library",
+    "about": "Library establishment, board of trustees, appointments, bylaws",
+    "first": 286,
+    "last": 291,
+    "sections": 6
+   },
+   {
+    "key": "142",
+    "file": "142-business-licenses.md",
+    "label": "Chapter 142. Business licenses",
+    "name": "Business licenses",
+    "about": "Location licenses, inspections, fees, amusements, bottle clubs, flea markets, lodging, taxicabs",
+    "first": 293,
+    "last": 323,
+    "sections": 31
+   },
+   {
+    "key": "144",
+    "file": "144.md",
+    "label": "Chapter 144",
+    "name": "",
+    "about": "Prohibitions, violations, remedies, waiver or payment of fines",
+    "first": 325,
+    "last": 330,
+    "sections": 6
+   },
+   {
+    "key": "167",
+    "file": "167-newspaper-racks.md",
+    "label": "Chapter 167. Newspaper racks",
+    "name": "Newspaper racks",
+    "about": "Rack permits, design, maintenance, fees, revocation, obscene material display",
+    "first": 334,
+    "last": 354,
+    "sections": 21
+   },
+   {
+    "key": "173",
+    "file": "173.md",
+    "label": "Chapter 173",
+    "name": "",
+    "about": "Prohibited conduct, enforcement, violations and penalties, applicability, severability",
+    "first": 356,
+    "last": 360,
+    "sections": 5
+   },
+   {
+    "key": "184",
+    "file": "184-panhandling-and-begging.md",
+    "label": "Chapter 184. Panhandling and begging",
+    "name": "Panhandling and begging",
+    "about": "Begging and panhandling ban, exemptions, definitions, penalties",
+    "first": 362,
+    "last": 369,
+    "sections": 8
+   },
+   {
+    "key": "188",
+    "file": "188.md",
+    "label": "Chapter 188",
+    "name": "",
+    "about": "Closing hours, violations and penalties, motor vehicles on lake ice",
+    "first": 372,
+    "last": 374,
+    "sections": 3
+   },
+   {
+    "key": "192",
+    "file": "192.md",
+    "label": "Chapter 192",
+    "name": "",
+    "about": "Materials on public ways, damage to signs, fireworks, penalties",
+    "first": 376,
+    "last": 380,
+    "sections": 5
+   },
+   {
+    "key": "194",
+    "file": "194.md",
+    "label": "Chapter 194",
+    "name": "",
+    "about": "Notice and signage requirements, exempt applications, annual reporting, enforcement, appeals",
+    "first": 382,
+    "last": 388,
+    "sections": 7
+   },
+   {
+    "key": "199",
+    "file": "199-polystyrene-ban.md",
+    "label": "Chapter 199. Polystyrene ban",
+    "name": "Polystyrene ban",
+    "about": "Unencapsulated polystyrene ban, nuisance rule, phase-out, penalties, exemptions",
+    "first": 391,
+    "last": 404,
+    "sections": 13
+   },
+   {
+    "key": "204",
+    "file": "204.md",
+    "label": "Chapter 204",
+    "name": "",
+    "about": "Licenses, routes, stopping points, amplification, advertising, vehicle capacities, insurance, inspections",
+    "first": 406,
+    "last": 424,
+    "sections": 19
+   },
+   {
+    "key": "211",
+    "file": "211.md",
+    "label": "Chapter 211",
+    "name": "",
+    "about": "Permit required, safety and organizational standards, liability insurance",
+    "first": 427,
+    "last": 432,
+    "sections": 6
+   },
+   {
+    "key": "215",
+    "file": "215-short-term-rentals.md",
+    "label": "Chapter 215. Short-term rentals",
+    "name": "Short-term rentals",
+    "about": "Short-term rental licenses, inspections, fees, occupancy limits, advertisements, suspension",
+    "first": 434,
+    "last": 451,
+    "sections": 18
+   },
+   {
+    "key": "224",
+    "file": "224-sewer-use.md",
+    "label": "Chapter 224. Sewer use",
+    "name": "Sewer use",
+    "about": "Public sewer use, private disposal, connection licensing, sewer extensions, damage protection, penalties",
+    "first": 453,
+    "last": 465,
+    "sections": 13
+   },
+   {
+    "key": "231",
+    "file": "231-street-names-and-permits.md",
+    "label": "Chapter 231. Street names and permits",
+    "name": "Street names and permits",
+    "about": "Road names, numbering, sidewalk benches, road opening and driveway permits",
+    "first": 468,
+    "last": 500,
+    "sections": 31
+   },
+   {
+    "key": "235",
+    "file": "235-subdivision-approval.md",
+    "label": "Chapter 235. Subdivision approval",
+    "name": "Subdivision approval",
+    "about": "Preapplication, hearings, water and sewage, stormwater, road acceptance, guarantees, appeals",
+    "first": 503,
+    "last": 577,
+    "sections": 75
+   },
+   {
+    "key": "246",
+    "file": "246-parking-and-loading.md",
+    "label": "Chapter 246. Parking and loading",
+    "name": "Parking and loading",
+    "about": "Loading and unloading areas, parking time limits, definitions, violations and penalties",
+    "first": 581,
+    "last": 584,
+    "sections": 4
+   },
+   {
+    "key": "250",
+    "file": "250-traffic-and-parking-1.md",
+    "label": "Chapter 250. Traffic and parking (part 1 of 2)",
+    "name": "Traffic and parking",
+    "about": "Speed limits, traffic signs, one-way streets, crosswalks, bicycle rules, pedestrian rules",
+    "part": 1,
+    "parts": 2,
+    "first": 587,
+    "last": 685,
+    "sections": 97
+   },
+   {
+    "key": "250",
+    "file": "250-traffic-and-parking-2.md",
+    "label": "Chapter 250. Traffic and parking (part 2 of 2)",
+    "name": "Traffic and parking",
+    "about": "Curb parking, no-parking schedules, time limits, handicapped spaces, tow-away zones",
+    "part": 2,
+    "parts": 2,
+    "first": 686,
+    "last": 735,
+    "sections": 47
+   },
+   {
+    "key": "254",
+    "file": "254-public-shade-trees.md",
+    "label": "Chapter 254. Public shade trees",
+    "name": "Public shade trees",
+    "about": "Tree warden, shade tree alteration, consent requests, cutting guidelines, appeals, penalties",
+    "first": 738,
+    "last": 750,
+    "sections": 13
+   },
+   {
+    "key": "265",
+    "file": "265.md",
+    "label": "Chapter 265",
+    "name": "",
+    "about": "Restrictions and notices, exemptions, permits, administration, violations and penalties",
+    "first": 752,
+    "last": 760,
+    "sections": 9
+   },
+   {
+    "key": "276",
+    "file": "276-haulers-and-carryout-bags.md",
+    "label": "Chapter 276. Haulers and carryout bags",
+    "name": "Haulers and carryout bags",
+    "about": "Hauler vehicle parking, hauler transport rules, carryout bag ban, permitted bags, penalties",
+    "first": 764,
+    "last": 774,
+    "sections": 10
+   },
+   {
+    "key": "282",
+    "file": "282-cell-towers-and-antennas.md",
+    "label": "Chapter 282. Cell towers and antennas",
+    "name": "Cell towers and antennas",
+    "about": "Antenna permits, co-location, site standards, abandonment, appeals, enforcement",
+    "first": 776,
+    "last": 794,
+    "sections": 18
+   },
+   {
+    "key": "290",
+    "file": "290-zoning-1.md",
+    "label": "Chapter 290. Zoning (part 1 of 5)",
+    "name": "Zoning",
+    "about": "Definitions, zoning map, permits, occupancy certificates, nonconforming structures",
+    "part": 1,
+    "parts": 5,
+    "first": 797,
+    "last": 828,
+    "sections": 31
+   },
+   {
+    "key": "290",
+    "file": "290-zoning-2.md",
+    "label": "Chapter 290. Zoning (part 2 of 5)",
+    "name": "Zoning",
+    "about": "Board of appeals, special exceptions, variances, and rules for each zoning district",
+    "part": 2,
+    "parts": 5,
+    "first": 829,
+    "last": 850,
+    "sections": 22
+   },
+   {
+    "key": "290",
+    "file": "290-zoning-3.md",
+    "label": "Chapter 290. Zoning (part 3 of 5)",
+    "name": "Zoning",
+    "about": "Business opportunity and affordable housing overlays, design standards, open spaces, historic areas",
+    "part": 3,
+    "parts": 5,
+    "first": 851,
+    "last": 863,
+    "sections": 13
+   },
+   {
+    "key": "290",
+    "file": "290-zoning-4.md",
+    "label": "Chapter 290. Zoning (part 4 of 5)",
+    "name": "Zoning",
+    "about": "Performance standards, animals, landscaping, fences, home occupations, mobile homes, signs",
+    "part": 4,
+    "parts": 5,
+    "first": 864,
+    "last": 896,
+    "sections": 33
+   },
+   {
+    "key": "290",
+    "file": "290-zoning-5.md",
+    "label": "Chapter 290. Zoning (part 5 of 5)",
+    "name": "Zoning",
+    "about": "Site plan review procedures, content, erosion control, parking and access, appeals, amendments",
+    "part": 5,
+    "parts": 5,
+    "first": 897,
+    "last": 927,
+    "sections": 31
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be licensed at the Town Office by December 31 each year. Off their owner's land, dogs need a leash of 8 feet or less, or must stay at heel.",
+    "sections": [
+     95,
+     91
+    ],
+    "cites": [
+     {
+      "n": 95,
+      "name": "§ 15-6",
+      "file": "015-dogs-and-noise.md"
+     },
+     {
+      "n": 91,
+      "name": "§ 15-2",
+      "file": "015-dogs-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is needed to build, enlarge, alter, demolish or move a structure once labor and materials top $2,000 in 12 months. New driveways need their own permit.",
+    "sections": [
+     812
+    ],
+    "cites": [
+     {
+      "n": 812,
+      "name": "§ 290-5.2",
+      "file": "290-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences in the required front, back or side setback areas may not exceed six feet. Fences in a town right-of-way need a Road Commissioner permit.",
+    "sections": [
+     870,
+     498
+    ],
+    "cites": [
+     {
+      "n": 870,
+      "name": "§ 290-10A.7",
+      "file": "290-zoning-4.md"
+     },
+     {
+      "n": 498,
+      "name": "§ 231-29",
+      "file": "231-street-names-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Rentals of 28 days or less need a town license that expires each December 31. Homes not on public sewer or water must show a working septic system and potable water.",
+    "sections": [
+     441,
+     445,
+     805
+    ],
+    "cites": [
+     {
+      "n": 441,
+      "name": "§ 215-7",
+      "file": "215-short-term-rentals.md"
+     },
+     {
+      "n": 445,
+      "name": "§ 215-11",
+      "file": "215-short-term-rentals.md"
+     },
+     {
+      "n": 805,
+      "name": "§ 290-3.2",
+      "file": "290-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses stay inside the house or accessory buildings, with at most one full-time or two part-time outside workers. Rural and village districts cap traffic at 10 vehicle trips a day.",
+    "sections": [
+     871
+    ],
+    "cites": [
+     {
+      "n": 871,
+      "name": "§ 290-10A.8",
+      "file": "290-zoning-4.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Between 11 p.m. and 7 a.m., loud, raucous noise that disturbs people more than 50 feet away is banned in the Exhibit A area. Dogs barking 10 minutes straight also violate the rule.",
+    "sections": [
+     357,
+     98
+    ],
+    "cites": [
+     {
+      "n": 357,
+      "name": "§ 173-2",
+      "file": "173.md"
+     },
+     {
+      "n": 98,
+      "name": "§ 15-8",
+      "file": "015-dogs-and-noise.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Under 13: no town streets at night from 10 p.m. to 6 a.m. Minors 13 and up but under 18: no town streets from 11 p.m. to 6 a.m. Listed exceptions apply.",
+    "sections": [
+     167
+    ],
+    "cites": [
+     {
+      "n": 167,
+      "name": "§ 56-3",
+      "file": "056-youth-curfew.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Sleeping in a parked car, camper or trailer on a public street, park or sidewalk needs the Selectmen's written permission, unless it is a posted camping area.",
+    "sections": [
+     696
+    ],
+    "cites": [
+     {
+      "n": 696,
+      "name": "§ 250-13.5",
+      "file": "250-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Parking a vehicle on a street to sell or repair it is barred. Sleeping in a parked RV, trailer or camper needs the Selectmen's written permission. Boats are not addressed.",
+    "sections": [
+     696
+    ],
+    "cites": [
+     {
+      "n": 696,
+      "name": "§ 250-13.5",
+      "file": "250-traffic-and-parking-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Three or more unserviceable, junked or worn-out cars on one property make it a junkyard under the zoning code.",
+    "sections": [
+     801
+    ],
+    "cites": [
+     {
+      "n": 801,
+      "name": "§ 290-3.2",
+      "file": "290-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "A shed or garage needs a permit once labor and materials exceed $2,000 in 12 months. Smaller work must still meet the zoning rules.",
+    "sections": [
+     812
+    ],
+    "cites": [
+     {
+      "n": 812,
+      "name": "§ 290-5.2",
+      "file": "290-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Yard or garage sales of used household goods may run no more than four days in any six-month period. They count as accessory uses.",
+    "sections": [
+     805
+    ],
+    "cites": [
+     {
+      "n": 805,
+      "name": "§ 290-3.2",
+      "file": "290-zoning-1.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Objects on a sidewalk, trash containers included, must leave at least 48 inches of walkway. They stay 10 feet from hydrants, 7 feet from crosswalks and 5 feet from driveways.",
+    "sections": [
+     484
+    ],
+    "cites": [
+     {
+      "n": 484,
+      "name": "§ 231-16",
+      "file": "231-street-names-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Only at road corners is there a height cap: vegetation other than canopy trees may not exceed 3 feet in the corner sight triangle.",
+    "sections": [
+     498
+    ],
+    "cites": [
+     {
+      "n": 498,
+      "name": "§ 231-29",
+      "file": "231-street-names-and-permits.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Violating the licensing chapter costs $100 to $2,500 per offense, and each day counts separately. A first noise violation costs $50 to $100.",
+    "sections": [
+     311,
+     358
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 142-19",
+      "file": "142-business-licenses.md"
+     },
+     {
+      "n": 358,
+      "name": "§ 173-3",
+      "file": "173.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may not be used or sold in town, except under a state display permit. Fireworks may go off in the compact section only from midnight July 3 to midnight July 5.",
+    "sections": [
+     212,
+     378
+    ],
+    "cites": [
+     {
+      "n": 212,
+      "name": "§ 83-3",
+      "file": "083-fireworks.md"
+     },
+     {
+      "n": 378,
+      "name": "§ 192-3",
+      "file": "192.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dangerous-dogs",
+   "burning",
+   "golf-carts",
+   "snow",
+   "pools",
+   "door-to-door",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "The Maine Uniform Building and Energy Code (MUBEC), the state building code, adopted by reference in § 290-5.2.",
+   "The state Subsurface Waste Water Disposal Rules (septic and health), adopted by reference in § 290-3.2."
+  ],
+  "topics": {
+   "pets-and-animals": 16,
+   "yards-and-weeds": 18,
+   "fences": 2,
+   "noise": 8,
+   "trash-and-burning": 24,
+   "parking-and-vehicles": 54,
+   "traffic": 136,
+   "streets-and-sidewalks": 84,
+   "building-and-permits": 49,
+   "zoning": 195,
+   "housing-and-rentals": 29,
+   "nuisances": 9,
+   "home-business": 3,
+   "business-licenses": 76,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 17,
+   "signs": 20,
+   "utilities": 41,
+   "taxes-and-fees": 24,
+   "parks-and-public-property": 76,
+   "public-offenses": 35,
+   "health": 20,
+   "emergencies": 21,
+   "enforcement": 85,
+   "government": 176
+  }
+ }
+}

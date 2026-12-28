@@ -1,0 +1,780 @@
+{
+ "us-md-st-marys-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 477,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "000-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code structure: public local laws, ordinances, resolutions, administrative legislation",
+    "first": 26,
+    "last": 26,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "001-code-adoption-and-publication.md",
+    "label": "Chapter 1. Code adoption and publication",
+    "name": "Code adoption and publication",
+    "about": "Legalizing public local laws, publication, sale and distribution of the code",
+    "first": 39,
+    "last": 40,
+    "sections": 2
+   },
+   {
+    "key": "19",
+    "file": "019-court-staff.md",
+    "label": "Chapter 19. Court staff",
+    "name": "Court staff",
+    "about": "Circuit court law clerk pay and judges' secretaries",
+    "first": 45,
+    "last": 46,
+    "sections": 2
+   },
+   {
+    "key": "23",
+    "file": "023.md",
+    "label": "Chapter 23",
+    "name": "",
+    "about": "Commission establishment, membership, meetings, powers and duties",
+    "first": 49,
+    "last": 53,
+    "sections": 5
+   },
+   {
+    "key": "26",
+    "file": "026.md",
+    "label": "Chapter 26",
+    "name": "",
+    "about": "Districts, redistricting, utilities, economic development, airport, nursing homes, cable television",
+    "first": 55,
+    "last": 89,
+    "sections": 21
+   },
+   {
+    "key": "27",
+    "file": "027-county-budget.md",
+    "label": "Chapter 27. County budget",
+    "name": "County budget",
+    "about": "Budget hearings and adoption, tax levy, appropriation transfers, emergency spending",
+    "first": 91,
+    "last": 101,
+    "sections": 11
+   },
+   {
+    "key": "36",
+    "file": "036-election-districts.md",
+    "label": "Chapter 36. Election districts",
+    "name": "Election districts",
+    "about": "Nine county election districts and their boundaries",
+    "first": 105,
+    "last": 105,
+    "sections": 1
+   },
+   {
+    "key": "46",
+    "file": "046-volunteer-fire-and-rescue-funding.md",
+    "label": "Chapter 46. Volunteer fire and rescue funding",
+    "name": "Volunteer fire and rescue funding",
+    "about": "Annual payments to volunteer fire departments, county loans, rescue squad funding",
+    "first": 112,
+    "last": 114,
+    "sections": 3
+   },
+   {
+    "key": "49",
+    "file": "049-emergency-services-tax.md",
+    "label": "Chapter 49. Emergency services tax",
+    "name": "Emergency services tax",
+    "about": "Emergency services tax levy, payment conditions, when it ends, surety bond",
+    "first": 117,
+    "last": 120,
+    "sections": 4
+   },
+   {
+    "key": "51",
+    "file": "051-county-flag.md",
+    "label": "Chapter 51. County flag",
+    "name": "County flag",
+    "about": "Official county flag description, dimensions and seal",
+    "first": 123,
+    "last": 123,
+    "sections": 1
+   },
+   {
+    "key": "93",
+    "file": "093.md",
+    "label": "Chapter 93",
+    "name": "",
+    "about": "Establishment of standards, nuisance determinations, violation penalties, voluntary agreements",
+    "first": 137,
+    "last": 141,
+    "sections": 5
+   },
+   {
+    "key": "97",
+    "file": "097-recorded-deed-copies.md",
+    "label": "Chapter 97. Recorded deed copies",
+    "name": "Recorded deed copies",
+    "about": "Admissibility of copies of recorded deeds, mortgages, bills of sale and wills",
+    "first": 143,
+    "last": 143,
+    "sections": 1
+   },
+   {
+    "key": "103",
+    "file": "103-refuse-disposal-sites.md",
+    "label": "Chapter 103. Refuse disposal sites",
+    "name": "Refuse disposal sites",
+    "about": "County land for refuse disposal, incinerator sites and operation",
+    "first": 146,
+    "last": 146,
+    "sections": 1
+   },
+   {
+    "key": "106",
+    "file": "106-employee-pension-system.md",
+    "label": "Chapter 106. Employee pension system",
+    "name": "Employee pension system",
+    "about": "County retirement and pension system for regular employees, rules",
+    "first": 149,
+    "last": 149,
+    "sections": 1
+   },
+   {
+    "key": "108",
+    "file": "108-right-to-farm.md",
+    "label": "Chapter 108. Right to farm",
+    "name": "Right to farm",
+    "about": "Protecting farm and forestry operations, adoption procedures",
+    "first": 157,
+    "last": 157,
+    "sections": 1
+   },
+   {
+    "key": "109",
+    "file": "109-use-of-prisoners.md",
+    "label": "Chapter 109. Use of prisoners",
+    "name": "Use of prisoners",
+    "about": "Sheriff duties, supervision, supervisory powers, permitting escape",
+    "first": 159,
+    "last": 164,
+    "sections": 6
+   },
+   {
+    "key": "113",
+    "file": "113-water-and-sewer-service.md",
+    "label": "Chapter 113. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Sanitary districts, connections, service rates, discontinuance, privately built systems, penalties",
+    "first": 169,
+    "last": 198,
+    "sections": 30
+   },
+   {
+    "key": "116",
+    "file": "116-bus-transportation.md",
+    "label": "Chapter 116. Bus transportation",
+    "name": "Bus transportation",
+    "about": "Bus transportation levy, new routes, legal counsel to the board",
+    "first": 201,
+    "last": 204,
+    "sections": 4
+   },
+   {
+    "key": "120",
+    "file": "120-sheriffs-office.md",
+    "label": "Chapter 120. Sheriff's office",
+    "name": "Sheriff's office",
+    "about": "Deputies, assistant sheriff duties, merit system, salaries, personal property levy",
+    "first": 206,
+    "last": 210,
+    "sections": 5
+   },
+   {
+    "key": "127",
+    "file": "127-subdivision-regulations.md",
+    "label": "Chapter 127. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Authority for county subdivision regulations and their permitted provisions",
+    "first": 216,
+    "last": 216,
+    "sections": 1
+   },
+   {
+    "key": "138",
+    "file": "138.md",
+    "label": "Chapter 138",
+    "name": "",
+    "about": "Instruments of writing conveying title or leasehold interests in real property",
+    "first": 223,
+    "last": 223,
+    "sections": 1
+   },
+   {
+    "key": "139",
+    "file": "139-county-treasurer.md",
+    "label": "Chapter 139. County treasurer",
+    "name": "County treasurer",
+    "about": "Tax collection, receipts and expenditures, vacancy in office, collector fees",
+    "first": 225,
+    "last": 228,
+    "sections": 4
+   },
+   {
+    "key": "152",
+    "file": "152-boards-and-commissions.md",
+    "label": "Chapter 152. Boards and commissions",
+    "name": "Boards and commissions",
+    "about": "Applicability, membership, appointments, and general provisions for county boards",
+    "first": 238,
+    "last": 241,
+    "sections": 4
+   },
+   {
+    "key": "157",
+    "file": "157.md",
+    "label": "Chapter 157",
+    "name": "",
+    "about": "Establishment, membership, terms, purpose, sub-committees, books and records",
+    "first": 248,
+    "last": 253,
+    "sections": 6
+   },
+   {
+    "key": "158",
+    "file": "158-ethics-and-conflicts-of-interest.md",
+    "label": "Chapter 158. Ethics and conflicts of interest",
+    "name": "Ethics and conflicts of interest",
+    "about": "Conflicts, post-employment limits, gifts, confidential information, financial disclosure, lobbying",
+    "first": 255,
+    "last": 272,
+    "sections": 18
+   },
+   {
+    "key": "161",
+    "file": "161.md",
+    "label": "Chapter 161",
+    "name": "",
+    "about": "Membership, resources, duties, reports to the board, meetings",
+    "first": 276,
+    "last": 280,
+    "sections": 5
+   },
+   {
+    "key": "162",
+    "file": "162-historic-preservation-commission.md",
+    "label": "Chapter 162. Historic preservation commission",
+    "name": "Historic preservation commission",
+    "about": "Commission establishment, membership, terms and support",
+    "first": 284,
+    "last": 287,
+    "sections": 4
+   },
+   {
+    "key": "162A",
+    "file": "162a-human-relations-commission.md",
+    "label": "Chapter 162A. Human relations commission",
+    "name": "Human relations commission",
+    "about": "Commission establishment, members and support",
+    "first": 289,
+    "last": 291,
+    "sections": 3
+   },
+   {
+    "key": "164",
+    "file": "164.md",
+    "label": "Chapter 164",
+    "name": "",
+    "about": "Establishment, purposes, duties, membership, terms, bylaws, statutory authority",
+    "first": 294,
+    "last": 301,
+    "sections": 8
+   },
+   {
+    "key": "166",
+    "file": "166-employee-liability-protection.md",
+    "label": "Chapter 166. Employee liability protection",
+    "name": "Employee liability protection",
+    "about": "Indemnifying employees, legal representation, liability limits, claim payments, subrogation",
+    "first": 304,
+    "last": 313,
+    "sections": 10
+   },
+   {
+    "key": "168",
+    "file": "168-school-zone-speed-cameras.md",
+    "label": "Chapter 168. School zone speed cameras",
+    "name": "School zone speed cameras",
+    "about": "Speed monitoring systems, calibration, citations and penalties, revenues, program administrator",
+    "first": 316,
+    "last": 329,
+    "sections": 14
+   },
+   {
+    "key": "178",
+    "file": "178-purchasing-manual.md",
+    "label": "Chapter 178. Purchasing manual",
+    "name": "Purchasing manual",
+    "about": "Adopted county procurement manual for purchasing",
+    "first": 335,
+    "last": 335,
+    "sections": 1
+   },
+   {
+    "key": "181",
+    "file": "181-volunteer-service-awards.md",
+    "label": "Chapter 181. Volunteer service awards",
+    "name": "Volunteer service awards",
+    "about": "Eligibility, benefits, length of service points, member records, certification, appeals",
+    "first": 339,
+    "last": 345,
+    "sections": 7
+   },
+   {
+    "key": "186",
+    "file": "186-volunteer-workers-status.md",
+    "label": "Chapter 186. Volunteer workers' status",
+    "name": "Volunteer workers' status",
+    "about": "Volunteer firefighters and rescue members treated as workers for wage purposes",
+    "first": 352,
+    "last": 352,
+    "sections": 1
+   },
+   {
+    "key": "191",
+    "file": "191-civil-infractions.md",
+    "label": "Chapter 191. Civil infractions",
+    "name": "Civil infractions",
+    "about": "Ordinance violations as civil infractions, separate violations, additional remedies",
+    "first": 359,
+    "last": 361,
+    "sections": 3
+   },
+   {
+    "key": "203",
+    "file": "203-building-code.md",
+    "label": "Chapter 203. Building code",
+    "name": "Building code",
+    "about": "Permit fees, building and residential code changes, inspections, manufactured housing, pools, appeals",
+    "first": 364,
+    "last": 407,
+    "sections": 38
+   },
+   {
+    "key": "212",
+    "file": "212-animal-control.md",
+    "label": "Chapter 212. Animal control",
+    "name": "Animal control",
+    "about": "Animal cruelty and care, tethering, at-large rules, dangerous dogs, vaccinations, licenses, impoundment",
+    "first": 410,
+    "last": 431,
+    "sections": 20
+   },
+   {
+    "key": "217",
+    "file": "217-electrical-code-and-licenses.md",
+    "label": "Chapter 217. Electrical code and licenses",
+    "name": "Electrical code and licenses",
+    "about": "Electrical permits, electrician boards, low voltage and alarm licenses, homeowner wiring, enforcement",
+    "first": 435,
+    "last": 442,
+    "sections": 8
+   },
+   {
+    "key": "223",
+    "file": "223-county-fees.md",
+    "label": "Chapter 223. County fees",
+    "name": "County fees",
+    "about": "User fees, residential solid waste service fee, billing, exemptions, easement refusal, appeals",
+    "first": 456,
+    "last": 478,
+    "sections": 18
+   },
+   {
+    "key": "236",
+    "file": "236-property-maintenance.md",
+    "label": "Chapter 236. Property maintenance",
+    "name": "Property maintenance",
+    "about": "Enforcement, condemnation, notices and orders, appeals, ventilation, plumbing, fire safety, owner duties",
+    "first": 481,
+    "last": 497,
+    "sections": 17
+   },
+   {
+    "key": "242",
+    "file": "242-officer-access.md",
+    "label": "Chapter 242. Officer access",
+    "name": "Officer access",
+    "about": "Access rights for county officers, agents and employees",
+    "first": 501,
+    "last": 501,
+    "sections": 1
+   },
+   {
+    "key": "245",
+    "file": "245.md",
+    "label": "Chapter 245",
+    "name": "",
+    "about": "Motor vehicles and horses prohibited, hours, trespassing, group permits",
+    "first": 505,
+    "last": 508,
+    "sections": 4
+   },
+   {
+    "key": "248",
+    "file": "248-blight-and-foreclosed-properties.md",
+    "label": "Chapter 248. Blight and foreclosed properties",
+    "name": "Blight and foreclosed properties",
+    "about": "Blight prohibition, violation notices, penalties, foreclosure property registry, remediation agreements",
+    "first": 512,
+    "last": 518,
+    "sections": 7
+   },
+   {
+    "key": "251",
+    "file": "251.md",
+    "label": "Chapter 251",
+    "name": "",
+    "about": "Vehicles, obstructions, digging, construction and litter prohibited, exemptions, violations",
+    "first": 522,
+    "last": 527,
+    "sections": 6
+   },
+   {
+    "key": "254",
+    "file": "254-right-to-farm.md",
+    "label": "Chapter 254. Right to farm",
+    "name": "Right to farm",
+    "about": "Agricultural reconciliation committee, farm dispute complaints, right-to-farm notice, real estate disclosure",
+    "first": 531,
+    "last": 539,
+    "sections": 9
+   },
+   {
+    "key": "259",
+    "file": "259-school-bus-cameras.md",
+    "label": "Chapter 259. School bus cameras",
+    "name": "School bus cameras",
+    "about": "Sheriff's school bus monitoring cameras, Board of Education consultation",
+    "first": 545,
+    "last": 545,
+    "sections": 1
+   },
+   {
+    "key": "260",
+    "file": "260-snow-and-ice-removal.md",
+    "label": "Chapter 260. Snow and ice removal",
+    "name": "Snow and ice removal",
+    "about": "Snow and ice removal, deposit ban, removal costs, penalties, civil liability",
+    "first": 547,
+    "last": 553,
+    "sections": 7
+   },
+   {
+    "key": "262",
+    "file": "262-solid-waste-and-trash.md",
+    "label": "Chapter 262. Solid waste and trash",
+    "name": "Solid waste and trash",
+    "about": "Refuse acceptance, hauler licenses, facility hours, fees, service fee",
+    "first": 560,
+    "last": 586,
+    "sections": 27
+   },
+   {
+    "key": "265",
+    "file": "265-stormwater-pollution-control.md",
+    "label": "Chapter 265. Stormwater pollution control",
+    "name": "Stormwater pollution control",
+    "about": "Illicit discharge bans, construction discharges, spill notice, penalties",
+    "first": 594,
+    "last": 614,
+    "sections": 21
+   },
+   {
+    "key": "267",
+    "file": "267-local-taxes.md",
+    "label": "Chapter 267. Local taxes",
+    "name": "Local taxes",
+    "about": "Recordation tax, development rights, property tax credits, late penalties",
+    "first": 639,
+    "last": 736,
+    "sections": 93
+   },
+   {
+    "key": "286",
+    "file": "286-planning-commission.md",
+    "label": "Chapter 286. Planning commission",
+    "name": "Planning commission",
+    "about": "Commission membership, pay, spending, 1965 enabling act",
+    "first": 742,
+    "last": 750,
+    "sections": 5
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs four months or older need a current county license and rabies vaccination proof. Leash required on school grounds in session, and in public recreation areas other than dog parks.",
+    "sections": [
+     426,
+     422,
+     418
+    ],
+    "cites": [
+     {
+      "n": 426,
+      "name": "§ 212-17",
+      "file": "212-animal-control.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 212-12",
+      "file": "212-animal-control.md"
+     },
+     {
+      "n": 418,
+      "name": "§ 212-8",
+      "file": "212-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents need an annual permit for county transfer stations, limited to four 35-gallon containers per trip. Waste goes in covered containers, not in streets, or on others' land without permission.",
+    "sections": [
+     571
+    ],
+    "cites": [
+     {
+      "n": 571,
+      "name": "§ 262-12",
+      "file": "262-solid-waste-and-trash.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Owners of property next to a public sidewalk must clear snow and ice from its full width within 72 hours. Pushing snow onto streets or sidewalks is prohibited.",
+    "sections": [
+     548,
+     549
+    ],
+    "cites": [
+     {
+      "n": 548,
+      "name": "§ 260-2",
+      "file": "260-snow-and-ice-removal.md"
+     },
+     {
+      "n": 549,
+      "name": "§ 260-3",
+      "file": "260-snow-and-ice-removal.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Under the residential code, one-story detached accessory structures up to 600 square feet need no permit. Detached accessory structures that need a permit pay $0.03 per square foot in fees.",
+    "sections": [
+     374,
+     459
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "§ 203-5",
+      "file": "203-building-code.md"
+     },
+     {
+      "n": 459,
+      "name": "§ 223-5",
+      "file": "223-county-fees.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Under the residential code, one-story detached accessory structures up to 600 square feet need no permit. Equipment work by government or regulated utilities is also exempt.",
+    "sections": [
+     374,
+     368
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "§ 203-5",
+      "file": "203-building-code.md"
+     },
+     {
+      "n": 368,
+      "name": "§ 105",
+      "file": "203-building-code.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "The definition names conduct and uses, not breeds. A dog is potentially dangerous if it bit a person or attacked without provocation, after Animal Control notifies its owner in writing.",
+    "sections": [
+     420
+    ],
+    "cites": [
+     {
+      "n": 420,
+      "name": "§ 212-10",
+      "file": "212-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable, wrecked or unlicensed cars visible to the public count as a sign of blight unless the Zoning Ordinance allows them. Agricultural-assessed land is exempt.",
+    "sections": [
+     513
+    ],
+    "cites": [
+     {
+      "n": 513,
+      "name": "§ 248-2",
+      "file": "248-blight-and-foreclosed-properties.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The Code Official may condemn an unsafe or unfit building, order it vacated and placarded, and bar reoccupancy without approval. Owner-occupied single-family homes are exempt from this livability code.",
+    "sections": [
+     488,
+     485
+    ],
+    "cites": [
+     {
+      "n": 488,
+      "name": "§ 236-8",
+      "file": "236-property-maintenance.md"
+     },
+     {
+      "n": 485,
+      "name": "§ 236-5",
+      "file": "236-property-maintenance.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Only animal noise is covered: a domestic animal may not bark or make harsh or excessive noise continuously that unreasonably disturbs others.",
+    "sections": [
+     419
+    ],
+    "cites": [
+     {
+      "n": 419,
+      "name": "§ 212-9",
+      "file": "212-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "For animal rules, violations are civil offenses fined up to $1,000 or $250, depending on the rule.",
+    "sections": [
+     418,
+     422,
+     426
+    ],
+    "cites": [
+     {
+      "n": 418,
+      "name": "§ 212-8",
+      "file": "212-animal-control.md"
+     },
+     {
+      "n": 422,
+      "name": "§ 212-12",
+      "file": "212-animal-control.md"
+     },
+     {
+      "n": 426,
+      "name": "§ 212-17",
+      "file": "212-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What does a pool permit cost?",
+    "a": "The permit fee is $20 for a private swimming pool and $40 for a community pool.",
+    "sections": [
+     459
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 223-5",
+      "file": "223-county-fees.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "fireworks",
+   "rv-parking",
+   "golf-carts",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "The St. Mary's County Comprehensive Zoning Ordinance, covering land use and setbacks: the code points to it in § 203-4.",
+   "The 2021 International Building Code and Residential Code, as amended by Maryland rules: adopted in § 203-3.",
+   "The 2021 International Swimming Pool and Spa Code, which sets pool construction rules: amended in § 203-8."
+  ],
+  "topics": {
+   "pets-and-animals": 20,
+   "noise": 1,
+   "trash-and-burning": 28,
+   "parking-and-vehicles": 1,
+   "traffic": 23,
+   "streets-and-sidewalks": 24,
+   "building-and-permits": 55,
+   "zoning": 23,
+   "housing-and-rentals": 36,
+   "nuisances": 19,
+   "business-licenses": 6,
+   "fire-and-fireworks": 2,
+   "utilities": 52,
+   "taxes-and-fees": 126,
+   "parks-and-public-property": 9,
+   "public-offenses": 14,
+   "health": 11,
+   "emergencies": 13,
+   "enforcement": 52,
+   "government": 177
+  }
+ }
+}

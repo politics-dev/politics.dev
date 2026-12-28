@@ -1,0 +1,570 @@
+{
+ "us-in-flora-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 347,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-general-code-provisions.md",
+    "label": "Chapter 10. General code provisions",
+    "name": "General code provisions",
+    "about": "Code definitions, rules of interpretation, severability, ordinance repeal, penalties",
+    "first": 4,
+    "last": 21,
+    "sections": 18
+   },
+   {
+    "key": "11",
+    "file": "11-voting-wards.md",
+    "label": "Chapter 11. Voting wards",
+    "name": "Voting wards",
+    "about": "Voting ward boundaries, primary elections",
+    "first": 23,
+    "last": 24,
+    "sections": 2
+   },
+   {
+    "key": "30",
+    "file": "30-town-officers-and-parks.md",
+    "label": "Chapter 30. Town officers and parks",
+    "name": "Town officers and parks",
+    "about": "Council districts, salaries, claims payment, violations clerk, parks and recreation board",
+    "first": 31,
+    "last": 45,
+    "sections": 14
+   },
+   {
+    "key": "31",
+    "file": "31-police-reserve-force.md",
+    "label": "Chapter 31. Police reserve force",
+    "name": "Police reserve force",
+    "about": "Police reserve force, county sheriff indemnification",
+    "first": 47,
+    "last": 48,
+    "sections": 2
+   },
+   {
+    "key": "32",
+    "file": "32-town-banking-and-deposits.md",
+    "label": "Chapter 32. Town banking and deposits",
+    "name": "Town banking and deposits",
+    "about": "Electronic fund transfers, approved depositories for state funds",
+    "first": 50,
+    "last": 51,
+    "sections": 2
+   },
+   {
+    "key": "33",
+    "file": "33-internal-controls-and-spending.md",
+    "label": "Chapter 33. Internal controls and spending",
+    "name": "Internal controls and spending",
+    "about": "Internal control policy, travel approvals, mileage, credit cards, nepotism, drug policy",
+    "first": 56,
+    "last": 97,
+    "sections": 41
+   },
+   {
+    "key": "34",
+    "file": "34-town-purchasing-rules.md",
+    "label": "Chapter 34. Town purchasing rules",
+    "name": "Town purchasing rules",
+    "about": "Purchasing agency, bids and proposals, small purchases, supply contracts, service contracts",
+    "first": 101,
+    "last": 126,
+    "sections": 25
+   },
+   {
+    "key": "50",
+    "file": "50-town-utilities.md",
+    "label": "Chapter 50. Town utilities",
+    "name": "Town utilities",
+    "about": "Removal of town electric and water utilities from jurisdiction",
+    "first": 129,
+    "last": 129,
+    "sections": 1
+   },
+   {
+    "key": "51",
+    "file": "51-water-conservation-and-rates.md",
+    "label": "Chapter 51. Water conservation and rates",
+    "name": "Water conservation and rates",
+    "about": "Water conservation, rationing, rates, meter reading, payments in lieu of taxes",
+    "first": 133,
+    "last": 146,
+    "sections": 14
+   },
+   {
+    "key": "52",
+    "file": "52-water-backflow-prevention.md",
+    "label": "Chapter 52. Water backflow prevention",
+    "name": "Water backflow prevention",
+    "about": "Cross-connection bans, backflow preventers, water service discontinuance, plumbing inspections",
+    "first": 148,
+    "last": 157,
+    "sections": 10
+   },
+   {
+    "key": "53",
+    "file": "53-sewer-use-and-charges.md",
+    "label": "Chapter 53. Sewer use and charges",
+    "name": "Sewer use and charges",
+    "about": "Sewer connections, industrial pretreatment, accidental discharges, user charges, enforcement",
+    "first": 159,
+    "last": 184,
+    "sections": 26
+   },
+   {
+    "key": "54",
+    "file": "54-electric-service-terms.md",
+    "label": "Chapter 54. Electric service terms",
+    "name": "Electric service terms",
+    "about": "Electric rates, residential and commercial service, reconnection, deposits, meter tests",
+    "first": 188,
+    "last": 209,
+    "sections": 22
+   },
+   {
+    "key": "55",
+    "file": "55-power-interconnection-rules.md",
+    "label": "Chapter 55. Power interconnection rules",
+    "name": "Power interconnection rules",
+    "about": "Interconnection applications, insurance, excess energy, on-site inspections, penalties",
+    "first": 211,
+    "last": 220,
+    "sections": 10
+   },
+   {
+    "key": "70",
+    "file": "70-vehicle-inspection-fee.md",
+    "label": "Chapter 70. Vehicle inspection fee",
+    "name": "Vehicle inspection fee",
+    "about": "Police vehicle inspection fee, deposit into law enforcement education fund",
+    "first": 223,
+    "last": 223,
+    "sections": 1
+   },
+   {
+    "key": "71",
+    "file": "71-parking-rules.md",
+    "label": "Chapter 71. Parking rules",
+    "name": "Parking rules",
+    "about": "Overtime limits, angle parking, residential and business parking, fines, violation notices",
+    "first": 226,
+    "last": 256,
+    "sections": 29
+   },
+   {
+    "key": "72",
+    "file": "72.md",
+    "label": "Chapter 72",
+    "name": "",
+    "about": "Operating licenses, license plates, decals, street and alley operation, insurance proof",
+    "first": 258,
+    "last": 287,
+    "sections": 29
+   },
+   {
+    "key": "90",
+    "file": "90-nuisance-abatement.md",
+    "label": "Chapter 90. Nuisance abatement",
+    "name": "Nuisance abatement",
+    "about": "Nuisance definitions, enforcement, town abatement, vacant structures, penalties",
+    "first": 290,
+    "last": 297,
+    "sections": 8
+   },
+   {
+    "key": "91",
+    "file": "91-dog-and-cat-rules.md",
+    "label": "Chapter 91. Dog and cat rules",
+    "name": "Dog and cat rules",
+    "about": "Pet limits, sanitation, rabies vaccines, running at large, vicious dogs, reptiles",
+    "first": 299,
+    "last": 309,
+    "sections": 11
+   },
+   {
+    "key": "92",
+    "file": "92-town-park-rules.md",
+    "label": "Chapter 92. Town park rules",
+    "name": "Town park rules",
+    "about": "Park alcohol ban, non-smoking areas, shelter rentals, penalties",
+    "first": 311,
+    "last": 314,
+    "sections": 4
+   },
+   {
+    "key": "93",
+    "file": "93-yard-waste-collection.md",
+    "label": "Chapter 93. Yard waste collection",
+    "name": "Yard waste collection",
+    "about": "Collection days, yard waste gathering, uncontained yard waste, fees, public disposal",
+    "first": 316,
+    "last": 321,
+    "sections": 6
+   },
+   {
+    "key": "110",
+    "file": "110-liquor-retailer-permits.md",
+    "label": "Chapter 110. Liquor retailer permits",
+    "name": "Liquor retailer permits",
+    "about": "Liquor retailer permits for establishments within town limits",
+    "first": 324,
+    "last": 324,
+    "sections": 1
+   },
+   {
+    "key": "111",
+    "file": "111-mobile-food-vendors.md",
+    "label": "Chapter 111. Mobile food vendors",
+    "name": "Mobile food vendors",
+    "about": "Mobile food vendor permits, locations, times, insurance, receipts, penalties",
+    "first": 326,
+    "last": 333,
+    "sections": 8
+   },
+   {
+    "key": "112",
+    "file": "112.md",
+    "label": "Chapter 112",
+    "name": "",
+    "about": "Franchising authority, rate review, public hearings, adopted regulations",
+    "first": 335,
+    "last": 339,
+    "sections": 5
+   },
+   {
+    "key": "150",
+    "file": "150-wellhead-and-address-rules.md",
+    "label": "Chapter 150. Wellhead and address rules",
+    "name": "Wellhead and address rules",
+    "about": "Wellhead protection zone, address numbers, address painting, entryway numbering, postal compliance",
+    "first": 345,
+    "last": 353,
+    "sections": 8
+   },
+   {
+    "key": "151",
+    "file": "151-flood-damage-prevention.md",
+    "label": "Chapter 151. Flood damage prevention",
+    "name": "Flood damage prevention",
+    "about": "Floodplain permits, flood hazard standards, floodways, variances, historic structures",
+    "first": 355,
+    "last": 387,
+    "sections": 32
+   },
+   {
+    "key": "152",
+    "file": "152-swimming-pool-rules.md",
+    "label": "Chapter 152. Swimming pool rules",
+    "name": "Swimming pool rules",
+    "about": "Private pool permits, fencing requirements, nuisances, existing pools, penalties",
+    "first": 390,
+    "last": 396,
+    "sections": 7
+   },
+   {
+    "key": "153",
+    "file": "153-fair-housing.md",
+    "label": "Chapter 153. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination, real estate transactions, brokerage services, intimidation, enforcement",
+    "first": 398,
+    "last": 408,
+    "sections": 11
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs and cats over five months need a yearly license: $3 if spayed or neutered, $8 if not. A rabies shot is required first. Pets may not run at large.",
+    "sections": [
+     305,
+     303,
+     299
+    ],
+    "cites": [
+     {
+      "n": 305,
+      "name": "§ 91.07",
+      "file": "91-dog-and-cat-rules.md"
+     },
+     {
+      "n": 303,
+      "name": "§ 91.05",
+      "file": "91-dog-and-cat-rules.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 91.01",
+      "file": "91-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Weeds, grass, or rank growth may not reach seven inches. Such growth is a noxious weed, and no one may allow it on their premises.",
+    "sections": [
+     291,
+     293
+    ],
+    "cites": [
+     {
+      "n": 291,
+      "name": "§ 90.02",
+      "file": "90-nuisance-abatement.md"
+     },
+     {
+      "n": 293,
+      "name": "§ 90.04",
+      "file": "90-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Stored abandoned or inoperable vehicles are unlawful on streets or lots visible to the public. After notice, owners have 14 days before the town may abate and bill.",
+    "sections": [
+     293,
+     295
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 90.04",
+      "file": "90-nuisance-abatement.md"
+     },
+     {
+      "n": 295,
+      "name": "§ 90.06",
+      "file": "90-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools go in the rear yard, or a side yard only if the rear is too small, never in front of the house's setback line.",
+    "sections": [
+     392
+    ],
+    "cites": [
+     {
+      "n": 392,
+      "name": "§ 152.03",
+      "file": "152-swimming-pool-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Sounds like shouting, racing motors or bells that unnecessarily distract neighbors are unlawful from any premises. Pool noise that annoys others is also banned.",
+    "sections": [
+     293,
+     394
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 90.04",
+      "file": "90-nuisance-abatement.md"
+     },
+     {
+      "n": 394,
+      "name": "§ 152.05",
+      "file": "152-swimming-pool-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "For pools only: a private outdoor pool holding 18 inches or more of water needs a fence at least five feet tall, with a locking gate.",
+    "sections": [
+     393
+    ],
+    "cites": [
+     {
+      "n": 393,
+      "name": "§ 152.04",
+      "file": "152-swimming-pool-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "What counts as a dangerous dog?",
+    "a": "A dog that attacks, injures, or threatens someone may be ruled vicious by the Town Council after a hearing. Vicious dogs must be confined and leashed to four feet.",
+    "sections": [
+     304,
+     299
+    ],
+    "cites": [
+     {
+      "n": 304,
+      "name": "§ 91.06",
+      "file": "91-dog-and-cat-rules.md"
+     },
+     {
+      "n": 299,
+      "name": "§ 91.01",
+      "file": "91-dog-and-cat-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Recreational vehicles are excepted. Large trucks, buses, and tractor-trailers may not park on residential streets, and business districts limit them to one hour. Boats and personal trailers aren't named.",
+    "sections": [
+     287
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "Schedule ii. truck and bus parking",
+      "file": "72.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts and off-road vehicles may use town streets and alleys, except Columbia (SR 18) and Sycamore (SR 75) Streets, and must cross state roads at 90 degrees.",
+    "sections": [
+     274,
+     275
+    ],
+    "cites": [
+     {
+      "n": 274,
+      "name": "§ 72.38",
+      "file": "72.md"
+     },
+     {
+      "n": 275,
+      "name": "§ 72.39",
+      "file": "72.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "Can I leave debris or trash outside?",
+    "a": "Debris, scrap materials, or obnoxious matter may not be left on a public right-of-way or a lot visible to the public.",
+    "sections": [
+     293
+    ],
+    "cites": [
+     {
+      "n": 293,
+      "name": "§ 90.04",
+      "file": "90-nuisance-abatement.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a permit to build a pool or work in a flood zone?",
+    "a": "For pools: a permit from the Building Commissioner ($5) is needed before building, remodeling or altering one. In special flood hazard areas, a floodplain permit is needed before any development.",
+    "sections": [
+     390,
+     369
+    ],
+    "cites": [
+     {
+      "n": 390,
+      "name": "§ 152.01",
+      "file": "152-swimming-pool-rules.md"
+     },
+     {
+      "n": 369,
+      "name": "§ 151.26",
+      "file": "151-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "Are there flood rules for a shed or garage?",
+    "a": "Only in special flood hazard areas: a new structure over 400 square feet must be protected from flood damage below the FPG.",
+    "sections": [
+     372
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 151.41",
+      "file": "151-flood-damage-prevention.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What are the fines for golf cart or bicycle violations?",
+    "a": "Golf cart or off-road violations: $50 minimum fine, $100 for a second in one registration period, then a one-year ban. Bicycles violating license rules may be held by the Marshal.",
+    "sections": [
+     283
+    ],
+    "cites": [
+     {
+      "n": 283,
+      "name": "§ 72.99",
+      "file": "72.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "burning",
+   "fireworks",
+   "snow",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Zoning Ordinance No. 5-73, as amended, which sets setbacks for pools and other structures: adopted by reference in § 152.03.",
+   "Indiana abandoned-vehicle law, I.C. 9-22-1, which governs disposal of abandoned vehicles: referenced in § 90.06."
+  ],
+  "topics": {
+   "pets-and-animals": 11,
+   "yards-and-weeds": 5,
+   "fences": 2,
+   "noise": 2,
+   "trash-and-burning": 7,
+   "parking-and-vehicles": 35,
+   "traffic": 37,
+   "streets-and-sidewalks": 6,
+   "building-and-permits": 21,
+   "zoning": 11,
+   "housing-and-rentals": 13,
+   "nuisances": 9,
+   "business-licenses": 9,
+   "alcohol-and-tobacco": 5,
+   "signs": 2,
+   "utilities": 89,
+   "taxes-and-fees": 20,
+   "parks-and-public-property": 9,
+   "public-offenses": 3,
+   "health": 15,
+   "emergencies": 37,
+   "enforcement": 42,
+   "government": 113
+  }
+ }
+}

@@ -1,0 +1,532 @@
+{
+ "us-la-farmerville-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 743,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Ordinance adoption, town powers, taxes, zoning, sewerage, liquor, sanitation, council meetings",
+    "first": 12,
+    "last": 53,
+    "sections": 34
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Code citation, rules of construction, amendments, general penalty, court costs, municipal boundaries, annexations",
+    "first": 56,
+    "last": 76,
+    "sections": 21
+   },
+   {
+    "key": "2",
+    "file": "02-town-council-and-administration.md",
+    "label": "Chapter 2. Town council and administration",
+    "name": "Town council and administration",
+    "about": "Council meetings, committees, claims, group insurance, retirement, administrator duties, street permits",
+    "first": 80,
+    "last": 105,
+    "sections": 26
+   },
+   {
+    "key": "3",
+    "file": "03-alcohol-sales-and-permits.md",
+    "label": "Chapter 3. Alcohol sales and permits",
+    "name": "Alcohol sales and permits",
+    "about": "Gallonage tax, blind tiger bans, sales permits, closing hours, lodginghouse sales",
+    "first": 109,
+    "last": 144,
+    "sections": 35
+   },
+   {
+    "key": "4",
+    "file": "04-animal-control.md",
+    "label": "Chapter 4. Animal control",
+    "name": "Animal control",
+    "about": "Cruelty, cockfighting, livestock permits, stray pets, dog tags, impounding, rabies quarantine",
+    "first": 148,
+    "last": 167,
+    "sections": 19
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-licenses-1.md",
+    "label": "Chapter 5. Building codes and licenses (part 1 of 2)",
+    "name": "Building codes and licenses",
+    "about": "Uniform construction code, electrical installation rules, electrician licenses, exams, permits, apprentices",
+    "part": 1,
+    "parts": 2,
+    "first": 191,
+    "last": 319,
+    "sections": 121
+   },
+   {
+    "key": "5",
+    "file": "05-building-codes-and-licenses-2.md",
+    "label": "Chapter 5. Building codes and licenses (part 2 of 2)",
+    "name": "Building codes and licenses",
+    "about": "Floodplain permits and standards, contractor licenses, insurance, heating and air-conditioning work, inspection fees",
+    "part": 2,
+    "parts": 2,
+    "first": 320,
+    "last": 364,
+    "sections": 43
+   },
+   {
+    "key": "6",
+    "file": "06-crimes-and-offenses.md",
+    "label": "Chapter 6. Crimes and offenses",
+    "name": "Crimes and offenses",
+    "about": "Criminal conduct, battery, theft, gambling, prostitution, criminal mischief, fortunetelling, harassment, housing discrimination",
+    "first": 373,
+    "last": 452,
+    "sections": 79
+   },
+   {
+    "key": "7",
+    "file": "07-fire-and-flood-safety.md",
+    "label": "Chapter 7. Fire and flood safety",
+    "name": "Fire and flood safety",
+    "about": "Fire code, trash fire and burn permits, flood hazard areas, floodplain variances",
+    "first": 456,
+    "last": 495,
+    "sections": 35
+   },
+   {
+    "key": "8",
+    "file": "08-health-and-sanitation.md",
+    "label": "Chapter 8. Health and sanitation",
+    "name": "Health and sanitation",
+    "about": "Health officer, food establishments, water supplies, insect control, litter, weeds, condemned buildings",
+    "first": 501,
+    "last": 547,
+    "sections": 46
+   },
+   {
+    "key": "9",
+    "file": "09-water-and-sewer-service.md",
+    "label": "Chapter 9. Water and sewer service",
+    "name": "Water and sewer service",
+    "about": "Water and sewer rates, billing, connections, discharge rules, garbage collection charges",
+    "first": 554,
+    "last": 619,
+    "sections": 63
+   },
+   {
+    "key": "10",
+    "file": "10-business-license-tax.md",
+    "label": "Chapter 10. Business license tax",
+    "name": "Business license tax",
+    "about": "Annual license tax, per-location licenses, collection, records, refunds, video poker",
+    "first": 624,
+    "last": 680,
+    "sections": 56
+   },
+   {
+    "key": "11",
+    "file": "11.md",
+    "label": "Chapter 11",
+    "name": "",
+    "about": "Planning commission, regional planning, loitering, curfew for minors, parents' responsibility",
+    "first": 683,
+    "last": 709,
+    "sections": 22
+   },
+   {
+    "key": "12",
+    "file": "12-street-obstructions-and-permits.md",
+    "label": "Chapter 12. Street obstructions and permits",
+    "name": "Street obstructions and permits",
+    "about": "Obstructions, street construction specifications, excavation permits, backfilling, resurfacing, inspection fees",
+    "first": 713,
+    "last": 723,
+    "sections": 11
+   },
+   {
+    "key": "13",
+    "file": "13-subdivision-regulations.md",
+    "label": "Chapter 13. Subdivision regulations",
+    "name": "Subdivision regulations",
+    "about": "Subdivision plats, preapplication, design standards, streets, utility easements, blocks, dedications, variances, penalties",
+    "first": 726,
+    "last": 752,
+    "sections": 27
+   },
+   {
+    "key": "14",
+    "file": "14.md",
+    "label": "Chapter 14",
+    "name": "",
+    "about": "Traffic rules, U-turns, parking lot use, zoning districts, residential uses, nonconforming uses",
+    "first": 756,
+    "last": 883,
+    "sections": 105
+   }
+  ],
+  "answers": [
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "A permit is required before building, extending or altering any residential, commercial or utility structure. Permits expire if work hasn't started within six months.",
+    "sections": [
+     193,
+     874
+    ],
+    "cites": [
+     {
+      "n": 193,
+      "name": "§ 5-3",
+      "file": "05-building-codes-and-licenses-1.md"
+     },
+     {
+      "n": 874,
+      "name": "§ 15.02",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "Fences on lot lines may be up to seven feet tall, or five feet in front yards. Barbed wire and other hazardous materials are not allowed.",
+    "sections": [
+     860
+    ],
+    "cites": [
+     {
+      "n": 860,
+      "name": "§ 12.04",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Covers noxious weeds and grass, not a set height. Owners must cut them on their land. After notice, owners get ten days, or the town cuts and bills them.",
+    "sections": [
+     533
+    ],
+    "cites": [
+     {
+      "n": 533,
+      "name": "§ 8-37",
+      "file": "08-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud or unnecessary noise that annoys others within town limits is prohibited. Radios and musical instruments played loudly, especially 11 p.m. to 7 a.m., are named examples.",
+    "sections": [
+     511
+    ],
+    "cites": [
+     {
+      "n": 511,
+      "name": "§ 8-11",
+      "file": "08-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage that fits must go in the town's containers, lent for a $50 deposit. Residences pay $10 a month for garbage collection.",
+    "sections": [
+     612,
+     616
+    ],
+    "cites": [
+     {
+      "n": 612,
+      "name": "§ 9-85",
+      "file": "09-water-and-sewer-service.md"
+     },
+     {
+      "n": 616,
+      "name": "§ 9-89",
+      "file": "09-water-and-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs running loose without a rabies vaccination tag are impounded and destroyed after five days unless claimed, tagged and paid. The council may tax dogs and require licenses.",
+    "sections": [
+     161,
+     30
+    ],
+    "cites": [
+     {
+      "n": 161,
+      "name": "§ 4-22",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 30,
+      "name": "§ 9",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Pens and poultry yards must be kept clean and sanitary at all times. The council may require chickens to be confined or prohibit them in areas it sets.",
+    "sections": [
+     151,
+     30
+    ],
+    "cites": [
+     {
+      "n": 151,
+      "name": "§ 4-4",
+      "file": "04-animal-control.md"
+     },
+     {
+      "n": 30,
+      "name": "§ 9",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning paper, leaves, brush or other debris is unlawful unless in a proper furnace, incinerator, fireplace or wood heater. Construction clearing burns need a $25 permit, valid 60 days.",
+    "sections": [
+     458,
+     460
+    ],
+    "cites": [
+     {
+      "n": 458,
+      "name": "§ 7-3",
+      "file": "07-fire-and-flood-safety.md"
+     },
+     {
+      "n": 460,
+      "name": "§ 7-6",
+      "file": "07-fire-and-flood-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Fireworks may not be discharged 11 p.m. to 7 a.m., except on Christmas Eve and New Year's Eve. Public park displays need a town permit.",
+    "sections": [
+     459
+    ],
+    "cites": [
+     {
+      "n": 459,
+      "name": "§ 7-4",
+      "file": "07-fire-and-flood-safety.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "Vehicles, trailers or combinations over 15 feet long and 10,000 pounds gross weight may not park on street shoulders or rights-of-way. Penalty up to $100 and/or 30 days.",
+    "sections": [
+     771
+    ],
+    "cites": [
+     {
+      "n": 771,
+      "name": "§ 14-25",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "A car without both a current plate and valid inspection, and that is inoperative, wrecked or abandoned, is junk. The town may remove it after ten days' notice.",
+    "sections": [
+     534,
+     536
+    ],
+    "cites": [
+     {
+      "n": 534,
+      "name": "§ 8-40",
+      "file": "08-health-and-sanitation.md"
+     },
+     {
+      "n": 536,
+      "name": "§ 8-42",
+      "file": "08-health-and-sanitation.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Sheds up to one story or 14 feet in rear yards must sit 3 feet from side and rear lot lines. Corner lots bar accessory buildings on the side-street side.",
+    "sections": [
+     861
+    ],
+    "cites": [
+     {
+      "n": 861,
+      "name": "§ 12.05",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses are limited to listed uses such as sewing, tutoring, foster care and home offices, using up to 20 percent of the home's floor area with no outside entrance.",
+    "sections": [
+     809
+    ],
+    "cites": [
+     {
+      "n": 809,
+      "name": "§ 2.11",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddlers and transient merchants need a town license; peddlers pay $100. Peddlers at the arts and crafts or Watermelon festivals are exempt.",
+    "sections": [
+     634,
+     636
+    ],
+    "cites": [
+     {
+      "n": 634,
+      "name": "§ 10-11",
+      "file": "10-business-license-tax.md"
+     },
+     {
+      "n": 636,
+      "name": "§ 10-13",
+      "file": "10-business-license-tax.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "In one zoning district, swimming pools for private, noncommercial use are a permitted use.",
+    "sections": [
+     821
+    ],
+    "cites": [
+     {
+      "n": 821,
+      "name": "§ 5.01",
+      "file": "14.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Minors may not wander or play in public places from 11 p.m. to 5 a.m. Sunday to Thursday, or midnight to 5 a.m. Friday and Saturday, unless with an adult.",
+    "sections": [
+     704
+    ],
+    "cites": [
+     {
+      "n": 704,
+      "name": "§ 11.5-32",
+      "file": "11.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The council may enter and examine buildings to see if they are dangerous. It may take down or make safe dangerous buildings at the owner's cost.",
+    "sections": [
+     40
+    ],
+    "cites": [
+     {
+      "n": 40,
+      "name": "§ 19",
+      "file": "00-front-matter.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "A violation with no set penalty can bring a fine up to $300, up to 60 days in jail, or both. Each day of violation counts as a separate offense.",
+    "sections": [
+     63
+    ],
+    "cites": [
+     {
+      "n": 63,
+      "name": "§ 1-8",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "dangerous-dogs",
+   "golf-carts",
+   "snow",
+   "garage-sales",
+   "short-term-rentals",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Official zoning map and district rules: adopted by reference in § 1.01.",
+   "Standard Plumbing Code (1982 edition): adopted by reference in § 5-61.",
+   "FEMA flood insurance study and flood hazard areas: adopted by reference in § 5-102.",
+   "Louisiana highway regulatory act (state traffic and highway rules): adopted by reference in § 14-1."
+  ],
+  "topics": {
+   "pets-and-animals": 22,
+   "yards-and-weeds": 2,
+   "fences": 2,
+   "noise": 1,
+   "trash-and-burning": 30,
+   "parking-and-vehicles": 17,
+   "traffic": 14,
+   "streets-and-sidewalks": 47,
+   "building-and-permits": 117,
+   "zoning": 120,
+   "housing-and-rentals": 19,
+   "nuisances": 27,
+   "home-business": 2,
+   "business-licenses": 81,
+   "alcohol-and-tobacco": 39,
+   "fire-and-fireworks": 18,
+   "signs": 4,
+   "utilities": 88,
+   "taxes-and-fees": 90,
+   "parks-and-public-property": 6,
+   "public-offenses": 101,
+   "health": 39,
+   "emergencies": 46,
+   "enforcement": 89,
+   "government": 115
+  }
+ }
+}

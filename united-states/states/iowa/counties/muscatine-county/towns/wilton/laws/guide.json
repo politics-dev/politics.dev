@@ -1,0 +1,602 @@
+{
+ "us-ia-wilton/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-23",
+  "sections": 671,
+  "filter": true,
+  "unit": "Title",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Code titles, statutory references, section list",
+    "first": 75,
+    "last": 93,
+    "sections": 3
+   },
+   {
+    "key": "1",
+    "file": "01-general-provisions.md",
+    "label": "Title 1. General provisions",
+    "name": "General provisions",
+    "about": "Code adoption, city name, penalties, definitions, violations, alternative relief, voting precincts",
+    "first": 95,
+    "last": 108,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-government.md",
+    "label": "Title 2. City government",
+    "name": "City government",
+    "about": "Form of government, mayor election, officer salaries, historic commission, park board",
+    "first": 111,
+    "last": 196,
+    "sections": 69
+   },
+   {
+    "key": "5",
+    "file": "05-dance-hall-licenses.md",
+    "label": "Title 5. Dance hall licenses",
+    "name": "Dance hall licenses",
+    "about": "Licenses, bonds, dance hall rules, booth fees, glass containers, disorderly conduct",
+    "first": 197,
+    "last": 272,
+    "sections": 70
+   },
+   {
+    "key": "7",
+    "file": "07-waste-and-yard-debris.md",
+    "label": "Title 7. Waste and yard debris",
+    "name": "Waste and yard debris",
+    "about": "Hazardous growth, waste collection rates, dumpsters, yard debris, leaf burning",
+    "first": 276,
+    "last": 304,
+    "sections": 27
+   },
+   {
+    "key": "8",
+    "file": "08-animal-control.md",
+    "label": "Title 8. Animal control",
+    "name": "Animal control",
+    "about": "Cruelty, dangerous dogs, impoundment, vaccination, collars, animals in parks",
+    "first": 308,
+    "last": 332,
+    "sections": 21
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-and-nuisances-1.md",
+    "label": "Title 9. Public safety and nuisances (part 1 of 2)",
+    "name": "Public safety and nuisances",
+    "about": "Fire department, junk and abandoned vehicles, park board employees, alcohol hours",
+    "part": 1,
+    "parts": 2,
+    "first": 337,
+    "last": 444,
+    "sections": 92
+   },
+   {
+    "key": "9",
+    "file": "09-public-safety-and-nuisances-2.md",
+    "label": "Title 9. Public safety and nuisances (part 2 of 2)",
+    "name": "Public safety and nuisances",
+    "about": "Nuisance abatement, search warrants, disorderly conduct, noise, gambling, fireworks, utility meters",
+    "part": 2,
+    "parts": 2,
+    "first": 446,
+    "last": 528,
+    "sections": 75
+   },
+   {
+    "key": "10",
+    "file": "10-traffic-and-parking.md",
+    "label": "Title 10. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Load limits, impoundment, street parking, school zones, snow emergencies, stalled vehicles",
+    "first": 531,
+    "last": 596,
+    "sections": 54
+   },
+   {
+    "key": "11",
+    "file": "11-streets-and-sidewalks.md",
+    "label": "Title 11. Streets and sidewalks",
+    "name": "Streets and sidewalks",
+    "about": "Obstructions, excavations, driveway culverts, sidewalks, snow and ice, sales stands",
+    "first": 599,
+    "last": 659,
+    "sections": 54
+   },
+   {
+    "key": "13",
+    "file": "13-electric-service.md",
+    "label": "Title 13. Electric service",
+    "name": "Electric service",
+    "about": "Electric rates, service connections, meter reading, right of entry",
+    "first": 664,
+    "last": 669,
+    "sections": 4
+   },
+   {
+    "key": "14",
+    "file": "14-water-service.md",
+    "label": "Title 14. Water service",
+    "name": "Water service",
+    "about": "Service applications, meter readings, rate adjustments, stop-cocks, water mains",
+    "first": 672,
+    "last": 736,
+    "sections": 56
+   },
+   {
+    "key": "15",
+    "file": "15-sewer-service.md",
+    "label": "Title 15. Sewer service",
+    "name": "Sewer service",
+    "about": "Sewage deposits, sewer connections, permits, grease interceptors, sewer rates, surcharges",
+    "first": 740,
+    "last": 770,
+    "sections": 24
+   },
+   {
+    "key": "16",
+    "file": "16-fees-and-subdivisions.md",
+    "label": "Title 16. Fees and subdivisions",
+    "name": "Fees and subdivisions",
+    "about": "Building permit fees, zoning fees, preliminary and final plats, design standards",
+    "first": 771,
+    "last": 784,
+    "sections": 11
+   },
+   {
+    "key": "18",
+    "file": "18-streets-and-storm-drains.md",
+    "label": "Title 18. Streets and storm drains",
+    "name": "Streets and storm drains",
+    "about": "Storm drains, street grading, curbs and gutters, sidewalks, surfacing, specifications, inspection",
+    "first": 787,
+    "last": 793,
+    "sections": 4
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-1.md",
+    "label": "Title 19. Zoning (part 1 of 2)",
+    "name": "Zoning",
+    "about": "Zoning districts, signs, parking, housing standards, floodplain zones, nonconforming uses",
+    "part": 1,
+    "parts": 2,
+    "first": 797,
+    "last": 870,
+    "sections": 54
+   },
+   {
+    "key": "19",
+    "file": "19-zoning-2.md",
+    "label": "Title 19. Zoning (part 2 of 2)",
+    "name": "Zoning",
+    "about": "Lot frontage, height limits, board of adjustment, appeals, amendments, occupancy certificates",
+    "part": 2,
+    "parts": 2,
+    "first": 873,
+    "last": 1035,
+    "sections": 42
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs may not enter city parks. A dog running at large without a proper license may be impounded, and its owner fined up to $100.",
+    "sections": [
+     325,
+     320
+    ],
+    "cites": [
+     {
+      "n": 325,
+      "name": "§ 8.04.290",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 320,
+      "name": "§ 8.04.160",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "A dog that bites or claws someone unprovoked while running loose, or meets other tests, is dangerous. Off the owner's property, a dangerous dog must be leashed and muzzled.",
+    "sections": [
+     308,
+     313
+    ],
+    "cites": [
+     {
+      "n": 308,
+      "name": "§ 8.04.010",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 313,
+      "name": "§ 8.04.060",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "No chickens, ducks, geese, turkeys or guinea hens may be kept anywhere in the city. Horses may be kept only at a riding stable with a council special use.",
+    "sections": [
+     311
+    ],
+    "cites": [
+     {
+      "n": 311,
+      "name": "§ 8.04.040",
+      "file": "08-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds over 8 inches violate the code out to street centerlines. Platted lots being marketed, and areas within 20 feet of vacant lots, allow 18 inches.",
+    "sections": [
+     439
+    ],
+    "cites": [
+     {
+      "n": 439,
+      "name": "§ 9.10A.020",
+      "file": "09-public-safety-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "snow",
+    "q": "Who clears snow from the sidewalk?",
+    "a": "Abutting owners clear sidewalks. Downtown C-2 owners have ten daylight hours after snowfall. If not cleared after a 24-hour notice, the city bills 75 cents per running foot plus $35.",
+    "sections": [
+     619,
+     624
+    ],
+    "cites": [
+     {
+      "n": 619,
+      "name": "§ 11.08.070",
+      "file": "11-streets-and-sidewalks.md"
+     },
+     {
+      "n": 624,
+      "name": "§ 11.09.030",
+      "file": "11-streets-and-sidewalks.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Keep garbage in covered containers at the curb on collection day. Waste may not pile up outside them.",
+    "sections": [
+     286
+    ],
+    "cites": [
+     {
+      "n": 286,
+      "name": "§ 7.12.150",
+      "file": "07-waste-and-yard-debris.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Loud noise that disturbs the peace violates the code. Vehicle stereos audible 100 feet away on public roads, and squealing tires, are banned.",
+    "sections": [
+     472,
+     595
+    ],
+    "cites": [
+     {
+      "n": 472,
+      "name": "§ 9.16.070",
+      "file": "09-public-safety-and-nuisances-2.md"
+     },
+     {
+      "n": 595,
+      "name": "Excessive noise from motor vehicles",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks only July 3-5 and Dec. 30-Jan. 1, 5 to 10 p.m. (July 4 to 11 p.m.; Jan. 1 to 12:30 a.m.), on your own property or with consent.",
+    "sections": [
+     517
+    ],
+    "cites": [
+     {
+      "n": 517,
+      "name": "§ 9.19.030",
+      "file": "09-public-safety-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Trash and garbage burning is banned on city streets, alleys, sidewalks and property. Yard burning is limited to set dates, with an adult watching and a hose.",
+    "sections": [
+     287,
+     288
+    ],
+    "cites": [
+     {
+      "n": 287,
+      "name": "Burning of leaves and other vegetation",
+      "file": "07-waste-and-yard-debris.md"
+     },
+     {
+      "n": 288,
+      "name": "§ 7.14.030",
+      "file": "07-waste-and-yard-debris.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Public and private pools must be enclosed by a 5- to 7-foot fence or wall, with gaps 4 inches or less and self-latching gates.",
+    "sections": [
+     875
+    ],
+    "cites": [
+     {
+      "n": 875,
+      "name": "§ 19.48.030",
+      "file": "19-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Junk vehicles may not stay on any property over 24 hours. A totally inoperable car, missing an engine or two wheels, may go to a demolisher.",
+    "sections": [
+     394,
+     413
+    ],
+    "cites": [
+     {
+      "n": 394,
+      "name": "§ 9.08.020",
+      "file": "09-public-safety-and-nuisances-1.md"
+     },
+     {
+      "n": 413,
+      "name": "§ 9.09.070",
+      "file": "09-public-safety-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "On residential property, a vehicle may sit outdoors no more than 15 days without moving, on a hard surface. An RV may not be lived in for more than 14 days.",
+    "sections": [
+     400,
+     876
+    ],
+    "cites": [
+     {
+      "n": 400,
+      "name": "§ 9.08.070",
+      "file": "09-public-safety-and-nuisances-1.md"
+     },
+     {
+      "n": 876,
+      "name": "§ 19.48.210",
+      "file": "19-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Vehicles can't be used as a residence in the city. An RV may be occupied up to 14 days, then 30 days must pass before another stay.",
+    "sections": [
+     876
+    ],
+    "cites": [
+     {
+      "n": 876,
+      "name": "§ 19.48.210",
+      "file": "19-zoning-2.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Golf carts may use approved city streets sunrise to sunset, with a valid license and liability insurance proof. Registered, equipped UTVs may use all city streets anytime. 5th Street is restricted.",
+    "sections": [
+     577,
+     578
+    ],
+    "cites": [
+     {
+      "n": 577,
+      "name": "§ 10.26.010",
+      "file": "10-traffic-and-parking.md"
+     },
+     {
+      "n": 578,
+      "name": "§ 10.26.020",
+      "file": "10-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Building, rebuilding or structurally altering a building needs a zoning administrator construction permit first. A house sewer connection needs a building sewer permit.",
+    "sections": [
+     906,
+     748
+    ],
+    "cites": [
+     {
+      "n": 906,
+      "name": "§ 19.68.010",
+      "file": "19-zoning-2.md"
+     },
+     {
+      "n": 748,
+      "name": "Permit charges",
+      "file": "15-sewer-service.md"
+     }
+    ]
+   },
+   {
+    "key": "curfew",
+    "q": "Is there a curfew for minors?",
+    "a": "Ages 15 and under need an adult out 10 p.m. to 5 a.m. (11 p.m. June-August). Ages 16-17: an hour later. Work, school, and church trips are exempt.",
+    "sections": [
+     372,
+     373
+    ],
+    "cites": [
+     {
+      "n": 372,
+      "name": "§ 9.04.030",
+      "file": "09-public-safety-and-nuisances-1.md"
+     },
+     {
+      "n": 373,
+      "name": "§ 9.04.040",
+      "file": "09-public-safety-and-nuisances-1.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Licensed peddlers and solicitors may sell or solicit only 8 a.m. to 6 p.m., and must show their license on request.",
+    "sections": [
+     228,
+     229
+    ],
+    "cites": [
+     {
+      "n": 228,
+      "name": "§ 5.05.140",
+      "file": "05-dance-hall-licenses.md"
+     },
+     {
+      "n": 229,
+      "name": "§ 5.05.150",
+      "file": "05-dance-hall-licenses.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Penalties vary by rule. An unlicensed dog found at large can draw a fine up to $100. Wood-fired boiler violations draw a fine for each separate offense.",
+    "sections": [
+     320,
+     301
+    ],
+    "cites": [
+     {
+      "n": 320,
+      "name": "§ 8.04.160",
+      "file": "08-animal-control.md"
+     },
+     {
+      "n": 301,
+      "name": "§ 7.16.100",
+      "file": "07-waste-and-yard-debris.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The code declares a building a nuisance when illegal activity happens in it, or when rotting waste is left on the property.",
+    "sections": [
+     448
+    ],
+    "cites": [
+     {
+      "n": 448,
+      "name": "§ 9.11.030",
+      "file": "09-public-safety-and-nuisances-2.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Detached sheds and garages may not sit in front or side yards, cover over 30% of the rear yard, or exceed 15 feet tall.",
+    "sections": [
+     875
+    ],
+    "cites": [
+     {
+      "n": 875,
+      "name": "§ 19.48.030",
+      "file": "19-zoning-2.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fence-height",
+   "garage-sales",
+   "home-business",
+   "short-term-rentals",
+   "smoking"
+  ],
+  "missing": [
+   "The Iowa Vehicle Code (Code of Iowa chapter 321), which governs vehicle and traffic rules: adopted by § 10.52.010",
+   "The fire code the city adopted, including NFPA 1124 for fireworks sales: adopted by § 9.19.020"
+  ],
+  "topics": {
+   "pets-and-animals": 24,
+   "yards-and-weeds": 9,
+   "fences": 1,
+   "noise": 8,
+   "trash-and-burning": 28,
+   "parking-and-vehicles": 53,
+   "traffic": 30,
+   "streets-and-sidewalks": 74,
+   "building-and-permits": 36,
+   "zoning": 85,
+   "housing-and-rentals": 26,
+   "nuisances": 42,
+   "home-business": 3,
+   "business-licenses": 88,
+   "alcohol-and-tobacco": 14,
+   "fire-and-fireworks": 28,
+   "signs": 4,
+   "utilities": 107,
+   "taxes-and-fees": 43,
+   "parks-and-public-property": 38,
+   "public-offenses": 81,
+   "health": 19,
+   "emergencies": 30,
+   "enforcement": 85,
+   "government": 150
+  }
+ }
+}

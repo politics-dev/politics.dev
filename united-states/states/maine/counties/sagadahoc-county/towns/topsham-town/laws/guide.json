@@ -1,0 +1,657 @@
+{
+ "us-me-topsham-town/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 582,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "1",
+    "file": "001-town-manager-plan.md",
+    "label": "Chapter 1. Town Manager plan",
+    "name": "Town Manager plan",
+    "about": "Town Manager Plan replaces Town Administrator references in town code",
+    "first": 5,
+    "last": 5,
+    "sections": 1
+   },
+   {
+    "key": "6",
+    "file": "006-town-government.md",
+    "label": "Chapter 6. Town government",
+    "name": "Town government",
+    "about": "Meetings, standing committees, moderator, tax assessor, fiscal year, budget development, community fund",
+    "first": 9,
+    "last": 37,
+    "sections": 29
+   },
+   {
+    "key": "7",
+    "file": "007-codes-of-conduct.md",
+    "label": "Chapter 7. Codes of conduct",
+    "name": "Codes of conduct",
+    "about": "Conduct codes for the Board of Selectmen and Town Manager",
+    "first": 41,
+    "last": 44,
+    "sections": 4
+   },
+   {
+    "key": "10",
+    "file": "010-conservation-land.md",
+    "label": "Chapter 10. Conservation land",
+    "name": "Conservation land",
+    "about": "Commission membership, land acquisition, property maintenance, annual work plan, open space plan",
+    "first": 46,
+    "last": 52,
+    "sections": 7
+   },
+   {
+    "key": "14",
+    "file": "014-emergency-management.md",
+    "label": "Chapter 14. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency management director, proclamations, operations plan, immunity, compensation, penalties",
+    "first": 54,
+    "last": 69,
+    "sections": 16
+   },
+   {
+    "key": "24",
+    "file": "024.md",
+    "label": "Chapter 24",
+    "name": "",
+    "about": "Establishment, membership, residency requirements, terms, rules, meetings, records, powers and duties",
+    "first": 73,
+    "last": 75,
+    "sections": 3
+   },
+   {
+    "key": "41",
+    "file": "041-planning-board.md",
+    "label": "Chapter 41. Planning board",
+    "name": "Planning board",
+    "about": "Planning program, powers and duties, membership, terms, vacancies, quorum, bylaws",
+    "first": 79,
+    "last": 84,
+    "sections": 6
+   },
+   {
+    "key": "66",
+    "file": "066-alarm-systems.md",
+    "label": "Chapter 66. Alarm systems",
+    "name": "Alarm systems",
+    "about": "Alarm permits, inspections, telephone alarms, installation, nonemergency alarms, penalties",
+    "first": 87,
+    "last": 97,
+    "sections": 10
+   },
+   {
+    "key": "71",
+    "file": "071-amusement-permits.md",
+    "label": "Chapter 71. Amusement permits",
+    "name": "Amusement permits",
+    "about": "Permit application, fees, public hearings, standards, permit duration, suspension, admission charges, video machines",
+    "first": 101,
+    "last": 119,
+    "sections": 17
+   },
+   {
+    "key": "72",
+    "file": "072.md",
+    "label": "Chapter 72",
+    "name": "",
+    "about": "Permit required, applications, fees, public hearings, standards of review, duration, suspension, rules, penalties",
+    "first": 121,
+    "last": 137,
+    "sections": 15
+   },
+   {
+    "key": "76",
+    "file": "076-dog-control.md",
+    "label": "Chapter 76. Dog control",
+    "name": "Dog control",
+    "about": "Dog licenses, running at large, dangerous dogs, nuisances, impoundment, bite cases, feces",
+    "first": 141,
+    "last": 156,
+    "sections": 16
+   },
+   {
+    "key": "85",
+    "file": "085.md",
+    "label": "Chapter 85",
+    "name": "",
+    "about": "Permits, performance standards, instrumentation, inspection and monitoring, records, compliance schedules, penalties",
+    "first": 159,
+    "last": 171,
+    "sections": 13
+   },
+   {
+    "key": "91",
+    "file": "091-code-adoption.md",
+    "label": "Chapter 91. Code adoption",
+    "name": "Code adoption",
+    "about": "Adoption of the code, repealer, additions and changes, severability",
+    "first": 174,
+    "last": 178,
+    "sections": 4
+   },
+   {
+    "key": "98",
+    "file": "098-cable-television.md",
+    "label": "Chapter 98. Cable television",
+    "name": "Cable television",
+    "about": "Cable franchise, system installation, insurance, rate schedules, rate increases, free municipal service, penalties",
+    "first": 180,
+    "last": 194,
+    "sections": 15
+   },
+   {
+    "key": "107",
+    "file": "107-emergency-cost-recovery.md",
+    "label": "Chapter 107. Emergency cost recovery",
+    "name": "Emergency cost recovery",
+    "about": "Cost recovery for fire-based emergencies, service fees, restitution and billing, insurance requirements",
+    "first": 199,
+    "last": 208,
+    "sections": 10
+   },
+   {
+    "key": "109",
+    "file": "109-permit-fees.md",
+    "label": "Chapter 109. Permit fees",
+    "name": "Permit fees",
+    "about": "Planning and code enforcement permit fees, application review costs",
+    "first": 211,
+    "last": 213,
+    "sections": 3
+   },
+   {
+    "key": "115",
+    "file": "115-electrical-code-and-permits.md",
+    "label": "Chapter 115. Electrical code and permits",
+    "name": "Electrical code and permits",
+    "about": "Adoption of electrical code, electrical installation standards, permits, fees",
+    "first": 215,
+    "last": 218,
+    "sections": 4
+   },
+   {
+    "key": "124",
+    "file": "124-fire-code.md",
+    "label": "Chapter 124. Fire code",
+    "name": "Fire code",
+    "about": "Adoption of state fire prevention and fire safety codes",
+    "first": 220,
+    "last": 220,
+    "sections": 1
+   },
+   {
+    "key": "125",
+    "file": "125-fireworks.md",
+    "label": "Chapter 125. Fireworks",
+    "name": "Fireworks",
+    "about": "Fireworks sale and use bans, definitions, penalties",
+    "first": 224,
+    "last": 232,
+    "sections": 8
+   },
+   {
+    "key": "137",
+    "file": "137.md",
+    "label": "Chapter 137",
+    "name": "",
+    "about": "Statutory authority, definitions, fee schedule, violations and penalties, severability",
+    "first": 234,
+    "last": 239,
+    "sections": 5
+   },
+   {
+    "key": "150",
+    "file": "150-marijuana-business-licenses.md",
+    "label": "Chapter 150. Marijuana business licenses",
+    "name": "Marijuana business licenses",
+    "about": "Marijuana cultivation facility licenses, applications, fees, operating requirements",
+    "first": 242,
+    "last": 294,
+    "sections": 47
+   },
+   {
+    "key": "158",
+    "file": "158.md",
+    "label": "Chapter 158",
+    "name": "",
+    "about": "Program purpose, definitions, administration, municipal liability, conformity with other requirements",
+    "first": 296,
+    "last": 303,
+    "sections": 7
+   },
+   {
+    "key": "161",
+    "file": "161-trespassing.md",
+    "label": "Chapter 161. Trespassing",
+    "name": "Trespassing",
+    "about": "Rules for trespassing, lease or rental of facilities, enforcement, penalties",
+    "first": 306,
+    "last": 312,
+    "sections": 6
+   },
+   {
+    "key": "167",
+    "file": "167-peddler-and-solicitor-licenses.md",
+    "label": "Chapter 167. Peddler and solicitor licenses",
+    "name": "Peddler and solicitor licenses",
+    "about": "Peddling and soliciting licenses, applications, revocation, appeals, penalties",
+    "first": 314,
+    "last": 325,
+    "sections": 12
+   },
+   {
+    "key": "168",
+    "file": "168-taxicab-licenses.md",
+    "label": "Chapter 168. Taxicab licenses",
+    "name": "Taxicab licenses",
+    "about": "Taxicab licenses, vehicle inspections, insurance, driver qualifications, rates of fare",
+    "first": 328,
+    "last": 343,
+    "sections": 16
+   },
+   {
+    "key": "175",
+    "file": "175-site-plan-review.md",
+    "label": "Chapter 175. Site plan review",
+    "name": "Site plan review",
+    "about": "Site plan content, review procedures, lighting, landscaping, parking, design standards, fees",
+    "first": 346,
+    "last": 364,
+    "sections": 19
+   },
+   {
+    "key": "179",
+    "file": "179-disposal-rules.md",
+    "label": "Chapter 179. Disposal rules",
+    "name": "Disposal rules",
+    "about": "Separation and disposal, transportation, enforcement, penalties, administration",
+    "first": 367,
+    "last": 378,
+    "sections": 12
+   },
+   {
+    "key": "184",
+    "file": "184-street-work-permits.md",
+    "label": "Chapter 184. Street work permits",
+    "name": "Street work permits",
+    "about": "Utility location, street opening, and driveway entrance permits, general requirements",
+    "first": 381,
+    "last": 384,
+    "sections": 4
+   },
+   {
+    "key": "185",
+    "file": "185-street-and-road-standards.md",
+    "label": "Chapter 185. Street and road standards",
+    "name": "Street and road standards",
+    "about": "Street acceptance, street design, construction standards, road naming, numbering",
+    "first": 387,
+    "last": 405,
+    "sections": 19
+   },
+   {
+    "key": "191",
+    "file": "191-subdivision-approval.md",
+    "label": "Chapter 191. Subdivision approval",
+    "name": "Subdivision approval",
+    "about": "Planning Board subdivision approval, preliminary and final plans, improvements, lots, fees",
+    "first": 407,
+    "last": 428,
+    "sections": 22
+   },
+   {
+    "key": "199",
+    "file": "199-road-impact-fees.md",
+    "label": "Chapter 199. Road impact fees",
+    "name": "Road impact fees",
+    "about": "Road impact fee computation, payment, trust fund, exemptions, credits, refunds",
+    "first": 431,
+    "last": 443,
+    "sections": 13
+   },
+   {
+    "key": "202",
+    "file": "202-covering-and-spill-removal.md",
+    "label": "Chapter 202. Covering and spill removal",
+    "name": "Covering and spill removal",
+    "about": "Covering required, spill removal, enforcement, violations and penalties",
+    "first": 446,
+    "last": 450,
+    "sections": 5
+   },
+   {
+    "key": "210",
+    "file": "210-traffic-and-parking.md",
+    "label": "Chapter 210. Traffic and parking",
+    "name": "Traffic and parking",
+    "about": "Traffic signs, stop and one-way signs, speed limits, crosswalks, parking, snow removal",
+    "first": 453,
+    "last": 518,
+    "sections": 62
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-1.md",
+    "label": "Chapter 225. Zoning ordinance (part 1 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Zoning purpose, zone boundaries, amendments, applicability, nonconforming uses",
+    "part": 1,
+    "parts": 8,
+    "first": 523,
+    "last": 539,
+    "sections": 17
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-2.md",
+    "label": "Chapter 225. Zoning ordinance (part 2 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Conformance required, plumbing and building permits, certificates of occupancy",
+    "part": 2,
+    "parts": 8,
+    "first": 540,
+    "last": 540,
+    "sections": 1
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-3.md",
+    "label": "Chapter 225. Zoning ordinance (part 3 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Use regulations and table of permitted uses",
+    "part": 3,
+    "parts": 8,
+    "first": 541,
+    "last": 541,
+    "sections": 1
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-4.md",
+    "label": "Chapter 225. Zoning ordinance (part 4 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Overlay districts, flood hazard rules, lighting, traffic, landscaping, erosion control",
+    "part": 4,
+    "parts": 8,
+    "first": 542,
+    "last": 568,
+    "sections": 26
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-5.md",
+    "label": "Chapter 225. Zoning ordinance (part 5 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Setbacks, stormwater, water, noise, home occupations, manufactured housing",
+    "part": 5,
+    "parts": 8,
+    "first": 569,
+    "last": 593,
+    "sections": 24
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-6.md",
+    "label": "Chapter 225. Zoning ordinance (part 6 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Use standards for schools, restaurants, rentals, adult entertainment, planned developments, affordable housing",
+    "part": 6,
+    "parts": 8,
+    "first": 594,
+    "last": 614,
+    "sections": 21
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-7.md",
+    "label": "Chapter 225. Zoning ordinance (part 7 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Zone standards, wind and solar energy, permits, violations, appeals",
+    "part": 7,
+    "parts": 8,
+    "first": 615,
+    "last": 648,
+    "sections": 33
+   },
+   {
+    "key": "225",
+    "file": "225-zoning-ordinance-8.md",
+    "label": "Chapter 225. Zoning ordinance (part 8 of 8)",
+    "name": "Zoning ordinance",
+    "about": "Industrial, residential, mixed use, village, business park and commercial corridor districts",
+    "part": 8,
+    "parts": 8,
+    "first": 649,
+    "last": 678,
+    "sections": 28
+   }
+  ],
+  "answers": [
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Off your property, a dog must be on a leash of six feet or less, or it counts as running at large. Field trial, training and legal hunting dogs under control may run.",
+    "sections": [
+     145
+    ],
+    "cites": [
+     {
+      "n": 145,
+      "name": "§ 76-5",
+      "file": "076-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Defined by behavior: biting a non-trespasser on the owner's property, seriously injuring an animal, or causing reasonable fear off the owner's land. Owning one is unlawful unless confined or muzzled.",
+    "sections": [
+     146,
+     143
+    ],
+    "cites": [
+     {
+      "n": 146,
+      "name": "§ 76-6",
+      "file": "076-dog-control.md"
+     },
+     {
+      "n": 143,
+      "name": "§ 76-3",
+      "file": "076-dog-control.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Consumer fireworks may not be used, discharged or lit anywhere in Topsham, and selling them is also prohibited.",
+    "sections": [
+     231,
+     226
+    ],
+    "cites": [
+     {
+      "n": 231,
+      "name": "§ 125-7",
+      "file": "125-fireworks.md"
+     },
+     {
+      "n": 226,
+      "name": "§ 125-3",
+      "file": "125-fireworks.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Residents must dispose of their own waste safely. At the Topsham facility, non-Topsham waste, junk vehicles, dead animals, hazardous waste and recyclables over one cubic yard without permission are refused.",
+    "sections": [
+     374
+    ],
+    "cites": [
+     {
+      "n": 374,
+      "name": "§ 179-8",
+      "file": "179-disposal-rules.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Residential zones R-1 to R-4 may not exceed 55 dBA from 7 a.m. to 10 p.m. or 45 dBA overnight, measured at the property line. Other zones differ.",
+    "sections": [
+     576
+    ],
+    "cites": [
+     {
+      "n": 576,
+      "name": "§ 225-37",
+      "file": "225-zoning-ordinance-5.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Buildings, land uses and sanitary facilities need a plumbing permit, building permit and/or certificate of occupancy under the zoning chapter.",
+    "sections": [
+     540
+    ],
+    "cites": [
+     {
+      "n": 540,
+      "name": "§ 225-15",
+      "file": "225-zoning-ordinance-2.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "Home businesses must be run by residents, stay secondary to the home, generate no more than 20 vehicle trips a day, and use no heavy commercial delivery trucks.",
+    "sections": [
+     586
+    ],
+    "cites": [
+     {
+      "n": 586,
+      "name": "§ 225-45",
+      "file": "225-zoning-ordinance-5.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Parking fines are $10 for most violations and $100 for handicapped-space violations. Repeat parking violations within seven days rise from $15 to $25.",
+    "sections": [
+     497
+    ],
+    "cites": [
+     {
+      "n": 497,
+      "name": "§ 210-45",
+      "file": "210-traffic-and-parking.md"
+     }
+    ]
+   },
+   {
+    "key": "camping",
+    "q": "Can I camp or sleep in a car?",
+    "a": "Campgrounds need at least 10 acres, with camping units 200 feet from any property line. These rules cover campgrounds only. Open fires and campfires are barred in town park facilities.",
+    "sections": [
+     583,
+     310
+    ],
+    "cites": [
+     {
+      "n": 583,
+      "name": "§ 225-42",
+      "file": "225-zoning-ordinance-5.md"
+     },
+     {
+      "n": 310,
+      "name": "§ 161-4",
+      "file": "161-trespassing.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Peddling in Topsham needs a permit and license before you start.",
+    "sections": [
+     316
+    ],
+    "cites": [
+     {
+      "n": 316,
+      "name": "§ 167-3",
+      "file": "167-peddler-and-solicitor-licenses.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "grass-height",
+   "fence-height",
+   "burning",
+   "rv-parking",
+   "golf-carts",
+   "junk-cars",
+   "snow",
+   "sheds",
+   "pools",
+   "garage-sales",
+   "short-term-rentals",
+   "curfew",
+   "smoking",
+   "abandoned-buildings"
+  ],
+  "missing": [
+   "Maine Title 38 site-location and stormwater permit rules, adopted by reference in § 175-4.1.",
+   "Industrial Hygiene Standards for toxic and noxious discharges, adopted by reference in § 225-40.",
+   "Maine state licensing procedures for campgrounds and fairgrounds (7 M.R.S.A. § 62 et seq.), adopted by reference in § 225-42."
+  ],
+  "topics": {
+   "pets-and-animals": 17,
+   "yards-and-weeds": 2,
+   "fences": 1,
+   "noise": 1,
+   "trash-and-burning": 10,
+   "parking-and-vehicles": 19,
+   "traffic": 64,
+   "streets-and-sidewalks": 44,
+   "building-and-permits": 38,
+   "zoning": 181,
+   "housing-and-rentals": 6,
+   "nuisances": 17,
+   "home-business": 2,
+   "business-licenses": 106,
+   "alcohol-and-tobacco": 21,
+   "fire-and-fireworks": 12,
+   "signs": 2,
+   "utilities": 34,
+   "taxes-and-fees": 55,
+   "parks-and-public-property": 15,
+   "public-offenses": 4,
+   "health": 10,
+   "emergencies": 43,
+   "enforcement": 56,
+   "government": 119
+  }
+ }
+}

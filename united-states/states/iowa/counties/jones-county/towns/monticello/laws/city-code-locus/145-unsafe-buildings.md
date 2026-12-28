@@ -1,0 +1,132 @@
+---
+code: us-ia-monticello/code
+place: us-ia-monticello
+chapter: "Chapter 145. Unsafe buildings"
+sections: "568-575"
+source: "LOCUS v1.1, https://huggingface.co/datasets/LocalLaws/LOCUS-v1 (revision 33d79c3), document doc_01b62f382459c5ad39665558"
+license: "Text via LOCUS, CC BY-NC 4.0 (see LICENSE.md in this folder); the law itself is public domain"
+---
+
+# Chapter 145. Unsafe buildings
+
+[United States](../../../../../../../../README.md) › [Iowa](../../../../../../README.md) › [Jones County, IA](../../../../README.md) › [Monticello, IA](../../README.md) › [All chapters](README.md) › **Chapter 145. Unsafe buildings**
+
+Unsafe building definitions, owner notices, hearings, demolition, costs
+
+8 sections. The law starts [below the list](#568): OCR text as LOCUS collected it, so check the official code before relying on a section.
+
+## In this chapter
+
+AI-written guide, not the law. Open a section for its exact words.
+
+| Section | What it says |
+| --- | --- |
+| [§ 145.01 Enforcement officer](#568) | The Building Official enforces the unsafe building chapter. |
+| [§ 145.02 General definition of unsafe](#569) | Buildings that are structurally unsafe, a fire hazard or dilapidated are public nuisances to be repaired or demolished. |
+| [§ 145.03 Unsafe building](#570) | Defines unsafe building as a structure or mobile home likely to collapse from decay or faulty construction, or manifestly unsafe. |
+| [§ 145.04 Notice to owner](#571) | Owners of unsafe buildings get written notice to start repairs or demolition within 48 hours or a reasonable time. |
+| [§ 145.05 Conduct of hearing](#572) | On request, the Council holds a hearing with written notice, where the owner can show cause and gets recorded findings. |
+| [§ 145.06 Posting of signs](#573) | Unsafe buildings must be posted at every entrance with a DO NOT ENTER sign until repairs or demolition are done. |
+| [§ 145.07 Right to demolish; municipal infraction](#574) | If owners ignore the notice, the city may prosecute them, do the work itself, or use a municipal infraction. |
+| [§ 145.08 Costs](#575) | Costs of city repairs or demolition are charged to the owner and assessed against the land like taxes. |
+
+<!-- section us-ia-monticello/code/568 -->
+<a name="568"></a>
+
+## 145.01 ENFORCEMENT OFFICER.
+
+<sub>[us-ia-monticello/code/568](#568)</sub>
+
+The Building Official is responsible for the enforcement of this chapter.
+
+<!-- section us-ia-monticello/code/569 -->
+<a name="569"></a>
+
+## 145.02 GENERAL DEFINITION OF UNSAFE.
+
+<sub>[us-ia-monticello/code/569](#569)</sub>
+
+All buildings or structures that are structurally unsafe or not provided with adequate egress, or that constitute a fire hazard, or are otherwise dangerous to human life, or that in relation to existing use constitute a hazard to safety or health, or public welfare, by reason of inadequate maintenance, dilapidation, obsolescence, or abandonment, are, for the purpose of this chapter, unsafe buildings. All such unsafe buildings are hereby declared to be public nuisances and shall be abated by repair, rehabilitation, demolition, or removal in accordance with the procedure specified in this chapter.
+
+(Code of Iowa, Sec. 657A.1 & 364.12[3a])
+
+<!-- section us-ia-monticello/code/570 -->
+<a name="570"></a>
+
+## 145.03 UNSAFE BUILDING.
+
+<sub>[us-ia-monticello/code/570](#570)</sub>
+
+"Unsafe building" means any structure or mobile home meeting any or all of the following criteria:
+
+1. Various Inadequacies. Whenever the building or structure, or any portion thereof, because of: (i) dilapidation, deterioration, or decay; (ii) faulty construction; (iii) the removal, movement, or instability of any portion of the ground necessary for the purpose of supporting such building; (iv) the deterioration, decay, or inadequacy of its foundation; or (v) any other cause, is likely to partially or completely collapse.
+
+2. Manifestly Unsafe. Whenever, for any reason, the building or structure, or any portion thereof, is manifestly unsafe for the purpose for which it is being used.
+
+3. Inadequate Maintenance. Whenever a building or structure, used or intended to be used for dwelling purposes, because of dilapidation, decay, damage, faulty construction, or otherwise, is determined by any health officer to be unsanitary, unfit for human habitation or in such condition that it is likely to cause sickness or disease.
+
+4. Fire Hazard. Whenever any building or structure, because of dilapidated condition, deterioration, damage, or other cause, is determined by the Fire Marshal or Fire Chief to be a fire hazard.
+
+5. Abandoned. Whenever any portion of a building or structure remains on a site after the demolition or destruction of the building or structure or whenever any building or structure is abandoned for a period in excess of six months so as to constitute such building or portion thereof an attractive nuisance or hazard to the public.
+
+<!-- section us-ia-monticello/code/571 -->
+<a name="571"></a>
+
+## 145.04 NOTICE TO OWNER.
+
+<sub>[us-ia-monticello/code/571](#571)</sub>
+
+The enforcement officer shall examine or cause to be examined every building or structure or portion thereof reported as dangerous or damaged and, if such is found to be an unsafe building as defined in this chapter, the enforcement officer shall give to the owner of such building or structure written notice stating the defects thereof. This notice may require the owner or person in charge of the building or premises, within 48 hours or such reasonable time as the circumstances require, to commence either the required repairs or improvements or demolition and removal of the building or structure or portions thereof, and all such work shall be completed within 90 days from date of notice, unless otherwise stipulated by the enforcement officer. If necessary, such notice shall also require the building, structure, or portion thereof to be vacated forthwith and not reoccupied until the required repairs and improvements are completed, inspected, and approved by the enforcement officer.
+
+(Code of Iowa, Sec. 364.12[3h])
+
+1. Notice Served. Such notice shall be served by sending by certified mail to the owner of record, according to Section 364.12[3h] of the Code of Iowa, if the owner is found within the City limits. If the owner is not found within the City limits, such service may be made upon the owner by registered mail or certified mail. The designated period within which said owner or person in charge is required to comply with the order of the enforcement officer shall begin as of the date the owner receives such notice.
+
+2. Hearing. Such notice shall also advise the owner that he or she may request a hearing before the Council on the notice by filing a written request for hearing within the time provided in the notice.
+
+<!-- section us-ia-monticello/code/572 -->
+<a name="572"></a>
+
+## 145.05 CONDUCT OF HEARING.
+
+<sub>[us-ia-monticello/code/572](#572)</sub>
+
+If requested, the Council shall conduct a hearing in accordance with the following:
+
+1. Notice. The owner shall be served with written notice specifying the date, time and place of hearing.
+
+2. Owner’s Rights. At the hearing, the owner may appear and show cause why the alleged nuisance shall not be abated.
+
+3. Determination. The Council shall make and record findings of fact and may issue such order as it deems appropriate.†
+
+<!-- section us-ia-monticello/code/573 -->
+<a name="573"></a>
+
+## 145.06 POSTING OF SIGNS.
+
+<sub>[us-ia-monticello/code/573](#573)</sub>
+
+The enforcement officer shall cause to be posted at each entrance to such building a notice to read: "DO NOT ENTER. UNSAFE TO OCCUPY. CITY OF MONTICELLO, IOWA." Such notice shall remain posted until the required demolition, removal or repairs are completed. Such notice shall not be removed without written permission of the enforcement officer and no person shall enter the building except for the purpose of making the required repairs or of demolishing the building.
+
+<!-- section us-ia-monticello/code/574 -->
+<a name="574"></a>
+
+## 145.07 RIGHT TO DEMOLISH; MUNICIPAL INFRACTION.
+
+<sub>[us-ia-monticello/code/574](#574)</sub>
+
+In case the owner fails, neglects, or refuses to comply with the notice to repair, rehabilitate, or to demolish and remove the building or structure or portion thereof, the Council may order the owner of the building prosecuted as a violator of the provisions of this chapter and may order the enforcement officer to proceed with the work specified in such notice. A statement of the cost of such work shall be transmitted to the Council. As an alternative to this action, the City may utilize the municipal infraction process to abate the nuisance.
+
+(Code of Iowa, Sec. 364.12[3h])
+
+<!-- section us-ia-monticello/code/575 -->
+<a name="575"></a>
+
+## 145.08 COSTS.
+
+<sub>[us-ia-monticello/code/575](#575)</sub>
+
+Costs incurred under Section 145.07 shall be paid out of the City treasury. Such costs shall be charged to the owner of the premises involved and levied as a special assessment against the land on which the building or structure is located, and shall be certified to the County Treasurer for collection in the manner provided for other taxes. In addition, the City may take any other action deemed appropriate to recover costs incurred.
+(Code of Iowa, Sec. 364.12[3h])
+
+---

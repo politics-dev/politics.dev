@@ -1,0 +1,719 @@
+{
+ "us-in-switzerland-county/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 331,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "10",
+    "file": "10-code-interpretation-rules.md",
+    "label": "Chapter 10. Code interpretation rules",
+    "name": "Code interpretation rules",
+    "about": "Code interpretation, severability, limitation periods, ordinances unaffected, general penalty",
+    "first": 4,
+    "last": 21,
+    "sections": 18
+   },
+   {
+    "key": "30",
+    "file": "30-county-offices-and-equipment.md",
+    "label": "Chapter 30. County offices and equipment",
+    "name": "County offices and equipment",
+    "about": "E-911 communications, county cell phones, duty weapons, polling places, official bonds",
+    "first": 24,
+    "last": 28,
+    "sections": 5
+   },
+   {
+    "key": "31",
+    "file": "31-county-commissioners.md",
+    "label": "Chapter 31. County commissioners",
+    "name": "County commissioners",
+    "about": "Commissioners' meetings, sewer district trustees, eco-treatment operation, council members, district authority",
+    "first": 32,
+    "last": 37,
+    "sections": 6
+   },
+   {
+    "key": "32",
+    "file": "32-county-departments-and-boards.md",
+    "label": "Chapter 32. County departments and boards",
+    "name": "County departments and boards",
+    "about": "Communications, economic development, redevelopment, police reserves, health, tourism commission, sewer district",
+    "first": 39,
+    "last": 52,
+    "sections": 14
+   },
+   {
+    "key": "33",
+    "file": "33-county-personnel-policies.md",
+    "label": "Chapter 33. County personnel policies",
+    "name": "County personnel policies",
+    "about": "Personnel handbook, drug-free workplace, vehicle operation, nepotism, contract disclosure, ADA grievances",
+    "first": 54,
+    "last": 63,
+    "sections": 10
+   },
+   {
+    "key": "34",
+    "file": "34-county-purchasing-and-fees.md",
+    "label": "Chapter 34. County purchasing and fees",
+    "name": "County purchasing and fees",
+    "about": "Purchasing agent, credit card policy, county fees, innkeeper tax, small purchases",
+    "first": 69,
+    "last": 93,
+    "sections": 24
+   },
+   {
+    "key": "35",
+    "file": "35-emergency-management.md",
+    "label": "Chapter 35. Emergency management",
+    "name": "Emergency management",
+    "about": "Emergency council, management plan, emergency powers, noncompliance, compensation for property",
+    "first": 96,
+    "last": 114,
+    "sections": 19
+   },
+   {
+    "key": "50",
+    "file": "50.md",
+    "label": "Chapter 50",
+    "name": "",
+    "about": "Owner responsibilities, county notice, county removal, effective date",
+    "first": 117,
+    "last": 122,
+    "sections": 6
+   },
+   {
+    "key": "51",
+    "file": "51-private-sewage-systems.md",
+    "label": "Chapter 51. Private sewage systems",
+    "name": "Private sewage systems",
+    "about": "Sewage system specifications, permits, inspections, installer registration, correction notices, penalty",
+    "first": 124,
+    "last": 132,
+    "sections": 9
+   },
+   {
+    "key": "70",
+    "file": "70-speed-and-weight-limits.md",
+    "label": "Chapter 70. Speed and weight limits",
+    "name": "Speed and weight limits",
+    "about": "Construction zone speed limits, weight limits, off-road vehicle rules, penalty",
+    "first": 135,
+    "last": 138,
+    "sections": 4
+   },
+   {
+    "key": "71",
+    "file": "71-road-emergency-declarations.md",
+    "label": "Chapter 71. Road emergency declarations",
+    "name": "Road emergency declarations",
+    "about": "Local disaster emergency for county roads, procedure, exemptions, speed limit schedule, penalty",
+    "first": 140,
+    "last": 145,
+    "sections": 5
+   },
+   {
+    "key": "90",
+    "file": "90-animal-control-and-dogs.md",
+    "label": "Chapter 90. Animal control and dogs",
+    "name": "Animal control and dogs",
+    "about": "Dangerous dogs, rabies vaccination, animal cruelty, impoundment, sterilization, shelter fees",
+    "first": 150,
+    "last": 176,
+    "sections": 27
+   },
+   {
+    "key": "91",
+    "file": "91-weed-control.md",
+    "label": "Chapter 91. Weed control",
+    "name": "Weed control",
+    "about": "Owner responsibility, county removal, continuous abatement orders, weed complaint checklist",
+    "first": 178,
+    "last": 189,
+    "sections": 11
+   },
+   {
+    "key": "92",
+    "file": "92-county-road-maintenance.md",
+    "label": "Chapter 92. County road maintenance",
+    "name": "County road maintenance",
+    "about": "Road scope, permit applications, bonds, unmaintained rights-of-way, school bus turnarounds, penalty",
+    "first": 190,
+    "last": 196,
+    "sections": 7
+   },
+   {
+    "key": "93",
+    "file": "93-open-burning.md",
+    "label": "Chapter 93. Open burning",
+    "name": "Open burning",
+    "about": "Open burning permits during emergency, fire department permits",
+    "first": 198,
+    "last": 198,
+    "sections": 1
+   },
+   {
+    "key": "94",
+    "file": "94-fair-housing-rules.md",
+    "label": "Chapter 94. Fair housing rules",
+    "name": "Fair housing rules",
+    "about": "Housing discrimination, real estate transactions, brokerage services, intimidation, enforcement",
+    "first": 200,
+    "last": 210,
+    "sections": 11
+   },
+   {
+    "key": "95",
+    "file": "95-riverboat-docking.md",
+    "label": "Chapter 95. Riverboat docking",
+    "name": "Riverboat docking",
+    "about": "Riverboat docking permission within the town",
+    "first": 212,
+    "last": 212,
+    "sections": 1
+   },
+   {
+    "key": "110",
+    "file": "110.md",
+    "label": "Chapter 110",
+    "name": "",
+    "about": "Plan review, permits, permit fees, inspections, compliance, enforcement, appeals",
+    "first": 215,
+    "last": 221,
+    "sections": 7
+   },
+   {
+    "key": "111",
+    "file": "111-tattoo-parlor-sanitation.md",
+    "label": "Chapter 111. Tattoo parlor sanitation",
+    "name": "Tattoo parlor sanitation",
+    "about": "Bloodborne pathogens, infectious waste, operator training, patron records, tattoo equipment, permits, inspections",
+    "first": 225,
+    "last": 257,
+    "sections": 33
+   },
+   {
+    "key": "130",
+    "file": "130.md",
+    "label": "Chapter 130",
+    "name": "",
+    "about": "Prohibited conduct, burning prohibited, confiscation and destruction, exclusions, prescriptions, injunction",
+    "first": 259,
+    "last": 268,
+    "sections": 10
+   },
+   {
+    "key": "131",
+    "file": "131-gun-rights.md",
+    "label": "Chapter 131. Gun rights",
+    "name": "Gun rights",
+    "about": "Findings, federal firearms infringement prohibition, effective date",
+    "first": 270,
+    "last": 272,
+    "sections": 3
+   },
+   {
+    "key": "150",
+    "file": "150-building-permits-and-unsafe-buildings.md",
+    "label": "Chapter 150. Building permits and unsafe buildings",
+    "name": "Building permits and unsafe buildings",
+    "about": "Unsafe building law, permits, building commissioner, inspections, stop orders, occupancy certificates",
+    "first": 277,
+    "last": 299,
+    "sections": 23
+   },
+   {
+    "key": "151",
+    "file": "151-house-numbers-and-addresses.md",
+    "label": "Chapter 151. House numbers and addresses",
+    "name": "House numbers and addresses",
+    "about": "Rural address locating system, house number posting, renumbering, notifying agencies",
+    "first": 301,
+    "last": 310,
+    "sections": 10
+   },
+   {
+    "key": "152",
+    "file": "152-deed-surveys-and-parcel-numbers.md",
+    "label": "Chapter 152. Deed surveys and parcel numbers",
+    "name": "Deed surveys and parcel numbers",
+    "about": "Surveys before recording deeds, improvement statements, transfer recordation, parcel numbers",
+    "first": 312,
+    "last": 314,
+    "sections": 3
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-rules-1.md",
+    "label": "Chapter 153. Zoning rules (part 1 of 4)",
+    "name": "Zoning rules",
+    "about": "Zoning authority, districts and map, boundaries, performance standards, nonconforming uses",
+    "part": 1,
+    "parts": 4,
+    "first": 317,
+    "last": 328,
+    "sections": 12
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-rules-2.md",
+    "label": "Chapter 153. Zoning rules (part 2 of 4)",
+    "name": "Zoning rules",
+    "about": "Nonconforming lots, special exceptions, setbacks, yards, home occupations, height, conversions",
+    "part": 2,
+    "parts": 4,
+    "first": 329,
+    "last": 341,
+    "sections": 13
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-rules-3.md",
+    "label": "Chapter 153. Zoning rules (part 3 of 4)",
+    "name": "Zoning rules",
+    "about": "Vehicle parking, agricultural, residential, business, industrial, mineral and floodplain districts",
+    "part": 3,
+    "parts": 4,
+    "first": 342,
+    "last": 363,
+    "sections": 22
+   },
+   {
+    "key": "153",
+    "file": "153-zoning-rules-4.md",
+    "label": "Chapter 153. Zoning rules (part 4 of 4)",
+    "name": "Zoning rules",
+    "about": "Accessory and temporary uses, zoning appeals, sign rules, sign permits",
+    "part": 4,
+    "parts": 4,
+    "first": 364,
+    "last": 379,
+    "sections": 16
+   },
+   {
+    "key": "154",
+    "file": "154-flood-hazard-areas.md",
+    "label": "Chapter 154. Flood hazard areas",
+    "name": "Flood hazard areas",
+    "about": "Flood hazard areas ordinance adopted by reference, copies at county auditor",
+    "first": 381,
+    "last": 381,
+    "sections": 1
+   }
+  ],
+  "answers": [
+   {
+    "key": "fence-height",
+    "q": "How tall can a fence be?",
+    "a": "No permit needed. Up to six feet in side and rear yards, and in front yards inside the building setback line. Between the setback and the road, open or wire-mesh fences max three and one-half feet.",
+    "sections": [
+     332,
+     365
+    ],
+    "cites": [
+     {
+      "n": 332,
+      "name": "§ 153.016",
+      "file": "153-zoning-rules-2.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "dog-license",
+    "q": "Do I have to register or leash my dog?",
+    "a": "Dogs must be kept under restraint. Off the owner's property, a dog not leashed or otherwise controlled is at large. Dogs three months or older need a valid rabies vaccination.",
+    "sections": [
+     150,
+     151,
+     157
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "§ 90.01",
+      "file": "90-animal-control-and-dogs.md"
+     },
+     {
+      "n": 151,
+      "name": "§ 90.02",
+      "file": "90-animal-control-and-dogs.md"
+     },
+     {
+      "n": 157,
+      "name": "§ 90.20",
+      "file": "90-animal-control-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Dangerous dogs are defined by behavior, not breed. They must stay in a locked pen or on a leash of six feet or less. Vicious dogs also need liability insurance and a muzzle on a leash.",
+    "sections": [
+     150,
+     152
+    ],
+    "cites": [
+     {
+      "n": 150,
+      "name": "§ 90.01",
+      "file": "90-animal-control-and-dogs.md"
+     },
+     {
+      "n": 152,
+      "name": "§ 90.03",
+      "file": "90-animal-control-and-dogs.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Owners must cut and remove weeds or grass over 12 inches, except planted beds, shrubs and hay. After written notice, the county may cut them and bill the owner.",
+    "sections": [
+     178,
+     180,
+     182
+    ],
+    "cites": [
+     {
+      "n": 178,
+      "name": "§ 91.01",
+      "file": "91-weed-control.md"
+     },
+     {
+      "n": 180,
+      "name": "§ 91.03",
+      "file": "91-weed-control.md"
+     },
+     {
+      "n": 182,
+      "name": "§ 91.05",
+      "file": "91-weed-control.md"
+     }
+    ]
+   },
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Owners may not let trash build up and must remove it. After 30 days from a Building Inspector notice, the county may remove it and bill the owner.",
+    "sections": [
+     119,
+     120,
+     121
+    ],
+    "cites": [
+     {
+      "n": 119,
+      "name": "§ 50.03",
+      "file": "50.md"
+     },
+     {
+      "n": 120,
+      "name": "§ 50.04",
+      "file": "50.md"
+     },
+     {
+      "n": 121,
+      "name": "§ 50.05",
+      "file": "50.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Open fires, including trash burning, campfires and recreational burning, need a written permit from the Fire Department while this county burning order is in effect.",
+    "sections": [
+     198
+    ],
+    "cites": [
+     {
+      "n": 198,
+      "name": "§ 93.01",
+      "file": "93-open-burning.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Needed before new construction, or work that changes a building's exterior or structure costing over $1,000 or over 191 square feet, or a new electric service.",
+    "sections": [
+     285
+    ],
+    "cites": [
+     {
+      "n": 285,
+      "name": "§ 150.21",
+      "file": "150-building-permits-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "sheds",
+    "q": "What are the rules for a shed or garage?",
+    "a": "Storage buildings up to 150 square feet need no permit if yard setbacks are met. Larger buildings need a building permit under the size and cost rules.",
+    "sections": [
+     365,
+     285
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     },
+     {
+      "n": 285,
+      "name": "§ 150.21",
+      "file": "150-building-permits-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "A pool needs a permit from the Executive Director and must be on the owner's lot with the dwelling. Pools over 18 inches deep need a fence at least four feet tall with a locking gate.",
+    "sections": [
+     365,
+     332
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     },
+     {
+      "n": 332,
+      "name": "§ 153.016",
+      "file": "153-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Up to two sales a year, each three days or less, need no permit. Sales running more than three days, up to ten, need a temporary improvement location permit.",
+    "sections": [
+     365
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "home-business",
+    "q": "Can I run a business from home?",
+    "a": "A home occupation needs an improvement location permit. The operator must live on site, employ only family, use under 25% of a floor, and show no more than a 2-square-foot plate.",
+    "sections": [
+     339
+    ],
+    "cites": [
+     {
+      "n": 339,
+      "name": "§ 153.023",
+      "file": "153-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "rv-parking",
+    "q": "Can I park an RV, boat or trailer on the street?",
+    "a": "This covers residential property, not streets. Two recreational vehicles may be parked in the open, plus one visitor's RV for seven days. Unplated or inoperable trailers may stay 30 days at most unless enclosed.",
+    "sections": [
+     365,
+     342
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     },
+     {
+      "n": 342,
+      "name": "§ 153.025",
+      "file": "153-zoning-rules-3.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Vehicles without current plates, or inoperable, may stay parked in residential districts for 30 days at most unless fully enclosed in a building.",
+    "sections": [
+     342,
+     320
+    ],
+    "cites": [
+     {
+      "n": 342,
+      "name": "§ 153.025",
+      "file": "153-zoning-rules-3.md"
+     },
+     {
+      "n": 320,
+      "name": "§ 153.004",
+      "file": "153-zoning-rules-1.md"
+     }
+    ]
+   },
+   {
+    "key": "golf-carts",
+    "q": "Can I drive a golf cart or ATV on the street?",
+    "a": "Covers off-road vehicles only. They may operate on or near county roads from sunrise to sunset, at 20 mph or less, within three miles of the owner's home.",
+    "sections": [
+     137
+    ],
+    "cites": [
+     {
+      "n": 137,
+      "name": "§ 70.03",
+      "file": "70-speed-and-weight-limits.md"
+     }
+    ]
+   },
+   {
+    "key": "chickens",
+    "q": "Can I keep chickens?",
+    "a": "Animal pens on residential lots of three acres or more must sit 100 feet from adjoining lines, or 50 feet if soundproof and air-conditioned. Non-farm fowl needs a special exception.",
+    "sections": [
+     365,
+     330
+    ],
+    "cites": [
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     },
+     {
+      "n": 330,
+      "name": "§ 153.014",
+      "file": "153-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Uses established after the zoning chapter may not make objectionable noise. Loud or unnecessary noise at a swimming pool is unlawful.",
+    "sections": [
+     327,
+     365
+    ],
+    "cites": [
+     {
+      "n": 327,
+      "name": "§ 153.011",
+      "file": "153-zoning-rules-1.md"
+     },
+     {
+      "n": 365,
+      "name": "§ 153.066",
+      "file": "153-zoning-rules-4.md"
+     }
+    ]
+   },
+   {
+    "key": "short-term-rentals",
+    "q": "Can I rent out my home short term?",
+    "a": "Bed and breakfasts are a special exception only in R-2, LB, PB and GB districts. The owner must live there, guests stay 14 days or less, and monthly rentals are barred.",
+    "sections": [
+     330
+    ],
+    "cites": [
+     {
+      "n": 330,
+      "name": "§ 153.014",
+      "file": "153-zoning-rules-2.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The county adopts the state Unsafe Building Law (Indiana Code 36-7-9), which the Building Inspector administers.",
+    "sections": [
+     277
+    ],
+    "cites": [
+     {
+      "n": 277,
+      "name": "§ 150.01",
+      "file": "150-building-permits-and-unsafe-buildings.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Fines up to $2,500 for a first violation and up to $7,500 for later ones, except traffic and parking. Each day a violation continues counts separately.",
+    "sections": [
+     21
+    ],
+    "cites": [
+     {
+      "n": 21,
+      "name": "§ 10.99",
+      "file": "10-code-interpretation-rules.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "fireworks",
+   "snow",
+   "door-to-door",
+   "curfew",
+   "camping",
+   "smoking"
+  ],
+  "missing": [
+   "Indiana building, fire and energy rules from the State Fire Prevention and Building Safety Commission, Title 675 of the Indiana Administrative Code: § 150.20",
+   "Switzerland County Flood Hazard Areas Ordinance, which governs floodplain building: § 154.01"
+  ],
+  "topics": {
+   "pets-and-animals": 27,
+   "yards-and-weeds": 9,
+   "fences": 1,
+   "trash-and-burning": 8,
+   "parking-and-vehicles": 7,
+   "traffic": 12,
+   "streets-and-sidewalks": 12,
+   "building-and-permits": 45,
+   "zoning": 57,
+   "housing-and-rentals": 20,
+   "nuisances": 10,
+   "home-business": 3,
+   "business-licenses": 14,
+   "alcohol-and-tobacco": 8,
+   "fire-and-fireworks": 2,
+   "signs": 10,
+   "utilities": 9,
+   "taxes-and-fees": 30,
+   "parks-and-public-property": 3,
+   "public-offenses": 17,
+   "health": 49,
+   "emergencies": 29,
+   "enforcement": 44,
+   "government": 89
+  }
+ }
+}

@@ -1,0 +1,655 @@
+{
+ "us-la-ruston/code": {
+  "about": "AI-written guide, not the law: summaries, topics, chapter names and answers can be wrong. Read the section.",
+  "model": "Claude Haiku",
+  "written": "2026-12-22",
+  "sections": 1060,
+  "filter": true,
+  "unit": "Chapter",
+  "chapters": [
+   {
+    "key": "front",
+    "file": "00-front-matter.md",
+    "label": "Front matter",
+    "name": "Front matter",
+    "about": "Adopting ordinance, new code, repeal of old ordinances, penalties, amendments",
+    "first": 31,
+    "last": 31,
+    "sections": 1
+   },
+   {
+    "key": "1",
+    "file": "01-how-the-code-works.md",
+    "label": "Chapter 1. How the code works",
+    "name": "How the code works",
+    "about": "Citation, definitions, rules of construction, amendments, supplementation, penalties",
+    "first": 40,
+    "last": 50,
+    "sections": 11
+   },
+   {
+    "key": "2",
+    "file": "02-city-meetings-and-pensions.md",
+    "label": "Chapter 2. City meetings and pensions",
+    "name": "City meetings and pensions",
+    "about": "Council meeting times, agendas, employee handbook, pension contributions, public funds records",
+    "first": 52,
+    "last": 95,
+    "sections": 19
+   },
+   {
+    "key": "3",
+    "file": "03-handbills-and-flyers.md",
+    "label": "Chapter 3. Handbills and flyers",
+    "name": "Handbills and flyers",
+    "about": "Handbill distribution at homes and vehicles, utility poles, commercial and political handbills",
+    "first": 100,
+    "last": 109,
+    "sections": 10
+   },
+   {
+    "key": "4",
+    "file": "04-airport-zoning.md",
+    "label": "Chapter 4. Airport zoning",
+    "name": "Airport zoning",
+    "about": "Airport offenses, airspace zones, use restrictions, permits, appeals board, penalties",
+    "first": 118,
+    "last": 135,
+    "sections": 17
+   },
+   {
+    "key": "5",
+    "file": "05-alcohol-sales-permits.md",
+    "label": "Chapter 5. Alcohol sales permits",
+    "name": "Alcohol sales permits",
+    "about": "Bottle clubs, closing hours, public drinking, permit fees, church and school distance",
+    "first": 138,
+    "last": 162,
+    "sections": 25
+   },
+   {
+    "key": "6",
+    "file": "06-adult-business-and-gaming-licenses.md",
+    "label": "Chapter 6. Adult business and gaming licenses",
+    "name": "Adult business and gaming licenses",
+    "about": "Pull-tab gaming, gaming fees, adult business licenses, lighting and loitering rules, inspections",
+    "first": 173,
+    "last": 237,
+    "sections": 62
+   },
+   {
+    "key": "7",
+    "file": "07-animal-control.md",
+    "label": "Chapter 7. Animal control",
+    "name": "Animal control",
+    "about": "Animal control officers, breeder licenses, quarantine, surrender, adoption, cruelty seizures",
+    "first": 244,
+    "last": 289,
+    "sections": 43
+   },
+   {
+    "key": "8",
+    "file": "08-building-and-construction-codes.md",
+    "label": "Chapter 8. Building and construction codes",
+    "name": "Building and construction codes",
+    "about": "Building permits, electrical and plumbing codes, gas permits, housing condemnations, historic district",
+    "first": 305,
+    "last": 401,
+    "sections": 77
+   },
+   {
+    "key": "9",
+    "file": "09-utility-franchises.md",
+    "label": "Chapter 9. Utility franchises",
+    "name": "Utility franchises",
+    "about": "Franchise applications, construction standards, books inspection, revocation, rate change notices",
+    "first": 405,
+    "last": 425,
+    "sections": 20
+   },
+   {
+    "key": "10",
+    "file": "10-fair-housing.md",
+    "label": "Chapter 10. Fair housing",
+    "name": "Fair housing",
+    "about": "Housing discrimination bans in sales, rentals, real estate transactions, brokerage, enforcement",
+    "first": 430,
+    "last": 438,
+    "sections": 9
+   },
+   {
+    "key": "11",
+    "file": "11-criminal-offenses-1.md",
+    "label": "Chapter 11. Criminal offenses (part 1 of 2)",
+    "name": "Criminal offenses",
+    "about": "Criminal intent, defenses, battery, assault, negligent injuring, theft, prostitution, gambling",
+    "part": 1,
+    "parts": 2,
+    "first": 492,
+    "last": 602,
+    "sections": 90
+   },
+   {
+    "key": "11",
+    "file": "11-criminal-offenses-2.md",
+    "label": "Chapter 11. Criminal offenses (part 2 of 2)",
+    "name": "Criminal offenses",
+    "about": "Juvenile offenses, underage alcohol, weapons, drunk driving, reckless driving, animal cruelty, noise",
+    "part": 2,
+    "parts": 2,
+    "first": 603,
+    "last": 693,
+    "sections": 77
+   },
+   {
+    "key": "12",
+    "file": "12-city-election-districts.md",
+    "label": "Chapter 12. City election districts",
+    "name": "City election districts",
+    "about": "Aldermen district boundaries, election of aldermen, election timing",
+    "first": 696,
+    "last": 698,
+    "sections": 3
+   },
+   {
+    "key": "13",
+    "file": "13-fire-safety-and-emergency-medical.md",
+    "label": "Chapter 13. Fire safety and emergency medical",
+    "name": "Fire safety and emergency medical",
+    "about": "Fire lanes, sprinklers, Knox boxes, flammable storage, burning, pyrotechnics, EMS utility charge",
+    "first": 708,
+    "last": 733,
+    "sections": 24
+   },
+   {
+    "key": "15",
+    "file": "15-garbage-trash-and-litter.md",
+    "label": "Chapter 15. Garbage, trash and litter",
+    "name": "Garbage, trash and litter",
+    "about": "Trash containers, collection costs, special trash fees, litter on lots and streams, abatement",
+    "first": 745,
+    "last": 794,
+    "sections": 44
+   },
+   {
+    "key": "17",
+    "file": "17-nuisances-and-smoking-bans.md",
+    "label": "Chapter 17. Nuisances and smoking bans",
+    "name": "Nuisances and smoking bans",
+    "about": "Nuisance abatement, indoor and outdoor smoking bans, nonsmoking signs, penalties",
+    "first": 797,
+    "last": 834,
+    "sections": 32
+   },
+   {
+    "key": "18",
+    "file": "18-peddling-and-door-to-door-sales.md",
+    "label": "Chapter 18. Peddling and door-to-door sales",
+    "name": "Peddling and door-to-door sales",
+    "about": "Residential peddling ban, peddler licenses, transfers, expiration, exemptions, penalties",
+    "first": 839,
+    "last": 847,
+    "sections": 8
+   },
+   {
+    "key": "19",
+    "file": "19-standing-water-and-mosquitoes.md",
+    "label": "Chapter 19. Standing water and mosquitoes",
+    "name": "Standing water and mosquitoes",
+    "about": "Water-holding containers, mosquito larvae rules, remedial action, premises inspections",
+    "first": 852,
+    "last": 858,
+    "sections": 7
+   },
+   {
+    "key": "20",
+    "file": "20-planning-commission.md",
+    "label": "Chapter 20. Planning commission",
+    "name": "Planning commission",
+    "about": "Commission composition, compensation, terms, staff and finances, planning powers, zoning, comprehensive plan",
+    "first": 863,
+    "last": 873,
+    "sections": 11
+   },
+   {
+    "key": "21",
+    "file": "21-pawnshops-and-abandoned-vehicles.md",
+    "label": "Chapter 21. Pawnshops and abandoned vehicles",
+    "name": "Pawnshops and abandoned vehicles",
+    "about": "Pawn and secondhand records, gold buyers, abandoned vehicle removal, fences",
+    "first": 877,
+    "last": 895,
+    "sections": 16
+   },
+   {
+    "key": "23",
+    "file": "23-street-work-and-encroachments.md",
+    "label": "Chapter 23. Street work and encroachments",
+    "name": "Street work and encroachments",
+    "about": "Excavation permits, sidewalk repairs, parades, utility locating, cut backfill, inspection fees",
+    "first": 903,
+    "last": 929,
+    "sections": 25
+   },
+   {
+    "key": "24",
+    "file": "24-subdivision-and-water-standards.md",
+    "label": "Chapter 24. Subdivision and water standards",
+    "name": "Subdivision and water standards",
+    "about": "Developer plans, street signs, addresses, water mains and hydrants, acceptance, flood hazards",
+    "first": 951,
+    "last": 1019,
+    "sections": 56
+   },
+   {
+    "key": "25",
+    "file": "25-sales-and-use-tax-1.md",
+    "label": "Chapter 25. Sales and use tax (part 1 of 3)",
+    "name": "Sales and use tax",
+    "about": "Sales tax definitions, collection, delinquencies, rentals, wholesalers, advisory committee",
+    "part": 1,
+    "parts": 3,
+    "first": 1047,
+    "last": 1121,
+    "sections": 58
+   },
+   {
+    "key": "25",
+    "file": "25-sales-and-use-tax-2.md",
+    "label": "Chapter 25. Sales and use tax (part 2 of 3)",
+    "name": "Sales and use tax",
+    "about": "Vendor pay, use tax credits, refunds, dealer records, estimates, remittance",
+    "part": 2,
+    "parts": 3,
+    "first": 1122,
+    "last": 1213,
+    "sections": 88
+   },
+   {
+    "key": "25",
+    "file": "25-sales-and-use-tax-3.md",
+    "label": "Chapter 25. Sales and use tax (part 3 of 3)",
+    "name": "Sales and use tax",
+    "about": "Tax collector, penalties, trust fund, sales tax increments, dedicated revenues, exclusions",
+    "part": 3,
+    "parts": 3,
+    "first": 1214,
+    "last": 1262,
+    "sections": 46
+   },
+   {
+    "key": "26",
+    "file": "26-traffic-parking-and-towing.md",
+    "label": "Chapter 26. Traffic, parking and towing",
+    "name": "Traffic, parking and towing",
+    "about": "Speed limits, school zones, load limits, parking, tow-aways, wrecker permits",
+    "first": 1277,
+    "last": 1335,
+    "sections": 53
+   },
+   {
+    "key": "27",
+    "file": "27-water-and-sewer-utilities-1.md",
+    "label": "Chapter 27. Water and sewer utilities (part 1 of 2)",
+    "name": "Water and sewer utilities",
+    "about": "Water connections, backflow devices, septic tank connections, sewer capping, definitions",
+    "part": 1,
+    "parts": 2,
+    "first": 1348,
+    "last": 1412,
+    "sections": 62
+   },
+   {
+    "key": "27",
+    "file": "27-water-and-sewer-utilities-2.md",
+    "label": "Chapter 27. Water and sewer utilities (part 2 of 2)",
+    "name": "Water and sewer utilities",
+    "about": "Sewer rates, deposits, meter tampering, industrial surcharges, small cell wireless permits",
+    "part": 2,
+    "parts": 2,
+    "first": 1413,
+    "last": 1457,
+    "sections": 40
+   },
+   {
+    "key": "28",
+    "file": "28-taxis-and-rideshare-services.md",
+    "label": "Chapter 28. Taxis and rideshare services",
+    "name": "Taxis and rideshare services",
+    "about": "Taxi and rideshare permits, insurance, driver rules, fares, no street hails",
+    "first": 1461,
+    "last": 1488,
+    "sections": 26
+   }
+  ],
+  "answers": [
+   {
+    "key": "trash",
+    "q": "What are the rules for putting out trash?",
+    "a": "Garbage is collected once a week on designated days from city wheeled containers up to 100 gallons. Paint, oil, gasoline and other hazardous waste may not go in them.",
+    "sections": [
+     753,
+     745
+    ],
+    "cites": [
+     {
+      "n": 753,
+      "name": "§ 15-24",
+      "file": "15-garbage-trash-and-litter.md"
+     },
+     {
+      "n": 745,
+      "name": "§ 15-1",
+      "file": "15-garbage-trash-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "noise",
+    "q": "What about loud noise?",
+    "a": "Unreasonable noise disturbing others is unlawful. Stereo sound heard 30 feet away is evidence of a violation. Instruments and yelling are restricted, particularly 11 p.m. to 7 a.m.",
+    "sections": [
+     639,
+     641
+    ],
+    "cites": [
+     {
+      "n": 639,
+      "name": "§ 11-103.1",
+      "file": "11-criminal-offenses-2.md"
+     },
+     {
+      "n": 641,
+      "name": "§ 11-103.3",
+      "file": "11-criminal-offenses-2.md"
+     }
+    ]
+   },
+   {
+    "key": "grass-height",
+    "q": "How tall can grass and weeds get?",
+    "a": "Grass and weeds may not exceed 12 inches on any property, except grass grown for livestock or commercial use. The city may cut growth over 10 inches after notice, at the owner's cost.",
+    "sections": [
+     773
+    ],
+    "cites": [
+     {
+      "n": 773,
+      "name": "§ 15-74",
+      "file": "15-garbage-trash-and-litter.md"
+     }
+    ]
+   },
+   {
+    "key": "smoking",
+    "q": "Where is smoking or vaping banned?",
+    "a": "Smoking and vaping are banned indoors in public places like bars and offices. Outdoors, it's barred within 15 feet of entrances and within 25 feet of parks and playgrounds.",
+    "sections": [
+     803,
+     806,
+     801
+    ],
+    "cites": [
+     {
+      "n": 803,
+      "name": "§ 17-7",
+      "file": "17-nuisances-and-smoking-bans.md"
+     },
+     {
+      "n": 806,
+      "name": "§ 17-9",
+      "file": "17-nuisances-and-smoking-bans.md"
+     },
+     {
+      "n": 801,
+      "name": "Nuisances",
+      "file": "17-nuisances-and-smoking-bans.md"
+     }
+    ]
+   },
+   {
+    "key": "burning",
+    "q": "Can I burn leaves or trash?",
+    "a": "Burning leaves, grass, brush or debris is unlawful unless allowed by the outdoor burning rules or approved beforehand by the fire department. Burning household trash needs the fire bureau chief's permission.",
+    "sections": [
+     672,
+     748,
+     710
+    ],
+    "cites": [
+     {
+      "n": 672,
+      "name": "§ 11-201.1",
+      "file": "11-criminal-offenses-2.md"
+     },
+     {
+      "n": 748,
+      "name": "§ 15-4",
+      "file": "15-garbage-trash-and-litter.md"
+     },
+     {
+      "n": 710,
+      "name": "§ 13-3",
+      "file": "13-fire-safety-and-emergency-medical.md"
+     }
+    ]
+   },
+   {
+    "key": "fireworks",
+    "q": "When can I set off fireworks?",
+    "a": "Using fireworks or pyrotechnics anywhere in city limits is unlawful. Possessing, storing or selling them is also barred. Permitted public park displays are exempt.",
+    "sections": [
+     693,
+     709
+    ],
+    "cites": [
+     {
+      "n": 693,
+      "name": "§ 11-500",
+      "file": "11-criminal-offenses-2.md"
+     },
+     {
+      "n": 709,
+      "name": "§ 13-2",
+      "file": "13-fire-safety-and-emergency-medical.md"
+     }
+    ]
+   },
+   {
+    "key": "junk-cars",
+    "q": "Can I keep a car that doesn't run?",
+    "a": "Inoperable for over 30 days, or lacking a current plate or inspection sticker, a vehicle may be a nuisance. Vehicles in a closed building and antique vehicles are exempt.",
+    "sections": [
+     885,
+     890
+    ],
+    "cites": [
+     {
+      "n": 885,
+      "name": "§ 21-32",
+      "file": "21-pawnshops-and-abandoned-vehicles.md"
+     },
+     {
+      "n": 890,
+      "name": "§ 21-52",
+      "file": "21-pawnshops-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "dangerous-dogs",
+    "q": "Are any dog breeds banned? What counts as a dangerous dog?",
+    "a": "Menacing animal: one that, unprovoked, bites, injures or attacks a person or domestic animal. Not menacing if the victim was trespassing, teasing, or committing a crime.",
+    "sections": [
+     249,
+     259
+    ],
+    "cites": [
+     {
+      "n": 249,
+      "name": "Animals",
+      "file": "07-animal-control.md"
+     },
+     {
+      "n": 259,
+      "name": "§ 7-11",
+      "file": "07-animal-control.md"
+     }
+    ]
+   },
+   {
+    "key": "door-to-door",
+    "q": "Do I need a license to sell door to door?",
+    "a": "Door-to-door sellers need a license: $200 a year or $100 a month. Farm or seafood sellers buying direct from producers pay $100. Peddling at uninvited homes is a nuisance, except farm and dairy goods.",
+    "sections": [
+     842,
+     839
+    ],
+    "cites": [
+     {
+      "n": 842,
+      "name": "§ 18-17",
+      "file": "18-peddling-and-door-to-door-sales.md"
+     },
+     {
+      "n": 839,
+      "name": "§ 18-1",
+      "file": "18-peddling-and-door-to-door-sales.md"
+     }
+    ]
+   },
+   {
+    "key": "pools",
+    "q": "What are the rules for a swimming pool?",
+    "a": "Pools, spas and hot tubs must meet the 2006 International Residential Code, Appendix G, and need a permit and inspection.",
+    "sections": [
+     373
+    ],
+    "cites": [
+     {
+      "n": 373,
+      "name": "§ 8-190",
+      "file": "08-building-and-construction-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "abandoned-buildings",
+    "q": "What can be done about an abandoned or unsafe building?",
+    "a": "The building official can inspect, cut utilities and order a dangerous building vacated. After a public hearing, the board of aldermen may order demolition or allow repairs.",
+    "sections": [
+     309,
+     386
+    ],
+    "cites": [
+     {
+      "n": 309,
+      "name": "§ 8-3",
+      "file": "08-building-and-construction-codes.md"
+     },
+     {
+      "n": 386,
+      "name": "§ 8-235",
+      "file": "08-building-and-construction-codes.md"
+     }
+    ]
+   },
+   {
+    "key": "building-permit",
+    "q": "Do I need a building permit?",
+    "a": "Work under a permit must start within 180 days of issue. Stopping work over 90 days voids the permit unless the building official extends it.",
+    "sections": [
+     319,
+     725
+    ],
+    "cites": [
+     {
+      "n": 319,
+      "name": "§ 8-50",
+      "file": "08-building-and-construction-codes.md"
+     },
+     {
+      "n": 725,
+      "name": "§ 13-37",
+      "file": "13-fire-safety-and-emergency-medical.md"
+     }
+    ]
+   },
+   {
+    "key": "garage-sales",
+    "q": "Are there rules for garage sales?",
+    "a": "Garage and yard sales at a residential address are excluded from the secondhand dealer rules, so its record-keeping duties do not apply to them.",
+    "sections": [
+     878
+    ],
+    "cites": [
+     {
+      "n": 878,
+      "name": "§ 21-2",
+      "file": "21-pawnshops-and-abandoned-vehicles.md"
+     }
+    ]
+   },
+   {
+    "key": "penalties",
+    "q": "What if I break a rule?",
+    "a": "Breaking any code rule is unlawful. Where no penalty is set, the fine can reach $500 or imprisonment up to 60 days, and each day of a violation counts separately.",
+    "sections": [
+     49
+    ],
+    "cites": [
+     {
+      "n": 49,
+      "name": "§ 1-10",
+      "file": "01-how-the-code-works.md"
+     }
+    ]
+   }
+  ],
+  "silent": [
+   "chickens",
+   "dog-license",
+   "fence-height",
+   "rv-parking",
+   "golf-carts",
+   "snow",
+   "sheds",
+   "home-business",
+   "short-term-rentals",
+   "curfew",
+   "camping"
+  ],
+  "missing": [
+   "Standard Plumbing Code, which sets plumbing installation rules and materials: § 8-110.",
+   "Standard Gas Code, which sets rules for gas piping and gas appliances: § 8-150.",
+   "Standard Mechanical Code, which sets rules for heating, cooling and ventilation equipment: § 8-180.",
+   "Standard Housing Code, which sets minimum standards for housing: § 8-200."
+  ],
+  "topics": {
+   "pets-and-animals": 45,
+   "yards-and-weeds": 7,
+   "fences": 3,
+   "noise": 6,
+   "trash-and-burning": 42,
+   "parking-and-vehicles": 57,
+   "traffic": 51,
+   "streets-and-sidewalks": 63,
+   "building-and-permits": 91,
+   "zoning": 54,
+   "housing-and-rentals": 18,
+   "nuisances": 44,
+   "business-licenses": 146,
+   "alcohol-and-tobacco": 49,
+   "fire-and-fireworks": 32,
+   "signs": 5,
+   "utilities": 138,
+   "taxes-and-fees": 215,
+   "parks-and-public-property": 25,
+   "public-offenses": 195,
+   "health": 68,
+   "emergencies": 23,
+   "enforcement": 130,
+   "government": 148
+  }
+ }
+}
